@@ -1,0 +1,72 @@
+# Known bounds on the minimum number of stages of explicit Runge–Kutta methods
+
+Notation: $s_{\min}(p)$ is the smallest number of stages $s$ for which an explicit
+Runge–Kutta method of order $p$ exists. (This is OEIS A187102.)
+
+Compiled 2026-12-02. Item (†) is supported only by a secondary source; the primary
+source could not be accessed.
+
+| order $p$ | lower bound | best known upper bound | status | source of upper bound |
+|---|---|---|---|---|
+| 1–4 | $p$ | $p$ | exact | classical |
+| 5 | 6 | 6 | exact | lower bound: Butcher 1964/1965 (†) |
+| 6 | 7 | 7 | exact | lower bound: Butcher 1964/1965 (†) |
+| 7 | 9 | 9 | exact | lower bound: Butcher 1965 (†) |
+| 8 | 11 | 11 | exact | Curtis 1970; lower bound Butcher 1985 |
+| 9 | 12 | 13 | open | Khashin 2009 (numerical, with filtrated simplifying assumptions); Moenius 2026 (exact algebraic coefficients, preprint, not peer reviewed) |
+| 10 | 13 | 15 | open | Stepanov 2025 (ETNA 63, analytic derivation). Earlier: 16 (Zhang 2024, numerical), 17 (Hairer 1978; Ono 2003; Feagin 2007), 18 (Curtis 1975) |
+| 11 | 14 | 56 | open | only the general extrapolation bound; no dedicated construction found |
+| 12 | 15 | 25 | open | Feagin 2012 (NPSC 20), with embedded order 10 |
+| 13 | 16 | 79 | open | only the general extrapolation bound; no dedicated construction found |
+| 14 | 17 | 35 | open | Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
+| general $p$ | $p+3$ for $p\ge 8$ | $p(p-1)/2+1$ | | lower: Butcher 1985; upper: extrapolation of explicit Euler |
+
+## Notes
+
+- **Orders up to 8.** The values $1,2,3,4,6,7,9,11$ are the terms of OEIS A187102.
+  Stepanov (ETNA, 2025) and Zhang (2019 thesis, Thm. 1.27) state them too.
+- **Lower bounds (†).** Zhang, Thm. 1.27, citing Butcher 1964 [J. Austral. Math. Soc.
+  4, 179–194], 1965 [Math. Comp. 19, 408–417] and 1985 [BIT 25, 521–540] jointly, gives:
+  $s\ge p+1$ for $p\ge5$; $s\ge p+2$ for $p\ge7$; $s\ge p+3$ for $p\ge8$.
+  The 1985 bound is confirmed by the BIT abstract and by Stepanov. The split between the
+  1964 and 1965 papers was not checked, because the AMS site refused access (HTTP 403).
+  No stronger lower bound for any $p\ge9$ was found. Zhang says "nothing is currently
+  known" beyond these for $p\ge9$.
+- **General upper bound.** Zhang, Prop. 1.28: Richardson extrapolation of $p$ runs of
+  explicit Euler with step sizes $h, h/2, \dots, h/p$ is an explicit RK method of order $p$
+  with $s = 1 + \sum_{j=1}^{p}(j-1) = p(p-1)/2+1$ stages, since the first stage is shared.
+  This gives 46 stages for $p=10$, 56 for $p=11$ and 79 for $p=13$.
+- **Order 9, 13 stages.** Khashin (Canad. Appl. Math. Quart. 17(3), 2009) found the
+  method numerically. Moenius (Zenodo preprint, Nov 2026) claims exact algebraic
+  coefficients, with all 486 order conditions verified in exact arithmetic. The Moenius
+  claim was not checked here.
+- **Order 10, 15 stages.** Stepanov, published in ETNA 63 (2025) 609–626 (received Sept 2025,
+  accepted Nov 2025). The paper derives a 7-parameter family analytically, with
+  coefficients in a quadratic extension of $\mathbb{Q}(\alpha,\beta)$, where $\alpha,\beta$
+  are the interior 6-point Lobatto nodes. Order 10 follows from the construction, through
+  simplifying assumptions and reductions of the order conditions. The paper does not report
+  an independent check of all 1205 conditions. Exact values for the recommended member are at
+  doi:10.5281/zenodo.15429897.
+  **Checked here (2026-12-02):** `verify_stepanov15.py` evaluates all 1205 conditions
+  $b^T\Phi(t) = 1/\gamma(t)$, $|t|\le 10$, in exact arithmetic in $\mathbb{Q}(\alpha,\sqrt3)$
+  for the Zenodo coefficients (copy in `data/stepanov15_order10.txt`). All 1205 hold exactly,
+  and $c_i=\sum_j a_{ij}$ holds. All 1842 conditions of order 11 fail, so the order is exactly 10. The abstract contrasts this "analytically derived" result with
+  Zhang's 16-stage method, which was "found by numerical search".
+- **Order 10, 16 stages.** Zhang (Numer. Algorithms 96, 2024) found this method by
+  numerical search, without simplifying assumptions. There is no formal proof of order.
+
+## References
+
+- J. C. Butcher, On Runge–Kutta processes of high order, J. Austral. Math. Soc. 4 (1964) 179–194.
+- J. C. Butcher, On the attainable order of Runge–Kutta methods, Math. Comp. 19 (1965) 408–417.
+- J. C. Butcher, The non-existence of ten stage eighth order explicit Runge–Kutta methods, BIT 25 (1985) 521–540. doi:10.1007/BF01935372
+- A. R. Curtis, An eighth order Runge–Kutta process with eleven function evaluations per step, Numer. Math. 16 (1970) 268–277.
+- A. R. Curtis, High-order explicit Runge–Kutta formulae, their uses, and limitations, J. Inst. Math. Appl. 16 (1975) 35–52.
+- E. Hairer, J. Inst. Math. Appl. 21 (1978) 47–59 (title not checked).
+- T. Feagin, A tenth-order Runge–Kutta method with error estimate, Proc. IAENG Conf. Sci. Comput. (2007).
+- T. Feagin, High-order explicit Runge–Kutta methods using m-symmetry, Neural Parallel Sci. Comput. 20 (2012) 437–458.
+- S. I. Khashin, A symbolic-numeric approach to the solution of the Butcher equations, Canad. Appl. Math. Quart. 17(3) (2009).
+- D. K. Zhang, Discovering new Runge–Kutta methods using unstructured numerical search, undergraduate thesis, Vanderbilt (2019), arXiv:1911.00318; published as: An explicit 16-stage Runge–Kutta method of order 10 discovered by numerical search, Numer. Algorithms 96 (2024) 1243–1267. doi:10.1007/s11075-024-01783-2
+- M. Stepanov, On Runge–Kutta methods of order 10, ETNA 63 (2025) 609–626. doi:10.1553/etna_vol63s609, arXiv:2504.17329
+- M. Moenius, An explicit 13-stage Runge–Kutta method of order 9 with exact algebraic coefficients, Zenodo preprint (2026). doi:10.5281/zenodo.23874041
+- OEIS A187102, https://oeis.org/A187102
