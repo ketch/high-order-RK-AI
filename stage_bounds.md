@@ -15,9 +15,9 @@ source could not be accessed.
 | 8 | 11 | 11 | exact | Curtis 1970; lower bound Butcher 1985 |
 | 9 | 12 | 13 | open | Khashin 2009 (numerical, with filtrated simplifying assumptions); Moenius 2026 (exact algebraic coefficients, preprint, not peer reviewed; order 9 verified exactly here) |
 | 10 | 13 | 15 | open | Stepanov 2025 (ETNA 63, analytic derivation). Earlier: 16 (Zhang 2024, numerical), 17 (Hairer 1978; Ono 2003; Feagin 2007), 18 (Curtis 1975) |
-| 11 | 14 | 56 | open | only the general extrapolation bound; no dedicated construction found |
+| 11 | 14 | 25 | open | Feagin's order-12 method (monotonicity, see notes); no method built for order 11 found |
 | 12 | 15 | 25 | open | Feagin 2012 (NPSC 20), with embedded order 10 |
-| 13 | 16 | 79 | open | only the general extrapolation bound; no dedicated construction found |
+| 13 | 16 | 35 | open | Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
 | 14 | 17 | 35 | open | Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
 | general $p$ | $p+3$ for $p\ge 8$ | $p(p-1)/2+1$ | | lower: Butcher 1985; upper: extrapolation of explicit Euler |
 
@@ -35,7 +35,12 @@ source could not be accessed.
 - **General upper bound.** Zhang, Prop. 1.28: Richardson extrapolation of $p$ runs of
   explicit Euler with step sizes $h, h/2, \dots, h/p$ is an explicit RK method of order $p$
   with $s = 1 + \sum_{j=1}^{p}(j-1) = p(p-1)/2+1$ stages, since the first stage is shared.
-  This gives 46 stages for $p=10$, 56 for $p=11$ and 79 for $p=13$.
+  This gives 46 stages for $p=10$. It is far weaker than the specific constructions for every
+  $p\le 14$.
+- **Monotonicity.** $s_{\min}(p)\le s_{\min}(p+1)$, because a method of order $p+1$ also has
+  order $p$. So the upper bound for $p$ is the smallest stage count known for any order
+  $\ge p$. This gives the order-11 and order-13 entries. An earlier version of this table
+  wrongly listed the extrapolation bounds 56 and 79 for them.
 - **Order 9, 13 stages.** Khashin (Canad. Appl. Math. Quart. 17(3), 2009) found the
   method numerically. Moenius (Zenodo preprint, Nov 2026) claims exact algebraic
   coefficients, with all 486 order conditions verified in exact arithmetic. This is a
