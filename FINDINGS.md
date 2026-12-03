@@ -173,3 +173,14 @@ by the user on 2026-12-03.
     the three weights from the roots of P3 = (t-1/2)(t^2-t+1/7), matching three of the five numerical
     weights. The other two numerical weights have sparse moment patterns ((14,0,0,1), (9,1,0,0)); those
     branches are not yet analyzed. `analysis/moments/gen_moments55.py`; runs in `~/rk_moments/`.
+    **Complete classification by zero pattern** (`gen_patterns55.py`, `run_pat.sh`, msolve elimination of
+    A and b, mod one prime): with all moments nonzero the elimination ideal is exactly the point-mass
+    (rank-1 Hankel) ideal m2^2 = m1 m3, m2 m3 = m1 m4, m3^2 = m2 m4; patterns {m3 = m4 = 0} and
+    {m2 = m3 = 0} occur with no further relation; (m1,0,0,0) and (0,m2,0,0) occur; the patterns with exactly
+    {1}, {2}, {3}, {4}, {1,2}, {1,3}, {1,4}, {2,4}, {1,2,4} zero are empty; {1,2,3} timed out (30 min) but no
+    weight below has it. **So the weights ω = (1-t) q, q != 0 of degree <= 2, for which G(ω;5,5) has a
+    solution are exactly five** (projectively; mod p): q = t^2 - t + 1/7 and q = t^2 + q1 t + q0 with
+    q1 = -1 ± √21/14, q0 = -1/4 - q1/2 (point masses at 1/2 and (1 ∓ √(3/7))/2), q = t^2 - 8/7 t + 2/7
+    (moments ∝ (14,0,0,1)) and q = t^2 - 5/4 t + 5/14 (∝ (9,1,0,0)); no linear or constant q is admissible.
+    These are the five weights found numerically by the lower bound analyzer (HANDBACK_2). Next: split the
+    generic (A') branch by this list (route 1), and certify the empty patterns over Q.
