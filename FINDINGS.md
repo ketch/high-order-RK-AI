@@ -131,3 +131,10 @@ by the user on 2026-12-03.
     order 12 fails, $\sum b=1$, nodes in [0, 1]; largest coefficients 3-16. The Jacobian is rank-deficient
     there (rank 192 of 231 at 21 stages), so they appear to lie on positive-dimensional solution sets.
     `search/solutions/s21_p11_*.txt`, `s23_p11_*.txt`, `search/hi/STATE.md`.
+18. **$c_s=1$ at the minimal stage count, for full methods** (c_s analyzer, 2026-12-03; numerical).
+    Free searches with $c_s$ and D(1) not imposed: every solution at the minimal $s$ has $c_s=1$ ((6,7)
+    35/35, (7,9) 23/23, (8,11) 92/92), while $c_s\ne1$ occurs at (5,6) (22/132) and with one extra
+    stage ((6,8), (7,10)). At all 40 known methods of order 9-11 (ours, Khashin, Moenius, Stepanov,
+    Zhang), $c_s$, $b_2$ and the D(1) defects are rigid to first order on the solution set of the full
+    order conditions; a second-order check is pending. Supports the user's conjecture that $c_s=1$ is
+    forced at the minimal stage count for $p\ge6$. `analysis/cs_conjecture/REPORT.md`.
