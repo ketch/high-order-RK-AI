@@ -1,0 +1,20 @@
+(s=18,p=11) rkjit: 11.367 ms, rel err vs rkjit 0.0e+00
+(s=21,p=11) rkjit: 16.549 ms, rel err vs rkjit 0.0e+00
+(s=24,p=12) rkjit: 66.723 ms, rel err vs rkjit 0.0e+00
+(s=20,p=12) rkjit: 39.123 ms, rel err vs rkjit 0.0e+00
+(s=18,p=11) slots: 3.845 ms, rel err vs rkjit 0.0e+00
+(s=21,p=11) slots: 6.063 ms, rel err vs rkjit 0.0e+00
+(s=24,p=12) slots: 36.134 ms, rel err vs rkjit 0.0e+00
+(s=20,p=12) slots: 17.735 ms, rel err vs rkjit 0.0e+00
+(s=18,p=11) rev: 2.881 ms, rel err vs rkjit 3.0e-16
+(s=21,p=11) rev: 3.686 ms, rel err vs rkjit 4.6e-16
+(s=24,p=12) rev: 14.149 ms, rel err vs rkjit 5.6e-16
+(s=20,p=12) rev: 10.712 ms, rel err vs rkjit 2.5e-16
+lob17_p11_o12333_q4_seq3451122345_u012: s=17 p=11 trees=3047 params=63 identically satisfied=228 remaining=2819 (max |r| of satisfied 1.7e-14, min over remaining of max|r| 5.6e-02); rank of remaining rows in z = 63 (next/last sv 0.0e+00); remaining by order [0, 0, 0, 0, 1, 10, 31, 90, 248, 669, 1770] of [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842]; 86s
+FAILED(1): ../../../rk_projected/venv/bin/python count_conditions.py rad17_p11_o12333_q5_seq3451122345_u012
+FAILED(1): ../../../rk_projected/venv/bin/python count_conditions.py lob21_p11_o123334444_q5_seq3451122345_u012
+FAILED(1): ../../../rk_projected/venv/bin/python count_conditions.py lob21_p11_o123334444_q5_seq1122334455
+FAILED(1): ../../../rk_projected/venv/bin/python count_conditions.py lob24_p11_o1233344444_q5_seq345112234524_u012
+FAILED(1): ../../../rk_projected/venv/bin/python count_conditions.py rad21_p11_o123334444_q5_seq3451122345_u012
+FAILED(1): ../../../rk_projected/venv/bin/python count_conditions.py lob21_p12_o123334444_q5_seq3451122345_u012
+FAILED(1): ../../../rk_projected/venv/bin/python count_conditions.py lob24_p12_o1233344444_q5_seq345112234524_u012

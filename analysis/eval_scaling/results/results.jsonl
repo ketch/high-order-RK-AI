@@ -1,0 +1,71 @@
+(s=18,p=11) rel err r 0.0e+00 J 0.0e+00 f 8.7e-16 grad 8.3e-16; slots 403/3047
+(s=18,p=11) rel err r 0.0e+00 J 0.0e+00 f 6.0e-16 grad 9.6e-16; slots 403/3047
+ok
+{"s": 18, "p": 11, "method": "rkjit_res", "setup_s": 1.82, "ms": 0.1138730719286103, "calls": 26346, "peak_rss_mb": 248.3, "base_rss_mb": 24.2, "sumr": -6045.551798299926, "sumr2": 69602396.95510668}
+{"s": 18, "p": 11, "method": "rkjit_jtr", "setup_s": 2.04, "ms": 11.497486930454714, "calls": 261, "peak_rss_mb": 321.0, "base_rss_mb": 24.3}
+{"s": 18, "p": 11, "method": "rkjit_rj", "setup_s": 2.05, "ms": 11.07205506637555, "calls": 271, "peak_rss_mb": 324.5, "base_rss_mb": 25.2, "sumJ": 30086.71685545877, "sumJ2": 23086299159.459217}
+{"s": 18, "p": 11, "method": "slots_rj", "setup_s": 2.25, "ms": 3.7382483226624066, "calls": 803, "peak_rss_mb": 271.2, "base_rss_mb": 25.3, "sumJ": 30086.71685545877, "sumJ2": 23086299159.459217}
+{"s": 18, "p": 11, "method": "rkfast_grad", "setup_s": 0.98, "ms": 3.6396500581141673, "calls": 825, "peak_rss_mb": 130.7, "base_rss_mb": 25.3}
+{"s": 18, "p": 11, "method": "adj_grad", "setup_s": 2.08, "ms": 0.3584821639560926, "calls": 8369, "peak_rss_mb": 255.3, "base_rss_mb": 25.3}
+{"s": 18, "p": 11, "method": "la_jtj", "setup_s": 2.08, "ms": 2.686934782427235, "calls": 1117, "peak_rss_mb": 327.1, "base_rss_mb": 25.3}
+{"s": 18, "p": 11, "method": "la_qr", "setup_s": 2.08, "ms": 17.17066227990602, "calls": 175, "peak_rss_mb": 334.9, "base_rss_mb": 25.3}
+{"base_rss_mb":323.4,"calls":19587,"method":"jl_res","ms":0.15318103398238195,"p":11,"peak_rss_mb":436.9,"s":18,"setup_s":0.83,"sumr":-6045.551798299935,"sumr2":6.960239695510668e7}
+{"base_rss_mb":323.4,"calls":89,"method":"jl_rj","ms":33.82872999384162,"p":11,"peak_rss_mb":408.5,"s":18,"setup_s":1.19,"sumJ":30086.716855458468,"sumJ2":2.3086299159459213e10}
+{"base_rss_mb":323.4,"calls":100,"method":"jl_jtr","ms":30.135180950164795,"p":11,"peak_rss_mb":410.4,"s":18,"setup_s":2.14}
+{"base_rss_mb":323.6,"calls":644,"method":"jl_jtj","ms":4.661142826080322,"p":11,"peak_rss_mb":411.4,"s":18,"setup_s":1.77}
+(s=21,p=11) rel err r 0.0e+00 J 0.0e+00 f 5.0e-16 grad 4.0e-16; slots 403/3047
+(s=21,p=11) rel err r 0.0e+00 J 0.0e+00 f 4.0e-16 grad 1.7e-15; slots 403/3047
+ok
+{"s": 21, "p": 11, "method": "rkjit_res", "setup_s": 3.39, "ms": 0.21307797251211014, "calls": 14080, "peak_rss_mb": 246.1, "base_rss_mb": 22.3, "sumr": -24696.143611968597, "sumr2": 680795450.4516139}
+{"s": 21, "p": 11, "method": "rkjit_rj", "setup_s": 3.48, "ms": 17.71378760527381, "calls": 170, "peak_rss_mb": 363.3, "base_rss_mb": 23.3, "sumJ": -2552666.7830288694, "sumJ2": 210402918160.65945}
+{"s": 21, "p": 11, "method": "rkjit_jtr", "setup_s": 2.14, "ms": 16.05166394119076, "calls": 187, "peak_rss_mb": 362.4, "base_rss_mb": 25.3}
+{"s": 21, "p": 11, "method": "slots_rj", "setup_s": 2.21, "ms": 6.203383245805571, "calls": 484, "peak_rss_mb": 280.6, "base_rss_mb": 25.3, "sumJ": -2552666.7830288694, "sumJ2": 210402918160.65945}
+{"s": 18, "p": 11, "method": "jax_res", "setup_s": 31.37, "ms": 1.248018024159989, "calls": 2404, "peak_rss_mb": 758.9, "base_rss_mb": 25.3, "sumr": -6045.551798299927, "sumr2": 69602396.95510668}
+{"s": 21, "p": 11, "method": "adj_grad", "setup_s": 2.27, "ms": 0.505211967844745, "calls": 5939, "peak_rss_mb": 256.1, "base_rss_mb": 25.4}
+{"s": 21, "p": 11, "method": "rkfast_grad", "setup_s": 1.29, "ms": 4.619998466223478, "calls": 650, "peak_rss_mb": 130.3, "base_rss_mb": 24.3}
+{"s": 21, "p": 11, "method": "la_jtj", "setup_s": 1.99, "ms": 4.562192627633596, "calls": 658, "peak_rss_mb": 369.0, "base_rss_mb": 25.3}
+{"s": 21, "p": 11, "method": "la_qr", "setup_s": 2.05, "ms": 24.006814431399107, "calls": 125, "peak_rss_mb": 379.2, "base_rss_mb": 25.3}
+{"base_rss_mb":324.3,"calls":11570,"method":"jl_res","ms":0.259478316805748,"p":11,"peak_rss_mb":465.3,"s":21,"setup_s":0.83,"sumr":-24696.14361196862,"sumr2":6.80795450451614e8}
+{"base_rss_mb":323.4,"calls":83,"method":"jl_rj","ms":36.38660189617111,"p":11,"peak_rss_mb":450.1,"s":21,"setup_s":1.69,"sumJ":-2.5526667830288694e6,"sumJ2":2.1040291816065945e11}
+{"base_rss_mb":322.3,"calls":80,"method":"jl_jtr","ms":37.547099590301514,"p":11,"peak_rss_mb":447.9,"s":21,"setup_s":1.72}
+{"base_rss_mb":321.5,"calls":665,"method":"jl_jtj","ms":4.517733781857598,"p":11,"peak_rss_mb":455.1,"s":21,"setup_s":1.05}
+{"s": 21, "p": 11, "method": "jax_res", "setup_s": 29.6, "ms": 1.2633294966197275, "calls": 2376, "peak_rss_mb": 784.6, "base_rss_mb": 25.3, "sumr": -24696.14361196862, "sumr2": 680795450.4516141}
+(s=20,p=12) rel err r 0.0e+00 J 0.0e+00 f 9.3e-16 grad 1.0e-15; slots 932/7813
+(s=20,p=12) rel err r 0.0e+00 J 0.0e+00 f 0.0e+00 grad 1.2e-15; slots 932/7813
+ok
+{"s": 20, "p": 12, "method": "rkjit_res", "setup_s": 3.52, "ms": 0.5788681805838196, "calls": 5183, "peak_rss_mb": 250.2, "base_rss_mb": 25.3, "sumr": -28416.839413415575, "sumr2": 1677934081.1435459}
+{"s": 20, "p": 12, "method": "rkjit_rj", "setup_s": 3.91, "ms": 55.05555600181899, "calls": 55, "peak_rss_mb": 507.1, "base_rss_mb": 25.3, "sumJ": 1433594.8291468173, "sumJ2": 905057566178.7036}
+{"s": 20, "p": 12, "method": "rkjit_jtr", "setup_s": 4.1, "ms": 63.08780164302637, "calls": 48, "peak_rss_mb": 494.5, "base_rss_mb": 23.2}
+{"s": 20, "p": 12, "method": "slots_rj", "setup_s": 4.22, "ms": 34.66630943826046, "calls": 87, "peak_rss_mb": 308.4, "base_rss_mb": 23.3, "sumJ": 1433594.8291468173, "sumJ2": 905057566178.7036}
+{"s": 20, "p": 12, "method": "rkfast_grad", "setup_s": 2.13, "ms": 26.021464318358177, "calls": 116, "peak_rss_mb": 137.1, "base_rss_mb": 25.2}
+{"s": 20, "p": 12, "method": "adj_grad", "setup_s": 3.83, "ms": 1.9170603687841095, "calls": 1567, "peak_rss_mb": 256.1, "base_rss_mb": 24.3}
+{"s": 20, "p": 12, "method": "la_jtj", "setup_s": 3.54, "ms": 19.127720108279473, "calls": 157, "peak_rss_mb": 508.2, "base_rss_mb": 25.3}
+{"s": 20, "p": 12, "method": "la_qr", "setup_s": 4.35, "ms": 98.54236080671751, "calls": 31, "peak_rss_mb": 534.3, "base_rss_mb": 25.3}
+{"s": 18, "p": 11, "method": "jax_jac", "setup_s": 155.3, "ms": 152.95006739906967, "calls": 20, "peak_rss_mb": 1493.1, "base_rss_mb": 25.3, "sumJ": 30086.716855458755, "sumJ2": 23086299159.459217}
+{"base_rss_mb":322.4,"calls":3148,"method":"jl_res","ms":0.9531559756326251,"p":12,"peak_rss_mb":576.4,"s":20,"setup_s":2.49,"sumr":-28416.83941341565,"sumr2":1.6779340811435454e9}
+{"base_rss_mb":321.2,"calls":23,"method":"jl_rj","ms":133.74273673347807,"p":12,"peak_rss_mb":583.2,"s":20,"setup_s":3.05,"sumJ":1.4335948291468136e6,"sumJ2":9.050575661787036e11}
+{"base_rss_mb":323.4,"calls":24,"method":"jl_jtr","ms":125.72500109672546,"p":12,"peak_rss_mb":581.3,"s":20,"setup_s":3.12}
+{"base_rss_mb":322.5,"calls":115,"method":"jl_jtj","ms":26.14492955415145,"p":12,"peak_rss_mb":594.4,"s":20,"setup_s":2.89}
+(s=24,p=12) rel err r 0.0e+00 J 0.0e+00 f 3.4e-16 grad 1.3e-15; slots 932/7813
+(s=24,p=12) rel err r 0.0e+00 J 0.0e+00 f 8.7e-16 grad 1.6e-15; slots 932/7813
+ok
+{"s": 24, "p": 12, "method": "rkjit_res", "setup_s": 3.69, "ms": 0.49062655600532584, "calls": 6115, "peak_rss_mb": 251.1, "base_rss_mb": 24.3, "sumr": -44265.71538563891, "sumr2": 12739821222.262878}
+{"s": 24, "p": 12, "method": "rkjit_rj", "setup_s": 2.19, "ms": 60.28729749843478, "calls": 50, "peak_rss_mb": 688.3, "base_rss_mb": 25.3, "sumJ": -1653516.911084115, "sumJ2": 5810991650294.795}
+{"s": 21, "p": 11, "method": "jax_jac", "setup_s": 178.48, "ms": 100.36802740457156, "calls": 30, "peak_rss_mb": 1579.1, "base_rss_mb": 25.3, "sumJ": -2552666.78302887, "sumJ2": 210402918160.65945}
+{"s": 24, "p": 12, "method": "rkjit_jtr", "setup_s": 2.29, "ms": 87.17784234322608, "calls": 35, "peak_rss_mb": 670.1, "base_rss_mb": 25.3}
+{"s": 24, "p": 12, "method": "adj_grad", "setup_s": 2.18, "ms": 1.5296488155389658, "calls": 1962, "peak_rss_mb": 261.1, "base_rss_mb": 25.3}
+{"s": 24, "p": 12, "method": "slots_rj", "setup_s": 2.25, "ms": 38.343890593681905, "calls": 79, "peak_rss_mb": 342.8, "base_rss_mb": 25.3, "sumJ": -1653516.911084115, "sumJ2": 5810991650294.795}
+{"s": 24, "p": 12, "method": "rkfast_grad", "setup_s": 1.1, "ms": 18.032813772369554, "calls": 167, "peak_rss_mb": 139.0, "base_rss_mb": 25.3}
+{"s": 24, "p": 12, "method": "la_jtj", "setup_s": 2.2, "ms": 18.72871740379874, "calls": 161, "peak_rss_mb": 691.5, "base_rss_mb": 25.3}
+{"s": 20, "p": 12, "method": "jax_res", "setup_s": 135.19, "ms": 5.098037563615395, "calls": 589, "peak_rss_mb": 1581.9, "base_rss_mb": 25.3, "sumr": -28416.8394134156, "sumr2": 1677934081.1435456}
+{"s": 24, "p": 12, "method": "la_qr", "setup_s": 2.3, "ms": 95.73345162789337, "calls": 32, "peak_rss_mb": 725.8, "base_rss_mb": 25.3}
+{"base_rss_mb":324.5,"calls":5024,"method":"jl_res","ms":0.5972905998017378,"p":12,"peak_rss_mb":767.9,"s":24,"setup_s":1.01,"sumr":-44265.71538563905,"sumr2":1.273982122226288e10}
+{"base_rss_mb":324.4,"calls":34,"method":"jl_rj","ms":89.51123321757596,"p":12,"peak_rss_mb":757.0,"s":24,"setup_s":1.3,"sumJ":-1.6535169110841153e6,"sumJ2":5.810991650294795e12}
+{"base_rss_mb":324.5,"calls":34,"method":"jl_jtr","ms":90.51853067734662,"p":12,"peak_rss_mb":756.5,"s":24,"setup_s":1.44}
+{"base_rss_mb":323.4,"calls":165,"method":"jl_jtj","ms":18.187061945597332,"p":12,"peak_rss_mb":776.1,"s":24,"setup_s":1.32}
+stepanov15_p10: s=15 p=10 trees=1205 params=44 identically satisfied=156 remaining=1049 (max |r| of satisfied 5.9e-15, min over remaining of max|r| 4.6e-02); rank of remaining rows in z = 44 (next/last sv 0.0e+00); remaining by order [0, 0, 0, 0, 1, 10, 31, 90, 248, 669] of [1, 1, 2, 4, 9, 20, 48, 115, 286, 719]; 34s
+{"s": 24, "p": 12, "method": "jax_res", "setup_s": 89.12, "ms": 3.531935756533023, "calls": 850, "peak_rss_mb": 1541.2, "base_rss_mb": 25.3, "sumr": -44265.71538563887, "sumr2": 12739821222.26288}
+FAILED(1): ../../../rk_projected/venv/bin/python count_conditions.py stepanov15_p10 lob17_p11_o12333_q5_seq3451122345_u012 lob17_p11_o12333_q4_seq3451122345_u012 lob21_p11_o123334444_q5_seq3451122345_u012 lob21_p11_o123334444_q5_seq1122334455 lob24_p11_o1233344444_q5_seq345112234524_u012 rad17_p11_o12333_q5_seq3451122345_u012
+FAILED(1): ../../../rk_projected/venv/bin/python count_conditions.py lob17_p12_o12333_q5_seq3451122345_u012 lob21_p12_o123334444_q5_seq3451122345_u012 lob24_p12_o1233344444_q5_seq345112234524_u012
+{"s": 20, "p": 12, "method": "jax_jac", "setup_s": 630.49, "ms": 255.83789057175937, "calls": 12, "peak_rss_mb": 3453.3, "base_rss_mb": 24.3, "sumJ": 1433594.8291468173, "sumJ2": 905057566178.7037}
+{"s": 24, "p": 12, "method": "jax_jac", "setup_s": 585.58, "ms": 273.3609716365622, "calls": 11, "peak_rss_mb": 3660.8, "base_rss_mb": 25.3, "sumJ": -1653516.9110841153, "sumJ2": 5810991650294.794}
