@@ -85,6 +85,10 @@ fails at its memory cap, and remove entries that become superfluous. Removed 202
 Gröbner runs on Sp(7,8), Sp(8,10) and their D(1) branches (the two-kill route gets Sp(7,8) = ∅ from
 small systems, and the direct route doesn't scale to (9,12)).
 
+**Running since 2026-12-03 ~16:05 (user approved "#3 now"):** chart c3 (mod 1073741827) and the generic
+(A') branch `gfa_6_7_S` (f4sat), each with a 64 GB resident cap and a 12 h timeout, in `~/rk_bigmem/`
+(PIDs 2780357, 2780356; results in `summary.txt`, `c3.out`, `gfa.out`).
+
 | job | where | what happened | why useful |
 |---|---|---|---|
 | `gw3_6_6_c3` (monic-cubic chart of G(r; 6,6)) | `analysis/lower_bound/ms/`, `analysis/proof_check/` | char 0: "segfault" at 15.8 GB under `ulimit -v`; mod 1073741827 under a 32 GB cgroup: killed after 4 h 35 min (2026-12-03) | last piece of lemma (B). Alternative: split the chart (e.g. $c_2=0$ vs $c_2\ne0$) |
