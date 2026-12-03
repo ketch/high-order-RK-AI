@@ -86,3 +86,14 @@ by the user on 2026-12-03.
     plus Sp(p,s). Butcher's 1975 proof uses only spine trees, so his general barrier holds for spine
     systems: Sp(p,p+n) is empty for $p\ge u_n$ (5, 7, 11, 17, …), e.g. Sp(11,13); it does not reach
     Sp(9,12). `analysis/sp912/REPORT.md`.
+15. **A reduction of the (9,12) barrier to two smaller lemmas** (lower bound analyzer; lemmas and
+    assembly checked by an independent checker agent, no errors found). A "two-kill" lemma for weighted
+    spine systems G(w; p, s) (weight w(t) in place of Butcher's $(1-t)^n$): unless the weight is a power
+    of $1-t$, a solution yields one of G(r; p-1, s-2) for some nonzero $r$ in span{w, $J^*w$, $t\,w$}.
+    With it, Sp(9,12) is empty if (A) Sp$_1$(8,11) forces $c_{11}=1$ and (B) Sp$_0$(9,12) forces
+    $c_{12}=1$; (B) reduces to "G(r; 6,6) is empty for every nonzero cubic $r$" (three of four cases
+    empty mod one prime, the fourth crashed msolve). The same route gives Sp(7,8) = ∅ from a few
+    systems of seconds each (a direct Gröbner basis did not finish at 51 GB) and reproves Butcher's
+    $c_7=1$ lemma. (A) is open: its branch systems (30-67 unknowns) crash msolve. Numerically $c_s=1$
+    is forced at the minimal stage count for (6,7), (7,9), (8,11) and not at (5,6).
+    `analysis/lower_bound/NOTES.md`; computations not yet certified over $\mathbb Q$.

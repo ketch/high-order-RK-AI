@@ -1,7 +1,8 @@
 # Lower-bound analysis: working notes (lower bound analyzer, 2026-12-03)
 
 Status tags: **[source]** read in a paper; **[proved]** proved here, with the argument given;
-**[computed-exact]** exact computer algebra over Q (msolve, characteristic 0); **[computed-modp]**
+**[computed-mod-prime]** msolve, Gröbner basis modulo one large random prime (this is what msolve 0.11's
+"characteristic 0" mode does for these systems, see Section 5); **[computed-modp]**
 modulo a prime; **[numerical]** floating-point evidence; **[judgment]**.
 
 ## 1. Notation
@@ -47,7 +48,9 @@ $\int\omega\,J(w\cdot t)=\int(J^*\omega)(w\cdot t)$; similarly for $C$. $\square
 $(x,y,z)\in\mathbb C^3$ put
 $$u_{xyz}:=x\,b+y\,A^Tb+z\,Cb,\qquad \ell_{xyz}(t):=x+y\,\frac{1-t}{n+1}+z\,t,\qquad
 \omega_{xyz}:=\frac{(1-t)^n}{n!}\,\ell_{xyz}.$$
-Then exactly one of the following holds.
+Then at least one of the following holds. (The three cases are defined so that every point falls in
+one of them; they can overlap, e.g. (i) and (ii-a) when D(1)$_n$ holds and also some other $u$ kills
+stages $s-1,s$.)
 1. **(i)** D(1)$_n$ holds. Then $b_s(1-c_s)=0$.
 2. **(ii-a)** There are $(x,y,z)$ with $u_{s-1}=u_s=0$ (for $u=u_{xyz}$) and $\ell_{xyz}\not\equiv0$.
    Then the leading $s-2$ stages, with weights $u_1,\dots,u_{s-2}$, lie in
@@ -104,7 +107,7 @@ Remarks:
 
 **Lemma 4.** [proved] Let $\omega\ne0$ be a polynomial of degree $d$.
 (a) $\omega$, $J^*\omega$ and $t\omega$ are linearly dependent iff $\omega\propto(1-t)^d$.
-(b) Suppose $\omega\not\propto(1-t)^d$, $d+1\le p-3$, $s\ge3$, and $(b,A,c)\in G(\omega;p,s)$. Then there is
+(b) Suppose $\omega\not\propto(1-t)^d$, $s\ge3$, and $(b,A,c)\in G(\omega;p,s)$. Then there is
 $r\in\operatorname{span}\{\omega,J^*\omega,t\omega\}$, $r\ne0$ (so $\deg r\le d+1$), such that the leading
 $s-2$ stages (with suitable weights $u_1,\dots,u_{s-2}$) lie in $G(r;p-1,s-2)$.
 
@@ -116,18 +119,20 @@ $\omega'=(y/x)\omega$ forces $y=0$ and then $x\omega=0$, impossible; if $z=x=0$ 
 forces $y=0$. Conversely $(1-t)^d$, $J^*(1-t)^d=(1-t)^{d+1}/(d+1)$, $t(1-t)^d$ are dependent. $\square$
 
 *Proof of (b).* For $u=xb+yA^Tb+zCb$, Fact A of Lemma 2 holds verbatim with weight
-$r_{xyz}=x\omega+yJ^*\omega+zt\omega$. Fact B: if $Pu=0$ then $\int t\,r_{xyz}\,q=0$ for all
-$q\in P_{p-3}$; since $\deg r_{xyz}\le d+1\le p-3$, take $q=\bar r_{xyz}$, so $r_{xyz}=0$, so
-$(x,y,z)=0$ by (a). Hence $\dim\operatorname{span}\{Pb,PA^Tb,PCb\}=3$, the two conditions
-$u_{s-1}=u_s=0$ have a nonzero solution $(x,y,z)$, its weight $r$ is nonzero by (a), and Lemma 0
-gives the block. $\square$
+$r_{xyz}=x\omega+yJ^*\omega+zt\omega$. The two conditions $u_{s-1}=u_s=0$ have a nonzero solution
+$(x,y,z)$; by (a), $r_{xyz}\ne0$; Lemma 0 gives the block. (No degree condition is needed: if $Pu$
+happens to be $0$, the block with zero weights is still, formally, a point of $G(r;p-1,s-2)$, since then
+$\int r\,(w\cdot t)=0$ for all the words; every emptiness computation used here includes that case.
+Correction 2026-12-03 after the independent check: an earlier version assumed $d+1\le p-3$ and used
+positivity to show $Pu\ne0$; that is true but not needed.) $\square$
 
 **The weights $(1-t)^d$ are exactly the stopping points.** For them (Butcher's $S_n$) the
 three left vectors can be dependent (that is D(1)$_n$), and Lemma 2 applies instead.
 
-**Corollary 5 (iterated reduction).** [proved] Let $\mathcal W_d$ = nonzero polynomials of degree
+**Corollary 5 (iterated reduction).** [proved] Assume $s-2(k-1)\ge3$ (so that Lemma 4 applies at every
+level). Let $\mathcal W_d$ = nonzero polynomials of degree
 $\le d$. If $G(r;p-k,s-2k)=\emptyset$ for all $r\in\mathcal W_k$, and $G((1-t)^j;p-i,s-2i)=\emptyset$ for
-all $1\le i<k$ and $0\le j\le i$, and the hypotheses $i+1\le p-i-3$ hold for $1\le i<k$, then
+all $1\le i<k$ and $0\le j\le i$, then
 $G(r;p-1,s-2)=\emptyset$ for all $r\in\mathcal W_1$. (Induction: a point of $G(r_i;p-i,s-2i)$ with
 $r_i\in\mathcal W_i$ either has $r_i\propto(1-t)^j$ (empty by hypothesis) or yields, by Lemma 4(b), a point
 of $G(r_{i+1};p-i-1,s-2i-2)$ with $r_{i+1}\in\mathcal W_{i+1}$.)
@@ -157,8 +162,7 @@ Corollary 5 (with $k=3$): if $b_{12}\ne0$ and $c_{12}\ne1$, the leading 10 stage
 with $r_1\in\mathcal W_1$. The stops are $r_1\propto1$ and $r_1\propto1-t$, i.e. $\mathrm{Sp}_0(8,10)$ and
 $\mathrm{Sp}_1(8,10)$ (empty, Butcher 1985). Otherwise Lemma 4 gives $G(r_2;7,8)$ with $r_2\in\mathcal W_2$,
 with stops $\mathrm{Sp}_j(7,8)$, $j=0,1,2$ (empty, Butcher 1965, Lemma 13, which covers every $S_n$).
-Otherwise Lemma 4 gives $G(r_3;6,6)$ with $r_3\in\mathcal W_3$. Degree checks: $d+1\le p-3$ is
-$2\le5$ at $G(\cdot;8,10)$ and $3\le4$ at $G(\cdot;7,8)$. Finally $b_{12}=0$ gives $\mathrm{Sp}_0(9,11)$,
+Otherwise Lemma 4 gives $G(r_3;6,6)$ with $r_3\in\mathcal W_3$ (Lemma 4 needs $s\ge3$: $10,8\ge3$). Finally $b_{12}=0$ gives $\mathrm{Sp}_0(9,11)$,
 which is empty by Lemma 1 and $\mathrm{Sp}_1(8,10)=\emptyset$. So
 **(B) follows from: $G(r;6,6)=\emptyset$ for every nonzero cubic $r$.** That is four charts of at most
 23 unknowns (Section 5).
@@ -232,29 +236,31 @@ the reduced variables of `analysis/sp912/genms.py`, and `genweight.py` reproduce
 equations term by term. msolve 0.11 on the workstation, one thread, `-g 2`. "Empty" means the reduced
 Gröbner basis is $[1]$. Files: `ms/*.ms`; logs on the workstation in `~/rk_lowerbound/ms/`.
 
-Status of "char 0": msolve's characteristic-0 Gröbner bases are computed by multi-modular
-reconstruction. I have not checked whether its answer $[1]$ is certified. These results are
-**[computed-exact, msolve char 0, not independently certified]**. A Nullstellensatz certificate
-(FUTURE_TASKS item 11) would make them proofs.
+Status of "char 0" (corrected after the independent check): for these runs msolve 0.11 in
+characteristic-0 mode (`-g 2`) returns $[1]$ after computing the Gröbner basis modulo **one** random
+prime of about $2^{30}$, without a rational check (`lifting-gb.c`; the verbose log shows one "Initial
+prime"). So every "empty" below means **empty modulo one random large prime**: strong evidence, not a
+proof. Each load-bearing case needs a certificate over $\mathbb Q$ (FUTURE_TASKS item 11), or a check
+with an independent exact system (Singular or Macaulay2 over $\mathbb Q$).
 
 | system | meaning | eqs / unknowns | result | time, memory |
 |---|---|---|---|---|
-| $G(\alpha-t;5,5)$ | $\mathrm{Sp}_0(6,7)$, $c_7\ne1$ | 15 / 15 | empty (char 0) | <1 s |
-| $G((\alpha-t)(1-t);5,5)$ | $\mathrm{Sp}_1(6,7)$, $c_7\ne1$ | 15 / 15 | empty (char 0) | <1 s |
-| $G(\alpha-t;6,6)$ | $\mathrm{Sp}_0(7,8)$, $c_8\ne1$ | 31 / 21 | empty (char 0) | 3.5 s, 94 MB |
-| $G((\alpha-t)(1-t);6,6)$ | $\mathrm{Sp}_1(7,8)$, $c_8\ne1$ | 31 / 21 | empty (char 0) | 3.3 s, 94 MB |
-| $G(r;6,6)$, $r\in\mathcal W_2$ (charts $1$; $q_0+t$; $q_0+q_1t+t^2$) | | 31 / 20–22 | empty (char 0) | ≤ 8 s, 190 MB |
-| $G(r;5,5)$, $r\in(1-t)\mathcal W_1$ (charts $1-t$; $(1-t)(q_0+t)$) | | 15–16 / 14–16 | empty (char 0) | <1 s |
-| $G(r;5,5)$, $r\in\mathcal W_1$ | | 15 / 14–15 | empty (char 0) | <1 s |
+| $G(\alpha-t;5,5)$ | $\mathrm{Sp}_0(6,7)$, $c_7\ne1$ | 15 / 15 | empty mod one random prime | <1 s |
+| $G((\alpha-t)(1-t);5,5)$ | $\mathrm{Sp}_1(6,7)$, $c_7\ne1$ | 15 / 15 | empty mod one random prime | <1 s |
+| $G(\alpha-t;6,6)$ | $\mathrm{Sp}_0(7,8)$, $c_8\ne1$ | 31 / 21 | empty mod one random prime | 3.5 s, 94 MB |
+| $G((\alpha-t)(1-t);6,6)$ | $\mathrm{Sp}_1(7,8)$, $c_8\ne1$ | 31 / 21 | empty mod one random prime | 3.3 s, 94 MB |
+| $G(r;6,6)$, $r\in\mathcal W_2$ (charts $1$; $q_0+t$; $q_0+q_1t+t^2$) | | 31 / 20–22 | empty mod one random prime | ≤ 8 s, 190 MB |
+| $G(r;5,5)$, $r\in(1-t)\mathcal W_1$ (charts $1-t$; $(1-t)(q_0+t)$) | | 15–16 / 14–16 | empty mod one random prime | <1 s |
+| $G(r;5,5)$, $r\in\mathcal W_1$ | | 15 / 14–15 | empty mod one random prime | <1 s |
 
-| $G((\alpha-t)(1-t)^2;5,5)$ (`ga2_5_5`) | $\mathrm{Sp}_2(6,7)$, $c_7\ne1$ | 17 / 17 | empty (char 0) | <1 s |
-| $G((\alpha-t)(1-t)^3;5,5)$ (`ga3w_5_5`) | $\mathrm{Sp}_3(6,7)$, $c_7\ne1$ | 18 / 18 | empty (char 0) | <1 s |
-| $\mathrm{Sp}_3(6,6)$ (`sp3_6_6`) | | 31 / 20 | empty (char 0) | <1 s |
-| $G(r;5,4)$, $r\in\mathcal W_3$ (`gw4_5_4_c0..c3`) | | 15 / 9–12 | empty (char 0) | <1 s |
+| $G((\alpha-t)(1-t)^2;5,5)$ (`ga2_5_5`) | $\mathrm{Sp}_2(6,7)$, $c_7\ne1$ | 17 / 17 | empty mod one random prime | <1 s |
+| $G((\alpha-t)(1-t)^3;5,5)$ (`ga3w_5_5`) | $\mathrm{Sp}_3(6,7)$, $c_7\ne1$ | 18 / 18 | empty mod one random prime | <1 s |
+| $\mathrm{Sp}_3(6,6)$ (`sp3_6_6`) | | 31 / 20 | empty mod one random prime | <1 s |
+| $G(r;5,4)$, $r\in\mathcal W_3$ (`gw4_5_4_c0..c3`) | | 15 / 9–12 | empty mod one random prime | <1 s |
 | $G(r;5,4)$, $r$ monic quartic (`gw4_5_4_c4`) | | 15 / 13 | **not empty** (347-element basis) | 1 s |
 | control: $\mathrm{Sp}(6,7)$, $c_7\ne1$, $b_7\ne0$ directly (`ctl_67_c7ne1`) | Butcher Lemma 12, $n=0$ | 33 / 29 | empty (mod 65521) | seconds |
 
-Consequences [computed, msolve char 0, plus Lemmas 1–4 and Corollary 3]:
+Consequences [computed-mod-prime, plus Lemmas 1–4 and Corollary 3]:
 - $\mathrm{Sp}_n(6,7)\Rightarrow c_7=1$ for $n=0,1,2,3$. This is Butcher's Lemma 12 for these $n$, by a
   different route. The inputs are $G((\alpha-t)(1-t)^n;5,5)=\emptyset$ (`ga_5_5`, `ga1_5_5`, `ga2_5_5`,
   `ga3w_5_5`), $\mathrm{Sp}_n(5,5)=\emptyset$ (these are the values $\alpha=1$ of the same systems:
@@ -327,8 +333,10 @@ certificate over $\mathbb Q$ (FUTURE_TASKS item 11) before the argument is a pro
 
 **Part (B): $c_{12}=1$ on $\mathrm{Sp}(9,12)$.** Proved modulo:
 1. `gw3_6_6_c0.ms`, `gw3_6_6_c1.ms`, `gw3_6_6_c2.ms`, `gw3_6_6_c3.ms`: $G(r;6,6)=\emptyset$ for all
-   nonzero cubics $r$ (charts: $r=1$; $q_0+t$; $q_0+q_1t+t^2$; $q_0+q_1t+q_2t^2+t^3$). **c0–c2 done
-   (empty); c3 still running.**
+   nonzero cubics $r$ (charts: $r=1$; $q_0+t$; $q_0+q_1t+t^2$; $q_0+q_1t+q_2t^2+t^3$). **c0–c2: empty
+   modulo one random prime. c3: open.** My run segfaulted after 26 min at 15.8 GB (exit 139; with
+   `ulimit -v` 16 GB; the checker reports a hash-table crash in msolve). The independent checker is
+   rerunning it mod $p$; I stopped my duplicate run.
 2. Butcher 1985 ($\mathrm{Sp}_0(8,10)=\mathrm{Sp}_1(8,10)=\emptyset$) and Butcher 1965 Lemma 13
    ($\mathrm{Sp}_j(7,8)=\emptyset$, $j\le2$); see Section 4b.
 3. Lemmas 1, 2, 4 and Corollaries 3, 5 (Sections 2–3b), which are pen-and-paper and should be
@@ -337,6 +345,11 @@ certificate over $\mathbb Q$ (FUTURE_TASKS item 11) before the argument is a pro
 **Part (A): $c_{11}=1$ on $\mathrm{Sp}_1(8,11)$.** Not yet reduced to finished computations.
 
 **Final step:** Lemma 6 (via Lemma 1) and $\mathrm{Sp}_1(8,10)=\emptyset$ (Butcher 1985).
+
+Logs: `logs/` has the numerical runs (`cs_*.log`: $c_s$ fixed or free, columns
+`p s n cs k ok maxres maxcoef c_s c_2 nfev time`; `gs_*.log`: weight $\alpha-t$ with $\alpha$ free;
+`gws_79_1mt.log`), and `logs/ms/` has the msolve outputs of finished runs and the run summaries
+(exit code 139 = msolve segfault).
 
 **Calibration results (not needed for (9,12), but they test the method):**
 - `ga_5_5`, `ga1_5_5`, `ga2_5_5`, `ga3w_5_5`, `gw4_5_5_c0`, `gw3_6_6_c0..c2`, `sp3_6_6`: these give
@@ -362,7 +375,7 @@ gives a recursive proof scheme. [proved, as a reduction] $\mathrm{F}(n,p,s)$ hol
 Instances:
 - $\mathrm{F}(n,6,7)$, $n\le3$: items 3 and 4 are not needed, because $G((1-t)^n(\alpha-t);5,5)$ is empty
   for *all* $\alpha$, including $\alpha=1$, and $\mathrm{Sp}_n(5,5)=\emptyset$ (the case $\alpha=\infty$).
-  **Done** [computed, char 0].
+  **Done** [computed-mod-prime].
 - (A') $=\mathrm{F}(1,7,9)$: needs $\mathrm{F}(1,6,7)$ and $\mathrm{F}(2,6,7)$ (done), item 2 (`gfa_6_7`), item 3
   (`A79_beta`), item 4 (`A79_gamma`). **Running.** The variants `A79_*_D1` add D(1)$_{n}$ for the
   block $u$. That is valid in the block's Lemma 2 case (i); its case (ii-a) is empty by the $(5,5)$
@@ -372,3 +385,46 @@ Instances:
   unknowns larger than (A'); whether msolve can do them directly is untested. If not, the blocks give
   more structure that can be added (D(1) of the block weights, as in `A79_*_D1`, and the right-side
   cases a/b/c of Section 6).
+
+## 9. Status at the end of this session (2026-12-03, about 10:30)
+
+**Proved by hand** (Sections 2–3b, 6; checked by an independent agent, with the wording fixes
+applied): Lemma 0, Lemma 1 (Butcher's Lemmas 2, 3, 6 for spine systems), the left two-kill Lemma 2,
+Corollary 3 (the $c_s=1$ criterion), Lemma 4 (two-kill for a general weight, and the characterization of the
+stopping weights $(1-t)^d$), Corollary 5 (iterated reduction), the right two-kill and its
+correspondence with Butcher's 1985 cases a/b/c, and the reflection symmetry.
+
+**Reduction** (Section 4): $\mathrm{Sp}(9,12)=\emptyset$ follows from (A) $\mathrm{F}(1,8,11)$ and (B)
+$\mathrm{F}(0,9,12)$, plus Butcher 1985. (B) follows from $G(\mathcal W_3;6,6)=\emptyset$ plus Butcher 1965/1985.
+
+**Computed modulo one random prime** (msolve): every system in the Section 5 table. In particular:
+$\mathrm{F}(n,6,7)$ for $n\le3$ (Butcher's Lemma 12); $\mathrm{Sp}_0(7,8)=\emptyset$ by the new route;
+$c_{10}=1$ on $\mathrm{Sp}_0(8,10)$; three of the four charts for (B).
+
+**Numerical:** $c_s=1$ at the minimal stage count for $(6,7)$, $(7,9)$, $(8,11)$ with $n\le2$ (not
+at $(5,6)$). The cubic chart for (B) is consistent with emptiness (near-misses drift to infinity).
+$G((1-t)(\alpha-t);6,7)$ has solutions only at $\alpha=1$.
+
+**Computational limit reached.** msolve 0.11 segfaults (exit 139, at 14–23 GB, below the
+`ulimit -v` caps of 16–30 GB) on every system of 30 or more unknowns tried here: `gfa_6_7` (char 0),
+`A79_direct`, `A79_beta_D1`. `A79_gamma_D1` also segfaulted (26 GB). I stopped `A79_beta` and
+`A79_gamma` (larger than the D1 variants). `gfa_6_7_p` (mod 65521, CPU 3, cap 31 GB, timeout 3 h)
+was left running: result in `~/rk_lowerbound/ms/gfa_6_7_p.out`, summary line in `runms_summaryC.txt`.
+So the (A') branch systems (46 unknowns) and `gfa_6_7` (30 unknowns) are not settled. The previous
+agent's Sp(7,8) and Sp(8,10) runs probably hit the same wall.
+
+**Recommended next steps.**
+1. Certify the small computations over $\mathbb Q$: Singular or Macaulay2 (e.g. via Oscar.jl, installed under
+   `~`), or a Nullstellensatz certificate, starting with the ones (B) and the $\mathrm{Sp}_0(7,8)$ calibration
+   use (Section 7).
+2. Finish chart c3 of (B) (the checker is running it); if msolve keeps crashing, split the chart
+   (e.g. by $b_6=0$ vs. $b_6
+e0$, or by the right-side cases a/b/c of Section 6) or use another engine.
+3. For (A') and (A), make the branch systems smaller before calling a Gröbner engine. Inside each
+   branch, apply the two-kill lemmas to the blocks again (D(1) of the block weights, the right-side
+   cases a/b/c, and the generic right cases closed by small systems). This needs a generator for
+   generalized schemes with a free innermost vector $d$ and right functions $h(t)$; the right-hand
+   generic cases then become small systems in the same way as the left-hand ones.
+   [judgment] With the generic cases closed this way, the remaining branches are those in which every
+   weight is Butcher's $(1-t)^n$ or $t^m$; their number is what decides feasibility.
+4. Formalize Lemmas 2 and 4 in Lean on the workstation (the coordinator agreed this can come later).

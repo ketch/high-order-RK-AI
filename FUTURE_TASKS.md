@@ -11,7 +11,10 @@ Work already in progress is listed at the end for reference.
    the geodesic solver, as was done for the reduced parametrization). The JAX parametrization
    Jacobian is now the largest cost per evaluation in these searches; the structured search found
    the 8-dimensional (9,13) families. Raised from low after discussion with the user.
-1. **Prove a first forcing lemma for Sp(9,12): $c_{12}=1$**, by computer
+1. **Finish the two-kill route to Sp(9,12) = ∅** (`analysis/lower_bound/NOTES.md` Sections 7-9): (B)
+   needs the last cubic-weight chart of G(r; 6,6); (A) needs its branch systems made small (reapply
+   the two-kill lemmas inside each branch, right-side cases a/b/c) before any Gröbner basis, tested
+   first on (A') = F(1,7,9), which would also reprove Butcher's (8,10) theorem. Earlier plan: **Prove a first forcing lemma for Sp(9,12): $c_{12}=1$**, by computer
    algebra, after re-deriving Butcher's (6,7) lemma $c_7=1$ as a check of the pipeline. Depends on
    the Sp(9,12) result: none found, about 85% likely empty (`analysis/sp912/REPORT.md`). Its proposed
    route: Sp(6,7) with $c_7\ne1$ saturated, then the D(1) dichotomy and a branch analysis.
@@ -49,7 +52,7 @@ Work already in progress is listed at the end for reference.
 10. **Understand why geodesic acceleration helps** (Transtrum & Sethna,
     arXiv:1201.5885; Transtrum, Machta & Sethna, arXiv:1010.1449), and why our own port of the step
     did not reproduce the gain.
-11. **Exactly certified versions of the msolve "no solution" results**
+11. **(Now load-bearing: raise when (B) is complete.)** **Exactly certified versions of the msolve "no solution" results**
     (Nullstellensatz certificate checked over $\mathbb Q$), if they are used in a proof.
 
 12. **Family membership of the stored methods, and exploring the solution sets** of particular
@@ -63,6 +66,6 @@ Work already in progress is listed at the end for reference.
 ## In progress (for reference)
 - (9,12) reduced search, moving to the geodesic solver (Khashin's approach session).
 - High-precision projected search to remove a stage from known 13-stage methods (Moenius session).
-- Lower-bound analysis toward a (9,12) nonexistence proof: existing proofs, spine-tree lemmas, possibly Lean formalization (subagent "lower bound analyzer", started 2026-12-03; `analysis/lower_bound/`).
+- Independent check of the two-kill reduction and exact recomputation with Singular (proof checker subagent; `analysis/proof_check/`).
 - 12-stage structured designs (item 7b) with the geodesic solver (Initial (12,9) search session, started 2026-12-03).
 - Order 11 and 12 constructions (item 6; Stepanov session, started 2026-12-03, CPUs 32-43 and 50-53). Item 5 (10,14) deferred: the user expects it to be harder than (9,12).

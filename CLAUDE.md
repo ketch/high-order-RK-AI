@@ -86,6 +86,15 @@ existing files there (lines `a i j value` and `b i value`) or one number per lin
 Give the manager the list with your report, and keep the raw solution files on the workstation until
 the manager has copied them.
 
+## msolve caveats (found 2026-12-03)
+
+- msolve 0.11 in "characteristic 0" (`-g 2`) reports an empty system ([1]) after a Gröbner basis
+  modulo a single random prime, with no rational check. Report such results as "empty modulo a
+  prime", not as exact, unless certified over Q (e.g. Singular/Macaulay2, or a checked certificate).
+- msolve misreads parentheses in its input (`x*(y-1)-1` gave [1] on a system with solutions). Write
+  fully expanded polynomials, and assert that no parenthesis is written.
+- msolve 0.11 segfaults on some systems of 30 or more unknowns at 14-26 GB, below the memory cap.
+
 ## Literature
 
 - Papers and books are in `literature/` (not committed). If another paper would substantially help,
