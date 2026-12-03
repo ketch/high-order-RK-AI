@@ -143,3 +143,10 @@ by the user on 2026-12-03.
     up to $2\times10^{-5}$ ((7,9), (8,11)) do not refine to exact solutions in high precision (residual
     plateaus at $10^{-13}$-$10^{-10}$, $c_2\approx10^{-4}$: near-confluent stages 1, 2); the one that
     does refine satisfies D(1). `analysis/cs_conjecture/REPORT.md`.
+19. **No (9,12) method in 90,000 starts on twelve-stage Moenius-type designs** (Initial (12,9) session,
+    2026-12-03). Nine distinct designs, each a 13-stage Moenius design with one stage deleted ($c_2=1$,
+    $c_3$, $c_4$ at Moenius's values), 10,000 starts each, geodesic LM, about 171 CPU h: 0 successes
+    (per-design 95% upper bound 0.03%, against 0.25% for the 13-stage design with the same solver,
+    which would give about 25 per design). Every 12-stage near-miss below $10^{-6}$ has max|coef| in
+    the thousands (13-stage: 306): the drift to infinity seen in all (9,12) searches. Covers only these
+    designs. `search/quadstruct_ns/README.md` ("12-stage runs"), `search/QUADSTRUCT.md`.

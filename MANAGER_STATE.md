@@ -21,7 +21,7 @@ User-facing explainers: `explainers/{eval,search,lowerbound}.pdf`. Notation (p, 
 | Khashin's approach | `local_8750de5f-df77-44ef-a2e2-83bee5e33339` | done: (9,12) reduced geodesic search, 0/24000 (FINDINGS 16) |
 | Moenius approach | `local_1f53f1d4-eb27-4edd-b728-8f8239ae7bb6` | done: projected search final (FINDINGS 12) |
 | Stepanov approach | `local_c15895fe-8e0c-4b6a-8f2b-277b20aa1129` | order-11 work paused; state in `search/hi/STATE.md`, write-up `search/hi/README.md`. Its context was ~56%; the user may /compact it |
-| Initial (12,9) search | `local_80e59ff6-ff87-4d97-a9bf-16d6bcd46d4b` | **running**: 12-stage Moenius-type designs (9 designs x 10000 starts, geodesic NS) on CPUs 17-31, 54-63 (20, 25, 30, 57, 62 already free); 0 successes at ~65,800 starts (14:53); final report expected ~17:30; checks every 2 h |
+| Initial (12,9) search | `local_80e59ff6-ff87-4d97-a9bf-16d6bcd46d4b` | done: 12-stage designs, 0/90,000 (FINDINGS 19) |
 | Zhang code techniques | `local_a3a4801c-7f20-4a53-8215-9983044e3907` | done: eval benchmarks (`analysis/eval_scaling/`) |
 
 ## Subagents (resume with SendMessage to the id)

@@ -143,9 +143,10 @@ All three come from `moenius13_fix34_bfreeTrue`, with $c_2=1$, $c_3=0.87696$ and
 
 ## What this means for 12 stages
 
-- `quadstruct.py` already defines the 12-stage designs obtained by deleting one stage from
-  `moenius13(_notie)_fix34_bfreeTrue`: `..._del5`…`_del13`. Deleting stage 5, 6, 7 or 8 gives the
-  same design, and so does deleting stage 11 or 12. None of them has been run.
+- **The 12-stage designs have now been run, with no success.** They are the nine distinct designs
+  obtained by deleting one stage from `moenius13(_notie)_fix34_bfreeTrue`. Each got 10000 starts of
+  NS geo LM, 90000 in all. The upper bound on each design's success rate is 0.03%, against 0.25% for
+  the 13-stage design under the same solver. Details are in `quadstruct_ns/README.md`.
 - **Fixing $c_3$ and $c_4$ is a real restriction at 12 stages.** It works at 13 stages because the
   family there is 5-dimensional. A 12-stage family, if one exists, may be smaller. `--hold=3,4` draws
   them at random instead, but in calibration it found nothing in 604 starts.
