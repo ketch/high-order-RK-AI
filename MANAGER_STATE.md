@@ -45,6 +45,13 @@ Free except the Initial (12,9) search's workers. No other jobs of ours should be
 `ps` before assigning. Tools: msolve `~/rk_msolve/inst/bin/msolve`; Singular `~/rk_proofcheck/sing`;
 Julia `~/.juliaup/bin/julia` env `~/rk_julia/jlenv_ns`; venvs `~/rk_search/venv`, `~/rk_reduced/venv`.
 
+## Overnight run (started 2026-12-03 18:18, user approved)
+19-stage order-11 search: `search/hi/run_o19.sh` (on the workstation `~/rk_search/search/hi_run_o19.sh`), starts
+1000-20999 of `rad19_p11_o12333444_q5_seq345112345_u012` and `lob19_p11_o1233344_q5_seq3451122345_u012`
+(separate copy `structured_ns_o19`), 40 workers on CPUs 8-39, 48-55, launcher PID 2801605, worker PIDs in
+`~/rk_search/p11/o19/pids.txt`, output `~/rk_search/p11/o19/` (ALL_DONE when finished). About 8-14 h.
+Successes: copy, refine (`search/hi/store_p11.py`), store as `s19_p11_*`, recheck independently.
+
 ## Next steps after the reset (with the user)
 1. Initial (12,9) search final report: review, commit, FINDINGS.
 2. Start route 1 for (A') (decided), **expanded by the user (2026-12-03 evening) into the table / dynamic-programming version** (FUTURE_TASKS, Lemma (A') entry). Resume the certifier (`a8f17d2f437b78196`) with the Zhang notes and Albrecht (user approved, 2026-12-03).
