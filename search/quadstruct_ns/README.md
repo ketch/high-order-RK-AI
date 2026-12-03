@@ -44,9 +44,37 @@ triangular kernel `../reduced_ns/trijac_kernel.jl`; $dx/dz$ and the other rows c
   The Julia residual also computes $J_x$, because the kernel computes both together, and it allocates
   in `build`. Neither has been optimized.
 
-## Calibration
+## Calibration: geodesic LM against MINPACK (workstation, 2026-12-03, 07:52–09:14)
 
-See `../QUADSTRUCT.md`.
+**Setup.**
+- Design `moenius13_fix34_bfreeTrue`, starts 0–3999 of seed 1001.
+- 8 single-threaded workers on CPUs 17–27, at nice 10 and MemoryMax 3G each.
+- Each worker alternates chunks of 25 starts between the Julia driver (NS geo LM, maxiters 8000) and
+  `qs_search.py --range` (MINPACK, maxfev 8000) on the same starts. Both arms therefore saw the same
+  machine load.
+- The run was stopped early, at the manager's request, to free the cores for the 12-stage runs.
+- Summary script: `ns_compare.py` (and `ns_summary.py` for the residual distribution).
+
+**Successes on the 1199 starts both arms finished:**
+
+| solver | successes | rate [Wilson 95%] | CPU s per start | CPU s per success |
+|---|---|---|---|---|
+| NS geo LM | 3 (starts 402, 720, 1115) | 0.25% [0.09, 0.73] | 8.5 | 3.4e3 |
+| MINPACK | 1 (start 1101) | 0.08% [0.01, 0.47] | 23.2 | 2.8e4 |
+
+- No start was solved by both. Fisher's exact test (two-sided) gives p = 0.63, so the success rates
+  are not distinguishable.
+- What is clear is cost: geodesic LM is 2.7 times cheaper per start. On the balance of evidence it
+  is the solver for the 12-stage runs.
+- All four methods are stored in `../solutions/`: `s13_p9_quadstruct_nsgeo_seed1001_{402,720,1115}.txt`
+  and `s13_p9_quadstruct_minpack_seed1001_1101.txt`.
+
+**Final max order residual, NS geo arm** (1232 starts; this is the 13-stage baseline for the 12-stage
+runs):
+
+| starts | successes | $<10^{-8}$ | $<10^{-6}$ | $<10^{-4}$ | $<10^{-3}$ | best non-success (max\|coef\|) |
+|---|---|---|---|---|---|---|
+| 1232 | 3 | 0.2% | 1.0% | 7.6% | 22.2% | $1.6\times10^{-7}$ (306) |
 
 ## Reproduce
 
@@ -59,3 +87,11 @@ python3 ../qs_search.py moenius13_fix34_bfreeTrue 4000 1001 out --range=0,500 --
 
 `ENV` is `~/rk_julia/jlenv_ns` on the workstation or `../../analysis/optlib_code/jlenv_ns` on the laptop:
 Julia 1.10, NonlinearSolve, ForwardDiff, JSON.
+
+## Workstation scripts
+
+`workstation/` holds the exact scripts used on the workstation. They lived in `~/rk_qs`, next to
+copies of `../quadstruct.py`, `../qs_search.py`, `../rkorder.py`, `../rkfast.py` and `../rkjit.py`.
+- `alt_worker.sh` and `launch_ns.sh`: the geodesic-LM-vs-MINPACK calibration.
+- `stop_ns.sh`: stops that calibration.
+- `ns12_worker.sh` and `launch_ns12.sh`: the 12-stage runs.

@@ -1,0 +1,293 @@
+{
+ "name": "moenius13_fix34_bfreeTrue",
+ "s": 13,
+ "p": 9,
+ "nparams": 54,
+ "node_group": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  3,
+  3,
+  8,
+  9,
+  10
+ ],
+ "groups": [
+  {
+   "stages": [
+    1
+   ],
+   "value": 0.0,
+   "param": null
+  },
+  {
+   "stages": [
+    2
+   ],
+   "value": 1.0,
+   "param": null
+  },
+  {
+   "stages": [
+    3
+   ],
+   "value": 0.87695938265476,
+   "param": null
+  },
+  {
+   "stages": [
+    4,
+    9,
+    10
+   ],
+   "value": 0.24,
+   "param": null
+  },
+  {
+   "stages": [
+    5
+   ],
+   "value": null,
+   "param": 0
+  },
+  {
+   "stages": [
+    6
+   ],
+   "value": null,
+   "param": 1
+  },
+  {
+   "stages": [
+    7
+   ],
+   "value": null,
+   "param": 2
+  },
+  {
+   "stages": [
+    8
+   ],
+   "value": null,
+   "param": 3
+  },
+  {
+   "stages": [
+    11
+   ],
+   "value": null,
+   "param": 4
+  },
+  {
+   "stages": [
+    12
+   ],
+   "value": null,
+   "param": 5
+  },
+  {
+   "stages": [
+    13
+   ],
+   "value": 1.0,
+   "param": null
+  }
+ ],
+ "rows": [
+  {
+   "i": 2,
+   "q": 1,
+   "pivots": [
+    1
+   ],
+   "free": [],
+   "zoff": null
+  },
+  {
+   "i": 3,
+   "q": 2,
+   "pivots": [
+    1,
+    2
+   ],
+   "free": [],
+   "zoff": null
+  },
+  {
+   "i": 4,
+   "q": 2,
+   "pivots": [
+    1,
+    2
+   ],
+   "free": [
+    3
+   ],
+   "zoff": 6
+  },
+  {
+   "i": 5,
+   "q": 3,
+   "pivots": [
+    1,
+    3,
+    4
+   ],
+   "free": [],
+   "zoff": null
+  },
+  {
+   "i": 6,
+   "q": 3,
+   "pivots": [
+    1,
+    3,
+    4
+   ],
+   "free": [
+    5
+   ],
+   "zoff": 7
+  },
+  {
+   "i": 7,
+   "q": 3,
+   "pivots": [
+    1,
+    3,
+    4
+   ],
+   "free": [
+    5,
+    6
+   ],
+   "zoff": 8
+  },
+  {
+   "i": 8,
+   "q": 3,
+   "pivots": [
+    1,
+    3,
+    4
+   ],
+   "free": [
+    5,
+    6,
+    7
+   ],
+   "zoff": 10
+  },
+  {
+   "i": 9,
+   "q": 2,
+   "pivots": [
+    1,
+    2
+   ],
+   "free": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "zoff": 13
+  },
+  {
+   "i": 10,
+   "q": 3,
+   "pivots": [
+    1,
+    3,
+    4
+   ],
+   "free": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "zoff": 19
+  },
+  {
+   "i": 11,
+   "q": 3,
+   "pivots": [
+    1,
+    3,
+    4
+   ],
+   "free": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "zoff": 24
+  },
+  {
+   "i": 12,
+   "q": 3,
+   "pivots": [
+    1,
+    3,
+    4
+   ],
+   "free": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "zoff": 30
+  },
+  {
+   "i": 13,
+   "q": 3,
+   "pivots": [
+    1,
+    3,
+    4
+   ],
+   "free": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "zoff": 37
+  }
+ ],
+ "bstages": [
+  1,
+  10,
+  5,
+  6,
+  7,
+  8,
+  11,
+  12,
+  13
+ ],
+ "boff": 45,
+ "wD": 1.0,
+ "bound": null
+}
