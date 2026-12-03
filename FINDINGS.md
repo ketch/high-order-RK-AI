@@ -162,3 +162,14 @@ by the user on 2026-12-03.
     two steps while the points moved by 1e-8 to 1e-10, as near exact solutions (unlike the false D(1)
     "solutions" of item 18, which stall at 1e-11 and drift). The Jacobian has rank about 152-168 of 190,
     so they lie on positive-dimensional solution sets. Upper bound for order 11 now 19 (numerical).
+21. **At (5,5), every weighted spine solution with all moments nonzero has point-mass moments**
+    (manager, 2026-12-03 night; modulo one prime, not certified). In moment coordinates (FUTURE_TASKS,
+    admissible-weight table) G(ω;5,5) is ω-free word constraints on (A, b) plus m_k = Σ b_i c_i^k = ∫t^k ω,
+    k = 1..4. msolve (mod 1073741827): the systems "constraints, m1 m2 m3 m4 != 0, m1 m3 != m2^2" and
+    "... m2 m4 != m3^2" are empty ([1], seconds). Control: an explicit witness (RK4 scaled to step x plus
+    a fifth stage with row x b_RK4^T, b = e_5) satisfies the generated equations exactly, so the system
+    without the extra inequation is nonempty. Consequence: a weight with all four moments nonzero is
+    admissible at (5,5) only if m_k = m_1 x^{k-1} (a point mass at x); for ω = (1-t)·quadratic these are
+    the three weights from the roots of P3 = (t-1/2)(t^2-t+1/7), matching three of the five numerical
+    weights. The other two numerical weights have sparse moment patterns ((14,0,0,1), (9,1,0,0)); those
+    branches are not yet analyzed. `analysis/moments/gen_moments55.py`; runs in `~/rk_moments/`.

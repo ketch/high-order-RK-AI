@@ -166,3 +166,5 @@ cap and a 24 h timeout, in `~/rk_bigmem/` (PID 2780476; result in `summary.txt`,
   formulation, and the saturated systems "all four moments nonzero but m1 m3 != m2^2 or m2 m4 != m3^2"
   plus the sparse moment patterns; together with the lower-rank branches they would give the exact
   weight list. Scaling symmetry: A, c -> λ A, λ c and b -> μ b send m_k -> μ λ^k m_k.
+  **Done (FINDINGS 21):** the two nonzero-moment saturated systems are empty mod p (seconds). Next: the
+  sparse moment patterns (some m_k = 0) and certification over Q, then the (5,5) weight list is exact.
