@@ -14,7 +14,11 @@ by the user on 2026-12-03.
    (Moenius-type design) search. Two of three new methods have local dimension 8, against 5 for
    every 13-stage method seen before. For one of them (seed 100, start 56) the manager checked
    independently: order-9 residual $6\times10^{-59}$, type $[1,1,2,2,2,2,1,1]$, local dimension 8,
-   $c_4=c_9=c_{10}=0.24$, $b_2=b_3=b_4=0$. Files: `search/solutions/s13_p9_quadstruct_*.txt`.
+   $c_4=c_9=c_{10}=0.24$, $b_2=b_3=b_4=0$. Four such methods are known now (local dimensions 5, 8, 8,
+   5); whether the dimension-8 points lie on genuine 8-dimensional families or are singular points
+   has not been tested. The two dimension-5 ones each have a coincident weighted node pair and
+   $c_{11}=0.62$ to within $2\times10^{-13}$ and $6\times10^{-16}$, which nothing in the design sets
+   (unexplained). Files: `search/solutions/s13_p9_quadstruct_*.txt`, `search/QUADSTRUCT.md`.
 3. **Butcher's barrier proofs use only "spine" conditions.** Spine
    trees are trees in which every vertex has at most one non-leaf child; their conditions are
    $b^TZ\cdots Zc$ with $Z\in\{A,\mathrm{diag}(c)\}$ (Butcher 1985, eq. (1.3)). There are 256 of order

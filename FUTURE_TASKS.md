@@ -29,6 +29,13 @@ Work already in progress is listed at the end for reference.
 7. **Read Butcher (2009), CAMQ 17(3) 433–445** when it arrives, and check
    whether it changes the case-analysis plan.
 
+7a. **Perturbation test of the dimension-8 (9,13) points**: are they on 8-dimensional families
+   (structured-search methods and the projected-search end points) or singular points, and are the
+   two kinds on the same component?
+7b. **Run the 12-stage structured designs** (`moenius13_*fix34_bfreeTrue_del5..del13`, defined in
+   `search/quadstruct.py` but not run), preferably with the geodesic solver after its calibration.
+7c. **Explain $c_{11}=0.62$** in the two dimension-5 structured-search methods.
+
 ## Low
 8. **Exact representation of the 13-stage order-9 method of type $[1,1,1,2,3,2,1,1]$** (user's priority: low). Try other parameter choices for lower algebraic degree, as Moenius did, or many
    more digits.
