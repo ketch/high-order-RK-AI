@@ -1,0 +1,20 @@
+WARNING:2026-12-03 04:12:00,091:jax._src.xla_bridge:967: An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+src khashin stage 12: start phi 3.010e+00, max|stage j entry| 1.73e+00, start residual 3.1e-13
+  step    0: phi 2.954e+00  max|stage j| 1.72e+00  max|coef| 4.76e+00  rank 86 gap 2.4e+09  radius 2.0e-01  rho 1.03  (41 s)
+  step   20: phi 2.553e-01  max|stage j| 5.04e-01  max|coef| 7.60e+00  rank 86 gap 2.8e+08  radius 8.0e-01  rho 1.01  (43 s)
+  step   40: phi 4.089e-02  max|stage j| 2.02e-01  max|coef| 2.05e+01  rank 86 gap 2.4e+07  radius 1.6e+00  rho 0.99  (45 s)
+  step   60: phi 1.142e-02  max|stage j| 1.07e-01  max|coef| 3.46e+01  rank 86 gap 1.3e+06  radius 3.2e+00  rho 0.83  (46 s)
+  step   80: phi 7.456e-03  max|stage j| 8.62e-02  max|coef| 4.12e+01  rank 86 gap 4.9e+05  radius 2.0e-01  rho 1.00  (48 s)
+  step  100: phi 7.190e-03  max|stage j| 8.46e-02  max|coef| 4.17e+01  rank 86 gap 8.3e+04  radius 1.0e-01  rho 1.00  (50 s)
+  step  120: phi 6.946e-03  max|stage j| 8.32e-02  max|coef| 4.22e+01  rank 86 gap 3.3e+04  radius 5.0e-02  rho 1.00  (51 s)
+  step  140: phi 6.883e-03  max|stage j| 8.28e-02  max|coef| 4.24e+01  rank 86 gap 3.1e+04  radius 3.1e-03  rho -inf  (53 s)
+  step  160: phi 6.870e-03  max|stage j| 8.27e-02  max|coef| 4.24e+01  rank 86 gap 3.1e+04  radius 1.3e-02  rho 1.00  (55 s)
+  step  180: phi 6.868e-03  max|stage j| 8.27e-02  max|coef| 4.24e+01  rank 86 gap 3.1e+04  radius 1.5e-06  rho -inf  (57 s)
+  step  200: phi 6.868e-03  max|stage j| 8.27e-02  max|coef| 4.24e+01  rank 86 gap 3.1e+04  radius 7.6e-07  rho 1.00  (59 s)
+  step  220: phi 6.868e-03  max|stage j| 8.27e-02  max|coef| 4.24e+01  rank 86 gap 3.1e+04  radius 3.1e-06  rho -inf  (60 s)
+  step  240: phi 6.868e-03  max|stage j| 8.27e-02  max|coef| 4.24e+01  rank 86 gap 3.1e+04  radius 1.9e-07  rho -inf  (62 s)
+  step  260: phi 6.868e-03  max|stage j| 8.27e-02  max|coef| 4.24e+01  rank 86 gap 3.1e+04  radius 7.6e-07  rho 1.00  (64 s)
+  step  280: phi 6.868e-03  max|stage j| 8.27e-02  max|coef| 4.24e+01  rank 86 gap 3.1e+04  radius 3.8e-07  rho -inf  (65 s)
+  step  300: phi 6.868e-03  max|stage j| 8.27e-02  max|coef| 4.24e+01  rank 86 gap 3.1e+04  radius 1.5e-06  rho -inf  (67 s)
+  stop: trust radius below 1e-12
+RESULT src khashin stage 12: final phi 6.868e-03, max|stage j| 8.27e-02, max|coef| 4.24e+01, steps 202

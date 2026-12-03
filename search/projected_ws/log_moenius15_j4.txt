@@ -1,0 +1,9 @@
+WARNING:2026-12-03 04:11:58,828:jax._src.xla_bridge:967: An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+src moenius:15 stage 4: start phi 4.289e+01, max|stage j entry| 4.44e+00, start residual 4.6e-13
+  step    0: phi 4.219e+01  max|stage j| 4.40e+00  max|coef| 4.14e+01  rank 86 gap 5.1e+06  radius 2.0e-01  rho 0.99  (79 s)
+  step   20: phi 1.768e+01  max|stage j| 2.88e+00  max|coef| 4.11e+01  rank 86 gap 8.1e+06  radius 8.0e-01  rho 0.96  (82 s)
+  step   40: phi 5.422e+00  max|stage j| 1.64e+00  max|coef| 4.07e+01  rank 86 gap 7.3e+05  radius 4.0e-01  rho 0.98  (85 s)
+  step   60: phi 2.652e+00  max|stage j| 8.67e-01  max|coef| 4.03e+01  rank 86 gap 2.0e+07  radius 2.0e-01  rho 0.96  (88 s)
+  step   80: phi 2.429e+00  max|stage j| 8.08e-01  max|coef| 4.90e+01  rank 86 gap 6.0e+04  radius 5.0e+00  rho 0.94  (89 s)
+  step  100: phi 2.417e+00  max|stage j| 8.11e-01  max|coef| 9.66e+01  rank 86 gap 1.7e+04  radius 1.2e+00  rho -5.53  (90 s)
+FAIL: no clear rank gap: ratio 3.6e+03

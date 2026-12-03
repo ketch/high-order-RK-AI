@@ -1,0 +1,11 @@
+WARNING:2026-12-03 04:11:58,965:jax._src.xla_bridge:967: An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+src khashin stage 7: start phi 2.812e-01, max|stage j entry| 5.00e-01, start residual 3.1e-13
+  step    0: phi 2.800e-01  max|stage j| 4.99e-01  max|coef| 4.75e+00  rank 86 gap 2.4e+09  radius 2.0e-01  rho 1.01  (42 s)
+  step   20: phi 2.414e-01  max|stage j| 4.58e-01  max|coef| 4.59e+00  rank 86 gap 1.3e+09  radius 2.0e-01  rho -inf  (43 s)
+  step   40: phi 1.515e-01  max|stage j| 3.19e-01  max|coef| 6.66e+00  rank 86 gap 1.3e+09  radius 4.0e-01  rho -inf  (45 s)
+  step   60: phi 5.505e-02  max|stage j| 1.96e-01  max|coef| 1.13e+01  rank 86 gap 4.5e+08  radius 8.0e-01  rho 0.68  (47 s)
+  step   80: phi 4.219e-02  max|stage j| 1.91e-01  max|coef| 1.67e+01  rank 86 gap 2.8e+08  radius 3.2e+00  rho 0.86  (48 s)
+  step  100: phi 3.901e-02  max|stage j| 1.86e-01  max|coef| 3.18e+01  rank 86 gap 1.9e+08  radius 5.0e+00  rho 1.06  (50 s)
+  step  120: phi 3.778e-02  max|stage j| 1.83e-01  max|coef| 8.73e+01  rank 86 gap 3.8e+06  radius 5.0e+00  rho 0.96  (51 s)
+  step  140: phi 3.764e-02  max|stage j| 1.83e-01  max|coef| 1.23e+02  rank 86 gap 1.0e+04  radius 2.5e+00  rho 1.02  (52 s)
+FAIL: no clear rank gap: ratio 9.4e+03
