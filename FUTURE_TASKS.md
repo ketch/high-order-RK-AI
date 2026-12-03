@@ -77,7 +77,7 @@ small systems, and the direct route doesn't scale to (9,12)).
 | job | where | what happened | why useful |
 |---|---|---|---|
 | `gw3_6_6_c3` (cubic-weight chart of G(r; 6,6), char 0) | `analysis/lower_bound/ms/` | "segfault" at 15.8 GB under `ulimit -v` | last piece of lemma (B); the checker reruns it mod p |
-| (A') and (A) branch systems (`gfa_6_7`, `A79_beta`, `A79_gamma`, later `gfa_7_9`) | `analysis/lower_bound/ms/` | crashed at 14-26 GB under `ulimit -v` | lemmas (A'), (A); reruns in progress under a 32 GB cgroup cap: list only if they fail at that cap |
+| (A') branch systems with f4sat: `A79_beta_S`, `A79_gamma_S`, `gfa_6_7_S` (44-46 unknowns) | `analysis/lower_bound/ms/` | `A79_beta_S` killed at the 32 GB cgroup cap after 67 min (peak 33.5 GB); the other two at 30-31.5 GB after 67 min, likely to follow | lemma (A'); a 64 GB test of `A79_gamma_S` would show whether the direct route can work. Drop if the weight-set split or block reductions close (A') |
 
 ## In progress (for reference)
 - Independent check of the two-kill reduction and exact recomputation with Singular (proof checker subagent; `analysis/proof_check/`).
