@@ -139,6 +139,31 @@ noise.
   CPU-minutes per success. The (9, 13) result of 0 in 664 starts in `RESULTS.md` is therefore not
   surprising.
 
+## For comparison: building in Khashin's assumptions (reported by the "Khashin's approach" session)
+
+`search/reduced.py` and `reduced_search.py` are by another session. They build in the following, and keep
+D(1) and the order conditions as residuals:
+- $b_2 = 0$;
+- C(2) at stages $\ge 3$;
+- Khashin's level-3 formula for $a_{k3}$;
+- $c_2$ fixed (his Prop. 3.11).
+
+I recounted from that session's logs, taking success as max residual (column 3) $< 10^{-10}$, and found:
+
+| case | starts | successes | mean s per start | CPU s per success |
+|---|---|---|---|---|
+| (8, 11), reduced | 1848 | 233 (12.6%) | 6.0 | about 48 |
+| (8, 11), plain `search.py` (table above) | 1000 | 9 (0.9%) | 17.4 | about 1940 |
+| (9, 13), reduced | 670 | 2 (0.3%) | 16.5 | about 5500 |
+| (9, 13), plain `search.py` (`RESULTS.md`) | 664 | 0 | — | — |
+| (9, 12), reduced (workstation `~/rk_reduced/out912`) | 1384 | 0 | about 15–35 | — (best max residual $4.9\times10^{-6}$) |
+
+The two (8,11) rows ran on different machines (laptop and workstation), so their times are only roughly
+comparable. Even so, the structure makes (8, 11) about 40× cheaper per success, which is far more than
+any of Zhang's settings achieved. That session reports that one of the (9, 13) successes has Khashin type
+$[1,1,1,2,3,2,1,1]$, not the $1,1,2,\dots,2,1,1$ pattern of the earlier record methods. I have not checked
+that type myself.
+
 ## Recommendations
 
 1. **Use `rkfast.Evaluator` for high-precision work.**
@@ -164,7 +189,8 @@ noise.
    respectively. Examples are screening many candidate points, line searches, and gradient-based
    continuation.
    - For LM, the per-step cost is the Jacobian plus MINPACK's QR, so swapping the evaluator does not help.
-3. **The search strategy is the lever, not speed.** Zhang's L-BFGS, unweighted residuals and coefficient
+3. **The search strategy is the lever, not speed.** The reduced search above confirms this: structure
+   built into the parametrization gave a 40× gain where search settings gave none. Zhang's L-BFGS, unweighted residuals and coefficient
    cap did not raise success per CPU-second in these tests. His other idea, the incremental KKT search
    that adds one tree at a time while keeping the satisfied trees as constraints, is the one not yet
    tried here. It is a homotopy in the set of conditions, and it would use the exact Jacobian rows that
