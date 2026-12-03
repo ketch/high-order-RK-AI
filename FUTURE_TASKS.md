@@ -79,7 +79,6 @@ small systems, and the direct route doesn't scale to (9,12)).
 | (A') and (A) branch systems (`gfa_6_7`, `A79_beta`, `A79_gamma`, later `gfa_7_9`) | `analysis/lower_bound/ms/` | crashed at 14-26 GB under `ulimit -v` | lemmas (A'), (A); reruns in progress under a 32 GB cgroup cap: list only if they fail at that cap |
 
 ## In progress (for reference)
-- (9,12) reduced search, moving to the geodesic solver (Khashin's approach session).
 - Independent check of the two-kill reduction and exact recomputation with Singular (proof checker subagent; `analysis/proof_check/`).
 - 12-stage structured designs (item 7b) with the geodesic solver (Initial (12,9) search session, started 2026-12-03).
 - Order 11 and 12 constructions (item 6; Stepanov session, started 2026-12-03, CPUs 32-43 and 50-53). Item 5 (10,14) deferred: the user expects it to be harder than (9,12).

@@ -102,3 +102,10 @@ by the user on 2026-12-03.
     `analysis/lower_bound/NOTES.md`. Certification over $\mathbb Q$ in progress: Singular (exact)
     confirms the (5,5) systems G($(\alpha-t)(1-t)^k$; 5,5), $k\le3$, and the $\mathcal W_1$ charts are empty
     (proof checker, 2026-12-03); the (6,6) charts are running.
+16. **No (9,12) method in 24,000 geodesic starts in the reduced (Khashin) parametrization** (31,258
+    with the earlier MINPACK runs). Calibration with the same solver settings (3000 iterations,
+    coefficient bound 50) at (9,13): 5 successes in 3000 starts, 0.17% (95% interval 0.07-0.39%,
+    `analysis/OPTIMIZATION_LIBRARIES.md`). If 12-stage basins were comparable, about 40 successes
+    (at least about 17) would be expected; 0 were found. Evidence, not proof, and only for methods with
+    the reduced parametrization's assumptions ($b_2=0$, C(2) at stages $\ge3$, D(1), $r_3=1$).
+    `search/reduced_ns/README.md`.

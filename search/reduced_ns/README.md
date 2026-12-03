@@ -70,9 +70,35 @@ $\le 3.6\cdot10^{-11}$.
 
 ## Results
 
-To be filled in when the run finishes. Before this run, MINPACK runs (`reduced_search.py`,
-`reduced_search_fast.py`) made 7258 starts at (9,12) with 0 successes; the best max order residual was
-$3.9\cdot10^{-5}$.
+The run finished on 2026-12-03: **24,000 starts, 0 successes.** Each start ran for 3000 iterations.
+23,842 ended at `MaxIters` and 158 at `StalledSuccess`. The total wall-clock time was about 126,500
+s, roughly 35 core-hours on 12 cores.
+
+| max order residual below | starts | of which max\|coef\| = 50 (the bound) |
+|---|---|---|
+| $10^{-3}$ | 5213 | 4456 (85%) |
+| $10^{-4}$ | 1270 | 971 (76%) |
+| $10^{-5}$ | 281 | 210 (75%) |
+| $10^{-6}$ | 3 | 1 |
+
+The best final max order residuals were:
+- $5.6\cdot10^{-7}$ (start 7444, at the bound, `StalledSuccess`);
+- $5.6\cdot10^{-7}$ (start 15156, max\|coef\| 37.7);
+- $9.9\cdot10^{-7}$ (start 17403, max\|coef\| 44.8).
+
+The follow-up below shows that near-misses of this kind do not converge to solutions.
+
+Before this run, MINPACK runs (`reduced_search.py`, `reduced_search_fast.py`) made 7258 starts at
+(9,12) with 0 successes; their best max order residual was $3.9\cdot10^{-5}$. In total the reduced
+parametrization has had 31,258 starts at (9,12) with no success.
+
+**How much this says.** In the same parametrization, MINPACK found (9,13) solutions in 2 of 670 starts
+(0.3%). NonlinearSolve has not been calibrated at (9,13); at (8,11) it found about 1.8 times as many
+solutions as MINPACK on the same starts. A (9,12) method as easy to find as the (9,13) ones would
+therefore have given dozens of successes. That argument assumes comparable basins of attraction,
+which nothing guarantees, so this is evidence against (9,12) methods in this parametrization
+($b_2=0$, $C(2)$ at stages $\ge3$, $D(1)$, $r_3=1$, $c_2=1$), not a proof. It says nothing about
+(9,12) methods outside the parametrization.
 
 ## Follow-up of near-misses with larger coefficient bounds (2026-12-03)
 
