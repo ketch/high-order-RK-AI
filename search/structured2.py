@@ -109,6 +109,8 @@ def consistent_point(design, small, rng, tries=20):
         return jnp.stack(out)
     f = jax.jit(resid)
     J = jax.jit(jax.jacfwd(resid))
+    if design.get("cp_method") == "incr":
+        return incremental_point(design, small, rng)
     seq = design.get("cp_method") == "seq"
     tries = design.get("cp_tries", tries)
     for _ in range(tries):

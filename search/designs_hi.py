@@ -83,6 +83,21 @@ for p in (11, 12):
     add(make("rad", p, (1, 2, 3, 3, 3), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), 5, unweighted=(0, 1, 2)))
     add(make("rad", p, (1, 2, 3, 3, 3, 4, 4, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), 5, unweighted=(0, 1, 2)))
 
+# (e) 19-20 stages (2026-12-03), derived from rad21 (2 successes in the first 88 pilot starts) and lob23:
+# shorter order-4 layer in the opening, and/or fewer doubled interior nodes; q = 5, first visits of the
+# high nodes 3, 4, 5 unweighted. Order 11 only for now.
+for rule, op, sq in (("rad", (1, 2, 3, 3, 3, 4, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5)),       # rad20
+                     ("rad", (1, 2, 3, 3, 3, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5)),          # rad19
+                     ("rad", (1, 2, 3, 3, 3, 4, 4, 4, 4), (3, 4, 5, 1, 2, 2, 3, 4, 5)),       # rad20, single 1
+                     ("rad", (1, 2, 3, 3, 3, 4, 4, 4, 4), (3, 4, 5, 1, 1, 2, 3, 4, 5)),       # rad20, single 2
+                     ("rad", (1, 2, 3, 3, 3, 4, 4, 4), (3, 4, 5, 1, 2, 2, 3, 4, 5)),          # rad19, single 1
+                     ("rad", (1, 2, 3, 3, 3, 4, 4, 4, 4), (3, 4, 5, 1, 2, 3, 4, 5)),          # rad19, no doubles
+                     ("lob", (1, 2, 3, 3, 3, 4, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5)),       # lob20
+                     ("lob", (1, 2, 3, 3, 3, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5))):         # lob19
+    d = make(rule, 11, op, sq, 5, unweighted=(0, 1, 2))
+    add(d)
+    d["cp_method"] = "incr"       # these build only with structured2.incremental_point: call it directly
+
 if __name__ == "__main__":
     for n, d in DESIGNS.items():
         print(n, "s =", len(d["node"]))
