@@ -101,7 +101,8 @@ small systems, and the direct route doesn't scale to (9,12)).
   $b^T$ times right vectors ending in stage-order defects $q^{(k)}=kAc^{k-1}-c^k$, after Albrecht) is the
   same structure as the certifier's keys, and their cluster argument (a defect supported on stages with
   equal nodes gives $b^TC^kq=\sum_{\text{clusters}}c^k\sum_{i\in\text{cluster}}b_iq_i$, so cluster sums
-  suffice) is the missing D-side mechanism. They reduced Zhang's 1205 conditions to 149 by such arguments.
+  suffice) is the missing D-side mechanism. They reduced Zhang's 1205 conditions to 149 by such arguments. Albrecht's papers (SINUM 1987 and
+  1996) are now in `literature/`.
 - Lemma (A') (lower bound analyzer): paused until the usage reset. All direct runs failed (three out of
   memory at 32 GB; the exact weight-list elimination `spec_5_5_1mt` timed out at 2 h), and adding equations
   from the block reductions cannot close the generic case (Butcher's case a has real solutions). Options:
