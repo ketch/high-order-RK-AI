@@ -8,7 +8,7 @@ $s_{\min}(12)\le 25$ (see `../stage_bounds.md`).
 
 | $p$ | known | guess | rough confidence (my judgment) | most likely alternative |
 |---|---|---|---|---|
-| 9 | 12–13 | **13** | ~80% | 12 |
+| 9 | 12–13 | **13** | ~75% | 12 |
 | 10 | 13–15 | **15** | ~65% | 14 |
 | 11 | 14–25 | **17** | ~40% | 18–19 |
 | 12 | 15–25 | **19** | ~30% | 20–21 |
@@ -47,11 +47,24 @@ $r_k = \dim M'_k - \dim M'_{k-1}$, the **type**.
   then $s-p$ equals the number of levels with $r_k = 2$. Butcher's barriers $s\ge p+1$ ($p\ge5$),
   $s\ge p+2$ ($p\ge7$) and $s\ge p+3$ ($p\ge8$) then say that at least $1$, $2$ and $3$ levels need a
   second dimension, which is exactly $p-5$ for $p=6,7,8$. The conjecture $s_{\min}(p)=2p-5$ is the
-  statement that **every middle level $4\le k\le p-2$ needs $r_k\ge 2$**. A 12-stage method of
-  order 9 would need a middle level with $r_k = 1$. No known method has one.
+  statement that the type sum cannot drop below $2p-6$. A 12-stage method of order 9 would need
+  $\sum_k r_k\le 11$.
+- **Correction (2026-12-03, later).** An earlier version of this note said the conjecture amounts to
+  "every middle level $4\le k\le p-2$ needs $r_k\ge2$", and that no known method has a middle
+  level with $r_k=1$. **That is false.** The "Khashin's approach" session found a new 13-stage
+  order-9 method with the reduced (Khashin-assumption) search,
+  `search/solutions/s13_p9_reduced_seed2_57_mp150.txt`. I checked it independently at 120 digits:
+  - all order-9 conditions hold to $5\times10^{-119}$;
+  - its type is $[1,1,1,2,3,2,1,1]$, with a rank gap of $10^{-117}$.
+
+  So $r_4=1$ at a middle level, compensated by $r_6=3$; the sum is still $12=s-1$. The type pattern
+  is therefore not rigid. What all known order-9 methods share is only the sum, 12. This removes
+  the specific mechanism I proposed for why 12 stages should be impossible, so I lowered the
+  confidence for $p=9$ slightly (80% to 75%).
 - **Random methods (survey, this work).** For methods found by random-start search and polished to
-  40 digits, the type always sums to $s-1$. Extra stages beyond the minimum go to the *low* levels, and
-  no middle level is ever 1:
+  40 digits, the type always sums to $s-1$. In these random methods, extra stages beyond the
+  minimum go to the *low* levels, and no middle level is 1 (but see the correction above for a
+  13-stage order-9 method that has one):
 
   | (p, s) | methods | types |
   |---|---|---|
@@ -72,7 +85,7 @@ $r_k = \dim M'_k - \dim M'_{k-1}$, the **type**.
 
   Zhang's local dimension of 11 matches what he reports, which is a check on the code. His method has
   one stage more than $2p-5$, and the extra dimension sits at a middle level ($r_6=3$), on top of the
-  $1,1,2,\dots,2,1,1$ pattern; no level falls to 1.
+  $1,1,2,\dots,2,1,1$ pattern; no level falls to 1 in Zhang's method.
 
 ### 3. Local dimension is not evidence of slack
 
