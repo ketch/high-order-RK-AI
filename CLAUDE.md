@@ -43,6 +43,15 @@ Zhang's approach, unless they have a good reason not to do so."
   is 3-12x faster per start with rkjit, but its success rates differ from MINPACK; calibrate it on a
   known case before relying on it.
 - If you have a good reason not to use the fast evaluator, say why in your report to the manager.
+- **Default least-squares solver (manager's decision, 2026-12-03): NonlinearSolve.jl
+  `LevenbergMarquardt()` with geodesic acceleration (its default), fed the fast triangular Jacobian.**
+  On shared starts it beat MINPACK and `lm.py` at (9,7) (13/150 vs 1-2/150) and (11,8) (7/300 vs
+  0/300), and matched MINPACK's success rate at about 3x lower CPU per success in the reduced (Khashin)
+  parametrization. The choice of solver is a decision, not a claim, so we switch on the balance of
+  evidence. Drivers: `analysis/optlib_code/followup/ns_driver.jl` (full) and `ns_reduced_driver.jl`
+  (reduced). Julia: `~/.juliaup/bin/julia` with environment `~/rk_julia/jlenv_ns` on the workstation.
+  Keep MINPACK as a cross-check, and occasionally as a second arm, since different solvers find
+  different solutions.
 
 ## Literature
 
