@@ -1,8 +1,7 @@
 # Interesting results found
 
-Maintained by the manager session. Notation: (p, s) = (order, stages). Items marked
-*(manager's suggestion)* were added by the manager and await the user's review; the others the
-user asked for.
+Maintained by the manager session. Notation: (p, s) = (order, stages). All items were reviewed
+by the user on 2026-12-03.
 
 1. **A 13-stage order-9 method that breaks the Khashin-type pattern.** Found by the reduced
    (Khashin-assumption) search; type $[1,1,1,2,3,2,1,1]$, where all earlier record methods have
@@ -16,36 +15,36 @@ user asked for.
    every 13-stage method seen before. For one of them (seed 100, start 56) the manager checked
    independently: order-9 residual $6\times10^{-59}$, type $[1,1,2,2,2,2,1,1]$, local dimension 8,
    $c_4=c_9=c_{10}=0.24$, $b_2=b_3=b_4=0$. Files: `search/solutions/s13_p9_quadstruct_*.txt`.
-3. *(manager's suggestion)* **Butcher's barrier proofs use only "spine" conditions.** Spine
+3. **Butcher's barrier proofs use only "spine" conditions.** Spine
    trees are trees in which every vertex has at most one non-leaf child; their conditions are
    $b^TZ\cdots Zc$ with $Z\in\{A,\mathrm{diag}(c)\}$ (Butcher 1985, eq. (1.3)). There are 256 of order
    $\le 9$. The proofs use no real-number arguments, so they hold over $\mathbb C$. Possibly these are
    exactly the conditions for linear time-dependent problems (unverified).
    `analysis/CASE_ANALYSIS_ASSESSMENT.md`.
-4. *(manager's suggestion)* **Small barriers hold over $\mathbb C$.** msolve: the full systems
+4. **Small barriers hold over $\mathbb C$.** msolve: the full systems
    (5,5) and (6,6) and the spine systems Sp(5,5) and Sp(6,6) have no complex solutions (char. 0 and
    mod 65521). `analysis/PROOF_FEASIBILITY_9_12.md`.
-5. *(manager's suggestion)* **Every spine solution found has $c_s=1$** (16 of 16, to $7\times10^{-15}$),
+5. **Every spine solution found has $c_s=1$** (16 of 16, to $7\times10^{-15}$),
    while D(1) and $b_2=0$ fail there. Candidate first lemma for a (9,12) proof.
-6. *(manager's suggestion)* **$b_2=0$ is not forced at the order-6 barrier.** Khashin (2009,
+6. **$b_2=0$ is not forced at the order-6 barrier.** Khashin (2009,
    Examples 4.1–4.2) gives 7-stage order-6 methods with $b_2\approx-0.047$ and $-0.503$ (checked
    exactly on the printed coefficients). This contradicts a statement in Zhang's thesis.
-7. *(manager's suggestion)* **Khashin's type always sums to $s-1$.** Provably the sum is at most
+7. **Khashin's type always sums to $s-1$.** Provably the sum is at most
    $s-1$; in every method we computed (random and record methods, orders 5–10) it equals $s-1$.
    `analysis/STAGE_ESTIMATES.md`.
-8. *(manager's suggestion)* **Solution families at the barriers are positive-dimensional.**
+8. **Solution families at the barriers are positive-dimensional.**
    (9,13): 5 and 8; Stepanov (10,15): 10; Zhang (10,16): 11 (matches his thesis). Khashin (2009)
    reports 4–9 at (6,7), (7,9), (8,11), where one stage fewer is provably impossible. So family
    dimension is not evidence that a stage can be removed.
-9. *(manager's suggestion)* **Near-misses drift to infinity even when no solution exists.**
+9. **Near-misses drift to infinity even when no solution exists.**
    Least squares on the provably empty (5,5) system gives small residuals with unbounded
    coefficients, the same pattern as every (9,12) search. Near-misses carry no information about
    existence.
-10. *(manager's suggestion)* **Near-coincident weighted node pairs in record methods.** Zhang's
+10. **Near-coincident weighted node pairs in record methods.** Zhang's
     (10,16) and Moenius's (9,13) methods have pairs of almost equal weighted nodes with large
     opposite weights; Stepanov's (10,15) method has exactly coincident pairs.
     `analysis/zhangA{1,2}_structure.txt`, `analysis/STRUCTURE_COMPARISON.md`.
-11. *(manager's suggestion)* **Search tooling results.** The reduced (Khashin) parametrization is
+11. **Search tooling results.** The reduced (Khashin) parametrization is
     about 40x cheaper per success than plain search at (8,11); NonlinearSolve's LM with geodesic
     acceleration beats MINPACK and our LM on full parametrizations (0 successes without the
     acceleration). `search/ZHANG_IDEAS.md`, `analysis/OPTIMIZATION_LIBRARIES.md`.
