@@ -150,3 +150,15 @@ by the user on 2026-12-03.
     which would give about 25 per design). Every 12-stage near-miss below $10^{-6}$ has max|coef| in
     the thousands (13-stage: 306): the drift to infinity seen in all (9,12) searches. Covers only these
     designs. `search/quadstruct_ns/README.md` ("12-stage runs"), `search/QUADSTRUCT.md`.
+20. **Explicit Runge-Kutta methods of order 11 with 19 stages (numerical, not yet certified).**
+    Overnight run 2026-12-03 (`search/hi/run_o19.sh`): starts 1000-~17000 of the two best 19-stage designs
+    `lob19_p11_o1233344_q5_seq3451122345_u012` (9 successes) and `rad19_p11_o12333444_q5_seq345112345_u012`
+    (3), about 33,000 starts in 4.5 h on 40 cores, i.e. about 1 success in 2,700 starts (the first 2,600
+    starts at 19 stages had found none). All 12 stored (`search/solutions/s19_p11_*`): after Gauss-Newton on
+    the full tableau, an independent plain tree recursion gives max residual <= 3.4e-12 over the 3047
+    conditions of order <= 11, order 12 fails (2-590), sum b = 1, c_19 = 1; nine have all nodes in [0, 1],
+    the best max|a_ij| is 9.1 (`lob19_k13786`). Four (lob19 k5369, k7947, rad19 k11241, k7482) were refined
+    by damped Gauss-Newton at 50 digits: residuals fell from 1e-10 to 2e-23, 2e-18, 1e-22, 5e-23 in one or
+    two steps while the points moved by 1e-8 to 1e-10, as near exact solutions (unlike the false D(1)
+    "solutions" of item 18, which stall at 1e-11 and drift). The Jacobian has rank about 152-168 of 190,
+    so they lie on positive-dimensional solution sets. Upper bound for order 11 now 19 (numerical).

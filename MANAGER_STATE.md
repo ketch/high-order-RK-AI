@@ -45,7 +45,14 @@ Free except the Initial (12,9) search's workers. No other jobs of ours should be
 `ps` before assigning. Tools: msolve `~/rk_msolve/inst/bin/msolve`; Singular `~/rk_proofcheck/sing`;
 Julia `~/.juliaup/bin/julia` env `~/rk_julia/jlenv_ns`; venvs `~/rk_search/venv`, `~/rk_reduced/venv`.
 
-## Overnight run (started 2026-12-03 18:18, user approved)
+## Overnight runs (user approved; user away until after the 04:00 reset)
+- **18-stage order-11 run (started about 23:00):** `search/hi/run_o18.sh` (workstation `~/rk_search/search/hi_run_o18.sh`), six designs
+  `designs_hi.py` section (f), starts 0-14999 each, 40 workers on CPUs 8-39, 48-55, launcher/process group 2828865,
+  output `~/rk_search/p11/o18/` (ALL_DONE at the end, about 13 h). Successes: store_p11, tree check, 50-digit check.
+- 19-stage run stopped at about 33,000 starts with 12 successes (FINDINGS 20). 60-digit rank-truncated pass on 4 of
+  them running (`~/rk_search/p11/o19/mpc_*.log`, CPUs 56-59).
+
+## (Stopped) 19-stage run (started 2026-12-03 18:18, user approved)
 19-stage order-11 search: `search/hi/run_o19.sh` (on the workstation `~/rk_search/search/hi_run_o19.sh`), starts
 1000-20999 of `rad19_p11_o12333444_q5_seq345112345_u012` and `lob19_p11_o1233344_q5_seq3451122345_u012`
 (separate copy `structured_ns_o19`), 40 workers on CPUs 8-39, 48-55, launcher PID 2801605, worker PIDs in
