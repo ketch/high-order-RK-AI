@@ -47,7 +47,7 @@ Julia `~/.juliaup/bin/julia` env `~/rk_julia/jlenv_ns`; venvs `~/rk_search/venv`
 
 ## Next steps after the reset (with the user)
 1. Initial (12,9) search final report: review, commit, FINDINGS.
-2. Start route 1 for (A') (decided). Resume the certifier (`a8f17d2f437b78196`) with the Zhang notes and Albrecht (user approved, 2026-12-03).
+2. Start route 1 for (A') (decided), **expanded by the user (2026-12-03 evening) into the table / dynamic-programming version** (FUTURE_TASKS, Lemma (A') entry). Resume the certifier (`a8f17d2f437b78196`) with the Zhang notes and Albrecht (user approved, 2026-12-03).
    Check the 128 GB chart-c3 run in `~/rk_bigmem/summary.txt` (started ~16:15, 24 h limit, PID 2780476).
 3. Candidates: chart c3 split ($c_2=0$ vs $\ne0$); FUTURE_TASKS 7d (search on the reduced orthogonal system);
    order 12 with 7-node Radau/Lobatto designs; 19-stage order 11.

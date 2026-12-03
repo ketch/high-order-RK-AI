@@ -114,3 +114,13 @@ cap and a 24 h timeout, in `~/rk_bigmem/` (PID 2780476; result in `summary.txt`,
   certify it, and split the generic branch by it [analyzer's and manager's first choice]; (ii) Butcher-style
   single-monomial identities from paired left/right kill vectors (research step, by hand); (i) the deferred
   high-memory runs.
+  **User's decision (2026-12-03, evening): expand route (iii) into a table ("dynamic programming").**
+  Tabulate V(p,s,d) = {weights ω of degree <= d : G(ω;p,s) has a solution} for small (p,s) (5-6 stages,
+  d <= 4), exactly by elimination where feasible, by homotopy continuation + certification where not.
+  Use the peeling/two-kill lemmas as necessary conditions to bound larger entries from smaller ones
+  (outer approximations; intersect over all applicable lemmas). Validate on known results first:
+  Sp(7,8) empty, c_7=1 at (6,7), if possible Butcher's (8,10) theorem; then (A'), (A), (B), later (10,14).
+  The reductions keep one kill combination and lose the rest, so if the outer approximations are too
+  weak, enrich the state: joint systems G(r1,r2;p',s') (several weights on the same A, c), or extra
+  stage data (c_s, the node α). Cost warning: the exact elimination `spec_5_5_1mt` timed out at 2 h.
+  Start after the usage reset (lean, fresh agent; algebra on the workstation).
