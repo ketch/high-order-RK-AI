@@ -23,6 +23,23 @@ changes." This replaces the earlier rule that every session could commit its own
   use before launching** (checking current CPU use misses idle or unpinned jobs), and tell the manager
   when your jobs finish so the cores can be reassigned.
 
+## Fast evaluation (user's instruction, 2026-12-03)
+
+The user: "any improvement in speed allows us to run more search attempts in the same time, so speed is
+always a bottleneck. Faster evaluation provides a speedup that is multiplicative with any search
+strategy improvement. All agents should make sure they are using the faster evaluation based on
+Zhang's approach, unless they have a good reason not to do so."
+
+- Float64 residuals and Jacobians: use `search/rkjit.py` (`TriJac`, `residual_fn`; numba, Zhang's
+  instruction table plus triangular sparsity; about 7x faster than JAX for r+J at (13,9)).
+- High precision (mpmath objects): use `search/rkfast.py` (`Evaluator(..., dtype=object)`), which gives
+  exact Jacobians.
+- For reduced or constrained parametrizations x(z), use J(x(z)) * dx/dz with the fast J.
+- scipy's MINPACK LM spends 50-67% of its time in its own linear algebra. `search/lm.py` (Cholesky LM)
+  is 3-12x faster per start with rkjit, but its success rates differ from MINPACK; calibrate it on a
+  known case before relying on it.
+- If you have a good reason not to use the fast evaluator, say why in your report to the manager.
+
 ## Literature
 
 - Papers and books are in `literature/` (not committed). If another paper would substantially help,
