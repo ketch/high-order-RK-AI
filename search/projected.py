@@ -34,6 +34,9 @@ class Fail(Exception):
     pass
 
 
+LAST = []   # [tag, last accepted point], saved if the run fails
+
+
 def tr_step(Vm, m, radius):
     """Minimize ||m + Vm z|| subject to ||z|| <= radius (Levenberg-Marquardt / trust region)."""
     g = Vm.T @ m
@@ -94,6 +97,7 @@ def main():
             raise Fail(f"no clear rank gap: ratio {ratios[k - 1]:.1e}")
         return Vt[k:].T, k, ratios[k - 1]
 
+    tag = f"{src.replace(':', '')}_j{j}"
     x0 = x
     x = retract(x)
     assert x is not None, "start point does not retract to the family"
@@ -117,6 +121,7 @@ def main():
         rho = (phi - phin) / pred
         if phin < phi:
             x, phi = y, phin
+            LAST[:] = [tag, x]
             history.append((step, phi, float(np.max(np.abs(x))), rank, float(np.linalg.norm(z)), gap))
             if rho > 0.75 and np.linalg.norm(z) > 0.99 * radius:
                 radius = min(2 * radius, 5.0)
@@ -137,7 +142,6 @@ def main():
     print(f"  stop: {reason}", flush=True)
     print(f"RESULT src {src} stage {j}: final phi {phi:.3e}, max|stage j| {np.max(np.abs(x[idx])):.2e}, "
           f"max|coef| {np.max(np.abs(x)):.2e}, steps {len(history)}", flush=True)
-    tag = f"{src.replace(':', '')}_j{j}"
     np.save(os.path.join(HERE, "projected_out", f"final_{tag}.npy"), x)
     np.save(os.path.join(HERE, "projected_out", f"hist_{tag}.npy"), np.array(history))
     if phi < 1e-20:
@@ -152,4 +156,7 @@ if __name__ == "__main__":
         main()
     except Fail as e:
         print(f"FAIL: {e}", flush=True)
+        if LAST:
+            np.save(os.path.join(HERE, "projected_out", f"failed_{LAST[0]}.npy"), LAST[1])
+            print(f"last accepted point saved to projected_out/failed_{LAST[0]}.npy", flush=True)
         sys.exit(2)

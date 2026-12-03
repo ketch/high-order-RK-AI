@@ -55,6 +55,16 @@ The other runs ended with $\phi_j$ between $10^{-2}$ and $10^{4}$.
   $b_{13} = 0$, unless something prevents it. In all three runs, $b_{13}$ fell steadily while the
   largest coefficient grew, until the rank test failed. This is consistent with $b_{13} \to 0$ happening
   only as the coefficients become unbounded, but double precision cannot settle it.
+- **The stage-13 runs head to a degenerate limit (found later).** I reran Khashin stage 13 in double
+  precision and saved the last point before the rank test failed (`projected_out/failed_khashin_j13.npy`).
+  There $b_{13}$ had fallen from 0.028 to 0.0020. Row 13 of $A$ had grown to $\max_j |a_{13,j}| = 75$.
+  The products $b_{13}a_{13,j}$ stayed of size 0.01–0.15, as at the start. Row 13 enters the order
+  conditions only through $b_{13}\Phi_{13}(t)$, so the contribution of stage 13 does not go to zero
+  along this path. The objective $\phi_{13} = b_{13}^2$ was the wrong measure: it can approach 0 as
+  row 13 grows like $1/b_{13}$, with no 12-stage method in the limit. The same applies to $\phi_j$ for
+  any $j$, through row $j$. The high-precision rerun (`hp_projected.py`) therefore minimizes the
+  residual of the 12-stage method left after deleting stage $j$, which this kind of growth cannot
+  drive to zero.
 - **Next step.** Rerun the projected method in high precision, with the fixed-point arithmetic of
   `khashin_family.py`. There the rank gap is about 150 orders of magnitude, so the tangent space is never
   in doubt. Start with stage 13 (making $b_{13} = 0$) on Khashin's family, and record how $b_{13}$ scales
