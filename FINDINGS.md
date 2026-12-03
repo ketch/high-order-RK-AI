@@ -58,7 +58,9 @@ by the user on 2026-12-03.
     about 40x cheaper per success than plain search at (8,11); NonlinearSolve's LM with geodesic
     acceleration beats MINPACK and our LM on full parametrizations (0 successes without the
     acceleration). At (13,9) in the reduced parametrization: 5/3000 vs 2/3000 for MINPACK, with
-    disjoint sets of successes. `search/ZHANG_IDEAS.md`, `analysis/OPTIMIZATION_LIBRARIES.md`.
+    disjoint sets of successes. On Stepanov's (15,10) structured design: 36 vs 16 successes on 2400
+    shared starts (exact McNemar p = 0.0066). `search/ZHANG_IDEAS.md`,
+    `analysis/OPTIMIZATION_LIBRARIES.md`, `search/structured_ns/README.md`.
 12. **Minimizing a stage's effect drives the 5-dimensional (9,13) families onto 8-dimensional points.**
     The high-precision projected search (Moenius session) tried to delete one stage of Khashin's and
     Moenius's methods. No run reached a 12-stage order-9 method; the best values of the truncated

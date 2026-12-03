@@ -59,7 +59,10 @@ Zhang's approach, unless they have a good reason not to do so."
   0/300), and matched MINPACK's success rate at about 3x lower CPU per success in the reduced (Khashin)
   parametrization. At (13,9) in the reduced parametrization, on 3000 shared starts: 5 successes vs 2
   for MINPACK, about 3.9x less CPU per success (posterior probability 0.86 that geodesic is better;
-  the two found disjoint sets of methods). The choice of solver is a decision, not a claim, so we switch on the balance of
+  the two found disjoint sets of methods). On structured designs: Stepanov's (15,10) design, 36 vs 16
+  successes on 2400 shared starts (exact McNemar p = 0.0066), about 2.8x less CPU per success
+  (`search/structured_ns/README.md`); Moenius-type (13,9) design, 3 vs 1 on 1199 starts, 2.7x cheaper
+  per start (`search/quadstruct_ns/README.md`). The choice of solver is a decision, not a claim, so we switch on the balance of
   evidence. Drivers: `analysis/optlib_code/followup/ns_driver.jl` (full) and `ns_reduced_driver.jl`
   (reduced). Julia: `~/.juliaup/bin/julia` with environment `~/rk_julia/jlenv_ns` on the workstation.
   Keep MINPACK as a cross-check, and occasionally as a second arm, since different solvers find
