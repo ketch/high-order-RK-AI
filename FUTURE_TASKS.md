@@ -51,6 +51,14 @@ Work already in progress is listed at the end for reference.
 11. **Exactly certified versions of the msolve "no solution" results**
     (Nullstellensatz certificate checked over $\mathbb Q$), if they are used in a proof.
 
+12. **Family membership of the stored methods, and exploring the solution sets** of particular
+    (p, s) (user's decision, 2026-12-03: low priority; for now every method of order >= 9 is stored
+    without checking families). Prototype: `analysis/family_check.py`, a greedy walk inside the solution
+    set toward a target method, with random detours when stuck. On two (15,10) structured-search
+    methods it stalled 2.5 and 6.7 away from Stepanov's method in both directions, so as it stands it
+    can only show that methods are connected, not that they are not; the double-precision local
+    dimension was also unresolved there.
+
 ## In progress (for reference)
 - (9,12) reduced search, moving to the geodesic solver (Khashin's approach session).
 - High-precision projected search to remove a stage from known 13-stage methods (Moenius session).
