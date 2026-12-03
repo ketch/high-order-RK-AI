@@ -402,12 +402,13 @@ def main():
         ge = proj_grad(m, V, Ne)[3]
         mf, Vf = model(x, hy.tangent(chart, hy.jac(x)))
         gf = proj_grad(mf, Vf, hy.tangent(chart, hy.jac(x)))[3]
-        print(f"  check {label}: sv[4] {mp.nstr(sv[4], 3)}  sv[5] {mp.nstr(sv[5], 3)}  "
+        nnull = sum(1 for v in sv if v < sv[-1] * mp.mpf(2) ** (-(fp.bits // 2)))
+        print(f"  check {label}: null dim {nnull}  sv[4] {mp.nstr(sv[4], 3)}  sv[5] {mp.nstr(sv[5], 3)}  "
               f"sv[-1] {mp.nstr(sv[-1], 3)}  |J N| 2^{jn_bits}  proj grad exact {ge:.3e} "
               f"float {gf:.3e}  ({time.time() - tc:.1f} s)", flush=True)
         if jn_bits > -(fp.bits // 2):
             raise Fail(f"J N is only 2^{jn_bits}; chart is ill-conditioned")
-        return sv, ge
+        return sv, ge, nnull
 
     x = load_start(fp, src)
     Jf = hy.jac(x)
@@ -469,7 +470,10 @@ def main():
                   f"its {its}  ({time.time() - t0:.0f} s)" + (f"  [{failmsg}]" if failmsg else ""),
                   flush=True)
         if check_every and step % check_every == check_every - 1:
-            check(x, chart, f"step {step}")
+            if check(x, chart, f"step {step}")[2] != 5:
+                # fail fast: the 5-coordinate chart (and so every float step) assumes rank 86
+                reason = "null dimension of J is no longer 5: the point is singular or on another component"
+                break
         if time.time() - last_save > 300:
             np.save(os.path.join(outdir, f"x_{tag}.npy"), np.array([str(int(v)) for v in x]))
             np.save(os.path.join(outdir, f"hist_{tag}.npy"), np.array(hist))
@@ -479,11 +483,13 @@ def main():
             break
     f = value(x)
     print(f"  stop: {reason}", flush=True)
-    sv, ge = check(x, chart, "end")
+    sv, ge, nnull = check(x, chart, "end")
     xf = to_float(fp, x)
     print(f"RESULT {tag}: f {f:.6e}, max|x| {np.max(np.abs(xf)):.3g}, "
           f"max|stage-j entry| {np.max(np.abs(xf[mask])):.3g}, steps {len(hist)}, "
-          f"proj grad (exact) {ge:.3e}, sv[5]/sv[4] {mp.nstr(sv[5] / sv[4], 3)}", flush=True)
+          f"proj grad (exact) {ge:.3e}, null dim {nnull}, sv[5]/sv[4] {mp.nstr(sv[5] / sv[4], 3)}"
+          + ("" if nnull == 5 else "  [WARNING: null dimension is not 5, so the chart and the stopping test are invalid here]"),
+          flush=True)
     np.save(os.path.join(outdir, f"x_{tag}.npy"), np.array([str(int(v)) for v in x]))
     np.save(os.path.join(outdir, f"hist_{tag}.npy"), np.array(hist))
     with open(os.path.join(outdir, f"x_{tag}.txt"), "w") as fh:
