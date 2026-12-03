@@ -30,6 +30,7 @@ User-facing explainers: `explainers/{eval,search,lowerbound}.pdf`. Notation (p, 
 | lower bound analyzer | `ae7bdadec92cdb316` | paused, nothing running. (9,12) reduced to (A)+(B) (`analysis/lower_bound/NOTES.md`). (A') direct runs out of memory at 32 GB. **User's decision (2026-12-03):** after the reset, route 1 = homotopy-continuation weight list for G((1-t)*quadratic; 5,5), then split the generic (A') branch by it (lean, fresh agent preferred; heavy compute on the workstation) |
 | independent proof checker | `a4f65057ef8a03d08` | finished: no errors (`analysis/proof_check/REPORT.md`). Singular: (5,5) systems exact; (6,6) charts time out at 3 h. Chart c3 (monic cubic) mod p killed at 32 GB after 4.6 h |
 | order-11 certifier | `a8f17d2f437b78196` | paused: 130-digit refinement done (`analysis/certify_p11/`); rigorous certificate needs the D-side cluster-sum argument. **On resume:** give it the user's 2024 Zhang notes and Albrecht 1987/1996 (pointers in FUTURE_TASKS) |
+| c_s analyzer | `a2ac15e9af92ab310` | **running** (started 2026-12-03 evening, user approved before the reset): is c_s = 1 forced at minimal s for p >= 6? Local rigidity test at stored/known methods; free searches at (5,6), (6,7), (7,9), (8,11), (6,8), (7,10). CPUs 32-47, output `~/rk_cs/`, report `analysis/cs_conjecture/REPORT.md` |
 | Sp(9,12), optimization libraries | `afc22917252362023`, `a3e6baf88d8e7af67` | done, committed |
 
 ## Headline results (details in FINDINGS)
