@@ -67,17 +67,14 @@ Work already in progress is listed at the end for reference.
 
 Each failed or was stopped at its cap. Rerun them with a resident-memory cap (`systemd-run`
 `MemoryMax`), not `ulimit -v`, which likely caused some of the "segfaults". Add an entry whenever a job
-fails at its memory cap.
+fails at its memory cap, and remove entries that become superfluous. Removed 2026-12-03: the direct
+Gröbner runs on Sp(7,8), Sp(8,10) and their D(1) branches (the two-kill route gets Sp(7,8) = ∅ from
+small systems, and the direct route doesn't scale to (9,12)).
 
 | job | where | what happened | why useful |
 |---|---|---|---|
-| full Sp(7,8), raw variables | `analysis/sp912/` | killed at 51 GB after 1 h 40 min | calibration of the direct Gröbner route (known empty) |
-| Sp(7,8) with $c_8=1$ | `analysis/sp912/` (`sp_7_8_c1.ms`) | died at the 32 GB cap after 54 min | same |
-| full Sp(8,10) | `analysis/sp912/` | died at the 32 GB cap after 38 min | same, one order up |
-| D(1) branches of Sp(7,8), Sp(8,10) | `analysis/sp912/` | stopped unfinished at 16 and 21 GB | the D(1)-branch route |
 | `gw3_6_6_c3` (cubic-weight chart of G(r; 6,6), char 0) | `analysis/lower_bound/ms/` | "segfault" at 15.8 GB under `ulimit -v` | last piece of lemma (B); the checker reruns it mod p |
-| `gfa_6_7` (generic (A') branch, char 0) | `analysis/lower_bound/ms/` | "segfault" at 14.5 GB under `ulimit -v` | lemma (A'); now rerun with f4sat under a 32 GB cgroup |
-| (A') and (A) branch systems | `analysis/lower_bound/ms/` | crashed at 14-26 GB under `ulimit -v` | lemmas (A'), (A); reruns in progress at 32 GB |
+| (A') and (A) branch systems (`gfa_6_7`, `A79_beta`, `A79_gamma`, later `gfa_7_9`) | `analysis/lower_bound/ms/` | crashed at 14-26 GB under `ulimit -v` | lemmas (A'), (A); reruns in progress under a 32 GB cgroup cap: list only if they fail at that cap |
 
 ## In progress (for reference)
 - (9,12) reduced search, moving to the geodesic solver (Khashin's approach session).
