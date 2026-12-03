@@ -62,7 +62,8 @@ Work already in progress is listed at the end for reference.
 ## In progress (for reference)
 - (9,12) reduced search, moving to the geodesic solver (Khashin's approach session).
 - High-precision projected search to remove a stage from known 13-stage methods (Moenius session).
-- Structured-search calibration at 13 stages (Initial (12,9) search session).
 - High-priority item 0, started 2026-12-03: Julia ports of the structured parametrizations,
   `quadstruct.py` (Initial (12,9) search session) and `structured2.py` (Stepanov session), with
   validation against the JAX versions and calibration of the geodesic solver.
+- Lower-bound analysis toward a (9,12) nonexistence proof: existing proofs, spine-tree lemmas, possibly Lean formalization (subagent "lower bound analyzer", started 2026-12-03; `analysis/lower_bound/`).
+- 12-stage structured designs (item 7b) with the geodesic solver (Initial (12,9) search session, started 2026-12-03).
