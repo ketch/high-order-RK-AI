@@ -47,7 +47,9 @@ by the user on 2026-12-03.
 9. **Near-misses drift to infinity even when no solution exists.**
    Least squares on the provably empty (5,5) system gives small residuals with unbounded
    coefficients, the same pattern as every (9,12) search. Near-misses carry no information about
-   existence.
+   existence. With coefficient bounds of 200 and 1000, the 52 best (9,12) reduced-search near-misses
+   stall at residuals of $4\times10^{-7}$ and above, and 60-digit LM decreases them only slowly: no
+   sign of a nearby solution (`search/reduced_ns/README.md`).
 10. **Near-coincident weighted node pairs in record methods.** Zhang's
     (10,16) and Moenius's (9,13) methods have pairs of almost equal weighted nodes with large
     opposite weights; Stepanov's (10,15) method has exactly coincident pairs.
