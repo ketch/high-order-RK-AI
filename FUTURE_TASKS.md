@@ -55,7 +55,11 @@ Work already in progress is listed at the end for reference.
 10. **Understand why geodesic acceleration helps** (Transtrum & Sethna,
     arXiv:1201.5885; Transtrum, Machta & Sethna, arXiv:1010.1449), and why our own port of the step
     did not reproduce the gain.
-11. **(Now load-bearing: raise when (B) is complete.)** **Exactly certified versions of the msolve "no solution" results**
+11. **(Now load-bearing: raise when (B) is complete.)** Status 2026-12-03: Singular slimgb over Q
+    proves the (5,5) systems empty, but timed out on the (6,6) charts (ga_6_6, gw3_6_6_c1, c2 at 3 h;
+    c0 at 1 h; sp3_6_6 ended without a result); runs in $c_i$ variables still going. So the (6,6) charts
+    need another exact route (Nullstellensatz certificate from a modular computation, checked over Q;
+    or splitting the charts). **Exactly certified versions of the msolve "no solution" results**
     (Nullstellensatz certificate checked over $\mathbb Q$), if they are used in a proof.
 
 12. **Family membership of the stored methods, and exploring the solution sets** of particular
