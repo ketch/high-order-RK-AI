@@ -19,8 +19,9 @@ changes." This replaces the earlier rule that every session could commit its own
 ## Compute
 
 - Keep laptop jobs to about 2 cores. Run heavier jobs on the workstation (`ssh <user>@<workstation>`,
-  128 cores), single-threaded per process, pinned with `taskset` to cores other sessions are not using,
-  and tell the manager which cores you use.
+  128 cores), single-threaded per process, pinned with `taskset`. **Ask the manager which cores to
+  use before launching** (checking current CPU use misses idle or unpinned jobs), and tell the manager
+  when your jobs finish so the cores can be reassigned.
 
 ## Literature
 
