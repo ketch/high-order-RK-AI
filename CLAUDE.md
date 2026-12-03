@@ -18,8 +18,15 @@ changes." This replaces the earlier rule that every session could commit its own
 
 ## Compute
 
-- Keep laptop jobs to about 2 cores. Run heavier jobs on the workstation (`ssh <user>@<workstation>`),
-  single-threaded per process, pinned with `taskset`.
+- **No computation on the laptop** (user's laptop ran out of memory and had to be powered off on
+  2026-12-03). Do not run searches, solvers, msolve, Julia, JAX or long Python jobs locally. Only
+  quick checks are allowed: under about 1 minute, under about 1 GB of memory, one at a time. Everything
+  else runs on the workstation (`ssh <user>@<workstation>`), single-threaded per process, pinned with
+  `taskset`.
+- **Memory limits on the workstation.** Start every job with a memory cap, e.g. `ulimit -v <KB>` in
+  the launching shell or `systemd-run --user --scope -p MemoryMax=<size>`; msolve and other algebra
+  jobs at most 32 GB each unless the manager allows more. The machine is shared (251 GB, other users).
+  Report peak memory with results.
 - The workstation is an AMD Threadripper 7980X with **64 physical cores** and 2 hardware threads per
   core (128 logical CPUs). Logical CPUs n and n+64 share one physical core, so two busy processes on
   n and n+64 each run at roughly half speed. Count capacity as 64, and allocate physical cores: pin to
