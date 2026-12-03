@@ -182,5 +182,12 @@ by the user on 2026-12-03.
     solution are exactly five** (projectively; mod p): q = t^2 - t + 1/7 and q = t^2 + q1 t + q0 with
     q1 = -1 ± √21/14, q0 = -1/4 - q1/2 (point masses at 1/2 and (1 ∓ √(3/7))/2), q = t^2 - 8/7 t + 2/7
     (moments ∝ (14,0,0,1)) and q = t^2 - 5/4 t + 5/14 (∝ (9,1,0,0)); no linear or constant q is admissible.
-    These are the five weights found numerically by the lower bound analyzer (HANDBACK_2). Next: split the
-    generic (A') branch by this list (route 1), and certify the empty patterns over Q.
+    These are the five weights found numerically by the lower bound analyzer (HANDBACK_2).
+    **The generic (A') branch is empty (mod p).** G((1-t)(α-t);6,7), α != 1 (`lower_bound/ms/gfa_6_7.ms`,
+    out of memory at 32 GB unsplit): the two-kill at stages 6, 7 (u = x b + y A^T b + z C b, u6 = u7 = 0)
+    puts stages 1..5 in G(r;5,5) with r = xω + yJ*ω + ztω ∈ (1-t)W2, r != 0 (ω, J*ω, tω independent for
+    α != 1), so r ∝ one of the five weights. The four resulting systems (three rational weights; the
+    irrational pair with q0, q1 as variables) are all empty mod 1073741827, each in 10-12 min at about
+    1 GB (`analysis/moments/gen_split_gfa67.py`, runs in `~/rk_moments/`). Chain of single-prime results
+    (classification and split), not certified. (A') now needs only the β and γ branches (`A79_beta_S`,
+    `A79_gamma_S`, out of memory at 32 GB).

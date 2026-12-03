@@ -167,4 +167,5 @@ cap and a 24 h timeout, in `~/rk_bigmem/` (PID 2780476; result in `summary.txt`,
   plus the sparse moment patterns; together with the lower-rank branches they would give the exact
   weight list. Scaling symmetry: A, c -> λ A, λ c and b -> μ b send m_k -> μ λ^k m_k.
   **Done (FINDINGS 21):** full zero-pattern classification at (5,5), mod p: exactly five admissible weights
-  (1-t)q, the five found numerically. Next: split the generic (A') branch by this list; certify over Q.
+  (1-t)q, the five found numerically. **Generic (A') branch split by it: all four systems empty mod p in
+  about 10 min each (FINDINGS 21).** Next: the β and γ branches of (A'); certification over Q.
