@@ -77,10 +77,17 @@ small systems, and the direct route doesn't scale to (9,12)).
 | job | where | what happened | why useful |
 |---|---|---|---|
 | `gw3_6_6_c3` (cubic-weight chart of G(r; 6,6), char 0) | `analysis/lower_bound/ms/` | "segfault" at 15.8 GB under `ulimit -v` | last piece of lemma (B); the checker reruns it mod p |
-| (A') branch systems with f4sat: `A79_beta_S`, `A79_gamma_S`, `gfa_6_7_S` (44-46 unknowns) | `analysis/lower_bound/ms/` | `A79_beta_S` killed at the 32 GB cgroup cap after 67 min (peak 33.5 GB); the other two at 30-31.5 GB after 67 min, likely to follow | lemma (A'); a 64 GB test of `A79_gamma_S` would show whether the direct route can work. Drop if the weight-set split or block reductions close (A') |
+| (A') branch systems with f4sat: `A79_beta_S`, `A79_gamma_S`, `gfa_6_7_S` (44-46 unknowns) | `analysis/lower_bound/ms/` | all three killed at the 32 GB cgroup cap (after 67, 81 and 94 min) | lemma (A'); a 64 GB test of `A79_gamma_S` would show whether the direct route can work. Drop if the weight-set split or block reductions close (A') |
 
 ## In progress (for reference)
 - Independent check of the two-kill reduction and exact recomputation with Singular (proof checker subagent; `analysis/proof_check/`).
 - 12-stage structured designs (item 7b) with the geodesic solver (Initial (12,9) search session, started 2026-12-03).
 - Order 11 and 12 constructions (item 6; Stepanov session, started 2026-12-03, CPUs 32-43 and 50-53). Item 5 (10,14) deferred: the user expects it to be harder than (9,12).
 - Rigorous certification of the 20/21-stage order-11 methods: paused until the weekly usage reset (user, 2026-12-03); resume the certifier agent with the D-side exact reduction (`analysis/certify_p11/NOTES.md`).
+- Lemma (A') (lower bound analyzer): paused until the usage reset. All direct runs failed (three out of
+  memory at 32 GB; the exact weight-list elimination `spec_5_5_1mt` timed out at 2 h), and adding equations
+  from the block reductions cannot close the generic case (Butcher's case a has real solutions). Options:
+  (iii) compute the weight list of G((1-t)·quadratic; 5,5) by homotopy continuation (17 unknowns), then
+  certify it, and split the generic branch by it [analyzer's and manager's first choice]; (ii) Butcher-style
+  single-monomial identities from paired left/right kill vectors (research step, by hand); (i) the deferred
+  high-memory runs.
