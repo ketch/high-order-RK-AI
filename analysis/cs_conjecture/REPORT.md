@@ -46,8 +46,23 @@ are drawn first, no coefficient bound, success = max residual < 1e-10, fixed bud
 | (6,8) | one extra stage | 300 | 216 | 210 | 3 with b_8 != 0; 3 more with b_8 = 0 |
 | (7,10) | one extra stage | 600 | 143 | 139 | 4 with b_10 != 0 |
 
-- At minimal s, 1 of 23 (7,9) and 3 of 92 (8,11) solutions have D(1) defects of 1e-6 to 2e-5. They
-  look ill-conditioned (refinement stalled, then diverged). Whether D(1) really fails there is unchecked.
+- At minimal s, 1 of 23 (7,9) and 3 of 92 (8,11) solutions have D(1) defects of 1e-6 to 2e-5, and 3
+  more have about 3e-8. **Manager's check (2026-12-03 evening; `d1_refine.py`, `d1_lm.py`, workstation
+  `~/rk_cs/d1check/`):** all seven were refined in high precision.
+  - (8,11) start 359 (defect 2e-8) is a genuine solution: min-norm Gauss–Newton at 80 digits converged
+    in 4 steps to residual 2e-77, and its D(1) defects fell to 2e-75. D(1) holds; c_11 = 1.
+  - The other six, (7,9) starts 516, 463 and (8,11) starts 1629, 175, 2186, 2021, did not converge.
+    Gauss–Newton (80 digits, rank cut at the largest gap; singular values decay with no clear gap) made
+    no progress, and 400 Levenberg–Marquardt steps at 60 digits left the residual on a plateau
+    (2e-13 to 3e-10) while the point drifted (1e-4 to 1e-2) along a valley. A nearby exact solution would
+    give fast convergence, as start 359 did; so these are very likely not near exact solutions but
+    near-solutions that passed the 1e-10 success threshold. They share a structure: c_2 = 4e-5 to 1e-3
+    (stages 1 and 2 nearly coincide), large coefficients (|A| up to 56), and D(1) defects concentrated
+    in stages 1 and 2 with d_1 = -d_2 (d_1 + d_2 and the other d_j much smaller). This looks like a
+    near-confluent pair of stages; at c_2 = 0 stage 2 would duplicate stage 1, leaving (7,8) or (8,10),
+    both impossible.
+  - So these D(1) defects are not evidence that D(1) fails at true minimal-stage methods. All seven have
+    c_s = 1 (to 5e-11).
 - Bias: c_s starts as the largest of s-1 uniform samples, so the starts favor large c_s.
 - **Manager's spot-check** (independent plain tree recursion over all rooted trees): (7,10) starts 256
   and 485 satisfy all 85 conditions of order <= 7 to 3.6e-13 and fail order 8; c_10 = 0.93796 and

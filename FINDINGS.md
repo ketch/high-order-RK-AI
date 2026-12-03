@@ -137,4 +137,9 @@ by the user on 2026-12-03.
     stage ((6,8), (7,10)). At all 40 known methods of order 9-11 (ours, Khashin, Moenius, Stepanov,
     Zhang), $c_s$, $b_2$ and the D(1) defects are rigid to first order on the solution set of the full
     order conditions; a second-order check is pending. Supports the user's conjecture that $c_s=1$ is
-    forced at the minimal stage count for $p\ge6$. `analysis/cs_conjecture/REPORT.md`.
+    forced at the minimal stage count for $p\ge6$. Second-order "walks" (step along the null space,
+    project back) at the 31 (9,13) methods and Stepanov's: $|\Delta c_s|\le5\times10^{-73}$ (control
+    $3\times10^{-5}$), so $c_s$ is locally constant there. Six free-search "successes" with D(1) defects
+    up to $2\times10^{-5}$ ((7,9), (8,11)) do not refine to exact solutions in high precision (residual
+    plateaus at $10^{-13}$-$10^{-10}$, $c_2\approx10^{-4}$: near-confluent stages 1, 2); the one that
+    does refine satisfies D(1). `analysis/cs_conjecture/REPORT.md`.
