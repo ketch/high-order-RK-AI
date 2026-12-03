@@ -65,3 +65,4 @@ Work already in progress is listed at the end for reference.
 - High-precision projected search to remove a stage from known 13-stage methods (Moenius session).
 - Lower-bound analysis toward a (9,12) nonexistence proof: existing proofs, spine-tree lemmas, possibly Lean formalization (subagent "lower bound analyzer", started 2026-12-03; `analysis/lower_bound/`).
 - 12-stage structured designs (item 7b) with the geodesic solver (Initial (12,9) search session, started 2026-12-03).
+- Order 11 and 12 constructions (item 6; Stepanov session, started 2026-12-03, CPUs 32-43 and 50-53). Item 5 (10,14) deferred: the user expects it to be harder than (9,12).
