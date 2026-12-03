@@ -85,9 +85,9 @@ fails at its memory cap, and remove entries that become superfluous. Removed 202
 Gröbner runs on Sp(7,8), Sp(8,10) and their D(1) branches (the two-kill route gets Sp(7,8) = ∅ from
 small systems, and the direct route doesn't scale to (9,12)).
 
-**Running since 2026-12-03 ~16:05 (user approved "#3 now"):** chart c3 (mod 1073741827) and the generic
-(A') branch `gfa_6_7_S` (f4sat), each with a 64 GB resident cap and a 12 h timeout, in `~/rk_bigmem/`
-(PIDs 2780357, 2780356; results in `summary.txt`, `c3.out`, `gfa.out`).
+**Running since 2026-12-03 ~16:15 (user approved):** chart c3 (mod 1073741827) alone, with a 128 GB resident
+cap and a 24 h timeout, in `~/rk_bigmem/` (PID 2780476; result in `summary.txt`, `c3.out`). The generic
+(A') branch `gfa_6_7_S` was started at 64 GB and stopped after 10 min in favor of this run.
 
 | job | where | what happened | why useful |
 |---|---|---|---|
