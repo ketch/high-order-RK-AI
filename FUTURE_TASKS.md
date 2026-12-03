@@ -36,8 +36,14 @@ Work already in progress is listed at the end for reference.
 6. **(Result 2026-12-03: numerical order-11 methods with 21 stages, FINDINGS item 17. Next: certify
    one rigorously; push to 19-20 stages with Radau designs; then order 12.)** **Order 11 and 12 constructions** below the current upper bound of 25
    stages (Feagin), e.g. with Stepanov-type designs. The guesses are 17 and 19 stages.
-7. **Read Butcher (2009), CAMQ 17(3) 433–445** when it arrives, and check
-   whether it changes the case-analysis plan.
+7. **Done 2026-12-03** (Initial (12,9) session, `analysis/BUTCHER2009_NOTES.md`): Butcher (2009), CAMQ 17(3)
+   433–445, gives a short rank-1 proof of the first barrier only (no p+2/p+3 proofs; it cites 1965/1985).
+   Its template: left/right vector families whose supports are confined by explicitness, entries fixed by
+   order conditions, rank conflicts forcing conditions such as $c_s=1$. **Follow-up (medium):** automate
+   the search for such rank certificates; calibrate on (5,5), (6,6), then (7,8) before (8,10) and (9,12).
+   At (9,12) the supports overlap in about 4 indices, so the rank bound is about 4, not 1 (the session's
+   estimate, not computed). Overlaps with option (ii) of the (A') entry (paired left/right kill vectors)
+   and could feed the admissible-weight table.
 
 7a. **Perturbation test of the dimension-8 (9,13) points**: are they on 8-dimensional families
    (structured-search methods and the projected-search end points) or singular points, and are the
