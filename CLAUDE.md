@@ -1,11 +1,28 @@
 # Notes for agents working in this project
 
-## Committing
+## Organization and committing (user's instruction, 2026-12-03)
 
-You may commit your own results, code and notes to this repository whenever you judge them worth
-saving, without asking the user first. The user said so on 2026-12-03. There are no human collaborators
-on this project, so there is no one else to coordinate commits with.
+One session is the **manager**: "Runge-Kutta stage bounds", session id
+`local_7eab18f6-4d42-4760-b812-839841b3ef1b`. The user said: "let's make you the manager. From now on,
+other agents should report to you, and you will decide what should be committed. Only you will commit
+changes." This replaces the earlier rule that every session could commit its own work.
 
-- Commit only files you wrote or changed. Several agent sessions share this working tree, so check
-  `git status` and leave other sessions' uncommitted files alone.
-- Pushing, rewriting history, and deleting other sessions' work still need the user's approval.
+- **Only the manager commits.** Other sessions and subagents must not run `git commit`, `git add`, or
+  any other command that changes the repository's history or index.
+- **Report to the manager.** When you finish a piece of work, send the manager a short report with
+  `SendMessage` (to the id above). Include what you did, the results, the files you created or changed
+  (paths), and whether you think they should be committed. The manager reviews the work and commits it.
+- Several sessions share this working tree. Do not modify, move or delete files that another session
+  wrote unless the manager asks you to.
+- Pushing, rewriting history, and deleting other sessions' work need the user's approval.
+
+## Compute
+
+- Keep laptop jobs to about 2 cores. Run heavier jobs on the workstation (`ssh <user>@<workstation>`,
+  128 cores), single-threaded per process, pinned with `taskset` to cores other sessions are not using,
+  and tell the manager which cores you use.
+
+## Literature
+
+- Papers and books are in `literature/` (not committed). If another paper would substantially help,
+  ask the user to download it and give its DOI or full citation.
