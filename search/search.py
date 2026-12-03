@@ -1,6 +1,11 @@
 """Multi-start Levenberg-Marquardt search for explicit RK methods with s stages and order p.
 
-Usage: python3 search.py s p nstarts seed [outdir] [--unweighted] [--init=uniform|nodes]
+Usage: python3 search.py s p nstarts seed [outdir] [--unweighted] [--init=uniform|nodes] [--coefcap=C]
+--coefcap=C abandons a start as soon as LM evaluates a point with max|x| > C (Zhang's RKTKSearch
+abandons runs whose coefficients exceed 100); such starts are logged with the word CAPPED.
+Calibration (ZHANG_IDEAS.md, 9600 starts): --coefcap=100 halves CPU time but loses about half the
+successes, so it does not lower the cost per success; --unweighted is no better and is worse at
+(8,11). The defaults (weighted, no cap) remain the recommended settings.
 Writes one line per start to outdir/log_s{s}_p{p}_seed{seed}.txt:
     start  final_rms  max_abs  nfev  seconds
 and saves x for every start with max_abs < 1e-10 as .npy.
@@ -14,6 +19,10 @@ from scipy.optimize import least_squares
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from rkorder import make_residual, nparams  # noqa: E402
+
+
+class CoefCap(Exception):
+    pass
 
 
 def random_start(rng, s, mode):
@@ -41,22 +50,33 @@ def main():
     outdir = args[4] if len(args) > 4 else "."
     weighted = "--unweighted" not in flags
     mode = "nodes"
+    coefcap = None
     for fl in flags:
         if fl.startswith("--init="):
             mode = fl.split("=", 1)[1]
+        elif fl.startswith("--coefcap="):
+            coefcap = float(fl.split("=", 1)[1])
     os.makedirs(outdir, exist_ok=True)
     f, J, ts = make_residual(s, p, weighted)
-    fun = lambda x: np.asarray(f(x))
+    def fun(x):
+        if coefcap is not None and np.max(np.abs(x)) > coefcap:
+            raise CoefCap(np.max(np.abs(x)))
+        return np.asarray(f(x))
     jac = lambda x: np.asarray(J(x))
     rng = np.random.default_rng(seed)
     log = open(os.path.join(outdir, f"log_s{s}_p{p}_seed{seed}.txt"), "a")
-    print(f"# s={s} p={p} conditions={len(ts)} unknowns={nparams(s)} weighted={weighted} init={mode}",
+    print(f"# s={s} p={p} conditions={len(ts)} unknowns={nparams(s)} weighted={weighted} init={mode}"
+          f" coefcap={coefcap}",
           file=log, flush=True)
     for k in range(nstarts):
         x0 = random_start(rng, s, mode)
         t0 = time.time()
-        res = least_squares(fun, x0, jac=jac, method="lm", xtol=1e-15, ftol=1e-15, gtol=1e-15,
-                            max_nfev=4000)
+        try:
+            res = least_squares(fun, x0, jac=jac, method="lm", xtol=1e-15, ftol=1e-15, gtol=1e-15,
+                                max_nfev=4000)
+        except CoefCap as e:
+            print(f"{k} inf inf - {time.time() - t0:.1f} maxcoef={e.args[0]:.2e} CAPPED", file=log, flush=True)
+            continue
         x = res.x
         r = fun(x)
         rms, mx, nfev = np.sqrt(np.mean(r**2)), np.max(np.abs(r)), res.nfev
