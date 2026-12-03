@@ -1,5 +1,12 @@
 # Order-11/12 constructions: current state (Stepanov-design session, 2026-12-03)
 
+**Status at the pause (2026-12-03, user paused agent work until the weekly usage reset).** No jobs are
+running, and all workstation CPUs I used (8-13, 32-43, 46, 47, 50-53) are released. Results and how
+they were obtained: `search/hi/README.md`. Best result: order 11 with 20 stages (numerical, 3 methods in
+`search/solutions/s20_p11_*`), committed by the manager. 19 stages: 0 successes in about 2600 starts.
+Certification has moved to another agent. To resume: read `README.md` "Possible next steps", then ask the
+manager for CPUs. The sections below are the history of the day.
+
 ## Task
 
 FUTURE_TASKS item 6, assigned by the manager (session `local_7eab18f6-4d42-4760-b812-839841b3ef1b`):
