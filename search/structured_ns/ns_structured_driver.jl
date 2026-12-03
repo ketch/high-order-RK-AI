@@ -1,7 +1,8 @@
 # NonlinearSolve LevenbergMarquardt (geodesic acceleration, the project default) on a structured2
 # design, from the shared starts of export_design.py (start k = structured2.System.random_start(
 # default_rng([1, k])), the starts of ../calib_lm.py).
-# Usage: julia -t 1 --project=ENV ns_structured_driver.jl DESIGN k0 k1 maxiters outdir [geo|nogeo]
+# Usage: julia -t 1 --project=ENV ns_structured_driver.jl DESIGN k0 k1 maxiters outdir [geo|nogeo] [rev]
+# rev: use the reverse-mode r+J kernel (analysis/eval_scaling/trijac_slots.jl), 3-4x faster at p >= 11.
 # Success: max |residual| < 1e-9 over all residuals (order, consistency, D(1)), as calib_lm.py.
 # Log line: alg k outcome max_residual cpu_seconds nsteps maxcoef retcode
 using LinearAlgebra; BLAS.set_num_threads(1)
@@ -13,12 +14,20 @@ mkpath(outdir)
 data = joinpath(@__DIR__, "data")
 D = loaddesign(joinpath(data, "design_$(name).json"))
 K = Kernel(joinpath(data, "table_s$(D.s)_p$(D.p).json"), D.s)
-f!, j!, nres = make_fj(D, K)
+userev = length(ARGS) >= 7 && ARGS[7] == "rev"
+if userev
+    include(joinpath(@__DIR__, "..", "..", "analysis", "eval_scaling", "trijac_slots.jl"))
+    RKr = RevKernel(K)
+    f!, j!, nres = make_fj(D, K; RK = RKr)
+else
+    f!, j!, nres = make_fj(D, K)
+end
 Z = parse.(Float64, reduce(hcat, split.(readlines(joinpath(data, "starts_$(name).txt")))))   # columns = starts
 @assert size(Z, 1) == D.nparams
-# agreement with structured2.py at its first reference point (all-JAX path)
+# agreement with structured2.py at its last reference point (all-JAX path if exported, else fast path)
 let R = JSON.parsefile(joinpath(data, "ref_$(name).json"))[end]
-    z = Float64.(R["z"]); rj = Float64.(R["r_jax"]); Jj = reduce(hcat, [Float64.(v) for v in R["J_jax"]])'
+    key = haskey(R, "r_jax") ? "jax" : "fast"
+    z = Float64.(R["z"]); rj = Float64.(R["r_$key"]); Jj = reduce(hcat, [Float64.(v) for v in R["J_$key"]])'
     er = maximum(abs, f!(zeros(nres), z) .- rj) / max(1, maximum(abs, rj))
     eJ = maximum(abs, j!(zeros(nres, D.nparams), z) .- Jj) / max(1, maximum(abs, Jj))
     @assert er < 1e-12 && eJ < 1e-12 "mismatch with structured2.py: $er $eJ"
@@ -27,7 +36,7 @@ cpu() = ccall(:clock, Clong, ()) / 1e6          # process CPU seconds (CLOCKS_PE
 A = alg == "geo" ? LevenbergMarquardt() :
     alg == "nogeo" ? LevenbergMarquardt(; disable_geodesic = Val(true)) : error("unknown ALG $alg")
 logf = open(joinpath(outdir, "log_ns$(alg)_$(name)_k$(k0)-$(k1).txt"), "a")
-println(logf, "# $name alg=$alg maxiters=$maxiters nparams=$(D.nparams) nres=$nres"); flush(logf)
+println(logf, "# $name alg=$alg maxiters=$maxiters nparams=$(D.nparams) nres=$nres kernel=$(userev ? "rev" : "forward")"); flush(logf)
 nx = D.s * (D.s - 1) ÷ 2 + D.s
 function run(k; record = true)
     prob = NonlinearLeastSquaresProblem(NonlinearFunction(f!; jac = j!, resid_prototype = zeros(nres)), copy(Z[:, k+1]))

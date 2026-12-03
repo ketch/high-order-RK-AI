@@ -1,6 +1,8 @@
 """Export a structured2.py design to JSON for the Julia port, with reference values and shared starts.
 
-Usage: python3 export_design.py DESIGN nstarts [nref]
+Usage: python3 export_design.py DESIGN nstarts [nref] [--nojax] [--module=designs_hi]
+--nojax: reference values from the Python fast path only (res/jac; no JAX compile, for orders >= 11).
+--module: Python module holding the DESIGNS dict (default designs).
 Writes, in data/:
   design_{DESIGN}.json       everything the Julia build needs: nodes, free nodes, stage orders, the
                              small trees (children as indices, order, gamma), the pivot plan of every
@@ -27,9 +29,17 @@ from rkorder import gamma, order  # noqa: E402
 
 
 def main():
-    name, nstarts = sys.argv[1], int(sys.argv[2])
-    nref = int(sys.argv[3]) if len(sys.argv) > 3 else 5
-    d = designs.DESIGNS[name]
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    flags = [a for a in sys.argv[1:] if a.startswith("--")]
+    nojax = "--nojax" in flags
+    mod = designs
+    for fl in flags:
+        if fl.startswith("--module="):
+            import importlib
+            mod = importlib.import_module(fl.split("=", 1)[1])
+    name, nstarts = args[0], int(args[1])
+    nref = int(args[2]) if len(args) > 2 else 5
+    d = mod.DESIGNS[name]
     S = S2.System(d, d["p"])
     s, p = S.s, S.p
     os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
@@ -59,11 +69,13 @@ def main():
     refs = []
     for _ in range(nref):
         z = S.random_start(rng)
-        refs.append({"z": z.tolist(),
-                     "r_jax": np.asarray(S.res_jax(z)).tolist(), "J_jax": np.asarray(S.jac_jax(z)).tolist(),
-                     "r_fast": S.res(z).tolist(), "J_fast": S.jac(z).tolist()})
+        ref = {"z": z.tolist(), "r_fast": S.res(z).tolist(), "J_fast": S.jac(z).tolist()}
+        if not nojax:
+            ref["r_jax"] = np.asarray(S.res_jax(z)).tolist()
+            ref["J_jax"] = np.asarray(S.jac_jax(z)).tolist()
+        refs.append(ref)
     json.dump(refs, open(os.path.join(HERE, "data", f"ref_{name}.json"), "w"))
-    print(name, "s", s, "p", p, "nparams", S.nparams, "residuals", len(refs[0]["r_jax"]),
+    print(name, "s", s, "p", p, "nparams", S.nparams, "residuals", len(refs[0]["r_fast"]),
           "small trees", len(small), "table n", T.n)
 
 

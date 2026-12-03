@@ -177,7 +177,9 @@ kernel!(K::Kernel, x::Vector{Float64}) =
     resjac!(K.r, K.J, K.P, K.dP, x, K.s, K.kind, K.out, K.lft, K.rgt, K.sel, K.w, K.c0)
 
 """Residual and Jacobian closures for NonlinearSolve (in-place)."""
-function make_fj(D::Design, K::Kernel)
+function make_fj(D::Design, K::Kernel; RK = nothing)
+    # RK: optional RevKernel(K) from analysis/eval_scaling/trijac_slots.jl (per-tree reverse mode,
+    # 3-4x faster r+J at orders 11-12; fills K.r and K.J like kernel!). Default: forward kernel!.
     nx = D.s * (D.s - 1) ÷ 2 + D.s
     sf = z -> small_fn(D, z)
     cfg = ForwardDiff.JacobianConfig(sf, zeros(D.nparams), ForwardDiff.Chunk{min(D.nparams, 64)}())
@@ -190,7 +192,7 @@ function make_fj(D::Design, K::Kernel)
     function j!(J, z, _ = nothing)
         v = small_fn(D, z)
         Dz = ForwardDiff.jacobian(sf, z, cfg)
-        kernel!(K, v[1:nx])
+        RK === nothing ? kernel!(K, v[1:nx]) : kernel_rev!(RK, v[1:nx])
         copyto!(Dzx, view(Dz, 1:nx, :))            # contiguous, so mul! uses BLAS
         mul!(Jo, K.J, Dzx)
         J[1:K.nt, :] .= Jo

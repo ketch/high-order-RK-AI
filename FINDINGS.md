@@ -26,8 +26,11 @@ by the user on 2026-12-03.
    exactly the conditions for linear time-dependent problems (unverified).
    `analysis/CASE_ANALYSIS_ASSESSMENT.md`.
 4. **Small barriers hold over $\mathbb C$.** msolve: the full systems
-   (5,5) and (6,6) and the spine systems Sp(5,5) and Sp(6,6) have no complex solutions (char. 0 and
-   mod 65521). `analysis/PROOF_FEASIBILITY_9_12.md`.
+   (5,5) and (6,6) and the spine systems Sp(5,5) and Sp(6,6) have no complex solutions (msolve "char.
+   0" and mod 65521). *Caveat found 2026-12-03 by the proof checker:* msolve 0.11's "char. 0" run
+   returns [1] after a Gröbner basis modulo a single random prime, with no rational check, so these
+   are results modulo primes, not certified over $\mathbb Q$ (FUTURE_TASKS item 11).
+   `analysis/PROOF_FEASIBILITY_9_12.md`.
 5. **Every spine solution found has $c_s=1$** (16 of 16, to $7\times10^{-15}$), and $b_2\ne0$ there.
    Candidate first lemma for a (9,12) proof. *Corrected 2026-12-03:* D(1) does hold at the spine
    solutions (the Sp(9,12) agent found it at every solution it examined, and the manager checked the 7

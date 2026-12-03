@@ -13,6 +13,10 @@ include(joinpath(@__DIR__, "qs_eval.jl"))
 
 alg, name = ARGS[1], ARGS[2]; seed, k0, k1 = parse.(Int, ARGS[3:5]); outdir = ARGS[6]
 maxiters = length(ARGS) >= 7 ? parse(Int, ARGS[7]) : 8000
+# a file data/skip_<DESIGN> makes the driver exit at once (used to drop a design from a running rotation)
+if isfile(joinpath(QSDATA, "skip_$(name)"))
+    println("skipping $name: $(joinpath(QSDATA, "skip_$(name)")) exists"); exit(0)
+end
 mkpath(outdir)
 D = loaddesign(name); f!, j!, nres, nt = make_rj(D)
 Z = parse.(Float64, reduce(hcat, split.(readlines(joinpath(QSDATA, "starts_$(name)_seed$(seed).txt")))))
