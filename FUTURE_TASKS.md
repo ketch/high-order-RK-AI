@@ -46,6 +46,13 @@ Work already in progress is listed at the end for reference.
    `search/quadstruct.py` but not run), preferably with the geodesic solver after its calibration.
 7c. **Explain $c_{11}=0.62$** in the two dimension-5 structured-search methods.
 
+7d. **Search on a reduced, better-conditioned system** (manager's suggestion, from the user's 2024 notes
+   on Zhang's method and the certifier's finding): inside a design, replace the raw order conditions by
+   an independent set of "orthogonal" conditions (products of left vectors from $b^T$ with stage-order
+   defects; about 150 instead of 1205 for Zhang's design). At the 21-stage order-11 methods the raw
+   system's Jacobian has condition about $10^{18}$, the certifier's structured system about $10^{8}$, so
+   least squares on the reduced system may converge much more often, and each evaluation is cheaper.
+
 ## Low
 8. **Exact representation of the 13-stage order-9 method of type $[1,1,1,2,3,2,1,1]$** (user's priority: low). Try other parameter choices for lower algebraic degree, as Moenius did, or many
    more digits.
@@ -88,6 +95,13 @@ small systems, and the direct route doesn't scale to (9,12)).
 - 12-stage structured designs (item 7b) with the geodesic solver (Initial (12,9) search session, started 2026-12-03).
 - Order 11 and 12 constructions (item 6; Stepanov session, started 2026-12-03, CPUs 32-43 and 50-53). Item 5 (10,14) deferred: the user expects it to be harder than (9,12).
 - Rigorous certification of the 20/21-stage order-11 methods: paused until the weekly usage reset (user, 2026-12-03); resume the certifier agent with the D-side exact reduction (`analysis/certify_p11/NOTES.md`).
+  Give it the user's 2024 notes on Zhang's (10,16) method (`~/Library/CloudStorage/Dropbox/stuff from
+  2022-2024 laptop/Zhang_method_analysis/`: `main.tex`, `Zhang_reducing_the_trees.ipynb`,
+  `Zhang_special_properties.ipynb`). Their "orthogonal" form of the order conditions (left vectors from
+  $b^T$ times right vectors ending in stage-order defects $q^{(k)}=kAc^{k-1}-c^k$, after Albrecht) is the
+  same structure as the certifier's keys, and their cluster argument (a defect supported on stages with
+  equal nodes gives $b^TC^kq=\sum_{\text{clusters}}c^k\sum_{i\in\text{cluster}}b_iq_i$, so cluster sums
+  suffice) is the missing D-side mechanism. They reduced Zhang's 1205 conditions to 149 by such arguments.
 - Lemma (A') (lower bound analyzer): paused until the usage reset. All direct runs failed (three out of
   memory at 32 GB; the exact weight-list elimination `spec_5_5_1mt` timed out at 2 h), and adding equations
   from the block reductions cannot close the generic case (Butcher's case a has real solutions). Options:
