@@ -27,7 +27,7 @@ User-facing explainers: `explainers/{eval,search,lowerbound}.pdf`. Notation (p, 
 ## Subagents (resume with SendMessage to the id)
 | agent | id | state |
 |---|---|---|
-| lower bound analyzer | `ae7bdadec92cdb316` | paused, nothing running. (9,12) reduced to (A)+(B) (`analysis/lower_bound/NOTES.md`). (A') direct runs out of memory at 32 GB. **Open user decision:** route for (A') after the reset: homotopy weight list (recommended) vs hand-derived single-monomial identities |
+| lower bound analyzer | `ae7bdadec92cdb316` | paused, nothing running. (9,12) reduced to (A)+(B) (`analysis/lower_bound/NOTES.md`). (A') direct runs out of memory at 32 GB. **User's decision (2026-12-03):** after the reset, route 1 = homotopy-continuation weight list for G((1-t)*quadratic; 5,5), then split the generic (A') branch by it (lean, fresh agent preferred; heavy compute on the workstation) |
 | independent proof checker | `a4f65057ef8a03d08` | finished: no errors (`analysis/proof_check/REPORT.md`). Singular: (5,5) systems exact; (6,6) charts time out at 3 h. Chart c3 (monic cubic) mod p killed at 32 GB after 4.6 h |
 | order-11 certifier | `a8f17d2f437b78196` | paused: 130-digit refinement done (`analysis/certify_p11/`); rigorous certificate needs the D-side cluster-sum argument. **On resume:** give it the user's 2024 Zhang notes and Albrecht 1987/1996 (pointers in FUTURE_TASKS) |
 | Sp(9,12), optimization libraries | `afc22917252362023`, `a3e6baf88d8e7af67` | done, committed |
@@ -46,6 +46,7 @@ Julia `~/.juliaup/bin/julia` env `~/rk_julia/jlenv_ns`; venvs `~/rk_search/venv`
 
 ## Next steps after the reset (with the user)
 1. Initial (12,9) search final report: review, commit, FINDINGS.
-2. Ask/act on the (A') route; resume the certifier with the Zhang notes and Albrecht.
+2. Start route 1 for (A') (decided). Resume the certifier with the Zhang notes and Albrecht (awaiting the user's go-ahead).
+   Check the 128 GB chart-c3 run in `~/rk_bigmem/summary.txt` (started ~16:15, 24 h limit, PID 2780476).
 3. Candidates: chart c3 split ($c_2=0$ vs $\ne0$); FUTURE_TASKS 7d (search on the reduced orthogonal system);
    order 12 with 7-node Radau/Lobatto designs; 19-stage order 11.
