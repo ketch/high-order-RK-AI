@@ -111,7 +111,11 @@ by the user on 2026-12-03.
     (at least about 17) would be expected; 0 were found. Evidence, not proof, and only for methods with
     the reduced parametrization's assumptions ($b_2=0$, C(2) at stages $\ge3$, D(1), $r_3=1$).
     `search/reduced_ns/README.md`.
-17. **Explicit Runge-Kutta methods of order 11 with 21 stages (numerical, not yet certified).** Our
+17. **Explicit Runge-Kutta methods of order 11 with 20 and 21 stages (numerical, not yet certified).**
+    *Update:* a 20-stage method (`s20_p11_nsgeo_rad20_k10`, design rad21 with one fewer stage-order-4
+    opening stage; residual $2\times10^{-12}$ in the manager's independent recheck, order 12 fails,
+    max coefficient 39.5, one node $c=1.31$ outside [0, 1]) and three more 21-stage methods, two of them
+    from a Lobatto design. Our
     literature search (`stage_bounds.md`) found no published method of order exactly 11; the previous
     upper bound, 25, came from Feagin's order-12 method. The structured search (Stepanov session; right-Radau design `rad21` with a stage-order
     opening 1,2,3,3,3,4,4,4,4 and doubled interior nodes at stage order 5) found two 21-stage methods,

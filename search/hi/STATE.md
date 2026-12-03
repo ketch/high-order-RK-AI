@@ -97,6 +97,11 @@ each design):
   - J is rank-deficient (192/231 and 215/276) at consistent points, so the solution sets probably have positive dimension.
   - Not certified. Next steps proposed to the manager: certify (Krawczyk on a square subsystem, or mpmath Newton
     first), and push to 19-20 stages with Radau designs.
+- **Certification moved** to a dedicated certifier agent (`analysis/certify_p11/`). My 220-digit refinement files
+  are in `~/rk_search/p11/cert/`. They show a rank undercount in `hi/hp_newton.py`, which I handed over and won't fix myself.
+- **20 STAGES:** `solutions/s20_p11_nsgeo_rad20_k10.txt` (design rad20_p11_o12333444_q5_seq3451122345_u012,
+  section (e) of `designs_hi`). Residual 1.4e-12, max|A| 39.5, one node 1.31. More 21-stage methods: lob21_k92 and k125,
+  rad21_k140. 19-20-stage runs: `hi/run_small.sh`, output `~/rk_search/p11/small/`, PIDs in `small/pids.txt`.
 - (superseded) **Waiting on the manager:** a request for 8 more cores to run `hi/run_new.sh CPU1..CPU8`, which exports each new design (1000
   starts) and pilots starts 0–199, one CPU per design, output `~/rk_search/p11/new/`. Otherwise run it
   after the batch, on my own CPUs. Rsync `structured2.py`, `designs_hi.py`, and `hi/` to the workstation first.
