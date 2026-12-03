@@ -119,9 +119,37 @@ class System:
             self.offsets[("b", gi)] = (k, k + n)
             k += n
         self.nparams = k
-        self.res = jax.jit(self._residual)
-        self.jac = jax.jit(jax.jacfwd(self._residual))
+        self.res_jax = jax.jit(self._residual)          # reference (slow): all residuals in JAX
+        self.jac_jax = jax.jit(jax.jacfwd(self._residual))
         self.build = jax.jit(self._build)
+        # fast path (CLAUDE.md "Fast evaluation"): order conditions and their Jacobian from
+        # rkjit (numba, Zhang's instruction table); JAX only for the parametrization x(z), the
+        # consistency residuals and D(1), chained as J_order(x(z)) dx/dz.
+        from rkjit import TriJac, residual_fn
+        self.tj = TriJac(s, p)
+        self._r_order = residual_fn(self.tj)
+        self.nfull = s * (s - 1) // 2 + s
+        self._small = jax.jit(self._small_fn)
+        self._small_jac = jax.jit(jax.jacfwd(self._small_fn))
+
+    def _small_fn(self, x):
+        """[x_full (strict lower A row by row, then b), consistency residuals, D(1) residuals]."""
+        A, b, c, cons = self._build(x)
+        il = np.tril_indices(self.s, -1)
+        out = [A[il], b, cons]
+        if self.design.get("D1", True):
+            out.append(b @ A - b * (1 - c))
+        return jnp.concatenate(out)
+
+    def res(self, x):
+        v = np.asarray(self._small(x))
+        return np.concatenate([self._r_order(v[:self.nfull]), v[self.nfull:]])
+
+    def jac(self, x):
+        v = np.asarray(self._small(x))
+        D = np.asarray(self._small_jac(x))
+        _, J = self.tj(np.ascontiguousarray(v[:self.nfull]))
+        return np.vstack([J @ D[:self.nfull], D[self.nfull:]])
 
     def _build(self, x, probe=None):
         """probe: an s x s array satisfying the structural constraints; record self.plan from it."""
