@@ -57,7 +57,8 @@ by the user on 2026-12-03.
 11. **Search tooling results.** The reduced (Khashin) parametrization is
     about 40x cheaper per success than plain search at (8,11); NonlinearSolve's LM with geodesic
     acceleration beats MINPACK and our LM on full parametrizations (0 successes without the
-    acceleration). `search/ZHANG_IDEAS.md`, `analysis/OPTIMIZATION_LIBRARIES.md`.
+    acceleration). At (13,9) in the reduced parametrization: 5/3000 vs 2/3000 for MINPACK, with
+    disjoint sets of successes. `search/ZHANG_IDEAS.md`, `analysis/OPTIMIZATION_LIBRARIES.md`.
 12. **Minimizing a stage's effect drives the 5-dimensional (9,13) families onto 8-dimensional points.**
     The high-precision projected search (Moenius session) tried to delete one stage of Khashin's and
     Moenius's methods. No run reached a 12-stage order-9 method; the best values of the truncated

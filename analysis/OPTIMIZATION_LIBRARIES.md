@@ -271,3 +271,80 @@ In this section cases are written **(s, p) = (stages, order)**, as in the file n
    - Command: `JULIA=~/.juliaup/bin/julia JLENV=~/rk_julia/jlenv_ns RK_SEARCH=<project>/search ./run_ws.sh "<cpus>" 13 9 600 50 "geo lmpy" out/s13_p9`.
    - It was tested on the laptop with a stand-in for `taskset`; outputs were identical to the direct runs.
    - Judgment: given points 1–2, the more informative (13,9) experiment is **geodesic LM vs. MINPACK in the reduced parametrization**. That is where both methods succeed at useful rates, and the reduced search had found (13,9) methods (2/670 in `ZHANG_IDEAS.md`). For that, `ns_reduced_driver.jl` would need a `run_ws.sh` variant; this is not written yet.
+
+## Follow-up (2026-12-03): (s, p) = (13, 9), reduced (Khashin) parametrization, geodesic NonlinearSolve LM vs. MINPACK
+
+**Purpose.** This run checks the manager's choice of NonlinearSolve's geodesic-accelerated LM as the default solver; it is not a pass/fail gate. It also estimates the cost per success at (13,9).
+
+**Setup.**
+- Workstation CPUs 19, 22, 24, 28, 29, 30, 31: one CPU per pair of single-threaded workers, pinned with `taskset`, nice 10. Run 2026-12-03, 06:59–08:59.
+- 3000 shared reduced starts: `gen_reduced_starts.py 13 9 3000 913`, i.e. `reduced_search.start` with `default_rng(913)`.
+- Code: `followup/reduced_ws/`.
+  - `ns_reduced_worker.jl` and `minpack_reduced_worker.py` are long-lived workers that take start indices from a FIFO.
+  - `run_ws_reduced.sh` gives start k to CPU k mod 7. On each CPU the two solvers alternate start by start: geodesic first for even k, MINPACK first for odd k. So changes in machine load (load average 50–75) hit both arms equally.
+- Both workers check their residual and Jacobian against `reduced.make_reduced_residual` (JAX) at the first start before running.
+- Residual vector, same in both arms: order-9 conditions of x(z) (486 trees), D(1), and the bound penalty max(0, |x| − 50).
+
+| | NonlinearSolve arm ("geo") | MINPACK arm |
+|---|---|---|
+| Solver | `LevenbergMarquardt()` defaults (geodesic acceleration on) | scipy `least_squares(method="lm")` |
+| Budget | at most 3000 iterations | at most 3000 function evaluations, tolerances 1e-15 |
+| Order-condition Jacobian | Julia triangular kernel J_x(x(z)) | `rkjit` (numba) J_x(x(z)) |
+| dx/dz, D(1) and bound rows | ForwardDiff | JAX `jacfwd` |
+
+- The MINPACK arm is the same code as `search/reduced_search_fast.py`. Both arms form the same matrix product J_x · dx/dz with forward-mode derivatives.
+- Measured cost per Jacobian: about 6.4 s over about 1150 Jacobian evaluations for geo, against about 10 s over about 2700 Jacobians plus 3000 residuals for MINPACK. So the arms are comparable in cost per evaluation.
+- CPU times are per-start process CPU (Julia `clock()`, Python `time.process_time()`). They exclude worker start-up.
+- Peak resident memory per worker, read from `ps` mid-run: about 0.8 GB (Julia) and 0.64 GB (Python). Workers got a 4 GiB address-space cap with `prlimit` during the run; `run_ws_reduced.sh` now sets `ulimit -v` at launch.
+
+**Results** (`out/s13_p9_reduced/summary.md`; all 3000 starts finished in both arms):
+
+| arm | successes / starts | rate [Wilson 95% CI] | CPU s / start | CPU s / success |
+|---|---|---|---|---|
+| NonlinearSolve LM, geodesic on | 5 / 3000 | 0.17% [0.07, 0.39] | 6.4 | 3850 |
+| MINPACK (rkjit reduced search) | 2 / 3000 | 0.07% [0.02, 0.24] | 9.9 | 14900 |
+
+- With independent flat Beta(1,1) priors, the posterior probability that the geodesic arm has the higher success rate is **0.86**.
+- The two arms solved disjoint sets of starts. Geodesic: 859, 905, 1634, 2100, 2715. MINPACK: 2433, 2504.
+- Median final max order residual over all starts: 1.9e-4 (geodesic) vs. 1.1e-3 (MINPACK).
+- 84% of the geodesic runs ended with a coefficient at the bound-penalty edge (|x| ≥ 49.9), against 31% for MINPACK. The geodesic arm pushes against the bound much more often.
+- Stop reasons:
+  - Geodesic: 2981 hit the iteration limit, 19 stalled.
+  - MINPACK: 2983 hit the evaluation limit, 17 stopped on a tolerance.
+- The CPU-per-success ratio, about 3.9×, rests on 5 and 2 successes, so it is very uncertain.
+
+**Rechecks of the 7 solutions** on the workstation. Each was checked with `rkjit` on the full order-9 residual, plus D(1), then given at most 300 MINPACK evaluations of polishing.
+
+| solution (start k) | max order res | max D(1) | max \|coef\| | after polish | node structure |
+|---|---|---|---|---|---|
+| geo 859 | 4.0e-11 | 7.6e-13 | 50.0 | 2.9e-13 | c₄ = c₅ = 2c₃ (0.7361) |
+| geo 905 | 1.4e-11 | 4.9e-13 | 49.8 | 2.2e-13 | c₄ = c₅ = 2c₃ (0.7000); c₁₀ = 1.0042 |
+| geo 1634 | 5.9e-12 | 4.9e-13 | 16.8 | 6.4e-14 | c₄ = c₅ = 2c₃ (0.7628) |
+| geo 2100 | 6.1e-11 | 1.2e-11 | 18.8 | 1.9e-12 | c₉ = c₁₀ (0.4328) |
+| geo 2715 | 1.0e-11 | 1.2e-12 | 50.0 | 3.9e-14 | c₉ = c₁₀ (0.4036), c₇ = c₁₂ (0.9198); b₆ = 0 |
+| MINPACK 2433 | 1.8e-14 | 3.2e-16 | 4.2 | 1.8e-14 | c₉ = c₁₀ (0.4211); b₃ = b₄ = 0 |
+| MINPACK 2504 | 2.1e-14 | 6.4e-16 | 2.2 | 1.7e-14 | c₄ = c₅ = 2c₃ (0.7623) |
+
+- All 7 have b₂ = 0, c₂ = 1 and c₁₃ = 1.
+  - b₂ = 0 and c₂ = 1 are imposed by the parametrization.
+  - c₁₃ = 1 is not imposed, but it holds to the residual level in every solution.
+- In the c₄ = c₅ = 2c₃ group, |c₄ − 2c₃| is below 1e-11 in all four solutions.
+- The MINPACK solutions reach residuals near 1e-14 with small coefficients (2.2 and 4.2).
+- Four of the five geodesic solutions end at 1e-11 to 6e-11 and polish further. Solution 2100 polishes only to 1.9e-12, and three geodesic solutions have coefficients at the bound edge of about 50.
+- I have not checked whether any of these lie on the known Khashin or Moenius families. That is left to the manager's family check.
+
+**Solution files.** On the workstation, in rkjit layout (strictly lower part of A row by row, then b; 91 numbers, one per line):
+- `~/rk_optlib/followup/out/s13_p9/rsol_geo_s13_p9_k{859,905,1634,2100,2715}.txt`
+- `~/rk_optlib/followup/out/s13_p9/rsol_minpack_s13_p9_k{2433,2504}.txt`
+
+Copies are in `analysis/optlib_code/followup/out/s13_p9_reduced/`, with all logs.
+
+**Reading** (judgment):
+- At (13,9) in the reduced parametrization the evidence leans toward the geodesic solver: higher success rate with posterior probability 0.86, and about 35% less CPU per start. That is consistent with keeping it as the default.
+- It is not strong evidence, because there are 5 and 2 successes.
+- The two solvers found disjoint solutions, with different node patterns in part. That supports the manager's note to keep MINPACK as an occasional second arm.
+- Cost per success at (13,9) in this parametrization is about 1.1 CPU-hours with the geodesic solver.
+
+**Incidents.**
+- The workers were launched with `nohup` but without `setsid`, from an ssh command that I later stopped. They survived both the ssh session ending and the laptop's power-off at about 07:34.
+- After the run, the controller shell printed `unexpected EOF` at line 53 after its final message. I had overwritten the running script in place at about 07:47, then restored its original bytes. Because bash reads scripts incrementally, this most likely confused its final read. All 3000 starts per arm completed and the worker stderr files contain no errors.
