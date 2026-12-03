@@ -73,3 +73,50 @@ $\le 3.6\cdot10^{-11}$.
 To be filled in when the run finishes. Before this run, MINPACK runs (`reduced_search.py`,
 `reduced_search_fast.py`) made 7258 starts at (9,12) with 0 successes; the best max order residual was
 $3.9\cdot10^{-5}$.
+
+## Follow-up of near-misses with larger coefficient bounds (2026-12-03)
+
+The manager approved this follow-up and assigned CPUs 48–49 for it.
+
+- `ns_reduced_followup.jl`: the same model and solver as `ns_reduced_driver.jl`. It takes the bound
+  as an argument and runs in 500-iteration chunks, each a new `solve()` from the previous end point. It
+  logs residuals and max|coef| after every chunk and saves each end point `z`.
+- `stationary.py`: gradient, Jacobian singular values, and the effect of a full Gauss–Newton step at
+  an end point, in float64.
+- `lm_mp.py`: Levenberg–Marquardt in mpmath (60 digits) on the order conditions in full coordinates,
+  with the exact Jacobian from `rkfast`.
+
+**Inputs.** The 52 near-misses with max order residual $<10^{-5}$ among the first 4934 starts of the
+main run, each run for up to 20,000 iterations with bound 200 and with bound 1000.
+
+**Results.** No start converged. With bound 1000, 43 starts stalled at finite coefficients, 6 ended at
+the bound, and 3 stopped with retcode `StalledSuccess` at residuals $9\cdot10^{-6}$–$8\cdot10^{-5}$.
+With bound 200 the counts were 31 stalled, 18 at the bound and 3 `StalledSuccess`.
+
+The best final max order residuals:
+
+| start | bound 200 | bound 1000 |
+|---|---|---|
+| 12212 | $1.6\cdot10^{-6}$ (at bound) | $4.0\cdot10^{-7}$, max\|coef\| 780 |
+| 12220 | $1.1\cdot10^{-6}$, max\|coef\| 147 | $7.7\cdot10^{-7}$, max\|coef\| 214 |
+
+A larger bound lets some starts go a little lower, with larger coefficients.
+
+**The stalls are numerical, not minima.** After about 3000 iterations, residual and max|coef| stay
+identical to 4 significant digits for the remaining 17,000 iterations, even though every chunk
+restarts the solver. At the end points of 12212 and 12220 (bound 1000):
+- $\|J^Tr\|/(\|J\|\|r\|) = 1.9\cdot10^{-2}$ and $2.3\cdot10^{-3}$, so they are not stationary;
+- $\mathrm{cond}(J)\approx10^{16}$, at the limit of double precision;
+- a full Gauss–Newton step does not reduce $\|r\|$.
+
+So the float64 solver stops for lack of precision.
+
+**Continued in 60 digits (`lm_mp.py`, about 400 LM iterations).** The residual keeps decreasing, but
+slowly:
+- 12212: $4.57\cdot10^{-7}\to4.02\cdot10^{-7}$;
+- 12220: $7.13\cdot10^{-7}\to6.86\cdot10^{-7}$, slowing, with the last 25 iterations changing only the
+  fourth digit.
+
+max|coef| is unchanged to 4 digits in both. This is not the quadratic convergence seen near the known
+13-stage solutions. It fits a nonzero local minimum of the residual, or a very flat valley.
+Conclusion: these near-misses give no sign of a nearby (9,12) solution.

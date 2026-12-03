@@ -68,9 +68,10 @@ Zhang's approach, unless they have a good reason not to do so."
 Store every new method of order 9 or higher that a search finds, unless several are known to lie on
 the same family; then storing one of them is enough. "Known" means shown, e.g. by
 `analysis/family_check.py` (a path inside the solution set joins them), not assumed because they come
-from the same design. Put them in `search/solutions/` (one number per line, the rkjit layout: strict
-lower part of A row by row, then b), named `s{stages}_p{order}_{search}_{seed/start}.txt`, and give the
-manager the list with your report. Keep the raw solution files on the workstation until the manager
+from the same design. Put them in `search/solutions/`, named `s{stages}_p{order}_{search}_{seed/start}.txt`,
+either in the layout of the existing files there (lines `a i j value` and `b i value`, with a `#` header
+giving the source, residual and local dimension) or one number per line in the rkjit layout (strict
+lower part of A row by row, then b), and give the manager the list with your report. Keep the raw solution files on the workstation until the manager
 has copied them.
 
 ## Literature
