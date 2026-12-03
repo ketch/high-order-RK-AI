@@ -111,10 +111,54 @@ clear.
 - **A separate accumulation buffer, or `fastmath`, in the numba forward kernel** gave no gain at (13,9):
   0.152–0.155 ms vs 0.149 ms.
 
+## Julia reverse kernel: why it was slower than numba, and the fix (2026-12-03, later)
+
+The first Julia port (`kernel_rev!`) took 1.3–1.55× as long as numba's `TriJacRev`. Diagnosis with
+`prof_rev.jl` and `llvm_check.jl`:
+- **Not allocations:** `kernel_rev!` allocates 2.8–4.8 KB per call (the `A` matrix), and the new kernel
+  32 bytes.
+- **Not type instability:** `@code_warntype` shows no `::Any`.
+- **Not bounds checks:** `-O3 --check-bounds=no` gives the same timings.
+- **Not missing vectorization:** the LLVM IR of the inner loops uses `<8 x double>` (AVX-512).
+- **Cause: memory layout.**
+  - Julia arrays are column-major, so the inner loops over $j<i$ read `A[i, j]` with stride $s$.
+  - Each tree wrote row $t$ of the $N\times n$ matrix `J` with stride $N$ (up to 7813 doubles).
+  - In numba's row-major arrays both are contiguous.
+- **Part of the apparent gap came from the comparison itself.** The two kernels had been timed in separate
+  4-job batches, whose concurrent jobs differed. The table below compares them under equal conditions.
+
+**Fix (`RevKernel2`, `kernel_rev2!` in `trijac_slots.jl`).**
+- It keeps $A^T$, so the inner loops read contiguous memory.
+- It writes the Jacobian transposed, `JT[q, t]` ($n\times N$), so each tree fills one contiguous column.
+- It clears only the strict lower part of the per-tree $s\times s$ accumulator.
+- It agrees with `kernel!` to $\le1.3\times10^{-15}$, and the profiler asserts $<10^{-14}$.
+- A variant without `@simd` and with `muladd` in the short inner loops (`kernel_rev3!`) was 5–8% slower,
+  and is kept only as a record.
+
+**Clean comparison.** Each kernel ran alone on one physical core (CPU 4, sibling idle), one after another,
+in 3 repeats (`results/results5.txt`, `results/results6.txt`). Times in ms, as ranges over the repeats:
+
+| (s,p) | Julia `kernel_rev!` (before) | Julia `kernel_rev2!` (after) | numba `TriJacRev` | ratio after |
+|---|---|---|---|---|
+| (18,11) | 3.9–4.3 | 3.2–3.5 | 2.8–3.3 | 1.0–1.2 |
+| (21,11) | 4.8–5.3 | 4.0–4.9 | 3.5–3.9 | 1.1–1.4 |
+| (20,12) | 14.1–15.7 | 11.6–13.1 | 9.6–10.4 | 1.2–1.4 |
+| (24,12) | 18.0–19.0 | 15.7–16.9 | 13.3–14.8 | 1.1–1.25 |
+
+The ratios pair runs from the same repeat. The gap went from 1.24–1.64× to 1.0–1.4×, with a median of about 1.2×. I did not find the source of the rest.
+
+**Don't convert back to `J`.**
+- `kernel_rev2_J!` copies `JT'` into `K.J` with `transpose!` (the same output as `kernel!`). That copy costs
+  0.6–1 ms at order 11 and 5–12 ms at order 12, which cancels the gain.
+- Use `JT` directly: `mul!(Jo, transpose(RK.JT), Dzx)`. It costs the same as `mul!(Jo, K.J, Dzx)`, measured
+  with `mul_check.jl`: 2.49 vs 2.36 ms at $N=3047$, $n=210$, $n_z=84$, and 11.2 vs 10.7 ms at $N=7813$,
+  $n=300$, $n_z=96$.
+- At order 12 this product costs about as much as the kernel itself.
+
 ## Recommendation
 
-1. **Jacobian:** use per-tree reverse mode (`rkjit2.TriJacRev` in Python, `kernel_rev!` in
-   `trijac_slots.jl` for Julia). It is 3.4–5× faster at orders 11–12, needs no dP buffer, and keeps its
+1. **Jacobian:** use per-tree reverse mode: `rkjit2.TriJacRev` in Python, and in Julia `kernel_rev2!`
+   (`trijac_slots.jl`) with `transpose(RK.JT)` in place of `K.J`. It is 3.4–5× faster at orders 11–12, needs no dP buffer, and keeps its
    speed under parallel load. It returns the same $(r, J)$ as `TriJac` and `kernel!`, so it is a drop-in
    replacement.
 2. **Gradient-only work** (line searches, continuation, screening by cost): use `rkjit2.Grad`. It costs
@@ -131,10 +175,13 @@ clear.
   against `rkjit`.
 - `selftest_large.py s p`: checks slots and `Grad` against `rkjit` at (18,11), (21,11), (20,12), (24,12).
   All passed, with relative errors $\le1.7\times10^{-15}$.
-- `trijac_slots.jl`: Julia `SlotKernel`/`kernel_slots!` and `RevKernel`/`kernel_rev!` for a
-  `structured_ns` `Kernel`. `bench_jl.jl` asserts agreement with `kernel!` before timing.
+- `trijac_slots.jl`: Julia `SlotKernel`/`kernel_slots!`, `RevKernel`/`kernel_rev!`, and
+  `RevKernel2`/`kernel_rev2!` (fastest; it writes `JT`), plus `kernel_rev2_J!` and the experimental
+  `kernel_rev3!`, all for a `structured_ns` `Kernel`. `prof_rev.jl` profiles and checks them,
+  `llvm_check.jl` inspects vectorization, and `mul_check.jl` times `transpose(JT)*D`. `bench_jl.jl` asserts agreement with `kernel!` before timing.
 - `bench_py.py`, `bench_jl.jl`, `rev_try.py`, `vec_try.py`: benchmarks. `export_tables.py` writes the
   instruction tables.
 - `count_conditions.py`: counts the identically satisfied conditions of a design.
 - The raw results are in `results/`, copied from the workstation (`~/rk_eval_scaling/analysis/eval_scaling/`):
-  `results.jsonl`, `results2.txt` and `results3.jsonl`.
+  `results.jsonl`, `results2.txt`, `results3.jsonl`, `results4.txt` (Julia profiles, 4 jobs at a time),
+  and `results5.txt` and `results6.txt` (the clean one-core comparison).

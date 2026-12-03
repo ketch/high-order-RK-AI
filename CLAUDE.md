@@ -47,8 +47,9 @@ Zhang's approach, unless they have a good reason not to do so."
 - Float64 residuals and Jacobians: use `search/rkjit.py` (`TriJac`, `residual_fn`; numba, Zhang's
   instruction table plus triangular sparsity; about 7x faster than JAX for r+J at (13,9)).
 - **Order >= 10 (more than about 1000 conditions):** use per-tree reverse mode for the Jacobian,
-  `analysis/eval_scaling/rkjit2.py` `TriJacRev` (same (r, J) as TriJac) in Python and `kernel_rev!` in
-  `analysis/eval_scaling/trijac_slots.jl` in Julia; and `rkjit2.Grad` when only J^T r is needed. At
+  `analysis/eval_scaling/rkjit2.py` `TriJacRev` (same (r, J) as TriJac) in Python and `kernel_rev2!` in
+  `analysis/eval_scaling/trijac_slots.jl` in Julia (it returns J transposed, JT; use JT directly, e.g.
+  `mul!(Jo, transpose(RK.JT), Dzx)`, since converting back to J cancels the gain); and `rkjit2.Grad` when only J^T r is needed. At
   (21,11) it is about 5x faster than TriJac and about 6x faster than the current Julia kernel, and it
   doesn't depend on memory bandwidth. At order 12 avoid dense QR of the full J (it costs more than
   the Jacobian); use normal equations or reduce to the parameters z first.

@@ -1,0 +1,16 @@
+(s=21,p=11) rkjit: 20.869 ms, rel err vs rkjit 0.0e+00
+(s=18,p=11) rkjit: 13.424 ms, rel err vs rkjit 0.0e+00
+(s=21,p=11) slots: 6.958 ms, rel err vs rkjit 0.0e+00
+(s=18,p=11) slots: 4.153 ms, rel err vs rkjit 0.0e+00
+(s=21,p=11) rev: 4.147 ms, rel err vs rkjit 4.6e-16
+(s=18,p=11) rev: 2.802 ms, rel err vs rkjit 3.0e-16
+(s=20,p=12) rkjit: 46.653 ms, rel err vs rkjit 0.0e+00
+(s=20,p=12) slots: 22.221 ms, rel err vs rkjit 0.0e+00
+(s=20,p=12) rev: 13.360 ms, rel err vs rkjit 2.5e-16
+{"alloc_rev2_J_bytes":32,"alloc_rev2_bytes":32,"alloc_rev_bytes":2784,"err_rev":2.963902694528969e-16,"err_rev2_J":4.700907909712148e-16,"err_rev2_JT":4.700907909712148e-16,"ms_rev":5.415479341155235,"ms_rev2_J":6.458635535483872,"ms_rev2_JT":4.249886847241868,"ms_transpose":0.6243902372034956,"p":11,"s":18,"type_unstable_rev2":false}
+{"alloc_rev2_J_bytes":32,"alloc_rev2_bytes":32,"alloc_rev_bytes":3744,"err_rev":7.034609128559137e-16,"err_rev2_J":1.2580091454503945e-15,"err_rev2_JT":1.2580091454503945e-15,"ms_rev":7.096740704491726,"ms_rev2_J":9.662227784565916,"ms_rev2_JT":6.1202276659877795,"ms_transpose":1.4839477883283878,"p":11,"s":21,"type_unstable_rev2":false}
+(s=24,p=12) rkjit: 77.866 ms, rel err vs rkjit 0.0e+00
+(s=24,p=12) slots: 38.018 ms, rel err vs rkjit 0.0e+00
+(s=24,p=12) rev: 17.180 ms, rel err vs rkjit 5.6e-16
+{"alloc_rev2_J_bytes":32,"alloc_rev2_bytes":32,"alloc_rev_bytes":3360,"err_rev":2.953037581558237e-16,"err_rev2_J":1.1093794862448982e-15,"err_rev2_JT":1.1093794862448982e-15,"ms_rev":20.301483344594594,"ms_rev2_J":27.793453749999998,"ms_rev2_JT":16.144797983870966,"ms_transpose":9.804323104575165,"p":12,"s":20,"type_unstable_rev2":false}
+{"alloc_rev2_J_bytes":32,"alloc_rev2_bytes":32,"alloc_rev_bytes":4768,"err_rev":4.845885537220673e-16,"err_rev2_J":5.510589960758436e-16,"err_rev2_JT":5.510589960758436e-16,"ms_rev":25.444278669491528,"ms_rev2_J":38.29180018987341,"ms_rev2_JT":21.27034588732394,"ms_transpose":15.742845774869108,"p":12,"s":24,"type_unstable_rev2":false}

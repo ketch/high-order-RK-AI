@@ -248,3 +248,217 @@ end
 kernel_rev!(RK::RevKernel, x::Vector{Float64}) =
     resjac_rev!(RK.K.r, RK.K.J, RK.K.P, RK.LAM, RK.gA, x, RK.K.s, RK.K.kind, RK.K.out, RK.K.lft, RK.K.rgt,
                 RK.K.sel, RK.K.w, RK.K.c0, RK.ptr, RK.nodes)
+
+# ---------------------------------------------------------------- reverse mode, column-major layout (v2)
+# Same results as resjac_rev!/kernel!, with the memory layout fixed for Julia's column-major arrays:
+#   * At[j, i] = A[i, j], so the inner loops over j < i read contiguous memory (A[i, j] with j varying
+#     is a strided row access in Julia, contiguous in numba's row-major arrays);
+#   * the Jacobian is written transposed, JT[q, t] (column t = row t of J), so each tree writes one
+#     contiguous column instead of a row of the N x n matrix J with stride N;
+#   * only the strict lower part of gA is cleared.
+# kernel_rev2!(RK, x) fills RK.JT and RK.K.r; kernel_rev2_J!(RK, x) also copies JT' into K.J (same output
+# as kernel!). For J_z = J_x * dx/dz use mul!(Jo, transpose(RK.JT), Dzx) and skip the copy.
+
+function resjac_rev2!(r, JT, P, LAM, gA, At, x::Vector{T}, s, kind, out, lft, rgt, sel, w, c0, ptr, nodes) where {T}
+    m = s * (s - 1) ÷ 2
+    b = view(x, m+1:m+s)
+    q = 0
+    @inbounds for i in 1:s
+        for j in 1:i-1
+            q += 1; At[j, i] = x[q]
+        end
+        for j in i:s
+            At[j, i] = zero(T)
+        end
+    end
+    @inbounds for i in 1:s
+        P[i, 1] = one(T)
+    end
+    @inbounds for idx in eachindex(kind)
+        k = out[idx]; p = lft[idx]
+        if kind[idx] == 0
+            for i in 1:s
+                acc = zero(T)
+                @simd for j in 1:i-1
+                    acc += At[j, i] * P[j, p]
+                end
+                P[i, k] = acc
+            end
+        else
+            rr = rgt[idx]
+            @simd for i in 1:s
+                P[i, k] = P[i, p] * P[i, rr]
+            end
+        end
+    end
+    @inbounds for t in eachindex(sel)
+        k = sel[t]; acc = zero(T); wt = w[t]
+        for i in 1:s
+            acc += b[i] * P[i, k]
+            JT[m+i, t] = wt * P[i, k]
+        end
+        r[t] = wt * acc - c0[t]
+        a0, a1 = ptr[t], ptr[t+1] - 1
+        for u in a0:a1
+            e = out[nodes[u]]
+            @simd for i in 1:s
+                LAM[i, e] = zero(T)
+            end
+        end
+        @simd for i in 1:s
+            LAM[i, 1] = zero(T)
+        end
+        for i in 2:s
+            @simd for j in 1:i-1
+                gA[j, i] = zero(T)
+            end
+        end
+        @simd for i in 1:s
+            LAM[i, k] = wt * b[i]
+        end
+        for u in a1:-1:a0
+            idx = nodes[u]; e = out[idx]; p = lft[idx]
+            if kind[idx] == 0
+                for i in 2:s
+                    li = LAM[i, e]
+                    if li != zero(T)
+                        @simd for j in 1:i-1
+                            gA[j, i] += li * P[j, p]
+                            LAM[j, p] += li * At[j, i]
+                        end
+                    end
+                end
+            else
+                rr = rgt[idx]
+                @simd for i in 1:s
+                    li = LAM[i, e]
+                    LAM[i, p] += li * P[i, rr]
+                    LAM[i, rr] += li * P[i, p]
+                end
+            end
+        end
+        q = 0
+        for i in 2:s
+            @simd for j in 1:i-1
+                JT[q+j, t] = gA[j, i]
+            end
+            q += i - 1
+        end
+    end
+    return r, JT
+end
+
+struct RevKernel2{KT}
+    K::KT; ptr::Vector{Int}; nodes::Vector{Int}; LAM::Matrix{Float64}; gA::Matrix{Float64}
+    At::Matrix{Float64}; JT::Matrix{Float64}
+end
+
+function RevKernel2(K)
+    n = size(K.P, 2)
+    ptr, nodes = subdag_lists(K.kind, K.out, K.lft, K.rgt, n, K.sel)
+    RevKernel2(K, ptr, nodes, zeros(K.s, n), zeros(K.s, K.s), zeros(K.s, K.s), zeros(K.m + K.s, K.nt))
+end
+
+kernel_rev2!(RK::RevKernel2, x::Vector{Float64}) =
+    resjac_rev2!(RK.K.r, RK.JT, RK.K.P, RK.LAM, RK.gA, RK.At, x, RK.K.s, RK.K.kind, RK.K.out, RK.K.lft,
+                 RK.K.rgt, RK.K.sel, RK.K.w, RK.K.c0, RK.ptr, RK.nodes)
+
+function kernel_rev2_J!(RK::RevKernel2, x::Vector{Float64})
+    kernel_rev2!(RK, x)
+    transpose!(RK.K.J, RK.JT)
+    return RK.K.r, RK.K.J
+end
+
+# v3: as v2, but the short inner loops of the reverse sweep without @simd and with muladd (experiment).
+function resjac_rev3!(r, JT, P, LAM, gA, At, x::Vector{T}, s, kind, out, lft, rgt, sel, w, c0, ptr, nodes) where {T}
+    m = s * (s - 1) ÷ 2
+    b = view(x, m+1:m+s)
+    q = 0
+    @inbounds for i in 1:s
+        for j in 1:i-1
+            q += 1; At[j, i] = x[q]
+        end
+        for j in i:s
+            At[j, i] = zero(T)
+        end
+    end
+    @inbounds for i in 1:s
+        P[i, 1] = one(T)
+    end
+    @inbounds for idx in eachindex(kind)
+        k = out[idx]; p = lft[idx]
+        if kind[idx] == 0
+            for i in 1:s
+                acc = zero(T)
+                @simd for j in 1:i-1
+                    acc += At[j, i] * P[j, p]
+                end
+                P[i, k] = acc
+            end
+        else
+            rr = rgt[idx]
+            @simd for i in 1:s
+                P[i, k] = P[i, p] * P[i, rr]
+            end
+        end
+    end
+    @inbounds for t in eachindex(sel)
+        k = sel[t]; acc = zero(T); wt = w[t]
+        for i in 1:s
+            acc += b[i] * P[i, k]
+            JT[m+i, t] = wt * P[i, k]
+        end
+        r[t] = wt * acc - c0[t]
+        a0, a1 = ptr[t], ptr[t+1] - 1
+        for u in a0:a1
+            e = out[nodes[u]]
+            @simd for i in 1:s
+                LAM[i, e] = zero(T)
+            end
+        end
+        @simd for i in 1:s
+            LAM[i, 1] = zero(T)
+        end
+        for i in 2:s
+            @simd for j in 1:i-1
+                gA[j, i] = zero(T)
+            end
+        end
+        @simd for i in 1:s
+            LAM[i, k] = wt * b[i]
+        end
+        for u in a1:-1:a0
+            idx = nodes[u]; e = out[idx]; p = lft[idx]
+            if kind[idx] == 0
+                for i in 2:s
+                    li = LAM[i, e]
+                    if li != zero(T)
+                        for j in 1:i-1
+                            gA[j, i] = muladd(li, P[j, p], gA[j, i])
+                            LAM[j, p] = muladd(li, At[j, i], LAM[j, p])
+                        end
+                    end
+                end
+            else
+                rr = rgt[idx]
+                @simd for i in 1:s
+                    li = LAM[i, e]
+                    LAM[i, p] += li * P[i, rr]
+                    LAM[i, rr] += li * P[i, p]
+                end
+            end
+        end
+        q = 0
+        for i in 2:s
+            @simd for j in 1:i-1
+                JT[q+j, t] = gA[j, i]
+            end
+            q += i - 1
+        end
+    end
+    return r, JT
+end
+
+kernel_rev3!(RK::RevKernel2, x::Vector{Float64}) =
+    resjac_rev3!(RK.K.r, RK.JT, RK.K.P, RK.LAM, RK.gA, RK.At, x, RK.K.s, RK.K.kind, RK.K.out, RK.K.lft,
+                 RK.K.rgt, RK.K.sel, RK.K.w, RK.K.c0, RK.ptr, RK.nodes)
