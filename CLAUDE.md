@@ -18,8 +18,12 @@ changes." This replaces the earlier rule that every session could commit its own
 
 ## Compute
 
-- Keep laptop jobs to about 2 cores. Run heavier jobs on the workstation (`ssh <user>@<workstation>`,
-  128 cores), single-threaded per process, pinned with `taskset`. **Ask the manager which cores to
+- Keep laptop jobs to about 2 cores. Run heavier jobs on the workstation (`ssh <user>@<workstation>`),
+  single-threaded per process, pinned with `taskset`.
+- The workstation is an AMD Threadripper 7980X with **64 physical cores** and 2 hardware threads per
+  core (128 logical CPUs). Logical CPUs n and n+64 share one physical core, so two busy processes on
+  n and n+64 each run at roughly half speed. Count capacity as 64, and allocate physical cores: pin to
+  CPUs 0-63 and leave n+64 idle, unless the manager assigns both threads of a core. **Ask the manager which cores to
   use before launching** (checking current CPU use misses idle or unpinned jobs), and tell the manager
   when your jobs finish so the cores can be reassigned.
 
