@@ -1,0 +1,191 @@
+> **Manager's checks (2026-12-03).** Written by a subagent. I re-ran its summary (`optlib_code/table.py`
+> on the logs in `optlib_code/out/`): the success counts match the report. Fisher exact tests (two-sided):
+> NonlinearSolve LM 13/150 vs `lm.py` 2/150, p = 0.0061; vs MINPACK 1/150, p = 0.0015; at (s,p)=(11,8)
+> 3/120 vs 0/120, p = 0.25 (not significant). Every saved (9,7) solution I rechecked with `search/rkjit.py`
+> satisfies all order-7 conditions (weighted residuals 6e-14 to 7e-11). Scripts, logs and the Julia
+> environment (Project/Manifest) are in `analysis/optlib_code/`; paths inside the scripts still point
+> to the agent's scratch folder. Transtrum–Sethna (arXiv:1201.5885) and Transtrum–Machta–Sethna
+> (arXiv:1010.1449) are freely available on arXiv.
+
+# Would an optimization or nonlinear-solver library help the RK searches? (2026-12-03)
+
+Notation: a case is written **(p, s) = (order, stages)**, as in `search/ZHANG_IDEAS.md`, so (7,9) means order 7 with 9 stages. The JuMP cost table is the one exception and is labeled (s, p). Scratch file names use `s{s}_p{p}`. "Success" means max |γ(t) b·Φ(t) − 1| < 1e-10, the test used in `search/RESULTS.md`. "LM" is Levenberg–Marquardt.
+
+All experiments ran on the laptop, one thread per process, at most 2 processes at once. Other jobs were running (load average 4–9 on 14 cores), so wall times carry roughly ±30% noise. Scripts, logs and saved solutions are in
+`/private/tmp/claude-503/-Users-user--claude-spares-spare-KgXpub/d70825b8-55af-4722-ae29-24c74b103486/scratchpad/optlib_eval/`
+(`out/*.txt` has one line per start; `table.py` makes the summary).
+
+## Short answer
+
+- **One library result clearly helped.** NonlinearSolve.jl's `LevenbergMarquardt()` with its default geodesic acceleration succeeded on 13 of 150 shared random starts at order 7 with 9 stages. Our LM variants on the same starts got 1/150 (scipy MINPACK), 2/150 (`search/lm.py` + `rkjit`), and 1/150 (my port of geodesic acceleration into `lm.py`).
+  - Fisher exact p = 0.006 against `lm.py` and p = 0.0015 against MINPACK.
+  - With geodesic acceleration turned off, the same NonlinearSolve solver got 0/150.
+  - At order 6 with 7 stages the differences are within noise. At order 8 with 11 stages the counts are too small to say anything (3/120 against 0/120, p = 0.25).
+- **Ipopt (through JuMP or CasADi) is not useful for the random search as posed.**
+  - Ipopt refuses the order conditions as equality constraints: it stops with `Not_Enough_Degrees_Of_Freedom`, because there are more equations than unknowns.
+  - As bounded least squares it did no better than LM at order 6, and it was slower per start.
+  - With the low-order trees as equality constraints (a crude version of Zhang's incremental idea), it got 0/60.
+  - It is double precision only.
+- **Bound constraints did not help** in these tests (scipy TRF, LeastSquaresOptim, Ipopt).
+- **Homotopy continuation is not a practical search tool for these overdetermined systems.** It might help with narrow questions about the known 5-dimensional (13-stage, order-9) family. I did not test this; it is judgment.
+
+## Options considered (judgment unless marked measured)
+
+(a) **Constrained feasibility with Ipopt.** Minimize a regularizer subject to r(x) = 0.
+- Measured: Ipopt (3.14.19 in CasADi; 3.14.20 via Ipopt_jll) returns `Not_Enough_Degrees_Of_Freedom` at once on (p,s) = (6,7): 37 equations, 28 unknowns. Every case in this project is overdetermined, so this formulation cannot be used directly.
+- Even if a square subset were imposed, the constraint Jacobian is rank-deficient at solutions. That violates the constraint qualification (LICQ) that Ipopt's theory assumes.
+- Workable variants are least squares with bounds, or a slack formulation r(x) = u with ½‖u‖² as objective. The slack version has the same solutions as plain least squares.
+
+(b) **Incremental KKT (Zhang) vs. a general NLP solver.**
+- Read: `ConstrainedRKOCOptimizer` (RungeKuttaToolKit.jl v3.3.0, lines 1236–1420) is not Ipopt. Each step solves the full KKT system by a symmetric eigendecomposition, skipping eigen-directions that do not reduce the KKT residual, which is what handles rank deficiency. Steps are accepted by a Pareto filter on (constraint residual, objective residual).
+- RKTKConstrainedSearch's message says "IPOPT iterations", but the code calls this optimizer, not Ipopt.
+- Measured: my crude Ipopt analogue (orders < p as equalities, order p in the objective) got 0/60 at (6,7). The median final max residual was 0.14.
+- Judgment: if the incremental idea is tried, port Zhang's 120-line optimizer rather than wrapping Ipopt.
+
+(c) **Trust-region and geodesic LM variants.** This is where the measurable gain was; see below.
+- LeastSquaresOptim.jl (LM and dogleg), NonlinearSolve.jl (LM, LM without geodesic acceleration, TrustRegion) and scipy TRF were tested.
+- Ceres was not tested. It also offers LM and dogleg with bounds, but it is C++ and would need custom bindings. Judgment: nothing in these results suggests it would beat NonlinearSolve's geodesic LM.
+
+(d) **Bound constraints.**
+- Measured at (6,7) with |x| ≤ 20: TRF 3/60; LeastSquaresOptim LM 10/60 bounded vs 11/60 unbounded; Ipopt 4/60 bounded vs 8/60 with bound 10⁶.
+- Bounds stop the coefficients from growing, but they did not turn drifting starts into successes.
+
+(e) **Manifold continuation and projection** (for example, making a stage vanish on the 5-dimensional (9,13) family).
+- No general library does "minimize φ on {r = 0}" in high precision with a rank-deficient, overdetermined r. Manopt.jl needs a manifold given by a retraction, which is exactly what `projected.py` builds by hand.
+- The useful library contribution is generic number types. Measured: NonlinearSolve's `GaussNewton()` and `LevenbergMarquardt()` run in BigFloat with ForwardDiff Jacobians.
+  - Starting from a Float64 (7,9) solution (max residual 5.9e-14), GaussNewton reached max residual 1.4e-72 in 8 steps at 256 bits (3.9 s including compilation).
+  - LM reached 3.6e-71 in 42 steps (2.1 s on the second call).
+- So a high-precision retraction or polish can come from a library. The tangent-space step and the rank decisions still need project code. `rkfast.Evaluator` with mpmath already gives exact Jacobians.
+
+(f) **Homotopy continuation** (HomotopyContinuation.jl, Bertini). Not installed or tested; judgment.
+- These tools need square systems. An overdetermined system is first replaced by random linear combinations, a "randomized" system, and the solutions are then filtered.
+- For (9,12), 78 random combinations of conditions of total degree up to 9 have a Bézout bound of up to 9⁷⁸ ≈ 10⁷⁴ paths (my arithmetic). A total-degree or polyhedral solve is out of the question.
+- Positive-dimensional sets also need witness sets: one extra random linear equation per dimension.
+- The one plausible use is local. Start from a known point of the 5-dimensional (9,13) family and use monodromy (Duff et al., arXiv:1609.08722) to collect witness points on its irreducible component. Then a parameter homotopy that moves one slice to {b₁₃ = 0} sends every witness point to a point of the component with b₁₃ = 0, or to infinity.
+- If the witness set were complete (checked by a trace test), every path going to infinity would be strong evidence that b₁₃ → 0 forces unbounded coefficients. This works only if the component's degree is modest, which is unknown.
+- Bertini's adaptive multiprecision would fit the ill-conditioning better than HomotopyContinuation.jl's double-precision tracking.
+- HomotopyContinuation.jl paper: arXiv:1711.10911.
+
+## Experiments
+
+**Setup.**
+- Random starts are `search.py`'s `random_start(..., "nodes")`, generated once per case and shared by every arm: seeds 101/102/103 for (6,7)/(7,9)/(8,11).
+- Weighted residuals throughout, at most 4000 iterations or function evaluations, tolerances 1e-15 where the API allows.
+- My Julia residual uses the `rkfast` instruction table exported to JSON. At random points it agrees with `rkfast` to relative error ≤ 1.7e-14.
+- Every saved Julia success was rechecked in Python with both `rkfast` and the JAX `rkorder`. They agree.
+
+**Arms.**
+- `scipy-LM`: `search.py` settings (MINPACK + JAX Jacobian).
+- `lm.py`: the project's Cholesky LM + `rkjit.TriJac`, as the coordinator asked. A Cholesky failure (`LinAlgError`) is counted as a failure: 15 of 200 starts at (6,7).
+- `lm.py+geo`: my prototype that adds NonlinearSolve's geodesic step (h = 0.1, α = 0.75) to `lm.py`.
+- `LSO`: LeastSquaresOptim LM / dogleg with a ForwardDiff Jacobian.
+- `NS-LM`: NonlinearSolve `LevenbergMarquardt()` defaults (geodesic acceleration on, uphill steps with b = 1, Jacobian reuse on for n ≥ 16).
+  - `NS-LM fast` is the same solver given the hand-written triangular Jacobian kernel copied from the Julia-vs-Python agent's `trijac.jl`. This makes evaluation cost comparable to `lm.py`+`rkjit`.
+  - Ablations: `nogeo` (geodesic off), `noreuse`, `nouphill` (b = 0).
+- `Ipopt`: min ½‖r‖², |x| ≤ B, exact Hessian. Run through CasADi (symbolic expression graph) or JuMP (nonlinear expressions), with tol 1e-16 and max_iter 3000.
+
+**Results** (Wilson 95% intervals on the success rate):
+
+| (p, s) | arm | starts | successes | rate [95% CI] | wall s / success |
+|---|---|---|---|---|---|
+| (6,7) | scipy-LM | 200 | 22 | 11% [7, 16] | ~5 |
+| (6,7) | lm.py + rkjit | 200 | 30 | 15% [11, 21] | 1.2 |
+| (6,7) | lm.py + geo (prototype) | 200 | 21 | 10.5% [7, 16] | 2.0 |
+| (6,7) | NS-LM fast | 200 | 34 | 17% [12, 23] | 0.9 |
+| (6,7) | NS-LM (ForwardDiff) | 60 | 12 | 20% [12, 32] | 1.1 |
+| (6,7) | NS-LM nogeo | 60 | 3 | 5% [2, 14] | 2.3 |
+| (6,7) | NS TrustRegion | 60 | 5 | 8% [4, 18] | 5.0 |
+| (6,7) | LSO LM / LSO LM, \|x\|≤20 / LSO dogleg | 60 each | 11 / 10 / 2 | 18% / 17% / 3% | 1.1 / 0.8 / 5.7 |
+| (6,7) | scipy TRF, \|x\|≤20 | 60 | 3 | 5% [2, 14] | 24 |
+| (6,7) | Ipopt (CasADi), B = 20 / B = 10⁶ | 60 each | 4 / 8 | 7% / 13% | 11.5 / 5.3 |
+| (6,7) | Ipopt (JuMP), B = 20 | 60 | 6 | 10% [5, 20] | 14 |
+| (6,7) | Ipopt, orders < 6 as equalities | 60 | 0 | 0% [0, 6] | — |
+| (7,9) | scipy-LM | 150 | 1 | 0.7% [0.1, 3.7] | 174 |
+| (7,9) | lm.py + rkjit | 150 | 2 | 1.3% [0.4, 4.7] | 20 |
+| (7,9) | lm.py + geo (prototype) | 150 | 1 | 0.7% [0.1, 3.7] | 48 |
+| (7,9) | **NS-LM fast** | 150 | **13** | **8.7% [5.1, 14.3]** | **5.3** |
+| (7,9) | NS-LM (ForwardDiff) / noreuse / nouphill | 150 each | 13 / 14 / 14 | 9% | 10–11 |
+| (7,9) | NS-LM nogeo | 150 | 0 | 0% [0, 2.5] | — |
+| (8,11) | scipy-LM | 60 | 0 | 0% [0, 6] | — |
+| (8,11) | lm.py + rkjit | 60 | 0 | 0% [0, 6] | — |
+| (8,11) | NS-LM (ForwardDiff) / NS-LM fast | 60 each | 2 / 1 | 3% / 2% | 106 / 86 |
+
+**Checks on the NS-LM successes at (7,9).**
+- The 14 `noreuse` solutions have distinct node vectors.
+- After at most 300 extra MINPACK evaluations, 11 of 14 polish to max residual ≤ 1e-14.
+- Three (starts 5, 93, 123) stay at 3e-12 to 8e-11 and have c₂ ≈ 1–5 × 10⁻⁴. They may be near-degenerate. Even without them, NS-LM has 10–11 successes against 1–2.
+- At (8,11), start 18 also has c₂ ≈ 2e-4 and does not polish below 4e-11. Start 37 polishes to 1.5e-14.
+
+**Modeling cost in JuMP** (measured; JuMP 1.32.1, MathOptInterface 1.56.0, objective ½‖r‖² built with JuMP ≥ 1.15 nonlinear expressions from the instruction table):
+
+| (s, p) | build | expanded objective tree (nodes) | first `optimize!` setup | ms per Ipopt iteration |
+|---|---|---|---|---|
+| (7,6) | 0.6 s | 5.8e3 | 0.3 s | 0.4 |
+| (11,8) | 0.6 s | 3.2e5 | 0.5 s | 6.4 |
+| (12,9) | 0.6 s | 1.6e6 | 1.1 s | 21 |
+| (16,10) | 0.8 s | 2.7e7 | 13.3 s | 198 |
+
+- JuMP does not share common subexpressions across the nonlinear tree. The Φ recursion is expanded, so the cost per iteration grows quickly.
+- An LM step with a full Jacobian at (13,9) costs a few ms (`ZHANG_IDEAS.md`).
+- A lifted formulation (Φ entries as auxiliary variables with quadratic constraints) would avoid the expansion. I did not build it.
+- CasADi's SX graph keeps shared nodes. At (6,7) it ran about 0.25 ms per Ipopt iteration.
+
+## Analysis
+
+1. **What helps is NonlinearSolve's geodesic-accelerated LM.** Swapping one standard LM for another (MINPACK, LeastSquaresOptim / `lm.py`, NonlinearSolve without geodesic acceleration) changes which starts succeed. Starts in common are few: at (6,7), `scipy-LM`, `LSO` and `Ipopt` succeeded on nearly disjoint sets of starts. But it does not clearly change the rate.
+   - Geodesic acceleration (Transtrum & Sethna, arXiv:1201.5885, Sec. 3) adds a second-order correction along the LM direction and rejects steps where that correction is large. In the Transtrum–Sethna framework it is aimed at the slow canyon-following that precedes parameter drift, which matches our failure mode.
+   - The ablation shows the gain needs geodesic acceleration: 0/150 without it. Uphill steps and Jacobian reuse are not needed: 14/150 with each turned off.
+   - But my port of the geodesic step into `lm.py` did not reproduce the gain (1/150). So it depends on how the step interacts with NonlinearSolve's damping, which follows Transtrum–Sethna: D = largest diag(JᵀJ) seen so far, λ × 2 on rejection and ÷ 3 on acceptance, λ₀ = 1. I did not isolate which part matters.
+2. **The gain at (7,9) is about 4× per wall-second over `lm.py` at equal evaluation cost.** That is 5.3 against 20 s per success, from 13 and 2 successes, so the ratio is uncertain by at least a factor of 2.
+   - Whether it carries over to (8,11) and (9,13) is not established: 3/120 against 0/120 at (8,11).
+   - The calibration rates in `ZHANG_IDEAS.md` (0.9% at (8,11)) imply about 300 starts per arm to see a factor-of-4 difference there. That is roughly 10 minutes per arm with the fast kernel, beyond this session's limits.
+3. **Ipopt's strengths do not fit this problem.** Ipopt is built for sparse problems with inequality constraints and feasible square or underdetermined equality sets. Here the order conditions are overdetermined, the Jacobian is dense and rank-deficient, and success means zero residual, which favors Gauss–Newton/LM. Ipopt's exact Hessian of ½‖r‖² adds Σ rᵢ∇²rᵢ terms, which may be why it needed thousands of iterations: its (6,7) successes reached 1e-12 only near max_iter (judgment).
+4. **High precision.** Ipopt, CasADi's Ipopt and Ceres are Float64 only. NonlinearSolve worked in BigFloat (measured above). LeastSquaresOptim was not tested in BigFloat.
+
+## Recommendation
+
+- **Random and structured search (Float64).** Use NonlinearSolve.jl `LevenbergMarquardt()` with default geodesic acceleration and the triangular Jacobian kernel. This is a small Julia driver; `run_ns_fast.jl` in the scratch directory is about 40 lines.
+  - Judgment: it should drop into `reduced_search.py`- and `structured.py`-style parametrizations, since those only change the residual function. Calibrate first.
+  - If Julia is unwanted, the alternative is to reproduce NonlinearSolve's damping plus geodesic step exactly in Python. My partial port did not reproduce the gain, so this is not a quick win.
+- **High-precision refinement and retraction.** NonlinearSolve `GaussNewton()` in BigFloat is a ready alternative to hand-written Newton. The project's `rkfast`/mpmath code already does this, so the gain there is small.
+- **Do not adopt** JuMP/Ipopt, CasADi, scipy TRF, or bound constraints for the search. Do not pursue global homotopy continuation.
+- **Licensing.** All tested tools are free:
+  - JuMP: MPL-2.0. NonlinearSolve and LeastSquaresOptim: MIT. CasADi: LGPL-3.0.
+  - Ipopt: EPL-2.0 (printed in its banner). MUMPS: CeCILL-C.
+  - KNITRO is commercial and not considered. To my knowledge HSL's MA27/MA57 solvers for Ipopt are free for academic use, but I did not check.
+- **Workstation installation** (not done there):
+  - juliaup → Julia 1.10 or later, then `Pkg.add(["NonlinearSolve", "JSON"])` in a project environment.
+  - On the laptop, precompiling NonlinearSolve and its 89 dependencies took 187 s with 1 task. JuMP + Ipopt took 35 s. Ipopt_jll ships binaries.
+  - Note: package sources went into the default depot `~/.julia/packages` on the laptop. The environments themselves are in the scratch directory. To avoid touching `~/.julia` at all, set `JULIA_DEPOT_PATH`.
+
+## Next experiment
+
+1. **Calibrate NS-LM fast at (8,11)**: 300 starts, 2 cores, about 10 minutes. Run `lm.py` + rkjit on the same 300 starts. If the success-rate ratio is ≥ 3 with p < 0.01, go on to the next step.
+2. **(9,13)**: 300–600 starts with both arms, the cheapest case where the plain search has never succeeded (0/664 in `RESULTS.md`).
+3. **In parallel, try the reduced (Khashin) parametrization with NS-LM**, since `reduced_search.py` already gives 12.6% at (8,11).
+4. **Only after that, (9,12).**
+
+## Measured vs. judged
+
+**Measured** (this session, laptop):
+- all success counts and wall times in the tables;
+- the Ipopt degrees-of-freedom refusal;
+- the JuMP build, setup and per-iteration costs;
+- the BigFloat refinement;
+- the polishing checks;
+- package versions: Julia 1.10.10, NonlinearSolve 4.32.0 (NonlinearSolveFirstOrder 2.10.0), LeastSquaresOptim 0.8.10, ForwardDiff 1.5.0, JuMP 1.32.1, Ipopt.jl 1.17.0, Ipopt_jll 3.14.20, CasADi 3.8.2 (Ipopt 3.14.19, MUMPS 5.8.2), scipy 1.16.2, JAX 0.5.3, numba 0.62.1.
+
+**Read:**
+- Zhang's `ConstrainedRKOCOptimizer` source;
+- the NonlinearSolve source: LM defaults, the geodesic step, uphill acceptance.
+
+**Judged:**
+- why geodesic LM helps;
+- why Ipopt underperforms;
+- that a lifted JuMP formulation would avoid expression blow-up;
+- all homotopy-continuation statements, including the use of monodromy on the (9,13) family;
+- Ceres and HSL statements;
+- whether the gain transfers to (8,11) and beyond (not established).
+
+**Not accessible / would help:**
+- Transtrum, Machta & Sethna, *Geometry of nonlinear least squares with applications to sloppy models and optimization*, Phys. Rev. E 83, 036701 (2011), on parameter "evaporation" (drift to infinity). I did not read it in this session.
