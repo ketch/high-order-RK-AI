@@ -27,9 +27,12 @@ The rank is set at the largest gap in the singular values.
   c_s = 0.023 and 0.086. A step of 1e-8 along the null space, projected back to the solution set,
   changes c_s as the first-order prediction says (6 digits). So the test does detect a movable c_s.
 - **Caveat:** a first-order test shows only that c_s is stationary on the solution set at these points,
-  not that it is constant. The second-order "walk" check (step 1e-3 along a random null direction,
-  project back, compare c_s) was still running when this was written: `~/rk_cs/out/*_walk.log`, WALK
-  lines; done-files `jobs2.txt.done`, `jobs3.txt.done`.
+  not that it is constant. Second-order "walk" check (step 1e-3 along a random null direction, project
+  back, compare c_s; `~/rk_cs/out/*_walk.log`): (9,13) methods and Stepanov |delta c_s| <= 5e-73
+  (Moenius 4e-28 = input rounding); Zhang A1 about 1e-90; structgeo (10,15) 4e-81 and 2e-100; D(1)
+  holds after every walk. So c_s is locally constant there. Order 11 (20, 21 stages): the projection
+  back reached only residual 8e-10 and 1e-11 (the weak-direction problem of FINDINGS 20), with
+  |delta c_s| = 1e-11 and 4e-14, i.e. at the residual level: consistent with constancy, not conclusive.
 
 ## 2. Free searches, c_s and D(1) not imposed
 

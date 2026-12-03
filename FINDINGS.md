@@ -162,7 +162,7 @@ by the user on 2026-12-03.
     two steps while the points moved by 1e-8 to 1e-10, then stalled because the damping (and then a
     largest-gap rank cut) discarded weak directions (singular values about 1e-12). A 70-digit
     Gauss-Newton keeping all directions with eigenvalue of J^T J above 1e-40 relative (`search/hi/
-    mp_gn11c.py` with a fixed threshold) brought the residuals to 9.5e-33, 5.1e-28, 5.6e-22, 1.3e-28 in
+    mp_gn11d.py`) brought the residuals to 9.5e-33, 5.1e-28, 5.6e-22, 1.3e-28 in
     four steps, moving the points by only 1e-9 to 1e-10: exact solutions lie within about 1e-9. The
     Jacobian there has rank about 172 of 190 (solution sets of dimension about 18, badly conditioned in
     some directions). Contrast the false D(1) "solutions" of item 18, which stall at 1e-11 and drift.
@@ -196,3 +196,13 @@ by the user on 2026-12-03.
     1 GB (`analysis/moments/gen_split_gfa67.py`, runs in `~/rk_moments/`). Chain of single-prime results
     (classification and split), not certified. (A') now needs only the β and γ branches (`A79_beta_S`,
     `A79_gamma_S`, out of memory at 32 GB).
+22. **Statement (B) in moment coordinates: reduced to two systems** (manager, 2026-12-04 night; mod one
+    prime). (B) needs G(r;6,6) = ∅ for every nonzero cubic r. In moment coordinates (as at (5,5),
+    `analysis/moments/gen_patterns.py 6`): of the 31 zero patterns of (m1..m5), 26 are empty within a
+    minute each, including all moments nonzero (so no point-mass solutions at (6,6), matching the absence
+    of a 5-stage order-5 method). The three patterns with four zeros cannot come from a nonzero cubic.
+    Patterns {2,3,4} and {3,4,5} come from exactly one cubic each; using the scaling symmetry
+    (A, c -> λA, λc; b -> μb; m_k -> μ λ^k m_k) the two nonzero moments are fixed to constants
+    (`B66g_234.ms`, `B66g_345.ms`, 25 variables), which over C loses nothing. Both hit the 2 h limit at
+    17-19 GB; rerunning with 10 h and 32 GB (started 02:10, `~/rk_moments/B66g_summary.txt`). If both are
+    empty, (B) holds mod p without chart c3. Not certified.

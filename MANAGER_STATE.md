@@ -52,6 +52,14 @@ Julia `~/.juliaup/bin/julia` env `~/rk_julia/jlenv_ns`; venvs `~/rk_search/venv`
 - 19-stage run stopped at about 33,000 starts with 12 successes (FINDINGS 20). 60-digit rank-truncated pass on 4 of
   them running (`~/rk_search/p11/o19/mpc_*.log`, CPUs 56-59).
 
+## Night of 2026-12-03/04 (manager)
+- (5,5) weights classified, generic (A') branch closed mod p (FINDINGS 21); (B) reduced to two systems
+  `B66g_234`, `B66g_345` running (10 h, 32 GB, CPUs 56-57, `~/rk_moments/`) (FINDINGS 22).
+- 19-stage methods confirmed at 70 digits (FINDINGS 20). 18-stage run: 0 of 30,046 starts at 02:09, best
+  residual 1.1e-4 (19-stage near-misses were 5e-8): these six designs look unpromising; next try the
+  λ-quadrature family (FUTURE_TASKS 6) or other layouts.
+- c3 (128 GB) still running at 10 h, 40 GiB.
+
 ## (Stopped) 19-stage run (started 2026-12-03 18:18, user approved)
 19-stage order-11 search: `search/hi/run_o19.sh` (on the workstation `~/rk_search/search/hi_run_o19.sh`), starts
 1000-20999 of `rad19_p11_o12333444_q5_seq345112345_u012` and `lob19_p11_o1233344_q5_seq3451122345_u012`
