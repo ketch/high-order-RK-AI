@@ -1,0 +1,198 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tikz,hyperref,enumitem}
+\usetikzlibrary{arrows.meta,positioning,decorations.pathreplacing,shapes.geometric}
+\setlist{nosep,leftmargin=*}
+\title{Finding high-order Runge--Kutta methods:\\ designs, initial guesses and search algorithms}
+\author{Project notes (manager session), 3 December 2026}
+\date{}
+\begin{document}
+\maketitle
+\sloppy
+
+\noindent Notation: $(p,s)$ = (order, stages). An explicit method is $(A,b)$ with $A$ strictly lower
+triangular and nodes $c=A\mathbf 1$; $C=\operatorname{diag}(c)$.
+
+\section{Why the problem is hard}
+
+A method of order $p$ must satisfy one polynomial equation per rooted tree with at most $p$ vertices:
+486 equations at order 9, 3047 at order 11, in roughly $s^2/2$ unknowns (91 at $s=13$, 210 at
+$s=20$). Near the minimal number of stages these systems still have solutions, and those solutions come
+in families of positive dimension (5 to 13 in the cases we measured). But the families are thin, and
+they are surrounded by large regions where the residual is small without being zero.
+
+The standard tool is many random starts of a nonlinear least-squares solver. Two things make this
+hard at high order:
+\begin{itemize}
+\item \emph{Tiny basins.} Even at a stage count where methods are known to exist, a random start
+  converges to one only rarely: about 0.1--0.3\% of starts at (9,13), even with the best tools below.
+\item \emph{Misleading near-misses.} Failed starts typically end with a residual of $10^{-6}$ or
+  $10^{-7}$ while the coefficients grow without bound. This happens even for systems that provably have
+  no solution (we checked it on the empty $(5,5)$ system), so a small residual says nothing about
+  existence. The typical picture is a \emph{degenerate limit}: two stages approach the same node, with
+  huge weights of opposite sign, mimicking one stage plus a derivative (Figure~\ref{fig:merge}).
+\end{itemize}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[xscale=6]
+  \draw[thick] (0,0)--(1,0); \node[below] at (0,0){0}; \node[below] at (1,0){1};
+  \foreach \x in {0.12,0.3,0.48,0.7,0.88} \fill (\x,0) circle (0.8pt);
+  \fill[red] (0.58,0) circle (1pt); \fill[red] (0.61,0) circle (1pt);
+  \draw[red,-{Stealth}] (0.58,0.35)--(0.58,0.05); \draw[red,-{Stealth}] (0.61,-0.75)--(0.61,-0.08);
+  \node[red,above] at (0.58,0.35){\small $b_i\approx+164$};
+  \node[red,below] at (0.61,-0.75){\small $b_j\approx-164$};
+  \node[right,align=left] at (1.05,0){\small two stages merging:\\ \small $b_ic_i^k+b_jc_j^k\approx(b_i+b_j)c^k+b_i(c_i-c_j)kc^{k-1}$};
+\end{tikzpicture}
+\caption{A typical end point of a failed search: residual small, coefficients large. The pair acts
+like one stage plus a ``derivative stage'', a limit that is not a finite method.}
+\label{fig:merge}
+\end{figure}
+
+\noindent The cure is to search in a much smaller space that still contains the methods we want. Both
+ideas below do that by building in structure seen in the record methods.
+
+\section{Khashin's structure}
+
+\paragraph{Simplifying assumptions.}
+Two families of conditions collapse many order conditions at once:
+\begin{itemize}
+\item \emph{Stage order} $C(q)$ at stage $i$: $\sum_j a_{ij}c_j^{k-1}=c_i^k/k$ for $k\le q$. The internal
+  stage value is then accurate to order $q$, and any tree in which stage $i$ sees such a ``bushy''
+  subtree behaves like a smaller tree. Example: $C(2)$ says $Ac=c^2/2$, so the condition for the tree
+  $b^{\mathsf T}Ac$ becomes the condition for $\tfrac12 b^{\mathsf T}c^2$.
+\item \emph{The dual condition} $D(1)$: $b^{\mathsf T}A=b^{\mathsf T}(I-C)$. It says that $b^{\mathsf T}A$ acts
+  like the integral $\int_t^1$, so conditions whose root has a single child reduce to smaller ones.
+\end{itemize}
+
+\paragraph{The reduced parametrization we use.} Khashin's 13-stage order-9 method (2009) and
+Moenius's (2026) both satisfy exactly: $b_2=0$; $C(2)$ at every stage $\ge3$; $D(1)$; and one further
+relation at ``level 3''. Also, under $C(2)$ and $D(1)$ the order does not depend on $c_2$, so $c_2=1$ can be fixed.
+We solve the $C(2)$ and level-3 equations for $a_{k2}$ and $a_{k3}$ in closed form and search over the
+remaining entries. At (8,11) this was about 40 times cheaper per method found than searching over all
+of $(A,b)$.
+
+\paragraph{The ``type'': a stage count from linear algebra.}
+Khashin attaches to a method a sequence $r_2,\dots,r_p$: roughly, $r_k$ is the number of new independent
+directions the stages must supply at ``level'' $k$ of the conditions. He proves $\sum_k r_k\le s-1$. All
+record methods have type $1,1,2,2,\dots,2,1,1$: one direction at the two lowest and two highest levels,
+two at each middle level. That gives
+\[
+  s-1 \;=\; 4+2(p-5) \qquad\Longrightarrow\qquad s=2p-5,
+\]
+which is 13 at order 9 and 15 at order 10, exactly the best known counts. This is the most useful
+intuition we have for where the numbers 13 and 15 come from. A 12-stage order-9 method would need
+$\sum r_k\le 11$: some middle level would have to get by with one direction. Our search found a
+13-stage method of type $[1,1,1,2,3,2,1,1]$, so a middle level \emph{can} drop to 1, but there another
+level needed 3, and the sum stayed at 12.
+
+\section{Stepanov's construction}
+
+Stepanov (ETNA 2025) builds the 15-stage order-10 method by hand from three ingredients
+(Figure~\ref{fig:stepanov}).
+\begin{enumerate}
+\item \textbf{Quadrature weights.} The weighted stages sit at the nodes of a Gauss--Lobatto (or Radau) rule,
+  and their weights add up to the rule's weights. Then $b^{\mathsf T}c^{k}=1/(k+1)$ holds automatically for
+  every $k$ up to the rule's degree: all ``bushy'' conditions are free.
+\item \textbf{Stage-order layers (SOL).} The weighted stages need high stage order, about $q\ge p/2-1$, so
+  that most trees reduce to bushy ones. High stage order cannot be reached at once; it is built up
+  through a few \emph{unweighted opening stages} with stage orders $1,2,3,3,\dots$.
+\item \textbf{Counterpoised node clusters (CNC).} Several stages share one node. The quadrature rule fixes
+  only the sum of their weights; the split is free, and the different rows of $A$ at the same node give
+  extra freedom. A cluster can therefore cancel a $D$-type defect that a single stage cannot.
+\end{enumerate}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[x=11cm,y=1cm,dot/.style={circle,fill=blue,inner sep=1.4pt},odot/.style={circle,draw=gray,fill=white,inner sep=1.4pt}]
+  \draw[thick] (0,0)--(1,0);
+  \foreach \x/\l in {0/0,0.1175/\theta_1,0.3574/\theta_2,0.6426/\theta_3,0.8825/\theta_4,1/1}
+     {\draw (\x,0.1)--(\x,-0.1); \node[below,font=\small] at (\x,-0.12){$\l$};}
+  \node[dot] at (0,0.45) {}; \node[blue,right,font=\scriptsize] at (0,0.45){1};
+  \node[dot] at (1,0.45) {}; \node[blue,right,font=\scriptsize] at (1,0.45){15};
+  \foreach \x/\a/\b in {0.1175/9/10,0.3574/11/12,0.6426/7/13,0.8825/8/14}{
+     \node[dot] at (\x,0.45) {}; \node[dot] at (\x,0.9) {};
+     \node[blue,right,font=\scriptsize] at (\x,0.45){\a}; \node[blue,right,font=\scriptsize] at (\x,0.9){\b};}
+  \foreach \x/\a in {0.1333/2,0.2667/3,0.4/4,0.5714/5,0.7787/6}{
+     \node[odot] at (\x,-0.85) {}; \node[gray,right,font=\scriptsize] at (\x,-0.85){\a};}
+  \node[gray,left,font=\small] at (-0.02,-0.85){opening ($b=0$)};
+  \node[blue,left,font=\small] at (-0.02,0.7){weighted};
+\end{tikzpicture}
+\caption{Stepanov's (10,15) method. Weighted stages (blue) sit on the 6-point Lobatto nodes, with the
+four interior nodes doubled; five unweighted opening stages (gray) at free nodes build up stage order.
+Count: $1+5+8+1=15$.}
+\label{fig:stepanov}
+\end{figure}
+
+\section{How we search inside a design}
+
+A \emph{design} fixes: which stages carry weight, the node of each weighted stage, the stage order of
+each stage, which nodes coincide, and any zeros. We then search only over the remaining freedom.
+
+\paragraph{Charts.} The stage-order equations of row $i$ are \emph{linear} in that row once the
+earlier rows are known. So each row is parametrized by solving its stage-order equations for a few
+``pivot'' entries in terms of the others. The structure then holds exactly at every point, and the
+least-squares problem contains only the remaining order conditions (plus $D(1)$). One lesson: charts
+must stay polynomial. Charts that divide by differences of free nodes converged far worse, presumably
+because they put singularities inside the search region.
+
+\paragraph{Initial guesses.} A random start must first satisfy the structural constraints. Solving all
+of them at once by least squares from a random point often failed, or slid to the degenerate point
+$c=0$. Building the start \emph{stage by stage}, extending a solution for stages $1..K$ to stage $K+1$,
+removed nearly all failures. Before this change only 2 of 12 order-11 designs could be built at all;
+after it, all but two could, and the 20-stage methods came from designs that were previously unusable.
+
+\paragraph{Solver.} Levenberg--Marquardt with \emph{geodesic acceleration} (NonlinearSolve.jl). Plain
+Levenberg--Marquardt takes steps based on a linear model; in a narrow, curved valley it overshoots
+and has to take tiny steps. Geodesic acceleration adds a second-order correction that bends the step
+along the valley (Transtrum and Sethna). On Stepanov's design, using the same 2400 random starts, it
+found 36 methods against 16 for MINPACK (the difference is significant, $p=0.007$), at about a third of the
+CPU time per method. The two solvers find different methods from the same starts, so the classical
+solver remains a useful second arm. Evaluation speed is the subject of the companion note.
+
+\section{What has worked}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}llp{6.4cm}@{}}
+\toprule
+target & search space & result \\
+\midrule
+(9,13) & Khashin's reduced parametrization & 0.17\% of starts succeed; 7 new methods \\
+(9,13) & design modeled on Moenius's method & 0.1--0.25\%; methods better scaled than Moenius's \\
+(10,15) & Stepanov's design & 1.5\% of starts succeed; 36 methods \\
+\textbf{(11,20)} & Stepanov-type design, 6-point Radau weights & 3 methods (about 1 in 400 starts) \\
+(11,21) & Radau and Lobatto designs & 5 methods \\
+(11,19) & 5 designs & none in about 2600 starts \\
+\midrule
+(9,12) & reduced parametrization & none in 31\,000 starts (about 40 expected if like (9,13)) \\
+(9,12) & 9 Moenius-type designs & none in about 66\,000 starts \\
+(9,12) & delete a stage from 13-stage families & always ends in a degenerate limit \\
+\bottomrule
+\end{tabular}
+\caption{Main search outcomes (all numerical; none certified yet).}
+\end{table}
+
+\paragraph{The main result.} No method of order exactly 11 had been published as far as we found;
+the upper bound for order 11 was 25 stages, from Feagin's order-12 method. Extending Stepanov's
+construction to order 11 gave methods with 20 stages. One of them has all nodes in $[0,1]$ and
+coefficients at most 6.1. Two ingredients made the difference: right-Radau weights (6 nodes,
+degree 10, exactly what order 11 needs) and the stage-by-stage start builder.
+
+\paragraph{Reading the 12-stage failures.} For (9,12) every approach fails in the same way: residuals
+stall around $10^{-7}$ with coefficients in the thousands, the signature of the empty systems. The
+13-stage calibrations make this meaningful: comparable basins would have produced dozens of
+successes. This is evidence, not proof, and it only covers the structures searched; the companion note
+on lower bounds describes the route to a proof.
+
+\paragraph{What seems to work best, in short.}
+\begin{enumerate}
+\item Search inside a Stepanov-type design: quadrature weights, stage-order layers, doubled nodes.
+\item Use polynomial charts that solve the stage-order equations row by row.
+\item Build starting points stage by stage.
+\item Use Levenberg--Marquardt with geodesic acceleration and the fast reverse-mode Jacobian.
+\item Judge a failure only against a calibration where methods are known to exist.
+\end{enumerate}
+
+\end{document}

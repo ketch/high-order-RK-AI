@@ -1,0 +1,192 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tikz,pgfplots,hyperref,enumitem}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning}
+\setlist{nosep,leftmargin=*}
+\newcommand{\Phiv}{\Phi}
+\title{Fast evaluation of Runge--Kutta order conditions:\\ residuals, gradients and Jacobians}
+\author{Project notes (manager session), 3 December 2026}
+\date{}
+\begin{document}
+\maketitle
+\sloppy
+
+\section{What has to be computed}
+
+An explicit Runge--Kutta (RK) method with $s$ stages is given by a strictly lower-triangular
+matrix $A\in\mathbb R^{s\times s}$ and weights $b\in\mathbb R^s$; the nodes are $c=A\mathbf 1$.
+It has order $p$ when, for every rooted tree $t$ with at most $p$ vertices,
+\[
+  r_t(A,b) \;=\; \gamma(t)\, b^{\mathsf T}\Phiv(t) - 1 \;=\; 0 .
+\]
+Here $\Phiv(t)\in\mathbb R^s$ is the \emph{elementary weight} of $t$ and $\gamma(t)$ is the tree's
+density. $\Phiv$ is defined recursively: the one-vertex tree has $\Phiv=\mathbf 1$, and a tree whose
+root has subtrees $t_1,\dots,t_k$ has
+\[
+  \Phiv([t_1,\dots,t_k]) \;=\; (A\Phiv(t_1))\circ\cdots\circ(A\Phiv(t_k)),
+\]
+where $\circ$ is the elementwise product. A search for new methods solves $r(x)=0$ by nonlinear
+least squares in the unknowns $x=(A,b)$ (or in a smaller set of parameters $z$ with $x=x(z)$). Each
+iteration needs the residual vector $r$ and its Jacobian $J=\partial r/\partial x$, or at least the
+gradient $J^{\mathsf T}r$ of $\tfrac12\|r\|^2$.
+
+The difficulty is the number of trees, which grows roughly by a factor of 2.5 per order
+(Figure~\ref{fig:trees}). At order 9 there are 486 conditions; at order 12 there are 7813.
+Since every improvement in evaluation speed multiplies with every improvement in search strategy,
+this cost matters at every order.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.62\textwidth,height=5.2cm,ymode=log,xlabel={order $p$},
+  ylabel={conditions up to order $p$},xtick={5,...,12},ymin=10,ymax=2e4,grid=major,
+  nodes near coords,every node near coord/.append style={font=\scriptsize,anchor=south east}]
+\addplot[mark=*,thick] coordinates {(5,17) (6,37) (7,85) (8,200) (9,486) (10,1205) (11,3047) (12,7813)};
+\end{axis}
+\end{tikzpicture}
+\caption{Number of order conditions (rooted trees with at most $p$ vertices).}
+\label{fig:trees}
+\end{figure}
+
+\section{Three ideas that make evaluation fast}
+
+\paragraph{1. One operation per tree (D.\,K.\ Zhang's instruction table).}
+Every tree with more than one vertex can be built from smaller trees in one step, in one of two
+ways (Figure~\ref{fig:build}):
+\begin{itemize}
+\item \emph{graft}: $t=[u]$ (a new root with the single subtree $u$), so $\Phiv(t)=A\Phiv(u)$, which costs
+  $O(s^2)$;
+\item \emph{merge}: join the roots of two smaller trees $u$ and $v$, so $\Phiv(t)=\Phiv(u)\circ\Phiv(v)$, which costs
+  $O(s)$.
+\end{itemize}
+Sorting the trees so that each comes after the trees it is built from gives a list of instructions
+(Zhang, 2019/2024). One pass through the list computes all elementary weights, with one cheap
+operation per tree and no repeated work. Every later method in this note keeps this table.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[v/.style={circle,fill,inner sep=1.6pt},scale=0.8]
+  % u
+  \node[v] (u1) at (0,0) {}; \node[v] (u2) at (0,1) {}; \draw (u1)--(u2);
+  \node at (0,-0.6) {$u$};
+  % graft
+  \draw[-{Stealth},thick] (0.8,0.5)--(2.0,0.5) node[midway,above]{\small graft};
+  \node[v] (g1) at (2.8,0) {}; \node[v] (g2) at (2.8,1) {}; \node[v] (g3) at (2.8,2) {};
+  \draw (g1)--(g2)--(g3); \node at (2.8,-0.6) {$[u]$: \ $A\Phiv(u)$};
+  % merge
+  \node[v] (a1) at (6.2,0) {}; \node[v] (a2) at (6.2,1) {}; \draw (a1)--(a2);
+  \node[v] (b1) at (7.2,0) {}; \node[v] (b2) at (6.9,1) {}; \node[v] (b3) at (7.5,1) {};
+  \draw (b1)--(b2); \draw (b1)--(b3);
+  \node at (6.7,-0.6) {$u$, \ $v$};
+  \draw[-{Stealth},thick] (8.0,0.5)--(9.2,0.5) node[midway,above]{\small merge};
+  \node[v] (m0) at (10.6,0) {}; \node[v] (m1) at (10.0,1) {}; \node[v] (m2) at (10.6,1) {};
+  \node[v] (m3) at (11.2,1) {}; \node[v] (m4) at (10.0,2) {};
+  \draw (m0)--(m1)--(m4); \draw (m0)--(m2); \draw (m0)--(m3);
+  \node at (10.6,-0.6) {$\Phiv(u)\circ\Phiv(v)$};
+\end{tikzpicture}
+\caption{Each tree is one graft or one merge of trees already computed.}
+\label{fig:build}
+\end{figure}
+
+\paragraph{2. Triangular sparsity.}
+Because $A$ is strictly lower triangular, entry $i$ of every $\Phiv(t)$ depends only on rows
+$1,\dots,i$ of $A$. Kernels that loop only over these entries do roughly half the work of dense ones
+and, more importantly, store only the nonzero parts of the derivatives. \texttt{search/rkjit.py} (numba)
+combines ideas 1 and 2; at (13 stages, order 9) a residual plus Jacobian takes 0.16\,ms, against
+1.1\,ms with JAX automatic differentiation.
+
+\paragraph{3. Reverse mode, one tree at a time.}
+The Jacobian has one row per tree, and that row is the gradient of a single scalar,
+$r_t=\gamma(t)\,b^{\mathsf T}\Phiv(t)-1$. There are two ways to get it:
+\begin{itemize}
+\item \emph{Forward mode} (what \texttt{rkjit.TriJac} did): carry along, for every tree, the derivative
+  of the whole vector $\Phiv(t)$ with respect to every unknown. That is an array of size about
+  (trees)$\times s\times s^2/2$: about 0.06--0.4\,GB at orders 11--12.
+\item \emph{Reverse mode}: for each tree separately, run its short chain of instructions forward,
+  then back-propagate one adjoint vector of length $s$ from $r_t$ to the entries of $A$ and $b$. The
+  working set is a few vectors and one $s\times s$ matrix, which stay in the processor cache.
+\end{itemize}
+The arithmetic is similar; the difference is memory traffic. Forward mode streams hundreds of
+megabytes through memory on every call, so it is limited by memory bandwidth, and it slows down
+further when other memory-heavy jobs share the machine. Reverse mode does not. At order 9 the two are
+about equal; from order 10 on, reverse mode wins by a growing margin (Table~\ref{tab:time}).
+
+\paragraph{Gradient only.} When only $J^{\mathsf T}r$ is needed (gradient methods, line searches), the
+adjoint sweeps of all trees can be combined into a single backward pass weighted by $r$. Then the
+Jacobian is never formed: this costs 0.4--1.9\,ms at orders 11--12, about the cost of a few
+residual evaluations, instead of 11--87\,ms.
+
+\section{What was measured}
+
+All timings are single-threaded, on one physical core of the workstation, for one call at a random
+point; all Jacobians agree with the reference implementation to $\le 10^{-15}$.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcccc}
+\toprule
+& (18,11) & (21,11) & (20,12) & (24,12) \\
+\midrule
+residual only, numba (\texttt{rkjit}) & 0.11 & 0.21 & 0.58 & 0.49 \\
+\addlinespace
+$r+J$, forward mode, numba (\texttt{TriJac}) & 11 & 17 & 39--55 & 60--67 \\
+$r+J$, forward mode, reused buffers (\texttt{TriJacSlots}) & 3.8 & 6.1 & 18--35 & 36--38 \\
+$r+J$, \textbf{reverse mode, numba} (\texttt{TriJacRev}) & \textbf{2.9} & \textbf{3.7} & \textbf{10.7} & \textbf{14.1} \\
+$r+J$, forward mode, Julia (old kernel) & 15--34 & 22--36 & 51--134 & 83--90 \\
+$r+J$, reverse mode, Julia (\texttt{kernel\_rev2!}) & 3.2--3.5 & 4.0--4.9 & 11.6--13.1 & 15.7--16.9 \\
+$r+J$, JAX \texttt{jacfwd} & 153 & 100 & 256 & 273 \\
+\addlinespace
+gradient $J^{\mathsf T}r$ without forming $J$ (\texttt{Grad}) & 0.36 & 0.51 & 1.9 & 1.5 \\
+\bottomrule
+\end{tabular}
+\caption{Milliseconds per call at (stages, order). Ranges are repeated timings under different
+machine load. JAX also needed 2.5--10 minutes to compile and 1.5--3.7\,GB of memory.}
+\label{tab:time}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[xbar,width=0.75\textwidth,height=5.5cm,xmode=log,xmin=1,xmax=300,
+  xlabel={ms per residual + Jacobian at (21 stages, order 11)},
+  symbolic y coords={JAX,Julia fwd,numba fwd,numba slots,Julia rev,numba rev},
+  ytick=data,nodes near coords,nodes near coords align={horizontal},
+  every node near coord/.append style={font=\scriptsize},bar width=8pt,enlarge y limits=0.12]
+\addplot[fill=gray!40] coordinates {(100,JAX) (29,Julia fwd) (17,numba fwd) (6.1,numba slots) (4.4,Julia rev) (3.7,numba rev)};
+\end{axis}
+\end{tikzpicture}
+\caption{The same comparison as a picture (log scale; Julia values are midpoints of the ranges).}
+\end{figure}
+
+\paragraph{Smaller lessons.}
+\begin{itemize}
+\item \emph{Memory layout.} The first Julia reverse kernel was 1.2--1.6 times slower than numba's,
+  because Julia stores matrices by columns and the inner loops ran along rows. Storing $A$ transposed
+  and writing the Jacobian transposed brought it to 1.0--1.4 times numba's time.
+\item \emph{The linear algebra can cost more than the Jacobian.} At order 12 a dense QR factorization of
+  the $7813\times 276$ Jacobian takes about 100\,ms, several times the Jacobian itself. Forming the normal
+  equations $J^{\mathsf T}J$ takes about 19\,ms, and working in a reduced set of parameters $z$
+  (as all structured searches do) makes the system much smaller.
+\item \emph{Fewer conditions does not pay at this stage.} In structured designs, only 13--15\% of the
+  conditions hold automatically, so skipping them saves little.
+\item \emph{High precision.} For certification and polishing, \texttt{search/rkfast.py} evaluates the same
+  instruction table with multiple-precision numbers and exact Jacobians.
+\end{itemize}
+
+\section{What we use now}
+
+\begin{enumerate}
+\item The instruction table plus triangular sparsity for every evaluation.
+\item Per-tree reverse mode for every Jacobian at order $\ge 10$ (\texttt{rkjit2.TriJacRev} in Python,
+  \texttt{kernel\_rev2!} in Julia); at order 9 and below either mode is fine.
+\item The fused adjoint (\texttt{rkjit2.Grad}) whenever only the gradient is needed.
+\item Chain rule for reduced parametrizations: $J_z = J_x(x(z))\,\frac{dx}{dz}$, with $J_x$ from the fast
+  kernel and $dx/dz$ from forward-mode automatic differentiation of the (cheap) map $x(z)$.
+\item The solver these feed is Levenberg--Marquardt with geodesic acceleration (NonlinearSolve.jl);
+  the companion note on search explains why.
+\end{enumerate}
+Code and full tables: \texttt{analysis/eval\_scaling/README.md}, \texttt{search/rkjit.py},
+\texttt{analysis/JULIA\_VS\_PYTHON.md}.
+
+\end{document}

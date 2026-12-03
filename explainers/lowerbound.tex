@@ -1,0 +1,212 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,tikz,hyperref,enumitem}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit}
+\setlist{nosep,leftmargin=*}
+\newtheorem*{lemma}{Lemma}
+\title{Toward a proof that no 12-stage Runge--Kutta method of order 9 exists}
+\author{Project notes (manager session), 3 December 2026}
+\date{}
+\begin{document}
+\maketitle
+\sloppy
+
+\noindent Notation: $(p,s)$ = (order, stages). An explicit method is $(A,b)$ with $A$ strictly lower
+triangular, $c=A\mathbf 1$, $C=\operatorname{diag}(c)$. We know $s_{\min}(8)=11$ (Butcher 1985) and
+$12\le s_{\min}(9)\le 13$. The goal is to show $s_{\min}(9)=13$, that is, that no 12-stage method of order 9 exists.
+
+\section{The overall plan in one picture}
+
+Butcher's barrier proofs (1965 for $(5,5)$, $(6,7)$, $(7,8)$; 1985 for $(8,10)$) share a pattern:
+\emph{peel stages off the end} of a hypothetical method until one reaches a smaller system already
+known to be impossible. Each peeling step costs some order and changes a ``weight function''. The
+difficulty is the case analysis needed to keep the chain going. Our plan follows the same pattern,
+with a new peeling step that removes two stages at a time and avoids most of the case analysis
+(Figure~\ref{fig:plan}).
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[box/.style={draw,rounded corners,align=center,font=\small,inner sep=4pt},
+                    ok/.style={box,fill=green!12},open/.style={box,fill=orange!18},>={Stealth}]
+\node[box] (s) at (0,0) {12 stages, order 9\\ (spine conditions only)};
+\node[open] (A) at (-3.6,-2) {(A): $c_{11}=1$\\ forced};
+\node[open] (B) at (3.6,-2) {(B): $c_{12}=1$\\ forced};
+\node[ok] (L6) at (0,-3.8) {Butcher's Lemma 6 $\Rightarrow$ a solution of\\ Sp$_1(8,10)$, which is empty (Butcher 1985)};
+\node[box] (con) at (0,-5.4) {contradiction: no such method};
+\draw[->] (s)--(A); \draw[->] (s)--(B); \draw[->] (A)--(L6); \draw[->] (B)--(L6); \draw[->] (L6)--(con);
+\end{tikzpicture}
+\caption{The proof reduces to two statements, (A) and (B), each about a system smaller than the
+original one. Green: established; orange: in progress.}
+\label{fig:plan}
+\end{figure}
+
+\section{Step 1: keep only the spine conditions}
+
+A \emph{spine tree} is a rooted tree in which every vertex has at most one child that is not a leaf
+(Figure~\ref{fig:spine}). Its order condition has the form $b^{\mathsf T}Z_m\cdots Z_1\,c=\text{(number)}$
+with each $Z_k\in\{A,C\}$: a ``word'' in $A$ and $C$ applied to $c$. Of the 486 conditions of order
+$\le9$, 256 are spine conditions.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[v/.style={circle,fill,inner sep=1.5pt},scale=0.75]
+  \node[v] (r) at (0,0) {}; \node[v] (a) at (-0.6,1) {}; \node[v] (b) at (0.6,1) {};
+  \node[v] (c) at (0.2,2) {}; \node[v] (d) at (1.0,2) {}; \node[v] (e) at (0.6,3) {};
+  \draw (r)--(a); \draw (r)--(b)--(c); \draw (b)--(d)--(e);
+  \node[below,align=center,font=\small] at (0,-0.2) {spine: $b^{\mathsf T}C\,A\,C\,A\,c$\\(each vertex has at most\\ one non-leaf child)};
+  \begin{scope}[xshift=6cm]
+  \node[v] (r) at (0,0) {}; \node[v] (a) at (-0.6,1) {}; \node[v] (b) at (0.6,1) {};
+  \node[v] (a2) at (-0.6,2) {}; \node[v] (b2) at (0.6,2) {};
+  \draw (r)--(a)--(a2); \draw (r)--(b)--(b2);
+  \node[below,align=center,font=\small] at (0,-0.2) {not spine: $b^{\mathsf T}\big((Ac)\circ(Ac)\big)$\\(the root has two non-leaf children)};
+  \end{scope}
+\end{tikzpicture}
+\caption{A spine tree and a non-spine tree.}
+\label{fig:spine}
+\end{figure}
+
+Why this is enough: a method of order 9 must satisfy the spine conditions in particular, so if
+\emph{no} $(A,b)$ satisfies the spine conditions with 12 stages, no method exists. Butcher's proofs
+use only these conditions. (The lower bound analyzer derived that the spine conditions are exactly
+the conditions for order $p$ on linear time-dependent problems $y'=M(t)y$; that derivation has not
+been checked independently, and the proof does not need it.)
+
+The spine conditions are far more tractable than the full set. Each one pairs a ``left'' row vector
+built from $b$ with a ``right'' column vector built from $c$. The proof manipulates the left side.
+
+\section{Step 2: peeling stages off the end}
+
+\paragraph{Weighted systems.} It helps to allow a weight function $\omega(t)$ in the exact values:
+\[
+  G(\omega;\,p,s):\qquad b^{\mathsf T}w\,c \;=\; \int_0^1 \omega(t)\,\big(w\cdot t\big)\,dt
+  \quad\text{for all words } w \text{ of length } \le p-2,
+\]
+where $w\cdot t$ is the polynomial obtained by reading $A$ as ``integrate from 0'' and $C$ as
+``multiply by $t$''. The ordinary system is $\omega=1$. Butcher's systems $S_n$ use
+$\omega=(1-t)^n/n!$; we write Sp$_n(p,s)$ for their spine part.
+
+\paragraph{Peeling one stage (Butcher's Lemma 2).} The row vector $u=b^{\mathsf T}A$ has last entry 0
+(because $A$ is strictly lower triangular). And $u\,w\,c=b^{\mathsf T}(Aw)c$ is the condition for the longer
+word $Aw$, whose exact value is $\int\omega\cdot J(w\cdot t)=\int (J^*\omega)\,(w\cdot t)$, with
+$J^*\omega(t)=\int_t^1\omega$. So the first $s-1$ stages, with weights $u$, satisfy
+$G(J^*\omega;\,p-1,\,s-1)$: one stage fewer, one order less, a new weight. For $\omega=(1-t)^n$ the new
+weight is $(1-t)^{n+1}$ up to a constant. In words, \emph{$b^{\mathsf T}A$ acts like quadrature weights for
+$\int_t^1$}.
+
+\paragraph{Peeling two stages at once (the new ``two-kill'' lemma).}
+Now take three row vectors, $b$, $b^{\mathsf T}A$ and $b^{\mathsf T}C$. Requiring a combination
+$u=x\,b+y\,b^{\mathsf T}A+z\,b^{\mathsf T}C$ to vanish at stages $s-1$ and $s$ gives 2 linear equations in 3
+unknowns, so there is always a nonzero solution. By the argument above, the first $s-2$ stages with
+weights $u$ satisfy
+\[
+  G(r;\,p-1,\,s-2), \qquad r \;=\; x\,\omega + y\,J^*\omega + z\,t\,\omega .
+\]
+Two stages are gone at the cost of one order and one degree in the weight. The only thing that can go
+wrong is that $r=0$, so the new system says nothing. That happens exactly when $\omega$, $J^*\omega$ and
+$t\omega$ are linearly dependent, and the lemma's part (a) shows this occurs only for
+$\omega\propto(1-t)^d$. So:
+
+\begin{lemma}[two-kill, informal]
+If the weight is not a power of $1-t$, a solution of $G(\omega;p,s)$ yields a solution of
+$G(r;p-1,s-2)$ with a nonzero weight $r$ of one higher degree. If the weight is $(1-t)^n$ (Butcher's
+case) and $c_s\ne1$, $b_s\neq 0$, the same holds with $r=(1-t)^n(\alpha-t)$ for some $\alpha$ (or $r=(1-t)^n$).
+\end{lemma}
+
+\noindent The powers $(1-t)^n$ are the stopping points. For them, the combination
+$b^{\mathsf T}A-\tfrac1{n+1}b^{\mathsf T}(I-C)$ has zero exact weight: it is the defect of the classical
+simplifying assumption $D(1)$. If that defect vanishes, then its last entry, $b_s(1-c_s)$, vanishes too, so $c_s=1$.
+This is how the conditions $c_s=1$ and $D(1)$, central in Butcher's case analysis, arise here.
+
+\section{Step 3: statement (B) reduces to one small computation}
+
+Start from a hypothetical 12-stage, order-9 spine solution with $c_{12}\ne1$. Apply the two-kill lemma
+three times (Figure~\ref{fig:chain}): the weight degree goes $0\to1\to2\to3$, the order
+$9\to8\to7\to6$ and the stage count $12\to10\to8\to6$. Whenever the weight happens to be a power of
+$1-t$, the chain stops at one of Butcher's systems, which are known to be empty. Otherwise it ends at a
+system with 6 stages, order 6 and a \emph{cubic} weight.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[box/.style={draw,rounded corners,align=center,font=\small,minimum width=2.4cm,inner sep=3pt},
+  stop/.style={box,fill=green!12},>={Stealth},node distance=0.5cm and 0.9cm]
+\node[box] (a) {12 stages, order 9\\ weight 1, $c_{12}\neq1$};
+\node[box,right=of a] (b) {10 stages, order 8\\ linear weight};
+\node[box,right=of b] (c) {8 stages, order 7\\ quadratic weight};
+\node[box,right=of c,fill=orange!18] (d) {6 stages, order 6\\ cubic weight};
+\node[stop,below=of b] (sb) {Sp$_0$, Sp$_1(8,10)$\\ empty (1985)};
+\node[stop,below=of c] (sc) {Sp$_{0,1,2}(7,8)$\\ empty (1965)};
+\draw[->] (a)--(b); \draw[->] (b)--(c); \draw[->] (c)--(d);
+\draw[->,dashed] (b)--(sb); \draw[->,dashed] (c)--(sc);
+\end{tikzpicture}
+\caption{The chain for (B). Dashed: the weight is a power of $1-t$ and the chain stops at a system known
+to be empty. Otherwise it continues to the small cubic-weight system, which must be shown empty.}
+\label{fig:chain}
+\end{figure}
+
+\noindent So (B) follows if $G(r;6,6)$ has no solution for any nonzero cubic $r$. That is a system of
+at most 23 unknowns, tiny compared with the original 12-stage system. The strength of the reduction
+shows on a known case: a direct Gröbner-basis computation for Sp$(7,8)$ (known to be empty) did not
+finish within 51\,GB, while the same chain proves it empty from a few systems that each take
+seconds. The chain also reproduces Butcher's 1965 lemma that $c_7=1$ is forced at (6,7).
+
+\section{Step 4: statement (A), and why it is harder}
+
+(A) says: in Sp$_1(8,11)$ (which the 12-stage system maps to by peeling one stage), $c_{11}=1$ is
+forced. It is the analogue of Butcher's ``$c_7=1$'' lemma one size up. We are first testing the plan
+one order lower, on (A$'$): $c_9=1$ is forced in Sp$_1(7,9)$. A proof of (A$'$) by this route would
+also give a new proof of Butcher's 1985 theorem.
+
+Applying the two-kill lemma to (A$'$) splits it into three branches. Two are special (one extra
+equation each); the third, ``generic'', branch is a system that numerically seems to have solutions
+for only finitely many weights. All three branch systems (44--46 unknowns) exhausted 32\,GB of
+memory. Adding further case splits does not close the generic branch, because the known solutions
+all sit in Butcher's ``generic case a'', which genuinely has solutions. So (A) needs a new idea:
+\begin{itemize}
+\item compute the finite list of admissible weights by homotopy continuation and split by it (the
+  agents' first choice);
+\item derive single-term identities by pairing left and right ``kill'' vectors, as Butcher does by hand;
+\item or run larger computations, with more memory.
+\end{itemize}
+
+\section{Where things stand}
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}p{7.5cm}p{7.5cm}@{}}
+\toprule
+piece & status \\
+\midrule
+Spine reduction; peeling lemmas; two-kill lemma; assembly from (A) and (B) & proved by hand; checked by an independent agent, no errors found \\
+Butcher's 1965 lemmas used, applied to spine systems & checked in the paper: their proofs use only spine conditions \\
+Butcher's 1985 theorem ($(8,10)$ empty) & citation checked; the 20-page proof not re-checked \\
+(5,5) weighted systems behind ``$c_7=1$'' & empty, exact over $\mathbb Q$ (Singular) \\
+(B): cubic-weight $G(r;6,6)$, 4 charts & 3 charts empty modulo 3 primes; the 4th (monic cubics) ran out of memory at 32\,GB after 4.6\,h and needs splitting or more memory; exact certificate pending (Singular too slow) \\
+(A) & open \\
+\bottomrule
+\end{tabular}
+\caption{Status, 3 December 2026.}
+\end{table}
+
+\paragraph{Supporting evidence (numerical, not proof).}
+\begin{itemize}
+\item At minimal stage counts, $c_s=1$ appears to be forced: at (6,7), (7,9) and (8,11), searches with $c_s$
+  fixed below 1 never succeed, while with $c_s=1$ they succeed often. At (5,6), one stage above the
+  minimum, it is not forced. This is the pattern (A) asserts.
+\item No solution of the 12-stage spine system was found in 10\,700 random starts; the same setup finds
+  13-stage spine solutions at 0.6\%. Full 12-stage searches also failed (see the companion note on search).
+\end{itemize}
+
+\paragraph{A caution about computer algebra.} Our msolve runs report ``no solutions'' after a
+computation modulo a single random prime. That is strong evidence but not a proof. A proof needs an
+exact computation over the rationals (as Singular did for the (5,5) systems) or a certificate checked
+exactly. For the (6,6) systems, Singular did not finish in 3 hours, so this step needs another
+approach (for example, a Nullstellensatz certificate found modulo primes and verified exactly).
+
+\paragraph{Rough odds (the agents' judgment).} (B) completed and certified: about 75\%. (A$'$) by this
+route: about 40--50\%. The full (9,12) proof: about 25\%. The whole difficulty now sits in one
+``$c_s=1$'' lemma of the size of (8,11).
+
+\medskip\noindent Details: \texttt{analysis/lower\_bound/NOTES.md} (the arguments),
+\texttt{analysis/proof\_check/REPORT.md} (the independent check), \texttt{FUTURE\_TASKS.md}.
+
+\end{document}

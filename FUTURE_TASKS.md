@@ -80,7 +80,7 @@ small systems, and the direct route doesn't scale to (9,12)).
 
 | job | where | what happened | why useful |
 |---|---|---|---|
-| `gw3_6_6_c3` (cubic-weight chart of G(r; 6,6), char 0) | `analysis/lower_bound/ms/` | "segfault" at 15.8 GB under `ulimit -v` | last piece of lemma (B); the checker reruns it mod p |
+| `gw3_6_6_c3` (monic-cubic chart of G(r; 6,6)) | `analysis/lower_bound/ms/`, `analysis/proof_check/` | char 0: "segfault" at 15.8 GB under `ulimit -v`; mod 1073741827 under a 32 GB cgroup: killed after 4 h 35 min (2026-12-03) | last piece of lemma (B). Alternative: split the chart (e.g. $c_2=0$ vs $c_2\ne0$) |
 | (A') branch systems with f4sat: `A79_beta_S`, `A79_gamma_S`, `gfa_6_7_S` (44-46 unknowns) | `analysis/lower_bound/ms/` | all three killed at the 32 GB cgroup cap (after 67, 81 and 94 min) | lemma (A'); a 64 GB test of `A79_gamma_S` would show whether the direct route can work. Drop if the weight-set split or block reductions close (A') |
 
 ## In progress (for reference)
