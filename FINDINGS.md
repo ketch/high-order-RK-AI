@@ -48,12 +48,15 @@ by the user on 2026-12-03.
     about 40x cheaper per success than plain search at (8,11); NonlinearSolve's LM with geodesic
     acceleration beats MINPACK and our LM on full parametrizations (0 successes without the
     acceleration). `search/ZHANG_IDEAS.md`, `analysis/OPTIMIZATION_LIBRARIES.md`.
-12. **Minimizing a stage's effect drives the 5-dimensional (9,13) families onto a larger component.**
+12. **Minimizing a stage's effect drives the 5-dimensional (9,13) families onto 8-dimensional points.**
     The high-precision projected search (Moenius session) tried to delete one stage of Khashin's and
     Moenius's methods. No run reached a 12-stage order-9 method; the best values of the truncated
     residual were 6–8, and several runs stopped at genuine local minima with bounded coefficients.
-    Nine runs ended at points where the Jacobian has 6–8 null directions instead of 5. The three
-    inspected have $b_2=b_3=b_4=0$ (to about 86 digits) and $c_9=c_{10}$: the same structure as the
-    8-dimensional families found by the structured search (item 2). So the 5- and 8-dimensional
-    families appear to meet there. `search/PROJECTED.md` (final table to come).
-
+    Nine runs ended at points where the solution set has dimension exactly 8 (checked at 320 bits:
+    8 singular values below 1e-79, next one at least 2e-7). All nine have $b_2=b_3=b_4=0$ and
+    $c_9=c_{10}$; $b_3=b_4=0$ is new there (at Khashin's start $b_3=6.7\times10^{-5}$, $b_4=-6.4\times10^{-3}$).
+    Unlike the 8-dimensional methods of item 2, none has $c_4=c_9=c_{10}$, so whether they lie on the
+    same component is open. In 6 of the 9, stages 5 and 11 nearly coincide ($|c_5-c_{11}|$ between
+    $2^{-15}$ and $2^{-7}$) with large opposite weights (e.g. $b_5=164.5$, $b_{11}=-164.2$), which looks
+    like a degenerate limit (two stages merging), not a finite 12-stage method. `search/PROJECTED.md`
+    (final table to come).
