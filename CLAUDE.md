@@ -26,6 +26,10 @@ changes." This replaces the earlier rule that every session could commit its own
   the launching shell or `systemd-run --user --scope -p MemoryMax=<size>`; msolve and other algebra
   jobs at most 32 GB each unless the manager allows more. The machine is shared (251 GB, other users).
   Report peak memory with results.
+- **Jobs must survive the laptop** (user's instruction, 2026-12-03). Launch every workstation job so it
+  keeps running if the laptop sleeps, shuts down or loses the ssh connection:
+  `nohup setsid <job> > out.log 2>&1 < /dev/null &` (or `systemd-run --user`, tmux, screen), output to
+  files on the workstation. Never run a job of more than a few seconds in the foreground of ssh.
 - The workstation is an AMD Threadripper 7980X with **64 physical cores** and 2 hardware threads per
   core (128 logical CPUs). Logical CPUs n and n+64 share one physical core, so two busy processes on
   n and n+64 each run at roughly half speed. Count capacity as 64, and allocate physical cores: pin to
@@ -58,6 +62,16 @@ Zhang's approach, unless they have a good reason not to do so."
   (reduced). Julia: `~/.juliaup/bin/julia` with environment `~/rk_julia/jlenv_ns` on the workstation.
   Keep MINPACK as a cross-check, and occasionally as a second arm, since different solvers find
   different solutions.
+
+## Storing new methods (user's instruction, 2026-12-03)
+
+Store every new method of order 9 or higher that a search finds, unless several are known to lie on
+the same family; then storing one of them is enough. "Known" means shown, e.g. by
+`analysis/family_check.py` (a path inside the solution set joins them), not assumed because they come
+from the same design. Put them in `search/solutions/` (one number per line, the rkjit layout: strict
+lower part of A row by row, then b), named `s{stages}_p{order}_{search}_{seed/start}.txt`, and give the
+manager the list with your report. Keep the raw solution files on the workstation until the manager
+has copied them.
 
 ## Literature
 

@@ -12,9 +12,12 @@ Work already in progress is listed at the end for reference.
    the 8-dimensional (9,13) families. Raised from low after discussion with the user.
 1. **Prove a first forcing lemma for Sp(9,12): $c_{12}=1$**, by computer
    algebra, after re-deriving Butcher's (6,7) lemma $c_7=1$ as a check of the pipeline. Depends on
-   the Sp(9,12) result in progress.
+   the Sp(9,12) result: none found, about 85% likely empty (`analysis/sp912/REPORT.md`). Its proposed
+   route: Sp(6,7) with $c_7\ne1$ saturated, then the D(1) dichotomy and a branch analysis.
 2. **Calibrate the algebraic pipeline on Sp(7,8) and Sp(8,10)** (known
-   empty). Needs a faster polynomial-system generator than the sympy one.
+   empty). Direct msolve runs on both exceeded 32 GB even with the new generator
+   (`analysis/sp912/genms.py`), so this now means smaller pieces: fix $c$ to rational values or branch
+   on which D(k)/span conditions fail, starting with the $c_s=1$, D(1) branch of Sp(8,10).
 
 ## Medium
 3. **Use the 8-dimensional (9,13) families for stage removal.** Their
@@ -39,8 +42,9 @@ Work already in progress is listed at the end for reference.
 ## Low
 8. **Exact representation of the 13-stage order-9 method of type $[1,1,1,2,3,2,1,1]$** (user's priority: low). Try other parameter choices for lower algebraic degree, as Moenius did, or many
    more digits.
-9. **Verify the spine/linear-problem correspondence** (whether Sp is
-   exactly the set of conditions for linear time-dependent ODEs), using Zingg & Chisholm (1999).
+9. **Check the spine/linear-problem correspondence**: the Sp(9,12) agent derived it (Sp plus
+   $\sum b=1$ ⟺ order p for all linear $y'=M(t)y$); Zingg & Chisholm (1999) treat only constant $M$.
+   The derivation needs an independent check before it is used.
 10. **Understand why geodesic acceleration helps** (Transtrum & Sethna,
     arXiv:1201.5885; Transtrum, Machta & Sethna, arXiv:1010.1449), and why our own port of the step
     did not reproduce the gain.
@@ -48,7 +52,6 @@ Work already in progress is listed at the end for reference.
     (Nullstellensatz certificate checked over $\mathbb Q$), if they are used in a proof.
 
 ## In progress (for reference)
-- Does Sp(9,12) have solutions? (subagent; `analysis/sp912/`)
 - (9,12) reduced search, moving to the geodesic solver (Khashin's approach session).
 - Geodesic vs MINPACK in the reduced parametrization at (13,9) (subagent; about 2 h).
 - High-precision projected search to remove a stage from known 13-stage methods (Moenius session).

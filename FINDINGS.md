@@ -28,8 +28,12 @@ by the user on 2026-12-03.
 4. **Small barriers hold over $\mathbb C$.** msolve: the full systems
    (5,5) and (6,6) and the spine systems Sp(5,5) and Sp(6,6) have no complex solutions (char. 0 and
    mod 65521). `analysis/PROOF_FEASIBILITY_9_12.md`.
-5. **Every spine solution found has $c_s=1$** (16 of 16, to $7\times10^{-15}$),
-   while D(1) and $b_2=0$ fail there. Candidate first lemma for a (9,12) proof.
+5. **Every spine solution found has $c_s=1$** (16 of 16, to $7\times10^{-15}$), and $b_2\ne0$ there.
+   Candidate first lemma for a (9,12) proof. *Corrected 2026-12-03:* D(1) does hold at the spine
+   solutions (the Sp(9,12) agent found it at every solution it examined, and the manager checked the 7
+   saved Sp(9,13) solutions: D(1) to $\le4\times10^{-10}$), while D(2) fails. The earlier statement that
+   D(1) fails was wrong. The agent proved why: if $c_s=1$, D(1) holds unless a certain set of
+   stage vectors fails to span. `analysis/sp912/REPORT.md`.
 6. **$b_2=0$ is not forced at the order-6 barrier.** Khashin (2009,
    Examples 4.1–4.2) gives 7-stage order-6 methods with $b_2\approx-0.047$ and $-0.503$ (checked
    exactly on the printed coefficients). This contradicts a statement in Zhang's thesis.
@@ -64,3 +68,13 @@ by the user on 2026-12-03.
     $2^{-15}$ and $2^{-7}$) with large opposite weights (e.g. $b_5=164.5$, $b_{11}=-164.2$), which looks
     like a degenerate limit (two stages merging), not a finite 12-stage method. `search/PROJECTED.md`
     (final table to come).
+13. **No solution of the spine system Sp(9,12) found.** 0 of 10,700 random starts with the geodesic
+    solver (the same setup finds Sp(9,13) solutions at 0.6%) and 0 of 94 stage removals from 13-stage
+    solutions. The final residuals look like those of the provably empty Sp(7,8) and Sp(8,10), not like
+    any case with solutions. The agent's estimate: 85% likely empty. Direct Gröbner bases (msolve)
+    do not reach even the known-empty Sp(7,8) within 32 GB. `analysis/sp912/REPORT.md`.
+14. **Spine conditions = order conditions for linear non-autonomous systems** (agent's derivation, not
+    checked by the manager): order p for all $y'=M(t)y$ (all dimensions) is equivalent to $\sum b=1$
+    plus Sp(p,s). Butcher's 1975 proof uses only spine trees, so his general barrier holds for spine
+    systems: Sp(p,p+n) is empty for $p\ge u_n$ (5, 7, 11, 17, …), e.g. Sp(11,13); it does not reach
+    Sp(9,12). `analysis/sp912/REPORT.md`.
