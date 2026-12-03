@@ -189,3 +189,85 @@ All experiments ran on the laptop, one thread per process, at most 2 processes a
 
 **Not accessible / would help:**
 - Transtrum, Machta & Sethna, *Geometry of nonlinear least squares with applications to sloppy models and optimization*, Phys. Rev. E 83, 036701 (2011), on parameter "evaporation" (drift to infinity). I did not read it in this session.
+
+## Follow-up (2026-12-03): does geodesic acceleration really help? 11 stages, order 8
+
+In this section cases are written **(s, p) = (stages, order)**, as in the file names. Code, logs, saved solutions and summaries are in `analysis/optlib_code/followup/`:
+- `ns_driver.jl`: NonlinearSolve LM with the triangular Jacobian kernel. `geo` is `LevenbergMarquardt()` with default settings (geodesic acceleration on); `nogeo` is the same with `disable_geodesic = Val(true)`.
+- `lmpy_driver.py`: `search/lm.py` (Cholesky) + `search/rkjit.TriJac`.
+- `summarize.py`: tables, Fisher tests, and rechecks of the saved solutions.
+- `run_ws.sh`: workstation runner, one pinned single-threaded process per CPU.
+- `out/s11_p8/`: the logs for this run.
+
+**Setup.**
+- 300 shared starts: `search.py` `random_start(..., "nodes")`, seed 103, from `gen_starts.py`. The first 60 are the starts used in the first comparison above, so the counts below include, not add to, the earlier 60.
+- At most 4000 iterations, weighted residuals, success = max residual < 1e-10.
+- Laptop, one thread per process, 2 processes at a time. The machine was heavily loaded by other jobs (load average 19–24 on 14 cores), so wall times are inflated and noisy.
+- Process CPU time comes from `/usr/bin/time -p` and includes Julia compilation (about 10 s) or numba JIT.
+
+| arm | starts | successes | rate [95% CI] | wall s / success | process CPU s / success |
+|---|---|---|---|---|---|
+| NonlinearSolve LM, geodesic on | 300 | 7 | 2.3% [1.1, 4.7] | 94 | 64 |
+| NonlinearSolve LM, geodesic off | 300 | 0 | 0% [0, 1.3] | — (324 s total) | — (223 s total) |
+| `lm.py` + rkjit | 300 | 0 | 0% [0, 1.3] | — (202 s total) | — (146 s total) |
+
+**Statistics.**
+- Fisher exact (two-sided), geodesic on vs. each other arm: p = 0.015.
+- Neither other arm succeeded, so the ratio has no finite point estimate. With 0/300, the upper 95% limit for either rate is 1.3%.
+- **The coordinator's threshold for moving to (13,9) (≥ 3× and p < 0.01) is not met: p = 0.015.**
+- Calibration rates from `ZHANG_IDEAS.md` (MINPACK 9/1000 at this case) predict about 2.7 successes per 300 starts. So 0/300 for `lm.py` is low but not out of line (judgment).
+- Stop reasons:
+  - Geodesic on: 284 hit the iteration limit, 16 stopped as stalled.
+  - Geodesic off: 87 hit the limit, 213 stalled. Without geodesic acceleration the solver gives up early.
+  - `lm.py`: 5 Cholesky failures.
+
+**Rechecks of the 7 solutions** with `rkjit`, then at most 300 MINPACK evaluations:
+
+| start k | max residual (rkjit) | max \|coef\| | c₂ | after polish |
+|---|---|---|---|---|
+| 37 | 2.5e-12 | 4.3 | 3.2e-3 | 2.4e-14 |
+| 87 | 2.1e-13 | 12.9 | 3.0e-3 | 2.7e-15 |
+| 127 | 6.3e-13 | 7.8 | 3.0e-4 | 4.6e-15 |
+| 132 | 1.7e-12 | 3.9 | 2.5e-3 | 4.4e-15 |
+| 183 | 5.2e-13 | 6.9 | 1.8e-3 | 2.4e-15 |
+| 237 | 1.4e-12 | 12.5 | 1.2e-3 | 1.1e-14 |
+| 287 | 2.1e-12 | 7.5 | 3.0e-2 | 1.4e-14 |
+
+- 4 of 7 polish below 1e-14. The other 3 reach 1.1e-14 to 2.4e-14, which is about the double-precision floor for residuals weighted by γ(t). None stalls far above it, unlike three of the 9-stage order-7 solutions in the first comparison.
+- Every solution has small c₂: 3e-4 to 3e-2. That small c₂ is common to the solutions this solver finds is an observation; whether it means anything is not known.
+
+### Reduced (Khashin) parametrization, 11 stages, order 8
+
+`ns_reduced_driver.jl` ports `search/reduced.py`'s `build` to Julia and uses the same residual vector: order conditions, D(1), and the bound penalty max(0, |x| − 50).
+- At the first start it agrees with the JAX `make_reduced_residual` to relative error < 1e-12, in both the residual and the Jacobian; the driver checks this when it starts.
+- Jacobian: the triangular kernel times dx/dz from ForwardDiff for the order rows, and ForwardDiff for the other rows.
+- At most 3000 iterations.
+- Comparison arm: `search/reduced_search_fast.py --solver=minpack --maxfev=3000`, the project's MINPACK search with `rkjit`, on the same starts (seed 7, `reduced_search.start`).
+- Success as in `reduced_search.py`: max order residual and max |D(1)| both < 1e-10.
+- 150 starts per arm. Logs are in `out/reduced_s11_p8/`.
+
+| arm | starts | successes | rate [95% CI] | wall s / success | process CPU s / success |
+|---|---|---|---|---|---|
+| NonlinearSolve LM, geodesic on | 150 | 29 | 19.3% [13.8, 26.4] | 10.2 | 7.4 |
+| MINPACK (`reduced_search_fast.py`) | 150 | 21 | 14.0% [9.3, 20.5] | 26.3 | 22.4 |
+| NonlinearSolve LM, geodesic off | 150 | 0 | 0% [0, 2.5] | — | — |
+
+- Fisher exact test, geodesic on vs. MINPACK: p = 0.28. The success rates are not distinguishable.
+- 13 starts were solved by both, 16 only with geodesic on, 8 only by MINPACK.
+- The CPU time per success is about 3× lower with geodesic on. But the two arms compute dx/dz differently (ForwardDiff vs. JAX), and the MINPACK process spent 82 s in system time. So this time ratio is not a clean comparison of solvers (judgment).
+- All 29 saved solutions pass the recheck with `rkjit` and D(1): worst residual 4.8e-11. Max |coef| ranges from 1.4 to 50.0; several sit at the edge of the bound penalty.
+
+### What the follow-up shows
+
+1. **The ablation is consistent and strong, but it overstates the gain.** Inside NonlinearSolve, turning geodesic acceleration off gave 0 successes in every case tried (0/150, 0/300, 0/150). Without it, NonlinearSolve's LM stops early ("stalled") on most starts. So "geodesic on vs. off" mostly shows that NonlinearSolve's LM needs geodesic acceleration. It does not show that geodesic acceleration beats other LM codes.
+2. **Against the project's own LM codes**, NonlinearSolve with geodesic acceleration:
+   - beat them clearly at 9 stages, order 7 (13/150 vs. 1–2/150, p ≤ 0.006);
+   - beat them less clearly at 11 stages, order 8 (7/300 vs. 0/300, p = 0.015);
+   - was indistinguishable from MINPACK in the reduced parametrization at 11 stages, order 8 (29/150 vs. 21/150, p = 0.28).
+   
+   In the reduced parametrization the structure is what pays: 14–19% against 2.3% in the full parametrization.
+3. **The (13,9) step is not triggered by the agreed threshold** (p = 0.015 > 0.01). The scripts for it are ready:
+   - `gen_starts.py` has already written 600 starts in `data/starts_s13_p9.txt` (seed 109).
+   - Command: `JULIA=~/.juliaup/bin/julia JLENV=~/rk_julia/jlenv_ns RK_SEARCH=<project>/search ./run_ws.sh "<cpus>" 13 9 600 50 "geo lmpy" out/s13_p9`.
+   - It was tested on the laptop with a stand-in for `taskset`; outputs were identical to the direct runs.
+   - Judgment: given points 1–2, the more informative (13,9) experiment is **geodesic LM vs. MINPACK in the reduced parametrization**. That is where both methods succeed at useful rates, and the reduced search had found (13,9) methods (2/670 in `ZHANG_IDEAS.md`). For that, `ns_reduced_driver.jl` would need a `run_ws.sh` variant; this is not written yet.
