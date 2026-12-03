@@ -29,6 +29,10 @@ Work already in progress is listed at the end for reference.
    truncated residual there). Their
    extra freedom may make removing a stage (or a stage's contribution) more promising than on the
    5-dimensional families tried so far.
+   *Stage merging* (two stages with equal padded rows of A can be merged exactly) was suggested as an
+   alternative (ChatGPT reviews, 2026-12-03); low priority: it needs about j-1 equations on a 5-8
+   dimensional family (deletion of a late stage needs 1-3 and failed 0/94), a merge would itself be a
+   (9,12) method, and the near-misses look like confluent (derivative-limit) stages, not exact merges.
 4. **Port Zhang's constrained incremental (KKT) search**
    (`ConstrainedRKOCOptimizer`), the one idea from his code not yet tried here.
 5. **Searches at (10,14)**, the analogue of (9,12) one order higher, with
@@ -36,6 +40,12 @@ Work already in progress is listed at the end for reference.
 6. **(Result 2026-12-03: numerical order-11 methods with 21 stages, FINDINGS item 17. Next: certify
    one rigorously; push to 19-20 stages with Radau designs; then order 12.)** **Order 11 and 12 constructions** below the current upper bound of 25
    stages (Feagin), e.g. with Stepanov-type designs. The guesses are 17 and 19 stages.
+   *Fallback if the fixed 18-stage designs fail* (ChatGPT review, checked): with nodes 0, 1 and five
+   interior nodes, exactness through degree 10 holds exactly when the interior node polynomial is
+   P5 + λ P4 (monic orthogonal for t(1-t)); λ = 0 is Gauss–Lobatto, and right Radau with a zero weight at 0
+   is another member. Cheap version: register a few fixed λ values as designs (nodes and weights from
+   the rule) in `designs_hi.py`; a free λ needs changes to the parametrization and the Julia driver.
+   Order 12 needs a 7-point Radau or larger rule: `designs_hi.make` now asserts the degree.
 7. **Done 2026-12-03** (Initial (12,9) session, `analysis/BUTCHER2009_NOTES.md`): Butcher (2009), CAMQ 17(3)
    433–445, gives a short rank-1 proof of the first barrier only (no p+2/p+3 proofs; it cites 1965/1985).
    Its template: left/right vector families whose supports are confined by explicitness, entries fixed by
@@ -68,6 +78,12 @@ Work already in progress is listed at the end for reference.
 10. **Understand why geodesic acceleration helps** (Transtrum & Sethna,
     arXiv:1201.5885; Transtrum, Machta & Sethna, arXiv:1010.1449), and why our own port of the step
     did not reproduce the gain.
+10a. **Diagnose the divergent near-misses** (low-medium; ChatGPT review). At (9,12) every near-miss below
+   1e-6 has coefficients in the thousands, and the false D(1) "solutions" at (7,9)/(8,11) have c_2 ≈ 1e-4
+   with d_1 ≈ -d_2 (`analysis/cs_conjecture/REPORT.md`). Check whether two stages coalesce while
+   coefficients of order 1/eps with opposite signs form a difference quotient (a limiting two-derivative
+   method): along a bounded-coefficient continuation (|A, b| <= M, M increasing), track stage-row
+   differences, coefficient products and node gaps; same on a 13-stage control. Cheap on stored endpoints.
 11. **(Now load-bearing: raise when (B) is complete.)** Status 2026-12-03: Singular slimgb over Q
     proves the (5,5) systems empty, but timed out on the (6,6) charts (ga_6_6, gw3_6_6_c1, c2 at 3 h;
     c0 at 1 h; sp3_6_6 ended without a result); runs in $c_i$ variables still going. So the (6,6) charts
@@ -75,6 +91,14 @@ Work already in progress is listed at the end for reference.
     or splitting the charts). **Exactly certified versions of the msolve "no solution" results**
     (Nullstellensatz certificate checked over $\mathbb Q$), if they are used in a proof.
 
+11a. **Certification target and tools** (ChatGPT reviews, 2026-12-03). Develop the certificate on
+   `s20_p11_rad20_k10` (130 digits, controls), then apply it to the smallest stage count found (19 now;
+   candidates `s19_p11_nsgeo_lob19_k7050`, `..._rad19_k11241`; 18 if the overnight run succeeds). Tool:
+   for fixed A every order condition, D-defect and cluster sum is linear in b; collect them as
+   L(A) b = h(A) on the allowed weight support, solve a well-conditioned pivot block, and reduce the rest
+   by fraction-free elimination to compatibility equations in A. This organizes, but does not remove, the
+   main obstacle (showing a square subsystem implies all 3047 conditions on a ~30-dimensional solution
+   set). Take the zero pattern as an explicit ansatz, and check the pivot determinant on the interval box.
 12. **Family membership of the stored methods, and exploring the solution sets** of particular
     (p, s) (user's decision, 2026-12-03: low priority; for now every method of order >= 9 is stored
     without checking families). Prototype: `analysis/family_check.py`, a greedy walk inside the solution
@@ -130,3 +154,15 @@ cap and a 24 h timeout, in `~/rk_bigmem/` (PID 2780476; result in `summary.txt`,
   weak, enrich the state: joint systems G(r1,r2;p',s') (several weights on the same A, c), or extra
   stage data (c_s, the node α). Cost warning: the exact elimination `spec_5_5_1mt` timed out at 2 h.
   Start after the usage reset (lean, fresh agent; algebra on the workstation).
+  **First step: moment coordinates** (from two ChatGPT reviews, 2026-12-03; manager checked the claims
+  below). A word of length k maps t to λ_w t^{k+1}, so G(ω;p,s) splits into ω-free word constraints
+  D(A)^T P b = 0 (columns λ_w^{-1} w c - C^k c on stages 2..s) and moment conditions
+  Σ b_i c_i^m = m_m = ∫ t^m ω, m = 1..p-1. Admissible weights = union over A of the linear moment images
+  of ker D(A)^T; weights on the same tableau share one image (the "joint" state). At (5,5): D is 4x11,
+  a nonzero weight (1-t)q needs rank D <= 3. Three of the five numerical weights of G((1-t)·quadratic;5,5)
+  are explained exactly: P3 = (t-1/2)(t^2-t+1/7) is orthogonal to 1,t,t^2 for t(1-t) (checked); for each
+  root x, ω_x = (1-t) P3/(t-x) has point-mass moments m_k = m_1 x^{k-1}, with a witness (RK4 scaled to
+  step x plus one stage with row x b_RK4^T). Test on this entry before the homotopy route: the rank-<=3
+  formulation, and the saturated systems "all four moments nonzero but m1 m3 != m2^2 or m2 m4 != m3^2"
+  plus the sparse moment patterns; together with the lower-rank branches they would give the exact
+  weight list. Scaling symmetry: A, c -> λ A, λ c and b -> μ b send m_k -> μ λ^k m_k.

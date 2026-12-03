@@ -2,7 +2,8 @@
 
 Weights sit on a quadrature rule of degree >= p - 1:
   - Lobatto with n nodes has degree 2n - 3:  n = 7 for p = 11, 12  (5 interior nodes th[1..5]);
-  - right Radau with n nodes has degree 2n - 2: n = 6 for p = 11, 12 (5 interior nodes, b_1 = 0).
+  - right Radau with n nodes has degree 2n - 2: n = 6 for p = 11 only (5 interior nodes, b_1 = 0); p = 12
+    would need n = 7 (6-point Radau has degree 10 < 11; make() asserts the degree).
 Layout of a design: stage 1 (c = 0), opening stages with b = 0 and free nodes, given stage orders,
 then interior quadrature nodes in a given sequence (labels 1..5; a label may repeat, giving a node
 cluster), each with imposed stage order q; last stage c = 1 with stage order q.
@@ -25,6 +26,8 @@ def make(rule, p, open_orders, seq, q, unweighted=(), qlast=None):
     unweighted: positions in seq (0-based) whose stages get b = 0 (e.g. first visits of a
     cluster, as Stepanov's stages 7 and 8). qlast: stage order of the last stage (default max q)."""
     qs = list(q) if not isinstance(q, int) else [q] * len(seq)
+    degree = 2 * 7 - 3 if rule == "lob" else 2 * 6 - 2      # LOB7 / RAD6
+    assert degree >= p - 1, f"{rule} rule has degree {degree}, B({p}) needs {p - 1}"
     assert len(qs) == len(seq)
     s = 1 + len(open_orders) + len(seq) + 1
     inner = LOB7[1:-1] if rule == "lob" else RAD6[:-1]
@@ -79,9 +82,10 @@ for p in (11, 12):
              unweighted=(0, 1, 2)))                                                                         # s = 18
     add(make("lob", p, (1, 2, 3, 3, 3, 4, 4), (1, 2, 3, 4, 5, 1, 2, 3, 4, 5), (4, 4, 4, 4, 4, 5, 5, 5, 5, 5),
              unweighted=(0, 1, 2, 3, 4)))                                                                   # s = 19
-    # Radau versions of (a) and (b)
-    add(make("rad", p, (1, 2, 3, 3, 3), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), 5, unweighted=(0, 1, 2)))
-    add(make("rad", p, (1, 2, 3, 3, 3, 4, 4, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), 5, unweighted=(0, 1, 2)))
+    # Radau versions of (a) and (b); order 11 only (6-point Radau cannot satisfy B(12))
+    if p == 11:
+        add(make("rad", p, (1, 2, 3, 3, 3), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), 5, unweighted=(0, 1, 2)))
+        add(make("rad", p, (1, 2, 3, 3, 3, 4, 4, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), 5, unweighted=(0, 1, 2)))
 
 # (e) 19-20 stages (2026-12-03), derived from rad21 (2 successes in the first 88 pilot starts) and lob23:
 # shorter order-4 layer in the opening, and/or fewer doubled interior nodes; q = 5, first visits of the
@@ -99,6 +103,19 @@ for rule, op, sq in (("rad", (1, 2, 3, 3, 3, 4, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 
     d = make(rule, 11, op, sq, 5, unweighted=(0, 1, 2))
     add(d)
     d["cp_method"] = "incr"       # these build only with structured2.incremental_point: call it directly
+
+# (f) 18 stages (manager, 2026-12-03 evening), derived from the two 19-stage successes
+# lob19 o1233344 seq3451122345 (7/14357) and rad19 o12333444 seq345112345 (3/14468): drop one opening stage
+# or one doubled interior node. q = 5, first visits of nodes 3, 4, 5 unweighted. Order 11.
+for rule, op, sq in (("lob", (1, 2, 3, 3, 3, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5)),          # lob19 minus an opening 4
+                     ("lob", (1, 2, 3, 3, 3, 4, 4), (3, 4, 5, 1, 1, 2, 3, 4, 5)),          # lob19, node 2 single
+                     ("lob", (1, 2, 3, 3, 3, 4, 4), (3, 4, 5, 1, 2, 2, 3, 4, 5)),          # lob19, node 1 single
+                     ("rad", (1, 2, 3, 3, 3, 4, 4), (3, 4, 5, 1, 1, 2, 3, 4, 5)),          # rad19 minus an opening 4
+                     ("rad", (1, 2, 3, 3, 3, 4, 4, 4), (3, 4, 5, 1, 2, 3, 4, 5)),          # rad19, no doubles
+                     ("rad", (1, 2, 3, 3, 3, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5))):         # rad, short opening, both doubled
+    d = make(rule, 11, op, sq, 5, unweighted=(0, 1, 2))
+    add(d)
+    d["cp_method"] = "incr"
 
 if __name__ == "__main__":
     for n, d in DESIGNS.items():
