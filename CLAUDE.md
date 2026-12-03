@@ -25,7 +25,8 @@ changes." This replaces the earlier rule that every session could commit its own
 - **Memory limits on the workstation.** Start every job with a memory cap, e.g. `ulimit -v <KB>` in
   the launching shell or `systemd-run --user --scope -p MemoryMax=<size>`; msolve and other algebra
   jobs at most 32 GB each unless the manager allows more. The machine is shared (251 GB, other users).
-  Report peak memory with results.
+  Report peak memory with results. If a job fails or is stopped at its memory cap, tell the manager:
+  it goes on the list of jobs to rerun with a higher cap (`FUTURE_TASKS.md`).
 - **Jobs must survive the laptop** (user's instruction, 2026-12-03). Launch every workstation job so it
   keeps running if the laptop sleeps, shuts down or loses the ssh connection:
   `nohup setsid <job> > out.log 2>&1 < /dev/null &` (or `systemd-run --user`, tmux, screen), output to

@@ -52,6 +52,39 @@ def quad_weights(nodes):
     return np.linalg.solve(V, 1.0 / np.arange(1, n + 1))
 
 
+def sequential_guess(design, small, rng, scale=0.3):
+    """Starting tableau for consistent_point (opt-in with design["cp_method"] = "seq").
+
+    Row i's stage-order equations are linear given rows < i: M_i a_i = r_i. Each row is set to the
+    least-squares solution plus a random null-space component (scale), with free nodes drawn in (0.05,
+    0.95). Rows whose systems are inconsistent keep their least-squares residual; the global solve in
+    consistent_point then removes it."""
+    s = len(design["node"])
+    A = np.zeros((s, s))
+    c = np.array([rng.uniform(0.05, 0.95) if v is None else float(v) for v in design["node"]])
+    c[0] = 0.0
+    phi = {t: np.zeros(s) for t in small}
+    for t in small:
+        phi[t][0] = 1.0 if t == () else 0.0
+    for i in range(1, s):
+        ct = [t for t in small if order(t) <= design["order"][i]]
+        M = np.array([phi[t][:i] for t in ct])
+        r = np.array([c[i] ** order(t) / gamma(t) for t in ct])
+        a, *_ = np.linalg.lstsq(M, r, rcond=None)
+        _, sv, Vt = np.linalg.svd(M)
+        rank = int(np.sum(sv > 1e-10 * max(1.0, sv[0])))
+        N = Vt[rank:].T
+        if N.shape[1]:
+            a = a + N @ rng.normal(scale=scale, size=N.shape[1])
+        A[i, :i] = a
+        for t in sorted(small, key=order):
+            v = 1.0
+            for u in t:
+                v *= a @ phi[u][:i]
+            phi[t][i] = v
+    return A
+
+
 def consistent_point(design, small, rng, tries=20):
     """An explicit tableau A satisfying the node and stage-order constraints of the design (b ignored)."""
     s = len(design["node"])
@@ -76,8 +109,13 @@ def consistent_point(design, small, rng, tries=20):
         return jnp.stack(out)
     f = jax.jit(resid)
     J = jax.jit(jax.jacfwd(resid))
+    seq = design.get("cp_method") == "seq"
+    tries = design.get("cp_tries", tries)
     for _ in range(tries):
-        x0 = rng.normal(scale=0.3, size=len(il[0]))
+        if seq:
+            x0 = sequential_guess(design, small, rng)[il]
+        else:
+            x0 = rng.normal(scale=0.3, size=len(il[0]))
         res = least_squares(lambda x: np.asarray(f(x)), x0, jac=lambda x: np.asarray(J(x)), method="trf",
                             xtol=1e-15, ftol=1e-15, gtol=1e-15, max_nfev=2000)
         if np.max(np.abs(f(res.x))) < 1e-13:
