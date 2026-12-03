@@ -48,3 +48,12 @@ by the user on 2026-12-03.
     about 40x cheaper per success than plain search at (8,11); NonlinearSolve's LM with geodesic
     acceleration beats MINPACK and our LM on full parametrizations (0 successes without the
     acceleration). `search/ZHANG_IDEAS.md`, `analysis/OPTIMIZATION_LIBRARIES.md`.
+12. **Minimizing a stage's effect drives the 5-dimensional (9,13) families onto a larger component.**
+    The high-precision projected search (Moenius session) tried to delete one stage of Khashin's and
+    Moenius's methods. No run reached a 12-stage order-9 method; the best values of the truncated
+    residual were 6–8, and several runs stopped at genuine local minima with bounded coefficients.
+    Nine runs ended at points where the Jacobian has 6–8 null directions instead of 5. The three
+    inspected have $b_2=b_3=b_4=0$ (to about 86 digits) and $c_9=c_{10}$: the same structure as the
+    8-dimensional families found by the structured search (item 2). So the 5- and 8-dimensional
+    families appear to meet there. `search/PROJECTED.md` (final table to come).
+
