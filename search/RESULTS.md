@@ -52,3 +52,70 @@ none exists, because the same search also failed to find 13-stage order-9 method
    rule on its distinct weighted nodes, and coincident nodes. Khashin used filtrated simplifying
    assumptions. Any of these shrinks the system a lot.
 3. First calibrate any new search on (9,13), and only then spend compute on (9,12).
+
+## Khashin types of the known high-order methods (2026-12-03)
+
+`khashin_type.py` computes $r_k=\dim M'_k-\dim M'_{k-1}$. Here $M'_k$ is the span of
+$\Phi'_t=\delta(t)\Phi_t(\tilde A)-(\tilde A e)^{*w(t)}$ over trees of weight $2\le w(t)\le k$
+(Khashin 2009, 2013). The computation uses 80-digit arithmetic. In every case the singular values
+have a gap of more than 25 orders of magnitude, so the ranks are unambiguous.
+
+| method | $p$ | $s$ | $r_2,\dots,r_p$ |
+|---|---|---|---|
+| Khashin (refined S1) | 9 | 13 | 1,1,2,2,2,2,1,1 |
+| Moenius (embedding 10) | 9 | 13 | 1,1,2,2,2,2,1,1 |
+| Stepanov (Zenodo member) | 10 | 15 | 1,1,2,2,2,2,2,1,1 |
+
+Khashin's slides give the types of the known minimal methods of lower order: (6,7) 1,1,2,1,1;
+(7,9) 1,1,2,2,1,1; (8,11) 1,1,2,2,2,1,1. So every one of these record methods has type
+$1,1,2^{p-5},1,1$, with $\sum r_k = s-1$ and $s = 2p-5$.
+
+I have not shown that $\sum r_k = s-1$ must hold. Khashin reports it as an observation, and all I can
+see is $\sum r_k \le s$. If it did hold for a 12-stage order-9 method, its type would sum to 11 over
+$k = 2,\dots,9$. That is one less than $1,1,2,2,2,2,1,1$, so the type would have to break the pattern.
+
+## Type-constrained search (`typed.py`, `typed_search.py`) — did not work (2026-12-03)
+
+This search imposes $\dim M'_k\le m_k$ as smooth residuals: the generators of each level are projected
+onto the complement of $[B_{k-1}, C_kR_k]$, where $R_k$ is a fixed random matrix. `check_typed.py`
+checks the recursion for $M'_k$ against the tree-by-tree definition, and checks that the residual
+vanishes on the known methods for their own type.
+
+Calibration with the known types: (8,11) type 1,2,2,2,1 gave 0 successes in 515 starts, and (9,13)
+type 1,2,2,2,2,1 gave 0 in 236. The best residuals were about $10^{-2}$, and the runs ended in local
+minima. Adding the rank conditions as penalty terms makes the problem harder. Abandoned.
+
+## Reduced parametrization with Khashin's level-3 assumptions (`reduced.py`, `reduced_search.py`)
+
+These assumptions are built into the parametrization:
+- $b_2=0$;
+- $C(2)$ at every stage $k\ge3$;
+- Khashin's level-3 formula for $a_{k3}$, $k\ge4$, which is equivalent to $r_3=1$;
+- $c_2=1$. By Khashin's Prop. 3.11 the order does not depend on $c_2$. I checked this on both known
+  13-stage methods, with $c_2 = 1$ and $c_2 = 0.3$.
+
+The order conditions and $D(1)$ stay as residuals. Khashin's and Moenius's methods satisfy all of these
+exactly. The free unknowns number 68 for $s=13$ and 57 for $s=12$.
+
+Calibration (logs in the session scratchpad; recounted by another session in `ZHANG_IDEAS.md`):
+
+| case | starts | successes | rate |
+|---|---|---|---|
+| (8,11) | 1848 | 233 | 12.6% |
+| (9,13) | 670 | 2 | 0.3% |
+
+The two new (9,13) methods (double precision, max weighted residual about $10^{-14}$) are in
+`solutions/`:
+- `s13_p9_reduced_seed6_93.txt`: type 1,1,2,2,2,2,1,1. It looks like Moenius's component: $b_3=b_4=b_7=0$,
+  $a_{i2}=0$ for most $i$, and coincident nodes.
+- `s13_p9_reduced_seed2_57.txt`: type 1,1,1,2,3,2,1,1. This breaks the
+  $1,1,2^{p-5},1,1$ pattern; the sum is still $12=s-1$. It has coincident nodes $c_4=c_5=c_{12}$, and
+  nearly all its weights are nonzero. It is apparently a third kind of 13-stage order-9 method.
+  Its order is so far only numerical.
+
+### (9,12) in the reduced parametrization — running
+
+The search runs on the workstation, in `~/rk_reduced/out912`: 12 workers pinned to cores 68–79, seeds
+201–212, 600 starts each. Seeds 101–112 were stopped early, and their logs are kept as extra starts.
+This parametrization covers every 12-stage order-9 method with $b_2=0$, $C(2)$ at stages $\ge3$, $D(1)$
+and $r_3=1$, whatever its type at higher levels.
