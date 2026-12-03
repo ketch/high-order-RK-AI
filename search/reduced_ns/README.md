@@ -100,6 +100,13 @@ which nothing guarantees, so this is evidence against (9,12) methods in this par
 ($b_2=0$, $C(2)$ at stages $\ge3$, $D(1)$, $r_3=1$, $c_2=1$), not a proof. It says nothing about
 (9,12) methods outside the parametrization.
 
+The NonlinearSolve driver has since been calibrated at (9,13), in the same parametrization and with
+the same settings (`ns_reduced_worker.jl`, maxiters 3000, bound 50): it found 5 of 3000 = 0.17% (95%
+CI 0.07–0.39%) on the starts of `gen_reduced_starts.py 13 9 3000 913`. See
+`analysis/OPTIMIZATION_LIBRARIES.md`, the (13,9) section. At that rate the 24,000 (9,12) starts would
+have given about 40 successes, and at least about 17 at the lower end of the interval, if (9,12)
+solutions had basins of attraction like those of the (9,13) solutions. The run found none.
+
 ## Follow-up of near-misses with larger coefficient bounds (2026-12-03)
 
 The manager approved this follow-up and assigned CPUs 48–49 for it.
