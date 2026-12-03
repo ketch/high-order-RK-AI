@@ -83,3 +83,4 @@ small systems, and the direct route doesn't scale to (9,12)).
 - Independent check of the two-kill reduction and exact recomputation with Singular (proof checker subagent; `analysis/proof_check/`).
 - 12-stage structured designs (item 7b) with the geodesic solver (Initial (12,9) search session, started 2026-12-03).
 - Order 11 and 12 constructions (item 6; Stepanov session, started 2026-12-03, CPUs 32-43 and 50-53). Item 5 (10,14) deferred: the user expects it to be harder than (9,12).
+- Rigorous certification of the 20/21-stage order-11 methods: paused until the weekly usage reset (user, 2026-12-03); resume the certifier agent with the D-side exact reduction (`analysis/certify_p11/NOTES.md`).
