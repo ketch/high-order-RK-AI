@@ -101,7 +101,9 @@ by the user on 2026-12-03.
     is forced at the minimal stage count for (6,7), (7,9), (8,11) and not at (5,6).
     `analysis/lower_bound/NOTES.md`. Certification over $\mathbb Q$ in progress: Singular (exact)
     confirms the (5,5) systems G($(\alpha-t)(1-t)^k$; 5,5), $k\le3$, and the $\mathcal W_1$ charts are empty
-    (proof checker, 2026-12-03); the (6,6) charts are running.
+    (proof checker, 2026-12-03); the (6,6) charts are running. The checker found no error in the
+    reduction (lemmas, assembly, and the 1965 Butcher lemmas used, which hold for spine systems);
+    Butcher 1985's proof itself was not re-checked. `analysis/proof_check/REPORT.md`.
 16. **No (9,12) method in 24,000 geodesic starts in the reduced (Khashin) parametrization** (31,258
     with the earlier MINPACK runs). Calibration with the same solver settings (3000 iterations,
     coefficient bound 50) at (9,13): 5 successes in 3000 starts, 0.17% (95% interval 0.07-0.39%,

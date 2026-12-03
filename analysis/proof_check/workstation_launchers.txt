@@ -1,0 +1,13 @@
+#!/bin/bash
+# usage: q.sh CPU name1 name2 ...   (each run in a 16G cgroup scope, single core)
+cd ~/rk_proofcheck/singrun
+cpu=$1; shift
+for n in "$@"; do
+  /usr/bin/time -f "%e s wall, %M kB peak" systemd-run --user --scope -q -p MemoryMax=16G -p MemorySwapMax=0 timeout 10800 taskset -c $cpu ~/rk_proofcheck/sing/bin/Singular -q ${n}_slim.sing > ${n}_slim.log 2>&1
+  echo "$n slimgb (cpu $cpu): $(tr "\n" " " < ${n}_slim.log)" >> results.txt
+done
+echo "QUEUE cpu $cpu DONE" >> results.txt
+#!/bin/bash
+cd ~/rk_proofcheck/ms
+/usr/bin/time -v systemd-run --user --scope -q -p MemoryMax=32G -p MemorySwapMax=0 timeout 28800 taskset -c 2 ~/rk_msolve/inst/bin/msolve -f gw3_6_6_c3_p1073741827.ms -o c3_32G.out -g 2 -t 1 -v 1 > c3_32G.log 2>&1
+echo "exit $?" >> c3_32G.log
