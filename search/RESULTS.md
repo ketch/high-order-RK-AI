@@ -119,3 +119,32 @@ The search runs on the workstation, in `~/rk_reduced/out912`: 12 workers pinned 
 201–212, 600 starts each. Seeds 101–112 were stopped early, and their logs are kept as extra starts.
 This parametrization covers every 12-stage order-9 method with $b_2=0$, $C(2)$ at stages $\ge3$, $D(1)$
 and $r_3=1$, whatever its type at higher levels.
+
+## The (9,13) method of type 1,1,1,2,3,2,1,1: high-precision evidence (2026-12-03)
+
+Source: `solutions/s13_p9_reduced_seed2_57.txt`, found by `reduced_search.py`.
+
+- **Refinement.** `refine_mp.py` runs Gauss–Newton with the exact mpmath Jacobian from `rkfast`,
+  using minimum-norm steps on the rank-86 Jacobian. The max weighted residual goes
+  $3\cdot10^{-14},\ 4\cdot10^{-21},\ 4\cdot10^{-39},\ 1\cdot10^{-74},\ 4\cdot10^{-145}$
+  (`solutions/s13_p9_reduced_seed2_57_mp150.txt`).
+- **Local dimension 5.** The Jacobian of the 486 conditions in the 91 unknowns has rank 86, with a gap
+  of 17 orders of magnitude in double precision.
+- **Structure**, holding to $10^{-120}$ at 150 digits:
+  - $c_4=c_5=c_{12}=2c_3$, $c_{13}=1$, $b_2=0$, $a_{76}=0$;
+  - $C(2)$ at every stage except 2, and $C(3)$ at none;
+  - $D(1)$ in every column, and $D(2)$ in every column except 4 and 12;
+  - $\sum_i b_i c_i^{k-1}=1/k$ for $k\le 9$.
+- **Parameters of the family.** $c_2$ is free (Khashin's Prop. 3.11). The nodes vary in a
+  3-dimensional subspace. The fifth direction keeps every node fixed and trades $b_4$ against $b_{12}$
+  together with row 12, since $c_4 = c_{12}$.
+- **Isolated point.** `fix_params.py` fixes $c_2=1$, $c_3=37/100$, $c_8=13/20$, $c_9=21/25$ and
+  $b_{12}=1/32$, reached by continuation. The Jacobian then has full rank 91, and the point is refined
+  to 1500 digits with max residual $\approx 10^{-1499}$ (`solutions/s13_p9_typeA_fixed_mp1500.txt`).
+  The type there is still 1,1,1,2,3,2,1,1.
+- **Not yet exact.** In this chart the free nodes are algebraic of high degree. LLL (python-flint) at
+  1300 digits, with 180 further digits as a holdout, finds no polynomial for $c_6$ up to degree 48. The
+  degree-9 relation that mpmath PSLQ found at 680 digits failed the 1480-digit check, so it was
+  spurious. No low-degree symmetric function of $c_6,c_7,c_{10},c_{11}$ exists either. An exact
+  certificate needs either a parameter choice with lower algebraic degree (as Moenius found) or far
+  more digits.
