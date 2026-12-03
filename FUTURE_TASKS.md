@@ -24,7 +24,9 @@ Work already in progress is listed at the end for reference.
    on which D(k)/span conditions fail, starting with the $c_s=1$, D(1) branch of Sp(8,10).
 
 ## Medium
-3. **Use the 8-dimensional (9,13) families for stage removal.** Their
+3. **Use the 8-dimensional (9,13) families for stage removal** (Moenius session's suggestion: continue
+   from the 11 dimension-8 end points of the projected search in an 8-coordinate chart, minimizing the
+   truncated residual there). Their
    extra freedom may make removing a stage (or a stage's contribution) more promising than on the
    5-dimensional families tried so far.
 4. **Port Zhang's constrained incremental (KKT) search**
@@ -78,7 +80,6 @@ small systems, and the direct route doesn't scale to (9,12)).
 
 ## In progress (for reference)
 - (9,12) reduced search, moving to the geodesic solver (Khashin's approach session).
-- High-precision projected search to remove a stage from known 13-stage methods (Moenius session).
 - Independent check of the two-kill reduction and exact recomputation with Singular (proof checker subagent; `analysis/proof_check/`).
 - 12-stage structured designs (item 7b) with the geodesic solver (Initial (12,9) search session, started 2026-12-03).
 - Order 11 and 12 constructions (item 6; Stepanov session, started 2026-12-03, CPUs 32-43 and 50-53). Item 5 (10,14) deferred: the user expects it to be harder than (9,12).

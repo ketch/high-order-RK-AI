@@ -1,0 +1,19 @@
+moenius3_j10_trunc: start retracted in (6, 0) iterations at 320 bits; Z = ['a2,1', 'a9,3', 'a13,3', 'a13,7', 'a13,11']
+  check start: sv[4] 1.93e-82  sv[5] 1.24e-6  sv[-1] 5.05e+4  |J N| 2^-273  proj grad exact 1.587e+13 float 1.587e+13  (2.0 s)
+  start: f 3.636017e+13  |proj grad| 1.59e+13  max|x| 75.5
+  step    0: f 3.331743e+13  |proj grad| 1.59e+13  max|x| 75.5  radius 2.0e-01  rho 0.98  its (10, 0)  (4 s)
+  step   20: f 2.293575e+08  |proj grad| 6.30e+07  max|x| 75.4  radius 8.0e-01  rho -inf  its None  (27 s)  [retraction left the region |x| < 2^40]
+  step   40: f 3.671278e+06  |proj grad| 6.42e+05  max|x| 75.4  radius 4.0e-01  rho 0.98  its (14, 0)  (58 s)
+  step   60: f 1.714731e+06  |proj grad| 2.53e+05  max|x| 75.4  radius 2.0e-01  rho 0.99  its (14, 1)  (83 s)
+  step   80: f 8.389441e+05  |proj grad| 1.16e+05  max|x| 75.4  radius 8.0e-01  rho 0.97  its (19, 0)  (109 s)
+  check step 99: sv[4] 2.77e-84  sv[5] 5.25e-7  sv[-1] 4.67e+4  |J N| 2^-278  proj grad exact 2.586e+04 float 2.586e+04  (2.0 s)
+  step  100: f 2.930282e+05  |proj grad| 2.59e+04  max|x| 75.4  radius 4.0e-01  rho -inf  its None  (140 s)  [retraction left the region |x| < 2^40]
+  step  120: f 5.933700e+04  |proj grad| 1.53e+03  max|x| 75.4  radius 5.0e+00  rho 0.85  its (15, 0)  (165 s)
+  step  140: f 3.994718e+04  |proj grad| 1.38e+01  max|x| 75.4  radius 5.0e+00  rho 0.72  its (15, 0)  (172 s)
+  step  160: f 3.963370e+04  |proj grad| 1.42e+01  max|x| 75.4  radius 2.5e+00  rho 1.12  its (13, 0)  (192 s)
+  step  180: f 3.901680e+04  |proj grad| 2.30e+00  max|x| 75.4  radius 9.8e-03  rho 0.17  its (10, 0)  (208 s)
+  check step 199: sv[4] 6.83e-83  sv[5] 6.79e-7  sv[-1] 4.34e+3  |J N| 2^-272  proj grad exact 2.959e-03 float 2.959e-03  (2.0 s)
+  step  200: f 3.901677e+04  |proj grad| 2.96e-03  max|x| 75.4  radius 9.5e-06  rho 0.21  its (8, 0)  (214 s)
+  stop: no predicted decrease (|proj grad| 2.06e-05)
+  check end: sv[4] 7.15e-83  sv[5] 6.79e-7  sv[-1] 4.34e+3  |J N| 2^-272  proj grad exact 1.758e-05 float 2.065e-05  (2.1 s)
+RESULT moenius3_j10_trunc: f 3.901677e+04, max|x| 75.4, max|stage-j entry| 2.12, steps 162, proj grad (exact) 1.758e-05, sv[5]/sv[4] 9.5e+75

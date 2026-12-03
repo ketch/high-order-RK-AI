@@ -1,0 +1,16 @@
+moenius15_j11_trunc: start retracted in (5, 0) iterations at 320 bits; Z = ['a2,1', 'a9,4', 'a12,11', 'a13,4', 'a13,5']
+  check start: sv[4] 4.91e-81  sv[5] 6.46e-5  sv[-1] 1.45e+5  |J N| 2^-269  proj grad exact 2.355e+21 float 2.355e+21  (2.0 s)
+  start: f 1.365686e+22  |proj grad| 2.35e+21  max|x| 41.4
+  step    0: f 1.319345e+22  |proj grad| 2.35e+21  max|x| 41.3  radius 2.0e-01  rho 0.99  its (9, 0)  (3 s)
+  step   20: f 1.651630e+16  |proj grad| 1.40e+16  max|x| 23  radius 2.5e+00  rho 0.87  its (11, 0)  (22 s)
+  step   40: f 6.992056e+10  |proj grad| 1.27e+11  max|x| 16.9  radius 1.2e+00  rho 0.87  its (11, 0)  (49 s)
+  step   60: f 5.875286e+06  |proj grad| 6.40e+06  max|x| 16.5  radius 6.2e-01  rho 0.90  its (15, 0)  (73 s)
+  step   80: f 1.899990e+05  |proj grad| 1.02e+05  max|x| 17.4  radius 3.1e-01  rho 0.96  its (15, 0)  (104 s)
+  check step 99: sv[4] 4.04e-86  sv[5] 2.6e-5  sv[-1] 1.24e+4  |J N| 2^-284  proj grad exact 4.384e+02 float 4.384e+02  (2.1 s)
+  step  100: f 2.812918e+04  |proj grad| 4.38e+02  max|x| 20.6  radius 1.2e+00  rho 0.94  its (12, 0)  (133 s)
+  step  120: f 2.619610e+04  |proj grad| 1.59e+01  max|x| 25  radius 3.9e-02  rho 0.40  its (9, 0)  (145 s)
+  step  140: f 2.619606e+04  |proj grad| 3.03e-02  max|x| 25  radius 4.8e-06  rho 0.20  its (7, 0)  (149 s)
+  step  160: f 2.619606e+04  |proj grad| 6.86e-05  max|x| 25  radius 1.9e-08  rho -1.00  its (7, 0)  (152 s)
+  stop: no predicted decrease (|proj grad| 6.86e-05)
+  check end: sv[4] 1.32e-87  sv[5] 1.06e-5  sv[-1] 1.24e+4  |J N| 2^-289  proj grad exact 6.864e-05 float 6.861e-05  (2.1 s)
+RESULT moenius15_j11_trunc: f 2.619606e+04, max|x| 25, max|stage-j entry| 0.271, steps 119, proj grad (exact) 6.864e-05, sv[5]/sv[4] 8.03e+81

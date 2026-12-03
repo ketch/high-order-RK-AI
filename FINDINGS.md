@@ -74,8 +74,11 @@ by the user on 2026-12-03.
     Unlike the 8-dimensional methods of item 2, none has $c_4=c_9=c_{10}$, so whether they lie on the
     same component is open. In 6 of the 9, stages 5 and 11 nearly coincide ($|c_5-c_{11}|$ between
     $2^{-15}$ and $2^{-7}$) with large opposite weights (e.g. $b_5=164.5$, $b_{11}=-164.2$), which looks
-    like a degenerate limit (two stages merging), not a finite 12-stage method. `search/PROJECTED.md`
-    (final table to come).
+    like a degenerate limit (two stages merging), not a finite 12-stage method. Final (all 66 runs, all
+    13 stages from Khashin's and four Moenius starts): smallest truncated residuals 6.0-8.3; six runs
+    stopped at genuine local minima with bounded coefficients; 11 end points with dimension 8 (all with
+    $b_2=b_3=b_4=0$, $c_9=c_{10}$); 12 notable points stored as `search/solutions/s13_p9_hpproj_*.txt`.
+    `search/PROJECTED.md`.
 13. **No solution of the spine system Sp(9,12) found.** 0 of 10,700 random starts with the geodesic
     solver (the same setup finds Sp(9,13) solutions at 0.6%) and 0 of 94 stage removals from 13-stage
     solutions. The final residuals look like those of the provably empty Sp(7,8) and Sp(8,10), not like

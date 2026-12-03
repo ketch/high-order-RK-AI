@@ -1,0 +1,11 @@
+moenius10_j5_trunc: start retracted in (5, 0) iterations at 320 bits; Z = ['a2,1', 'a13,6', 'a13,9', 'a13,11', 'a13,12']
+  check start: sv[4] 9.0e-85  sv[5] 0.000365  sv[-1] 1.07e+5  |J N| 2^-280  proj grad exact 4.752e+22 float 4.752e+22  (2.0 s)
+  start: f 3.003604e+23  |proj grad| 4.75e+22  max|x| 39.9
+  step    0: f 2.909967e+23  |proj grad| 4.75e+22  max|x| 39.8  radius 2.0e-01  rho 0.99  its (8, 0)  (3 s)
+  step   20: f 4.521716e+12  |proj grad| 7.90e+12  max|x| 23.5  radius 1.2e+00  rho 0.87  its (10, 0)  (19 s)
+  step   40: f 8.041357e+06  |proj grad| 3.93e+06  max|x| 21.3  radius 6.2e-01  rho 0.94  its (14, 0)  (50 s)
+  step   60: f 1.160412e+05  |proj grad| 9.66e+02  max|x| 7.9  radius 7.8e-02  rho -1.46  its (9, 0)  (82 s)
+  step   80: f 1.159884e+05  |proj grad| 1.81e-01  max|x| 7.9  radius 3.8e-05  rho -1.56  its (7, 0)  (86 s)
+  stop: no predicted decrease (|proj grad| 2.11e-04)
+  check end: sv[4] 2.35e-87  sv[5] 0.000616  sv[-1] 4.85e+3  |J N| 2^-288  proj grad exact 2.110e-04 float 2.110e-04  (2.1 s)
+RESULT moenius10_j5_trunc: f 1.159884e+05, max|x| 7.9, max|stage-j entry| 1.58, steps 67, proj grad (exact) 2.110e-04, sv[5]/sv[4] 2.62e+83
