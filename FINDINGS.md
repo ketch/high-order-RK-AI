@@ -159,9 +159,14 @@ by the user on 2026-12-03.
     conditions of order <= 11, order 12 fails (2-590), sum b = 1, c_19 = 1; nine have all nodes in [0, 1],
     the best max|a_ij| is 9.1 (`lob19_k13786`). Four (lob19 k5369, k7947, rad19 k11241, k7482) were refined
     by damped Gauss-Newton at 50 digits: residuals fell from 1e-10 to 2e-23, 2e-18, 1e-22, 5e-23 in one or
-    two steps while the points moved by 1e-8 to 1e-10, as near exact solutions (unlike the false D(1)
-    "solutions" of item 18, which stall at 1e-11 and drift). The Jacobian has rank about 152-168 of 190,
-    so they lie on positive-dimensional solution sets. Upper bound for order 11 now 19 (numerical).
+    two steps while the points moved by 1e-8 to 1e-10, then stalled because the damping (and then a
+    largest-gap rank cut) discarded weak directions (singular values about 1e-12). A 70-digit
+    Gauss-Newton keeping all directions with eigenvalue of J^T J above 1e-40 relative (`search/hi/
+    mp_gn11c.py` with a fixed threshold) brought the residuals to 9.5e-33, 5.1e-28, 5.6e-22, 1.3e-28 in
+    four steps, moving the points by only 1e-9 to 1e-10: exact solutions lie within about 1e-9. The
+    Jacobian there has rank about 172 of 190 (solution sets of dimension about 18, badly conditioned in
+    some directions). Contrast the false D(1) "solutions" of item 18, which stall at 1e-11 and drift.
+    Upper bound for order 11 now 19 (numerical, not certified).
 21. **At (5,5), every weighted spine solution with all moments nonzero has point-mass moments**
     (manager, 2026-12-03 night; modulo one prime, not certified). In moment coordinates (FUTURE_TASKS,
     admissible-weight table) G(ω;5,5) is ω-free word constraints on (A, b) plus m_k = Σ b_i c_i^k = ∫t^k ω,
