@@ -18,11 +18,10 @@ changes." This replaces the earlier rule that every session could commit its own
 
 ## Compute
 
-- **No computation on the laptop** (user's laptop ran out of memory and had to be powered off on
-  2026-12-03). Do not run searches, solvers, msolve, Julia, JAX or long Python jobs locally. Only
-  quick checks are allowed: under about 1 minute, under about 1 GB of memory, one at a time. Everything
-  else runs on the workstation (`ssh <user>@<workstation>`), single-threaded per process, pinned with
-  `taskset`.
+- **Laptop limit:** Agents and sessions, as a group, must not use more than 50% of the laptop's resources (7 of 14 cores, 18 of 36 GB of memory) without special permission from the user (user's instruction, 2026-12-03, after the laptop ran out of memory and had to be powered off). Sessions cannot see each other's usage, so each session or agent
+  keeps local work to quick checks (under about 1 minute and 1 GB) and runs anything substantial on
+  the workstation (`ssh <user>@<workstation>`), single-threaded per process, pinned with `taskset`.
+  The manager tracks laptop use; ask the manager before running anything larger locally.
 - **Memory limits on the workstation.** Start every job with a memory cap, e.g. `ulimit -v <KB>` in
   the launching shell or `systemd-run --user --scope -p MemoryMax=<size>`; msolve and other algebra
   jobs at most 32 GB each unless the manager allows more. The machine is shared (251 GB, other users).
