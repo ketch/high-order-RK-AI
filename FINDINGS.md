@@ -115,7 +115,12 @@ by the user on 2026-12-03.
     *Update:* a 20-stage method (`s20_p11_nsgeo_rad20_k10`, design rad21 with one fewer stage-order-4
     opening stage; residual $2\times10^{-12}$ in the manager's independent recheck, order 12 fails,
     max coefficient 39.5, one node $c=1.31$ outside [0, 1]) and three more 21-stage methods, two of them
-    from a Lobatto design. Our
+    from a Lobatto design. *Update (certifier agent):* refined to about 130 digits on an exact structured
+    reformulation (stage-order and D-defect zeros, B(11), 231 reduced keys); all 3047 conditions of
+    order $\le11$ then hold to $3\times10^{-128}$ (21 stages) and $10^{-131}$ (20 stages), the manager's
+    60-digit recheck of the 20-stage point gives $5\times10^{-58}$. Local family dimensions 19 and 13.
+    Not yet a rigorous certificate: the exact implications on the D side (Stepanov-type node-cluster
+    sums) remain. `analysis/certify_p11/NOTES.md`, `search/solutions/s2[01]_p11_*_hp130.txt`. Our
     literature search (`stage_bounds.md`) found no published method of order exactly 11; the previous
     upper bound, 25, came from Feagin's order-12 method. The structured search (Stepanov session; right-Radau design `rad21` with a stage-order
     opening 1,2,3,3,3,4,4,4,4 and doubled interior nodes at stage order 5) found two 21-stage methods,
