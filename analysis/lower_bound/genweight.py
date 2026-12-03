@@ -10,6 +10,8 @@ usage: python genweight.py p s out.ms OMEGA [char=0] [sat=e1;e2] [extra=f1;f2] [
    sat: expressions e_k to be made nonzero (adds T_k*e_k - 1 with new unknowns T1, T2, ...).
    extra: further polynomial equations, verbatim (msolve syntax).
    first: variables to put first in the variable order (largest in grevlex).
+   satlast: a polynomial written as the LAST input line, for msolve -S (f4sat): msolve then
+        computes the saturation of the ideal of the other lines by it (32-bit prime fields only).
 """
 import sys, math
 from fractions import Fraction as F
@@ -110,6 +112,8 @@ def main():
     for k, sx in enumerate(sats):
         lines.append(expand(f"T{k+1}*({sx})-1"))
     lines += [expand(sx) for sx in extras]
+    if opt.get("satlast"):  # for msolve -S (f4sat): saturate by this polynomial, written last
+        lines.append(expand(opt["satlast"]))
     for L in lines:
         assert "(" not in L and ")" not in L
     with open(out, "w") as f:

@@ -428,3 +428,35 @@ e0$, or by the right-side cases a/b/c of Section 6) or use another engine.
    [judgment] With the generic cases closed this way, the remaining branches are those in which every
    weight is Butcher's $(1-t)^n$ or $t^m$; their number is what decides feasibility.
 4. Formalize Lemmas 2 and 4 in Lean on the workstation (the coordinator agreed this can come later).
+
+## 10. Second session (resumed 2026-12-03, about 10:45): making the (A') branches small
+
+**Generalized schemes and their generator.** `gengen.py` writes msolve input for
+$\mathcal G(\omega,h;N,k)$: $k$ stages $1..k$, $A$ strictly lower triangular, free nodes $C$, weights $b$,
+innermost vector $d$, and conditions $b^Tw\,d=\int_0^1\omega\,(w\cdot h)$ for $|w|\le N$, where
+$\omega$ and $h$ are polynomials (coefficients may be unknowns). Options:
+- `rk=1` sets $d=c$. Then $\mathcal G(\omega,t;p-2,s-1)$ is $G(\omega;p,s)$ with stages renamed
+  $i\mapsto i-1$; checked: the equations of `gengen.py 4 6 ... rk=1` and `genweight.py 6 7 ...` coincide
+  term by term.
+- `gauge=d|b|sub` fixes the diagonal scaling ($A\to SAS^{-1}$, $b\to S^{-1}b$, $d\to Sd$) on the open set
+  where the fixed entries are nonzero.
+- `satlast` writes a polynomial last, for msolve's `-S` (f4sat saturation, 32-bit primes only).
+All expressions are expanded before writing.
+
+**Right two-kill, general form.** [proved; it is Lemma 4 reflected] If $h\not\propto t^{\deg h}$, then
+$h$, $Jh$, $th$ are linearly independent. (Differentiate $xh+yJh+zth=0$ to get
+$(x+zt)h'=-(y+z)h$, so $h\propto(t-\tau)^m$; evaluating the relation at $t=0$, where $Jh(0)=0$, gives
+$\tau=0$.) Then any $(x,y,z)\ne0$ with $v_1=v_2=0$, where $v=xd+yAd+zCd$, gives a point of
+$\mathcal G(\omega,h';N-1,k-2)$ on stages $3..k$ with $d'=v$ and $h'=xh+yJh+zth\ne0$. For the RK case
+$h=t$ (a stopping function), Section 6 gives the same conclusion as long as $c_2\ne0$, with stops
+$h'\propto t$ (Butcher's case c) and $h'\propto t^2$ (case b).
+
+**Memory caps.** The earlier segfaults (exit 139) happened close to the `ulimit -v` caps, which limit
+*virtual* memory. For example, `gfa_6_7_p` has virtual size 23.4 GB at 19.9 GB resident. They are most
+likely failed allocations, not a msolve bug as such. From now on, jobs run under
+`systemd-run --user --scope -p MemoryMax=32G -p MemorySwapMax=0`, which caps resident memory at the
+32 GB allowed for algebra jobs (`ms/runS.sh` on the workstation).
+
+**f4sat.** The saturations $c_9\ne1$, $b_9\ne0$, $\alpha\ne1$ were previously encoded with an extra variable
+$T$ ($T\,e-1$). msolve's `-S` option computes the saturation directly (F4-based) and avoids the extra
+variable. Inputs: `ms/gfa_6_7_S.ms`, `ms/A79_beta_S.ms`, `ms/A79_gamma_S.ms` (prime 1073741827).

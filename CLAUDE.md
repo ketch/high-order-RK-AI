@@ -94,7 +94,9 @@ the manager has copied them.
   prime", not as exact, unless certified over Q (e.g. Singular/Macaulay2, or a checked certificate).
 - msolve misreads parentheses in its input (`x*(y-1)-1` gave [1] on a system with solutions). Write
   fully expanded polynomials, and assert that no parenthesis is written.
-- msolve 0.11 segfaults on some systems of 30 or more unknowns at 14-26 GB, below the memory cap.
+- msolve runs that "segfault" at 14-26 GB under `ulimit -v` are most likely failed allocations
+  against the virtual-memory cap (virtual size runs well above resident). Cap msolve with
+  `systemd-run --user --scope -p MemoryMax=32G -p MemorySwapMax=0` (resident memory) instead.
 
 ## Literature
 
