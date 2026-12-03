@@ -115,7 +115,9 @@ by the user on 2026-12-03.
     *Update:* a 20-stage method (`s20_p11_nsgeo_rad20_k10`, design rad21 with one fewer stage-order-4
     opening stage; residual $2\times10^{-12}$ in the manager's independent recheck, order 12 fails,
     max coefficient 39.5, one node $c=1.31$ outside [0, 1]) and three more 21-stage methods, two of them
-    from a Lobatto design. *Update (certifier agent):* refined to about 130 digits on an exact structured
+    from a Lobatto design. *Update:* two more 20-stage methods; `s20_p11_nsgeo_rad20_k321` is well
+    scaled (max coefficient 6.1, all nodes in [0, 1]). Success rates: rad20 2/1000, a variant 1/200; 19
+    stages: 0 in about 3200 starts over 4 designs; 17-18 stages: 0 in about 7800. *Update (certifier agent):* refined to about 130 digits on an exact structured
     reformulation (stage-order and D-defect zeros, B(11), 231 reduced keys); all 3047 conditions of
     order $\le11$ then hold to $3\times10^{-128}$ (21 stages) and $10^{-131}$ (20 stages), the manager's
     60-digit recheck of the 20-stage point gives $5\times10^{-58}$. Local family dimensions 19 and 13.

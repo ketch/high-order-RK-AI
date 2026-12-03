@@ -38,7 +38,9 @@ let Rs = JSON.parsefile(joinpath(data, "ref_$(name).json")), errs = Float64[]
         println("reference $k ($key): r $er J $eJ max|J| $(maximum(abs, Jj))")
         push!(errs, max(er, eJ))
     end
-    @assert minimum(errs) < 1e-12 "mismatch with structured2.py at every reference point: $errs"
+    # 1e-10 since 2026-12-03 (was 1e-12): three order-11 designs gave best agreements 1.4e-12 to 3.8e-12,
+    # the conditioning effect described above; a real discrepancy shows up as O(1e-3) or larger
+    @assert minimum(errs) < 1e-10 "mismatch with structured2.py at every reference point: $errs"
 end
 cpu() = ccall(:clock, Clong, ()) / 1e6          # process CPU seconds (CLOCKS_PER_SEC = 1e6 on Linux, macOS)
 A = alg == "geo" ? LevenbergMarquardt() :
@@ -49,7 +51,16 @@ nx = D.s * (D.s - 1) ÷ 2 + D.s
 function run(k; record = true)
     prob = NonlinearLeastSquaresProblem(NonlinearFunction(f!; jac = j!, resid_prototype = zeros(nres)), copy(Z[:, k+1]))
     t0 = cpu()
-    sol = solve(prob, A; maxiters = maxiters, abstol = 1e-15, reltol = 1e-15)
+    # an exactly singular pivot block of the parametrization at some iterate used to end the whole worker
+    # (2026-12-03: 166 + 14 starts lost); now that start is logged as "singular" and the next one runs.
+    # Other exceptions still stop the worker.
+    sol = try
+        solve(prob, A; maxiters = maxiters, abstol = 1e-15, reltol = 1e-15)
+    catch e
+        e isa LinearAlgebra.SingularException || rethrow()
+        record && (println(logf, "ns$alg $k singular NaN $(round(cpu() - t0, digits=3)) 0 NaN SingularException"); flush(logf))
+        return
+    end
     dt = cpu() - t0
     r = f!(zeros(nres), sol.u); mx = maximum(abs, r)
     x = small_fn(D, sol.u)[1:nx]

@@ -93,7 +93,9 @@ for rule, op, sq in (("rad", (1, 2, 3, 3, 3, 4, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 
                      ("rad", (1, 2, 3, 3, 3, 4, 4, 4), (3, 4, 5, 1, 2, 2, 3, 4, 5)),          # rad19, single 1
                      ("rad", (1, 2, 3, 3, 3, 4, 4, 4, 4), (3, 4, 5, 1, 2, 3, 4, 5)),          # rad19, no doubles
                      ("lob", (1, 2, 3, 3, 3, 4, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5)),       # lob20
-                     ("lob", (1, 2, 3, 3, 3, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5))):         # lob19
+                     ("lob", (1, 2, 3, 3, 3, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5)),          # lob19
+                     ("rad", (1, 2, 3, 3, 3, 4, 4, 4), (3, 4, 5, 1, 1, 2, 3, 4, 5))):         # rad19, single 2
+    # (the last one is the 20-stage success rad20_..._o12333444_..._seq3451122345 with node 2 not doubled)
     d = make(rule, 11, op, sq, 5, unweighted=(0, 1, 2))
     add(d)
     d["cp_method"] = "incr"       # these build only with structured2.incremental_point: call it directly
