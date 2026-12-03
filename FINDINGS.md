@@ -96,4 +96,6 @@ by the user on 2026-12-03.
     systems of seconds each (a direct Gröbner basis did not finish at 51 GB) and reproves Butcher's
     $c_7=1$ lemma. (A) is open: its branch systems (30-67 unknowns) crash msolve. Numerically $c_s=1$
     is forced at the minimal stage count for (6,7), (7,9), (8,11) and not at (5,6).
-    `analysis/lower_bound/NOTES.md`; computations not yet certified over $\mathbb Q$.
+    `analysis/lower_bound/NOTES.md`. Certification over $\mathbb Q$ in progress: Singular (exact)
+    confirms the (5,5) systems G($(\alpha-t)(1-t)^k$; 5,5), $k\le3$, and the $\mathcal W_1$ charts are empty
+    (proof checker, 2026-12-03); the (6,6) charts are running.
