@@ -15,7 +15,7 @@ source could not be accessed.
 | 8 | 11 | 11 | exact | Curtis 1970; lower bound Butcher 1985 |
 | 9 | 12 | 13 | open | Khashin 2009 (numerical, with filtrated simplifying assumptions); Moenius 2026 (exact algebraic coefficients, preprint, not peer reviewed; order 9 verified exactly here) |
 | 10 | 13 | 15 | open | Stepanov 2025 (ETNA 63, analytic derivation). Earlier: 16 (Zhang 2024, numerical), 17 (Hairer 1978; Ono 2003; Feagin 2007), 18 (Curtis 1975) |
-| 11 | 14 | 25 | open | Feagin's order-12 method (monotonicity, see notes); no method built for order 11 found |
+| 11 | 14 | 25 (21†) | open | Feagin's order-12 method (monotonicity). †2026-12-03, this project: numerical 21-stage order-11 methods (residual $\le6.5\times10^{-13}$, not yet certified; `search/solutions/s21_p11_*`) |
 | 12 | 15 | 25 | open | Feagin 2012 (NPSC 20), with embedded order 10 |
 | 13 | 16 | 35 | open | Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
 | 14 | 17 | 35 | open | Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |

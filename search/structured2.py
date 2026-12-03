@@ -122,7 +122,100 @@ def consistent_point(design, small, rng, tries=20):
             A = np.zeros((s, s))
             A[il] = res.x
             return A
+    if design.get("cp_fallback") == "incr":
+        return incremental_point(design, small, rng)
     raise RuntimeError("no point satisfying the structural constraints was found")
+
+
+def _cp_functions(design, small):
+    """Residual of the node and stage-order constraints of a design, and its Jacobian (JAX)."""
+    s = len(design["node"])
+    il = np.tril_indices(s, -1)
+    fixed = [(i, float(v)) for i, v in enumerate(design["node"]) if v is not None and i > 0]
+
+    def resid(x):
+        A = jnp.zeros((s, s)).at[il].set(x)
+        c = A.sum(axis=1)
+        phi = {}
+        out = [jnp.zeros(1)]
+        for t in sorted(small, key=order):
+            v = jnp.ones(s)
+            for u in t:
+                v = v * (A @ phi[u])
+            phi[t] = v
+        for i in range(1, s):
+            for t in small:
+                if 2 <= order(t) <= design["order"][i]:
+                    out.append(jnp.atleast_1d(gamma(t) * (A @ phi[t])[i] - c[i] ** order(t)))
+        out += [jnp.atleast_1d(c[i] - v) for i, v in fixed]
+        return jnp.concatenate(out)
+    return jax.jit(resid), jax.jit(jax.jacfwd(resid))
+
+
+def incremental_point(design, small, rng, row_tries=8, restarts=6, tol=1e-13, verbose=False):
+    """Fallback for consistent_point (opt-in with design["cp_fallback"] = "incr").
+
+    Solves the constraints of stages 1..K for K = 2, 3, ..., s in turn. The start for stages 1..K is
+    the solution for stages 1..K-1 plus a new row K from least squares on its own stage-order equations
+    (plus a random null-space component; a random node in (0.05, 0.95) if the node is free). If no
+    start for row K converges (row_tries), the construction restarts from K = 2 (restarts)."""
+    s = len(design["node"])
+    fns = {}
+    for _ in range(restarts):
+        A = np.zeros((1, 1))
+        ok = True
+        for K in range(2, s + 1):
+            dK = dict(design, node=design["node"][:K], order=design["order"][:K])
+            if K not in fns:
+                fns[K] = _cp_functions(dK, small)
+            f, J = fns[K]
+            il = np.tril_indices(K, -1)
+            # values Phi_j(t) of the current prefix
+            phi = {t: np.zeros(K - 1) for t in small}
+            for t in sorted(small, key=order):
+                v = np.ones(K - 1)
+                for u in t:
+                    v = v * (A @ phi[u])
+                phi[t] = v
+            i = K - 1
+            ct = [t for t in small if order(t) <= design["order"][i]]
+            M = np.array([phi[t] for t in ct])
+            found = None
+            for _ in range(row_tries):
+                ci = rng.uniform(0.05, 0.95) if design["node"][i] is None else float(design["node"][i])
+                r = np.array([ci ** order(t) / gamma(t) for t in ct])
+                a, *_ = np.linalg.lstsq(M, r, rcond=None)
+                _, sv, Vt = np.linalg.svd(M)
+                rank = int(np.sum(sv > 1e-10 * max(1.0, sv[0])))
+                if Vt.shape[0] > rank:
+                    a = a + Vt[rank:].T @ rng.normal(scale=0.3, size=Vt.shape[0] - rank)
+                B = np.zeros((K, K))
+                B[:K - 1, :K - 1] = A
+                B[i, :i] = a
+                x0 = B[il]
+                if np.max(np.abs(f(x0))) < tol:
+                    found = B
+                    break
+                # pin the new node c_K (the last K-1 entries of x are row K) so that the solve cannot
+                # drift to degenerate points such as all nodes 0; earlier free nodes may move
+                pin = np.zeros(len(x0))
+                pin[-(K - 1):] = 1.0
+                res = least_squares(lambda x: np.append(np.asarray(f(x)), pin @ x - ci), x0,
+                                    jac=lambda x: np.vstack([np.asarray(J(x)), pin]),
+                                    method="trf", xtol=1e-15, ftol=1e-15, gtol=1e-15, max_nfev=2000)
+                if np.max(np.abs(f(res.x))) < tol:
+                    found = np.zeros((K, K))
+                    found[il] = res.x
+                    break
+            if found is None:
+                if verbose:
+                    print("incremental_point: no solution for stages 1..%d" % K, flush=True)
+                ok = False
+                break
+            A = found
+        if ok:
+            return A
+    raise RuntimeError("no point satisfying the structural constraints was found (incremental builder)")
 
 
 class System:

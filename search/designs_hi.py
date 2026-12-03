@@ -1,0 +1,88 @@
+"""Stepanov-type designs for orders 11 and 12 (FUTURE_TASKS item 6). Stage indices are 1-based.
+
+Weights sit on a quadrature rule of degree >= p - 1:
+  - Lobatto with n nodes has degree 2n - 3:  n = 7 for p = 11, 12  (5 interior nodes th[1..5]);
+  - right Radau with n nodes has degree 2n - 2: n = 6 for p = 11, 12 (5 interior nodes, b_1 = 0).
+Layout of a design: stage 1 (c = 0), opening stages with b = 0 and free nodes, given stage orders,
+then interior quadrature nodes in a given sequence (labels 1..5; a label may repeat, giving a node
+cluster), each with imposed stage order q; last stage c = 1 with stage order q.
+Names: {lob|rad}{s}_p{p}_o{opening orders}_q{q}_seq{labels}[_u{unweighted positions}]
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from designs import build  # noqa: E402
+from structured import gauss_lobatto, radau_right  # noqa: E402
+
+LOB7, _ = gauss_lobatto(7)          # 0, th1..th5, 1
+RAD6, _ = radau_right(6)            # r1..r5, 1
+
+
+def make(rule, p, open_orders, seq, q, unweighted=(), qlast=None):
+    """q: stage order of the interior stages, an int or one value per position of seq.
+    unweighted: positions in seq (0-based) whose stages get b = 0 (e.g. first visits of a
+    cluster, as Stepanov's stages 7 and 8). qlast: stage order of the last stage (default max q)."""
+    qs = list(q) if not isinstance(q, int) else [q] * len(seq)
+    assert len(qs) == len(seq)
+    s = 1 + len(open_orders) + len(seq) + 1
+    inner = LOB7[1:-1] if rule == "lob" else RAD6[:-1]
+    nodes, orders = {}, {}
+    weighted = {s} | ({1} if rule == "lob" else set())
+    for k, o in enumerate(open_orders):
+        orders[2 + k] = o
+    first = 2 + len(open_orders)
+    for k, lab in enumerate(seq):
+        st = first + k
+        nodes[st] = inner[lab - 1]
+        orders[st] = qs[k]
+        if k not in unweighted:
+            weighted.add(st)
+    nodes[s] = 1.0
+    orders[s] = qlast if qlast is not None else max(qs)
+    qtag = str(q) if isinstance(q, int) else "".join(map(str, qs))
+    name = (f"{rule}{s}_p{p}_o{''.join(map(str, open_orders))}_q{qtag}_seq{''.join(map(str, seq))}"
+            + (f"_u{''.join(map(str, unweighted))}" if unweighted else ""))
+    return build(name, s, p, nodes, weighted, orders)
+
+
+DESIGNS = {}
+
+
+def add(d):
+    d["cp_method"] = "seq"        # structured2.consistent_point: start from row-by-row least squares
+    d["cp_tries"] = 60
+    d["cp_fallback"] = "incr"     # if that fails: structured2.incremental_point (stage-by-stage)
+    DESIGNS[d["name"]] = d
+
+
+# Stepanov's (15,10) pattern, written in this notation (check: equals designs.stepanov15 up to the rule):
+# opening 1,2,3,3,3; interior 3,4,1,1,2,2,3,4 with q = 4, first visits of 3 and 4 unweighted.
+# Order 11 analogues with 5 interior nodes:
+for p in (11, 12):
+    # (a) Stepanov-analog: opening to order 3, first visits of the high nodes unweighted, all doubled
+    add(make("lob", p, (1, 2, 3, 3, 3), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), 5, unweighted=(0, 1, 2)))   # s = 17
+    add(make("lob", p, (1, 2, 3, 3, 3), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), 4, unweighted=(0, 1, 2)))   # s = 17, q = 4
+    # (b) longer opening with an order-4 layer, all interior nodes doubled
+    add(make("lob", p, (1, 2, 3, 3, 3, 4, 4, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), 5, unweighted=(0, 1, 2)))  # s = 21
+    add(make("lob", p, (1, 2, 3, 3, 3, 4, 4, 4, 4), (1, 1, 2, 2, 3, 3, 4, 4, 5, 5), 5))                     # s = 21
+    # (c) generous: order-4 layer and an extra copy of two nodes (positive control candidates)
+    add(make("lob", p, (1, 2, 3, 3, 3, 4, 4, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5, 1, 5), 5, unweighted=(0, 1, 2)))  # s = 23
+    add(make("lob", p, (1, 2, 3, 3, 3, 4, 4, 4, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5, 2, 4), 5, unweighted=(0, 1, 2)))  # s = 24
+    # (d) layered: first visits of the high nodes are an unweighted stage-order-4 layer, the rest q = 5
+    add(make("lob", p, (1, 2, 3, 3, 3), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), (4, 4, 4, 5, 5, 5, 5, 5, 5, 5),
+             unweighted=(0, 1, 2)))                                                                         # s = 17
+    add(make("lob", p, (1, 2, 3, 3, 3), (1, 2, 3, 4, 5, 1, 2, 3, 4, 5), (4, 4, 4, 4, 4, 5, 5, 5, 5, 5),
+             unweighted=(0, 1, 2, 3, 4)))                                                                   # s = 17
+    add(make("lob", p, (1, 2, 3, 3, 3, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), (4, 4, 4, 5, 5, 5, 5, 5, 5, 5),
+             unweighted=(0, 1, 2)))                                                                         # s = 18
+    add(make("lob", p, (1, 2, 3, 3, 3, 4, 4), (1, 2, 3, 4, 5, 1, 2, 3, 4, 5), (4, 4, 4, 4, 4, 5, 5, 5, 5, 5),
+             unweighted=(0, 1, 2, 3, 4)))                                                                   # s = 19
+    # Radau versions of (a) and (b)
+    add(make("rad", p, (1, 2, 3, 3, 3), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), 5, unweighted=(0, 1, 2)))
+    add(make("rad", p, (1, 2, 3, 3, 3, 4, 4, 4, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), 5, unweighted=(0, 1, 2)))
+
+if __name__ == "__main__":
+    for n, d in DESIGNS.items():
+        print(n, "s =", len(d["node"]))

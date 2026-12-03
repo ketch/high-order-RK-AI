@@ -109,3 +109,12 @@ by the user on 2026-12-03.
     (at least about 17) would be expected; 0 were found. Evidence, not proof, and only for methods with
     the reduced parametrization's assumptions ($b_2=0$, C(2) at stages $\ge3$, D(1), $r_3=1$).
     `search/reduced_ns/README.md`.
+17. **Explicit Runge-Kutta methods of order 11 with 21 stages (numerical, not yet certified).** No
+    order-11 method had been built before; the previous upper bound, 25, came from Feagin's order-12
+    method. The structured search (Stepanov session; right-Radau design `rad21` with a stage-order
+    opening 1,2,3,3,3,4,4,4,4 and doubled interior nodes at stage order 5) found two 21-stage methods,
+    and a 7-point Lobatto design found a 23-stage one. The manager rechecked all three with an
+    independent plain tree recursion: all 3047 conditions of order $\le11$ hold to $\le6.5\times10^{-13}$,
+    order 12 fails, $\sum b=1$, nodes in [0, 1]; largest coefficients 3-16. The Jacobian is rank-deficient
+    there (rank 192 of 231 at 21 stages), so they appear to lie on positive-dimensional solution sets.
+    `search/solutions/s21_p11_*.txt`, `s23_p11_*.txt`, `search/hi/STATE.md`.

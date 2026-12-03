@@ -33,7 +33,8 @@ Work already in progress is listed at the end for reference.
    (`ConstrainedRKOCOptimizer`), the one idea from his code not yet tried here.
 5. **Searches at (10,14)**, the analogue of (9,12) one order higher, with
    the reduced and structured parametrizations and the geodesic solver.
-6. **Order 11 and 12 constructions** below the current upper bound of 25
+6. **(Result 2026-12-03: numerical order-11 methods with 21 stages, FINDINGS item 17. Next: certify
+   one rigorously; push to 19-20 stages with Radau designs; then order 12.)** **Order 11 and 12 constructions** below the current upper bound of 25
    stages (Feagin), e.g. with Stepanov-type designs. The guesses are 17 and 19 stages.
 7. **Read Butcher (2009), CAMQ 17(3) 433–445** when it arrives, and check
    whether it changes the case-analysis plan.
