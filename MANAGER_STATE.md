@@ -42,6 +42,9 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
   (sympy, python-flint, mpmath). Fast structured driver: `search/perf/ns_perf_driver.jl` (kernel fast, SNS_LINSOLVE=cqr).
 
 ## Pending / next
+- proof writer `a82e6476f4c2b5759` started 2026-12-04 (user): one self-contained LaTeX proof in writeup/proof/ (char-0, spine-only,
+  linear non-autonomous corollary); forward char-0 checker corrections to it. CPUs 0-7 if needed.
+- literature/owren1992.pdf is now present (Owren & Zennaro); 17-stage order-11 search is moot (Zhang has 17).
 - char-0 checker `a236181e798b7f4ce` started 2026-12-04 (user): independent check of FINDINGS 32 / analysis/char0/CHAR0.md;
   output CHECK_CHAR0.md, check_char0_indep.py; CPUs 20-27 if needed. Then update FINDINGS 32.
 - **DONE (FINDINGS 32, 33): Zhang comparison `ac65f1db93a3f91ba` (analysis/compare_zhang/) and
