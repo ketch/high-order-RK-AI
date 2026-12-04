@@ -14,10 +14,12 @@ mkpath(outdir)
 data = joinpath(@__DIR__, "data")
 D = loaddesign(joinpath(data, "design_$(name).json"))
 K = Kernel(joinpath(data, "table_s$(D.s)_p$(D.p).json"), D.s)
-userev = length(ARGS) >= 7 && ARGS[7] == "rev"
+# ARGS[7]: "rev" = per-tree reverse kernel RevKernel2 (manager, 2026-12-04; was RevKernel), "rev1" = the
+# older RevKernel (for comparisons), absent = forward kernel.
+userev = length(ARGS) >= 7 && ARGS[7] in ("rev", "rev1")
 if userev
     include(joinpath(@__DIR__, "..", "..", "analysis", "eval_scaling", "trijac_slots.jl"))
-    RKr = RevKernel(K)
+    RKr = ARGS[7] == "rev1" ? RevKernel(K) : RevKernel2(K)
     f!, j!, nres = make_fj(D, K; RK = RKr)
 else
     f!, j!, nres = make_fj(D, K)
@@ -46,7 +48,7 @@ cpu() = ccall(:clock, Clong, ()) / 1e6          # process CPU seconds (CLOCKS_PE
 A = alg == "geo" ? LevenbergMarquardt() :
     alg == "nogeo" ? LevenbergMarquardt(; disable_geodesic = Val(true)) : error("unknown ALG $alg")
 logf = open(joinpath(outdir, "log_ns$(alg)_$(name)_k$(k0)-$(k1).txt"), "a")
-println(logf, "# $name alg=$alg maxiters=$maxiters nparams=$(D.nparams) nres=$nres kernel=$(userev ? "rev" : "forward")"); flush(logf)
+println(logf, "# $name alg=$alg maxiters=$maxiters nparams=$(D.nparams) nres=$nres kernel=$(userev ? (ARGS[7] == "rev1" ? "rev1" : "rev2") : "forward")"); flush(logf)
 nx = D.s * (D.s - 1) ÷ 2 + D.s
 function run(k; record = true)
     prob = NonlinearLeastSquaresProblem(NonlinearFunction(f!; jac = j!, resid_prototype = zeros(nres)), copy(Z[:, k+1]))

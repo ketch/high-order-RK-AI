@@ -52,7 +52,9 @@ Zhang's approach, unless they have a good reason not to do so."
   `analysis/eval_scaling/trijac_slots.jl` in Julia (it returns J transposed, JT; use JT directly, e.g.
   `mul!(Jo, transpose(RK.JT), Dzx)`, since converting back to J cancels the gain); and `rkjit2.Grad` when only J^T r is needed. At
   (21,11) it is about 5x faster than TriJac and about 6x faster than the current Julia kernel, and it
-  doesn't depend on memory bandwidth. At order 12 avoid dense QR of the full J (it costs more than
+  doesn't depend on memory bandwidth. The structured Julia driver (`search/structured_ns/ns_structured_driver.jl`)
+  uses `RevKernel2` for ARGS[7] = "rev" since 2026-12-04 ("rev1" = the older RevKernel); measured 7-9% less
+  time per start at (19,11) on matched starts. At order 12 avoid dense QR of the full J (it costs more than
   the Jacobian); use normal equations or reduce to the parameters z first.
   `analysis/eval_scaling/README.md` (2026-12-03).
 - High precision (mpmath objects): use `search/rkfast.py` (`Evaluator(..., dtype=object)`), which gives
