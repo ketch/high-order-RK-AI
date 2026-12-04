@@ -62,7 +62,7 @@ for order $p$ on the following problem classes are
 p &1&2&3&4&5&6&7&8\\ \hline
 y'=My,\ M\text{ constant}           &1&2&3&4&5&6&7&8\\
 y'=M(t)y                              &1&2&3&4&6&7&9&11\\
-y'=f(t,y)                             &1&2&3&4&6&7&9&11 .
+y'=f(t,y)                             &1&2&3&4&6&7&9&11
 \end{array}
 \]
 The middle row remains valid when the only allowed nonzero entries of $M(t)$
@@ -268,8 +268,23 @@ There is one rooted caterpillar with one vertex, and $2^{q-2}$ rooted caterpilla
 $k_r$ maps the sequences with $k_r\ge1$ and weight $r+\sum k_i=q$ bijectively onto all sequences of weight $q-1$,
 and there are $2^{q-2}$ of those (they correspond to the compositions of $q-1$).
 So there are $2^{p-1}$ conditions through order $p$.
-Through order $p=5,6,\dots,10$ there are $16, 32, 64, 128, 256, 512$ rooted caterpillars and $17, 37, 85, 200, 486, 1205$
-rooted trees.
+Table~\ref{tab:counts} compares this with the numbers of conditions for other problem classes.
+
+\begin{table}[ht]
+\centering
+\caption{Numbers of independent order conditions through order $p$, for methods with $c=Ae$.}
+\label{tab:counts}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+$p$ & 1&2&3&4&5&6&7&8&9&10\\
+\midrule
+$y'=My$, $M$ constant & 1&2&3&4&5&6&7&8&9&10\\
+$y'=m(t)y$, $m$ scalar & 1&2&4&8&14&24&38&59&88&129\\
+$y'=M(t)y$ (rooted caterpillars) & 1&2&4&8&16&32&64&128&256&512\\
+$y'=f(t,y)$ (rooted trees) & 1&2&4&8&17&37&85&200&486&1205\\
+\bottomrule
+\end{tabular}
+\end{table}
 
 The test problems can be small. For example, $T(1,2)$ gives
 $u_1'=t u_2$, $u_2'=t^2u_3$, $u_3'=0$, with initial value $(0,0,1)^T$.
@@ -283,8 +298,7 @@ polynomials in the commuting derivatives of $m$, times $y$, so by \eqref{eq:bser
 the number of independent order conditions of order $q$ is the dimension of the span
 of $\{F(t):|t|=q\}$. From order five on these polynomials are linearly dependent;
 for example, $F([\tau,[[\tau]]])^y=F([[\tau,[\tau]]])^y=mm'(m^2+m')\,y$.
-Through orders $4,5,\dots,8$ this gives $8,14,24,38,59$ independent conditions,
-compared with $8,16,32,64,128$ caterpillar conditions.
+Table~\ref{tab:counts} lists the resulting numbers of independent conditions.
 
 The theorem applies also to $y'=M(t)y+g(t)$, since adjoining a component
 identically equal to one gives a homogeneous linear system and the method
