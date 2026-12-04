@@ -94,7 +94,10 @@ by the user on 2026-12-03.
     stage bound for linear non-autonomous problems found; Zingg-Chisholm and successors treat constant coefficients
     only; not exhaustive. Iserles-Norsett 1999 (Phil. Trans. R. Soc. A 357, 983-1019; literature/Iserles1999.pdf), read
     by the manager: Magnus series via binary trees and quadrature of multivariate integrals for Lie-group methods; RK
-    methods appear only in numerical comparisons (RK4, GL4); no RK order conditions for y' = a(t)y and no stage bounds)): order p for all $y'=M(t)y$ (all dimensions) is equivalent to $\sum b=1$
+    methods appear only in numerical comparisons (RK4, GL4); no RK order conditions for y' = a(t)y and no stage bounds. Kraaijevanger 1991 (BIT 31, 482-528; user's copy),
+    Secs. 2-3: the matrix-valued K-function K(Z) = I + b Z (I - A Z)^{-1} e, Z = diag(h L(t + c_i h)), for U' = L(t)U
+    ("well known", citing Burrage-Butcher 1979, Butcher 1987, Dekker-Verwer 1984), used for absolute monotonicity and
+    contractivity; arguments z_i treated as independent; no order conditions for this class derived there)): order p for all $y'=M(t)y$ (all dimensions) is equivalent to $\sum b=1$
     plus Sp(p,s). Butcher's 1975 proof uses only spine trees, so his general barrier holds for spine
     systems: Sp(p,p+n) is empty for $p\ge u_n$ (5, 7, 11, 17, …), e.g. Sp(11,13); it does not reach
     Sp(9,12). `analysis/sp912/REPORT.md`.
