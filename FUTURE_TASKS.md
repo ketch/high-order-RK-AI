@@ -140,7 +140,7 @@ Work already in progress is listed at the end for reference.
 - **(A') open branches** (2026-12-04): `analysis/proof/A79r_beta1_nz.ms`, `A79r_gamma1_{a,ci,cii}.ms`, `A79k1_beta1.ms`
   (Krylov); all hit 24 GB after 40-115 min (peak about 25 GB at the kill). Candidate for a 96-128 GB rerun if the
   hand derivations (D_3 bound with valuations; diagonal cut relation inside γ1) don't close them.
-  **User, 2026-12-04: run both in parallel; manager allowed one system at 96 GB and one at 64 GB (12 h).** (user, 2026-12-03: possible on the workstation later)
+  **User, 2026-12-04: run ONE system with as much memory as possible (MemoryMax=150G, 12 h), hand derivations in parallel.** (user, 2026-12-03: possible on the workstation later)
 
 Each failed or was stopped at its cap. Rerun them with a resident-memory cap (`systemd-run`
 `MemoryMax`), not `ulimit -v`, which likely caused some of the "segfaults". Add an entry whenever a job
