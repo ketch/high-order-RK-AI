@@ -127,7 +127,7 @@ e = dim ker(moment map on R) (Lemma Rank does not need injectivity). Application
   e = 1): **dim D_3 <= 6 + 1 - 5 = 2** for the 10 zero-weight combinations of length <= 3 (together with
   dim D_2 <= 1 from Sec. 4). (dim R = 5 for α ≠ 1 checked with sympy for n = 0, 1, 2.)
 - **Lemma W** [proved 2026-12-04, replaces the conjecture; the (4,3) and (5,4) computations agree]. For every
-  irreducible r-stage tableau (r >= 2) and every q >= r+1, W_q(A) = 0.
+  irreducible r-stage tableau (r >= 2) and every q >= r+1, P W_q(A) = 0 (W always contains e_1, which no condition sees; all statements about W below are about P W).
   *Proof.* W_q ⊂ W_{r+1}, so take q = r+1 (words of length <= r-1). Induction on r. r = 2: irreducible means
   c_2 ≠ 0, and the word A gives u_2(0 - c_2^2) = 0. Step: let u ∈ W_{r+1}(A). Left multiplication maps W
   one order down: A^T u and (c_r I - C)u lie in W_r of the leading (r-1)-stage block (both vanish at stage
@@ -296,7 +296,7 @@ iff the last m entries of x^ vanish.
 ## 8. Diagonal (r,r) blocks from Lemma W (ChatGPT review items, checked here) [proved unless noted]
 
 Let (b,A) ∈ G(ω;r,r) be irreducible, m_j = Σ b_i c_i^j.
-1. **dim W_r(A) <= 1**, and u -> u_r is injective on it: for u, u' ∈ W_r, u'_r u - u_r u' vanishes at stage r, so
+1. **dim P W_r(A) <= 1**, and u -> u_r is injective on it: for u, u' ∈ W_r, u'_r u - u_r u' vanishes at stage r, so
    it lies in W_r of the leading (r-1)-stage block, which is zero by Lemma W.
 2. **Cut relation.** A^Tb and (C - c_r)b vanish at stage r and lie in W_{r-1} of the leading (r-1)-block,
    which has dimension <= 1 by 1. If P A^T b ≠ 0 (true whenever some m_j, j >= 2, is nonzero, since
@@ -397,8 +397,9 @@ so δ_9 = -(1-c_9)b_9/(n+1) ≠ 0. L(f) := ∫(1-t)^n f (the 1/n! absorbed).
 1. **Right cut.** Among the 7 right words of length <= 2 applied to c there is a combination v with
    v_{2:5} = 0 and exact polynomial h ≠ 0, h ∈ span{t,t^2,t^3}. Otherwise the three coefficient functionals of
    h factor through v_{2:5}, giving three vectors u^(i) on stages 2..5 with u^(i)T wc = [t^i](w·t); these lie
-   in W_4(A_{1:5}) and are independent (distinct moment vectors). But dim W_4(A_{1:5}) <= 2: u ∈ W_4 with
-   u_4 = u_5 = 0 lies in W_4 of the leading 3-stage block, zero by Lemma W. ✓
+   in P W_4(A_{1:5}) (stage-1 entries are irrelevant, since e_1 ∈ W_4 always) and are independent (distinct
+   moment vectors). But dim P W_4(A_{1:5}) <= 2: u ∈ W_4 with u_4 = u_5 = 0 lies in W_4 of the leading 3-stage
+   block, so Pu = 0 by Lemma W; hence u -> (u_4, u_5) is injective on P W_4. ✓ [corrected per CHECK_RIGHTCUT.md]
 2. **Case (Z) without msolve.** If ρ(K) = 0 then D_2 = span{δ}; A^Tδ, Cδ ∈ D_2 and stage 9 give A^Tδ = 0,
    Cδ = c_9δ, and with δ^Tc = 0 every δ^T wc vanishes, contradicting irreducibility. ✓ (This replaces the
    γ2-based argument of 9.1.)
@@ -426,8 +427,10 @@ so δ_9 = -(1-c_9)b_9/(n+1) ≠ 0. L(f) := ∫(1-t)^n f (the 1/n! absorbed).
    1, t, t^2 checked with symbolic n), so x and x/2 are both roots of P_n; but
    Res_x(P_n(x), 8P_n(x/2)) = 13824(n+5)^3(n+6)^2(n+7)(17n^3-56n^2-619n-942), whose cubic has roots
    8.408, -2.557 ± 0.227i: nonzero for every integer n >= 0. ✓
-**Conclusion: F(n,7,9) holds for every integer n >= 0** (in fact for every real n >= 0 except possibly
-n ≈ 8.408), in characteristic 0. Inputs: Lemmas 0, 1, Red, Rank (only to produce K and case (Z)), W; Sec. 8 at
+**Conclusion: F(n,7,9) holds for every integer n >= 0**, in characteristic 0 (integer n is needed because the
+reductions use Sp_n(7,8) = ∅ from Butcher 1965). Independently checked: `CHECK_RIGHTCUT.md`. Remark (checker):
+17n^3-56n^2-619n-942 = g(n-1) for Butcher's 1985 polynomial g (p. 530) and P_{n+1} is his p(x), so the right cut
+reproduces Butcher's case-0 argument one level down; his 1985 paper is the template for extending it to (A), (B). Inputs: Lemmas 0, 1, Red, Rank (only to produce K and case (Z)), W; Sec. 8 at
 r = 5; Sp_n(7,8) = ∅ [Butcher 1965]. This closes (A') for all n and makes the msolve branch runs unnecessary.
 The 150 GB run of A79r_gamma1_ci was stopped (peak 41.5 GB when stopped).
-Independent check of this section is still needed (I checked the logic; the manager checked the resultants).
+Checked by the analyzer (logic, symbolic identities) and independently (`CHECK_RIGHTCUT.md`).
