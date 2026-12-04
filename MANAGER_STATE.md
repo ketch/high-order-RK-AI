@@ -42,6 +42,8 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
   (sympy, python-flint, mpmath). Fast structured driver: `search/perf/ns_perf_driver.jl` (kernel fast, SNS_LINSOLVE=cqr).
 
 ## Pending / next
+- char-0 checker `a236181e798b7f4ce` started 2026-12-04 (user): independent check of FINDINGS 32 / analysis/char0/CHAR0.md;
+  output CHECK_CHAR0.md, check_char0_indep.py; CPUs 20-27 if needed. Then update FINDINGS 32.
 - **DONE (FINDINGS 32, 33): Zhang comparison `ac65f1db93a3f91ba` (analysis/compare_zhang/) and
   char-0 `a8f209f08447bf4c9` (analysis/char0/, workstation CPUs 20-27 if needed). Their tasks:** (1) compare Zhang's
   order-9 (and related) proofs with ours: spine-only conditions, one argument for all p, proof length/structure,
