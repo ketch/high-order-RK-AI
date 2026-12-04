@@ -204,5 +204,13 @@ by the user on 2026-12-03.
     Patterns {2,3,4} and {3,4,5} come from exactly one cubic each; using the scaling symmetry
     (A, c -> λA, λc; b -> μb; m_k -> μ λ^k m_k) the two nonzero moments are fixed to constants
     (`B66g_234.ms`, `B66g_345.ms`, 25 variables), which over C loses nothing. Both hit the 2 h limit at
-    17-19 GB; rerunning with 10 h and 32 GB (started 02:10, `~/rk_moments/B66g_summary.txt`). If both are
-    empty, (B) holds mod p without chart c3. Not certified.
+    17-19 GB; rerun with 10 h and 32 GB (`B66g_234` killed at 32 GB; `B66g_345` running).
+    **Correction (2026-12-04): G(r;6,6) is NOT empty for every nonzero cubic r.** A ChatGPT review gave
+    an exact rational witness on pattern {2,3,4}: r = t^3 - 15/8 t^2 + 15/14 t - 5/28, c = (0, 1, 1/2,
+    1/3, 5/21, 0), A and b rational (in `analysis/moments/witness_66_234.py`); the manager verified all 31
+    weighted spine conditions (words of length <= 4) in exact arithmetic. So the reduction of (B) to
+    "G(cubic;6,6) = ∅" (FINDINGS 15, NOTES Section 7) cannot work, chart c3 is nonempty (its 128 GB run
+    was stopped at 14.3 h), and (B) needs information that the reduction to six stages discards
+    (e.g. constraints lifted to the parent G(r2;7,8)). The claimed necessary conditions on every
+    {2,3,4} witness (c_6 = 0, c_2 c_3 c_4 c_5 = -m5/m1 via a Krylov basis) hold for this witness but are
+    not yet checked in general.

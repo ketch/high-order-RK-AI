@@ -11,7 +11,14 @@ Work already in progress is listed at the end for reference.
    the geodesic solver, as was done for the reduced parametrization). The JAX parametrization
    Jacobian is now the largest cost per evaluation in these searches; the structured search found
    the 8-dimensional (9,13) families. Raised from low after discussion with the user.
-1. **Finish the two-kill route to Sp(9,12) = ∅** (`analysis/lower_bound/NOTES.md` Sections 7-9): (B)
+1. **(User, 2026-12-04) Targets: Sp_0(9,12) = ∅, and the general bound s >= p+4 for all p >= 9**, which
+   by Lemma 1 (peeling, Sp_n(p,s) => Sp_{n+1}(p-1,s-1)) follows from Sp_n(9,12) = ∅ for every n >= 0.
+   So write (A) and (B) for general weight (1-t)^n, and check whether Butcher (1985) proves the (8,10)
+   result for every n (our notes cite n = 0, 1). The moment formulation is weight-independent, which
+   should make general n cheap. **Status change:** G(cubic;6,6) is nonempty (exact witness, FINDINGS 22),
+   so (B) cannot be closed by that reduction; it needs constraints carried to the parent system.
+   Owner: the new analyzer subagent (2026-12-04).
+   Earlier plan: **Finish the two-kill route to Sp(9,12) = ∅** (`analysis/lower_bound/NOTES.md` Sections 7-9): (B)
    needs the last cubic-weight chart of G(r; 6,6); (A) needs its branch systems made small (reapply
    the two-kill lemmas inside each branch, right-side cases a/b/c) before any Gröbner basis, tested
    first on (A') = F(1,7,9), which would also reprove Butcher's (8,10) theorem. Earlier plan: **Prove a first forcing lemma for Sp(9,12): $c_{12}=1$**, by computer

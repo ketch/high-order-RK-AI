@@ -24,7 +24,12 @@ User-facing explainers: `explainers/{eval,search,lowerbound}.pdf`. Notation (p, 
 | Initial (12,9) search | `local_80e59ff6-ff87-4d97-a9bf-16d6bcd46d4b` | done: 12-stage designs, 0/90,000 (FINDINGS 19) |
 | Zhang code techniques | `local_a3a4801c-7f20-4a53-8215-9983044e3907` | done: eval benchmarks (`analysis/eval_scaling/`) |
 
-## Subagents (resume with SendMessage to the id)
+## Subagents
+**2026-12-04: the user retired all earlier subagents (too much stale context); do not resume them.**
+New analyzer for the (9,12) / p+4 proof started 2026-12-04 morning (id in the table below once known).
+A fresh certifier can be started later if wanted (old one: `a8f17d2f437b78196`, retired).
+
+### Retired (for reference)
 | agent | id | state |
 |---|---|---|
 | lower bound analyzer | `ae7bdadec92cdb316` | paused, nothing running. (9,12) reduced to (A)+(B) (`analysis/lower_bound/NOTES.md`). (A') direct runs out of memory at 32 GB. **User's decision (2026-12-03):** after the reset, route 1 = homotopy-continuation weight list for G((1-t)*quadratic; 5,5), then split the generic (A') branch by it (lean, fresh agent preferred; heavy compute on the workstation) |
