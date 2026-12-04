@@ -167,6 +167,14 @@ by the user on 2026-12-03.
     Jacobian there has rank about 172 of 190 (solution sets of dimension about 18, badly conditioned in
     some directions). Contrast the false D(1) "solutions" of item 18, which stall at 1e-11 and drift.
     Upper bound for order 11 now 19 (numerical, not certified).
+    **Certifier C1 (2026-12-04):** all 9 lob19 methods refine at 110 digits on the exact design (Lobatto
+    nodes and weights, b zero pattern, clusters, stage orders 1,2,3,3,3,4,4 then 5, D(1), the D-defect
+    zeros, and the emergent zeros a_i2 = 0 (i >= 4), a_i3 = 0 (i >= 7)), converging quadratically to
+    residuals about 1e-108 while moving 1e-9 to 5e-7: the whole observed structure is exact at a nearby
+    exact solution. Family dimension inside the design: 7 for all 9 (rank 183 of 190, gap about 1e23);
+    the structured system is well conditioned (kept singular value ratio 1.8e-9). Manager's check of
+    k7050: all 3047 conditions to 1e-38 at 40 digits, c4/c3 = 1.5. The Lobatto-7 node field has degree 8.
+    `analysis/certify19/`.
 21. **At (5,5), every weighted spine solution with all moments nonzero has point-mass moments**
     (manager, 2026-12-03 night; modulo one prime, not certified). In moment coordinates (FUTURE_TASKS,
     admissible-weight table) G(ω;5,5) is ω-free word constraints on (A, b) plus m_k = Σ b_i c_i^k = ∫t^k ω,

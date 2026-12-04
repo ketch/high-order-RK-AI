@@ -1,0 +1,21 @@
+Running as unit: run-r7bacb0b8b42d442dab0342c6b20e0c44.scope; invocation ID: 58dc50b654ea4e4da3747c7b3bff43e9
+design equations: 180 {'node': 11, 'bfix': 15, 'bsum': 2, 'zero': 29, 'q': 57, 'd': 66}
+stage order per row: [0, 1, 2, 3, 3, 3, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+zero a_ij: [(4, 2), (5, 2), (6, 2), (7, 2), (7, 3), (8, 2), (8, 3), (9, 2), (9, 3), (10, 2), (10, 3), (11, 2), (11, 3), (12, 2), (12, 3), (13, 2), (13, 3), (14, 2), (14, 3), (15, 2), (15, 3), (16, 2), (16, 3), (17, 2), (17, 3), (18, 2), (18, 3), (19, 2), (19, 3)]
+D-defect equations (n, columns 1-based): [(0, (1,)), (0, (2,)), (0, (3,)), (0, (4,)), (0, (5,)), (0, (6,)), (0, (7,)), (0, (8,)), (0, (9,)), (0, (10,)), (0, (11,)), (0, (12,)), (0, (13,)), (0, (14,)), (0, (15,)), (0, (16,)), (0, (17,)), (0, (18,)), (1, (1,)), (1, (2,)), (1, (3,)), (1, (4,)), (1, (5,)), (1, (6,)), (1, (7,)), (1, (8,)), (1, (12, 13)), (1, (14, 15)), (1, (9, 16)), (1, (10, 17)), (1, (11, 18)), (2, (1,)), (2, (2,)), (2, (3,)), (2, (4,)), (2, (5,)), (2, (6,)), (2, (7,)), (2, (8,)), (2, (12, 13)), (2, (14, 15)), (2, (9, 16)), (2, (10, 17)), (2, (11, 18)), (3, (1,)), (3, (2,)), (3, (3,)), (3, (4,)), (3, (5,)), (3, (6,)), (3, (7,)), (3, (8,)), (3, (12, 13)), (3, (14, 15)), (3, (9, 16)), (3, (10, 17)), (3, (11, 18)), (4, (2,)), (4, (3,)), (4, (4,)), (4, (5,)), (4, (6,)), (5, (2,)), (5, (3,)), (6, (2,)), (6, (3,))]
+gradient check (finite differences): 1.4e-35
+step 0: max|order res| 1.13e-13 max|design res| 2.67e-9 moved 0.0 (96 s eval)
+   LM step, mu 7.11e-14 (99 s)
+step 1: max|order res| 2.38e-13 max|design res| 1.62e-16 moved 5.64e-8 (104 s eval)
+   LM step, mu 5.68e-22 (108 s)
+step 2: max|order res| 6.06e-24 max|design res| 3.05e-27 moved 5.64e-8 (110 s eval)
+   LM step, mu 3.67e-43 (115 s)
+step 3: max|order res| 3.55e-47 max|design res| 1.57e-50 moved 5.64e-8 (110 s eval)
+   LM step, mu 2.56e-52 (114 s)
+step 4: max|order res| 1.06e-91 max|design res| 6.04e-95 moved 5.64e-8 (107 s eval)
+   LM step, mu 2.56e-52 (113 s)
+step 5: max|order res| 8.9e-109 max|design res| 3.61e-110 moved 5.64e-8 (104 s eval)
+rank at the threshold 1e-25: 183; rank at the largest gap: 183 (gap factor 3.85e+23)
+final: rank 183 (family dimension 7); singular values around the cut: 0.0069 0.0051 0.0044 0.0039 0.0017 0.00096 0.00047 0.0001 | 2.7e-28 2.3e-28 2.1e-28 1.7e-28
+smallest kept singular values / largest: 3.77e-9
+tangent space projected on (c_2..c_8, b_12, b_14): singular values 0.987 0.156 0.0851 0.0707 0.0258 0.00899 4.95e-51
