@@ -175,6 +175,14 @@ by the user on 2026-12-03.
     the structured system is well conditioned (kept singular value ratio 1.8e-9). Manager's check of
     k7050: all 3047 conditions to 1e-38 at 40 digits, c4/c3 = 1.5. The Lobatto-7 node field has degree 8.
     `analysis/certify19/`.
+    **Constructor (2026-12-04, `analysis/construct19/`; no exact tableau yet):** an equation set of 132
+    equations defining the family exactly (`fullsys.py`, polynomial over Q with the Lobatto field as two
+    variables in `polysys.py`); given the opening, b12, b14 and two cluster vectors the interior is a uniquely
+    solvable linear system; columns 18-14 solve block by block linearly (Stepanov's (5.6)-(5.8), with
+    coefficients varying along the family); the opening is rational in (c2, c3, c5, c7, c8). The remaining
+    exact core is two equations in two unknowns (an opening node and one interior parameter z1): a 4th opening
+    relation R4, evaluable only through the interior, and an eigenvalue-type condition in z1 of degree <= 5
+    (unverified). msolve on the whole system did not finish (10-12 GB).
 21. **At (5,5), every weighted spine solution with all moments nonzero has point-mass moments**
     (manager, 2026-12-03 night; modulo one prime, not certified). In moment coordinates (FUTURE_TASKS,
     admissible-weight table) G(ω;5,5) is ω-free word constraints on (A, b) plus m_k = Σ b_i c_i^k = ∫t^k ω,
