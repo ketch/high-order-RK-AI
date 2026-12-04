@@ -39,6 +39,7 @@ Caterpillar order, the finite-matrix interface and the ℝ/ℂ examples:
 | `RKBound/Gen/Rank.lean` | (Butcher 1975 WP6, any field) `rank_dichotomy` and variants (`_rows`, `_lastRows`, `_finset`, `_finset_lastRows`); `staircase` and variants (`_of_sum_eq_zero`, `_linearIndependent`, `_mono`, `_anti`) |
 | `RKBound/B85/Ops.lean` | (Butcher 1985) word-combination evaluator: `Op K`, product `⋆`, index layer `vec`, moment layer `mu`/`mom`/`momW`, `Short`, `cat_eval` (Cat n 8 10 gives b^T L c = mom n L for words of length ≤ 6), `leftVec`, `dot_leftVec`, moment identities |
 | `RKBound/B85/CaseData.lean` | (Butcher 1985) B-cases A–F, D-cases a–c (`BCase`, `DCase`: `Hyp`, `data`, `exhaustive`, `good`, `zero`), B̄, B̃ (corrected (2.5)), D̄ with `Good`/`GoodBar`/`GoodTil` interfaces and zero patterns; u, ū, ũ (`uu`, `ubar`, `util`) |
+| `RKBound/Gen/Defs.lean` … `Gen/Butcher1975.lean` | **Butcher (1975), fully proved:** `butcher1975 : Cat 0 p s a b → u n ≤ p → p + n < s` over any field of characteristic 0 (u 0 = 5, u (n+1) = (4 u n + 2n + 3)/3), with `butcher1975_cat` (CaterpillarOrder), `butcher1975_hasOrder`, `butcher1975_matrix`, `butcher1975_matrix_hasOrder`. Generalized schemes `GOrd` (Defs), word calculus (Basic), Butcher's reductions (Reduce), bridge from tableaux (Bridge), Thm 4.2 (Degen), U/V block identities (Pairing), pivots (Pivot), Thm 4.3 (Thm43). See `notes/butcher1975_blueprint.md` and `notes/gen_interfaces.md` |
 
 ## Main theorem (proved, conditional on three explicit hypotheses)
 
