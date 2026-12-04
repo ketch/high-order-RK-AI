@@ -1,213 +1,176 @@
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,booktabs,tikz,hyperref,enumitem}
-\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,decorations.pathreplacing}
 \setlist{nosep,leftmargin=*}
 \newtheorem*{lemma}{Lemma}
-\title{Toward a proof that no 12-stage Runge--Kutta method of order 9 exists}
-\author{Project notes (manager session), 3 December 2026}
+\newtheorem*{theorem}{Theorem}
+\title{No 12-stage Runge--Kutta method of order 9:\\ how the proof works}
+\author{Project notes (manager session), 4 December 2026}
 \date{}
 \begin{document}
 \maketitle
 \sloppy
 
 \noindent Notation: $(p,s)$ = (order, stages). An explicit method is $(A,b)$ with $A$ strictly lower
-triangular, $c=A\mathbf 1$, $C=\operatorname{diag}(c)$. We know $s_{\min}(8)=11$ (Butcher 1985) and
-$12\le s_{\min}(9)\le 13$. The goal is to show $s_{\min}(9)=13$, that is, that no 12-stage method of order 9 exists.
+triangular, $c=A\mathbf 1$, $C=\operatorname{diag}(c)$. $s_{\min}(p)$ is the fewest stages of a method of order $p$.
 
-\section{The overall plan in one picture}
+\begin{theorem}[computer-assisted; not yet peer reviewed]
+No explicit Runge--Kutta method of order 9 has 12 stages, so $s_{\min}(9)=13$. More generally,
+$s_{\min}(p)\ge p+4$ for every $p\ge 9$.
+\end{theorem}
 
-Butcher's barrier proofs (1965 for $(5,5)$, $(6,7)$, $(7,8)$; 1985 for $(8,10)$) share a pattern:
-\emph{peel stages off the end} of a hypothetical method until one reaches a smaller system already
-known to be impossible. Each peeling step costs some order and changes a ``weight function''. The
-difficulty is the case analysis needed to keep the chain going. Our plan follows the same pattern,
-with a new peeling step that removes two stages at a time and avoids most of the case analysis
-(Figure~\ref{fig:plan}).
+\noindent Before this, the best lower bound was $s\ge p+3$ for $p\ge8$ (Butcher 1985), and 13-stage order-9 methods
+were known (Khashin 2009; Moenius 2026). Each piece of the proof below was checked by at least one independent
+agent (files \texttt{analysis/proof/CHECK\_*.md}); the computer-algebra steps are small exact eliminations over
+$\mathbb Q$ that were rerun independently.
+
+\section{The overall plan}
+
+Butcher's barrier proofs (1965: $(5,5)$, $(6,7)$, $(7,8)$; 1985: $(8,10)$) \emph{peel stages off the end} of a
+hypothetical method until a smaller system is reached that is known to be impossible. We follow the same plan.
+Everything reduces to two statements about where the last node must sit (Figure~\ref{fig:plan}).
 
 \begin{figure}[h]
 \centering
 \begin{tikzpicture}[box/.style={draw,rounded corners,align=center,font=\small,inner sep=4pt},
-                    ok/.style={box,fill=green!12},open/.style={box,fill=orange!18},>={Stealth}]
-\node[box] (s) at (0,0) {12 stages, order 9\\ (spine conditions only)};
-\node[open] (A) at (-3.6,-2) {(A): $c_{11}=1$\\ forced};
-\node[open] (B) at (3.6,-2) {(B): $c_{12}=1$\\ forced};
-\node[ok] (L6) at (0,-3.8) {Butcher's Lemma 6 $\Rightarrow$ a solution of\\ Sp$_1(8,10)$, which is empty (Butcher 1985)};
-\node[box] (con) at (0,-5.4) {contradiction: no such method};
+                    ok/.style={box,fill=green!12},>={Stealth}]
+\node[box] (s) at (0,0) {a 12-stage method of order 9\\ (only the ``spine'' conditions are used)};
+\node[ok] (A) at (-3.9,-2) {(A) $\,c_{11}=1$ is forced\\ \footnotesize proved, Sec.~5};
+\node[ok] (B) at (3.9,-2) {(B) $\,c_{12}=1$ is forced\\ \footnotesize proved, Sec.~5};
+\node[ok] (L6) at (0,-3.8) {two end nodes equal to 1 $\Rightarrow$ a solution of\\ Sp$_1(8,10)$, which is empty (Butcher 1985)};
+\node[box] (con) at (0,-5.3) {contradiction: no such method};
 \draw[->] (s)--(A); \draw[->] (s)--(B); \draw[->] (A)--(L6); \draw[->] (B)--(L6); \draw[->] (L6)--(con);
 \end{tikzpicture}
-\caption{The proof reduces to two statements, (A) and (B), each about a system smaller than the
-original one. Green: established; orange: in progress.}
+\caption{Structure of the proof. (A) is applied to the method's first 11 stages with the weights $b^TA$.
+All boxes are now established.}
 \label{fig:plan}
 \end{figure}
 
-\section{Step 1: keep only the spine conditions}
+\section{Step 1: keep only the spine conditions; allow a weight}
 
-A \emph{spine tree} is a rooted tree in which every vertex has at most one child that is not a leaf
-(Figure~\ref{fig:spine}). Its order condition has the form $b^{\mathsf T}Z_m\cdots Z_1\,c=\text{(number)}$
-with each $Z_k\in\{A,C\}$: a ``word'' in $A$ and $C$ applied to $c$. Of the 486 conditions of order
-$\le9$, 256 are spine conditions.
-
-\begin{figure}[h]
-\centering
-\begin{tikzpicture}[v/.style={circle,fill,inner sep=1.5pt},scale=0.75]
-  \node[v] (r) at (0,0) {}; \node[v] (a) at (-0.6,1) {}; \node[v] (b) at (0.6,1) {};
-  \node[v] (c) at (0.2,2) {}; \node[v] (d) at (1.0,2) {}; \node[v] (e) at (0.6,3) {};
-  \draw (r)--(a); \draw (r)--(b)--(c); \draw (b)--(d)--(e);
-  \node[below,align=center,font=\small] at (0,-0.2) {spine: $b^{\mathsf T}C\,A\,C\,A\,c$\\(each vertex has at most\\ one non-leaf child)};
-  \begin{scope}[xshift=6cm]
-  \node[v] (r) at (0,0) {}; \node[v] (a) at (-0.6,1) {}; \node[v] (b) at (0.6,1) {};
-  \node[v] (a2) at (-0.6,2) {}; \node[v] (b2) at (0.6,2) {};
-  \draw (r)--(a)--(a2); \draw (r)--(b)--(b2);
-  \node[below,align=center,font=\small] at (0,-0.2) {not spine: $b^{\mathsf T}\big((Ac)\circ(Ac)\big)$\\(the root has two non-leaf children)};
-  \end{scope}
-\end{tikzpicture}
-\caption{A spine tree and a non-spine tree.}
-\label{fig:spine}
-\end{figure}
-
-Why this is enough: a method of order 9 must satisfy the spine conditions in particular, so if
-\emph{no} $(A,b)$ satisfies the spine conditions with 12 stages, no method exists. Butcher's proofs
-use only these conditions. (The lower bound analyzer derived that the spine conditions are exactly
-the conditions for order $p$ on linear time-dependent problems $y'=M(t)y$; that derivation has not
-been checked independently, and the proof does not need it.)
-
-The spine conditions are far more tractable than the full set. Each one pairs a ``left'' row vector
-built from $b$ with a ``right'' column vector built from $c$. The proof manipulates the left side.
-
-\section{Step 2: peeling stages off the end}
-
-\paragraph{Weighted systems.} It helps to allow a weight function $\omega(t)$ in the exact values:
+A \emph{spine tree} has every vertex with at most one non-leaf child. Its order condition is
+$b^Tw\,c=\int_0^1(w\cdot t)\,dt$ for a word $w$ in the letters $A,C$, where $w\cdot t$ is the polynomial obtained by
+reading $A$ as ``integrate from $0$'' and $C$ as ``multiply by $t$''. A method of order $p$ satisfies these for all
+words of length $\le p-2$, so it suffices to show that \emph{these} have no solution. We also allow a weight $\omega$:
 \[
-  G(\omega;\,p,s):\qquad b^{\mathsf T}w\,c \;=\; \int_0^1 \omega(t)\,\big(w\cdot t\big)\,dt
-  \quad\text{for all words } w \text{ of length } \le p-2,
+  G(\omega;p,s):\quad b^Tw\,c=\int_0^1\omega(t)\,(w\cdot t)\,dt\quad(|w|\le p-2),\qquad
+  \mathrm{Sp}_n(p,s)=G\big((1-t)^n/n!;p,s\big).
 \]
-where $w\cdot t$ is the polynomial obtained by reading $A$ as ``integrate from 0'' and $C$ as
-``multiply by $t$''. The ordinary system is $\omega=1$. Butcher's systems $S_n$ use
-$\omega=(1-t)^n/n!$; we write Sp$_n(p,s)$ for their spine part.
 
-\paragraph{Peeling one stage (Butcher's Lemma 2).} The row vector $u=b^{\mathsf T}A$ has last entry 0
-(because $A$ is strictly lower triangular). And $u\,w\,c=b^{\mathsf T}(Aw)c$ is the condition for the longer
-word $Aw$, whose exact value is $\int\omega\cdot J(w\cdot t)=\int (J^*\omega)\,(w\cdot t)$, with
-$J^*\omega(t)=\int_t^1\omega$. So the first $s-1$ stages, with weights $u$, satisfy
-$G(J^*\omega;\,p-1,\,s-1)$: one stage fewer, one order less, a new weight. For $\omega=(1-t)^n$ the new
-weight is $(1-t)^{n+1}$ up to a constant. In words, \emph{$b^{\mathsf T}A$ acts like quadrature weights for
-$\int_t^1$}.
+\paragraph{Peeling one stage.} The row $b^TA$ vanishes at the last stage, and $b^TA\,wc$ is the condition for the
+longer word $Aw$. So the first $s-1$ stages with weights $b^TA$ satisfy $G(J^*\omega;p-1,s-1)$ with
+$J^*\omega(t)=\int_t^1\omega$. For $\omega=(1-t)^n/n!$ this is $\mathrm{Sp}_{n+1}(p-1,s-1)$. Read backward:
+$\mathrm{Sp}_n(9,12)=\emptyset$ for all $n$ implies that no method has $s=p+3$ for any $p\ge9$, because a method of
+order $p$ with $p+3$ stages peels down to a point of $\mathrm{Sp}_{p-9}(9,12)$.
 
-\paragraph{Peeling two stages at once (the new ``two-kill'' lemma).}
-Now take three row vectors, $b$, $b^{\mathsf T}A$ and $b^{\mathsf T}C$. Requiring a combination
-$u=x\,b+y\,b^{\mathsf T}A+z\,b^{\mathsf T}C$ to vanish at stages $s-1$ and $s$ gives 2 linear equations in 3
-unknowns, so there is always a nonzero solution. By the argument above, the first $s-2$ stages with
-weights $u$ satisfy
-\[
-  G(r;\,p-1,\,s-2), \qquad r \;=\; x\,\omega + y\,J^*\omega + z\,t\,\omega .
-\]
-Two stages are gone at the cost of one order and one degree in the weight. The only thing that can go
-wrong is that $r=0$, so the new system says nothing. That happens exactly when $\omega$, $J^*\omega$ and
-$t\omega$ are linearly dependent, and the lemma's part (a) shows this occurs only for
-$\omega\propto(1-t)^d$. So:
+\section{Step 2: moments, and the fact that small blocks carry no weight}
 
-\begin{lemma}[two-kill, informal]
-If the weight is not a power of $1-t$, a solution of $G(\omega;p,s)$ yields a solution of
-$G(r;p-1,s-2)$ with a nonzero weight $r$ of one higher degree. If the weight is $(1-t)^n$ (Butcher's
-case) and $c_s\ne1$, $b_s\neq 0$, the same holds with $r=(1-t)^n(\alpha-t)$ for some $\alpha$ (or $r=(1-t)^n$).
+\paragraph{Moment coordinates.} A word of length $k$ maps $t$ to a multiple of $t^{k+1}$. So the system splits
+into conditions on $(A,b)$ that do not involve $\omega$ at all, plus conditions
+$\sum_i b_ic_i^{\,k}=m_k=\int t^k\omega$ on the \emph{moments} of $\omega$. The question ``which weights can a
+block of stages carry?'' becomes ``which moment vectors are reachable?'', and it can be answered once for all
+weights. Two facts do most of the work.
+
+\begin{lemma}[W]
+An irreducible block of $r$ stages carries no nonzero weight vector at order $\ge r+1$, whatever the moments.
 \end{lemma}
+\noindent (Irreducible: the vectors $wc$ span; otherwise a stage can be deleted.) This is the first order barrier
+in a strong form, proved by induction on $r$: peeling and shifting the weight vector preserves the conditions,
+so the vector lives on stages sharing the last node, and then the words $AC^{k}$ force all moments to zero.
 
-\noindent The powers $(1-t)^n$ are the stopping points. For them, the combination
-$b^{\mathsf T}A-\tfrac1{n+1}b^{\mathsf T}(I-C)$ has zero exact weight: it is the defect of the classical
-simplifying assumption $D(1)$. If that defect vanishes, then its last entry, $b_s(1-c_s)$, vanishes too, so $c_s=1$.
-This is how the conditions $c_s=1$ and $D(1)$, central in Butcher's case analysis, arise here.
+\paragraph{Diagonal blocks ($r$ stages, order $r$).} Here the weight space is at most one-dimensional, which gives
+a ``cut relation'' $(C-c_rI)b=\lambda A^Tb$ and a recurrence among the moments. Consequences:
+\begin{itemize}
+\item 5 stages: the nonzero moments are either a point mass $m_k=m_1x^{k-1}$ (realized by RK4 scaled to step $x$
+plus one extra stage) or one of two sparse patterns;
+\item 6 stages: the nonzero moments lie in $\{m_1,m_2\}$ or $\{m_1,m_5\}$; for a cubic weight exactly two weights
+survive, both realized by explicit rational tableaux, and then $c_6=0$.
+\end{itemize}
 
-\section{Step 3: statement (B) reduces to one small computation}
+\section{Step 3: cut from both ends at the same interface}
 
-Start from a hypothetical 12-stage, order-9 spine solution with $c_{12}\ne1$. Apply the two-kill lemma
-three times (Figure~\ref{fig:chain}): the weight degree goes $0\to1\to2\to3$, the order
-$9\to8\to7\to6$ and the stage count $12\to10\to8\to6$. Whenever the weight happens to be a power of
-$1-t$, the chain stops at one of Butcher's systems, which are known to be empty. Otherwise it ends at a
-system with 6 stages, order 6 and a \emph{cubic} weight.
+The decisive idea, which came from an outside review of the project's notes, is to cut the hypothetical method at
+one interface from \emph{both} sides (Figure~\ref{fig:cut}).
+\begin{itemize}
+\item \textbf{Left cut.} Combine left words ($b^T$, $b^TA$, $b^TC$, \dots) so the result vanishes on the
+\emph{last} stages. The surviving vector is a weight on the first stages, and Step 2 restricts its moments.
+\item \textbf{Right cut.} Combine right words ($c$, $Ac$, $Cc$, \dots) so the result $v$ vanishes on the
+\emph{first} stages. Its exact value is a polynomial $h(t)$, and $v$ lives on the last stages.
+\end{itemize}
+Pairing the two costs nothing: the left weight annihilates $h$, $th$ and $\int h$, which pins $h$ down to a short
+list. On the tail, where $v,Av,A^2v,\dots$ form a triangular basis, the defect
+$\delta^T=b^T[A-(I-C)/(n+1)]$ forces relations such as $Cv=c_6v$, and integrating these against the weights gives a
+quadrature condition on $h$ that cannot be met.
 
 \begin{figure}[h]
 \centering
-\begin{tikzpicture}[box/.style={draw,rounded corners,align=center,font=\small,minimum width=2.4cm,inner sep=3pt},
-  stop/.style={box,fill=green!12},>={Stealth},node distance=0.5cm and 0.9cm]
-\node[box] (a) {12 stages, order 9\\ weight 1, $c_{12}\neq1$};
-\node[box,right=of a] (b) {10 stages, order 8\\ linear weight};
-\node[box,right=of b] (c) {8 stages, order 7\\ quadratic weight};
-\node[box,right=of c,fill=orange!18] (d) {6 stages, order 6\\ cubic weight};
-\node[stop,below=of b] (sb) {Sp$_0$, Sp$_1(8,10)$\\ empty (1985)};
-\node[stop,below=of c] (sc) {Sp$_{0,1,2}(7,8)$\\ empty (1965)};
-\draw[->] (a)--(b); \draw[->] (b)--(c); \draw[->] (c)--(d);
-\draw[->,dashed] (b)--(sb); \draw[->,dashed] (c)--(sc);
+\begin{tikzpicture}[x=0.75cm,y=1cm,>={Stealth}]
+\foreach \i in {1,...,9} \node[circle,draw,inner sep=1.5pt,font=\scriptsize] (n\i) at (\i,0) {\i};
+\draw[dashed] (5.5,-0.8)--(5.5,0.8);
+\draw[decorate,decoration={brace,amplitude=5pt}] (0.6,0.45)--(5.4,0.45) node[midway,above=5pt,font=\small]
+  {left cut: a weight $r$ lives here};
+\draw[decorate,decoration={brace,amplitude=5pt,mirror}] (5.6,-0.45)--(9.4,-0.45) node[midway,below=5pt,font=\small]
+  {right cut: $v$ (polynomial $h$) lives here};
+\node[font=\small,align=left,anchor=west] at (10,0) {$r$ annihilates $h,\ th,\ \int h$\\
+$\Rightarrow h\in\{t^2,\ t^3,\ t(t-x)(t-\tfrac{x}{2})\}$};
 \end{tikzpicture}
-\caption{The chain for (B). Dashed: the weight is a power of $1-t$ and the chain stops at a system known
-to be empty. Otherwise it continues to the small cubic-weight system, which must be shown empty.}
-\label{fig:chain}
+\caption{The two cuts in the order-7, 9-stage case $(A')$. In the point-mass case $h$ has roots $x$ and $x/2$; the
+tail then requires both to be Gauss nodes of the weight $t(1-t)^n$, which never happens for an integer $n\ge0$.}
+\label{fig:cut}
 \end{figure}
 
-\noindent So (B) follows if $G(r;6,6)$ has no solution for any nonzero cubic $r$. That is a system of
-at most 23 unknowns, tiny compared with the original 12-stage system. The strength of the reduction
-shows on a known case: a direct Gröbner-basis computation for Sp$(7,8)$ (known to be empty) did not
-finish within 51\,GB, while the same chain proves it empty from a few systems that each take
-seconds. The chain also reproduces Butcher's 1965 lemma that $c_7=1$ is forced at (6,7).
+\section{Step 4: the three statements}
 
-\section{Step 4: statement (A), and why it is harder}
-
-(A) says: in Sp$_1(8,11)$ (which the 12-stage system maps to by peeling one stage), $c_{11}=1$ is
-forced. It is the analogue of Butcher's ``$c_7=1$'' lemma one size up. We are first testing the plan
-one order lower, on (A$'$): $c_9=1$ is forced in Sp$_1(7,9)$. A proof of (A$'$) by this route would
-also give a new proof of Butcher's 1985 theorem.
-
-Applying the two-kill lemma to (A$'$) splits it into three branches. Two are special (one extra
-equation each); the third, ``generic'', branch is a system that numerically seems to have solutions
-for only finitely many weights. All three branch systems (44--46 unknowns) exhausted 32\,GB of
-memory. Adding further case splits does not close the generic branch, because the known solutions
-all sit in Butcher's ``generic case a'', which genuinely has solutions. So (A) needs a new idea:
+Write $F(n,p,s)$ for ``every solution of $\mathrm{Sp}_n(p,s)$ has $c_s=1$''.
 \begin{itemize}
-\item compute the finite list of admissible weights by homotopy continuation and split by it (the
-  agents' first choice);
-\item derive single-term identities by pairing left and right ``kill'' vectors, as Butcher does by hand;
-\item or run larger computations, with more memory.
+\item \textbf{$(A')=F(n,7,9)$, all integer $n\ge0$} [hand proof]. Cut after stage 5 (Figure~\ref{fig:cut}). The
+cubic case would need two Gauss nodes in ratio $2:1$; the corresponding resultant is a nonzero multiple of
+$17n^3-56n^2-619n-942$, whose only real root is $n\approx8.41$. (This is Butcher's 1985 polynomial shifted by one:
+the argument repeats his key case one level down.)
+\item \textbf{$(B)=F(n,9,12)$, all integer $n\ge0$} [hand proof]. Cut after stage 6. The left weight has moments in
+$\{1,2\}$ or $\{1,5\}$, which leaves \emph{two adjacent monomials} for $h$ ($t^3,t^4$ or $t^2,t^3$). A combination
+can then kill one more stage, and on the remaining five stages the tail relations give either $c_{12}=1$ or two
+incompatible values of the same coefficient.
+\item \textbf{$(A)=F(m,8,11)$, all integer $m\ge0$} [hand reduction plus exact elimination]. A right combination
+vanishing through stage 6 must have $h=0$; a left row and a right combination then overlap only on stages 6--7, and
+the identity $tJ-Jt=J^2$ forces $c_6=c_7$. What remains is 3 moment families $\times$ 4 tail cases in two
+unknowns. Each of the 12 systems is eliminated exactly over $\mathbb Q[x,y,m]$: the resulting polynomial in $m$
+has no nonnegative integer root (it factors into $m+k$, the cubic above, Butcher's cubic, one more cubic with
+positive root $3.78$, and a degree-10 polynomial with positive coefficients).
 \end{itemize}
+Assembly (Figure~\ref{fig:plan}): (B) gives $c_{12}=1$; (A) applied to $b^TA$ gives $c_{11}=1$; then the first 10
+stages with weights $b^T(I-C)/(n+1)$ solve $\mathrm{Sp}_{n+1}(8,10)$, which Butcher (1985) proved empty.
 
 \section{Where things stand}
 
 \begin{table}[h]
 \centering\small
-\begin{tabular}{@{}p{7.5cm}p{7.5cm}@{}}
+\begin{tabular}{@{}p{6.4cm}p{8.8cm}@{}}
 \toprule
 piece & status \\
 \midrule
-Spine reduction; peeling lemmas; two-kill lemma; assembly from (A) and (B) & proved by hand; checked by an independent agent, no errors found \\
-Butcher's 1965 lemmas used, applied to spine systems & checked in the paper: their proofs use only spine conditions \\
-Butcher's 1985 theorem ($(8,10)$ empty) & citation checked; the 20-page proof not re-checked \\
-(5,5) weighted systems behind ``$c_7=1$'' & empty, exact over $\mathbb Q$ (Singular) \\
-(B): cubic-weight $G(r;6,6)$, 4 charts & 3 charts empty modulo 3 primes; the 4th (monic cubics) ran out of memory at 32\,GB after 4.6\,h and needs splitting or more memory; exact certificate pending (Singular too slow) \\
-(A) & open \\
+Spine reduction, peeling, Lemmas Red, Rank, W, cut relation & proved; independently checked \\
+Moment classifications at 5 and 6 stages & proved over $\mathbb C$ (no modular computation) \\
+$(A')$, $(B)$ & proved for all integer $n$; independently checked \\
+$(A)$ & reduction proved and checked twice; final step an exact elimination, per $m\le12$ (checked independently)
+and with $m$ symbolic (rerun; an independent reimplementation is in progress) \\
+Butcher 1965 ($\mathrm{Sp}_n(7,8)=\emptyset$), 1985 ($\mathrm{Sp}_n(8,10)=\emptyset$) & cited; the 1985 paper was
+read and confirmed to cover every integer $n$ (its proof uses integrality once) \\
 \bottomrule
 \end{tabular}
-\caption{Status, 3 December 2026.}
+\caption{Status, 4 December 2026. A Lean formalization has been started.}
 \end{table}
 
-\paragraph{Supporting evidence (numerical, not proof).}
-\begin{itemize}
-\item In the spine systems Sp$_n$ ($n\le2$) at the minimal stage counts of full methods, $c_s=1$ appears
-  to be forced: at (6,7), (7,9) and (8,11), searches with $c_s$ fixed below 1 never succeed, while with
-  $c_s=1$ they succeed often. At (5,6) it is not forced. This is the pattern (A) asserts. (Whether full
-  methods, not just spine systems, behave the same way is being checked.)
-\item No solution of the 12-stage spine system was found in 10\,700 random starts; the same setup finds
-  13-stage spine solutions at 0.6\%. Full 12-stage searches also failed (see the companion note on search).
-\end{itemize}
+\paragraph{What was learned along the way.} Large Gröbner-basis computations on the full systems (up to 150\,GB
+of memory) never finished. The proof instead keeps every computation tiny, by choosing \emph{where} to cut and by
+classifying moments once for all weights. Two plausible shortcuts failed instructively: reducing (B) to
+``$G(\text{cubic};6,6)=\emptyset$'' is false (there are two explicit rational counterexamples), and arguments that
+use only the last stages cannot work (the last stages of real 13-stage methods satisfy them). Information from the
+first stages is essential, and the left/right cut supplies it.
 
-\paragraph{A caution about computer algebra.} Our msolve runs report ``no solutions'' after a
-computation modulo a single random prime. That is strong evidence but not a proof. A proof needs an
-exact computation over the rationals (as Singular did for the (5,5) systems) or a certificate checked
-exactly. For the (6,6) systems, Singular did not finish in 3 hours, so this step needs another
-approach (for example, a Nullstellensatz certificate found modulo primes and verified exactly).
-
-\paragraph{Rough odds (the agents' judgment).} (B) completed and certified: about 75\%. (A$'$) by this
-route: about 40--50\%. The full (9,12) proof: about 25\%. The whole difficulty now sits in one
-``$c_s=1$'' lemma of the size of (8,11).
-
-\medskip\noindent Details: \texttt{analysis/lower\_bound/NOTES.md} (the arguments),
-\texttt{analysis/proof\_check/REPORT.md} (the independent check), \texttt{FUTURE\_TASKS.md}.
+\paragraph{Upper bounds, for context.} The project also found numerical order-11 methods with 18 stages and one
+\emph{exact} 18-stage order-11 method, with coefficients in the field of the 7-point Lobatto nodes and all 3047
+order conditions verified exactly. So $15\le s_{\min}(11)\le18$ and $14\le s_{\min}(10)\le15$.
 
 \end{document}
