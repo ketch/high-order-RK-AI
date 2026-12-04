@@ -28,8 +28,8 @@ User-facing explainers: `explainers/{eval,search,lowerbound}.pdf`. Notation (p, 
 **2026-12-04: the user retired all earlier subagents (too much stale context); do not resume them.**
 New proof analyzer (`a02cb6748a410d839`) for the (9,12) / p+4 proof, started 2026-12-04 morning; CPUs 0-7, 40-47; workstation dir `~/rk_proof/`; notes `analysis/proof/NOTES.md`.
 Order-11 searcher (`a282625bf6abe06fa`) for (11,18), started 2026-12-04: pilots on CPUs 58-63; when the manager approves its strategy and code, stop the current 18-stage run (process group 2828865) and launch its run on the freed cores.
-Certifier (`ae9e167f2806e8ee5`) for a 19-stage method: plan approved by the user 2026-12-04 (route A: exact construction over the Lobatto field, verified by exact evaluation of all 3047 conditions; candidate lob19_k7050); CPUs 48-56; may refine extra candidates in parallel; equal priority with the (11,18) search; work in `analysis/certify19/`, `~/rk_cert19/`.
-Performance agent (`a6e51a8cb3864b88a`), started 2026-12-04: profile the structured callback, implicit differentiation of pivot solves, optional K(x,y) kernel; CPUs 60-63; works in `search/perf/`, `~/rk_perf/`; manager rolls out changes.
+Certifier (`ae9e167f2806e8ee5`) for a 19-stage method: plan approved by the user 2026-12-04 (route A: exact construction over the Lobatto field, verified by exact evaluation of all 3047 conditions; candidate lob19_k7050); CPUs 48, 49, 54-56; may refine extra candidates in parallel; equal priority with the (11,18) search; work in `analysis/certify19/`, `~/rk_cert19/`.
+Performance agent (`a6e51a8cb3864b88a`), started 2026-12-04: profile the structured callback, implicit differentiation of pivot solves, optional K(x,y) kernel; CPUs 50-53; works in `search/perf/`, `~/rk_perf/`; manager rolls out changes.
 Old certifier retired (old one: `a8f17d2f437b78196`, retired).
 
 ### Retired (for reference)
