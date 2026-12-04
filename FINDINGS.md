@@ -348,7 +348,12 @@ by the user on 2026-12-03.
     **Hand analyzer (`analysis/proof/HAND.md` Secs. 1-3; independently checked, `CHECK_HAND.md`, no errors, two small
     fixes requested):** at an irreducible point of Sp_n(9,12) with b_12 != 0, c_12 = 1 and either c_11 = 1 or D(1)_n
     holds on stages 2..12; c_11 = c_12 = 1 gives a point of Sp_{n+1}(8,10) = ∅. So **Sp_n(9,12) = ∅ reduces to the
-    D(1) sub-case** (HAND.md Sec. 4, open), an alternative to proving (A) in general. Orbit lemma [proved]: on an
+    D(1) sub-case** (HAND.md Sec. 4). **Correction (HAND.md Sec. 5, proved; check pending):** that sub-case is
+    (A) itself for generic points: under D(1), the point exists iff u = A^T b ∈ Sp_{n+1}(8,11) (with b^T c fixed),
+    and conversely any u ∈ Sp_{n+1}(8,11) with c_i != 1 where u_i != 0 extends to such a point (checked exactly on
+    random rational points at small (p,s)). So Sp_n(9,12) = ∅ is equivalent to (A) = F(n+1,8,11) restricted to
+    counterexamples with c_11 != 1, u_i = 0 where c_i = 1, b_12 != 0; the reduction gives no extra leverage.
+    Proved: any point of Sp_n(9,12) would have c_12 = 1, c_11 != 1, and D(1)_n on stages 2..12. Orbit lemma [proved]: on an
     irreducible tableau no nonzero A^T-, C-invariant subspace on stages 2..s is orthogonal to c, so the defect
     orbit gains a dimension per letter. In the open sub-case (c_12 = 1, D(1)_n on stages 2..12, c_11 != 1) the
     tail alone cannot give a contradiction: proof analyzer 2 found a real solution of the relaxed D(1) tail

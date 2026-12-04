@@ -124,3 +124,38 @@ Here δ = 0, so the length-1 tool is gone; the first defect is δ1 (length 2, δ
   with h ∈ tP_3 symbolic, to see whether it forces c_11 = 1.
 D(1) also gives extra relations: b^T A x = b^T (I-C) x/(n+1) for every x with x_1 = 0, so every word with a
 leading A reduces to shorter words.
+
+## 5. The D(1) sub-case is equivalent to (A) for generic points [proved, 2026-12-04 evening; not yet checked]
+
+Write N = n+1 and L_m(f) = ∫(1-t)^m f/m!. In the D(1) sub-case put u := A^T b = (I-C)b/N (on stages 2..12; u_12 = 0).
+
+**Reduction of words.** For every x with x_1 = 0: b^T A x = u^T x and b^T C x = b^T x - N u^T x (D(1) on stages
+2..12, including stage 12 where u_12 = 0 = (1-c_12) b_12). By induction on length, every b-word w^T b
+(|w| <= ℓ) is, on stages 2..12, a combination of b and u-words of length <= ℓ-1, and the weights match
+(L_n(t g) = L_n(g) - N L_N(g)). Hence, given D(1), **the conditions of Sp_n(9,12) are equivalent to
+"u ∈ Sp_N(8,11) on stages 1..11" plus the single condition b^T c = L_n(t) = 1/(n+2)!**.
+
+**Converse (extension).** Let u ∈ Sp_N(8,11) (11 stages), N >= 1, with c_i ≠ 1 wherever u_i ≠ 0 (i = 2..11).
+Put b_i := N u_i/(1-c_i) (b_i := 0 if u_i = 0 and c_i = 1), b_12 := 1/(n+2)! - Σ_{i<=11} b_i c_i, and if b_12 ≠ 0
+a_{12,i} := (u_i - Σ_{i<j<=11} b_j a_ji)/b_12 (i = 2..11), a_{12,1} := 1 - Σ_{i>=2} a_{12,i}. Then c_12 = 1, A^T b = u =
+(I-C)b/N on stages 2..12, and by the reduction above (b,A) ∈ Sp_n(9,12). (If it were reducible, Lemma Red would
+give a point of Sp_n(9,11) = ∅; so it is irreducible.)
+
+**Consequences.**
+1. Every counterexample u to (A) = F(N,8,11) with c_11 ≠ 1, satisfying the two nondegeneracies (u_i = 0 where
+   c_i = 1; b_12 ≠ 0), extends to a point of the D(1) sub-case, and conversely every point of the D(1) sub-case
+   restricts to such a u. So **Sp_n(9,12) = ∅ is equivalent to (A) for these generic points of Sp_{n+1}(8,11)**:
+   the reduction of Sec. 3 removed only the non-D(1) points, and the remaining work is (A) itself (minus two
+   nondegeneracy conditions, which give nothing usable).
+2. **Step 1 of Sec. 3 is impossible in the D(1) sub-case** (this answers the target "dim D_3 >= 3"): b-words of
+   length <= 3 span b ⊕ (u-words of length <= 2), and only b is nonzero at stage 12 (b_12 ≠ 0). A combination
+   vanishing on 7..12 therefore has no b-component, so its weight lies in (1-t)^N P_2, which no irreducible (6,6)
+   block carries (Sec. 1). So ρ(K) = 0 at the 6|7 cut, and dim D_3 = 2 (dim ρ(K) >= dim D_3 - 2), i.e. ζ ∈ U_2(ε).
+   Every left cut of the D(1) sub-case is a cut of u at the (8,11) level plus the single vector b, which is
+   killed by stage 12.
+3. Also proved on the way (Sec. 3 + this section): every point of Sp_n(9,12), if one exists, satisfies c_12 = 1,
+   c_11 ≠ 1 and D(1)_n on stages 2..12.
+
+[checked exactly] `hand/check_extension.py`: the extension formulas, applied to random rational points u of
+Sp_N(p-1,s-1) (all c_i ≠ 1), give points of Sp_n(p,s) with c_s = 1 and D(1)_n satisfying every spine word, for
+(p,s,n) = (4,5,0), (4,5,1), (5,9,0), (5,9,2) (each a few seconds).
