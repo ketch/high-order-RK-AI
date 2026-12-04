@@ -13,15 +13,23 @@ source could not be accessed.
 | 6 | 7 | 7 | exact | lower bound: Butcher 1964/1965 (†) |
 | 7 | 9 | 9 | exact | lower bound: Butcher 1965 (†) |
 | 8 | 11 | 11 | exact | Curtis 1970; lower bound Butcher 1985 |
-| 9 | 12 | 13 | open | Khashin 2009 (numerical, with filtrated simplifying assumptions); Moenius 2026 (exact algebraic coefficients, preprint, not peer reviewed; order 9 verified exactly here) |
-| 10 | 13 | 15 | open | Stepanov 2025 (ETNA 63, analytic derivation). Earlier: 16 (Zhang 2024, numerical), 17 (Hairer 1978; Ono 2003; Feagin 2007), 18 (Curtis 1975) |
-| 11 | 14 | 25 (18†) | open | Feagin's order-12 method (monotonicity). †2026-12-04, this project: a numerical order-11 method with 18 stages (`s18_p11_nsgeo_lob18_k156`; double-precision residual 3.1e-13, 70-digit Gauss-Newton to 6.6e-27, max|a_ij| 5.3); 2026-12-03: numerical order-11 methods with 19 stages (twelve; double-precision residuals $\le3.4\times10^{-12}$, four refined at 50 digits to $\le2\times10^{-18}$), 20 stages (three) and 21 stages (five), not yet certified (`search/solutions/s19_p11_*`, `s20_p11_*`, `s21_p11_*`) |
-| 12 | 15 | 25 | open | Feagin 2012 (NPSC 20), with embedded order 10 |
-| 13 | 16 | 35 | open | Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
-| 14 | 17 | 35 | open | Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
-| general $p$ | $p+3$ for $p\ge 8$ | $p(p-1)/2+1$ | | lower: Butcher 1985; upper: extrapolation of explicit Euler |
+| 9 | 13‡ | 13 | exact‡ | Khashin 2009 (numerical, with filtrated simplifying assumptions); Moenius 2026 (exact algebraic coefficients, preprint, not peer reviewed; order 9 verified exactly here) |
+| 10 | 14‡ | 15 | open | Stepanov 2025 (ETNA 63, analytic derivation). Earlier: 16 (Zhang 2024, numerical), 17 (Hairer 1978; Ono 2003; Feagin 2007), 18 (Curtis 1975) |
+| 11 | 15‡ | 25 (18†) | open | Feagin's order-12 method (monotonicity). †2026-12-04, this project: a numerical order-11 method with 18 stages (`s18_p11_nsgeo_lob18_k156`; double-precision residual 3.1e-13, 70-digit Gauss-Newton to 6.6e-27, max|a_ij| 5.3); 2026-12-03: numerical order-11 methods with 19 stages (twelve; double-precision residuals $\le3.4\times10^{-12}$, four refined at 50 digits to $\le2\times10^{-18}$), 20 stages (three) and 21 stages (five), not yet certified (`search/solutions/s19_p11_*`, `s20_p11_*`, `s21_p11_*`) |
+| 12 | 16‡ | 25 | open | Feagin 2012 (NPSC 20), with embedded order 10 |
+| 13 | 17‡ | 35 | open | Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
+| 14 | 18‡ | 35 | open | Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
+| general $p$ | $p+3$ for $p\ge 8$; $p+4$ for $9\le p\le 20$‡ | $p(p-1)/2+1$ | | lower: Butcher 1985; upper: extrapolation of explicit Euler |
 
 ## Notes
+
+- **‡ Lower bounds p+4 (this project, 2026-12-04; computer-assisted, not peer reviewed).** No explicit RK method
+  of order 9 has 12 stages, so $s_{\min}(9)=13$ (13-stage order-9 methods exist: Khashin 2009, Moenius 2026,
+  and this project's). More generally $\mathrm{Sp}_n(9,12)=\emptyset$ for $0\le n\le 11$, hence $s\ge p+4$ for
+  $9\le p\le 20$ (peeling, Lemma 1). Proof: (B) = F(n,9,12) for all integer $n\ge0$ (FINDINGS 28) and (A) =
+  F(m,8,11) for $0\le m\le 12$ (FINDINGS 29; the last step is an exact Gröbner elimination done for each $m$),
+  with Butcher 1985 ($\mathrm{Sp}_n(8,10)=\emptyset$) and Butcher 1965. Only spine order conditions are used.
+  Each piece was checked independently by a separate agent (`analysis/proof/CHECK_*.md`).
 
 - **Orders up to 8.** The values $1,2,3,4,6,7,9,11$ are the terms of OEIS A187102.
   Stepanov (ETNA, 2025) and Zhang (2019 thesis, Thm. 1.27) state them too.

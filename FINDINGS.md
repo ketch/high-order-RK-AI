@@ -360,3 +360,15 @@ by the user on 2026-12-03.
     tail alone cannot give a contradiction: proof analyzer 2 found a real solution of the relaxed D(1) tail
     system (last five stages of `s13_p9_hpproj_khashin_j1`), so the missing information must come from the left
     side (target: dim D_3 >= 3 for D_3 = span{δ1, A^T δ1, C δ1, ζ}).
+29. **(A) = F(m,8,11) proved for 0 <= m <= 12, hence NO explicit RK method of order 9 with 12 stages:
+    s_min(9) = 13** (2026-12-04; computer-assisted). Proof proposed by a ChatGPT review
+    (`cgpt/right-cut-proof-A.md`); independently checked, no errors or gaps (`analysis/proof/CHECK_A.md`). Secs.
+    1-3 hold for every integer n >= 0: a right combination (words <= 2) vanishing through stage 6 has zero exact
+    polynomial; a left row and a right combination overlap only on stages 6-7, and tJ - Jt = J^2 gives c_6 = c_7;
+    everything reduces to 3 moment families x 4 tail alternatives in two unknowns (x, y). Sec. 4 eliminates
+    these exactly over Q: at n = 1 in the note (all 12 Gröbner bases {1}; rerun by the manager,
+    `analysis/proof/check/rightcut_A_groebner.py`), and for every n = 0..12 in the checker's independent rebuild
+    (`check/check_A.py`). Works over C; integrality of n enters only through Butcher 1985. With (B) (FINDINGS 28),
+    Sp_n(9,12) = ∅ for 0 <= n <= 11, so s >= p+4 for 9 <= p <= 20. **All n** needs the Sec. 4 elimination with
+    symbolic n (or a hand argument): open. Second independent check (proof analyzer 2) in progress.
+    `stage_bounds.md` updated.
