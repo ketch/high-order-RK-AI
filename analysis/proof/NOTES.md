@@ -347,3 +347,39 @@ Let (b,A) ∈ G(ω;r,r) be irreducible, m_j = Σ b_i c_i^j.
      only at n = 0].
    - At (5,5) the same argument does not reach (r >= 6 is used in (a) via k <= r-2 and in (b) via item 3);
      there the geometric branch is allowed, as in FINDINGS 21.
+
+## 9. Hand derivations for (A') β1 and γ1 (2026-12-04 afternoon) [proved unless noted]
+
+Setting as in Sec. 3: irreducible point of Sp_n(7,9), c_9 ≠ 1, b_9 ≠ 0; K = kill space of the 7 left words of
+length <= 2 at stages 6..9 (dim K >= 3), ρ(K) ⊂ (1-t)^n W_2, block = stages 1..5.
+
+**9.1 The diagonal cut relation on the (5,5) block splits (A') by the five weights.** dim ρ(K) <= 1 (Sec. 2b).
+- (Z) ρ(K) = 0. Then dim(K ∩ ker ρ) >= 3 and dim D_2 <= 1, so D_2 = span{δ}. In β this gives (C - c_9)δ = 0,
+  i.e. β2 ⊂ γ1 (Sec. 3b); in γ it gives A^Tδ = 0 and (C - c_9)δ = 0, i.e. γ2, which is empty (mod p).
+  **So (Z) is empty** (mod p, through γ2).
+- Otherwise ρ(K) is the line of one of the five weights, and some u_x (x ∈ K) is an irreducible diagonal
+  (5,5) point with that weight. Sec. 8 item 2 (cut relation at r = 5, x_0 := c_5):
+  - point-mass weights (all moments nonzero): Sec. 8 item 3 gives **c_4 = c_5**, λ = 0, and
+    (C - c_5)u_x = 0 on stages 2..5 (u_x lives on the stages with c_i = c_5; the point mass sits at c_5).
+  - (ii) m3 = m4 = 0, m1 m2 ≠ 0: j = 2 gives c_5 m_2 = 0, so **c_5 = 0**, and j = 1 gives λ = 2.
+  - (iii) m2 = m3 = 0, m1 m4 ≠ 0: j = 1 gives c_5 m_1 = 0, so **c_5 = 0**, and j = 3 gives λ = 4.
+  So **every point in β1 ∪ γ1 has c_5 = 0 or c_4 = c_5** (stages of the original 9-stage tableau). Each
+  sub-case adds one linear equation in the nodes to β1, γ1 (systems not yet generated; memory is taken by
+  the 96/64 GB runs).
+
+**9.2 Valuations and D_3 in β1** (dim D_3 <= 3, Sec. 2c, classification-free; v(x) = last nonzero stage).
+In β1 with a_98 ≠ 0: 2(A^Tδ)_8 = 2a_98δ_9 = (c_9 - c_8)δ_8 is nonzero, so c_8 ≠ c_9, δ_8 ≠ 0, v(δ) = 9 and
+v(A^Tδ) = v((C - c_9)δ) = 8. ((A^T)^2δ)_7 = a_87((A^Tδ)_8) + a_97·0 = a_87(c_9 - c_8)δ_8/2, so if a_87 ≠ 0 then
+v((A^T)^2δ) = 7 and **D_3 = span{δ, A^Tδ, (A^T)^2δ}**: every element of D_3 that vanishes at stages 7, 8, 9 is
+zero. Examples (each is an exact vector identity on stages 2..9 with one or two new scalars):
+  (C - c_9)(C - c_8)δ = κ (A^T)^2δ,   A^TCδ ∈ span{A^Tδ, (A^T)^2δ} (it vanishes at 9),
+  ε, ζ, Cε, A^Tε ∈ span{δ, A^Tδ, (A^T)^2δ}.
+With ε = λδ + μCδ (β1) and Cδ = c_9δ - 2A^Tδ, the first identity reads C^2δ - (c_8 + c_9)Cδ + c_8c_9δ =
+κ(A^T)^2δ, a three-term recurrence that determines δ_j for j <= 7 from δ_8, δ_9 and the nodes. The
+cases a_87 = 0 (then v((A^T)^2δ) <= 6) need their own valuations. [Derivation done; systems not yet run.]
+
+**9.3 γ1.** a_98 = 0, A^Tδ = μ(C - c_9)δ, 6A^Tδ + δ + 2Cδ - 3ε = 0 (n = 1). Valuations: v(δ) = 9 and δ_8 =
+-(1-c_8)b_8/2 (since (A^Tb)_8 = 0). In the swap sub-cases: γ1c(i) has A^Tδ = 0, so D_3 ⊇ {δ, Cδ, C^2δ, A^TCδ, ζ}
+with ε = (δ + 2Cδ)/3, and dim D_3 <= 3 gives, when δ has at least three distinct nodes on its support,
+A^TCδ, ζ ∈ span{δ, Cδ, C^2δ}; with at most two distinct nodes, (C - c_9)(C - c_8)δ = 0 (both c_8, c_9 are on
+the support). [Derivation only.] Together with 9.1 (c_5 = 0 or c_4 = c_5) these are the next systems to try.
