@@ -1,0 +1,68 @@
+# Method 1: span test, p <= 6, N <= 9, m, n in {0,1,2}
+  p=0 done (0.2s)
+  p=1 done (0.4s)
+  p=2 done (0.6s)
+  p=3 done (1.3s)
+  p=4 done (3.6s)
+  p=5 done (12.6s)
+  p=6 done (50.4s)
+# Method 1 done (52.7s)
+# Method 2: direct test on constructed points of GOrd (N >= number of conditions)
+# Method 2 done (55.2s)
+GOrd.pad                                   PASS  pass=5130   fail=0     
+GOrd.peel_iter(l=0)                        PASS  pass=5130   fail=0     
+GOrd.shift_iter(l=0)                       PASS  pass=5130   fail=0     
+GOrd.dropFirst                             PASS  pass=5130   fail=0     
+GOrd.dropLast                              PASS  pass=5130   fail=0     
+GOrd.peel                                  PASS  pass=2340   fail=0     
+GOrd.shiftD                                PASS  pass=2340   fail=0     
+GOrd.shift                                 PASS  pass=2340   fail=0     
+GOrd.weight                                PASS  pass=2340   fail=0     
+GOrd.scale                                 PASS  pass=2340   fail=0     
+GOrd.peel_iter(l=1)                        PASS  pass=2340   fail=0     
+GOrd.shift_iter(l=1)                       PASS  pass=2340   fail=0     
+delta_zero                                 PASS  pass=2340   fail=0     
+gamma_zero                                 PASS  pass=2340   fail=0     
+pair1_{UL,UR,LL,LR}                        PASS  pass=3960   fail=0     
+pair2_{UL,UR,LL,LR}                        PASS  pass=3960   fail=0     
+pair3_{UL,UR,LL,LR}                        PASS  pass=3960   fail=0     
+case_i core (3.8 + dropFirst x2)           PASS  pass=2340   fail=0     
+case_ii core (3.7 + dropLast x2)           PASS  pass=2340   fail=0     
+GOrd.peel_iter(l=2)                        PASS  pass=990    fail=0     
+GOrd.shift_iter(l=2)                       PASS  pass=990    fail=0     
+eps_zero                                   PASS  pass=990    fail=0     
+beta_zero                                  PASS  pass=990    fail=0     
+GOrd.peel_iter(l=3)                        PASS  pass=360    fail=0     
+GOrd.shift_iter(l=3)                       PASS  pass=360    fail=0     
+GOrd.peel_iter(l=4)                        PASS  pass=90     fail=0     
+GOrd.shift_iter(l=4)                       PASS  pass=90     fail=0     
+Cat.toGen                                  PASS  pass=1710   fail=0     
+noGen_2_4 (GOrd m n 4 2 inconsistent)      PASS  pass=16     fail=0     
+[direct] GOrd.peel                         PASS  pass=60     fail=0     
+[direct] GOrd.shiftD                       PASS  pass=60     fail=0     
+[direct] GOrd.shift                        PASS  pass=60     fail=0     
+[direct] GOrd.weight                       PASS  pass=60     fail=0     
+[direct] GOrd.scale                        PASS  pass=60     fail=0     
+[direct] GOrd.dropFirst                    PASS  pass=60     fail=0     
+[direct] GOrd.dropLast                     PASS  pass=60     fail=0     
+[direct] GOrd.pad                          PASS  pass=60     fail=0     
+[direct] GOrd.peel_iter(l=0)               PASS  pass=60     fail=0     
+[direct] GOrd.peel_iter(l=1)               PASS  pass=60     fail=0     
+[direct] GOrd.peel_iter(l=2)               PASS  pass=60     fail=0     
+[direct] GOrd.peel_iter(l=3)               PASS  pass=60     fail=0     
+[direct] GOrd.peel_iter(l=4)               PASS  pass=60     fail=0     
+[direct] GOrd.shift_iter(l=0)              PASS  pass=60     fail=0     
+[direct] GOrd.shift_iter(l=1)              PASS  pass=60     fail=0     
+[direct] GOrd.shift_iter(l=2)              PASS  pass=60     fail=0     
+[direct] GOrd.shift_iter(l=3)              PASS  pass=60     fail=0     
+[direct] GOrd.shift_iter(l=4)              PASS  pass=60     fail=0     
+[direct] delta_zero                        PASS  pass=60     fail=0     
+[direct] eps_zero                          PASS  pass=60     fail=0     
+[direct] beta_zero                         PASS  pass=60     fail=0     
+[direct] gamma_zero                        PASS  pass=60     fail=0     
+[direct] pair1_{UL,UR,LL,LR}               PASS  pass=60     fail=0     
+[direct] pair2_{UL,UR,LL,LR}               PASS  pass=60     fail=0     
+[direct] pair3_{UL,UR,LL,LR}               PASS  pass=60     fail=0     
+[direct] case_i core (3.8 + dropFirst x2)  PASS  pass=60     fail=0     
+[direct] case_ii core (3.7 + dropLast x2)  PASS  pass=60     fail=0     
+56 rows, 0 failures
