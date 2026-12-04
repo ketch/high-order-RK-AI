@@ -28,6 +28,7 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
 | Lean formalizer | `a03f877eee9b66761` | plan received and approved 2026-12-04 (hypotheses not axioms, ℝ coefficients; total 80-150 agent-h; this run = items 1-2 only, then report; item 7 needs OK); project `lean/`; laptop <= 2 cores/8 GB, workstation CPUs 30-39 |
 | Proof checker | `a25b39fea4558fbb3` | finished 2026-12-04: symbolic Step 4 of (A) reimplemented independently (CHECK_A.md Addendum); FINDINGS 29, stage_bounds, explainer updated |
 | Order-11 searcher | `a282625bf6abe06fa` | idle; 18-stage long run `~/rk_search/p11/o18_long2` continues on CPUs 8-19, 28-29 (PIDs in its pids.txt; store new successes); waits for Owren & Zennaro (1992, doi:10.1137/0913084), which the user will put in `literature/`; then tell it to try the 8-stage continuous order-5 opening for 17 stages |
+| (10,14) planner | `ac89a7aef1181a810` | started 2026-12-04: PLAN ONLY for order 10 / 14 stages (user wrote "(14,10)" = stages, order); files analysis/plan10_14/; CPUs 0-7 for short timing tests; review plan, report to user |
 | Proof analyzer 2 | `ae30bf392913947ef` | idle; owns `analysis/proof/NOTES.md` |
 | Hand analyzer | `a5b4b1cc5de49c875` | finished (`analysis/proof/HAND.md`) |
 | Certifier18 | `a2f351a57c76517d3` | finished |
@@ -35,7 +36,7 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
 | Retired, do not resume | proof analyzer 1 `a02cb6748a410d839`, certifier19 `ae9e167f2806e8ee5`, performance `a6e51a8cb3864b88a`, c_s analyzer `a2ac15e9af92ab310`, earlier ones | |
 
 ## Workstation (CPUs 0-63 physical; check ps before assigning)
-- In use: 18-stage long run (8-19, 28-29); Lean formalizer (30-39); the checker may use 0-7, 40-47 briefly.
+- In use: 18-stage long run (8-19, 28-29); Lean formalizer (30-39); (10,14) planner 0-7 (short tests).
 - Free: about 20-27 and 50-63. Tools: msolve `~/rk_msolve/inst/bin/msolve`; Singular `~/rk_proofcheck/sing`;
   Julia `~/.juliaup/bin/julia`, env `~/rk_julia/jlenv_ns`; venvs `~/rk_search/venv` (no sympy), `~/rk_cert19/venv`
   (sympy, python-flint, mpmath). Fast structured driver: `search/perf/ns_perf_driver.jl` (kernel fast, SNS_LINSOLVE=cqr).
