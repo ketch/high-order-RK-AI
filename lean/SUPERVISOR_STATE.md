@@ -11,8 +11,8 @@ user, may use all workstation cores, and commits work after it has been checked.
 | Foundations over any field of characteristic 0; `Sp`→`Cat`; `CaterpillarOrder`; matrix interface | `RKBound/{Defs,Peel,Order,Main,Caterpillar,Matrix,Examples}.lean` | 334641a |
 | Beta-moment Gram matrices nonsingular (also for Phase II); rank dichotomy, staircase | `RKBound/Gen/{Hankel,Rank}.lean` | e585e24 |
 | **Butcher (1975), Theorem 1.1**: `butcher1975 : Cat 0 p s a b → u n ≤ p → p + n < s` | `RKBound/Gen/*.lean` | ff4a222, 19a049e |
-| **Butcher (1985)**: `B85.not_cat_8_10 : ¬ Cat n 8 10 a b`; `butcher1985_holds : Butcher1985 K` | `RKBound/B85/*.lean` (not `Proto.lean`) | see git log |
-| **First release (I.2, I.4)**: `caterpillar_stage_barriers` (cor:bounds of linear_spine.tex), `HasOrder` and matrix versions, examples 6, 7, 9, 11 stages at orders 5–8 | `RKBound/Release.lean` | see git log |
+| **Butcher (1985)**: `B85.not_cat_8_10 : ¬ Cat n 8 10 a b`; `butcher1985_holds : Butcher1985 K` | `RKBound/B85/*.lean` (not `Proto.lean`) | 4293576 |
+| **First release (I.2, I.4)**: `caterpillar_stage_barriers` (cor:bounds of linear_spine.tex), `HasOrder` and matrix versions, examples 6, 7, 9, 11 stages at orders 5–8 | `RKBound/Release.lean` | 4293576 |
 
 Blueprints (checked independently): `notes/butcher1975_blueprint.md` (repairs two errors in the
 paper), `notes/butcher1985_blueprint.md` (corrects misprinted rows 13, 16, 18, 20 and (6.10));
