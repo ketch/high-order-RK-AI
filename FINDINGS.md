@@ -229,7 +229,9 @@ by the user on 2026-12-03.
     was stopped at 14.3 h), and (B) needs information that the reduction to six stages discards
     (e.g. constraints lifted to the parent G(r2;7,8)). The claimed necessary conditions on every
     {2,3,4} witness (c_6 = 0, c_2 c_3 c_4 c_5 = -m5/m1 via a Krylov basis) hold for this witness but are
-    not yet checked in general.
+    not yet checked in general. **Pattern {3,4,5} is also nonempty** (exact rational witness from a ChatGPT
+    review, verified by the manager: `analysis/moments/witness_66_345.py`, r = t^3 - 2t^2 + 5/4 t - 5/21).
+    On irreducible {3,4,5} witnesses c_6 = 0 and C b = 2 A^T b on stages 2..6 (claimed; not yet checked).
 23. **No (11,18) method in 73,818 starts on six 18-stage designs** (2026-12-03/04, `search/hi/run_o18.sh`,
     `designs_hi.py` section (f): the two successful 19-stage layouts with one opening stage or one doubled
     node removed). Best residual 7.7e-5 (19-stage near-misses were about 5e-8; at the 19-stage rate about

@@ -111,6 +111,15 @@ Work already in progress is listed at the end for reference.
    work: structured refinement on the exact design, core analysis, exact construction tools
    (`analysis/certify19/`, `analysis/construct19/`). The 19-stage construction is paused with a core of
    2 equations in 2 unknowns (FINDINGS 20).
+   **18-stage hints (ChatGPT review, 2026-12-04; manager checked the decimals):** c_7 = 0.34776507475... agrees to
+   10 digits in all three o123334 methods (k156, k3658, k5673) although c_2 ranges over 0.27-0.38: likely a fixed
+   algebraic node for that design (compare at structured refinements, then recognize in the Lobatto field; an
+   exact equation would remove an opening variable). The split-pair defect matrix (rows sqrt|κ_g| Δ_g over the 9
+   order-5 trees) has rank 1 at all four methods (an isotropic subspace of a signature-(2,1) form has dimension
+   <= 1): a certificate could encode one defect vector plus pair multipliers and the scalar Σ κ_g d_g^2 = 0.
+   **Order 12 (later):** with three split pairs, the order-12 conditions Σ κ_g d_g^2 = 0 = Σ ξ_g κ_g d_g^2 need the
+   MIDDLE pair to have the exceptional κ sign (signs +,-,+ by node); all saved order-11 methods have it at an outer
+   pair. Suggests Lobatto-7 order-12 designs initialized with signs +,-,+.
 11a. **Certification target and tools** (ChatGPT reviews, 2026-12-03). Develop the certificate on
    `s20_p11_rad20_k10` (130 digits, controls), then apply it to the smallest stage count found (19 now;
    candidates `s19_p11_nsgeo_lob19_k7050`, `..._rad19_k11241`; 18 if the overnight run succeeds). Tool:
