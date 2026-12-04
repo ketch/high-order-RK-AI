@@ -27,6 +27,7 @@ User-facing explainers: `explainers/{eval,search,lowerbound}.pdf`. Notation (p, 
 ## Subagents
 **2026-12-04: the user retired all earlier subagents (too much stale context); do not resume them.**
 New proof analyzer (`a02cb6748a410d839`) for the (9,12) / p+4 proof, started 2026-12-04 morning; CPUs 0-7, 40-47; workstation dir `~/rk_proof/`; notes `analysis/proof/NOTES.md`.
+Order-11 searcher (`a282625bf6abe06fa`) for (11,18), started 2026-12-04: pilots on CPUs 58-63; when the manager approves its strategy and code, stop the current 18-stage run (process group 2828865) and launch its run on the freed cores.
 A fresh certifier can be started later if wanted (old one: `a8f17d2f437b78196`, retired).
 
 ### Retired (for reference)
