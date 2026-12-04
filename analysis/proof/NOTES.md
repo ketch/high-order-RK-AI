@@ -316,3 +316,29 @@ Let (b,A) ∈ G(ω;r,r) be irreducible, m_j = Σ b_i c_i^j.
    For (B), c_6 = 0 refers to stage 6 of the original method (the (6,6) block is the leading block).
    The sparse-pattern recurrences of item 2 (and the stage identity at the break) are a route to a
    characteristic-0 proof of the whole (6,6) classification; not done.
+5. **Sparse patterns on the diagonal, r >= 6** (ChatGPT sketch, checked here step by step) [proved].
+   For an irreducible point of G(ω;r,r), r >= 6: **supp(m) ⊆ {1,2} or supp(m) ⊆ {1,r-1}**.
+   Write x = c_r, u = A^Tb (a diagonal (r-1,r-1) point with moments m~_j = m_{j+1}/(j+1)), and the cut
+   relation (item 2, valid when Pu ≠ 0, i.e. some m_j ≠ 0 with j >= 2; otherwise supp ⊆ {1}):
+   (j+1) x m_j = (j+1-λ) m_{j+1}, j = 1..r-2.
+   (a) x = 0: m_k ≠ 0 (2 <= k <= r-1) forces λ = k, so at most one such k. If 3 <= k <= r-2: m~_{k-1} ≠ 0,
+       m~_k = 0, and u's own cut relation at j = k-1 (valid: k-1 <= r-3, and m~_{k-1} ≠ 0 with k-1 >= 2)
+       gives c_{r-1} m~_{k-1} = 0, so c_{r-1} = 0; stage r-1 of Cb = k u then gives u_{r-1} = 0, and by
+       item 1 (last-coordinate injectivity on W_{r-1}) Pu = 0, contradicting m~_{k-1} ≠ 0.
+   (b) x ≠ 0: m_{j+1} = 0 forces m_j = 0, so supp(m) is a contiguous suffix. If it has length >= 2, the
+       relations at j = r-3, r-2 for b and at j = r-4, r-3 for u (r >= 5) give, with ρ = (r-1)m_{r-2}/m_{r-1}
+       and σ = (r-2)m_{r-3}/m_{r-2}: xρ = r-1-λ, xσ = r-2-λ, c_{r-1}ρ = r-2-λ~, c_{r-1}σ = r-3-λ~; hence
+       c_{r-1} = x and λ~ = λ - 1; stage r-1 of the cut relation gives λ u_{r-1} = 0 with u_{r-1} ≠ 0 (item 1),
+       so λ = 0, all moments are nonzero and geometric, which item 3 excludes for r >= 6.
+   **Consequences** [proved over C, no mod-p input]:
+   - (6,6) with a nonzero cubic weight: the supports {1}, {2}, {5} need four vanishing moments of a cubic,
+     impossible (Hankel matrix of the positive measure t^2 dt is nonsingular). So only the two cubics
+     R_345 (m3 = m4 = m5 = 0) and R_234 (m2 = m3 = m4 = 0) remain, both realized by exact witnesses
+     (`witness_66_345.py`, `witness_66_234.py`). **The (6,6) cubic list is exhaustive, and every point has
+     c_6 = 0** (case (a); case (b) needs support {5}). This replaces the mod-p input of FINDINGS 22 and of
+     item 4.
+   - General n: for ω = (1-t)^n q with deg q <= 3, q must be the degree-3 orthogonal polynomial for the
+     weight t^3(1-t)^n (support {1,2}) or for t^2(1-t)^n (support {1,5}) [necessity; realization shown
+     only at n = 0].
+   - At (5,5) the same argument does not reach (r >= 6 is used in (a) via k <= r-2 and in (b) via item 3);
+     there the geometric branch is allowed, as in FINDINGS 21.

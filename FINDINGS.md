@@ -234,8 +234,11 @@ by the user on 2026-12-03.
     **Proved (proof analyzer, NOTES Sec. 8, from Lemma W):** for an irreducible (r,r) block dim W_r <= 1 and
     (C - c_r) b = λ A^T b; with all moments nonzero this forces a point mass for r = 5 (a characteristic-0 proof
     of the all-nonzero part of FINDINGS 21) and emptiness for r >= 6. Both (6,6) cubic branches force c_6 = 0
-    ({3,4,5} also C b = 2 A^T b), so every point of G(cubic;6,6) has c_6 = 0 (given the mod-p emptiness of the
-    other patterns).
+    ({3,4,5} also C b = 2 A^T b). **Sparse branches closed in characteristic 0** (ChatGPT review, verified step
+    by step by the proof analyzer, NOTES Sec. 8 item 5): for an irreducible (r,r) block with r >= 6,
+    supp(m) ⊆ {1,2} or ⊆ {1,r-1}. Hence G(cubic;6,6) has exactly the two weights R_234 and R_345 (both with
+    exact witnesses) and every point has c_6 = 0, over C, with no mod-p input. For general n, q must be the
+    degree-3 orthogonal polynomial for t^3(1-t)^n or t^2(1-t)^n (necessity; realization shown at n = 0).
 23. **No (11,18) method in 73,818 starts on six 18-stage designs** (2026-12-03/04, `search/hi/run_o18.sh`,
     `designs_hi.py` section (f): the two successful 19-stage layouts with one opening stage or one doubled
     node removed). Best residual 7.7e-5 (19-stage near-misses were about 5e-8; at the 19-stage rate about
