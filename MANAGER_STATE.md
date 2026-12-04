@@ -42,7 +42,8 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
   (sympy, python-flint, mpmath). Fast structured driver: `search/perf/ns_perf_driver.jl` (kernel fast, SNS_LINSOLVE=cqr).
 
 ## Pending / next
-- **User (2026-12-04): once the Lean check of Zhang's repo finishes, launch TWO fresh agents:** (1) compare Zhang's
+- **STARTED 2026-12-04 (user: start now): Zhang comparison `ac65f1db93a3f91ba` (analysis/compare_zhang/) and
+  char-0 `a8f209f08447bf4c9` (analysis/char0/, workstation CPUs 20-27 if needed). Their tasks:** (1) compare Zhang's
   order-9 (and related) proofs with ours: spine-only conditions, one argument for all p, proof length/structure,
   anything of ours not in his work; (2) does our s_min(9)=13 hold over every char-0 field: do Butcher 1985 and 1965
   (literature/Butcher-1985-nonexistence.pdf, Butcher-1965-nonexistence.pdf) and our (A), (B), final step use
