@@ -1,0 +1,35 @@
+Running as unit: run-r4d507bfedd0f441abe6caee2540f221f.scope; invocation ID: d33a7e71bc4b432485bdeff7be44c93f
+chart: ['c2', 'b12', 'b14', 'c3', 'c5', 'c7', 'a19_4'] (0 s)
+parameters: ['76/507', '9/203', '23/157', '127/366', '187/861', '24/77', '-625/997'] ; moved from the point by 3.002999665879802e-06
+GN 0: max|res| 3.0e-6 (102 s)
+GN 1: max|res| 3.65e-6 (208 s)
+GN 2: max|res| 4.3e-13 (316 s)
+GN 3: max|res| 1.79e-18 (421 s)
+GN 4: max|res| 2.37e-37 (528 s)
+GN 5: max|res| 9.01e-69 (636 s)
+GN 6: max|res| 4.03e-118 (744 s)
+chord 0: max|res| 3.04e-118 (762 s)
+chord 1: max|res| 5.2e-221 (764 s)
+chord 2: max|res| 3.87e-327 (767 s)
+chord 3: max|res| 1.16e-432 (769 s)
+chord 4: max|res| 1.06e-536 (772 s)
+chord 5: max|res| 9.72e-641 (774 s)
+chord 6: max|res| 8.9e-745 (777 s)
+chord 7: max|res| 8.15e-849 (779 s)
+chord 8: max|res| 7.47e-953 (782 s)
+chord 9: max|res| 6.84e-1057 (784 s)
+chord 10: max|res| 6.26e-1161 (786 s)
+chord 11: max|res| 5.73e-1265 (789 s)
+chord 12: max|res| 5.25e-1369 (791 s)
+chord 13: max|res| 4.81e-1473 (793 s)
+chord 14: max|res| 1.82e-1498 (796 s)
+Traceback (most recent call last):
+  File "/home/user/rk_cert19/exact_probe.py", line 227, in <module>
+    main()
+  File "/home/user/rk_cert19/exact_probe.py", line 213, in main
+    rel = mp.pslq([v] + basis, maxcoeff=10 ** (args.dps // 10), maxsteps=10 ** 6)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/rk_cert19/venv/lib/python3.12/site-packages/mpmath/identification.py", line 278, in pslq
+    best_err = maxcoeff<<prec
+               ~~~~~~~~^^~~~~
+TypeError: unsupported operand type(s) for <<: 'mpf' and 'int'

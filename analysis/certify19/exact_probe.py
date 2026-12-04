@@ -210,7 +210,7 @@ def main():
         v = x[k]
         if v == 0:
             continue
-        rel = mp.pslq([v] + basis, maxcoeff=mp.mpf(10) ** (args.dps // 10), maxsteps=10 ** 6)
+        rel = mp.pslq([v] + basis, maxcoeff=10 ** (args.dps // 10), maxsteps=10 ** 6)
         lab = f"b{k - M + 1}" if k >= M else f"a{IL[k][0] + 1},{IL[k][1] + 1}"
         if rel is None or rel[0] == 0:
             print(f"PSLQ: no relation for {lab} (coefficients up to 10^{args.dps // 10})", flush=True)
