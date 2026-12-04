@@ -294,3 +294,7 @@ by the user on 2026-12-03.
       k = 4, j = 8 for (B), at most 2 on Γ_n(α), at most 3 in (A'). No mod-p input.
     - (B_n) plan via Lemma Rank at (6,6) needs the (6,6) classification finished (pattern {3,4,5} and the
       four-zero patterns undecided). (A_n) needs a weight-free (6,7) moment classification.
+26. **No (11,17) method in the first 17-stage screen** (2026-12-04): six Lobatto designs built on the
+    18-stage mechanism (split pairs at stage order 4; 5-stage or 6-stage openings; three or four split
+    pairs), 1000 starts each, fast driver: 0 successes in 6000 starts, best residual per design 1.3e-3 to
+    2.7e-3. `designs_hi.py` sections (i), (j); `~/rk_search/p11/o17_screen/`.
