@@ -214,3 +214,8 @@ by the user on 2026-12-03.
     (e.g. constraints lifted to the parent G(r2;7,8)). The claimed necessary conditions on every
     {2,3,4} witness (c_6 = 0, c_2 c_3 c_4 c_5 = -m5/m1 via a Krylov basis) hold for this witness but are
     not yet checked in general.
+23. **No (11,18) method in 73,818 starts on six 18-stage designs** (2026-12-03/04, `search/hi/run_o18.sh`,
+    `designs_hi.py` section (f): the two successful 19-stage layouts with one opening stage or one doubled
+    node removed). Best residual 7.7e-5 (19-stage near-misses were about 5e-8; at the 19-stage rate about
+    27 successes would have been expected). Deleting a stage from the 19-stage layouts does not work; the
+    order-11 searcher is designing new 18-stage layouts.

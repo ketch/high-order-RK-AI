@@ -28,7 +28,7 @@ User-facing explainers: `explainers/{eval,search,lowerbound}.pdf`. Notation (p, 
 **2026-12-04: the user retired all earlier subagents (too much stale context); do not resume them.**
 New proof analyzer (`a02cb6748a410d839`) for the (9,12) / p+4 proof, started 2026-12-04 morning; CPUs 0-7, 40-47; workstation dir `~/rk_proof/`; notes `analysis/proof/NOTES.md`.
 Order-11 searcher (`a282625bf6abe06fa`) for (11,18), started 2026-12-04: pilots on CPUs 58-63; when the manager approves its strategy and code, stop the current 18-stage run (process group 2828865) and launch its run on the freed cores.
-Certifier (`ae9e167f2806e8ee5`) for a 19-stage method, started 2026-12-04: CPU 56 for now; first deliverable is a plan and list of calculations for the user's review (tell the user when it arrives); work in `analysis/certify19/`, `~/rk_cert19/`.
+Certifier (`ae9e167f2806e8ee5`) for a 19-stage method: plan approved by the user 2026-12-04 (route A: exact construction over the Lobatto field, verified by exact evaluation of all 3047 conditions; candidate lob19_k7050); CPUs 48-56; may refine extra candidates in parallel; equal priority with the (11,18) search; work in `analysis/certify19/`, `~/rk_cert19/`.
 Old certifier retired (old one: `a8f17d2f437b78196`, retired).
 
 ### Retired (for reference)
@@ -53,7 +53,7 @@ Free except the Initial (12,9) search's workers. No other jobs of ours should be
 Julia `~/.juliaup/bin/julia` env `~/rk_julia/jlenv_ns`; venvs `~/rk_search/venv`, `~/rk_reduced/venv`.
 
 ## Overnight runs (user approved; user away until after the 04:00 reset)
-- **18-stage order-11 run (started about 23:00):** `search/hi/run_o18.sh` (workstation `~/rk_search/search/hi_run_o18.sh`), six designs
+- **18-stage order-11 run: stopped 2026-12-04 morning at 73,818 starts, 0 successes (FINDINGS 23); CPUs 8-39 reserved for the order-11 searcher's run once approved.** Was: `search/hi/run_o18.sh` (workstation `~/rk_search/search/hi_run_o18.sh`), six designs
   `designs_hi.py` section (f), starts 0-14999 each, 40 workers on CPUs 8-39, 48-55, launcher/process group 2828865,
   output `~/rk_search/p11/o18/` (ALL_DONE at the end, about 13 h). Successes: store_p11, tree check, 50-digit check.
 - 19-stage run stopped at about 33,000 starts with 12 successes (FINDINGS 20). 60-digit rank-truncated pass on 4 of
