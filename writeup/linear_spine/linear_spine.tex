@@ -278,12 +278,11 @@ $h^5 b^T C A c^2$ numerically and $h^5/15$ exactly, where $c^2$ denotes
 the componentwise square. Thus one step measures the residual for this tree
 at any nonzero step size. For $p\ge2$ all the tests through order $p$ have
 dimension at most $p$, since $r+1\le |T(\kappa)|$ when $k_r\ge1$.
-Scalar problems do not suffice. For $y'=m(t)y$ with $m(t_0+\tau)=\sum_k m_k\tau^k/k!$,
-expanding one step of the method gives, for each sequence $(k_1,\dots,k_r)$ of nonnegative
-integers, the term $h^{r+\sum k_i}\,b^TC^{k_1}A\cdots AC^{k_r}e\;m_{k_1}\cdots m_{k_r}y_0/(k_1!\cdots k_r!)$,
-and the exact solution gives the same with $\prod_j N_j^{-1}$ in place of the weight.
-Since the $m_k$ commute, only the sums of the residuals of \eqref{eq:words} over all
-orderings of $(k_1,\dots,k_r)$ must vanish (a sequence ending in $k_r=0$ is read using $Ae=c$).
+Scalar problems do not suffice. For $y'=m(t)y$ the elementary differentials are
+polynomials in the commuting derivatives of $m$, times $y$, so by \eqref{eq:bseries}
+the number of independent order conditions of order $q$ is the dimension of the span
+of $\{F(t):|t|=q\}$. From order five on these polynomials are linearly dependent;
+for example, $F([\tau,[[\tau]]])^y=F([[\tau,[\tau]]])^y=mm'(m^2+m')\,y$.
 Through orders $4,5,\dots,8$ this gives $8,14,24,38,59$ independent conditions,
 compared with $8,16,32,64,128$ caterpillar conditions.
 
