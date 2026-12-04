@@ -157,6 +157,30 @@ point, and the new equations behave as expected there. No msolve positive contro
 (the c_9 = 1 analogues are positive-dimensional and expensive).
 Runs: workstation `~/rk_proof/ms/`, see Sec. 6.
 
+### 3b. The case a_98 = 0, and a swap symmetry [proved, except where "mod p" is said]
+
+- **Every point with a_98 = 0 is in the γ situation.** If a_98 = 0, u = A^T b vanishes at stages 8 and 9,
+  so the block 1..7 with weights A^Tb is in Sp_{n+1}(6,7) regardless of the two-kill classification. So
+  the γ relation (block D(1)_{n+1}) and the γ1/γ2 split hold for every irreducible point with a_98 = 0,
+  c_9 ≠ 1, b_9 ≠ 0.
+- **β2 ⊂ {a_98 = 0}.** In β2, A^Tδ = 0 on 2..8; at stage 8 this is a_98 δ_9 = 0. Hence β2 ⊂ γ1 ∪ γ2, and
+  γ2 is empty (mod p), so **β2 needs no separate run** (the β2 runs of Sec. 6 are redundant).
+- In β1, 2a_98 δ_9 = (c_9 - c_8)δ_8; its part with a_98 = 0 is again in γ, so β1 may be saturated by a_98
+  (system `A79r_beta1_nz`).
+- **Swap.** If a_98 = 0, exchanging stages 8 and 9 gives another explicit tableau with the same spine
+  conditions (both stages use only stages 1..7, and nothing uses them except b). So the swapped point
+  is also in Sp_n(7,9) with last node c_8. Split γ1:
+  - γ1b: b_8 = 0. Then stage 8 is unused (b_8 = 0, a_98 = 0): a point of Sp_n(7,8) = ∅ [source].
+  - γ1a: c_8 = 1 (`A79r_gamma1_a`).
+  - c_8 ≠ 1, b_8 ≠ 0: the swapped point is irreducible with c'_9 = c_8 ≠ 1, b'_9 ≠ 0, a'_98 = 0, so it is
+    in γ1 (γ2 empty): A^Tδ = μ'(C - c_8)δ on 2..9, besides A^Tδ = μ(C - c_9)δ. At stage 8 (where
+    δ_8 = -(1-c_8)b_8/(n+1) ≠ 0 because (A^Tb)_8 = 0) this gives μ(c_8 - c_9) = 0, and at stage 9
+    μ'(c_9 - c_8) = 0. Cases: γ1c(i) c_8 ≠ c_9, so μ = μ' = 0, **A^Tδ = 0 on 2..9** (`A79r_gamma1_ci`);
+    γ1c(ii) c_8 = c_9 (`A79r_gamma1_cii`).
+- **Krylov coordinates do not reach the γ branch**: a_98 = 0 makes the Krylov basis K = [c, Ac, ...,
+  A^7c] singular (K_88 = a_98 K_77). They can only serve β1 with a_98 ≠ 0 and the other subdiagonal
+  entries nonzero.
+
 ## 4. Route for (B) and (A) [plan, with the reasons]
 
 **Why the six-stage reduction failed.** Each two-kill keeps one combination of the left vectors and
@@ -230,3 +254,23 @@ memory, so the cost seems to come from the 63 equations of Sp_n(7,9) themselves.
 (ii) Krylov coordinates (T = K^{-1} C K lower triangular, ℓ = b^T K fixed by the moments) on the
 irreducible open set c_2 ∏ a_{i+1,i} ≠ 0, which turn the δ-relations into linear conditions;
 (iii) a different engine (Singular / magma-style modular with elimination of the linear b first).
+
+## 7. Krylov coordinates (`krylov.py`) [definitions proved; controls passed]
+
+On Ω_K = {c_2 a_32 a_43 ⋯ a_{s,s-1} ≠ 0}, K = [c, Ac, ..., A^{s-2}c] (stages 2..s) is lower triangular and
+invertible; A K = K N (N the lower shift), C K = K T with T lower triangular, diag T = (c_2..c_s), and
+ℓ = b^T K, ℓ_j = b^T A^{j-1} c, fixed by the moments for j <= p-1. Every word gives b^T w c = ℓ w(N,T) e_1,
+so G(ω;p,s) ∩ Ω_K maps into the **relaxed system** ℓ w(N,T) e_1 = ∫ω(w·t) in the unknowns T and ℓ_j (j >= p).
+The relaxed system does not require T to come from a tableau, so its emptiness proves emptiness on Ω_K
+only; the complement (some a_{i+1,i} = 0) needs separate cases. Vector relations on stages 2..s become
+row relations x^T K: δ^ = ℓN - ℓ(I-T)/(n+1), (A^Tδ)^ = δ^N, (Cδ)^ = δ^T, and "x vanishes on the top m stages"
+iff the last m entries of x^ vanish.
+- Controls: the (6,6) witness (exact) and the (5,5) point-mass witness (RK4 scaled by x = 1/3 plus a
+  fifth stage) satisfy their relaxed systems exactly; a perturbed T does not. The (6,6) witness has T
+  subdiagonal (2,3,4,5), T[5,1] = 3024 = -120 m_1 c_2/m_5, c_6 = 0 (confirms ChatGPT item 1 for this
+  witness). The base relaxed equations of Sp_1(7,9) vanish (1e-16) at numerical Sp_1(7,9) points.
+- msolve control: relaxed G(R_234;6,6) is nonempty (11-element basis, < 1 s): subdiagonal forced to
+  2,3,4,5, the other off-diagonal entries 0 except T[5,1], T[5,1]·c_6 = 0, c_2 ∝ T[5,1], and c_3, c_4, c_5 free.
+  So on Ω_K with c_2 ≠ 0 the {2,3,4} family has c_6 = 0 [mod p], as ChatGPT claimed; the claimed product
+  c_2c_3c_4c_5 = -m_5/m_1 is not implied by the relaxed system (it would need realizability) [not checked].
+- (A') β1 ∩ Ω_K: `gen_A79_krylov.py` -> `A79k1_beta1.ms` (40 unknowns, degree <= 5 in T). Running.
