@@ -106,6 +106,11 @@ Work already in progress is listed at the end for reference.
     or splitting the charts). **Exactly certified versions of the msolve "no solution" results**
     (Nullstellensatz certificate checked over $\mathbb Q$), if they are used in a proof.
 
+11b. **(User, 2026-12-04) Certification target: the smallest stage count found.** Certify a 17-stage
+   order-11 method if the search finds one, otherwise an 18-stage one (FINDINGS 25), reusing the 19-stage
+   work: structured refinement on the exact design, core analysis, exact construction tools
+   (`analysis/certify19/`, `analysis/construct19/`). The 19-stage construction is paused with a core of
+   2 equations in 2 unknowns (FINDINGS 20).
 11a. **Certification target and tools** (ChatGPT reviews, 2026-12-03). Develop the certificate on
    `s20_p11_rad20_k10` (130 digits, controls), then apply it to the smallest stage count found (19 now;
    candidates `s19_p11_nsgeo_lob19_k7050`, `..._rad19_k11241`; 18 if the overnight run succeeds). Tool:
