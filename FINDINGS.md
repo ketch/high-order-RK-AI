@@ -345,3 +345,7 @@ by the user on 2026-12-03.
     witnesses (dim P W_5 = 2, the E table attained) and 13-stage order-9 methods.
     **Consequence: Sp_n(9,12) = ∅ now depends only on (A_n) = F(n+1,8,11)** (with Butcher's Lemma 6 and
     Butcher 1985). Proved toward (A): on any counterexample, dim D_2 = 2 exactly.
+    **Hand analyzer (`analysis/proof/HAND.md` Secs. 1-3; independently checked, `CHECK_HAND.md`, no errors, two small
+    fixes requested):** at an irreducible point of Sp_n(9,12) with b_12 != 0, c_12 = 1 and either c_11 = 1 or D(1)_n
+    holds on stages 2..12; c_11 = c_12 = 1 gives a point of Sp_{n+1}(8,10) = ∅. So **Sp_n(9,12) = ∅ reduces to the
+    D(1) sub-case** (HAND.md Sec. 4, open), an alternative to proving (A) in general.
