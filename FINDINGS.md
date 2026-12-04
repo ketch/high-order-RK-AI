@@ -255,8 +255,9 @@ by the user on 2026-12-03.
     Long run on this design (fast driver) in progress (`~/rk_search/p11/o18_long2/`): by about 10:00 two more,
     `s18_p11_nsgeo_lob18_k3658` (max|a_ij| 5.27) and, on the variant opening o123333,
     `s18_p11_nsgeo_lob18o123333_k203` (max|a_ij| 14.6); both refined to <= 3.4e-13 in double precision (store_p11);
-    a third on the main design, `s18_p11_nsgeo_lob18_k5673` (max|a_ij| 14.8); rate on the main design 3 in about
-    6,470 starts (about 1 in 2,200, similar to lob19). Searcher's 70-digit checks: k3658 to 5e-68 and k203 to
+    a third and fourth on the main design, `s18_p11_nsgeo_lob18_k5673` (max|a_ij| 14.8; 70-digit check to 3.7e-68)
+    and `s18_p11_nsgeo_lob18_k7321` (max|a_ij| 6.05); rate on the main design 4 in about 12,800 starts (about 1 in
+    3,200). Searcher's 70-digit checks: k3658 to 5e-68 and k203 to
     5e-68, quadratic, points moving about 1e-8 (local families of dimension about 11-12 in the full tableau).
     Near-misses are rarer than at 19 stages (0.24% of starts below 1e-4 vs 1.8%) at a similar success rate.
 24. **Proof analyzer, 2026-12-04 (`analysis/proof/NOTES.md`; lemmas proved on paper, not yet checked
