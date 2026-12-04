@@ -1,0 +1,4 @@
+catMom(b,k) == int_0^1 x^k (1-x)^b/b! dx for k<=6, b<=3: OK
+H(a,b,q): all leading principal minors > 0 for 1<=q<=8, 0<=a,b<=6: OK
+smallest determinant seen: 5.9863e-99 at (a,b,q) = (6, 6, 8)
+timeout 120 python3 order1975_hankel.py  0.85s user 0.04s system 97% cpu 0.909 total

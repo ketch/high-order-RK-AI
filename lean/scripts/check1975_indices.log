@@ -1,0 +1,8 @@
+Thm 4.3 index facts for all (s,p), 5<=p<=3000: True; pairs with p<5 satisfying the side conditions but failing some fact: [(3, 4)]
+pairs with p < 5 satisfying p+2<=2s<=3p-5: [(3, 4)]
+u_0..u_9 = [5, 7, 11, 17, 25, 37, 53, 75, 105, 146] ; u_n >= 2n+5 and increasing for n<=200: True
+Lemma 5.1 (p >= u_n, s = p+n => side conditions) and Lemma 5.2 (p >= u_{n+1}, s = p+n+1 => p-r >= u_n, s-1-r = (p-r)+n), n < 60, 1500 values of p each: True
+for all U<400, n<50, p in [(4U+2n+3)/3, +200): U <= p - r: True []
+D(0) base: for 5<=p<20000, (p,p) satisfies the side conditions and the smaller pair is (S,S+1) with S>=3: True
+D(1) for p in [7,46] needs D(0) at orders [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] ... (so D(0) beyond p=5 is used)
+pairs with e = 1 reached by the induction (s,p,n): [(6, 6, 0), (9, 8, 1)]

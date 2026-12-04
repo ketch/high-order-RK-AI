@@ -1,0 +1,19 @@
+u_0..u_9 = [5, 7, 11, 17, 25, 37, 53, 75, 105, 146]
+u_n >= 2n+5 and u_{n+1} > u_n for n < 200: OK
+Lemma 5.1 and 5.2 for all p in [u_n, u_n+300], n <= 40: OK
+Lemma 5.2 with arbitrary U in place of u_n: 0 failures; largest failing U = None
+  failures with U >= 2n+5: 0
+Theorem 4.3 side conditions for all 178503 pairs (p,s), p <= 600: OK
+pairs where some lower-right entry needs a tree of order p+1 (Butcher's claim fails): 299 pairs, all with e = 1; first ones (p,s,q,r,e): [(4, 3, 1, 1, 1), (6, 6, 2, 2, 1), (8, 9, 3, 3, 1), (10, 12, 4, 4, 1), (12, 15, 5, 5, 1)]
+  they are exactly p even, 2s = 3p-6; the rank count still works (q+e < 2(q+r)-(s-2))
+base case: for s = p in [5, 2000), (s-1-r, p-r) = (S, S+1) with S >= 3: OK
+(s,p) at the induction boundary p = u_n, s = p+n, with r and the smaller pair (s-1-r, p-r):
+   n=0: (s,p)=(5,5), q=2, r=1, smaller (3,4)
+   n=1: (s,p)=(8,7), q=3, r=2, smaller (5,5)
+   n=2: (s,p)=(13,11), q=5, r=4, smaller (8,7)
+   n=3: (s,p)=(20,17), q=8, r=6, smaller (13,11)
+   n=4: (s,p)=(29,25), q=12, r=8, smaller (20,17)
+   n=5: (s,p)=(42,37), q=18, r=12, smaller (29,25)
+   n=6: (s,p)=(59,53), q=26, r=16, smaller (42,37)
+   n=7: (s,p)=(82,75), q=37, r=22, smaller (59,53)
+python3 order1975_indices.py  0.12s user 0.01s system 91% cpu 0.141 total

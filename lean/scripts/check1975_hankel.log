@@ -1,0 +1,3 @@
+hank(a,b,q) positive definite (all LDL pivots > 0), 1<=q<=12, 0<=a,b<=8: True
+H1 = hank(m,n+1)/m!, H2 = hank(m+1,n)/(m+1)!, H3 = hank(m+1,n)/m! (1<=i,j<=6, m,n<=4): True
+catMom(b,k) = int_0^1 x^k (1-x)^b / b! dx, k<=7, b<=4: True

@@ -1,0 +1,9 @@
+number of rooted trees by order 1..11: [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842]
+T' == caterpillars of order 2..11: True (|T'| = 1023)
+trees of order <= 5 not in T': [(), (((),), ((),))]
+spine: words of length L <-> T' trees of order L+2 (bijection), L <= 9: OK
+1/gamma_{m,n}(t_w) == lamG(m,w)*catMom(n,|w|+m), |w|<=9, 1<=m<=5, 0<=n<=5: OK
+gamma_{1,0} == gamma on T': OK
+moment identities (Lemmas 3.4, 3.5, 3.7, 3.8; beta, gamma, delta, eps), |w|<=8, 0<=m,n<=6: OK
+lamG(1,w) == lam(w): OK
+Phi(t_w) from (3.2)-(3.5) == b^T (w d) (w acting with free c on d), |w|<=5, s=6: OK

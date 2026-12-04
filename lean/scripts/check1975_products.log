@@ -1,0 +1,41 @@
+=== Part 1: literal Butcher matrices vs formal products (exact random rationals) ===
+(s,p)=(7,7) q=3 r=2 (m,n)=(1,0): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: DIFFERS at [(0, 4), (1, 4), (2, 4), (3, 4), (4, 4)]; pair3 typo: DIFFERS at [(0, 4), (3, 4), (4, 4)]
+(s,p)=(7,7) q=3 r=2 (m,n)=(2,3): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: DIFFERS at [(0, 4), (3, 4), (4, 4)]; pair3 typo: DIFFERS at [(0, 4), (3, 4), (4, 4)]
+(s,p)=(8,8) q=3 r=2 (m,n)=(1,0): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: DIFFERS at [(0, 4), (1, 4), (2, 4), (3, 4), (4, 4)]; pair3 typo: DIFFERS at [(0, 4), (3, 4), (4, 4)]
+(s,p)=(8,8) q=3 r=2 (m,n)=(2,3): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: DIFFERS at [(0, 4), (3, 4), (4, 4)]; pair3 typo: DIFFERS at [(0, 4), (3, 4), (4, 4)]
+(s,p)=(9,8) q=3 r=3 (m,n)=(1,0): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: DIFFERS at [(0, 4), (1, 4), (2, 4), (3, 4), (4, 4), (5, 4)]; pair3 typo: DIFFERS at [(3, 4), (4, 4), (5, 4)]
+(s,p)=(9,8) q=3 r=3 (m,n)=(2,3): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: DIFFERS at [(0, 4), (1, 4), (2, 4), (3, 4), (4, 4), (5, 4)]; pair3 typo: DIFFERS at [(0, 4), (3, 4), (4, 4), (5, 4)]
+(s,p)=(10,9) q=4 r=3 (m,n)=(1,0): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: DIFFERS at [(0, 5), (1, 5), (2, 5), (3, 5), (4, 5), (5, 5), (6, 5)]; pair3 typo: DIFFERS at [(0, 5), (4, 5), (5, 5), (6, 5)]
+(s,p)=(10,9) q=4 r=3 (m,n)=(2,3): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: DIFFERS at [(1, 5), (2, 5), (3, 5), (4, 5), (5, 5), (6, 5)]; pair3 typo: DIFFERS at [(0, 5), (4, 5), (5, 5), (6, 5)]
+(s,p)=(10,10) q=4 r=3 (m,n)=(1,0): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: == formal; pair3 typo: == formal
+(s,p)=(10,10) q=4 r=3 (m,n)=(2,3): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: DIFFERS at [(0, 5), (1, 5), (2, 5), (3, 5), (4, 5), (5, 5), (6, 5)]; pair3 typo: DIFFERS at [(0, 5), (4, 5), (5, 5), (6, 5)]
+(s,p)=(11,11) q=5 r=3 (m,n)=(1,0): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: DIFFERS at [(0, 6), (1, 6), (2, 6), (3, 6), (4, 6), (5, 6), (6, 6), (7, 6)]; pair3 typo: DIFFERS at [(0, 6), (5, 6), (6, 6), (7, 6)]
+(s,p)=(11,11) q=5 r=3 (m,n)=(2,3): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: DIFFERS at [(0, 6), (5, 6), (6, 6), (7, 6)]; pair3 typo: DIFFERS at [(0, 6), (5, 6), (6, 6), (7, 6)]
+(s,p)=(12,12) q=5 r=3 (m,n)=(1,0): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: DIFFERS at [(0, 6), (1, 6), (2, 6), (3, 6), (4, 6), (5, 6), (6, 6), (7, 6)]; pair3 typo: DIFFERS at [(0, 6), (5, 6), (6, 6), (7, 6)]
+(s,p)=(12,12) q=5 r=3 (m,n)=(2,3): pair1 pivots/omitted-stage: True; pair1 printed: == formal; pair2 pivots/omitted-stage: True; pair2 printed: == formal; pair3 corrected: == formal; pair3 pivots/omitted-stage: True; pair3 printed: DIFFERS at [(0, 6), (1, 6), (2, 6), (3, 6), (4, 6), (5, 6), (6, 6), (7, 6)]; pair3 typo: DIFFERS at [(0, 6), (5, 6), (6, 6), (7, 6)]
+Part 1 pairs 1,2 printed and pair 3 corrected equal formal products, pivots as in table: True
+
+=== Part 2: formal products under the (m,n)-conditions ===
+Part 2, 5<=p<=40: blocks as claimed, undetermined entries only at lower-right t+t'>=p-4, rank count holds with them: True
+pairs (s,p) where some entry needs trees of order > p (pair 1, (m,n)=(1,0)):
+   (s,p)=(6,6) q=2 r=2 2s=12 3p-6=12 undetermined entries [(3, 3)]
+   (s,p)=(9,8) q=3 r=3 2s=18 3p-6=18 undetermined entries [(5, 5)]
+   (s,p)=(12,10) q=4 r=4 2s=24 3p-6=24 undetermined entries [(7, 7)]
+   (s,p)=(15,12) q=5 r=5 2s=30 3p-6=30 undetermined entries [(9, 9)]
+   (s,p)=(18,14) q=6 r=6 2s=36 3p-6=36 undetermined entries [(11, 11)]
+   (s,p)=(21,16) q=7 r=7 2s=42 3p-6=42 undetermined entries [(13, 13)]
+   (s,p)=(24,18) q=8 r=8 2s=48 3p-6=48 undetermined entries [(15, 15)]
+   (s,p)=(27,20) q=9 r=9 2s=54 3p-6=54 undetermined entries [(17, 17)]
+   (s,p)=(30,22) q=10 r=10 2s=60 3p-6=60 undetermined entries [(19, 19)]
+   (s,p)=(33,24) q=11 r=11 2s=66 3p-6=66 undetermined entries [(21, 21)]
+   (s,p)=(36,26) q=12 r=12 2s=72 3p-6=72 undetermined entries [(23, 23)]
+   (s,p)=(39,28) q=13 r=13 2s=78 3p-6=78 undetermined entries [(25, 25)]
+   (s,p)=(42,30) q=14 r=14 2s=84 3p-6=84 undetermined entries [(27, 27)]
+   (s,p)=(45,32) q=15 r=15 2s=90 3p-6=90 undetermined entries [(29, 29)]
+   (s,p)=(48,34) q=16 r=16 2s=96 3p-6=96 undetermined entries [(31, 31)]
+   (s,p)=(51,36) q=17 r=17 2s=102 3p-6=102 undetermined entries [(33, 33)]
+   (s,p)=(54,38) q=18 r=18 2s=108 3p-6=108 undetermined entries [(35, 35)]
+   (s,p)=(57,40) q=19 r=19 2s=114 3p-6=114 undetermined entries [(37, 37)]
+all such pairs have p even and 2s = 3p-6: True
+every even p in range with 2s = 3p-6 appears: True
+(6,6) pair 1 entry (q+1,q+1) words: {('A', 'A', 'A', 'C'): 1, ('A', 'A', 'A', 'A'): -2, ('A', 'C', 'A', 'A', 'C'): -1, ('A', 'C', 'A', 'A', 'A'): 2, ('A', 'A', 'A', 'A', 'C'): -2, ('A', 'A', 'A', 'A', 'A'): 4}

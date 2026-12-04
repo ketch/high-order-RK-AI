@@ -1,0 +1,91 @@
+=== Part 1: symbolic tableau, Butcher s = 7 (stages 2..7), q = 2, r = 2 ===
+U1V1: restricted matrix product == formal full product b^T X Y d for all entries: True
+U2V2: restricted matrix product == formal full product b^T X Y d for all entries: True
+U1 rows vanish at stage s: True
+V2 columns vanish at stage 2: True
+corrected V3 columns vanish at stage 3 when c3 = 0: True
+U3 V3(corrected), c3 = 0: restricted product == formal full product: True
+printed V3 (columns j > q+1 = A^{j-q-1} delta, row k=1 taken at stage 3): entries where
+  the literal product U3 V3 differs from b^T X (A^{j-q-1} delta) [c3 = 0]:
+    (1, 4) a3_2*c2*d2*(b2 - b3)
+    (2, 4) a3_2*b2*c2**2*d2
+    (3, 4) -a3_2*c2*d2*(a3_2*b3*n + a3_2*b3 + a4_2*b4*n + a4_2*b4 - a4_3*b4*n - a4_3*b4 + a5_2*b5*n + a5_2*b5 - a5_3*b5*n - a5_3*b5 + a6_2*b6*n + a6_2*b6 - a6_3*b6*n - a6_3*b6 + a7_2*b7*n + a7_2*b7 - a7_3*b7*n - a7_3*b7 + b2*c2 - b2 + b3)
+    (4, 4) a3_2*c2*d2*(-a3_2*a4_3*b4*n - a3_2*a4_3*b4 - a3_2*a5_3*b5*n - a3_2*a5_3*b5 - a3_2*a6_3*b6*n - a3_2*a6_3*b6 - a3_2*a7_3*b7*n - a3_2*a7_3*b7 + a3_2*b3 - a4_2*a5_4*b5*n - a4_2*a5_4*b5 - a4_2*a6_4*b6*n - a4_2*a6_4*b6 - a4_2*a7_4*b7*n - a4_2*a7_4*b7 - a4_2*b4*c4 + a4_2*b4 + a4_3*a5_4*b5*n + a4_3*a5_4*b5 + a4_3*a6_4*b6*n + a4_3*a6_4*b6 + a4_3*a7_4*b7*n + a4_3*a7_4*b7 + a4_3*b4*c4 - a4_3*b4 - a5_2*a6_5*b6*n - a5_2*a6_5*b6 - a5_2*a7_5*b7*n - a5_2*a7_5*b7 - a5_2*b5*c5 + a5_2*b5 + a5_3*a6_5*b6*n + a5_3*a6_5*b6 + a5_3*a7_5*b7*n + a5_3*a7_5*b7 + a5_3*b5*c5 - a5_3*b5 - a6_2*a7_6*b7*n - a6_2*a7_6*b7 - a6_2*b6*c6 + a6_2*b6 + a6_3*a7_6*b7*n + a6_3*a7_6*b7 + a6_3*b6*c6 - a6_3*b6 - a7_2*b7*c7 + a7_2*b7 + a7_3*b7*c7 - a7_3*b7)
+staircases (last r rows / columns; pivot stage and value):
+   U1 row q+1: nonzero stages [2, 3, 4, 5, 6], pivot stage 6, pivot = -a7_6*b7*(c6 - 1)
+   U1 row q+2: nonzero stages [2, 3, 4, 5], pivot stage 5, pivot = -a6_5*a7_6*b7*(c6 - 1)
+   V1 col q+1: nonzero stages [2, 3, 4, 5, 6], pivot stage 2, pivot = c2*d2
+   V1 col q+2: nonzero stages [3, 4, 5, 6], pivot stage 3, pivot = a3_2*c2*d2
+   U2 row q+1: nonzero stages [3, 4, 5, 6, 7], pivot stage 7, pivot = -b7*(c7 - 1)
+   U2 row q+2: nonzero stages [3, 4, 5, 6], pivot stage 6, pivot = -a7_6*b7*(c7 - 1)
+   V2 col q+1: nonzero stages [3, 4, 5, 6, 7], pivot stage 3, pivot = a3_2*c3*d2
+   V2 col q+2: nonzero stages [4, 5, 6, 7], pivot stage 4, pivot = a3_2*a4_3*c3*d2
+   U3 row q+1: nonzero stages [2, 4, 5, 6, 7], pivot stage 7, pivot = -b7*(c7 - 1)
+   U3 row q+2: nonzero stages [2, 4, 5, 6], pivot stage 6, pivot = -a7_6*b7*(c7 - 1)
+   V3c col q+1: nonzero stages [2, 4, 5, 6, 7], pivot stage 2, pivot = c2**2*d2
+   V3c col q+2: nonzero stages [4, 5, 6, 7], pivot stage 4, pivot = a3_2*a4_3*c2*d2
+=== Part 1: symbolic tableau, Butcher s = 8 (stages 2..8), q = 3, r = 2 ===
+U1V1: restricted matrix product == formal full product b^T X Y d for all entries: True
+U2V2: restricted matrix product == formal full product b^T X Y d for all entries: True
+U1 rows vanish at stage s: True
+V2 columns vanish at stage 2: True
+corrected V3 columns vanish at stage 3 when c3 = 0: True
+U3 V3(corrected), c3 = 0: restricted product == formal full product: True
+printed V3 (columns j > q+1 = A^{j-q-1} delta, row k=1 taken at stage 3): entries where
+  the literal product U3 V3 differs from b^T X (A^{j-q-1} delta) [c3 = 0]:
+    (1, 5) a3_2*c2*d2*(b2 - b3)
+    (2, 5) a3_2*b2*c2**2*d2
+    (3, 5) a3_2*b2*c2**3*d2
+    (4, 5) -a3_2*c2*d2*(a3_2*b3*n + a3_2*b3 + a4_2*b4*n + a4_2*b4 - a4_3*b4*n - a4_3*b4 + a5_2*b5*n + a5_2*b5 - a5_3*b5*n - a5_3*b5 + a6_2*b6*n + a6_2*b6 - a6_3*b6*n - a6_3*b6 + a7_2*b7*n + a7_2*b7 - a7_3*b7*n - a7_3*b7 + a8_2*b8*n + a8_2*b8 - a8_3*b8*n - a8_3*b8 + b2*c2 - b2 + b3)
+    (5, 5) a3_2*c2*d2*(-a3_2*a4_3*b4*n - a3_2*a4_3*b4 - a3_2*a5_3*b5*n - a3_2*a5_3*b5 - a3_2*a6_3*b6*n - a3_2*a6_3*b6 - a3_2*a7_3*b7*n - a3_2*a7_3*b7 - a3_2*a8_3*b8*n - a3_2*a8_3*b8 + a3_2*b3 - a4_2*a5_4*b5*n - a4_2*a5_4*b5 - a4_2*a6_4*b6*n - a4_2*a6_4*b6 - a4_2*a7_4*b7*n - a4_2*a7_4*b7 - a4_2*a8_4*b8*n - a4_2*a8_4*b8 - a4_2*b4*c4 + a4_2*b4 + a4_3*a5_4*b5*n + a4_3*a5_4*b5 + a4_3*a6_4*b6*n + a4_3*a6_4*b6 + a4_3*a7_4*b7*n + a4_3*a7_4*b7 + a4_3*a8_4*b8*n + a4_3*a8_4*b8 + a4_3*b4*c4 - a4_3*b4 - a5_2*a6_5*b6*n - a5_2*a6_5*b6 - a5_2*a7_5*b7*n - a5_2*a7_5*b7 - a5_2*a8_5*b8*n - a5_2*a8_5*b8 - a5_2*b5*c5 + a5_2*b5 + a5_3*a6_5*b6*n + a5_3*a6_5*b6 + a5_3*a7_5*b7*n + a5_3*a7_5*b7 + a5_3*a8_5*b8*n + a5_3*a8_5*b8 + a5_3*b5*c5 - a5_3*b5 - a6_2*a7_6*b7*n - a6_2*a7_6*b7 - a6_2*a8_6*b8*n - a6_2*a8_6*b8 - a6_2*b6*c6 + a6_2*b6 + a6_3*a7_6*b7*n + a6_3*a7_6*b7 + a6_3*a8_6*b8*n + a6_3*a8_6*b8 + a6_3*b6*c6 - a6_3*b6 - a7_2*a8_7*b8*n - a7_2*a8_7*b8 - a7_2*b7*c7 + a7_2*b7 + a7_3*a8_7*b8*n + a7_3*a8_7*b8 + a7_3*b7*c7 - a7_3*b7 - a8_2*b8*c8 + a8_2*b8 + a8_3*b8*c8 - a8_3*b8)
+staircases (last r rows / columns; pivot stage and value):
+   U1 row q+1: nonzero stages [2, 3, 4, 5, 6, 7], pivot stage 7, pivot = -a8_7*b8*(c7 - 1)
+   U1 row q+2: nonzero stages [2, 3, 4, 5, 6], pivot stage 6, pivot = -a7_6*a8_7*b8*(c7 - 1)
+   V1 col q+1: nonzero stages [2, 3, 4, 5, 6, 7], pivot stage 2, pivot = c2*d2
+   V1 col q+2: nonzero stages [3, 4, 5, 6, 7], pivot stage 3, pivot = a3_2*c2*d2
+   U2 row q+1: nonzero stages [3, 4, 5, 6, 7, 8], pivot stage 8, pivot = -b8*(c8 - 1)
+   U2 row q+2: nonzero stages [3, 4, 5, 6, 7], pivot stage 7, pivot = -a8_7*b8*(c8 - 1)
+   V2 col q+1: nonzero stages [3, 4, 5, 6, 7, 8], pivot stage 3, pivot = a3_2*c3*d2
+   V2 col q+2: nonzero stages [4, 5, 6, 7, 8], pivot stage 4, pivot = a3_2*a4_3*c3*d2
+   U3 row q+1: nonzero stages [2, 4, 5, 6, 7, 8], pivot stage 8, pivot = -b8*(c8 - 1)
+   U3 row q+2: nonzero stages [2, 4, 5, 6, 7], pivot stage 7, pivot = -a8_7*b8*(c8 - 1)
+   V3c col q+1: nonzero stages [2, 4, 5, 6, 7, 8], pivot stage 2, pivot = c2**2*d2
+   V3c col q+2: nonzero stages [4, 5, 6, 7, 8], pivot stage 4, pivot = a3_2*a4_3*c2*d2
+=== Part 1: symbolic tableau, Butcher s = 9 (stages 2..9), q = 2, r = 3 ===
+U1V1: restricted matrix product == formal full product b^T X Y d for all entries: True
+U2V2: restricted matrix product == formal full product b^T X Y d for all entries: True
+U1 rows vanish at stage s: True
+V2 columns vanish at stage 2: True
+corrected V3 columns vanish at stage 3 when c3 = 0: True
+U3 V3(corrected), c3 = 0: restricted product == formal full product: True
+printed V3 (columns j > q+1 = A^{j-q-1} delta, row k=1 taken at stage 3): entries where
+  the literal product U3 V3 differs from b^T X (A^{j-q-1} delta) [c3 = 0]:
+    (1, 4) a3_2*c2*d2*(b2 - b3)
+    (2, 4) a3_2*b2*c2**2*d2
+    (3, 4) -a3_2*c2*d2*(a3_2*b3*n + a3_2*b3 + a4_2*b4*n + a4_2*b4 - a4_3*b4*n - a4_3*b4 + a5_2*b5*n + a5_2*b5 - a5_3*b5*n - a5_3*b5 + a6_2*b6*n + a6_2*b6 - a6_3*b6*n - a6_3*b6 + a7_2*b7*n + a7_2*b7 - a7_3*b7*n - a7_3*b7 + a8_2*b8*n + a8_2*b8 - a8_3*b8*n - a8_3*b8 + a9_2*b9*n + a9_2*b9 - a9_3*b9*n - a9_3*b9 + b2*c2 - b2 + b3)
+    (4, 4) a3_2*c2*d2*(-a3_2*a4_3*b4*n - a3_2*a4_3*b4 - a3_2*a5_3*b5*n - a3_2*a5_3*b5 - a3_2*a6_3*b6*n - a3_2*a6_3*b6 - a3_2*a7_3*b7*n - a3_2*a7_3*b7 - a3_2*a8_3*b8*n - a3_2*a8_3*b8 - a3_2*a9_3*b9*n - a3_2*a9_3*b9 + a3_2*b3 - a4_2*a5_4*b5*n - a4_2*a5_4*b5 - a4_2*a6_4*b6*n - a4_2*a6_4*b6 - a4_2*a7_4*b7*n - a4_2*a7_4*b7 - a4_2*a8_4*b8*n - a4_2*a8_4*b8 - a4_2*a9_4*b9*n - a4_2*a9_4*b9 - a4_2*b4*c4 + a4_2*b4 + a4_3*a5_4*b5*n + a4_3*a5_4*b5 + a4_3*a6_4*b6*n + a4_3*a6_4*b6 + a4_3*a7_4*b7*n + a4_3*a7_4*b7 + a4_3*a8_4*b8*n + a4_3*a8_4*b8 + a4_3*a9_4*b9*n + a4_3*a9_4*b9 + a4_3*b4*c4 - a4_3*b4 - a5_2*a6_5*b6*n - a5_2*a6_5*b6 - a5_2*a7_5*b7*n - a5_2*a7_5*b7 - a5_2*a8_5*b8*n - a5_2*a8_5*b8 - a5_2*a9_5*b9*n - a5_2*a9_5*b9 - a5_2*b5*c5 + a5_2*b5 + a5_3*a6_5*b6*n + a5_3*a6_5*b6 + a5_3*a7_5*b7*n + a5_3*a7_5*b7 + a5_3*a8_5*b8*n + a5_3*a8_5*b8 + a5_3*a9_5*b9*n + a5_3*a9_5*b9 + a5_3*b5*c5 - a5_3*b5 - a6_2*a7_6*b7*n - a6_2*a7_6*b7 - a6_2*a8_6*b8*n - a6_2*a8_6*b8 - a6_2*a9_6*b9*n - a6_2*a9_6*b9 - a6_2*b6*c6 + a6_2*b6 + a6_3*a7_6*b7*n + a6_3*a7_6*b7 + a6_3*a8_6*b8*n + a6_3*a8_6*b8 + a6_3*a9_6*b9*n + a6_3*a9_6*b9 + a6_3*b6*c6 - a6_3*b6 - a7_2*a8_7*b8*n - a7_2*a8_7*b8 - a7_2*a9_7*b9*n - a7_2*a9_7*b9 - a7_2*b7*c7 + a7_2*b7 + a7_3*a8_7*b8*n + a7_3*a8_7*b8 + a7_3*a9_7*b9*n + a7_3*a9_7*b9 + a7_3*b7*c7 - a7_3*b7 - a8_2*a9_8*b9*n - a8_2*a9_8*b9 - a8_2*b8*c8 + a8_2*b8 + a8_3*a9_8*b9*n + a8_3*a9_8*b9 + a8_3*b8*c8 - a8_3*b8 - a9_2*b9*c9 + a9_2*b9 + a9_3*b9*c9 - a9_3*b9)
+    (5, 4) -a3_2*c2*d2*(a3_2*a4_3*a5_4*b5*n + a3_2*a4_3*a5_4*b5 + a3_2*a4_3*a6_4*b6*n + a3_2*a4_3*a6_4*b6 + a3_2*a4_3*a7_4*b7*n + a3_2*a4_3*a7_4*b7 + a3_2*a4_3*a8_4*b8*n + a3_2*a4_3*a8_4*b8 + a3_2*a4_3*a9_4*b9*n + a3_2*a4_3*a9_4*b9 + a3_2*a4_3*b4*c4 - a3_2*a4_3*b4 + a3_2*a5_3*a6_5*b6*n + a3_2*a5_3*a6_5*b6 + a3_2*a5_3*a7_5*b7*n + a3_2*a5_3*a7_5*b7 + a3_2*a5_3*a8_5*b8*n + a3_2*a5_3*a8_5*b8 + a3_2*a5_3*a9_5*b9*n + a3_2*a5_3*a9_5*b9 + a3_2*a5_3*b5*c5 - a3_2*a5_3*b5 + a3_2*a6_3*a7_6*b7*n + a3_2*a6_3*a7_6*b7 + a3_2*a6_3*a8_6*b8*n + a3_2*a6_3*a8_6*b8 + a3_2*a6_3*a9_6*b9*n + a3_2*a6_3*a9_6*b9 + a3_2*a6_3*b6*c6 - a3_2*a6_3*b6 + a3_2*a7_3*a8_7*b8*n + a3_2*a7_3*a8_7*b8 + a3_2*a7_3*a9_7*b9*n + a3_2*a7_3*a9_7*b9 + a3_2*a7_3*b7*c7 - a3_2*a7_3*b7 + a3_2*a8_3*a9_8*b9*n + a3_2*a8_3*a9_8*b9 + a3_2*a8_3*b8*c8 - a3_2*a8_3*b8 + a3_2*a9_3*b9*c9 - a3_2*a9_3*b9 + a4_2*a5_4*a6_5*b6*n + a4_2*a5_4*a6_5*b6 + a4_2*a5_4*a7_5*b7*n + a4_2*a5_4*a7_5*b7 + a4_2*a5_4*a8_5*b8*n + a4_2*a5_4*a8_5*b8 + a4_2*a5_4*a9_5*b9*n + a4_2*a5_4*a9_5*b9 + a4_2*a5_4*b5*c5 - a4_2*a5_4*b5 + a4_2*a6_4*a7_6*b7*n + a4_2*a6_4*a7_6*b7 + a4_2*a6_4*a8_6*b8*n + a4_2*a6_4*a8_6*b8 + a4_2*a6_4*a9_6*b9*n + a4_2*a6_4*a9_6*b9 + a4_2*a6_4*b6*c6 - a4_2*a6_4*b6 + a4_2*a7_4*a8_7*b8*n + a4_2*a7_4*a8_7*b8 + a4_2*a7_4*a9_7*b9*n + a4_2*a7_4*a9_7*b9 + a4_2*a7_4*b7*c7 - a4_2*a7_4*b7 + a4_2*a8_4*a9_8*b9*n + a4_2*a8_4*a9_8*b9 + a4_2*a8_4*b8*c8 - a4_2*a8_4*b8 + a4_2*a9_4*b9*c9 - a4_2*a9_4*b9 - a4_3*a5_4*a6_5*b6*n - a4_3*a5_4*a6_5*b6 - a4_3*a5_4*a7_5*b7*n - a4_3*a5_4*a7_5*b7 - a4_3*a5_4*a8_5*b8*n - a4_3*a5_4*a8_5*b8 - a4_3*a5_4*a9_5*b9*n - a4_3*a5_4*a9_5*b9 - a4_3*a5_4*b5*c5 + a4_3*a5_4*b5 - a4_3*a6_4*a7_6*b7*n - a4_3*a6_4*a7_6*b7 - a4_3*a6_4*a8_6*b8*n - a4_3*a6_4*a8_6*b8 - a4_3*a6_4*a9_6*b9*n - a4_3*a6_4*a9_6*b9 - a4_3*a6_4*b6*c6 + a4_3*a6_4*b6 - a4_3*a7_4*a8_7*b8*n - a4_3*a7_4*a8_7*b8 - a4_3*a7_4*a9_7*b9*n - a4_3*a7_4*a9_7*b9 - a4_3*a7_4*b7*c7 + a4_3*a7_4*b7 - a4_3*a8_4*a9_8*b9*n - a4_3*a8_4*a9_8*b9 - a4_3*a8_4*b8*c8 + a4_3*a8_4*b8 - a4_3*a9_4*b9*c9 + a4_3*a9_4*b9 + a5_2*a6_5*a7_6*b7*n + a5_2*a6_5*a7_6*b7 + a5_2*a6_5*a8_6*b8*n + a5_2*a6_5*a8_6*b8 + a5_2*a6_5*a9_6*b9*n + a5_2*a6_5*a9_6*b9 + a5_2*a6_5*b6*c6 - a5_2*a6_5*b6 + a5_2*a7_5*a8_7*b8*n + a5_2*a7_5*a8_7*b8 + a5_2*a7_5*a9_7*b9*n + a5_2*a7_5*a9_7*b9 + a5_2*a7_5*b7*c7 - a5_2*a7_5*b7 + a5_2*a8_5*a9_8*b9*n + a5_2*a8_5*a9_8*b9 + a5_2*a8_5*b8*c8 - a5_2*a8_5*b8 + a5_2*a9_5*b9*c9 - a5_2*a9_5*b9 - a5_3*a6_5*a7_6*b7*n - a5_3*a6_5*a7_6*b7 - a5_3*a6_5*a8_6*b8*n - a5_3*a6_5*a8_6*b8 - a5_3*a6_5*a9_6*b9*n - a5_3*a6_5*a9_6*b9 - a5_3*a6_5*b6*c6 + a5_3*a6_5*b6 - a5_3*a7_5*a8_7*b8*n - a5_3*a7_5*a8_7*b8 - a5_3*a7_5*a9_7*b9*n - a5_3*a7_5*a9_7*b9 - a5_3*a7_5*b7*c7 + a5_3*a7_5*b7 - a5_3*a8_5*a9_8*b9*n - a5_3*a8_5*a9_8*b9 - a5_3*a8_5*b8*c8 + a5_3*a8_5*b8 - a5_3*a9_5*b9*c9 + a5_3*a9_5*b9 + a6_2*a7_6*a8_7*b8*n + a6_2*a7_6*a8_7*b8 + a6_2*a7_6*a9_7*b9*n + a6_2*a7_6*a9_7*b9 + a6_2*a7_6*b7*c7 - a6_2*a7_6*b7 + a6_2*a8_6*a9_8*b9*n + a6_2*a8_6*a9_8*b9 + a6_2*a8_6*b8*c8 - a6_2*a8_6*b8 + a6_2*a9_6*b9*c9 - a6_2*a9_6*b9 - a6_3*a7_6*a8_7*b8*n - a6_3*a7_6*a8_7*b8 - a6_3*a7_6*a9_7*b9*n - a6_3*a7_6*a9_7*b9 - a6_3*a7_6*b7*c7 + a6_3*a7_6*b7 - a6_3*a8_6*a9_8*b9*n - a6_3*a8_6*a9_8*b9 - a6_3*a8_6*b8*c8 + a6_3*a8_6*b8 - a6_3*a9_6*b9*c9 + a6_3*a9_6*b9 + a7_2*a8_7*a9_8*b9*n + a7_2*a8_7*a9_8*b9 + a7_2*a8_7*b8*c8 - a7_2*a8_7*b8 + a7_2*a9_7*b9*c9 - a7_2*a9_7*b9 - a7_3*a8_7*a9_8*b9*n - a7_3*a8_7*a9_8*b9 - a7_3*a8_7*b8*c8 + a7_3*a8_7*b8 - a7_3*a9_7*b9*c9 + a7_3*a9_7*b9 + a8_2*a9_8*b9*c9 - a8_2*a9_8*b9 - a8_3*a9_8*b9*c9 + a8_3*a9_8*b9)
+staircases (last r rows / columns; pivot stage and value):
+   U1 row q+1: nonzero stages [2, 3, 4, 5, 6, 7, 8], pivot stage 8, pivot = -a9_8*b9*(c8 - 1)
+   U1 row q+2: nonzero stages [2, 3, 4, 5, 6, 7], pivot stage 7, pivot = -a8_7*a9_8*b9*(c8 - 1)
+   U1 row q+3: nonzero stages [2, 3, 4, 5, 6], pivot stage 6, pivot = -a7_6*a8_7*a9_8*b9*(c8 - 1)
+   V1 col q+1: nonzero stages [2, 3, 4, 5, 6, 7, 8], pivot stage 2, pivot = c2*d2
+   V1 col q+2: nonzero stages [3, 4, 5, 6, 7, 8], pivot stage 3, pivot = a3_2*c2*d2
+   V1 col q+3: nonzero stages [4, 5, 6, 7, 8], pivot stage 4, pivot = a3_2*a4_3*c2*d2
+   U2 row q+1: nonzero stages [3, 4, 5, 6, 7, 8, 9], pivot stage 9, pivot = -b9*(c9 - 1)
+   U2 row q+2: nonzero stages [3, 4, 5, 6, 7, 8], pivot stage 8, pivot = -a9_8*b9*(c9 - 1)
+   U2 row q+3: nonzero stages [3, 4, 5, 6, 7], pivot stage 7, pivot = -a8_7*a9_8*b9*(c9 - 1)
+   V2 col q+1: nonzero stages [3, 4, 5, 6, 7, 8, 9], pivot stage 3, pivot = a3_2*c3*d2
+   V2 col q+2: nonzero stages [4, 5, 6, 7, 8, 9], pivot stage 4, pivot = a3_2*a4_3*c3*d2
+   V2 col q+3: nonzero stages [5, 6, 7, 8, 9], pivot stage 5, pivot = a3_2*a4_3*a5_4*c3*d2
+   U3 row q+1: nonzero stages [2, 4, 5, 6, 7, 8, 9], pivot stage 9, pivot = -b9*(c9 - 1)
+   U3 row q+2: nonzero stages [2, 4, 5, 6, 7, 8], pivot stage 8, pivot = -a9_8*b9*(c9 - 1)
+   U3 row q+3: nonzero stages [2, 4, 5, 6, 7], pivot stage 7, pivot = -a8_7*a9_8*b9*(c9 - 1)
+   V3c col q+1: nonzero stages [2, 4, 5, 6, 7, 8, 9], pivot stage 2, pivot = c2**2*d2
+   V3c col q+2: nonzero stages [4, 5, 6, 7, 8, 9], pivot stage 4, pivot = a3_2*a4_3*c2*d2
+   V3c col q+3: nonzero stages [5, 6, 7, 8, 9], pivot stage 5, pivot = a3_2*a4_3*a5_4*c2*d2
+=== Part 2: formal products under the (m,n)-conditions (exact) ===
+for 1<=q,r<=6, 0<=m,n<=3: U1V1, U2V2, U3V3(corrected) = [H 0; 0 0] with
+  H1 = (i+j+m-2)!/(m!(i+j+m+n)!), H2 = (i+j+m-1)!/((m+1)!(i+j+m+n)!),
+  H3 = (i+j+m-1)!/(m!(i+j+m+n)!); longest word = max(2q-1, q+r, 2r+1) in each: OK
+ALL PART-1 IDENTITIES: True
