@@ -42,6 +42,8 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
   (sympy, python-flint, mpmath). Fast structured driver: `search/perf/ns_perf_driver.jl` (kernel fast, SNS_LINSOLVE=cqr).
 
 ## Pending / next
+- 2026-12-04: leanchecker replay of Zhang erk11 DIED (no output) when the last ketch session closed: Linger=no stops the
+  systemd user manager and kills `systemd-run --user --scope` jobs. Not rerun. Use ulimit -v, or ask the user about linger.
 - 2026-12-04: stale local polling loops of finished agents stopped (and one remote loop, workstation PID 3500676).
 - Zhang Lean check done (FINDINGS 31): leanchecker rerun on workstation PID 3718991 (CPUs 30-39; ~/rk_lean_ext/run_leanchecker2.log gets
   a done line); Palomar comparator run without sandbox (user approved): accepted.
