@@ -25,7 +25,7 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
 ## Agents (ids for SendMessage)
 | agent | id | state |
 |---|---|---|
-| Lean formalizer | `a03f877eee9b66761` | PAUSED (FINDINGS 31): lean/ compiles, stage_bound proved from hypotheses Butcher1985, A, B (standard axioms only; manager rebuilt and checked); non-vacuity checks, items 2-7, simplifications, blueprint not done; reuse notes lean/PLANNING_NOTES.md |
+| Lean formalizer | `a03f877eee9b66761` | 2026-12-04: user approved cloning dzhang314/RKResearch; agent building/checking erk11 + order-9 theorems on workstation (~/rk_lean_ext, CPUs 30-39). Before: lean/ compiles, stage_bound proved from hypotheses Butcher1985, A, B (standard axioms only; manager rebuilt and checked); non-vacuity checks, items 2-7, simplifications, blueprint not done; reuse notes lean/PLANNING_NOTES.md |
 | Proof checker | `a25b39fea4558fbb3` | finished 2026-12-04: symbolic Step 4 of (A) reimplemented independently (CHECK_A.md Addendum); FINDINGS 29, stage_bounds, explainer updated |
 | Order-11 searcher | `a282625bf6abe06fa` | idle; 18-stage long run `~/rk_search/p11/o18_long2` continues on CPUs 8-19, 28-29 (PIDs in its pids.txt; store new successes); waits for Owren & Zennaro (1992, doi:10.1137/0913084), which the user will put in `literature/`; then tell it to try the 8-stage continuous order-5 opening for 17 stages |
 | (10,14) planner | `ac89a7aef1181a810` | PAUSED (FINDINGS 31; notes analysis/plan10_14/NOTES_PAUSED.md); was: PLAN ONLY for order 10 / 14 stages (user wrote "(14,10)" = stages, order); files analysis/plan10_14/; CPUs 0-7 for short timing tests; review plan, report to user |
