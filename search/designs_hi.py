@@ -213,6 +213,70 @@ for op, sq, qs in (((1, 2, 3, 3, 3), (4, 5, 1, 1, 1, 2, 2, 2, 3, 4, 5), (4, 4, 3
     add(d)
     d["cp_method"] = "incr"
 
+# (m) the one-parameter family of degree-10 rules with nodes 0, 1 and five interior nodes (order-11 searcher,
+# 2026-12-04; FUTURE_TASKS 6): the interior nodes are the roots of P5 + lam P4, Pn monic orthogonal for the weight
+# t(1 - t) on [0, 1]. lam = 0 is 7-point Lobatto; lam = lam_R = 5/22 makes the weight at 0 vanish (right Radau);
+# lam = -5/22 makes the weight at 1 vanish (left Radau, excluded). Designs use lam = t lam_R with |t| < 1, so all
+# seven weights are positive; stage 1 (c = 0) is weighted. Weights come from structured2.quad_weights
+# (interpolatory); lam_nodes checks degree-10 exactness. Tag in names: "lam" + t in hundredths (m = minus).
+def lam_nodes(t):
+    from fractions import Fraction as Fr
+    import numpy as np
+    mom = lambda k: Fr(1, k + 2) - Fr(1, k + 3)
+
+    def ip(p, q):
+        return sum(a * b * mom(i + j) for i, a in enumerate(p) for j, b in enumerate(q))
+    P = [[Fr(1)]]
+    for n in range(1, 6):
+        p = [Fr(0)] + P[-1]
+        for q in P:
+            f = ip(p, q) / ip(q, q)
+            p = [a - f * (q[i] if i < len(q) else 0) for i, a in enumerate(p)]
+        P.append(p)
+    lam = Fr(5, 22) * Fr(t).limit_denominator(1000)
+    poly = [float(a + lam * (P[4][i] if i < 5 else 0)) for i, a in enumerate(P[5])]
+    x = np.sort(np.roots(poly[::-1]))
+    assert np.all(np.abs(np.imag(x)) < 1e-12) and np.all(np.real(x) > 0) and np.all(np.real(x) < 1)
+    x = np.real(x)
+    for _ in range(3):                                               # Newton polish
+        x = x - np.polyval(poly[::-1], x) / np.polyval(np.polyder(poly[::-1]), x)
+    nodes = np.r_[0.0, x, 1.0]
+    w = np.linalg.solve(np.vander(nodes, 7, increasing=True).T, 1.0 / np.arange(1, 8))
+    assert max(abs(w @ nodes ** k - 1.0 / (k + 1)) for k in range(11)) < 1e-12, "degree-10 exactness"
+    assert np.all(w > 0), w
+    return list(x)
+
+
+def make_lam(t, p, open_orders, seq, q, unweighted=(), qlast=None):
+    qs = list(q) if not isinstance(q, int) else [q] * len(seq)
+    assert p <= 11 and len(qs) == len(seq)
+    inner = lam_nodes(t)
+    s = 1 + len(open_orders) + len(seq) + 1
+    nodes, orders, weighted = {}, {}, {1, s}
+    for k, o in enumerate(open_orders):
+        orders[2 + k] = o
+    first = 2 + len(open_orders)
+    for k, lab in enumerate(seq):
+        nodes[first + k] = inner[lab - 1]
+        orders[first + k] = qs[k]
+        if k not in unweighted:
+            weighted.add(first + k)
+    nodes[s] = 1.0
+    orders[s] = qlast if qlast is not None else max(qs)
+    tag = ("m" if t < 0 else "") + f"{round(abs(t) * 100):03d}"
+    name = (f"lam{tag}_{s}_p{p}_o{''.join(map(str, open_orders))}_q{''.join(map(str, qs))}_seq{''.join(map(str, seq))}"
+            + (f"_u{''.join(map(str, unweighted))}" if unweighted else ""))
+    return build(name, s, p, nodes, weighted, orders)
+
+
+Q9 = (4, 4, 4, 4, 4, 4, 4, 4, 5, 5)
+for t, op in ((0.5, (1, 2, 3, 3, 3, 4)), (-0.5, (1, 2, 3, 3, 3, 4)),                 # 18-stage controls
+              (0.5, (1, 2, 2, 3, 4)), (-0.5, (1, 2, 2, 3, 4)), (0.25, (1, 2, 2, 3, 4)), (0.75, (1, 2, 2, 3, 4)),
+              (0.5, (1, 2, 3, 3, 3)), (-0.5, (1, 2, 3, 3, 3))):
+    d = make_lam(t, 11, op, (4, 5, 1, 1, 2, 2, 3, 3, 4, 5), Q9, unweighted=(0, 1), qlast=5)
+    add(d)
+    d["cp_method"] = "incr"
+
 if __name__ == "__main__":
     for n, d in DESIGNS.items():
         print(n, "s =", len(d["node"]))

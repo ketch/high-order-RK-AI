@@ -316,7 +316,12 @@ by the user on 2026-12-03.
     method and re-solving (unstructured LM) stalls at 5e-5 to 2e-3. Section (l) (stage order 3 at triples or
     pairs, free rows): 0 in 5000 starts, no start below 1e-4, including two 18-stage controls, so lowering the
     stage order below 4 at shared nodes costs more conditions than it frees. Remaining ideas: an 8-stage
-    continuous order-5 opening (needs Owren & Zennaro 1992), the λ family of quadrature rules.
+    continuous order-5 opening (needs Owren & Zennaro 1992), the λ family of quadrature rules. **λ family**
+    (interior nodes = roots of P5 + λP4, section (m)): 0 successes at 17 stages for every λ tried (best 4.7e-4);
+    the 18-stage control at λ = -0.5 λ_R had near-misses (best 4.7e-6). **Projected deletion paths** from the 7
+    stored 18-stage methods (minimize |d_i|^2 over the order-11 family, `search/hi/deletion_path.py`): |d_i|^2
+    falls 4-5 orders, then the trust radius collapses while coefficients grow and the null dimension rises
+    (approach to a singular stratum, as at (9,13)); six runs still being continued.
 27. **(A') = F(n,7,9) is proved for every integer n >= 0, in characteristic 0** (2026-12-04): in every
     point of Sp_n(7,9), c_9 = 1. Proof proposed by a ChatGPT review (`cgpt/right-cut-proof.md`; the manager
     verified its resultants exactly), checked step by step by the proof analyzer (`analysis/proof/NOTES.md`
