@@ -85,6 +85,14 @@ Work already in progress is listed at the end for reference.
 10. **Understand why geodesic acceleration helps** (Transtrum & Sethna,
     arXiv:1201.5885; Transtrum, Machta & Sethna, arXiv:1010.1449), and why our own port of the step
     did not reproduce the gain.
+10b. **Generating-function kernel (to test; user, 2026-12-04).** From a ChatGPT review: the cross product
+   K(x,y) = Σ_{|t|<=p} r_t(x) r_t(y) has an exact recursion over child multisets that enumerates individual
+   trees only up to order floor((p-1)/2) (17 trees at p = 11, 12); ∇_x K|_{y=x} = J^T r and
+   ∇_x∇_y K|_{y=x} v = J^T J v (matrix-free Gauss-Newton). Claimed NumPy prototype: 0.47 ms per K at order 11
+   (19-20 stages), agreement with explicit enumeration to about 2e-16 (unverified here). The performance
+   agent did not try it: with about 56 parameters, matrix-free CG needs many J^T J v products per step, and
+   forming J^T J forces normal equations (squares cond(J), about 1e7-1e9). Worth testing at larger parameter
+   counts or as a fast objective/gradient; check accuracy along weak directions (cancellation near roots).
 10a. **Diagnose the divergent near-misses** (low-medium; ChatGPT review). At (9,12) every near-miss below
    1e-6 has coefficients in the thousands, and the false D(1) "solutions" at (7,9)/(8,11) have c_2 ≈ 1e-4
    with d_1 ≈ -d_2 (`analysis/cs_conjecture/REPORT.md`). Check whether two stages coalesce while
