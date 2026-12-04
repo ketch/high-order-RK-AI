@@ -89,7 +89,10 @@ by the user on 2026-12-03.
     b^T C^{k1} A C^{k2} A ... A C^{kr} 1 per product M_{k1}...M_{kr} y0, matched by the iterated integrals; products are
     independent in high enough dimension; needs c = A1. Numerical test `analysis/sp912/linear_nonaut_test.py`: a 6-stage
     method satisfying all 16 spine conditions through order 5 but violating b^T(Ac)^2 = 1/20 by 0.05 shows order 4.98
-    on a 5x5 non-commuting y' = M(t)y and exactly 4.00 on a nonlinear system. Literature status not checked): order p for all $y'=M(t)y$ (all dimensions) is equivalent to $\sum b=1$
+    on a 5x5 non-commuting y' = M(t)y and exactly 4.00 on a nonlinear system. Literature (manager, 2026-12-04, web
+    searches plus full-text search of Hairer-Norsett-Wanner I, Butcher 2016, Zingg-Chisholm 1999, Butcher 1975): no
+    stage bound for linear non-autonomous problems found; Zingg-Chisholm and successors treat constant coefficients
+    only; not exhaustive (Iserles-Norsett 1999 binary-tree series for y' = a(t)y not read)): order p for all $y'=M(t)y$ (all dimensions) is equivalent to $\sum b=1$
     plus Sp(p,s). Butcher's 1975 proof uses only spine trees, so his general barrier holds for spine
     systems: Sp(p,p+n) is empty for $p\ge u_n$ (5, 7, 11, 17, …), e.g. Sp(11,13); it does not reach
     Sp(9,12). `analysis/sp912/REPORT.md`.
