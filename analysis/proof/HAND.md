@@ -125,7 +125,7 @@ Here δ = 0, so the length-1 tool is gone; the first defect is δ1 (length 2, δ
 D(1) also gives extra relations: b^T A x = b^T (I-C) x/(n+1) for every x with x_1 = 0, so every word with a
 leading A reduces to shorter words.
 
-## 5. The D(1) sub-case is equivalent to (A) for generic points [proved, 2026-12-04 evening; not yet checked]
+## 5. The D(1) sub-case is equivalent to (A) for generic points [proved; checked, CHECK_HAND.md last section]
 
 Write N = n+1 and L_m(f) = ∫(1-t)^m f/m!. In the D(1) sub-case put u := A^T b = (I-C)b/N (on stages 2..12; u_12 = 0).
 
@@ -142,9 +142,13 @@ a_{12,i} := (u_i - Σ_{i<j<=11} b_j a_ji)/b_12 (i = 2..11), a_{12,1} := 1 - Σ_{
 give a point of Sp_n(9,11) = ∅; so it is irreducible.)
 
 **Consequences.**
-1. Every counterexample u to (A) = F(N,8,11) with c_11 ≠ 1, satisfying the two nondegeneracies (u_i = 0 where
-   c_i = 1; b_12 ≠ 0), extends to a point of the D(1) sub-case, and conversely every point of the D(1) sub-case
-   restricts to such a u. So **Sp_n(9,12) = ∅ is equivalent to (A) for these generic points of Sp_{n+1}(8,11)**:
+1. Every counterexample u to (A) = F(N,8,11) with c_11 ≠ 1, satisfying the nondegeneracies (u_i = 0 where
+   c_i = 1, and **some** choice of the free b_i at stages i <= 11 with c_i = 1 gives 1/(n+2)! - Σ_{i<=11} b_i c_i ≠ 0;
+   this can fail only if no stage i <= 11 has c_i = 1), extends to a point of the D(1) sub-case (use that choice
+   of b_i in the extension), and conversely every point of the D(1) sub-case restricts to such a u. (Correction
+   by the proof checker, CHECK_HAND.md: D(1) forces u_i = 0 at stages with c_i = 1 but leaves b_i free, so the
+   earlier wording with b_i := 0 there was too strong. Also a_{12,11} = u_11/b_12 ≠ 0 automatically, since
+   u_11 = 0 would give a point of Sp_N(8,10) = ∅.) So **Sp_n(9,12) = ∅ is equivalent to (A) for these generic points of Sp_{n+1}(8,11)**:
    the reduction of Sec. 3 removed only the non-D(1) points, and the remaining work is (A) itself (minus two
    nondegeneracy conditions, which give nothing usable).
 2. **Step 1 of Sec. 3 is impossible in the D(1) sub-case** (this answers the target "dim D_3 >= 3"): b-words of

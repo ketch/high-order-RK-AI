@@ -95,3 +95,64 @@ needed. ✓
 - Sec. 4 of HAND.md (the open D(1) sub-case).
 - No numerical test is possible: there are no points of Sp_n(9,12), and the numerical Sp_m(8,11) points
   have c_11 = 1, so δ = 0 there.
+
+## HAND.md Sec. 5: the D(1) sub-case is equivalent to (A) for generic points (checked 2026-12-04, evening)
+
+**Verdict: correct** [proved], with one imprecision in Consequence 1 (below).
+
+Notation: N = n+1, u = A^T b, and L_m(f) = ∫(1-t)^m f/m!.
+
+**Reduction of words** [proved].
+- Under D(1)_n on stages 2..12, the definition u = A^T b gives b^T A x = u^T x.
+- D(1)_n gives b^T C x = b^T x - N u^T x. At stage 12 this uses u_12 = 0 = (1-c_12) b_12.
+- Both identities need x_1 = 0, which holds for every wc.
+- The matching weight identities are ∫ω Jg = L_N(g) and L_n(tg) = L_n(g) - N L_N(g).
+- By induction, every b^T w c with |w| <= 7 is the same linear combination of b^T c and of u^T w'c
+  (|w'| <= 6) as its exact value.
+- So, given D(1), Sp_n(9,12) holds if and only if u ∈ Sp_N(8,11) on stages 1..11 (Lemma 0, since u_12 = 0)
+  and b^T c = 1/(n+2)!. ✓
+
+**Extension** [proved].
+- The formulas give A^T b = u on stages 2..11 and (A^T b)_12 = 0 = u_12. They also give c_12 = 1 and
+  b^T c = 1/(n+2)!.
+- D(1) holds in all three cases: u_i ≠ 0 (where c_i ≠ 1 by hypothesis), u_i = 0 with c_i ≠ 1, and u_i = 0
+  with c_i = 1.
+- Irreducibility follows from Lemma Red and Sp_n(9,11) = ∅.
+- a_{12,11} = u_11/b_12 is automatically nonzero, because u_11 = 0 would give a point of Sp_N(8,10) = ∅.
+  This is worth stating.
+
+**Imprecision in Consequence 1.** "Every point of the D(1) sub-case restricts to such a u" is not quite
+right as written.
+- At a stage i <= 11 with c_i = 1, D(1) forces u_i = 0 but leaves b_i free. In a genuine D(1) point,
+  b_i may be nonzero there.
+- Then the nondegeneracy "b_12 ≠ 0", where b_12 is computed from u with the convention b_i := 0, can fail
+  for the restriction even though the point exists.
+- The correct nondegeneracy is: there exist values b_i (i <= 11, c_i = 1) with
+  1/(n+2)! - Σ_{i<=11} b_i c_i ≠ 0, where b_i = N u_i/(1-c_i) at the other stages.
+- This condition fails only when no stage i <= 11 has c_i = 1 and the b_12 formula vanishes.
+- With this wording the equivalence holds in both directions, and the extension formulas apply unchanged.
+
+**Consequence 2** [proved].
+- Under D(1), the left words of length <= 3 applied to b span, on stages 2..12, the span of b plus the
+  u-words of length <= 2.
+- All u-words vanish at stage 12, and b_12 ≠ 0. So b is not in the span of the u-words, and every element
+  of K is a combination of u-words.
+- Its weight therefore lies in (1-t)^N P_2. An irreducible (6,6) block carries no nonzero weight of this
+  form: Sec. 8 supports plus positivity force three moments of a quadratic to vanish. Hence ρ(K) = 0.
+- Lemma Rank then gives dim D_3 <= 6 - 4 = 2.
+- The length-2 defect of u, ε = A^T u - (I-C)u/(N+1), has ε_11 = -(1-c_11)u_11/(N+1) ≠ 0. By the orbit
+  corollary, dim U_2(ε) >= 2, and U_2(ε) ⊆ D_3.
+- Hence D_3 = U_2(ε) has dimension 2. ✓
+
+**Consequence 3** [proved]. It follows from Sec. 3 together with Lemma 6 (c_11 = c_12 = 1 gives
+Sp_{n+1}(8,10) = ∅).
+
+**Tests.**
+- [checked exactly] `hand/check_extension.py` reruns and passes for (4,5,0), (4,5,1), (5,9,0) and (5,9,2).
+  It uses random rational A, with u fitted.
+- [checked numerically] `check/check_extension_num.py` applies the Sec. 5 formulas to genuine points:
+  - 28 points of Sp_1(5,6) extend to points of Sp_0(6,7);
+  - 25 points of Sp_2(5,6) extend to points of Sp_1(6,7).
+
+  All have c_s free, c_i ≠ 1, and |b_7| >= 7e-3. The extended points have c_7 = 1. All spine conditions
+  (words of length <= 4) and D(1) on stages 2..7 hold to 3e-15.
