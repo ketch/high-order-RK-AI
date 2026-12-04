@@ -117,6 +117,70 @@ for rule, op, sq in (("lob", (1, 2, 3, 3, 3, 4), (3, 4, 5, 1, 1, 2, 2, 3, 4, 5))
     add(d)
     d["cp_method"] = "incr"
 
+# (g) 18 stages, split-pair stage order 4 (order-11 searcher, 2026-12-04; idea from the manager's message, from a
+# ChatGPT review: at order 11 the identities sum_i b_i c_i^j E_i = 0 and sum_i b_i E_i(t) E_i(u) = 0 force stage
+# order 5 at singleton weighted nodes, but with two split weighted nodes the split stages may keep order-5
+# defects, coupled as Delta_2 = rho Delta_1 with kappa_1 kappa_2 < 0). Layout of lob19/rad20 (seq 3451122345,
+# first visits of 3, 4, 5 unweighted); the four stages at the split nodes 1, 2 get q = 4; the singleton weighted
+# stages at nodes 3, 4, 5 and c = 1 keep q = 5; the unweighted first visits get q = 4 or 5. Opening of 6 stages.
+for rule, op, qs in (("lob", (1, 2, 3, 3, 3, 4), (4, 4, 4, 4, 4, 4, 4, 5, 5, 5)),
+                     ("rad", (1, 2, 3, 3, 3, 4), (4, 4, 4, 4, 4, 4, 4, 5, 5, 5)),
+                     ("lob", (1, 2, 3, 3, 3, 3), (4, 4, 4, 4, 4, 4, 4, 5, 5, 5)),
+                     ("rad", (1, 2, 3, 3, 3, 3), (4, 4, 4, 4, 4, 4, 4, 5, 5, 5)),
+                     ("lob", (1, 2, 3, 3, 3, 4), (5, 5, 5, 4, 4, 4, 4, 5, 5, 5)),
+                     ("rad", (1, 2, 3, 3, 3, 4), (5, 5, 5, 4, 4, 4, 4, 5, 5, 5)),
+                     ("lob", (1, 2, 3, 3, 3), (4, 4, 4, 4, 4, 4, 4, 5, 5, 5)),         # 17 stages
+                     ("rad", (1, 2, 3, 3, 3), (4, 4, 4, 4, 4, 4, 4, 5, 5, 5))):        # 17 stages
+    d = make(rule, 11, op, (3, 4, 5, 1, 1, 2, 2, 3, 4, 5), qs, unweighted=(0, 1, 2), qlast=5)
+    add(d)
+    d["cp_method"] = "incr"
+# (g, continued) more split nodes at stage order 4: all five interior nodes doubled and weighted (no unweighted
+# stages; the quadratic identity then reads sum_g kappa_g Delta_g Delta_g^T = 0 over five pairs), or three split
+# nodes 1, 2, 3 with unweighted first visits of 4, 5. The last stage (singleton weighted at c = 1) keeps q = 5.
+for rule, op, sq, qs, u in (("lob", (1, 2, 3, 3, 3, 4), (1, 1, 2, 2, 3, 3, 4, 4, 5, 5), 4, ()),
+                            ("rad", (1, 2, 3, 3, 3, 4), (1, 1, 2, 2, 3, 3, 4, 4, 5, 5), 4, ()),
+                            ("lob", (1, 2, 3, 3, 3), (1, 1, 2, 2, 3, 3, 4, 4, 5, 5), 4, ()),          # 17 stages
+                            ("lob", (1, 2, 3, 3, 3, 4), (4, 5, 1, 1, 2, 2, 3, 3, 4, 5), (4, 4, 4, 4, 4, 4, 4, 4, 5, 5), (0, 1)),
+                            ("rad", (1, 2, 3, 3, 3, 4), (4, 5, 1, 1, 2, 2, 3, 3, 4, 5), (4, 4, 4, 4, 4, 4, 4, 4, 5, 5), (0, 1))):
+    d = make(rule, 11, op, sq, qs, unweighted=u, qlast=5)
+    add(d)
+    d["cp_method"] = "incr"
+
+# (h) 18 stages, stage order 5, one unweighted first visit dropped (order-11 searcher, 2026-12-04). Motivation:
+# the successful rad19 design has a weighted singleton interior node (node 2), and by the identity
+# sum_i b_i c_i^j E_i = 0 singleton weighted stages must have stage order 5 anyway. Here one of the unweighted
+# first visits of nodes 3, 4, 5 is dropped (that node becomes a weighted singleton), keeping the 7- or 8-stage
+# openings of the 19-stage successes.
+for rule, op, sq in (("lob", (1, 2, 3, 3, 3, 4, 4), (4, 5, 1, 1, 2, 2, 3, 4, 5)),
+                     ("lob", (1, 2, 3, 3, 3, 4, 4), (3, 5, 1, 1, 2, 2, 3, 4, 5)),
+                     ("lob", (1, 2, 3, 3, 3, 4, 4), (3, 4, 1, 1, 2, 2, 3, 4, 5)),
+                     ("rad", (1, 2, 3, 3, 3, 4, 4), (4, 5, 1, 1, 2, 2, 3, 4, 5)),
+                     ("rad", (1, 2, 3, 3, 3, 4, 4, 4), (4, 5, 1, 1, 2, 3, 4, 5)),
+                     ("rad", (1, 2, 3, 3, 3, 4, 4, 4), (3, 4, 1, 1, 2, 3, 4, 5)),
+                     ("lob", (1, 2, 3, 3, 3, 4, 4, 4), (4, 5, 1, 1, 2, 3, 4, 5)),
+                     ("lob", (1, 2, 3, 3, 3, 4, 4, 4), (3, 4, 1, 1, 2, 3, 4, 5))):
+    d = make(rule, 11, op, sq, 5, unweighted=(0, 1))
+    add(d)
+    d["cp_method"] = "incr"
+
+# (i) variants of the first 18-stage success lob18_p11_o123334_q4444444455_seq4511223345_u01 (screen 2026-12-04,
+# start 156): three (or four) split weighted nodes at stage order 4 with unweighted first visits of the other
+# nodes (also at stage order 4), the final visits of the unsplit nodes and c = 1 at stage order 5. Variants: the
+# choice of split nodes, an all-order-3 opening, four split nodes, and 17-stage versions (opening 1,2,3,3,3).
+Q9 = (4, 4, 4, 4, 4, 4, 4, 4, 5, 5)
+Q10 = (4, 4, 4, 4, 4, 4, 4, 4, 4, 5)
+for op, sq, qs, u in (((1, 2, 3, 3, 3, 3), (4, 5, 1, 1, 2, 2, 3, 3, 4, 5), Q9, (0, 1)),
+                      ((1, 2, 3, 3, 3, 4), (3, 5, 1, 1, 2, 2, 4, 4, 3, 5), Q9, (0, 1)),       # splits 1, 2, 4
+                      ((1, 2, 3, 3, 3, 4), (3, 4, 1, 1, 2, 2, 5, 5, 3, 4), Q9, (0, 1)),       # splits 1, 2, 5
+                      ((1, 2, 3, 3, 3, 4), (1, 5, 2, 2, 3, 3, 4, 4, 1, 5), Q9, (0, 1)),       # splits 2, 3, 4
+                      ((1, 2, 3, 3, 3, 4), (2, 4, 1, 1, 3, 3, 5, 5, 2, 4), Q9, (0, 1)),       # splits 1, 3, 5
+                      ((1, 2, 3, 3, 3, 4), (5, 1, 1, 2, 2, 3, 3, 4, 4, 5), Q10, (0,)),         # splits 1-4
+                      ((1, 2, 3, 3, 3), (4, 5, 1, 1, 2, 2, 3, 3, 4, 5), Q9, (0, 1)),          # 17 stages
+                      ((1, 2, 3, 3, 3), (5, 1, 1, 2, 2, 3, 3, 4, 4, 5), Q10, (0,))):          # 17 stages
+    d = make("lob", 11, op, sq, qs, unweighted=u, qlast=5)
+    add(d)
+    d["cp_method"] = "incr"
+
 if __name__ == "__main__":
     for n, d in DESIGNS.items():
         print(n, "s =", len(d["node"]))

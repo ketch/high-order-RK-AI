@@ -15,7 +15,7 @@ source could not be accessed.
 | 8 | 11 | 11 | exact | Curtis 1970; lower bound Butcher 1985 |
 | 9 | 12 | 13 | open | Khashin 2009 (numerical, with filtrated simplifying assumptions); Moenius 2026 (exact algebraic coefficients, preprint, not peer reviewed; order 9 verified exactly here) |
 | 10 | 13 | 15 | open | Stepanov 2025 (ETNA 63, analytic derivation). Earlier: 16 (Zhang 2024, numerical), 17 (Hairer 1978; Ono 2003; Feagin 2007), 18 (Curtis 1975) |
-| 11 | 14 | 25 (19†) | open | Feagin's order-12 method (monotonicity). †2026-12-03, this project: numerical order-11 methods with 19 stages (twelve; double-precision residuals $\le3.4\times10^{-12}$, four refined at 50 digits to $\le2\times10^{-18}$), 20 stages (three) and 21 stages (five), not yet certified (`search/solutions/s19_p11_*`, `s20_p11_*`, `s21_p11_*`) |
+| 11 | 14 | 25 (18†) | open | Feagin's order-12 method (monotonicity). †2026-12-04, this project: a numerical order-11 method with 18 stages (`s18_p11_nsgeo_lob18_k156`; double-precision residual 3.1e-13, 70-digit Gauss-Newton to 6.6e-27, max|a_ij| 5.3); 2026-12-03: numerical order-11 methods with 19 stages (twelve; double-precision residuals $\le3.4\times10^{-12}$, four refined at 50 digits to $\le2\times10^{-18}$), 20 stages (three) and 21 stages (five), not yet certified (`search/solutions/s19_p11_*`, `s20_p11_*`, `s21_p11_*`) |
 | 12 | 15 | 25 | open | Feagin 2012 (NPSC 20), with embedded order 10 |
 | 13 | 16 | 35 | open | Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
 | 14 | 17 | 35 | open | Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |

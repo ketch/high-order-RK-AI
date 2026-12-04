@@ -227,6 +227,18 @@ by the user on 2026-12-03.
     node removed). Best residual 7.7e-5 (19-stage near-misses were about 5e-8; at the 19-stage rate about
     27 successes would have been expected). Deleting a stage from the 19-stage layouts does not work; the
     order-11 searcher is designing new 18-stage layouts.
+25. **An explicit RK method of order 11 with 18 stages (numerical, not certified).** Order-11 searcher's
+    screen (13 designs x 600 starts, 2026-12-04): 1 success, design
+    `lob18_p11_o123334_q4444444455_seq4511223345_u01` (Lobatto weights, 6-stage opening, three doubled
+    interior nodes whose six stages have stage order 4, the other weighted stages 5; the coupled-defect idea
+    from a ChatGPT review: with split pairs, order 11 needs only Σ_g κ_g Δ_g Δ_g^T = 0, κ_g = u_g v_g/(u_g+v_g),
+    so opposite-sign κ can cancel the order-5 defects), start 156. Stored `search/solutions/
+    s18_p11_nsgeo_lob18_k156.txt`. Manager's checks: Gauss-Newton 1.6e-10 -> 4e-13; own tree recursion: all
+    3047 conditions <= 3.1e-13, order 12 fails (61); nodes in [0,1]; max|a_ij| 5.29 (better scaled than any
+    19-stage method); split weights at node 0.0849 are +0.374 and -0.235 (κ < 0). High precision: 50-digit
+    damped Gauss-Newton 1.6e-10 -> 3e-18 -> 1.2e-23, then 70 digits keeping weak directions -> 6.6e-27, the
+    point moving by 6.4e-10 in all: an exact solution lies within about 1e-9. Upper bound for order 11 now 18.
+    Long run on this design (fast driver) in progress (`~/rk_search/p11/o18_long2/`).
 24. **Proof analyzer, 2026-12-04 (`analysis/proof/NOTES.md`; lemmas proved on paper, not yet checked
     independently; algebra mod one prime).**
     - **Butcher (1985) covers every weight n** (read, pp. 521-523: stated for 10+n stages, order 8+n, with
