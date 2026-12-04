@@ -1,0 +1,128 @@
+====================================================================================================
+(1) Gram/Hankel determinants of the fixed measures t^a (1-t)^nu dt used in place of positivity
+  Hk(0,2;nu) = 1/((nu + 1)*(nu + 2)**2*(nu + 3))   [positive constant over prod (nu+j), j>=1: True]  
+  Hk(0,3;nu) = 4/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**2*(nu + 5))   [positive constant over prod (nu+j), j>=1: True]  
+  Hk(0,4;nu) = 144/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**4*(nu + 5)**3*(nu + 6)**2*(nu + 7))   [positive constant over prod (nu+j), j>=1: True]  
+  Hk(1,2;nu) = 2/((nu + 1)*(nu + 2)**2*(nu + 3)**2*(nu + 4))   [positive constant over prod (nu+j), j>=1: True]  injectivity on (1-t)^nu W_1
+  Hk(1,3;nu) = 24/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**3*(nu + 5)**2*(nu + 6))   [positive constant over prod (nu+j), j>=1: True]  injectivity on (1-t)^nu W_2 (Sec.13 step 2); Sec.10 step 6 uniqueness of monic orth. cubic; Sec.13 step 1 (nu=m+1); Sec.13 step 3 monomial d=1
+  Hk(1,4;nu) = 3456/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**4*(nu + 5)**4*(nu + 6)**3*(nu + 7)**2*(nu + 8))   [positive constant over prod (nu+j), j>=1: True]  injectivity on (1-t)^nu W_3 (Sec.11 step 3, Sec.13 step 3); Sec.11 singleton {5}
+  Hk(2,2;nu) = 12/((nu + 1)*(nu + 2)**2*(nu + 3)**2*(nu + 4)**2*(nu + 5))   [positive constant over prod (nu+j), j>=1: True]  Sec.10 step 6, h=t^2
+  Hk(2,3;nu) = 576/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**3*(nu + 5)**3*(nu + 6)**2*(nu + 7))   [positive constant over prod (nu+j), j>=1: True]  Sec.12.1 / 13 step 2: quadratic weight with m2=m3=m4=0; Sec.13 step 3 monomial d=2
+  Hk(2,4;nu) = 414720/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**4*(nu + 5)**4*(nu + 6)**4*(nu + 7)**3*(nu + 8)**2*(nu + 9))   [positive constant over prod (nu+j), j>=1: True]  Sec.11 singleton {1}
+  Hk(3,2;nu) = 144/((nu + 1)*(nu + 2)**2*(nu + 3)**2*(nu + 4)**2*(nu + 5)**2*(nu + 6))   [positive constant over prod (nu+j), j>=1: True]  Sec.10 step 6, h=t^3; Sec.13 step 2 a76=0, h=t^2 (Jh=t^3/3)
+  Hk(3,3;nu) = 34560/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**3*(nu + 5)**3*(nu + 6)**3*(nu + 7)**2*(nu + 8))   [positive constant over prod (nu+j), j>=1: True]  Sec.12.1 / 13 step 2: quadratic weight with m3=m4=m5=0
+  Hk(3,4;nu) = 149299200/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**4*(nu + 5)**4*(nu + 6)**4*(nu + 7)**4*(nu + 8)**3*(nu + 9)**2*(nu + 10))   [positive constant over prod (nu+j), j>=1: True]  
+  Hk(4,2;nu) = 2880/((nu + 1)*(nu + 2)**2*(nu + 3)**2*(nu + 4)**2*(nu + 5)**2*(nu + 6)**2*(nu + 7))   [positive constant over prod (nu+j), j>=1: True]  Sec.13 step 2 a76=0, h=t^3 (Jh=t^4/4)
+  Hk(4,3;nu) = 4147200/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**3*(nu + 5)**3*(nu + 6)**3*(nu + 7)**3*(nu + 8)**2*(nu + 9))   [positive constant over prod (nu+j), j>=1: True]  
+  Hk(4,4;nu) = 125411328000/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**4*(nu + 5)**4*(nu + 6)**4*(nu + 7)**4*(nu + 8)**4*(nu + 9)**3*(nu + 10)**2*(nu + 11))   [positive constant over prod (nu+j), j>=1: True]  
+  Hk(5,2;nu) = 86400/((nu + 1)*(nu + 2)**2*(nu + 3)**2*(nu + 4)**2*(nu + 5)**2*(nu + 6)**2*(nu + 7)**2*(nu + 8))   [positive constant over prod (nu+j), j>=1: True]  
+  Hk(5,3;nu) = 870912000/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**3*(nu + 5)**3*(nu + 6)**3*(nu + 7)**3*(nu + 8)**3*(nu + 9)**2*(nu + 10))   [positive constant over prod (nu+j), j>=1: True]  
+  Hk(5,4;nu) = 210691031040000/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**4*(nu + 5)**4*(nu + 6)**4*(nu + 7)**4*(nu + 8)**4*(nu + 9)**4*(nu + 10)**3*(nu + 11)**2*(nu + 12))   [positive constant over prod (nu+j), j>=1: True]  
+  Hk(3,3) also covers Sec.13 step 3 monomial d=3 (measure t^3(1-t)^m).
+====================================================================================================
+(2) NOTES Sec. 2b / Sec. 8 at r=5: (5,5) weights (1-t)^nu q, moments m_j = L_nu(t^j q), j=1..4
+ W_1 (q linear):
+  support <= {1,2} (m3=m4=0): det rows 3,4: 144/((nu + 1)*(nu + 2)**2*(nu + 3)**2*(nu + 4)**2*(nu + 5)**2*(nu + 6))
+      zeros of numerator at integers 0..300: []
+  support <= {1,4} (m2=m3=0): det rows 2,3: 12/((nu + 1)*(nu + 2)**2*(nu + 3)**2*(nu + 4)**2*(nu + 5))
+      zeros of numerator at integers 0..300: []
+  geometric (point mass) case, Groebner basis of the 3x3 minors (lex x > nu):
+      x*(x - 1)**2
+      x*(nu + 2)*(x - 1)
+      x*(nu + 1)*(nu + 2)
+  -> requires nu in {-1,-2}: no solution for integer nu >= 0 (any char-0 field)
+ W_2 (q quadratic):
+  support <= {1,2} (ii): q = t**2 - 10*t/(nu + 7) + 20/(nu**2 + 13*nu + 42)
+      moments m1..m4 = [6/((nu + 3)*(nu + 4)*(nu + 6)*(nu + 7)), 4/((nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)), 0, 0]
+  support <= {1,4} (iii): q = t**2 - 8*t/(nu + 6) + 12/(nu**2 + 11*nu + 30)
+      moments m1..m4 = [2/((nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)), 0, 0, 48/((nu + 3)*(nu + 4)*(nu + 5)**2*(nu + 6)**2*(nu + 7))]
+  three zero moments rows (1, 3, 4) (forces q=0 if nonzero): 864/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**3*(nu + 5)**2*(nu + 6)**2*(nu + 7))
+      zeros of numerator at integers 0..300: []
+  three zero moments rows (2, 3, 4) (forces q=0 if nonzero): 576/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**3*(nu + 5)**3*(nu + 6)**2*(nu + 7))
+      zeros of numerator at integers 0..300: []
+  three zero moments rows (1, 2, 3) (forces q=0 if nonzero): 24/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**3*(nu + 5)**2*(nu + 6))
+      zeros of numerator at integers 0..300: []
+  three zero moments rows (1, 2, 4) (forces q=0 if nonzero): 288/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**3*(nu + 5)**2*(nu + 6)*(nu + 7))
+      zeros of numerator at integers 0..300: []
+  three zero moments rows (1, 3, 4) (forces q=0 if nonzero): 864/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**3*(nu + 5)**2*(nu + 6)**2*(nu + 7))
+      zeros of numerator at integers 0..300: []
+  geometric: det[M2 | -x^j] = -24*x*(nu**3*x**3 + 18*nu**2*x**3 - 12*nu**2*x**2 + 107*nu*x**3 - 132*nu*x**2 + 36*nu*x + 210*x**3 - 360*x**2 + 180*x - 24)/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**3*(nu + 5)**3*(nu + 6)**2*(nu + 7))
+      det / P_nu(x) = -24*x/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**3*(nu + 5)**3*(nu + 6)**2*(nu + 7))   (so x must be a root of P_nu, x != 0)
+      disc_x P_nu = 5184*(nu + 2)*(nu + 3)**2*(nu + 5)**2*(nu + 6)
+====================================================================================================
+(3) NOTES Sec. 13 Step 2, case a_76 = 0 (row 14 of CHAR0): x root of P_{m+1}
+  h = t*(t - x)*(t - x/2),  Jh = t**2*(-t + x)**2/4
+  H'_2 = L_m(J^3 h):
+      denominator = 2*(m + 1)*(m + 2)*(m + 3)*(m + 4)*(m + 5)*(m + 6)*(m + 7)
+        Res_x(P_{m+1}, numerator), written with nu = m: 576*(nu + 3)**2*(nu + 4)*(nu + 6)*(nu + 7)**2
+      zeros of numerator at integers 0..300: []
+      leading coeff of numerator in x: (m + 6)*(m + 7)
+  H'_3 = L_m(J^4 h):
+      denominator = 2*(m + 1)*(m + 2)*(m + 3)*(m + 4)*(m + 5)*(m + 6)*(m + 7)*(m + 8)
+        Res_x(P_{m+1}, numerator), written with nu = m: 576*(nu + 4)**2*(nu + 5)**2*(nu + 7)*(nu + 8)
+      zeros of numerator at integers 0..300: []
+      leading coeff of numerator in x: (m + 7)*(m + 8)
+  D = I0 I2 - I1^2, I_j = L_m(t^j Jh):
+      denominator = 4*(m + 1)*(m + 2)**2*(m + 3)**2*(m + 4)**2*(m + 5)**2*(m + 6)**2*(m + 7)
+        Res_x(P_{m+1}, numerator), written with nu = m: 26873856*(nu + 2)**2*(nu + 3)**4*(nu + 6)**4*(nu + 7)**2
+      zeros of numerator at integers 0..300: []
+      leading coeff of numerator in x: 3*(m + 5)*(m + 6)**2*(m + 7)
+  Leading coefficient of P_{m+1}: (m+6)(m+7)(m+8) != 0, so the generic resultant specializes
+  correctly at every integer m >= 0.
+  h = t**2: L_m(J^3h) = 2/((m + 1)*(m + 2)*(m + 3)*(m + 4)*(m + 5)*(m + 6)), L_m(J^4h) = 2/((m + 1)*(m + 2)*(m + 3)*(m + 4)*(m + 5)*(m + 6)*(m + 7)), D = 16/((m + 1)*(m + 2)**2*(m + 3)**2*(m + 4)**2*(m + 5)**2*(m + 6))
+  h = t**3: L_m(J^3h) = 6/((m + 1)*(m + 2)*(m + 3)*(m + 4)*(m + 5)*(m + 6)*(m + 7)), L_m(J^4h) = 6/((m + 1)*(m + 2)*(m + 3)*(m + 4)*(m + 5)*(m + 6)*(m + 7)*(m + 8)), D = 180/((m + 1)*(m + 2)**2*(m + 3)**2*(m + 4)**2*(m + 5)**2*(m + 6)**2*(m + 7))
+  all roots of P_(m+1) real for m = 0..30: True
+====================================================================================================
+(4) NOTES Sec. 10 (A' tail; also the tail lemma reused in Sec. 13)
+  <P_n, t^i>_{t(1-t)^n}, i=0,1,2: [0, 0, 0]
+  Res_x(P_n, num H_2), H_j = L_n(J^j h): 576*(nu + 2)**2*(nu + 3)*(nu + 5)*(nu + 6)**2
+      zeros of numerator at integers 0..300: []
+  Res_x(P_n, num H_3), H_j = L_n(J^j h): 576*(nu + 3)**2*(nu + 4)**2*(nu + 6)*(nu + 7)
+      zeros of numerator at integers 0..300: []
+  Res_x(P_n(x), 8 P_n(x/2)): 13824*(nu + 5)**3*(nu + 6)**2*(nu + 7)*(17*nu**3 - 56*nu**2 - 619*nu - 942)
+      zeros of numerator at integers 0..300: []
+  P_n(0) = -24
+====================================================================================================
+(5) NOTES Sec. 11 (B) step 4 and Sec. 13 step 1
+  d=2: every pair (H_i,H_j), 0<=i<j<=4, has a nonsingular 2x2 system in (u,z) for all integer n>=0: True
+  d=3: every pair (H_i,H_j), 0<=i<j<=4, has a nonsingular 2x2 system in (u,z) for all integer n>=0: True
+  Sec.13 step1: (2) orthogonal to 1,t for t(1-t)^(m+3): [0, 0]
+  (2) has roots x and x/2 only if (x, m) = [{m: -4, x: 1}]  i.e. m+3 = -1: impossible for m >= 0
+====================================================================================================
+(6) Butcher 1985, case 0 (pp. 528-530)
+  u2 - [2(n+7)u1 - (n+7)(n+8)u0] = 0
+  2x2 dets for pairs (u_i,u_j): integer zeros n>=0: [[], [], [], [], [], [], [], [], [], []]
+  M from Y1Y2 - Y3Y4 = [1 c4] M [1 c6]^T, with u0..u3 free symbols:
+    M - (Butcher's printed M) = Matrix([[0, 0], [0, 0]])
+    det M = R*S**2*(R*u0 + S*u1)*(u0*u1*u3 - 2*u0*u2**2 + u1**2*u2)
+    with u_k = P/(8+n-k)! + Q/(7+n-k)! (n! dropped): u0u1u3 - 2u0u2^2 + u1^2u2 = 2*P*Q**2/((nu + 1)**3*(nu + 2)**3*(nu + 3)**3*(nu + 4)**3*(nu + 5)**3*(nu + 6)**3*(nu + 7)**2*(nu + 8))
+    (Butcher (3.5): 2PQ^2/((6+n)!(7+n)!(8+n)!); after dropping n!^3 the denominator is rf(n+1,6) rf(n+1,7) rf(n+1,8))
+    check: True
+  (3.12) matrix * (1,-e1,e2,-e3)_p = [0, 0, 0]
+  (3.12) 3x3 minors: [-576/((nu + 1)**3*(nu + 2)**3*(nu + 3)**3*(nu + 4)**3*(nu + 5)**3*(nu + 6)**3*(nu + 7)**2*(nu + 8)), -24/((nu + 1)**3*(nu + 2)**3*(nu + 3)**3*(nu + 4)**3*(nu + 5)**3*(nu + 6)**2*(nu + 7))]
+  p = P_{n+1}: True
+  product form / printed quintic = 4/((nu + 1)**2*(nu + 2)**2*(nu + 3)**2*(nu + 4)**2*(nu + 5)**2*(nu + 6)**2*(nu + 7)**2*(nu + 8))
+  Res_x(p, printed quintic) = -13824*(nu + 2)**4*(nu + 3)**2*(nu + 6)**3*(nu + 7)**4*(nu + 8)**2*(17*nu**3 - 5*nu**2 - 680*nu - 1600)
+  g(7), g(8) = -774 1344 ; real roots of g: [7.40832]
+  integer zeros n>=0 of Res: []
+  (3.11) alpha*(n+2) - beta*(1-x) reduced mod p: 0
+  Res_x(p, numerator of coefficient of Q in (3.11)): -1536*(nu + 2)**2*(nu + 3)*(nu + 7)*(nu + 8)**2
+      zeros of numerator at integers 0..300: []
+====================================================================================================
+(7) Butcher 1985, other cases: fixed matrices and pairs (pp. 530-540)
+  case 8 det = 2*(N + 3)**2*(N + 4)  integer zeros N>=-1: []
+  case 14 dets = -72 , -24
+  case 2 difference: 2*u0*u1*(nu + 3) ; case 4 difference: 2*u0*u1*(nu + 4)
+  case 10 (5.2-5.4): combination 1 = -2*Pst*(N + 4) ; combination 2 = Qst*(N + 3)*(N + 8)
+  case 11 pair (N=n) det: -2*(nu + 7)
+  case 11 pair (N=n-1): from 1=(n+7)(n+8)Q: (n+5)-(n+3) = 2
+  case 15 pair (K=n) det: -2*(nu + 7) ; (K=n-1): 5 - 3*1 = 2
+  case 10: det of H rows (0, 1, 2) = -2/((nu + 1)**3*(nu + 2)**3*(nu + 3)**3*(nu + 4)**3*(nu + 5)**3*(nu + 6)**3*(nu + 7)**2*(nu + 8))
+  case 10: det of H rows (1, 2, 3) = -2/((nu + 1)**3*(nu + 2)**3*(nu + 3)**3*(nu + 4)**3*(nu + 5)**3*(nu + 6)**2*(nu + 7))
+====================================================================================================
+(8) Butcher 1965 Lemmas 9, 10, 12, 13: fixed matrices
+  Lemma 9 leading 2x2 of U^T V: 2/((nu + 1)*(nu + 2)**2*(nu + 3)**2*(nu + 4))  zeros n>=0: []
+  Lemma 10 leading 2x2 (weights b(1-c)): 2/((nu + 2)*(nu + 3)**2*(nu + 4)**2*(nu + 5))  zeros: []
+  Lemma 12 W (c,c^2,c^3 vs b,bc,bc^2): 24/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**3*(nu + 5)**2*(nu + 6))  zeros: []
+  Lemma 13 W (weights b(1-c)): 24/((nu + 2)*(nu + 3)**2*(nu + 4)**3*(nu + 5)**3*(nu + 6)**2*(nu + 7))  zeros: []
+done

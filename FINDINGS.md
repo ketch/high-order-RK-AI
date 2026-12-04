@@ -433,8 +433,12 @@ by the user on 2026-12-03.
     **Note (2026-12-04, later):** the 18-stage long run `o18_long2` was stopped by the user's request after about 8 h
     (37,016 starts on the main and variant designs); 4 more numerical (11,18) methods (k3460, k4251, k8477 on o123333;
     k24598 on o123334; solver residuals 3.5e-10 to 9.1e-10, not refined) stored in `search/solutions/`, 11 in all.
-32. **The lower-bound proof holds over every field of characteristic 0 (char-0 agent, 2026-12-04; one agent's
-    line-by-line audit for uses of ordering, not yet independently checked).** `analysis/char0/CHAR0.md`,
+32. **The lower-bound proof holds over every field of characteristic 0 (char-0 agent, 2026-12-04; INDEPENDENTLY
+    CONFIRMED by the char-0 checker, `analysis/char0/CHECK_CHAR0.md`, own scan done before reading the audit, own
+    script `check_char0_indep.py`; minor corrections: the D resultant has no (m+1)^3 factor in lowest terms; one more use
+    of injectivity in Sec. 13 Step 2, covered by Hk(1,3;m) != 0; Butcher 1965 Lemma 13 is only on the (A') path; the
+    r = 5 cut-relation classification should be written out in NOTES Sec. 8 (re-derived by hand over K by the checker);
+    extra check: Butcher 1985's division Q/P is legitimate).** `analysis/char0/CHAR0.md`,
     `char0_checks.py` (manager reran it: identical output, 35 s). All positivity/conjugation steps in (B), (A), (A')
     and the final step reduce to nonzero fixed rational Gram (Hankel) determinants of t^a(1-t)^m dt (closed forms:
     positive constant over products of (m+k), k >= 1). The one step that used reality (NOTES Sec. 13 Step 2, case
@@ -456,3 +460,12 @@ by the user on 2026-12-03.
     (i) infeasibility of the spine subsystem at (9,12) for every weight n (by FINDINGS 14, unverified, this would be a
     stage bound for linear non-autonomous ODEs); (ii) s_min(9) = 13 in characteristic 0 (FINDINGS 32); (iii) a much
     shorter proof. Everything for p >= 10, the (11,18) method and the split-pair idea are covered or superseded.
+34. **Manuscript: Runge-Kutta order conditions for linear time-dependent problems (manager, 2026-12-04, at the user's
+    request).** `writeup/linear_spine/linear_spine.tex` (7 pages): order p on all y' = M(t)y (all dimensions) iff
+    phi(kappa) = psi(kappa) for the 2^p - 1 sequences of weight <= p (sufficiency via the Neumann series of the
+    matrix-valued K-function and the Dyson series; necessity via an explicit nilpotent system of dimension 2^p); with
+    c = Ae these are the 2^{p-1} spine-tree conditions. Butcher 1975 (proof uses only T' = spine trees, Sec. 3, checked)
+    and Butcher 1985 (uses only conditions (1.3), b^T Z...Z c, checked) therefore hold for linear time-dependent
+    problems: minimal stage counts coincide with the classical ones for p <= 8 (and p = 9 with our result).
+    Formulas verified exactly by `check_expansion.py` (RK step and exact flow on the nilpotent system, c != Ae);
+    example (`example.py`): observed order 4.98 (linear) vs 4.00 (nonlinear).

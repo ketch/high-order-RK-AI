@@ -1,0 +1,371 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[numbers]{natbib}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Abig}{\widehat{A}}
+\newcommand{\ebig}{\widehat{e}}
+\newcommand{\bbig}{\widehat{b}}
+\newcommand{\Mbig}{\mathbb{M}}
+
+\title{Runge--Kutta order conditions for linear time-dependent problems}
+\author{David I. Ketcheson}
+\date{Draft, \today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We determine which order conditions a Runge--Kutta method must satisfy in order to have order $p$ on every linear
+time-dependent problem $y'(t)=M(t)y(t)$.
+We prove that the local error is $O(h^{p+1})$ for every smooth $M$ in every dimension if and only if the method
+satisfies one condition for each sequence of nonnegative integers $(k_1,\dots,k_r)$ with $r+k_1+\dots+k_r\le p$.
+If the abscissas satisfy $c=Ae$, these are exactly the classical order conditions for the \emph{spine trees}, the
+rooted trees in which each vertex has at most one child that is not a leaf.
+There are $2^{p-1}$ such conditions through order $p$; at order $10$ this is $512$, compared with $1205$ for general
+problems.
+As a consequence, stage-count barriers whose proofs use only spine trees, such as Butcher's bounds of 1975 and 1985,
+already hold for linear time-dependent problems, and through order $8$ these problems require as many stages as
+general ones.
+\end{abstract}
+
+\section{Introduction}
+
+Consider the linear initial value problem
+\begin{equation}\label{eq:ivp}
+  y'(t) = M(t)\,y(t), \qquad y(t_0) = y_0,
+\end{equation}
+where $y(t)\in\C^d$ and $M(t)$ is a $d\times d$ matrix that depends smoothly on $t$.
+Such problems arise, for instance, from the spatial discretization of linear partial differential equations
+with time-dependent coefficients.
+A Runge--Kutta method of classical order $p$ is accurate to order $p$ on \eqref{eq:ivp}, but the classical order
+conditions, one for each rooted tree with at most $p$ vertices \cite{hairer1993solving,butcher2016numerical}, are
+written for general nonlinear problems.
+Most of them are irrelevant here: if $M$ is constant, only the $p$ conditions $b^TA^{k-1}e=1/k!$, $k=1,\dots,p$,
+remain, and Zingg and Chisholm \cite{zingg1999runge} used the resulting freedom to construct efficient methods for
+linear constant-coefficient systems.
+
+When $M$ depends on $t$, the stages sample $M$ at the times $t_0+c_ih$ and the matrices $M(t_0+c_ih)$ need not
+commute, so more conditions are needed.
+The one-step map itself is classical.
+Applied to \eqref{eq:ivp}, a Runge--Kutta method gives $y_1=\mathbb{K}(Z)\,y_0$, where $\mathbb{K}$ is the
+matrix-valued K-function of Kraaijevanger \cite{kraaijevanger1991contractivity} and $Z$ is the block-diagonal
+matrix of the values $hM(t_0+c_ih)$; the scalar version goes back to Burrage and Butcher's analysis of
+AN-stability \cite{burrage1979stability} (see also \cite[Sec.~4.3]{dekker1984stability}).
+These works use the K-function to study stability and contractivity.
+Iserles and N{\o}rsett \cite{iserles1999solution} expand the exact solution of \eqref{eq:ivp} in iterated integrals
+indexed by binary trees, in order to construct Magnus-type methods.
+We are not aware of a statement of the order conditions for Runge--Kutta methods applied to \eqref{eq:ivp}.
+This question differs from the order reduction studied for stiff linear problems (see
+\cite[Ch.~7]{dekker1984stability}): here the method has order $p$ in the classical sense, for fixed smooth $M$ and
+$h\to0$.
+
+Here we expand the one-step map and the exact flow of \eqref{eq:ivp} in the same set of matrix products.
+Theorem~\ref{thm:expansion} identifies the coefficient of each product, which gives sufficient conditions for order
+$p$; Theorem~\ref{thm:necessity} shows, with an explicit problem of dimension $2^p$, that every one of these
+conditions is necessary.
+When $c=Ae$, the conditions coincide with the classical conditions for the spine trees
+(Corollary~\ref{cor:spine}).
+A numerical example in Section~\ref{sec:example} shows a method that satisfies the spine conditions through order
+$5$ but not the remaining order-$5$ condition: it converges with order $5$ on a linear time-dependent system and
+order $4$ on a nonlinear one.
+Section~\ref{sec:barriers} notes the consequence for stage-count barriers.
+
+\section{Notation}
+
+A Runge--Kutta method with $s$ stages has coefficients $A\in\R^{s\times s}$, $b\in\R^s$ and abscissas $c\in\R^s$.
+We write $e=(1,\dots,1)^T\in\R^s$ and $C=\operatorname{diag}(c)$.
+We do not assume that the method is explicit, and in Section~\ref{sec:general} we do not assume $c=Ae$.
+Applied to \eqref{eq:ivp} with step size $h$, the method computes
+\begin{equation}\label{eq:rk}
+  Y_i = y_0 + h\sum_{j=1}^s a_{ij}\,M(t_0+c_jh)\,Y_j \quad (i=1,\dots,s), \qquad
+  y_1 = y_0 + h\sum_{i=1}^s b_i\,M(t_0+c_ih)\,Y_i .
+\end{equation}
+
+By a \emph{sequence} we mean a finite sequence $\kappa=(k_1,\dots,k_r)$ of nonnegative integers with $r\ge1$, and we
+call $|\kappa| = r + k_1 + \dots + k_r$ its weight and $\kappa! = k_1!\cdots k_r!$ its factorial.
+To each sequence we associate the numbers
+\begin{align}
+  \phi(\kappa) &= b^T C^{k_1} A\, C^{k_2} A \cdots A\, C^{k_r} e, \label{eq:phi}\\
+  \psi(\kappa) &= \int_{0\le\sigma_r\le\dots\le\sigma_1\le1} \sigma_1^{k_1}\sigma_2^{k_2}\cdots\sigma_r^{k_r}
+  \,d\sigma_r\cdots d\sigma_1
+  = \prod_{j=1}^{r} \frac{1}{N_j(\kappa)}, \qquad N_j(\kappa)=\sum_{i=j}^{r}(k_i+1). \label{eq:psi}
+\end{align}
+The product formula in \eqref{eq:psi} follows by integrating over $\sigma_r$, then $\sigma_{r-1}$, and so on: after
+the integrations over $\sigma_r,\dots,\sigma_{j+1}$ the integrand is
+$\sigma_1^{k_1}\cdots\sigma_{j-1}^{k_{j-1}}\sigma_j^{N_j-1}\prod_{i>j}N_i^{-1}$.
+Observe that $\phi(\kappa)$ is obtained from $\psi(\kappa)$ by replacing integration from $0$ by $A$,
+multiplication by $\sigma$ by $C$, and the final integral over $[0,1]$ by $b^T$.
+
+We write $M_k = M^{(k)}(t_0)$ for the Taylor coefficients of $M$, and $\|\cdot\|$ for any norm on $\C^d$ together
+with the induced matrix norm.
+
+\section{The expansion and the order conditions}\label{sec:general}
+
+\begin{theorem}\label{thm:expansion}
+Let $p\ge1$, let $M$ be $p$ times continuously differentiable on $[t_0,t_0+H]$, and let $y$ be the solution of
+\eqref{eq:ivp}.
+Then the step \eqref{eq:rk} satisfies
+\begin{equation}\label{eq:expansion}
+  y_1 - y(t_0+h) = \sum_{|\kappa|\le p} \frac{h^{|\kappa|}}{\kappa!}\,\bigl(\phi(\kappa)-\psi(\kappa)\bigr)\,
+  M_{k_1}M_{k_2}\cdots M_{k_r}\,y_0 \;+\; O(h^{p+1}),
+\end{equation}
+where the sum is over all sequences of weight at most $p$, and the constant in $O(h^{p+1})$ depends only on $p$,
+the coefficients of the method, $\|y_0\|$ and bounds for $\|M^{(k)}\|$, $0\le k\le p$, on $[t_0,t_0+H]$.
+In particular, if
+\begin{equation}\label{eq:conditions}
+  \phi(\kappa) = \psi(\kappa) \qquad \text{for every sequence $\kappa$ with } |\kappa|\le p,
+\end{equation}
+then the local error is $O(h^{p+1})$.
+\end{theorem}
+
+\begin{proof}
+We write the stage equations in Kronecker form.
+Let $\Abig = A\otimes I_d$, $\bbig^T = b^T\otimes I_d$, $\ebig = e\otimes I_d$ and
+$\Mbig = \operatorname{diag}\bigl(M(t_0+c_1h),\dots,M(t_0+c_sh)\bigr)$.
+Then \eqref{eq:rk} reads $Y = \ebig y_0 + h\Abig\Mbig Y$, $y_1 = y_0 + h\bbig^T\Mbig Y$.
+For $h\|\Abig\Mbig\|<1$ the stage equations have a unique solution, and expanding $(I-h\Abig\Mbig)^{-1}$ in a
+Neumann series gives
+\begin{equation}\label{eq:neumann}
+  y_1 = y_0 + \sum_{r\ge1} h^r\, \bbig^T\Mbig\bigl(\Abig\Mbig\bigr)^{r-1}\ebig\, y_0 ,
+\end{equation}
+which is $\mathbb{K}(h\Mbig)\,y_0$ in the notation of \cite{kraaijevanger1991contractivity}.
+For an explicit method $\Abig\Mbig$ is strictly block lower triangular, so the series ends at $r=s$.
+In general the terms with $r>p$ contribute $O(h^{p+1})$.
+By Taylor's theorem,
+\[
+  \Mbig = \sum_{k=0}^{p-1}\frac{h^k}{k!}\,\bigl(C^k\otimes M_k\bigr) + h^p R(h),
+\]
+with $R(h)$ bounded.
+We substitute this into the terms of \eqref{eq:neumann} with $r\le p$.
+Every product that contains $R(h)$ carries a factor $h^{r+p}$ and is $O(h^{p+1})$.
+By the mixed-product rule $(B_1\otimes B_2)(B_3\otimes B_4)=B_1B_3\otimes B_2B_4$, the remaining products are
+\[
+  \bbig^T\bigl(C^{k_1}\otimes M_{k_1}\bigr)\Abig\bigl(C^{k_2}\otimes M_{k_2}\bigr)\Abig\cdots
+  \Abig\bigl(C^{k_r}\otimes M_{k_r}\bigr)\ebig
+  = \phi(\kappa)\, M_{k_1}M_{k_2}\cdots M_{k_r},
+\]
+each with the factor $h^{|\kappa|}/\kappa!$; those with $|\kappa|>p$ are $O(h^{p+1})$.
+Hence $y_1$ equals $y_0$ plus the sum in \eqref{eq:expansion} with $\psi$ removed, up to $O(h^{p+1})$.
+
+For the exact solution we use the Picard (Dyson) series
+\[
+  y(t_0+h) = y_0 + \sum_{r\ge1}\int_{0\le\tau_r\le\dots\le\tau_1\le h}
+  M(t_0+\tau_1)\cdots M(t_0+\tau_r)\,y_0\;d\tau_r\cdots d\tau_1 ,
+\]
+whose $r$th term is bounded by $(hm)^r\|y_0\|/r!$ with $m=\max\|M\|$; the terms with $r>p$ are therefore
+$O(h^{p+1})$.
+In the remaining terms we expand each factor $M(t_0+\tau_i)$ in the same way and substitute $\tau_i=h\sigma_i$.
+The product $M_{k_1}\cdots M_{k_r}y_0$ then appears with the coefficient $h^{|\kappa|}\psi(\kappa)/\kappa!$, and
+the other terms are $O(h^{p+1})$.
+Subtracting the two expansions gives \eqref{eq:expansion}.
+\end{proof}
+
+When \eqref{eq:conditions} holds, the usual argument (see \cite[Sec.~II.3]{hairer1993solving}) turns the local
+error bound into a global error bound $O(h^p)$ on bounded intervals: the one-step map in \eqref{eq:neumann} is a
+matrix of the form $I+O(h)$, so errors committed in earlier steps grow by at most a bounded factor.
+
+The conditions \eqref{eq:conditions} are also necessary.
+Since \eqref{eq:expansion} is a sum over matrix products, it suffices to find one problem on which all products
+$M_{k_1}\cdots M_{k_r}y_0$ with $|\kappa|\le p$ are linearly independent.
+
+\begin{theorem}\label{thm:necessity}
+Let $p\ge1$.
+If the local error of a Runge--Kutta method is $O(h^{p+1})$ for every problem \eqref{eq:ivp} with $M$ a polynomial
+of degree less than $p$, then \eqref{eq:conditions} holds.
+It suffices to require this for the single problem constructed in the proof, which has dimension $d=2^p$.
+\end{theorem}
+
+\begin{proof}
+Let $\mathcal{S}$ be the set of sequences of weight at most $p$ together with the empty sequence $\varnothing$.
+There are $2^{q-1}$ sequences of weight $q\ge1$ (they correspond to the compositions of $q$, by replacing each entry
+$k_i$ by $k_i+1$), so $|\mathcal{S}| = 1+\sum_{q=1}^p2^{q-1} = 2^p$.
+Let $d=2^p$ and let $\{e_\kappa : \kappa\in\mathcal{S}\}$ be a basis of $\C^d$.
+For $0\le k\le p-1$ define $M_k$ by
+\[
+  M_k e_\kappa = \begin{cases} e_{(k,\kappa)} & \text{if } |(k,\kappa)|\le p,\\ 0 & \text{otherwise,}\end{cases}
+\]
+where $(k,\kappa)=(k,k_1,\dots,k_r)$ and $(k,\varnothing)=(k)$.
+Let $y_0=e_\varnothing$ and
+\[
+  M(t)=\sum_{k=0}^{p-1}\frac{(t-t_0)^k}{k!}\,M_k .
+\]
+Then $M_{k_1}M_{k_2}\cdots M_{k_r}y_0 = e_\kappa$ for every sequence $\kappa$ with $|\kappa|\le p$.
+By Theorem~\ref{thm:expansion} the component of the local error along $e_\kappa$ is
+$h^{|\kappa|}(\phi(\kappa)-\psi(\kappa))/\kappa! + O(h^{p+1})$.
+If the local error is $O(h^{p+1})$, each of these components is $O(h^{p+1})$, so $\phi(\kappa)=\psi(\kappa)$.
+\end{proof}
+
+\begin{remark}
+The dimension matters.
+In a fixed small dimension the products $M_{k_1}\cdots M_{k_r}y_0$ are linearly dependent, and fewer conditions are
+needed; for $d=1$ the factors commute, and only the sums of $\phi(\kappa)$ over rearrangements of $\kappa$ (with the
+corresponding coefficients) enter.
+Theorem~\ref{thm:necessity} concerns methods that are to have order $p$ in every dimension.
+\end{remark}
+
+\begin{remark}
+An inhomogeneous problem $y'=M(t)y+g(t)$ requires no further conditions.
+The augmented variable $z=(y,1)$ satisfies the homogeneous problem $z'=\left(\begin{smallmatrix}M(t)&g(t)\\0&0
+\end{smallmatrix}\right)z$, and a Runge--Kutta method applied to it reproduces, in its first $d$ components, the
+method applied to the inhomogeneous problem, because the last component of every stage equals $1$.
+\end{remark}
+
+\section{Spine trees}\label{sec:spine}
+
+Most Runge--Kutta methods satisfy $c=Ae$.
+In that case some of the conditions \eqref{eq:conditions} coincide.
+For $r\ge1$,
+\begin{equation}\label{eq:merge}
+  \phi(k_1,\dots,k_r,0) = \phi(k_1,\dots,k_{r-1},k_r+1), \qquad \psi(k_1,\dots,k_r,0) = \psi(k_1,\dots,k_{r-1},k_r+1),
+\end{equation}
+because $C^{k_r}Ae = C^{k_r}c = C^{k_r+1}e$, and on the exact side the innermost integral of $1$ is $\sigma$.
+Applying \eqref{eq:merge} repeatedly, every condition \eqref{eq:conditions} is equivalent to one with $\kappa=(0)$
+or with last entry $k_r\ge1$.
+For weight $q\ge2$ there are $2^{q-2}$ sequences of the second kind (subtracting $1$ from $k_r$ maps them
+bijectively onto the sequences of weight $q-1$), so there are $2^{p-1}$ distinct conditions through order $p$.
+Without the assumption $c=Ae$ all $2^p-1$ conditions are distinct; for example, at weight $2$ they are
+$b^TAe=1/2$ and $b^Tc=1/2$.
+
+These conditions are classical order conditions.
+We write $\tau$ for the tree with one vertex and $[t_1,\dots,t_m]$ for the tree whose root has the subtrees
+$t_1,\dots,t_m$.
+Recall that the elementary weights are defined by $\Phi(\tau)=e$ and
+$\Phi([t_1,\dots,t_m]) = (A\Phi(t_1))\cdots(A\Phi(t_m))$, with componentwise products, and that the density
+$\gamma$ satisfies $\gamma(\tau)=1$ and $\gamma([t_1,\dots,t_m]) = |t|\,\gamma(t_1)\cdots\gamma(t_m)$, where $|t|$
+is the number of vertices \cite{hairer1993solving,butcher2016numerical}.
+A method satisfying $c=Ae$ has classical order $p$ if and only if $b^T\Phi(t)=1/\gamma(t)$ for every tree with
+$|t|\le p$.
+
+\begin{definition}
+A rooted tree is a \emph{spine tree} if each of its vertices has at most one child that is not a leaf.
+\end{definition}
+
+The vertices that are not leaves of a spine tree, together with the root, form a path
+$v_1,v_2,\dots,v_r$ from the root; if $v_j$ has $k_j$ leaf children, the tree is
+\[
+  T(k_1,\dots,k_r) = [\tau^{k_1}, [\tau^{k_2},\dots,[\tau^{k_r}]\cdots]],
+\]
+where $\tau^{k}$ denotes $k$ copies of $\tau$, and $k_r\ge1$ unless the tree is $\tau=T(0)$.
+This gives a bijection between spine trees and the sequences with $\kappa=(0)$ or $k_r\ge1$, and
+$|T(\kappa)|=|\kappa|$.
+For example, the spine trees with four vertices are $[\tau^3]$, $[\tau,[\tau]]$, $[[\tau^2]]$ and $[[[\tau]]]$, and
+the smallest tree that is not a spine tree is $[[\tau],[\tau]]$, with five vertices.
+
+\begin{lemma}\label{lem:spine}
+If $c=Ae$, then $b^T\Phi(T(\kappa)) = \phi(\kappa)$ and $1/\gamma(T(\kappa)) = \psi(\kappa)$.
+\end{lemma}
+
+\begin{proof}
+Each leaf child of a vertex contributes the factor $A\Phi(\tau)=Ae=c$, so
+$\Phi(T(k_1,\dots,k_r)) = C^{k_1}A\,\Phi(T(k_2,\dots,k_r))$ for $r\ge2$ and $\Phi(T(k_r))=C^{k_r}e$; this gives the
+first identity.
+The subtree rooted at $v_j$ has $N_j(\kappa)$ vertices, and the leaves have density $1$, so
+$\gamma(T(\kappa))=\prod_jN_j(\kappa)$; this is the second identity, by \eqref{eq:psi}.
+\end{proof}
+
+Theorems~\ref{thm:expansion} and~\ref{thm:necessity}, \eqref{eq:merge} and Lemma~\ref{lem:spine} together give
+the main result.
+
+\begin{corollary}\label{cor:spine}
+A Runge--Kutta method with $c=Ae$ has local error $O(h^{p+1})$ on every problem \eqref{eq:ivp} with smooth $M$, in
+every dimension, if and only if
+\[
+  b^T\Phi(t) = \frac{1}{\gamma(t)} \qquad\text{for every spine tree $t$ with } |t|\le p .
+\]
+\end{corollary}
+
+The number of conditions grows as $2^{p-1}$ rather than as the number of rooted trees.
+Through order $p=5,6,\dots,10$ there are $16, 32, 64, 128, 256, 512$ spine trees and $17, 37, 85, 200, 486, 1205$
+rooted trees.
+
+\section{A numerical example}\label{sec:example}
+
+To see that the distinction is visible in practice, we constructed a $6$-stage explicit method with $c=Ae$ that
+satisfies the $16$ spine-tree conditions through order $5$ and violates the only other order-$5$ condition,
+$b^T(Ac)^2=1/20$, by $0.05$.
+We found it by solving these $17$ equations numerically for the $21$ coefficients in $A$ and $b$ (residual
+$4\times10^{-15}$, largest coefficient $1.67$); its coefficients are listed in the log of the script
+\texttt{example.py}.
+By Corollary~\ref{cor:spine} the method should have order $5$ on linear time-dependent problems and, since it
+satisfies all conditions through order $4$, classical order $4$.
+
+We apply it with $N$ constant steps on $[0,1]$ to two problems.
+The first is \eqref{eq:ivp} with $d=5$ and $M(t)=M_0+\sin(t)M_1+\cos(2t)M_2$, where $M_0,M_1,M_2$ have independent
+normally distributed entries with standard deviation $1/2$ (their commutators have Frobenius norms near $3$).
+The second is the nonlinear system $u'=v$, $v'=-\sin u-0.3\,vu^2$ with $u(0)=1$, $v(0)=1/2$.
+Table~\ref{tab:example} shows the errors at $t=1$, measured against a reference solution computed with tolerance
+$2.3\times10^{-14}$.
+On the linear problem the observed order approaches $5$; on the nonlinear problem it is $4.00$.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{4}{c}{error at $t=1$} & \multicolumn{2}{c}{} \\
+ problem & $N=10$ & $N=20$ & $N=40$ & $N=80$ & \multicolumn{2}{c}{observed orders}\\
+\midrule
+linear, $d=5$ & $5.68\times10^{-7}$ & $1.88\times10^{-8}$ & $6.06\times10^{-10}$ & $1.92\times10^{-11}$ & \multicolumn{2}{c}{$4.92,\ 4.96,\ 4.98$}\\
+nonlinear     & $2.22\times10^{-6}$ & $1.38\times10^{-7}$ & $8.64\times10^{-9}$  & $5.40\times10^{-10}$ & \multicolumn{2}{c}{$4.00,\ 4.00,\ 4.00$}\\
+\bottomrule
+\end{tabular}
+\caption{Errors of a $6$-stage method that satisfies the spine-tree conditions through order $5$ but not the
+condition $b^T(Ac)^2=1/20$, with $N$ steps on $[0,1]$. The observed orders are $\log_2$ of the ratios of
+consecutive errors.}
+\label{tab:example}
+\end{table}
+
+\section{Stage-count barriers}\label{sec:barriers}
+
+Corollary~\ref{cor:spine} has a consequence for lower bounds on the number of stages.
+Butcher \cite{butcher1975order} proved that an explicit method with $s$ stages and order $p\ge u_n$ must have
+$s>p+n$, where $u_0=5$ and $u_{n+1}=\lfloor(4u_n+2n+3)/3\rfloor$, so that $u_n=5,7,11,17,25,\dots$.
+His proof uses the order conditions only for the trees in a set $T'$ \cite[Sec.~3]{butcher1975order}, the smallest
+set that contains the trees $[\tau^{l+1}]$, $l\ge0$, and contains $[t,\tau^l]$ whenever it contains $t$.
+This is the set of spine trees with at least two vertices.
+By Corollary~\ref{cor:spine}, his bound therefore holds for explicit methods with $c=Ae$ that have order $p$ on all
+linear time-dependent problems.
+The same is true of Butcher's proof that no explicit method with $10+n$ stages has order $8+n$
+\cite{butcher1985nonexistence}.
+He reduces such a method to one with $10$ stages and weights $\bar b^T$ formed from $b^TA^n$, and derives a
+contradiction from conditions of the form $\bar b^TZ_{m-1}\cdots Z_2\,c = z_2\cdots z_{m-1}/(n+m)!$ with each
+$Z_i\in\{A,C\}$ \cite[eqs.~(1.2)--(1.3)]{butcher1985nonexistence}.
+These follow from the conditions $b^TA^nZ_{m-1}\cdots Z_2\,c=\dots$ of the original method, which are spine-tree
+conditions.
+
+These bounds determine the minimal number of stages for order $p\le8$ on linear time-dependent problems.
+For $p\le4$, order $p$ on constant-coefficient problems already requires $s\ge p$.
+For $p=5,6,7$ Butcher's 1975 bound gives $s\ge6,7,9$, and for $p=8$ the 1985 result gives $s\ge11$.
+Methods with these numbers of stages and classical order $p$ exist, so for $p\le8$ order $p$ on linear
+time-dependent problems requires exactly as many stages as classical order $p$.
+In work in preparation we show that the spine-tree conditions of order $p\ge9$ cannot be satisfied with $p+3$
+stages, which extends this to $p=9$ ($13$ stages).
+
+\section{Conclusion}
+
+We have shown that a Runge--Kutta method has order $p$ on every linear time-dependent problem $y'=M(t)y$ if and
+only if it satisfies the conditions $\phi(\kappa)=\psi(\kappa)$ for the $2^p-1$ sequences of weight at most $p$, and
+that, when $c=Ae$, these are the classical conditions for the $2^{p-1}$ spine trees.
+A method designed only for such problems can therefore ignore all other trees, which at order $10$ removes more
+than half of the conditions.
+Whether this freedom ever reduces the number of stages is open.
+For $p\le8$ it does not, by the results of Butcher; the first order at which the answer is unknown is $p=10$, where
+the spine-tree conditions require at least $14$ stages (by the work in preparation mentioned above) and the
+smallest known methods of classical order $10$ have $15$ stages \cite{stepanov2025runge}.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}
