@@ -1,0 +1,98 @@
+== 0. calculus facts used by the blueprint
+PASS  lem:calc(iv): L_n(J^j t^k) = L_{n+j}(t^k), k<=6, j<=3
+PASS  lem:calc(ii): t Jh - J(th) - J^2 h = 0
+PASS  A0h: (L_{n+1}(t^k) - L_{n+1}(t^{k+1}))/(n+2) = L_{n+2}(t^k), k<=6
+== 1. Step 1
+   A1c det (n!-scaled L_{n+j}, j=1..3, of t,t^2,t^3) = -24/((n + 1)**3*(n + 2)**3*(n + 3)**3*(n + 4)**3*(n + 5)**3*(n + 6)**2*(n + 7))
+   A1c det (unnormalized <.>_{n+j}) = -24/((n + 2)*(n + 3)**2*(n + 4)**3*(n + 5)**3*(n + 6)**2*(n + 7))
+PASS  A1c: unnormalized det = -24/((n+2)(n+3)^2(n+4)^3(n+5)^3(n+6)^2(n+7))
+PASS  A1c: det is (const) * prod (n+l)^e, l>=1
+   Hankel(1,3;n+1) = 24/((n + 2)*(n + 3)**2*(n + 4)**3*(n + 5)**3*(n + 6)**2*(n + 7))
+PASS  Hankel(1,3;n+1) nonzero product form
+   A1d solve: [{h0: 6*h2/(n**2 + 15*n + 56), h1: -6*h2/(n + 8)}]
+PASS  A1d: unique solution h0=6h2/((n+7)(n+8)), h1=-6h2/(n+8)
+   A1d 2x2 det in (h0,h1): -2/((n + 1)**2*(n + 2)**2*(n + 3)**2*(n + 4)**2*(n + 5)**2*(n + 6)**2*(n + 7))
+PASS  A1d: 2x2 det nonzero product form
+PASS  eq:quad: pi orthogonal to 1,t for t(1-t)^{n+3}
+PASS  A1g H5: h0(n+7)(n+8)-6h2 = B/2 and h1(n+8)+6h2 = -A/2
+PASS  A1g certificate: 9(n+8)B - (3x(n+8)+12)(n+7)A = 36(n+4)
+   Groebner basis of {A,B} (lex x>n): [x - 1, n + 4]
+PASS  hforms: conditions = int r h, int r t h, int r Jh
+PASS  lem:hforms H1 S<={1,2},m2!=0 -> K t^3
+PASS  lem:hforms H2 S={1} -> span{t^2,t^3}
+PASS  lem:hforms H3 S<={1,4},m1m4!=0 -> K t^2
+PASS  lem:hforms H4 S={4} -> span{t,t^2}
+PASS  lem:hforms H5 m_j = m1 x^{j-1} -> K(x^2/2,-3x/2,1)
+PASS  lem:hforms H1 with m1=0
+PASS  H1..H5 exhaust prop:supp(r=5) with nonzero moment vector
+PASS  A1g: H1-H4 branches + A1d give h0=h1=h2=0
+== 2. Step 2(b): weights q_w of the seven left words (Lean list order: [Z1,Z2] = b^T Z1 Z2)
+PASS  q_w: <w.(t^k)>_n = <q_w t^k>_n for the 7 words, k=1..7
+PASS  rho onto P_2: q_[], q_C, q_CC = 1, t, t^2
+PASS  qcomb(x_delta) = 0
+PASS  qcomb(x_A^T delta) = 0
+PASS  qcomb(x_C delta) = 0
+PASS  ucomb(x_delta)=delta, ucomb(x_Adelta)=A^T delta, ucomb(x_Cdelta)=C delta; lv[w]^T v = b^T w v (10 random tableaux)
+== 3. Step 2(c),(d): vector identities on random tableaux (0-based)
+PASS  A2c1: (2Ac-Cc) at index 1 = -c_1^2 (0-based), (Ac)_1 = 0
+PASS  A2d: A^2v = 0 on 0..6, u^T A^2 v = 0, u^T CAv = c6 a65 v5, u^T ACv = a65 c5 v5, overlap formula
+PASS  A2e1/A2e5: a65=0 => Av = 0 on 0..6 and A^T u = 0 on 5..10
+PASS  A2c1: polynomial of al c + be Ac + ga Cc = al t + (be/2+ga) t^2
+== 4. Step 2(e)
+PASS  A0m momR_peel: m_n(q)(k+1)/(k+1) = m_{n+1}(peelPoly q)(k), k=0..5, generic quadratic q
+PASS  P_{n+1}(t) orthogonal to 1,t,t^2 for t(1-t)^{n+1}
+PASS  P_{n+1} has degree 3 in x with leading coeff (n+6)(n+7)(n+8)
+PASS  J[t(t-x)(t-x/2)] = t^2(t-x)^2/4
+PASS  (n+2)! L_{n+2}(J rho) = N2/D2
+PASS  (n+3)! L_{n+3}(J rho) = N3/D3
+   Gamma (unnormalized) = 3*(n**4*x**4 + 24*n**3*x**4 - 16*n**3*x**3 + 215*n**2*x**4 - 288*n**2*x**3 + 96*n**2*x**2 + 852*n*x**4 - 1712*n*x**3 + 1128*n*x**2 - 240*n*x + 1260*x**4 - 3360*x**3 + 3312*x**2 - 1440*x + 240)/(4*(n + 1)*(n + 2)**2*(n + 3)**2*(n + 4)**2*(n + 5)**2*(n + 6)**2*(n + 7))
+PASS  Gamma * D_Gamma (blueprint's D_Gamma) is a polynomial in n, x
+   N_Gamma = 3*(n**4*x**4 + 24*n**3*x**4 - 16*n**3*x**3 + 215*n**2*x**4 - 288*n**2*x**3 + 96*n**2*x**2 + 852*n*x**4 - 1712*n*x**3 + 1128*n*x**2 - 240*n*x + 1260*x**4 - 3360*x**3 + 3312*x**2 - 1440*x + 240) ; degree in x: 4
+   Sylvester Res_x(P_{n+1}, N_H'_2) = 576*(n + 3)**2*(n + 4)*(n + 6)*(n + 7)**2
+PASS  Res for H'_2 equals blueprint value
+PASS  Res for H'_2: nonzero const * prod (n+l)^e, l>=1
+   Sylvester Res_x(P_{n+1}, N_H'_3) = 576*(n + 4)**2*(n + 5)**2*(n + 7)*(n + 8)
+PASS  Res for H'_3 equals blueprint value
+PASS  Res for H'_3: nonzero const * prod (n+l)^e, l>=1
+   Sylvester Res_x(P_{n+1}, N_Gamma) = 26873856*(n + 2)**2*(n + 3)**4*(n + 6)**4*(n + 7)**2
+PASS  Res for Gamma equals blueprint value
+PASS  Res for Gamma: nonzero const * prod (n+l)^e, l>=1
+PASS  N_Gamma (log) = my N_Gamma
+PASS  Bezout identity U P_{n+1} + V N = Res for H'_2
+PASS  Bezout identity U P_{n+1} + V N = Res for H'_3
+PASS  Bezout identity U P_{n+1} + V N = Res for Gamma
+PASS  gcd(P_{n+1}, N) = 1 for n = 0..40 (all three)
+PASS  monomial t^2: <J t^a>_{n+2}, <J t^a>_{n+3} nonzero product form
+   Hankel(3,2;n) = 144/((n + 1)*(n + 2)**2*(n + 3)**2*(n + 4)**2*(n + 5)**2*(n + 6))
+PASS  Hankel(3,2;n) nonzero product form
+PASS  monomial t^3: <J t^a>_{n+2}, <J t^a>_{n+3} nonzero product form
+   Hankel(4,2;n) = 2880/((n + 1)*(n + 2)**2*(n + 3)**2*(n + 4)**2*(n + 5)**2*(n + 6)**2*(n + 7))
+PASS  Hankel(4,2;n) nonzero product form
+PASS  I1 = c8 I0, I2 = c8 I1 => Gamma = 0
+== 5. Step 3
+PASS  A3d: G_j closed form for h = t^d, d=1..3, j=0..4
+   d=1: y1-y2 = 2/((n + 4)*(n + 5)), y2-y3 = 2/((n + 5)*(n + 6)), Hankel(1,3;n) = 24/((n + 1)*(n + 2)**2*(n + 3)**3*(n + 4)**3*(n + 5)**2*(n + 6))
+   d=2: y1-y2 = 3/((n + 5)*(n + 6)), y2-y3 = 3/((n + 6)*(n + 7)), Hankel(2,3;n) = 576/((n + 1)*(n + 2)**2*(n + 3)**3*(n + 4)**3*(n + 5)**3*(n + 6)**2*(n + 7))
+   d=3: y1-y2 = 4/((n + 6)*(n + 7)), y2-y3 = 4/((n + 7)*(n + 8)), Hankel(3,3;n) = 34560/((n + 1)*(n + 2)**2*(n + 3)**3*(n + 4)**3*(n + 5)**3*(n + 6)**3*(n + 7)**2*(n + 8))
+PASS  A3d: R2/R3 values distinct, 1 - y3 = (n+4)/(n+d+5), Hankel(d,3;n) nonzero
+PASS  family geo: h satisfies the three conditions
+PASS  family m4: h satisfies the three conditions
+PASS  family m1: h satisfies the three conditions
+PASS  A3e H2: be t^2 + ga t^3 = ga t^2 (t - x), x = -be/ga
+PASS  A3e H4: al t + be t^2 = be t (t - x), x = -al/be
+PASS  A3e H5: t(t-x)(t-x/2) = (1/2) t(t-x)(2t-x)
+PASS  Hankel(1,4;n) nonzero product form
+PASS  A0l: m_{k+1}(q) - y m_k(q) = m_k((t-y) q)
+== 6. Interface (blueprint section 4) against Steps 4-5
+PASS  divided difference: (psi(t) - psi(y)) = (t-y) * dd
+PASS  geo: J h = t^2 (t-x)^2 / 2
+PASS  Step 4 F = J^2h/t^d = t^2/(d+2) (t/(d+3) - x/(d+1)), d=1
+PASS  Step 4 F = J^2h/t^d = t^2/(d+2) (t/(d+3) - x/(d+1)), d=2
+PASS  (n+j)! G_j = (1-y) U_j - U_{j+1}
+PASS  R1: kernel row i = I_{i+1} - c8 I_i
+PASS  eq:evaluation corrected: <t psi F> = F(x) given <t^j psi> = x^{j-1}
+PASS  Step 5 R4: <(t-1)h>_{n+3} = -<h>_{n+4}
+PASS  Step 5 R4: <h>_{n+4} = (n+4) <t^2(t-x)^2/2>_{n+3}
+   (psi_e = psi/n!: immediate from Lmom n f = <f>_n/n!)
+
+ALL PASS
