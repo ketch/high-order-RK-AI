@@ -26,6 +26,8 @@ User-facing explainers: `explainers/{eval,search,lowerbound}.pdf`. Notation (p, 
 
 ## Subagents
 **2026-12-04: the user retired all earlier subagents (too much stale context); do not resume them.**
+Proof checker 2 (started 2026-12-04 ~10:20): independent check of Lemmas Red and Rank, Butcher 1985 for all n, and the symbolic-ν weights; CPUs 40-43; report `analysis/proof/CHECK_RED_RANK.md`.
+User: will download Owren & Zennaro (1992, doi:10.1137/0913084) for the searcher's continuous-opening question.
 New proof analyzer (`a02cb6748a410d839`): first report 09:00 (FINDINGS 24); β2-split msolve jobs on CPUs 4-6 (launchers 3053201/3/5); for the (9,12) / p+4 proof, started 2026-12-04 morning; CPUs 0-7, 40-47; workstation dir `~/rk_proof/`; notes `analysis/proof/NOTES.md`.
 Order-11 searcher (`a282625bf6abe06fa`): 18-stage methods found (FINDINGS 25); o18_long2 continues on CPUs 8-25, 28-31; 17-stage screen (6 designs x 1000 starts) launched by the manager 10:12, launcher PID 3133550, CPUs 26, 27, 32-39, 59-63, `~/rk_search/p11/o17_screen/`. Earlier: pilots on CPUs 58-63; when the manager approves its strategy and code, stop the current 18-stage run (process group 2828865) and launch its run on the freed cores.
 Certifier (`ae9e167f2806e8ee5`) for a 19-stage method: plan approved by the user 2026-12-04 (route A: exact construction over the Lobatto field, verified by exact evaluation of all 3047 conditions; candidate lob19_k7050); CPUs 48, 49, 54-56; may refine extra candidates in parallel; equal priority with the (11,18) search; work in `analysis/certify19/`, `~/rk_cert19/`.
