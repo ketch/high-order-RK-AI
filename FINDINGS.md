@@ -381,7 +381,7 @@ by the user on 2026-12-03.
     tail alone cannot give a contradiction: proof analyzer 2 found a real solution of the relaxed D(1) tail
     system (last five stages of `s13_p9_hpproj_khashin_j1`), so the missing information must come from the left
     side (target: dim D_3 >= 3 for D_3 = span{δ1, A^T δ1, C δ1, ζ}).
-29. **(A) = F(m,8,11) proved for 0 <= m <= 12, hence NO explicit RK method of order 9 with 12 stages:
+29. **(A) = F(m,8,11) proved for every integer m >= 0 (first for 0 <= m <= 12, then symbolically; see below), hence NO explicit RK method of order 9 with 12 stages:
     s_min(9) = 13** (2026-12-04; computer-assisted). Proof proposed by a ChatGPT review
     (`cgpt/right-cut-proof-A.md`); independently checked, no errors or gaps (`analysis/proof/CHECK_A.md`). Secs.
     1-3 hold for every integer n >= 0: a right combination (words <= 2) vanishing through stage 6 has zero exact
@@ -469,3 +469,10 @@ by the user on 2026-12-03.
     problems: minimal stage counts coincide with the classical ones for p <= 8 (and p = 9 with our result).
     Formulas verified exactly by `check_expansion.py` (RK step and exact flow on the nilpotent system, c != Ae);
     example (`example.py`): observed order 4.98 (linear) vs 4.00 (nonlinear).
+35. **Self-contained proof document (proof writer, 2026-12-04).** `writeup/proof/proof.pdf` (27 pages): s >= p+4 for
+    p >= 9 over every field of characteristic 0, spine conditions only (so also for linear time-dependent problems).
+    Incorporates the CHECK_CHAR0 corrections; states and proves the r = 5 support classification (Prop. 5.16, missing
+    from NOTES Sec. 8); uses the char-0 proof of F(N,6,7), Sp_N(6,6) = ∅ (CHECK_A item 5) instead of the single-prime
+    input; one boxed new argument (padding with unused stages). Computer steps C1-C7 rerun. Still to check: the
+    general-form restatements of the cut and tail lemmas, its condensed Thm 3.1, Butcher 1985 Table 2.1 and cases 9,
+    12, 13, 16, and a human read.
