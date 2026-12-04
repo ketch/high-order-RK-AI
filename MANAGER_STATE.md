@@ -28,11 +28,11 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
 | Lean formalizer | `a03f877eee9b66761` | 2026-12-04: user approved cloning dzhang314/RKResearch; agent building/checking erk11 + order-9 theorems on workstation (~/rk_lean_ext, CPUs 30-39). Before: lean/ compiles, stage_bound proved from hypotheses Butcher1985, A, B (standard axioms only; manager rebuilt and checked); non-vacuity checks, items 2-7, simplifications, blueprint not done; reuse notes lean/PLANNING_NOTES.md |
 | Proof checker | `a25b39fea4558fbb3` | finished 2026-12-04: symbolic Step 4 of (A) reimplemented independently (CHECK_A.md Addendum); FINDINGS 29, stage_bounds, explainer updated |
 | Order-11 searcher | `a282625bf6abe06fa` | idle; 18-stage long run o18_long2 STOPPED by the manager at the user's request (2026-12-04; launchers 3075121, 3233931 and all workers; 4 new methods stored); waits for Owren & Zennaro (1992, doi:10.1137/0913084), which the user will put in `literature/`; then tell it to try the 8-stage continuous order-5 opening for 17 stages |
-| (10,14) planner | `ac89a7aef1181a810` | PAUSED (FINDINGS 31; notes analysis/plan10_14/NOTES_PAUSED.md); was: PLAN ONLY for order 10 / 14 stages (user wrote "(14,10)" = stages, order); files analysis/plan10_14/; CPUs 0-7 for short timing tests; review plan, report to user |
+| (10,14) planner | `ac89a7aef1181a810` | RETIRED by the user 2026-12-04 (do not resume); (FINDINGS 31; notes analysis/plan10_14/NOTES_PAUSED.md); was: PLAN ONLY for order 10 / 14 stages (user wrote "(14,10)" = stages, order); files analysis/plan10_14/; CPUs 0-7 for short timing tests; review plan, report to user |
 | Proof analyzer 2 | `ae30bf392913947ef` | idle; owns `analysis/proof/NOTES.md` |
 | Hand analyzer | `a5b4b1cc5de49c875` | finished (`analysis/proof/HAND.md`) |
 | Certifier18 | `a2f351a57c76517d3` | finished |
-| Constructor (19) | `a0c1b26b8f8871008` | paused (user: focus on fewer stages) |
+| Constructor (19) | `a0c1b26b8f8871008` | RETIRED by the user 2026-12-04, stopped (do not resume) |
 | Retired, do not resume | proof analyzer 1 `a02cb6748a410d839`, certifier19 `ae9e167f2806e8ee5`, performance `a6e51a8cb3864b88a`, c_s analyzer `a2ac15e9af92ab310`, earlier ones | |
 
 ## Workstation (CPUs 0-63 physical; check ps before assigning)
@@ -42,6 +42,7 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
   (sympy, python-flint, mpmath). Fast structured driver: `search/perf/ns_perf_driver.jl` (kernel fast, SNS_LINSOLVE=cqr).
 
 ## Pending / next
+- 2026-12-04: stale local polling loops of finished agents stopped (and one remote loop, workstation PID 3500676).
 - Zhang Lean check done (FINDINGS 31): leanchecker rerun on workstation PID 3718991 (CPUs 30-39; ~/rk_lean_ext/run_leanchecker2.log gets
   a done line); Palomar comparator run without sandbox (user approved): accepted.
 - Proof document writeup/proof/proof.pdf (FINDINGS 35); manuscript writeup/linear_spine (FINDINGS 34).
