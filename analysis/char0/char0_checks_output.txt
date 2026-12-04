@@ -1,0 +1,50 @@
+(1) Hankel determinants det[ L_nu(t^(a+i+j)) ]_{i,j<size} for the fixed measures t^a(1-t)^nu
+  a=0 size=2: 1/((m + 1)*(m + 2)**2*(m + 3))   [factors (m+k), k>=1 only: True]
+  a=0 size=3: 4/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**2*(m + 5))   [factors (m+k), k>=1 only: True]
+  a=0 size=4: 144/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**4*(m + 5)**3*(m + 6)**2*(m + 7))   [factors (m+k), k>=1 only: True]
+  a=1 size=2: 2/((m + 1)*(m + 2)**2*(m + 3)**2*(m + 4))   [factors (m+k), k>=1 only: True]
+  a=1 size=3: 24/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**3*(m + 5)**2*(m + 6))   [factors (m+k), k>=1 only: True]
+  a=1 size=4: 3456/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**4*(m + 5)**4*(m + 6)**3*(m + 7)**2*(m + 8))   [factors (m+k), k>=1 only: True]
+  a=2 size=2: 12/((m + 1)*(m + 2)**2*(m + 3)**2*(m + 4)**2*(m + 5))   [factors (m+k), k>=1 only: True]
+  a=2 size=3: 576/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**3*(m + 5)**3*(m + 6)**2*(m + 7))   [factors (m+k), k>=1 only: True]
+  a=2 size=4: 414720/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**4*(m + 5)**4*(m + 6)**4*(m + 7)**3*(m + 8)**2*(m + 9))   [factors (m+k), k>=1 only: True]
+  a=3 size=2: 144/((m + 1)*(m + 2)**2*(m + 3)**2*(m + 4)**2*(m + 5)**2*(m + 6))   [factors (m+k), k>=1 only: True]
+  a=3 size=3: 34560/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**3*(m + 5)**3*(m + 6)**3*(m + 7)**2*(m + 8))   [factors (m+k), k>=1 only: True]
+  a=3 size=4: 149299200/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**4*(m + 5)**4*(m + 6)**4*(m + 7)**4*(m + 8)**3*(m + 9)**2*(m + 10))   [factors (m+k), k>=1 only: True]
+  a=4 size=2: 2880/((m + 1)*(m + 2)**2*(m + 3)**2*(m + 4)**2*(m + 5)**2*(m + 6)**2*(m + 7))   [factors (m+k), k>=1 only: True]
+  a=4 size=3: 4147200/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**3*(m + 5)**3*(m + 6)**3*(m + 7)**3*(m + 8)**2*(m + 9))   [factors (m+k), k>=1 only: True]
+  a=4 size=4: 125411328000/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**4*(m + 5)**4*(m + 6)**4*(m + 7)**4*(m + 8)**4*(m + 9)**3*(m + 10)**2*(m + 11))   [factors (m+k), k>=1 only: True]
+  a=5 size=2: 86400/((m + 1)*(m + 2)**2*(m + 3)**2*(m + 4)**2*(m + 5)**2*(m + 6)**2*(m + 7)**2*(m + 8))   [factors (m+k), k>=1 only: True]
+  a=5 size=3: 870912000/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**3*(m + 5)**3*(m + 6)**3*(m + 7)**3*(m + 8)**3*(m + 9)**2*(m + 10))   [factors (m+k), k>=1 only: True]
+  a=5 size=4: 210691031040000/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**4*(m + 5)**4*(m + 6)**4*(m + 7)**4*(m + 8)**4*(m + 9)**4*(m + 10)**3*(m + 11)**2*(m + 12))   [factors (m+k), k>=1 only: True]
+
+(1b) NOTES Sec. 2b: minors of the moment matrices [L_nu(t^(i+j))], i = 1..4, for q in W_1, W_2
+  W_1, moment rows [1, 2]: 2/((m + 1)*(m + 2)**2*(m + 3)**2*(m + 4))
+  W_1, moment rows [1, 3]: 12/((m + 1)*(m + 2)**2*(m + 3)**2*(m + 4)*(m + 5))
+  W_1, moment rows [1, 4]: 72/((m + 1)*(m + 2)**2*(m + 3)**2*(m + 4)*(m + 5)*(m + 6))
+  W_1, moment rows [2, 3]: 12/((m + 1)*(m + 2)**2*(m + 3)**2*(m + 4)**2*(m + 5))
+  W_1, moment rows [2, 4]: 96/((m + 1)*(m + 2)**2*(m + 3)**2*(m + 4)**2*(m + 5)*(m + 6))
+  W_1, moment rows [3, 4]: 144/((m + 1)*(m + 2)**2*(m + 3)**2*(m + 4)**2*(m + 5)**2*(m + 6))
+  W_2, moment rows [1, 2, 3]: 24/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**3*(m + 5)**2*(m + 6))
+  W_2, moment rows [1, 2, 4]: 288/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**3*(m + 5)**2*(m + 6)*(m + 7))
+  W_2, moment rows [1, 3, 4]: 864/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**3*(m + 5)**2*(m + 6)**2*(m + 7))
+  W_2, moment rows [2, 3, 4]: 576/((m + 1)*(m + 2)**2*(m + 3)**3*(m + 4)**3*(m + 5)**3*(m + 6)**2*(m + 7))
+
+(2) NOTES Sec. 13 Step 2, case a_76 = 0, cubic h = t(t-x)(t-x/2), x root of P_{m+1}
+  Jh = t**2*(-t + x)**2/4  (should be t^2 (t-x)^2 / 4)
+  Res_x(P_(m+1), numerator of H3 = L(J^3 h)) = 576*(m + 3)**2*(m + 4)*(m + 6)*(m + 7)**2
+    vanishes at integers 0..199: []
+  Res_x(P_(m+1), numerator of H4 = L(J^4 h)) = 576*(m + 4)**2*(m + 5)**2*(m + 7)*(m + 8)
+    vanishes at integers 0..199: []
+  Res_x(P_(m+1), numerator of D = I0 I2 - I1^2) = 26873856*(m + 1)**3*(m + 2)**2*(m + 3)**4*(m + 6)**4*(m + 7)**2
+    vanishes at integers 0..199: []
+  Res_x(P_(m+1), numerator of D' = I1 I3 - I2^2) = 10077696*(m + 1)**3*(m + 2)**2*(m + 3)**2*(m + 6)**2*(m + 7)**3*(m + 8)*(179*m**2 + 1302*m + 2368)
+    vanishes at integers 0..199: []
+  disc_x P_n = 5184*(n + 2)*(n + 3)**2*(n + 5)**2*(n + 6)
+
+(3) Butcher (1985) pp. 529-530
+  det of the 3x3 block (columns 2-4) of (3.12), rows scaled: -24*(n + 6)*(n + 7)*(n + 8)
+  (3.12) residual at the roots of p: Matrix([[0, 0, 0]])
+  Res_x(p, quintic) = -13824*(n + 2)**4*(n + 3)**2*(n + 6)**3*(n + 7)**4*(n + 8)**2*(17*n**3 - 5*n**2 - 680*n - 1600)
+  vanishes at integers 0..199: []
+  product form * ((8+n)!)^2 / expanded quintic = 4*n + 32

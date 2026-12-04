@@ -417,3 +417,26 @@ by the user on 2026-12-03.
     **Note (2026-12-04, later):** the 18-stage long run `o18_long2` was stopped by the user's request after about 8 h
     (37,016 starts on the main and variant designs); 4 more numerical (11,18) methods (k3460, k4251, k8477 on o123333;
     k24598 on o123334; solver residuals 3.5e-10 to 9.1e-10, not refined) stored in `search/solutions/`, 11 in all.
+32. **The lower-bound proof holds over every field of characteristic 0 (char-0 agent, 2026-12-04; one agent's
+    line-by-line audit for uses of ordering, not yet independently checked).** `analysis/char0/CHAR0.md`,
+    `char0_checks.py` (manager reran it: identical output, 35 s). All positivity/conjugation steps in (B), (A), (A')
+    and the final step reduce to nonzero fixed rational Gram (Hankel) determinants of t^a(1-t)^m dt (closed forms:
+    positive constant over products of (m+k), k >= 1). The one step that used reality (NOTES Sec. 13 Step 2, case
+    a_76 = 0, cubic h: real node, Jh >= 0) is replaced by exact resultants with m symbolic (e.g.
+    Res(P_{m+1}, L(J^3 h)) = 576(m+3)^2(m+4)(m+6)(m+7)^2), none vanishing at integers m >= 0. Butcher 1985 and 1965
+    (Lemma 13) were read for ordering only: case splits are = 0 / != 0, sign remarks are used only as "nonzero",
+    Descartes is applied to g(n) in the integer n; (3.12) and Res_x(p, quintic) re-verified exactly. **Consequence:
+    no 12-stage order-9 explicit RK method over C (any char-0 field), and s >= p+4 for p >= 9 in characteristic 0.**
+    Zhang's table gives only 12 at order 9 in characteristic 0 (no counterexample, only a missing proof); so the
+    order-9 entry in characteristic 0 would be new. NOTES Secs. 10, 13 still need the wording change (conjugation
+    sentences -> algebraic forms).
+33. **Comparison with Zhang's RKResearch (comparison agent, 2026-12-04; read-only, clone at d325941, upstream README as
+    of 2026-12-04; nothing built).** `analysis/compare_zhang/COMPARISON.md`. His order-9 results (Lean, ordered fields)
+    and all his written bounds use ALL rooted-tree conditions; nothing on spine-only subsystems. Uniform written bounds
+    s >= ceil(3p/2)-1 (p >= 10) and ceil(3p/2) (p >= 11) over all rings: >= p+4 for p >= 10. Shared techniques:
+    peeling with (1-t)^n weights, left/right rank counts, tJ - Jt = J^2, c_s = 1 at the boundary; he does not use
+    Butcher 1985. His order-9 proof: case split with a degree-48 eliminant and mod-prime checks; Lean closure about
+    40-50k lines. Ours: about 370 lines plus a 66-s sympy elimination, not machine-checked. **Not in his work:**
+    (i) infeasibility of the spine subsystem at (9,12) for every weight n (by FINDINGS 14, unverified, this would be a
+    stage bound for linear non-autonomous ODEs); (ii) s_min(9) = 13 in characteristic 0 (FINDINGS 32); (iii) a much
+    shorter proof. Everything for p >= 10, the (11,18) method and the split-pair idea are covered or superseded.
