@@ -265,7 +265,8 @@ by the user on 2026-12-03.
     Near-misses are rarer than at 19 stages (0.24% of starts below 1e-4 vs 1.8%) at a similar success rate.
     The o123333 variant is about 4-5 times as productive per start (3 in 3,292): two more methods,
     `s18_p11_nsgeo_lob18o123333_k1790` (max|a_ij| 19) and `..._k6978` (max|a_ij| 5.4); c_7 is not fixed in that
-    variant. Structured family dimension about 5 (67 params, rank 62 at k156, k7321).
+    variant. Structured family dimension about 5 (67 params, rank 62 at k156, k7321). 70-digit checks: k1790 to
+    2.3e-68 and k6978 to 2.1e-68 (quadratic).
 24. **Proof analyzer, 2026-12-04 (`analysis/proof/NOTES.md`; lemmas proved on paper, not yet checked
     independently; algebra mod one prime).**
     - **Butcher (1985) covers every weight n** (read, pp. 521-523: stated for 10+n stages, order 8+n, with
@@ -312,4 +313,7 @@ by the user on 2026-12-03.
     separate designs (all reach a continuous order-5 prefix at length 9). Counting: the 18-stage structured
     family has about 62 independent equations on 67 parameters; the 17-stage layouts have 54-60 parameters, so
     they are likely overdetermined within this framework. Deleting a nearly unused stage from any 18-stage
-    method and re-solving (unstructured LM) stalls at 5e-5 to 2e-3.
+    method and re-solving (unstructured LM) stalls at 5e-5 to 2e-3. Section (l) (stage order 3 at triples or
+    pairs, free rows): 0 in 5000 starts, no start below 1e-4, including two 18-stage controls, so lowering the
+    stage order below 4 at shared nodes costs more conditions than it frees. Remaining ideas: an 8-stage
+    continuous order-5 opening (needs Owren & Zennaro 1992), the λ family of quadrature rules.

@@ -200,6 +200,19 @@ for op in ((1, 2, 3, 3, 4), (1, 2, 2, 3, 4)):
     add(d)
     d["cp_method"] = "incr"
 
+# (l) triple clusters with stage-order-3 members (order-11 searcher, 2026-12-04). With three weighted stages at one
+# node and weights (3, -3, 1) W, collinear defects E_k = k e satisfy sum_k w_k E_k = 0 and sum_k w_k E_k E_k^T = 0
+# within the node (the "signed triple"), so members may have stage order 3. The relation is NOT imposed: free rows
+# and free weight splits, as with the split pairs, where the solver found the coupled-defect structure itself.
+for op, sq, qs in (((1, 2, 3, 3, 3), (4, 5, 1, 1, 1, 2, 2, 2, 3, 4, 5), (4, 4, 3, 3, 3, 3, 3, 3, 5, 5, 5)),   # 18, control
+                   ((1, 2, 3, 3, 3, 4), (4, 5, 1, 1, 1, 2, 2, 3, 4, 5), (4, 4, 3, 3, 3, 4, 4, 5, 5, 5)),        # 18, control
+                   ((1, 2, 3, 3), (4, 5, 1, 1, 1, 2, 2, 2, 3, 4, 5), (4, 4, 3, 3, 3, 3, 3, 3, 5, 5, 5)),         # 17
+                   ((1, 2, 3, 3, 3), (4, 5, 1, 1, 1, 2, 2, 3, 4, 5), (4, 4, 3, 3, 3, 4, 4, 5, 5, 5)),           # 17
+                   ((1, 2, 3, 3, 3), (4, 5, 1, 1, 2, 2, 3, 3, 4, 5), (4, 4, 3, 3, 3, 3, 3, 3, 5, 5))):          # 17, pairs at q 3
+    d = make("lob", 11, op, sq, qs, unweighted=(0, 1), qlast=5)
+    add(d)
+    d["cp_method"] = "incr"
+
 if __name__ == "__main__":
     for n, d in DESIGNS.items():
         print(n, "s =", len(d["node"]))

@@ -16,7 +16,7 @@ for it in range(steps + 1):
     order = sorted(range(len(ev)), key=lambda i: -abs(ev[i])); e = [abs(ev[i]) for i in order]
     gaps = [e[i] / e[i + 1] if e[i + 1] > 0 else mp.inf for i in range(len(e) - 1)]
     k = max(range(len(gaps)), key=lambda i: gaps[i]) + 1
-    print(f"   rank {k}: eigenvalues of J^T J around the cut {mp.nstr(e[k-2],3)} {mp.nstr(e[k-1],3)} | {mp.nstr(e[k],3)} {mp.nstr(e[k+1],3) if k+1 < len(e) else ''} (gap {mp.nstr(gaps[k-1],3)})", flush=True)
+    print(f"   rank {k}: eigenvalues of J^T J around the cut {mp.nstr(e[k-2],3)} {mp.nstr(e[k-1],3)} | {mp.nstr(e[k],3) if k < len(e) else '-'} {mp.nstr(e[k+1],3) if k+1 < len(e) else ''} (gap {mp.nstr(gaps[k-1],3)})", flush=True)
     dx = [mp.mpf(0)] * len(x)
     for i in order[:k]:
         coef = sum(Q[j, i] * g[j] for j in range(len(x))) / ev[i]
