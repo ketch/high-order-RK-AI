@@ -326,4 +326,9 @@ by the user on 2026-12-03.
     nodes of t(1-t)^n in ratio 2:1, excluded since Res_x(P_n(x), 8P_n(x/2)) = 13824(n+5)^3(n+6)^2(n+7)
     (17n^3-56n^2-619n-942) has no root at a nonnegative integer. Uses Lemmas 1, Red, Rank, W, Sec. 8 at
     r = 5 and Butcher 1965 (Sp_n(7,8) = ∅). Replaces all the out-of-memory msolve branches (the 150 GB run was
-    stopped at 41.5 GB). Next: the analogue for (A) = F(n+1,8,11) and (B).
+    stopped at 41.5 GB). **Independent check: correct, no errors** (`analysis/proof/CHECK_RIGHTCUT.md`; every step
+    re-derived and checked in sympy with n symbolic; 74 numerical Sp_n(7,9) points consistent). Two corrections:
+    the claim "for every real n >= 0 except n ≈ 8.408" is unsupported (Butcher 1965's Sp_n(7,8) = ∅ is for integer
+    n), and Lemma W bounds P W_4, not W_4. Remark: at n* ≈ 8.408 the last step genuinely fails; the polynomial
+    17n^3-56n^2-619n-942 equals g(n-1) for Butcher's p. 530 polynomial g, so the proof repeats Butcher's 1985
+    case-0 argument one level down. Next: the analogue for (A) = F(n+1,8,11) and (B).
