@@ -4,3 +4,5 @@ notes/butcher1975_restated.pdf
 notes/*.aux
 notes/*.log
 notes/*.out
+# generated witness data (14 MB); regenerate with: python3 lean/scripts/wit_gen.py lean/RKBound/Witness (from the repository root)
+RKBound/Witness/Data/

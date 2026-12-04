@@ -1,0 +1,328 @@
+"""Generator of the data, kernel-check and assembly files of the real 13-stage order-9 witness.
+
+Blueprint: lean/notes/p2f_witness_blueprint.md (Section 4.6); derived from the prototype generator
+lean/scripts/p2f_gen_certs.py. Deterministic: rerunning it reproduces the files byte for byte.
+
+Writes into OUTDIR (normally lean/RKBound/Witness):
+  Data/Tower.lean        tw : Tower (F, P0, P1), the isolating interval lo < hi of the real root
+  Data/Tableau.lean      Arows, bv (integer triples converted by ofI)
+  Data/Level<n>.lean     n = 0..6: fv_n_j, fvg_n_j, atv_{n+1}_j;  Level7_<p>.lean, p = 0..3 (level 7 split)
+  Data/Tables.lean       tab_n : List TV, tab : ℕ → List TV, D13 : Data
+  Check/T1_<..>.lean     T1: matvec tw Arows (ofV fv_k_j) = ofV atv_{k+1}_j
+  Check/T2_<..>.lean     T2: closure, all i + j ≤ 6 (312 checks)
+  Check/T3_<..>.lean     T3: order conditions of the trees of order ≤ 8 (199 checks)
+  Check/T4_<..>.lean     T4: order conditions of the trees of order 9 (476 checks)
+  CertOK.lean            glue: certOK : CertOK D13
+Densities: no density literal appears in a check. T2/T4 use (i + 1) * fvg_i_ia * fvg_j_jf, i.e.
+the density of the atvD entry, k * fvg_{k-1}, as defined in Defs.lean (fix 12 of
+lean/notes/phase2_interface_fixes.md).
+Usage (repository root): python3 lean/scripts/wit_gen.py lean/RKBound/Witness
+"""
+import sys, json, os
+from fractions import Fraction as Fr
+sys.path.insert(0, ".")
+import verify_moenius13 as V
+
+out = sys.argv[1]
+for sub in ("Data", "Check"):
+    os.makedirs(os.path.join(out, sub), exist_ok=True)
+d = json.load(open(V.DATA))
+sysd, tw = d["system"], d["tower"]
+s = 13
+R = V.Ring([int(x) for x in tw["F"]], [Fr(x) for x in tw["P0"]], [Fr(x) for x in tw["P1"]])
+Fint = [int(x) for x in tw["F"]]
+F = [Fr(x) for x in Fint]
+P0 = [Fr(x) for x in tw["P0"]]
+P1 = [Fr(x) for x in tw["P1"]]
+assert len(F) == 9 and len(P0) == 8 and len(P1) == 8
+val = {}
+for k, v in sysd["fixed"].items():
+    val[k] = R.const(Fr(v))
+for k in sysd["free"]:
+    u, w = tw["uv"][k]
+    val[k] = R.from_uv(u, w)
+A = [[V.ZERO] * s for _ in range(s)]
+for i in range(2, s + 1):
+    for j in range(1, i):
+        A[i - 1][j - 1] = val[f"a{i},{j}"]
+b = [val[f"b{i}"] for i in range(1, s + 1)]
+ONE = R.const(1)
+
+
+def matvec(v):
+    o = []
+    for i in range(s):
+        acc = V.ZERO
+        for j in range(i):
+            if not R.iszero(A[i][j]) and not R.iszero(v[j]):
+                acc = R.add(acc, R.mul(A[i][j], v[j]))
+        o.append(acc)
+    return o
+
+
+def had(v, w):
+    return [R.mul(x, y) for x, y in zip(v, w)]
+
+
+# Tables: fv[n] = list of (phi, g) (forest values of order n, n = 0..7), atv[n] = A phi (aligned).
+fv = {0: [([ONE] * s, 1)]}
+atv = {}
+for n in range(0, 8):
+    atv[n] = [matvec(v) for (v, g) in fv[n]]
+    if n == 7:
+        break
+    m = n + 1
+    new, seen = [], {}
+    for i in range(0, m):          # head tree of order i + 1, rest forest of order m - i - 1
+        j = m - i - 1
+        for ia, (v, g) in enumerate(fv[i]):
+            for jf, (w, h) in enumerate(fv[j]):
+                x = had(atv[i][ia], w)
+                key = tuple(x)
+                if key not in seen:
+                    seen[key] = len(new)
+                    new.append((x, (i + 1) * g * h))
+                else:
+                    assert new[seen[key]][1] == (i + 1) * g * h, "same Phi, different density"
+    fv[m] = new
+sizes = [len(fv[n]) for n in range(8)]
+assert sizes == [1, 1, 2, 4, 9, 20, 48, 114], sizes
+
+# ---------------------------------------------------------------- the real root
+Dp = [Fr(0)] * 15
+for i, a in enumerate(P1):
+    for j, c in enumerate(P1):
+        Dp[i + j] += a * c
+for i, a in enumerate(P0):
+    Dp[i] += 4 * a
+
+
+def ev(P, x):
+    r = Fr(0)
+    for a in reversed(P):
+        r = r * x + a
+    return r
+
+
+def termwise_lb(P, lo, hi):
+    return sum((c * lo ** k if c >= 0 else c * hi ** k) for k, c in enumerate(P))
+
+
+grid = 2 ** 15
+lo = hi = None
+for k in range(grid):
+    a, c = Fr(k, grid), Fr(k + 1, grid)
+    if ev(F, a) < 0 < ev(F, c):           # first root with an increasing sign change
+        lo, hi = a, c
+        break
+assert lo is not None
+while termwise_lb(Dp, lo, hi) <= 0:
+    mid = (lo + hi) / 2
+    fm = ev(F, mid)
+    assert fm != 0
+    if fm > 0:
+        hi = mid
+    else:
+        lo = mid
+assert 0 <= lo and ev(F, lo) < 0 < ev(F, hi) and termwise_lb(Dp, lo, hi) > 0
+
+
+# ---------------------------------------------------------------- Lean text
+def q(c):
+    c = Fr(c)
+    return f"({c.numerator} : ℚ)" if c.denominator == 1 else f"({c.numerator} / {c.denominator} : ℚ)"
+
+
+def ql(xs):
+    return "[" + ", ".join(q(c) for c in xs) + "]"
+
+
+def il(xs):
+    return "[" + ", ".join(str(c) for c in xs) + "]"
+
+
+def ei(x):
+    return "(" + il(x[0]) + ", " + il(x[1]) + ", " + str(x[2]) + ")"
+
+
+def vi(v):
+    return "[" + ",\n  ".join(ei(x) for x in v) + "]"
+
+
+GEN = "Generated by lean/scripts/wit_gen.py; do not edit."
+
+
+def write(name, text):
+    with open(os.path.join(out, name), "w") as fh:
+        fh.write(text)
+
+
+def header(imports, doc):
+    return "".join(f"import {m}\n" for m in imports) + f"\n/-! {doc}\n{GEN} -/\n\nnamespace RK.Witness\n\n"
+
+
+FOOT = "\nend RK.Witness\n"
+
+# Tower
+t = header(["RKBound.Witness.Defs"], "Witness data: the tower `F`, `P₀`, `P₁` and an isolating interval "
+           "`[lo, hi]` of a real root of `F` (F(lo) < 0 < F(hi), 0 ≤ lo).")
+t += (f"def tw : Tower where\n  F8 := {Fint[8]}\n  FdL := {il(list(reversed(Fint[:8])))}\n"
+      f"  P0 := {ql(P0)}\n  P1 := {ql(P1)}\n  hlen := rfl\n\n")
+t += f"def lo : ℚ := {q(lo)}\n\ndef hi : ℚ := {q(hi)}\n"
+write("Data/Tower.lean", t + FOOT)
+
+# Tableau
+rows = ["[]"] + ["[" + ",\n   ".join("ofI " + ei(val[f"a{i},{j}"]) for j in range(1, i)) + "]" for i in range(2, s + 1)]
+t = header(["RKBound.Witness.Defs"], "Witness data: rows of `A` (row `i` lists `a_{i,0..i-1}`, 0-based) "
+           "and the weights `b`, as integer triples.")
+t += "def Arows : List (List E) :=\n[" + ",\n ".join(rows) + "]\n\n"
+t += "def bv : List E := ofV " + vi(b) + "\n"
+write("Data/Tableau.lean", t + FOOT)
+
+# Levels
+level_mods = []
+for n in range(0, 8):
+    idx = list(range(len(fv[n])))
+    parts = [idx] if n < 7 else [idx[p * 29:(p + 1) * 29] for p in range(4)]
+    for p, part in enumerate(parts):
+        nm = f"Level{n}" if n < 7 else f"Level7_{p}"
+        level_mods.append(nm)
+        t = header(["RKBound.Witness.Defs"], f"Witness data, level {n}: forest values `fv_{n}_j` (order {n}), "
+                   f"densities `fvg_{n}_j`, and `atv_{n + 1}_j = A fv_{n}_j`.")
+        for j in part:
+            v, g = fv[n][j]
+            t += f"def fv_{n}_{j} : List EI := {vi(v)}\n\n"
+            t += f"def fvg_{n}_{j} : ℕ := {g}\n\n"
+            t += f"def atv_{n + 1}_{j} : List EI := {vi(atv[n][j])}\n\n"
+        write(f"Data/{nm}.lean", t + FOOT)
+
+t = header(["RKBound.Witness.Data.Tower", "RKBound.Witness.Data.Tableau"] +
+           [f"RKBound.Witness.Data.{m}" for m in level_mods],
+           "Witness data: the value tables `tab_n` and the certificate data `D13`.")
+for n in range(8):
+    t += f"def tab_{n} : List TV := [" + ",\n  ".join(
+        f"⟨ofV fv_{n}_{j}, fvg_{n}_{j}, ofV atv_{n + 1}_{j}⟩" for j in range(len(fv[n]))) + "]\n\n"
+t += "def tab : ℕ → List TV\n" + "".join(f"  | {n} => tab_{n}\n" for n in range(8)) + "  | _ => []\n\n"
+t += "def D13 : Data where\n  T := tw\n  A := Arows\n  b := bv\n  tab := tab\n"
+write("Data/Tables.lean", t + FOOT)
+
+# ---------------------------------------------------------------- checks
+CH = ["RKBound.Witness.Data.Tables"]
+check_mods = []
+
+
+def check_file(nm, doc, thms):
+    check_mods.append(nm)
+    t = header(CH, doc) + "set_option Elab.async false\n\n"
+    t += "".join(f"theorem {name} :\n    {stmt} := by\n  decide +kernel\n\n" for name, stmt in thms)
+    write(f"Check/{nm}.lean", t + FOOT)
+
+
+def chunks(xs, k):
+    """Split xs into k round-robin parts (balanced cost)."""
+    return [xs[p::k] for p in range(k)]
+
+
+# T1
+t1 = {k: [(f"wit_t1_{k}_{j}", f"matvec tw Arows (ofV fv_{k}_{j}) = ofV atv_{k + 1}_{j}")
+          for j in range(len(fv[k]))] for k in range(8)}
+check_file("T1_0to4", "T1 checks, levels 0-4 (`A Φ`).", sum((t1[k] for k in range(5)), []))
+check_file("T1_5", "T1 checks, level 5.", t1[5])
+for p, part in enumerate(chunks(t1[6], 3)):
+    check_file(f"T1_6_{p}", f"T1 checks, level 6, part {p}.", part)
+for p, part in enumerate(chunks(t1[7], 6)):
+    check_file(f"T1_7_{p}", f"T1 checks, level 7, part {p}.", part)
+
+# T2: pairs (i, j), i + j <= 6
+t2pairs = [(i, j) for i in range(7) for j in range(7) if i + j <= 6]
+
+
+def t2name(i, j, ia, jf):
+    return f"wit_t2_{i}_{j}_{ia}_{jf}"
+
+
+t2small, t2big = [], []
+for (i, j) in t2pairs:
+    for ia in range(len(fv[i])):
+        for jf in range(len(fv[j])):
+            st = (f"(had tw (ofV atv_{i + 1}_{ia}) (ofV fv_{j}_{jf}), (({i} : ℕ) + 1) * fvg_{i}_{ia} * fvg_{j}_{jf}) ∈ "
+                  f"fvD D13 ({i} + {j} + 1)")
+            (t2big if i + j == 6 else t2small).append((t2name(i, j, ia, jf), st))
+assert len(t2small) + len(t2big) == 312 and len(t2big) == 188
+check_file("T2_0", "T2 closure checks, i + j ≤ 5.", t2small)
+for p, part in enumerate(chunks(t2big, 2)):
+    check_file(f"T2_6_{p}", f"T2 closure checks, i + j = 6, part {p}.", part)
+
+# T3
+t3 = [(f"wit_t3_{n}_{j}", f"resOK tw bv (ofV fv_{n}_{j}) ((({n} : ℕ) + 1) * fvg_{n}_{j}) = true")
+      for n in range(8) for j in range(len(fv[n]))]
+assert len(t3) == 199
+for p, part in enumerate(chunks(t3, 3)):
+    check_file(f"T3_{p}", f"T3 checks (order conditions, orders 1-8), part {p}.", part)
+
+# T4
+t4 = [(f"wit_t4_{i}_{ia}_{jf}",
+       f"resOK tw bv (had tw (ofV atv_{i + 1}_{ia}) (ofV fv_{7 - i}_{jf})) "
+       f"(9 * ((({i} : ℕ) + 1) * fvg_{i}_{ia} * fvg_{7 - i}_{jf})) = true")
+      for i in range(8) for ia in range(len(fv[i])) for jf in range(len(fv[7 - i]))]
+assert len(t4) == 476
+for p, part in enumerate(chunks(t4, 9)):
+    check_file(f"T4_{p}", f"T4 checks (order conditions, order 9), part {p}.", part)
+
+
+# ---------------------------------------------------------------- glue
+def conj(items):
+    return items[0] if len(items) == 1 else "⟨" + ", ".join(items) + "⟩"
+
+
+def glue_simp(tabs):
+    return ("  simp only [" + ", ".join(tabs) +
+            ", List.map_cons, List.map_nil, List.forall_mem_cons, List.not_mem_nil,\n"
+            "    false_implies, implies_true, and_true]\n")
+
+
+t = header([f"RKBound.Witness.Check.{m}" for m in check_mods],
+           "Assembly of the kernel checks into `certOK : CertOK D13`.")
+t += "set_option linter.unusedSimpArgs false\n\n"
+for k in range(8):
+    t += (f"theorem wit_T1_{k} : ∀ e ∈ D13.tab {k}, matvec D13.T D13.A e.phi = e.aphi := by\n"
+          f"  show ∀ e ∈ tab_{k}, matvec tw Arows e.phi = e.aphi\n" + glue_simp([f"tab_{k}"]) +
+          f"  exact {conj([f'wit_t1_{k}_{j}' for j in range(len(fv[k]))])}\n\n")
+for (i, j) in t2pairs:
+    body = conj([conj([t2name(i, j, ia, jf) for jf in range(len(fv[j]))]) for ia in range(len(fv[i]))])
+    t += (f"theorem wit_T2_{i}_{j} : ∀ a ∈ atvD D13 ({i} + 1), ∀ f ∈ fvD D13 {j},\n"
+          f"    (had D13.T a.1 f.1, a.2 * f.2) ∈ fvD D13 ({i} + {j} + 1) := by\n"
+          f"  show ∀ a ∈ tab_{i}.map (fun e => (e.aphi, (({i} : ℕ) + 1) * e.g)),\n"
+          f"    ∀ f ∈ tab_{j}.map (fun e => (e.phi, e.g)), (had tw a.1 f.1, a.2 * f.2) ∈ fvD D13 ({i} + {j} + 1)\n"
+          + glue_simp([f"tab_{i}", f"tab_{j}"]) + f"  exact {body}\n\n")
+for n in range(8):
+    t += (f"theorem wit_T3_{n} : ∀ e ∈ fvD D13 {n}, resOK D13.T D13.b e.1 (({n} + 1) * e.2) = true := by\n"
+          f"  show ∀ e ∈ tab_{n}.map (fun e => (e.phi, e.g)), resOK tw bv e.1 ((({n} : ℕ) + 1) * e.2) = true\n"
+          + glue_simp([f"tab_{n}"]) +
+          f"  exact {conj([f'wit_t3_{n}_{j}' for j in range(len(fv[n]))])}\n\n")
+for i in range(8):
+    body = conj([conj([f"wit_t4_{i}_{ia}_{jf}" for jf in range(len(fv[7 - i]))]) for ia in range(len(fv[i]))])
+    t += (f"theorem wit_T4_{i} : ∀ a ∈ atvD D13 ({i} + 1), ∀ f ∈ fvD D13 (7 - {i}),\n"
+          f"    resOK D13.T D13.b (had D13.T a.1 f.1) (9 * (a.2 * f.2)) = true := by\n"
+          f"  show ∀ a ∈ tab_{i}.map (fun e => (e.aphi, (({i} : ℕ) + 1) * e.g)),\n"
+          f"    ∀ f ∈ tab_{7 - i}.map (fun e => (e.phi, e.g)), resOK tw bv (had tw a.1 f.1) (9 * (a.2 * f.2)) = true\n"
+          + glue_simp([f"tab_{i}", f"tab_{7 - i}"]) + f"  exact {body}\n\n")
+
+t += "theorem certOK : CertOK D13 where\n"
+t += "  rowsA := by decide +kernel\n  shapeb := by decide +kernel\n  t0 := by decide +kernel\n"
+t += "  t1 := fun k hk => match k, hk with\n" + "".join(f"    | {k}, _ => wit_T1_{k}\n" for k in range(8))
+t += "    | _ + 8, hk => absurd hk (by omega)\n"
+t += "  t2 := fun i j hij => match i, j, hij with\n"
+for (i, j) in t2pairs:
+    t += f"    | {i}, {j}, _ => wit_T2_{i}_{j}\n"
+for i in range(7):
+    t += f"    | {i}, _ + {7 - i}, h => absurd h (by omega)\n"
+t += "    | _ + 7, _, h => absurd h (by omega)\n"
+t += "  t3 := fun n hn => match n, hn with\n" + "".join(f"    | {n}, _ => wit_T3_{n}\n" for n in range(8))
+t += "    | _ + 8, hn => absurd hn (by omega)\n"
+t += "  t4 := fun i hi => match i, hi with\n" + "".join(f"    | {i}, _ => wit_T4_{i}\n" for i in range(8))
+t += "    | _ + 8, hi => absurd hi (by omega)\n"
+write("CertOK.lean", t + FOOT)
+
+print("tables", sizes, "check files", len(check_mods), "lo", float(lo), "hi", float(hi),
+      "lb", float(termwise_lb(Dp, lo, hi)), "lo bits", lo.denominator.bit_length() - 1)

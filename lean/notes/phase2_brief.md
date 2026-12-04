@@ -45,3 +45,4 @@ Rules:
   delete the copy when done).
 - If reading a paper you cannot access would substantially help, say so and give the citation.
 - Report at the end: file paths, the node list in one line each, errors found, open questions.
+- In non-interactive ssh on the workstation, `lake` is not on PATH: use `~/.elan/bin/lake`.
