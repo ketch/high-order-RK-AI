@@ -5,3 +5,5 @@ import RKBound.Main
 import RKBound.Caterpillar
 import RKBound.Matrix
 import RKBound.Examples
+import RKBound.Gen.Hankel
+import RKBound.Gen.Rank

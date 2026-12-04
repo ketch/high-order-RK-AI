@@ -35,6 +35,8 @@ Caterpillar order, the finite-matrix interface and the ℝ/ℂ examples:
 | `RKBound/Caterpillar.lean` | `wvec_zero` (every word vector vanishes at stage 0); `addRoot`, `twoVertex`; `RTree.IsCat` (rooted caterpillar, linear_spine.tex Def. `def:spine`); `RTree.IsCat.exists_word` (every rooted caterpillar ≠ τ has the order, density and weights of some `spine w`); `CaterpillarOrder`; `HasOrder.caterpillarOrder`, `CaterpillarOrder.cat`, `CaterpillarOrder.cat1`, `Cat1.caterpillarOrder`, `caterpillarOrder_iff_cat1` |
 | `RKBound/Matrix.lean` | `Matrix (Fin s) (Fin s) K` presentation: `StrictLower`, `toTab`/`toVec`, `ofTab`/`ofVec`, `mNodes` (row sums), `mWvec`, `mEw`, `MCat`, `MCat1`, `MHasOrder`, `MCaterpillarOrder`; agreement lemmas `mWvec_eq`, `mEw_eq'`, `dotProduct_eq_dot`, `dot_eq_dotProduct`, `mWvec_ofTab`; transfer `mCat_iff`, `mCat1_iff`, `mCat_ofTab_iff`, `mCat1_ofTab_iff`, `mHasOrder_iff`, `mCaterpillarOrder_iff`; `stage_bound_matrix` |
 | `RKBound/Examples.lean` | `example`s instantiating the principal results at `ℝ` and `ℂ` |
+| `RKBound/Gen/Hankel.lean` | (Butcher 1975 WP5) `integral_beta` (∫₀¹ x^k (1-x)^b/b! = catMom b k); Gram matrices `gram K e a b` of beta moments for injective exponents e: positive definite over ℝ, nonzero determinant over ℚ and any char-0 K, trivial kernels (`gram_vecMul_eq_zero`, `gram_mulVec_eq_zero`); Hankel case `hankQ`, `hank_vecMul_injective`, `hank_mulVec_injective` |
+| `RKBound/Gen/Rank.lean` | (Butcher 1975 WP6, any field) `rank_dichotomy` and variants (`_rows`, `_lastRows`, `_finset`, `_finset_lastRows`); `staircase` and variants (`_of_sum_eq_zero`, `_linearIndependent`, `_mono`, `_anti`) |
 
 ## Main theorem (proved, conditional on three explicit hypotheses)
 
