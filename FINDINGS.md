@@ -481,6 +481,13 @@ by the user on 2026-12-03.
     exactly by `check_spine.py` (counts through p = 10; F(t) = 0 exactly for the 5 non-spine trees with <= 6 vertices;
     the test problem with the method applied directly, 32 spine trees);
     example (`example.py`): observed order 4.98 (linear) vs 4.00 (nonlinear).
+    **Correction (manager, 2026-12-04 evening): the identification is known.** Kennedy & Carpenter, NASA/TM-2016-219173,
+    Sec. 2.1, eqs. (7)-(9) (read by the manager from the NTRS PDF), following Verner (Appl. Numer. Math. 22 (1996)
+    345-357; not read, paywalled), list quadrature, subquadrature and extended subquadrature conditions, the last of the
+    form b^T C^{k0-1} A C^{k1-1} ... A C^{k-1} e, as the conditions for y' = A(t)y + f(t), with 2^{p-2} new ones at
+    order p (stated, not proved there). So our earlier 'no prior statement found' was wrong. The revised manuscript (new
+    title 'How many stages do explicit Runge-Kutta methods need for linear time-dependent systems?', by another agent)
+    cites both and centers on the stage-count transfer (Butcher 1975 T' and 1985 eq. (1.3)); reviewed by the manager.
 35. **Self-contained proof document (proof writer, 2026-12-04).** `writeup/proof/proof.pdf` (27 pages): s >= p+4 for
     p >= 9 over every field of characteristic 0, spine conditions only (so also for linear time-dependent problems).
     Incorporates the CHECK_CHAR0 corrections; states and proves the r = 5 support classification (Prop. 5.16, missing
@@ -488,3 +495,6 @@ by the user on 2026-12-03.
     input; one boxed new argument (padding with unused stages). Computer steps C1-C7 rerun. Still to check: the
     general-form restatements of the cut and tail lemmas, its condensed Thm 3.1, Butcher 1985 Table 2.1 and cases 9,
     12, 13, 16, and a human read.
+    Revised by another agent to paper style (21 pages; new Gaussian-quadrature + resultant argument for (A) Step 4;
+    positivity in a real embedding of Q(x) for Step 2(e)); every step checked by the manager and all computations
+    recomputed independently (`writeup/proof/check_proof.py`, 0 failures); notation fixes (d12fa77, 6dcd1f5).

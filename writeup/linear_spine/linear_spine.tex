@@ -17,7 +17,7 @@
 \newcommand{\R}{\mathbb{R}}
 \newcommand{\C}{\mathbb{C}}
 
-\title{Runge--Kutta order conditions for linear time-dependent problems}
+\title{How many stages do explicit Runge--Kutta methods need for linear time-dependent systems?}
 \author{David I. Ketcheson}
 \date{Draft, \today}
 
@@ -25,62 +25,65 @@
 \maketitle
 
 \begin{abstract}
-We determine which order conditions a Runge--Kutta method with $c=Ae$ must satisfy in order to have order $p$ on
-every linear time-dependent problem $y'(t)=M(t)y(t)$.
-They are exactly the classical order conditions for the \emph{spine trees}, the rooted trees in which each vertex
-has at most one child that is not a leaf.
-The elementary differentials of all other trees vanish for such problems, and for each spine tree a small
-linear time-dependent problem isolates its condition.
-There are $2^{p-1}$ spine-tree conditions through order $p$; at order $10$ this is $512$, compared with $1205$ for
-general problems.
-As a consequence, stage-count barriers whose proofs use only spine trees, such as Butcher's bounds of 1975 and 1985,
-already hold for linear time-dependent problems, and through order $8$ these problems require as many stages as
-general ones.
+An explicit Runge--Kutta method needs eight stages for eighth order on systems
+$y'=My$ with constant $M$. If the entries of $M$ may vary smoothly with time,
+the minimum rises to eleven. We show that through order eight the minimum
+stage counts on linear time-dependent systems coincide with the classical
+minima for general nonlinear systems. The result follows by identifying the
+order conditions for linear systems with the rooted trees used in Butcher's
+stage-barrier proofs. For each such tree we give a polynomial system with
+entries only on the first superdiagonal whose one-step error in one component
+is exactly the residual of the corresponding order condition times a power of
+the step size. The same stage barriers therefore hold even on this family of
+triangular systems.
 \end{abstract}
 
-\section{Introduction}
+\section{How many stages does linearity save?}
 
-Consider the linear initial value problem
+Consider a Runge--Kutta method for the linear initial value problem
 \begin{equation}\label{eq:ivp}
-  y'(t) = M(t)\,y(t), \qquad y(t_0) = y_0,
+ y'(t)=M(t)y(t),\qquad y(t_0)=y_0,
 \end{equation}
-where $y(t)\in\C^d$ and $M(t)$ is a $d\times d$ matrix that depends smoothly on $t$.
-Such problems arise, for instance, from the spatial discretization of linear partial differential equations
-with time-dependent coefficients.
-A Runge--Kutta method of classical order $p$ is accurate to order $p$ on \eqref{eq:ivp}, but the classical order
-conditions, one for each rooted tree with at most $p$ vertices \cite{hairer1993solving,butcher2016numerical}, are
-written for general nonlinear problems.
-Many of them are irrelevant here: if $M$ is constant, only the $p$ conditions $b^TA^{k-1}e=1/k!$, $k=1,\dots,p$,
-remain, and Zingg and Chisholm \cite{zingg1999runge} used the resulting freedom to construct efficient methods for
-linear constant-coefficient systems.
+where $M$ is a smooth matrix of arbitrary finite dimension. When $M$ is
+constant, order $p$ requires only that the stability polynomial agree with
+the exponential through degree $p$. An explicit method can achieve this
+with exactly $p$ stages. Such stage savings have been exploited in methods for
+constant-coefficient wave propagation \cite{zingg1999runge}. When the coefficients
+vary with time, successive stages can sample matrices that do not commute.
+How many stages can one still save by exploiting linearity?
+We use the usual row-sum convention $c=Ae$, where $A$ is the stage matrix,
+$c$ is the vector of abscissas, and $e$ is the vector of ones.
 
-When $M$ depends on $t$, the stages sample $M$ at the times $t_0+c_ih$, and the matrices $M(t_0+c_ih)$ need not
-commute, so more conditions are needed.
-The one-step map itself is classical: applied to \eqref{eq:ivp}, a Runge--Kutta method gives $y_1=\mathbb{K}(Z)\,y_0$,
-where $\mathbb{K}$ is the matrix-valued K-function of Kraaijevanger \cite{kraaijevanger1991contractivity} and $Z$ is
-the block-diagonal matrix of the values $hM(t_0+c_ih)$.
-The scalar version goes back to Burrage and Butcher's analysis of AN-stability \cite{burrage1979stability} (see also
-\cite[Sec.~4.3]{dekker1984stability}).
-These works use the K-function to study stability and contractivity.
-Iserles and N{\o}rsett \cite{iserles1999solution} expand the exact solution of \eqref{eq:ivp} in iterated integrals
-indexed by binary trees, in order to construct Magnus-type methods.
-We are not aware of a statement of the order conditions for Runge--Kutta methods applied to \eqref{eq:ivp}.
-This question differs from the order reduction studied for stiff linear problems (see
-\cite[Ch.~7]{dekker1984stability}): here the method has order $p$ in the classical sense, for fixed smooth $M$ and
-$h\to0$.
+\begin{theorem}\label{thm:minima}
+Among explicit Runge--Kutta methods with $c=Ae$, the minimum numbers of stages
+for order $p$ on the following problem classes are
+\[
+\begin{array}{l|rrrrrrrr}
+p &1&2&3&4&5&6&7&8\\ \hline
+y'=My,\ M\text{ constant}           &1&2&3&4&5&6&7&8\\
+y'=M(t)y                              &1&2&3&4&6&7&9&11\\
+y'=f(t,y)                             &1&2&3&4&6&7&9&11 .
+\end{array}
+\]
+The middle row remains valid when the only allowed nonzero entries of $M(t)$
+are monomials on the first superdiagonal.
+\end{theorem}
 
-Here we show that the answer is the set of spine trees, and the proof uses only the classical theory.
-In autonomous form, the right-hand side of \eqref{eq:ivp} is linear in $y$ and constant in the time component, and
-these two facts make the elementary differential of every other tree vanish (Lemma~\ref{lem:diff}).
-For necessity we adapt the standard proof that the elementary differentials are independent
-\cite[Sec.~II.2, Exercise~4]{hairer1993solving}: for a spine tree, the test problem used there is itself a linear
-time-dependent problem (Theorem~\ref{thm:main}).
-A numerical example in Section~\ref{sec:example} shows a method that satisfies the spine conditions through order
-$5$ but not the remaining order-$5$ condition: it converges with order $5$ on a linear time-dependent system and
-order $4$ on a nonlinear one.
-Section~\ref{sec:barriers} notes the consequence for stage-count barriers.
+Two known families of order conditions give the result.
+Verner's classification \cite{verner1996} distinguishes conditions associated
+with linear variable-coefficient problems from those requiring nonlinearity.
+Kennedy and Carpenter \cite[Sec.~2.1, eqs.~(7)--(9)]{kennedy2016} give the
+linear conditions in matrix form, including their count, for
+$y'=M(t)y+g(t)$ under the names quadrature, subquadrature and extended
+subquadrature. In proving stage bounds for classical order, Butcher
+\cite[Sec.~3]{butcher1975order} singles out a recursively defined set of trees
+$T'$. His eighth-order proof \cite[eq.~(1.3)]{butcher1985nonexistence}
+selects products of two matrices. Both papers formulate their conclusions for
+classical order. We show how the trees in $T'$ and the products in the latter
+proof arise from \eqref{eq:ivp}. This gives Theorem~\ref{thm:minima} and
+transfers both barriers to higher orders on the same class of problems.
 
-\section{Background}\label{sec:background}
+\section{Runge--Kutta order conditions}\label{sec:background}
 
 A Runge--Kutta method with $s$ stages has coefficients $A\in\R^{s\times s}$, $b\in\R^s$ and abscissas $c\in\R^s$.
 We write $e=(1,\dots,1)^T\in\R^s$ and $C=\operatorname{diag}(c)$, and we assume throughout that $c=Ae$.
@@ -116,7 +119,7 @@ A method has order $p$ for every smooth $f$ if and only if $b^T\Phi(t)=1/\gamma(
 \cite[Thm.~2.13]{hairer1993solving}; the proof of necessity uses, for each tree, a problem whose first component
 isolates that tree's elementary differential \cite[Sec.~II.2, Exercise~4]{hairer1993solving}.
 
-\section{Spine trees and linear problems}\label{sec:spine}
+\section{Order conditions and their test problems}\label{sec:spine}
 
 \begin{definition}
 A rooted tree is a \emph{spine tree} if each of its vertices has at most one child that is not a leaf.
@@ -165,7 +168,7 @@ $\sigma_1^{k_1}\cdots\sigma_{j-1}^{k_{j-1}}\sigma_j^{N_j-1}\prod_{i>j}N_i^{-1}$.
 The next lemma shows that only spine trees contribute to the expansions \eqref{eq:bseries} for linear problems.
 
 \begin{lemma}\label{lem:diff}
-Let $f(z)=(1,\,M(z^0)\,z^y)$ for $z=(z^0,z^y)\in\C\times\C^d$, which is \eqref{eq:ivp} in autonomous form.
+Let $f(z)=(1,\,M(z^0)\,z^y)$ for $z=(z^0,z^y)\in\R\times\C^d$, which is \eqref{eq:ivp} in autonomous form.
 Then $F(t)=0$ for every tree $t$ that is not a spine tree.
 \end{lemma}
 
@@ -192,20 +195,27 @@ for example, $F([\tau^2])^y=(M''+2M'M)\,z^y$.
 
 \begin{theorem}\label{thm:main}
 Let $p\ge1$ and let the method satisfy $c=Ae$.
-The local error of the method is $O(h^{p+1})$ for every problem \eqref{eq:ivp} with sufficiently smooth
-$M$, in every dimension $d$, if and only if
+The following are equivalent.
+\begin{enumerate}
+\item The method has local error $O(h^{p+1})$ on \eqref{eq:ivp} for every smooth $M$ in every dimension.
+\item It has local error $O(h^{p+1})$ on the polynomial systems \eqref{eq:test} below, one for each spine tree of order at most $p$.
+\item The coefficients satisfy
 \begin{equation}\label{eq:spine}
-  b^T\Phi(t) = \frac{1}{\gamma(t)} \qquad\text{for every spine tree $t$ with } |t|\le p .
+ b^T\Phi(t)=1/\gamma(t) \qquad (t\text{ a spine tree},\ |t|\le p).
 \end{equation}
+\end{enumerate}
+For the system associated with $t$, the numerical value minus the exact value
+in the first component after a single step is precisely
+$h^{|t|}(b^T\Phi(t)-1/\gamma(t))$.
 \end{theorem}
 
 \begin{proof}
-Sufficiency: by \eqref{eq:bseries} and Lemma~\ref{lem:diff}, the derivatives of order $q\le p$ of the exact and the
+To prove (3) implies (1), apply \eqref{eq:bseries} and Lemma~\ref{lem:diff}. The derivatives of order $q\le p$ of the exact and the
 numerical solution with respect to $h$ at $h=0$ are sums over spine trees only, and they agree when
 \eqref{eq:spine} holds.
 Taylor's theorem then gives a local error $O(h^{p+1})$.
 
-Necessity: let $t=T(\kappa)$ be a spine tree with $|t|\le p$, and take $t_0=0$, $d=r+1$, and the problem
+Every test in (2) belongs to the class in (1). To prove (2) implies (3), let $t=T(\kappa)$ be a spine tree with $|t|\le p$, and take $t_0=0$, $d=r+1$, and the problem
 \begin{equation}\label{eq:test}
   u_j' = t^{k_j}\,u_{j+1}\quad (j=1,\dots,r), \qquad u_{r+1}'=0, \qquad u(0)=(0,\dots,0,1)^T,
 \end{equation}
@@ -242,99 +252,85 @@ So there are $2^{p-1}$ conditions through order $p$.
 Through order $p=5,6,\dots,10$ there are $16, 32, 64, 128, 256, 512$ spine trees and $17, 37, 85, 200, 486, 1205$
 rooted trees.
 
-\begin{remark}
-The dimension matters.
-In a fixed small dimension the products $M^{(k_1)}\cdots M^{(k_r)}y$ are linearly dependent, and fewer conditions
-are needed; for $d=1$ the factors commute.
-Theorem~\ref{thm:main} concerns methods that are to have order $p$ in every dimension; the problems
-\eqref{eq:test} have dimension at most $p+1$.
-\end{remark}
+The test problems can be small. For example, $T(1,2)$ gives
+$u_1'=t u_2$, $u_2'=t^2u_3$, $u_3'=0$, with initial value $(0,0,1)^T$.
+Starting at $t=0$, the first component after one step is
+$h^5 b^T C A c^2$ numerically and $h^5/15$ exactly, where $c^2$ denotes
+the componentwise square. Thus one step measures the residual for this tree
+at any nonzero step size. For $p\ge2$ all the tests through order $p$ have
+dimension at most $p$, since $r+1\le |T(\kappa)|$ when $k_r\ge1$.
+The theorem concerns unrestricted dimension. In particular, scalar tests
+cannot distinguish different orderings of the same scalar factors.
 
-\begin{remark}
-An inhomogeneous problem $y'=M(t)y+g(t)$ requires no further conditions: the augmented variable $(y,1)$ satisfies a
-homogeneous problem of the form \eqref{eq:ivp}, and the method reproduces itself on it.
-If $c\neq Ae$, applying the method to \eqref{eq:ivp} is no longer equivalent to applying it to the autonomous form.
-Expanding the stage equations \eqref{eq:rk} directly then gives the conditions \eqref{eq:words} for every sequence
-$\kappa$ of weight at most $p$, including those with $k_r=0$, which are no longer redundant; there are $2^p-1$ of
-them.
-We do not use this case.
-\end{remark}
+The theorem applies also to $y'=M(t)y+g(t)$, since adjoining a component
+identically equal to one gives a homogeneous linear system and the method
+preserves that component at every stage.
 
-\section{A numerical example}\label{sec:example}
+\paragraph{A fifth-order illustration.} The reduced set of conditions leaves room for different methods at the same stage count.
+At order five the sole omitted condition is $b^T(Ac)^2=1/20$.
+For illustration, a six-stage numerical tableau satisfying the sixteen
+linear conditions to residual $4.2\times10^{-15}$ has residual $0.05$
+in this condition. On $[0,1]$, halving the step from $1/40$ to $1/80$
+gave an observed order of $4.98$ for a system with
+$M(t)=M_0+\sin(t)M_1+\cos(2t)M_2$ and noncommuting matrices, and
+$4.00$ for $u'=v$, $v'=-\sin u-0.3vu^2$. The example illustrates the
+freedom to vary the coefficients at a fixed stage count.
 
-To see that the distinction is visible in practice, we constructed a $6$-stage explicit method with $c=Ae$ that
-satisfies the $16$ spine-tree conditions through order $5$ and violates the only other order-$5$ condition,
-$b^T(Ac)^2=1/20$, by $0.05$.
-We found it by solving these $17$ equations numerically for the $21$ coefficients in $A$ and $b$ (residual
-$4\times10^{-15}$, largest coefficient $1.67$); its coefficients are listed in the log of the script
-\texttt{example.py}.
-By Theorem~\ref{thm:main} the method should have order $5$ on linear time-dependent problems and, since it
-satisfies all conditions through order $4$, classical order $4$.
+\section{Stage barriers for linear time-dependent systems}\label{sec:barriers}
 
-We apply it with $N$ constant steps on $[0,1]$ to two problems.
-The first is \eqref{eq:ivp} with $d=5$ and $M(t)=M_0+\sin(t)M_1+\cos(2t)M_2$, where $M_0,M_1,M_2$ have independent
-normally distributed entries with standard deviation $1/2$ (their commutators have Frobenius norms near $3$).
-The second is the nonlinear system $u'=v$, $v'=-\sin u-0.3\,vu^2$ with $u(0)=1$, $v(0)=1/2$.
-Table~\ref{tab:example} shows the errors at $t=1$, measured against a reference solution computed with tolerance
-$2.3\times10^{-14}$.
-On the linear problem the observed order approaches $5$; on the nonlinear problem it is $4.00$.
+\begin{corollary}\label{cor:bounds}
+Suppose an explicit $s$-stage method with $c=Ae$ has order $p$ on the
+test systems of Theorem~\ref{thm:main}. Set $u_0=5$ and
+$u_{n+1}=\lfloor(4u_n+2n+3)/3\rfloor$ for $n\ge0$. Then
+\[
+ p\ge u_n\ \Longrightarrow\ s>p+n,\qquad
+ p\ge8\ \Longrightarrow\ s\ge p+3 .
+\]
+\end{corollary}
 
-\begin{table}[ht]
-\centering
-\begin{tabular}{lcccccc}
-\toprule
- & \multicolumn{4}{c}{error at $t=1$} & \multicolumn{2}{c}{} \\
- problem & $N=10$ & $N=20$ & $N=40$ & $N=80$ & \multicolumn{2}{c}{observed orders}\\
-\midrule
-linear, $d=5$ & $5.68\times10^{-7}$ & $1.88\times10^{-8}$ & $6.06\times10^{-10}$ & $1.92\times10^{-11}$ & \multicolumn{2}{c}{$4.92,\ 4.96,\ 4.98$}\\
-nonlinear     & $2.22\times10^{-6}$ & $1.38\times10^{-7}$ & $8.64\times10^{-9}$  & $5.40\times10^{-10}$ & \multicolumn{2}{c}{$4.00,\ 4.00,\ 4.00$}\\
-\bottomrule
-\end{tabular}
-\caption{Errors of a $6$-stage method that satisfies the spine-tree conditions through order $5$ but not the
-condition $b^T(Ac)^2=1/20$, with $N$ steps on $[0,1]$. The observed orders are $\log_2$ of the ratios of
-consecutive errors.}
-\label{tab:example}
-\end{table}
+\begin{proof}
+Butcher's set $T'$ \cite[Sec.~3, Def.~3.1 and Thm.~3.3]{butcher1975order}
+contains the bushes $[\tau^{l+1}]$, $l\ge0$, and is closed under
+$t\mapsto[t,\tau^l]$. Starting at the last non-leaf vertex and working
+back to the root gives every spine tree of order at least two exactly this way.
+Thus on $T'$ the test systems supply every identity used to give Butcher's
+generalized scheme $(1,0)$ order $p$ (with his auxiliary abscissas $d_i=c_i$).
+His bound for these schemes gives the first assertion.
 
-\section{Stage-count barriers}\label{sec:barriers}
+For the second assertion take $p=8+n$. If $s\le 10+n$, append unused
+stages of weight zero to obtain exactly $10+n$ stages. In
+\cite[eqs.~(1.2)--(1.3)]{butcher1985nonexistence}, Butcher truncates the
+tableau to its leading ten stages and takes as weights the first ten entries
+of $b^T A^n$. The remaining entries vanish by strict lower triangularity.
+Consequently each identity in his contradiction is obtained from a condition
+of the original tableau whose left-hand side is
+\[
+ b^T A^n Z_{m-1}\cdots Z_2 c,\qquad Z_i\in\{A,C\}.
+\]
+Reading from right to left, $c$ starts with the tree $[\tau]$, multiplication
+by $A$ adds a new root, and multiplication by $C$ adds a leaf to the
+current root. The resulting tree is a spine tree. Its classical weight is
+therefore required by Theorem~\ref{thm:main}, so Butcher's contradiction
+applies.
+\end{proof}
 
-Theorem~\ref{thm:main} has a consequence for lower bounds on the number of stages.
-Butcher \cite{butcher1975order} proved that an explicit method with $s$ stages and order $p\ge u_n$ must have
-$s>p+n$, where $u_0=5$ and $u_{n+1}=\lfloor(4u_n+2n+3)/3\rfloor$, so that $u_n=5,7,11,17,25,\dots$.
-His proof uses the order conditions only for the trees in a set $T'$ \cite[Sec.~3]{butcher1975order}, the smallest
-set that contains the trees $[\tau^{l+1}]$, $l\ge0$, and contains $[t,\tau^l]$ whenever it contains $t$.
-This is the set of spine trees with at least two vertices.
-By Theorem~\ref{thm:main}, his bound therefore holds for explicit methods with $c=Ae$ that have order $p$ on all
-linear time-dependent problems.
-The same is true of Butcher's proof that no explicit method with $10+n$ stages has order $8+n$
-\cite{butcher1985nonexistence}.
-He reduces such a method to one with $10$ stages and weights $\bar b^T$ formed from $b^TA^n$, and derives a
-contradiction from conditions of the form $\bar b^TZ_{m-1}\cdots Z_2\,c = z_2\cdots z_{m-1}/(n+m)!$ with each
-$Z_i\in\{A,C\}$ \cite[eqs.~(1.2)--(1.3)]{butcher1985nonexistence}.
-These follow from the conditions $b^TA^nZ_{m-1}\cdots Z_2\,c=\dots$ of the original method, which are spine-tree
-conditions.
+\begin{proof}[Proof of Theorem~\ref{thm:minima}]
+For a constant matrix the condition of degree $k$ is
+$b^T A^{k-1}e=1/k!$. Strict lower triangularity gives $A^s=0$, hence
+$s\ge p$. For attainment take $s=p$ and $A$ with ones on the first
+subdiagonal and zeros elsewhere. Then $b^TA^{k-1}e=\sum_{i=k}^p b_i$.
+Choosing $b_p=1/p!$ and $b_i=1/i!-1/(i+1)!$ for $i<p$ gives all
+$p$ conditions.
 
-These bounds determine the minimal number of stages for order $p\le8$ on linear time-dependent problems.
-For $p\le4$, order $p$ on constant-coefficient problems already requires $s\ge p$.
-For $p=5,6,7$ Butcher's 1975 bound gives $s\ge6,7,9$, and for $p=8$ the 1985 result gives $s\ge11$.
-Methods with these numbers of stages and classical order $p$ exist, so for $p\le8$ order $p$ on linear
-time-dependent problems requires exactly as many stages as classical order $p$.
-In work in preparation we show that the spine-tree conditions of order $p\ge9$ cannot be satisfied with $p+3$
-stages, which extends this to $p=9$ ($13$ stages).
-
-\section{Conclusion}
-
-We have shown that a Runge--Kutta method with $c=Ae$ has order $p$ on every linear time-dependent problem
-$y'=M(t)y$ if and only if it satisfies the classical order conditions for the $2^{p-1}$ spine trees with at most $p$
-vertices.
-A method designed only for such problems can therefore ignore all other trees, which at order $10$ removes more
-than half of the conditions.
-Whether this freedom ever reduces the number of stages is open.
-For $p\le8$ it does not, by the results of Butcher; the first order at which the answer is unknown is $p=10$, where
-the spine-tree conditions require at least $14$ stages (by the work in preparation mentioned above) and the
-smallest known methods of classical order $10$ have $15$ stages \cite{stepanov2025runge}.
+Theorem~\ref{thm:main} gives the same lower bound $s\ge p$ for the
+triangular tests, since the tall tree of order $p$ is a spine tree.
+For $p=5,6,7$, the first bound of Corollary~\ref{cor:bounds} gives
+$s\ge6,7,9$ using $u_0=5$ and $u_1=7$. For $p=8$ the second bound gives
+$s\ge11$. Classical methods attaining each of these stage counts
+\cite{butcher1985nonexistence,butcher2016numerical} supply the matching
+upper bounds for general systems, linear systems, and the triangular tests.
+\end{proof}
 
 \bibliographystyle{plainnat}
 \bibliography{refs}
-
 \end{document}

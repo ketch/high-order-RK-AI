@@ -26,7 +26,8 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
   (`example.py`), exact checks (`check_spine.py`). Butcher 1975 (T') and 1985 (eq. 1.3) use only spine conditions,
   so minimal stages for linear time-dependent problems equal the classical ones for p <= 8 (p = 9 with ours).
   Literature searched (HNW, Butcher 2016, Zingg-Chisholm, Iserles-Norsett 1999, Kraaijevanger 1991, Dekker-Verwer
-  1984): no prior statement found. Author line "David I. Ketcheson" and the "work in preparation" mentions are choices
+  1984): no prior statement there, BUT Kennedy-Carpenter 2016 (NASA/TM-2016-219173, Sec. 2.1) and Verner 1996 state it
+  (FINDINGS 34 correction). Author line "David I. Ketcheson" and the "work in preparation" mentions are choices
   the user may revisit.
 - Our earlier results: exact (11,18) method (FINDINGS 30, superseded as a bound), 11 numerical (11,18) methods,
   12 (11,19); Lean skeleton `lean/` proves s >= p+4 from hypotheses (Butcher 1985, (A), (B)), paused.
