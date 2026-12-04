@@ -263,6 +263,9 @@ by the user on 2026-12-03.
     3,200). Searcher's 70-digit checks: k3658 to 5e-68 and k203 to
     5e-68, quadratic, points moving about 1e-8 (local families of dimension about 11-12 in the full tableau).
     Near-misses are rarer than at 19 stages (0.24% of starts below 1e-4 vs 1.8%) at a similar success rate.
+    The o123333 variant is about 4-5 times as productive per start (3 in 3,292): two more methods,
+    `s18_p11_nsgeo_lob18o123333_k1790` (max|a_ij| 19) and `..._k6978` (max|a_ij| 5.4); c_7 is not fixed in that
+    variant. Structured family dimension about 5 (67 params, rank 62 at k156, k7321).
 24. **Proof analyzer, 2026-12-04 (`analysis/proof/NOTES.md`; lemmas proved on paper, not yet checked
     independently; algebra mod one prime).**
     - **Butcher (1985) covers every weight n** (read, pp. 521-523: stated for 10+n stages, order 8+n, with
@@ -302,4 +305,9 @@ by the user on 2026-12-03.
 26. **No (11,17) method in the first 17-stage screen** (2026-12-04): six Lobatto designs built on the
     18-stage mechanism (split pairs at stage order 4; 5-stage or 6-stage openings; three or four split
     pairs), 1000 starts each, fast driver: 0 successes in 6000 starts, best residual per design 1.3e-3 to
-    2.7e-3. `designs_hi.py` sections (i), (j); `~/rk_search/p11/o17_screen/`.
+    2.7e-3. `designs_hi.py` sections (i), (j); `~/rk_search/p11/o17_screen/`. Section (k) (keeping the order-4
+    opening stage, dropping an order-3 one): 0 in 3000, best 5.8e-4. The polynomial-prefix diagnostic does not
+    separate designs (all reach a continuous order-5 prefix at length 9). Counting: the 18-stage structured
+    family has about 62 independent equations on 67 parameters; the 17-stage layouts have 54-60 parameters, so
+    they are likely overdetermined within this framework. Deleting a nearly unused stage from any 18-stage
+    method and re-solving (unstructured LM) stalls at 5e-5 to 2e-3.
