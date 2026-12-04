@@ -238,7 +238,10 @@ by the user on 2026-12-03.
     19-stage method); split weights at node 0.0849 are +0.374 and -0.235 (κ < 0). High precision: 50-digit
     damped Gauss-Newton 1.6e-10 -> 3e-18 -> 1.2e-23, then 70 digits keeping weak directions -> 6.6e-27, the
     point moving by 6.4e-10 in all: an exact solution lies within about 1e-9. Upper bound for order 11 now 18.
-    Long run on this design (fast driver) in progress (`~/rk_search/p11/o18_long2/`).
+    Long run on this design (fast driver) in progress (`~/rk_search/p11/o18_long2/`): by about 10:00 two more,
+    `s18_p11_nsgeo_lob18_k3658` (max|a_ij| 5.27) and, on the variant opening o123333,
+    `s18_p11_nsgeo_lob18o123333_k203` (max|a_ij| 14.6); both refined to <= 3.4e-13 in double precision (store_p11);
+    rate on the main design about 1 in 2,200 starts (2 in about 4,350). 70-digit checks only for k156 so far.
 24. **Proof analyzer, 2026-12-04 (`analysis/proof/NOTES.md`; lemmas proved on paper, not yet checked
     independently; algebra mod one prime).**
     - **Butcher (1985) covers every weight n** (read, pp. 521-523: stated for 10+n stages, order 8+n, with
