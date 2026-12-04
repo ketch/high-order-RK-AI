@@ -21,7 +21,11 @@ interface notes `notes/gen_interfaces.md`, `notes/b85_interfaces.md`. A LaTeX re
 
 ## Next: Phase II (`writeup/proof/proof.tex`, `thm:main`)
 
-Not started. Remaining in the plan: emptiness of Cat_n(9,12), i.e. discharge `StatementA` and
+Started 2026-12-04 (after compaction). Plan text updated to the revised proof.tex. Six blueprint
+agents launched (shared brief `notes/phase2_brief.md`): parts a (tools §2–5.3), b (blocks/tails
+§5.4–5.6), c (thm:B), d (thm:A Steps 1–3), e (thm:A Steps 4–5 + Appendix, certificate prototype,
+workstation CPUs 16-31), f (real witness, CPUs 32-39); outputs `notes/p2{a..f}_*_blueprint.md`.
+Next: independent checkers per part, then a stub agent. Remaining in the plan: emptiness of Cat_n(9,12), i.e. discharge `StatementA` and
 `StatementB` in `RKBound/Main.lean` (then `stage_bound` is unconditional), and the real 13-stage
 order-9 witness. The manager noted (2026-12-04) that Phase II must follow the **revised**
 proof.tex (commits d12fa77, 6dcd1f5): Gaussian quadrature for the two sparse families, univariate

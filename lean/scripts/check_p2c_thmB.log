@@ -1,0 +1,23 @@
+PASS Gram dets m2..m5 and m1..m4 nonzero and equal to blueprint closed forms, n=0..12
+PASS eq:Bsupp families (nullspaces on P_3) and blueprint formulas for m1, m2, m5, n=0..12
+PASS Step 2 case (i): {int rh, int rth} force a1=a2=0 when m2!=0 (no int rJh)
+PASS Step 2 case (ii): {int rh, int rth} force a1=a4=0 when m1 m5 != 0 (no int rJh)
+PASS int rJh vanishes identically on span{t^3,t^4} in case (i)
+PASS int rJh vanishes identically on span{t^2,t^3} in case (ii)
+PASS H_j = L_n(J^j h) literal integration = proof.tex formula; all 2x2 dets (j<k<=4) nonzero and = blueprint remark 4 form, n=0..6, d=2,3
+PASS blueprint: det = -c/((n+a)!(n+b)!) with c in {12,24,144,288} for (j,k) in {(1,2),(3,4),(1,3),(2,3)}
+PASS B3b catMom N (d+1) (N+d+2) = catMom N d (d+1), N<10, d<7 (binomial moments)
+PASS bridge: L_n(A^j w . t) = L_{n+j}(w . t), |w|<=3, j<=4, n<=3 (literal integrals)
+PASS Step 0: (A^T b) at 0-based index 11 is 0, at index 10 is b11*a11_10 (= b_12 a_{12,11})
+PASS peelB a 12 b 10 has exactly one term (filter (10<.) on range 12 = {11})
+   random seed 1, r=6: dim E_r=4, dim P Wt_5(A_1:r)=0
+   random seed 1, r=7: dim E_r=4, dim P Wt_5(A_1:r)=0
+   random seed 2, r=6: dim E_r=4, dim P Wt_5(A_1:r)=0
+   random seed 2, r=7: dim E_r=4, dim P Wt_5(A_1:r)=0
+PASS lem:rightcut at r=6,7 on random 12-stage tableaux: 4-dim E_r <= dim PWt_5 <= r-4
+   structured block, r=6: dim E_r=3, dim P Wt_5(A_1:r)=1
+   structured block, r=7: dim E_r=3, dim P Wt_5(A_1:r)=1
+PASS lem:rightcut at r=6,7 with a structured 6-stage block in stages 1..6
+PASS E_7 combinations vanish on 0-based 0..6 (stage 1 included), i.e. supported on stages 8..12
+
+15/15 checks passed
