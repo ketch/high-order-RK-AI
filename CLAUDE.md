@@ -54,7 +54,13 @@ Zhang's approach, unless they have a good reason not to do so."
   (21,11) it is about 5x faster than TriJac and about 6x faster than the current Julia kernel, and it
   doesn't depend on memory bandwidth. The structured Julia driver (`search/structured_ns/ns_structured_driver.jl`)
   uses `RevKernel2` for ARGS[7] = "rev" since 2026-12-04 ("rev1" = the older RevKernel); measured 7-9% less
-  time per start at (19,11) on matched starts. At order 12 avoid dense QR of the full J (it costs more than
+  time per start at (19,11) on matched starts.
+  **Faster still (2026-12-04, performance agent, `search/perf/`): use `search/perf/ns_perf_driver.jl` with kernel
+  `fast` (exact dx/dz by implicit differentiation of the pivot solves, `fastdz.jl`) and `SNS_LINSOLVE=cqr`
+  (`CachedQRLS`: one QR per Jacobian, MINPACK's reduction for the damped solves, `cachedqr.jl`): 1.3-1.5x less
+  time per LM step at orders 10-11; same success rate (stepanov15: 37/2400 vs 36/2400), about 1.9x less CPU per
+  success than the old forward-kernel runs. `SNS_FASTCOPY=1` (`fastcopy.jl`) overrides a Base method (type
+  piracy) for a few percent more; optional. At order 12 avoid dense QR of the full J (it costs more than
   the Jacobian); use normal equations or reduce to the parameters z first.
   `analysis/eval_scaling/README.md` (2026-12-03).
 - High precision (mpmath objects): use `search/rkfast.py` (`Evaluator(..., dtype=object)`), which gives
