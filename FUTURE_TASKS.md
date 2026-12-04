@@ -93,6 +93,13 @@ Work already in progress is listed at the end for reference.
    agent did not try it: with about 56 parameters, matrix-free CG needs many J^T J v products per step, and
    forming J^T J forces normal equations (squares cond(J), about 1e7-1e9). Worth testing at larger parameter
    counts or as a fast objective/gradient; check accuracy along weak directions (cancellation near roots).
+10c. **GPU (workstation: NVIDIA RTX 5000 Ada, 32 GB, shared with another user's process; low priority).**
+   FP64 throughput is about 1/64 of FP32 (roughly 1 TFLOPS), below the 64-core CPU, so double-precision
+   searches and all algebra/high-precision work stay on the CPU. Possible use: batched FP32 screening (many
+   starts at once, LM to a residual of about 1e-4 to 1e-5, then CPU double-precision refinement of the best),
+   since near-misses below 1e-4 are what separate working designs. Risk: cond(J) is 1e7-1e9, so FP32 steps
+   may be too inaccurate; needs a calibration on a known design (lob19 or lob18) before any use. JAX on the
+   workstation is CPU-only (a CUDA build would be needed).
 10a. **Diagnose the divergent near-misses** (low-medium; ChatGPT review). At (9,12) every near-miss below
    1e-6 has coefficients in the thousands, and the false D(1) "solutions" at (7,9)/(8,11) have c_2 ≈ 1e-4
    with d_1 ≈ -d_2 (`analysis/cs_conjecture/REPORT.md`). Check whether two stages coalesce while
