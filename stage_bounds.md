@@ -23,6 +23,11 @@ source could not be accessed.
 
 ## Notes
 
+- **External claims, 2026-12-04 (FINDINGS 31; AI-generated, not peer reviewed, not checked here).** D. K. Zhang's
+  repository `dzhang314/RKResearch` claims s_min(11) = 17 (lower bound and a 17-stage witness, Lean, checked on Palomar),
+  s_min(9) >= 13 in Lean, and over ordered fields order 10 >= 15 (so s_min(10) = 15), 12 >= 19, 13 >= 20, 14 >= 21.
+  The table above does not yet include these.
+
 - **‡ Lower bounds p+4 (this project, 2026-12-04; computer-assisted, not peer reviewed).** No explicit RK method
   of order 9 has 12 stages, so $s_{\min}(9)=13$ (13-stage order-9 methods exist: Khashin 2009, Moenius 2026,
   and this project's). More generally $\mathrm{Sp}_n(9,12)=\emptyset$ for $0\le n\le 11$, hence $s\ge p+4$ for

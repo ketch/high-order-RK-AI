@@ -42,6 +42,8 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
   (sympy, python-flint, mpmath). Fast structured driver: `search/perf/ns_perf_driver.jl` (kernel fast, SNS_LINSOLVE=cqr).
 
 ## Pending / next
+0. **FINDINGS 31 (external Zhang/RKResearch claims) supersede much of the program; Lean agent and (10,14) planner
+   paused; user to decide: clone/build their Lean (needs OK), continue our Lean?, stop 18-stage run?, (10,14)?, 17-stage?**
 1. Lean: coding paused (user, 2026-12-04); agent doing planning: reuse search (Mathlib, Reservoir, Palomar), simplifications, natural-language blueprint `lean/BLUEPRINT.md`; then a revised plan to review with the user.
 2. (done) checker's symbolic reimplementation recorded.
 3. Owren & Zennaro paper -> searcher (17 stages via an 8-stage continuous opening).

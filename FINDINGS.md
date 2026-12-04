@@ -397,3 +397,20 @@ by the user on 2026-12-03.
     family dimension 5; c3 = 2c4/3 forced; c7 = 0.3477650747816... constant on the family (recognized quartic
     181566x^4 - 253044x^3 + 114996x^2 - 17574x + 191, not checked exactly). **Order-11 upper bound: 18 (certified).**
     Stored: `search/solutions/s18_p11_exact_lob18_k156A.txt` (60 digits).
+31. **External: D. K. Zhang's public repository `dzhang314/RKResearch` claims stronger results (2026-12-04; found by
+    the Lean formalizer, statements read by the manager via the GitHub API; nothing cloned, built or checked here).**
+    AI-generated ("agent-reviewed"), not peer reviewed; Lean 4.36.0, Mathlib fc4f59e (our toolchain).
+    (a) Palomar entry PALOMAR-2026-12-04-000027, `ai-generated/palomar/erk11` (Challenge.lean / Solution.lean;
+    standard axioms; checked by Palomar's comparator): `erk_order_eleven_lower` (real explicit tableau with all
+    rooted-tree conditions through order 11 => s >= 17) and `erk_order_eleven_attained` (a 17-stage real tableau of
+    order exactly 11). The statement in Challenge.lean uses ordinary tree conditions gamma(t) b^T Phi(t) = 1 and a strictly
+    lower-triangular A; it reads correctly to the manager. If valid: s_min(11) = 17, superseding our 15 <= s_min(11) <= 18.
+    (b) `RKCert.Paired.explicit_order_nine_at_least_thirteen` (ordered fields, Lean, standard axioms, no sorry):
+    s_min(9) >= 13, our main order-9 result, already formalized by a different proof. Their characteristic-0 (unordered)
+    column gives only 12 at order 9.
+    (c) Their table `ai-generated/lower-bounds/README.md` (ordered fields): order 10 >= 15 (written proof with exact
+    certificates, "not yet a single Lean theorem"; with Stepanov's 15 => s_min(10) = 15), 12 >= 19, 13 >= 20, 14 >= 21,
+    16 >= 26, ..., 20 >= 32; and a written claim that effective order r >= 11 needs >= ceil(3r/2) stages. These exceed
+    our p+4 for every p >= 10 they list. Consequences if valid: no (10,14) method; our 17-stage order-11 search would
+    reproduce their witness; our general p+4 theorem is superseded for p >= 10 (it keeps p = 9 and, possibly,
+    characteristic-0 fields, if our proof and Butcher 1985 do not use ordering: unchecked).
