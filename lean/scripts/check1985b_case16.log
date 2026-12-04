@@ -1,0 +1,64 @@
+=== 16.0 M-form and the three branches ===
+  P!=0,R!=0: (3.1),(3.2),(3.3) = -P**2*R**2*c4*(c6 - 1)*(n + 8) | -P**2*R**2*c4*(c7 - 1)*(n + 8) | -P**2*R**2*c5*(c7 - 1)*(n + 8)
+     Y3 at c4=c5=0: 3*P*R;  Y6 at c6=c7=1: -P*R*(n + 3)
+  P!=0,S!=0: (3.1),(3.2),(3.3) = -P**2*S**2*c4*(c6 - 1)*(n + 7)*(n + 8)**2 | -P**2*S**2*c4*(c7 - 1)*(n + 7)*(n + 8)**2 | -P**2*S**2*c5*(c7 - 1)*(n + 7)*(n + 8)**2
+     Y3 at c4=c5=0: 2*P*S*(n + 8);  Y6 at c6=c7=1: -P*S*(n + 3)*(n + 8)
+  Q!=0,R!=0: (3.1),(3.2),(3.3) = -Q**2*R**2*c4*(c6 - 1)*(n + 7)*(n + 8)**2 | -Q**2*R**2*c4*(c7 - 1)*(n + 7)*(n + 8)**2 | -Q**2*R**2*c5*(c7 - 1)*(n + 7)*(n + 8)**2
+     Y3 at c4=c5=0: 3*Q*R*(n + 8);  Y6 at c6=c7=1: -Q*R*(n + 2)*(n + 8)
+  Q!=0,S!=0: (3.1),(3.2),(3.3) = -Q**2*S**2*c4*(c6 - 1)*(n + 6)*(n + 7)**2*(n + 8)**2 | -Q**2*S**2*c4*(c7 - 1)*(n + 6)*(n + 7)**2*(n + 8)**2 | -Q**2*S**2*c5*(c7 - 1)*(n + 6)*(n + 7)**2*(n + 8)**2
+     Y3 at c4=c5=0: 2*Q*S*(n + 7)*(n + 8);  Y6 at c6=c7=1: -Q*S*(n + 2)*(n + 7)*(n + 8)
+
+=== 16.1 (6.7), index layer (case F hypothesis b9(c10-c9) = (n+1) b10 a10,9) ===
+  B*_9 + hypF = 0 ;  B*_10 = 0
+  index G1 = -Bs7*a76*(c5 - c6)*(c7 - c8)*(D4*a64 + D5*a65)
+  index G2 = Bs8*D4*a54*a65*a76*a87
+  index G3 = Bs7*D4*a54*a65*a76*(c7 - c8)
+  index G4 = -Bs8*a76*a87*(c5 - c6)*(D4*a64 + D5*a65)
+  index G1*G2 - G3*G4 = 0
+
+=== 16.2 (6.7), moment layer: B*^T = b^T((n+1)A - (c10 - C)), D-cases b (K=n), c (K=n-1) ===
+  D-case b: (6.7) value == c5(1-c10)^2(1-c8)(R+S)^2/((K+6)!(K+7)!) (scaled): True; max word length 6
+     the four printed factors (p. 539) match the computed sums: [False, True, False, False]
+     computed/printed for factors 3, 4: [-1, -1]
+     factor 1 with (1-c8)(1-c5)/(K+5)! as last term matches: True; printed product (as printed) equals the printed final value: False
+  D-case c: (6.7) value == c5(1-c10)^2(1-c8)(R+S)^2/((K+6)!(K+7)!) (scaled): True; max word length 6
+     the four printed factors (p. 539) match the computed sums: [False, True, False, False]
+     computed/printed for factors 3, 4: [-1, -1]
+     factor 1 with (1-c8)(1-c5)/(K+5)! as last term matches: True; printed product (as printed) equals the printed final value: False
+
+=== 16.3 index layer of X1X26 = X8X22, X1X27 = X4X24, X1X28 = X22X24 (c7 = 1, c4 = 0) ===
+  W1W26-W8W22, W1W27-W4W24, W1W28-W22W24 = [0, 0, 0]
+
+=== 16.4 (6.8)-(6.11) in the four subcases (c4 = 0, c7 = 1) ===
+  P!=0,R!=0:
+    Y1Y26-Y8Y22 = 1 * [P, c5, n + 8, R**2] * [Pb + 2*Qb*n + 14*Qb];  / printed (6.8) = 1
+    Y1Y27-Y4Y24 = 1 * [c6 - 1, R, n + 8, P**2] * [Rb + 2*Sb*n + 14*Sb];  / printed (6.9) = 1
+    Y1Y28-Y22Y24 = -1 * [P, R, n + 8] * [Pb*Rb + 2*Pb*Sb*n + 14*Pb*Sb + 2*Qb*Rb*n + 14*Qb*Rb + 4*Qb*Sb*n**2 + 54*Qb*Sb*n + 182*Qb*Sb]
+       / printed (6.10) = 1   (constant: True);  / (6.10) with 2 in place of 3 = 1
+    blueprint substitution: Pb = 2*Qb*(-n - 7), Rb = 2*Sb*(-n - 7)  =>  (6.10) becomes -2*Qb*Sb*(n + 7)
+    (6.8)*(6.9) - (computed 6.10) = 2*Qb*Sb*(n + 7);  printed (6.11): Qb*Sb*(2*n + 14)
+    (6.8)*(6.9) - (printed 6.10) = 2*Qb*Sb*(n + 7);  printed (6.11): Qb*Sb*(2*n + 14)
+  P!=0,S!=0:
+    Y1Y26-Y8Y22 = 1 * [P, c5, n + 7, S**2, (n + 8)**2] * [Pb + 2*Qb*n + 12*Qb];  / printed (6.8) = 1
+    Y1Y27-Y4Y24 = 1 * [c6 - 1, S, n + 8, P**2] * [Sb*n**2 + 15*Sb*n + 56*Sb - 1];  / printed (6.9) = -1
+    Y1Y28-Y22Y24 = -1 * [P, S, n + 8] * [Pb*Sb*n**2 + 15*Pb*Sb*n + 56*Pb*Sb - Pb + 2*Qb*Sb*n**3 + 42*Qb*Sb*n**2 + 292*Qb*Sb*n + 672*Qb*Sb - 2*Qb*n - 14*Qb]
+       / printed (6.10) = -(Pb*Sb*n**2 + 15*Pb*Sb*n + 56*Pb*Sb - Pb + 2*Qb*Sb*n**3 + 42*Qb*Sb*n**2 + 292*Qb*Sb*n + 672*Qb*Sb - 2*Qb*n - 14*Qb)/(Pb*Sb*n**2 + 15*Pb*Sb*n + 56*Pb*Sb - Pb + 3*Qb*Sb*n**3 + 63*Qb*Sb*n**2 + 438*Qb*Sb*n + 1008*Qb*Sb - 2*Qb*n - 14*Qb)   (constant: False);  / (6.10) with 2 in place of 3 = -1
+    blueprint substitution: Pb = 2*Qb*(-n - 6), Sb = 1/(n**2 + 15*n + 56)  =>  (6.10) becomes -2*Qb
+    (6.9)*(Pb+2(n+7)Qb) - (computed 6.10) = -2*Qb*Sb*(n + 7)*(n + 8);  printed (6.11): Qb*Sb*(n + 4)*(n + 7)*(n + 8)
+    (6.9)*(Pb+2(n+7)Qb) - (printed 6.10) = Qb*Sb*(n + 4)*(n + 7)*(n + 8);  printed (6.11): Qb*Sb*(n + 4)*(n + 7)*(n + 8)
+  Q!=0,R!=0:
+    Y1Y26-Y8Y22 = 1 * [Q, c5, n + 8, R**2] * [Qb*n**2 + 15*Qb*n + 56*Qb - 1];  / printed (6.8) = -1
+    Y1Y27-Y4Y24 = 1 * [c6 - 1, R, n + 7, Q**2, (n + 8)**2] * [Rb + 2*Sb*n + 12*Sb];  / printed (6.9) = 1
+    Y1Y28-Y22Y24 = -1 * [Q, R, n + 8] * [Qb*Rb*n**2 + 15*Qb*Rb*n + 56*Qb*Rb + 2*Qb*Sb*n**3 + 42*Qb*Sb*n**2 + 292*Qb*Sb*n + 672*Qb*Sb - Rb - 2*Sb*n - 14*Sb]
+       / printed (6.10) = -(Qb*Rb*n**2 + 15*Qb*Rb*n + 56*Qb*Rb + 2*Qb*Sb*n**3 + 42*Qb*Sb*n**2 + 292*Qb*Sb*n + 672*Qb*Sb - Rb - 2*Sb*n - 14*Sb)/(Qb*Rb*n**2 + 15*Qb*Rb*n + 56*Qb*Rb + 3*Qb*Sb*n**3 + 63*Qb*Sb*n**2 + 438*Qb*Sb*n + 1008*Qb*Sb - Rb - 2*Sb*n - 14*Sb)   (constant: False);  / (6.10) with 2 in place of 3 = -1
+    blueprint substitution: Qb = 1/(n**2 + 15*n + 56), Rb = 2*Sb*(-n - 6)  =>  (6.10) becomes -2*Sb
+    (6.8)*(Rb+2(n+7)Sb) - (computed 6.10) = -2*Qb*Sb*(n + 7)*(n + 8);  printed (6.11): Qb*Sb*(n + 4)*(n + 7)*(n + 8)
+    (6.8)*(Rb+2(n+7)Sb) - (printed 6.10) = Qb*Sb*(n + 4)*(n + 7)*(n + 8);  printed (6.11): Qb*Sb*(n + 4)*(n + 7)*(n + 8)
+  Q!=0,S!=0:
+    Y1Y26-Y8Y22 = 1 * [Q, c5, n + 7, S**2, (n + 8)**2] * [Qb*n**2 + 13*Qb*n + 42*Qb - 1];  / printed (6.8) = -1
+    Y1Y27-Y4Y24 = 1 * [c6 - 1, S, n + 7, Q**2, (n + 8)**2] * [Sb*n**2 + 13*Sb*n + 42*Sb - 1];  / printed (6.9) = -1
+    Y1Y28-Y22Y24 = -1 * [Q, S, n + 8] * [Qb*Sb*n**4 + 28*Qb*Sb*n**3 + 293*Qb*Sb*n**2 + 1358*Qb*Sb*n + 2352*Qb*Sb - Qb*n**2 - 15*Qb*n - 56*Qb - Sb*n**2 - 15*Sb*n - 56*Sb + 1]
+       / printed (6.10) = 1   (constant: True);  / (6.10) with 2 in place of 3 = 1
+    blueprint substitution: Qb = 1/(n**2 + 13*n + 42), Sb = 1/(n**2 + 13*n + 42)  =>  (6.10) becomes -2/(n + 6)
+    (6.8)*(1-(n+7)(n+8)Sb) - (computed 6.10) = 2*Qb*(n + 7);  printed (6.11): Qb*(2*n + 14)
+    (6.8)*(1-(n+7)(n+8)Sb) - (printed 6.10) = 2*Qb*(n + 7);  printed (6.11): Qb*(2*n + 14)

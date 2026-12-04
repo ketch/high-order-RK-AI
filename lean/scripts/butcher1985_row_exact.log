@@ -1,0 +1,6 @@
+hypotheses of case A, a: True True True True
+(i)  W1 == X1: True   W2 == X2: True
+(ii) row 1: W == sum coeff_w b^T w c: True  (8 words, max length 6)
+(iii) row 1: sum coeff_w rhs(w;n) == Y_1(n) for n = 0..5: True
+(ii) row 2: W == sum coeff_w b^T w c: True  (20 words, max length 6)
+(iii) row 2: sum coeff_w rhs(w;n) == Y_2(n) for n = 0..5: True

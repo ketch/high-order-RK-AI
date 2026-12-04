@@ -1,0 +1,30 @@
+=== 12.0 the form of M and the split ===
+  S=0 (K=n): (3.1),(3.2),(3.3) / [c4(w1+c6w2), c4(w1+c7w2), c5(w1+c7w2)] = [R**2*(n + 8), R**2*(n + 8), R**2*(n + 8)] ; w1+w2 = P*Q
+  S=0 (K=n): (6.1) == w1 + c7 w2: True
+  R=0 (K=n-1): (3.1),(3.2),(3.3) / [c4(w1+c6w2), c4(w1+c7w2), c5(w1+c7w2)] = [S**2*(n + 7)*(n + 8)**2, S**2*(n + 7)*(n + 8)**2, S**2*(n + 7)*(n + 8)**2] ; w1+w2 = P*Q
+  R=0 (K=n-1): (6.1) == w1 + c7 w2: True
+
+=== 12.1 index layer: D*_1..D*_5 = 0 and the three sums vanish when c6 = c7 ===
+  D*_1..D*_5 = [0, 0, 0, 0, 0]
+  sum b_i a_ij a_jk a_kl (c7-c_l) D*_l, sum B_i (c7-c_i) D*_i, sum B_i a_ij (c7-c_j) D*_j at c7=c6: 0 0 0
+
+=== 12.2 moment layer (concrete B-cases with PQ != 0, concrete D-cases with RS = 0) ===
+  B-case A x D-case b: computed/printed = [1, 1, 1]; R+S = 1; max word length 6
+  B-case A x D-case c: computed/printed = [c2, c2, c2]; R+S = c2; max word length 6
+  B-case B x D-case b: computed/printed = [1, 1, 1]; R+S = 1; max word length 6
+  B-case B x D-case c: computed/printed = [c2, c2, c2]; R+S = c2; max word length 6
+  B-case C x D-case b: computed/printed = [1, 1, 1]; R+S = 1; max word length 6
+  B-case C x D-case c: computed/printed = [c2, c2, c2]; R+S = c2; max word length 6
+
+=== 12.3 (6.2)-(6.4) and R* = S* = 0 ===
+  (K+8)!-scaled first RHS == (6.2): True
+  (K+7)!-scaled [(3+n)(..) - (1-c7)(..)] == (6.3): True
+  (K+6)!-scaled [(2+n)(..) - (1-c7)(..)] == (6.4): True
+  (K+7)(K+6)(6.2) + (K+8)(K+7)(6.4) - 2(K+8)(K+6)(6.3) = 2*Rstar*(-K + n - 4)  at K=n: -8*Rstar  at K=n-1: -6*Rstar
+  at R*=0: (K+6)(6.2) - (K+8)(6.3) = -Sstar*(K + 8)*(-K + n - 3)  at K=n: 3*Sstar*(n + 8)  at K=n-1: 2*Sstar*(n + 7)
+
+=== 12.4 a54 D4 = 0, D5 = 0  =>  Y1 = Y3 = 0  =>  c4 = 0 ===
+  S=0: Y1 = R*(P + Q*n + 8*Q);  Y3 = -R*(P*c4*n + 8*P*c4 - 3*P + Q*c4*n**2 + 15*Q*c4*n + 56*Q*c4 - 3*Q*n - 24*Q)
+     P from Y1=0: -Q*(n + 8);  Y3 there = Q*R*c4*(n + 8)
+  R=0: Y1 = S*(n + 8)*(P + Q*n + 7*Q);  Y3 = -S*(n + 8)*(P*c4*n + 7*P*c4 - 2*P + Q*c4*n**2 + 13*Q*c4*n + 42*Q*c4 - 2*Q*n - 14*Q)
+     P from Y1=0: -Q*(n + 7);  Y3 there = Q*S*c4*(n + 7)*(n + 8)

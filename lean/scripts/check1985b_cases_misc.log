@@ -1,0 +1,33 @@
+=== case 8: PQ = 0, RS != 0, c4 = c5, c6 = c7 (X7 = X10 = X11 = 0) ===
+  Q=0 (N=n): Y11 = (P) r1.v;  Y7 = p R r1.v + q S r2.v with [{p: P, q: P*(n + 8)}];  Y10 = p R r2.v + q S r3.v with [{p: P*(n + 8), q: P*(n + 7)*(n + 8)}];  det M = 2*(n + 3)**2*(n + 4)
+  P=0 (N=n-1): Y11 = (Q*(n + 8)) r1.v;  Y7 = p R r1.v + q S r2.v with [{p: Q*(n + 8), q: Q*(n + 7)*(n + 8)}];  Y10 = p R r2.v + q S r3.v with [{p: Q*(n + 7)*(n + 8), q: Q*(n + 6)*(n + 7)*(n + 8)}];  det M = 2*(n + 2)**2*(n + 3)
+  divisions: by the factor of Y11 (P or (n+8)Q), by q*S in Y7 and Y10 (needs S != 0, RS != 0), det M (N+3, N+4 != 0).
+
+=== case 9: B-case F (P = 0, Q = 1-c10, N = n-1), c8 != 1, B-tilde ===
+  index: W8 W20 - W1 W21 = 0
+  Y8 Y20 - Y1 Y21 = -(c10 - 1)**2*(c8 - 1)*(n + 7)*(n + 8)**2*(R**2*c5 + 2*R*S*c5*n + 12*R*S*c5 + R*S + S**2*c5*n**2 + 13*S**2*c5*n + 42*S**2*c5) ;  / (c5 V + R S) = -(c10 - 1)**2*(c8 - 1)*(n + 7)*(n + 8)**2
+  with (5.1) c4 V + R S = 0:  (c5 V + R S) - (c4 V + R S) = (c5 - c4) V;  V = 0 would give R S = 0 by (5.1).
+  divisions: (c10-1)^2 (case F: b10 a10,9 (1-c10) != 0), (c8-1) (branch), n+7, n+8, V.
+  note: c7 = 1 is not used in this step.
+
+=== case 13: PQ != 0, RS = 0, c4 = c5 = 0 (X2 = X3 = X5 = 0) ===
+  S=0 (K=n): Y5 = 15*R*(P + Q*n + 8*Q) + c7*(-3*R*(n + 8)*(P + Q*n + 7*Q));  Y2+Y3 - (same with c6) = 0
+     det of (K0, K1) in (P, Q) = 45*R**2*(n + 8)  (nonzero => K1 = K0 = 0 forces P = Q = 0)
+  R=0 (K=n-1): Y5 = 8*S*(n + 8)*(P + Q*n + 7*Q) + c7*(-2*S*(n + 7)*(n + 8)*(P + Q*n + 6*Q));  Y2+Y3 - (same with c6) = 0
+     det of (K0, K1) in (P, Q) = 16*S**2*(n + 7)*(n + 8)**2  (nonzero => K1 = K0 = 0 forces P = Q = 0)
+  so K1 != 0 and c6 K1 = c7 K1 = -K0 gives c6 = c7 -> case 14.
+
+=== case 15: PQ != 0, RS = 0, c4 = 0, c5 != 0, (6.1) ===
+  index: W6 W24 - W1 W25 = 0
+  S=0 (K=n): (Y6Y24 - Y1Y25)/printed (6.5 or 6.6) = R*(n + 8)
+     printed - mult*(6.1) = 2*Q*Sb*(c7 - 1)*(n + 7)*(P + Q*n + 8*Q);   (6.1) at c7 = 1: P*Q
+     (6.1) at P = -(K+8)Q: -Q**2*c7*(n + 8)
+     at P = -(K+8)Q, c7 = 0: Y1 = 0, Y8 = Q*R*c5*(n + 8), Y4 = Q*R*c6*(n + 8), (Y7-Y6-Y5)|c6=0 = 4*Q*R*c5*(n + 8)
+     Y24 = -Q*(n + 8)*(Rb + 2*Sb*n + 14*Sb), Y25 = -2*Q*(n + 8)*(2*Rb + 3*Sb*n + 21*Sb);  common solutions: [{Rb: 0, Sb: 0}]
+  R=0 (K=n-1): (Y6Y24 - Y1Y25)/printed (6.5 or 6.6) = -S*(n + 8)
+     printed - mult*(6.1) = -2*Q*(c7 - 1)*(P + Q*n + 7*Q);   (6.1) at c7 = 1: P*Q
+     (6.1) at P = -(K+8)Q: -Q**2*c7*(n + 7)
+     at P = -(K+8)Q, c7 = 0: Y1 = 0, Y8 = Q*S*c5*(n + 7)*(n + 8), Y4 = Q*S*c6*(n + 7)*(n + 8), (Y7-Y6-Y5)|c6=0 = 3*Q*S*c5*(n + 7)*(n + 8)
+     Y24 = -Q*(Sb*n**2 + 15*Sb*n + 56*Sb - 1), Y25 = -Q*(3*Sb*n**2 + 45*Sb*n + 168*Sb - 5);  common solutions: []
+  divisions: Q, Sbar, c7-1, n+7 (K = n) / Q, c7-1 (K = n-1); then Q^2 (K+8) for c7 = 0; c5 for Y8, Y7-Y6-Y5;
+  R or S, Q for Y4.  c7 != 1 holds because (6.1) at c7 = 1 is PQ = 0.

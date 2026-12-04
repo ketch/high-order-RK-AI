@@ -1,0 +1,23 @@
+(3.1) Y1Y2 - Y3Y4 = [1 c4] M [1 c6]^T: True
+(3.2) Y1Y5 - Y3Y6 = [1 c4] M [1 c7]^T: True
+(3.3) Y1Y7 - Y6Y8 = [1 c5] M [1 c7]^T: True
+(3.4) det M = R S^2 (u0R+u1S)(u0u1u3-2u0u2^2+u1^2u2): True
+(3.5) u0u1u3-2u0u2^2+u1^2u2 = 2 P Q^2/((6+n)!(7+n)!(8+n)!): True
+Y2 - P*Y9 is divisible by Q, quotient free of P,Q: True
+Y10 - P*G1 is divisible by Q, quotient free of P,Q: True
+Y9|_(S=-xR/2) = (R/2) * row0 of (3.12): True
+G1|_(S=-xR/2) = (R/2) * row1 of (3.12): True
+G2|_(S=-xR/2) = (R/2) * row2 of (3.12): True
+3x3 minor (columns 2-4) of (3.12), times (n+8)!^3: -24*(n + 6)*(n + 7)**2*(n + 8)**3
+unique solution: {E1: 12/(n + 8), E2: 36/((n + 7)*(n + 8)), E3: 24/((n + 6)*(n + 7)*(n + 8))}
+p(x) = (n+8)(n+7)(n+6) (x^3 - E1 x^2 + E2 x - E3): True
+Y11/F = alpha P + beta Q with alpha = 20f8-4(c4+c6)f7+c4c6 f6, beta likewise shifted: True True
+alpha, beta free of c4 after elimination: True True
+alpha (2+n) - beta (1-x) mod p(x): 0
+beta(x) factored: n**3*x**2 + 21*n**2*x**2 - 8*n**2*x + 146*n*x**2 - 96*n*x + 8*n + 336*x**2 - 280*x + 40
+Res_x(beta, p) = -64*(n + 2)**2*(n + 3)*(n + 6)*(n + 7)**5*(n + 8)**9
+Y3 = k (M4 - c4 Lc), k = -PR/(2(2+n)): True
+Y6 = k (M7 - c6 Lc): True
+(E3 Lc^2 - x M4 M7)(n+8)!^2 / Butcher quintic = -4/((n + 6)*(n + 7))
+Res_x(quintic, p) = -13824*(n + 2)**4*(n + 3)**2*(n + 6)**3*(n + 7)**4*(n + 8)**2*(17*n**3 - 5*n**2 - 680*n - 1600)
+gcd over Q(n): Poly(1, x, domain='QQ(n)')

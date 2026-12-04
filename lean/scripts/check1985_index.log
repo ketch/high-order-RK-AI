@@ -1,0 +1,78 @@
+=== zero patterns from the definitions (generic tableau, c independent of A, c1 = 0) ===
+case A
+  B_8: 0
+  B_9: 0
+  B_10: 0
+case B
+  B_8 (hyp b10 a10,9): 0
+  B_9 (hyp b10 a10,9): = (c8 - c9) * hyp  -> OK
+  B_10 (hyp b10 a10,9): 0
+case C
+  B_8: 0
+  B_9: 0
+  B_10: 0
+case D
+  B_8 (c10=1; hyp b9(1-c9)a98): = (1) * hyp  -> OK
+  B_9 (c10=1; hyp b9(1-c9)a98): 0
+  B_10 (c10=1; hyp b9(1-c9)a98): 0
+case E
+  B_8 (c10=1; hyp b8(1-c8)(c9-c8)-(n+2)b9(1-c9)a98): = (-1) * hyp  -> OK
+  B_9 (c10=1; hyp b8(1-c8)(c9-c8)-(n+2)b9(1-c9)a98): 0
+  B_10 (c10=1; hyp b8(1-c8)(c9-c8)-(n+2)b9(1-c9)a98): 0
+case F
+  B_8 (hyp b9(c10-c9)-(n+1)b10a109): = (-a98) * hyp  -> OK
+  B_9 (hyp b9(c10-c9)-(n+1)b10a109): 0
+  B_10 (hyp b9(c10-c9)-(n+1)b10a109): 0
+B-tilde
+  Bt_8 (hyp F): 0
+  Bt_9 (hyp F): = (-c8 + c9) * hyp  -> OK
+  Bt_10 (hyp F): 0
+B-bar: B_i = b_i (1-c_i)(1-th1-c_i)(1-th2-c_i)/const; vanishes when the cubic vanishes at c_i: True
+  D-case a: D_1 = 0
+  D-case a: D_2 = 0
+  D-case a: D_3 = 0
+  D-case b: D_1 = 0 (hyp a32 c2 = 0)
+  D-case b: D_2 = 0 (hyp a32 c2 = 0)
+  D-case b: D_3 = a32*c2 (hyp a32 c2 = 0)
+  D-case c: D_1 = 0 (hyp c3(c3-c2) = 2 a32 c2)
+  D-case c: D_2 = 0 (hyp c3(c3-c2) = 2 a32 c2)
+  D-case c: D_3 = 2*a32*c2 + c2*c3 - c3**2 (hyp c3(c3-c2) = 2 a32 c2)
+  D-bar: 6 D_i = c_i(c_i-ph1)(c_i-ph2): True
+
+=== index layer of Table 2.1 (B, D symbolic with zero patterns) ===
+row  1 : OK
+row  2 : OK
+row  3 : OK
+row  4 : OK
+row  5 : OK
+row  6 : OK
+row  7 : OK
+row  8 : OK
+row  9 (b; c4=c5,c6=c7): OK
+row 10 : OK
+row 11 (right vector c, c1=0): OK
+row 12 (c6=c7, a54=0): OK
+row 13 (b; c6=c7, a54=0): OK
+row 14 : OK
+row 15 (c5=c6=c7, D4=0): OK
+row 15 (c4=c5=c6, B7=0): OK
+row 16 (c5=c6=c7, D4=0): OK
+row 16 (c4=c5=c6, B7=0): OK
+row 17 (c4=c5, a76=0): OK
+row 18 (b, A^4; c4=c5, a76=0): OK
+row 19 : OK
+row 20 (B-tilde): OK
+row 21 (B-tilde): OK
+row 22 (c7=1): OK
+row 23 (c7=1): OK
+row 24 (c4=0): OK
+row 25 (c4=0): OK
+row 26 (c7=1): OK
+row 27 (c4=0): OK
+row 28 (c7=1, c4=0): OK
+all index rows OK: True
+
+--- printed variants ---
+row 16 printed with b under (c5=c6=c7,D4=0): NONZERO, e.g. terms [D5*a10_5*b10*c10, D5*a85*b8*c8, D5*a95*b9*c9]
+row 16 printed with b under (c4=c5=c6,B7=0): NONZERO, e.g. terms [D4*a10_4*b10*c10, D4*a74*b7*c7, D4*a84*b8*c8]
+row 18 printed (A^3) under c4=c5, a76=0: NONZERO

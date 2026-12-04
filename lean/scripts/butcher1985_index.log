@@ -1,0 +1,76 @@
+row  1: W = X OK
+row  2: W = X OK
+row  3: W = X OK
+row  4: W = X OK
+row  5: W = X OK
+row  6: W = X OK
+row  7: W = X OK
+row  8: W = X OK
+row  9: W = X OK   (hypotheses {c5: c4, c7: c6})
+row 10: W = X OK   (hypotheses {c5: c4, c7: c6})
+row 11: W = X OK   (hypotheses {c5: c4, c7: c6})
+row 12: W = X OK   (hypotheses {c7: c6, a5_4: 0})
+row 13: W = X OK   (hypotheses {c7: c6, a5_4: 0})
+row 14: W = X OK   (hypotheses {c7: c6, D4: 0})
+row 15: W = X OK   (hypotheses {c6: c5, c7: c5, D4: 0})
+row 16: W = X OK   (hypotheses {c6: c5, c7: c5, D4: 0})
+row 15: W = X OK   (hypotheses {c5: c4, c6: c4, B7: 0})
+row 16: W = X OK   (hypotheses {c5: c4, c6: c4, B7: 0})
+row 17: W = X OK   (hypotheses {c5: c4, a7_6: 0})
+row 18: W = X OK   (hypotheses {c5: c4, a7_6: 0})
+row 19: W = X OK   (hypotheses {c5: c4, B7: 0})
+row 20: W = X OK
+row 21: W = X OK
+row 22: W = X OK
+row 23: W = X OK
+row 24: W = X OK
+row 25: W = X OK
+row 26: W = X OK
+row 27: W = X OK
+row 28: W = X OK
+   (row 22 without c7 = 1: extra terms present: True )
+
+Zero patterns from the definitions (generic tableau, case hypotheses imposed):
+case A: (B_8, B_9, B_10) = [0, 0, 0]
+case B: (B_8, B_9, B_10) = [0, 0, 0]
+case C: (B_8, B_9, B_10) = [0, 0, 0]
+case D: (B_8, B_9, B_10) = [0, 0, 0]
+case E: (B_8, B_9, B_10) = [0, 0, 0]
+case F: (B_8, B_9, B_10) = [0, 0, 0]
+case B (a109 = 0 branch): [0, 0, 0]
+case D (c9 = 1 branch): [0, 0, 0]  (a98 = 0 branch): [0, 0, 0]
+   case E: B_8 = (-1) * hyp_E  + remainder 0
+   case E: B_9 = (0) * hyp_E  + remainder 0
+   case E: B_10 = (0) * hyp_E  + remainder 0
+   case F: B_8 = (-a9_8) * hyp_F  + remainder 0
+   case F: B_9 = (0) * hyp_F  + remainder 0
+   case F: B_10 = (0) * hyp_F  + remainder 0
+   Btilde_8 = (0) * hyp_F + remainder 0
+   Btilde_9 = (-c8 + c9) * hyp_F + remainder 0
+   Btilde_10 = (0) * hyp_F + remainder 0
+Btilde under case F: [0, 0, 0]
+Bbar_k = b_k (1-c_k)(1-th1-c_k)(1-th2-c_k)/((n+1)(n+2)(n+3)): True
+case a: (D_1, D_2, D_3) = [0, 0, 0]
+case b: (D_1, D_2, D_3) = [0, 0, 0]
+case c: (D_1, D_2, D_3) = [0, 0, 0]
+Dbar_i = c_i (c_i-phi1)(c_i-phi2)/6: True
+
+all X rows OK: True
+
+=== index layer for the case-specific identities
+X1 X2 = X3 X4 (case 0 (3.1)): True
+X1 X5 = X3 X6 (case 0 (3.2)): True
+X1 X7 = X6 X8 (case 0 (3.3)): True
+X8 X20 = X1 X21 (case 9): True
+X3 X22 = X1 X23 (case 11): True
+X6 X24 = X1 X25 (case 15): True
+X1 X26 = X8 X22 (case 16 (6.8)): True
+X1 X27 = X4 X24 (case 16 (6.9)): True
+X1 X28 = X22 X24 (case 16 (6.10)): True
+case 10: B*_6..B*_10 = 0: True
+case 10: the three B* sums vanish when c5 = c4: True
+case 10: F1 F2 - F3 F4 = 0 (index layer, c5 = c4): True
+case 12: D*_1..D*_5 = 0: True
+case 12: the three D* sums vanish when c6 = c7: True
+case 16: (6.7) index layer = 0: True
+case 16: B*_10 = 0 ; B*_9 + hyp_F = 0
