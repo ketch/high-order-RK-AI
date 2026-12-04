@@ -1,0 +1,56 @@
+# Lean formalization: supervisor state (2026-12-04)
+
+Read this first after a context reset. The supervisor session runs `FORMALIZATION_PLAN.md` with
+subagents. The manager session is suspended (user, 2026-12-04): the supervisor reports only to the
+user, may use all workstation cores, and commits work after it has been checked.
+
+## Done (all committed, no `sorry`, `#print axioms` = propext, Classical.choice, Quot.sound)
+
+| result | file | commit |
+|---|---|---|
+| Foundations over any field of characteristic 0; `Sp`→`Cat`; `CaterpillarOrder`; matrix interface | `RKBound/{Defs,Peel,Order,Main,Caterpillar,Matrix,Examples}.lean` | 334641a |
+| Beta-moment Gram matrices nonsingular (also for Phase II); rank dichotomy, staircase | `RKBound/Gen/{Hankel,Rank}.lean` | e585e24 |
+| **Butcher (1975), Theorem 1.1**: `butcher1975 : Cat 0 p s a b → u n ≤ p → p + n < s` | `RKBound/Gen/*.lean` | ff4a222, 19a049e |
+| **Butcher (1985)**: `B85.not_cat_8_10 : ¬ Cat n 8 10 a b`; `butcher1985_holds : Butcher1985 K` | `RKBound/B85/*.lean` (not `Proto.lean`) | see git log |
+| **First release (I.2, I.4)**: `caterpillar_stage_barriers` (cor:bounds of linear_spine.tex), `HasOrder` and matrix versions, examples 6, 7, 9, 11 stages at orders 5–8 | `RKBound/Release.lean` | see git log |
+
+Blueprints (checked independently): `notes/butcher1975_blueprint.md` (repairs two errors in the
+paper), `notes/butcher1985_blueprint.md` (corrects misprinted rows 13, 16, 18, 20 and (6.10));
+interface notes `notes/gen_interfaces.md`, `notes/b85_interfaces.md`. A LaTeX restatement of the
+1975 paper is in `notes/butcher1975_restated.tex` (local only, gitignored; do not commit).
+
+## Next: Phase II (`writeup/proof/proof.tex`, `thm:main`)
+
+Not started. Remaining in the plan: emptiness of Cat_n(9,12), i.e. discharge `StatementA` and
+`StatementB` in `RKBound/Main.lean` (then `stage_bound` is unconditional), and the real 13-stage
+order-9 witness. The manager noted (2026-12-04) that Phase II must follow the **revised**
+proof.tex (commits d12fa77, 6dcd1f5): Gaussian quadrature for the two sparse families, univariate
+resultants and a gcd for the geometric family (Appendix A; check script
+`writeup/proof/check_proof.py`); the weight exponent in Thm A is n (was m); Step 2(e) and (R4) use
+positivity in a real embedding of Q(x). The plan's Phase II text predates this and should be
+updated before work starts. Suggested first step: a blueprint agent for proof.tex + an independent
+checker, as for 1975/1985.
+
+## How the work was organized (worked well)
+
+1. Blueprint agent (reads paper/manuscript, writes `notes/*_blueprint.md` + sympy scripts), then
+   an independent checker agent with its own computations.
+2. One "stub" agent writes all definitions and exact theorem statements with `sorry`, split into
+   files of 5–25 lemmas, and proves the top-level assembly from the stubs (tests interfaces).
+   Snapshot the stubs as a baseline.
+3. Parallel proof agents, one per file, each editing only its file, helper names with a per-file
+   prefix (same-named private helpers in different files break the integrated build), never
+   changing statements; they report false statements instead.
+4. Integrated check by the supervisor: compare all statements against the baseline (script in the
+   transcript: regex over `theorem|lemma|def` headers), full build, `#print axioms` of the top
+   results, then commit.
+
+## Workstation (`ssh -o BatchMode=yes <user>@<workstation>`)
+
+- Built base copy: `~/rk_lean_formal`. Make per-agent copies with
+  `~/mk_lean_copy.sh ~/rk_lean_formal ~/rk_lean_<task>` (hard-links Mathlib; never rebuild
+  packages there). Delete copies when done.
+- Lean needs `ulimit -v 134217728` (32 GB fails with "failed to create thread").
+- Launch with `nohup setsid ... &`, record PIDs, stop only by PID; `taskset` to CPUs 0-63, 4 cores
+  per agent; `~/rk_lean_ext` belongs to another session.
+- Laptop: at most one light Lean process; heavy builds on the workstation.
