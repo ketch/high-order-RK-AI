@@ -26,6 +26,7 @@ User-facing explainers: `explainers/{eval,search,lowerbound}.pdf`. Notation (p, 
 
 ## Subagents
 **2026-12-04: the user retired all earlier subagents (too much stale context); do not resume them.**
+Lean formalizer (started 2026-12-04 evening, user's request): Lean 4/Mathlib formalization of s >= p+4 (p >= 9); project in `lean/`; plan first; laptop <= 2 cores/8 GB, workstation CPUs 30-39.
 Proof analyzer 2 (`ae30bf392913947ef`, started 2026-12-04 afternoon): (A_n), (B_n) toward Sp_n(9,12) = ∅; owns `analysis/proof/NOTES.md`; CPUs 0-7, 40-47.
 Hand analyzer (`a5b4b1cc5de49c875`, started 2026-12-04 ~15:00, user's request): advances the nonexistence proof by hand only; writes `analysis/proof/HAND.md`; may message the proof analyzer and the proof checker.
 Certifier18 (started 2026-12-04 afternoon; user: 18 may be the true minimum): certify an (11,18) method, reusing certify19/construct19; CPUs 30-39; `analysis/certify18/`, `~/rk_cert18/`.
