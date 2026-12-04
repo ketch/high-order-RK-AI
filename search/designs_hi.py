@@ -192,6 +192,14 @@ for op, sq, qs, u in (((1, 2, 3, 3, 3, 4), (4, 1, 1, 2, 2, 3, 3, 4, 5), (4, 4, 4
     add(d)
     d["cp_method"] = "incr"
 
+# (k) 17 stages, layout of the 18-stage successes (i) with a 5-stage opening that keeps its order-4 stage
+# (order-11 searcher, 2026-12-04): the 18-stage methods have a rigid prefix (c_7 = 0.3477650748 at the order-4
+# opening stage in all four main-design methods), so drop an order-3 opening stage instead of the order-4 one.
+for op in ((1, 2, 3, 3, 4), (1, 2, 2, 3, 4)):
+    d = make("lob", 11, op, (4, 5, 1, 1, 2, 2, 3, 3, 4, 5), (4, 4, 4, 4, 4, 4, 4, 4, 5, 5), unweighted=(0, 1), qlast=5)
+    add(d)
+    d["cp_method"] = "incr"
+
 if __name__ == "__main__":
     for n, d in DESIGNS.items():
         print(n, "s =", len(d["node"]))
