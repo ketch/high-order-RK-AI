@@ -25,7 +25,7 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
 ## Agents (ids for SendMessage)
 | agent | id | state |
 |---|---|---|
-| Lean formalizer | `a03f877eee9b66761` | started 2026-12-04 evening; will send a PLAN first (review it and tell the user); project `lean/`; laptop <= 2 cores/8 GB, workstation CPUs 30-39 |
+| Lean formalizer | `a03f877eee9b66761` | plan received and approved 2026-12-04 (hypotheses not axioms, ℝ coefficients; total 80-150 agent-h; this run = items 1-2 only, then report; item 7 needs OK); project `lean/`; laptop <= 2 cores/8 GB, workstation CPUs 30-39 |
 | Proof checker | `a25b39fea4558fbb3` | running: independent reimplementation of the symbolic Step 4 of (A) (appends to `CHECK_A.md`; its `check/check_A_sym.py` exists). When done: update FINDINGS 29, stage_bounds note and explainer table ("independent reimplementation in progress") |
 | Order-11 searcher | `a282625bf6abe06fa` | idle; 18-stage long run `~/rk_search/p11/o18_long2` continues on CPUs 8-19, 28-29 (PIDs in its pids.txt; store new successes); waits for Owren & Zennaro (1992, doi:10.1137/0913084), which the user will put in `literature/`; then tell it to try the 8-stage continuous order-5 opening for 17 stages |
 | Proof analyzer 2 | `ae30bf392913947ef` | idle; owns `analysis/proof/NOTES.md` |
@@ -41,7 +41,7 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
   (sympy, python-flint, mpmath). Fast structured driver: `search/perf/ns_perf_driver.jl` (kernel fast, SNS_LINSOLVE=cqr).
 
 ## Pending / next
-1. Review the Lean formalizer's plan when it arrives; report to the user.
+1. Lean: plan approved; ask the user how far to go beyond items 1-2 (defs, peeling, final assembly, weights).
 2. The checker's symbolic reimplementation -> update FINDINGS 29, stage_bounds and the explainer status table.
 3. Owren & Zennaro paper -> searcher (17 stages via an 8-stage continuous opening).
 4. Possible later: GPU FP32 screening (FUTURE_TASKS 10c), generating-function kernel (10b), order-12 constructions
