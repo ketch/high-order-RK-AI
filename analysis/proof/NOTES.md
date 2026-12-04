@@ -256,9 +256,14 @@ subsumed by the rank lemma.
 | ctl55n2_neg_t2 | negative control q = t^2 | empty ([1]) as predicted | < 1 s |
 | A79r_beta1, A79r_beta2, A79r_gamma1 (n=1); A79r2_beta1, _beta2, _gamma1 (n=2) | | **out of memory at 32 GB** (exit 137, after 17-72 min) | 32.7-33.5 GB |
 | A79r_gamma1_mu0, A79r_gamma1_munz | γ1 split by μ = 0 / μ ≠ 0 | **out of memory at 24 GB** | 27-31 min |
-| A79r_beta2_{0,2,3,4,5,6,8} (`gen_A79_beta2_split.py`) | β2 split by the last stage m <= 8 with δ_m ≠ 0 (m ≠ 7 since c_7 = 1 ≠ c_9) | 0, 5, 6, 8: **out of memory at 24 GB**; 4: timeout 1.5 h at 18 GB; 3, 2: running at about 10:00 (CPU 6, launcher 3053205) | |
+| A79r_beta2_{0,2,3,4,5,6,8} (`gen_A79_beta2_split.py`) | β2 split by the last stage m <= 8 with δ_m ≠ 0 | 0, 5, 6, 8: out of memory at 24 GB; 4: timeout 1.5 h at 18 GB; 3, 2: stopped (redundant: β2 ⊂ γ1, Sec. 3b) | |
+| A79r_gamma1_a, _ci, _cii (Sec. 3b swap split) | γ1 with c_8 = 1; c_8 ≠ c_9 (A^Tδ = 0); c_8 = c_9 | **all out of memory at 24 GB** (39-64 min) | 24.8-25.1 GB |
+| A79r_beta1_nz | β1 saturated by a_98 | out of memory at 24 GB (68 min) | 23.9 GB |
+| A79k1_beta1 (Krylov, Sec. 7) | β1 ∩ Ω_K, relaxed | out of memory at 24 GB (115 min) | 25.0 GB |
+| Wirr_43_*, Wirr_44_*, Wirr_54_* (`~/rk_proof/wirr/`) | Sec. 2c | 43: 3/3 empty; 44 (control): 31/31 nonempty; 54: 31/31 empty | < 1 s each |
+| K66_ctl | Krylov control, relaxed G(R_234;6,6) | nonempty (11 elements) | < 1 s |
 
-**Status of (A') = F(1,7,9) [mod p]:** generic branch empty (FINDINGS 21); γ2 empty; β1, β2, γ1 open.
+**Status of (A') = F(1,7,9) [mod p]:** generic branch empty (FINDINGS 21); γ2 empty; β2 ⊂ γ1 (Sec. 3b); β1 (a_98 ≠ 0) and γ1 (three swap sub-cases) open: every msolve formulation so far (original or Krylov coordinates, with all derived relations) runs out of memory at 24-32 GB.
 **Status of F(2,7,9):** generic branch empty; γ2 empty; β1, β2, γ1 open.
 **Assessment** [judgment]: the derived relations made γ2 trivial (4 min) but not the other three
 branches. Even β2_0 (δ = 0 on stages 2..8 and a_9j = 0, 14 extra linear-in-b equations) runs out of
