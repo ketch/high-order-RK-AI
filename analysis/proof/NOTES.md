@@ -434,3 +434,67 @@ reproduces Butcher's case-0 argument one level down; his 1985 paper is the templ
 r = 5; Sp_n(7,8) = ∅ [Butcher 1965]. This closes (A') for all n and makes the msolve branch runs unnecessary.
 The 150 GB run of A79r_gamma1_ci was stopped (peak 41.5 GB when stopped).
 Checked by the analyzer (logic, symbolic identities) and independently (`CHECK_RIGHTCUT.md`).
+
+## 11. (B) = F(n,9,12) for every integer n >= 0 (ChatGPT, `cgpt/right-cut-proof-B.md`) [proved; independently checked, `CHECK_B.md`, FINDINGS 28]
+
+Setting: point of Sp_n(9,12), c_12 ≠ 1, L(f) = ∫(1-t)^n f (1/n! absorbed into b). Inputs: Lemmas 0, 1, Red, Rank, W;
+Sec. 8 items 1, 2, 3, 5; Butcher 1985 (Sp_m(8,10) = ∅, integer m). No mod-p input.
+1. **Reductions.** Reducible or b_12 = 0: a point of Sp_n(9,11) = ∅ (Lemma 1 + Butcher 1985 at n+1). a_{12,11} = 0:
+   b^TA vanishes at 11, 12, so the leading 10 stages with weights b^TA are in Sp_{n+1}(8,10) = ∅. Hence the tableau
+   is irreducible, b_12 a_{12,11} ≠ 0, δ_12 = -(1-c_12)b_12/(n+1) ≠ 0.
+2. **Left cut after stage 6 has a nonzero weight.** K = combinations of the 15 left words of length <= 3 vanishing on
+   stages 7..12 (dim K >= 9), R = (1-t)^n W_3. If ρ(K) = 0, Lemma Rank (k = 3, j = 6, block (6,6)) gives dim D_3 <= 2;
+   but the spans V_k = span{P δ^T w : |w| <= k} (V_2 ⊆ D_3) grow strictly until they stabilize, and a stabilized
+   span is invariant under right multiplication by A, C and annihilates c (zero weight, length <= 3), so δ^T wc = 0
+   for every word, contradicting irreducibility ("orbit lemma", also used by the hand analyzer). So there is
+   r = (1-t)^n q ≠ 0, deg q <= 3, carried by the irreducible (6,6) block 1..6.
+3. **Support of r.** Sec. 8 item 5: supp(m) ⊆ {1,2} or ⊆ {1,5}. **Fix (CHECK_B.md):** the singletons are excluded by
+   positivity: {1} means ∫t^2(1-t)^n q t^i = 0 (i = 0..3), so q = 0; {5} means ∫t(1-t)^n q t^i = 0 (i = 0..3), so q = 0.
+   ({2} ⊂ {1,2} gives the same E below.) So supp(m) = {1,2} or {1,5} exactly (m_1 ≠ 0 or the {2} case).
+4. **Right cut after stage 6, two monomials.** E = polynomials h of combinations of right words of length <= 3 whose
+   vectors vanish on 2..6; codim E <= dim P W_5(A_{1:6}) <= 2 (Lemma W on the 4-stage block), so dim E >= 2. For h ∈ E,
+   ∫ r h = ∫ r t h = ∫ r Jh = 0 (budget 3 + 1 + 3 = 7). Support {1,2}: E = span{t^3, t^4}; {1,5}: E = span{t^2, t^3}.
+   A combination also killing stage 7 gives v on stages 8..12 with h = t^d(u + zt), d ∈ {2,3}, (u,z) ≠ 0, and
+   H_j = L(J^j h) = n! d!/(n+d+j+1)! · (u + (d+1)z/(n+d+j+2)), so **at most one of H_0..H_4 vanishes**.
+5. **Five-stage tail.** H_4 = 0: then A^3v lives on stage 12 (b_12 a_{12,11} ≠ 0), and b^T C A^3 v = c_12 H_3 = L(tJ^3h) =
+   H_3 - (n+1)H_4 = H_3 ≠ 0 gives c_12 = 1. H_4 ≠ 0: e_i = A^i v (i <= 4) is a triangular basis of stages 8..12, δ^T kills
+   wv for |w| <= 3 and δ^T e_4 ≠ 0, so Ce_i = c_{8+i}e_i + θ_i e_{i+1} (i = 0,1,2), and (1-c_{8+i})H_{i+j} =
+   (θ_i+n+j+1)H_{i+j+1} (0 <= j <= 3-i). If H_3 = 0: c_8 = 1 and θ_0 = -n-2 = -n-4. If H_3H_4 ≠ 0: c_8 = c_9 = c_10,
+   θ_0 = θ_1 = 0 (stages 9, 10), but (i,j) = (0,3), (1,2) give θ_1 = θ_0 + 1. Contradiction. □
+**Conclusion: F(n,9,12) holds for every integer n >= 0** (n = 0 is statement (B)). Only (A_n) = F(n+1,8,11) remains for
+Sp_n(9,12) = ∅ and the bound s >= p+4 (Sec. 0).
+
+## 12. (A) = F(m,8,11), m = n+1: what is known (proof analyzer 2 + hand analyzer, 2026-12-04 evening)
+
+Setting: irreducible point of Sp_m(8,11), b_11 ≠ 0, c_11 ≠ 1 (else Sp_m(8,10) = ∅ / Lemma Red), budget |w| <= 6,
+δ = A^Tb - (I-C)b/(m+1), δ_11 ≠ 0. U_k := span{P w^Tδ : |w| <= k-1}.
+1. **dim D_2 = 2 = dim U_2, dim D_3 = 3 = dim U_3** [proved; hand analyzer, checked here]. Lemma Rank with k = 2, j = 5 lands
+   on (6,6) with R = (1-t)^m W_2; Sec. 8 item 5 + positivity: no nonzero (1-t)^m·quadratic is admissible, e = 0, dim D_2 <= 2.
+   Orbit lemma (a subspace of P-rows invariant under A^T, C and ⊥ c is 0 on an irreducible tableau) gives dim U_k >= k for
+   k <= p-2. Hence A^Tδ and (C - c_11)δ are proportional (both vanish at 11) and ε ∈ U_2; D_3 = U_3 (k = 3, j = 7 lands at (5,4)).
+2. **Right cut at 7, nondegenerate case** [proved, given H_2H_3 ≠ 0 for some v below]. V7 = combinations of right words of
+   length <= 3 whose vectors vanish on 2..7, E7 = their polynomials (⊂ tP_3, dim >= 1). For v ∈ V7 with H_j = b^TA^jv =
+   L(J^jh), H_2H_3 ≠ 0: the Sec. 10 tail argument on stages 8..11 (δ^T kills wv, |w| <= 2; δ^TA^3v ≠ 0) gives Cv = c v with
+   c := c_8 = c_9 ≠ 1, CAv = cAv + A^2v (θ_1 = θ_0 + 1 = 1, any m), H_j = H_0(1-c)^j m!/(m+j)!, and
+   ∫(1-t)^m (t-c) h q = 0 for q ∈ P_2. With h(0) = 0 this fixes h up to scale: h = h_c, where (t-c)h_c ∈ span{π_3,π_4,π_5}
+   (Jacobi polynomials of (1-t)^m) vanishes at 0 and c. Hence E7 = span{h_c} and dim P W_5(A_{1:7}) = 3 (maximal), with
+   moment image h_c^⊥ (the annihilator argument of Sec. 10 step 1, run backwards). The 4-stage tail equations (all 15 words)
+   are consistent for every c ≠ 1 (sympy, m = 1). [Degenerate cases H_2H_3 = 0 not treated.]
+3. **Left cut at 7** [proved under 2]: K = left words <= 2 vanishing on 8..11 (dim >= 3). ρ(K) ≠ 0 (else D_2 would contain no
+   vector vanishing on the tail except 0, forcing dim D_2 <= 1); every r ∈ ρ(K) satisfies ∫ r h_c = ∫ r t h_c = ∫ r J h_c = 0,
+   and the first two coincide given 2, so ρ(K) = span{r_c}, r_c ⊥ h_c, Jh_c (the 3×3 determinant vanishes identically).
+   The block 1..7 is an irreducible point of G(r_c;6,7). **Open: for which c is r_c admissible at (6,7)?** (Lemma Rank does
+   not apply: 7 > 6.)
+4. **Coupling with the right cut at 5 (hand analyzer's Option 1)** [proved under 2]. E := polynomials of right words <= 3
+   vanishing on 2..6 has dim exactly 2 (>= 2 by Lemma W; <= dim E7 + 1). For v1 a right cut of length <= 2 vanishing on 2..5
+   (polynomial h1), Av1 and (C - c_6)v1 vanish on 2..6, so E ⊇ span{Jh1, (t-c_6)h1} and h_c ∈ E. If h1 = t^3 or t^2 (left
+   (5,5) weight in the planes m3 = m4 = 0 or m2 = m3 = 0) and c_6 ≠ 0, then E = span{t^d, t^{d+1}} and h_c = t^d(a+bt) with
+   (t-c)(a+bt) ⊥ P_2 for t^d(1-t)^m: impossible by positivity. So these cases need c_6 = 0.
+5. **Tail-only systems cannot close (A)** [computed]. (i) The 6-stage tail 6..11 in Krylov coordinates of v1 (`genT6.py`;
+   equations validated at a numerical Sp_1(8,11) point, residual 4e-16): for h1 = t^3, t^2 nonempty mod p (m = 1, 0.1 s),
+   every solution has c_6 = 0 and Cv1 = (d+1)Av1 (the transpose of the (6,6) pattern Cb = 2A^Tb, c_6 = 0); adding a second
+   cut vector z vanishing on 2..6 with h_z ∉ span{Jh1}: still nonempty (h_z = t gives c_6 = c_7 = 0). (ii) Principle: tail
+   systems are local, so tails of longer methods satisfy them; e.g. the last five stages of the (9,13) method
+   `s13_p9_hpproj_khashin_j1` satisfy the 5-stage D(1) tail system of the Sp_n(9,12) D(1) sub-case (hand analyzer's (A*))
+   with c_12-analog 0.614 (residual 1e-14). The information that distinguishes 11 stages must come from the left block
+   restricting h (as the (6,6) weight did in Sec. 11).
