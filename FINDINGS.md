@@ -267,5 +267,11 @@ by the user on 2026-12-03.
       tableau).
     - **(A') status (mod p):** n = 1: generic branch and γ2 empty; β1, β2, γ1 out of memory at 32 GB.
       n = 2: generic branch (split by the ν = 2 weights) and γ2 empty; β1, β2, γ1 out of memory.
+    - **Independent check (2026-12-04, `analysis/proof/CHECK_RED_RANK.md`): no errors** in Lemma Red, Lemma
+      Rank (statement and proof; text corrections: injectivity is used only in Note (b); Note (c) overstates
+      the k = 1 case, since Lemma Rank needs p-1 >= s-2 and irreducibility; e = 1 should read e <= 1), Butcher
+      1985 for every integer n >= 0 (read pp. 521-540; integrality of n is used on p. 530, so not for real ν),
+      or the symbolic-ν weight list. Side result: the (5,5) zero pattern {1,2,3} is nonempty (exact witness:
+      leading block of the (6,6) witness with weights A^T b), which does not affect the weight lists.
     - (B_n) plan via Lemma Rank at (6,6) needs the (6,6) classification finished (pattern {3,4,5} and the
       four-zero patterns undecided). (A_n) needs a weight-free (6,7) moment classification.
