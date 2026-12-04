@@ -25,7 +25,11 @@ Started 2026-12-04 (after compaction). Plan text updated to the revised proof.te
 agents launched (shared brief `notes/phase2_brief.md`): parts a (tools §2–5.3), b (blocks/tails
 §5.4–5.6), c (thm:B), d (thm:A Steps 1–3), e (thm:A Steps 4–5 + Appendix, certificate prototype,
 workstation CPUs 16-31), f (real witness, CPUs 32-39); outputs `notes/p2{a..f}_*_blueprint.md`.
-Next: independent checkers per part, then a stub agent. Remaining in the plan: emptiness of Cat_n(9,12), i.e. discharge `StatementA` and
+Status (2026-12-04 evening): parts a, c, d, f checked and committed (f738071, faf6715, 4844894, 905f976);
+proof.tex fixes 5d80fc1, 905f976. Part e and b checks running. Witness stub agent (part f) launched,
+workstation copy ~/rk_lean_wstub, CPUs 32-47. Interface fixes for the main stub agent:
+`notes/phase2_interface_fixes.md`.
+Next: main stub agent for parts a-e once b and e pass. Remaining in the plan: emptiness of Cat_n(9,12), i.e. discharge `StatementA` and
 `StatementB` in `RKBound/Main.lean` (then `stage_bound` is unconditional), and the real 13-stage
 order-9 witness. The manager noted (2026-12-04) that Phase II must follow the **revised**
 proof.tex (commits d12fa77, 6dcd1f5): Gaussian quadrature for the two sparse families, univariate
