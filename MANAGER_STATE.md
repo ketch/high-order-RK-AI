@@ -42,6 +42,11 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
   (sympy, python-flint, mpmath). Fast structured driver: `search/perf/ns_perf_driver.jl` (kernel fast, SNS_LINSOLVE=cqr).
 
 ## Pending / next
+- **User (2026-12-04): once the Lean check of Zhang's repo finishes, launch TWO fresh agents:** (1) compare Zhang's
+  order-9 (and related) proofs with ours: spine-only conditions, one argument for all p, proof length/structure,
+  anything of ours not in his work; (2) does our s_min(9)=13 hold over every char-0 field: do Butcher 1985 and 1965
+  (literature/Butcher-1985-nonexistence.pdf, Butcher-1965-nonexistence.pdf) and our (A), (B), final step use
+  ordering/positivity? If nothing of ours is new, the user considers winding the project down.
 0. **FINDINGS 31 (external Zhang/RKResearch claims) supersede much of the program; Lean agent and (10,14) planner
    paused; user to decide: clone/build their Lean (needs OK), continue our Lean?, stop 18-stage run?, (10,14)?, 17-stage?**
 1. Lean: coding paused (user, 2026-12-04); agent doing planning: reuse search (Mathlib, Reservoir, Palomar), simplifications, natural-language blueprint `lean/BLUEPRINT.md`; then a revised plan to review with the user.
