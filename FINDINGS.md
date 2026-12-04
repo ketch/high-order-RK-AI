@@ -380,8 +380,11 @@ by the user on 2026-12-03.
     (root 8.408), Butcher's g(ν) (root 7.408), 1019ν^3+1387ν^2-13031ν-25663 (positive root 3.78), and a degree-10
     polynomial with all coefficients positive: none vanishes at a nonnegative integer. The manager reran all 12
     eliminations (`analysis/proof/pa2/symA.py`, identical eliminants) and confirmed the degree-10 factor's signs.
-    **Hence Sp_n(9,12) = ∅ for every integer n >= 0 and s >= p+4 for every p >= 9.** An independent
-    reimplementation of the symbolic step is still worthwhile. `stage_bounds.md` updated.
+    **Hence Sp_n(9,12) = ∅ for every integer n >= 0 and s >= p+4 for every p >= 9.** **Independent reimplementation
+    (checker, `analysis/proof/check/check_A_sym.py`, CHECK_A.md Addendum):** own encoding (p solved exactly from
+    the moments, explicit c_8 in row 1 and a minors variant, no nu-only factors stripped): same 12 eliminants up to
+    factors nu+k (k >= 1); it also checked that pa2's stripping of nu-only factors drops only nu+4..nu+8 and leaves
+    no equation constant, and rechecked the final step Sp_n(9,12) = ∅ => s >= p+4. `stage_bounds.md` updated.
 30. **An EXACT explicit RK method of order 11 with 18 stages (certified)** (2026-12-04, certifier18,
     `analysis/certify18/`). Exact tableau over K = Q(g), g = s+2t (Lobatto-7 node field, degree 8, minimal polynomial
     x^8 - 100/11 x^6 + 830/33 x^4 - 81500/3993 x^2 + 30625/131769), on the main 18-stage design near k156, rational

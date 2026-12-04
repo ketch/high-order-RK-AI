@@ -272,3 +272,75 @@ The identities themselves are exact and are checked symbolically above.
 
 - Butcher (1985) line by line (see `CHECK_RED_RANK.md`).
 - F(n,8,11) for n > 12. The proof for all n needs a symbolic-n elimination or a hand argument.
+
+## Addendum (2026-12-04, evening): Step 4 with symbolic m (NOTES Sec. 13), and the final step
+
+### Verdict
+
+**Confirmed. F(m,8,11) holds for every integer m >= 0** [checked exactly, given the inputs of this file].
+NOTES Sec. 13's last paragraph is also correct [proved]: Sp_n(9,12) = ∅ for every integer n >= 0, and hence
+s >= p + 4 for every p >= 9.
+
+### My encoding
+
+My encoding is independent of `pa2/symA.py`; it is in `check/check_A_sym.py`. Here ν = m is symbolic.
+- L(t^k) = k!/((ν+1)⋯(ν+k+1)), and J = ∫_0^t.
+- p is obtained by an exact linear solve of the four moment equations and multiplied by its common
+  denominator. That denominator is a constant, or a product of factors (ν+k) with k >= 1.
+- q and p(y) are the quotient and remainder of p on division by t-y.
+- Row 1 uses an explicit unknown c_8, through I_{j+1} = c_8 I_j for j = 0, 1, 2. A second variant
+  ("tail 4") uses the three minors instead, as in pa2.
+- Rows 2-4 use G_j = L(J^j g) directly.
+- Every equation is replaced by its numerator. The discarded denominators are printed: all are products of
+  factors (ν+k) with k >= 1, plus constants.
+- I compute a lex Gröbner basis over Q with ν last. The basis elements in Q[ν] generate the elimination
+  ideal.
+
+Run times: the cases with families 1 and 2, and family 0 with tails 1-3, take under 5 s on the laptop.
+Family 0 with tail 4 took 39 s on the workstation (CPU 2, 8 GB cap).
+
+### Results
+
+Elimination generators. Here f = 17ν³-56ν²-619ν-942, Butcher's g = 17ν³-5ν²-680ν-1600 (`CHECK_B.md`), and
+P_10 is the degree-10 factor reported by pa2.
+
+| family | row 1 (c_8 variable) | row 1 (minors) | G_1 = G_2 = 0 | G_2 = G_3 = 0 | G_3 = 0, y = 1 |
+|---|---|---|---|---|---|
+| geometric | not obtained (stopped after 10 min; the minors column suffices) | (ν+1)(ν+2)²(ν+3)·f·g·P_10 | (ν+2)(ν+3)·f·g | (ν+1)(ν+3)(ν+4)²(ν+5)·g | (ν+3)(ν+4)²(ν+5)² |
+| only m_4 | (ν+1)(ν+2)(ν+8)·f | (ν+1)(ν+2)(ν+7)(ν+8)·f | (ν+2)(ν+7)(ν+8) | (ν+1)(ν+3)(ν+4)(ν+5)(ν+8) | (ν+3)(ν+4)(ν+5)(ν+6)(ν+8) |
+| only m_1 | (ν+1)(ν+2)·(1019ν³+1387ν²-13031ν-25663) | same | ν+2 | (ν+1)(ν+3)(ν+4)(ν+5) | (ν+3)(ν+4) |
+
+- Each generator equals pa2's, up to extra linear factors (ν+k) with k >= 1. These appear because I keep
+  every ν-only factor, while pa2 drops them.
+- Irreducible factors over Q: f, g and the 1019-cubic each have one real root (8.408, 7.408 and 3.782
+  respectively). P_10 is irreducible, has all coefficients positive, and has no root in [0, ∞).
+- So no generator vanishes at a nonnegative integer.
+- The geometric row-1 case with the explicit c_8 did not finish in 10 min on the workstation, and I stopped it by its PID
+  (no output). The minors version, which is a weaker system and therefore gives a valid
+  inconsistency proof by itself, matches pa2 exactly. So the row-1 result does not depend on that run.
+
+### Legitimacy of the clearing [proved]
+
+- Let φ(ν) be a nonzero polynomial with φ(m) ≠ 0. At ν = m, φ(m)·e = 0 is equivalent to e = 0. So
+  multiplying an equation by a denominator, or dividing out a factor φ(ν), does not change the solution set
+  at ν = m.
+- pa2 discarded denominators and dropped the numerator factors ν+4, …, ν+8. I listed these by rerunning its
+  equation setup without the Gröbner step. All are nonzero at every ν >= 0.
+- No equation of pa2's becomes the constant 1 after the stripping. That would have made the result vacuous.
+- If (x, y, c_8) is a solution of the system specialized at an integer m >= 0, then every element of the
+  elimination ideal vanishes at m. So each system is inconsistent for every integer m >= 0.
+- Scaling p by a factor that is nonzero at m does not matter, because the conditions are homogeneous in p.
+
+### NOTES Sec. 13, last step [proved]
+
+Take a point of Sp_n(9,12).
+- If it is reducible, or b_12 = 0, it gives a point of Sp_n(9,11). That set is empty by Lemma 1 and
+  Butcher (1985).
+- (B) gives c_12 = 1.
+- b^TA vanishes at stage 12. By Lemmas 1 and 0, the leading 11 stages with weights b^TA are a point of
+  Sp_{n+1}(8,11). Their c_11 is the tableau's c_11. So F(n+1,8,11) gives c_11 = 1.
+- Then (I-C)b vanishes at stages 11 and 12. By Lemma 1 with γ = 1, it has weight
+  (1-t)·(1-t)^n/n! = (n+1)(1-t)^{n+1}/(n+1)! for words of length <= 6.
+- So the leading 10 stages, with weights (I-C)b/(n+1), form a point of Sp_{n+1}(8,10). That set is empty by
+  Butcher (1985), for the integer n+1.
+- Iterating Lemma 1 sends Sp_0(p,p+3) to Sp_{p-9}(9,12) = ∅, so s >= p + 4 for every p >= 9. ✓

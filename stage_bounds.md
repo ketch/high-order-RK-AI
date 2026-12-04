@@ -28,7 +28,8 @@ source could not be accessed.
   and this project's). More generally $\mathrm{Sp}_n(9,12)=\emptyset$ for $0\le n\le 11$, hence $s\ge p+4$ for
   $9\le p\le 20$ (peeling, Lemma 1), and for every $p\ge9$ via a symbolic-$n$ elimination (FINDINGS 29). Proof:
   (B) = F(n,9,12) for all integer $n\ge0$ (FINDINGS 28) and (A) = F(m,8,11) for all integer $m\ge0$ (FINDINGS 29;
-  last step an exact Gröbner elimination, per $m$ for $m\le12$ and with $m$ symbolic in general),
+  last step an exact Gröbner elimination, per $m$ for $m\le12$ and with $m$ symbolic in general, the symbolic step
+  implemented twice independently),
   with Butcher 1985 ($\mathrm{Sp}_n(8,10)=\emptyset$) and Butcher 1965. Only spine order conditions are used.
   Each piece was checked independently by a separate agent (`analysis/proof/CHECK_*.md`).
 
