@@ -26,6 +26,7 @@ User-facing explainers: `explainers/{eval,search,lowerbound}.pdf`. Notation (p, 
 
 ## Subagents
 **2026-12-04: the user retired all earlier subagents (too much stale context); do not resume them.**
+Certifier18 (started 2026-12-04 afternoon; user: 18 may be the true minimum): certify an (11,18) method, reusing certify19/construct19; CPUs 30-39; `analysis/certify18/`, `~/rk_cert18/`.
 Proof checker 2 (started 2026-12-04 ~10:20): independent check of Lemmas Red and Rank, Butcher 1985 for all n, and the symbolic-ν weights; CPUs 40-43; report `analysis/proof/CHECK_RED_RANK.md`.
 User: will download Owren & Zennaro (1992, doi:10.1137/0913084) for the searcher's continuous-opening question.
 New proof analyzer (`a02cb6748a410d839`): first report 09:00 (FINDINGS 24); β2-split msolve jobs on CPUs 4-6 (launchers 3053201/3/5); for the (9,12) / p+4 proof, started 2026-12-04 morning; CPUs 0-7, 40-47; workstation dir `~/rk_proof/`; notes `analysis/proof/NOTES.md`.
