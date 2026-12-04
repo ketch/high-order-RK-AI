@@ -273,5 +273,10 @@ by the user on 2026-12-03.
       1985 for every integer n >= 0 (read pp. 521-540; integrality of n is used on p. 530, so not for real ν),
       or the symbolic-ν weight list. Side result: the (5,5) zero pattern {1,2,3} is nonempty (exact witness:
       leading block of the (6,6) witness with weights A^T b), which does not affect the weight lists.
+    - **Irreducible 3-stage blocks at order 4 and 4-stage blocks at order 5 carry no weights** (W(A) = 0:
+      (4,3) exact (sympy), (5,4) mod p; controls: (4,4) nonempty), so Lemma Rank with k = 3 applies: in (A')
+      the 11 length-<=3 defect vectors span at most 3 dimensions; on the (B) generic branch 10 vectors span
+      at most 2. Conjecture: W(A) = 0 for every irreducible r-stage block at order >= r+1.
+      (`analysis/proof/gen_W_irred.py`, NOTES Sec. 2c.)
     - (B_n) plan via Lemma Rank at (6,6) needs the (6,6) classification finished (pattern {3,4,5} and the
       four-zero patterns undecided). (A_n) needs a weight-free (6,7) moment classification.

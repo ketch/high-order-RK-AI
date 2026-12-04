@@ -103,6 +103,31 @@ Consequences for every integer n >= 0 (replacing the per-n computations `ga*_5_5
 **every irreducible point of Sp_n(6,7) satisfies D(1)_n on stages 2..7, hence c_7 = 1 or b_7 = 0**
 (Butcher's Lemma 12 for all n, in this framework), and e <= 1 for R = (1-t)^n W_2 at (5,5).
 
+### 2c. Over-determined blocks carry no weights: (4,3) and (5,4) [(4,3) proved; (5,4) mod p]
+
+W(A) := {u : u ⊥ (wc/λ_w - C^|w| c) for all non-pure-C words |w| <= q-2} (the ω-free constraints at
+order q). For an irreducible block the moment map is injective on W(A), so a block carries a nonzero
+weight with nonzero moments iff W(A) ≠ 0. `gen_W_irred.py q r` writes, for each (r-1)×(r-1) minor of the
+module matrix [wc, |w| <= r-2], the system "all (r-1)×(r-1) minors of the constraint matrix vanish, and
+z·(module minor) = 1"; W(A) = 0 on irreducible tableaux iff all are empty.
+- **(4,3): W(A) = 0 for every irreducible 3-stage tableau** [proved, exact sympy: the 2×2 minors force
+  a_32 c_2 = 0 and c_2^2 c_3^2 (c_2 - c_3) = 0, and then every module minor c_2c_3(c_2-c_3), a_32c_2^2,
+  a_32c_2^3 vanishes]; msolve agrees (3/3 systems empty).
+- **(5,4): W(A) = 0 for every irreducible 4-stage tableau** [mod p: 31/31 systems empty, each < 1 s].
+- Controls: (4,4) (RK4 exists): 31/31 systems nonempty, as expected; (5,4) without the saturation line:
+  nonempty (58-element basis).
+Consequence: at (4,3) and (5,4) a block carries exactly the weights r ∈ R with zero moments, so
+e = dim ker(moment map on R) (Lemma Rank does not need injectivity). Applications:
+- **(A') = F(n,7,9), k = 3, j = 6** (lands at (4,3); R = (1-t)^n W_3, dim 4; moments m1..m3 have rank 3 on
+  R for all ν, so e = 1): **dim D_3 <= 6 + 1 - 4 = 3**, where D_3 is spanned by the 11 zero-weight
+  combinations of left words of length <= 3 (δ, A^Tδ, Cδ, ε, (A^T)^2δ, A^TCδ, CA^Tδ, C^2δ, A^Tε, Cε, ζ with
+  ζ = A^TC^2b minus its (1-C)·cubic(C)·b counterpart). This contains the k = 2 bound (dim D_2 <= 2) and adds
+  relations such as C^2δ, A^TCδ, ζ ∈ a 3-dimensional space.
+- **Γ_n(α) = G((1-t)^n(α-t);8,10), k = 3, j = 6** (lands at (5,4); R ⊂ (1-t)^n W_4, dim 5 when α ≠ 1;
+  e = 1): **dim D_3 <= 6 + 1 - 5 = 2** for the 10 zero-weight combinations of length <= 3 (together with
+  dim D_2 <= 1 from Sec. 4). (dim R = 5 for α ≠ 1 checked with sympy for n = 0, 1, 2.)
+- Conjecture: W(A) = 0 for every irreducible r-stage block at order q >= r+1 (true for (4,3), (5,4)).
+
 ## 3. (A') = F(1,7,9): beta and gamma branches made smaller
 
 Setting: irreducible point of Sp_1(7,9) (reducible: Sp_1(7,8) = ∅, Butcher 1965 Lemma 13 [source]),
