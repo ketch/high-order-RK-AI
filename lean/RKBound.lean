@@ -7,3 +7,5 @@ import RKBound.Matrix
 import RKBound.Examples
 import RKBound.Gen.Hankel
 import RKBound.Gen.Rank
+import RKBound.B85.Ops
+import RKBound.B85.CaseData

@@ -37,6 +37,8 @@ Caterpillar order, the finite-matrix interface and the ℝ/ℂ examples:
 | `RKBound/Examples.lean` | `example`s instantiating the principal results at `ℝ` and `ℂ` |
 | `RKBound/Gen/Hankel.lean` | (Butcher 1975 WP5) `integral_beta` (∫₀¹ x^k (1-x)^b/b! = catMom b k); Gram matrices `gram K e a b` of beta moments for injective exponents e: positive definite over ℝ, nonzero determinant over ℚ and any char-0 K, trivial kernels (`gram_vecMul_eq_zero`, `gram_mulVec_eq_zero`); Hankel case `hankQ`, `hank_vecMul_injective`, `hank_mulVec_injective` |
 | `RKBound/Gen/Rank.lean` | (Butcher 1975 WP6, any field) `rank_dichotomy` and variants (`_rows`, `_lastRows`, `_finset`, `_finset_lastRows`); `staircase` and variants (`_of_sum_eq_zero`, `_linearIndependent`, `_mono`, `_anti`) |
+| `RKBound/B85/Ops.lean` | (Butcher 1985) word-combination evaluator: `Op K`, product `⋆`, index layer `vec`, moment layer `mu`/`mom`/`momW`, `Short`, `cat_eval` (Cat n 8 10 gives b^T L c = mom n L for words of length ≤ 6), `leftVec`, `dot_leftVec`, moment identities |
+| `RKBound/B85/CaseData.lean` | (Butcher 1985) B-cases A–F, D-cases a–c (`BCase`, `DCase`: `Hyp`, `data`, `exhaustive`, `good`, `zero`), B̄, B̃ (corrected (2.5)), D̄ with `Good`/`GoodBar`/`GoodTil` interfaces and zero patterns; u, ū, ũ (`uu`, `ubar`, `util`) |
 
 ## Main theorem (proved, conditional on three explicit hypotheses)
 
