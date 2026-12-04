@@ -97,7 +97,11 @@ by the user on 2026-12-03.
     methods appear only in numerical comparisons (RK4, GL4); no RK order conditions for y' = a(t)y and no stage bounds. Kraaijevanger 1991 (BIT 31, 482-528; user's copy),
     Secs. 2-3: the matrix-valued K-function K(Z) = I + b Z (I - A Z)^{-1} e, Z = diag(h L(t + c_i h)), for U' = L(t)U
     ("well known", citing Burrage-Butcher 1979, Butcher 1987, Dekker-Verwer 1984), used for absolute monotonicity and
-    contractivity; arguments z_i treated as independent; no order conditions for this class derived there)): order p for all $y'=M(t)y$ (all dimensions) is equivalent to $\sum b=1$
+    contractivity; arguments z_i treated as independent; no order conditions for this class derived there. Dekker-Verwer 1984 (CWI Monograph 2,
+    user's scan; read: contents, Sec. 1.4, Secs. 4.1-4.3, 7.1-7.2): Sec. 4.3 (pp. 104-105) gives the scalar K-function
+    K(xi) = 1 + b^T xi (I - A xi)^{-1} e for y' = lambda(t)y and AN-stability (after Burrage-Butcher 1979); Ch. 7 treats
+    B-consistency (order reduction) with the Prothero-Robinson problem, noting q = p for constant-coefficient linear
+    systems; no order conditions for linear time-dependent systems found there)): order p for all $y'=M(t)y$ (all dimensions) is equivalent to $\sum b=1$
     plus Sp(p,s). Butcher's 1975 proof uses only spine trees, so his general barrier holds for spine
     systems: Sp(p,p+n) is empty for $p\ge u_n$ (5, 7, 11, 17, …), e.g. Sp(11,13); it does not reach
     Sp(9,12). `analysis/sp912/REPORT.md`.
