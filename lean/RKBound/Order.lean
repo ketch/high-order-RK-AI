@@ -1,7 +1,7 @@
 import RKBound.Peel
 
 /-!
-# Order of a Runge–Kutta method via rooted trees, and the spine bridge
+# Order of a Runge–Kutta method via rooted trees, and the word bridge
 
 Standard definitions (Butcher): a rooted tree is `node [t₁, …, tₖ]` (children listed; the order
 of the list does not matter for the quantities below). For the method `(a, b, s)`:
@@ -12,7 +12,9 @@ of the list does not matter for the quantities below). For the method `(a, b, s)
 * order `p`: `b^T Φ(t) = 1/γ(t)` for every tree with `|t| ≤ p`.
 
 Bridge: the word `w` corresponds to a tree `spine w` with `Φ(spine w) = w c` and
-`γ(spine w) · lam w = |w| + 2`, so order `p` implies Sp_0(p,s) with the order-1 condition.
+`γ(spine w) · lam w = |w| + 2` (`spine w` is a rooted caterpillar), so order `p` implies
+Cat_0(p,s) with the order-1 condition (`HasOrder.cat1`). Rooted caterpillars as such, and
+caterpillar order, are in `RKBound/Caterpillar.lean`.
 -/
 
 open Finset BigOperators
@@ -20,6 +22,8 @@ open Finset BigOperators
 noncomputable section
 
 namespace RK
+
+variable {K : Type*} [Field K]
 
 /-- Rooted trees. -/
 inductive RTree
@@ -49,10 +53,10 @@ end
 
 mutual
 /-- Stage elementary weights `Φᵢ(t)`. -/
-def ew (a : Tab) : RTree → Vec
+def ew (a : Tab K) : RTree → Vec K
   | node ts => ewL a ts
 /-- `∏ⱼ (A Φ(tⱼ))ᵢ`. -/
-def ewL (a : Tab) : List RTree → Vec
+def ewL (a : Tab K) : List RTree → Vec K
   | [] => fun _ => 1
   | t :: ts => fun i => mulA a (ew a t) i * ewL a ts i
 end
@@ -62,8 +66,8 @@ end RTree
 open RTree
 
 /-- The method `(a, b, s)` has order (at least) `p`. -/
-def HasOrder (a : Tab) (b : Vec) (s p : ℕ) : Prop :=
-  ∀ t : RTree, t.order ≤ p → dot s b (ew a t) = 1 / (t.gamma : ℝ)
+def HasOrder (a : Tab K) (b : Vec K) (s p : ℕ) : Prop :=
+  ∀ t : RTree, t.order ≤ p → dot s b (ew a t) = 1 / (t.gamma : K)
 
 /-- The single vertex. -/
 def leaf : RTree := node []
@@ -93,13 +97,13 @@ theorem gamma_addLeaf (t : RTree) :
     rw [show (node (leaf :: ts)).order = (node ts).order + 1 from order_addLeaf (node ts)]
     ring
 
-theorem ew_addLeaf (a : Tab) (t : RTree) : ew a (addLeaf t) = mulC a (ew a t) := by
+theorem ew_addLeaf (a : Tab K) (t : RTree) : ew a (addLeaf t) = mulC a (ew a t) := by
   cases t with
   | node ts =>
     funext i
     simp only [addLeaf, ew, ewL, mulC, nodes, leaf]
 
-theorem ew_spine (a : Tab) (w : Word) : ew a (spine w) = wvec a w := by
+theorem ew_spine (a : Tab K) (w : Word) : ew a (spine w) = wvec a w := by
   induction w with
   | nil => funext i; simp [spine, ew, ewL, leaf, wvec, act, nodes]
   | cons l w ih =>
@@ -115,65 +119,71 @@ theorem order_spine (w : Word) : (spine w).order = w.length + 2 := by
     | A => simp [spine, order, orderL, ih]; ring
     | C => simp [spine, order_addLeaf, ih]
 
-theorem gamma_spine (w : Word) : ((spine w).gamma : ℝ) * lam w = w.length + 2 := by
+theorem ew_leaf (a : Tab K) : ew a leaf = fun _ => 1 := by
+  funext i; simp [leaf, ew, ewL]
+
+theorem gamma_spine [CharZero K] (w : Word) : ((spine w).gamma : K) * lam w = w.length + 2 := by
   induction w with
   | nil => simp [spine, gamma, gammaL, order, orderL, order_leaf, gamma_leaf, lam]
   | cons l w ih =>
+    have hL : (w.length : K) + 2 ≠ 0 := by exact_mod_cast Nat.succ_ne_zero (w.length + 1)
     cases l with
     | A =>
-      simp only [spine, gamma, gammaL, lam, List.length_cons]
-      have ho : (node [spine w]).order = w.length + 3 := by
-        simp [order, orderL, order_spine]; ring
-      rw [ho]
+      simp only [spine, lam, List.length_cons]
+      rw [show (node [spine w]).gamma = ((spine w).order + 1) * (spine w).gamma by
+        simp only [gamma, gammaL, order, orderL]; ring, order_spine]
       push_cast
-      have : (w.length : ℝ) + 2 ≠ 0 := by positivity
-      rw [mul_one]
+      rw [show ((w.length : K) + 2 + 1) * ((spine w).gamma : K) * (lam w / ((w.length : K) + 2))
+          = ((w.length : K) + 2 + 1) * (((spine w).gamma : K) * lam w) / ((w.length : K) + 2) by
+            ring, ih]
       field_simp
-      rw [← ih]
       ring
     | C =>
       simp only [spine, lam, List.length_cons]
       have h1 := gamma_addLeaf (spine w)
       rw [order_spine] at h1
-      have h2 : ((addLeaf (spine w)).gamma : ℝ) * (w.length + 2) =
+      have h2 : ((addLeaf (spine w)).gamma : K) * (w.length + 2) =
           (w.length + 2 + 1) * (spine w).gamma := by exact_mod_cast h1
-      have : (w.length : ℝ) + 2 ≠ 0 := by positivity
-      have h3 : ((addLeaf (spine w)).gamma : ℝ) * lam w * (w.length + 2) =
-          (w.length + 3) * (w.length + 2) := by
-        calc _ = ((addLeaf (spine w)).gamma : ℝ) * (w.length + 2) * lam w := by ring
-          _ = (w.length + 2 + 1) * ((spine w).gamma * lam w) := by rw [h2]; ring
-          _ = _ := by rw [ih]; ring
+      have h3 : ((addLeaf (spine w)).gamma : K) * lam w * (w.length + 2) =
+          ((w.length : K) + 1 + 2) * (w.length + 2) := by
+        linear_combination lam w * h2 + ((w.length : K) + 2 + 1) * ih
       push_cast
-      have h4 := mul_right_cancel₀ this h3
-      linarith
+      exact mul_right_cancel₀ hL h3
 
-theorem spMom_zero (k : ℕ) : spMom 0 k = 1 / ((k : ℝ) + 1) := by
-  unfold spMom
+theorem catMom_zero [CharZero K] (k : ℕ) : catMom 0 k = 1 / ((k : K) + 1) := by
+  unfold catMom
   rw [zero_add, Nat.factorial_succ]
   push_cast
-  have : (k.factorial : ℝ) ≠ 0 := by positivity
+  have : (k.factorial : K) ≠ 0 := Nat.cast_ne_zero.mpr (Nat.factorial_ne_zero _)
   field_simp
 
-/-- **Bridge.** A method of order `p` (`p ≥ 1`) satisfies Sp_0(p,s) with the order-1 condition. -/
-theorem HasOrder.sp1 {a : Tab} {b : Vec} {s p : ℕ} (h : HasOrder a b s p) (hp : 1 ≤ p) :
-    Sp1 0 p s a b := by
-  refine ⟨?_, ?_⟩
-  · intro w hw
-    have := h (spine w) (by rw [order_spine]; exact hw)
-    rw [ew_spine] at this
-    rw [this, spMom_zero]
-    have hg := gamma_spine w
-    have hl : lam w ≠ 0 := by
-      intro h0; rw [h0, mul_zero] at hg; linarith
-    have : ((spine w).gamma : ℝ) ≠ 0 := by
-      intro h0; rw [h0, zero_mul] at hg; linarith
+/-- The condition of the word tree `spine w` is the word condition of Cat_0. -/
+theorem word_cond_iff [CharZero K] (a : Tab K) (b : Vec K) (s : ℕ) (w : Word) :
+    dot s b (ew a (spine w)) = 1 / ((spine w).gamma : K) ↔
+      dot s b (wvec a w) = lam w * catMom 0 (w.length + 1) := by
+  rw [ew_spine, catMom_zero]
+  have hg := gamma_spine (K := K) w
+  have hL : (w.length : K) + 2 ≠ 0 := by exact_mod_cast Nat.succ_ne_zero (w.length + 1)
+  have hγ : ((spine w).gamma : K) ≠ 0 := by
+    intro h0; rw [h0, zero_mul] at hg; exact hL hg.symm
+  have e : 1 / ((spine w).gamma : K) = lam w * (1 / (((w.length + 1 : ℕ) : K) + 1)) := by
     push_cast
+    rw [show (w.length : K) + 1 + 1 = w.length + 2 by ring]
     field_simp
-    linarith [hg]
-  · have := h leaf (by rw [order_leaf]; exact hp)
-    rw [show ew a leaf = fun _ => 1 by funext i; simp [leaf, ew, ewL]] at this
-    rw [this, gamma_leaf]
-    simp [spMom]
+    linear_combination -hg
+  rw [e]
+
+/-- The mass condition `b^T e = 1` is the condition of the one-vertex tree `τ`. -/
+theorem mass_iff (a : Tab K) (b : Vec K) (s : ℕ) :
+    dot s b (ew a leaf) = 1 / (leaf.gamma : K) ↔ dot s b (fun _ => 1) = catMom 0 0 := by
+  rw [ew_leaf, gamma_leaf]; simp [catMom]
+
+/-- **Bridge.** A method of order `p` (`p ≥ 1`) satisfies Cat_0(p,s) with the order-1 condition
+(`spine w` gives the word conditions, the one-vertex tree the mass condition). -/
+theorem HasOrder.cat1 [CharZero K] {a : Tab K} {b : Vec K} {s p : ℕ} (h : HasOrder a b s p)
+    (hp : 1 ≤ p) : Cat1 0 p s a b :=
+  ⟨fun w hw => (word_cond_iff a b s w).mp (h (spine w) (by rw [order_spine]; exact hw)),
+    (mass_iff a b s).mp (h leaf (by rw [order_leaf]; exact hp))⟩
 
 end RK
 
