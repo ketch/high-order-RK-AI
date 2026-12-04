@@ -2,7 +2,7 @@ import RKBound.Gen.Basic
 import RKBound.Caterpillar
 
 /-!
-# WP3: ordinary tableaux as generalized schemes, Butcher's Theorem 3.3 (stub)
+# WP3: ordinary tableaux as generalized schemes, Butcher's Theorem 3.3
 
 Blueprint `notes/butcher1975_blueprint.md` §1.4, §8 WP3. An ordinary `s`-stage tableau
 `(a, b)` (stages `0..s-1`, Butcher's `1..s`) gives a generalized scheme with `N = s - 1` effective

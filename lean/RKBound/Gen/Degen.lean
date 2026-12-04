@@ -4,8 +4,8 @@ import RKBound.Gen.Reduce
 # WP4: degeneracy, Butcher's Lemma 4.1 and Theorem 4.2
 
 Blueprint `notes/butcher1975_blueprint.md` §2.1, §2.2, §8 WP4. Statements fixed by WP0.
-The proofs below use only the statements of WP2 (`GOrd.pad`, `GOrd.peel`, `GOrd.shift`,
-`GOrd.weight`, `GOrd.dropLast`, `noGen_shift`); they were written by WP0 to test the interfaces.
+The proofs below use only WP2 (`GOrd.pad`, `GOrd.peel`, `GOrd.shift`, `GOrd.weight`,
+`GOrd.dropLast`, `noGen_shift`).
 -/
 
 open Finset BigOperators

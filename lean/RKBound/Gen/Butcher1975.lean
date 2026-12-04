@@ -8,11 +8,11 @@ import RKBound.Matrix
 Blueprint `notes/butcher1975_blueprint.md` §4, §8 WP10. Main result (`butcher1975`): over any
 field of characteristic zero, if an explicit `s`-stage tableau satisfies the word conditions
 `Cat 0 p s` (in particular, if it has caterpillar order `p`, or order `p`) and `u n ≤ p`, then
-`p + n < s`. Butcher's Theorem 5.3 in the form "`s ≥ p + n + 1` for `p ≥ u_n`".
+`p + n < s`. Butcher's Theorem 1.1 (proved in his §5) in the form "`s ≥ p + n + 1` for `p ≥ u_n`".
 
-Proved here (by WP0) from the statements of WP2 (`noGen_succ_succ`, `GOrd.dropFirst`), WP3
-(`Cat.toGen`), WP4 (`noGen_of_allDegen_succ`) and WP9 (`thm43`). This file has no `sorry` of its
-own; it depends on the sorried lemmas of the other packages.
+Proved from WP2 (`noGen_succ_succ`, `GOrd.dropFirst`), WP3 (`Cat.toGen`), WP4
+(`noGen_of_allDegen_succ`) and WP9 (`thm43`). The whole chain is proved: `#print axioms` for
+`butcher1975` and its corollaries gives only `propext`, `Classical.choice`, `Quot.sound`.
 -/
 
 open Finset BigOperators

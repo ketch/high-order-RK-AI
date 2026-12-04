@@ -1,5 +1,7 @@
 # Butcher (1975) formalization: interfaces of `RKBound/Gen/` (WP0, 2026-12-04)
 
+**Status (2026-12-04): all lemmas below are proved** (commit ff4a222); `#print axioms butcher1975` gives only propext, Classical.choice, Quot.sound. The "sorried" column records the state when the statements were fixed (WP0).
+
 Blueprint: `notes/butcher1975_blueprint.md` (§ numbers below refer to it). All files are in
 namespace `RK`, over `{K : Type*} [Field K]`, with `[CharZero K]` where stated. The stub files are
 **not** imported by `RKBound.lean` (they contain `sorry`). Build target that builds all of them:

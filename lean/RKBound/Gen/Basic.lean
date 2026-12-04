@@ -1,7 +1,7 @@
 import RKBound.Gen.Defs
 
 /-!
-# WP1: basic calculus of `actG`, `lactG`, `bPow`, `lamG` (stub)
+# WP1: basic calculus of `actG`, `lactG`, `bPow`, `lamG`
 
 Blueprint `notes/butcher1975_blueprint.md` §1.3, §1.5 ("Structural lemmas", "Iterates"), §8 WP1.
 These are the structural facts behind Butcher's Lemmas 3.4-3.8 and the staircases of

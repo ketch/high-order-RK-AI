@@ -1,7 +1,7 @@
 import RKBound.Gen.Basic
 
 /-!
-# WP2: stage reductions, Butcher's Lemmas 3.4, 3.5, 3.7, 3.8 and Theorem 3.6 (stub)
+# WP2: stage reductions, Butcher's Lemmas 3.4, 3.5, 3.7, 3.8 and Theorem 3.6
 
 Blueprint `notes/butcher1975_blueprint.md` §1.5, §1.6, §8 WP2. Statements fixed by WP0;
 implementers may add auxiliary lemmas but must not change the statements below.

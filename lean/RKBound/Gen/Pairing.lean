@@ -2,7 +2,7 @@ import RKBound.Gen.Basic
 import RKBound.Gen.Hankel
 
 /-!
-# WP7: the products `U_k V_k` of Butcher's Theorem 4.3 (stub)
+# WP7: the products `U_k V_k` of Butcher's Theorem 4.3
 
 Blueprint `notes/butcher1975_blueprint.md` §2.4, §2.6, §8 WP7. The families `U1q, U1r, V1q, V1r`
 (pair 1), `U2q, U2r, V2q, V2r` (pair 2), `U2q, U2r, V3q, V3r` (pair 3, corrected `V_3`) are

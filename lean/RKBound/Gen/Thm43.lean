@@ -11,8 +11,8 @@ and order `p` is degenerate. (`5 ≤ p` excludes only `(s,p) = (3,4)`, where The
 applied; "Runge-Kutta scheme" in Butcher's statement means generalized scheme.)
 
 The index facts are in `Gen/Defs.lean` (`r43_pos`, `q43_bound`, `qr43_bound`, `r43_le`,
-`e43_le`, `count43`, `lowerRight43`). `case_i`, `case_ii` are sorried; `thm43` is proved (by
-WP0) from them and from `pair1`, `pair2`, `pair3`, `thm42_iter`.
+`e43_le`, `count43`, `lowerRight43`). `thm43` is proved from
+`case_i`, `case_ii`, `pair1`, `pair2`, `pair3` and `thm42_iter`; all are proved (no `sorry`).
 -/
 
 open Finset BigOperators

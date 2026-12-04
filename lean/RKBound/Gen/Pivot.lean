@@ -3,18 +3,16 @@ import RKBound.Gen.Reduce
 import RKBound.Gen.Rank
 
 /-!
-# WP8: staircases, pivots and the three alternatives of Butcher's Theorem 4.3 (stub)
+# WP8: staircases, pivots and the three alternatives of Butcher's Theorem 4.3
 
 Blueprint `notes/butcher1975_blueprint.md` §2.4 (tables "Staircases" and "alternatives"), §2.6,
 §8 WP8 and "How WP8/WP9 instantiate them". Butcher's text: the paragraphs after (4.1) in the
 proof of Theorem 4.3 (pairs `U_1V_1`, `U_2V_2`, `U_3V_3`; [R] NOTES 6, 8, 9).
 
 The consumers (WP9) use only `pair1`, `pair2`, `pair3`, whose statements are fixed. They are
-proved here (by WP0, to test the interfaces) from the sorried pivot lemmas below, the block
-lemmas of WP7, `rank_dichotomy_finset_lastRows` and `staircase` (WP6), `det_smul_hank_ne_zero`
-(WP5), and the reductions of WP2. What is left of WP8 is the eleven pivot lemmas (vanishing on
-the far side of the pivot, and pivot values); their statements may be changed by the WP8
-implementer only together with the proofs of `pair1`-`pair3`.
+proved here from the eleven pivot lemmas below (vanishing on the far side of the pivot, and
+pivot values), the block lemmas of WP7, `rank_dichotomy_finset_lastRows` and `staircase` (WP6),
+`det_smul_hank_ne_zero` (WP5), and the reductions of WP2.
 
 Hypotheses of the pair lemmas: those of `thm43` (`5 ≤ p`, `p + 2 ≤ 2(N+1)`,
 `2(N+1) + 5 ≤ 3p`), the induction hypothesis `hH : AllDegen K (N-1-r) (p-r)`, and its
