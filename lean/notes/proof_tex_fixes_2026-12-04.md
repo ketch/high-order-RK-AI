@@ -1,0 +1,18 @@
+# proof.tex fixes, 2026-12-04 (from the Phase II blueprints p2a, p2d and their checks)
+
+Line numbers refer to writeup/proof/proof.tex after the edits. Not committed.
+
+1. l.1088, eq:evaluation (misprint, p2d remark 1): `\langle tpF\rangle=F(x)` -> `\langle t\psi F\rangle=F(x)`.
+2. l.431-433, lem:irr(a) (p2a imprecision 1): "Hence dim V_k >= min(k+1, dim M(A))" -> "Hence the dimensions increase strictly until V_k = M(A): dim V_k >= min(dim V_{k0}+k-k0, dim M(A)) for k >= k0 >= 0. In particular dim V_k >= min(k+1, dim M(A)) ...".
+3. l.956, thm:A Step 2(c) (p2d remark 5): "has dim V_1 = 3 and reaches K^6 at length 4" -> "has dim V_1 = 3, hence dim V_k >= min(k+2, 6), and it reaches K^6 at length 4".
+4. l.498, proof of lem:rank(b) (p2a imprecision 2): "so Pu_x = 0 by lem:irr(c)." -> "so Pu_x = 0 by lem:irr(c) if s-j >= 2, and trivially if s-j = 1."
+5. l.911-913, thm:A Step 1, third bullet (p2d remark 4): "By lem:peel twice," -> "By lem:peel twice (the second time its identity with gamma = 1 for the point (A_{1:10},(A^Tb)_{1:10}) of Sp_{n+1}(7,10), not its last sentence, since c_10 need not be 1),". (The vanishing of A^Tb at stage 10, b_11 a_{11,10} = 0, is already stated two lines above.)
+6. l.1009-1010, thm:A Step 3 rows (p2d remark 3): "(R3) G_3=0, a_{11,10}!=0: G_2=G_3=0; (R4) G_3=0, a_{11,10}=0: G_2=0 (covered by (R3)) or c_8=c_9=1. In the latter case ..." -> "(R3) G_3=0, and a_{11,10}!=0 or G_2=0: G_2=G_3=0; (R4) G_3=0, a_{11,10}=0, G_2!=0: c_8=c_9=1. Then ..." (now four disjoint, exhaustive cases, matching lem:T4(b)-(e)).
+7. l.1043, after eq:system (p2d remark 3): added "The conditions of a row are its conclusions above; for (R4) they are G_3=0 and y=1."
+8. l.1034-1035, after the Step 3 table (p2d remarks 6, 7): added "In each family the normalizing moment (m_1, or m_4 for only m_4) is nonzero, and x != 0: for the geometric family by lem:hforms, and for the sparse families because h is not a monomial."
+
+Not changed:
+- p2d check minor point 1 (A3d's "numerator d+1 or 2(d+1)"): proof.tex's "h is not a monomial" paragraph does not contain this phrase (it gives y = (d+1)/(n+d+j+2) and says the values are distinct and differ from 1), so nothing to fix.
+- The Gaussian-node paragraph (real embedding), as instructed.
+
+Checks: scratch build (pdflatex + bibtex + 2x pdflatex) has no errors, no undefined references, no overfull boxes. check_proof.py was not rerun: it does not read proof.tex (its checks are independent sympy computations, unaffected by text edits), and its last run took 82 s (log: FAILURES: 0).

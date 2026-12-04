@@ -428,8 +428,9 @@ is \emph{irreducible} if $M(A)=\K^{s-1}$. (This depends on $A$ only.)
 \begin{lemma}\label{lem:irr}
 Let $A$ be an explicit $s$-stage tableau and $V_k:=\operatorname{span}\{P(wc):|w|\le k\}$.
 \begin{enumerate}[label=(\alph*)]
-\item $V_{k+1}=\K Pc+\hat AV_k+\hat CV_k$. If $V_{k+1}=V_k$ then $V_j=V_k$ for all $j\ge k$. Hence
-$\dim V_k\ge\min(k+1,\dim M(A))$ and, for $s\ge2$, $V_{s-2}=M(A)$.
+\item $V_{k+1}=\K Pc+\hat AV_k+\hat CV_k$. If $V_{k+1}=V_k$ then $V_j=V_k$ for all $j\ge k$. Hence the dimensions
+increase strictly until $V_k=M(A)$: $\dim V_k\ge\min(\dim V_{k_0}+k-k_0,\dim M(A))$ for $k\ge k_0\ge0$. In
+particular $\dim V_k\ge\min(k+1,\dim M(A))$ and, for $s\ge2$, $V_{s-2}=M(A)$.
 \item If $A$ is irreducible, so is every leading block $A_{1:r}$, $r\ge1$.
 \item If $A$ is irreducible, $2\le r\le s$, and $u\in\K^s$ is supported on stages $1..r$ with $u^Twc=0$ for all
 $|w|\le r-2$, then $Pu=0$.
@@ -494,7 +495,7 @@ $s-j\le p-k$. Let $\Kc:=\{x\in\K^{\Lw_k}:u_x\text{ vanishes on stages }s-j+1..s\
 (a) is \eqref{eq:leftid} with \cref{lem:trunc}, and \cref{lem:irr}(b). (b) $\dim\Kc\ge|\Lw_k|-j$, so
 $\dim(\Kc\cap\ker\rho)=\dim\Kc-\dim\rho(\Kc)\ge|\Lw_k|-j-\dim\rho(\Kc)$. For $x\in\Kc\cap\ker\rho$, $u_x$ is
 supported on stages $1..s-j$ and $u_x^Tvc=0$ for $|v|\le p-k-2$, which includes all $|v|\le s-j-2$; so $Pu_x=0$ by
-\cref{lem:irr}(c). Hence the map $\ker\rho\to D_k$, $x\mapsto Pu_x$, vanishes on $\Kc\cap\ker\rho$, and
+\cref{lem:irr}(c) if $s-j\ge2$, and trivially if $s-j=1$. Hence the map $\ker\rho\to D_k$, $x\mapsto Pu_x$, vanishes on $\Kc\cap\ker\rho$, and
 $\dim D_k\le\dim\ker\rho-\dim(\Kc\cap\ker\rho)\le(|\Lw_k|-\dim R_k)-(|\Lw_k|-j-\dim\rho(\Kc))$.
 \end{proof}
 
@@ -907,7 +908,9 @@ $\int t(1-t)^{n+1}\tilde h\,z=0$ for all $z\in\PP_2$, and $\tilde h=0$ by \cref{
 \item If $a_{11,10}\ne0$, then $H_3=0$.
 \item If $a_{11,10}=0$ and $H_3\ne0$, then $c_7=c_8=c_9=1$. The vector $A^Tb$ vanishes at stages 10
 ($b_{11}a_{11,10}=0$) and 11, and $I-C$ vanishes at stages 7, 8, 9, so $w:=(I-C)A^Tb$ is supported on stages
-$1..6$. By \cref{lem:peel} twice, $w^Tv'c=\int(1-t)\omega_{n+1}(v'\cdot t)=(n+2)\int\omega_{n+2}(v'\cdot t)$ for
+$1..6$. By \cref{lem:peel} twice (the second time its identity with $\gamma=1$ for the point
+$(A_{1:10},(A^Tb)_{1:10})$ of $\Sp_{n+1}(7,10)$, not its last sentence, since $c_{10}$ need not be $1$),
+$w^Tv'c=\int(1-t)\omega_{n+1}(v'\cdot t)=(n+2)\int\omega_{n+2}(v'\cdot t)$ for
 $|v'|\le4$, so $(A_{1:6},w_{1:6}/(n+2))$ is a point of $\Sp_{n+2}(6,6)$, excluded by \cref{lem:66}(a).
 \end{itemize}
 So $H_3=H_4=0$: $\int t(1-t)^{n+3}\tilde h\,z=0$ for $z\in\PP_1$. By \cref{cor:hankel}(c), $\tilde h$ is a multiple
@@ -950,7 +953,7 @@ is supported on stages $1..7$. Write its weight as $(1-t)^nq$, $q\in\PP_2$.
 right combination of length $\le1$ vanishing on stages $2..6$, hence with polynomial $0$ by \eqref{eq:star},
 hence a multiple of $2Ac-Cc$ (the only combination of $c,Ac,Cc$ with polynomial $0$), whose stage-2 entry is
 $-c_2^2\ne0$ (\cref{lem:irr}(d)). So on the irreducible block $A_{1:7}$ the chain of \cref{lem:irr}(a) has
-$\dim V_1=3$ and reaches $\K^6$ at length 4. If $q=0$, then $u^Twc=0$ for $|w|\le4$, so $u$ vanishes on stages
+$\dim V_1=3$, hence $\dim V_k\ge\min(k+2,6)$, and it reaches $\K^6$ at length 4. If $q=0$, then $u^Twc=0$ for $|w|\le4$, so $u$ vanishes on stages
 $2..7$, contradicting $u_7=1$.
 
 (d) \emph{The overlap.} The supports of $u$ (stages $1..7$) and $v$ (stages $6..11$) meet only at stages 6 and 7.
@@ -1003,8 +1006,8 @@ L(q\,J^2h)=0 .
 \begin{itemize}
 \item[(R1)] $G_2G_3\ne0$: $\int(1-t)^n(t-c_8)\,g\,z=0$ for all $z\in\PP_2$;
 \item[(R2)] $G_2=0\ne G_3$: $G_1=G_2=0$;
-\item[(R3)] $G_3=0$, $a_{11,10}\ne0$: $G_2=G_3=0$;
-\item[(R4)] $G_3=0$, $a_{11,10}=0$: $G_2=0$ (covered by (R3)) or $c_8=c_9=1$. In the latter case $A^Tb$ vanishes at
+\item[(R3)] $G_3=0$, and $a_{11,10}\ne0$ or $G_2=0$: $G_2=G_3=0$;
+\item[(R4)] $G_3=0$, $a_{11,10}=0$, $G_2\ne0$: $c_8=c_9=1$. Then $A^Tb$ vanishes at
 stages 10, 11 and $(I-C)$ at 8, 9, so as in Step 1 $(A_{1:7},((I-C)A^Tb)_{1:7}/(n+2))$ is a point of
 $\Sp_{n+2}(6,7)$, and \cref{lem:66}(b) gives $c_7=1$, i.e.\ $y=1$.
 \end{itemize}
@@ -1028,6 +1031,8 @@ only $m_1$ & $(1,0,0,0)$ & $t^2(t-x)$\\
 \bottomrule
 \end{tabular}
 \end{center}
+In each family the normalizing moment ($m_1$, or $m_4$ for only $m_4$) is nonzero, and $x\ne0$: for the geometric
+family by \cref{lem:hforms}, and for the sparse families because $h$ is not a monomial.
 The four moments determine $\psi$ (\cref{cor:hankel}(b) with $\Hk(1,4;n)$), and all conditions are homogeneous in $\psi$
 and in $h$ separately, so these normalizations lose nothing. The unknowns are $x$, $y$, and $c_8$ in (R1). With
 $q:=\psi/(t-y)$ (exact division, as $\psi(y)=0$), every point with $c_{11}\ne1$ gives a solution in $\K$, for one family and
@@ -1035,6 +1040,7 @@ one row (R1)--(R4), of
 \begin{equation}\label{eq:system}
 \psi(y)=0,\qquad L(q\,J^2h)=0,\qquad\text{and the conditions of the row, with }g=(t-y)h .
 \end{equation}
+The conditions of a row are its conclusions above; for (R4) they are $G_3=0$ and $y=1$.
 
 \medskip\noindent\emph{Step 4. The sparse families.}
 Write $h=t^d(t-x)$, where $d=1$ if only $m_4$ is nonzero and $d=2$ if only
@@ -1079,7 +1085,7 @@ Here $h=t(t-x)(2t-x)$ and $Jh=t^2(t-x)^2/2$. Write
 $\langle F\rangle=\int_0^1(1-t)^n F(t)\dd$.
 The normalization of $\psi$ says
 \begin{equation}\label{eq:evaluation}
- \langle tpF\rangle=F(x)\qquad(F\in\PP_3).
+ \langle t\psi F\rangle=F(x)\qquad(F\in\PP_3).
 \end{equation}
 In the remaining case of (R4), $y=1$, hence $\psi=(t-1)q$.
 Equation \eqref{eq:evaluation} represents evaluation at $x$ by $-q\in\PP_2$
