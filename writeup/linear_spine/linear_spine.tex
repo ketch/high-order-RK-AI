@@ -17,7 +17,7 @@
 \newcommand{\R}{\mathbb{R}}
 \newcommand{\C}{\mathbb{C}}
 
-\title{How many stages do explicit Runge--Kutta methods need for linear time-dependent systems?}
+\title{How many stages do explicit Runge--Kutta methods for linear time-dependent systems need?}
 \author{David I. Ketcheson}
 \date{Draft, \today}
 
@@ -69,19 +69,34 @@ The middle row remains valid when the only allowed nonzero entries of $M(t)$
 are monomials on the first superdiagonal.
 \end{theorem}
 
-Two known families of order conditions give the result.
-Verner's classification \cite{verner1996} distinguishes conditions associated
-with linear variable-coefficient problems from those requiring nonlinearity.
-Kennedy and Carpenter \cite[Sec.~2.1, eqs.~(7)--(9)]{kennedy2016} give the
-linear conditions in matrix form, including their count, for
-$y'=M(t)y+g(t)$ under the names quadrature, subquadrature and extended
-subquadrature. In proving stage bounds for classical order, Butcher
-\cite[Sec.~3]{butcher1975order} singles out a recursively defined set of trees
-$T'$. His eighth-order proof \cite[eq.~(1.3)]{butcher1985nonexistence}
-selects products of two matrices. Both papers formulate their conclusions for
-classical order. We show how the trees in $T'$ and the products in the latter
-proof arise from \eqref{eq:ivp}. This gives Theorem~\ref{thm:minima} and
-transfers both barriers to higher orders on the same class of problems.
+The order conditions for \eqref{eq:ivp} are known.
+Verner \cite[Sec.~2]{verner1996} partitions an equivalent set of order
+conditions into quadrature, subquadrature, extended subquadrature and
+nonlinear conditions. He states that the quadrature conditions are needed
+when $f$ depends only on $t$, the subquadrature conditions in addition for
+linear constant-coefficient problems, and the extended subquadrature conditions
+in addition for linear variable-coefficient problems; his Table~2 gives their
+numbers through order ten. Kennedy and Carpenter
+\cite[Sec.~2.1, eqs.~(7)--(9)]{kennedy2016} write these conditions as products
+of $A$ and $C$ for $y'=M(t)y+g(t)$. Neither source gives a proof.
+Theorem~\ref{thm:main} below gives a short one: the conditions are those of the
+rooted caterpillars (Definition~\ref{def:spine}), and for each rooted caterpillar
+a small linear system isolates its condition.
+
+The question of stage counts then reduces to known proofs. In proving stage
+bounds for classical order, Butcher \cite[Sec.~3]{butcher1975order} uses only a
+recursively defined set of trees $T'$, and his eighth-order proof
+\cite{butcher1985nonexistence} uses only the conditions of his eq.~(1.3), of the
+form $b^TZ_{m-1}\cdots Z_2c$ with $Z_i\in\{A,C\}$. Both papers state their
+conclusions for classical order. We show that all of these conditions are
+caterpillar conditions. This gives Theorem~\ref{thm:minima} and transfers both
+barriers, at every order, to linear time-dependent systems.
+
+We came to this question while studying explicit methods of order nine. In a
+forthcoming paper we show that the caterpillar conditions of order nine cannot
+be satisfied by an explicit method with twelve stages. By
+Theorem~\ref{thm:main}, twelve stages therefore do not suffice for order nine
+even on linear time-dependent systems.
 
 \section{Runge--Kutta order conditions}\label{sec:background}
 
@@ -121,26 +136,30 @@ isolates that tree's elementary differential \cite[Sec.~II.2, Exercise~4]{hairer
 
 \section{Order conditions and their test problems}\label{sec:spine}
 
-\begin{definition}
-A rooted tree is a \emph{spine tree} if each of its vertices has at most one child that is not a leaf.
+\begin{definition}\label{def:spine}
+A rooted tree is a \emph{rooted caterpillar} if each of its vertices has at most one child that is not a leaf.
 \end{definition}
 
-The vertices that are not leaves of a spine tree, together with the root, form a path $v_1,v_2,\dots,v_r$ from the
-root.
+The vertices that are not leaves of a rooted caterpillar, together with the root, form a path $v_1,v_2,\dots,v_r$
+from the root, its \emph{spine}.
+Deleting the leaves of a rooted caterpillar other than $\tau$ therefore leaves a path with the root at one end:
+it is a caterpillar tree in the sense of graph theory, rooted at an end of its spine.
+The tree $[[\tau],[\tau]]$ is a caterpillar but not a rooted caterpillar in this sense, because its root lies in
+the middle of the path.
 If $v_j$ has $k_j$ leaf children, the tree is
 \[
   T(k_1,\dots,k_r) = [\tau^{k_1}, [\tau^{k_2},\dots,[\tau^{k_r}]\cdots]],
 \]
 where $\tau^{k}$ denotes $k$ copies of $\tau$, and $k_r\ge1$ unless the tree is $\tau=T(0)$.
-For example, the spine trees with four vertices are $[\tau^3]$, $[\tau,[\tau]]$, $[[\tau^2]]$ and $[[[\tau]]]$, and
-the smallest tree that is not a spine tree is $[[\tau],[\tau]]$, with five vertices.
+For example, the rooted caterpillars with four vertices are $[\tau^3]$, $[\tau,[\tau]]$, $[[\tau^2]]$ and $[[[\tau]]]$, and
+the smallest tree that is not a rooted caterpillar is $[[\tau],[\tau]]$, with five vertices.
 Figure~\ref{fig:trees} shows further examples.
 
 \begin{figure}[ht]
 \input{fig_trees}
-\caption{Top: spine trees $T(k_1,\dots,k_r)$. The filled vertices are the root and the vertices that are not leaves;
-they form the path $v_1,\dots,v_r$ (thick edges), and $v_j$ has $k_j$ leaf children (open circles). Bottom: trees that
-are not spine trees; the square marks a vertex with two children that are not leaves, which makes the elementary
+\caption{Top: rooted caterpillars $T(k_1,\dots,k_r)$. The filled vertices are the root and the vertices that are not leaves;
+they form the spine $v_1,\dots,v_r$ (thick edges), and $v_j$ has $k_j$ leaf children (open circles). Bottom: trees that
+are not rooted caterpillars; the square marks a vertex with two children that are not leaves, which makes the elementary
 differential vanish for linear problems (Lemma~\ref{lem:diff}). Roots are at the bottom.}
 \label{fig:trees}
 \end{figure}
@@ -165,11 +184,11 @@ over $\sigma_r,\dots,\sigma_{j+1}$ the integrand is
 $\sigma_1^{k_1}\cdots\sigma_{j-1}^{k_{j-1}}\sigma_j^{N_j-1}\prod_{i>j}N_i^{-1}$.
 \end{proof}
 
-The next lemma shows that only spine trees contribute to the expansions \eqref{eq:bseries} for linear problems.
+The next lemma shows that only rooted caterpillars contribute to the expansions \eqref{eq:bseries} for linear problems.
 
 \begin{lemma}\label{lem:diff}
 Let $f(z)=(1,\,M(z^0)\,z^y)$ for $z=(z^0,z^y)\in\R\times\C^d$, which is \eqref{eq:ivp} in autonomous form.
-Then $F(t)=0$ for every tree $t$ that is not a spine tree.
+Then $F(t)=0$ for every tree $t$ that is not a rooted caterpillar.
 \end{lemma}
 
 \begin{proof}
@@ -188,7 +207,7 @@ If some other vertex has two children that are not leaves, the elementary differ
 vanishes by the same argument, and so does $F(t)$, because $f^{(m)}$ is multilinear.
 \end{proof}
 
-For a spine tree, \eqref{eq:fm} shows that the elementary differential is a combination of products
+For a rooted caterpillar, \eqref{eq:fm} shows that the elementary differential is a combination of products
 $M^{(j_1)}M^{(j_2)}\cdots M^{(j_l)}z^y$.
 The leaves contribute in two ways, through their first component $1$ and through their second component $Mz^y$;
 for example, $F([\tau^2])^y=(M''+2M'M)\,z^y$.
@@ -198,10 +217,10 @@ Let $p\ge1$ and let the method satisfy $c=Ae$.
 The following are equivalent.
 \begin{enumerate}
 \item The method has local error $O(h^{p+1})$ on \eqref{eq:ivp} for every smooth $M$ in every dimension.
-\item It has local error $O(h^{p+1})$ on the polynomial systems \eqref{eq:test} below, one for each spine tree of order at most $p$.
-\item The coefficients satisfy
+\item It has local error $O(h^{p+1})$ on the polynomial systems \eqref{eq:test} below, one for each rooted caterpillar of order at most $p$.
+\item The coefficients satisfy the \emph{caterpillar conditions}
 \begin{equation}\label{eq:spine}
- b^T\Phi(t)=1/\gamma(t) \qquad (t\text{ a spine tree},\ |t|\le p).
+ b^T\Phi(t)=1/\gamma(t) \qquad (t\text{ a rooted caterpillar},\ |t|\le p).
 \end{equation}
 \end{enumerate}
 For the system associated with $t$, the numerical value minus the exact value
@@ -211,11 +230,11 @@ $h^{|t|}(b^T\Phi(t)-1/\gamma(t))$.
 
 \begin{proof}
 To prove (3) implies (1), apply \eqref{eq:bseries} and Lemma~\ref{lem:diff}. The derivatives of order $q\le p$ of the exact and the
-numerical solution with respect to $h$ at $h=0$ are sums over spine trees only, and they agree when
+numerical solution with respect to $h$ at $h=0$ are sums over rooted caterpillars only, and they agree when
 \eqref{eq:spine} holds.
 Taylor's theorem then gives a local error $O(h^{p+1})$.
 
-Every test in (2) belongs to the class in (1). To prove (2) implies (3), let $t=T(\kappa)$ be a spine tree with $|t|\le p$, and take $t_0=0$, $d=r+1$, and the problem
+Every test in (2) belongs to the class in (1). To prove (2) implies (3), let $t=T(\kappa)$ be a rooted caterpillar with $|t|\le p$, and take $t_0=0$, $d=r+1$, and the problem
 \begin{equation}\label{eq:test}
   u_j' = t^{k_j}\,u_{j+1}\quad (j=1,\dots,r), \qquad u_{r+1}'=0, \qquad u(0)=(0,\dots,0,1)^T,
 \end{equation}
@@ -245,11 +264,11 @@ By Lemma~\ref{lem:weights}, the conditions \eqref{eq:spine} can be written witho
 \begin{equation}\label{eq:words}
   b^TC^{k_1}A\,C^{k_2}A\cdots A\,C^{k_r}e = \prod_{j=1}^r\frac{1}{N_j}.
 \end{equation}
-There is one spine tree with one vertex, and $2^{q-2}$ spine trees with $q\ge2$ vertices: subtracting $1$ from
+There is one rooted caterpillar with one vertex, and $2^{q-2}$ rooted caterpillars with $q\ge2$ vertices: subtracting $1$ from
 $k_r$ maps the sequences with $k_r\ge1$ and weight $r+\sum k_i=q$ bijectively onto all sequences of weight $q-1$,
 and there are $2^{q-2}$ of those (they correspond to the compositions of $q-1$).
 So there are $2^{p-1}$ conditions through order $p$.
-Through order $p=5,6,\dots,10$ there are $16, 32, 64, 128, 256, 512$ spine trees and $17, 37, 85, 200, 486, 1205$
+Through order $p=5,6,\dots,10$ there are $16, 32, 64, 128, 256, 512$ rooted caterpillars and $17, 37, 85, 200, 486, 1205$
 rooted trees.
 
 The test problems can be small. For example, $T(1,2)$ gives
@@ -259,8 +278,14 @@ $h^5 b^T C A c^2$ numerically and $h^5/15$ exactly, where $c^2$ denotes
 the componentwise square. Thus one step measures the residual for this tree
 at any nonzero step size. For $p\ge2$ all the tests through order $p$ have
 dimension at most $p$, since $r+1\le |T(\kappa)|$ when $k_r\ge1$.
-The theorem concerns unrestricted dimension. In particular, scalar tests
-cannot distinguish different orderings of the same scalar factors.
+Scalar problems do not suffice. For $y'=m(t)y$ with $m(t_0+\tau)=\sum_k m_k\tau^k/k!$,
+expanding one step of the method gives, for each sequence $(k_1,\dots,k_r)$ of nonnegative
+integers, the term $h^{r+\sum k_i}\,b^TC^{k_1}A\cdots AC^{k_r}e\;m_{k_1}\cdots m_{k_r}y_0/(k_1!\cdots k_r!)$,
+and the exact solution gives the same with $\prod_j N_j^{-1}$ in place of the weight.
+Since the $m_k$ commute, only the sums of the residuals of \eqref{eq:words} over all
+orderings of $(k_1,\dots,k_r)$ must vanish (a sequence ending in $k_r=0$ is read using $Ae=c$).
+Through orders $4,5,\dots,8$ this gives $8,14,24,38,59$ independent conditions,
+compared with $8,16,32,64,128$ caterpillar conditions.
 
 The theorem applies also to $y'=M(t)y+g(t)$, since adjoining a component
 identically equal to one gives a homogeneous linear system and the method
@@ -269,7 +294,7 @@ preserves that component at every stage.
 \paragraph{A fifth-order illustration.} The reduced set of conditions leaves room for different methods at the same stage count.
 At order five the sole omitted condition is $b^T(Ac)^2=1/20$.
 For illustration, a six-stage numerical tableau satisfying the sixteen
-linear conditions to residual $4.2\times10^{-15}$ has residual $0.05$
+caterpillar conditions to residual $4.2\times10^{-15}$ has residual $0.05$
 in this condition. On $[0,1]$, halving the step from $1/40$ to $1/80$
 gave an observed order of $4.98$ for a system with
 $M(t)=M_0+\sin(t)M_1+\cos(2t)M_2$ and noncommuting matrices, and
@@ -292,7 +317,7 @@ $u_{n+1}=\lfloor(4u_n+2n+3)/3\rfloor$ for $n\ge0$. Then
 Butcher's set $T'$ \cite[Sec.~3, Def.~3.1 and Thm.~3.3]{butcher1975order}
 contains the bushes $[\tau^{l+1}]$, $l\ge0$, and is closed under
 $t\mapsto[t,\tau^l]$. Starting at the last non-leaf vertex and working
-back to the root gives every spine tree of order at least two exactly this way.
+back to the root gives every rooted caterpillar of order at least two exactly this way.
 Thus on $T'$ the test systems supply every identity used to give Butcher's
 generalized scheme $(1,0)$ order $p$ (with his auxiliary abscissas $d_i=c_i$).
 His bound for these schemes gives the first assertion.
@@ -309,7 +334,7 @@ of the original tableau whose left-hand side is
 \]
 Reading from right to left, $c$ starts with the tree $[\tau]$, multiplication
 by $A$ adds a new root, and multiplication by $C$ adds a leaf to the
-current root. The resulting tree is a spine tree. Its classical weight is
+current root. The resulting tree is a rooted caterpillar. Its classical weight is
 therefore required by Theorem~\ref{thm:main}, so Butcher's contradiction
 applies.
 \end{proof}
@@ -323,7 +348,7 @@ Choosing $b_p=1/p!$ and $b_i=1/i!-1/(i+1)!$ for $i<p$ gives all
 $p$ conditions.
 
 Theorem~\ref{thm:main} gives the same lower bound $s\ge p$ for the
-triangular tests, since the tall tree of order $p$ is a spine tree.
+triangular tests, since the tall tree of order $p$ is a rooted caterpillar.
 For $p=5,6,7$, the first bound of Corollary~\ref{cor:bounds} gives
 $s\ge6,7,9$ using $u_0=5$ and $u_1=7$. For $p=8$ the second bound gives
 $s\ge11$. Classical methods attaining each of these stage counts
