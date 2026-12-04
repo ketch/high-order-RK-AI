@@ -430,6 +430,14 @@ by the user on 2026-12-03.
     our p+4 for every p >= 10 they list. Consequences if valid: no (10,14) method; our 17-stage order-11 search would
     reproduce their witness; our general p+4 theorem is superseded for p >= 10 (it keeps p = 9 and, possibly,
     characteristic-0 fields, if our proof and Butcher 1985 do not use ordering: unchecked).
+    **Build check (Lean formalizer, 2026-12-04, `lean/ZHANG_CHECK.md`; clone at d325941 on the workstation):** erk11
+    Challenge/Solution build; statements identical under pp.all; `erk_order_eleven_lower` and `..._attained` use only
+    propext, Classical.choice, Quot.sound; no native_decide/axiom/extern/implemented_by in the package. Order 9:
+    `RKCert.Paired.explicit_order_nine_at_least_thirteen` (ordered fields, StrictLower, all tree conditions through 9 =>
+    13 <= s) builds with the standard axioms only. Not done: Palomar's comparator (sandbox blocked on the workstation;
+    running it without the sandbox needs the user's decision); leanchecker replay crashed (segfault, 61 min), rerun
+    PID 3718991. Their 17-stage witness: residual 1.5e-31 at 40 digits over 3047 trees (rkfast);
+    `search/solutions/s17_p11_zhang_rkresearch.txt`.
     **Note (2026-12-04, later):** the 18-stage long run `o18_long2` was stopped by the user's request after about 8 h
     (37,016 starts on the main and variant designs); 4 more numerical (11,18) methods (k3460, k4251, k8477 on o123333;
     k24598 on o123334; solver residuals 3.5e-10 to 9.1e-10, not refined) stored in `search/solutions/`, 11 in all.
