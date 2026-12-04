@@ -33,7 +33,11 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
   12 (11,19); Lean skeleton `lean/` proves s >= p+4 from hypotheses (Butcher 1985, (A), (B)), paused.
 
 ## Agents
-No agent is running. All agents finished, paused or retired; the user retired the (10,14) planner and the 19-stage
+Session "Lean formalization plan supervision" (`local_c8ee3bcd-d144-41aa-be86-652447be62be`, 2026-12-04 late) carries out
+`lean/FORMALIZATION_PLAN.md` with three subagents (char-0 generalization + Sp->Cat rename in lean/RKBound; blueprints
+lean/notes/butcher1985_blueprint.md and butcher1975_blueprint.md). It does not commit; it reports files to the manager.
+Asked it to check explicitly whether Butcher 1985 uses only eq. (1.3).
+Otherwise no agent of the manager is running. All agents finished, paused or retired; the user retired the (10,14) planner and the 19-stage
 constructor. Lean formalizer `a03f877eee9b66761` (paused, could resume), proof writer `a82e6476f4c2b5759` (finished),
 proof analyzer 2 `ae30bf392913947ef` (owns `analysis/proof/NOTES.md`; NOTES Sec. 8 still lacks the r = 5
 classification and Secs. 10/13 the char-0 wording; both are in proof.pdf).
