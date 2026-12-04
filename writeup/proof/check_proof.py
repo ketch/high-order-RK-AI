@@ -2,6 +2,7 @@
 
 Written by the manager without using cgpt/check-proof-resultants.py. Exact sympy arithmetic, nu symbolic.
 Part 1: small identities (quick). Part 2: the geometric-family eliminations (R1)-(R3) of Appendix A.
+Names here vs the paper: E = Phi, T = Theta, Dm = Gamma, Ax/Bx = Q_1/Q_2, p = psi; the paper's n is nu here.
 """
 import sys, time
 import sympy as sp

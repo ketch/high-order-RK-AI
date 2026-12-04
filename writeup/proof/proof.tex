@@ -30,8 +30,6 @@
 \newcommand{\Wt}{\mathcal{W}}
 \newcommand{\Lw}{\mathcal{L}}
 \newcommand{\Kc}{\mathcal{K}}
-\newcommand{\Dd}{D}
-\newcommand{\Rr}{R}
 \newcommand{\dd}{\,\mathrm{d}t}
 \usepackage{url}
 
@@ -109,6 +107,12 @@ stages live on the last stages and have an exact polynomial value $h(t)$. The le
 and $\int_0^t h$, which leaves a short list for $h$; on the last few stages the vectors $v,Av,A^2v,\dots$ form a
 triangular basis, and the order conditions there force relations that the list cannot satisfy
 (\cref{fig:cut}).
+
+\paragraph{Computations.} Apart from Butcher's 1985 theorem, which we cite, the proof uses a few exact computations
+with polynomials whose coefficients depend on the parameter $n$: two cubic resultants and, for one family of
+cases, univariate resultants and a gcd (\cref{app:computer}). All are done in exact rational arithmetic. A SymPy
+script that repeats them, together with the small identities used in \cref{thm:A} (about 80 seconds), accompanies this
+document as \texttt{check\_proof.py}.
 
 \begin{figure}[t]
 \centering
@@ -659,7 +663,7 @@ for $r=5$ it is (iii).
 
 \subsection{Polynomial weights on five and six stages}\label{sec:weights}
 
-Let $\nu\ge0$ be an integer. We write $\mu_k:=\int_0^1(1-t)^\nu t^k$ and
+Let $\nu\ge0$ be an integer. We write
 \[
 P_\nu(x):=(\nu+5)(\nu+6)(\nu+7)x^3-12(\nu+5)(\nu+6)x^2+36(\nu+5)x-24 .
 \]
@@ -871,7 +875,7 @@ $H_4\ne0$ and $H_1=H_2=H_3=0$, or $H_4=0$ and $H_3=0$. Both contradict Step 3.
 \section{The last node at order eight}\label{sec:A}
 
 \begin{theorem}[order eight]\label{thm:A}
-For every integer $m\ge0$, every point of $\Sp_m(8,11)$ over $\K$ has $c_{11}=1$.
+For every integer $n\ge0$, every point of $\Sp_n(8,11)$ over $\K$ has $c_{11}=1$.
 \end{theorem}
 
 Under the assumption $c_{11}\ne1$, the two cuts first force $c_6=c_7$. Their common value is then constrained by
@@ -879,12 +883,12 @@ three possible moment families. We exclude the two sparse families by Gaussian
 quadrature and two cubic resultants, and the geometric family by a positivity argument and resultants.
 
 \begin{proof}
-Let $(A,b)$ be a point of $\Sp_m(8,11)$ with $c_{11}\ne1$; here $p=8$, $s=11$ and $L=L_m$. If $A$ is reducible or
-$b_{11}=0$, \cref{lem:red} or deleting stage 11 gives a point of $\Sp_m(8,10)$, excluded by \cref{thm:butcher85}.
-So $A$ is irreducible and $\delta_{11}=-(1-c_{11})b_{11}/(m+1)\ne0$.
+Let $(A,b)$ be a point of $\Sp_n(8,11)$ with $c_{11}\ne1$; here $p=8$, $s=11$ and $L=L_n$. If $A$ is reducible or
+$b_{11}=0$, \cref{lem:red} or deleting stage 11 gives a point of $\Sp_n(8,10)$, excluded by \cref{thm:butcher85}.
+So $A$ is irreducible and $\delta_{11}=-(1-c_{11})b_{11}/(n+1)\ne0$.
 
 \medskip\noindent\emph{Step 1: a right combination of length $\le2$ that vanishes through stage 6 has $h=0$.}
-\Cref{cor:leftcut} with $k=3$, $j=6$ ($s-j=5\le p-k=5$) gives a nonzero weight $r=(1-t)^mq_1$, $\deg q_1\le3$,
+\Cref{cor:leftcut} with $k=3$, $j=6$ ($s-j=5\le p-k=5$) gives a nonzero weight $r=(1-t)^nq_1$, $\deg q_1\le3$,
 carried at order 5 by the irreducible block $A_{1:5}$ with a weight vector $u^{(1)}$ supported on stages $1..5$;
 its moment vector is nonzero (\cref{cor:hankel}(b)).
 
@@ -895,18 +899,18 @@ We claim:
 Suppose $h\ne0$; write $h=t\tilde h$, $\tilde h\in\PP_2$. Then $v$ is supported on stages $7..11$ and \cref{lem:T5}
 applies ($k'=2=p-6$).
 \begin{itemize}
-\item If $H_4\ne0$, then $H_1=H_2=H_3=0$, i.e.\ $\int_0^1(1-t)^{m+j}h=0$ for $j=1,2,3$ (\cref{lem:calc}(iv)), so
-$\int t(1-t)^{m+1}\tilde h\,g=0$ for all $g\in\PP_2$, and $\tilde h=0$ by \cref{cor:hankel}(a). So $H_4=0$.
+\item If $H_4\ne0$, then $H_1=H_2=H_3=0$, i.e.\ $\int_0^1(1-t)^{n+j}h=0$ for $j=1,2,3$ (\cref{lem:calc}(iv)), so
+$\int t(1-t)^{n+1}\tilde h\,z=0$ for all $z\in\PP_2$, and $\tilde h=0$ by \cref{cor:hankel}(a). So $H_4=0$.
 \item If $a_{11,10}\ne0$, then $H_3=0$.
 \item If $a_{11,10}=0$ and $H_3\ne0$, then $c_7=c_8=c_9=1$. The vector $A^Tb$ vanishes at stages 10
 ($b_{11}a_{11,10}=0$) and 11, and $I-C$ vanishes at stages 7, 8, 9, so $w:=(I-C)A^Tb$ is supported on stages
-$1..6$. By \cref{lem:peel} twice, $w^Tv'c=\int(1-t)\omega_{m+1}(v'\cdot t)=(m+2)\int\omega_{m+2}(v'\cdot t)$ for
-$|v'|\le4$, so $(A_{1:6},w_{1:6}/(m+2))$ is a point of $\Sp_{m+2}(6,6)$, excluded by \cref{lem:66}(a).
+$1..6$. By \cref{lem:peel} twice, $w^Tv'c=\int(1-t)\omega_{n+1}(v'\cdot t)=(n+2)\int\omega_{n+2}(v'\cdot t)$ for
+$|v'|\le4$, so $(A_{1:6},w_{1:6}/(n+2))$ is a point of $\Sp_{n+2}(6,6)$, excluded by \cref{lem:66}(a).
 \end{itemize}
-So $H_3=H_4=0$: $\int t(1-t)^{m+3}\tilde h\,g=0$ for $g\in\PP_1$. By \cref{cor:hankel}(c), $\tilde h$ is a multiple
-of the monic orthogonal quadratic of $t(1-t)^{m+3}$, which is
+So $H_3=H_4=0$: $\int t(1-t)^{n+3}\tilde h\,z=0$ for $z\in\PP_1$. By \cref{cor:hankel}(c), $\tilde h$ is a multiple
+of the monic orthogonal quadratic of $t(1-t)^{n+3}$, which is
 \begin{equation}\label{eq:quad}
-\pi(t)=t^2-\frac{6}{m+8}\,t+\frac{6}{(m+7)(m+8)}
+\pi(t)=t^2-\frac{6}{n+8}\,t+\frac{6}{(n+7)(n+8)}
 \end{equation}
 by the two orthogonality equations against $1,t$. All three coefficients of $\pi$ are nonzero.
 
@@ -914,8 +918,8 @@ On the other hand, $u^{(1)}$ is supported on stages $1..5$ and $v$, $Cv$, $Av$ o
 \eqref{eq:leftid} (words of length $\le3$) the weight $r$ annihilates $h$, $th$ and $Jh$. By \cref{prop:supp}
 ($r_0=5$) and \cref{lem:hforms}, either some coefficient of $\tilde h$ vanishes (all sparse cases), or $r$ has
 point-mass moments and $\tilde h$ has the zeros $x$ and $x/2$ with $x\ne0$. The first is impossible. In the
-second, comparing with \eqref{eq:quad}, the sum of the zeros is $\frac32x=\frac{6}{m+8}$ and their product is
-$\frac12x^2=\frac{6}{(m+7)(m+8)}$; eliminating $x$ gives $8(m+7)=6(m+8)$, i.e.\ $m=-4$. This proves
+second, comparing with \eqref{eq:quad}, the sum of the zeros is $\frac32x=\frac{6}{n+8}$ and their product is
+$\frac12x^2=\frac{6}{(n+7)(n+8)}$; eliminating $x$ gives $8(n+7)=6(n+8)$, i.e.\ $n=-4$. This proves
 \eqref{eq:star}.
 
 \medskip\noindent\emph{Step 2: the middle stages 6 and 7 have equal nodes.}
@@ -928,16 +932,16 @@ $v_6\ne0$; $v$ is supported on stages $6..11$.
 length $\le2$). We show that restriction to stages $7..11$ is a bijection $S_2\to\K^5$.
 \begin{itemize}
 \item \emph{Injective.} If $Pu_x$ vanishes on stages $7..11$, then $u_x$ is supported on stages $1..6$ and by
-\cref{lem:rank}(a) ($k=2$, $j=5$) the irreducible block $A_{1:6}$ carries $r_x\in(1-t)^m\PP_2$ at order 6. By
+\cref{lem:rank}(a) ($k=2$, $j=5$) the irreducible block $A_{1:6}$ carries $r_x\in(1-t)^n\PP_2$ at order 6. By
 \cref{prop:weights}(a), $r_x=0$; then $u_x^Tvc=0$ for $|v|\le4$, and $Pu_x=0$ by \cref{lem:irr}(c).
 \item \emph{$\dim S_2\ge5$.} The weight is a function of the row: if $Pu_x=Pu_{x'}$, then $r_x-r_{x'}$ has zero
-moments $m_1,\dots,m_5$ by \eqref{eq:leftid}, and $r_x-r_{x'}\in(1-t)^m\PP_2$, so $r_x=r_{x'}$ by
+moments $m_1,\dots,m_5$ by \eqref{eq:leftid}, and $r_x-r_{x'}\in(1-t)^n\PP_2$, so $r_x=r_{x'}$ by
 \cref{cor:hankel}(b). The induced map
 $S_2\to R_2$ is onto, with kernel $D_2$. By \cref{lem:orbit}(b), $\dim D_2\ge\dim U_2(\delta)\ge2$. So
 $\dim S_2\ge3+2$.
 \end{itemize}
 Let $u\in S_2$ (extended by $u_1$, which plays no role) be the element with $u_7=1$ and $u_8=\dots=u_{11}=0$. It
-is supported on stages $1..7$. Write its weight as $(1-t)^mq$, $q\in\PP_2$.
+is supported on stages $1..7$. Write its weight as $(1-t)^nq$, $q\in\PP_2$.
 
 (c) \emph{$q\ne0$.} The vectors $c$, $Ac$, $Cc$ are linearly independent on stages $2..6$: a dependence would be a
 right combination of length $\le1$ vanishing on stages $2..6$, hence with polynomial $0$ by \eqref{eq:star},
@@ -949,7 +953,7 @@ $2..7$, contradicting $u_7=1$.
 (d) \emph{The overlap.} The supports of $u$ (stages $1..7$) and $v$ (stages $6..11$) meet only at stages 6 and 7.
 By \eqref{eq:leftid} (left length 2, right length $\le2+2$) and \cref{lem:calc}(ii),
 \[
-u^T(CA-AC-A^2)v=\int_0^1(1-t)^mq\,\big(tJh-J(th)-J^2h\big)=0 .
+u^T(CA-AC-A^2)v=\int_0^1(1-t)^nq\,\big(tJh-J(th)-J^2h\big)=0 .
 \]
 Directly, $A^2v$ is supported on stages $8..11$, so $u^TA^2v=0$; $u^TCAv=c_7a_{76}v_6$ and $u^TACv=a_{76}c_6v_6$.
 Hence
@@ -958,12 +962,12 @@ Hence
 \end{equation}
 
 (e) \emph{$a_{76}\ne0$.} Suppose $a_{76}=0$. Then $A^Tu$ is supported on stages $1..5$ (its stage-6 entry is
-$a_{76}u_7$). It is a left combination of words of length $\le3$ with weight $J^*((1-t)^mq)\in(1-t)^{m+1}\PP_2$,
+$a_{76}u_7$). It is a left combination of words of length $\le3$ with weight $J^*((1-t)^nq)\in(1-t)^{n+1}\PP_2$,
 nonzero because $J^*$ is injective; so the irreducible block $A_{1:5}$ carries it at order 5, and it annihilates
-$h$, $th$, $Jh$ ($v$, $Cv$, $Av$ are supported on stages $6..11$). By \cref{prop:weights}(d) with $\nu=m+1$ and
+$h$, $th$, $Jh$ ($v$, $Cv$, $Av$ are supported on stages $6..11$). By \cref{prop:weights}(d) with $\nu=n+1$ and
 \cref{lem:hforms},
 \[
-h\in\K t^3,\qquad h\in\K t^2,\qquad\text{or}\qquad h\in\K\,t(t-x)(t-x/2)\ \text{ with }P_{m+1}(x)=0 .
+h\in\K t^3,\qquad h\in\K t^2,\qquad\text{or}\qquad h\in\K\,t(t-x)(t-x/2)\ \text{ with }P_{n+1}(x)=0 .
 \]
 Now $(Av)_7=a_{76}v_6=0$, so $v':=Av$ is supported on stages $8..11$, has right length $\le3=p-5$ and polynomial
 $Jh$; its tail quantities are $H'_j=L(J^{j+1}h)$. Rescale $h$ to one of the three displayed representatives.
@@ -971,19 +975,19 @@ For the monomials, $Jh=t^{a+1}/(a+1)$ is positive on $(0,1)$.
 For the cubic, work in a real embedding of $\Q(x)$ as above. There
 $Jh=t^2(t-x)^2/4$ is positive except at finitely many points.
 Hence $H'_2$ and $H'_3$ are positive, by \cref{lem:calc}(iv). Moreover,
-if $I_j=\int_0^1(1-t)^mt^jJh$, then $D=I_0I_2-I_1^2>0$ is the Gram
-determinant of $1,t$ for the weight $(1-t)^mJh$. These three quantities
+if $I_j=\int_0^1(1-t)^nt^jJh$, then $\Gamma=I_0I_2-I_1^2>0$ is the Gram
+determinant of $1,t$ for the weight $(1-t)^nJh$. These three quantities
 belong to $\Q(x)$ (to $\Q$ for a monomial), and therefore are nonzero in $\K$.
 
-So \cref{lem:T4}(b) applies to $v'$ and gives $\int(1-t)^m(t-c_8)\,Jh\,g=0$ for $g\in\PP_2$; with $g=1,t$:
-$I_1=c_8I_0$, $I_2=c_8I_1$, hence $D=0$. This contradiction shows $a_{76}\ne0$, and \eqref{eq:overlap} gives
+So \cref{lem:T4}(b) applies to $v'$ and gives $\int(1-t)^n(t-c_8)\,Jh\,z=0$ for $z\in\PP_2$; with $z=1,t$:
+$I_1=c_8I_0$, $I_2=c_8I_1$, hence $\Gamma=0$. This contradiction shows $a_{76}\ne0$, and \eqref{eq:overlap} gives
 \[
 c_6=c_7=:y .
 \]
 
 \medskip\noindent\emph{Step 3: reduction to two unknowns.} Since $c_6=c_7=y$, the vector $u':=(C-yI)u$ is supported
 on stages $1..5$ and $v'':=(C-yI)v$ on stages $8..11$. The vector $u'$ is a left combination of words of length
-$\le3$ with weight $(1-t)^m\psi$, where
+$\le3$ with weight $(1-t)^n\psi$, where
 \[
 \psi:=(t-y)q\ne0,\qquad\text{so}\qquad \psi(y)=0;
 \]
@@ -994,21 +998,21 @@ L(q\,J^2h)=0 .
 \]
 \Cref{lem:T4} applied to $v''$ ($k'=3$, $s=11$, order $8$) gives, in the four exhaustive cases:
 \begin{itemize}
-\item[(R1)] $G_2G_3\ne0$: $\int(1-t)^m(t-c_8)\,g\,z=0$ for all $z\in\PP_2$;
+\item[(R1)] $G_2G_3\ne0$: $\int(1-t)^n(t-c_8)\,g\,z=0$ for all $z\in\PP_2$;
 \item[(R2)] $G_2=0\ne G_3$: $G_1=G_2=0$;
 \item[(R3)] $G_3=0$, $a_{11,10}\ne0$: $G_2=G_3=0$;
 \item[(R4)] $G_3=0$, $a_{11,10}=0$: $G_2=0$ (covered by (R3)) or $c_8=c_9=1$. In the latter case $A^Tb$ vanishes at
-stages 10, 11 and $(I-C)$ at 8, 9, so as in Step 1 $(A_{1:7},((I-C)A^Tb)_{1:7}/(m+2))$ is a point of
-$\Sp_{m+2}(6,7)$, and \cref{lem:66}(b) gives $c_7=1$, i.e.\ $y=1$.
+stages 10, 11 and $(I-C)$ at 8, 9, so as in Step 1 $(A_{1:7},((I-C)A^Tb)_{1:7}/(n+2))$ is a point of
+$\Sp_{n+2}(6,7)$, and \cref{lem:66}(b) gives $c_7=1$, i.e.\ $y=1$.
 \end{itemize}
 
 \emph{$h$ is not a monomial.} Let $h=t^d$, so $g=t^d(t-y)$. In (R1), the monic quadratic $(t-c_8)(t-y)$ is
-orthogonal to $\PP_2$ for $t^d(1-t)^m$, contradicting \cref{cor:hankel}(a). By \cref{lem:calc}(iv),
-$G_j=\frac{d!}{(m+j+d+1)!}\big(\frac{d+1}{m+d+j+2}-y\big)$, which vanishes only for $y=\frac{d+1}{m+d+j+2}$; these
+orthogonal to $\PP_2$ for $t^d(1-t)^n$, contradicting \cref{cor:hankel}(a). By \cref{lem:calc}(iv),
+$G_j=\frac{d!}{(n+j+d+1)!}\big(\frac{d+1}{n+d+j+2}-y\big)$, which vanishes only for $y=\frac{d+1}{n+d+j+2}$; these
 values are distinct for distinct $j$ and differ from 1, which excludes (R2)--(R4).
 
-\emph{The three families.} By \cref{prop:supp} ($r_0=5$) and \cref{lem:hforms}, applied to the weight $(1-t)^m\psi$
-and the polynomial $h\ne0$, a non-monomial $h$ occurs only in these cases (moments $m_j=m_j((1-t)^m\psi)$, up to a
+\emph{The three families.} By \cref{prop:supp} ($r_0=5$) and \cref{lem:hforms}, applied to the weight $(1-t)^n\psi$
+and the polynomial $h\ne0$, a non-monomial $h$ occurs only in these cases (moments $m_j=m_j((1-t)^n\psi)$, up to a
 common factor, and $h$ up to a factor):
 \begin{center}
 \begin{tabular}{lll}
@@ -1021,7 +1025,7 @@ only $m_1$ & $(1,0,0,0)$ & $t^2(t-x)$\\
 \bottomrule
 \end{tabular}
 \end{center}
-The four moments determine $\psi$ (\cref{cor:hankel}(b) with $\Hk(1,4;m)$), and all conditions are homogeneous in $\psi$
+The four moments determine $\psi$ (\cref{cor:hankel}(b) with $\Hk(1,4;n)$), and all conditions are homogeneous in $\psi$
 and in $h$ separately, so these normalizations lose nothing. The unknowns are $x$, $y$, and $c_8$ in (R1). With
 $q:=\psi/(t-y)$ (exact division, as $\psi(y)=0$), every point with $c_{11}\ne1$ gives a solution in $\K$, for one family and
 one row (R1)--(R4), of
@@ -1031,7 +1035,7 @@ one row (R1)--(R4), of
 
 \medskip\noindent\emph{Step 4. The sparse families.}
 Write $h=t^d(t-x)$, where $d=1$ if only $m_4$ is nonzero and $d=2$ if only
-$m_1$ is nonzero. Put $d\mu_d=t^d(1-t)^m\dd$. In either family the three
+$m_1$ is nonzero. Put $d\mu_d=t^d(1-t)^n\dd$. In either family the three
 vanishing moments say that $\psi$ is orthogonal to $\PP_2$ for $\mu_d$.
 Thus $\psi$ is a multiple of the orthogonal cubic, and $\psi(y)=0$ makes $y$
 one of its Gaussian nodes. In particular $y\ne0,1$.
@@ -1053,75 +1057,75 @@ It gives $F(y)=0$, and therefore
 The endpoint condition $y=1$ of (R4) is already excluded. In (R2) and (R3) two
 consecutive $G_j$ vanish, starting at $j=1$ and $j=2$, respectively.
 By \cref{lem:calc}(iv), $(t-x)(t-y)$ is orthogonal to $1,1-t$ for
-$t^d(1-t)^a\dd$, where $a=m+j$. It is the monic orthogonal quadratic.
+$t^d(1-t)^a\dd$, where $a=n+j$. It is the monic orthogonal quadratic.
 Testing against $1,t$ gives its root sum and product
 \[
- S=\frac{2(d+2)}{d+a+4},\qquad
- P=\frac{(d+1)(d+2)}{(d+a+3)(d+a+4)}.
+ \Sigma=\frac{2(d+2)}{d+a+4},\qquad
+ \Pi=\frac{(d+1)(d+2)}{(d+a+3)(d+a+4)}.
 \]
-Equation \eqref{eq:ratio} requires $S^2/P=(1+k)^2/k$, or
+Equation \eqref{eq:ratio} requires $\Sigma^2/\Pi=(1+k)^2/k$, or
 $(d+a+3)(d+3)=(d+2)(d+a+4)$. This gives $a=-1$.
 
 In (R1), $(t-c_8)(t-x)(t-y)$ is the monic orthogonal cubic for $\mu_d$.
 Two of its roots must have ratio $2$ when $d=1$, or $5/3$ when $d=2$.
 The two cubic resultants in \cref{app:computer} exclude these ratios at every
-nonnegative integer $m$.
+nonnegative integer $n$.
 
 \medskip\noindent\emph{Step 5. The geometric family.}
 Here $h=t(t-x)(2t-x)$ and $Jh=t^2(t-x)^2/2$. Write
-$\langle F\rangle=\int_0^1(1-t)^m F(t)\dd$.
+$\langle F\rangle=\int_0^1(1-t)^n F(t)\dd$.
 The normalization of $\psi$ says
 \begin{equation}\label{eq:evaluation}
  \langle tpF\rangle=F(x)\qquad(F\in\PP_3).
 \end{equation}
 In the remaining case of (R4), $y=1$, hence $\psi=(t-1)q$.
 Equation \eqref{eq:evaluation} represents evaluation at $x$ by $-q\in\PP_2$
-for the weight $t(1-t)^{m+1}$. As in \cref{prop:weights}, $(t-x)q$ is
+for the weight $t(1-t)^{n+1}$. As in \cref{prop:weights}, $(t-x)q$ is
 proportional to the orthogonal cubic for this weight. In a real embedding of
 $\Q(x)$, integration by parts gives
 \[
- \int_0^1(1-t)^{m+4}h(t)\dd
- =(m+4)\int_0^1(1-t)^{m+3}\frac{t^2(t-x)^2}{2}\dd>0.
+ \int_0^1(1-t)^{n+4}h(t)\dd
+ =(n+4)\int_0^1(1-t)^{n+3}\frac{t^2(t-x)^2}{2}\dd>0.
 \]
-The factor $(1-t)^{m+4}$ vanishes at $1$ and $Jh(0)=0$. This contradicts $G_3=0$ for
+The factor $(1-t)^{n+4}$ vanishes at $1$ and $Jh(0)=0$. This contradicts $G_3=0$ for
 $g=(t-1)h$.
 
-For the other rows define the polynomial in $x,y$ (for fixed $m$)
+For the other rows define the polynomial in $x,y$ (for fixed $n$)
 \[
- E(x,y)=\left\langle\frac{\psi(t)-\psi(y)}{t-y}\,J^2h(t)\right\rangle .
+ \Phi(x,y)=\left\langle\frac{\psi(t)-\psi(y)}{t-y}\,J^2h(t)\right\rangle .
 \]
 The quotient is a polynomial divided difference. At a solution $\psi(y)=0$,
-so $E=0$ by \eqref{eq:system}.
+so $\Phi=0$ by \eqref{eq:system}.
 
 In (R1) let $B_i=\langle t^ih\rangle$ for $0\le i\le4$.
 The coefficient vector of $(t-y)(t-c_8)$ is in the kernel of the Hankel
 matrix $[B_{i+j}]_{i,j=0}^2$. Consequently
 \[
- T=\det[B_{i+j}]_{i,j=0}^2=0.
+ \Theta=\det[B_{i+j}]_{i,j=0}^2=0.
 \]
 Also $I_i=B_{i+1}-yB_i$ satisfies $I_{i+1}=c_8 I_i$ for $i=0,1,2$,
-so $D=I_0I_2-I_1^2=0$. Eliminate $y$ between $D$ and $E$, then eliminate
-$x$ between the resulting polynomial and $T$. The necessary univariate
-factor is $f(m)^6g_*(m)^2P_{10}(m)$, up to factors nonzero for $m\ge0$
+so $\Gamma=I_0I_2-I_1^2=0$. Eliminate $y$ between $\Gamma$ and $\Phi$, then eliminate
+$x$ between the resulting polynomial and $\Theta$. The necessary univariate
+factor is $f(n)^6g_*(n)^2P_{10}(n)$, up to factors nonzero for $n\ge0$
 (\cref{app:computer}). The factors $f,g_*,P_{10}$ are defined in that appendix.
 
 In (R2) and (R3) set $j=1,2$, respectively, and put
 $U_i=\langle(1-t)^ih\rangle$. The conditions $G_j=G_{j+1}=0$ give
 $(1-y)U_j=U_{j+1}$ and $(1-y)U_{j+1}=U_{j+2}$. If $U_j=0$, all three
 moments vanish. Then $h/t\in\PP_2$ is orthogonal to $\PP_2$ for
-$t(1-t)^{m+j}\dd$, which contradicts $h\ne0$. Thus
+$t(1-t)^{n+j}\dd$, which contradicts $h\ne0$. Thus
 \[
- y=Y:=1-U_{j+1}/U_j,\qquad T_j:=U_jU_{j+2}-U_{j+1}^2=0.
+ y=Y:=1-U_{j+1}/U_j,\qquad \Theta_j:=U_jU_{j+2}-U_{j+1}^2=0.
 \]
-Eliminating $x$ between $T_j$ and each of $\psi(Y),E(x,Y)$ gives two necessary
-polynomial equations in $m$. After omitting powers of $m+\ell$ with $\ell\ge1$, their gcd has
+Eliminating $x$ between $\Theta_j$ and each of $\psi(Y),\Phi(x,Y)$ gives two necessary
+polynomial equations in $n$. After omitting powers of $n+\ell$ with $\ell\ge1$, their gcd has
 distinct factors $f,g_*$ in (R2) and $g_*$ in (R3).
 The identities and the exclusion of nonnegative integer roots are given
 in \cref{app:computer}. This completes the proof of (A).
 \end{proof}
 
 
-\begin{remark}[The nine-stage case at order seven]
+\begin{remark}[The nine-stage case at order seven]\label{rem:79}
 The same Gaussian-node ratio yields $F(n,7,9)$ for $n\ge0$. Suppose $c_9\ne1$.
 Butcher's order-seven obstruction $\Sp_n(7,8)=\emptyset$
 \cite[Lemma~13]{Butcher1965} excludes a reducible tableau and $b_9=0$.
@@ -1143,7 +1147,7 @@ excludes this at every nonnegative integer $n$.
 \section{Proof of the main theorem}\label{sec:main}
 
 \begin{proof}[Proof of \cref{thm:main}]
-Let $n\ge0$ be an integer. \Cref{thm:B} gives $F(n,9,12)$ and \cref{thm:A} with $m=n+1$ gives $F(n+1,8,11)$, so
+Let $n\ge0$ be an integer. \Cref{thm:B} gives $F(n,9,12)$ and \cref{thm:A} with $n+1$ in place of $n$ gives $F(n+1,8,11)$, so
 $\Sp_n(9,12)=\emptyset$ over $\K$ by \cref{prop:final}.
 
 (a) By \cref{cor:suffices}, for $p\ge9$ and $s\le p+3$ no explicit tableau over $\K$ satisfies the spine conditions of
@@ -1154,12 +1158,19 @@ methods exist \cite{Khashin2009,Moenius2026}, so $s_{\min,\mathbb R}(9)=13$.
 point of $\Sp_0(p,s)$ over $\mathbb R$; apply (a).
 \end{proof}
 
+\paragraph{Scope.} The proof divides by nonzero integers (factorials, $n+k$, Gram determinants, and the
+constants in the resultants), so nothing is claimed in positive characteristic. The parameter $n$ enters through
+polynomials that must not vanish at $n$: Butcher's $g_*$ in \cref{thm:butcher85}, and $f$, $g_*$, $e$, $P_{10}$ in
+\cref{thm:A} and \cref{rem:79} (\cref{app:computer}). Each of $f$, $g_*$, $e$ has one real root, near $8.408$,
+$7.408$ and $3.782$ respectively, and none of the four vanishes at a nonnegative integer. At the root of $f$ the
+resultant used in \cref{rem:79} vanishes, so that argument gives no conclusion there.
+
 \appendix
 \section{Resultant identities}\label{app:computer}
 
 We record the polynomial inputs and elimination order for the computations in
 \cref{thm:A}. The parameter is denoted by $\nu$ during elimination and is
-specialized to $m$ at the end. Every moment is obtained by linearity from
+specialized to $n$ at the end. Every moment is obtained by linearity from
 \[
  M_i=\int_0^1t^i(1-t)^\nu\dd
  =\frac{i!}{(\nu+1)\cdots(\nu+i+1)}.
@@ -1201,7 +1212,7 @@ Write $\psi=\sum_{i=0}^3 a_it^i$. Equation \eqref{eq:evaluation} gives
 \[
  [M_{1+i+j}]_{i,j=0}^3\,(a_0,a_1,a_2,a_3)^T=(1,x,x^2,x^3)^T.
 \]
-Its determinant is nonzero by \cref{lem:hankel}. Form $h,E,D,T,T_j,Y$ as
+Its determinant is nonzero by \cref{lem:hankel}. Form $h,\Phi,\Gamma,\Theta,\Theta_j,Y$ as
 in Step~5 of \cref{thm:A}, using $M_i$ for $\langle t^i\rangle$.
 For a rational expression $V$ write $N_z(V)$ for its reduced numerator
 with the polynomial content in the variable $z$ removed. In the operations
@@ -1212,14 +1223,14 @@ denominator comes from $U_j$, proved nonzero in Step~5.
 
 In (R1) compute
 \[
- Q_1=N_x(T),\qquad Q_2=N_x\!\left(\operatorname{Res}_y
-      (N_y(D),N_y(E))\right),\qquad R=\operatorname{Res}_x(Q_1,Q_2).
+ Q_1=N_x(\Theta),\qquad Q_2=N_x\!\left(\operatorname{Res}_y
+      (N_y(\Gamma),N_y(\Phi))\right),\qquad R=\operatorname{Res}_x(Q_1,Q_2).
 \]
 Their degrees in $x$ are $6$ for $Q_1$ and $18$ for $Q_2$. In the other two
-rows compute, for $V=\psi(Y),E(x,Y)$,
+rows compute, for $V=\psi(Y),\Phi(x,Y)$,
 \[
- R_V=\operatorname{Res}_x(N_x(T_j),N_x(V)),\qquad
- R=\gcd(R_{\psi(Y)},R_{E(x,Y)})\ \text{in }\Q[\nu].
+ R_V=\operatorname{Res}_x(N_x(\Theta_j),N_x(V)),\qquad
+ R=\gcd(R_{\psi(Y)},R_{\Phi(x,Y)})\ \text{in }\Q[\nu].
 \]
 Factoring gives the following products after suppressing nonzero rational
 constants and powers of $\nu+\ell$ with $\ell\ge1$:
@@ -1233,7 +1244,7 @@ These computations use only polynomial division, univariate resultants
 and a univariate gcd. A common zero after specialization forces each
 corresponding resultant to vanish by its Sylvester determinant identity.
 In the gcd rows, B\'ezout's identity in $\Q[\nu]$ then forces the gcd to
-vanish as well. All suppressed factors are nonzero at $\nu=m\ge0$, and
+vanish as well. All suppressed factors are nonzero at $\nu=n\ge0$, and
 the four displayed exceptional polynomials are nonzero at every such integer.
 
 \begin{thebibliography}{99}
