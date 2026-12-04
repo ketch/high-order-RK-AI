@@ -41,7 +41,7 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
   (sympy, python-flint, mpmath). Fast structured driver: `search/perf/ns_perf_driver.jl` (kernel fast, SNS_LINSOLVE=cqr).
 
 ## Pending / next
-1. Lean: plan approved; ask the user how far to go beyond items 1-2 (defs, peeling, final assembly, weights).
+1. Lean: coding paused (user, 2026-12-04); agent doing planning: reuse search (Mathlib, Reservoir, Palomar), simplifications, natural-language blueprint `lean/BLUEPRINT.md`; then a revised plan to review with the user.
 2. (done) checker's symbolic reimplementation recorded.
 3. Owren & Zennaro paper -> searcher (17 stages via an 8-stage continuous opening).
 4. Possible later: GPU FP32 screening (FUTURE_TASKS 10c), generating-function kernel (10b), order-12 constructions
