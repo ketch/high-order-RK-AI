@@ -1,0 +1,479 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[numbers]{natbib}
+\usepackage{tikz}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+
+\title{Skew-symmetric tridiagonal tests for Runge--Kutta order on linear time-dependent systems}
+\author{David I. Ketcheson}
+\date{Draft, \today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For every $p\ge1$, a Runge--Kutta method with $c=Ae$ has order at least $p$
+on all linear time-dependent systems if and only if it has that order on real
+skew-symmetric tridiagonal polynomial systems in arbitrary dimension.
+These test problems preserve the Euclidean norm. We construct one for each
+rooted caterpillar and show that the leading error in its first component
+measures the residual of the corresponding order condition. Butcher's proofs
+of explicit stage barriers use only these conditions, and their algebraic
+lower bounds hold over every field of characteristic zero. Through order eight
+the minimum stage counts on the norm-preserving tests therefore coincide with
+the classical minima for general nonlinear problems, for both real and complex
+tableaux. In particular, eighth order requires eleven stages.
+\end{abstract}
+
+\section{Which linear systems determine the order?}
+
+Restricting the class of differential equations can reduce the number of
+conditions a Runge--Kutta method must satisfy. At order five, for example,
+one of the classical conditions for $y'=f(t,y)$ drops out as soon as we
+restrict attention to linear systems
+\begin{equation}\label{eq:ivp}
+ y'(t)=M(t)y(t),\qquad y(t_0)=y_0.
+\end{equation}
+Which further restrictions allow us to drop another condition? Suppose first
+that $M(t)$ is real and skew-symmetric, so that every solution with real
+initial data preserves its Euclidean norm. Suppose next that $M(t)$ is also
+tridiagonal, so that the components form a chain and each interacts only with
+its immediate neighbors. Finally, let each coupling along the chain vary as
+a single power of time: $M_{j,j+1}(t)=t^{k_j}$ and
+$M_{j+1,j}(t)=-t^{k_j}$, with $k_j$ a nonnegative integer. Even this last
+restriction removes no further order condition. Whenever a method fails to
+attain order $p$ on linear time-dependent systems, there is a chain of this
+form on which a single step from $t=0$ reveals the failure.
+
+We use the row-sum convention $c=Ae$, where $A$ is the stage matrix, $c$ the
+vector of abscissas, and $e$ the vector of ones.
+
+\begin{theorem}\label{thm:skew}
+Let $p\ge1$ and let a Runge--Kutta method, explicit or implicit, satisfy
+$c=Ae$. The method has local error $O(h^{p+1})$ on every linear
+time-dependent system \eqref{eq:ivp} if and only if it has this accuracy
+whenever $M$ is a real skew-symmetric tridiagonal matrix polynomial.
+Both statements quantify over all finite dimensions. For real tableaux
+we take smooth $M$ in \eqref{eq:ivp}. For complex tableaux we take $M$
+holomorphic near $t_0$ and evaluate the polynomial tests at the complex stage times.
+\end{theorem}
+
+For each $p$, the proof in Section~\ref{sec:spine} gives a finite list of
+chains and uses only the first component of the one-step error on each.
+Theorem~\ref{thm:skew} therefore gives equality of the minimum stage counts
+on the skew-symmetric tests and on all linear time-dependent systems at
+every order, even when the common minimum is unknown.
+
+For constant $M$, order $p$ requires only that the stability polynomial agree
+with the exponential through degree $p$. An explicit method achieves this
+with exactly $p$ stages. Such savings have been exploited for
+constant-coefficient wave propagation \cite{zingg1999runge}. For
+time-dependent $M$, Butcher's stage barriers give the following sharp counts.
+
+\begin{theorem}\label{thm:minima}
+Among explicit Runge--Kutta methods with $c=Ae$, the minimum numbers of stages
+for order $p$ on the following problem classes are the same for real and
+complex tableaux. For real tableaux we take smooth right-hand sides, and for
+complex tableaux we take right-hand sides holomorphic near the initial point.
+The minima are
+\[
+\begin{array}{l|rrrrrrrr}
+p &1&2&3&4&5&6&7&8\\ \hline
+y'=My,\ M\text{ constant}           &1&2&3&4&5&6&7&8\\
+y'=M(t)y                              &1&2&3&4&6&7&9&11\\
+y'=f(t,y)                             &1&2&3&4&6&7&9&11
+\end{array}
+\]
+The middle row remains valid when the only allowed nonzero entries of $M(t)$
+are monomials on the first superdiagonal. It also holds for the skew-symmetric
+tridiagonal tests of Theorem~\ref{thm:skew}.
+\end{theorem}
+
+The order conditions for \eqref{eq:ivp} are known.
+Verner \cite[Sec.~2]{verner1996} partitions an equivalent set of order
+conditions into quadrature, subquadrature, extended subquadrature and
+nonlinear conditions. He states that the quadrature conditions are needed
+when $f$ depends only on $t$, the subquadrature conditions in addition for
+linear constant-coefficient problems, and the extended subquadrature conditions
+in addition for linear variable-coefficient problems; his Table~2 gives their
+numbers through order ten. Kennedy and Carpenter
+\cite[Sec.~2.1, eqs.~(7)--(9)]{kennedy2016} write these conditions as products
+of $A$ and $C$ for $y'=M(t)y+g(t)$. Neither source gives a proof.
+Theorem~\ref{thm:main} below gives a short one: the conditions are those of the
+rooted caterpillars (Definition~\ref{def:spine}), and for each rooted caterpillar
+a small linear system isolates its condition.
+
+The question of stage counts then reduces to known proofs. In proving stage
+bounds for classical order, Butcher \cite[Sec.~3]{butcher1975order} uses only a
+recursively defined set of trees $T'$, and his eighth-order proof
+\cite{butcher1985nonexistence} uses only the conditions of his eq.~(1.3), of the
+form $b^TZ_{m-1}\cdots Z_2c$ with $Z_i\in\{A,C\}$. Both papers state their
+conclusions for classical order. We show that all of these conditions are
+caterpillar conditions. This gives Theorem~\ref{thm:minima} and transfers both
+barriers, at every order, to linear time-dependent systems.
+
+We came to this question while studying explicit methods of order nine. In a
+forthcoming paper we show that the caterpillar conditions of order nine cannot
+be satisfied by an explicit method with twelve stages. By
+Theorem~\ref{thm:main}, twelve stages therefore do not suffice for order nine
+even on linear time-dependent systems.
+
+\section{Runge--Kutta order conditions}\label{sec:background}
+
+Let $\mathbb F=\R$ or $\C$. An $s$-stage Runge--Kutta tableau has
+$A\in\mathbb F^{s\times s}$ and $b,c\in\mathbb F^s$. We write
+$e=(1,\dots,1)^T$, set $C=\operatorname{diag}(c)$, and assume $c=Ae$.
+All transposes are ordinary transposes. For complex tableaux, holomorphy in
+the independent and dependent variables permits evaluation at complex stage
+times and states and gives the same Taylor expansions as in the real case.
+Applied to \eqref{eq:ivp} with step size $h$, the method computes
+\begin{equation}\label{eq:rk}
+  Y_i = y_0 + h\sum_{j=1}^s a_{ij}\,M(t_0+c_jh)\,Y_j \quad (i=1,\dots,s), \qquad
+  y_1 = y_0 + h\sum_{i=1}^s b_i\,M(t_0+c_ih)\,Y_i .
+\end{equation}
+We do not assume that the method is explicit; for implicit methods $h$ is taken small enough that the stage
+equations have a unique solution.
+
+We use the notation of \cite[Sec.~II.2]{hairer1993solving}.
+We write $\tau$ for the tree with one vertex, $[t_1,\dots,t_m]$ for the tree whose root has the subtrees
+$t_1,\dots,t_m$, and $|t|$ for the number of vertices.
+The elementary weights are $\Phi(\tau)=e$ and $\Phi([t_1,\dots,t_m])=(A\Phi(t_1))\cdots(A\Phi(t_m))$, with
+componentwise products, and the density satisfies $\gamma(\tau)=1$ and
+$\gamma([t_1,\dots,t_m])=|t|\,\gamma(t_1)\cdots\gamma(t_m)$.
+For an autonomous system $z'=f(z)$ the elementary differentials are $F(\tau)=f$ and
+\[
+  F([t_1,\dots,t_m]) = f^{(m)}\bigl(F(t_1),\dots,F(t_m)\bigr),
+\]
+where $f^{(m)}$ is the $m$th derivative of $f$, a symmetric $m$-linear map.
+Since $c=Ae$, applying the method to \eqref{eq:ivp} is equivalent to applying it to the autonomous system for
+$z=(t,y)$ \cite[Sec.~II.2]{hairer1993solving}.
+The exact and the numerical solution of $z'=f(z)$ then have the expansions
+\cite[Thms.~2.6 and~2.11]{hairer1993solving}
+\begin{equation}\label{eq:bseries}
+  z^{(q)}(t_0) = \sum_{|t|=q}\alpha(t)\,F(t)(z_0), \qquad
+  \frac{d^q z_1}{dh^q}\Big|_{h=0} = \sum_{|t|=q}\alpha(t)\,\gamma(t)\,b^T\Phi(t)\,F(t)(z_0),
+\end{equation}
+where $\alpha(t)$ is a positive integer.
+A method has order $p$ for every right-hand side $f$ in the indicated class if and only if $b^T\Phi(t)=1/\gamma(t)$ for every tree with $|t|\le p$
+\cite[Thm.~2.13]{hairer1993solving}; the proof of necessity uses, for each tree, a problem whose first component
+isolates that tree's elementary differential \cite[Sec.~II.2, Exercise~4]{hairer1993solving}.
+
+\section{Order conditions and their test problems}\label{sec:spine}
+
+\begin{definition}\label{def:spine}
+A rooted tree is a \emph{rooted caterpillar} if each of its vertices has at most one child that is not a leaf.
+\end{definition}
+
+The vertices that are not leaves of a rooted caterpillar, together with the root, form a path $v_1,v_2,\dots,v_r$
+from the root, its \emph{spine}.
+Deleting the leaves of a rooted caterpillar other than $\tau$ therefore leaves a path with the root at one end:
+it is a caterpillar tree in the sense of graph theory, rooted at an end of its spine.
+The tree $[[\tau],[\tau]]$ is a caterpillar but not a rooted caterpillar in this sense, because its root lies in
+the middle of the path.
+If $v_j$ has $k_j$ leaf children, the tree is
+\[
+  T(k_1,\dots,k_r) = [\tau^{k_1}, [\tau^{k_2},\dots,[\tau^{k_r}]\cdots]],
+\]
+where $\tau^{k}$ denotes $k$ copies of $\tau$, and $k_r\ge1$ unless the tree is $\tau=T(0)$.
+For example, the rooted caterpillars with four vertices are $[\tau^3]$, $[\tau,[\tau]]$, $[[\tau^2]]$ and $[[[\tau]]]$, and
+the smallest tree that is not a rooted caterpillar is $[[\tau],[\tau]]$, with five vertices.
+Figure~\ref{fig:trees} shows further examples.
+
+\begin{figure}[ht]
+\input{fig_trees}
+\caption{Top: rooted caterpillars $T(k_1,\dots,k_r)$. The filled vertices are the root and the vertices that are not leaves;
+they form the spine $v_1,\dots,v_r$ (thick edges), and $v_j$ has $k_j$ leaf children (open circles). Bottom: trees that
+are not rooted caterpillars; the square marks a vertex with two children that are not leaves, which makes the elementary
+differential vanish for linear problems (Lemma~\ref{lem:diff}). Roots are at the bottom.}
+\label{fig:trees}
+\end{figure}
+We write $\kappa=(k_1,\dots,k_r)$, so that $|T(\kappa)| = r+k_1+\dots+k_r$, and
+$N_j=\sum_{i=j}^{r}(k_i+1)$ for the number of vertices in the subtree rooted at $v_j$.
+
+\begin{lemma}\label{lem:weights}
+Let $c=Ae$. Then
+\begin{gather*}
+  b^T\Phi(T(\kappa)) = b^TC^{k_1}A\,C^{k_2}A\cdots A\,C^{k_r}e, \\
+  \frac{1}{\gamma(T(\kappa))} = \prod_{j=1}^{r}\frac{1}{N_j}
+  = \int_{0\le\sigma_r\le\dots\le\sigma_1\le1}\sigma_1^{k_1}\cdots\sigma_r^{k_r}\,d\sigma_r\cdots d\sigma_1 .
+\end{gather*}
+\end{lemma}
+
+\begin{proof}
+Each leaf child of a vertex contributes the factor $A\Phi(\tau)=Ae=c$, so
+$\Phi(T(k_1,\dots,k_r)) = C^{k_1}A\,\Phi(T(k_2,\dots,k_r))$ for $r\ge2$ and $\Phi(T(k_r))=C^{k_r}e$.
+The subtree rooted at $v_j$ has $N_j$ vertices and the leaves have density $1$, so $\gamma(T(\kappa))=\prod_jN_j$.
+Integrating over $\sigma_r$, then $\sigma_{r-1}$, and so on, gives the same product, because after the integrations
+over $\sigma_r,\dots,\sigma_{j+1}$ the integrand is
+$\sigma_1^{k_1}\cdots\sigma_{j-1}^{k_{j-1}}\sigma_j^{N_j-1}\prod_{i>j}N_i^{-1}$.
+\end{proof}
+
+The next lemma shows that only rooted caterpillars contribute to the expansions \eqref{eq:bseries} for linear problems.
+
+\begin{lemma}\label{lem:diff}
+Let $f(z)=(1,\,M(z^0)\,z^y)$ for $z=(z^0,z^y)\in\mathbb F\times\mathbb F^d$, which is \eqref{eq:ivp} in autonomous form.
+Then $F(t)=0$ for every tree $t$ that is not a rooted caterpillar.
+\end{lemma}
+
+\begin{proof}
+The first component of $f$ is constant, so all its derivatives vanish, and the first component of $F(t)$ is $0$ for
+every $t\neq\tau$.
+The second component of $f$ is linear in $z^y$, so its $m$th derivative is
+\begin{equation}\label{eq:fm}
+  \bigl(f^{(m)}(w_1,\dots,w_m)\bigr)^y
+  = M^{(m)}\,z^y\prod_{i=1}^m w_i^0 \;+\; \sum_{i=1}^m M^{(m-1)}\,w_i^y\prod_{l\neq i}w_l^0 ,
+\end{equation}
+where $w_i=(w_i^0,w_i^y)$ and the derivatives of $M$ are evaluated at $z^0$.
+Each term contains every factor $w_l^0$ except at most one.
+If two children of the root of $t$ are not leaves, two of the arguments $F(t_i)$ have first component $0$, and
+\eqref{eq:fm} vanishes.
+If some other vertex has two children that are not leaves, the elementary differential of the subtree rooted there
+vanishes by the same argument, and so does $F(t)$, because $f^{(m)}$ is multilinear.
+\end{proof}
+
+For a rooted caterpillar, \eqref{eq:fm} shows that the elementary differential is a combination of products
+$M^{(j_1)}M^{(j_2)}\cdots M^{(j_l)}z^y$.
+The leaves contribute in two ways, through their first component $1$ and through their second component $Mz^y$;
+for example, $F([\tau^2])^y=(M''+2M'M)\,z^y$.
+
+\begin{theorem}\label{thm:main}
+Let $p\ge1$ and let the method satisfy $c=Ae$.
+The following are equivalent.
+\begin{enumerate}
+\item The method has local error $O(h^{p+1})$ on \eqref{eq:ivp} for every smooth $M$ over $\R$, respectively holomorphic $M$ over $\C$, in every dimension.
+\item It has local error $O(h^{p+1})$ on the polynomial systems \eqref{eq:test} below, one for each rooted caterpillar of order at most $p$.
+\item The coefficients satisfy the \emph{caterpillar conditions}
+\begin{equation}\label{eq:spine}
+ b^T\Phi(t)=1/\gamma(t) \qquad (t\text{ a rooted caterpillar},\ |t|\le p).
+\end{equation}
+\end{enumerate}
+For the system associated with $t$, the numerical value minus the exact value
+in the first component after a single step is precisely
+$h^{|t|}(b^T\Phi(t)-1/\gamma(t))$.
+\end{theorem}
+
+\begin{proof}
+To prove (3) implies (1), apply \eqref{eq:bseries} and Lemma~\ref{lem:diff}. The derivatives of order $q\le p$ of the exact and the
+numerical solution with respect to $h$ at $h=0$ are sums over rooted caterpillars only, and they agree when
+\eqref{eq:spine} holds.
+Taylor's theorem then gives a local error $O(h^{p+1})$.
+
+Every test in (2) belongs to the class in (1). To prove (2) implies (3), let $t=T(\kappa)$ be a rooted caterpillar with $|t|\le p$, and take $t_0=0$, $d=r+1$, and the problem
+\begin{equation}\label{eq:test}
+  u_j' = t^{k_j}\,u_{j+1}\quad (j=1,\dots,r), \qquad u_{r+1}'=0, \qquad u(0)=(0,\dots,0,1)^T,
+\end{equation}
+which is of the form \eqref{eq:ivp} with a bidiagonal $M(t)$.
+It is the problem of \cite[Sec.~II.2, Exercise~4]{hairer1993solving} for the tree $t$, with $u_{\text{father}}'$
+equal to the product of its sons and with each leaf variable, which satisfies $u'=1$, $u(0)=0$, replaced by $t$.
+Its exact solution has $u_{r+1}\equiv1$, $u_r(h)=h^{k_r+1}/N_r$, and in general
+$u_1(h)=h^{|t|}\prod_jN_j^{-1}=h^{|t|}/\gamma(t)$, by Lemma~\ref{lem:weights}.
+The method, applied to \eqref{eq:test}, has the stage values $U^{(r+1)}=e$ for the last component, and
+\[
+  U^{(j)} = h^{k_j+1}A\,C^{k_j}U^{(j+1)} \quad (j=r,\dots,2), \qquad
+  u_1^{\text{num}} = h^{k_1+1}\,b^TC^{k_1}U^{(2)},
+\]
+where $U^{(j)}\in\mathbb F^s$ collects the $j$th component of the stages.
+Hence, by Lemma~\ref{lem:weights},
+\[
+  u_1^{\text{num}} = h^{|t|}\,b^TC^{k_1}A\,C^{k_2}A\cdots A\,C^{k_r}e = h^{|t|}\,b^T\Phi(t).
+\]
+The first component of the local error is therefore exactly $h^{|t|}\bigl(b^T\Phi(t)-1/\gamma(t)\bigr)$, which is
+$O(h^{p+1})$ only if $b^T\Phi(t)=1/\gamma(t)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:skew}]
+Necessity follows by restricting the problem class. For sufficiency, fix a
+rooted caterpillar $T(k_1,\ldots,k_r)$ and let $N(t)$ be the strictly
+upper-bidiagonal matrix in \eqref{eq:test}. Starting from the same last unit
+vector at $t=0$, apply the method to $u'=(N(t)-N(t)^T)u$.
+We show that the first component of the one-step error (numerical minus exact) is
+\begin{equation}\label{eq:skew-error}
+ h^{|T|}\bigl(b^T\Phi(T)-1/\gamma(T)\bigr)+O(h^{|T|+2}).
+\end{equation}
+
+To see the effect of the added subdiagonal, set $t=h\sigma$ and
+$u_j(h\sigma)=h^{N_j}v_j(\sigma)$, using the subtree orders
+$N_j=\sum_{i=j}^r(k_i+1)$ and $N_{r+1}=0$. In the equation for $dv/d\sigma$
+the superdiagonal entries are $\sigma^{k_j}$, since
+$1+k_j+N_{j+1}-N_j=0$. The opposite subdiagonal entries are
+$-h^{2(k_j+1)}\sigma^{k_j}$. The initial vector is unchanged.
+Thus, on $0\le\sigma\le1$, the scaled matrix equals $N(\sigma)+O(h^2)$,
+and continuous dependence for linear systems gives an $O(h^2)$ change
+in the exact endpoint.
+
+Substitution in the stage equations gives a unit Runge--Kutta step for this
+same scaled system. At $h=0$ its stages are uniquely determined by backward
+substitution in the component index, even for an implicit tableau, because
+$N$ is strictly upper triangular. At the finitely many nodes $\sigma=c_i$
+the scaled matrices differ from $N(c_i)$ by $O(h^2)$. The inverse stage
+matrix is bounded near $h=0$, so the numerical endpoint changes by $O(h^2)$
+as well. Scaling its first component and the exact first component back by
+$h^{N_1}=h^{|T|}$ gives \eqref{eq:skew-error} by the bidiagonal one-step
+identity in Theorem~\ref{thm:main}.
+
+If the method has local error $O(h^{p+1})$ on these skew-symmetric systems,
+the coefficient in \eqref{eq:skew-error} vanishes for every $|T|\le p$.
+Theorem~\ref{thm:main} now gives order at least $p$ on \eqref{eq:ivp}.
+\end{proof}
+
+When \eqref{eq:spine} holds, the usual argument (see \cite[Sec.~II.3]{hairer1993solving}) turns the local error
+bound into a global error bound $O(h^p)$ on bounded intervals.
+
+By Lemma~\ref{lem:weights}, the conditions \eqref{eq:spine} can be written without trees as
+\begin{equation}\label{eq:words}
+  b^TC^{k_1}A\,C^{k_2}A\cdots A\,C^{k_r}e = \prod_{j=1}^r\frac{1}{N_j}.
+\end{equation}
+There is one rooted caterpillar with one vertex, and $2^{q-2}$ rooted caterpillars with $q\ge2$ vertices: subtracting $1$ from
+$k_r$ maps the sequences with $k_r\ge1$ and weight $r+\sum k_i=q$ bijectively onto all sequences of weight $q-1$,
+and there are $2^{q-2}$ of those (they correspond to the compositions of $q-1$).
+So there are $2^{p-1}$ conditions through order $p$.
+Table~\ref{tab:counts} compares this with the numbers of conditions for other problem classes.
+
+\begin{table}[ht]
+\centering
+\caption{Numbers of independent order conditions through order $p$, for methods with $c=Ae$.}
+\label{tab:counts}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+$p$ & 1&2&3&4&5&6&7&8&9&10\\
+\midrule
+$y'=My$, $M$ constant & 1&2&3&4&5&6&7&8&9&10\\
+$y'=m(t)y$, $m$ scalar & 1&2&4&8&14&24&38&59&88&129\\
+$y'=M(t)y$ (rooted caterpillars) & 1&2&4&8&16&32&64&128&256&512\\
+$y'=f(t,y)$ (rooted trees) & 1&2&4&8&17&37&85&200&486&1205\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The test problems can be small. For example, $T(1,2)$ gives
+$u_1'=t u_2$, $u_2'=t^2u_3$, $u_3'=0$, with initial value $(0,0,1)^T$.
+Starting at $t=0$, the first component after one step is
+$h^5 b^T C A c^2$ numerically and $h^5/15$ exactly, where $c^2$ denotes
+the componentwise square. Thus one step measures the residual for this tree
+at any nonzero step size. For $p\ge2$ all the tests through order $p$ have
+dimension at most $p$, since $r+1\le |T(\kappa)|$ when $k_r\ge1$.
+Scalar problems do not suffice. For $y'=m(t)y$ the elementary differentials are
+polynomials in the commuting derivatives of $m$, times $y$, so by \eqref{eq:bseries}
+the number of independent order conditions of order $q$ is the dimension of the span
+of $\{F(t):|t|=q\}$. From order five on these polynomials are linearly dependent;
+for example, $F([\tau,[[\tau]]])^y=F([[\tau,[\tau]]])^y=mm'(m^2+m')\,y$.
+Table~\ref{tab:counts} lists the resulting numbers of independent conditions.
+
+The theorem applies also to $y'=M(t)y+g(t)$, since adjoining a component
+identically equal to one gives a homogeneous linear system and the method
+preserves that component at every stage.
+
+\paragraph{A fifth-order illustration.} The reduced set of conditions leaves room for different methods at the same stage count.
+At order five the sole omitted condition is $b^T(Ac)^2=1/20$.
+For illustration, a six-stage numerical tableau satisfying the sixteen
+caterpillar conditions to residual $4.2\times10^{-15}$ has residual $0.05$
+in this condition. On $[0,1]$, halving the step from $1/40$ to $1/80$
+gave an observed order of $4.98$ for a system with
+$M(t)=M_0+\sin(t)M_1+\cos(2t)M_2$ and noncommuting matrices, and
+$4.00$ for $u'=v$, $v'=-\sin u-0.3vu^2$. The example illustrates the
+freedom to vary the coefficients at a fixed stage count.
+
+\section{Stage barriers for linear time-dependent systems}\label{sec:barriers}
+
+\begin{corollary}\label{cor:bounds}
+Let $K$ be a field of characteristic zero. Suppose an explicit $s$-stage tableau
+over $K$ with $c=Ae$ satisfies the caterpillar conditions \eqref{eq:spine}
+through order $p$. Set $u_0=5$ and
+$u_{n+1}=\lfloor(4u_n+2n+3)/3\rfloor$ for $n\ge0$. Then
+\[
+ p\ge u_n\ \Longrightarrow\ s>p+n,\qquad
+ p\ge8\ \Longrightarrow\ s\ge p+3 .
+\]
+\end{corollary}
+
+\begin{proof}
+Butcher's set $T'$ \cite[Sec.~3, Def.~3.1 and Thm.~3.3]{butcher1975order}
+contains the bushes $[\tau^{l+1}]$, $l\ge0$, and is closed under
+$t\mapsto[t,\tau^l]$. Starting at the last non-leaf vertex and working
+back to the root gives every rooted caterpillar of order at least two exactly this way.
+Thus on $T'$ the hypothesis supplies every identity used to give Butcher's
+generalized scheme $(1,0)$ order $p$ (with his auxiliary abscissas $d_i=c_i$).
+In the rank argument of \cite[Thm.~4.3, eq.~(4.1)]{butcher1975order},
+the relevant moment matrix, up to nonzero rational scalings, is
+\[
+ H_{ij}=\int_0^1 x^{m+i+j}(1-x)^{n+1}\,dx,\qquad 0\le i,j<q .
+\]
+For Butcher's integer parameters $m,n$, the beta integral gives rational
+entries. Over $\R$, $H$ is the Gram matrix of the first $q$ monomials for
+a weight positive on $(0,1)$, so $\det H$ is a nonzero rational number.
+Its image in $K$ is nonzero. Thus the homogeneous system in (4.1) has
+trivial kernel over $K$, even when its unknowns are complex. The remaining
+rank arguments and tableau reductions use field arithmetic, giving the first
+assertion.
+
+For the second assertion take $p=8+n$. If $s\le 10+n$, append unused
+stages of weight zero to obtain exactly $10+n$ stages. In
+\cite[eqs.~(1.2)--(1.3)]{butcher1985nonexistence}, Butcher truncates the
+tableau to its leading ten stages and takes as weights the first ten entries
+of $b^T A^n$. The remaining entries vanish by strict lower triangularity.
+Consequently each identity in his contradiction is obtained from a condition
+of the original tableau whose left-hand side is
+\[
+ b^T A^n Z_{m-1}\cdots Z_2 c,\qquad Z_i\in\{A,C\}.
+\]
+Reading from right to left, $c$ starts with the tree $[\tau]$, multiplication
+by $A$ adds a new root, and multiplication by $C$ adds a leaf to the
+current root. The resulting tree is a rooted caterpillar. Its classical weight is
+therefore prescribed by \eqref{eq:spine}.
+
+To see why the contradiction holds over $K$, consider the Jacobi cubic
+in \cite[pp.~529--530, eq.~(3.12)]{butcher1985nonexistence}. For each
+integer $n\ge0$, the moment equations determine the elementary symmetric
+functions of three candidate roots over $\mathbb Q$. Thus their monic
+cubic is the same over $K$. Butcher's elimination forces one of these roots
+to satisfy a second polynomial. His Euclidean algorithm over $\mathbb Q$
+shows that the two polynomials are coprime unless
+$17n^3-5n^2-680n-1600=0$. His sign argument excludes this equality for
+nonnegative integers $n$. Coprimality over $\mathbb Q$ excludes a common
+root over $K$ as well. The remaining cases use polynomial identities and
+division by quantities already known to be nonzero. This proves the second
+assertion.
+\end{proof}
+
+The polynomial test systems \eqref{eq:test} also make sense over $K$.
+Their exact solutions and numerical stage values are polynomials in $h$ over
+$K$, and the one-step identity of Theorem~\ref{thm:main} holds in $K[h]$.
+Thus matching coefficients through degree $p$ on these tests suffices for
+both barriers over $K$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:minima}]
+For a constant matrix the condition of degree $k$ is
+$b^T A^{k-1}e=1/k!$. Strict lower triangularity gives $A^s=0$, hence
+$s\ge p$. For attainment take $s=p$ and $A$ with ones on the first
+subdiagonal and zeros elsewhere. Then $b^TA^{k-1}e=\sum_{i=k}^p b_i$.
+Choosing $b_p=1/p!$ and $b_i=1/i!-1/(i+1)!$ for $i<p$ gives all
+$p$ conditions.
+
+Theorem~\ref{thm:main} gives the same lower bound $s\ge p$ for the
+triangular tests, since the tall tree of order $p$ is a rooted caterpillar.
+For $p=5,6,7$, the first bound of Corollary~\ref{cor:bounds} gives
+$s\ge6,7,9$ using $u_0=5$ and $u_1=7$. For $p=8$ the second bound gives
+$s\ge11$. Classical methods attaining each of these stage counts
+\cite{butcher1985nonexistence,butcher2016numerical} supply the matching
+upper bounds for general systems, linear systems, and the triangular tests.
+These attaining tableaux have real coefficients and hence are available over
+$\C$ as well. Over an arbitrary field $K$ of characteristic zero, attainment
+requires a tableau with coefficients in $K$.
+\end{proof}
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+\end{document}
