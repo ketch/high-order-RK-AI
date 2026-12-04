@@ -476,7 +476,10 @@ by the user on 2026-12-03.
     c = Ae these are the 2^{p-1} spine-tree conditions. Butcher 1975 (proof uses only T' = spine trees, Sec. 3, checked)
     and Butcher 1985 (uses only conditions (1.3), b^T Z...Z c, checked) therefore hold for linear time-dependent
     problems: minimal stage counts coincide with the classical ones for p <= 8 (and p = 9 with our result).
-    Formulas verified exactly by `check_expansion.py` (RK step and exact flow on the nilpotent system, c != Ae);
+    Revised 2026-12-04 (user's suggestion): proof via vanishing elementary differentials of non-spine trees (sufficiency)
+    and the HNW II.2 Exercise 4 problem, which is linear time-dependent for spine trees (necessity); 6 pages. Checked
+    exactly by `check_spine.py` (counts through p = 10; F(t) = 0 exactly for the 5 non-spine trees with <= 6 vertices;
+    the test problem with the method applied directly, 32 spine trees);
     example (`example.py`): observed order 4.98 (linear) vs 4.00 (nonlinear).
 35. **Self-contained proof document (proof writer, 2026-12-04).** `writeup/proof/proof.pdf` (27 pages): s >= p+4 for
     p >= 9 over every field of characteristic 0, spine conditions only (so also for linear time-dependent problems).
