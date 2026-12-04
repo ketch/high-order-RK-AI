@@ -26,7 +26,7 @@ User-facing explainers: `explainers/{eval,search,lowerbound}.pdf`. Notation (p, 
 
 ## Subagents
 **2026-12-04: the user retired all earlier subagents (too much stale context); do not resume them.**
-Proof analyzer 2 (started 2026-12-04 afternoon): (A_n), (B_n) toward Sp_n(9,12) = ∅; owns `analysis/proof/NOTES.md`; CPUs 0-7, 40-47.
+Proof analyzer 2 (`ae30bf392913947ef`, started 2026-12-04 afternoon): (A_n), (B_n) toward Sp_n(9,12) = ∅; owns `analysis/proof/NOTES.md`; CPUs 0-7, 40-47.
 Hand analyzer (`a5b4b1cc5de49c875`, started 2026-12-04 ~15:00, user's request): advances the nonexistence proof by hand only; writes `analysis/proof/HAND.md`; may message the proof analyzer and the proof checker.
 Certifier18 (started 2026-12-04 afternoon; user: 18 may be the true minimum): certify an (11,18) method, reusing certify19/construct19; CPUs 30-39; `analysis/certify18/`, `~/rk_cert18/`.
 Proof checker 2 (started 2026-12-04 ~10:20): independent check of Lemmas Red and Rank, Butcher 1985 for all n, and the symbolic-ν weights; CPUs 40-43; report `analysis/proof/CHECK_RED_RANK.md`.
