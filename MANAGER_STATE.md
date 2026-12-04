@@ -43,7 +43,7 @@ Read first after compaction, together with `CLAUDE.md` (project), `~/.claude/CLA
 
 ## Pending / next
 - Zhang Lean check done (FINDINGS 31): leanchecker rerun on workstation PID 3718991 (CPUs 30-39; ~/rk_lean_ext/run_leanchecker2.log gets
-  a done line); Palomar comparator not run (sandbox blocked; no-sandbox run needs the user's decision).
+  a done line); Palomar comparator run without sandbox (user approved): accepted.
 - Proof document writeup/proof/proof.pdf (FINDINGS 35); manuscript writeup/linear_spine (FINDINGS 34).
 - proof writer `a82e6476f4c2b5759` started 2026-12-04 (user): one self-contained LaTeX proof in writeup/proof/ (char-0, spine-only,
   linear non-autonomous corollary); forward char-0 checker corrections to it. CPUs 0-7 if needed.
