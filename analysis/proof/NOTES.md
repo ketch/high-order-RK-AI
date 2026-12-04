@@ -1,0 +1,200 @@
+# Proof notes: Sp_0(9,12) = ∅ and the bound s >= p+4 (proof analyzer, started 2026-12-04)
+
+Status labels: **[proved]** argument written out here (not yet checked by a second agent unless
+said); **[source]** read in a paper; **[mod p]** msolve Gröbner basis modulo one prime (not
+certified); **[numerical]**; **[conjecture]**; **[plan]**.
+Earlier work: `analysis/lower_bound/NOTES.md` (Lemmas 0-4, Corollaries 3, 5, the F-scheme), FINDINGS
+15, 21, 22. Notation as there: words w in {A, C}; (w·t) the exact image (A -> J = ∫_0^t, C -> ·t);
+J*ω(t) = ∫_t^1 ω; G(ω;p,s): b^T w c = ∫_0^1 ω (w·t) for |w| <= p-2; Sp_n(p,s) = G((1-t)^n/n!;p,s);
+F(n,p,s) = "every point of Sp_n(p,s) has c_s = 1"; P = restriction to stages 2..s; W_d = polynomials of
+degree <= d.
+
+## 0. Goal and the general-n reduction
+
+- **Lemma 1 iterated** [proved, NOTES Sec. 2]: Sp_n(p,s) ⇒ Sp_{n+1}(p-1,s-1). Hence if Sp_n(9,12) = ∅
+  for every integer n >= 0, then Sp_0(p,p+3) -> Sp_{p-9}(9,12) = ∅ for every p >= 9, i.e. s >= p+4.
+- The (9,12) argument for weight n (NOTES Sec. 4 with n in place of 0) needs:
+  (A_n) F(n+1,8,11), (B_n) F(n,9,12), Butcher's Lemma 6 (via Lemma 1) and Sp_{n+1}(8,10) = ∅,
+  Sp_n(9,11) = ∅ (for b_12 = 0 and for reducible points, Sec. 1).
+- **Butcher (1985) covers every n** [source, read 2026-12-04, pp. 521-522]: the Theorem says that for
+  every non-negative integer n there is no explicit method with 10+n stages and order 8+n; the proof
+  passes to the 10-stage method with weights the first 10 components of b^T A^n and uses only the
+  conditions (1.3) b^T Z_{m-1}⋯Z_2 c = z_2⋯z_{m-1}/(n+m)!, Z_i ∈ {A, C}, with n kept symbolic in all
+  the case formulas (cases A-F, a-c, pp. 522-523). These are exactly Sp_n(8,10). So
+  **Sp_n(8,10) = ∅ for all integers n >= 0** [source], and then Sp_n(9,11) = ∅ (Lemma 1).
+  (I read pp. 521-523, not the whole proof; the statement that only (1.3) is used is Butcher's.)
+
+## 1. Reduction to irreducible tableaux
+
+**Lemma Red** [proved]. Let (b,A,c) ∈ G(ω;p,s), any polynomial ω. Let M ⊂ C^{s-1} be the span of the
+vectors P(w c) over all words w. If M ≠ C^{s-1}, then G(ω;p,s-1) has a point.
+*Proof.* Take u ⊥ M, u ≠ 0, m = max{i : u_i ≠ 0}, κ_i = -u_i/u_m. Then (wc)_m = Σ_{2<=i<m} κ_i (wc)_i for
+every word. Delete stage m: a'_ij = a_ij + a_im κ_j (i > m, 2 <= j < m), other a'_ij = a_ij (j >= 2, j ≠ m),
+b'_j = b_j + b_m κ_j (j < m), other b'_j = b_j, and a'_i1 = c_i - Σ_{j>=2, j≠m} a'_ij so that c' = c on the
+remaining stages (column 1 enters only through c, because every vector wc vanishes at stage 1). By
+induction on |w|, w'c' = wc on the remaining stages: for A, (A'v)_i = Σ_{j≠m} a_ij v_j + a_im Σ κ_j v_j =
+(Av)_i, using the relation for v = (w0 c); C is diagonal. Hence b'^T w'c' = b^T wc for every word. □
+
+Remarks. (i) dim M is reached by words of length <= s-2 (the chain span{wc : |w| <= k} grows until it
+stops). (ii) If M = C^{s-1} ("irreducible"), every leading block 1..r is irreducible (projection).
+(iii) Consequently, for an irreducible point and a leading block 1..r with r <= q: **a vector u
+supported on stages 1..r with u^T wc = 0 for all |w| <= q-2 has Pu = 0.** (iv) Reducible points of
+Sp_n(p,s) give points of Sp_n(p,s-1), which is empty in every case used below (minimal stage counts).
+Lemma Red is the spine analogue of Butcher's Lemma 5 / of DJ-reducibility.
+
+## 2. The rank lemma (joint information on one tableau)
+
+Fix k >= 0. For a word w = Z_1⋯Z_l (|w| <= k) put u_w := (b^T Z_1⋯Z_l)^T and w*(ω) := Z_l*⋯Z_1* ω with
+A* = J*, C* = multiplication by t. For x ∈ C^{L_k} (L_k = words of length <= k, |L_k| = 2^{k+1}-1) put
+u_x = Σ x_w u_w and r_x = Σ x_w w*(ω). Then u_x^T v c = ∫ r_x (v·t) for |v| <= p-2-k (Lemma 1 of the old
+notes, applied letter by letter). Let R = span{w*(ω)}, ρ : x -> r_x, and D := {P u_x : x ∈ ker ρ}
+(the **defect space**: zero-weight combinations, e.g. δ = A^T b - (1-C)b/(n+1) for ω = (1-t)^n/n!).
+
+**Lemma Rank** [proved]. Let (b,A,c) ∈ G(ω;p,s) be irreducible, j >= 0 with p-k >= s-j, and assume
+r -> (∫ r t^i)_{i=1..p-k-1} is injective on R. Let e be the largest dimension of a linear subspace
+V ⊂ R such that one block (A_{1..s-j}) carries every r ∈ V, i.e. G(r;p-k,s-j) has a point with that block
+for each r ∈ V (the set of such r is linear for a fixed block). Then
+**dim D <= j + e - dim R.**
+*Proof.* K = {x : (u_x)_i = 0 for i > s-j} has dim >= |L_k| - j. For x ∈ K the block 1..s-j with weights
+u_x lies in G(r_x;p-k,s-j) (Lemma 0), so ρ(K) is a space of the kind bounding e: dim ρ(K) <= e. Hence
+dim(K ∩ ker ρ) >= |L_k| - j - e. For x ∈ K ∩ ker ρ, u_x is orthogonal to all wc (|w| <= p-k-2) on the
+block, so P u_x = 0 by Sec. 1 (iii). So dim D <= dim ker ρ - (|L_k| - j - e) = j + e - dim R. □
+
+Notes. (a) Injectivity holds when R ⊂ (1-t)^n W_g with g <= p-k-2 (positivity: test with t·ḡ).
+(b) e is a property of the **weight-free** moment classification at (p-k, s-j) (FINDINGS 21-22): the
+admissible set is a union of cones in moment space; e is the largest dimension of a linear subspace of
+R whose moment image lies in one block's admissible space. A finite set of admissible weights
+(projectively) gives e <= 1; no admissible weight gives e = 0.
+(c) k = 1, e = 0 reproduces Corollary 3 (D = span{δ}, so D(1)_n holds).
+(d) This is the left-only half of Butcher's rank technique (BUTCHER2009_NOTES.md). The bilinear half:
+for left combinations u_x (x ∈ K, vanishing above s-j) and right combinations v_y of right words of
+length <= k' on c (vanishing at stages 2..j'+1), u_x^T v_y = ∫ r_x h_y when k+k' <= p-2, and the matrix
+[u_x^T v_y] has rank <= s-j-j'-1 (overlap of supports) [proved, routine]. Not used yet.
+
+### 2a. Consequences already available [mod p inputs as stated]
+
+- **Block D(1).** If G(r;q-1,q-2) has no point for any nonzero r ∈ (1-t)^n W_1 (inputs at (5,5):
+  `ga*_5_5`, (1-t)W_1 and (1-t)^2 W_1 charts, [mod p] for n <= 3), then every irreducible point of
+  Sp_n(6,7) satisfies **D(1)_n on stages 2..7**, not only c_7 = 1 (Lemma Rank, k = 1, j = 2, e = 0).
+- [numerical check] 19 numerical points of Sp_1(7,9) (`~/rk_lowerbound/cs_out/sol_p7_s9_n1_*`):
+  all irreducible (module rank 8), all have c_9 = 1 and δ = 0 to 1e-13; the matrix
+  [δ, A^Tδ, Cδ, ε] has numerical rank 1 (consistent with Sec. 3, which predicts <= 2).
+
+### 2b. The (5,5) weight lists for every n (symbolic ν) [proved given the weight-free (5,5) classification, mod p]
+
+`weights55_nu.py` (sympy, exact, seconds): moments of (1-t)^ν t^a are a!/((ν+1)⋯(ν+a+1)) up to a
+common factor, so the admissible weights (1-t)^ν q at (5,5) follow from the weight-free list of
+FINDINGS 21 by linear algebra in q, for symbolic ν:
+- **q ∈ W_1: none, for every ν > -1.** The 2×2 and 3×3 determinants of the sparse patterns are
+  nonzero rational functions without roots in ν > -1; the point-mass condition has Gröbner basis
+  {(x-1)^2, (ν+2)(x-1), (ν+1)(ν+2)}, so it needs ν ∈ {-1, -2}.
+- **q ∈ W_2: exactly five, for every ν > -1**: (ii) q = t^2 - 10t/(ν+7) + 20/((ν+6)(ν+7)) (m3 = m4 = 0),
+  (iii) q = t^2 - 8t/(ν+6) + 12/((ν+5)(ν+6)) (m2 = m3 = 0), and three point masses at the roots of
+  (ν+5)(ν+6)(ν+7)x^3 - 12(ν+5)(ν+6)x^2 + 36(ν+5)x - 24 (for ν = 1: x = 1/2, 1/2 ± √21/14, matching
+  FINDINGS 21). The three-zero patterns need q = 0 for all ν > -1, so the undecided pattern {1,2,3}
+  does not matter here.
+Consequences for every integer n >= 0 (replacing the per-n computations `ga*_5_5`, n <= 3):
+**every irreducible point of Sp_n(6,7) satisfies D(1)_n on stages 2..7, hence c_7 = 1 or u_7 = 0**
+(Butcher's Lemma 12 for all n, in this framework), and e = 1 for R = (1-t)^n W_2 at (5,5).
+
+## 3. (A') = F(1,7,9): beta and gamma branches made smaller
+
+Setting: irreducible point of Sp_1(7,9) (reducible: Sp_1(7,8) = ∅, Butcher 1965 Lemma 13 [source]),
+b_9 ≠ 0 (else Sp_1(7,8)), c_9 ≠ 1. Vectors on stages 2..9:
+δ = A^T b - (1-C)b/2 (zero weight), ε = A^T C b - (1-C)(1+2C)b/6 (zero weight: J*(t(1-t)) =
+(1-t)^2(1+2t)/6). δ_9 = -(1-c_9)b_9/2 ≠ 0.
+
+1. **Top-level rank** [proved given the (5,5) five-weight list, FINDINGS 21, mod p]: Lemma Rank with
+   k = 2, j = 4, R = (1-t)W_2 (dim 3), e = 1 (five admissible weights, a finite set): dim D <= 2, where
+   D = span{δ, A^Tδ, Cδ, ε} (ker ρ has dim 7-3 = 4; these four have distinct leading words).
+2. **Two-kill split** (old Lemma 2): β (u = 2δ + (1-c_9)b, u_8 = u_9 = 0, block 1..7 in Sp_1(6,7)
+   scaled by 1-c_9), γ (u = A^T b, a_98 = 0, block in Sp_2(6,7)), generic (empty mod p, FINDINGS 21).
+3. **Block D(1)** (Sec. 2a, block irreducible by Sec. 1 (ii)):
+   - β: A^Tu - (1-C)u/2 = 0 on 2..7, and also at 8, 9 since u_8 = u_9 = 0. In terms of δ (identity
+     checked by sympy in the generator): **2A^Tδ + (C - c_9)δ = 0 on stages 2..9.** Also c_7 = 1 (F(1,6,7)).
+   - γ: A^T u - (1-C)u/3 = 0 with u = A^T b, i.e. **6A^Tδ + δ + 2Cδ - 3ε = 0 on stages 2..9**; c_7 = 1.
+4. **Splitting the rank condition.** A^Tδ, (C-c_9)δ and ε - ((1+2c_9)/3)δ vanish at stage 9 while δ_9 ≠ 0.
+   - β: D = span{δ, Cδ, ε}. β1: ε = λδ + μCδ (new unknowns λ, μ); β2: (C - c_9)δ = 0 on 2..8.
+   - γ: D = span{δ, A^Tδ, Cδ}, so rank{A^Tδ, (C-c_9)δ} <= 1 on 2..8. γ1: A^Tδ = μ(C - c_9)δ;
+     γ2: (C - c_9)δ = 0 on 2..8.
+   Each branch adds 16-18 equations of degree <= 4 to the 63 equations of Sp_1(7,9) (44 unknowns).
+
+Systems: `gen_A79_rank.py` -> `A79r_beta1.ms`, `A79r_beta2.ms`, `A79r_gamma1.ms`, `A79r_gamma2.ms`
+(prime 1073741827, saturation by (c_9-1)b_9 via msolve -S). Checks: the generator asserts the two block
+identities and u_8 = old E_β symbolically; the 63 base equations vanish (4e-16) at a numerical Sp_1(7,9)
+point, and the new equations behave as expected there. No msolve positive control yet for these files
+(the c_9 = 1 analogues are positive-dimensional and expensive).
+Runs: workstation `~/rk_proof/ms/`, see Sec. 6.
+
+## 4. Route for (B) and (A) [plan, with the reasons]
+
+**Why the six-stage reduction failed.** Each two-kill keeps one combination of the left vectors and
+discards the rest. G(r;6,6) is nonempty for one cubic (FINDINGS 22), so a chain that ends at a single
+six-stage block cannot close (B).
+
+**Recommended route: rank lemma + irreducibility + weight-free moment classifications.**
+1. The expensive algebra is the classification of admissible moment vectors at small (q, r) (weight-free,
+   done once). Weights enter only through ∫ r t^i, so general n costs one extra symbol ν
+   (moments of (1-t)^ν q(t) are rational in ν; work in y = 1-t, where J* is integration from 0).
+2. At each level, Lemma Rank turns a classification with small e into exact linear relations
+   ("defect relations", generalized D(1)) on the parent tableau. These are low-degree and make the
+   parent systems much smaller for Gröbner bases (test: Sec. 3).
+3. Valuations: if v(x) = max{i : x_i ≠ 0}, A^T lowers v, and (C - c_v) lowers v. Since δ-type vectors
+   have v = s when c_s ≠ 1, b_s ≠ 0, a small dim D forces explicit relations (as in Sec. 3.4).
+
+**(B_n) = F(n,9,12).** Two-kill gives the generic branch Γ_n(α) := G((1-t)^n(α-t);8,10), α ≠ 1 (stops
+are Sp_n(8,10), Sp_{n+1}(8,10), empty [source]). On an irreducible point of Γ_0(α), Lemma Rank with
+k = 2, j = 4 lands at (6,6) with R ⊂ W_3, dim R = 4, e = 1 (if the (6,6) classification holds: admissible
+cubics are the two lines R_234, R_345, and no block carries two), so **dim D <= 1**. ker ρ (computed with
+sympy, ω = α - t):
+  d1 = (1-α)b + (α-2)A^Tb + (α-1)Cb + 2(A^T)^2b + A^TCb,
+  d2 = (1-α)b + (α-2)A^Tb + (α-1)Cb + 3(A^T)^2b + CA^Tb,
+  d3 = (4α-3)b - 4(α-1)A^Tb - 2(2α-1)Cb - 6(A^T)^2b + C^2b.
+If α ≠ 1, c_10 ≠ 1, b_10 ≠ 0, then (d1)_10 = (1-α)(1-c_10)b_10 ≠ 0 and d1 - d2 vanishes at stage 10, so
+**(A^TC - CA^T - A^TA^T) b = 0 and d3 ∈ span{d1}** on stages 2..10 [proved given the (6,6) inputs]. The
+case c_10 = 1 makes all three vanish at stage 10 and needs its own split. Next steps: (i) finish the
+(6,6) classification (patterns {3,4,5}, {1,2,3,4}, {1,3,4,5}, {2,3,4,5}: out of memory or running) and
+redo it with ν symbolic for the weights (1-t)^ν q; (ii) add these relations (and the β/γ-type splits of
+Γ's own two-kill) to Γ_n(α); (iii) if Γ is still too large (10 stages, ~55 unknowns), apply Lemma Rank
+with k = 3, j = 6 (lands at (5,4); needs the weight-free (5,4) classification, 4 stages, cheap).
+The lift of the {2,3,4} witness (ChatGPT suggestion 2) is a special case of (ii) and is not needed
+separately; its Krylov facts (c_6 = 0, etc.) are not checked here.
+
+**(A_n) = F(n+1,8,11).** Same template as Sec. 3 one level up: two-kill (generic G((1-t)(α-t);7,9),
+β, γ), block D(1) from F(·,7,9) once (A') holds [needs Lemma Rank at (7,9): k = 1, j = 2 lands at (6,7)],
+and the top-level rank lemma with k = 3, j = 6 (lands at (5,5), R = (1-t)W_3, e <= 2 if the full (5,5)
+classification holds, pattern {1,2,3} still open): dim D <= 4 out of 11. The decisive missing input is
+the **weight-free (6,7) moment classification** (7 stages, 27 unknowns; split by zero pattern as at
+(6,6)), which serves both the generic branch of (A) and its block lemmas.
+
+**Not recommended now.** Butcher-style bilinear certificates (Sec. 2 (d)) are the same mechanism with
+right vectors; they become useful once the left relations are in place. Lifting single witnesses is
+subsumed by the rank lemma.
+
+## 5. Open checks on this file
+
+- Lemma Red and Lemma Rank need an independent check (short proofs above).
+- All uses of e depend on single-prime classifications (FINDINGS 21, 22).
+- General n: the (5,5) inputs for block D(1) are computed for n <= 3 only.
+
+## 6. Runs (workstation `~/rk_proof/ms/`, CPUs 0-6 of the assigned 0-7, 40-47; msolve -S, prime 1073741827)
+
+| system | meaning | result | time, peak memory |
+|---|---|---|---|
+| A79r_gamma2 | (A'), n=1, γ2 | **empty mod p** | 4 min, 3.6 GB |
+| A79r2_gamma2 (`n2/`) | n=2, γ2 | **empty mod p** | 3.5 min, 3.6 GB |
+| gfa67n2_ii, gfa67n2_iii, gfa67n2_pm (`n2/`) | n=2 generic branch G((1-t)^2(α-t);6,7), α≠1, split by the ν=2 weights | **all empty mod p** | 5-10 min, 6.4-8.6 GB |
+| ctl55n2_ii, _iii, _pm (`n2/`, plain msolve) | positive controls: G((1-t)^2 q;5,5) for the predicted weights | nonempty (229, 318, 322 elements) as predicted by Sec. 2b | < 10 s |
+| ctl55n2_neg_t2 | negative control q = t^2 | empty ([1]) as predicted | < 1 s |
+| A79r_beta1, A79r_beta2, A79r_gamma1 (n=1); A79r2_beta1, _beta2, _gamma1 (n=2) | | **out of memory at 32 GB** (exit 137, after 17-72 min) | 32.7-33.5 GB |
+| A79r_gamma1_mu0, A79r_gamma1_munz | γ1 split by μ = 0 / μ ≠ 0 | **out of memory at 24 GB** | 27-31 min |
+| A79r_beta2_{0,2,3,4,5,6,8} (`gen_A79_beta2_split.py`) | β2 split by the last stage m <= 8 with δ_m ≠ 0 (m ≠ 7 since c_7 = 1 ≠ c_9) | running at 08:57 (CPUs 4-6, 24 GB cap, 1.5 h each); the first three were at 16-23 GB after 42 min, so they will probably hit the cap | launchers 3053201, 3053203, 3053205 |
+
+**Status of (A') = F(1,7,9) [mod p]:** generic branch empty (FINDINGS 21); γ2 empty; β1, β2, γ1 open.
+**Status of F(2,7,9):** generic branch empty; γ2 empty; β1, β2, γ1 open.
+**Assessment** [judgment]: the derived relations made γ2 trivial (4 min) but not the other three
+branches; the cost now seems to come from the 63 equations of Sp_n(7,9) themselves. Next options:
+(i) more relations from Lemma Rank with k = 3 (needs the weight-free (4,3) or (5,4) classification);
+(ii) Krylov coordinates (T = K^{-1} C K lower triangular, ℓ = b^T K fixed by the moments) on the
+irreducible open set c_2 ∏ a_{i+1,i} ≠ 0, which turn the δ-relations into linear conditions;
+(iii) a different engine (Singular / magma-style modular with elimination of the linear b first).

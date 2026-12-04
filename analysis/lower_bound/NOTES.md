@@ -1,5 +1,7 @@
 # Lower-bound analysis: working notes (lower bound analyzer, 2026-12-03)
 
+**Pointer (2026-12-04):** continued in `analysis/proof/NOTES.md` (irreducibility lemma, rank lemma, (A') β/γ splits, general-n weight lists).
+
 Status tags: **[source]** read in a paper; **[proved]** proved here, with the argument given;
 **[computed-mod-prime]** msolve, Gröbner basis modulo one large random prime (this is what msolve 0.11's
 "characteristic 0" mode does for these systems, see Section 5); **[computed-modp]**

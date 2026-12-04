@@ -227,3 +227,19 @@ by the user on 2026-12-03.
     node removed). Best residual 7.7e-5 (19-stage near-misses were about 5e-8; at the 19-stage rate about
     27 successes would have been expected). Deleting a stage from the 19-stage layouts does not work; the
     order-11 searcher is designing new 18-stage layouts.
+24. **Proof analyzer, 2026-12-04 (`analysis/proof/NOTES.md`; lemmas proved on paper, not yet checked
+    independently; algebra mod one prime).**
+    - **Butcher (1985) covers every weight n** (read, pp. 521-523: stated for 10+n stages, order 8+n, with
+      n symbolic), so Sp_n(8,10) = ∅ for all n >= 0. With Lemma 1, Sp_n(9,12) = ∅ for all n gives
+      s >= p+4 for every p >= 9.
+    - **(5,5) weight lists for symbolic ν:** (1-t)^ν W_1 has no admissible weight and (1-t)^ν W_2 exactly
+      five, for every ν > -1 (exact sympy given FINDINGS 21). Hence every irreducible point of Sp_n(6,7)
+      satisfies D(1) (Butcher's Lemma 12 for all n).
+    - New lemmas: **Lemma Red** (if the vectors P(wc) do not span, a stage can be deleted, so tableaux may be
+      assumed irreducible; spine analogue of Butcher's Lemma 5) and **Lemma Rank** (dim of the defect space
+      <= j + e - dim R, with e from the weight-free moment classification; keeps joint information on one
+      tableau).
+    - **(A') status (mod p):** n = 1: generic branch and γ2 empty; β1, β2, γ1 out of memory at 32 GB.
+      n = 2: generic branch (split by the ν = 2 weights) and γ2 empty; β1, β2, γ1 out of memory.
+    - (B_n) plan via Lemma Rank at (6,6) needs the (6,6) classification finished (pattern {3,4,5} and the
+      four-zero patterns undecided). (A_n) needs a weight-free (6,7) moment classification.
