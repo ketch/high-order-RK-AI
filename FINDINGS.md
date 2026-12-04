@@ -231,7 +231,11 @@ by the user on 2026-12-03.
     {2,3,4} witness (c_6 = 0, c_2 c_3 c_4 c_5 = -m5/m1 via a Krylov basis) hold for this witness but are
     not yet checked in general. **Pattern {3,4,5} is also nonempty** (exact rational witness from a ChatGPT
     review, verified by the manager: `analysis/moments/witness_66_345.py`, r = t^3 - 2t^2 + 5/4 t - 5/21).
-    On irreducible {3,4,5} witnesses c_6 = 0 and C b = 2 A^T b on stages 2..6 (claimed; not yet checked).
+    **Proved (proof analyzer, NOTES Sec. 8, from Lemma W):** for an irreducible (r,r) block dim W_r <= 1 and
+    (C - c_r) b = λ A^T b; with all moments nonzero this forces a point mass for r = 5 (a characteristic-0 proof
+    of the all-nonzero part of FINDINGS 21) and emptiness for r >= 6. Both (6,6) cubic branches force c_6 = 0
+    ({3,4,5} also C b = 2 A^T b), so every point of G(cubic;6,6) has c_6 = 0 (given the mod-p emptiness of the
+    other patterns).
 23. **No (11,18) method in 73,818 starts on six 18-stage designs** (2026-12-03/04, `search/hi/run_o18.sh`,
     `designs_hi.py` section (f): the two successful 19-stage layouts with one opening stage or one doubled
     node removed). Best residual 7.7e-5 (19-stage near-misses were about 5e-8; at the 19-stage rate about

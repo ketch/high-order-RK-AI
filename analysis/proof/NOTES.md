@@ -287,3 +287,32 @@ iff the last m entries of x^ vanish.
   So on Ω_K with c_2 ≠ 0 the {2,3,4} family has c_6 = 0 [mod p], as ChatGPT claimed; the claimed product
   c_2c_3c_4c_5 = -m_5/m_1 is not implied by the relaxed system (it would need realizability) [not checked].
 - (A') β1 ∩ Ω_K: `gen_A79_krylov.py` -> `A79k1_beta1.ms` (40 unknowns, degree <= 5 in T). Running.
+
+## 8. Diagonal (r,r) blocks from Lemma W (ChatGPT review items, checked here) [proved unless noted]
+
+Let (b,A) ∈ G(ω;r,r) be irreducible, m_j = Σ b_i c_i^j.
+1. **dim W_r(A) <= 1**, and u -> u_r is injective on it: for u, u' ∈ W_r, u'_r u - u_r u' vanishes at stage r, so
+   it lies in W_r of the leading (r-1)-stage block, which is zero by Lemma W.
+2. **Cut relation.** A^Tb and (C - c_r)b vanish at stage r and lie in W_{r-1} of the leading (r-1)-block,
+   which has dimension <= 1 by 1. If P A^T b ≠ 0 (true whenever some m_j, j >= 2, is nonzero, since
+   (A^Tb)^T C^{j-2} c = m_j/j), then **(C - c_r)b = λ A^T b on stages 2..r**. Pairing with C^{j-1}c
+   (word A C^{j-1} has image t^{j+1}/(j+1)) gives **m_{j+1} - c_r m_j = λ m_{j+1}/(j+1), j = 1..r-2**.
+3. **All moments nonzero** (checked the ChatGPT argument): the tall word gives b_r a_{r,r-1}⋯a_32 c_2 =
+   m_{r-1}/(r-1)! ≠ 0. F_j := (j+1)m_j/m_{j+1} = (j+1-λ)/c_r (c_r = 0 would need λ = j+1 for two j). The
+   peeled point A^Tb (moments m_{j+1}/(j+1)) is a diagonal (r-1,r-1) point with F~_j = F_{j+1}; for r >= 5
+   two values of j give c_{r-1} = c_r and λ~ = λ - 1; stage r-1 of the cut relation gives 0 = λ b_r a_{r,r-1},
+   so λ = 0 and **m_{j+1} = c_r m_j (point mass at c_r)**. This proves over Q the all-nonzero part of
+   FINDINGS 21 (at (5,5)). For r >= 6, the peeled (r-1,r-1) point also has λ~ = 0, contradicting λ~ = -1:
+   **no irreducible (r,r) point with all moments nonzero for r >= 6** (agrees with `pat66_none` empty mod p).
+4. **(6,6) cubic branches force c_6 = 0.** Pattern {3,4,5} (m1, m2 ≠ 0, m3 = m4 = m5 = 0): item 2 with
+   j = 2 gives c_6 m_2 = 0, so c_6 = 0, and j = 1 gives λ = 2: **C b = 2 A^T b on stages 2..6**. Pattern
+   {2,3,4} (m1, m5 ≠ 0, m2 = m3 = m4 = 0): A^T b ≠ 0 (m5 ≠ 0), and j = 1 gives c_6 m_1 = 0, so **c_6 = 0**.
+   Both hold for irreducible points; the {3,4,5} witness of `analysis/moments/witness_66_345.py`
+   (verified by the manager) has c_6 = 0. Reducible points: Lemma Red gives a point of G(cubic;6,5); by
+   Lemma W an irreducible 5-stage block at order 6 carries only weights with zero moments m1..m5, while a
+   nonzero cubic has a nonzero moment vector (injectivity), so G(cubic;6,5) has no irreducible point, and
+   repeating the reduction ends at G(cubic;6,1) = ∅. Hence **every point of G(r;6,6), r a nonzero cubic,
+   has c_6 = 0** [proved, given that the patterns other than {2,3,4}, {3,4,5} are empty (FINDINGS 22, mod p)].
+   For (B), c_6 = 0 refers to stage 6 of the original method (the (6,6) block is the leading block).
+   The sparse-pattern recurrences of item 2 (and the stage identity at the break) are a route to a
+   characteristic-0 proof of the whole (6,6) classification; not done.
