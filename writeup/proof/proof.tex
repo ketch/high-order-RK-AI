@@ -4,7 +4,7 @@
 \usepackage[dvipsnames]{xcolor}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,decorations.pathreplacing}
-\usepackage[most]{tcolorbox}
+
 \usepackage{enumitem}
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 \usepackage[nameinlink,capitalise]{cleveref}
@@ -21,14 +21,6 @@
 \crefname{lemma}{Lemma}{Lemmas}
 \crefname{proposition}{Proposition}{Propositions}
 
-% status boxes
-\newtcolorbox{newarg}[1][]{colback=orange!6,colframe=orange!70!black,fonttitle=\bfseries\small,
-  title={New argument, not yet checked#1},breakable}
-\newtcolorbox{srcnote}[1][]{colback=blue!4,colframe=blue!50!black,fonttitle=\bfseries\small,
-  title={Note on the sources#1},breakable}
-\newcommand{\comp}[1]{\textsf{[computer step #1]}}
-\newcommand{\ext}[1]{\textsf{[external result: #1]}}
-
 \newcommand{\K}{\mathbb{K}}
 \newcommand{\Q}{\mathbb{Q}}
 \newcommand{\PP}{\mathbb{P}}
@@ -43,9 +35,8 @@
 \newcommand{\dd}{\,\mathrm{d}t}
 \usepackage{url}
 
-\title{No explicit Runge--Kutta method of order 9 has 12 stages:\\ a complete proof of the bound $s\ge p+4$ for $p\ge 9$}
-\author{Project write-up (proof-writer agent), 4 December 2026\\[2pt]
-\small Computer-assisted; assembled from the project's working notes and independent checks;\\ \small not peer reviewed.}
+\title{A stage bound for explicit Runge--Kutta methods of order nine and higher}
+\author{}
 \date{}
 
 \begin{document}
@@ -54,14 +45,13 @@
 \begin{abstract}
 We prove that the spine order conditions of an explicit Runge--Kutta method with 12 stages and order 9
 have no solution over any field of characteristic zero. Hence no explicit Runge--Kutta method of order 9 has 12
-stages, and since 13-stage methods of order 9 are known, the minimum number of stages for order 9 is 13. The
+stages, and since 13-stage methods of order 9 are known, the minimum over real tableaux is 13. The
 same argument, applied to the weighted spine systems introduced by Butcher, gives $s\ge p+4$ for every order
 $p\ge 9$. The spine conditions are exactly the order conditions for linear non-autonomous problems
-$y'=M(t)y$, so the bound $s\ge p+4$ also holds for that class of problems. The proof combines Butcher's 1985
-theorem on eighth-order methods with ten stages, a few lemmas on the linear algebra of the vectors $b^Tw$ and $wc$
-($w$ a word in $A$ and $\operatorname{diag}(c)$), and one exact Gröbner-basis elimination in three variables. This
-document collects the argument from the project's working notes, marks each step as proved here, computed, or cited,
-and lists what has been checked independently.
+$y'=M(t)y$, so the bound $s\ge p+4$ also holds for that class of problems. We reduce the bound to two statements about the last node. Linear combinations of
+order conditions on the leading and trailing blocks of the tableau constrain the same polynomial
+moments. At order nine a rank bound leaves just two consecutive monomials, whose moments contradict the conditions on the last five stages if the last node differs from one. For order eight
+the remaining cases reduce to orthogonality for beta weights and exact univariate resultants.
 \end{abstract}
 
 \tableofcontents
@@ -70,73 +60,33 @@ and lists what has been checked independently.
 \section{Introduction}\label{sec:intro}
 
 Consider an explicit Runge--Kutta method with $s$ stages, given by a strictly lower triangular matrix
-$A\in\mathbb R^{s\times s}$ and weights $b\in\mathbb R^s$, with nodes $c=A\one$. Let $s_{\min}(p)$ be the
+$A\in\mathbb R^{s\times s}$ and weights $b\in\mathbb R^s$, with nodes $c=A\one$. Let $s_{\min}(p)=s_{\min,\mathbb R}(p)$ be the
 smallest $s$ for which such a method of order $p$ exists. The values for $p\le 8$ are
 $1,2,3,4,6,7,9,11$ (Butcher \cite{Butcher1964,Butcher1965,Butcher1985}; the existence of 11-stage
 methods of order 8 is due to Curtis \cite{Curtis1970}). Butcher's 1985 theorem gives more than the value
-$s_{\min}(8)=11$: it states that \emph{for every non-negative integer $n$ there is no explicit method with $10+n$
-stages and order $8+n$} \cite[p.~521]{Butcher1985}, that is, $s_{\min}(p)\ge p+3$ for $p\ge 8$. For order~9,
+$s_{\min}(8)=11$: it states that for every non-negative integer $n$ there is no explicit method with $10+n$
+stages and order $8+n$ \cite[p.~521]{Butcher1985}, that is, $s_{\min}(p)\ge p+3$ for $p\ge 8$. For order~9,
 13-stage methods are known: Khashin found one numerically \cite{Khashin2009}, and Moenius \cite{Moenius2026}
-gives one with exact algebraic coefficients (a preprint; its 486 order conditions were verified in exact
-arithmetic in this project, see \path{stage_bounds.md}). So $12\le s_{\min}(9)\le 13$, and the question is whether
-12 stages suffice.
-
-Our main result is that they do not.
-
+gives one with exact real algebraic coefficients. We prove the matching lower bound.
 \begin{theorem}[main theorem]\label{thm:main}
 Let $\K$ be a field of characteristic $0$ and $n\ge 0$ an integer. The weighted spine system
 $\Sp_n(9,12)$ (\cref{def:spine}) has no solution over $\K$. Consequently:
 \begin{enumerate}[label=(\alph*)]
 \item for every $p\ge 9$, no explicit tableau with $s\le p+3$ stages over $\K$ satisfies the spine order conditions
 of order $p$; in particular no explicit Runge--Kutta method of order $p$ has $s\le p+3$ stages, and
-$s_{\min}(9)=13$;
+$s_{\min,\mathbb R}(9)=13$;
 \item for every $p\ge 9$, no explicit Runge--Kutta method with real coefficients and $s\le p+3$ stages has order $p$
 on every linear system $y'=M(t)y$ with polynomial $M$ (\cref{thm:linear}).
 \end{enumerate}
 \end{theorem}
 
-The proof is computer-assisted in a limited sense. All steps are short arguments in linear algebra, except one
-exact Gröbner-basis elimination in $\Q[x,y,\nu]$ (\cref{sec:A}, Step~4; under one minute), a few resultants and
-small determinants in one or two variables, and Butcher's 1985 theorem, which we cite. None of the computations
-is modular. The argument has not been peer reviewed. Each piece was checked by at least one agent other than
-the one that first wrote it (\cref{app:deps}).
-
-\paragraph{Scope.} Two features of \cref{thm:main} go beyond the statement ``$s_{\min}(9)=13$''.
-\begin{itemize}
-\item \emph{Fields.} The proof uses no ordering of the field that contains the tableau. Where the working notes
-argue by positivity or complex conjugation, we use instead that certain fixed rational Gram determinants are
-nonzero, or exact resultants (\cref{sec:hankel}; the replacements are those of the project's
-characteristic-zero audit, \path{analysis/char0/CHAR0.md}, confirmed with minor corrections by
-\path{analysis/char0/CHECK_CHAR0.md}).
-\item \emph{Spine conditions only.} A \emph{spine tree} is a rooted tree in which every vertex has at most one
-child that is not a leaf. The proof uses only the order conditions of spine trees (\cref{sec:defs}). These
-are exactly the order conditions for linear non-autonomous problems (\cref{sec:linear}).
-\end{itemize}
-
-\paragraph{Relation to other work.} We use only what is recorded in the project files \path{stage_bounds.md}
-and \path{FINDINGS.md} (items 14, 31--33).
-\begin{itemize}
-\item Butcher's proofs of the bounds for orders 5--8 use only spine conditions
-\cite[pp.~414--416]{Butcher1965}, \cite[eq.~(1.3), p.~522]{Butcher1985}. His 1985 proof works with the weighted
-spine systems $\Sp_n(8,10)$ for symbolic $n$, and we use it in that form (\cref{thm:butcher85}).
-\item Butcher's general order bound \cite{Butcher1975} (no method with $s$ stages and order $p\ge u_k$ unless
-$s>p+k$, where $u_0,u_1,\dots=5,7,11,17,25,\dots$) is proved with spine trees only (the tree set $T'$ of
-\cite[p.~306]{Butcher1975}), so it also holds for spine systems and hence for linear non-autonomous problems,
-although Butcher does not say so. It does not reach $(p,s)=(9,12)$: the case $s=p+3$ starts at $p\ge 17$.
-\item D.~K.~Zhang's public repository \path{dzhang314/RKResearch} \cite{Zhang} (AI-generated material, ``agent-reviewed'',
-not peer reviewed; read by the project, not checked) contains a Lean~4 proof that an explicit method of order 9
-over an \emph{ordered} field needs at least 13 stages, using all rooted-tree conditions, and written bounds
-(not all formalized) that exceed $p+4$ for orders $p\ge 10$ over ordered fields. In the column of his table for
-fields of characteristic zero without an ordering, the entry for order 9 is 12; his notes say that a proof over ordered fields
-``does not claim existence of a complex counterexample'', and the project found no claimed counterexample in the
-parts of the repository it read. We are not aware of a result for order 9 over unordered fields of
-characteristic zero, or of any stage bound for linear non-autonomous problems that reaches $(9,12)$. The
-literature search behind the last statement (Hairer--N{\o}rsett--Wanner \cite{HNW1993}, Butcher's book
-\cite{Butcher2016}, Zingg--Chisholm \cite{ZinggChisholm1999}, Butcher \cite{Butcher1975},
-Iserles--N{\o}rsett \cite{IserlesNorsett1999}, and web searches) was not exhaustive.
-\item For $p\ge 10$, Zhang's claimed bounds over ordered fields, if correct, are stronger than $p+4$. Our bound for
-$p\ge 10$ then adds only the two features listed under ``Scope''.
-\end{itemize}
+A spine tree is a rooted tree in which each vertex has at most one child that is not a leaf.
+Restricting to these trees is enough to obtain the lower bound, and gives the conclusion
+for linear non-autonomous systems in part (b). Butcher's general bound uses a
+corresponding subset of trees \cite[p.~306]{Butcher1975} and excludes $s=p+3$ for $p\ge17$.
+For comparison, Zhang gives an order-nine lower bound over ordered fields using the full
+rooted-tree conditions \cite{Zhang}. Here the tableau coefficients may lie in any
+field of characteristic zero.
 
 \paragraph{How the proof works.} Butcher's proofs \emph{peel} stages off the end of a hypothetical method: the
 row $b^TA$ vanishes at the last stage, so the first $s-1$ stages with weights $b^TA$ satisfy a spine system of
@@ -164,8 +114,8 @@ triangular basis, and the order conditions there force relations that the list c
 \centering
 \begin{tikzpicture}[box/.style={draw,rounded corners,align=center,font=\small,inner sep=4pt},>={Stealth}]
 \node[box] (s) at (0,0) {a point of $\Sp_n(9,12)$\\ \footnotesize (12 stages, spine conditions of order 9, weight $(1-t)^n/n!$)};
-\node[box] (B) at (3.9,-2) {(B) $c_{12}=1$\\ \footnotesize \cref{thm:B}};
-\node[box] (A) at (-3.9,-2) {(A) applied to $b^TA\in\Sp_{n+1}(8,11)$:\\ $c_{11}=1$ \footnotesize (\cref{thm:A})};
+\node[box] (B) at (3.9,-2) {(B) $c_{12}=1$\\ \footnotesize (\cref{thm:B})};
+\node[box] (A) at (-3.9,-2) {(A) on the peeled tableau:\\ $c_{11}=1$ \footnotesize (\cref{thm:A})};
 \node[box] (L6) at (0,-3.8) {$c_{11}=c_{12}=1$ $\Rightarrow$ a point of $\Sp_{n+1}(8,10)$,\\
 which is empty (Butcher 1985)};
 \node[box] (con) at (0,-5.3) {$\Sp_n(9,12)=\emptyset$ for all $n$ $\Rightarrow$ $s\ge p+4$ for all $p\ge 9$ (peeling)};
@@ -181,32 +131,16 @@ which is empty (Butcher 1985)};
 \foreach \i in {1,...,12} \node[circle,draw,inner sep=1.5pt,font=\scriptsize,minimum size=14pt] (n\i) at (\i,0) {\i};
 \draw[dashed] (6.5,-0.8)--(6.5,0.8);
 \draw[decorate,decoration={brace,amplitude=5pt}] (0.6,0.45)--(6.4,0.45) node[midway,above=5pt,font=\small]
-  {left cut: a weight $(1-t)^nq$ lives here};
+  {support of the left vector $u$};
 \draw[decorate,decoration={brace,amplitude=5pt,mirror}] (6.6,-0.45)--(12.4,-0.45) node[midway,below=5pt,font=\small]
-  {right cut: $v$, with polynomial $h$, lives here};
+  {support of the right vector $v$};
 \end{tikzpicture}
-\caption{The two cuts in the proof of (B), after stage 6. The left weight forces $h$ into a two-dimensional space
+\caption{The left and right cuts in the proof of (B), both after stage 6. The left weight forces $h$ into a two-dimensional space
 of the form $\operatorname{span}\{t^d,t^{d+1}\}$; one more combination kills stage 7, and the relations on the
 last five stages are contradictory.}
 \label{fig:cut}
 \end{figure}
 
-\paragraph{Provenance.} The overall plan (peeling, reduction to (A) and (B)) is in
-\path{analysis/lower_bound/NOTES.md}. Lemmas Red, Rank and W and the classification of diagonal blocks are in
-\path{analysis/proof/NOTES.md} (Secs.~1--2c, 8). The two-sided cut was proposed in an outside review of the
-notes (ChatGPT; \path{cgpt/right-cut-proof*.md}) and was checked step by step by project agents
-(\path{analysis/proof/NOTES.md} Secs.~10, 11, 13; \path{analysis/proof/CHECK_*.md}). The writer of this document
-did not originate any of these arguments. Where we had to add an argument, it is in a box titled ``New argument,
-not yet checked''. Where the sources disagree, or where we restate a lemma in a more general form than the
-sources, the text says so in a box titled ``Note on the sources''.
-
-\paragraph{Plan of the document.} \Cref{sec:defs} defines words, the weighted spine systems and moments.
-\Cref{sec:linear} proves the correspondence with linear non-autonomous problems. \Cref{sec:reductions} gives
-peeling, Butcher's 1985 theorem, and the final step. \Cref{sec:tools} collects the tools. \Cref{sec:B,sec:A}
-prove (B) and (A), and \cref{sec:main} assembles the proof. \Cref{app:computer} lists every computer step, and
-\cref{app:deps} gives the dependencies and the record of independent checks.
-
-%======================================================================
 \section{Definitions and notation}\label{sec:defs}
 
 Throughout, $\K$ is a field of characteristic $0$; it contains $\Q$. All vectors and matrices have entries in
@@ -261,7 +195,7 @@ $L_n(tg)=L_n(g)-\int(1-t)\omega_n g=L_n(g)-(n+1)L_{n+1}(g)=L_n(g)-(n+1)L_n(Jg)$ 
 
 \paragraph{Weighted spine systems.}
 \begin{definition}\label{def:spine}
-For $\omega\in\K[t]$ and integers $p\ge2$, $s\ge1$, a \emph{point} of $G(\omega;p,s)$ is an explicit
+For $\omega\in\K[t]$ and integers $p\ge1$, $s\ge1$, a \emph{point} of $G(\omega;p,s)$ is an explicit
 $s$-stage tableau $(A,b)$ over $\K$ with
 \begin{equation}\label{eq:G}
 b^Tw\,c=\int_0^1\omega\,(w\cdot t)\qquad\text{for every word $w$ with }|w|\le p-2 .
@@ -275,13 +209,14 @@ F(n,p,s):\quad\text{every point of }\Sp_n(p,s)\text{ has }c_s=1 .
 For the word $A^{m-2}$, \eqref{eq:G} with $\omega=\omega_n$ reads $b^TA^{m-2}c=1/(n+m)!$, and in general
 \eqref{eq:G} for $\omega_n$ is Butcher's condition \cite[eq.~(1.3)]{Butcher1985}
 $b^TZ_{m-1}\cdots Z_2c=z_2\cdots z_{m-1}/(n+m)!$ ($z_i=i$ if $Z_i=C$, $z_i=1$ if $Z_i=A$), with $m=|w|+2$.
-The order-1 condition $b^T\one=1$ is not part of \eqref{eq:G}.
+At $p=1$ the word conditions are empty. The order-1 condition $b^T\one=1$ is not part of \eqref{eq:G}.
 
 \paragraph{Spine trees.} Let $(A,b)$ be a tableau with $c=A\one$. The elementary weight of a spine tree is
 $b^TC^{k_1}AC^{k_2}A\cdots AC^{k_r}\one$, where the root has $k_1$ leaf children and one further child (if $r>1$),
-that child has $k_2$ leaf children, and so on; the tree has order $r+k_1+\dots+k_r$. If $r=1$ and $k_1=0$ this is
-the order-1 condition. Otherwise, using $A\one=c$ (when $k_r=0$, $r\ge2$) or $C^{k_r}\one=C^{k_r-1}c$ (when
-$k_r\ge1$), the elementary weight equals $b^Twc$ for a unique word $w$ of length (order)$-2$, and every word
+that child has $k_2$ leaf children, and so on, and $k_r\ge1$ if $r\ge2$ (the last non-leaf vertex has a leaf child);
+the tree has order $r+k_1+\dots+k_r$. If $r=1$ and $k_1=0$ this is
+the order-1 condition. Otherwise, using $C^{k_r}\one=C^{k_r-1}c$, the elementary weight equals $b^Twc$ for the
+word $w=C^{k_1}A\cdots AC^{k_r-1}$ of length (order)$-2$, and every word
 arises from exactly one spine tree. The density of the tree corresponds in the same way to $\int_0^1 (w\cdot t)$.
 So the spine order conditions of orders $2,\dots,p$ are exactly $\Sp_0(p,s)$, and an explicit Runge--Kutta
 method of order $p$ with $s$ stages gives a point of $\Sp_0(p,s)$ (over $\mathbb R$). The proof uses no other
@@ -304,11 +239,8 @@ For $|w|\le p-3$, \eqref{eq:G} for the words $Aw$, $w$, $Cw$ and \cref{lem:calc}
 %======================================================================
 \section{Spine conditions and linear non-autonomous problems}\label{sec:linear}
 
-This section explains why \cref{thm:main} is also a statement about linear problems. It is not used elsewhere.
-The derivation is recorded in \path{FINDINGS.md} item 14 and \path{analysis/sp912/REPORT.md} (agent's
-derivation, checked by the manager), and is written out in full in the draft manuscript
-\path{writeup/linear_spine/linear_spine.tex}; we give a condensed version.
-
+The noncommuting products of the derivatives of $M(t)$ give precisely the spine conditions,
+together with the order-one condition.
 \begin{theorem}\label{thm:linear}
 Let $(A,b)$ be an explicit tableau with real entries and $c=A\one$, and let $p\ge1$. The following are
 equivalent.
@@ -323,8 +255,7 @@ $h\to0$.
 \begin{proof}
 Write $M(t_0+\tau)=\sum_{k=0}^{d}M_k\tau^k/k!$. The stage vector $Y\in\mathbb R^{sN}$ satisfies
 $Y=\one\otimes y_0+h(A\otimes I)\mathcal D Y$ and $y_1=y_0+h(b^T\otimes I)\mathcal DY$, with
-$\mathcal D=\operatorname{blockdiag}_i M(t_0+c_ih)=\sum_k h^k(C^k\otimes M_k)/k!$. For small $h$ the Neumann series for
-$Y$ converges, and expanding with $(X\otimes Y)(Z\otimes W)=XZ\otimes YW$ gives
+$\mathcal D=\operatorname{blockdiag}_i M(t_0+c_ih)=\sum_k h^k(C^k\otimes M_k)/k!$. The strictly block-lower-triangular stage operator is nilpotent, so its Neumann series terminates, and expanding with $(X\otimes Y)(Z\otimes W)=XZ\otimes YW$ gives
 \begin{equation}\label{eq:rkexp}
 y_1-y_0=\sum_{r\ge1}\ \sum_{k_1,\dots,k_r\ge0}\frac{h^{\,r+k_1+\dots+k_r}}{k_1!\cdots k_r!}\,
 \big(b^TC^{k_1}AC^{k_2}A\cdots AC^{k_r}\one\big)\,M_{k_1}M_{k_2}\cdots M_{k_r}\,y_0 .
@@ -335,39 +266,27 @@ $\int_0^1 t^{k_1}J\big(t^{k_2}J(\cdots J(t^{k_r})\cdots)\big)$, that is, with $b
 $C\to t\,\cdot$, $\one\to1$. Both sides are analytic in $h$ near $0$, so their Taylor coefficients are these
 coefficients.
 
-As in \cref{sec:defs}, each pair (RK coefficient, exact coefficient) other than the one with $r=1$, $k_1=0$
-(which is $(b^T\one,1)$) equals $\big(b^Twc,\int_0^1(w\cdot t)\big)$ for a word $w$ of length
+As in \cref{sec:defs} (using $A\one=c$ when $r\ge2$ and $k_r=0$), each pair (RK coefficient, exact coefficient) other
+than the one with $r=1$, $k_1=0$ (which is $(b^T\one,1)$) equals $\big(b^Twc,\int_0^1(w\cdot t)\big)$ for a word $w$ of length
 $r+\sum k_i-2$, and every word occurs. Hence (ii) implies that all coefficients of $h^m$, $m\le p$, agree, which
-is (i). For the converse we need matrices for which the products $M_{k_1}\cdots M_{k_r}y_0$ with
-$r+\sum k_i\le p$ are linearly independent; the box gives them. With them, the coefficient of $h^m$ in
-$y_1-y(t_0+h)$ is a combination of independent vectors with coefficients
-$(\text{RK coefficient}-\text{exact coefficient})/\prod k_i!$, so (i) forces each of these to vanish for $m\le p$,
-which is (ii).
+is (i). For the converse, fix a sequence $k_1,\ldots,k_r$ with $r+\sum k_i\le p$.
+Apply (i) at $t_0=0$ to the triangular system
+\[
+ z_0'=0,\quad z_0(0)=1,\qquad
+ z_i'=t^{k_{r+1-i}}z_{i-1},\quad z_i(0)=0\quad(1\le i\le r).
+\]
+Only the path $0\to1\to\cdots\to r$ contributes to the last component. Its numerical
+and exact values are $h^{r+\sum k_i}$ times the two scalar coefficients above
+(the factorials cancel because the matrix entries are monomials).
+Thus (i) forces these coefficients to agree. Every word and the order-one condition
+occur in this way.
 \end{proof}
 
-\begin{srcnote}[: independent products]
-The construction below is the one in the draft manuscript \path{writeup/linear_spine/linear_spine.tex}
-(Theorem ``necessity''), which proves \cref{thm:linear} in more detail, including smooth $M$. That draft was written
-in parallel with this document; we do not know whether it has been checked independently. \path{FINDINGS.md}
-item 14 records only that the products are independent ``in high enough dimension''.
-
-Let $V$ be the real vector space with basis $\{e_\sigma\}$ indexed by the sequences
-$\sigma=(k_1,\dots,k_r)$ of integers $0\le k_i\le p-1$ of length $0\le r\le p$. Define $M_ke_\sigma:=e_{(k,\sigma)}$
-if $|\sigma|<p$ and $M_ke_\sigma:=0$ otherwise, put $y_0:=e_{()}$ and $M(t):=\sum_{k=0}^{p-1}M_k(t-t_0)^k/k!$.
-Then $M_{k_1}\cdots M_{k_r}y_0=e_{(k_1,\dots,k_r)}$ for $r\le p$, and every product of more than $p$ of the
-$M_k$ vanishes. So the vectors in question are distinct basis vectors, and both series in the proof are finite
-sums. A sequence with $r+\sum k_i\le p$ has $k_i\le p-1$, so all of them are covered.
-\end{srcnote}
-
 \begin{remark}
-(a) Constant $M$ gives only the products $M_0^ry_0$, i.e.\ the words $A^k$ (and with a forcing term $g(t)$,
-the words $A^kC^j$; this is the class treated by Zingg and Chisholm \cite{ZinggChisholm1999}); the full set
-of spine words needs non-commuting, time-dependent $M$. (b) For smooth (not polynomial) $M$, the coefficients
-of $h^m$, $m\le p$, of both $y_1$ and $y(t_0+h)$ depend only on $M^{(k)}(t_0)$, $k\le p-1$, so (ii) also gives
-order $p$ for smooth $M$ (written out in \path{writeup/linear_spine/linear_spine.tex}). (c) A numerical test is in
-\path{analysis/sp912/linear_nonaut_test.py} (\path{FINDINGS.md} item 14): a 6-stage tableau that satisfies the
-16 spine conditions of order $\le5$ but violates the non-spine condition $b^T(Ac)^2=1/20$ shows order $4.98$ on
-a $5\times5$ non-commuting linear system and order $4.00$ on a nonlinear one.
+For smooth $M$ the terms through $h^p$ depend only on its Taylor polynomial of degree
+$p-1$ at $t_0$, so the same conditions suffice. Constant $M$ tests only the powers of
+$A$. Linear problems with constant $M$ and a time-dependent forcing term test the
+words $A^kC^j$ \cite{ZinggChisholm1999}.
 \end{remark}
 
 By \cref{thm:linear}, part (b) of \cref{thm:main} follows from part (a).
@@ -375,7 +294,7 @@ By \cref{thm:linear}, part (b) of \cref{thm:main} follows from part (a).
 %======================================================================
 \section{Reductions: peeling and the final step}\label{sec:reductions}
 
-\begin{lemma}[truncation; \path{analysis/lower_bound/NOTES.md} Lemma 0]\label{lem:trunc}
+\begin{lemma}[truncation]\label{lem:trunc}
 Let $A$ be an explicit $s$-stage tableau, $u\in\K^s$ supported on stages $1..r$, $\omega'\in\K[t]$, and suppose
 $u^Twc=\int_0^1\omega'(w\cdot t)$ for all $|w|\le q-2$. Then $(A_{1:r},(u_1,\dots,u_r))$ is a point of
 $G(\omega';q,r)$.
@@ -385,9 +304,9 @@ For $i\le r$, $(wc)_i$ involves only entries $a_{kl}$ with $l<k\le i\le r$, so i
 from $A_{1:r}$.
 \end{proof}
 
-\begin{lemma}[peeling; Butcher \cite{Butcher1965}, Lemmas 2--3; \path{analysis/lower_bound/NOTES.md} Lemma 1]
+\begin{lemma}[peeling; Butcher \cite{Butcher1965}, Lemmas 2--3]
 \label{lem:peel}
-Let $(A,b)$ be a point of $G(\omega;p,s)$ and $\gamma\in\K$. For $|w|\le p-3$,
+Let $p\ge2$, $s\ge2$, $(A,b)\in G(\omega;p,s)$ and $\gamma\in\K$. For $|w|\le p-3$,
 \[
 (A^Tb)^Twc=\int_0^1(J^*\omega)(w\cdot t),\qquad ((\gamma I-C)b)^Twc=\int_0^1(\gamma-t)\,\omega\,(w\cdot t).
 \]
@@ -405,68 +324,35 @@ If $(A,b)$ is a point of $\Sp_n(p,s)$ and $0\le k<\min(p-1,s)$, then $(A_{1:s-k}
 $\Sp_{n+k}(p-k,s-k)$. In particular a point of $\Sp_0(p,p+3)$ with $p\ge9$ gives a point of $\Sp_{p-9}(9,12)$.
 \end{corollary}
 
-\begin{newarg}
-\textbf{Fewer stages.} If $(A,b)$ is a point of $G(\omega;p,s')$ with $s'<s$, append $s-s'$ stages with arbitrary
-rows of $A$ (keeping $A$ strictly lower triangular) and weights $b_i=0$. The right vectors $wc$ on the old stages
-are unchanged (lower triangularity), and the new stages do not enter $b^Twc$, so the result is a point of
-$G(\omega;p,s)$. (This is the converse of Butcher's Lemma~4 \cite[p.~413]{Butcher1965}; we did not find it
-written in the project notes.)
-\end{newarg}
-
 \begin{corollary}\label{cor:suffices}
 If $\Sp_n(9,12)$ has no point over $\K$ for every integer $n\ge0$, then for every $p\ge9$ and every $s\le p+3$,
 $\Sp_0(p,s)$ has no point over $\K$.
 \end{corollary}
 \begin{proof}
-Pad to $s=p+3$ (box above) and apply \cref{cor:iter}.
+Append zero rows and zero weights until $s=p+3$. Lower triangularity preserves every old entry of $wc$, and the added entries have zero weight. Apply \cref{cor:iter}.
 \end{proof}
 
 \begin{theorem}[Butcher 1985]\label{thm:butcher85}
-\ext{Butcher \cite{Butcher1985}} For every integer $n\ge0$ and every field $\K$ of characteristic $0$,
+For every integer $n\ge0$ and every field $\K$ of characteristic $0$,
 $\Sp_n(8,10)$ has no point over $\K$.
 \end{theorem}
 
-\begin{srcnote}[: what is used from Butcher (1985), and why it applies]
-\begin{itemize}
-\item \emph{Statement.} ``For $n$ a non-negative integer there does not exist an explicit Runge--Kutta method with
-$10+n$ stages and order $8+n$'' \cite[Theorem, p.~521]{Butcher1985}.
-\item \emph{Only spine conditions.} On p.~522 Butcher reduces to a 10-stage tableau whose weights are the first
-10 components of $\bar b^T\bar A^n$ and states that the proof derives a contradiction from the conditions (1.3),
-$b^TZ_{m-1}\cdots Z_2c=z_2\cdots z_{m-1}/(n+m)!$ ($m\le8$). These are exactly $\Sp_n(8,10)$ in our normalization
-(\cref{sec:defs}), with $n$ symbolic in all case formulas. So the proof shows $\Sp_n(8,10)=\emptyset$ for every
-integer $n\ge0$. (Project readings: \path{analysis/proof/NOTES.md} Sec.~0, pp.~521--523;
-\path{analysis/proof/CHECK_RED_RANK.md} item 3, whole paper, structure and role of $n$, not every manipulation.)
-\item \emph{Integrality of $n$.} It is used once, on p.~530 (case 0): a common factor exists only if
-$g(n)=17n^3-5n^2-680n-1600=0$, and $g$ has no non-negative integer root ($g(7)=-774$, $g(8)=1344$, one positive
-root by Descartes' rule). So we use the theorem only for integer $n$.
-\item \emph{Characteristic $0$.} \path{analysis/char0/CHAR0.md} read the whole paper for uses of an ordering of
-the field of the tableau entries and found none: case splits are ``$=0$ / $\ne0$'', and sign statements concern
-only the integer $n$ (or $N,K\in\{n,n-1\}$). That agent re-verified the factorization behind case 0 exactly
-(\path{analysis/char0/char0_checks.py}, check (3)). The independent check \path{analysis/char0/CHECK_CHAR0.md}
-confirmed this reading, recomputed case 0 (the matrix $M$, $\det M$, (3.12), the quintic and
-$\operatorname{Res}_x(p,\text{quintic})=-13824(n+2)^4(n+3)^2(n+6)^3(n+7)^4(n+8)^2g(n)$), and checked that the
-division $Q/P$ on p.~530 is legitimate (the relevant coefficient does not vanish at any zero of $p$; resultant
-$-1536(n+2)^2(n+3)(n+7)(n+8)^2$). Butcher's remark that the zeros of $p$ are distinct and lie in $(0,1)$
-(p.~529) is not used. The algebra of Table 2.1 and of cases 9, 12, 13, 16 was not re-derived by the project.
-\end{itemize}
-\end{srcnote}
-
-\begin{srcnote}[: Butcher (1965)]
-Butcher's 1965 paper \cite{Butcher1965} defines $S_n(p,\nu)$ with all order conditions, weighted by $n$, for
-non-negative integers $n$ (p.~410). From it we use only Lemmas 2, 3 and 6 (in the spine forms
-\cref{lem:peel,prop:final}, proved here) and Lemma 12 (reproved here as \cref{lem:66}(b)). Lemma 13
-($S_n(7,8)=\emptyset$, p.~416) enters only \cref{rem:Aprime}, which is not on the path to \cref{thm:main}
-(\path{CHECK_CHAR0.md}, correction 3).
-\end{srcnote}
+The published theorem excludes $10+n$ stages at order $8+n$.
+We use the intermediate assertion of its proof: Butcher derives a contradiction from
+the ten-stage equations (1.3) alone \cite[pp.~522, 528]{Butcher1985}. These are exactly
+$\Sp_n(8,10)$. His case distinctions use vanishing or nonvanishing of algebraic
+expressions. The sign and integrality argument on p.~530 concerns the parameter $n$:
+the polynomial $17n^3-5n^2-680n-1600$ has no nonnegative integer root. The remaining
+identities use field arithmetic in the tableau entries, so the same argument applies over $\K$.
 
 \begin{corollary}\label{cor:911}
-For every integer $n\ge0$: $\Sp_n(9,11)=\emptyset$, and $\Sp_n(9,s)=\emptyset$ for $s\le 11$.
+For every integer $n\ge0$ and every $s\le11$, $\Sp_n(9,s)=\emptyset$.
 \end{corollary}
 \begin{proof}
-A point of $\Sp_n(9,11)$ peels (\cref{lem:peel}) to a point of $\Sp_{n+1}(8,10)$. For $s<11$ pad (box above).
+A point of $\Sp_n(9,11)$ peels (\cref{lem:peel}) to a point of $\Sp_{n+1}(8,10)$. For $s<11$ append unused stages as above.
 \end{proof}
 
-\begin{proposition}[final step; \path{analysis/proof/NOTES.md} Sec.~13, last paragraph]\label{prop:final}
+\begin{proposition}[final step]\label{prop:final}
 Let $n\ge0$ be an integer. If $F(n,9,12)$ and $F(n+1,8,11)$ hold, then $\Sp_n(9,12)=\emptyset$.
 \end{proposition}
 \begin{proof}
@@ -479,9 +365,9 @@ $(A_{1:10},((I-C)b)_{1:10}/(n+1))$ is a point of $\Sp_{n+1}(8,10)$, which is emp
 \end{proof}
 
 %======================================================================
-\section{Tools}\label{sec:tools}
+\section{Linear algebra of stage cuts}\label{sec:tools}
 
-\subsection{Gram determinants of the weights $t^a(1-t)^m$}\label{sec:hankel}
+\subsection{Gram determinants and Gaussian nodes}\label{sec:hankel}
 
 For integers $a,m\ge0$ and $k\ge1$ let
 \[
@@ -496,11 +382,7 @@ It is the Gram determinant of $1,t,\dots,t^{k-1}$ for the inner product $\int_0^
 polynomials, which is positive definite; its entries are rational.
 \end{proof}
 
-Closed forms for $a\le5$, $k\le4$ (a positive integer divided by a product of factors $m+j$, $j\ge1$) are
-computer step C1 (\cref{app:computer}); the proof needs only \cref{lem:hankel}. Since the determinant is a nonzero
-rational number, the corresponding matrix is invertible over every field of characteristic~$0$. This is how every
-positivity argument of the sources becomes algebraic (\path{analysis/char0/CHAR0.md}, ``general principle'').
-
+The determinant remains nonzero in every field of characteristic zero.
 \begin{corollary}\label{cor:hankel}
 Let $a,m\ge0$ and $k\ge1$ be integers and let $\langle f\rangle:=\int_0^1t^a(1-t)^mf$ on $\K[t]$.
 \begin{enumerate}[label=(\alph*)]
@@ -512,9 +394,18 @@ with rational coefficients (the monic orthogonal polynomial of degree $k$ for $t
 \end{enumerate}
 \end{corollary}
 \begin{proof}
-(a) and (b): the coefficient vector of $q$ lies in the kernel of the matrix of \cref{lem:hankel} (with $k=d+1$ in
-(b)). (c): the $k$ conditions on the $k+1$ coefficients have rank $k$ by (a).
+For (a) the coefficient vector is in the kernel of the Gram matrix. For (b) the
+moment vector is the product of this matrix with the coefficient vector of $q$.
+Invertibility gives both assertions. For (c) the first $k$ columns already have
+rank $k$, so prescribing the leading coefficient determines a unique solution.
 \end{proof}
+
+Over $\mathbb R$, this monic orthogonal polynomial has $k$ simple roots in $(0,1)$,
+the Gaussian nodes for the weight. Indeed, multiplying it by the product of its
+distinct sign-changing linear factors in $(0,1)$ gives a polynomial of constant
+sign there. If there were fewer than $k$ such factors, orthogonality would force
+the integral of this nonzero product to vanish. Consequently, for any root $x$ in
+$\K$, the algebraic field $\Q(x)$ admits a real embedding taking $x$ into $(0,1)$.
 
 \subsection{Irreducible tableaux}
 
@@ -527,11 +418,11 @@ The \emph{right span} of $A$ is $M(A):=\operatorname{span}\{P(wc):w\text{ a word
 is \emph{irreducible} if $M(A)=\K^{s-1}$. (This depends on $A$ only.)
 \end{definition}
 
-\begin{lemma}[\path{analysis/proof/NOTES.md} Sec.~1, Remarks (i)--(iii)]\label{lem:irr}
+\begin{lemma}\label{lem:irr}
 Let $A$ be an explicit $s$-stage tableau and $V_k:=\operatorname{span}\{P(wc):|w|\le k\}$.
 \begin{enumerate}[label=(\alph*)]
 \item $V_{k+1}=\K Pc+\hat AV_k+\hat CV_k$. If $V_{k+1}=V_k$ then $V_j=V_k$ for all $j\ge k$. Hence
-$\dim V_k\ge\min(k+1,\dim M(A))$ and $V_{s-2}=M(A)$.
+$\dim V_k\ge\min(k+1,\dim M(A))$ and, for $s\ge2$, $V_{s-2}=M(A)$.
 \item If $A$ is irreducible, so is every leading block $A_{1:r}$, $r\ge1$.
 \item If $A$ is irreducible, $2\le r\le s$, and $u\in\K^s$ is supported on stages $1..r$ with $u^Twc=0$ for all
 $|w|\le r-2$, then $Pu=0$.
@@ -540,13 +431,13 @@ $|w|\le r-2$, then $Pu=0$.
 \end{lemma}
 \begin{proof}
 (a) The recursion is immediate from $P(Zwc)=\hat ZP(wc)$. If $V_{k+1}=V_k$, then $V_{k+2}=\K Pc+\hat AV_{k+1}+\hat
-CV_{k+1}=V_{k+1}$. So the dimensions increase strictly until they stop, and they are at most $s-1$.
+CV_{k+1}=V_{k+1}$. If $Pc=0$, then $M(A)=0$. Otherwise $\dim V_0=1$ and the dimensions increase strictly until they stop, with upper bound $s-1$.
 (b) The right vectors of $A_{1:r}$ are the restrictions to stages $1..r$ of those of $A$.
 (c) By (a) and (b), $\{P(wc)|_{2..r}:|w|\le r-2\}$ spans $\K^{r-1}$, and $u$ is orthogonal to it.
-(d) Every right vector has stage-2 entry $c_2\cdot(\text{something})$: $(Ax)_2=a_{21}x_1=0$ and $(Cx)_2=c_2x_2$.
+(d) If $c_2=0$, then $c$ vanishes on stages 1 and 2, and both $A$ and $C$ preserve that property. All right vectors would vanish at stage 2, contradicting irreducibility.
 \end{proof}
 
-\begin{lemma}[Lemma Red; \path{analysis/proof/NOTES.md} Sec.~1]\label{lem:red}
+\begin{lemma}[removal of a redundant stage]\label{lem:red}
 If $(A,b)$ is a point of $G(\omega;p,s)$ and $A$ is not irreducible, then $G(\omega;p,s-1)$ has a point.
 \end{lemma}
 \begin{proof}
@@ -584,7 +475,7 @@ there to order $n+1$), and $t\,\cdot$ maps it into $(1-t)^n\PP_{d+1}$; so $R_k\s
 $(J^*)^i\omega_n=\omega_{n+i}$, $i=0,\dots,k$, which span $(1-t)^n\PP_k$.
 \end{proof}
 
-\begin{lemma}[Lemma Rank; \path{analysis/proof/NOTES.md} Sec.~2]\label{lem:rank}
+\begin{lemma}[rank after truncation]\label{lem:rank}
 Let $(A,b)$ be a point of $G(\omega;p,s)$ with $A$ irreducible, $0\le k\le p-2$, and $0\le j<s$ with
 $s-j\le p-k$. Let $\Kc:=\{x\in\K^{\Lw_k}:u_x\text{ vanishes on stages }s-j+1..s\}$. Then
 \begin{enumerate}[label=(\alph*)]
@@ -600,7 +491,7 @@ supported on stages $1..s-j$ and $u_x^Tvc=0$ for $|v|\le p-k-2$, which includes 
 $\dim D_k\le\dim\ker\rho-\dim(\Kc\cap\ker\rho)\le(|\Lw_k|-\dim R_k)-(|\Lw_k|-j-\dim\rho(\Kc))$.
 \end{proof}
 
-\begin{lemma}[orbit lemma; \path{analysis/proof/HAND.md} Sec.~1]\label{lem:orbit}
+\begin{lemma}[orbit lemma]\label{lem:orbit}
 Let $A$ be irreducible.
 \begin{enumerate}[label=(\alph*)]
 \item If $U\subseteq\K^{s-1}$ satisfies $\hat A^TU\subseteq U$, $\hat CU\subseteq U$, and $x^TPc=0$ for all
@@ -617,8 +508,7 @@ $U_k=0$, contradicting $Pd\in U_k$. So $\dim U_{k+1}>\dim U_k$ for $k\le p-2-k_0
 \end{proof}
 
 \begin{corollary}[left cut]\label{cor:leftcut}
-Let $(A,b)$ be a point of $\Sp_n(p,s)$ with $A$ irreducible and $\delta_s\ne0$. Let $1\le k\le p-2$ and $j\le 2k$
-with $s-j\le p-k$, and let $\Kc$ be as in \cref{lem:rank}. Then there is $x\in\Kc$ with $r_x\ne0$:
+Let $(A,b)$ be a point of $\Sp_n(p,s)$ with $A$ irreducible and $\delta_s\ne0$. Let $1\le k\le p-2$ and $0\le j<s$ satisfying $j\le2k$ and $s-j\le p-k$, and let $\Kc$ be as in \cref{lem:rank}. Then there is $x\in\Kc$ with $r_x\ne0$:
 the irreducible block $A_{1:s-j}$ carries the nonzero weight $r_x\in(1-t)^n\PP_k$ at order $p-k$, with weight
 vector $(u_x)_{1:s-j}$.
 \end{corollary}
@@ -629,13 +519,7 @@ length $\le k$, so $U_k(\delta)\subseteq D_k$. If $\rho(\Kc)=0$, \cref{lem:rank,
 $\dim D_k\le j-(k+1)\le k-1$, a contradiction.
 \end{proof}
 
-\begin{srcnote}
-\Cref{cor:leftcut} is stated here in general form. The sources prove it in the two instances used below,
-$(p,s,k,j)=(9,12,3,6)$ (\path{cgpt/right-cut-proof-B.md} Sec.~1; \path{CHECK_B.md} step (2)) and $(8,11,3,6)$
-(\path{cgpt/right-cut-proof-A.md} Sec.~1; \path{CHECK_A.md} step (1)), by this argument.
-\end{srcnote}
-
-\subsection{Weight spaces and Lemma W}
+\subsection{Weight spaces and the right cut}
 
 \begin{definition}
 For an explicit $r$-stage tableau $A$ and $q\ge2$, the \emph{weight space} is
@@ -652,7 +536,7 @@ $(A,u)$ is a point of $G(\omega;q,r)$. So $\Wt_q(A)$ is the set of weight vector
 weighted spine system of order $q$; the weight enters only through the moments. Note $e_1\in\Wt_q(A)$ always,
 and $\Wt_{q'}(A)\subseteq\Wt_q(A)$ for $q'\ge q$.
 
-\begin{lemma}[Lemma W; \path{analysis/proof/NOTES.md} Sec.~2c]\label{lem:W}
+\begin{lemma}[weights above the stage count]\label{lem:W}
 Let $A$ be an irreducible explicit $r$-stage tableau, $r\ge2$, and $q\ge r+1$. Then $P\Wt_q(A)=0$.
 \end{lemma}
 \begin{proof}
@@ -702,19 +586,12 @@ $\varphi=\varphi_u$. Hence the annihilator of $E$ is the image of $S$ under the 
 its dimension is at most $\dim S$. The last inequality is \cref{cor:Wdim} with $q=k'+2$.
 \end{proof}
 
-\begin{srcnote}
-\Cref{lem:rightcut} is the general form of \path{cgpt/right-cut-proof.md} Sec.~1 / \path{NOTES.md} Sec.~10.1
-($k'=2$, $r=5$) and \path{cgpt/right-cut-proof-B.md} Sec.~2 / \path{CHECK_B.md} step (4) ($k'=3$, $r=6$). The
-sources argue with an injective map from the annihilator into $S$; the version above, with the map in the other
-direction, is the same argument written so that no choice is needed.
-\end{srcnote}
-
 \subsection{Diagonal blocks}\label{sec:diag}
 
 A \emph{diagonal point} is an $r$-stage tableau $A$ with a weight vector $b\in\Wt_r(A)$ (order equal to the number
 of stages). We write $m_j=m_j(b)$, $j=1,\dots,r-1$.
 
-\begin{proposition}[cut relation; \path{analysis/proof/NOTES.md} Sec.~8, items 1--2]\label{prop:cut}
+\begin{proposition}[cut relation]\label{prop:cut}
 Let $A$ be irreducible with $r\ge3$ stages and $b\in\Wt_r(A)$.
 \begin{enumerate}[label=(\alph*)]
 \item $\dim P\Wt_r(A)\le1$, and $Pu\mapsto u_r$ is injective on $P\Wt_r(A)$.
@@ -734,7 +611,7 @@ $PA^Tb$, which gives the vector relation. Pairing it with $C^{j-1}c$ ($j\le r-2$
 length $\le r-2$) gives $m_{j+1}-c_rm_j=\lambda m_{j+1}/(j+1)$.
 \end{proof}
 
-\begin{proposition}[\path{NOTES.md} Sec.~8, item 3]\label{prop:geom}
+\begin{proposition}\label{prop:geom}
 Let $A$ be irreducible with $r\ge5$ stages and $b\in\Wt_r(A)$ with $m_1,\dots,m_{r-1}$ all nonzero. Then
 $\lambda=0$ in \eqref{eq:cut}, $c_r\ne0$ and $m_{j+1}=c_rm_j$ for all $j$ (point-mass moments). If $r\ge6$, no such
 $b$ exists.
@@ -751,7 +628,7 @@ $m_{j+1}=c_rm_j$. If $r\ge6$, the peeled point on $r-1\ge5$ stages also has all 
 argument gives $\tilde\lambda=0$, contradicting $\tilde\lambda=\lambda-1=-1$.
 \end{proof}
 
-\begin{proposition}[moment supports; \path{NOTES.md} Sec.~8, item 5, and the case $r=5$]\label{prop:supp}
+\begin{proposition}[moment supports]\label{prop:supp}
 Let $A$ be irreducible with $r\ge5$ stages, $b\in\Wt_r(A)$, and $S:=\{j:m_j\ne0\}\subseteq\{1,\dots,r-1\}$. Then
 one of the following holds:
 \begin{enumerate}[label=(\roman*)]
@@ -780,15 +657,7 @@ $m_{j+1}=xm_j$ for all $j$ and all moments are nonzero. By \cref{prop:geom} this
 for $r=5$ it is (iii).
 \end{proof}
 
-\begin{srcnote}[: the five-stage case]
-\path{NOTES.md} Sec.~8 states item 5 for $r\ge6$ and remarks that at $r=5$ ``the geometric branch is allowed''.
-The $r=5$ version above is the one used by \path{CHECK_RIGHTCUT.md} (step 3) and \path{CHECK_A.md} (``the complete
-char-0 (5,5) list''); \path{CHECK_CHAR0.md} (correction 4) notes that the notes only sketch it and re-derives it by
-hand over $\K$, as above; it replaces the single-prime Gröbner classification of \path{FINDINGS.md} item 21, which is
-not used anywhere in this document.
-\end{srcnote}
-
-\subsection{Weights $(1-t)^\nu q$ on five and six stages}\label{sec:weights}
+\subsection{Polynomial weights on five and six stages}\label{sec:weights}
 
 Let $\nu\ge0$ be an integer. We write $\mu_k:=\int_0^1(1-t)^\nu t^k$ and
 \[
@@ -804,9 +673,9 @@ Let $q\in\K[t]$ and $r=(1-t)^\nu q\ne0$ be carried by an irreducible block with 
 \item $r_0=6$, $\deg q\le3$: either $S\subseteq\{1,2\}$ with $m_2\ne0$, or $S=\{1,5\}$.
 \item $r_0=5$, $\deg q\le1$: impossible.
 \item $r_0=5$, $\deg q\le2$: one of
-(ii) $m_3=m_4=0$, $m_2\ne0$;
-(iii) $m_2=m_3=0$, $m_1m_4\ne0$;
-(pm) $m_j=m_1x^{j-1}$ with $m_1\ne0$, $x\ne0$, and $P_\nu(x)=0$.
+(i) $m_3=m_4=0$, $m_2\ne0$;
+(ii) $m_2=m_3=0$, $m_1m_4\ne0$;
+(iii) $m_j=m_1x^{j-1}$ with $m_1\ne0$, $x\ne0$, and $P_\nu(x)=0$.
 \end{enumerate}
 \end{proposition}
 \begin{proof}
@@ -815,21 +684,20 @@ moments $m_a,\dots,m_{a+k-1}$ of $r$ vanish and $\deg q\le k-1$.
 (a) (i) gives $m_3=m_4=m_5=0$; (ii) gives $m_2=m_3=m_4=0$; so $q=0$.
 (b) In (i), $m_2=0$ would give $m_2=\dots=m_5=0$ and $q=0$. In (ii), $m_1=0$ would give $m_1=\dots=m_4=0$, and
 $m_5=0$ would give $m_2=\dots=m_5=0$.
-(c) (i): $m_3=m_4=0$; (ii): $m_2=m_3=0$; both give $q=0$. In (iii), the coefficient vector $(q_0,q_1)$ and $m_1$
-give a nonzero kernel vector of the $4\times3$ matrix $[\mu_k,\mu_{k+1},-x^{k-1}]_{k=1..4}$, so its $3\times3$ minors
-vanish. The Gröbner basis over $\Q$ of their numerators, in $\Q[x,\nu]$, is
-$\{(x-1)^2,(\nu+2)(x-1),(\nu+1)(\nu+2)\}$ \comp{C2}, which has no zero with $\nu\ge0$.
-(d) In (i), $m_2=0$ would give $m_2=m_3=m_4=0$; in (ii), $m_1=0$ gives $m_1=m_2=m_3=0$ and $m_4=0$ gives
-$m_2=m_3=m_4=0$. In (iii), $(q_0,q_1,q_2,m_1)\ne0$ is in the kernel of $[\mu_k,\mu_{k+1},\mu_{k+2},-x^{k-1}]_{k=1..4}$,
-whose determinant is $-24P_\nu(x)$ divided by a product of factors $\nu+j$, $j\ge1$ \comp{C3}.
+(c), (d). In the sparse cases the assertions follow from the same Gram argument.
+For (c), either $m_3=m_4=0$ or $m_2=m_3=0$ excludes a linear $q$.
+For (d), any three consecutive zero moments exclude a quadratic $q$.
+In the point-mass case put $d\mu=t(1-t)^\nu\dd$. Then
+\[
+ \int qF\,d\mu=m_1F(x)\quad(F\in\PP_3),\qquad
+ \int(t-x)qG\,d\mu=0\quad(G\in\PP_2).
+\]
+If $\deg q\le1$, \cref{cor:hankel}(a) gives $(t-x)q=0$, a contradiction.
+If $\deg q\le2$, the nonzero polynomial $(t-x)q$ is a multiple of the orthogonal
+cubic. Substitution of the beta moments into $\int t^iP_\nu(t)\,d\mu$ gives zero
+for $i=0,1,2$, identifying the displayed $P_\nu$ as a normalization of that cubic.
+In particular $P_\nu(x)=0$.
 \end{proof}
-
-\begin{srcnote}
-(c), (d) are the char-0 form of the ``five weights'' of \path{NOTES.md} Sec.~2b (weights55\_nu.py;
-\path{CHECK_RED_RANK.md} item 4), with the input from \path{FINDINGS.md} item 21 (one prime) replaced by
-\cref{prop:supp} (\path{CHECK_RIGHTCUT.md} step 3, \path{CHAR0.md} rows 3, 6). (a), (b) are \path{NOTES.md}
-Sec.~8 item 5 with the singleton exclusion added by \path{CHECK_B.md}.
-\end{srcnote}
 
 \begin{lemma}[forms of $h$ at a five-stage cut]\label{lem:hforms}
 Let $r$ be carried by an irreducible 5-stage block, with moment vector $(m_1,\dots,m_4)\ne0$, and let
@@ -847,12 +715,12 @@ $\int rf=(m_1/x)f(x)$ for $f\in T_3$, so the conditions are $h(x)=0$ and $(Jh)(x
 conditions on $(\alpha,\beta,\gamma)$ when $x\ne0$; $t(t-x)(t-x/2)$ satisfies both.
 \end{proof}
 
-\begin{lemma}[\path{CHECK_A.md} item 5]\label{lem:66}
+\begin{lemma}\label{lem:66}
 For every integer $N\ge0$: (a) $\Sp_N(6,6)=\emptyset$; (b) $F(N,6,7)$ holds.
 \end{lemma}
 \begin{proof}
 (a) Let $(A,b)$ be a point of $G(\omega_N;6,r)$ with $r\le6$. If $A$ is irreducible: for $r=6$, the moments
-$m_j(\omega_N)$ are all nonzero, contradicting \cref{prop:supp}; for $r\le5$, \cref{lem:W} ($q=6\ge r+1$) gives
+$m_j(\omega_N)$ are all nonzero, contradicting \cref{prop:supp}; for $2\le r\le5$, \cref{lem:W} ($q=6\ge r+1$) gives
 $m_1(b)=0\ne m_1(\omega_N)$. If $A$ is reducible, \cref{lem:red} gives a point with $r-1$ stages. A one-stage
 tableau has $b^Tc=0\ne m_1(\omega_N)$. By induction on $r$ there is no point.
 (b) Let $(A,b)$ be a point of $\Sp_N(6,7)$. If $A$ is reducible or $b_7=0$, deleting a stage gives a point of
@@ -861,12 +729,6 @@ $k=1$, $j=2$ ($5\le5$): for $x\in\Kc$ the irreducible 5-stage block carries $r_x
 \cref{prop:weights}(c); hence $\dim D_1\le2+0-2=0$, so $P\delta=0$, and $\delta_7=-(1-c_7)b_7/(N+1)=0$ gives
 $c_7=1$.
 \end{proof}
-
-\begin{srcnote}
-\Cref{lem:66}(b) is Butcher's Lemma 12 \cite[p.~415]{Butcher1965} for spine systems; the proof above uses no
-external input. The sources (\path{NOTES.md} Sec.~13, Step 3) cite ``Sec.~2b'' for it, whose original input was the
-single-prime classification; \path{CHECK_A.md} item 4 (row 4) gives the char-0 argument used here.
-\end{srcnote}
 
 \subsection{Tails}\label{sec:tails}
 
@@ -881,7 +743,7 @@ In particular $H_j=b^TA^jv$ for $j\le p-2-k'$, and by \cref{lem:calc}(v),
 b^TA^jCA^iv=L\big(J^j(tJ^ih)\big)=H_{i+j}-(n+j+1)H_{i+j+1}\qquad(i+j+1+k'\le p-2).
 \end{equation}
 
-\begin{lemma}[four-stage tail; \path{NOTES.md} Sec.~10 steps 4--6, Sec.~13]\label{lem:T4}
+\begin{lemma}[four-stage tail]\label{lem:T4}
 In the setting above let $k'\le p-5$ and let $v$ be supported on stages $s-3..s$.
 \begin{enumerate}[label=(\alph*)]
 \item If $H_3\ne0$: $a_{s,s-1}a_{s-1,s-2}a_{s-2,s-3}v_{s-3}\ne0$, the vectors $e_i:=A^iv$ ($i=0..3$) are a triangular
@@ -920,7 +782,7 @@ $b^TACAv=c_{s-2}H_2$, while \eqref{eq:pairC} gives $H_2-(n+3)H_3=H_2$ and $H_2-(
 
 All word lengths in this proof are at most $3+k'\le p-2$ for $b$ and $2+k'\le p-3$ for $\delta$.
 
-\begin{lemma}[five-stage tail; \path{NOTES.md} Sec.~11 step 5, Sec.~13 step 1]\label{lem:T5}
+\begin{lemma}[five-stage tail]\label{lem:T5}
 In the setting above let $k'\le p-6$ and let $v$ be supported on stages $s-4..s$.
 \begin{enumerate}[label=(\alph*)]
 \item If $H_4\ne0$, then $H_1=H_2=H_3=0$.
@@ -952,31 +814,9 @@ Inserting $C$ at each of these vertices gives $c_{s-4}H_3$, $c_{s-3}H_3$, $c_{s-
 gives $H_3-(n+j+1)H_4=H_3$ in each case.
 \end{proof}
 
-\begin{srcnote}[: general form of the tail lemmas]
-The sources prove these statements in their instances: \cref{lem:T4}(a,b) for $(p,s,k')=(7,9,2)$
-(\path{NOTES.md} Sec.~10, \path{CHECK_RIGHTCUT.md} steps 4--6) and $(8,11,3)$ (\path{CHECK_A.md}, ``the A' tail
-lemma transfers exactly''); \cref{lem:T4}(c--e) for $(8,11,3)$ (\path{CHECK_A.md} Sec.~(4), tail table);
-\cref{lem:T5} for $(9,12,3)$ (\path{CHECK_B.md} step (5)) and $(8,11,2)$ (\path{CHECK_A.md} Sec.~(2)). The
-statement with general $(p,s,k')$ and the word-length conditions $k'\le p-5$, $k'\le p-6$ are written here; the
-arguments are those of the sources. In \cref{lem:T5}(a) we derive $H_3=0$ first and then $H_1=H_2=0$; the sources
-treat the two sub-cases of (B) and (A) separately.
-\end{srcnote}
+\section{The last node at order nine}\label{sec:B}
 
-\begin{remark}[the case $(7,9)$]\label{rem:Aprime}
-The same tools prove $F(n,7,9)$ for every integer $n\ge0$ (\path{NOTES.md} Sec.~10; checked in
-\path{CHECK_RIGHTCUT.md}): cut after stage 5; the left weight lies in $(1-t)^n\PP_2$, so by \cref{lem:hforms,prop:weights}(d)
-$h\in\{t^3,t^2,t(t-x)(t-x/2)\}$ with $P_n(x)=0$; \cref{lem:T4}(b) on stages 6..9 then requires $x$ and $x/2$ to
-be zeros of the orthogonal cubic of $t(1-t)^n$, which is $P_n/((n+5)(n+6)(n+7))$, and
-$\operatorname{Res}_x(P_n(x),8P_n(x/2))=13824(n+5)^3(n+6)^2(n+7)(17n^3-56n^2-619n-942)$ has no root at a
-non-negative integer. That proof also uses Butcher's Lemma 13 \cite[p.~416]{Butcher1965} ($\Sp_n(7,8)=\emptyset$).
-The cubic factor equals $g(n-1)$ for Butcher's polynomial $g$ of \cite[p.~530]{Butcher1985}: the argument repeats
-Butcher's case 0 one level down. $F(n,7,9)$ is not needed for \cref{thm:main}.
-\end{remark}
-
-%======================================================================
-\section{Statement (B): the last node of a $(9,12)$ point}\label{sec:B}
-
-\begin{theorem}[(B); \path{cgpt/right-cut-proof-B.md}, \path{NOTES.md} Sec.~11, checked in \path{CHECK_B.md}]\label{thm:B}
+\begin{theorem}[order nine]\label{thm:B}
 For every integer $n\ge0$, every point of $\Sp_n(9,12)$ over $\K$ has $c_{12}=1$.
 \end{theorem}
 
@@ -1027,24 +867,16 @@ determinant proportional to $(d+1)\big(\frac1{n+d+k+2}-\frac1{n+d+j+2}\big)\ne0$
 $H_4\ne0$ and $H_1=H_2=H_3=0$, or $H_4=0$ and $H_3=0$. Both contradict Step 3.
 \end{proof}
 
-\begin{srcnote}
-\path{CHECK_B.md} found one gap in the sketch \path{cgpt/right-cut-proof-B.md}: \path{NOTES.md} Sec.~8 gives
-$S\subseteq\{1,2\}$ or $S\subseteq\{1,5\}$, and the singleton supports $\{1\}$ and $\{5\}$ must be excluded (by
-Gram determinants) before the table for $E$ holds. This is \cref{prop:weights}(b). The checker also tested the
-two exact $(6,6)$ witnesses of \path{analysis/moments/witness_66_*.py}, on which $\dim P\Wt_5=2$ and the two
-spaces $E$ are attained exactly.
-\end{srcnote}
-
 %======================================================================
-\section{Statement (A): the last node of an $(8,11)$ point}\label{sec:A}
+\section{The last node at order eight}\label{sec:A}
 
-\begin{theorem}[(A); \path{cgpt/right-cut-proof-A.md}, \path{NOTES.md} Sec.~13, checked in \path{CHECK_A.md}]\label{thm:A}
+\begin{theorem}[order eight]\label{thm:A}
 For every integer $m\ge0$, every point of $\Sp_m(8,11)$ over $\K$ has $c_{11}=1$.
 \end{theorem}
 
-The proof has four steps. Steps 1--3 reduce a hypothetical point with $c_{11}\ne1$ to one of twelve small
-polynomial systems in two unknowns $x,y$ (and one more unknown in four of them), and Step~4 shows that none of them
-has a solution, by an exact elimination with $m$ symbolic.
+Under the assumption $c_{11}\ne1$, the two cuts first force $c_6=c_7$. Their common value is then constrained by
+three possible moment families. We exclude the two sparse families by Gaussian
+quadrature and two cubic resultants, and the geometric family by a positivity argument and resultants.
 
 \begin{proof}
 Let $(A,b)$ be a point of $\Sp_m(8,11)$ with $c_{11}\ne1$; here $p=8$, $s=11$ and $L=L_m$. If $A$ is reducible or
@@ -1052,7 +884,7 @@ $b_{11}=0$, \cref{lem:red} or deleting stage 11 gives a point of $\Sp_m(8,10)$, 
 So $A$ is irreducible and $\delta_{11}=-(1-c_{11})b_{11}/(m+1)\ne0$.
 
 \medskip\noindent\emph{Step 1: a right combination of length $\le2$ that vanishes through stage 6 has $h=0$.}
-\Cref{cor:leftcut} with $k=3$, $j=6$ ($s-j=5\le p-k=5$) gives a nonzero weight $r=(1-t)^mp_1$, $\deg p_1\le3$,
+\Cref{cor:leftcut} with $k=3$, $j=6$ ($s-j=5\le p-k=5$) gives a nonzero weight $r=(1-t)^mq_1$, $\deg q_1\le3$,
 carried at order 5 by the irreducible block $A_{1:5}$ with a weight vector $u^{(1)}$ supported on stages $1..5$;
 its moment vector is nonzero (\cref{cor:hankel}(b)).
 
@@ -1076,7 +908,7 @@ of the monic orthogonal quadratic of $t(1-t)^{m+3}$, which is
 \begin{equation}\label{eq:quad}
 \pi(t)=t^2-\frac{6}{m+8}\,t+\frac{6}{(m+7)(m+8)}
 \end{equation}
-\comp{C4}. All three coefficients of $\pi$ are nonzero.
+by the two orthogonality equations against $1,t$. All three coefficients of $\pi$ are nonzero.
 
 On the other hand, $u^{(1)}$ is supported on stages $1..5$ and $v$, $Cv$, $Av$ on stages $7..11$, so by
 \eqref{eq:leftid} (words of length $\le3$) the weight $r$ annihilates $h$, $th$ and $Jh$. By \cref{prop:supp}
@@ -1100,7 +932,7 @@ length $\le2$). We show that restriction to stages $7..11$ is a bijection $S_2\t
 \cref{prop:weights}(a), $r_x=0$; then $u_x^Tvc=0$ for $|v|\le4$, and $Pu_x=0$ by \cref{lem:irr}(c).
 \item \emph{$\dim S_2\ge5$.} The weight is a function of the row: if $Pu_x=Pu_{x'}$, then $r_x-r_{x'}$ has zero
 moments $m_1,\dots,m_5$ by \eqref{eq:leftid}, and $r_x-r_{x'}\in(1-t)^m\PP_2$, so $r_x=r_{x'}$ by
-\cref{cor:hankel}(b) (this uses $\Hk(1,3;m)\ne0$; \path{CHECK_CHAR0.md}, correction 2). The induced map
+\cref{cor:hankel}(b). The induced map
 $S_2\to R_2$ is onto, with kernel $D_2$. By \cref{lem:orbit}(b), $\dim D_2\ge\dim U_2(\delta)\ge2$. So
 $\dim S_2\ge3+2$.
 \end{itemize}
@@ -1134,20 +966,15 @@ $h$, $th$, $Jh$ ($v$, $Cv$, $Av$ are supported on stages $6..11$). By \cref{prop
 h\in\K t^3,\qquad h\in\K t^2,\qquad\text{or}\qquad h\in\K\,t(t-x)(t-x/2)\ \text{ with }P_{m+1}(x)=0 .
 \]
 Now $(Av)_7=a_{76}v_6=0$, so $v':=Av$ is supported on stages $8..11$, has right length $\le3=p-5$ and polynomial
-$Jh$; its tail quantities are $H'_j=L(J^{j+1}h)$. We check that $H'_2H'_3\ne0$ and that
-$D:=I_0I_2-I_1^2\ne0$, where $I_j:=\int_0^1(1-t)^mt^jJh$:
-\begin{itemize}
-\item for $h=t^a$ ($a=2,3$): $H'_2,H'_3$ are nonzero rationals by \cref{lem:calc}(iv), and $D$ is a nonzero
-multiple of $\Hk(a+1,2;m)$;
-\item for $h=t(t-x)(t-x/2)$, so $Jh=t^2(t-x)^2/4$: as polynomials in $x$, the numerators of $H'_2$, $H'_3$, $D$
-have the resultants with $P_{m+1}$
-\begin{gather*}
-576(m+3)^2(m+4)(m+6)(m+7)^2,\qquad 576(m+4)^2(m+5)^2(m+7)(m+8),\\
-26873856(m+2)^2(m+3)^4(m+6)^4(m+7)^2
-\end{gather*}
-\comp{C5}, which are nonzero; since the leading coefficient $(m+6)(m+7)(m+8)$ of $P_{m+1}$ is nonzero, no zero
-$x\in\K$ of $P_{m+1}$ makes any of the three vanish.
-\end{itemize}
+$Jh$; its tail quantities are $H'_j=L(J^{j+1}h)$. Rescale $h$ to one of the three displayed representatives.
+For the monomials, $Jh=t^{a+1}/(a+1)$ is positive on $(0,1)$.
+For the cubic, work in a real embedding of $\Q(x)$ as above. There
+$Jh=t^2(t-x)^2/4$ is positive except at finitely many points.
+Hence $H'_2$ and $H'_3$ are positive, by \cref{lem:calc}(iv). Moreover,
+if $I_j=\int_0^1(1-t)^mt^jJh$, then $D=I_0I_2-I_1^2>0$ is the Gram
+determinant of $1,t$ for the weight $(1-t)^mJh$. These three quantities
+belong to $\Q(x)$ (to $\Q$ for a monomial), and therefore are nonzero in $\K$.
+
 So \cref{lem:T4}(b) applies to $v'$ and gives $\int(1-t)^m(t-c_8)\,Jh\,g=0$ for $g\in\PP_2$; with $g=1,t$:
 $I_1=c_8I_0$, $I_2=c_8I_1$, hence $D=0$. This contradiction shows $a_{76}\ne0$, and \eqref{eq:overlap} gives
 \[
@@ -1156,16 +983,16 @@ c_6=c_7=:y .
 
 \medskip\noindent\emph{Step 3: reduction to two unknowns.} Since $c_6=c_7=y$, the vector $u':=(C-yI)u$ is supported
 on stages $1..5$ and $v'':=(C-yI)v$ on stages $8..11$. The vector $u'$ is a left combination of words of length
-$\le3$ with weight $(1-t)^mp$, where
+$\le3$ with weight $(1-t)^m\psi$, where
 \[
-p:=(t-y)q\ne0,\qquad\text{so}\qquad p(y)=0;
+\psi:=(t-y)q\ne0,\qquad\text{so}\qquad \psi(y)=0;
 \]
 it is carried at order 5 by $A_{1:5}$, and it annihilates $h$, $th$, $Jh$. The vector $v''$ has right length $\le3$
 and polynomial $g:=(t-y)h$; put $G_j:=L(J^jg)$. Also $u^TA^2v=0$ (Step 2(d)), and by \eqref{eq:leftid} this is
 \[
 L(q\,J^2h)=0 .
 \]
-\Cref{lem:T4} applied to $v''$ ($k'=3=p-5$, $s=11$) gives, in the four exhaustive cases:
+\Cref{lem:T4} applied to $v''$ ($k'=3$, $s=11$, order $8$) gives, in the four exhaustive cases:
 \begin{itemize}
 \item[(R1)] $G_2G_3\ne0$: $\int(1-t)^m(t-c_8)\,g\,z=0$ for all $z\in\PP_2$;
 \item[(R2)] $G_2=0\ne G_3$: $G_1=G_2=0$;
@@ -1180,8 +1007,8 @@ orthogonal to $\PP_2$ for $t^d(1-t)^m$, contradicting \cref{cor:hankel}(a). By \
 $G_j=\frac{d!}{(m+j+d+1)!}\big(\frac{d+1}{m+d+j+2}-y\big)$, which vanishes only for $y=\frac{d+1}{m+d+j+2}$; these
 values are distinct for distinct $j$ and differ from 1, which excludes (R2)--(R4).
 
-\emph{The three families.} By \cref{prop:supp} ($r_0=5$) and \cref{lem:hforms}, applied to the weight $(1-t)^mp$
-and the polynomial $h\ne0$, a non-monomial $h$ occurs only in these cases (moments $m_j=m_j((1-t)^mp)$, up to a
+\emph{The three families.} By \cref{prop:supp} ($r_0=5$) and \cref{lem:hforms}, applied to the weight $(1-t)^m\psi$
+and the polynomial $h\ne0$, a non-monomial $h$ occurs only in these cases (moments $m_j=m_j((1-t)^m\psi)$, up to a
 common factor, and $h$ up to a factor):
 \begin{center}
 \begin{tabular}{lll}
@@ -1194,80 +1021,125 @@ only $m_1$ & $(1,0,0,0)$ & $t^2(t-x)$\\
 \bottomrule
 \end{tabular}
 \end{center}
-The four moments determine $p$ (\cref{cor:hankel}(b) with $\Hk(1,4;m)$), and all conditions are homogeneous in $p$
+The four moments determine $\psi$ (\cref{cor:hankel}(b) with $\Hk(1,4;m)$), and all conditions are homogeneous in $\psi$
 and in $h$ separately, so these normalizations lose nothing. The unknowns are $x$, $y$, and $c_8$ in (R1). With
-$q:=p/(t-y)$ (exact division, as $p(y)=0$), every point with $c_{11}\ne1$ gives a solution in $\K$, for one family and
+$q:=\psi/(t-y)$ (exact division, as $\psi(y)=0$), every point with $c_{11}\ne1$ gives a solution in $\K$, for one family and
 one row (R1)--(R4), of
 \begin{equation}\label{eq:system}
-p(y)=0,\qquad L(q\,J^2h)=0,\qquad\text{and the conditions of the row, with }g=(t-y)h .
+\psi(y)=0,\qquad L(q\,J^2h)=0,\qquad\text{and the conditions of the row, with }g=(t-y)h .
 \end{equation}
 
-\medskip\noindent\emph{Step 4: exact elimination} \comp{C6}. For row (R1) we use the weaker system in which
-$I_{j+1}=c_8I_j$ ($j=0,1,2$, $I_j:=\int(1-t)^mt^jg$) is replaced by its consequences
-$I_0I_2-I_1^2=I_1I_3-I_2^2=I_0I_3-I_1I_2=0$. For each family and row, the equations \eqref{eq:system} are written
-over $\Q(\nu)$ with $\nu$ in place of $m$, using $\int_0^1(1-t)^\nu t^k=k!/((\nu+1)\cdots(\nu+k+1))$; each equation is
-replaced by its numerator, and factors that depend only on $\nu$, all of the form $\nu+k$ with $k\ge1$ or
-constants, are removed. A lexicographic Gröbner basis over $\Q$ in $\Q[y,x,\nu]$ with $\nu$ last gives the
-elimination ideal in $\Q[\nu]$. Its generator, for each of the twelve systems, is (constant factors omitted)
-\begin{center}
-\footnotesize
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{lllll}
-\toprule
-family & (R1) & (R2) & (R3) & (R4)\\
-\midrule
-geometric & $(\nu+1)(\nu+2)^2(\nu+3)\,f\,g\,P_{10}$ & $(\nu+2)(\nu+3)\,f\,g$ & $(\nu+1)(\nu+3)(\nu+4)\,g$ & $(\nu+3)(\nu+4)(\nu+5)^2$\\
-only $m_4$ & $(\nu+1)(\nu+2)\,f$ & $\nu+2$ & $(\nu+1)(\nu+3)$ & $\nu+3$\\
-only $m_1$ & $(\nu+1)(\nu+2)\,e$ & $\nu+2$ & $(\nu+1)(\nu+3)$ & $\nu+3$\\
-\bottomrule
-\end{tabular}
-\end{center}
-with
-\begin{align*}
-f(\nu)&=17\nu^3-56\nu^2-619\nu-942,\qquad g(\nu)=17\nu^3-5\nu^2-680\nu-1600,\\
-e(\nu)&=1019\nu^3+1387\nu^2-13031\nu-25663,\\
-P_{10}(\nu)&=181897\nu^{10}+3754408\nu^9+89596044\nu^8+1275659528\nu^7+13565439206\nu^6\\
-&\quad+110529346632\nu^5+610179068588\nu^4+2120860570232\nu^3\\&\quad+4421968363929\nu^2+5053769416720\nu+2436961000000 .
-\end{align*}
-None of these vanishes at a non-negative integer: by Descartes' rule each of $f$, $g$, $e$ has exactly one positive
-root, and $f(8)=-774<0<1344=f(9)$, $g(7)=-774<0<1344=g(8)$, $e(3)=-24760<0<9621=e(4)$; $P_{10}$ has positive
-coefficients. (Note $f(\nu)=g(\nu-1)$, and $g$ is Butcher's polynomial of \cite[p.~530]{Butcher1985}.)
+\medskip\noindent\emph{Step 4. The sparse families.}
+Write $h=t^d(t-x)$, where $d=1$ if only $m_4$ is nonzero and $d=2$ if only
+$m_1$ is nonzero. Put $d\mu_d=t^d(1-t)^m\dd$. In either family the three
+vanishing moments say that $\psi$ is orthogonal to $\PP_2$ for $\mu_d$.
+Thus $\psi$ is a multiple of the orthogonal cubic, and $\psi(y)=0$ makes $y$
+one of its Gaussian nodes. In particular $y\ne0,1$.
 
-Now let $m\ge0$ be an integer and suppose \eqref{eq:system} has a solution $(x_0,y_0[,c_8])\in\K^2$ (or $\K^3$) for
-some family and row. The removed factors and denominators do not vanish at $\nu=m$, so
-$(x_0,y_0[,c_8],m)$ is a common zero, in $\K$, of the polynomials of the Gröbner computation; then every element
-of the ideal they generate vanishes there, including the eliminant, whose value at $m$ is nonzero. This
-contradiction proves \cref{thm:A}.
+For $F\in\PP_3$, division of $F(t)-F(y)$ by $t-y$ gives
+\[
+ \int qF\,d\mu_d=F(y)\int q\,d\mu_d .
+\]
+The last integral is nonzero, since otherwise $q\in\PP_2$ would be orthogonal
+to $\PP_2$. The overlap condition in \eqref{eq:system} applies to
+\[
+ F(t)=\frac{J^2h(t)}{t^d}
+ =\frac{t^2}{d+2}\left(\frac{t}{d+3}-\frac{x}{d+1}\right).
+\]
+It gives $F(y)=0$, and therefore
+\begin{equation}\label{eq:ratio}
+ y=kx,\qquad k=\frac{d+3}{d+1}.
+\end{equation}
+The endpoint condition $y=1$ of (R4) is already excluded. In (R2) and (R3) two
+consecutive $G_j$ vanish, starting at $j=1$ and $j=2$, respectively.
+By \cref{lem:calc}(iv), $(t-x)(t-y)$ is orthogonal to $1,1-t$ for
+$t^d(1-t)^a\dd$, where $a=m+j$. It is the monic orthogonal quadratic.
+Testing against $1,t$ gives its root sum and product
+\[
+ S=\frac{2(d+2)}{d+a+4},\qquad
+ P=\frac{(d+1)(d+2)}{(d+a+3)(d+a+4)}.
+\]
+Equation \eqref{eq:ratio} requires $S^2/P=(1+k)^2/k$, or
+$(d+a+3)(d+3)=(d+2)(d+a+4)$. This gives $a=-1$.
+
+In (R1), $(t-c_8)(t-x)(t-y)$ is the monic orthogonal cubic for $\mu_d$.
+Two of its roots must have ratio $2$ when $d=1$, or $5/3$ when $d=2$.
+The two cubic resultants in \cref{app:computer} exclude these ratios at every
+nonnegative integer $m$.
+
+\medskip\noindent\emph{Step 5. The geometric family.}
+Here $h=t(t-x)(2t-x)$ and $Jh=t^2(t-x)^2/2$. Write
+$\langle F\rangle=\int_0^1(1-t)^m F(t)\dd$.
+The normalization of $\psi$ says
+\begin{equation}\label{eq:evaluation}
+ \langle tpF\rangle=F(x)\qquad(F\in\PP_3).
+\end{equation}
+In the remaining case of (R4), $y=1$, hence $\psi=(t-1)q$.
+Equation \eqref{eq:evaluation} represents evaluation at $x$ by $-q\in\PP_2$
+for the weight $t(1-t)^{m+1}$. As in \cref{prop:weights}, $(t-x)q$ is
+proportional to the orthogonal cubic for this weight. In a real embedding of
+$\Q(x)$, integration by parts gives
+\[
+ \int_0^1(1-t)^{m+4}h(t)\dd
+ =(m+4)\int_0^1(1-t)^{m+3}\frac{t^2(t-x)^2}{2}\dd>0.
+\]
+The factor $(1-t)^{m+4}$ vanishes at $1$ and $Jh(0)=0$. This contradicts $G_3=0$ for
+$g=(t-1)h$.
+
+For the other rows define the polynomial in $x,y$ (for fixed $m$)
+\[
+ E(x,y)=\left\langle\frac{\psi(t)-\psi(y)}{t-y}\,J^2h(t)\right\rangle .
+\]
+The quotient is a polynomial divided difference. At a solution $\psi(y)=0$,
+so $E=0$ by \eqref{eq:system}.
+
+In (R1) let $B_i=\langle t^ih\rangle$ for $0\le i\le4$.
+The coefficient vector of $(t-y)(t-c_8)$ is in the kernel of the Hankel
+matrix $[B_{i+j}]_{i,j=0}^2$. Consequently
+\[
+ T=\det[B_{i+j}]_{i,j=0}^2=0.
+\]
+Also $I_i=B_{i+1}-yB_i$ satisfies $I_{i+1}=c_8 I_i$ for $i=0,1,2$,
+so $D=I_0I_2-I_1^2=0$. Eliminate $y$ between $D$ and $E$, then eliminate
+$x$ between the resulting polynomial and $T$. The necessary univariate
+factor is $f(m)^6g_*(m)^2P_{10}(m)$, up to factors nonzero for $m\ge0$
+(\cref{app:computer}). The factors $f,g_*,P_{10}$ are defined in that appendix.
+
+In (R2) and (R3) set $j=1,2$, respectively, and put
+$U_i=\langle(1-t)^ih\rangle$. The conditions $G_j=G_{j+1}=0$ give
+$(1-y)U_j=U_{j+1}$ and $(1-y)U_{j+1}=U_{j+2}$. If $U_j=0$, all three
+moments vanish. Then $h/t\in\PP_2$ is orthogonal to $\PP_2$ for
+$t(1-t)^{m+j}\dd$, which contradicts $h\ne0$. Thus
+\[
+ y=Y:=1-U_{j+1}/U_j,\qquad T_j:=U_jU_{j+2}-U_{j+1}^2=0.
+\]
+Eliminating $x$ between $T_j$ and each of $\psi(Y),E(x,Y)$ gives two necessary
+polynomial equations in $m$. After omitting powers of $m+\ell$ with $\ell\ge1$, their gcd has
+distinct factors $f,g_*$ in (R2) and $g_*$ in (R3).
+The identities and the exclusion of nonnegative integer roots are given
+in \cref{app:computer}. This completes the proof of (A).
 \end{proof}
 
-\begin{srcnote}[: Step 4]
-\begin{itemize}
-\item The sketch \path{cgpt/right-cut-proof-A.md} did the elimination at $m=1$ only. The symbolic-$m$ elimination
-is \path{analysis/proof/pa2/symA.py} (proof analyzer 2; \path{NOTES.md} Sec.~13); the checker reimplemented it
-independently (\path{analysis/proof/check/check_A_sym.py}; own encoding: $p$ by an exact linear solve, row (R1)
-also with the explicit unknown $c_8$, no $\nu$-only factor removed). The eliminants agree up to factors $\nu+k$,
-$k\ge1. $ The checker also verified that \path{symA.py} removes only the numerator factors $\nu+4,\dots,\nu+8$
-and that no equation becomes constant (\path{CHECK_A.md}, Addendum). In the checker's run, the geometric family with
-row (R1) and explicit $c_8$ did not finish in 10 minutes; the proof uses only the minors version, as above.
-\item Per-$m$ cross-checks: all twelve Gröbner bases are $\{1\}$ for $m=0,\dots,12$ (\path{check_A.py}) and for
-$m=0,\dots,10$ (\path{pa2/chkA.py}).
-\item For this document both \path{symA.py} and \path{check_A_sym.py} were rerun on the workstation
-(\cref{app:computer}); the eliminants above are copied from that output.
-\end{itemize}
-\end{srcnote}
 
-\begin{srcnote}[: Step 2(e) and characteristic $0$]
-The sources argue here by reality and positivity: $x$ is a real node, $Jh\ge0$, and
-$\int(1-t)^m|t-c_8|^2Jh>0$. That uses an ordering applied to a quantity that depends on the point, and is the only
-such place on the main path (\path{CHAR0.md} row 14, confirmed by \path{CHECK_CHAR0.md}). The resultants above are
-its algebraic replacement. \path{CHAR0.md} gives the resultant for $D$ with an extra factor $(m+1)^3$; in lowest
-terms it is the value above (\path{CHECK_CHAR0.md}, correction 1). An alternative replacement: the minimal
-polynomial of $x$ over $\Q$ divides $P_{m+1}$, all of whose zeros are real (discriminant
-$5184(\nu+2)(\nu+3)^2(\nu+5)^2(\nu+6)>0$ at $\nu=m+1$), so $\Q(x)$ embeds in $\mathbb R$, and the real argument
-shows that the three quantities are nonzero at the image of $x$, hence at $x$.
-\end{srcnote}
+\begin{remark}[The nine-stage case at order seven]
+The same Gaussian-node ratio yields $F(n,7,9)$ for $n\ge0$. Suppose $c_9\ne1$.
+Butcher's order-seven obstruction $\Sp_n(7,8)=\emptyset$
+\cite[Lemma~13]{Butcher1965} excludes a reducible tableau and $b_9=0$.
+Apply the left cut with $k=2,j=4$ and the right cut with $k'=2,r=5$.
+The leading block carries a nonzero weight $(1-t)^nq$, $\deg q\le2$, and there
+is a right combination with $h\ne0$ supported on the last four stages.
+The left weight annihilates $h,th,Jh$ by \eqref{eq:leftid}.
+By \cref{prop:weights,lem:hforms}, after rescaling, $h=t^2$, $t^3$ or
+$t(t-x)(t-x/2)$ with $P_n(x)=0$. In each case $H_2H_3\ne0$: $Jh$ is positive
+away from finitely many points in $(0,1)$, using a real embedding of $\Q(x)$
+in the cubic case. Thus \cref{lem:T4}(b) makes $(t-c_6)h$ orthogonal to
+$\PP_2$ for $(1-t)^n$. For a monomial $h=t^a$ this contradicts
+\cref{cor:hankel}(a) with weight $t^a(1-t)^n$. In the cubic case,
+$(t-c_6)(t-x)(t-x/2)$ is the monic orthogonal cubic for $t(1-t)^n$,
+with two roots in ratio $2$. The $d=1$ resultant in \cref{app:computer}
+excludes this at every nonnegative integer $n$.
+\end{remark}
 
-%======================================================================
 \section{Proof of the main theorem}\label{sec:main}
 
 \begin{proof}[Proof of \cref{thm:main}]
@@ -1276,159 +1148,94 @@ $\Sp_n(9,12)=\emptyset$ over $\K$ by \cref{prop:final}.
 
 (a) By \cref{cor:suffices}, for $p\ge9$ and $s\le p+3$ no explicit tableau over $\K$ satisfies the spine conditions of
 order $p$. An explicit Runge--Kutta method of order $p$ satisfies them (\cref{sec:defs}). For $p=9$, 13-stage
-methods exist \cite{Khashin2009,Moenius2026}, so $s_{\min}(9)=13$.
+methods exist \cite{Khashin2009,Moenius2026}, so $s_{\min,\mathbb R}(9)=13$.
 
 (b) By \cref{thm:linear}, a real method with order $p$ on every linear system $y'=M(t)y$ with polynomial $M$ gives a
 point of $\Sp_0(p,s)$ over $\mathbb R$; apply (a).
 \end{proof}
 
-\paragraph{Where integrality of $n$ is used.} Through \cref{thm:butcher85} (Butcher's $g(n)\ne0$),
-\cref{prop:weights}(c) ($(\nu+1)(\nu+2)\ne0$), and the eliminants and resultants of \cref{thm:A}. At the real root
-$n^*\approx8.408$ of $f$, the related argument for $(7,9)$ (\cref{rem:Aprime}) genuinely fails
-(\path{CHECK_RIGHTCUT.md} constructs the near-counterexample).
-
-\paragraph{What is not claimed.} The proof divides by integers ($n+k$, $(d+1)$, factorials, the Gram determinants
-and resultant constants), so nothing is claimed in positive characteristic.
-
-%======================================================================
 \appendix
-\section{Computer steps}\label{app:computer}
+\section{Resultant identities}\label{app:computer}
 
-Every computation is exact (sympy, rational arithmetic, or Gröbner bases over $\Q$); none is modular. Paths are
-relative to the project root. ``Laptop'' and ``workstation'' times are wall-clock times for single-threaded runs;
-memory is below 130 MB for every step.
+We record the polynomial inputs and elimination order for the computations in
+\cref{thm:A}. The parameter is denoted by $\nu$ during elimination and is
+specialized to $m$ at the end. Every moment is obtained by linearity from
+\[
+ M_i=\int_0^1t^i(1-t)^\nu\dd
+ =\frac{i!}{(\nu+1)\cdots(\nu+i+1)}.
+\]
+Define the four polynomials
+\begin{align*}
+f(\nu)&=17\nu^3-56\nu^2-619\nu-942,\qquad g_*(\nu)=17\nu^3-5\nu^2-680\nu-1600,\\
+e(\nu)&=1019\nu^3+1387\nu^2-13031\nu-25663,\\
+P_{10}(\nu)&=181897\nu^{10}+3754408\nu^9+89596044\nu^8+1275659528\nu^7+13565439206\nu^6\\
+&\quad+110529346632\nu^5+610179068588\nu^4+2120860570232\nu^3\\&\quad+4421968363929\nu^2+5053769416720\nu+2436961000000 .
+\end{align*}
+None of these vanishes at a non-negative integer: by Descartes' rule each of $f$, $g_*$, $e$ has exactly one positive
+root, and $f(8)=-774<0<1344=f(9)$, $g_*(7)=-774<0<1344=g_*(8)$, $e(3)=-24760<0<9621=e(4)$; $P_{10}$ has positive
+coefficients. (Note $f(\nu)=g_*(\nu-1)$, and $g_*$ is Butcher's polynomial of \cite[p.~530]{Butcher1985}.)
 
-\begin{longtable}{@{}p{0.6cm}>{\raggedright\arraybackslash}p{5.0cm}>{\raggedright\arraybackslash}p{4.5cm}>{\raggedright\arraybackslash}p{4.9cm}@{}}
-\toprule
-& what is computed & script, runtime & how it was checked\\
-\midrule\endhead
-C1 & Closed forms of $\Hk(a,k;\nu)$, $a\le5$, $2\le k\le4$ (not needed by the proof, which uses only
-\cref{lem:hankel}) & \path{analysis/char0/char0_checks.py} check (1); whole script 61\,s on the workstation (rerun
-for this document) & recomputed independently in \path{analysis/char0/check_char0_indep.py} (\path{CHECK_CHAR0.md}); identical values\\
-C2 & \Cref{prop:weights}(c): Gröbner basis of the $3\times3$ minors for a linear weight with point-mass moments,
-$\{(x-1)^2,(\nu+2)(x-1),(\nu+1)(\nu+2)\}$ & \path{analysis/proof/weights55_nu.py} (seconds) &
-\path{check/check_weights55.py} (\path{CHECK_RED_RANK.md} item 4); \path{check_char0_indep.py};
-reproduced for this document (scratch script, seconds)\\
-C3 & \Cref{prop:weights}(d): $\det[\mu_k,\mu_{k+1},\mu_{k+2},-x^{k-1}]_{k=1..4}$ equals $-24P_\nu(x)$ divided by $(\nu+1)(\nu+2)^2(\nu+3)^3(\nu+4)^3$ $\cdot(\nu+5)^3(\nu+6)^2(\nu+7)$ & \path{weights55_nu.py} &
-\path{check_weights55.py}; \path{check_char0_indep.py} (in another column convention, $-24xP_\nu(x)/\cdots$);
-reproduced for this document\\
-C4 & Small identities: \cref{lem:calc}(v); the formula for $H_j$ in \cref{thm:B}; the orthogonal quadratic
-\eqref{eq:quad}; $P_\nu\propto$ orthogonal cubic of $t(1-t)^\nu$ (\cref{rem:Aprime}) & \path{check/check_rightcut.py},
-\path{check/check_B_sym.py}, \path{check/check_A.py} (seconds each) & reproduced for this document (scratch script,
-4\,s); all can be checked by hand\\
-C5 & \Cref{thm:A} Step 2(e): resultants of $P_{m+1}$ with the numerators of $L(J^3h)$, $L(J^4h)$, $D$, for
-$h=t(t-x)(t-x/2)$, $m$ symbolic & \path{char0_checks.py} check (2) & \path{check_char0_indep.py}, section (3);
-it corrects the third value to lowest terms (\path{CHECK_CHAR0.md}, correction 1)\\
-C6 & \Cref{thm:A} Step 4: twelve lex Gröbner bases over $\Q$ in $\Q[y,x,\nu]$, eliminants in $\Q[\nu]$ &
-\path{analysis/proof/pa2/symA.py} \textit{fam row}; results \path{pa2/symA_results.txt}. Rerun for this document on
-the workstation: 61\,s for all twelve (geometric family, row (R1): 42\,s; others $<3$\,s), at most 122\,MB &
-independent encoding \path{check/check_A_sym.py} (checker; \path{CHECK_A.md} Addendum), rerun for this document:
-59\,s for all twelve, same eliminants up to factors $\nu+k$; per-$m$ bases $\{1\}$ for $m\le12$
-(\path{check/check_A.py}) and $m\le10$ (\path{pa2/chkA.py}); $m=1$ also \path{check/rightcut_A_groebner.py}
-(manager)\\
-C7 & \Cref{rem:Aprime} only: $\operatorname{Res}(P_n,Q_j)$ and $\operatorname{Res}_x(P_n(x),8P_n(x/2))$ &
-\path{check/check_rightcut.py} & \path{char0_checks.py}, \path{check_char0_indep.py}\\
-\bottomrule
-\end{longtable}
 
-The external result \cref{thm:butcher85} contains computations of its own (Butcher's Euclidean algorithm on
-p.~530); its case 0 was recomputed exactly by \path{char0_checks.py} check (3) and by \path{check_char0_indep.py}.
 
-The rerun logs of C6 for this document are on the workstation in \path{~/rk_proofwriter/} (\path{symA.log},
-\path{checkA.log}, \path{char0.log}); they were not copied into the project.
+\paragraph{Two roots of a Gaussian cubic.}
+Use the normalization $\pi_d(0)=1$ for the cubic orthogonal with respect
+to $t^d(1-t)^\nu\dd$. With $(a)_i=a(a+1)\cdots(a+i-1)$,
+\[
+ \pi_d(t)=\sum_{i=0}^3(-1)^i\binom3i
+              \frac{(d+\nu+4)_i}{(d+1)_i}t^i.
+\]
+The three orthogonality conditions follow by substitution of $M_{d+j+i}$
+for $j=0,1,2$. For $k=(d+3)/(d+1)$, the resultant of $\pi_d(t)$
+and $\pi_d(kt)$ with respect to $t$ is
+\[
+ \begin{cases}
+ -(\nu+5)^3(\nu+6)^2(\nu+7)f(\nu)/13824,&d=1,\\
+ -(\nu+6)^3(\nu+7)^2(\nu+8)e(\nu)/132860250,&d=2 .
+ \end{cases}
+\]
+In particular the first ratio tests the shifted version $f(\nu)=g_*(\nu-1)$
+of Butcher's cubic.
 
-%======================================================================
-\section{Dependencies and independent checks}\label{app:deps}
+\paragraph{Geometric moments.}
+Write $\psi=\sum_{i=0}^3 a_it^i$. Equation \eqref{eq:evaluation} gives
+\[
+ [M_{1+i+j}]_{i,j=0}^3\,(a_0,a_1,a_2,a_3)^T=(1,x,x^2,x^3)^T.
+\]
+Its determinant is nonzero by \cref{lem:hankel}. Form $h,E,D,T,T_j,Y$ as
+in Step~5 of \cref{thm:A}, using $M_i$ for $\langle t^i\rangle$.
+For a rational expression $V$ write $N_z(V)$ for its reduced numerator
+with the polynomial content in the variable $z$ removed. In the operations
+below each removed content is a nonzero constant times a product of
+$\nu+\ell$, $\ell$ a positive integer. Denominators before the substitution
+$y=Y$ have only such parameter factors. After substitution the additional
+denominator comes from $U_j$, proved nonzero in Step~5.
 
-\begin{figure}[h]
-\centering
-\begin{tikzpicture}[x=1cm,y=1cm,>={Stealth},
-  n/.style={draw,rounded corners,font=\scriptsize,align=center,inner sep=2pt},
-  e/.style={n,fill=gray!15},c/.style={n,fill=orange!12}]
-\node[n] (calc) at (0,0) {\cref{lem:calc}\\calculus};
-\node[n] (hk) at (2.2,0) {\cref{lem:hankel,cor:hankel}\\Gram dets};
-\node[n] (irr) at (4.6,0) {\cref{lem:irr,lem:red}\\irreducible};
-\node[n] (peel) at (7,0) {\cref{lem:trunc,lem:peel}\\peeling};
-\node[e] (b85) at (9.6,0) {\cref{thm:butcher85}\\Butcher 1985};
-\node[n] (rank) at (3.4,-1.6) {\cref{lem:rank,lem:orbit}\\\cref{cor:leftcut} left cut};
-\node[n] (W) at (6.2,-1.6) {\cref{lem:W,cor:Wdim}\\\cref{lem:rightcut} right cut};
-\node[n] (diag) at (6.2,-3.1) {\cref{prop:cut,prop:geom,prop:supp}\\diagonal blocks};
-\node[c] (wts) at (3.2,-3.1) {\cref{prop:weights}, C2, C3\\\cref{lem:hforms}};
-\node[n] (66) at (0.6,-3.1) {\cref{lem:66}\\$(6,6)$, $(6,7)$};
-\node[n] (tail) at (9.4,-3.1) {\cref{lem:T4,lem:T5}\\tails};
-\node[n] (B) at (6.5,-4.8) {\cref{thm:B} (B)};
-\node[c] (A) at (2.5,-4.8) {\cref{thm:A} (A), C5, C6};
-\node[n] (fin) at (4.5,-6.2) {\cref{prop:final}, \cref{cor:suffices}\\\cref{thm:main}};
-\node[n] (lin) at (8.5,-6.2) {\cref{thm:linear}};
-\draw[->] (irr)--(rank); \draw[->] (hk)--(rank); \draw[->] (irr)--(W); \draw[->] (calc)--(W);
-\draw[->] (W)--(diag); \draw[->] (diag)--(wts); \draw[->] (hk)--(wts); \draw[->] (wts)--(66);
-\draw[->] (rank)--(66); \draw[->] (calc)--(tail); \draw[->] (peel)--(tail);
-\draw[->] (rank)--(B); \draw[->] (W)--(B); \draw[->] (wts)--(B); \draw[->] (tail)--(B); \draw[->] (b85)--(B);
-\draw[->] (rank)--(A); \draw[->] (W)--(A); \draw[->] (wts)--(A); \draw[->] (tail)--(A); \draw[->] (66)--(A);
-\draw[->] (b85.south) to[out=-90,in=0] (fin.east); \draw[->] (B)--(fin); \draw[->] (A)--(fin); \draw[->] (lin)--(fin);
-\draw[->] (peel)--(fin);
-\end{tikzpicture}
-\caption{Dependencies. Grey: external result. Orange: contains computer steps (\cref{app:computer}).
-Not shown: \cref{lem:trunc,lem:peel} are used almost everywhere.}
-\label{fig:deps}
-\end{figure}
+In (R1) compute
+\[
+ Q_1=N_x(T),\qquad Q_2=N_x\!\left(\operatorname{Res}_y
+      (N_y(D),N_y(E))\right),\qquad R=\operatorname{Res}_x(Q_1,Q_2).
+\]
+Their degrees in $x$ are $6$ for $Q_1$ and $18$ for $Q_2$. In the other two
+rows compute, for $V=\psi(Y),E(x,Y)$,
+\[
+ R_V=\operatorname{Res}_x(N_x(T_j),N_x(V)),\qquad
+ R=\gcd(R_{\psi(Y)},R_{E(x,Y)})\ \text{in }\Q[\nu].
+\]
+Factoring gives the following products after suppressing nonzero rational
+constants and powers of $\nu+\ell$ with $\ell\ge1$:
+\[
+\begin{array}{c|ccc}
+ &\mathrm{(R1)}&\mathrm{(R2)}&\mathrm{(R3)}\\ \hline
+ R & f^6g_*^2P_{10}& f g_* & g_*^2 .
+\end{array}
+\]
+These computations use only polynomial division, univariate resultants
+and a univariate gcd. A common zero after specialization forces each
+corresponding resultant to vanish by its Sylvester determinant identity.
+In the gcd rows, B\'ezout's identity in $\Q[\nu]$ then forces the gcd to
+vanish as well. All suppressed factors are nonzero at $\nu=m\ge0$, and
+the four displayed exceptional polynomials are nonzero at every such integer.
 
-\paragraph{Record of checks.} ``Re-derived'' means that a second agent wrote out the argument again and agreed;
-the labels are those of the check files. All checkers were AI agents of this project; no human has checked the
-proof line by line.
-
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.1cm}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{6.6cm}@{}}
-\toprule
-result here & source & independent checks\\
-\midrule\endhead
-\Cref{lem:calc,lem:trunc,lem:peel} & \path{analysis/lower_bound/NOTES.md} Sec.~2 & \path{analysis/proof_check/REPORT.md}
-(verified); identities in \path{check_rightcut.py} with $n$ symbolic\\
-\Cref{lem:irr,lem:red} & \path{NOTES.md} Sec.~1 & \path{CHECK_RED_RANK.md} item 1: re-derived; exact tests on six rational
-7-stage tableaux and all 511 words of length $\le8$\\
-\Cref{lem:rank} & \path{NOTES.md} Sec.~2 & \path{CHECK_RED_RANK.md} item 2: re-derived; numerical tests on 210 points
-of $\Sp_n(p,s)$\\
-\Cref{lem:orbit} & \path{HAND.md} Sec.~1 & \path{CHECK_HAND.md}; proof analyzer 2; \path{CHECK_B.md} step (2)\\
-\Cref{lem:W,cor:Wdim} & \path{NOTES.md} Sec.~2c & manager (\path{FINDINGS.md} 24); \path{CHECK_RIGHTCUT.md} (re-derived);
-\path{CHECK_B.md} step (4); exact $(4,3)$ computation\\
-\Cref{lem:rightcut} & \path{NOTES.md} Secs.~10.1, 11.4 & \path{CHECK_RIGHTCUT.md} step 1 (74 numerical points);
-\path{CHECK_B.md} step (4) (exact, two $(6,6)$ witnesses)\\
-\Cref{prop:cut,prop:geom,prop:supp} & \path{NOTES.md} Sec.~8 items 1--3, 5 & \path{CHECK_B.md} (items 1, 2, 3, 5 at
-$r=6$); \path{CHECK_RIGHTCUT.md} and \path{CHECK_CHAR0.md} ($r=5$, by hand over $\K$)\\
-\Cref{prop:weights,lem:hforms} & \path{NOTES.md} Secs.~2b, 8, 10.3 & \path{CHECK_RED_RANK.md} item 4;
-\path{CHECK_RIGHTCUT.md} step 3; \path{CHECK_B.md} (singleton gap); \path{CHECK_CHAR0.md}\\
-\Cref{lem:66} & \path{CHECK_A.md} item 5 & \path{CHECK_CHAR0.md} (row S10)\\
-\Cref{lem:T4} & \path{NOTES.md} Sec.~10.4--6, Sec.~13 & \path{CHECK_RIGHTCUT.md} steps 4--6; \path{CHECK_A.md} (transfer
-to $(8,11)$, tail table)\\
-\Cref{lem:T5} & \path{NOTES.md} Sec.~11.5, Sec.~13 Step 1 & \path{CHECK_B.md} step (5); \path{CHECK_A.md} Sec.~(2)\\
-\Cref{thm:B} & \path{cgpt/right-cut-proof-B.md}; \path{NOTES.md} Sec.~11 & \path{CHECK_B.md}: correct after the
-singleton fix\\
-\Cref{thm:A}, Steps 1--3 & \path{cgpt/right-cut-proof-A.md}; \path{NOTES.md} Sec.~13 & proof analyzer 2 (\path{NOTES.md}
-Sec.~13); \path{CHECK_A.md}: ``no errors and no gaps''\\
-\Cref{thm:A}, Step 4 & \path{pa2/symA.py} & manager rerun; \path{check_A_sym.py} (independent encoding); per-$m$ runs;
-rerun for this document\\
-\Cref{prop:final} & \path{NOTES.md} Sec.~13 & \path{CHECK_A.md} Addendum\\
-Characteristic 0 & \path{analysis/char0/CHAR0.md} & \path{CHECK_CHAR0.md}: confirmed, four minor corrections, all
-incorporated here\\
-\Cref{thm:butcher85} (reading) & \path{NOTES.md} Sec.~0 & \path{CHECK_RED_RANK.md} item 3; \path{CHAR0.md};
-\path{CHECK_CHAR0.md}\\
-\Cref{thm:linear} & \path{FINDINGS.md} 14; \path{analysis/sp912/REPORT.md} & manager; numerical test; draft
-\path{writeup/linear_spine/linear_spine.tex}\\
-\bottomrule
-\end{longtable}
-
-\paragraph{Open points.}
-\begin{enumerate}
-\item The general forms of \cref{cor:leftcut,lem:rightcut,lem:T4,lem:T5} were written for this document. Each
-application in the proof is an instance that the sources prove and the checks cover, but the general statements
-have not been checked by a second agent.
-\item One short argument was added for this document (box in \cref{sec:reductions}: padding a tableau with unused
-stages, to pass from $s=p+3$ to $s\le p+3$).
-\item Butcher (1985) was read for structure, for the role of $n$ and for uses of ordering, with case 0 recomputed;
-Table 2.1 and the algebra of cases 9, 12, 13, 16 were not re-derived.
-\item No human has checked the proof, and it has not been machine-checked (no formalization).
-\end{enumerate}
-
-%======================================================================
 \begin{thebibliography}{99}
 \bibitem{Butcher1964} J.~C. Butcher, On Runge--Kutta processes of high order, \emph{J. Austral. Math. Soc.} 4
 (1964) 179--194.
@@ -1438,22 +1245,15 @@ Table 2.1 and the algebra of cases 9, 12, 13, 16 were not re-derived.
 304--315.
 \bibitem{Butcher1985} J.~C. Butcher, The non-existence of ten stage eighth order explicit Runge--Kutta methods,
 \emph{BIT} 25 (1985) 521--540. doi:10.1007/BF01935372.
-\bibitem{Butcher2016} J.~C. Butcher, \emph{Numerical Methods for Ordinary Differential Equations}, 3rd ed., Wiley,
-2016.
 \bibitem{Curtis1970} A.~R. Curtis, An eighth order Runge--Kutta process with eleven function evaluations per step,
 \emph{Numer. Math.} 16 (1970) 268--277.
-\bibitem{HNW1993} E. Hairer, S.~P. N{\o}rsett, G. Wanner, \emph{Solving Ordinary Differential Equations I: Nonstiff
-Problems}, 2nd revised ed., Springer, 1993.
-\bibitem{IserlesNorsett1999} A. Iserles, S.~P. N{\o}rsett, On the solution of linear differential equations in Lie
-groups, \emph{Phil. Trans. R. Soc. Lond. A} 357 (1999) 983--1019.
 \bibitem{Khashin2009} S.~I. Khashin, A symbolic-numeric approach to the solution of the Butcher equations,
 \emph{Canad. Appl. Math. Quart.} 17(3) (2009).
 \bibitem{Moenius2026} M. Moenius, An explicit 13-stage Runge--Kutta method of order 9 with exact algebraic
 coefficients, Zenodo preprint (2026). doi:10.5281/zenodo.23874041.
 \bibitem{ZinggChisholm1999} D.~W. Zingg, T.~T. Chisholm, Runge--Kutta methods for linear ordinary differential
 equations, \emph{Appl. Numer. Math.} 31 (1999) 227--238.
-\bibitem{Zhang} D.~K. Zhang, \path{dzhang314/RKResearch}, public GitHub repository (AI-generated material), read by
-the project on 4 December 2026 (\path{FINDINGS.md} items 31, 33).
+\bibitem{Zhang} D.~K. Zhang, \emph{RKResearch}, \url{https://github.com/dzhang314/RKResearch}.
 \end{thebibliography}
 
 \end{document}

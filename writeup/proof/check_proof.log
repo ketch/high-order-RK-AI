@@ -1,0 +1,75 @@
+PASS calc(v) k=0 j=0
+PASS calc(v) k=0 j=1
+PASS calc(v) k=0 j=2
+PASS calc(v) k=1 j=0
+PASS calc(v) k=1 j=1
+PASS calc(v) k=1 j=2
+PASS calc(v) k=2 j=0
+PASS calc(v) k=2 j=1
+PASS calc(v) k=2 j=2
+PASS calc(v) k=3 j=0
+PASS calc(v) k=3 j=1
+PASS calc(v) k=3 j=2
+PASS P_nu orthogonal to 1,t,t^2 for t(1-t)^nu
+PASS eq:quad orthogonal to 1,t for t(1-t)^(m+3)
+PASS Step 1: only m=-4
+PASS J of t(t-x)(t-x/2) = t^2(t-x)^2/4
+PASS Thm B H_j d=2 j=0
+PASS Thm B H_j d=2 j=1
+PASS Thm B H_j d=2 j=2
+PASS Thm B H_j d=2 j=3
+PASS Thm B H_j d=2 j=4
+PASS Thm B H_j d=3 j=0
+PASS Thm B H_j d=3 j=1
+PASS Thm B H_j d=3 j=2
+PASS Thm B H_j d=3 j=3
+PASS Thm B H_j d=3 j=4
+PASS G_j monomial d=1 j=0
+PASS G_j monomial d=1 j=1
+PASS G_j monomial d=1 j=2
+PASS G_j monomial d=1 j=3
+PASS G_j monomial d=2 j=0
+PASS G_j monomial d=2 j=1
+PASS G_j monomial d=2 j=2
+PASS G_j monomial d=2 j=3
+PASS G_j monomial d=3 j=0
+PASS G_j monomial d=3 j=1
+PASS G_j monomial d=3 j=2
+PASS G_j monomial d=3 j=3
+PASS Step 4 F d=1
+PASS Step 4 S d=1
+PASS Step 4 P d=1
+PASS Step 4 S^2/P = (1+k)^2/k <=> (d+a+3)(d+3)=(d+2)(d+a+4), d=1
+PASS Step 4 relation gives a=-1, d=1
+PASS pi_d orthogonal d=1
+PASS resultant pi_d(t), pi_d(kt), d=1: -(nu + 5)**3*(nu + 6)**2*(nu + 7)*(17*nu**3 - 56*nu**2 - 619*nu - 942)/13824
+PASS Step 4 F d=2
+PASS Step 4 S d=2
+PASS Step 4 P d=2
+PASS Step 4 S^2/P = (1+k)^2/k <=> (d+a+3)(d+3)=(d+2)(d+a+4), d=2
+PASS Step 4 relation gives a=-1, d=2
+PASS pi_d orthogonal d=2
+PASS resultant pi_d(t), pi_d(kt), d=2: -(nu + 6)**3*(nu + 7)**2*(nu + 8)*(1019*nu**3 + 1387*nu**2 - 13031*nu - 25663)/132860250
+PASS f(nu) = g(nu-1)
+PASS f(8),f(9),g(7),g(8),e(3),e(4)
+PASS P10 positive coefficients
+PASS f has no root in 0..200
+PASS g has no root in 0..200
+PASS e has no root in 0..200
+PASS P10 has no root in 0..200
+PASS R4 integration by parts
+PASS Jh geometric = t^2(t-x)^2/2
+part 1 done, 3.5s
+PASS eq:evaluation <t p F> = F(x)
+PASS divided difference
+built p, E, 5.1s
+deg_x A = 6
+deg_x B = 18  12.6s
+R1 resultant computed 13.2s
+R1 non-harmless factors: [(17*nu**3 - 5*nu**2 - 680*nu - 1600, 2), (17*nu**3 - 56*nu**2 - 619*nu - 942, 6), (181897*nu**10 + 3754408*nu**9 + 89596044*nu**8 + 1275659528*nu**7 + 13565439206*nu**6 + 110529346632*nu**5 + 610179068588*nu**4 + 2120860570232*nu**3 + 4421968363929*nu**2 + 5053769416720*nu + 2436961000000, 1)]
+PASS R1 exceptional = f^6 g^2 P10
+R2 non-harmless factors: [(17*nu**3 - 56*nu**2 - 619*nu - 942, 1), (17*nu**3 - 5*nu**2 - 680*nu - 1600, 1)]
+PASS R2 exceptional factors as claimed
+R3 non-harmless factors: [(17*nu**3 - 5*nu**2 - 680*nu - 1600, 2)]
+PASS R3 exceptional factors as claimed
+FAILURES: 0  total 81.8s
