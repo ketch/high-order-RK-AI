@@ -332,3 +332,16 @@ by the user on 2026-12-03.
     n), and Lemma W bounds P W_4, not W_4. Remark: at n* ≈ 8.408 the last step genuinely fails; the polynomial
     17n^3-56n^2-619n-942 equals g(n-1) for Butcher's p. 530 polynomial g, so the proof repeats Butcher's 1985
     case-0 argument one level down. Next: the analogue for (A) = F(n+1,8,11) and (B).
+28. **(B) = F(n,9,12) is proved for every integer n >= 0, in characteristic 0** (2026-12-04): every point of
+    Sp_n(9,12) has c_12 = 1. Proof proposed by a ChatGPT review (`cgpt/right-cut-proof-B.md`), independently
+    checked (`analysis/proof/CHECK_B.md`): correct after adding one sentence (the singleton moment supports {1}
+    and {5} are excluded by positivity, so the six-stage left weight has support exactly {1,2} or {1,5}).
+    Mechanism: a left cut after stage 6 gives a nonzero weight (1-t)^n q, deg q <= 3, on the leading six stages
+    (ρ(K) = 0 would give dim D_3 <= 2 and contradict irreducibility); the matching right cut leaves two
+    adjacent monomials (E = span{t^3,t^4} or span{t^2,t^3}), so one more stage can be killed; on the remaining
+    five stages the tail relations give c_12 = 1 (if H_4 = 0) or contradictory values θ_1 = 0 = θ_0 + 1.
+    Uses Lemmas 0, 1, Red, Rank, W, Sec. 8 item 5 at r = 6 (weight-free), and Butcher 1985 (Sp_{n+1}(8,10) = ∅,
+    integer n). The manager checked the H_j closed form and L(t J^3 h) = H_3 - (n+1) H_4. Tested on the two (6,6)
+    witnesses (dim P W_5 = 2, the E table attained) and 13-stage order-9 methods.
+    **Consequence: Sp_n(9,12) = ∅ now depends only on (A_n) = F(n+1,8,11)** (with Butcher's Lemma 6 and
+    Butcher 1985). Proved toward (A): on any counterexample, dim D_2 = 2 exactly.
