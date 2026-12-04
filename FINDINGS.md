@@ -276,7 +276,14 @@ by the user on 2026-12-03.
     - **Irreducible 3-stage blocks at order 4 and 4-stage blocks at order 5 carry no weights** (W(A) = 0:
       (4,3) exact (sympy), (5,4) mod p; controls: (4,4) nonempty), so Lemma Rank with k = 3 applies: in (A')
       the 11 length-<=3 defect vectors span at most 3 dimensions; on the (B) generic branch 10 vectors span
-      at most 2. Conjecture: W(A) = 0 for every irreducible r-stage block at order >= r+1.
-      (`analysis/proof/gen_W_irred.py`, NOTES Sec. 2c.)
+      at most 2. (`analysis/proof/gen_W_irred.py`, NOTES Sec. 2c.)
+    - **Lemma W [proved; checked by the manager]: for every irreducible r-stage tableau and every q >= r+1,
+      W_q(A) = 0** (no nonzero weight vector, whatever its moments). Induction on r: for u in W_{r+1}, A^T u
+      and (c_r I - C) u vanish at stage r and lie in W_r of the leading block, so they vanish; then u is
+      supported where c_i = c_r, the words A C^{k-2} force m_k = 0 (k = 2..r) and m_1 = 0, and irreducibility
+      gives Pu = 0. Consequence: wherever Lemma Rank lands at (p-k, s-j) with p-k >= s-j+1, e = dim of the
+      kernel of the moment map on R, with no classification needed; for every n, the defect vectors of
+      length <= 3 span at most 3 dimensions at the top levels of (A) and (B) (k = 3, j = 7), at most 4 with
+      k = 4, j = 8 for (B), at most 2 on Γ_n(α), at most 3 in (A'). No mod-p input.
     - (B_n) plan via Lemma Rank at (6,6) needs the (6,6) classification finished (pattern {3,4,5} and the
       four-zero patterns undecided). (A_n) needs a weight-free (6,7) moment classification.

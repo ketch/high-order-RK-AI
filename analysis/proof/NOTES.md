@@ -126,7 +126,20 @@ e = dim ker(moment map on R) (Lemma Rank does not need injectivity). Application
 - **Γ_n(α) = G((1-t)^n(α-t);8,10), k = 3, j = 6** (lands at (5,4); R ⊂ (1-t)^n W_4, dim 5 when α ≠ 1;
   e = 1): **dim D_3 <= 6 + 1 - 5 = 2** for the 10 zero-weight combinations of length <= 3 (together with
   dim D_2 <= 1 from Sec. 4). (dim R = 5 for α ≠ 1 checked with sympy for n = 0, 1, 2.)
-- Conjecture: W(A) = 0 for every irreducible r-stage block at order q >= r+1 (true for (4,3), (5,4)).
+- **Lemma W** [proved 2026-12-04, replaces the conjecture; the (4,3) and (5,4) computations agree]. For every
+  irreducible r-stage tableau (r >= 2) and every q >= r+1, W_q(A) = 0.
+  *Proof.* W_q ⊂ W_{r+1}, so take q = r+1 (words of length <= r-1). Induction on r. r = 2: irreducible means
+  c_2 ≠ 0, and the word A gives u_2(0 - c_2^2) = 0. Step: let u ∈ W_{r+1}(A). Left multiplication maps W
+  one order down: A^T u and (c_r I - C)u lie in W_r of the leading (r-1)-stage block (both vanish at stage
+  r; the identities are λ_{Aw}/λ_w = 1/(|w|+2) = λ_{AC^k}/λ_{C^k} and λ_{Cw} = λ_w). That block is
+  irreducible, so by induction A^T u = 0 and (c_r - C)u = 0 on stages 2..r-1 (and trivially at r). Hence
+  u_i ≠ 0 only where c_i = γ := c_r, so m_k = σγ^k with σ = Σ u_i; and u^T A v = 0 for every v with v_1 = 0.
+  The words A C^{k-2} (length k-1 <= r-1) give 0 = u^T A C^{k-2} c = λ m_k for k = 2..r, so σγ^2 = 0, so
+  m_1 = σγ = 0 too. All moments vanish, so u ⊥ wc for every |w| <= r-2, which span C^{r-1}; so Pu = 0. □
+  **Consequence for Lemma Rank:** whenever the landing (p-k, s-j) has p-k >= s-j+1, e = dim ker(moment map
+  m_1..m_{p-k-1} on R), with no classification needed. Examples: (A) top level Sp_{n+1}(8,11), k = 3, j = 7
+  (lands at (5,4), R = (1-t)^{n+1}W_3, kernel 0): dim D_3 <= 3; (B) top level Sp_n(9,12), k = 3, j = 7 (lands
+  at (6,5), R = (1-t)^n W_3, kernel 0): dim D_3 <= 3 for the 11 defect vectors; k = 4, j = 8: dim D_4 <= 4 for 26.
 
 ## 3. (A') = F(1,7,9): beta and gamma branches made smaller
 
