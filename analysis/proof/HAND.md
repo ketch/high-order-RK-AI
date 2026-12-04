@@ -20,6 +20,11 @@ k <= p-1-k_0. (If U_k = U_{k+1}, U_k is invariant and its generators are ⊥ c.)
   block with R = (1-t)^n P_2; Sec. 8 item 5 (supports {1,2} or {1,6}, each needing 4 vanishing moments of
   a quadratic) gives e = 0, so dim D_2 <= 2; k = 3 ((6,6), e <= 1): dim D_3 <= 3; k = 4 ((5,5), R = (1-t)^n P_4,
   e <= 2): dim D_4 <= 4. Hence **D_k = U_k(δ) with dim D_k = k for k = 2, 3, 4.**
+  (Where the moment map is not injective on R, e is bounded without the classification: the landing block is
+  irreducible and diagonal, so by Sec. 8 item 1 the moments of the weights it carries span <= 1 dimension; e is
+  at most that plus dim ker(moment map on R). (5,5) with R = (1-t)^n P_4: kernel 1, e <= 2. (4,4) with
+  R = (1-t)^n P_3 for Sp_n(7,9), k = 3, j = 5: kernel 1, e <= 2, dim D_3 <= 5 + 2 - 4 = 3. Point raised by the
+  proof checker, CHECK_HAND.md.)
 - Sp_m(8,11), irreducible, c_11 ≠ 1, b_11 ≠ 0: k = 2 lands on (6,6) with R = (1-t)^m P_2, e = 0: dim D_2 = 2
   exactly; k = 3 ((5,5), e <= 1): dim D_3 = 3 exactly.
 - Sp_n(7,9): D_2 = U_2, D_3 = U_3 (dims 2, 3). Case (Z) of NOTES 9.1 is the special case "U_2 = U_1".
@@ -44,12 +49,16 @@ point A^T b.)
 
 Assume (A*) setting, c_11 ≠ 1, Pδ ≠ 0. Word budget: |w| <= 7 for b.
 
-**Step 0: δ_11 ≠ 0.** By Sec. 1, D_2 = U_2(δ) = span{δ, A^Tδ, Cδ} (dim 2), and δ1 ∈ D_2. If δ_11 = 0 then δ
+**Step 0: δ_11 ≠ 0.** dim U_2(δ) >= 2 by the orbit lemma (Pδ ≠ 0, δ ⊥ c and δ ⊥ Ac; δ_12 = 0 does not matter
+here). By Sec. 1, D_2 = U_2(δ) = span{δ, A^Tδ, Cδ} (dim 2), and δ1 ∈ D_2. If δ_11 = 0 then δ
 vanishes at 11 and 12, hence so do A^Tδ and Cδ, so all of D_2 vanishes at stage 11, contradicting δ1_11 ≠ 0.
 
 **Step 1 (as in the (B) proof, `cgpt/right-cut-proof-B.md` Sec. 1).** Left words of length <= 3 killing
 stages 7..12: if ρ(K) = 0 then dim D_3 <= 2 < 3 = dim U_3(δ). So the irreducible leading block 1..6 carries a
-nonzero r = (1-t)^n q, deg q <= 3, at order 6; by Sec. 8 item 5 its moment support is {1,2} or {1,5}.
+nonzero r = (1-t)^n q, deg q <= 3, at order 6; by Sec. 8 item 5 its moment support is contained in {1,2} or
+{1,5}. The singleton supports are excluded by positivity: {1} (m2..m5 = 0) and {5} (m1..m4 = 0) each make q
+orthogonal to P_3 for a positive weight, so q = 0. Hence m2 ≠ 0 in the first case and m1 m5 ≠ 0 in the second,
+which is what the table of Step 2 uses (point raised by the proof checker).
 (Only Pδ ≠ 0 is used here; c_12 plays no role.)
 
 **Step 2 (as in (B) Sec. 2).** The polynomials E of right combinations of length <= 3 vanishing on stages
@@ -78,7 +87,7 @@ a_{12,10} f_10 + a_{12,11} f_11 satisfies H_3 = b_12 κ ≠ 0. Two exact conditi
    gives c_10 = 1. Also a_{11,10} f_10 = 0 with f_10 ≠ 0 gives a_{11,10} = 0, so δ_10 = (A^Tb)_10 - 0 =
    b_12 a_{12,10} ≠ 0, contradicting δ_10 f_10 = 0.
 
-**Conclusion [proved, needs an independent check].** For every integer n >= 0: every irreducible point of
+**Conclusion [proved; independently checked, `CHECK_HAND.md`, no errors].** For every integer n >= 0: every irreducible point of
 Sp_n(9,12) with b_12 ≠ 0 has c_12 = 1 (by (B)), and then **either c_11 = 1 or D(1)_n holds on stages 2..12**.
 With c_11 = c_12 = 1, Lemma 6 and Sp_{n+1}(8,10) = ∅ exclude the point. So
 
@@ -106,7 +115,11 @@ Here δ = 0, so the length-1 tool is gone; the first defect is δ1 (length 2, δ
   The j = 0 pairings only fix θ_4, φ_4 (D(1) on the tail: b^T C x = b^T x - (n+1) b^T A x). [derived; no
   contradiction yet. Further input available: the left cut with words <= 4 at 5|6 lands on (5,5) and has
   dim ρ(K) >= dim D_4 - 2 >= 1, so block 1..5 carries a (5,5)-admissible r ∈ (1-t)^n P_4, and E ⊂ r^⊥.]
-- Suggested computation: the relaxed tail system on stages 8..12 (Krylov basis e_i = A^i v, T lower
+- Proof analyzer 2 (message, 2026-12-04): the relaxed D(1) tail system on 8..12 with general h ∈ tP_3 has a
+  real solution (the last five stages of the (9,13) method `search/solutions/s13_p9_hpproj_khashin_j1.txt`,
+  residuals ~1e-14, c_13 = 1, H_4 ≠ 0). So the tail alone cannot close the D(1) sub-case; the missing input
+  is on the left (a left weight or relation restricting h, e.g. Step 1: dim D_3 >= 3 from δ1, ζ). [open]
+- Earlier suggested computation (now answered by the above): the relaxed tail system on stages 8..12 (Krylov basis e_i = A^i v, T lower
   triangular with c_12 = 1, ℓ = (H_0..H_4), D(1) as ℓT = ℓ - (n+1)ℓN, δ1 conditions, all b^T w v, |w| <= 4),
   with h ∈ tP_3 symbolic, to see whether it forces c_11 = 1.
 D(1) also gives extra relations: b^T A x = b^T (I-C) x/(n+1) for every x with x_1 = 0, so every word with a
