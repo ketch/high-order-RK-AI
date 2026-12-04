@@ -3,6 +3,7 @@
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
 \usepackage[numbers]{natbib}
+\usepackage{tikz}
 \usepackage{hyperref}
 
 \newtheorem{theorem}{Theorem}
@@ -130,6 +131,16 @@ If $v_j$ has $k_j$ leaf children, the tree is
 where $\tau^{k}$ denotes $k$ copies of $\tau$, and $k_r\ge1$ unless the tree is $\tau=T(0)$.
 For example, the spine trees with four vertices are $[\tau^3]$, $[\tau,[\tau]]$, $[[\tau^2]]$ and $[[[\tau]]]$, and
 the smallest tree that is not a spine tree is $[[\tau],[\tau]]$, with five vertices.
+Figure~\ref{fig:trees} shows further examples.
+
+\begin{figure}[ht]
+\input{fig_trees}
+\caption{Top: spine trees $T(k_1,\dots,k_r)$. The filled vertices are the root and the vertices that are not leaves;
+they form the path $v_1,\dots,v_r$ (thick edges), and $v_j$ has $k_j$ leaf children (open circles). Bottom: trees that
+are not spine trees; the square marks a vertex with two children that are not leaves, which makes the elementary
+differential vanish for linear problems (Lemma~\ref{lem:diff}). Roots are at the bottom.}
+\label{fig:trees}
+\end{figure}
 We write $\kappa=(k_1,\dots,k_r)$, so that $|T(\kappa)| = r+k_1+\dots+k_r$, and
 $N_j=\sum_{i=j}^{r}(k_i+1)$ for the number of vertices in the subtree rooted at $v_j$.
 
