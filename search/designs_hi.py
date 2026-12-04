@@ -181,6 +181,17 @@ for op, sq, qs, u in (((1, 2, 3, 3, 3, 3), (4, 5, 1, 1, 2, 2, 3, 3, 4, 5), Q9, (
     add(d)
     d["cp_method"] = "incr"
 
+# (j) 17-stage candidates on the split-pair mechanism of (i) (order-11 searcher, 2026-12-04): opening of 6, nine
+# interior stages: three or four split weighted nodes at stage order 4, one weighted singleton node at stage
+# order 5, with or without an unweighted first visit of the remaining node.
+for op, sq, qs, u in (((1, 2, 3, 3, 3, 4), (4, 1, 1, 2, 2, 3, 3, 4, 5), (4, 4, 4, 4, 4, 4, 4, 5, 5), (0,)),
+                      ((1, 2, 3, 3, 3, 4), (5, 1, 1, 2, 2, 3, 3, 4, 5), (4, 4, 4, 4, 4, 4, 4, 5, 5), (0,)),
+                      ((1, 2, 3, 3, 3, 4), (1, 1, 2, 2, 3, 3, 4, 4, 5), (4, 4, 4, 4, 4, 4, 4, 4, 5), ()),
+                      ((1, 2, 3, 3, 3, 3), (4, 1, 1, 2, 2, 3, 3, 4, 5), (4, 4, 4, 4, 4, 4, 4, 5, 5), (0,))):
+    d = make("lob", 11, op, sq, qs, unweighted=u, qlast=5)
+    add(d)
+    d["cp_method"] = "incr"
+
 if __name__ == "__main__":
     for n, d in DESIGNS.items():
         print(n, "s =", len(d["node"]))
