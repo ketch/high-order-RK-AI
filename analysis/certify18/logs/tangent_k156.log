@@ -1,0 +1,22 @@
+Running as unit: run-r1a1b49fca3de474f80cd5abaa673e69f.scope; invocation ID: d5b57f88e5d2437b88e1a305a83cf2d3
+max |order res| 3.86e-102  max |design res| 1.28e-104  design equations 161
+rank 166 family dimension 5 ; singular values at the cut: 0.0018 0.00099 0.00036 | 8.5e-28 2.1e-28 1.2e-28
+projection onto ['c2', 'c3', 'c4', 'c5', 'c6', 'c7', 'b10', 'b12', 'b14'] : singular values 0.809 0.0868 0.0393 0.0341 0.0147
+free parameters (rank of the projection): 5
+constant combination: 0.0232237*c3 -0.0212922*c4 0.00193176*c5 -0.00910449*c6 0.00854362*c7 -0.0388503*b10 -1.0*b12 -0.080642*b14
+constant combination: 0.190186*c3 0.33215*c4 -0.1526*c5 0.719213*c6 1.0*c7 -3.67928e-5*b10 -0.00094704*b12 -7.63712e-5*b14
+constant combination: -1.0*c3 0.506817*c4 0.0531511*c5 -0.250503*c6 0.210094*c7 -0.00114995*b10 -0.0295994*b12 -0.00238696*b14
+constant combination: 0.104986*c3 -0.708107*c4 0.212177*c5 -1.0*c6 0.966855*c7 0.00136013*b10 0.0350096*b12 0.00282324*b14
+best coordinate subsets (smallest singular value):
+   ['c2', 'c4', 'c5', 'b10', 'b14'] 0.0146
+   ['c2', 'c5', 'c6', 'b10', 'b14'] 0.0146
+   ['c2', 'c3', 'c5', 'b10', 'b14'] 0.0146
+   ['c2', 'c4', 'c6', 'b10', 'b14'] 0.00812
+   ['c2', 'c3', 'c6', 'b10', 'b14'] 0.00726
+   ['c2', 'c4', 'c5', 'b12', 'b14'] 0.00133
+   ['c2', 'c5', 'c6', 'b12', 'b14'] 0.00133
+   ['c2', 'c3', 'c5', 'b12', 'b14'] 0.00133
+   ['c2', 'c4', 'c6', 'b12', 'b14'] 0.00133
+   ['c2', 'c3', 'c6', 'b12', 'b14'] 0.00133
+   ['c2', 'c4', 'c5', 'b10', 'b12'] 0.00118
+   ['c2', 'c5', 'c6', 'b10', 'b12'] 0.00118

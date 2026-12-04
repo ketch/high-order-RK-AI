@@ -374,6 +374,23 @@ by the user on 2026-12-03.
     these exactly over Q: at n = 1 in the note (all 12 Gröbner bases {1}; rerun by the manager,
     `analysis/proof/check/rightcut_A_groebner.py`), and for every n = 0..12 in the checker's independent rebuild
     (`check/check_A.py`). Works over C; integrality of n enters only through Butcher 1985. With (B) (FINDINGS 28),
-    Sp_n(9,12) = ∅ for 0 <= n <= 11, so s >= p+4 for 9 <= p <= 20. **All n** needs the Sec. 4 elimination with
-    symbolic n (or a hand argument): open. Second independent check (proof analyzer 2) in progress.
-    `stage_bounds.md` updated.
+    Sp_n(9,12) = ∅ for 0 <= n <= 11, so s >= p+4 for 9 <= p <= 20. **All n (proof analyzer 2, second independent
+    check of Secs. 1-3; NOTES Sec. 13):** the Sec. 4 elimination with m symbolic (lex Gröbner basis over Q[y,x,ν])
+    gives, for each of the 12 systems, an eliminant in ν whose factors are ν+k (k >= 1), 17ν^3-56ν^2-619ν-942
+    (root 8.408), Butcher's g(ν) (root 7.408), 1019ν^3+1387ν^2-13031ν-25663 (positive root 3.78), and a degree-10
+    polynomial with all coefficients positive: none vanishes at a nonnegative integer. The manager reran all 12
+    eliminations (`analysis/proof/pa2/symA.py`, identical eliminants) and confirmed the degree-10 factor's signs.
+    **Hence Sp_n(9,12) = ∅ for every integer n >= 0 and s >= p+4 for every p >= 9.** An independent
+    reimplementation of the symbolic step is still worthwhile. `stage_bounds.md` updated.
+30. **An EXACT explicit RK method of order 11 with 18 stages (certified)** (2026-12-04, certifier18,
+    `analysis/certify18/`). Exact tableau over K = Q(g), g = s+2t (Lobatto-7 node field, degree 8, minimal polynomial
+    x^8 - 100/11 x^6 + 830/33 x^4 - 81500/3993 x^2 + 30625/131769), on the main 18-stage design near k156, rational
+    parameters c2 = 11/30, c3 = 28/75, c4 = 14/25, c5 = 18/25, b10 = 3/8, b14 = 3/26; max|a_ij| 5.2954, nodes in
+    [0, 1]. Proof: `verify18.py` (exact arithmetic in Q[x]/(m), real root isolated in a rational interval; all 3047
+    conditions exact) and the manager's independent `analysis/certify18/manager_check/verify_mgr.py` (separate tree
+    generator and evaluator; same verdict: 3047 trees, 0 violations; sign change of m on the interval checked).
+    Negative control: perturbing one entry gives 3046 violations. Construction: continuation to rational parameters,
+    4000-digit refinement, LLL recognition of 35 entries in K, exact linear solve of the remaining 120. Structure:
+    family dimension 5; c3 = 2c4/3 forced; c7 = 0.3477650747816... constant on the family (recognized quartic
+    181566x^4 - 253044x^3 + 114996x^2 - 17574x + 191, not checked exactly). **Order-11 upper bound: 18 (certified).**
+    Stored: `search/solutions/s18_p11_exact_lob18_k156A.txt` (60 digits).
