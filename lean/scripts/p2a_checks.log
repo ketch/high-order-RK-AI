@@ -1,0 +1,49 @@
+PASS calc(i) monomials symbolic
+PASS calc(i) words |w|<=4, random omega, f
+PASS calc(ii) J^j(t f) = t J^j f - j J^{j+1} f, k<=6, j<=4
+PASS calc(iii) J^* w_n = w_{n+1}, (1-t) w_n = (n+1) w_{n+1}, n<=7
+PASS calc(iii) moment form = catMom_succ_div, catMom_sub (n symbolic, k<=7)
+PASS calc(iv) n<=4, k<=5, j<=3
+PASS calc(v) n<=4, k<=4, j<=3
+PASS eq:lambda exact images, |w|<=7
+PASS adjoint action on moment sequences (adjA, adjC)
+PASS eq:deltazero (n<=5, |w|<=6)
+PASS delta = u_x with r_x = 0 (moment form, n<=5)
+PASS delta_s formula (structural: (A^T b)_s = 0)
+PASS lem:Rk moment form: span{w^* omega_n : |w|<=k} = span{catMom(n+j): j<=k}, dim k+1 (n<=3,k<=4)
+PASS Hk(a,k;m) != 0 (a<=3, m<=4, k<=5) [Lean: Gen/Hankel hankQ_det_ne_zero]
+PASS P_nu orthogonal to 1,t,t^2 for t(1-t)^nu (nu symbolic)
+   (nu+5)^2 P_nu(z/(nu+5)) at z=0,2,4: {0: -24*(nu + 5)**2, 2: 8*(nu + 3)*(nu + 4), 4: -8*(nu + 1)*(nu + 9)}
+   P_nu(1) = (nu + 1)*(nu + 2)*(nu + 3)
+   signs (all coefficients in nu): -1 1 -1 1
+PASS P_nu sign pattern -,+,-,+ at t=0, 2/(nu+5), 4/(nu+5), 1 for all nu>=0 (coefficientwise)
+PASS 4/(nu+5) < 1 for nu >= 0
+PASS lem:irr(a) dim V_k >= min(k+1, dim M), V_{s-2} = M (random, s=8)
+   bidiagonal tableau chain dims: [1, 2, 3, 4, 5, 5]
+PASS lem:irr(a) chain stops once stable (bidiagonal example)
+PASS lem:irr(d) c_2 = 0 gives reducible
+PASS lem:red deletion formulas: w'c' = wc on kept stages, b'^T w'c' = b^T wc (|w|<=6)
+   reducible r=7: dims P W_q (q=2..r+2) = [6, 5, 2, 1, 1, 1, 1, 1] rows: [[0, 0, 0, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 0, 0], [-1, 0, 0, 0, 0, 0, 0], [-2, 1, 0, 0, 0, 0, 0], [2, 1, -2/3, 1, 0, 0, 0], [-4, 1/3, -4/3, -4/3, -1, 0, 0], [1/3, -2/3, 1, 1, 1, 3, 0]]
+   reducible r=5: dims P W_q (q=2..r+2) = [4, 3, 1, 1, 1, 1] rows: [[0, 0, 0, 0, 0], [1, 0, 0, 0, 0], [2/3, 3, 0, 0, 0], [2/3, 3, 0, 0, 0], [3/2, -1/3, -1, -3/2, 0]]
+   reducible r=3: dims P W_q (q=2..r+2) = [2, 1, 1, 1] rows: [[0, 0, 0], [0, 0, 0], [-1, -3/2, 0]]
+PASS lem:W (P W_q = 0 for q >= r+1) and cor:Wdim (dim P W_q <= r-q+1), 21 random irreducible tableaux r<=7
+   (hypothesis needed: 3 of 3 reducible random tableaux violate the conclusion)
+PASS e_1 in W_q
+   random dims P W_q (q = 2..r+1): [(2, [1, 0]), (3, [2, 1, 0]), (4, [3, 2, 0, 0]), (5, [4, 3, 0, 0, 0]), (6, [5, 4, 1, 0, 0, 0]), (7, [6, 5, 2, 0, 0, 0, 0])]
+PASS lem:rightcut (k',r,s)=(3,6,12): dim T - dim E <= dim PW <= r-k'-1; (dimE, dimPW) = [(4, 1), (4, 0), (4, 0), (4, 0)]
+PASS lem:rightcut (k',r,s)=(2,5,11): dim T - dim E <= dim PW <= r-k'-1; (dimE, dimPW) = [(3, 1), (3, 0), (3, 0), (3, 0)]
+PASS lem:rightcut (k',r,s)=(2,5,9): dim T - dim E <= dim PW <= r-k'-1; (dimE, dimPW) = [(3, 1), (3, 0), (3, 0), (3, 0)]
+PASS lem:orbit(b) dim U_k(d) >= k for k <= p-1-k0 (random)
+    ('thm:B step1', 9, 12, 3, 6, 6, 6, True)
+    ('thm:A step1', 8, 11, 3, 6, 5, 5, True)
+    ('rem:79 (out of scope)', 7, 9, 2, 4, 5, 5, True)
+    ('thm:A step2(b)', 8, 11, 2, 5, 6, 6, True)
+    ('lem:66(b)', 6, 7, 1, 2, 5, 5, True)
+PASS instantiation side conditions (cor:leftcut, lem:rank)
+PASS lem:rightcut thm:B step2: k'+2<=r<=s and dim E >= 2
+PASS lem:rightcut thm:A step2(a): k'+2<=r<=s and dim E >= 1
+PASS lem:rightcut rem:79: k'+2<=r<=s and dim E >= 1
+PASS lem:orbit(b) thm:A step2(b): k=2 <= p-2 = 6
+PASS thm:B step2: left length 3 + right length (|v|<=3)+1 <= p-2 = 7
+PASS thm:A step1: left length 3 + right length 2+1 <= p-2 = 6
+failures: 0; time 8.2s
