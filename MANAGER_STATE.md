@@ -26,7 +26,7 @@ User-facing explainers: `explainers/{eval,search,lowerbound}.pdf`. Notation (p, 
 
 ## Subagents
 **2026-12-04: the user retired all earlier subagents (too much stale context); do not resume them.**
-New analyzer for the (9,12) / p+4 proof started 2026-12-04 morning (id in the table below once known).
+New proof analyzer (`a02cb6748a410d839`) for the (9,12) / p+4 proof, started 2026-12-04 morning; CPUs 0-7, 40-47; workstation dir `~/rk_proof/`; notes `analysis/proof/NOTES.md`.
 A fresh certifier can be started later if wanted (old one: `a8f17d2f437b78196`, retired).
 
 ### Retired (for reference)
