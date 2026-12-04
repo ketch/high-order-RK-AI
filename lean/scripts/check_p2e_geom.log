@@ -1,0 +1,147 @@
+== psi
+ok   Hankel det [M_(1+i+j)] = 3456/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**4*(nu + 5)**4*(nu + 6)**3*(nu + 7)**2*(nu + 8)) (blueprint 4.1 table)
+ok   <t^(j+1) psiN> = 144 x^j (j=0..3): psiN = 144 psi_e (unique by the Hankel det)
+ok   every coefficient of psiN is a polynomial divisible by (nu+4)(nu+5)
+ok   eq:evaluation <t psi F> = F(x) on P_3
+     det Hp = 3456*(nu + 1)**3*(nu + 2)**2*(nu + 3)
+ok   G1: lambda = 144(n+1)(n+2)(n+3) Hp^-1 has entries in Q[nu]
+ok   G1: lambda degree <= 3
+ok   G1: lambda in Z[nu]
+ok   G1: (n+1)(n+2)(n+3)(144 a_i - n! psiN_i) = sum_j lam_ij E^psi_j (SystemA moments: Lmom = <.>/n!)
+== R1 objects
+ok   Jh = t^2 (t-x)^2 / 2
+ok   Bden = (nu+1)...(nu+8)
+ok   BN_i = (nu+1)..(nu+8) <t^i h> = json BN
+ok   E^R1_i = BN_{i+2} - (c8+y) BN_{i+1} + c8 y BN_i (cleared SystemA R1 row)
+ok   G5: det[BN_(i+j)] = sum_i E^R1_i cof(i,2)
+ok   G5: det[BN] = cQ1 * Q1 with cQ1 = 24*(nu + 1)**2*(nu + 2)*(nu + 7)*(nu + 8)**2
+ok   cQ1 harmless
+ok   deg_x Q1 = 6
+ok   Q1 = +-N_x(Theta) (own content 24*(nu + 1)**2*(nu + 2)*(nu + 7)*(nu + 8)**2)
+ok   G6: IN0 (IN2 - c8 IN1) - IN1 (IN1 - c8 IN0) = Gamma numerator
+ok   G6: E^R1_i = IN_{i+1} - c8 IN_i
+ok   G6: Gamma_N = cGy Gy, cGy = 2*(nu + 1)*(nu + 7)*(nu + 8)**2
+ok   cGy harmless
+ok   Gy is primitive in (x,y) (content 2*(nu + 1)*(nu + 7)*(nu + 8)**2)
+== Phi
+ok   G7: (nu+1)..(nu+8) <q_N J^2h> = ((nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)*(nu + 8)) * Py  (harmless)
+ok   Py: 81 terms, deg (7,5,2)
+ok   Py primitive in (x,y): content 1
+ok   SystemA q_y = divided difference of psiA
+== Res_y
+ok   deg_y Gy = deg_y Py = 2
+ok   Q2 = +-N_x(Res_y(Gy, Py)) (closed-form quadratic resultant); removed content 4*(nu + 7)
+ok   content of Res_y harmless
+ok   deg_x Q2 = 18
+ok   cQ2 = 4(nu+7)
+   [12.8s]
+ok   G8: Uy Gy + Vy Py = cQ2 Q2  (Uy {'terms': 375, 'maxbits': 60, 'deg': (19, 14, 1)}, Vy {'terms': 336, 'maxbits': 56, 'deg': (18, 13, 1)}, Q2 {'terms': 247, 'maxbits': 67, 'deg': (21, 18, 0)})
+ok   G8: Uy, Vy have degree 1 in y
+== R1 x-elimination
+ok   G9: U' Q1 + V' Q2 = D_R1  (U' {'terms': 945, 'maxbits': 213, 'deg': (60, 17)}, V' {'terms': 261, 'maxbits': 165, 'deg': (45, 5)}, D {'terms': 44, 'maxbits': 179, 'deg': (43, 0)})
+ok   R1 full: U Q1 + V Q2 = R  (U {'terms': 2439, 'maxbits': 542, 'deg': (143, 17)}, V {'terms': 759, 'maxbits': 494, 'deg': (128, 5)})
+ok   D_R1 and R free of x
+   [14.5s]
+ok   Appendix A (R1): stored R = Res_x(Q1, Q2) (Sylvester dets at 235 integer nu > degree bound 234)
+   [15.2s]
+ok   R1: Res_x(Q1,Q2): = 27398527851640049671222462024096947958255844327424 * f^6 * g*^2 * P10^1 * (nu+1)^12 * (nu+2)^14 * (nu+3)^6 * (nu+5)^12 * (nu+6)^28 * (nu+7)^10 * (nu+8)^10  (expected exceptional factors {'f': 6, 'g*': 2, 'P10': 1}, all linear factors nu+l with l>=1)
+ok   G9: D_R1 = 3522410053632 (nu+1)^4 (nu+2)^4 (nu+3)^2 (nu+8)^2 g* f^6 P10
+ok   R1: D_R1 divides R
+ok   R1: U = g U', V = g V' (g = R/D_R1)
+ok   R1 removed content g: = 7778347050590857013787043149624901632 * g*^1 * (nu+1)^8 * (nu+2)^10 * (nu+3)^4 * (nu+5)^12 * (nu+6)^28 * (nu+7)^10 * (nu+8)^8  (expected exceptional factors {'g*': 1}, all linear factors nu+l with l>=1)
+ok   R1: g = blueprint 4.1 table value (contains g* once)
+== R2
+ok   R2: Uden = (nu+2)...(nu+7)
+ok   R2: UN_k = Uden <(1-t)^(j+k) h> = json UN
+ok   R2: <(1-t)^1 h>_nu = <h>_(nu+1)
+ok   R2: <g>_(nu+1) = (1-y) U_1 - U_2
+ok   R2: <g>_(nu+2) = (1-y) U_2 - U_3
+ok   G2': Res_x(UN_j, UN_(j+1)) = 144*(nu + 2)**3*(nu + 5)*(nu + 6)**2*(nu + 7)**4 (harmless)
+ok   G2': contents (nu + 6)*(nu + 7), (nu + 2)*(nu + 7); Res_x(N_x(UN_j), N_x(UN_(j+1))) = 144*(nu + 2)*(nu + 5) = 144(nu+2)(nu+5)
+ok   R2: Thj = +-N_x(Theta_j), content 2*(nu + 2)*(nu + 7)
+ok   R2: content of Theta_j harmless
+ok   R2: Vpsi = +-N_x(U_j^3 psi(Y)), content 8*(nu + 2)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)**3
+ok   R2: content of U_j^3 psi(Y) harmless
+ok   R2: Vphi = +-N_x(U_j^2 Phi(x,Y)), content 4*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)**3*(nu + 8)
+ok   R2: content of U_j^2 Phi(x,Y) harmless
+ok   R2 psi: U' Thj + V' Vpsi = D  (U' {'terms': 180, 'maxbits': 69, 'deg': (23, 8)}, V' {'terms': 66, 'maxbits': 53, 'deg': (17, 3)}, D {'terms': 16, 'maxbits': 56, 'deg': (15, 0)})
+ok   R2 psi: full U Thj + V Vpsi = R
+ok   R2 psi: stored R = Res_x (Sylvester dets at 77 points)
+ok   R2 psi: U = g U', V = g V', R = g D with g = 1451188224*(nu + 2)**2*(nu + 3)**4*(nu + 5)**5*(nu + 6)**11*(nu + 7)**3
+     R2 psi: removed cofactor content g harmless: True (no nonvanishing needed: the reduced identity is verified directly)
+ok   R2 R_psi = Res_x(Thj, Vpsi): = 722204136308736 * f^1 * g*^1 * (nu+2)^8 * (nu+3)^6 * (nu+5)^5 * (nu+6)^11 * (nu+7)^4  (expected exceptional factors {'f': 1, 'g*': 1}, all linear factors nu+l with l>=1)
+ok   R2 reduced D (psi): = 497664 * f^1 * g*^1 * (nu+2)^6 * (nu+3)^2 * (nu+7)^1  (expected exceptional factors {'f': 1, 'g*': 1}, all linear factors nu+l with l>=1)
+ok   R2: D_2 = blueprint G3 value 497664*(nu + 2)**6*(nu + 3)**2*(nu + 7)*(17*nu**3 - 56*nu**2 - 619*nu - 942)*(17*nu**3 - 5*nu**2 - 680*nu - 1600)
+ok   R2 phi: U' Thj + V' Vphi = D  (U' {'terms': 189, 'maxbits': 72, 'deg': (24, 8)}, V' {'terms': 66, 'maxbits': 53, 'deg': (17, 3)}, D {'terms': 16, 'maxbits': 57, 'deg': (15, 0)})
+ok   R2 phi: full U Thj + V Vphi = R
+ok   R2 phi: stored R = Res_x (Sylvester dets at 81 points)
+ok   R2 phi: U = g U', V = g V', R = g D with g = 92876046336*(nu + 2)**5*(nu + 3)*(nu + 5)**5*(nu + 6)**11*(nu + 7)**3
+     R2 phi: removed cofactor content g harmless: True (no nonvanishing needed: the reduced identity is verified directly)
+ok   R2 R_phi = Res_x(Thj, Vphi): = 184884258895036416 * f^1 * g*^1 * (nu+2)^12 * (nu+3)^2 * (nu+5)^5 * (nu+6)^11 * (nu+7)^4  (expected exceptional factors {'f': 1, 'g*': 1}, all linear factors nu+l with l>=1)
+ok   R2 reduced D (phi): = 1990656 * f^1 * g*^1 * (nu+2)^7 * (nu+3)^1 * (nu+7)^1  (expected exceptional factors {'f': 1, 'g*': 1}, all linear factors nu+l with l>=1)
+ok   R2: gcd(R_psi, R_Phi): = 722204136308736 * f^1 * g*^1 * (nu+2)^8 * (nu+3)^2 * (nu+5)^5 * (nu+6)^11 * (nu+7)^4  (expected exceptional factors {'f': 1, 'g*': 1}, all linear factors nu+l with l>=1)
+   [18.6s]
+== R3
+ok   R3: Uden = (nu+3)...(nu+8)
+ok   R3: UN_k = Uden <(1-t)^(j+k) h> = json UN
+ok   R3: <(1-t)^2 h>_nu = <h>_(nu+2)
+ok   R3: <g>_(nu+2) = (1-y) U_2 - U_3
+ok   R3: <g>_(nu+3) = (1-y) U_3 - U_4
+ok   G2': Res_x(UN_j, UN_(j+1)) = 144*(nu + 3)**3*(nu + 6)*(nu + 7)**2*(nu + 8)**4 (harmless)
+ok   G2': contents (nu + 7)*(nu + 8), (nu + 3)*(nu + 8); Res_x(N_x(UN_j), N_x(UN_(j+1))) = 144*(nu + 3)*(nu + 6) = 144(nu+3)(nu+6)
+ok   R3: Thj = +-N_x(Theta_j), content 2*(nu + 3)*(nu + 8)
+ok   R3: content of Theta_j harmless
+ok   R3: Vpsi = +-N_x(U_j^3 psi(Y)), content 8*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 7)*(nu + 8)**3
+ok   R3: content of U_j^3 psi(Y) harmless
+ok   R3: Vphi = +-N_x(U_j^2 Phi(x,Y)), content 4*(nu + 2)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)**2*(nu + 8)**3
+ok   R3: content of U_j^2 Phi(x,Y) harmless
+ok   R3 psi: U' Thj + V' Vpsi = D  (U' {'terms': 153, 'maxbits': 61, 'deg': (20, 8)}, V' {'terms': 54, 'maxbits': 43, 'deg': (14, 3)}, D {'terms': 13, 'maxbits': 46, 'deg': (12, 0)})
+ok   R3 psi: full U Thj + V Vpsi = R
+ok   R3 psi: stored R = Res_x (Sylvester dets at 77 points)
+ok   R3 psi: U = g U', V = g V', R = g D with g = 2902376448*(nu + 1)**3*(nu + 3)**2*(nu + 4)*(nu + 6)**7*(nu + 7)**10*(nu + 8)**2*(17*nu**3 - 5*nu**2 - 680*nu - 1600)
+     R3 psi: removed cofactor content g harmless: False (no nonvanishing needed: the reduced identity is verified directly)
+ok   R3 R_psi = Res_x(Thj, Vpsi): = 722204136308736 * g*^2 * (nu+1)^4 * (nu+3)^8 * (nu+4)^2 * (nu+6)^7 * (nu+7)^10 * (nu+8)^3  (expected exceptional factors {'g*': 2}, all linear factors nu+l with l>=1)
+ok   R3 reduced D (psi): = 248832 * g*^1 * (nu+1)^1 * (nu+3)^6 * (nu+4)^1 * (nu+8)^1  (expected exceptional factors {'g*': 1}, all linear factors nu+l with l>=1)
+ok   R3: D_3 = blueprint G3 value (nu + 3)**6*(nu + 4)*(nu + 8)*(248832*nu + 248832)*(17*nu**3 - 5*nu**2 - 680*nu - 1600)
+     (R3 json phi: identically zero resultant)
+ok   R3: N_x(Theta_2) divides N_x(Phi(x,Y)) (pseudo-remainder 0), so R_Phi == 0
+ok   R3: Res_x(N_x(Theta_2), N_x(Phi(x,Y))) = 0 at 73 points (identically 0)
+     R3 factor degrees in x of Vphi: [2, 3, 4]
+ok   R3: N_x(Theta_2) irreducible over Q
+   [20.9s]
+== R4
+ok   G4: P_{nu+1}(x) = B85 cubP nu x (Lean def, RKBound/B85/Case0.lean)
+ok   G4: psiN(nu, x, 1) = (nu+1)...(nu+5) P_{nu+1}(x)
+ok   G4: json psi1 = psiN(t=1)
+ok   G4: <(t-1)h>_(nu+3) = -Q_R4/((nu+5)...(nu+8))
+ok   proof.tex R4: <h>_(nu+4) = (nu+4) <Jh>_(nu+3)
+ok   G4: U P_(nu+1) + V Q_R4 = D (U {'terms': 9, 'maxbits': 12, 'deg': (4, 1)}, V {'terms': 14, 'maxbits': 14, 'deg': (5, 2)})
+ok   G4: D = 48 (nu+4)(nu+5)^2
+ok   R4 full certificate U P + V Q = R
+ok   R4: stored R = Res_x(P_(nu+1), Q_R4)
+ok   R4: R = 576*(nu + 4)**2*(nu + 5)**2*(nu + 7)*(nu + 8) harmless
+== exceptional polynomials
+ok   f(nu) = g*(nu-1)
+ok   f(9+m) = 17m^3+403m^2+2504m+1344
+ok   g*(8+m) = same
+ok   e(4+m) = 1019m^3+13615m^2+46977m+9621
+ok   f(0..8)
+ok   e(0..3)
+ok   Appendix A sign-change values
+ok   P10 has positive coefficients
+     real roots of f: [8.40832182330]
+     real roots of g*: [7.40832182330]
+     real roots of e: [3.78159942202]
+     real roots of P10: []
+== Lean arrays (p2e_proto_R1_chain.lean)
+ok   Lean Gya = Gy
+ok   Lean Pya = Py
+ok   Lean Uya, Vya = json Uy, Vy
+ok   Lean Q1a = Q1
+ok   Lean Q2a = Q2
+ok   Lean cQ2a = 4(nu+7)
+ok   Lean Ua, Va, Da = json U', V', D
+ok   Lean fA, gA, P10A
+ok   Lean DfacA = 3522410053632 (n+1)^4 (n+2)^4 (n+3)^2 (n+8)^2 f^6 g* P10
+
+failures: 0   [21.1s]

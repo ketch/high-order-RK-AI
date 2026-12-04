@@ -1,0 +1,12 @@
+[     0.0s] (R3) Theta_j, psi(Y): deg_x A = 4, deg_x B = 9; A {'terms': 15, 'maxbits': 13, 'deg_nu': 4, 'deg_x': 4, 'totalbits': 137}; B {'terms': 65, 'maxbits': 31, 'deg_nu': 10, 'deg_x': 9, 'totalbits': 1450}
+    bezout_adjugate: 5 primes, 77 points
+[     1.2s] (R3) Theta_j, psi(Y): adjugate certificate verified. U {'terms': 405, 'maxbits': 168, 'deg_nu': 48, 'deg_x': 8, 'totalbits': 52638}; V {'terms': 166, 'maxbits': 150, 'deg_nu': 42, 'deg_x': 3, 'totalbits': 19357}; R {'terms': 41, 'maxbits': 153, 'deg_nu': 40, 'deg_x': 0, 'totalbits': 5138}
+  R = Res_x(A,B): constant 722204136308736; (nu+l)^k: {1: 4, 3: 8, 4: 2, 6: 7, 7: 10, 8: 3}; other factors: [('g*', 3, 2)]
+    factor g*: nonzero at naturals: N0=8, values at 0..N0-1 [-1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+[     1.2s] (R3) Theta_j, psi(Y): common nu-content g = 2902376448*(nu + 1)**3*(nu + 3)**2*(nu + 4)*(nu + 6)**7*(nu + 7)**10*(nu + 8)**2*(17*nu**3 - 5*nu**2 - 680*nu - 1600)
+[     1.2s] (R3) Theta_j, psi(Y): reduced certificate verified. U' {'terms': 153, 'maxbits': 61, 'deg_nu': 20, 'deg_x': 8, 'totalbits': 6599}; V' {'terms': 54, 'maxbits': 43, 'deg_nu': 14, 'deg_x': 3, 'totalbits': 1607}; D {'terms': 13, 'maxbits': 46, 'deg_nu': 12, 'deg_x': 0, 'totalbits': 501}
+  D = R/g: constant 248832; (nu+l)^k: {1: 1, 3: 6, 4: 1, 8: 1}; other factors: [('g*', 3, 1)]
+    factor g*: nonzero at naturals: N0=8, values at 0..N0-1 [-1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+[     1.2s] (R3) Theta_j, Phi(x,Y): deg_x A = 4, deg_x B = 9; A {'terms': 15, 'maxbits': 13, 'deg_nu': 4, 'deg_x': 4, 'totalbits': 137}; B {'terms': 55, 'maxbits': 28, 'deg_nu': 9, 'deg_x': 9, 'totalbits': 1154}
+  (R3) Res_x(Theta_j, Phi(x,Y)) is identically zero: gcd = nu**4*x**4 + 28*nu**3*x**4 - 18*nu**3*x**3 + 293*nu**2*x**4 - 378*nu**2*x**3 + 114*nu**2*x**2 + 1358*nu*x**4 - 2628*nu*x**3 + 1566*nu*x**2 - 288*nu*x + 2352*x**4 - 6048*x**3 + 5376*x**2 - 2016*x + 288 (Theta_j divides Phi(x,Y): True)
+[     1.3s] done

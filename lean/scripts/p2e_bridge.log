@@ -1,0 +1,26 @@
+moment eq 0: cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)
+moment eq 1: cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)
+moment eq 2: cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)
+moment eq 3: cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)*(nu + 8)
+  Dpsi*p0 - mu*psiN_0 = sum_j lam_j E_j with lam = [1440/((nu + 1)*(nu + 2)*(nu + 3)), -1440/((nu + 1)*(nu + 2)*(nu + 3)), 360/((nu + 1)*(nu + 2)*(nu + 3)), -24/((nu + 1)*(nu + 2)*(nu + 3))]
+PASS psi coefficient 0: denominators of the lambdas are harmless (here (nu+1)(nu+2)(nu+3))
+  Dpsi*p1 - mu*psiN_1 = sum_j lam_j E_j with lam = [-1440*(nu + 6)/((nu + 1)*(nu + 2)*(nu + 3)), 360*(5*nu + 27)/((nu + 1)*(nu + 2)*(nu + 3)), -72*(7*nu + 36)/((nu + 1)*(nu + 2)*(nu + 3)), 36*(nu + 5)/((nu + 1)*(nu + 2)*(nu + 3))]
+PASS psi coefficient 1: denominators of the lambdas are harmless (here (nu+1)(nu+2)(nu+3))
+  Dpsi*p2 - mu*psiN_2 = sum_j lam_j E_j with lam = [360*(nu + 6)*(nu + 7)/((nu + 1)*(nu + 2)*(nu + 3)), -72*(nu + 7)*(7*nu + 36)/((nu + 1)*(nu + 2)*(nu + 3)), 12*(nu + 5)*(13*nu + 84)/((nu + 1)*(nu + 2)*(nu + 3)), -12*(nu + 5)*(nu + 6)/((nu + 1)*(nu + 2)*(nu + 3))]
+PASS psi coefficient 2: denominators of the lambdas are harmless (here (nu+1)(nu+2)(nu+3))
+  Dpsi*p3 - mu*psiN_3 = sum_j lam_j E_j with lam = [-24*(nu + 6)*(nu + 7)*(nu + 8)/((nu + 1)*(nu + 2)*(nu + 3)), 36*(nu + 5)*(nu + 7)*(nu + 8)/((nu + 1)*(nu + 2)*(nu + 3)), -12*(nu + 5)*(nu + 6)*(nu + 8)/((nu + 1)*(nu + 2)*(nu + 3)), (nu + 5)*(nu + 6)*(nu + 7)/((nu + 1)*(nu + 2)*(nu + 3))]
+PASS psi coefficient 3: denominators of the lambdas are harmless (here (nu+1)(nu+2)(nu+3))
+PASS GammaN = IN0*E1 - IN1*E0
+PASS kernel vector: sum_j BN_{i+j} v_j = E_i
+PASS det H = sum_i E_i * cofactor(i,2)
+PASS Theta numerator = cQ1 * Q1
+f: real roots [8.40832182330]; coefficient signs [1, -1, -1, -1]
+g*: real roots [7.40832182330]; coefficient signs [1, -1, -1, -1]
+e: real roots [3.78159942202]; coefficient signs [1, 1, -1, -1]
+P10 real roots: []
+FAILURES: 0
+(R2) j=1: Res_x(U_j, U_j+1) quadratic parts = 144*(nu + 2)*(nu + 5); harmless: True
+PASS (R2) U_j = U_j+1 = 0 impossible (harmless resultant)
+(R3) j=2: Res_x(U_j, U_j+1) quadratic parts = 144*(nu + 3)*(nu + 6); harmless: True
+PASS (R3) U_j = U_j+1 = 0 impossible (harmless resultant)
+FAILURES: 0

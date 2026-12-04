@@ -1,0 +1,92 @@
+
+================ d = 1 ================
+PASS Pd integer, d=1
+Pd = t**3*(-nu**3 - 18*nu**2 - 107*nu - 210) + t**2*(12*nu**2 + 132*nu + 360) + t*(-36*nu - 180) + 24   (lcm = 24 )
+PASS pi_d orthogonal to t^0
+PASS pi_d orthogonal to t^1
+PASS pi_d orthogonal to t^2
+  psi-orth eq0 (cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)): nu**3*p0 + 12*nu**2*p0 + 2*nu**2*p1 + 47*nu*p0 + 18*nu*p1 + 6*nu*p2 + 60*p0 + 40*p1 + 30*p2 + 24*p3
+  psi-orth eq1 (cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)): 2*(nu**3*p0 + 15*nu**2*p0 + 3*nu**2*p1 + 74*nu*p0 + 33*nu*p1 + 12*nu*p2 + 120*p0 + 90*p1 + 72*p2 + 60*p3)
+  psi-orth eq2 (cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)): 6*(nu**3*p0 + 18*nu**2*p0 + 4*nu**2*p1 + 107*nu*p0 + 52*nu*p1 + 20*nu*p2 + 210*p0 + 168*p1 + 140*p2 + 120*p3)
+  coeff t^0 of lc*psi - p3*Pd = sum_j [-6*(nu + 6)*(nu + 7)/((nu + 1)*(nu + 2)), 4*(nu + 5)*(nu + 7)/((nu + 1)*(nu + 2)), -(nu + 5)*(nu + 6)/(2*(nu + 1)*(nu + 2))] * eq_j
+  coeff t^1 of lc*psi - p3*Pd = sum_j [4*(nu + 5)*(nu + 6)*(nu + 7)/((nu + 1)*(nu + 2)), -(nu + 5)*(nu + 7)*(7*nu + 30)/(2*(nu + 1)*(nu + 2)), (nu + 4)*(nu + 5)*(nu + 6)/(2*(nu + 1)*(nu + 2))] * eq_j
+  coeff t^2 of lc*psi - p3*Pd = sum_j [-(nu + 5)*(nu + 6)**2*(nu + 7)/(2*(nu + 1)*(nu + 2)), (nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)/(2*(nu + 1)*(nu + 2)), -(nu + 4)*(nu + 5)**2*(nu + 6)/(12*(nu + 1)*(nu + 2))] * eq_j
+  common denominator of the lambdas: 12*(nu + 1)*(nu + 2)  harmless: True
+PASS psi certificate d=1
+  Pd(nu,0) = 24   Pd(nu,1) = -(nu + 1)*(nu + 2)*(nu + 3)
+  Pd(nu,1) nonvanishing: N0=0, values [], shifted coefficients [1, 6, 11, 6]
+PASS F formula d=1
+  F(y) = -y**2*(2*x - y)/12
+PASS F(y)=0, y!=0 => y = k x (k=2)
+PASS q*F - F(y)*q = psi * D with deg D <= 2
+PASS Sigma d=1
+PASS Pi d=1
+  R2/R3 cleared equations with y = kx: [2*(a**2*x**2 + 7*a*x**2 - 3*a*x + 12*x**2 - 12*x + 3), 2*(a + 1)*(a**2*x**2 + 9*a*x**2 - 3*a*x + 20*x**2 - 15*x + 3)]
+  Res_x of the two equations: 144*(a + 1)**3*(a + 4)
+  Bezout U*E0 + V*E1 = 6*(a + 1)**2  with U = (a + 1)*(a + 5)*(a**2*x + 9*a*x - a + 20*x - 7)  V = -(a + 4)*(a**2*x + 8*a*x - a + 15*x - 9)
+PASS R2/R3 Bezout identity d=1 has no x
+  harmless part (a->nu): 6 {1: 2}  remaining factors: []
+  R1 eq0 cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)
+  R1 eq1 cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)
+  R1 eq2 cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)
+PASS monic orthogonal cubic = pi_d / lc, d=1
+PASS R1: D*Pd(nu,x) = sum lam_j E_j (s = esf(c8,x,y)), d=1
+  D = 12*(nu + 1)*(nu + 2) ; harmless: True
+  lam_0 = 6*(nu + 6)*(nu + 7)*(nu**2*x**2 + 11*nu*x**2 - 8*nu*x + 30*x**2 - 40*x + 12) {'terms': 12, 'maxbits': 14, 'degs': (4, 2)}
+  lam_1 = -6*(nu + 5)*(nu + 7)*(nu**2*x**2 + 10*nu*x**2 - 7*nu*x + 24*x**2 - 30*x + 8) {'terms': 12, 'maxbits': 13, 'degs': (4, 2)}
+  lam_2 = (nu + 5)*(nu + 6)*(nu**2*x**2 + 9*nu*x**2 - 6*nu*x + 20*x**2 - 24*x + 6) {'terms': 12, 'maxbits': 10, 'degs': (4, 2)}
+  Res_t(Pd(t), (d+1)^3 Pd(kt)) = -7077888*(nu + 5)**3*(nu + 6)**2*(nu + 7)*(17*nu**3 - 56*nu**2 - 619*nu - 942)
+PASS Bezout identity has no t, d=1
+  Bezout: U*Pd(t) + V*Pd'(kt) = 192*(17*nu**3 - 56*nu**2 - 619*nu - 942)
+    U: {'terms': 15, 'maxbits': 21, 'degs': (5, 2)}  V: {'terms': 15, 'maxbits': 15, 'degs': (5, 2)}
+    constant 192  (nu+l) powers {}  remaining [(17*nu**3 - 56*nu**2 - 619*nu - 942, 1)]
+PASS remaining factor is f
+
+================ d = 2 ================
+PASS Pd integer, d=2
+Pd = t**3*(-nu**3 - 21*nu**2 - 146*nu - 336) + t**2*(15*nu**2 + 195*nu + 630) + t*(-60*nu - 360) + 60   (lcm = 60 )
+PASS pi_d orthogonal to t^0
+PASS pi_d orthogonal to t^1
+PASS pi_d orthogonal to t^2
+  psi-orth eq0 (cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)): 2*(nu**3*p0 + 15*nu**2*p0 + 3*nu**2*p1 + 74*nu*p0 + 33*nu*p1 + 12*nu*p2 + 120*p0 + 90*p1 + 72*p2 + 60*p3)
+  psi-orth eq1 (cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)): 6*(nu**3*p0 + 18*nu**2*p0 + 4*nu**2*p1 + 107*nu*p0 + 52*nu*p1 + 20*nu*p2 + 210*p0 + 168*p1 + 140*p2 + 120*p3)
+  psi-orth eq2 (cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)*(nu + 8)): 24*(nu**3*p0 + 21*nu**2*p0 + 5*nu**2*p1 + 146*nu*p0 + 75*nu*p1 + 30*nu*p2 + 336*p0 + 280*p1 + 240*p2 + 210*p3)
+  coeff t^0 of lc*psi - p3*Pd = sum_j [-5*(nu + 7)*(nu + 8)/((nu + 1)*(nu + 2)), 5*(nu + 6)*(nu + 8)/(2*(nu + 1)*(nu + 2)), -(nu + 6)*(nu + 7)/(4*(nu + 1)*(nu + 2))] * eq_j
+  coeff t^1 of lc*psi - p3*Pd = sum_j [5*(nu + 6)*(nu + 7)*(nu + 8)/(2*(nu + 1)*(nu + 2)), -(nu + 6)*(nu + 8)*(3*nu + 16)/(2*(nu + 1)*(nu + 2)), (nu + 5)*(nu + 6)*(nu + 7)/(6*(nu + 1)*(nu + 2))] * eq_j
+  coeff t^2 of lc*psi - p3*Pd = sum_j [-(nu + 6)*(nu + 7)**2*(nu + 8)/(4*(nu + 1)*(nu + 2)), (nu + 5)*(nu + 6)*(nu + 7)*(nu + 8)/(6*(nu + 1)*(nu + 2)), -(nu + 5)*(nu + 6)**2*(nu + 7)/(48*(nu + 1)*(nu + 2))] * eq_j
+  common denominator of the lambdas: 48*(nu + 1)*(nu + 2)  harmless: True
+PASS psi certificate d=2
+  Pd(nu,0) = 60   Pd(nu,1) = -(nu + 1)*(nu + 2)*(nu + 3)
+  Pd(nu,1) nonvanishing: N0=0, values [], shifted coefficients [1, 6, 11, 6]
+PASS F formula d=2
+  F(y) = -y**2*(5*x - 3*y)/60
+PASS F(y)=0, y!=0 => y = k x (k=5/3)
+PASS q*F - F(y)*q = psi * D with deg D <= 2
+PASS Sigma d=2
+PASS Pi d=2
+  R2/R3 cleared equations with y = kx: [2*(5*a**2*x**2 + 45*a*x**2 - 24*a*x + 100*x**2 - 120*x + 36)/3, 2*(a + 1)*(5*a**2*x**2 + 55*a*x**2 - 24*a*x + 150*x**2 - 144*x + 36)/3]
+  Res_x of the two equations: 5120*(a + 1)**3*(a + 5)
+  Bezout U*E0 + V*E1 = 144*(a + 1)**2  with U = (a + 1)*(a + 6)*(5*a**2*x + 55*a*x - 9*a + 150*x - 69)  V = -(a + 5)*(5*a**2*x + 50*a*x - 9*a + 120*x - 84)
+PASS R2/R3 Bezout identity d=2 has no x
+  harmless part (a->nu): 144 {1: 2}  remaining factors: []
+  R1 eq0 cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)
+  R1 eq1 cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)
+  R1 eq2 cleared by (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)*(nu + 8)
+PASS monic orthogonal cubic = pi_d / lc, d=2
+PASS R1: D*Pd(nu,x) = sum lam_j E_j (s = esf(c8,x,y)), d=2
+  D = 48*(nu + 1)*(nu + 2) ; harmless: True
+  lam_0 = 12*(nu + 7)*(nu + 8)*(nu**2*x**2 + 13*nu*x**2 - 10*nu*x + 42*x**2 - 60*x + 20) {'terms': 12, 'maxbits': 16, 'degs': (4, 2)}
+  lam_1 = -8*(nu + 6)*(nu + 8)*(nu**2*x**2 + 12*nu*x**2 - 9*nu*x + 35*x**2 - 48*x + 15) {'terms': 12, 'maxbits': 15, 'degs': (4, 2)}
+  lam_2 = (nu + 6)*(nu + 7)*(nu**2*x**2 + 11*nu*x**2 - 8*nu*x + 30*x**2 - 40*x + 12) {'terms': 12, 'maxbits': 11, 'degs': (4, 2)}
+  Res_t(Pd(t), (d+1)^3 Pd(kt)) = -6912000*(nu + 6)**3*(nu + 7)**2*(nu + 8)*(1019*nu**3 + 1387*nu**2 - 13031*nu - 25663)
+PASS Bezout identity has no t, d=2
+  Bezout: U*Pd(t) + V*Pd'(kt) = 960*(1019*nu**3 + 1387*nu**2 - 13031*nu - 25663)
+    U: {'terms': 15, 'maxbits': 26, 'degs': (5, 2)}  V: {'terms': 15, 'maxbits': 20, 'degs': (5, 2)}
+    constant 960  (nu+l) powers {}  remaining [(1019*nu**3 + 1387*nu**2 - 13031*nu - 25663, 1)]
+PASS remaining factor is e
+f: N0=9; values at 0..N0-1 = [-942, -1600, -2268, -2844, -3226, -3312, -3000, -2188, -774]; coefficients of f(m+N0) = [17, 403, 2504, 1344]
+g*: N0=8; values at 0..N0-1 = [-1600, -2268, -2844, -3226, -3312, -3000, -2188, -774]; coefficients of g*(m+N0) = [17, 403, 2504, 1344]
+e: N0=4; values at 0..N0-1 = [-25663, -36288, -38025, -24760]; coefficients of e(m+N0) = [1019, 13615, 46977, 9621]
+P10: N0=0; values at 0..N0-1 = []; coefficients of P10(m+N0) = [181897, 3754408, 89596044, 1275659528, 13565439206, 110529346632, 610179068588, 2120860570232, 4421968363929, 5053769416720, 2436961000000]
+PASS f(nu) = g*(nu-1)
+FAILURES: 0  time 1.2s

@@ -1,0 +1,61 @@
+psi denominator lcm: 144  harmless: True
+  coeff of t^0 in Dpsi*psi: -24*(nu + 4)*(nu + 5)*(nu**3*x**3 + 21*nu**2*x**3 - 15*nu**2*x**2 + 146*nu*x**3 - 195*nu*x**2 + 60*nu*x + 336*x**3 - 630*x**2 + 360*x - 60)
+  coeff of t^1 in Dpsi*psi: 36*(nu + 4)*(nu + 5)*(nu + 6)*(nu**3*x**3 + 20*nu**2*x**3 - 14*nu**2*x**2 + 131*nu*x**3 - 170*nu*x**2 + 50*nu*x + 280*x**3 - 504*x**2 + 270*x - 40)
+  coeff of t^2 in Dpsi*psi: -12*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)*(nu**3*x**3 + 19*nu**2*x**3 - 13*nu**2*x**2 + 118*nu*x**3 - 149*nu*x**2 + 42*nu*x + 240*x**3 - 420*x**2 + 216*x - 30)
+  coeff of t^3 in Dpsi*psi: (nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)*(nu + 8)*(nu**3*x**3 + 18*nu**2*x**3 - 12*nu**2*x**2 + 107*nu*x**3 - 132*nu*x**2 + 36*nu*x + 210*x**3 - 360*x**2 + 180*x - 24)
+PASS eq:evaluation <t psi t^i> = x^i
+Hankel det [M_{1+i+j}]_{i,j<4} = 3456/((nu + 1)*(nu + 2)**2*(nu + 3)**3*(nu + 4)**4*(nu + 5)**4*(nu + 6)**3*(nu + 7)**2*(nu + 8))  (harmless: True True )
+[    2.8s] psi done
+PASS Jh = t^2 (t-x)^2 / 2
+PASS divided difference
+Phi: Dpsi*Phi = PhiN /  (nu + 1)*(nu + 2)*(nu + 3)
+[    3.3s] Phi done
+B_i common denominator: (nu + 1)*(nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)*(nu + 8)
+  Bden*B_0 = (nu + 5)*(nu + 6)*(nu + 7)*(nu + 8)*(nu**2*x**2 + 7*nu*x**2 - 6*nu*x + 12*x**2 - 24*x + 12)
+  Bden*B_1 = 2*(nu + 6)*(nu + 7)*(nu + 8)*(nu**2*x**2 + 9*nu*x**2 - 9*nu*x + 20*x**2 - 45*x + 24)
+  Bden*B_2 = 6*(nu + 7)*(nu + 8)*(nu**2*x**2 + 11*nu*x**2 - 12*nu*x + 30*x**2 - 72*x + 40)
+  Bden*B_3 = 24*(nu + 8)*(nu**2*x**2 + 13*nu*x**2 - 15*nu*x + 42*x**2 - 105*x + 60)
+  Bden*B_4 = 120*(nu**2*x**2 + 15*nu*x**2 - 18*nu*x + 56*x**2 - 144*x + 84)
+[    3.6s] Theta, Gamma done
+  N_x(Theta): removed content 24*(nu + 1)**2*(nu + 2)*(nu + 7)*(nu + 8)**2  harmless: True;  degree in x: 6
+  N_y(Gamma): removed content 2*(nu + 1)*(nu + 7)*(nu + 8)**2  harmless: True;  degree in y: 2
+  N_y(Phi): removed content 1  harmless: True;  degree in y: 2
+  size Q1: {'terms': 28, 'maxbits': 20, 'degs': (6, 6, 0)}
+  size Gy: {'terms': 60, 'maxbits': 18, 'degs': (6, 4, 2)}
+  size Py: {'terms': 81, 'maxbits': 21, 'degs': (7, 5, 2)}
+[    3.7s] N done
+deg_y Gy, Py = 2 2
+[    3.8s] Res_y computed
+PASS Sylvester det = Res_y (up to sign)
+PASS Uy*Gy + Vy*Py = det (no y)
+[    7.8s] y-cofactors verified
+  N_x(Res_y(Gy,Py)): removed content 4*(nu + 7)  harmless: True;  degree in x: 18
+  size Q2: {'terms': 247, 'maxbits': 67, 'degs': (21, 18)}  Uy: {'terms': 375, 'maxbits': 60, 'degs': (19, 14, 1)}  Vy: {'terms': 336, 'maxbits': 56, 'degs': (18, 13, 1)}
+deg_x Q1 = 6  deg_x Q2 = 18
+size Q1: {'terms': 28, 'maxbits': 20, 'degs': (6, 6)}
+[    8.1s] Q2 done
+factorization of Q1: constant 1; [((6, 6), 1)]
+factorization of Q2: constant 1; [((21, 18), 1)]
+[    8.1s] factorizations done
+(R2) Uden = (nu + 2)*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7) ; Uden*U_j..U_j+2 = [(nu + 6)*(nu + 7)*(nu**2*x**2 + 9*nu*x**2 - 6*nu*x + 20*x**2 - 30*x + 12), (nu + 2)*(nu + 7)*(nu**2*x**2 + 11*nu*x**2 - 6*nu*x + 30*x**2 - 36*x + 12), (nu + 2)*(nu + 3)*(nu**2*x**2 + 13*nu*x**2 - 6*nu*x + 42*x**2 - 42*x + 12)]
+  N_x(Theta_1): removed content 2*(nu + 2)*(nu + 7)  harmless: True;  degree in x: 4
+  N_x(psi(Y) (R2)): removed content 8*(nu + 2)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)**3  harmless: True;  degree in x: 9
+  N_x(Phi(x,Y) (R2)): removed content 4*(nu + 7)**2  harmless: True;  degree in x: 9
+   Theta_j: deg_x 4, size {'terms': 15, 'maxbits': 12, 'degs': (4, 4)}
+   psi(Y): deg_x 9, size {'terms': 65, 'maxbits': 29, 'degs': (10, 9)}
+   Phi(x,Y): deg_x 9, size {'terms': 75, 'maxbits': 32, 'degs': (11, 9)}
+[    8.8s] R2 inputs done
+(R3) Uden = (nu + 3)*(nu + 4)*(nu + 5)*(nu + 6)*(nu + 7)*(nu + 8) ; Uden*U_j..U_j+2 = [(nu + 7)*(nu + 8)*(nu**2*x**2 + 11*nu*x**2 - 6*nu*x + 30*x**2 - 36*x + 12), (nu + 3)*(nu + 8)*(nu**2*x**2 + 13*nu*x**2 - 6*nu*x + 42*x**2 - 42*x + 12), (nu + 3)*(nu + 4)*(nu**2*x**2 + 15*nu*x**2 - 6*nu*x + 56*x**2 - 48*x + 12)]
+  N_x(Theta_2): removed content 2*(nu + 3)*(nu + 8)  harmless: True;  degree in x: 4
+  N_x(psi(Y) (R3)): removed content 8*(nu + 3)*(nu + 4)*(nu + 5)*(nu + 7)*(nu + 8)**3  harmless: True;  degree in x: 9
+  N_x(Phi(x,Y) (R3)): removed content 4*(nu + 2)*(nu + 7)*(nu + 8)**2  harmless: True;  degree in x: 9
+   Theta_j: deg_x 4, size {'terms': 15, 'maxbits': 13, 'degs': (4, 4)}
+   psi(Y): deg_x 9, size {'terms': 65, 'maxbits': 31, 'degs': (10, 9)}
+   Phi(x,Y): deg_x 9, size {'terms': 55, 'maxbits': 28, 'degs': (9, 9)}
+[    9.4s] R3 inputs done
+(R4) Dpsi*psi(1) factors: 1 [(nu + 1, 1), (nu + 2, 1), (nu + 3, 1), (nu + 4, 1), (nu + 5, 1), (nu**3*x**3 + 21*nu**2*x**3 - 12*nu**2*x**2 + 146*nu*x**3 - 156*nu*x**2 + 36*nu*x + 336*x**3 - 504*x**2 + 216*x - 24, 1)]
+(R4) <g>_{nu+3} = -nu**2*x**2 - 15*nu*x**2 + 6*nu*x - 56*x**2 + 48*x - 12 / (nu + 5)*(nu + 6)*(nu + 7)*(nu + 8)
+PASS (R4) integration by parts int (1-t)^{nu+4} h = (nu+4) int (1-t)^{nu+3} Jh
+PASS (R4) <(t-1)h>_{nu+3} = -<h>_{nu+4}
+FAILURES: 0
+[    9.5s] all done

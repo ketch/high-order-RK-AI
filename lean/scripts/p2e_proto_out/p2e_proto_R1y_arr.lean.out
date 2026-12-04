@@ -1,0 +1,15 @@
+type checking took 9.2s
+cumulative profiling times:
+	attribute application 0.00909ms
+	declTypeLinter 0.141ms
+	elaboration 0.379ms
+	fix level params 0.00281ms
+	instantiate metavars 0.0054ms
+	let-to-have transformation 0.0037ms
+	process pre-definitions 2.26ms
+	share common exprs 0.0106ms
+	tactic execution 0.315ms
+	tacticAnalysis 0.198ms
+	type checking 9.2s
+	typeclass inference 0.155ms
+exit 0

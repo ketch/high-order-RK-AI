@@ -1,0 +1,9 @@
+(R4) cubic: nu**3*x**3 + 21*nu**2*x**3 - 12*nu**2*x**2 + 146*nu*x**3 - 156*nu*x**2 + 36*nu*x + 336*x**3 - 504*x**2 + 216*x - 24 ; quadratic: nu**2*x**2 + 15*nu*x**2 - 6*nu*x + 56*x**2 - 48*x + 12
+[     0.0s] (R4) P_{nu+1}(x), <(t-1)h>_{nu+3}: deg_x A = 3, deg_x B = 2; A {'terms': 10, 'maxbits': 9, 'deg_nu': 3, 'deg_x': 3, 'totalbits': 63}; B {'terms': 6, 'maxbits': 6, 'deg_nu': 2, 'deg_x': 2, 'totalbits': 24}
+    bezout_adjugate: 3 primes, 13 points
+[     0.1s] (R4) P_{nu+1}(x), <(t-1)h>_{nu+3}: adjugate certificate verified. U {'terms': 15, 'maxbits': 23, 'deg_nu': 7, 'deg_x': 1, 'totalbits': 246}; V {'terms': 23, 'maxbits': 26, 'deg_nu': 8, 'deg_x': 2, 'totalbits': 430}; R {'terms': 7, 'maxbits': 24, 'deg_nu': 6, 'deg_x': 0, 'totalbits': 135}
+  R = Res_x(A,B): constant 576; (nu+l)^k: {4: 2, 5: 2, 7: 1, 8: 1}; other factors: []
+[     0.1s] (R4) P_{nu+1}(x), <(t-1)h>_{nu+3}: common nu-content g = 12*(nu + 4)*(nu + 7)*(nu + 8)
+[     0.1s] (R4) P_{nu+1}(x), <(t-1)h>_{nu+3}: reduced certificate verified. U' {'terms': 9, 'maxbits': 12, 'deg_nu': 4, 'deg_x': 1, 'totalbits': 65}; V' {'terms': 14, 'maxbits': 14, 'deg_nu': 5, 'deg_x': 2, 'totalbits': 134}; D {'terms': 4, 'maxbits': 13, 'deg_nu': 3, 'deg_x': 0, 'totalbits': 41}
+  D = R/g: constant 48; (nu+l)^k: {4: 1, 5: 2}; other factors: []
+[     0.1s] done

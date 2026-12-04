@@ -1,0 +1,23 @@
+ring took 13.4s
+tactic execution of Mathlib.Tactic.LinearCombination.linearCombination took 941ms
+share common exprs took 24.1s
+fix level params took 6.94s
+process pre-definitions took 30.1s
+elaboration took 18.3s
+type checking took 34.6s
+cumulative profiling times:
+	attribute application 0.0128ms
+	declTypeLinter 7.05ms
+	elaboration 18.3s
+	fix level params 6.94s
+	instantiate metavars 2.79ms
+	let-to-have transformation 1.22ms
+	norm_num 559ms
+	process pre-definitions 30.1s
+	ring 13.4s
+	share common exprs 24.1s
+	tactic execution 943ms
+	tacticAnalysis 5.47ms
+	type checking 34.6s
+	typeclass inference 109s
+exit 0

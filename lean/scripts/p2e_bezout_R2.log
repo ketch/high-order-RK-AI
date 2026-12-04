@@ -1,0 +1,28 @@
+[     0.0s] (R2) Theta_j, psi(Y): deg_x A = 4, deg_x B = 9; A {'terms': 15, 'maxbits': 12, 'deg_nu': 4, 'deg_x': 4, 'totalbits': 131}; B {'terms': 65, 'maxbits': 29, 'deg_nu': 10, 'deg_x': 9, 'totalbits': 1362}
+    bezout_adjugate: 5 primes, 77 points
+[     1.2s] (R2) Theta_j, psi(Y): adjugate certificate verified. U {'terms': 405, 'maxbits': 163, 'deg_nu': 48, 'deg_x': 8, 'totalbits': 51119}; V {'terms': 166, 'maxbits': 146, 'deg_nu': 42, 'deg_x': 3, 'totalbits': 18967}; R {'terms': 41, 'maxbits': 150, 'deg_nu': 40, 'deg_x': 0, 'totalbits': 5035}
+  R = Res_x(A,B): constant 722204136308736; (nu+l)^k: {2: 8, 3: 6, 5: 5, 6: 11, 7: 4}; other factors: [('f', 3, 1), ('g*', 3, 1)]
+    factor f: nonzero at naturals: N0=9, values at 0..N0-1 [-942, -1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+    factor g*: nonzero at naturals: N0=8, values at 0..N0-1 [-1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+[     1.2s] (R2) Theta_j, psi(Y): common nu-content g = 1451188224*(nu + 2)**2*(nu + 3)**4*(nu + 5)**5*(nu + 6)**11*(nu + 7)**3
+[     1.3s] (R2) Theta_j, psi(Y): reduced certificate verified. U' {'terms': 180, 'maxbits': 69, 'deg_nu': 23, 'deg_x': 8, 'totalbits': 8959}; V' {'terms': 66, 'maxbits': 53, 'deg_nu': 17, 'deg_x': 3, 'totalbits': 2492}; D {'terms': 16, 'maxbits': 56, 'deg_nu': 15, 'deg_x': 0, 'totalbits': 745}
+  D = R/g: constant 497664; (nu+l)^k: {2: 6, 3: 2, 7: 1}; other factors: [('f', 3, 1), ('g*', 3, 1)]
+    factor f: nonzero at naturals: N0=9, values at 0..N0-1 [-942, -1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+    factor g*: nonzero at naturals: N0=8, values at 0..N0-1 [-1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+[     1.3s] (R2) Theta_j, Phi(x,Y): deg_x A = 4, deg_x B = 9; A {'terms': 15, 'maxbits': 12, 'deg_nu': 4, 'deg_x': 4, 'totalbits': 131}; B {'terms': 75, 'maxbits': 32, 'deg_nu': 11, 'deg_x': 9, 'totalbits': 1770}
+    bezout_adjugate: 5 primes, 81 points
+[     2.6s] (R2) Theta_j, Phi(x,Y): adjugate certificate verified. U {'terms': 414, 'maxbits': 171, 'deg_nu': 49, 'deg_x': 8, 'totalbits': 55841}; V {'terms': 166, 'maxbits': 151, 'deg_nu': 42, 'deg_x': 3, 'totalbits': 19858}; R {'terms': 41, 'maxbits': 156, 'deg_nu': 40, 'deg_x': 0, 'totalbits': 5325}
+  R = Res_x(A,B): constant 184884258895036416; (nu+l)^k: {2: 12, 3: 2, 5: 5, 6: 11, 7: 4}; other factors: [('f', 3, 1), ('g*', 3, 1)]
+    factor f: nonzero at naturals: N0=9, values at 0..N0-1 [-942, -1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+    factor g*: nonzero at naturals: N0=8, values at 0..N0-1 [-1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+[     2.6s] (R2) Theta_j, Phi(x,Y): common nu-content g = 92876046336*(nu + 2)**5*(nu + 3)*(nu + 5)**5*(nu + 6)**11*(nu + 7)**3
+[     2.6s] (R2) Theta_j, Phi(x,Y): reduced certificate verified. U' {'terms': 189, 'maxbits': 72, 'deg_nu': 24, 'deg_x': 8, 'totalbits': 9998}; V' {'terms': 66, 'maxbits': 53, 'deg_nu': 17, 'deg_x': 3, 'totalbits': 2492}; D {'terms': 16, 'maxbits': 57, 'deg_nu': 15, 'deg_x': 0, 'totalbits': 774}
+  D = R/g: constant 1990656; (nu+l)^k: {2: 7, 3: 1, 7: 1}; other factors: [('f', 3, 1), ('g*', 3, 1)]
+    factor f: nonzero at naturals: N0=9, values at 0..N0-1 [-942, -1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+    factor g*: nonzero at naturals: N0=8, values at 0..N0-1 [-1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+  (R2) gcd of the reduced resultants: 1990656*(nu + 2)**6*(nu + 3)*(nu + 7)*(17*nu**3 - 56*nu**2 - 619*nu - 942)*(17*nu**3 - 5*nu**2 - 680*nu - 1600)
+  (R2) gcd: constant 1990656; (nu+l)^k: {2: 6, 3: 1, 7: 1}; other factors: [('f', 3, 1), ('g*', 3, 1)]
+    factor f: nonzero at naturals: N0=9, values at 0..N0-1 [-942, -1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+    factor g*: nonzero at naturals: N0=8, values at 0..N0-1 [-1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+  (R2) gcd Bezout multipliers: deg 0, 0; max coefficient bits 3
+[     2.6s] done

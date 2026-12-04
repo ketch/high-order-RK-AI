@@ -1,0 +1,14 @@
+[     0.1s] (R1) Q1, Q2: deg_x A = 6, deg_x B = 18; A {'terms': 28, 'maxbits': 20, 'deg_nu': 6, 'deg_x': 6, 'totalbits': 407}; B {'terms': 247, 'maxbits': 67, 'deg_nu': 21, 'deg_x': 18, 'totalbits': 12358}
+    bezout_adjugate: 11 primes, 235 points
+[    59.5s] (R1) Q1, Q2: adjugate certificate verified. U {'terms': 2439, 'maxbits': 542, 'deg_nu': 143, 'deg_x': 17, 'totalbits': 1071518}; V {'terms': 759, 'maxbits': 494, 'deg_nu': 128, 'deg_x': 5, 'totalbits': 306087}; R {'terms': 127, 'maxbits': 509, 'deg_nu': 126, 'deg_x': 0, 'totalbits': 53882}
+  R = Res_x(A,B): constant 27398527851640049671222462024096947958255844327424; (nu+l)^k: {1: 12, 2: 14, 3: 6, 5: 12, 6: 28, 7: 10, 8: 10}; other factors: [('g*', 3, 2), ('f', 3, 6), ('P10', 10, 1)]
+    factor g*: nonzero at naturals: N0=8, values at 0..N0-1 [-1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+    factor f: nonzero at naturals: N0=9, values at 0..N0-1 [-942, -1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+    factor P10: nonzero at naturals: N0=0, values at 0..N0-1 [], shifted coefficient signs + (deg 10)
+[    59.9s] (R1) Q1, Q2: common nu-content g = 7778347050590857013787043149624901632*(nu + 1)**8*(nu + 2)**10*(nu + 3)**4*(nu + 5)**12*(nu + 6)**28*(nu + 7)**10*(nu + 8)**8*(17*nu**3 - 5*nu**2 - 680*nu - 1600)
+[    60.0s] (R1) Q1, Q2: reduced certificate verified. U' {'terms': 945, 'maxbits': 213, 'deg_nu': 60, 'deg_x': 17, 'totalbits': 154005}; V' {'terms': 261, 'maxbits': 165, 'deg_nu': 45, 'deg_x': 5, 'totalbits': 33132}; D {'terms': 44, 'maxbits': 179, 'deg_nu': 43, 'deg_x': 0, 'totalbits': 6570}
+  D = R/g: constant 3522410053632; (nu+l)^k: {1: 4, 2: 4, 3: 2, 8: 2}; other factors: [('g*', 3, 1), ('f', 3, 6), ('P10', 10, 1)]
+    factor g*: nonzero at naturals: N0=8, values at 0..N0-1 [-1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+    factor f: nonzero at naturals: N0=9, values at 0..N0-1 [-942, -1600, -2268, -2844, -3226, -3312, -3000, -2188, -774], shifted coefficient signs + (deg 3)
+    factor P10: nonzero at naturals: N0=0, values at 0..N0-1 [], shifted coefficient signs + (deg 10)
+[    60.1s] done
