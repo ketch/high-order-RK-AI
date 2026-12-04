@@ -317,3 +317,13 @@ by the user on 2026-12-03.
     pairs, free rows): 0 in 5000 starts, no start below 1e-4, including two 18-stage controls, so lowering the
     stage order below 4 at shared nodes costs more conditions than it frees. Remaining ideas: an 8-stage
     continuous order-5 opening (needs Owren & Zennaro 1992), the λ family of quadrature rules.
+27. **(A') = F(n,7,9) is proved for every integer n >= 0, in characteristic 0** (2026-12-04): in every
+    point of Sp_n(7,9), c_9 = 1. Proof proposed by a ChatGPT review (`cgpt/right-cut-proof.md`; the manager
+    verified its resultants exactly), checked step by step by the proof analyzer (`analysis/proof/NOTES.md`
+    Sec. 10); independent check pending. Idea: a RIGHT cut (right words of length <= 2 vanishing on stages
+    2-5, giving a polynomial h != 0) at the same interface as the left cut; the left block forces
+    h ∈ {t^2, t^3, t(t-x)(t-x/2)}; the tail forces Cv = c_6 v; the quadrature identity then needs two Gauss
+    nodes of t(1-t)^n in ratio 2:1, excluded since Res_x(P_n(x), 8P_n(x/2)) = 13824(n+5)^3(n+6)^2(n+7)
+    (17n^3-56n^2-619n-942) has no root at a nonnegative integer. Uses Lemmas 1, Red, Rank, W, Sec. 8 at
+    r = 5 and Butcher 1965 (Sp_n(7,8) = ∅). Replaces all the out-of-memory msolve branches (the 150 GB run was
+    stopped at 41.5 GB). Next: the analogue for (A) = F(n+1,8,11) and (B).

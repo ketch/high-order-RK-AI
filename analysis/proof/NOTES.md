@@ -383,3 +383,51 @@ cases a_87 = 0 (then v((A^T)^2δ) <= 6) need their own valuations. [Derivation d
 with ε = (δ + 2Cδ)/3, and dim D_3 <= 3 gives, when δ has at least three distinct nodes on its support,
 A^TCδ, ζ ∈ span{δ, Cδ, C^2δ}; with at most two distinct nodes, (C - c_9)(C - c_8)δ = 0 (both c_8, c_9 are on
 the support). [Derivation only.] Together with 9.1 (c_5 = 0 or c_4 = c_5) these are the next systems to try.
+[numerical check of 9.1] On 8 numerical Sp_1(7,9) points (c_9 = 1, δ = 0): dim K = 3 and ρ(K) = 0, i.e. they
+lie in case (Z), which is nonempty when c_9 = 1 (there D_2 = span{ε} has dimension 1). Consistent with 9.1;
+no numerical point exists in the c_9 ≠ 1 branches to test the c_5 = 0 / c_4 = c_5 dichotomy directly.
+Run at 150 GB (only one, per the user): A79r_gamma1_ci (γ1c(i)), `~/rk_proof/ms/g150/`, CPU 0, msolve PID
+3317172, started about 13:20 on 2026-12-04, 12 h timeout.
+
+## 10. F(n,7,9) for every integer n >= 0: the right-cut proof (ChatGPT, `cgpt/right-cut-proof.md`), checked here [proved]
+
+Checked step by step on 2026-12-04; symbolic identities re-derived with sympy for symbolic n (below). Setting:
+irreducible point of Sp_n(7,9) (reducible or b_9 = 0: Sp_n(7,8) = ∅, Butcher 1965 Lemma 13 [source]), c_9 ≠ 1,
+so δ_9 = -(1-c_9)b_9/(n+1) ≠ 0. L(f) := ∫(1-t)^n f (the 1/n! absorbed).
+1. **Right cut.** Among the 7 right words of length <= 2 applied to c there is a combination v with
+   v_{2:5} = 0 and exact polynomial h ≠ 0, h ∈ span{t,t^2,t^3}. Otherwise the three coefficient functionals of
+   h factor through v_{2:5}, giving three vectors u^(i) on stages 2..5 with u^(i)T wc = [t^i](w·t); these lie
+   in W_4(A_{1:5}) and are independent (distinct moment vectors). But dim W_4(A_{1:5}) <= 2: u ∈ W_4 with
+   u_4 = u_5 = 0 lies in W_4 of the leading 3-stage block, zero by Lemma W. ✓
+2. **Case (Z) without msolve.** If ρ(K) = 0 then D_2 = span{δ}; A^Tδ, Cδ ∈ D_2 and stage 9 give A^Tδ = 0,
+   Cδ = c_9δ, and with δ^Tc = 0 every δ^T wc vanishes, contradicting irreducibility. ✓ (This replaces the
+   γ2-based argument of 9.1.)
+3. **Left cut meets right cut.** Take x ∈ K with r = r_x ≠ 0; u_x lives on stages 1..5, v, Av, Cv on 6..9, so
+   ∫ r h = ∫ r t h = ∫ r Jh = 0 (word lengths <= 3). By the five-weight list (Sec. 2b; in characteristic 0 by
+   Sec. 8 at r = 5: cut relation, case (a) with the interior k = 3 excluded, case (b) suffix → singleton or
+   geometric; singletons impossible for quadratic q by the 3×3 determinants of 2b), h is: t^3 (m3 = m4 = 0),
+   t^2 (m2 = m3 = 0), or t(t-x)(t-x/2) (point mass at x, a root of P_n, x ≠ 0 since P_n(0) = -24). ✓ (Each
+   case checked: e.g. point mass gives h(x) = 0 and ∫_0^x h = 0, which with h(0) = 0 fixes h.)
+4. **Tail.** H_j := L(J^j h) = b^T A^j v (j <= 3). H_2 H_3 ≠ 0: monomials obvious; for the cubic,
+   H_j = Q_j(x)/(2(n+j+1)(n+j+2)(n+j+3)(n+j+4)) up to the j-dependent normalization of L(J^j·), and
+   Res(P_n,Q_2) = 576(n+2)^2(n+3)(n+5)(n+6)^2, Res(P_n,Q_3) = 576(n+3)^2(n+4)^2(n+6)(n+7) (sympy, symbolic n).
+   b^T A^3 v = b_9 a_98 a_87 a_76 v_6 = H_3 ≠ 0, so v, Av, A^2v, A^3v is a triangular basis of stages 6..9
+   (in particular **a_98 ≠ 0: the γ branch is excluded directly**). δ^T kills wv for |w| <= 2 (δ^T w'c = 0
+   for |w'| <= 4), and δ^T ≠ 0 on the tail (δ_9 ≠ 0), so its kernel there is span{v, Av, A^2v}. Cv is in it,
+   so Cv = c_6 v + θAv + ηA^2v; ACv is in it, and δ^T A^3v = δ_9 (A^3v)_9 ≠ 0, so η = 0. CAv is in it and
+   vanishes at stage 6, so CAv = c_7 Av + μA^2v. ✓
+5. **Ratios.** Pairing with b^T A^j and using L(J^j(t f)) = F_j - (n+j+1)F_{j+1}:
+   (1-c_6)H_j = (θ+n+j+1)H_{j+1} (j = 0,1,2), (1-c_7)H_{j+1} = (μ+n+j+1)H_{j+2} (j = 0,1); word lengths <= 5. ✓
+   Differences of consecutive ratios give (1-c_6)(H_2/H_3 - H_1/H_2) = 1 = (1-c_7)(H_2/H_3 - H_1/H_2), so
+   c_6 = c_7, and stage 7 of the Cv identity gives θ a_76 v_6 = 0, so θ = 0: **Cv = c_6 v**. ✓
+6. **Quadrature.** Then ∫(1-t)^{n+j}(t-c_6)h = 0 for j = 0,1,2, i.e. ∫(1-t)^n (t-c_6) h q = 0 for all q ∈ P_2.
+   h = t^2, t^3: q = t - conj(c_6) gives ∫(1-t)^n |t-c_6|^2 h > 0. ✓ h = t(t-x)(t-x/2): (t-c_6)(t-x)(t-x/2) is
+   the monic degree-3 orthogonal polynomial of t(1-t)^n dt, which is P_n/((n+5)(n+6)(n+7)) (orthogonality to
+   1, t, t^2 checked with symbolic n), so x and x/2 are both roots of P_n; but
+   Res_x(P_n(x), 8P_n(x/2)) = 13824(n+5)^3(n+6)^2(n+7)(17n^3-56n^2-619n-942), whose cubic has roots
+   8.408, -2.557 ± 0.227i: nonzero for every integer n >= 0. ✓
+**Conclusion: F(n,7,9) holds for every integer n >= 0** (in fact for every real n >= 0 except possibly
+n ≈ 8.408), in characteristic 0. Inputs: Lemmas 0, 1, Red, Rank (only to produce K and case (Z)), W; Sec. 8 at
+r = 5; Sp_n(7,8) = ∅ [Butcher 1965]. This closes (A') for all n and makes the msolve branch runs unnecessary.
+The 150 GB run of A79r_gamma1_ci was stopped (peak 41.5 GB when stopped).
+Independent check of this section is still needed (I checked the logic; the manager checked the resultants).
