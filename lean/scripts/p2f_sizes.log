@@ -1,0 +1,26 @@
+nonzero A entries 70 of 78, nonzero b entries 9 of 13
+input digits: max 875, total size of A,b 417661 digits
+n  #treevals  #combos(fv_n)  mul(dot)  mul(A*Phi)  mul(hadamard)
+1      1       1        9       70       13
+2      1       2        9       58       26
+3      2       5       18      113       65
+4      4      12       36      213      156
+5      9      30       81      449      390
+6     20      74      180      920      962
+7     48     188      432     2047     2444
+8    114     476     1026     4462     6188
+9    280       0     2520        0        0
+distinct tree values per order: [1, 1, 2, 4, 9, 20, 48, 114, 280]
+total ring multiplications 22887 (with both factors nonzero 19360)
+stored intermediate entries 8814, max digits 908, total size 25.5 M digits
+  order 1: max digits of Phi entries 1
+  order 2: max digits of Phi entries 162
+  order 3: max digits of Phi entries 179
+  order 4: max digits of Phi entries 249
+  order 5: max digits of Phi entries 384
+  order 6: max digits of Phi entries 564
+  order 7: max digits of Phi entries 661
+  order 8: max digits of Phi entries 815
+  order 9: max digits of Phi entries 908
+plane rooted trees per order (Catalan(n-1)): [1, 1, 2, 5, 14, 42, 132, 429, 1430], total 2056
+time 13.5 s

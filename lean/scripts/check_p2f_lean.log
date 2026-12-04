@@ -1,0 +1,70 @@
+# check_p2f Lean reruns (independent checker), workstation, CPUs 32-36, ulimit -v 134217728, 2026-12-04
+# files regenerated with lean/scripts/p2f_gen_certs.py and p2f_gen_proto.py; cert files byte-identical (md5) to ~/p2f/certs
+== build_cert
+✔ [18256/18273] Built RKBound.Scripts.P2fCertRing (4.8s)
+✔ [18258/18273] Built RKBound.Scripts.P2fCertData0 (3.2s)
+✔ [18260/18273] Built RKBound.Scripts.P2fCertData1 (3.1s)
+✔ [18262/18273] Built RKBound.Scripts.P2fCertData2 (3.3s)
+✔ [18264/18273] Built RKBound.Scripts.P2fCertData3 (3.7s)
+✔ [18266/18273] Built RKBound.Scripts.P2fCertData4 (5.1s)
+✔ [18268/18273] Built RKBound.Scripts.P2fCertData5 (8.1s)
+✔ [18270/18273] Built RKBound.Scripts.P2fCertData6 (15s)
+✔ [18272/18273] Built RKBound.Scripts.P2fCertData7 (35s)
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:31.29
+	Maximum resident set size (kbytes): 7934096
+exit 0
+== build_proto
+✔ [18256/18259] Built RKBound.Scripts.P2fProtoData (4.6s)
+✔ [18258/18259] Built RKBound.Scripts.P2fProtoRing (3.3s)
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.45
+	Maximum resident set size (kbytes): 6936072
+exit 0
+== check4d
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:51.04
+	Maximum resident set size (kbytes): 11706520
+exit 0
+== neg
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.03
+	Maximum resident set size (kbytes): 7774004
+exit 0
+
+== check4d
+0
+	User time (seconds): 108.97
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:51.04
+	Maximum resident set size (kbytes): 11706520
+exit 0
+kernel n= sum= s max= s
+== neg
+0
+	User time (seconds): 11.24
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.03
+	Maximum resident set size (kbytes): 7774004
+exit 0
+kernel n= sum= s max= s
+== t4_3
+119
+0
+	User time (seconds): 296.10
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:59.82
+	Maximum resident set size (kbytes): 7418080
+exit 0
+kernel n=119 sum=295.42 s max=3.11 s
+== t1_8_0
+38
+0
+	User time (seconds): 247.37
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:11.08
+	Maximum resident set size (kbytes): 8344540
+exit 0
+kernel n=38 sum=247.12 s max=8.61 s
+== t3
+199
+0
+	User time (seconds): 304.60
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:08.58
+	Maximum resident set size (kbytes): 7170868
+exit 0
+kernel n=199 sum=303.675 s max=1.86 s
+
+# columns for t*: number of theorems, number of lines matching 'error' in the log; kernel = sum/max of 'type checking took' profiler lines

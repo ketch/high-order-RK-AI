@@ -1,0 +1,4 @@
+fvD[0..7]: 199 vectors; atvD[1..8]: 199 vectors (fv[8] not stored: 280 vectors)
+  source size, (U,V,d) integers: fvD 6.4 MB, atvD 8.1 MB, total 14.5 MB
+  source size, rationals: fvD 11.6 MB, atvD 14.8 MB, total 26.4 MB
+checks: T1 (A Phi = atv) 199, each <= 70 products; T2 (closure, n <= 7) 312, each 13 products + lookup; T3 (residual, order <= 8) 199; T4 (order-9 pairs) 476, each 13 + 9 products

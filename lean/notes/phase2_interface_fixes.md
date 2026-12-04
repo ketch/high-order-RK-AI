@@ -25,3 +25,7 @@ The stub agent must resolve all of these when it fixes definitions and statement
     add ~2 lemmas from three IVT roots to `Splits` of P_ν over ℝ. p2d's resultant certificates for
     Step 2(e) avoid it there; decide per use.
 11. Normalization: r = q·(1−t)^n/n! (p2c) vs (1−t)^n q (proof.tex) differ by n!; pick one.
+12. **Witness (part f):** the production certificate generator must tie each table density to `gamma`:
+    define the density of each `atvD k` entry as `k * fvg_{k−1,j}` (or check it in T1); in the prototype
+    the densities in T2/T4 are Python literals, which the coverage proof cannot connect to `gamma`.
+    Also run the missing T0 and T2 (n ≤ 6) checks.

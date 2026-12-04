@@ -1,0 +1,46 @@
+== 1. tower
+deg F = 8  deg P0 = 7  deg P1 = 7
+F integer coefficients; max digits = 72 ; leading coeff F8 = 4.909237e+70 (71 digits)
+F squarefree: True ; F irreducible over Q: True
+P0 (num, den) digits: (173, 164)  P1: (174, 164)
+fixed: 14 {'a2,1': '5/4', 'a13,9': '-4'} zeros: ['a10,2', 'a11,2', 'a12,2', 'a13,2', 'a5,2', 'a6,2', 'a7,2', 'a8,2', 'b2', 'b3', 'b4', 'b9']
+free: 77 ; uv entries: 77
+entries with v = 0: 31 ; max coefficient-list length - 1 (degree bound): 7
+nonzero entries of A: 70 / 78; nonzero weights: 9 / 13
+c3 reduced = (t, 0)  (expect (t, 0))
+c12 reduced = (0, 1)  (expect (0, 1))
+c2 = 5/4
+== 2. real roots of F
+number of real roots: 8
+  root t0 = 0.188999900580387  interval width 2^-80  D(t0) = 0.34869148  termwise LB on interval = 0.3487
+  root t0 = 0.189202711487305  interval width 2^-80  D(t0) = 0.069233077  termwise LB on interval = 0.06923
+  root t0 = 0.190057201427882  interval width 2^-80  D(t0) = 0.34869148  termwise LB on interval = 0.3487
+  root t0 = 0.191146744921148  interval width 2^-80  D(t0) = 0.069233077  termwise LB on interval = 0.06923
+  root t0 = 0.875812527728236  interval width 2^-80  D(t0) = 0.34869148  termwise LB on interval = 0.3465
+  root t0 = 0.87695938265476  interval width 2^-80  D(t0) = 0.069233077  termwise LB on interval = 0.06802
+  root t0 = 0.881841281324646  interval width 2^-80  D(t0) = 0.34869148  termwise LB on interval = 0.3473
+  root t0 = 0.888185636099862  interval width 2^-80  D(t0) = 0.069233077  termwise LB on interval = 0.06719
+== 3. order conditions
+nonplanar trees per order: [1, 1, 2, 4, 9, 20, 48, 115, 286] total 486
+RTree values per order (Lean def): [1, 1, 2, 5, 14, 42, 132, 429, 1430] total 2056
+  t0=0.18899990058 y0=0.918079076549  max|res| (486 trees) = 4.91e-92  bushy order-10 res = -5.73e-6
+  t0=0.18899990058 y0=0.327578038416  max|res| (486 trees) = 2.21e-93  bushy order-10 res = -7.88e-6
+  t0=0.189202711487 y0=0.683966117595  max|res| (486 trees) = 5.92e-95  bushy order-10 res = -2.4e-6
+  t0=0.189202711487 y0=0.420844326389  max|res| (486 trees) = 3.13e-94  bushy order-10 res = -5.21e-6
+  t0=0.190057201428 y0=0.918079076549  max|res| (486 trees) = 7.9e-93  bushy order-10 res = -5.73e-6
+  t0=0.190057201428 y0=0.327578038416  max|res| (486 trees) = 3.4e-94  bushy order-10 res = -7.88e-6
+  t0=0.191146744921 y0=0.683966117595  max|res| (486 trees) = 1.72e-93  bushy order-10 res = -2.4e-6
+  t0=0.191146744921 y0=0.420844326389  max|res| (486 trees) = 9.05e-93  bushy order-10 res = -5.21e-6
+  t0=0.875812527728 y0=0.918079076549  max|res| (486 trees) = 8.51e-93  bushy order-10 res = -5.73e-6
+  t0=0.875812527728 y0=0.327578038416  max|res| (486 trees) = 2.13e-93  bushy order-10 res = -7.88e-6
+  t0=0.876959382655 y0=0.683966117595  max|res| (486 trees) = 7.85e-94  bushy order-10 res = -2.4e-6
+  t0=0.876959382655 y0=0.420844326389  max|res| (486 trees) = 1.6e-93  bushy order-10 res = -5.21e-6
+  t0=0.881841281325 y0=0.918079076549  max|res| (486 trees) = 1.63e-92  bushy order-10 res = -5.73e-6
+  t0=0.881841281325 y0=0.327578038416  max|res| (486 trees) = 4.5e-93  bushy order-10 res = -7.88e-6
+  t0=0.8881856361 y0=0.683966117595  max|res| (486 trees) = 1.79e-92  bushy order-10 res = -2.4e-6
+  t0=0.8881856361 y0=0.420844326389  max|res| (486 trees) = 2.07e-92  bushy order-10 res = -5.21e-6
+points checked: 16
+elapsed 2.7 s
+control (a13,12 + 1e-30): max|res| = 1.14e-31
+total elapsed 2.8 s
+distinct Phi vectors per order at t0=0.1889999: [1, 1, 2, 4, 9, 20, 48, 114, 280] sum orders 1-8 = 199
