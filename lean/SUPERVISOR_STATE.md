@@ -64,3 +64,11 @@ checker, as for 1975/1985.
 - Launch with `nohup setsid ... &`, record PIDs, stop only by PID; `taskset` to CPUs 0-63, 4 cores
   per agent; `~/rk_lean_ext` belongs to another session.
 - Laptop: at most one light Lean process; heavy builds on the workstation.
+
+### Status 2026-12-05 (morning)
+- Stubs committed: part e (bbdf2cf), part a (996e7c3, 13 files, 70 sorry). Part e certificates proved (0320ca3).
+- Running: S-b stub (CPUs 8-15, ~/rk_lean_stub_b from ~/rk_lean_stub_a); part e proof agents peG (Bridge+Geo, 16-23), peS (Sparse, 24-31);
+  part a proof agents paM (CalcJ/Moments/Hankel, 0-3), paR (Rk/Reductions, 4-7), paL (Right/Left, 32-35), paI (Irred, 36-39),
+  paX (Red/RightCut, 40-43), paW (Weight, 44-47), paC (LeftCut, 48-51). Proof brief: `notes/phase2_proof_brief.md`.
+- After S-b: S-c and S-d stubs, then the assembly of StatementA/B; part b proof agents.
+- Integrated check per file: statement diff against the baseline script of that part (run from repo root), no sorry, build, axioms.
