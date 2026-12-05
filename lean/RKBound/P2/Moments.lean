@@ -1,4 +1,4 @@
-import RKBound.P2.Calc
+import RKBound.P2.CalcJ
 
 /-!
 # Phase II, part a: polynomial weights `q·ω_ν` and their moments
