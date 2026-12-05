@@ -72,3 +72,4 @@ checker, as for 1975/1985.
   paX (Red/RightCut, 40-43), paW (Weight, 44-47), paC (LeftCut, 48-51). Proof brief: `notes/phase2_proof_brief.md`.
 - After S-b: S-c and S-d stubs, then the assembly of StatementA/B; part b proof agents.
 - Integrated check per file: statement diff against the baseline script of that part (run from repo root), no sorry, build, axioms.
+- 2026-12-05: **Part a complete** (no sorry; `[CharZero K]` added to lemW/Wdim family, 4cd5f2b). **Part e complete**: integrated build from HEAD a932f0b, `RK.ThmA.systemA_false` axioms standard (3:25 wall, 11.4 GB). Part b stubs 4a01068; TailSetup proved (4487d94). Running: S-c (CPUs 0-3), S-d (4-7), pbD Diag (8-11), pbT Tail4/5 (28-31).
