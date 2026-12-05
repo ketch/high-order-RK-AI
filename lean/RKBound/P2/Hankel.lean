@@ -33,7 +33,18 @@ variable {K : Type*} [Field K]
 moments `m_a, …, m_{a+k-1}` is zero. -/
 theorem hankel_a [CharZero K] (ν a k : ℕ) {q : K[X]} (hq : q.natDegree < k)
     (h : ∀ i < k, momR ν q (a + i) = 0) : q = 0 := by
-  sorry
+  obtain ⟨d, rfl⟩ : ∃ d, k = d + 1 := ⟨k - 1, by omega⟩
+  have hα := hank_mulVec_injective (K := K) a ν (d + 1) (fun j => q.coeff (j : ℕ)) fun i => by
+    have e := h i i.isLt
+    rw [momR_eq_sum_coeff ν d q (by omega), ← Fin.sum_univ_eq_sum_range] at e
+    rw [← e]
+    refine Finset.sum_congr rfl fun j _ => ?_
+    rw [mul_comm, show (i : ℕ) + j + a = a + i + j by ring]
+  ext j
+  rw [coeff_zero]
+  by_cases hj : j < d + 1
+  · exact congrFun hα ⟨j, hj⟩
+  · exact coeff_eq_zero_of_natDegree_lt (by omega)
 
 /-- cor:hankel (a) in p2d's form (T-hankel(a)). -/
 theorem hankel_a_Lmom [CharZero K] (N a k : ℕ) {f : K[X]} (hf : f.natDegree < k)
@@ -75,7 +86,18 @@ theorem Pnu_orth [CharZero K] (ν i : ℕ) (hi : i < 3) :
     (-24 : K) * catMom ν (i + 1) + 36 * ((ν : K) + 5) * catMom ν (i + 2)
       - 12 * ((ν : K) + 5) * ((ν : K) + 6) * catMom ν (i + 3)
       + ((ν : K) + 5) * ((ν : K) + 6) * ((ν : K) + 7) * catMom ν (i + 4) = 0 := by
-  sorry
+  have e2 := catMom_succ' (K := K) ν (i + 1)
+  have e3 := catMom_succ' (K := K) ν (i + 2)
+  have e4 := catMom_succ' (K := K) ν (i + 3)
+  rw [show i + 1 + 1 = i + 2 by ring] at e2
+  rw [show i + 2 + 1 = i + 3 by ring] at e3
+  rw [show i + 3 + 1 = i + 4 by ring] at e4
+  rw [e4, e3, e2]
+  have h2 : (ν : K) + ((i + 1 : ℕ) : K) + 2 ≠ 0 := by exact_mod_cast (by omega : ν + (i + 1) + 2 ≠ 0)
+  have h3 : (ν : K) + ((i + 2 : ℕ) : K) + 2 ≠ 0 := by exact_mod_cast (by omega : ν + (i + 2) + 2 ≠ 0)
+  have h4 : (ν : K) + ((i + 3 : ℕ) : K) + 2 ≠ 0 := by exact_mod_cast (by omega : ν + (i + 3) + 2 ≠ 0)
+  field_simp
+  interval_cases i <;> push_cast <;> ring
 
 /-- `∑_k P_k m_{k+1} = 0` for every weight `q ω_ν` with `deg q ≤ 2` (the identity behind
 `prop:weights`(d)(iii), part b check E3: with `m_{k+1} = m_1 x^k` it reads `m_1 P_ν(x) = 0`). -/
