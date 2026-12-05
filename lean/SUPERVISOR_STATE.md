@@ -31,7 +31,7 @@ workstation copy ~/rk_lean_wstub, CPUs 32-47. Interface fixes for the main stub 
 `notes/phase2_interface_fixes.md`.
 Part e committed (c7549ca). **Witness done** (31b09ce): `RK.Witness.moenius13_order9`, `smin_nine`
 (still assumes StatementA/B), axioms standard; built copy ~/rk_lean_wstub on the workstation.
-Next: main stub agent for parts a-e once the part b check passes. Remaining in the plan: emptiness of Cat_n(9,12), i.e. discharge `StatementA` and
+Part b committed (be0aa32); interface items 13-19 added; **E5 adopted for Lean** (T4(e), T5(c) vacuous; no lem:66 / Six.lean; (R4) removed from SystemA); proof.tex E1, E2 fixed (9aa8631), E5 left to the user. 2026-12-05: stub stage 1 launched (brief `notes/phase2_stub_brief.md`): S-a (part a, CPUs 0-7, ~/rk_lean_stub_a) and S-e (part e + SystemA, CPUs 8-15, ~/rk_lean_stub_e). Then S-b; then S-c, S-d; then assembly; proof agents can start on part a files once S-a is done. Remaining in the plan: emptiness of Cat_n(9,12), i.e. discharge `StatementA` and
 `StatementB` in `RKBound/Main.lean` (then `stage_bound` is unconditional), and the real 13-stage
 order-9 witness. The manager noted (2026-12-04) that Phase II must follow the **revised**
 proof.tex (commits d12fa77, 6dcd1f5): Gaussian quadrature for the two sparse families, univariate
