@@ -614,7 +614,7 @@ $A^Tb$ are $\tilde m_j=m_{j+1}/(j+1)$, $j=1,\dots,r-2$.
 \begin{proof}
 (a) is \cref{cor:Wdim} with $q=r$. (b) is the computation in the proof of \cref{lem:W}, one order lower; the
 moments: $(A^Tb)^TC^{j-1}c=\lambda_{AC^{j-1}}m_{j+1}=m_{j+1}/(j+1)$. (c) $\tilde m_{j-1}=m_j/j\ne0$, so
-$PA^Tb\ne0$. By (b) and (a) applied to the irreducible block $A_{1:r-1}$, $P\Wt_{r-1}(A_{1:r-1})$ is spanned by
+$PA^Tb\ne0$. By (b) and \cref{cor:Wdim} with $q=r-1$ (that is, (a) one order lower, which also covers $r-1=2$) applied to the irreducible block $A_{1:r-1}$, $P\Wt_{r-1}(A_{1:r-1})$ is spanned by
 $PA^Tb$, which gives the vector relation. Pairing it with $C^{j-1}c$ ($j\le r-2$; words $C^j$ and $AC^{j-1}$ of
 length $\le r-2$) gives $m_{j+1}-c_rm_j=\lambda m_{j+1}/(j+1)$.
 \end{proof}
@@ -801,8 +801,8 @@ In the setting above let $k'\le p-6$ and let $v$ be supported on stages $s-4..s$
 \begin{proof}
 (a) $H_4=b_sa_{s,s-1}\cdots a_{s-3,s-4}v_{s-4}\ne0$, so $e_i:=A^iv$ ($i=0..4$) is a triangular basis of the vectors
 supported on $s-4..s$, with $e_i$ starting at stage $s-4+i$. By \eqref{eq:pair}, $\delta^Te_m=0$ for $m\le3$ and
-$\delta^Te_4=\delta_s(e_4)_s\ne0$. Write $Ce_i=\sum_{l\ge i}\gamma_le_l$; then
-$\delta^TA^rCe_i=\gamma_{4-r}\delta^Te_4$, and this vanishes for $r+i\le2$ (length $r+1+i+k'\le p-3$). So for
+$\delta^Te_4=\delta_s(e_4)_s\ne0$. Write $Ce_i=\sum_{l\ge i}\gamma^{(i)}_le_l$; then
+$\delta^TA^rCe_i=\gamma^{(i)}_{4-r}\delta^Te_4$, and this vanishes for $r+i\le2$ (length $r+1+i+k'\le p-3$). So for
 $i=0,1,2$, $Ce_i=c_{s-4+i}e_i+\theta_ie_{i+1}$. Pairing with $b^TA^j$ by \eqref{eq:pairC}:
 \begin{equation}\label{eq:rec5}
 (1-c_{s-4+i})H_{i+j}=(\theta_i+n+j+1)H_{i+j+1}\qquad(0\le j\le3-i).

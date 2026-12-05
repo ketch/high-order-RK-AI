@@ -16,3 +16,12 @@ Not changed:
 - The Gaussian-node paragraph (real embedding), as instructed.
 
 Checks: scratch build (pdflatex + bibtex + 2x pdflatex) has no errors, no undefined references, no overfull boxes. check_proof.py was not rerun: it does not read proof.tex (its checks are independent sympy computations, unaffected by text edits), and its last run took 82 s (log: FAILURES: 0).
+
+## 2026-12-05 (from the part b check)
+
+- E1, proof of prop:cut(c): it used (a) on the block A_{1:r-1}, which for r = 3 has 2 stages, outside
+  (a)'s range r ≥ 3. Now cites cor:Wdim with q = r-1 (valid for r-1 ≥ 2).
+- E2, proof of lem:T5(a): the coefficients of Ce_i depend on i; written γ^{(i)}_l.
+- Not applied (user to decide): E5, the hypotheses of lem:T4(e) and lem:T5(c) are contradictory, so Thm A
+  Step 1's third bullet and Step 3's (R4) can be dropped and lem:66 is not needed for Thm A
+  (`lean/notes/p2b_blocks_tails_blueprint_check.md` §3.3). The Lean formalization adopts it.
