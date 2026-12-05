@@ -74,3 +74,8 @@ checker, as for 1975/1985.
 - Integrated check per file: statement diff against the baseline script of that part (run from repo root), no sorry, build, axioms.
 - 2026-12-05: **Part a complete** (no sorry; `[CharZero K]` added to lemW/Wdim family, 4cd5f2b). **Part e complete**: integrated build from HEAD a932f0b, `RK.ThmA.systemA_false` axioms standard (3:25 wall, 11.4 GB). Part b stubs 4a01068; TailSetup proved (4487d94). Running: S-c (CPUs 0-3), S-d (4-7), pbD Diag (8-11), pbT Tail4/5 (28-31).
 - 2026-12-05: **Part b complete** (dd83a1d, incl. the E5 branches proved in Lean). **Thm B done**: `RK.statementB_holds : StatementB K` for every `[Field K] [CharZero K]`, axioms standard (integrated build from HEAD). Part c committed f921d76. Remaining: part d (S-d stub running, CPUs 4-7), then `statementA_holds`, then make `stage_bound` and `smin_nine` unconditional and import P2 in RKBound.lean.
+- 2026-12-05: **Phase II complete.** Part d proved (3d5a28b; `overlap`/`c5_eq_c6` gained `u 6 = 1`, item 21).
+  `RKBound/Final.lean`: `stage_bound_unconditional`, matrix and 12-stage versions; `RKBound/Witness/Final.lean`:
+  `smin_nine_unconditional`. Full build `lake build RKBound RKBound.Witness` from HEAD + these files on the
+  workstation (~/rk_lean_final): success; all axioms [propext, Classical.choice, Quot.sound]; no sorry.
+  Open for the user: whether to adopt E5 in proof.tex; proof.tex items 20-21 are Lean-only (stub errors, not proof.tex errors).

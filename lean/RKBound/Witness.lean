@@ -5,6 +5,7 @@ import RKBound.Witness.Cover
 import RKBound.Witness.RealPoint
 import RKBound.Witness.CertOK
 import RKBound.Witness.Main
+import RKBound.Witness.Final
 
 /-!
 # Real 13-stage order-9 witness (Phase II, part f)

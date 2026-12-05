@@ -41,26 +41,37 @@ Caterpillar order, the finite-matrix interface and the ℝ/ℂ examples:
 | `RKBound/B85/CaseData.lean` | (Butcher 1985) B-cases A–F, D-cases a–c (`BCase`, `DCase`: `Hyp`, `data`, `exhaustive`, `good`, `zero`), B̄, B̃ (corrected (2.5)), D̄ with `Good`/`GoodBar`/`GoodTil` interfaces and zero patterns; u, ū, ũ (`uu`, `ubar`, `util`) |
 | `RKBound/B85/{Table,Rows1,Rows2,Rows3,AuxVec,Case0,Case1to5,Case6to11,Case12to16,Main}.lean` | **Butcher (1985), fully proved:** `B85.not_cat_8_10 : ¬ Cat n 8 10 a b` for every n over any field of characteristic 0, and `butcher1985_holds : Butcher1985 K`. Table 2.1 rows 1–28 (Rows*), auxiliary vectors of cases 10, 12, 16 (AuxVec), cases 0–16 (Case*), case tree (Main). See `notes/butcher1985_blueprint.md`, `notes/b85_interfaces.md` |
 | `RKBound/Release.lean` | **First release (cor:bounds of linear_spine.tex):** `caterpillar_stage_barriers : CaterpillarOrder a b s p → (∀ n, u n ≤ p → p + n < s) ∧ (8 ≤ p → p + 3 ≤ s)`, with `hasOrder_stage_barriers`, matrix versions, the weighted 1985 bound `cat_stage_bound_85_weighted`, and examples (orders 5–8 need ≥ 6, 7, 9, 11 stages) |
-| `RKBound/Witness.lean`, `RKBound/Witness/*` | **Real 13-stage order-9 witness** (Moenius 2026 coefficients): `RK.Witness.moenius13_order9 : ∃ a b, HasOrder a b 13 9` over ℝ, matrix version, and `smin_nine : StatementA ℝ → StatementB ℝ → IsLeast {s | ∃ a b, HasOrder a b s 9} 13`. Hand-written soundness layer (Defs, Arith, Tableau, Cover, RealPoint, Main) plus 1186 generated `decide +kernel` certificate checks (`Check/`, `CertOK.lean`). Not imported by `RKBound.lean`: build with `lake build RKBound.Witness` (about 54 CPU-minutes, 2–3 GB per process). The data files `Witness/Data/` (14 MB) are not committed; regenerate them byte-identically with `python3 lean/scripts/wit_gen.py lean/RKBound/Witness` from the repository root. |
+| `RKBound/Witness.lean`, `RKBound/Witness/*` | **Real 13-stage order-9 witness** (Moenius 2026 coefficients): `RK.Witness.moenius13_order9 : ∃ a b, HasOrder a b 13 9` over ℝ, matrix version, and `smin_nine : StatementA ℝ → StatementB ℝ → IsLeast {s | ∃ a b, HasOrder a b s 9} 13`. Hand-written soundness layer (Defs, Arith, Tableau, Cover, RealPoint, Main) plus 1186 generated `decide +kernel` certificate checks (`Check/`, `CertOK.lean`). Not imported by `RKBound.lean`: build with `lake build RKBound.Witness`, which also gives `smin_nine_unconditional` (`Witness/Final.lean`) (about 54 CPU-minutes, 2–3 GB per process). The data files `Witness/Data/` (14 MB) are not committed; regenerate them byte-identically with `python3 lean/scripts/wit_gen.py lean/RKBound/Witness` from the repository root. |
 | `RKBound/Gen/Defs.lean` … `Gen/Butcher1975.lean` | **Butcher (1975), fully proved:** `butcher1975 : Cat 0 p s a b → u n ≤ p → p + n < s` over any field of characteristic 0 (u 0 = 5, u (n+1) = (4 u n + 2n + 3)/3), with `butcher1975_cat` (CaterpillarOrder), `butcher1975_hasOrder`, `butcher1975_matrix`, `butcher1975_matrix_hasOrder`. Generalized schemes `GOrd` (Defs), word calculus (Basic), Butcher's reductions (Reduce), bridge from tableaux (Bridge), Thm 4.2 (Degen), U/V block identities (Pairing), pivots (Pivot), Thm 4.3 (Thm43). See `notes/butcher1975_blueprint.md` and `notes/gen_interfaces.md` |
 
-## Main theorem (proved, conditional on three explicit hypotheses)
+## Main theorem (proved, no hypotheses)
 
 ```lean
-theorem RK.stage_bound {K : Type*} [Field K] [CharZero K]
-    (hB85 : Butcher1985 K) (hA : StatementA K) (hB : StatementB K)
+theorem RK.stage_bound_unconditional {K : Type*} [Field K] [CharZero K]
     (a : Tab K) (b : Vec K) (s p : ℕ) (hp : 9 ≤ p) (hord : HasOrder a b s p) : p + 4 ≤ s
+
+theorem RK.Witness.smin_nine_unconditional :
+    IsLeast {s | ∃ (a : Tab ℝ) (b : Vec ℝ), HasOrder a b s 9} 13
 ```
 
-* `Butcher1985 K : Prop := ∀ n (a : Tab K) b, ¬ Cat n 8 10 a b` (Butcher, BIT 25 (1985) 521–540, as
-  read in `analysis/proof/NOTES.md` Sec. 0; not formalized).
-* `StatementA K : Prop := ∀ m, F K m 8 11` ((A), NOTES Sec. 13; not formalized).
-* `StatementB K : Prop := ∀ n, F K n 9 12` ((B), NOTES Sec. 11; not formalized).
+`RKBound/Final.lean` (also `stage_bound_matrix_unconditional`, `no_order9_12stages_unconditional`)
+and `RKBound/Witness/Final.lean`. They apply `RK.stage_bound` (`RKBound/Main.lean`, which takes the
+three statements below as hypotheses) to the three theorems that prove them:
 
-These are hypotheses of the theorem, not `axiom`s. `#print axioms RK.stage_bound`:
-`[propext, Classical.choice, Quot.sound]`. There are **no `sorry`s** in the project.
-`stage_bound1` proves the same from the weaker hypotheses stated with the order-1 condition
-(`Cat1`, `F1`).
+* `Butcher1985 K : Prop := ∀ n (a : Tab K) b, ¬ Cat n 8 10 a b`: `RK.B85.butcher1985_holds`
+  (`RKBound/B85/`).
+* `StatementA K : Prop := ∀ m, F K m 8 11`: `RK.ThmA.statementA_holds` (Theorem A of
+  `writeup/proof/proof.tex`; `RKBound/P2/ThmA/`, with the System A certificates).
+* `StatementB K : Prop := ∀ n, F K n 9 12`: `RK.statementB_holds` (Theorem B; `RKBound/P2/ThmB/`).
+
+Phase II (`RKBound/P2/`) follows proof.tex with one simplification (E5 in
+`notes/p2b_blocks_tails_blueprint_check.md` §3.3: the hypotheses of lem:T4(e) and lem:T5(c) are
+contradictory, so lem:66 is not needed). Blueprints and checks: `notes/p2{a..f}_*`; statement
+corrections found during the proofs: `notes/phase2_interface_fixes.md` items 20–21.
+
+`#print axioms` of all five theorems above: `[propext, Classical.choice, Quot.sound]`. There are
+**no `sorry`s** in the project. Full build (`lake build RKBound RKBound.Witness`) checked on the
+workstation 2026-12-05; `RKBound.Witness` alone takes about 54 CPU-minutes.
 
 ## Not yet done (manager's checklist)
 
