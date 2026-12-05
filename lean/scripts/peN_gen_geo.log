@@ -1,0 +1,32 @@
+  check peN_det3 0: ok
+  check peN_det3 1: ok
+  check peN_det3 2: ok
+  check peN_hankel b0: ok
+    P_0 = 6*(nu + 1)*(nu + 2)*(nu + 3)*(nu + 6)*(nu + 7)*(nu + 8)
+  check peN_hankel b1: ok
+    P_1 = 4*(nu + 1)*(nu + 2)*(nu + 3)*(nu + 7)*(nu + 8)
+  check peN_hankel b2: ok
+    P_2 = 12*(nu + 1)*(nu + 2)*(nu + 3)*(nu + 8)
+  check peN_hankel b3: ok
+    P_3 = 144*(nu + 1)*(nu + 2)*(nu + 3)
+  check peN_R1_rows 0: ok
+  check peN_R1_rows 1: ok
+  check peN_R1_rows 2: ok
+  check peN_R1_L hankel h1: ok
+  check peN_R1_L hankel h2: ok
+  check peN_R1_L hankel h3: ok
+  check peN_R1_L hankel h4: ok
+  check peN_R1_L uncleared: ok
+  check peN_R1_L cleared: ok
+  check Q1_zero key: ok
+  check Gam_zero key: ok
+  check R2_Dl row 0: ok
+  check R2_Dl row 1: ok
+  check R2_Dl row 2: ok
+  check R2_Dl key: ok
+  check R3_Dl row 0: ok
+  check R3_Dl row 1: ok
+  check R3_Dl row 2: ok
+  check R3_Dl key: ok
+  Geo.lean: 50610 bytes
+  GeoInput.lean: 4886 bytes

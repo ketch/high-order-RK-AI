@@ -1,0 +1,33 @@
+[     5.6s] Q1a, R2U*, R3U*, R2Th, R3Th agree with GeoInput.lean
+  kQ = 24*(nu + 1)**2*(nu + 2)*(nu + 7)*(nu + 8)**2
+  kG = 14400*(nu + 1)**2*(nu + 7)*(nu + 8)**2
+  kR2 = 192*(nu + 1)**2*(nu + 2)**2*(nu + 6)*(nu + 7)**4*(nu + 8)**2
+  kR3 = 192*(nu + 1)**2*(nu + 2)*(nu + 3)*(nu + 7)**2*(nu + 8)**5
+  Q1a: deg_x 6, deg_n 6, 28 terms
+  GamA: deg_x 10, deg_n 11, 77 terms
+  R2Th: deg_x 4, deg_n 4, 15 terms
+  R2Dl: deg_x 9, deg_n 10, 65 terms
+  R3Th: deg_x 4, deg_n 4, 15 terms
+  R3Dl: deg_x 9, deg_n 10, 65 terms
+[     5.7s] (R1) Q1a, GamA: deg_x A = 6, deg_x B = 10; A {'terms': 28, 'maxbits': 20, 'deg_nu': 6, 'deg_x': 6, 'totalbits': 407}; B {'terms': 77, 'maxbits': 37, 'deg_nu': 11, 'deg_x': 10, 'totalbits': 2078}
+    bezout_adjugate: 7 primes, 127 points
+[    13.7s] (R1) Q1a, GamA: adjugate certificate verified. U {'terms': 715, 'maxbits': 298, 'deg_nu': 75, 'deg_x': 9, 'totalbits': 171370}; V {'terms': 411, 'maxbits': 282, 'deg_nu': 70, 'deg_x': 5, 'totalbits': 93168}; R {'terms': 67, 'maxbits': 289, 'deg_nu': 66, 'deg_x': 0, 'totalbits': 15951}
+  R = Res_x(A,B): constant 198517961374844625862262784; (n+l)^k: {1: 2, 2: 6, 5: 4, 6: 14, 7: 10, 8: 8}; other factors: [('f', 3, 2), ('g*', 3, 2), ('P10', 10, 1)]
+[    13.8s] (R1) Q1a, GamA: common nu-content g = 2337302235907620864*(nu + 2)**4*(nu + 5)**4*(nu + 6)**14*(nu + 7)**10*(nu + 8)**7*(17*nu**3 - 5*nu**2 - 680*nu - 1600)
+[    13.9s] (R1) Q1a, GamA: reduced certificate verified. U' {'terms': 295, 'maxbits': 119, 'deg_nu': 33, 'deg_x': 9, 'totalbits': 27443}; V' {'terms': 159, 'maxbits': 102, 'deg_nu': 28, 'deg_x': 5, 'totalbits': 12742}; D {'terms': 25, 'maxbits': 109, 'deg_nu': 24, 'deg_x': 0, 'totalbits': 2292}
+  D = R/g: constant 84934656; (n+l)^k: {1: 2, 2: 2, 8: 1}; other factors: [('g*', 3, 1), ('f', 3, 2), ('P10', 10, 1)]
+[    13.9s] (R2) R2Th, R2Dl: deg_x A = 4, deg_x B = 9; A {'terms': 15, 'maxbits': 12, 'deg_nu': 4, 'deg_x': 4, 'totalbits': 131}; B {'terms': 65, 'maxbits': 29, 'deg_nu': 10, 'deg_x': 9, 'totalbits': 1362}
+    bezout_adjugate: 5 primes, 77 points
+[    15.7s] (R2) R2Th, R2Dl: adjugate certificate verified. U {'terms': 405, 'maxbits': 163, 'deg_nu': 48, 'deg_x': 8, 'totalbits': 51119}; V {'terms': 166, 'maxbits': 146, 'deg_nu': 42, 'deg_x': 3, 'totalbits': 18967}; R {'terms': 41, 'maxbits': 150, 'deg_nu': 40, 'deg_x': 0, 'totalbits': 5035}
+  R = Res_x(A,B): constant 722204136308736; (n+l)^k: {2: 8, 3: 6, 5: 5, 6: 11, 7: 4}; other factors: [('f', 3, 1), ('g*', 3, 1)]
+[    15.7s] (R2) R2Th, R2Dl: common nu-content g = 1451188224*(nu + 2)**2*(nu + 3)**4*(nu + 5)**5*(nu + 6)**11*(nu + 7)**3
+[    15.7s] (R2) R2Th, R2Dl: reduced certificate verified. U' {'terms': 180, 'maxbits': 69, 'deg_nu': 23, 'deg_x': 8, 'totalbits': 8959}; V' {'terms': 66, 'maxbits': 53, 'deg_nu': 17, 'deg_x': 3, 'totalbits': 2492}; D {'terms': 16, 'maxbits': 56, 'deg_nu': 15, 'deg_x': 0, 'totalbits': 745}
+  D = R/g: constant 497664; (n+l)^k: {2: 6, 3: 2, 7: 1}; other factors: [('f', 3, 1), ('g*', 3, 1)]
+[    15.7s] (R3) R3Th, R3Dl: deg_x A = 4, deg_x B = 9; A {'terms': 15, 'maxbits': 13, 'deg_nu': 4, 'deg_x': 4, 'totalbits': 137}; B {'terms': 65, 'maxbits': 31, 'deg_nu': 10, 'deg_x': 9, 'totalbits': 1450}
+    bezout_adjugate: 5 primes, 77 points
+[    17.5s] (R3) R3Th, R3Dl: adjugate certificate verified. U {'terms': 405, 'maxbits': 168, 'deg_nu': 48, 'deg_x': 8, 'totalbits': 52638}; V {'terms': 166, 'maxbits': 150, 'deg_nu': 42, 'deg_x': 3, 'totalbits': 19357}; R {'terms': 41, 'maxbits': 153, 'deg_nu': 40, 'deg_x': 0, 'totalbits': 5138}
+  R = Res_x(A,B): constant 722204136308736; (n+l)^k: {1: 4, 3: 8, 4: 2, 6: 7, 7: 10, 8: 3}; other factors: [('g*', 3, 2)]
+[    17.5s] (R3) R3Th, R3Dl: common nu-content g = 2902376448*(nu + 1)**3*(nu + 3)**2*(nu + 4)*(nu + 6)**7*(nu + 7)**10*(nu + 8)**2*(17*nu**3 - 5*nu**2 - 680*nu - 1600)
+[    17.6s] (R3) R3Th, R3Dl: reduced certificate verified. U' {'terms': 153, 'maxbits': 61, 'deg_nu': 20, 'deg_x': 8, 'totalbits': 6599}; V' {'terms': 54, 'maxbits': 43, 'deg_nu': 14, 'deg_x': 3, 'totalbits': 1607}; D {'terms': 13, 'maxbits': 46, 'deg_nu': 12, 'deg_x': 0, 'totalbits': 501}
+  D = R/g: constant 248832; (n+l)^k: {1: 1, 3: 6, 4: 1, 8: 1}; other factors: [('g*', 3, 1)]
+[    17.6s] done

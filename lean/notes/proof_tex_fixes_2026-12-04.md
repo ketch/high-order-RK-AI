@@ -44,5 +44,14 @@ Checks: scratch build (pdflatex + bibtex + 2x pdflatex) has no errors, no undefi
   Θ = det[B_{i+j}] = 0 and Ω = C_0C_2 - C_1^2 = 0; Res_x gives f²g*²P₁₀ (degrees 6, 10). (R2)/(R3):
   Θ_j = 0 and Δ_j = det[⟨t^{1+i+k}(t-x)(t-Y)⟩] = 0; Res_x(Θ_j, U_j³Δ_j) gives fg* and g*² (degrees
   4, 9). Φ, the elimination in y, and the gcds are gone; appendix rewritten. check_proof.py rewritten for
-  the new route (run on the workstation, 174 s, FAILURES: 0). The Lean geometric-family files are
-  being updated separately.
+  the new route (run on the workstation, 174 s, FAILURES: 0).
+- Lean geometric family (same day): `P2/ThmA/{GeoInput,GeoCertR1,GeoCertR23,GeoElim,Geo}.lean` follow the
+  new route (ψ ∝ S via the homogeneous 4×4 Hankel solve `peN_hankel`; Γ := C_0C_2 − C_1² array `GamA`;
+  R2/R3 via the adjugate of the 3×3 matrix and q ≠ 0). Generators `lean/scripts/peN_*.py` (regenerate
+  the five files byte-identically; logs `peN_*.log`). The (R2)/(R3) determinant arrays `R2Dl`, `R3Dl`
+  coincide with the old `R2Vpsi`, `R3Vpsi` (U_j³ψ(Y)): the cubics p with ⟨t(t−x)pG⟩ = 0 for all G ∈ P₂
+  are the multiples of ψ, so Δ_j = 0 exactly when ψ(Y) = 0. Superseded: `p2e_gen_cert.py`, `peG_gen.py`,
+  `peG_fill.py`, `p2stub_e_check.py`, `check_p2e_geom.py` read the removed arrays and no longer run
+  against the current `GeoInput.lean`; kept as the record of the previous route.
+  Integrated build of `RKBound` and `RKBound.Witness` (HEAD 71de788 + these files): success, standard
+  axioms only for the top results, no `sorry`.
