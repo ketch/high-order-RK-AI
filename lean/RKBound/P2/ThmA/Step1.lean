@@ -37,18 +37,71 @@ theorem mom_ne_zero (ν : ℕ) {q : K[X]} (hq0 : q ≠ 0) (hq : q.natDegree ≤ 
   intro j hj1 hj4
   interval_cases j <;> assumption
 
+/-- Cleared form of `L_N(α t + β t² + γ t³) = 0`. -/
+theorem d1_clear (N : ℕ) (α β γ : K) (e : Lmom N (D0.cub3 α β γ) = 0) :
+    α * (((N : K) + 3) * ((N : K) + 4)) + 2 * β * ((N : K) + 4) + 6 * γ = 0 := by
+  have hX : Lmom N (X : K[X]) = catMom N 1 := by rw [← Lmom_X_pow, pow_one]
+  have hL : Lmom N (D0.cub3 α β γ) = α * catMom N 1 + β * catMom N 2 + γ * catMom N 3 := by
+    unfold D0.cub3
+    rw [map_add, map_add, Lmom_C_mul, Lmom_C_mul, Lmom_C_mul, hX, Lmom_X_pow, Lmom_X_pow]
+  have g1 : ((N + 1 + 1).factorial : K) = ((N : K) + 2) * ((N : K) + 1) * (N.factorial : K) := by
+    simp only [Nat.factorial_succ]; push_cast; ring
+  have g2 : ((N + 2 + 1).factorial : K) =
+      ((N : K) + 3) * ((N : K) + 2) * ((N : K) + 1) * (N.factorial : K) := by
+    rw [show N + 2 + 1 = N + 1 + 1 + 1 by ring]
+    simp only [Nat.factorial_succ]; push_cast; ring
+  have g3 : ((N + 3 + 1).factorial : K) =
+      ((N : K) + 4) * ((N : K) + 3) * ((N : K) + 2) * ((N : K) + 1) * (N.factorial : K) := by
+    rw [show N + 3 + 1 = N + 1 + 1 + 1 + 1 by ring]
+    simp only [Nat.factorial_succ]; push_cast; ring
+  have hf : (N.factorial : K) ≠ 0 := Nat.cast_ne_zero.mpr (Nat.factorial_ne_zero _)
+  have h1 : (N : K) + 1 ≠ 0 := by exact_mod_cast (show N + 1 ≠ 0 by omega)
+  have h2 : (N : K) + 2 ≠ 0 := by exact_mod_cast (show N + 2 ≠ 0 by omega)
+  have h3 : (N : K) + 3 ≠ 0 := by exact_mod_cast (show N + 3 ≠ 0 by omega)
+  have h4 : (N : K) + 4 ≠ 0 := by exact_mod_cast (show N + 4 ≠ 0 by omega)
+  have hD : (((N : K) + 4) * ((N : K) + 3) * ((N : K) + 2) * ((N : K) + 1) * (N.factorial : K)) ≠ 0 := by
+    simp only [ne_eq, mul_eq_zero, not_or]; exact ⟨⟨⟨⟨h4, h3⟩, h2⟩, h1⟩, hf⟩
+  have m1 : (((N : K) + 4) * ((N : K) + 3) * ((N : K) + 2) * ((N : K) + 1) * (N.factorial : K)) *
+      catMom N 1 = ((N : K) + 3) * ((N : K) + 4) := by
+    unfold catMom; rw [g1]; simp only [Nat.factorial_one, Nat.cast_one]; field_simp
+  have m2 : (((N : K) + 4) * ((N : K) + 3) * ((N : K) + 2) * ((N : K) + 1) * (N.factorial : K)) *
+      catMom N 2 = 2 * ((N : K) + 4) := by
+    unfold catMom; rw [g2]
+    simp only [Nat.factorial_two, Nat.cast_ofNat]; field_simp
+  have m3 : (((N : K) + 4) * ((N : K) + 3) * ((N : K) + 2) * ((N : K) + 1) * (N.factorial : K)) *
+      catMom N 3 = 6 := by
+    unfold catMom; rw [g3]
+    simp only [show Nat.factorial 3 = 6 by rfl, Nat.cast_ofNat]; field_simp
+  rw [hL] at e
+  linear_combination (((N : K) + 4) * ((N : K) + 3) * ((N : K) + 2) * ((N : K) + 1) *
+    (N.factorial : K)) * e - α * m1 - β * m2 - γ * m3
+
 /-- **A1c** (Step 1, first bullet): H1 = H2 = H3 = 0 forces h = 0 on T_2. -/
 theorem star_H123 (n : ℕ) (α β γ : K) (e1 : Lmom (n + 1) (D0.cub3 α β γ) = 0)
     (e2 : Lmom (n + 2) (D0.cub3 α β γ) = 0) (e3 : Lmom (n + 3) (D0.cub3 α β γ) = 0) :
     α = 0 ∧ β = 0 ∧ γ = 0 := by
-  sorry
+  have c1 := d1_clear (n + 1) α β γ e1
+  have c2 := d1_clear (n + 2) α β γ e2
+  have c3 := d1_clear (n + 3) α β γ e3
+  push_cast at c1 c2 c3
+  have hα : α = 0 := by linear_combination (c3 - 2 * c2 + c1) / 2
+  have hβ : β = 0 := by linear_combination (c2 - c1) / 2 - ((n : K) + 5) * hα
+  have hγ : γ = 0 := by
+    linear_combination c1 / 6 - (((n : K) + 4) * ((n : K) + 5)) / 6 * hα - ((n : K) + 5) / 3 * hβ
+  exact ⟨hα, hβ, hγ⟩
 
 /-- **A1d** (Step 1, eq:quad): H3 = H4 = 0 gives h = γ t π with
 π = t² − 6t/(n+8) + 6/((n+7)(n+8)). -/
 theorem star_pi (n : ℕ) (α β γ : K) (e3 : Lmom (n + 3) (D0.cub3 α β γ) = 0)
     (e4 : Lmom (n + 4) (D0.cub3 α β γ) = 0) :
     α * (((n : K) + 7) * ((n : K) + 8)) = 6 * γ ∧ β * ((n : K) + 8) = -6 * γ := by
-  sorry
+  have c3 := d1_clear (n + 3) α β γ e3
+  have c4 := d1_clear (n + 4) α β γ e4
+  push_cast at c3 c4
+  have hβ : β = -(α * ((n : K) + 7)) := by linear_combination (c4 - c3) / 2
+  constructor
+  · linear_combination -c4 + 2 * ((n : K) + 8) * hβ
+  · linear_combination c4 - ((n : K) + 8) * hβ
 
 /-- **A1g, case H5** (point-mass comparison): the forms of lem:hforms (H5) and eq:quad are
 incompatible, by `9(n+8)B − (3x(n+8)+12)(n+7)A = 36(n+4)`. -/

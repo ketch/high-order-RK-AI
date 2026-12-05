@@ -99,7 +99,26 @@ theorem lin_eqs (ν : ℕ) (q : K[X]) (α β γ : K) :
     Lmom ν (q * (X * cub3 α β γ)) = α * momR ν q 2 + β * momR ν q 3 + γ * momR ν q 4 ∧
     Lmom ν (q * polyJ (cub3 α β γ)) =
       α * momR ν q 2 / 2 + β * momR ν q 3 / 3 + γ * momR ν q 4 / 4 := by
-  sorry
+  refine ⟨?_, ?_, ?_⟩
+  · have e : q * cub3 α β γ = C α * (q * X ^ 1) + C β * (q * X ^ 2) + C γ * (q * X ^ 3) := by
+      unfold cub3; ring
+    rw [e, map_add, map_add, Lmom_C_mul, Lmom_C_mul, Lmom_C_mul]
+    rfl
+  · have e : q * (X * cub3 α β γ) = C α * (q * X ^ 2) + C β * (q * X ^ 3) + C γ * (q * X ^ 4) := by
+      unfold cub3; ring
+    rw [e, map_add, map_add, Lmom_C_mul, Lmom_C_mul, Lmom_C_mul]
+    rfl
+  · have e : polyJ (cub3 α β γ) =
+        C (α / ((1 : ℕ) + 1 : K)) * X ^ (1 + 1) + C (β / ((2 : ℕ) + 1 : K)) * X ^ (2 + 1) +
+          C (γ / ((3 : ℕ) + 1 : K)) * X ^ (3 + 1) := by
+      unfold cub3
+      rw [show C α * (X : K[X]) = C α * X ^ 1 by rw [pow_one], map_add, map_add, d0_polyJ_C_mul_X_pow, d0_polyJ_C_mul_X_pow, d0_polyJ_C_mul_X_pow]
+    have e' : q * polyJ (cub3 α β γ) = C (α / 2) * (q * X ^ 2) + C (β / 3) * (q * X ^ 3) +
+        C (γ / 4) * (q * X ^ 4) := by
+      rw [e]; push_cast; norm_num; ring
+    rw [e', map_add, map_add, Lmom_C_mul, Lmom_C_mul, Lmom_C_mul, ← momR_def, ← momR_def,
+      ← momR_def]
+    ring
 
 /-- **A0k instance** (eq:leftid with disjoint supports; used by A1f, A2e1, A3a). A left vector
 of order 5 supported on stages 1..5 (Lean 0..4) and a right combination of length ≤ 2 vanishing
@@ -108,6 +127,25 @@ theorem orth3 {ν : ℕ} {q : K[X]} {a : Tab K} {u v : Vec K} {hh : K[X]}
     (hG : IsG (momR ν q) 5 11 a u) (hu : ∀ i, 5 ≤ i → i ≤ 10 → u i = 0)
     (hR : IsRight a 2 v hh) (hv : ∀ i ≤ 4, v i = 0) :
     Lmom ν (q * hh) = 0 ∧ Lmom ν (q * (X * hh)) = 0 ∧ Lmom ν (q * polyJ hh) = 0 := by
-  sorry
+  have hd : ∀ w : Vec K, (∀ i ≤ 4, w i = 0) → dot 11 u w = 0 := by
+    intro w hw
+    unfold dot
+    refine Finset.sum_eq_zero fun i hi => ?_
+    rw [Finset.mem_range] at hi
+    by_cases h4 : i ≤ 4
+    · rw [hw i h4, mul_zero]
+    · rw [hu i (by omega) (by omega), zero_mul]
+  refine ⟨?_, ?_, ?_⟩
+  · rw [← pair_right_momR hG hR (by norm_num)]
+    exact hd v hv
+  · rw [← pair_right_momR hG hR.mulC (by norm_num)]
+    refine hd _ fun i hi => ?_
+    simp only [RK.mulC, hv i hi, mul_zero]
+  · rw [← pair_right_momR hG hR.mulA (by norm_num)]
+    refine hd _ fun i hi => ?_
+    simp only [RK.mulA]
+    refine Finset.sum_eq_zero fun j hj => ?_
+    rw [Finset.mem_range] at hj
+    rw [hv j (by omega), mul_zero]
 
 end RK.ThmA.D0
