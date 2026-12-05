@@ -15,6 +15,9 @@ changes." This replaces the earlier rule that every session could commit its own
 - Several sessions share this working tree. Do not modify, move or delete files that another session
   wrote unless the manager asks you to.
 - Pushing, rewriting history, and deleting other sessions' work need the user's approval.
+- **Don't commit binary files that can be regenerated quickly** (user's instruction, 2026-12-05). This
+  typically includes PDFs generated from `.tex` files: commit the `.tex` source (and any inputs it needs),
+  not the PDF or the LaTeX build files. `.gitignore` ignores `explainers/*.pdf` and `writeup/**/*.pdf`.
 
 ## Compute
 
