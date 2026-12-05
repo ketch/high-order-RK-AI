@@ -1,0 +1,20 @@
+PASS eq:pairC i=0 j=0
+PASS eq:pairC i=0 j=1
+PASS eq:pairC i=0 j=2
+PASS eq:pairC i=0 j=3
+PASS eq:pairC i=0 j=4
+PASS eq:pairC i=1 j=0
+PASS eq:pairC i=1 j=1
+PASS eq:pairC i=1 j=2
+PASS eq:pairC i=1 j=3
+PASS eq:pairC i=2 j=0
+PASS eq:pairC i=2 j=1
+PASS eq:pairC i=2 j=2
+PASS eq:pairC i=3 j=0
+PASS eq:pairC i=3 j=1
+PASS eq:pairC i=4 j=0
+PASS lem:calc(iv) L_n(J^0 h) = L_(n+0)(h)
+PASS lem:calc(iv) L_n(J^1 h) = L_(n+1)(h)
+PASS lem:calc(iv) L_n(J^2 h) = L_(n+2)(h)
+PASS lem:calc(iv) L_n(J^3 h) = L_(n+3)(h)
+FAILURES: 0

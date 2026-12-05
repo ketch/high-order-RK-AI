@@ -1,0 +1,30 @@
+PASS r=4: R_w(A^T b) = R_Aw(b) - lam_w R_(A C^|w|)(b), |w|<=r-3
+PASS r=4: R_w((C-gI)b) = R_Cw(b) - g R_w(b), |w|<=r-3
+PASS r=4: (A^T b)_r = 0
+PASS r=4: m_j(A^T b) = m_(j+1)(b)/(j+1) + R_(AC^(j-1))(b), j=1..r-2
+PASS r=4: c_1 = 0
+PASS r=5: R_w(A^T b) = R_Aw(b) - lam_w R_(A C^|w|)(b), |w|<=r-3
+PASS r=5: R_w((C-gI)b) = R_Cw(b) - g R_w(b), |w|<=r-3
+PASS r=5: (A^T b)_r = 0
+PASS r=5: m_j(A^T b) = m_(j+1)(b)/(j+1) + R_(AC^(j-1))(b), j=1..r-2
+PASS r=5: c_1 = 0
+PASS r=6: R_w(A^T b) = R_Aw(b) - lam_w R_(A C^|w|)(b), |w|<=r-3
+PASS r=6: R_w((C-gI)b) = R_Cw(b) - g R_w(b), |w|<=r-3
+PASS r=6: (A^T b)_r = 0
+PASS r=6: m_j(A^T b) = m_(j+1)(b)/(j+1) + R_(AC^(j-1))(b), j=1..r-2
+PASS r=6: c_1 = 0
+PASS r=4: b^T A^(r-2) c = b_r a_(r,r-1)...a_32 c_2
+PASS r=4: lam(A^(r-2)) = 1/(r-1)!
+PASS r=5: b^T A^(r-2) c = b_r a_(r,r-1)...a_32 c_2
+PASS r=5: lam(A^(r-2)) = 1/(r-1)!
+PASS r=6: b^T A^(r-2) c = b_r a_(r,r-1)...a_32 c_2
+PASS r=6: lam(A^(r-2)) = 1/(r-1)!
+PASS r=7: b^T A^(r-2) c = b_r a_(r,r-1)...a_32 c_2
+PASS r=7: lam(A^(r-2)) = 1/(r-1)!
+   r=5 S={1,2,3,4}: consistent=True, geometric moments and x!=0 forced: True
+PASS prop:supp r=5: every support pattern outside (i),(ii),(iii) is inconsistent
+PASS prop:supp r=6: every support pattern outside (i),(ii),(iii) is inconsistent
+PASS prop:supp r=7: every support pattern outside (i),(ii),(iii) is inconsistent
+PASS RK4: (C - c_4 I) b = lambda A^T b on stages 2..4
+PASS RK4: eq:cut moment relations (lambda=-1)
+FAILURES: 0

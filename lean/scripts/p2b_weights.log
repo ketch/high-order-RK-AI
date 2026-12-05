@@ -1,0 +1,38 @@
+PASS sum_k P_k M(nu, k+1+i) = 0, i=0
+PASS sum_k P_k M(nu, k+1+i) = 0, i=1
+PASS sum_k P_k M(nu, k+1+i) = 0, i=2
+PASS leading coefficient of P_nu is (nu+5)(nu+6)(nu+7) (nonzero for nu>=0)
+PASS catMom_succ': M(k+1) = M(k)(k+1)/(nu+k+2), k=0..6
+PASS (d)(iii): sum_k P_k m_(k+1) = 0 identically for deg q <= 2
+PASS (d)(iii): det[M(1+k+i) | x^k] / P_nu(x) is free of x: 24/((nu + 2)*(nu + 3)**2*(nu + 4)**2*(nu + 5)**2*(nu + 6)*gamma(nu + 1)**2*gamma(nu + 8))
+PASS (d)(iii): that ratio is nonzero
+PASS (c): sum_j g_j M(1+i+j) = m_(i+2) - x m_(i+1), i=0
+PASS (c): sum_j g_j M(1+i+j) = m_(i+2) - x m_(i+1), i=1
+PASS (c): sum_j g_j M(1+i+j) = m_(i+2) - x m_(i+1), i=2
+PASS (c): g = 0 forces q = 0
+PASS Hankel det a=3, k=3 nonzero (symbolic nu)
+PASS Hankel det a=2, k=3 nonzero (symbolic nu)
+PASS Hankel det a=2, k=4 nonzero (symbolic nu)
+PASS Hankel det a=1, k=4 nonzero (symbolic nu)
+PASS Hankel det a=3, k=2 nonzero (symbolic nu)
+PASS Hankel det a=2, k=2 nonzero (symbolic nu)
+PASS Hankel det a=1, k=3 nonzero (symbolic nu)
+PASS hforms S<={1,2}, m2!=0: alpha=beta=0 ([{alpha: 0, beta: 0}])
+PASS hforms S={1}: alpha=0 ([{alpha: 0}])
+PASS hforms S<={1,4}, m1 m4!=0: alpha=gamma=0 ([{alpha: 0, gamma: 0}])
+PASS hforms S={4}: gamma=0 ([{gamma: 0}])
+PASS hforms point mass: h = gamma t(t-x)(t-x/2) ([{alpha: gamma*x**2/2, beta: -3*gamma*x/2}])
+PASS hforms point mass: the two conditions have rank 2 iff x != 0 (2x2 minor -x^4/6)
+PASS point-mass moments m_k = (m1/x) x^k for k=1..4
+PASS lem:66(b): weight of u_x is (1-t)^n q_x with q_x = (x0 + xA/(n+1), xC - xA/(n+1)) (moments k=0..5)
+PASS lem:66(b): q_x = 0 iff x = xA*(-1/(n+1), 1, 1/(n+1)) (delta's coefficients) [{x0: -xA/(n + 1), xC: xA/(n + 1)}]
+PASS lem:66(b): the stage-7 entry of u_x is b_7 (x0 + xC c_7) (A^T b vanishes at the last stage)
+PASS eq:delta: delta_7 = -(1-c_7) b_7/(n+1)
+PASS eq:deltazero: M(n,k+1)/(k+1) = (M(n,k)-M(n,k+1))/(n+1), k=1
+PASS eq:deltazero: M(n,k+1)/(k+1) = (M(n,k)-M(n,k+1))/(n+1), k=2
+PASS eq:deltazero: M(n,k+1)/(k+1) = (M(n,k)-M(n,k+1))/(n+1), k=3
+PASS eq:deltazero: M(n,k+1)/(k+1) = (M(n,k)-M(n,k+1))/(n+1), k=4
+PASS eq:deltazero: M(n,k+1)/(k+1) = (M(n,k)-M(n,k+1))/(n+1), k=5
+PASS eq:deltazero: M(n,k+1)/(k+1) = (M(n,k)-M(n,k+1))/(n+1), k=6
+PASS eq:deltazero: M(n,k+1)/(k+1) = (M(n,k)-M(n,k+1))/(n+1), k=7
+FAILURES: 0

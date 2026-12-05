@@ -1,0 +1,270 @@
+# Log of check_p2b_tails_gb.jl runs (workstation CPU 4, Groebner.jl 0.10.12, Julia 1.10).
+# Reading guide: lines 'zero conclusion: unit ideal = true' are the claims (each recomputed with a 2nd seed).
+# In the sanity phase ('mutant', 'consistent') results are modulo 2^31-1. A final 'FAIL' line can be caused
+# only by a sanity item, never by a claim: T4d n=0 (first run) and the last run (T4d n=sym, MUTH=1, NPOS=1):
+# the mutant H1 = 0 is implied (T4(d) also gives H1 = 0); the rerun of T4d n=0 with mutant H0 passes;
+# T4e n=0, T4evac, T5cvac (branch hypotheses are inconsistent: E5), and T4evac/T4x with n symbolic and
+# npos=0 (n = -2 is a genuine exception; with npos=1, i.e. (n+1)...(n+5) != 0, both PASS).
+# Runs stopped by me (slow non-unit sanity computations, no claim affected): T5a n=0 norm (consistency),
+# T5b n=0, T5c n=0, T4x n=0 (mutant), T5x n=0 (mutant). Julia stack traces of the stopped runs removed.
+
+## phase 1: T4(a-c) normalized, with sanity checks
+## gb_T4norm.log
+case=T4a n=sym norm=true  vars=27 hyps=13 eqs=0 nonzeros=2
+  nonzero conclusion: unit ideal = true   (5.2 s, |G| = 1)
+  conclusion trivially true (g = 0 identically)
+  conclusion trivially true (g = 0 identically)
+  zero conclusion: unit ideal = true   (0.0 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.2 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.2 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.0 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.0 s, |G| = 1)
+  mutant (not claimed) conclusion: unit ideal mod p = false (expected false)   (111.5 s)
+  branch hypotheses consistent (not unit ideal) = true   (241.5 s)
+PASS T4a n=sym norm=true
+case=T4b n=sym norm=true  vars=27 hyps=13 eqs=0 nonzeros=3
+  zero conclusion: unit ideal = true   (6.1 s, |G| = 1)
+  conclusion trivially true (g = 0 identically)
+  zero conclusion: unit ideal = true   (0.0 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.0 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.0 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.0 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.0 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.0 s, |G| = 1)
+  mutant (not claimed) conclusion: unit ideal mod p = false (expected false)   (2.9 s)
+  branch hypotheses consistent (not unit ideal) = true   (16.0 s)
+PASS T4b n=sym norm=true
+case=T4c n=sym norm=true  vars=27 hyps=13 eqs=1 nonzeros=2
+  zero conclusion: unit ideal = true   (5.2 s, |G| = 1)
+  mutant (not claimed) conclusion: unit ideal mod p = false (expected false)   (2.8 s)
+  branch hypotheses consistent (not unit ideal) = true   (1.2 s)
+PASS T4c n=sym norm=true
+case=T4a n=sym norm=false  vars=27 hyps=13 eqs=0 nonzeros=2
+  nonzero conclusion: unit ideal = true   (5.2 s, |G| = 1)
+  conclusion trivially true (g = 0 identically)
+  conclusion trivially true (g = 0 identically)
+  zero conclusion: unit ideal = true   (0.1 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.1 s, |G| = 1)
+  zero conclusion: unit ideal = true   (3.5 s, |G| = 1)
+  zero conclusion: unit ideal = true   (35.8 s, |G| = 1)
+  zero conclusion: unit ideal = true   (35.0 s, |G| = 1)
+iterate at ./range.jl:901 [inlined]
+linalg_extract_sparse_row! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/backend.jl:911 [inlined]
+#linalg_reduce_dense_row_by_pivots_sparse!#129 at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/backend.jl:428
+linalg_reduce_dense_row_by_pivots_sparse! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/backend.jl:369 [inlined]
+linalg_reduce_dense_row_by_pivots_sparse! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/backend.jl:369 [inlined]
+linalg_randomized_reduce_matrix_lower_part! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/backend_randomized.jl:106
+linalg_randomized_sparse! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/backend_randomized.jl:22 [inlined]
+_linalg_main! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/linalg.jl:165
+#linalg_main!#118 at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/linalg.jl:42 [inlined]
+linalg_main! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/linalg.jl:23 [inlined]
+linalg_main! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/linalg.jl:23 [inlined]
+f4_reduction! at /home/user/.julia/packages/Groebner/VbudX/src/f4/f4.jl:55
+f4! at /home/user/.julia/packages/Groebner/VbudX/src/f4/f4.jl:436
+_groebner2 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:113
+groebner2 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:84
+__groebner1 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:61
+_groebner1 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:40
+jfptr__groebner1_22779 at /home/user/.julia/compiled/v1.10/Groebner/gyrXp_dn0kt.so (unknown line)
+groebner0 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:10
+#groebner#304 at /home/user/.julia/packages/Groebner/VbudX/src/interface.jl:113 [inlined]
+groebner at /home/user/.julia/packages/Groebner/VbudX/src/interface.jl:111
+top-level scope at /home/user/p2bcheck/check_p2b_tails_gb.jl:166
+eval at ./boot.jl:385 [inlined]
+include_string at ./loading.jl:2162
+_include at ./loading.jl:2222
+include at ./Base.jl:495
+jfptr_include_46667.1 at /home/user/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+exec_options at ./client.jl:316
+_start at ./client.jl:550
+jfptr__start_83280.1 at /home/user/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+## gb_main.log
+case=T4a n=sym norm=false  vars=27 hyps=13 eqs=0 nonzeros=2
+  nonzero conclusion: unit ideal = true   (5.2 s, |G| = 1)
+  conclusion trivially true (g = 0 identically)
+  conclusion trivially true (g = 0 identically)
+  zero conclusion: unit ideal = true   (0.1 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.1 s, |G| = 1)
+  zero conclusion: unit ideal = true   (3.5 s, |G| = 1)
+  zero conclusion: unit ideal = true   (35.6 s, |G| = 1)
+  zero conclusion: unit ideal = true   (34.7 s, |G| = 1)
+PASS T4a n=sym norm=false
+case=T4b n=sym norm=false  vars=27 hyps=13 eqs=0 nonzeros=3
+  zero conclusion: unit ideal = true   (6.3 s, |G| = 1)
+  conclusion trivially true (g = 0 identically)
+  zero conclusion: unit ideal = true   (1.5 s, |G| = 1)
+  zero conclusion: unit ideal = true   (1.4 s, |G| = 1)
+  zero conclusion: unit ideal = true   (1.3 s, |G| = 1)
+  zero conclusion: unit ideal = true   (1.3 s, |G| = 1)
+  zero conclusion: unit ideal = true   (1.3 s, |G| = 1)
+  zero conclusion: unit ideal = true   (1.4 s, |G| = 1)
+PASS T4b n=sym norm=false
+case=T4c n=sym norm=false  vars=27 hyps=13 eqs=1 nonzeros=2
+  zero conclusion: unit ideal = true   (5.3 s, |G| = 1)
+PASS T4c n=sym norm=false
+case=T4d n=sym norm=false  vars=27 hyps=13 eqs=1 nonzeros=2
+  zero conclusion: unit ideal = true   (5.2 s, |G| = 1)
+PASS T4d n=sym norm=false
+case=T4e n=sym norm=false  vars=27 hyps=13 eqs=2 nonzeros=2
+  zero conclusion: unit ideal = true   (6.1 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.0 s, |G| = 1)
+PASS T4e n=sym norm=false
+case=T5a n=sym norm=true  vars=35 hyps=25 eqs=0 nonzeros=2
+  zero conclusion: unit ideal = true   (5.5 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.9 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.0 s, |G| = 1)
+PASS T5a n=sym norm=true
+case=T5b n=sym norm=false  vars=35 hyps=25 eqs=1 nonzeros=2
+  zero conclusion: unit ideal = true   (6.7 s, |G| = 1)
+PASS T5b n=sym norm=false
+case=T5c n=sym norm=false  vars=35 hyps=25 eqs=2 nonzeros=2
+  zero conclusion: unit ideal = true   (6.1 s, |G| = 1)
+  zero conclusion: unit ideal = true   (1.2 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.3 s, |G| = 1)
+PASS T5c n=sym norm=false
+case=T5a n=sym norm=false  vars=35 hyps=25 eqs=0 nonzeros=2
+  zero conclusion: unit ideal = true   (57.8 s, |G| = 1)
+  zero conclusion: unit ideal = true   (41.8 s, |G| = 1)
+  zero conclusion: unit ideal = true   (38.8 s, |G| = 1)
+PASS T5a n=sym norm=false
+case=T4d n=0 norm=false  vars=26 hyps=13 eqs=1 nonzeros=2
+  zero conclusion: unit ideal = true   (5.2 s, |G| = 1)
+  mutant (not claimed) conclusion: unit ideal mod p = true (expected false)   (1.4 s)
+  branch hypotheses consistent (not unit ideal) = true   (4.7 s)
+FAIL T4d n=0 norm=false
+case=T4e n=0 norm=false  vars=26 hyps=13 eqs=2 nonzeros=2
+  zero conclusion: unit ideal = true   (5.3 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.9 s, |G| = 1)
+  mutant (not claimed) conclusion: unit ideal mod p = true (expected false)   (1.4 s)
+  branch hypotheses consistent (not unit ideal) = false   (0.0 s)
+FAIL T4e n=0 norm=false
+case=T5a n=0 norm=true  vars=34 hyps=25 eqs=0 nonzeros=2
+  zero conclusion: unit ideal = true   (5.6 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.9 s, |G| = 1)
+  zero conclusion: unit ideal = true   (0.0 s, |G| = 1)
+  mutant (not claimed) conclusion: unit ideal mod p = false (expected false)   (363.0 s)
+getindex at ./essentials.jl:13 [inlined]
+getindex at ./abstractarray.jl:1293 [inlined]
+hashtable_insert_polynomial_multiple! at /home/user/.julia/packages/Groebner/VbudX/src/f4/hashtable.jl:485
+matrix_polynomial_multiple_to_row! at /home/user/.julia/packages/Groebner/VbudX/src/f4/matrix.jl:306 [inlined]
+f4_find_multiplied_reducer! at /home/user/.julia/packages/Groebner/VbudX/src/f4/f4.jl:278
+f4_symbolic_preprocessing! at /home/user/.julia/packages/Groebner/VbudX/src/f4/f4.jl:101
+f4! at /home/user/.julia/packages/Groebner/VbudX/src/f4/f4.jl:435
+_groebner2 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:113
+groebner2 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:84
+__groebner1 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:61
+_groebner1 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:40
+jfptr__groebner1_22779 at /home/user/.julia/compiled/v1.10/Groebner/gyrXp_dn0kt.so (unknown line)
+groebner0 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:10
+#groebner#304 at /home/user/.julia/packages/Groebner/VbudX/src/interface.jl:113 [inlined]
+groebner at /home/user/.julia/packages/Groebner/VbudX/src/interface.jl:111
+eval at ./boot.jl:385 [inlined]
+include_string at ./loading.jl:2162
+_include at ./loading.jl:2222
+include at ./Base.jl:495
+jfptr_include_46667.1 at /home/user/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+exec_options at ./client.jl:316
+_start at ./client.jl:550
+jfptr__start_83280.1 at /home/user/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+┌ Info: Possible overflow of exponent vector detected.
+└ Restarting with at least 32 bits per exponent.
+## gb_extra.log
+case=T4evac n=sym npos=0 norm=false  vars=27 hyps=13 eqs=2 nonzeros=2
+  zero conclusion: unit ideal = false   (5.3 s, |G| = 98)
+FAIL T4evac n=sym norm=false
+case=T4evac n=sym npos=1 norm=false  vars=27 hyps=13 eqs=2 nonzeros=3
+  zero conclusion: unit ideal = true   (5.2 s, |G| = 1)
+PASS T4evac n=sym norm=false
+case=T5cvac n=sym npos=0 norm=false  vars=35 hyps=25 eqs=2 nonzeros=2
+  zero conclusion: unit ideal = true   (7.0 s, |G| = 1)
+PASS T5cvac n=sym norm=false
+case=T5cvac n=sym npos=1 norm=false  vars=35 hyps=25 eqs=2 nonzeros=3
+  zero conclusion: unit ideal = true   (7.0 s, |G| = 1)
+PASS T5cvac n=sym norm=false
+case=T4x n=sym npos=0 norm=false  vars=27 hyps=13 eqs=1 nonzeros=1
+  zero conclusion: unit ideal = false   (5.3 s, |G| = 97)
+FAIL T4x n=sym norm=false
+case=T4x n=sym npos=1 norm=false  vars=27 hyps=13 eqs=1 nonzeros=2
+  zero conclusion: unit ideal = true   (5.2 s, |G| = 1)
+PASS T4x n=sym norm=false
+case=T5x n=sym npos=0 norm=false  vars=35 hyps=25 eqs=1 nonzeros=1
+  zero conclusion: unit ideal = true   (6.6 s, |G| = 1)
+PASS T5x n=sym norm=false
+case=T5x n=sym npos=1 norm=false  vars=35 hyps=25 eqs=1 nonzeros=2
+  zero conclusion: unit ideal = true   (6.6 s, |G| = 1)
+PASS T5x n=sym norm=false
+case=T4evac n=0 npos=0 norm=false  vars=26 hyps=13 eqs=2 nonzeros=2
+  zero conclusion: unit ideal = true   (6.1 s, |G| = 1)
+  mutant (not claimed) conclusion: unit ideal mod p = true (expected false)   (1.4 s)
+  branch hypotheses consistent (not unit ideal) = false   (0.0 s)
+FAIL T4evac n=0 norm=false
+case=T5cvac n=0 npos=0 norm=false  vars=34 hyps=25 eqs=2 nonzeros=2
+  zero conclusion: unit ideal = true   (7.1 s, |G| = 1)
+  mutant (not claimed) conclusion: unit ideal mod p = true (expected false)   (1.4 s)
+  branch hypotheses consistent (not unit ideal) = false   (0.1 s)
+FAIL T5cvac n=0 norm=false
+case=T4x n=0 npos=0 norm=false  vars=26 hyps=13 eqs=1 nonzeros=1
+  zero conclusion: unit ideal = true   (5.2 s, |G| = 1)
+pairset_update! at /home/user/.julia/packages/Groebner/VbudX/src/f4/basis.jl:467
+f4_update! at /home/user/.julia/packages/Groebner/VbudX/src/f4/f4.jl:75
+f4! at /home/user/.julia/packages/Groebner/VbudX/src/f4/f4.jl:437
+_groebner2 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:113
+groebner2 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:84
+__groebner1 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:61
+_groebner1 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:40
+jfptr__groebner1_22779 at /home/user/.julia/compiled/v1.10/Groebner/gyrXp_dn0kt.so (unknown line)
+groebner0 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:10
+#groebner#304 at /home/user/.julia/packages/Groebner/VbudX/src/interface.jl:113 [inlined]
+groebner at /home/user/.julia/packages/Groebner/VbudX/src/interface.jl:111
+top-level scope at /home/user/p2bcheck/check_p2b_tails_gb_v2.jl:183
+eval at ./boot.jl:385 [inlined]
+include_string at ./loading.jl:2162
+_include at ./loading.jl:2222
+include at ./Base.jl:495
+jfptr_include_46667.1 at /home/user/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+exec_options at ./client.jl:316
+_start at ./client.jl:550
+jfptr__start_83280.1 at /home/user/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+case=T5x n=0 npos=0 norm=false  vars=34 hyps=25 eqs=1 nonzeros=1
+  zero conclusion: unit ideal = true   (7.1 s, |G| = 1)
+- at ./int.jl:86 [inlined]
+mod_p at /home/user/.julia/packages/Groebner/VbudX/src/arithmetic/Zp.jl:114 [inlined]
+linalg_vector_addmul_sparsedense_mod_p! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/backend.jl:771
+#linalg_reduce_dense_row_by_pivots_sparse!#129 at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/backend.jl:415
+linalg_reduce_dense_row_by_pivots_sparse! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/backend.jl:369 [inlined]
+linalg_reduce_dense_row_by_pivots_sparse! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/backend.jl:369 [inlined]
+linalg_randomized_reduce_matrix_lower_part! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/backend_randomized.jl:106
+linalg_randomized_sparse! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/backend_randomized.jl:22 [inlined]
+_linalg_main! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/linalg.jl:165
+#linalg_main!#118 at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/linalg.jl:42 [inlined]
+linalg_main! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/linalg.jl:23 [inlined]
+linalg_main! at /home/user/.julia/packages/Groebner/VbudX/src/f4/linalg/linalg.jl:23 [inlined]
+f4_reduction! at /home/user/.julia/packages/Groebner/VbudX/src/f4/f4.jl:55
+f4! at /home/user/.julia/packages/Groebner/VbudX/src/f4/f4.jl:436
+_groebner2 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:113
+groebner2 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:84
+__groebner1 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:61
+_groebner1 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:40
+jfptr__groebner1_22779 at /home/user/.julia/compiled/v1.10/Groebner/gyrXp_dn0kt.so (unknown line)
+groebner0 at /home/user/.julia/packages/Groebner/VbudX/src/groebner/groebner.jl:10
+#groebner#304 at /home/user/.julia/packages/Groebner/VbudX/src/interface.jl:113 [inlined]
+groebner at /home/user/.julia/packages/Groebner/VbudX/src/interface.jl:111
+top-level scope at /home/user/p2bcheck/check_p2b_tails_gb_v2.jl:183
+eval at ./boot.jl:385 [inlined]
+include_string at ./loading.jl:2162
+_include at ./loading.jl:2222
+include at ./Base.jl:495
+jfptr_include_46667.1 at /home/user/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+exec_options at ./client.jl:316
+_start at ./client.jl:550
+jfptr__start_83280.1 at /home/user/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+case=T4d n=0 npos=0 norm=false  vars=26 hyps=13 eqs=1 nonzeros=2
+  zero conclusion: unit ideal = true   (5.2 s, |G| = 1)
+  mutant (not claimed) conclusion: unit ideal mod p = false (expected false)   (2.2 s)
+  branch hypotheses consistent (not unit ideal) = true   (4.8 s)
+PASS T4d n=0 norm=false
+case=T4d n=sym npos=1 norm=false  vars=27 hyps=13 eqs=1 nonzeros=3
+  zero conclusion: unit ideal = true   (5.2 s, |G| = 1)
+  mutant (not claimed) conclusion: unit ideal mod p = true (expected false)   (1.4 s)
+  branch hypotheses consistent (not unit ideal) = true   (6.0 s)
+FAIL T4d n=sym norm=false

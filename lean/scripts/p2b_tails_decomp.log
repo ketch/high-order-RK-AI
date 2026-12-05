@@ -1,0 +1,30 @@
+PASS m=4: C A^0 v lies in span(A^l v, l>=0) on the tail
+PASS m=4: kappa^(0)_0 = c_0
+PASS m=4: delta^T A^0 C A^0 v = sum_l kappa_l delta^T A^(l+0) v
+PASS m=4: delta^T A^1 C A^0 v = sum_l kappa_l delta^T A^(l+1) v
+PASS m=4: delta^T A^2 C A^0 v = sum_l kappa_l delta^T A^(l+2) v
+PASS m=4: stage 1: (c_1-c_0) (A^0v)_1 = kappa^(0)_1 (A^1v)_1
+PASS m=4: C A^1 v lies in span(A^l v, l>=1) on the tail
+PASS m=4: kappa^(1)_1 = c_1
+PASS m=4: delta^T A^0 C A^1 v = sum_l kappa_l delta^T A^(l+0) v
+PASS m=4: delta^T A^1 C A^1 v = sum_l kappa_l delta^T A^(l+1) v
+PASS m=4: stage 2: (c_2-c_1) (A^1v)_2 = kappa^(1)_2 (A^2v)_2
+PASS m=5: C A^0 v lies in span(A^l v, l>=0) on the tail
+PASS m=5: kappa^(0)_0 = c_0
+PASS m=5: delta^T A^0 C A^0 v = sum_l kappa_l delta^T A^(l+0) v
+PASS m=5: delta^T A^1 C A^0 v = sum_l kappa_l delta^T A^(l+1) v
+PASS m=5: delta^T A^2 C A^0 v = sum_l kappa_l delta^T A^(l+2) v
+PASS m=5: delta^T A^3 C A^0 v = sum_l kappa_l delta^T A^(l+3) v
+PASS m=5: stage 1: (c_1-c_0) (A^0v)_1 = kappa^(0)_1 (A^1v)_1
+PASS m=5: C A^1 v lies in span(A^l v, l>=1) on the tail
+PASS m=5: kappa^(1)_1 = c_1
+PASS m=5: delta^T A^0 C A^1 v = sum_l kappa_l delta^T A^(l+0) v
+PASS m=5: delta^T A^1 C A^1 v = sum_l kappa_l delta^T A^(l+1) v
+PASS m=5: delta^T A^2 C A^1 v = sum_l kappa_l delta^T A^(l+2) v
+PASS m=5: stage 2: (c_2-c_1) (A^1v)_2 = kappa^(1)_2 (A^2v)_2
+PASS m=5: C A^2 v lies in span(A^l v, l>=2) on the tail
+PASS m=5: kappa^(2)_2 = c_2
+PASS m=5: delta^T A^0 C A^2 v = sum_l kappa_l delta^T A^(l+0) v
+PASS m=5: delta^T A^1 C A^2 v = sum_l kappa_l delta^T A^(l+1) v
+PASS m=5: stage 3: (c_3-c_2) (A^2v)_3 = kappa^(2)_3 (A^3v)_3
+FAILURES: 0

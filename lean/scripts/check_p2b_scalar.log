@@ -1,0 +1,22 @@
+PASS catMom = int t^k (1-t)^n/n!, n,k<=8
+PASS W3: sum_k Pc_k catMom n (k+1+i) = 0, i<3, n=0..12
+PASS P_nu = (nu+5)(nu+6)(nu+7) * monic orthogonal cubic for t(1-t)^nu, nu=0..12 (Gram-Schmidt)
+PASS W3 symbolic nu (Pochhammer form)
+PASS W6: sum_j g_j catMom(1+i+j) = m_{i+2} - x m_{i+1}, i<3, nu<=10
+PASS W7: sum_k Pc_k m_{k+1} = 0 identically for deg q <= 2, nu<=10
+PASS W7: sum_k Pc_k m1 x^k = m1 P_nu(x)
+PASS W2 Hankel dets nonzero for (a,d) in [(3, 2), (2, 2), (2, 3), (1, 3), (3, 1), (2, 1), (1, 2)], nu=0..20
+PASS hforms H1 m3=m4=0,m2!=0 (m1 arbitrary): solution space dim 1 and form
+PASS hforms H2 m2=m3=m4=0,m1!=0: solution space dim 2 and form
+PASS hforms H3 m2=m3=0,m1m4!=0: solution space dim 1 and form
+PASS hforms H4 m1=m2=m3=0,m4!=0: solution space dim 2 and form
+PASS hforms H1 with m1 = 0: kernel = K t^3
+PASS hforms H5: kernel is K * t(t-x)(t-x/2)
+PASS lem:66(b) moment identity (qx), N<=11, k<=7
+PASS eq:pair bridge Lmom n (J^j h) = Lmom (n+j) h, n<=6, j<=4
+PASS eq:pairC in Lmom form, n<=6, i+j<=3
+PASS T4(b) bridge: recurrence <=> Lmom(n+j)((X-c)h)=0 and Lmom n ((1-X)^j g) = (n+j)!/n! Lmom(n+j) g
+PASS E5: m=4, a_{s,s-1}=0, c=1 on first m-2 tail stages => b^T A^1 C v = b^T A^1 v
+PASS E5: m=5, a_{s,s-1}=0, c=1 on first m-2 tail stages => b^T A^2 C v = b^T A^2 v
+
+20 PASS, 0 FAIL
