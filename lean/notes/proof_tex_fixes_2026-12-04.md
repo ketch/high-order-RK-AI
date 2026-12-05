@@ -22,6 +22,13 @@ Checks: scratch build (pdflatex + bibtex + 2x pdflatex) has no errors, no undefi
 - E1, proof of prop:cut(c): it used (a) on the block A_{1:r-1}, which for r = 3 has 2 stages, outside
   (a)'s range r ≥ 3. Now cites cor:Wdim with q = r-1 (valid for r-1 ≥ 2).
 - E2, proof of lem:T5(a): the coefficients of Ce_i depend on i; written γ^{(i)}_l.
-- Not applied (user to decide): E5, the hypotheses of lem:T4(e) and lem:T5(c) are contradictory, so Thm A
-  Step 1's third bullet and Step 3's (R4) can be dropped and lem:66 is not needed for Thm A
-  (`lean/notes/p2b_blocks_tails_blueprint_check.md` §3.3). The Lean formalization adopts it.
+- E5 (applied 2026-12-05 on the user's instruction): the hypotheses of lem:T4(e) and lem:T5(c) are
+  contradictory (`lean/notes/p2b_blocks_tails_blueprint_check.md` §3.3; proved in Lean as T4(d′), T5(b′)).
+  Changes: lem:T4(d) is now "H_3 = 0 ⇒ H_2 = 0" and lem:T5(b) "H_4 = 0 ⇒ H_3 = 0", with no condition on
+  a_{s,s-1} (the old (e)/(c) argument gives c = 1 on the tail, then one eq:pairC step gives the
+  contradiction); lem:66 removed; prop:weights(c) (r_0 = 5, deg q ≤ 1), used only by lem:66, removed
+  and (d) relabeled (c); Thm A Step 1's third bullet, Step 3's row (R4), the (R4) case of Step 5 and the
+  mentions of (R4) in Steps 3-4 removed; Thm B Step 0's a_{12,11} ≠ 0 argument and its use in Step 4
+  removed (no longer needed); the overview sentence before the proof of Thm A no longer mentions a
+  positivity argument for the geometric family. check_proof.py: the (R4) integration-by-parts check
+  removed; rerun 46 s, FAILURES: 0. latexmk build without errors or undefined references.

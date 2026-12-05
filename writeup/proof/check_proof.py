@@ -124,9 +124,7 @@ ok("f(8),f(9),g(7),g(8),e(3),e(4)",
 ok("P10 positive coefficients", all(cf > 0 for cf in sp.Poly(P10, nu).all_coeffs()))
 for name, pol in (("f", f), ("g", g), ("e", e), ("P10", P10)):
     ok(f"{name} has no root in 0..200", all(pol.subs(nu, i) != 0 for i in range(201)))
-# (R4) geometric: int (1-t)^(m+4) h = (m+4) int (1-t)^(m+3) Jh  for h = t(t-x)(2t-x)
 hG = t*(t-x)*(2*t-x)
-ok("R4 integration by parts", sp.simplify(bracket(hG, m+4) - (m+4)*bracket(J(hG), m+3)) == 0)
 ok("Jh geometric = t^2(t-x)^2/2", sp.expand(J(hG) - t**2*(t-x)**2/2) == 0)
 print("part 1 done, %.1fs" % (time.time()-T0), flush=True)
 if len(sys.argv) > 1 and sys.argv[1] == "quick":

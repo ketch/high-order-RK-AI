@@ -679,7 +679,6 @@ Let $q\in\K[t]$ and $r=(1-t)^\nu q\ne0$ be carried by an irreducible block with 
 \begin{enumerate}[label=(\alph*)]
 \item $r_0=6$, $\deg q\le2$: impossible.
 \item $r_0=6$, $\deg q\le3$: either $S\subseteq\{1,2\}$ with $m_2\ne0$, or $S=\{1,5\}$.
-\item $r_0=5$, $\deg q\le1$: impossible.
 \item $r_0=5$, $\deg q\le2$: one of
 (i) $m_3=m_4=0$, $m_2\ne0$;
 (ii) $m_2=m_3=0$, $m_1m_4\ne0$;
@@ -692,9 +691,8 @@ moments $m_a,\dots,m_{a+k-1}$ of $r$ vanish and $\deg q\le k-1$.
 (a) (i) gives $m_3=m_4=m_5=0$; (ii) gives $m_2=m_3=m_4=0$; so $q=0$.
 (b) In (i), $m_2=0$ would give $m_2=\dots=m_5=0$ and $q=0$. In (ii), $m_1=0$ would give $m_1=\dots=m_4=0$, and
 $m_5=0$ would give $m_2=\dots=m_5=0$.
-(c), (d). In the sparse cases the assertions follow from the same Gram argument.
-For (c), either $m_3=m_4=0$ or $m_2=m_3=0$ excludes a linear $q$.
-For (d), any three consecutive zero moments exclude a quadratic $q$.
+(c) In the sparse cases the assertions follow from the same Gram argument:
+any three consecutive zero moments exclude a quadratic $q$.
 In the point-mass case put $d\mu=t(1-t)^\nu\dd$. Then
 \[
  \int qF\,d\mu=m_1F(x)\quad(F\in\PP_3),\qquad
@@ -723,21 +721,6 @@ $\int rf=(m_1/x)f(x)$ for $f\in T_3$, so the conditions are $h(x)=0$ and $(Jh)(x
 conditions on $(\alpha,\beta,\gamma)$ when $x\ne0$; $t(t-x)(t-x/2)$ satisfies both.
 \end{proof}
 
-\begin{lemma}\label{lem:66}
-For every integer $N\ge0$: (a) $\Sp_N(6,6)=\emptyset$; (b) $F(N,6,7)$ holds.
-\end{lemma}
-\begin{proof}
-(a) Let $(A,b)$ be a point of $G(\omega_N;6,r)$ with $r\le6$. If $A$ is irreducible: for $r=6$, the moments
-$m_j(\omega_N)$ are all nonzero, contradicting \cref{prop:supp}; for $2\le r\le5$, \cref{lem:W} ($q=6\ge r+1$) gives
-$m_1(b)=0\ne m_1(\omega_N)$. If $A$ is reducible, \cref{lem:red} gives a point with $r-1$ stages. A one-stage
-tableau has $b^Tc=0\ne m_1(\omega_N)$. By induction on $r$ there is no point.
-(b) Let $(A,b)$ be a point of $\Sp_N(6,7)$. If $A$ is reducible or $b_7=0$, deleting a stage gives a point of
-$\Sp_N(6,6)$ (\cref{lem:red}, or drop stage 7), excluded by (a). So $A$ is irreducible. Apply \cref{lem:rank} with
-$k=1$, $j=2$ ($5\le5$): for $x\in\Kc$ the irreducible 5-stage block carries $r_x\in(1-t)^N\PP_1$, so $r_x=0$ by
-\cref{prop:weights}(c); hence $\dim D_1\le2+0-2=0$, so $P\delta=0$, and $\delta_7=-(1-c_7)b_7/(N+1)=0$ gives
-$c_7=1$.
-\end{proof}
-
 \subsection{Tails}\label{sec:tails}
 
 \paragraph{Setting.} In this subsection $(A,b)$ is a point of $\Sp_n(p,s)$ with $b_s\ne0$ and $c_s\ne1$, so
@@ -762,8 +745,7 @@ basis of the vectors supported on stages $s-3..s$, and there is $\theta\in\K$ wi
 \item If $H_2H_3\ne0$: $c_{s-3}=c_{s-2}$, $Cv=c_{s-3}v$, and $\int_0^1(1-t)^n(t-c_{s-3})\,h\,g=0$ for all
 $g\in\PP_2$.
 \item If $H_3\ne0=H_2$: $H_1=0$.
-\item If $H_3=0$ and $a_{s,s-1}\ne0$: $H_2=0$.
-\item If $H_3=0$, $a_{s,s-1}=0$ and $H_2\ne0$: $c_{s-3}=c_{s-2}=1$.
+\item If $H_3=0$: $H_2=0$.
 \end{enumerate}
 \end{lemma}
 \begin{proof}
@@ -781,11 +763,15 @@ $\theta a_{s-2,s-3}v_{s-3}=0$, so $\theta=0$. Then \eqref{eq:rec4} says $L(J^j((
 i.e.\ $\int(1-t)^{n+j}(t-c_{s-3})h=0$ (\cref{lem:calc}(iv)); and $1,1-t,(1-t)^2$ span $\PP_2$.
 (c) \eqref{eq:rec4} at $j=2$ gives $\theta=-n-3$; at $j=1$, $(1-c_{s-3})H_1=0$. If $H_1\ne0$, then $c_{s-3}=1$, and
 $j=0$ gives $0=(\theta+n+1)H_1=-2H_1$.
-(d) $A^2v$ is supported on $s-1..s$ and $0=H_3=b_sa_{s,s-1}(A^2v)_{s-1}$, so $A^2v$ lives on stage $s$ and
-$H_2=b_s(A^2v)_s$. Then $b^TCA^2v=c_sH_2$, while \eqref{eq:pairC} gives $H_2-(n+1)H_3=H_2$. As $c_s\ne1$, $H_2=0$.
-(e) $H_2=\sum b_la_{lj}a_{ji}v_i$ over $s-3\le i<j<l\le s$. The paths through the edge $(s-1\to s)$ vanish, and the
-remaining ones, $(s-3,s-2,s-1)$ and $(s-3,s-2,s)$, have $i=s-3$, $j=s-2$. So $b^TA^2Cv=c_{s-3}H_2$ and
-$b^TACAv=c_{s-2}H_2$, while \eqref{eq:pairC} gives $H_2-(n+3)H_3=H_2$ and $H_2-(n+2)H_3=H_2$.
+(d) If $a_{s,s-1}\ne0$: $A^2v$ is supported on $s-1..s$ and $0=H_3=b_sa_{s,s-1}(A^2v)_{s-1}$, so $A^2v$ lives on
+stage $s$ and $H_2=b_s(A^2v)_s$. Then $b^TCA^2v=c_sH_2$, while \eqref{eq:pairC} gives $H_2-(n+1)H_3=H_2$. As
+$c_s\ne1$, $H_2=0$.
+If $a_{s,s-1}=0$, suppose $H_2\ne0$. $H_2=\sum b_la_{lj}a_{ji}v_i$ over $s-3\le i<j<l\le s$. The paths through the
+edge $(s-1\to s)$ vanish, and the remaining ones, $(s-3,s-2,s-1)$ and $(s-3,s-2,s)$, have $i=s-3$, $j=s-2$. So
+$b^TA^2Cv=c_{s-3}H_2$ and $b^TACAv=c_{s-2}H_2$, while \eqref{eq:pairC} gives $H_2-(n+3)H_3=H_2$ and
+$H_2-(n+2)H_3=H_2$; hence $c_{s-3}=c_{s-2}=1$. Then $(C-I)v$ is supported on stages $s-1,s$, and columns $s-1$ and $s$ of $A$
+vanish ($a_{s,s-1}=0$), so $ACv=Av$ and $b^TACv=b^TAv=H_1$, while \eqref{eq:pairC} ($i=0$, $j=1$) gives
+$b^TACv=H_1-(n+2)H_2$. Hence $H_2=0$, a contradiction.
 \end{proof}
 
 All word lengths in this proof are at most $3+k'\le p-2$ for $b$ and $2+k'\le p-3$ for $\delta$.
@@ -794,8 +780,7 @@ All word lengths in this proof are at most $3+k'\le p-2$ for $b$ and $2+k'\le p-
 In the setting above let $k'\le p-6$ and let $v$ be supported on stages $s-4..s$.
 \begin{enumerate}[label=(\alph*)]
 \item If $H_4\ne0$, then $H_1=H_2=H_3=0$.
-\item If $H_4=0$ and $a_{s,s-1}\ne0$, then $H_3=0$.
-\item If $H_4=0$, $a_{s,s-1}=0$ and $H_3\ne0$, then $c_{s-4}=c_{s-3}=c_{s-2}=1$.
+\item If $H_4=0$, then $H_3=0$.
 \end{enumerate}
 \end{lemma}
 \begin{proof}
@@ -814,12 +799,14 @@ $(i,j)=(0,3)$ and $(1,2)$ have equal left sides, so $(\theta_0+n+4)H_4=(\theta_1
 This contradiction shows $H_3=0$. Then $(i,j)=(0,3)$ gives $\theta_0=-n-4$, and $(0,2)$, $(0,1)$, $(0,0)$ read
 $(1-c_{s-4})H_2=0$, $(1-c_{s-4})H_1=-2H_2$, $(1-c_{s-4})H_0=-3H_1$. Whether or not $c_{s-4}=1$, this gives
 $H_2=H_1=0$.
-(b) As in \cref{lem:T4}(d): $A^3v$ lives on stage $s$, $b^TCA^3v=c_sH_3$, and \eqref{eq:pairC} gives
-$H_3-(n+1)H_4=H_3$.
-(c) $H_3=b^TA^3v$ is a sum over 4-vertex increasing paths in $\{s-4,\dots,s\}$; those through the edge
-$(s-1\to s)$ vanish, and the two others, $(s-4,s-3,s-2,s-1)$ and $(s-4,s-3,s-2,s)$, begin with $s-4,s-3,s-2$.
-Inserting $C$ at each of these vertices gives $c_{s-4}H_3$, $c_{s-3}H_3$, $c_{s-2}H_3$, while \eqref{eq:pairC}
-gives $H_3-(n+j+1)H_4=H_3$ in each case.
+(b) If $a_{s,s-1}\ne0$, then as in \cref{lem:T4}(d): $A^3v$ lives on stage $s$, $b^TCA^3v=c_sH_3$, and
+\eqref{eq:pairC} gives $H_3-(n+1)H_4=H_3$.
+If $a_{s,s-1}=0$, suppose $H_3\ne0$. $H_3=b^TA^3v$ is a sum over 4-vertex increasing paths in $\{s-4,\dots,s\}$;
+those through the edge $(s-1\to s)$ vanish, and the two others, $(s-4,s-3,s-2,s-1)$ and $(s-4,s-3,s-2,s)$, begin
+with $s-4,s-3,s-2$. Inserting $C$ at each of these vertices gives $c_{s-4}H_3$, $c_{s-3}H_3$, $c_{s-2}H_3$, while
+\eqref{eq:pairC} gives $H_3-(n+j+1)H_4=H_3$ in each case; hence $c_{s-4}=c_{s-3}=c_{s-2}=1$. As in
+\cref{lem:T4}(d), $(C-I)v$ is supported on stages $s-1,s$, where the columns of $A$ vanish, so $A^2Cv=A^2v$ and $b^TA^2Cv=H_2$, while \eqref{eq:pairC} ($i=0$, $j=2$) gives
+$H_2-(n+3)H_3$. Hence $H_3=0$, a contradiction.
 \end{proof}
 
 \section{The last node at order nine}\label{sec:B}
@@ -833,9 +820,7 @@ Let $(A,b)$ be a point of $\Sp_n(9,12)$ with $c_{12}\ne1$. We derive a contradic
 $L=L_n$.
 
 \emph{Step 0: reductions.} If $A$ is reducible, \cref{lem:red} gives a point of $\Sp_n(9,11)$; if $b_{12}=0$,
-deleting stage 12 does. Both are excluded by \cref{cor:911}. If $a_{12,11}=0$, then $A^Tb$ vanishes at stages 11
-and 12, and by \cref{lem:peel,lem:trunc} the leading 10 stages with weights $A^Tb$ are a point of
-$\Sp_{n+1}(8,10)$, excluded by \cref{thm:butcher85}. So $A$ is irreducible, $b_{12}a_{12,11}\ne0$, and
+deleting stage 12 does. Both are excluded by \cref{cor:911}. So $A$ is irreducible, $b_{12}\ne0$, and
 $\delta_{12}=-(1-c_{12})b_{12}/(n+1)\ne0$.
 
 \emph{Step 1: the left cut after stage 6.} \Cref{cor:leftcut} with $k=3$, $j=6$ ($s-j=6\le p-k=6$, $j\le2k$) gives
@@ -871,7 +856,7 @@ H_j=L(J^jh)=\frac{d!}{(n+d+j+1)!}\Big(\alpha+\frac{(d+1)\beta}{n+d+j+2}\Big),\qq
 Two of these cannot vanish: $H_j=H_k=0$ with $j\ne k$ is a $2\times2$ linear system for $(\alpha,\beta)$ with
 determinant proportional to $(d+1)\big(\frac1{n+d+k+2}-\frac1{n+d+j+2}\big)\ne0$.
 
-\emph{Step 4: the tail.} \Cref{lem:T5} applies ($k'=3=p-6$, $v$ supported on stages $8..12$, $a_{12,11}\ne0$): either
+\emph{Step 4: the tail.} \Cref{lem:T5} applies ($k'=3=p-6$, $v$ supported on stages $8..12$): either
 $H_4\ne0$ and $H_1=H_2=H_3=0$, or $H_4=0$ and $H_3=0$. Both contradict Step 3.
 \end{proof}
 
@@ -884,7 +869,7 @@ For every integer $n\ge0$, every point of $\Sp_n(8,11)$ over $\K$ has $c_{11}=1$
 
 Under the assumption $c_{11}\ne1$, the two cuts first force $c_6=c_7$. Their common value is then constrained by
 three possible moment families. We exclude the two sparse families by Gaussian
-quadrature and two cubic resultants, and the geometric family by a positivity argument and resultants.
+quadrature and two cubic resultants, and the geometric family by resultants.
 
 \begin{proof}
 Let $(A,b)$ be a point of $\Sp_n(8,11)$ with $c_{11}\ne1$; here $p=8$, $s=11$ and $L=L_n$. If $A$ is reducible or
@@ -905,13 +890,7 @@ applies ($k'=2=p-6$).
 \begin{itemize}
 \item If $H_4\ne0$, then $H_1=H_2=H_3=0$, i.e.\ $\int_0^1(1-t)^{n+j}h=0$ for $j=1,2,3$ (\cref{lem:calc}(iv)), so
 $\int t(1-t)^{n+1}\tilde h\,z=0$ for all $z\in\PP_2$, and $\tilde h=0$ by \cref{cor:hankel}(a). So $H_4=0$.
-\item If $a_{11,10}\ne0$, then $H_3=0$.
-\item If $a_{11,10}=0$ and $H_3\ne0$, then $c_7=c_8=c_9=1$. The vector $A^Tb$ vanishes at stages 10
-($b_{11}a_{11,10}=0$) and 11, and $I-C$ vanishes at stages 7, 8, 9, so $w:=(I-C)A^Tb$ is supported on stages
-$1..6$. By \cref{lem:peel} twice (the second time its identity with $\gamma=1$ for the point
-$(A_{1:10},(A^Tb)_{1:10})$ of $\Sp_{n+1}(7,10)$, not its last sentence, since $c_{10}$ need not be $1$),
-$w^Tv'c=\int(1-t)\omega_{n+1}(v'\cdot t)=(n+2)\int\omega_{n+2}(v'\cdot t)$ for
-$|v'|\le4$, so $(A_{1:6},w_{1:6}/(n+2))$ is a point of $\Sp_{n+2}(6,6)$, excluded by \cref{lem:66}(a).
+\item Then \cref{lem:T5}(b) gives $H_3=0$.
 \end{itemize}
 So $H_3=H_4=0$: $\int t(1-t)^{n+3}\tilde h\,z=0$ for $z\in\PP_1$. By \cref{cor:hankel}(c), $\tilde h$ is a multiple
 of the monic orthogonal quadratic of $t(1-t)^{n+3}$, which is
@@ -970,7 +949,7 @@ Hence
 (e) \emph{$a_{76}\ne0$.} Suppose $a_{76}=0$. Then $A^Tu$ is supported on stages $1..5$ (its stage-6 entry is
 $a_{76}u_7$). It is a left combination of words of length $\le3$ with weight $J^*((1-t)^nq)\in(1-t)^{n+1}\PP_2$,
 nonzero because $J^*$ is injective; so the irreducible block $A_{1:5}$ carries it at order 5, and it annihilates
-$h$, $th$, $Jh$ ($v$, $Cv$, $Av$ are supported on stages $6..11$). By \cref{prop:weights}(d) with $\nu=n+1$ and
+$h$, $th$, $Jh$ ($v$, $Cv$, $Av$ are supported on stages $6..11$). By \cref{prop:weights}(c) with $\nu=n+1$ and
 \cref{lem:hforms},
 \[
 h\in\K t^3,\qquad h\in\K t^2,\qquad\text{or}\qquad h\in\K\,t(t-x)(t-x/2)\ \text{ with }P_{n+1}(x)=0 .
@@ -1002,20 +981,17 @@ and polynomial $g:=(t-y)h$; put $G_j:=L(J^jg)$. Also $u^TA^2v=0$ (Step 2(d)), an
 \[
 L(q\,J^2h)=0 .
 \]
-\Cref{lem:T4} applied to $v''$ ($k'=3$, $s=11$, order $8$) gives, in the four exhaustive cases:
+\Cref{lem:T4} applied to $v''$ ($k'=3$, $s=11$, order $8$) gives, in the three exhaustive cases:
 \begin{itemize}
 \item[(R1)] $G_2G_3\ne0$: $\int(1-t)^n(t-c_8)\,g\,z=0$ for all $z\in\PP_2$;
 \item[(R2)] $G_2=0\ne G_3$: $G_1=G_2=0$;
-\item[(R3)] $G_3=0$, and $a_{11,10}\ne0$ or $G_2=0$: $G_2=G_3=0$;
-\item[(R4)] $G_3=0$, $a_{11,10}=0$, $G_2\ne0$: $c_8=c_9=1$. Then $A^Tb$ vanishes at
-stages 10, 11 and $(I-C)$ at 8, 9, so as in Step 1 $(A_{1:7},((I-C)A^Tb)_{1:7}/(n+2))$ is a point of
-$\Sp_{n+2}(6,7)$, and \cref{lem:66}(b) gives $c_7=1$, i.e.\ $y=1$.
+\item[(R3)] $G_3=0$: $G_2=G_3=0$.
 \end{itemize}
 
 \emph{$h$ is not a monomial.} Let $h=t^d$, so $g=t^d(t-y)$. In (R1), the monic quadratic $(t-c_8)(t-y)$ is
 orthogonal to $\PP_2$ for $t^d(1-t)^n$, contradicting \cref{cor:hankel}(a). By \cref{lem:calc}(iv),
 $G_j=\frac{d!}{(n+j+d+1)!}\big(\frac{d+1}{n+d+j+2}-y\big)$, which vanishes only for $y=\frac{d+1}{n+d+j+2}$; these
-values are distinct for distinct $j$ and differ from 1, which excludes (R2)--(R4).
+values are distinct for distinct $j$ and differ from 1, which excludes (R2) and (R3).
 
 \emph{The three families.} By \cref{prop:supp} ($r_0=5$) and \cref{lem:hforms}, applied to the weight $(1-t)^n\psi$
 and the polynomial $h\ne0$, a non-monomial $h$ occurs only in these cases (moments $m_j=m_j((1-t)^n\psi)$, up to a
@@ -1036,11 +1012,11 @@ family by \cref{lem:hforms}, and for the sparse families because $h$ is not a mo
 The four moments determine $\psi$ (\cref{cor:hankel}(b) with $\Hk(1,4;n)$), and all conditions are homogeneous in $\psi$
 and in $h$ separately, so these normalizations lose nothing. The unknowns are $x$, $y$, and $c_8$ in (R1). With
 $q:=\psi/(t-y)$ (exact division, as $\psi(y)=0$), every point with $c_{11}\ne1$ gives a solution in $\K$, for one family and
-one row (R1)--(R4), of
+one row (R1)--(R3), of
 \begin{equation}\label{eq:system}
 \psi(y)=0,\qquad L(q\,J^2h)=0,\qquad\text{and the conditions of the row, with }g=(t-y)h .
 \end{equation}
-The conditions of a row are its conclusions above; for (R4) they are $G_3=0$ and $y=1$.
+The conditions of a row are its conclusions above.
 
 \medskip\noindent\emph{Step 4. The sparse families.}
 Write $h=t^d(t-x)$, where $d=1$ if only $m_4$ is nonzero and $d=2$ if only
@@ -1063,7 +1039,7 @@ It gives $F(y)=0$, and therefore
 \begin{equation}\label{eq:ratio}
  y=kx,\qquad k=\frac{d+3}{d+1}.
 \end{equation}
-The endpoint condition $y=1$ of (R4) is already excluded. In (R2) and (R3) two
+In (R2) and (R3) two
 consecutive $G_j$ vanish, starting at $j=1$ and $j=2$, respectively.
 By \cref{lem:calc}(iv), $(t-x)(t-y)$ is orthogonal to $1,1-t$ for
 $t^d(1-t)^a\dd$, where $a=n+j$. It is the monic orthogonal quadratic.
@@ -1087,19 +1063,7 @@ The normalization of $\psi$ says
 \begin{equation}\label{eq:evaluation}
  \langle t\psi F\rangle=F(x)\qquad(F\in\PP_3).
 \end{equation}
-In the remaining case of (R4), $y=1$, hence $\psi=(t-1)q$.
-Equation \eqref{eq:evaluation} represents evaluation at $x$ by $-q\in\PP_2$
-for the weight $t(1-t)^{n+1}$. As in \cref{prop:weights}, $(t-x)q$ is
-proportional to the orthogonal cubic for this weight. In a real embedding of
-$\Q(x)$, integration by parts gives
-\[
- \int_0^1(1-t)^{n+4}h(t)\dd
- =(n+4)\int_0^1(1-t)^{n+3}\frac{t^2(t-x)^2}{2}\dd>0.
-\]
-The factor $(1-t)^{n+4}$ vanishes at $1$ and $Jh(0)=0$. This contradicts $G_3=0$ for
-$g=(t-1)h$.
-
-For the other rows define the polynomial in $x,y$ (for fixed $n$)
+Define the polynomial in $x,y$ (for fixed $n$)
 \[
  \Phi(x,y)=\left\langle\frac{\psi(t)-\psi(y)}{t-y}\,J^2h(t)\right\rangle .
 \]
