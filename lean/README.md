@@ -77,5 +77,4 @@ workstation 2026-12-05; `RKBound.Witness` alone takes about 54 CPU-minutes.
 
 * Non-vacuity checks (RK4 ∈ Cat1 0 4 4; a point of Cat1 1 3 3 with c ≠ 1, showing `F1 K 1 3 3` is false;
   a rational order-6 tableau checked with `HasOrder`).
-* Items 2-7 of the plan (positivity/Beta infrastructure, Lemmas Red/W/Rank, Sec. 8, tails, (B), (A)).
 * Blueprint (`lean/blueprint/`) and the simplification list: not written (paused).
