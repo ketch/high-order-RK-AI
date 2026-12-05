@@ -87,14 +87,29 @@ theorem dot_peelB (a : Tab K) (s : ℕ) (b v : Vec K) : dot s (peelB a s b) v = 
 
 /-- lem:peel (`A^T` half) for any weight (p2d's A0d): the weight of `A^T u` is `J^* ω`. -/
 theorem IsG.peelLeft {m : ℕ → K} {p s : ℕ} {a : Tab K} {u : Vec K} (h : IsG m p s a u) :
-    IsG (adjA m) (p - 1) s a (peelB a s u) := by
-  sorry
+    IsG (adjA m) (p - 1) s a (peelB a s u) := fun w hw => by
+  have e := h (Letter.A :: w) (by simp; omega)
+  rw [wvec_cons_A] at e
+  rw [dot_peelB, e]
+  simp only [lam, List.length_cons, adjA]
+  push_cast
+  rw [show (w.length : K) + 1 + 1 = w.length + 2 by ring, div_mul_eq_mul_div, mul_div_assoc]
 
 /-- lem:peel (`(C - y)` half) for any weight (p2d's A0e; node 22 `peel_gamma` is `y = γ`, negated):
 the weight of `(C - y) u` is `(t - y) ω`. -/
 theorem IsG.shiftC {m : ℕ → K} {p s : ℕ} {a : Tab K} {u : Vec K} (h : IsG m p s a u) (y : K) :
-    IsG (fun k => m (k + 1) - y * m k) (p - 1) s a (fun i => (nodes a i - y) * u i) := by
-  sorry
+    IsG (fun k => m (k + 1) - y * m k) (p - 1) s a (fun i => (nodes a i - y) * u i) := fun w hw => by
+  have e1 := h w (by omega)
+  have e2 := h (Letter.C :: w) (by simp; omega)
+  rw [wvec_cons_C] at e2
+  have split : dot s (fun i => (nodes a i - y) * u i) (wvec a w) =
+      dot s u (mulC a (wvec a w)) - y * dot s u (wvec a w) := by
+    simp only [dot, mulC, Finset.mul_sum, ← Finset.sum_sub_distrib]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    ring
+  rw [split, e1, e2]
+  simp only [lam, List.length_cons]
+  ring
 
 /-! ## eq:delta, eq:deltazero -/
 
@@ -116,7 +131,26 @@ theorem defect_last_ne [CharZero K] {a : Tab K} {s : ℕ} (n : ℕ) {b : Vec K} 
 /-- eq:deltazero: `δ^T w c = 0` for `|w| ≤ p - 3`. -/
 theorem defect_zero [CharZero K] {n p s : ℕ} {a : Tab K} {b : Vec K} (h : Cat n p s a b) {w : Word}
     (hw : w.length + 3 ≤ p) : dot s (defect a s n b) (wvec a w) = 0 := by
-  sorry
+  have hn : (n : K) + 1 ≠ 0 := Nat.cast_add_one_ne_zero n
+  have e0 := h w (by omega)
+  have eA := h (Letter.A :: w) (by simp; omega)
+  have eC := h (Letter.C :: w) (by simp; omega)
+  rw [wvec_cons_A, ← dot_peelB] at eA
+  rw [wvec_cons_C] at eC
+  have split : dot s (defect a s n b) (wvec a w) = dot s (peelB a s b) (wvec a w) -
+      (dot s b (wvec a w) - dot s b (mulC a (wvec a w))) / ((n : K) + 1) := by
+    simp only [dot, defect, mulC, ← Finset.sum_sub_distrib, Finset.sum_div]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    field_simp
+  rw [split, eA, e0, eC]
+  simp only [lam, List.length_cons]
+  have h1 := catMom_succ_div (K := K) n (w.length + 1)
+  have h2 := catMom_sub (K := K) n (w.length + 1)
+  have hk : (w.length : K) + 2 ≠ 0 := by exact_mod_cast Nat.succ_ne_zero (w.length + 1)
+  push_cast at h1 h2
+  rw [show (w.length : K) + 1 + 1 = w.length + 2 by ring] at h1
+  rw [← mul_sub, h2, mul_left_comm, mul_div_cancel_left₀ _ hn, div_mul_eq_mul_div, mul_div_assoc, h1,
+    sub_self]
 
 /-! ## cor:911, prop:final (word-only) -/
 
