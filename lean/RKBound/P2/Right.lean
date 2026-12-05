@@ -56,6 +56,84 @@ theorem rpoly_eq_sum_wpoly (y : Word → K) (k : ℕ) :
   refine Finset.sum_congr rfl fun w _ => ?_
   rw [wpoly_X, smul_monomial, ← C_mul_X_pow_eq_monomial, smul_eq_mul]
 
+/-! ## Reindexing helpers (prefix `paL_`) -/
+
+theorem paL_wordsLe_mono {k k' : ℕ} (hk : k ≤ k') : wordsLe k ⊆ wordsLe k' := fun w hw => by
+  rw [mem_wordsLe] at hw ⊢; omega
+
+/-- A sum over `wordsLe k'` of terms vanishing on words longer than `k` is a sum over `wordsLe k`. -/
+theorem paL_sum_mono {M : Type*} [AddCommMonoid M] {k k' : ℕ} (hk : k ≤ k') (F : Word → M)
+    (hF : ∀ w, k < w.length → F w = 0) :
+    ∑ w ∈ wordsLe k', F w = ∑ w ∈ wordsLe k, F w := by
+  symm
+  apply Finset.sum_subset (paL_wordsLe_mono hk)
+  intro w _ hw
+  rw [mem_wordsLe] at hw
+  exact hF w (by omega)
+
+/-- Reindexing a sum over `wordsLe (k+1)` along an injective map raising the length by one. -/
+theorem paL_sum_reindex {M : Type*} [AddCommMonoid M] (k : ℕ) (g : Word → Word)
+    (hg : Function.Injective g) (hlen : ∀ v, (g v).length = v.length + 1) (F : Word → M)
+    (hF : ∀ w ∈ wordsLe (k + 1), (∀ v ∈ wordsLe k, g v ≠ w) → F w = 0) :
+    ∑ w ∈ wordsLe (k + 1), F w = ∑ v ∈ wordsLe k, F (g v) := by
+  rw [← Finset.sum_image (fun x _ y _ hxy => hg hxy)]
+  symm
+  apply Finset.sum_subset
+  · intro w hw
+    obtain ⟨v, hv, rfl⟩ := Finset.mem_image.1 hw
+    rw [mem_wordsLe] at hv ⊢; rw [hlen]; omega
+  · intro w hw hni
+    exact hF w hw fun v hv hvw => hni (Finset.mem_image.2 ⟨v, hv, hvw⟩)
+
+/-- Coefficients shifted along `w ↦ Z :: w`. -/
+theorem paL_sum_cons {M : Type*} [AddCommGroup M] [Module K M] (k : ℕ) (Z : Letter) (y : Word → K)
+    (F : Word → M) :
+    ∑ w ∈ wordsLe (k + 1), (if w.head? = some Z then y w.tail else 0) • F w =
+      ∑ v ∈ wordsLe k, y v • F (Z :: v) := by
+  rw [paL_sum_reindex k (List.cons Z) (List.cons_injective) (fun v => by simp)]
+  · exact Finset.sum_congr rfl fun v _ => by simp
+  · intro w hw hni
+    split_ifs with h
+    · exfalso
+      cases w with
+      | nil => simp at h
+      | cons Z' w' =>
+        simp only [List.head?_cons, Option.some.injEq] at h
+        subst h
+        rw [mem_wordsLe, List.length_cons] at hw
+        exact hni w' (mem_wordsLe.2 (by omega)) rfl
+    · exact zero_smul K _
+
+/-- Coefficients shifted along `w ↦ w ++ [Z]`. -/
+theorem paL_sum_snoc {M : Type*} [AddCommGroup M] [Module K M] (k : ℕ) (Z : Letter) (x : Word → K)
+    (F : Word → M) :
+    ∑ w ∈ wordsLe (k + 1), (if w.getLast? = some Z then x w.dropLast else 0) • F w =
+      ∑ v ∈ wordsLe k, x v • F (v ++ [Z]) := by
+  rw [paL_sum_reindex k (fun v => v ++ [Z]) (List.append_left_injective [Z]) (fun v => by simp)]
+  · exact Finset.sum_congr rfl fun v _ => by simp
+  · intro w hw hni
+    split_ifs with h
+    · exfalso
+      obtain ⟨ys, rfl⟩ := List.getLast?_eq_some_iff.1 h
+      have e : ys ++ [Z] = ys ++ [Z] := rfl
+      rw [mem_wordsLe] at hw
+      refine hni ys (mem_wordsLe.2 ?_) e
+      simp at hw; omega
+    · exact zero_smul K _
+
+theorem paL_mulA_sum (a : Tab K) (S : Finset Word) (y : Word → K) (V : Word → Vec K) :
+    RK.mulA a (∑ w ∈ S, y w • V w) = ∑ w ∈ S, y w • RK.mulA a (V w) := by
+  funext i
+  simp only [RK.mulA, Finset.sum_apply, Pi.smul_apply, smul_eq_mul, Finset.mul_sum]
+  rw [Finset.sum_comm]
+  exact Finset.sum_congr rfl fun w _ => Finset.sum_congr rfl fun j _ => by ring
+
+theorem paL_mulC_sum (a : Tab K) (S : Finset Word) (y : Word → K) (V : Word → Vec K) :
+    RK.mulC a (∑ w ∈ S, y w • V w) = ∑ w ∈ S, y w • RK.mulC a (V w) := by
+  funext i
+  simp only [RK.mulC, Finset.sum_apply, Pi.smul_apply, smul_eq_mul, Finset.mul_sum]
+  exact Finset.sum_congr rfl fun w _ => by ring
+
 /-- Right vectors vanish at stage 1 (p2c's B2a, p2d's A0i). -/
 theorem rcomb_zero_at (a : Tab K) (y : Word → K) (k : ℕ) : rcomb a y k 0 = 0 := by
   rw [rcomb_apply]; simp
@@ -65,11 +143,16 @@ theorem IsRight.zero_at {a : Tab K} {k : ℕ} {v : Vec K} {h : K[X]} (hR : IsRig
 
 /-- `h_y ∈ T_k`: no constant term (p2c's B2d). -/
 theorem rpoly_coeff_zero (y : Word → K) (k : ℕ) : (rpoly y k).coeff 0 = 0 := by
-  sorry
+  simp only [rpoly, Polynomial.finsetSum_coeff, coeff_C_mul_X_pow]
+  exact Finset.sum_eq_zero fun w _ => by simp
 
 /-- `h_y ∈ T_k`: degree `≤ k+1` (p2c's B2d). -/
 theorem rpoly_natDegree_le (y : Word → K) (k : ℕ) : (rpoly y k).natDegree ≤ k + 1 := by
-  sorry
+  unfold rpoly
+  refine Polynomial.natDegree_sum_le_of_forall_le _ _ fun w hw => ?_
+  refine (natDegree_C_mul_X_pow_le _ _).trans ?_
+  have := mem_wordsLe.1 hw
+  omega
 
 theorem IsRight.coeff_zero {a : Tab K} {k : ℕ} {v : Vec K} {h : K[X]} (hR : IsRight a k v h) :
     h.coeff 0 = 0 := by
@@ -105,17 +188,38 @@ theorem IsRight.sub {a : Tab K} {k : ℕ} {v v' : Vec K} {h h' : K[X]} (hR : IsR
 
 theorem IsRight.mono {a : Tab K} {k k' : ℕ} {v : Vec K} {h : K[X]} (hR : IsRight a k v h)
     (hk : k ≤ k') : IsRight a k' v h := by
-  sorry
+  obtain ⟨y, rfl, rfl⟩ := hR
+  refine ⟨fun w => if w.length ≤ k then y w else 0, ?_, ?_⟩
+  · unfold rcomb
+    symm
+    refine (paL_sum_mono hk _ fun w hw => by simp [show ¬ w.length ≤ k by omega]).trans ?_
+    exact Finset.sum_congr rfl fun w hw => by simp [mem_wordsLe.1 hw]
+  · unfold rpoly
+    symm
+    refine (paL_sum_mono hk _ fun w hw => by simp [show ¬ w.length ≤ k by omega]).trans ?_
+    exact Finset.sum_congr rfl fun w hw => by simp [mem_wordsLe.1 hw]
 
 /-- `A v` has right length `≤ k+1` and polynomial `J h`. -/
 theorem IsRight.mulA {a : Tab K} {k : ℕ} {v : Vec K} {h : K[X]} (hR : IsRight a k v h) :
     IsRight a (k + 1) (RK.mulA a v) (polyJ h) := by
-  sorry
+  obtain ⟨y, rfl, rfl⟩ := hR
+  refine ⟨fun w => if w.head? = some Letter.A then y w.tail else 0, ?_, ?_⟩
+  · unfold rcomb
+    rw [paL_sum_cons, paL_mulA_sum]
+    simp only [wvec_cons_A]
+  · rw [rpoly_eq_sum_wpoly, rpoly_eq_sum_wpoly, paL_sum_cons, map_sum]
+    exact Finset.sum_congr rfl fun v _ => by rw [map_smul]; rfl
 
 /-- `C v` has right length `≤ k+1` and polynomial `t h`. -/
 theorem IsRight.mulC {a : Tab K} {k : ℕ} {v : Vec K} {h : K[X]} (hR : IsRight a k v h) :
     IsRight a (k + 1) (RK.mulC a v) (X * h) := by
-  sorry
+  obtain ⟨y, rfl, rfl⟩ := hR
+  refine ⟨fun w => if w.head? = some Letter.C then y w.tail else 0, ?_, ?_⟩
+  · unfold rcomb
+    rw [paL_sum_cons, paL_mulC_sum]
+    simp only [wvec_cons_C]
+  · rw [rpoly_eq_sum_wpoly, rpoly_eq_sum_wpoly, paL_sum_cons, Finset.mul_sum]
+    exact Finset.sum_congr rfl fun v _ => by rw [mul_smul_comm]; rfl
 
 /-- `(C - y) v` has right length `≤ k+1` and polynomial `(t - y) h`. -/
 theorem IsRight.shift {a : Tab K} {k : ℕ} {v : Vec K} {h : K[X]} (hR : IsRight a k v h) (y : K) :
@@ -137,7 +241,10 @@ theorem IsRight.mulA_iter {a : Tab K} {k : ℕ} {v : Vec K} {h : K[X]} (hR : IsR
 
 /-- A single word: `w c` has right length `|w|` and polynomial `w·t`. -/
 theorem isRight_word (a : Tab K) (w : Word) : IsRight a w.length (wvec a w) (wpoly w X) := by
-  sorry
+  refine ⟨fun w' => if w' = w then 1 else 0, ?_, ?_⟩
+  · simp [rcomb, ite_smul, mem_wordsLe]
+  · rw [rpoly_eq_sum_wpoly]
+    simp [ite_smul, mem_wordsLe]
 
 end RK
 
