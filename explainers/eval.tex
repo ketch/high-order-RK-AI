@@ -6,7 +6,7 @@
 \setlist{nosep,leftmargin=*}
 \newcommand{\Phiv}{\Phi}
 \title{Fast evaluation of Runge--Kutta order conditions:\\ residuals, gradients and Jacobians}
-\author{Project notes (manager session), 3 December 2026}
+\author{Project notes (manager session), 3 December 2026; updated 5 December 2026}
 \date{}
 \begin{document}
 \maketitle
@@ -185,8 +185,206 @@ machine load. JAX also needed 2.5--10 minutes to compile and 1.5--3.7\,GB of mem
   kernel and $dx/dz$ from forward-mode automatic differentiation of the (cheap) map $x(z)$.
 \item The solver these feed is Levenberg--Marquardt with geodesic acceleration (NonlinearSolve.jl);
   the companion note on search explains why.
+\item (Added 5 December.) In structured searches: the driver \texttt{search/perf/ns\_perf\_driver.jl}
+  with kernel \texttt{fast} (exact $dx/dz$ by implicit differentiation, Section~\ref{sec:step}) and
+  \texttt{SNS\_LINSOLVE=cqr} (one QR factorization per Jacobian).
 \end{enumerate}
 Code and full tables: \texttt{analysis/eval\_scaling/README.md}, \texttt{search/rkjit.py},
-\texttt{analysis/JULIA\_VS\_PYTHON.md}.
+\texttt{analysis/JULIA\_VS\_PYTHON.md}, \texttt{search/perf/}.
+
+\section{Update (5 December): the cost of a whole least-squares step}
+\label{sec:step}
+
+The kernels above compute $r$ and $J$ in the full unknowns $x=(A,b)$. Structured searches work in a
+smaller set of parameters $z$: the nodes and some entries of $A$ and $b$ are free, and in each row
+$i$ of $A$ a few \emph{pivot} entries are solved from a small linear system that makes the stage
+satisfy chosen low-order (stage-order) conditions. Write $M_i$ for the matrix of elementary weights
+of the small trees used in row $i$ at stages $1,\dots,i-1$, $\rho_i$ for its right-hand side
+($\rho_i[t]=c_i^{|t|}/\gamma(t)$), and $a_i$ for row $i$ of $A$. The pivot entries solve
+\[
+  M_i[\mathrm{sel},\mathrm{piv}]\,a_i[\mathrm{piv}] \;=\; \rho_i[\mathrm{sel}] - M_i[\mathrm{sel},\mathrm{free}]\,a_i[\mathrm{free}],
+\]
+where $\mathrm{sel}$ indexes the selected conditions, $\mathrm{piv}$ the pivot entries and $\mathrm{free}$
+the other entries. Each least-squares step then needs $x(z)$, $J_x$ from the fast kernel, the
+derivative $dx/dz$, and the product $J_z=J_x\,dx/dz$, and the solver needs a damped linear
+least-squares solve (two of them with geodesic acceleration).
+
+\paragraph{Profile.} Table~\ref{tab:profile} breaks down one step at a 19-stage order-11 design with
+56 parameters and 3284 residuals (3047 order conditions plus the consistency and $D(1)$ residuals),
+measured by the performance agent on one workstation core on 4 December. With reverse mode in place,
+the Jacobian kernel is less than half of the cost of $J_z$, and the solver's own linear algebra
+and bookkeeping take about a third of the time of a whole solve.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lr}
+\toprule
+component & $\mu$s per call (median) \\
+\midrule
+$x(z)$ & 65 \\
+$dx/dz$ by ForwardDiff (5\,MB allocated per call) & 1530 \\
+$r+J_x^{\mathsf T}$, reverse kernel (\texttt{kernel\_rev2!}) & 3280 \\
+residual only & 160 \\
+product $J_x\,dx/dz$ & 1530 \\
+\addlinespace
+whole residual callback & 244 \\
+whole Jacobian callback & 6876 \\
+\addlinespace
+$J^{\mathsf T}J$ & 437 \\
+dense QR of $J$ & 1168 \\
+\bottomrule
+\end{tabular}
+\caption{One step at the 19-stage order-11 Lobatto design (\texttt{search/perf/profile\_cb.jl}). Over
+whole solves from 4 starts, the Jacobian callback took 59\% of the time, the residual callback 7\%, and
+everything else (linear algebra and solver overhead) 34\%.}
+\label{tab:profile}
+\end{table}
+
+\paragraph{What was tried.}
+\begin{itemize}
+\item \emph{Reverse kernel in the structured driver.} Replacing the first Julia reverse kernel by
+  \texttt{kernel\_rev2!} (\texttt{RevKernel2}) gave 7--9\% less time per start at (19,11) on matched starts.
+\item \emph{Exact $dx/dz$ by implicit differentiation} (\texttt{search/perf/fastdz.jl}). Differentiating the
+  pivot system gives
+  \[
+    M_i[\mathrm{sel},\mathrm{piv}]\;d a_i[\mathrm{piv}] \;=\; d\rho_i[\mathrm{sel}] - dM_i[\mathrm{sel},:]\,a_i - M_i[\mathrm{sel},\mathrm{free}]\;d a_i[\mathrm{free}],
+  \]
+  which is solved for all 56 parameter directions at once with one LU factorization of the pivot
+  block. The tangents of $c$, $A$, $b$ and of the small elementary weights are carried forward stage by
+  stage in preallocated arrays, so nothing is allocated. This replaced ForwardDiff: the Jacobian callback
+  went from 7.0 to 5.2\,ms and the residual callback from 0.25 to 0.18\,ms. The results agree with an
+  independent JAX evaluation to about $10^{-14}$ relative.
+\item \emph{One QR factorization per Jacobian} (\texttt{search/perf/cachedqr.jl}). In least-squares mode,
+  NonlinearSolve's Levenberg--Marquardt solves $\min_u\|[J;S]\,u-[b_1;b_2]\|$, with $S$ the square root
+  of the damping matrix, by a new Householder QR of the whole $(m+n)\times n$ matrix at every solve.
+  Factoring $J=Q_1R$ once per new Jacobian reduces each solve to the $2n\times n$ problem
+  $\min_u\|[R;S]\,u-[Q_1^{\mathsf T}b_1;b_2]\|$, the same reduction as MINPACK's \texttt{lmpar}. The
+  minimizer is the same in exact arithmetic. Measured gain on top of the previous item: 5--8\% per step
+  on the four designs of Table~\ref{tab:step}; 1\% in a separate test with longer runs at (19,11).
+\item \emph{Faster copy} (\texttt{search/perf/fastcopy.jl}). NonlinearSolve copies $J$ into its
+  augmented matrix element by element (about 5\% of a solve in the profile). A column-wise copy changed
+  the time per step by $-1\%$ to $+4\%$. It overrides a method of Julia's \texttt{Base} for
+  \texttt{Base} types, so it is off by default.
+\item \emph{Block-sparse product $J_x\,dx/dz$.} Each group of parameters affects only a contiguous range of $x$
+  (for example only the last rows of $A$, or only $b$), so $dx/dz$ has a block structure. Using it changed
+  the time per step by $-0.5\%$ to $+9\%$; not adopted.
+\end{itemize}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lcccc}
+\toprule
+design (stages, order) & (17,11) & (19,11) Lobatto & (19,11) Radau & (21,11) \\
+\midrule
+before (ForwardDiff $dx/dz$, default solve) & 4.94 & 7.00 & 7.34 & 11.9 \\
+exact $dx/dz$ (\texttt{fast}) & 4.05 & 5.29 & 5.94 & 8.92 \\
+\ + one QR per Jacobian (\texttt{cqr}) & 3.86 & 4.96 & 5.67 & 8.22 \\
+\ + faster copy & 3.84 & 5.01 & 5.44 & 7.98 \\
+\ + block-sparse product & 3.52 & 4.91 & 5.46 & 7.88 \\
+\addlinespace
+speedup of \texttt{fast}+\texttt{cqr} over before & 1.28 & 1.41 & 1.30 & 1.45 \\
+\bottomrule
+\end{tabular}
+\caption{Milliseconds per Levenberg--Marquardt step (geodesic acceleration), the same 4 starts in 2 rounds
+with the order of the variants rotated, 2400 steps per variant (\texttt{search/perf/test\_speed.jl}). The
+numbers of residual and Jacobian evaluations per step agree across variants to within 1\%.}
+\label{tab:step}
+\end{table}
+
+\paragraph{Success rate.} A faster step is useful only if the iteration still converges as often.
+Since the new $dx/dz$ and the cached QR change only rounding, the iterates are the same up to
+rounding, but rounding can change which starts converge. On 2400 starts of Stepanov's (15,10) design the
+new driver found 37 methods, against 36 for the old one, at about 1.9 times less CPU time per success
+than the earlier runs with the forward kernel.
+
+\paragraph{Exact evaluation over a number field.} To certify the 18-stage order-11 method (findings
+item 30), \texttt{analysis/certify18/verify18.py} evaluates the same tree recursion with every entry an
+element of $\mathbb Q[x]/(m)$, where $m$ is a polynomial of degree 8 with a real root isolated in a
+rational interval (python-flint). All 3047 conditions then hold exactly. This is a certificate, not a
+search tool; its cost does not matter.
+
+\paragraph{Considered but not yet tested.}
+\begin{itemize}
+\item A generating-function kernel for $K(x,y)=\sum_{|t|\le p} r_t(x)\,r_t(y)$, which gives $J^{\mathsf T}r$ and
+  matrix-free products $J^{\mathsf T}Jv$ while enumerating individual trees only up to order about $p/2$
+  (from a ChatGPT review; its timings are not verified here). With about 56 parameters, a matrix-free
+  solver needs many such products per step, and forming $J^{\mathsf T}J$ squares the condition number of $J$
+  ($10^7$--$10^9$), so it was not tried (\texttt{FUTURE\_TASKS.md}, item 10b).
+\item Batched single-precision screening on the workstation's GPU, whose double-precision throughput is
+  below that of the 64-core CPU (item 10c).
+\item Least squares on a smaller, better-conditioned set of ``orthogonal'' conditions inside a design
+  (item 7d).
+\end{itemize}
+
+\section{D.\,K.\ Zhang's repositories (checked 5 December)}
+
+Six repositories on Zhang's public GitHub account (\texttt{dzhang314}) bear on this work.
+
+\paragraph{RungeKuttaToolKit.jl and RKTK.} RungeKuttaToolKit.jl is at version 3.3.0 (last change March 2025);
+RKTK's last change (September 2024) added \texttt{RKTKConstrainedSearch}. Version 3.3.0 is the one benchmarked
+in \texttt{analysis/JULIA\_VS\_PYTHON.md}. Table~\ref{tab:rktk} compares it with our numba code on the same
+laptop (one core of an Apple M3 Max; RKTK timed on 3 December, ours on 5 December, both with other jobs
+running, so ratios below about 1.5 are within the noise). Our residual is about as fast as his (both use
+his instruction table); our gradient was 1.4--1.6 times faster, near the noise level; our Jacobian
+(computed together with $r$) is 5--7 times faster, because his
+code computes $J$ by one forward pass per unknown with dense $s\times s$ products, while ours uses
+triangular sparsity. Nothing in this package is faster than what we use.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcccc}
+\toprule
+& (11,8) & (12,9) & (13,9) & (16,10) \\
+\midrule
+residual, RKTK & 0.0043 & 0.0097 & 0.0116 & 0.037 \\
+residual, ours (\texttt{rkjit.residual\_fn}) & 0.0039 & 0.0090 & 0.0097 & 0.025 \\
+\addlinespace
+gradient $J^{\mathsf T}r$, RKTK adjoint & 0.013 & 0.032 & 0.038 & 0.121 \\
+gradient $J^{\mathsf T}r$, ours (\texttt{rkjit2.Grad}) & 0.009 & 0.023 & 0.025 & 0.078 \\
+\addlinespace
+Jacobian, RKTK & 0.24 & 0.63 & 0.91 & 4.33 \\
+$r+J$, ours (\texttt{rkjit.TriJac}) & 0.042 & 0.117 & 0.154 & 0.618 \\
+\bottomrule
+\end{tabular}
+\caption{Milliseconds per call at (stages, order), one laptop core.}
+\label{tab:rktk}
+\end{table}
+
+\paragraph{Untried pieces of his code.} (i) \texttt{ConstrainedRKOCOptimizer} (RungeKuttaToolKit.jl), used
+by \texttt{RKTKConstrainedSearch}: an incremental search that adds conditions one at a time and, at each
+step, solves the full KKT system by a symmetric eigendecomposition. It is a search strategy, not a faster
+evaluator, and it is the one idea from his code not yet tried here (\texttt{FUTURE\_TASKS.md}, item 4).
+(ii) DZOptimization.jl (June 2025) has an in-place L-BFGS optimizer; our \texttt{search/lbfgs\_search.py}
+is written in the style of his \texttt{RKTKSearch}. (iii) MultiFloats.jl (double-double and longer arithmetic) was measured 50--1000
+times faster than mpmath for $r+J$; we use mpmath and python-flint only for refinement and certification,
+where speed has not been the limit. MultiFloatLinearAlgebra.jl has no code yet.
+
+\paragraph{RKResearch: constructions without large least-squares searches.} RKResearch (AI-generated,
+actively updated, not peer reviewed) contains no numerical search code. Its constructions use a different
+technique from ours, and it has produced methods with fewer stages than our searches at orders 11 and 12.
+It reports a 17-stage method of order 11 (Lean-checked, findings item 31), a 19-stage real method of order 11,
+and a 20-stage real method of order 12 (all 7813 conditions replayed; also reduced modulo 29, 31, 37 and 41
+and lifted to the $p$-adic integers by Hensel lifting). We have not checked the last two. As described in
+its README files:
+\begin{itemize}
+\item A design is built by hand from quadrature rules, prescribed stage-order defects, rows defined as
+  combinations of earlier rows, and a repeated node at which two stages carry different errors. Exact
+  identities then imply all order conditions except a few. What is left is a system of 6--8 rational
+  equations in 6--8 unknowns: 8 for the 17-stage order-11 method and 6 for the 20-stage order-12 method.
+\item The root of this small square system is found numerically (the discovery steps are not part of the
+  proof) and certified by interval contraction: on a small box around the center, the map
+  $x\mapsto x-MF(x)$ (with $M$ an approximate inverse of the Jacobian) maps the box into itself, evaluated
+  with outward rounding (800-bit dyadic arithmetic for the 17-stage method). This proves that a real root exists without recognizing
+  any number exactly.
+\item All tree conditions are then replayed independently at high precision as a check.
+\end{itemize}
+Compared with our approach (Levenberg--Marquardt on about 56 parameters against thousands of residuals,
+then LLL recognition and exact verification over a number field), the cost of each evaluation hardly
+matters there: the hard part is the design, and the numerical problem is small. For constructions at
+order 11 and above this has given better results than our searches. Two parts could be used here
+directly: interval contraction to certify a numerical method that LLL cannot recognize, and, where a
+design leaves only a few unknowns after its linear layer is solved exactly, solving that small square
+system instead of the full least-squares problem.
 
 \end{document}
