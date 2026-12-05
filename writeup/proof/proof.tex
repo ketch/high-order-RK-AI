@@ -112,8 +112,8 @@ triangular basis, and the order conditions there force relations that the list c
 
 \paragraph{Computations.} Apart from Butcher's 1985 theorem, which we cite, the proof uses a few exact computations
 with polynomials whose coefficients depend on the parameter $n$: two cubic resultants and, for one family of
-cases, univariate resultants and a gcd (\cref{app:computer}). All are done in exact rational arithmetic. A SymPy
-script that repeats them, together with the small identities used in \cref{thm:A} (about 80 seconds), accompanies this
+cases, three univariate resultants (\cref{app:computer}). All are done in exact rational arithmetic. A SymPy
+script that repeats them, together with the small identities used in \cref{thm:A} (about three minutes), accompanies this
 document as \texttt{check\_proof.py}.
 
 \begin{figure}[t]
@@ -136,14 +136,15 @@ which is empty (Butcher 1985)};
 \begin{tikzpicture}[x=0.85cm,y=1cm,>={Stealth}]
 \foreach \i in {1,...,12} \node[circle,draw,inner sep=1.5pt,font=\scriptsize,minimum size=14pt] (n\i) at (\i,0) {\i};
 \draw[dashed] (6.5,-0.8)--(6.5,0.8);
+\draw[dashed] (7.5,-0.8)--(7.5,0.8);
 \draw[decorate,decoration={brace,amplitude=5pt}] (0.6,0.45)--(6.4,0.45) node[midway,above=5pt,font=\small]
   {support of the left vector $u$};
-\draw[decorate,decoration={brace,amplitude=5pt,mirror}] (6.6,-0.45)--(12.4,-0.45) node[midway,below=5pt,font=\small]
+\draw[decorate,decoration={brace,amplitude=5pt,mirror}] (7.6,-0.45)--(12.4,-0.45) node[midway,below=5pt,font=\small]
   {support of the right vector $v$};
 \end{tikzpicture}
-\caption{The left and right cuts in the proof of (B), both after stage 6. The left weight forces $h$ into a two-dimensional space
-of the form $\operatorname{span}\{t^d,t^{d+1}\}$; one more combination kills stage 7, and the relations on the
-last five stages are contradictory.}
+\caption{The left and right cuts in the proof of (B), after stages 6 and 7. The left weight forces $h$ into a
+space of the form $\operatorname{span}\{t^d,t^{d+1}\}$, and the relations on the last five stages are
+contradictory.}
 \label{fig:cut}
 \end{figure}
 
@@ -799,14 +800,9 @@ $(i,j)=(0,3)$ and $(1,2)$ have equal left sides, so $(\theta_0+n+4)H_4=(\theta_1
 This contradiction shows $H_3=0$. Then $(i,j)=(0,3)$ gives $\theta_0=-n-4$, and $(0,2)$, $(0,1)$, $(0,0)$ read
 $(1-c_{s-4})H_2=0$, $(1-c_{s-4})H_1=-2H_2$, $(1-c_{s-4})H_0=-3H_1$. Whether or not $c_{s-4}=1$, this gives
 $H_2=H_1=0$.
-(b) If $a_{s,s-1}\ne0$, then as in \cref{lem:T4}(d): $A^3v$ lives on stage $s$, $b^TCA^3v=c_sH_3$, and
-\eqref{eq:pairC} gives $H_3-(n+1)H_4=H_3$.
-If $a_{s,s-1}=0$, suppose $H_3\ne0$. $H_3=b^TA^3v$ is a sum over 4-vertex increasing paths in $\{s-4,\dots,s\}$;
-those through the edge $(s-1\to s)$ vanish, and the two others, $(s-4,s-3,s-2,s-1)$ and $(s-4,s-3,s-2,s)$, begin
-with $s-4,s-3,s-2$. Inserting $C$ at each of these vertices gives $c_{s-4}H_3$, $c_{s-3}H_3$, $c_{s-2}H_3$, while
-\eqref{eq:pairC} gives $H_3-(n+j+1)H_4=H_3$ in each case; hence $c_{s-4}=c_{s-3}=c_{s-2}=1$. As in
-\cref{lem:T4}(d), $(C-I)v$ is supported on stages $s-1,s$, where the columns of $A$ vanish, so $A^2Cv=A^2v$ and $b^TA^2Cv=H_2$, while \eqref{eq:pairC} ($i=0$, $j=2$) gives
-$H_2-(n+3)H_3$. Hence $H_3=0$, a contradiction.
+(b) Apply \cref{lem:T4}(d) to $Av$. It is supported on stages $s-3..s$, has right length $\le k'+1\le p-5$ and
+polynomial $Jh$, so its quantities are $H'_j=L(J^{j+1}h)=H_{j+1}$. Hence $H_4=0$ gives $H'_3=0$, so $H'_2=0$, i.e.\
+$H_3=0$.
 \end{proof}
 
 \section{The last node at order nine}\label{sec:B}
@@ -831,33 +827,28 @@ $m_j=m_j(r)$ satisfy
 \text{either }\ m_3=m_4=m_5=0,\ m_2\ne0,\qquad\text{or}\qquad m_2=m_3=m_4=0,\ m_1m_5\ne0 .
 \end{equation}
 
-\emph{Step 2: the right cut after stage 6.} Let $E$ be the set of polynomials $h_y$ of combinations $v_y$ of right
-words of length $\le3$ that vanish on stages $2..6$. By \cref{lem:rightcut} ($k'=3$, $r=6$),
-$\dim E\ge4-2=2$. For such $v=v_y$, the vectors $v$, $Cv$, $Av$ are supported on stages $7..12$, so $u$ is
-orthogonal to them, and \eqref{eq:leftid} (words of length $\le4=p-2-k$) gives
+\emph{Step 2: the right cut after stage 7.} Let $E$ be the set of polynomials $h_y$ of combinations $v_y$ of right
+words of length $\le3$ that vanish on stages $2..7$. By \cref{lem:rightcut} ($k'=3$, $r=7$),
+$\dim E\ge4-3=1$. Fix such a $v=v_y$ with polynomial $h\ne0$. It is supported on stages $8..12$, and so is $Cv$;
+so $u$ is orthogonal to $v$ and $Cv$, and \eqref{eq:leftid} (words of length $\le4=p-2-k$) gives
 \[
-\int_0^1 r\,h=\int_0^1 r\,th=\int_0^1 r\,Jh=0 .
+\int_0^1 r\,h=\int_0^1 r\,th=0 .
 \]
-With $h=\sum_{i=1}^4\alpha_it^i$ these read $\sum\alpha_im_i=0$, $\sum\alpha_im_{i+1}=0$,
-$\sum\alpha_im_{i+1}/(i+1)=0$. In the first case of \eqref{eq:Bsupp} they give $\alpha_1m_2=0$ and then
-$\alpha_2m_2=0$, so $E\subseteq\operatorname{span}\{t^3,t^4\}$; in the second they give $\alpha_1m_1=0$ and
-$\alpha_4m_5=0$, so $E\subseteq\operatorname{span}\{t^2,t^3\}$. Since $\dim E\ge2$,
+With $h=\sum_{i=1}^4\alpha_it^i$ these read $\sum\alpha_im_i=0$ and $\sum\alpha_im_{i+1}=0$. In the first case
+of \eqref{eq:Bsupp} the second equation gives $\alpha_1m_2=0$ and then the first gives $\alpha_2m_2=0$; in the
+second case they give $\alpha_1m_1=0$ and $\alpha_4m_5=0$. So
 \[
-E=\operatorname{span}\{t^d,t^{d+1}\},\qquad d\in\{2,3\}.
+h=t^d(\alpha+\beta t),\qquad d\in\{2,3\},\quad(\alpha,\beta)\ne0 .
 \]
-
-\emph{Step 3: one more stage.} Choose combinations with polynomials $t^d$ and $t^{d+1}$ that vanish on stages
-$2..6$, and a nontrivial linear combination of them that also vanishes at stage 7. Its vector $v$ is supported on
-stages $8..12$, has right length $\le3$, and has polynomial $h=t^d(\alpha+\beta t)$ with
-$(\alpha,\beta)\ne0$. By \cref{lem:calc}(iv),
+By \cref{lem:calc}(iv),
 \[
 H_j=L(J^jh)=\frac{d!}{(n+d+j+1)!}\Big(\alpha+\frac{(d+1)\beta}{n+d+j+2}\Big),\qquad j\ge0 .
 \]
 Two of these cannot vanish: $H_j=H_k=0$ with $j\ne k$ is a $2\times2$ linear system for $(\alpha,\beta)$ with
 determinant proportional to $(d+1)\big(\frac1{n+d+k+2}-\frac1{n+d+j+2}\big)\ne0$.
 
-\emph{Step 4: the tail.} \Cref{lem:T5} applies ($k'=3=p-6$, $v$ supported on stages $8..12$): either
-$H_4\ne0$ and $H_1=H_2=H_3=0$, or $H_4=0$ and $H_3=0$. Both contradict Step 3.
+\emph{Step 3: the tail.} \Cref{lem:T5} applies ($k'=3=p-6$, $v$ supported on stages $8..12$): either
+$H_4\ne0$ and $H_1=H_2=H_3=0$, or $H_4=0$ and $H_3=0$. Both contradict Step 2.
 \end{proof}
 
 %======================================================================
@@ -1063,23 +1054,26 @@ The normalization of $\psi$ says
 \begin{equation}\label{eq:evaluation}
  \langle t\psi F\rangle=F(x)\qquad(F\in\PP_3).
 \end{equation}
-Define the polynomial in $x,y$ (for fixed $n$)
-\[
- \Phi(x,y)=\left\langle\frac{\psi(t)-\psi(y)}{t-y}\,J^2h(t)\right\rangle .
-\]
-The quotient is a polynomial divided difference. At a solution $\psi(y)=0$,
-so $\Phi=0$ by \eqref{eq:system}.
+By \cref{lem:hankel} the matrix $[\langle t^{1+i+j}\rangle]_{i,j=0}^3$ is invertible, so \eqref{eq:evaluation}
+determines $\psi\in\PP_3$.
 
-In (R1) let $B_i=\langle t^ih\rangle$ for $0\le i\le4$.
-The coefficient vector of $(t-y)(t-c_8)$ is in the kernel of the Hankel
-matrix $[B_{i+j}]_{i,j=0}^2$. Consequently
+In (R1) write $z=c_8$ and $S:=(t-y)(t-z)(2t-x)$, so that $(t-y)(t-z)h=t(t-x)S$. The row condition says
+$\langle t(t-x)SG\rangle=0$ for $G\in\PP_2$. Writing $F\in\PP_3$ as $F(x)+(t-x)G$ with $G\in\PP_2$ gives
+$\langle tSF\rangle=\langle tS\rangle F(x)$. Here $\langle tS\rangle\ne0$: otherwise the nonzero cubic $S$ would be
+orthogonal to $\PP_3$ for the weight $t(1-t)^n$, contradicting \cref{cor:hankel}(a). By uniqueness,
+$\psi=S/\langle tS\rangle$, so $q$ is a nonzero multiple of $(t-z)(2t-x)$, and the overlap condition
+$L(q\,J^2h)=0$ becomes
 \[
- \Theta=\det[B_{i+j}]_{i,j=0}^2=0.
+ L_1=zL_0,\qquad L_i:=\langle t^i(2t-x)\,J^2h\rangle .
 \]
-Also $I_i=B_{i+1}-yB_i$ satisfies $I_{i+1}=c_8 I_i$ for $i=0,1,2$,
-so $\Gamma=I_0I_2-I_1^2=0$. Eliminate $y$ between $\Gamma$ and $\Phi$, then eliminate
-$x$ between the resulting polynomial and $\Theta$. The necessary univariate
-factor is $f(n)^6g_*(n)^2P_{10}(n)$, up to factors nonzero for $n\ge0$
+Let $B_i=\langle t^ih\rangle$ for $0\le i\le4$ and $C_i:=L_0B_{i+1}-L_1B_i$. The row condition with $G=t^i$
+reads $B_{i+2}-(y+z)B_{i+1}+yzB_i=0$ ($i=0,1,2$). So $(yz,-(y+z),1)$ is in the kernel of the Hankel matrix
+$[B_{i+j}]_{i,j=0}^2$, and multiplying by $L_0$ and using $L_1=zL_0$ gives $C_{i+1}=yC_i$. Consequently
+\[
+ \Theta:=\det[B_{i+j}]_{i,j=0}^2=0,\qquad \Omega:=C_0C_2-C_1^2=0 .
+\]
+Both are polynomials in $x$ (with coefficients rational in $n$). Eliminating $x$ leaves the univariate
+factor $f(n)^2g_*(n)^2P_{10}(n)$, up to factors nonzero for $n\ge0$
 (\cref{app:computer}). The factors $f,g_*,P_{10}$ are defined in that appendix.
 
 In (R2) and (R3) set $j=1,2$, respectively, and put
@@ -1090,9 +1084,13 @@ $t(1-t)^{n+j}\dd$, which contradicts $h\ne0$. Thus
 \[
  y=Y:=1-U_{j+1}/U_j,\qquad \Theta_j:=U_jU_{j+2}-U_{j+1}^2=0.
 \]
-Eliminating $x$ between $\Theta_j$ and each of $\psi(Y),\Phi(x,Y)$ gives two necessary
-polynomial equations in $n$. After omitting powers of $n+\ell$ with $\ell\ge1$, their gcd has
-distinct factors $f,g_*$ in (R2) and $g_*$ in (R3).
+By \eqref{eq:evaluation} with $F=(t-x)G$, $G\in\PP_2$, the nonzero polynomial $q\in\PP_2$ satisfies
+$\langle t(t-x)(t-Y)\,qG\rangle=0$ for all $G\in\PP_2$, so
+\[
+ \Delta_j:=\det\big[\langle t^{1+i+k}(t-x)(t-Y)\rangle\big]_{i,k=0}^2=0 .
+\]
+Eliminating $x$ between $\Theta_j$ and $U_j^3\Delta_j$ (a polynomial in $x$) gives, after omitting powers of
+$n+\ell$ with $\ell\ge1$, the factors $f,g_*$ in (R2) and $g_*^2$ in (R3).
 The identities and the exclusion of nonnegative integer roots are given
 in \cref{app:computer}. This completes the proof of (A).
 \end{proof}
@@ -1181,43 +1179,26 @@ In particular the first ratio tests the shifted version $f(\nu)=g_*(\nu-1)$
 of Butcher's cubic.
 
 \paragraph{Geometric moments.}
-Write $\psi=\sum_{i=0}^3 a_it^i$. Equation \eqref{eq:evaluation} gives
-\[
- [M_{1+i+j}]_{i,j=0}^3\,(a_0,a_1,a_2,a_3)^T=(1,x,x^2,x^3)^T.
-\]
-Its determinant is nonzero by \cref{lem:hankel}. Form $h,\Phi,\Gamma,\Theta,\Theta_j,Y$ as
-in Step~5 of \cref{thm:A}, using $M_i$ for $\langle t^i\rangle$.
-For a rational expression $V$ write $N_z(V)$ for its reduced numerator
-with the polynomial content in the variable $z$ removed. In the operations
+Form $h,\Theta,\Omega,\Theta_j,\Delta_j$ as in Step~5 of \cref{thm:A}, using $M_i$ for $\langle t^i\rangle$.
+For a rational expression $V$ write $N_x(V)$ for its reduced numerator
+with the polynomial content in $x$ removed. In the operations
 below each removed content is a nonzero constant times a product of
-$\nu+\ell$, $\ell$ a positive integer. Denominators before the substitution
-$y=Y$ have only such parameter factors. After substitution the additional
-denominator comes from $U_j$, proved nonzero in Step~5.
+$\nu+\ell$, $\ell$ a positive integer, and so is every denominator.
 
-In (R1) compute
-\[
- Q_1=N_x(\Theta),\qquad Q_2=N_x\!\left(\operatorname{Res}_y
-      (N_y(\Gamma),N_y(\Phi))\right),\qquad R=\operatorname{Res}_x(Q_1,Q_2).
-\]
-Their degrees in $x$ are $6$ for $Q_1$ and $18$ for $Q_2$. In the other two
-rows compute, for $V=\psi(Y),\Phi(x,Y)$,
-\[
- R_V=\operatorname{Res}_x(N_x(\Theta_j),N_x(V)),\qquad
- R=\gcd(R_{\psi(Y)},R_{\Phi(x,Y)})\ \text{in }\Q[\nu].
-\]
+In (R1) compute $R=\operatorname{Res}_x(N_x(\Theta),N_x(\Omega))$; the degrees in $x$ are $6$ and $10$.
+In (R2) and (R3) compute $R=\operatorname{Res}_x(N_x(\Theta_j),N_x(U_j^3\Delta_j))$, where
+$U_j(t-Y)=U_jt-U_j+U_{j+1}$, so that $U_j^3\Delta_j$ is a polynomial in $x$; the degrees are $4$ and $9$.
 Factoring gives the following products after suppressing nonzero rational
 constants and powers of $\nu+\ell$ with $\ell\ge1$:
 \[
 \begin{array}{c|ccc}
  &\mathrm{(R1)}&\mathrm{(R2)}&\mathrm{(R3)}\\ \hline
- R & f^6g_*^2P_{10}& f g_* & g_*^2 .
+ R & f^2g_*^2P_{10}& f g_* & g_*^2 .
 \end{array}
 \]
-These computations use only polynomial division, univariate resultants
-and a univariate gcd. A common zero after specialization forces each
-corresponding resultant to vanish by its Sylvester determinant identity.
-In the gcd rows, B\'ezout's identity in $\Q[\nu]$ then forces the gcd to
-vanish as well. All suppressed factors are nonzero at $\nu=n\ge0$, and
+These computations use only polynomial division and univariate resultants.
+A common zero after specialization forces the corresponding resultant to
+vanish by its Sylvester determinant identity. All suppressed factors are nonzero at $\nu=n\ge0$, and
 the four displayed exceptional polynomials are nonzero at every such integer.
 
 \begin{thebibliography}{99}

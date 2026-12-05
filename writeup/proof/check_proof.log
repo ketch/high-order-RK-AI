@@ -58,17 +58,18 @@ PASS g has no root in 0..200
 PASS e has no root in 0..200
 PASS P10 has no root in 0..200
 PASS Jh geometric = t^2(t-x)^2/2
-part 1 done, 1.8s
-PASS eq:evaluation <t p F> = F(x)
-PASS divided difference
-built p, E, 2.7s
-deg_x A = 6
-deg_x B = 18  6.8s
-R1 resultant computed 7.4s
-R1 non-harmless factors: [(17*nu**3 - 5*nu**2 - 680*nu - 1600, 2), (17*nu**3 - 56*nu**2 - 619*nu - 942, 6), (181897*nu**10 + 3754408*nu**9 + 89596044*nu**8 + 1275659528*nu**7 + 13565439206*nu**6 + 110529346632*nu**5 + 610179068588*nu**4 + 2120860570232*nu**3 + 4421968363929*nu**2 + 5053769416720*nu + 2436961000000, 1)]
-PASS R1 exceptional = f^6 g^2 P10
+part 1 done, 4.0s
+PASS (t-y)(t-z)h = t(t-x)S
+PASS C_(i+1) - y C_i = L0*row - (L1 - c8 L0)(B_(i+1) - y B_i), i=0
+PASS C_(i+1) - y C_i = L0*row - (L1 - c8 L0)(B_(i+1) - y B_i), i=1
+PASS deg_x Theta = 6, deg_x Omega = 10
+R1 resultant computed 12.4s
+R1 non-harmless factors: [(17*nu**3 - 56*nu**2 - 619*nu - 942, 2), (17*nu**3 - 5*nu**2 - 680*nu - 1600, 2), (181897*nu**10 + 3754408*nu**9 + 89596044*nu**8 + 1275659528*nu**7 + 13565439206*nu**6 + 110529346632*nu**5 + 610179068588*nu**4 + 2120860570232*nu**3 + 4421968363929*nu**2 + 5053769416720*nu + 2436961000000, 1)]
+PASS R1 exceptional = f^2 g^2 P10
+PASS R2 degrees (4, 9)
 R2 non-harmless factors: [(17*nu**3 - 56*nu**2 - 619*nu - 942, 1), (17*nu**3 - 5*nu**2 - 680*nu - 1600, 1)]
 PASS R2 exceptional factors as claimed
+PASS R3 degrees (4, 9)
 R3 non-harmless factors: [(17*nu**3 - 5*nu**2 - 680*nu - 1600, 2)]
 PASS R3 exceptional factors as claimed
-FAILURES: 0  total 45.9s
+FAILURES: 0  total 173.5s

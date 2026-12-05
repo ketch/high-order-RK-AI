@@ -32,3 +32,17 @@ Checks: scratch build (pdflatex + bibtex + 2x pdflatex) has no errors, no undefi
   removed (no longer needed); the overview sentence before the proof of Thm A no longer mentions a
   positivity argument for the geometric family. check_proof.py: the (R4) integration-by-parts check
   removed; rerun 46 s, FAILURES: 0. latexmk build without errors or undefined references.
+
+## 2026-12-05, second round (reviewer's simplifications, adopted on the user's instruction)
+
+- lem:T5(b): proved in one step by lem:T4(d) applied to Av (support s-3..s, right length ≤ k'+1 ≤ p-5,
+  polynomial Jh, H'_j = H_{j+1}). Lean: `tail5_b` now applies `tail4_d` to `mulA a v`.
+- thm:B: the right cut is taken after stage 7 (lem:rightcut with k' = 3, r = 7, dim E ≥ 1); the two
+  conditions ∫rh = ∫rth = 0 give h = t^d(α+βt). Steps 2 and 3 merged; fig:cut updated. Lean already
+  used this route (`rightcut_B` with r = 7, `ThmB.moment_conditions`).
+- thm:A Step 5 (geometric family): (R1) ψ ∝ S = (t-y)(t-z)(2t-x), overlap becomes L_1 = zL_0;
+  Θ = det[B_{i+j}] = 0 and Ω = C_0C_2 - C_1^2 = 0; Res_x gives f²g*²P₁₀ (degrees 6, 10). (R2)/(R3):
+  Θ_j = 0 and Δ_j = det[⟨t^{1+i+k}(t-x)(t-Y)⟩] = 0; Res_x(Θ_j, U_j³Δ_j) gives fg* and g*² (degrees
+  4, 9). Φ, the elimination in y, and the gcds are gone; appendix rewritten. check_proof.py rewritten for
+  the new route (run on the workstation, 174 s, FAILURES: 0). The Lean geometric-family files are
+  being updated separately.

@@ -2,7 +2,8 @@
 
 Written by the manager without using cgpt/check-proof-resultants.py. Exact sympy arithmetic, nu symbolic.
 Part 1: small identities (quick). Part 2: the geometric-family eliminations (R1)-(R3) of Appendix A.
-Names here vs the paper: E = Phi, T = Theta, Dm = Gamma, Ax/Bx = Q_1/Q_2, p = psi; the paper's n is nu here.
+Names here vs the paper: Tdet = Theta, Om = Omega, Cc = C_i, L = L_i, B = B_i, Dj = Delta_j (times U_j^3);
+the paper's n is nu here and c8 is z.
 """
 import sys, time
 import sympy as sp
@@ -163,59 +164,40 @@ def report(name, R):
     print(name, "non-harmless factors:", bad, flush=True)
     return bad
 
-# p from the moment conditions int (1-t)^nu t^(j+1) p = x^j, j = 0..3 (solve directly, not via the Gram inverse)
-a = sp.symbols("a0:4")
-pp = sum(a[i]*t**i for i in range(4))
-eqs = [bracket(t**(jj+1)*pp) - x**jj for jj in range(4)]
-solA = sp.solve(eqs, a, dict=True)[0]
-p = sp.expand(pp.subs(solA))
-# check the evaluation identity eq:evaluation
-ok("eq:evaluation <t p F> = F(x)", all(sp.simplify(bracket(t*p*t**i) - x**i) == 0 for i in range(4)))
 J2h = J(J(hG))
-# q_y = (p(t)-p(y))/(t-y) as an explicit polynomial in t, y
-coeffs = [sp.Poly(p, t).coeff_monomial(t**i) for i in range(4)]
-qy = sum(coeffs[i]*sum(t**kk*y**(i-1-kk) for kk in range(i)) for i in range(1, 4))
-ok("divided difference", sp.expand(qy*(t-y) - (p - p.subs(t, y))) == 0)
-E = bracket(qy*J2h)
-print("built p, E, %.1fs" % (time.time()-T0), flush=True)
 
-# (R1)
+# (R1): psi is proportional to S = (t-y)(t-c8)(2t-x), the overlap gives L_1 = c8 L_0
+ok("(t-y)(t-z)h = t(t-x)S", sp.expand((t-y)*(t-c8)*hG - t*(t-x)*(t-y)*(t-c8)*(2*t-x)) == 0)
 B = [bracket(t**i*hG) for i in range(5)]
+L = [bracket(t**i*(2*t-x)*J2h) for i in range(2)]
+Cc = [L[0]*B[i+1] - L[1]*B[i] for i in range(3)]
+for i in range(2):
+    row = B[i+2] - (y+c8)*B[i+1] + y*c8*B[i]
+    ok(f"C_(i+1) - y C_i = L0*row - (L1 - c8 L0)(B_(i+1) - y B_i), i={i}",
+       sp.simplify(Cc[i+1] - y*Cc[i] - (L[0]*row - (L[1]-c8*L[0])*(B[i+1]-y*B[i]))) == 0)
 Tdet = sp.Matrix(3, 3, lambda i, j: B[i+j]).det()
-Ix = [B[i+1] - y*B[i] for i in range(4)]
-# sanity: R1 conditions <(t-c8)(t-y)h t^i> = 0 <=> I_{i+1} = c8 I_i
-Dm = Ix[0]*Ix[2] - Ix[1]**2
+Om = Cc[0]*Cc[2] - Cc[1]**2
 Ax, _ = N(Tdet, x)
-Dy, _ = N(Dm, y)
-Ey, _ = N(E, y)
-print("deg_x A =", sp.Poly(Ax, x).degree(), flush=True)
-Ryx = sp.resultant(sp.Poly(Dy, y), sp.Poly(Ey, y)).as_expr()
-Bx, _ = N(Ryx, x)
-print("deg_x B =", sp.Poly(Bx, x).degree(), " %.1fs" % (time.time()-T0), flush=True)
-R1 = sp.resultant(sp.Poly(Ax, x), sp.Poly(Bx, x)).as_expr()
+Ox, _ = N(Om, x)
+ok("deg_x Theta = 6, deg_x Omega = 10", (sp.Poly(Ax, x).degree(), sp.Poly(Ox, x).degree()) == (6, 10))
+R1 = sp.resultant(sp.Poly(Ax, x), sp.Poly(Ox, x)).as_expr()
 print("R1 resultant computed %.1fs" % (time.time()-T0), flush=True)
 bad = report("R1", R1)
-ok("R1 exceptional = f^6 g^2 P10",
+ok("R1 exceptional = f^2 g^2 P10",
    {sp.Poly(b[0], nu).monic(): b[1] for b in bad} ==
-   {sp.Poly(f, nu).monic(): 6, sp.Poly(g, nu).monic(): 2, sp.Poly(P10, nu).monic(): 1})
+   {sp.Poly(f, nu).monic(): 2, sp.Poly(g, nu).monic(): 2, sp.Poly(P10, nu).monic(): 1})
 
-# (R2), (R3)
+# (R2), (R3): Theta_j and U_j^3 Delta_j, with U_j (t - Y) = U_j t - U_j + U_(j+1)
 for jj, label, expect in ((1, "R2", {f: 1, g: 1}), (2, "R3", {g: 2})):
     U = [bracket((1-t)**i*hG) for i in range(jj, jj+3)]
-    Y = sp.together(1 - U[1]/U[0])
     Tj, _ = N(U[0]*U[2] - U[1]**2, x)
-    Rs = []
-    for V in (p.subs(t, Y), E.subs(y, Y)):
-        Vx, den = N(V, x)
-        # the only x-dependent denominator allowed is a power of (numerator of) U_j
-        if den.has(x):
-            U0num = sp.factor(sp.numer(sp.together(U[0])))
-            rest = sp.factor(den)
-            for fac, mult in sp.factor_list(rest)[1]:
-                assert (not fac.has(x)) or sp.rem(sp.Poly(U0num, x), sp.Poly(fac, x)).is_zero, ("den", fac)
-        Rs.append(sp.resultant(sp.Poly(Tj, x), sp.Poly(Vx, x)).as_expr())
-    G = sp.gcd(sp.Poly(Rs[0], nu), sp.Poly(Rs[1], nu)).as_expr()
-    bad = report(label, G)
+    lin = sp.expand(U[0]*t - U[0] + U[1])
+    Dj = sp.Matrix(3, 3, lambda i, k: bracket(t**(i+k+1)*(t-x)*lin)).det()
+    Dx, den = N(Dj, x)
+    assert not den.has(x), ("x in denominator", den)
+    ok(label + " degrees (4, 9)", (sp.Poly(Tj, x).degree(), sp.Poly(Dx, x).degree()) == (4, 9))
+    Rj = sp.resultant(sp.Poly(Tj, x), sp.Poly(Dx, x)).as_expr()
+    bad = report(label, Rj)
     ok(label + " exceptional factors as claimed",
        {sp.Poly(b[0], nu).monic(): b[1] for b in bad} == {sp.Poly(k_, nu).monic(): v for k_, v in expect.items()})
 print("FAILURES:", ok.failed, " total %.1fs" % (time.time()-T0))

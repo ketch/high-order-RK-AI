@@ -1,12 +1,13 @@
-import RKBound.P2.Blocks.TailSetup
+import RKBound.P2.Blocks.Tail4
 
 /-!
 # Phase II, part b: `lem:T5` (proof.tex §5.6, `eq:rec5`)
 
 Blueprint: `notes/p2b_blocks_tails_blueprint.md` §4.4 (T5a–T5c), with interface fixes
-* 19 (E5): T5(c) is dropped; T5(b′) is `H4 = 0 → H3 = 0` with no condition on `a_{s,s-1}`
-  (if `a_{s,s-1} = 0` and `H3 ≠ 0`, the old T5(c) gives `c_e = c_{e+1} = c_{e+2} = 1`, so
-  `A²Cv = A²v` on the tail and eq:pairC gives `(n+3) H3 = 0`);
+* 19 (E5): T5(c) is dropped; T5(b′) is `H4 = 0 → H3 = 0` with no condition on `a_{s,s-1}`.
+  It is T4(d′) (`tail4_d`) applied to `A v`: `A v` vanishes below `e+1`, so it is supported on
+  the last four stages; its tail data have `J - 1 ≥ 3` pairings and moments `H' j = H (j+1)`
+  (`t5_tailData_mulA`). Hence `H4 = 0 ⇒ H'3 = 0 ⇒ H'2 = 0 ⇒ H3 = 0`;
 * 13: the wrapper `T5_poly` in the callers' form (`Cat`, `IsRight`, `H j = Lmom (n+j) h`).
 
 0-based: the tail is `e, …, e+4`, `s = e+5`. Helper lemmas added by proof agents must carry the
@@ -90,23 +91,30 @@ theorem t5_expC {a : Tab K} {b d v : Vec K} {n e m J : ℕ} {H : ℕ → K}
   have : mulC a ((mulA a)^[i] v) (e + i) = nodes a (e + i) * (mulA a)^[i] v (e + i) := rfl
   rw [this, mul_div_cancel_right₀ _ hl0]
 
-/-- TS5: paths through a vanishing edge `a_{k+1+t, k+t}`: `b^T A^t C x = c_k b^T A^t x` over
-`k+t+2` stages when `x` vanishes below `k`. -/
-theorem t5_lastC (a : Tab K) (u x : Vec K) {k t : ℕ} (hx : ∀ i < k, x i = 0) (ht : 1 ≤ t)
-    (ha : a (k + 1 + t) (k + t) = 0) :
-    dot (k + 1 + t + 1) u ((mulA a)^[t] (mulC a x)) =
-      nodes a k * dot (k + 1 + t + 1) u ((mulA a)^[t] x) := by
-  have hy : ∀ i < k + 1, (fun i => (1 : K) * mulC a x i + (-nodes a k) * x i) i = 0 := by
-    intro i hi
-    show 1 * (nodes a i * x i) + -nodes a k * x i = 0
-    by_cases h : i < k
-    · rw [hx i h]; ring
-    · rw [show i = k by omega]; ring
-  have ha' : a (k + 1 + t) (k + 1 + t - 1) = 0 := by
-    rw [show k + 1 + t - 1 = k + t by omega]; exact ha
-  have h0 := tail_iter_last_zero a u _ hy ht ha'
-  rw [t5_iter_lin, t5_dot_lin] at h0
-  linear_combination h0
+/-- `A v` vanishes below `e + 1` when `v` vanishes below `e`. -/
+theorem t5_mulA_vanish (a : Tab K) {v : Vec K} {e : ℕ} (hv : ∀ i < e, v i = 0) :
+    ∀ i < e + 1, mulA a v i = 0 :=
+  mulA_iter_vanish a hv 1
+
+/-- A word acting on `A v` is the word followed by `A` acting on `v`. -/
+theorem t5_act_mulA (a : Tab K) (w : Word) (v : Vec K) :
+    act a w (mulA a v) = act a (w ++ [Letter.A]) v := by
+  rw [act_eq_actG, act_eq_actG, actG_append, actG_cons_A, actG_nil]
+
+/-- Tail data for `v` with `J` pairings give tail data for `A v` with `J - 1` pairings and the
+shifted moments `H' j = H (j + 1)` (`1 ≤ J` because `J - 1` is truncated subtraction). -/
+theorem t5_tailData_mulA {a : Tab K} {b d v : Vec K} {n s J : ℕ} {H : ℕ → K}
+    (hT : TailData a b d v n s J H) (hJ : 1 ≤ J) :
+    TailData a b d (mulA a v) n s (J - 1) (fun j => H (j + 1)) := by
+  refine ⟨fun j hj => ?_, fun i j hij => ?_, fun w hw => ?_⟩
+  · rw [← Function.iterate_succ_apply]
+    exact hT.hb (j + 1) (by omega)
+  · rw [← Function.iterate_succ_apply (mulA a) i v]
+    have h := hT.hC (i + 1) j (by omega)
+    rw [show i + 1 + j = i + j + 1 by omega] at h
+    exact h
+  · rw [t5_act_mulA]
+    exact hT.hd _ (by simp; omega)
 
 section TailLevel
 
@@ -196,80 +204,13 @@ theorem tail5_a (hT : TailData a b d v n (e + 5) J H) (hJ : 4 ≤ J) (hv : ∀ i
     rw [hH2, mul_zero] at a1
     exact ⟨(mul_eq_zero.1 a1).resolve_left hc, hH2, h3⟩
 
-/-- **T5(b′)** (E5): `H4 = 0` ⇒ `H3 = 0`. -/
+/-- **T5(b′)** (E5): `H4 = 0` ⇒ `H3 = 0`, by T4(d′) applied to `A v`. -/
 theorem tail5_b (hT : TailData a b d v n (e + 5) J H) (hJ : 4 ≤ J) (hv : ∀ i < e, v i = 0)
     (hds : d (e + 4) ≠ 0) (hbs : b (e + 4) ≠ 0) (hcs : nodes a (e + 4) ≠ 1) (h4 : H 4 = 0) :
     H 3 = 0 := by
-  by_cases ha : a (e + 4) (e + 3) = 0
-  · -- E5: this branch forces `c_e = c_{e+1} = c_{e+2} = 1`, hence `(n+3) H 3 = 0`.
-    by_contra h3
-    have hC03 : dot (e + 5) b ((mulA a)^[3] (mulC a v)) =
-        H 3 - ((n : K) + ((3 : ℕ) : K) + 1) * H 4 := hT.hC 0 3 (by omega)
-    have hC12 : dot (e + 5) b ((mulA a)^[2] (mulC a ((mulA a)^[1] v))) =
-        H 3 - ((n : K) + ((2 : ℕ) : K) + 1) * H 4 := hT.hC 1 2 (by omega)
-    have hC21 : dot (e + 5) b ((mulA a)^[1] (mulC a ((mulA a)^[2] v))) =
-        H 3 - ((n : K) + ((1 : ℕ) : K) + 1) * H 4 := hT.hC 2 1 (by omega)
-    have hC02 : dot (e + 5) b ((mulA a)^[2] (mulC a v)) =
-        H 2 - ((n : K) + ((2 : ℕ) : K) + 1) * H 3 := hT.hC 0 2 (by omega)
-    have hb2 : dot (e + 5) b ((mulA a)^[2] v) = H 2 := hT.hb 2 (by omega)
-    have hb3 : dot (e + 5) b ((mulA a)^[3] v) = H 3 := hT.hb 3 (by omega)
-    have hb3' : dot (e + 5) b ((mulA a)^[2] ((mulA a)^[1] v)) = H 3 := hT.hb 3 (by omega)
-    have hb3'' : dot (e + 5) b ((mulA a)^[1] ((mulA a)^[2] v)) = H 3 := hT.hb 3 (by omega)
-    have L0 : dot (e + 5) b ((mulA a)^[3] (mulC a v)) =
-        nodes a e * dot (e + 5) b ((mulA a)^[3] v) :=
-      t5_lastC a b v (k := e) (t := 3) hv (by norm_num) ha
-    have L1 : dot (e + 5) b ((mulA a)^[2] (mulC a ((mulA a)^[1] v))) =
-        nodes a (e + 1) * dot (e + 5) b ((mulA a)^[2] ((mulA a)^[1] v)) :=
-      t5_lastC a b ((mulA a)^[1] v) (k := e + 1) (t := 2) (mulA_iter_vanish a hv 1)
-        (by norm_num) ha
-    have L2 : dot (e + 5) b ((mulA a)^[1] (mulC a ((mulA a)^[2] v))) =
-        nodes a (e + 2) * dot (e + 5) b ((mulA a)^[1] ((mulA a)^[2] v)) :=
-      t5_lastC a b ((mulA a)^[2] v) (k := e + 2) (t := 1) (mulA_iter_vanish a hv 2)
-        (by norm_num) ha
-    rw [hC03, hb3, h4] at L0
-    rw [hC12, hb3', h4] at L1
-    rw [hC21, hb3'', h4] at L2
-    have hce : nodes a e = 1 := by
-      have : (1 - nodes a e) * H 3 = 0 := by linear_combination L0
-      exact (sub_eq_zero.1 ((mul_eq_zero.1 this).resolve_right h3)).symm
-    have hc1 : nodes a (e + 1) = 1 := by
-      have : (1 - nodes a (e + 1)) * H 3 = 0 := by linear_combination L1
-      exact (sub_eq_zero.1 ((mul_eq_zero.1 this).resolve_right h3)).symm
-    have hc2 : nodes a (e + 2) = 1 := by
-      have : (1 - nodes a (e + 2)) * H 3 = 0 := by linear_combination L2
-      exact (sub_eq_zero.1 ((mul_eq_zero.1 this).resolve_right h3)).symm
-    have hy : ∀ i < e + 3, (fun i => (1 : K) * mulC a v i + (-1) * v i) i = 0 := by
-      intro i hi
-      show 1 * (nodes a i * v i) + -1 * v i = 0
-      by_cases h : i < e
-      · rw [hv i h]; ring
-      · rcases (show i = e ∨ i = e + 1 ∨ i = e + 2 by omega) with h' | h' | h'
-        · rw [h', hce]; ring
-        · rw [h', hc1]; ring
-        · rw [h', hc2]; ring
-    have h0 : dot (e + 5) b ((mulA a)^[2] (fun i => (1 : K) * mulC a v i + (-1) * v i)) = 0 := by
-      unfold dot
-      exact Finset.sum_eq_zero fun i hi => by
-        rw [mulA_iter_vanish a hy 2 i (by simp at hi; omega), mul_zero]
-    rw [t5_iter_lin, t5_dot_lin, hC02, hb2] at h0
-    have hn : (n : K) + 2 + 1 ≠ 0 := by exact_mod_cast Nat.succ_ne_zero (n + 2)
-    have : ((n : K) + 2 + 1) * H 3 = 0 := by push_cast at h0; linear_combination -h0
-    exact h3 ((mul_eq_zero.1 this).resolve_left hn)
-  · have hA : dot (e + 5) b ((mulA a)^[4] v) =
-        b (e + 4) * a (e + 4) (e + 3) * (mulA a)^[3] v (e + 3) :=
-      tail_dot_mulA_last a b _ (e + 3) (mulA_iter_vanish a hv 3)
-    rw [hT.hb 4 hJ, h4] at hA
-    have hy : (mulA a)^[3] v (e + 3) = 0 :=
-      (mul_eq_zero.1 hA.symm).resolve_left (mul_ne_zero hbs ha)
-    have hCl : dot (e + 5) b (mulC a ((mulA a)^[3] v)) -
-        nodes a (e + 4) * dot (e + 5) b ((mulA a)^[3] v) =
-        b (e + 3) * (nodes a (e + 3) - nodes a (e + 4)) * (mulA a)^[3] v (e + 3) :=
-      tail_dot_mulC_last a b _ (e + 3) (mulA_iter_vanish a hv 3)
-    have hC30 : dot (e + 5) b (mulC a ((mulA a)^[3] v)) =
-        H 3 - ((n : K) + ((0 : ℕ) : K) + 1) * H 4 := hT.hC 3 0 (by omega)
-    rw [hy, mul_zero, hC30, hT.hb 3 (by omega), h4, mul_zero, sub_zero] at hCl
-    have : (1 - nodes a (e + 4)) * H 3 = 0 := by linear_combination hCl
-    exact (mul_eq_zero.1 this).resolve_left (sub_ne_zero.2 (Ne.symm hcs))
+  have hT' : TailData a b d (mulA a v) n (e + 1 + 4) (J - 1) (fun j => H (j + 1)) :=
+    t5_tailData_mulA hT (by omega)
+  exact tail4_d (e := e + 1) hT' (by omega) (t5_mulA_vanish a hv) hds hbs hcs h4
 
 end TailLevel
 
