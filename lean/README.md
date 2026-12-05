@@ -54,6 +54,22 @@ theorem RK.Witness.smin_nine_unconditional :
     IsLeast {s | ∃ (a : Tab ℝ) (b : Vec ℝ), HasOrder a b s 9} 13
 ```
 
+The proof uses only the caterpillar (word) conditions, so `RKBound/Final.lean` also exports the
+stronger forms that proof.tex proves:
+
+```lean
+theorem RK.not_cat_9_12_unconditional (n : ℕ) (a : Tab K) (b : Vec K) : ¬ Cat n 9 12 a b
+theorem RK.stage_bound_cat_unconditional {n p s : ℕ} {a : Tab K} {b : Vec K}
+    (h : Cat n p s a b) (hp : 9 ≤ p) : p + 4 ≤ s
+theorem RK.stage_bound_caterpillar_unconditional (a : Tab K) (b : Vec K) (s p : ℕ) (hp : 9 ≤ p)
+    (hord : CaterpillarOrder a b s p) : p + 4 ≤ s
+```
+
+`Cat n p s` contains the word conditions only (no condition on `∑ b_i`); `CaterpillarOrder` asks
+for the order conditions of rooted caterpillars only. Matrix forms:
+`stage_bound_matrix_caterpillar_unconditional` (`MCaterpillarOrder`) and
+`stage_bound_matrix_cat_unconditional` (`MCat`).
+
 `RKBound/Final.lean` (also `stage_bound_matrix_unconditional`, `no_order9_12stages_unconditional`)
 and `RKBound/Witness/Final.lean`. They apply `RK.stage_bound` (`RKBound/Main.lean`, which takes the
 three statements below as hypotheses) to the three theorems that prove them:
