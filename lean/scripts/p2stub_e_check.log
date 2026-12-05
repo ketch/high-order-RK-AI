@@ -1,0 +1,80 @@
+PASS qdivA is the divided difference
+PASS hJ2Fam geo = J(J(hFam))
+PASS hJ2Fam m4 = J(J(hFam))
+PASS hJ2Fam m1 = J(J(hFam))
+PASS d=1: psi_line: lc*psi = a3*cub (all t)
+PASS d=1: cub(0) = 24
+  d=1: n!*Lmom n (X^4 psi) = 144*a3/((n + 4)*(n + 5)**2*(n + 6)**2*(n + 7)**2*(n + 8))
+PASS d=1: normalizing moment = a3 * harmless^(+-1)
+  d=1: F(y) = -y**2*(2*x - y)/12
+PASS d=1: overlap - F(y) Q0 is a polynomial multiple of psi(y)
+PASS d=1: F(y) = 0 and y != 0 give y = k_d x
+PASS d=1: Hankel(d,3;n) det harmless
+PASS d=1: monic orthogonal cubic unique and = cub/lc
+PASS d=1: orth_root hypothesis = orthogonality of (t-c)(t-s)(t-r) * t^d
+  d=1: Res_t(cub(t), cub(k t)) = -13824*(n + 5)**3*(n + 6)**2*(n + 7)*(17*n**3 - 56*n**2 - 619*n - 942)
+PASS d=1: Res = harmless * f
+  d=1: Res_x(<g>_a, <g>_(a+1)) = 144*(a + 1)*(a + 4)
+PASS d=1: R23 resultant harmless in a (nonzero for every natural a)
+PASS d=1: JSON R23 Bezout U*E0+V*E1 = r
+PASS d=1: JSON E' proportional to <g>_a, <g>_(a+1) (harmless factor)
+PASS d=2: psi_line: lc*psi = a3*cub (all t)
+PASS d=2: cub(0) = 60
+  d=2: n!*Lmom n (X^1 psi) = -6*a3/((n + 4)*(n + 5)*(n + 6)*(n + 7)*(n + 8))
+PASS d=2: normalizing moment = a3 * harmless^(+-1)
+  d=2: F(y) = -y**2*(5*x - 3*y)/60
+PASS d=2: overlap - F(y) Q0 is a polynomial multiple of psi(y)
+PASS d=2: F(y) = 0 and y != 0 give y = k_d x
+PASS d=2: Hankel(d,3;n) det harmless
+PASS d=2: monic orthogonal cubic unique and = cub/lc
+PASS d=2: orth_root hypothesis = orthogonality of (t-c)(t-s)(t-r) * t^d
+  d=2: Res_t(cub(t), cub(k t)) = -256000*(n + 6)**3*(n + 7)**2*(n + 8)*(1019*n**3 + 1387*n**2 - 13031*n - 25663)/729
+PASS d=2: Res = harmless * e
+  d=2: Res_x(<g>_a, <g>_(a+1)) = 414720*(a + 1)*(a + 5)
+PASS d=2: R23 resultant harmless in a (nonzero for every natural a)
+PASS d=2: JSON R23 Bezout U*E0+V*E1 = r
+PASS d=2: JSON E' proportional to <g>_a, <g>_(a+1) (harmless factor)
+[1.8s] sparse done
+PASS f: values at 0..8 nonzero and shifted coefficients positive [17, 403, 2504, 1344]
+PASS g*: values at 0..7 nonzero and shifted coefficients positive [17, 403, 2504, 1344]
+PASS e: values at 0..3 nonzero and shifted coefficients positive [1019, 13615, 46977, 9621]
+PASS P10: all coefficients positive
+PASS geo_psi: Lmom n (X^j * psiN/144) = x^(j-1)/n!  (i.e. n!-scaled moments of psiN/144 = x^(j-1))
+PASS geo_psi: Hankel(1,4;n) harmless (uniqueness)
+  overlap(psiN) / Py = 1/((n + 1)*(n + 2)*(n + 3))
+PASS Py_zero: overlap(psiN) = harmless^(-1) * Py
+PASS R1 equations are I_{i+1} - c8 I_i
+  Theta / Q1 = 24/((n + 1)*(n + 2)**2*(n + 3)**3*(n + 4)**3*(n + 5)**3*(n + 6)**3*(n + 7)**2*(n + 8))
+PASS Q1_zero: Theta = harmless^(+-1) * Q1
+  Gamma / Gy = 2/((n + 1)*(n + 2)**2*(n + 3)**2*(n + 4)**2*(n + 5)**2*(n + 6)**2*(n + 7))
+PASS Gy_zero: Gamma = harmless^(+-1) * Gy
+[9.0s] R1 inputs done
+PASS R2: UN_0 = Uden * n!*Lmom n ((1-X)^1 h)
+PASS R2: UN_1 = Uden * n!*Lmom n ((1-X)^2 h)
+PASS R2: UN_2 = Uden * n!*Lmom n ((1-X)^3 h)
+PASS R2: (n+1)!Lmom(n+1) g = (1-y)U_1 - U_2
+PASS R2: (n+2)!Lmom(n+2) g = (1-y)U_2 - U_3
+PASS R2: UN0*UN2 - UN1^2 = harmless * Th  (2*(n + 2)*(n + 7))
+PASS R2: sum psiN_i (UN0-UN1)^i UN0^(3-i) = harmless * Vpsi  (8*(n + 2)*(n + 4)*(n + 5)*(n + 6)*(n + 7)**3)
+PASS R2: Res_x(UN0, UN1) harmless (144*(n + 2)**3*(n + 5)*(n + 6)**2*(n + 7)**4)
+PASS R2: JSON Bezout U*Th + V*Vpsi = D (exact)
+PASS R2: D free of x
+  R2: D = 497664*(n + 2)**6*(n + 3)**2*(n + 7)*(17*n**3 - 56*n**2 - 619*n - 942)*(17*n**3 - 5*n**2 - 680*n - 1600)
+PASS R2: D = harmless * f^a * g*^b (nonzero at naturals)
+PASS R3: UN_0 = Uden * n!*Lmom n ((1-X)^2 h)
+PASS R3: UN_1 = Uden * n!*Lmom n ((1-X)^3 h)
+PASS R3: UN_2 = Uden * n!*Lmom n ((1-X)^4 h)
+PASS R3: (n+2)!Lmom(n+2) g = (1-y)U_2 - U_3
+PASS R3: (n+3)!Lmom(n+3) g = (1-y)U_3 - U_4
+PASS R3: UN0*UN2 - UN1^2 = harmless * Th  (2*(n + 3)*(n + 8))
+PASS R3: sum psiN_i (UN0-UN1)^i UN0^(3-i) = harmless * Vpsi  (8*(n + 3)*(n + 4)*(n + 5)*(n + 7)*(n + 8)**3)
+PASS R3: Res_x(UN0, UN1) harmless (144*(n + 3)**3*(n + 6)*(n + 7)**2*(n + 8)**4)
+PASS R3: JSON Bezout U*Th + V*Vpsi = D (exact)
+PASS R3: D free of x
+  R3: D = 248832*(n + 1)*(n + 3)**6*(n + 4)*(n + 8)*(17*n**3 - 5*n**2 - 680*n - 1600)
+PASS R3: D = harmless * f^a * g*^b (nonzero at naturals)
+[11.0s] R2/R3 done
+PASS R1: D free of x
+PASS R1: D = harmless * f^6 g* P10
+FAILURES: 0
+[11.0s] all done
