@@ -33,7 +33,7 @@ theorem adjW_append (w v : Word) : ∀ m : ℕ → K, adjW (w ++ v) m = adjW v (
 theorem wpoly_X (w : Word) : wpoly w (X : K[X]) = monomial (w.length + 1) (lam w)
 theorem isG_iff_pair (m : ℕ → K) (p s : ℕ) (a : Tab K) (b : Vec K) : IsG m p s a b ↔ ∀ w : Word, w.length + 2 ≤ p → dot s b (wvec a w) = pair m (wpoly w X)
 
-## lean/RKBound/P2/CalcJ.lean (7 declarations, 2 sorry)
+## lean/RKBound/P2/CalcJ.lean (7 declarations, 0 sorry)
 theorem polyJ_X_mul [CharZero K] (f : K[X]) : polyJ (X * f) = X * polyJ f - polyJ (polyJ f)
 theorem polyJ_iter_X_mul [CharZero K] (j : ℕ) (f : K[X]) : polyJ^[j] (X * f) = X * polyJ^[j] f - (j : K) • polyJ^[j + 1] f
 theorem adjA_catMom [CharZero K] (n : ℕ) : adjA (catMom n : ℕ → K) = catMom (n + 1)
@@ -42,7 +42,7 @@ theorem Lmom_polyJ_iter [CharZero K] (j : ℕ) : ∀ (n : ℕ) (f : K[X]), Lmom 
 theorem Lmom_X_mul [CharZero K] (n : ℕ) (f : K[X]) : Lmom n (X * f) = Lmom n f - ((n : K) + 1) * Lmom (n + 1) f
 theorem Lmom_polyJ_X [CharZero K] (n j : ℕ) (f : K[X]) : Lmom n (polyJ^[j] (X * f)) = Lmom n (polyJ^[j] f) - ((n : K) + j + 1) * Lmom n (polyJ^[j + 1] f)
 
-## lean/RKBound/P2/Moments.lean (20 declarations, 6 sorry)
+## lean/RKBound/P2/Moments.lean (25 declarations, 0 sorry)
 def momR (ν : ℕ) (q : K[X]) : ℕ → K := fun k => Lmom ν (q * X ^ k)
 def peelPoly (n : ℕ) (q : K[X]) : K[X] := (∑ j ∈ range (q.natDegree + 1), C ((q.comp (1 - X)).coeff j * ((n : K) + 1) / ((n : K) + j + 1)) * X ^ j).comp (1 - X)
 theorem momR_def (ν : ℕ) (q : K[X]) (k : ℕ) : momR ν q k = Lmom ν (q * X ^ k)
@@ -59,12 +59,17 @@ theorem Lmom_X_sub_C_mul [CharZero K] (N : ℕ) (c : K) (h : K[X]) : Lmom N ((X 
 theorem Lmom_one_sub_mul [CharZero K] (n : ℕ) (g : K[X]) : Lmom n ((1 - X) * g) = ((n : K) + 1) * Lmom (n + 1) g
 theorem Lmom_one_sub_pow_mul [CharZero K] (n j : ℕ) (g : K[X]) : Lmom n ((1 - X) ^ j * g) = (((n + j).factorial : K) / (n.factorial : K)) * Lmom (n + j) g
 theorem momR_one_sub [CharZero K] (ν : ℕ) (q : K[X]) : momR ν ((1 - X) * q) = ((ν : K) + 1) • momR (ν + 1) q
+theorem paM_one_sub_comp : ((1 - X : K[X])).comp (1 - X) = X
+theorem paM_comp_comp (q : K[X]) : (q.comp (1 - X)).comp (1 - X) = q
+theorem paM_natDegree_comp_le (q : K[X]) : (q.comp (1 - X)).natDegree ≤ q.natDegree
+theorem paM_sum_comp (N : ℕ) (f : ℕ → K) : (∑ j ∈ range N, C (f j) * X ^ j).comp (1 - X) = ∑ j ∈ range N, C (f j) * (1 - X) ^ j
+theorem paM_key [CharZero K] (n j k : ℕ) : Lmom n ((1 - X) ^ j * X ^ (k + 1)) / ((k : K) + 1) = ((n : K) + 1) / ((n : K) + j + 1) * Lmom (n + 1) ((1 - X) ^ j * X ^ k)
 theorem momR_peel [CharZero K] (n : ℕ) (q : K[X]) (k : ℕ) : momR n q (k + 1) / ((k : K) + 1) = momR (n + 1) (peelPoly n q) k
 theorem adjA_momR [CharZero K] (n : ℕ) (q : K[X]) : adjA (momR n q) = momR (n + 1) (peelPoly n q)
 theorem peelPoly_natDegree_le (n : ℕ) (q : K[X]) : (peelPoly n q).natDegree ≤ q.natDegree
 theorem peelPoly_ne_zero [CharZero K] (n : ℕ) {q : K[X]} (hq : q ≠ 0) : peelPoly n q ≠ 0
 
-## lean/RKBound/P2/Hankel.lean (9 declarations, 2 sorry)
+## lean/RKBound/P2/Hankel.lean (9 declarations, 0 sorry)
 theorem hankel_a [CharZero K] (ν a k : ℕ) {q : K[X]} (hq : q.natDegree < k) (h : ∀ i < k, momR ν q (a + i) = 0) : q = 0
 theorem hankel_a_Lmom [CharZero K] (N a k : ℕ) {f : K[X]} (hf : f.natDegree < k) (h : ∀ i < k, Lmom N (X ^ a * X ^ i * f) = 0) : f = 0
 theorem hankel_b [CharZero K] (ν a d : ℕ) {q q' : K[X]} (hq : q.natDegree ≤ d) (hq' : q'.natDegree ≤ d) (h : ∀ i ≤ d, momR ν q (a + i) = momR ν q' (a + i)) : q = q'
@@ -75,14 +80,24 @@ theorem Pnu_orth [CharZero K] (ν i : ℕ) (hi : i < 3) : (-24 : K) * catMom ν 
 theorem Pnu_momR [CharZero K] (ν : ℕ) {q : K[X]} (hq : q.natDegree ≤ 2) : (-24 : K) * momR ν q 1 + 36 * ((ν : K) + 5) * momR ν q 2 - 12 * ((ν : K) + 5) * ((ν : K) + 6) * momR ν q 3 + ((ν : K) + 5) * ((ν : K) + 6) * ((ν : K) + 7) * momR ν q 4 = 0
 theorem root_transfer [CharZero K] (π G : ℚ[X]) (hπ : π ≠ 0) (hs : Splits (π.map (algebraMap ℚ ℝ))) (x : K) (hx : aeval x π = 0) (hG : ∀ ξ : ℝ, aeval ξ π = 0 → aeval ξ G ≠ 0) : aeval x G ≠ 0
 
-## lean/RKBound/P2/Rk.lean (5 declarations, 3 sorry)
+## lean/RKBound/P2/Rk.lean (15 declarations, 0 sorry)
 def Rspace (K : Type*) [Field K] (n k : ℕ) : Submodule K (ℕ → K) := Submodule.span K {m | ∃ w : Word, w.length ≤ k ∧ m = adjW w (catMom n)}
 theorem adjW_mem_Rspace (n k : ℕ) (w : Word) (hw : w.length ≤ k) : adjW w (catMom n : ℕ → K) ∈ Rspace K n k
+theorem paR_adjA_mem [CharZero K] (n d : ℕ) {m : ℕ → K} (hm : m ∈ Submodule.span K {m | ∃ j, j ≤ d ∧ m = catMom (n + j)}) : adjA m ∈ Submodule.span K {m | ∃ j, j ≤ d + 1 ∧ m = catMom (n + j)}
+theorem paR_adjC_mem [CharZero K] (n d : ℕ) {m : ℕ → K} (hm : m ∈ Submodule.span K {m | ∃ j, j ≤ d ∧ m = catMom (n + j)}) : adjC m ∈ Submodule.span K {m | ∃ j, j ≤ d + 1 ∧ m = catMom (n + j)}
+theorem paR_adjW_mem [CharZero K] (n : ℕ) (w : Word) : ∀ (d : ℕ) {m : ℕ → K}, m ∈ Submodule.span K {m | ∃ j, j ≤ d ∧ m = catMom (n + j)} → adjW w m ∈ Submodule.span K {m | ∃ j, j ≤ d + w.length ∧ m = catMom (n + j)}
+theorem paR_adjW_replicate [CharZero K] (j : ℕ) : ∀ n : ℕ, adjW (List.replicate j Letter.A) (catMom n : ℕ → K) = catMom (n + j)
+theorem paR_momR_one (ν : ℕ) : momR ν (1 : K[X]) = catMom ν
+theorem paR_momR_C (ν : ℕ) (e : K) : momR ν (C e) = e • (catMom ν : ℕ → K)
+theorem paR_up [CharZero K] (ν j : ℕ) : ∀ q : K[X], ∃ q' : K[X], q'.natDegree ≤ q.natDegree + j ∧ momR (ν + j) q = momR ν q'
+theorem paR_momR_mem [CharZero K] (k : ℕ) : ∀ (ν : ℕ) (q : K[X]), q.natDegree ≤ k → momR ν q ∈ Submodule.span K {m | ∃ j, j ≤ k ∧ m = catMom (ν + j)}
+def paR_momL (n : ℕ) : K[X] →ₗ[K] (ℕ → K) where toFun := momR n map_add' := momR_add n map_smul' := momR_smul n
+theorem paR_momL_injective [CharZero K] (n : ℕ) : Function.Injective (paR_momL (K
 theorem Rspace_eq [CharZero K] (n k : ℕ) : Rspace K n k = Submodule.span K {m | ∃ j, j ≤ k ∧ m = catMom (n + j)}
 theorem mem_Rspace_iff [CharZero K] (n k : ℕ) (m : ℕ → K) : m ∈ Rspace K n k ↔ ∃ q : K[X], q.natDegree ≤ k ∧ m = momR n q
 theorem Rspace_finrank [CharZero K] (n k : ℕ) : Module.finrank K (Rspace K n k) = k + 1
 
-## lean/RKBound/P2/Reductions.lean (19 declarations, 3 sorry)
+## lean/RKBound/P2/Reductions.lean (19 declarations, 0 sorry)
 theorem dot_trunc {r s : ℕ} (hrs : r ≤ s) {u : Vec K} (hu : ∀ i, r ≤ i → i < s → u i = 0) (v : Vec K) : dot s u v = dot r u v
 theorem IsG.trunc {m : ℕ → K} {p r s : ℕ} {a : Tab K} {u : Vec K} (h : IsG m p s a u) (hrs : r ≤ s) (hu : ∀ i, r ≤ i → i < s → u i = 0) : IsG m p r a u
 theorem IsG.untrunc {m : ℕ → K} {p r s : ℕ} {a : Tab K} {u : Vec K} (h : IsG m p r a u) (hrs : r ≤ s) (hu : ∀ i, r ≤ i → i < s → u i = 0) : IsG m p s a u
@@ -103,7 +118,7 @@ theorem noCat9_le11 [CharZero K] {n s : ℕ} (hs : s ≤ 11) (a : Tab K) (b : Ve
 theorem two_ends_word [CharZero K] {n : ℕ} {a : Tab K} {b : Vec K} (h : Cat n 9 12 a b) (h10 : nodes a 10 = 1) (h11 : nodes a 11 = 1) : Cat (n + 1) 8 10 a (oneSubCB a n b)
 theorem noCat912 [CharZero K] (hA : StatementA K) (hB : StatementB K) (n : ℕ) (a : Tab K) (b : Vec K) : ¬ Cat n 9 12 a b
 
-## lean/RKBound/P2/Right.lean (23 declarations, 6 sorry)
+## lean/RKBound/P2/Right.lean (30 declarations, 0 sorry)
 def wordsLe : ℕ → Finset Word | 0 => {[]} | k + 1 => insert [] ((wordsLe k).image (List.cons Letter.A) ∪ (wordsLe k).image (List.cons Letter.C))
 theorem mem_wordsLe {k : ℕ} {w : Word} : w ∈ wordsLe k ↔ w.length ≤ k
 def rcomb (a : Tab K) (y : Word → K) (k : ℕ) : Vec K := ∑ w ∈ wordsLe k, y w • wvec a w
@@ -111,6 +126,13 @@ def rpoly (y : Word → K) (k : ℕ) : K[X] := ∑ w ∈ wordsLe k, C (y w * lam
 def IsRight (a : Tab K) (k : ℕ) (v : Vec K) (h : K[X]) : Prop := ∃ y : Word → K, v = rcomb a y k ∧ h = rpoly y k
 theorem rcomb_apply (a : Tab K) (y : Word → K) (k i : ℕ) : rcomb a y k i = ∑ w ∈ wordsLe k, y w * wvec a w i
 theorem rpoly_eq_sum_wpoly (y : Word → K) (k : ℕ) : rpoly y k = ∑ w ∈ wordsLe k, y w • wpoly w (X : K[X])
+theorem paL_wordsLe_mono {k k' : ℕ} (hk : k ≤ k') : wordsLe k ⊆ wordsLe k'
+theorem paL_sum_mono {M : Type*} [AddCommMonoid M] {k k' : ℕ} (hk : k ≤ k') (F : Word → M) (hF : ∀ w, k < w.length → F w = 0) : ∑ w ∈ wordsLe k', F w = ∑ w ∈ wordsLe k, F w
+theorem paL_sum_reindex {M : Type*} [AddCommMonoid M] (k : ℕ) (g : Word → Word) (hg : Function.Injective g) (hlen : ∀ v, (g v).length = v.length + 1) (F : Word → M) (hF : ∀ w ∈ wordsLe (k + 1), (∀ v ∈ wordsLe k, g v ≠ w) → F w = 0) : ∑ w ∈ wordsLe (k + 1), F w = ∑ v ∈ wordsLe k, F (g v)
+theorem paL_sum_cons {M : Type*} [AddCommGroup M] [Module K M] (k : ℕ) (Z : Letter) (y : Word → K) (F : Word → M) : ∑ w ∈ wordsLe (k + 1), (if w.head? = some Z then y w.tail else 0) • F w = ∑ v ∈ wordsLe k, y v • F (Z :: v)
+theorem paL_sum_snoc {M : Type*} [AddCommGroup M] [Module K M] (k : ℕ) (Z : Letter) (x : Word → K) (F : Word → M) : ∑ w ∈ wordsLe (k + 1), (if w.getLast? = some Z then x w.dropLast else 0) • F w = ∑ v ∈ wordsLe k, x v • F (v ++ [Z])
+theorem paL_mulA_sum (a : Tab K) (S : Finset Word) (y : Word → K) (V : Word → Vec K) : RK.mulA a (∑ w ∈ S, y w • V w) = ∑ w ∈ S, y w • RK.mulA a (V w)
+theorem paL_mulC_sum (a : Tab K) (S : Finset Word) (y : Word → K) (V : Word → Vec K) : RK.mulC a (∑ w ∈ S, y w • V w) = ∑ w ∈ S, y w • RK.mulC a (V w)
 theorem rcomb_zero_at (a : Tab K) (y : Word → K) (k : ℕ) : rcomb a y k 0 = 0
 theorem IsRight.zero_at {a : Tab K} {k : ℕ} {v : Vec K} {h : K[X]} (hR : IsRight a k v h) : v 0 = 0
 theorem rpoly_coeff_zero (y : Word → K) (k : ℕ) : (rpoly y k).coeff 0 = 0
@@ -128,10 +150,17 @@ theorem IsRight.shift {a : Tab K} {k : ℕ} {v : Vec K} {h : K[X]} (hR : IsRight
 theorem IsRight.mulA_iter {a : Tab K} {k : ℕ} {v : Vec K} {h : K[X]} (hR : IsRight a k v h) (j : ℕ) : IsRight a (k + j) ((RK.mulA a)^[j] v) (polyJ^[j] h)
 theorem isRight_word (a : Tab K) (w : Word) : IsRight a w.length (wvec a w) (wpoly w X)
 
-## lean/RKBound/P2/Left.lean (20 declarations, 6 sorry)
+## lean/RKBound/P2/Left.lean (27 declarations, 0 sorry)
 def lvec (a : Tab K) (s : ℕ) (b : Vec K) (x : Word → K) (k : ℕ) : Vec K := ∑ w ∈ wordsLe k, x w • lactG a (nodes a) s w b
 def lmom (m : ℕ → K) (x : Word → K) (k : ℕ) : ℕ → K := ∑ w ∈ wordsLe k, x w • adjW w m
 def IsLeft (a : Tab K) (s : ℕ) (b : Vec K) (m : ℕ → K) (k : ℕ) (u : Vec K) (r : ℕ → K) : Prop := ∃ x : Word → K, u = lvec a s b x k ∧ r = lmom m x k
+theorem paL_peelB_sum (a : Tab K) (s : ℕ) (S : Finset Word) (x : Word → K) (U : Word → Vec K) : peelB a s (∑ w ∈ S, x w • U w) = ∑ w ∈ S, x w • peelB a s (U w)
+theorem paL_mulCv_sum (c : Vec K) (S : Finset Word) (x : Word → K) (U : Word → Vec K) : mulCv c (∑ w ∈ S, x w • U w) = ∑ w ∈ S, x w • mulCv c (U w)
+theorem paL_adjA_sum (S : Finset Word) (x : Word → K) (M : Word → ℕ → K) : adjA (∑ w ∈ S, x w • M w) = ∑ w ∈ S, x w • adjA (M w)
+theorem paL_adjC_sum (S : Finset Word) (x : Word → K) (M : Word → ℕ → K) : adjC (∑ w ∈ S, x w • M w) = ∑ w ∈ S, x w • adjC (M w)
+theorem paL_dot_sum_left (s : ℕ) (S : Finset Word) (x : Word → K) (U : Word → Vec K) (v : Vec K) : dot s (∑ w ∈ S, x w • U w) v = ∑ w ∈ S, x w * dot s (U w) v
+theorem paL_dot_sum_right (s : ℕ) (S : Finset Word) (u : Vec K) (y : Word → K) (V : Word → Vec K) : dot s u (∑ w ∈ S, y w • V w) = ∑ w ∈ S, y w * dot s u (V w)
+theorem paL_pair_sum_left (S : Finset Word) (x : Word → K) (M : Word → ℕ → K) (f : K[X]) : pair (∑ w ∈ S, x w • M w) f = ∑ w ∈ S, x w * pair (M w) f
 theorem isLeft_self (a : Tab K) (s : ℕ) (b : Vec K) (m : ℕ → K) : IsLeft a s b m 0 b m
 theorem IsLeft.add {a : Tab K} {s : ℕ} {b : Vec K} {m : ℕ → K} {k : ℕ} {u u' : Vec K} {r r' : ℕ → K} (hL : IsLeft a s b m k u r) (hL' : IsLeft a s b m k u' r') : IsLeft a s b m k (u + u') (r + r')
 theorem IsLeft.smul {a : Tab K} {s : ℕ} {b : Vec K} {m : ℕ → K} {k : ℕ} {u : Vec K} {r : ℕ → K} (hL : IsLeft a s b m k u r) (c : K) : IsLeft a s b m k (c • u) (c • r)
@@ -150,7 +179,7 @@ theorem cat_pair_iter [CharZero K] {n p s k : ℕ} {a : Tab K} {b v : Vec K} {h 
 theorem defect_isLeft [CharZero K] (a : Tab K) (s n : ℕ) (b : Vec K) : IsLeft a s b (catMom n) 1 (defect a s n b) 0
 theorem isLeft_lactG_defect [CharZero K] (a : Tab K) (s n : ℕ) (b : Vec K) (w : Word) : IsLeft a s b (catMom n) (w.length + 1) (lactG a (nodes a) s w (defect a s n b)) 0
 
-## lean/RKBound/P2/Irred.lean (26 declarations, 12 sorry)
+## lean/RKBound/P2/Irred.lean (33 declarations, 0 sorry)
 def projP (s : ℕ) : Vec K →ₗ[K] (Fin (s - 1) → K) := LinearMap.pi fun i => LinearMap.proj (i.1 + 1)
 def Irred (a : Tab K) (s : ℕ) : Prop := ∀ x : Fin (s - 1) → K, (∀ w : Word, ∑ i : Fin (s - 1), x i * wvec a w (i.1 + 1) = 0) → x = 0
 def hatA (a : Tab K) (s : ℕ) : (Fin (s - 1) → K) →ₗ[K] (Fin (s - 1) → K) := LinearMap.pi fun i => ∑ j ∈ Finset.univ.filter (fun j : Fin (s - 1) => j < i), a (i.1 + 1) (j.1 + 1) • LinearMap.proj j
@@ -159,13 +188,19 @@ def hatAT (a : Tab K) (s : ℕ) : (Fin (s - 1) → K) →ₗ[K] (Fin (s - 1) →
 def Vk (a : Tab K) (s k : ℕ) : Submodule K (Fin (s - 1) → K) := Submodule.span K {y | ∃ w : Word, w.length ≤ k ∧ y = projP s (wvec a w)}
 def Mspan (a : Tab K) (s : ℕ) : Submodule K (Fin (s - 1) → K) := Submodule.span K (Set.range fun w : Word => projP s (wvec a w))
 theorem projP_apply (s : ℕ) (v : Vec K) (i : Fin (s - 1)) : projP s v i = v (i.1 + 1)
+def paI_dotL {n : ℕ} (x : Fin n → K) : (Fin n → K) →ₗ[K] K where toFun y := ∑ i, x i * y i map_add' y z := by simp [mul_add, Finset.sum_add_distrib] map_smul' c y := by simp [Finset.mul_sum, mul_left_comm]
+theorem paI_dotL_apply {n : ℕ} (x y : Fin n → K) : paI_dotL x y = ∑ i, x i * y i
+theorem paI_hatA_apply (a : Tab K) (s : ℕ) (y : Fin (s - 1) → K) (i : Fin (s - 1)) : hatA a s y i = ∑ j ∈ Finset.univ.filter (fun j : Fin (s - 1) => j < i), a (i.1 + 1) (j.1 + 1) * y j
+theorem paI_hatAT_apply (a : Tab K) (s : ℕ) (y : Fin (s - 1) → K) (j : Fin (s - 1)) : hatAT a s y j = ∑ i ∈ Finset.univ.filter (fun i : Fin (s - 1) => j < i), a (i.1 + 1) (j.1 + 1) * y i
+theorem paI_sum_filter_lt {n : ℕ} (i : Fin n) (g : ℕ → K) : ∑ j ∈ Finset.univ.filter (fun j : Fin n => j < i), g j.1 = ∑ j ∈ range i.1, g j
+theorem paI_sum_filter_gt {n : ℕ} (j : Fin n) (g : ℕ → K) : ∑ i ∈ Finset.univ.filter (fun i : Fin n => j < i), g i.1 = ∑ i ∈ (range n).filter (fun i => j.1 < i), g i
+theorem paI_sum_fin {n : ℕ} (g : ℕ → K) : ∑ i : Fin n, g i.1 = ∑ i ∈ range n, g i
 theorem dot_eq_sum_projP {s : ℕ} (u v : Vec K) (hv : v 0 = 0) : dot s u v = ∑ i : Fin (s - 1), projP s u i * projP s v i
 theorem projP_mulA (a : Tab K) (s : ℕ) {v : Vec K} (hv : v 0 = 0) : projP s (mulA a v) = hatA a s (projP s v)
 theorem projP_mulC (a : Tab K) (s : ℕ) (v : Vec K) : projP s (mulC a v) = hatC a s (projP s v)
 theorem projP_mulCv (a : Tab K) (s : ℕ) (v : Vec K) : projP s (mulCv (nodes a) v) = hatC a s (projP s v)
 theorem projP_peelB (a : Tab K) (s : ℕ) (x : Vec K) : projP s (peelB a s x) = hatAT a s (projP s x)
 theorem Irred.mono {a : Tab K} {r s : ℕ} (h : Irred a s) (hrs : r ≤ s) : Irred a r
-theorem irr_c {a : Tab K} {r : ℕ} (h : Irred a r) {u : Vec K} (hu : ∀ w : Word, w.length + 2 ≤ r → dot r u (wvec a w) = 0) : ∀ i, 1 ≤ i → i < r → u i = 0
 theorem irr_d {a : Tab K} {s : ℕ} (h : Irred a s) (hs : 2 ≤ s) : nodes a 1 ≠ 0
 theorem Vk_mono (a : Tab K) (s : ℕ) {k k' : ℕ} (hk : k ≤ k') : Vk a s k ≤ Vk a s k'
 theorem Vk_le_Mspan (a : Tab K) (s k : ℕ) : Vk a s k ≤ Mspan a s
@@ -174,15 +209,17 @@ theorem Vk_stable (a : Tab K) (s k : ℕ) (h : Vk a s (k + 1) = Vk a s k) : ∀ 
 theorem Vk_eq_Mspan_of_stable (a : Tab K) (s k : ℕ) (h : Vk a s (k + 1) = Vk a s k) : Vk a s k = Mspan a s
 theorem Vk_finrank (a : Tab K) (s : ℕ) {k₀ k : ℕ} (hk : k₀ ≤ k) : min (Module.finrank K (Vk a s k₀) + (k - k₀)) (Module.finrank K (Mspan a s)) ≤ Module.finrank K (Vk a s k)
 theorem Vk_eq_Mspan (a : Tab K) {s : ℕ} (hs : 2 ≤ s) : Vk a s (s - 2) = Mspan a s
+theorem irr_c {a : Tab K} {r : ℕ} (h : Irred a r) {u : Vec K} (hu : ∀ w : Word, w.length + 2 ≤ r → dot r u (wvec a w) = 0) : ∀ i, 1 ≤ i → i < r → u i = 0
 theorem irred_iff_span (a : Tab K) (s : ℕ) : Irred a s ↔ Mspan a s = ⊤
 theorem Vk_eq_top_of_stable {a : Tab K} {s : ℕ} (h : Irred a s) {k : ℕ} (hk : Vk a s (k + 1) = Vk a s k) : Vk a s k = ⊤
 theorem Vk_eq_top {a : Tab K} {s : ℕ} (h : Irred a s) (hs : 2 ≤ s) : Vk a s (s - 2) = ⊤
 
-## lean/RKBound/P2/Red.lean (10 declarations, 4 sorry)
+## lean/RKBound/P2/Red.lean (11 declarations, 0 sorry)
 def redSig (M i : ℕ) : ℕ := if i < M then i else i + 1
 def redA (a : Tab K) (M : ℕ) (κ : ℕ → K) (i j : ℕ) : K := a (redSig M i) (redSig M j) + if M < redSig M i ∧ 1 ≤ j ∧ j < M then a (redSig M i) M * κ j else 0
 def redTab (a : Tab K) (M : ℕ) (κ : ℕ → K) : Tab K := fun i j => if j = 0 then nodes a (redSig M i) - ∑ j' ∈ Finset.Ico 1 i, redA a M κ i j' else redA a M κ i j
 def redB (b : Vec K) (M : ℕ) (κ : ℕ → K) : Vec K := fun j => b (redSig M j) + if 1 ≤ j ∧ j < M then b M * κ j else 0
+theorem paX_A_step (a : Tab K) {M : ℕ} (κ : ℕ → K) (hM : 1 ≤ M) (x : Vec K) (hx0 : x 0 = 0) (hrel : x M = ∑ l ∈ Finset.Ico 1 M, κ l * x l) (i : ℕ) : ∑ j ∈ range i, redTab a M κ i j * x (redSig M j) = ∑ l ∈ range (redSig M i), a (redSig M i) l * x l
 theorem red_rel {a : Tab K} {s : ℕ} (h : ¬ Irred a s) : ∃ (M : ℕ) (κ : ℕ → K), 1 ≤ M ∧ M < s ∧ ∀ w : Word, wvec a w M = ∑ l ∈ Finset.Ico 1 M, κ l * wvec a w l
 theorem red_nodes (a : Tab K) {M : ℕ} (κ : ℕ → K) (hM : 1 ≤ M) (i : ℕ) : nodes (redTab a M κ) i = nodes a (redSig M i)
 theorem red_wvec (a : Tab K) {M : ℕ} (κ : ℕ → K) (hM : 1 ≤ M) (hrel : ∀ w : Word, wvec a w M = ∑ l ∈ Finset.Ico 1 M, κ l * wvec a w l) (w : Word) (i : ℕ) : wvec (redTab a M κ) w i = wvec a w (redSig M i)
@@ -190,12 +227,19 @@ theorem red_dot (a : Tab K) (b : Vec K) {M s : ℕ} (κ : ℕ → K) (hM : 1 ≤
 theorem lem_red {m : ℕ → K} {p s : ℕ} {a : Tab K} {b : Vec K} (hG : IsG m p s a b) (h : ¬ Irred a s) : ∃ (a' : Tab K) (b' : Vec K), IsG m p (s - 1) a' b'
 theorem cat_red {n p s : ℕ} {a : Tab K} {b : Vec K} (hG : Cat n p s a b) (h : ¬ Irred a s) : ∃ (a' : Tab K) (b' : Vec K), Cat n p (s - 1) a' b'
 
-## lean/RKBound/P2/Weight.lean (19 declarations, 12 sorry)
+## lean/RKBound/P2/Weight.lean (34 declarations, 0 sorry)
 def momV (a : Tab K) (r : ℕ) (u : Vec K) (k : ℕ) : K := dot r u (fun i => nodes a i ^ k)
 def Wt (a : Tab K) (r q : ℕ) (u : Vec K) : Prop := IsG (momV a r u) q r a u
 def InW (a : Tab K) (r q : ℕ) (u : Vec K) : Prop := ∀ w : Word, w.length + 2 ≤ q → dot r u (wvec a w) = lam w * dot r u (wvec a (wC w.length))
 def PW (a : Tab K) (r q : ℕ) : Submodule K (Fin (r - 1) → K) := Submodule.span K (projP r '' {u | Wt a r q u})
 theorem wvec_wC (a : Tab K) (j i : ℕ) : wvec a (wC j) i = nodes a i ^ (j + 1)
+theorem paW_lam_wC (j : ℕ) : lam (wC j : Word) = (1 : K)
+theorem paW_lam_A (w : Word) : lam (Letter.A :: w) = (lam w : K) / ((w.length : K) + 2)
+theorem paW_momV_wC (a : Tab K) (r : ℕ) (u : Vec K) (j : ℕ) : momV a r u (j + 1) = dot r u (wvec a (wC j))
+theorem paW_dot_add_left (s : ℕ) (b b' v : Vec K) : dot s (b + b') v = dot s b v + dot s b' v
+theorem paW_momV_add (a : Tab K) (r : ℕ) (u u' : Vec K) : momV a r (u + u') = momV a r u + momV a r u'
+theorem paW_momV_smul (a : Tab K) (r : ℕ) (u : Vec K) (c : K) : momV a r (c • u) = c • momV a r u
+theorem paW_momV_sub (a : Tab K) (r : ℕ) (u u' : Vec K) : momV a r (u - u') = momV a r u - momV a r u'
 theorem Wt_iff (a : Tab K) (r q : ℕ) (u : Vec K) : Wt a r q u ↔ InW a r q u
 theorem IsG.wt {m : ℕ → K} {p r : ℕ} {a : Tab K} {b : Vec K} (hG : IsG m p r a b) : Wt a r p b
 theorem IsG.momV_eq {m : ℕ → K} {p r : ℕ} {a : Tab K} {b : Vec K} (hG : IsG m p r a b) {k : ℕ} (hk1 : 1 ≤ k) (hk : k + 1 ≤ p) : momV a r b k = m k
@@ -206,12 +250,20 @@ theorem Wt.sub {a : Tab K} {r q : ℕ} {u u' : Vec K} (h : Wt a r q u) (h' : Wt 
 theorem Wt.trunc {a : Tab K} {r r' q : ℕ} {u : Vec K} (h : Wt a r q u) (hr : r' ≤ r) (hu : ∀ i, r' ≤ i → i < r → u i = 0) : Wt a r' q u
 theorem Wt.peelB {a : Tab K} {r q : ℕ} {u : Vec K} (h : Wt a r (q + 1) u) : Wt a r q (RK.peelB a r u)
 theorem Wt.mulC {a : Tab K} {r q : ℕ} {u : Vec K} (h : Wt a r (q + 1) u) : Wt a r q (mulCv (nodes a) u)
-theorem lemW {a : Tab K} {r q : ℕ} (h : Irred a r) (hq : r + 1 ≤ q) {u : Vec K} (hu : Wt a r q u) : ∀ i, 1 ≤ i → i < r → u i = 0
-theorem Wdim_inj {a : Tab K} {r q : ℕ} (h : Irred a r) (hq : q ≤ r) {u : Vec K} (hu : Wt a r q u) (hz : ∀ i, q - 1 ≤ i → i < r → u i = 0) : ∀ i, 1 ≤ i → i < r → u i = 0
-theorem Wdim_inj_self {a : Tab K} {r : ℕ} (h : Irred a r) {u : Vec K} (hu : Wt a r r u) (hz : u (r - 1) = 0) : ∀ i, 1 ≤ i → i < r → u i = 0
-theorem Wdim {a : Tab K} {r q : ℕ} (h : Irred a r) (hq : q ≤ r) : Module.finrank K (PW a r q) ≤ r - q + 1
+theorem paW_dot_wC_zero {a : Tab K} {n : ℕ} {x : Vec K} (hx : ∀ i, 1 ≤ i → i < n + 1 → x i = 0) (j : ℕ) : dot (n + 1) x (wvec a (wC j)) = 0
+theorem paW_lemW_aux [CharZero K] (n : ℕ) : ∀ {a : Tab K} {u : Vec K}, Irred a (n + 1) → Wt a (n + 1) (n + 2) u → ∀ i, 1 ≤ i → i < n + 1 → u i = 0
+theorem paW_lemW [CharZero K] {a : Tab K} {r q : ℕ} (h : Irred a r) (hq : r + 1 ≤ q) {u : Vec K} (hu : Wt a r q u) : ∀ i, 1 ≤ i → i < r → u i = 0
+theorem paW_Wdim_inj [CharZero K] {a : Tab K} {r q : ℕ} (h : Irred a r) (hq : q ≤ r) {u : Vec K} (hu : Wt a r q u) (hz : ∀ i, q - 1 ≤ i → i < r → u i = 0) : ∀ i, 1 ≤ i → i < r → u i = 0
+theorem paW_Wt_zero (a : Tab K) (r q : ℕ) : Wt a r q 0
+theorem paW_mem_PW {a : Tab K} {r q : ℕ} {y : Fin (r - 1) → K} (hy : y ∈ PW a r q) : ∃ u, Wt a r q u ∧ projP r u = y
+def paW_tail (r q : ℕ) : (Fin (r - 1) → K) →ₗ[K] (Fin (r - q + 1) → K) := LinearMap.pi fun i => if h : q - 2 + i.1 < r - 1 then LinearMap.proj ⟨q - 2 + i.1, h⟩ else 0
+theorem paW_Wdim [CharZero K] {a : Tab K} {r q : ℕ} (h : Irred a r) (hq : q ≤ r) : Module.finrank K (PW a r q) ≤ r - q + 1
+theorem lemW [CharZero K] {a : Tab K} {r q : ℕ} (h : Irred a r) (hq : r + 1 ≤ q) {u : Vec K} (hu : Wt a r q u) : ∀ i, 1 ≤ i → i < r → u i = 0
+theorem Wdim_inj [CharZero K] {a : Tab K} {r q : ℕ} (h : Irred a r) (hq : q ≤ r) {u : Vec K} (hu : Wt a r q u) (hz : ∀ i, q - 1 ≤ i → i < r → u i = 0) : ∀ i, 1 ≤ i → i < r → u i = 0
+theorem Wdim_inj_self [CharZero K] {a : Tab K} {r : ℕ} (h : Irred a r) {u : Vec K} (hu : Wt a r r u) (hz : u (r - 1) = 0) : ∀ i, 1 ≤ i → i < r → u i = 0
+theorem Wdim [CharZero K] {a : Tab K} {r q : ℕ} (h : Irred a r) (hq : q ≤ r) : Module.finrank K (PW a r q) ≤ r - q + 1
 
-## lean/RKBound/P2/LeftCut.lean (24 declarations, 10 sorry)
+## lean/RKBound/P2/LeftCut.lean (33 declarations, 0 sorry)
 abbrev LComb (K : Type*) [Field K] (k : ℕ) := (wordsLe k) → K
 def LComb.toFun {k : ℕ} (x : LComb K k) : Word → K := fun w => if h : w ∈ wordsLe k then x ⟨w, h⟩ else 0
 def lvecL (a : Tab K) (s : ℕ) (b : Vec K) (k : ℕ) : LComb K k →ₗ[K] Vec K := ∑ w : wordsLe k, (LinearMap.proj w : LComb K k →ₗ[K] K).smulRight (lactG a (nodes a) s w.1 b)
@@ -224,12 +276,21 @@ theorem lvecL_apply (a : Tab K) (s : ℕ) (b : Vec K) (k : ℕ) (x : LComb K k) 
 theorem rhoL_apply (m : ℕ → K) (k : ℕ) (x : LComb K k) : rhoL m k x = lmom m x.toFun k
 theorem tauL_ker_vanish {a : Tab K} {s : ℕ} {b : Vec K} {k j : ℕ} {x : LComb K k} (hx : x ∈ LinearMap.ker (tauL a s b k j)) : ∀ i, s - j ≤ i → i < s → lvec a s b x.toFun k i = 0
 theorem range_rhoL [CharZero K] (n k : ℕ) : LinearMap.range (rhoL (catMom n : ℕ → K) k) = Rspace K n k
+theorem paC_finrank_map_add {V W : Type*} [AddCommGroup V] [Module K V] [FiniteDimensional K V] [AddCommGroup W] [Module K W] (f : V →ₗ[K] W) (p : Submodule K V) : Module.finrank K (p.map f) + Module.finrank K (p ⊓ LinearMap.ker f : Submodule K V) = Module.finrank K p
 theorem rank_a {m : ℕ → K} {p s k j : ℕ} {a : Tab K} {b : Vec K} (hG : IsG m p s a b) {x : LComb K k} (hx : x ∈ LinearMap.ker (tauL a s b k j)) : IsG (lmom m x.toFun k) (p - k) (s - j) a (lvec a s b x.toFun k)
 theorem rank_b {m : ℕ → K} {p s k j : ℕ} {a : Tab K} {b : Vec K} (hG : IsG m p s a b) (hI : Irred a s) (hj : j ≤ s) (hsj : s - j + k ≤ p) : Module.finrank K (Dk a s m b k) + Module.finrank K (LinearMap.range (rhoL m k)) ≤ j + Module.finrank K ((LinearMap.ker (tauL a s b k j)).map (rhoL m k))
+def paC_ext (s : ℕ) (y : Fin (s - 1) → K) : Vec K := fun i => if h : 1 ≤ i ∧ i < s then y ⟨i - 1, by omega⟩ else 0
+theorem paC_projP_ext (s : ℕ) (y : Fin (s - 1) → K) : projP s (paC_ext s y) = y
+theorem paC_sum_mulA (a : Tab K) (s : ℕ) (y : Fin (s - 1) → K) (v : Vec K) (hv : v 0 = 0) : ∑ i : Fin (s - 1), y i * mulA a v (i.1 + 1) = ∑ i : Fin (s - 1), hatAT a s y i * v (i.1 + 1)
+theorem paC_sum_mulC (a : Tab K) (s : ℕ) (y : Fin (s - 1) → K) (v : Vec K) : ∑ i : Fin (s - 1), y i * mulC a v (i.1 + 1) = ∑ i : Fin (s - 1), hatC a s y i * v (i.1 + 1)
 theorem orbit_a {a : Tab K} {s : ℕ} (hI : Irred a s) (U : Submodule K (Fin (s - 1) → K)) (hA : ∀ y ∈ U, hatAT a s y ∈ U) (hC : ∀ y ∈ U, hatC a s y ∈ U) (hc : ∀ y ∈ U, ∑ i : Fin (s - 1), y i * nodes a (i.1 + 1) = 0) : U = ⊥
+theorem paC_Uk_mono (a : Tab K) (s : ℕ) (d : Vec K) {k k' : ℕ} (h : k ≤ k') : Uk a s d k ≤ Uk a s d k'
+theorem paC_Pd_mem (a : Tab K) (s : ℕ) (d : Vec K) {k : ℕ} (hk : 1 ≤ k) : projP s d ∈ Uk a s d k
 theorem Uk_succ (a : Tab K) (s : ℕ) (d : Vec K) (k : ℕ) : Uk a s d (k + 1) = Uk a s d 1 ⊔ (Uk a s d k).map (hatAT a s) ⊔ (Uk a s d k).map (hatC a s)
 theorem Uk_two (a : Tab K) (s : ℕ) (d : Vec K) : Uk a s d 2 = Submodule.span K {projP s d, projP s (peelB a s d), projP s (mulCv (nodes a) d)}
 theorem orbit_b {a : Tab K} {s p k₀ k : ℕ} {d : Vec K} (hI : Irred a s) (hd : projP s d ≠ 0) (horth : ∀ w : Word, w.length + 2 + k₀ ≤ p → dot s d (wvec a w) = 0) (hk : 1 ≤ k) (hkp : k + 1 + k₀ ≤ p) : k ≤ Module.finrank K (Uk a s d k)
+theorem paC_lvec_restrict (a : Tab K) (s : ℕ) (b : Vec K) (x : Word → K) (k : ℕ) : lvec a s b (LComb.toFun (fun w : wordsLe k => x w.1)) k = lvec a s b x k
+theorem paC_lmom_restrict (m : ℕ → K) (x : Word → K) (k : ℕ) : lmom m (LComb.toFun (fun w : wordsLe k => x w.1)) k = lmom m x k
 theorem Uk_delta_le_Dk [CharZero K] (a : Tab K) (s n : ℕ) (b : Vec K) (k : ℕ) : Uk a s (defect a s n b) k ≤ Dk a s (catMom n) b k
 theorem leftcut [CharZero K] {n p s k j : ℕ} {a : Tab K} {b : Vec K} (hG : Cat n p s a b) (hI : Irred a s) (hb : b (s - 1) ≠ 0) (hc : nodes a (s - 1) ≠ 1) (hs : 2 ≤ s) (hk1 : 1 ≤ k) (hkp : k + 2 ≤ p) (hj : j ≤ s) (hj2 : j ≤ 2 * k) (hsj : s - j + k ≤ p) : ∃ x : Word → K, (∀ i, s - j ≤ i → i < s → lvec a s b x k i = 0) ∧ ∃ q : K[X], q ≠ 0 ∧ q.natDegree ≤ k ∧ lmom (catMom n) x k = momR n q ∧ IsG (momR n q) (p - k) (s - j) a (lvec a s b x k)
 theorem leftcut_block [CharZero K] {n p s k j : ℕ} {a : Tab K} {b : Vec K} (hG : Cat n p s a b) (hI : Irred a s) (hb : b (s - 1) ≠ 0) (hc : nodes a (s - 1) ≠ 1) (hs : 2 ≤ s) (hk1 : 1 ≤ k) (hkp : k + 2 ≤ p) (hj : j ≤ s) (hj2 : j ≤ 2 * k) (hsj : s - j + k ≤ p) : ∃ (u : Vec K) (q : K[X]), q ≠ 0 ∧ q.natDegree ≤ k ∧ IsG (momR n q) (p - k) (s - j) a u ∧ (∀ i, s - j ≤ i → u i = 0) ∧ IsG (momR n q) (p - k) s a u
@@ -237,14 +298,25 @@ theorem leftcut_B [CharZero K] {n : ℕ} {a : Tab K} {b : Vec K} (hG : Cat n 9 1
 theorem leftcut_A [CharZero K] {n : ℕ} {a : Tab K} {b : Vec K} (hG : Cat n 8 11 a b) (hI : Irred a 11) (hb : b 10 ≠ 0) (hc : nodes a 10 ≠ 1) : ∃ (u : Vec K) (q : K[X]), q ≠ 0 ∧ q.natDegree ≤ 3 ∧ IsG (momR n q) 5 11 a u ∧ (∀ i, 5 ≤ i → u i = 0) ∧ IsG (momR n q) 5 5 a u ∧ Irred a 5
 theorem orbit_A2b [CharZero K] {n : ℕ} {a : Tab K} {b : Vec K} (hG : Cat n 8 11 a b) (hI : Irred a 11) (hb : b 10 ≠ 0) (hc : nodes a 10 ≠ 1) : 2 ≤ Module.finrank K (Submodule.span K {projP 11 (defect a 11 n b), projP 11 (peelB a 11 (defect a 11 n b)), projP 11 (mulCv (nodes a) (defect a 11 n b))})
 
-## lean/RKBound/P2/RightCut.lean (10 declarations, 4 sorry)
+## lean/RKBound/P2/RightCut.lean (21 declarations, 0 sorry)
 def Tsp (K : Type*) [Field K] (k : ℕ) : Submodule K K[X] := Submodule.span K (Set.range fun i : Fin (k + 1) => (X : K[X]) ^ (i.1 + 1))
 def Esp (a : Tab K) (r k : ℕ) : Submodule K K[X] := Submodule.span K {h | ∃ v : Vec K, IsRight a k v h ∧ ∀ i, 1 ≤ i → i < r → v i = 0}
+theorem paX_X_pow_mem (k j : ℕ) (hj : j ≤ k) : (X : K[X]) ^ (j + 1) ∈ Tsp K k
+theorem paX_rpoly_mem (y : Word → K) (k : ℕ) : rpoly y k ∈ Tsp K k
+theorem paX_rpoly_add (y y' : Word → K) (k : ℕ) : rpoly (y + y') k = rpoly y k + rpoly y' k
+theorem paX_rpoly_smul (c : K) (y : Word → K) (k : ℕ) : rpoly (c • y) k = c • rpoly y k
+theorem paX_rcomb_add (a : Tab K) (y y' : Word → K) (k : ℕ) : rcomb a (y + y') k = rcomb a y k + rcomb a y' k
+theorem paX_rcomb_smul (a : Tab K) (c : K) (y : Word → K) (k : ℕ) : rcomb a (c • y) k = c • rcomb a y k
+theorem paX_rpoly_single {k : ℕ} (w : Word) (hw : w.length ≤ k) : rpoly (fun w' => if w' = w then (1 : K) else 0) k = C (lam w) * X ^ (w.length + 1)
+theorem paX_rcomb_single (a : Tab K) {k : ℕ} (w : Word) (hw : w.length ≤ k) : rcomb a (fun w' => if w' = w then (1 : K) else 0) k = wvec a w
+theorem paX_dot_fin (r : ℕ) (u x : Vec K) (hx : x 0 = 0) : dot r u x = ∑ i : Fin (r - 1), u (i.1 + 1) * x (i.1 + 1)
+theorem paX_lam_wC (j : ℕ) : lam (wC j) = (1 : K)
+theorem paX_wvec_wC (a : Tab K) (j i : ℕ) : wvec a (wC j) i = nodes a i ^ (j + 1)
 theorem Tsp_finrank (k : ℕ) : Module.finrank K (Tsp K k) = k + 1
 theorem mem_Esp (a : Tab K) (r k : ℕ) (h : K[X]) : h ∈ Esp a r k ↔ ∃ v : Vec K, IsRight a k v h ∧ ∀ i, 1 ≤ i → i < r → v i = 0
 theorem Esp_le_Tsp (a : Tab K) (r k : ℕ) : Esp a r k ≤ Tsp K k
 theorem rightcut {a : Tab K} {r k : ℕ} (hI : Irred a r) (hk : k + 2 ≤ r) : Module.finrank K (Tsp K k) ≤ Module.finrank K (Esp a r k) + Module.finrank K (PW a r (k + 2))
-theorem rightcut_dim {a : Tab K} {r k : ℕ} (hI : Irred a r) (hk : k + 2 ≤ r) : k + 1 ≤ Module.finrank K (Esp a r k) + (r - k - 1)
-theorem rightcut_exists {a : Tab K} {r k : ℕ} (hI : Irred a r) (hk : k + 2 ≤ r) (hr : r ≤ 2 * k + 1) : ∃ (v : Vec K) (h : K[X]), IsRight a k v h ∧ h ≠ 0 ∧ ∀ i, i < r → v i = 0
-theorem rightcut_B {a : Tab K} (hI : Irred a 12) : ∃ y : Word → K, (∀ i, i ≤ 6 → rcomb a y 3 i = 0) ∧ rpoly y 3 ≠ 0
-theorem rightcut_A {a : Tab K} (hI : Irred a 11) : ∃ (v : Vec K) (h : K[X]), IsRight a 2 v h ∧ h ≠ 0 ∧ ∀ i, i ≤ 4 → v i = 0
+theorem rightcut_dim [CharZero K] {a : Tab K} {r k : ℕ} (hI : Irred a r) (hk : k + 2 ≤ r) : k + 1 ≤ Module.finrank K (Esp a r k) + (r - k - 1)
+theorem rightcut_exists [CharZero K] {a : Tab K} {r k : ℕ} (hI : Irred a r) (hk : k + 2 ≤ r) (hr : r ≤ 2 * k + 1) : ∃ (v : Vec K) (h : K[X]), IsRight a k v h ∧ h ≠ 0 ∧ ∀ i, i < r → v i = 0
+theorem rightcut_B [CharZero K] {a : Tab K} (hI : Irred a 12) : ∃ y : Word → K, (∀ i, i ≤ 6 → rcomb a y 3 i = 0) ∧ rpoly y 3 ≠ 0
+theorem rightcut_A [CharZero K] {a : Tab K} (hI : Irred a 11) : ∃ (v : Vec K) (h : K[X]), IsRight a 2 v h ∧ h ≠ 0 ∧ ∀ i, i ≤ 4 → v i = 0

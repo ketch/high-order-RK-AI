@@ -275,7 +275,7 @@ theorem rightcut {a : Tab K} {r k : ℕ} (hI : Irred a r) (hk : k + 2 ≤ r) :
   omega
 
 /-- lem:rightcut with cor:Wdim: `k + 1 ≤ dim E + (r - k - 1)`. -/
-theorem rightcut_dim {a : Tab K} {r k : ℕ} (hI : Irred a r) (hk : k + 2 ≤ r) :
+theorem rightcut_dim [CharZero K] {a : Tab K} {r k : ℕ} (hI : Irred a r) (hk : k + 2 ≤ r) :
     k + 1 ≤ Module.finrank K (Esp a r k) + (r - k - 1) := by
   have h1 := rightcut hI hk
   have h2 := Wdim hI hk
@@ -283,7 +283,7 @@ theorem rightcut_dim {a : Tab K} {r k : ℕ} (hI : Irred a r) (hk : k + 2 ≤ r)
   omega
 
 /-- A nonzero `h ∈ E` when `dim T_k > r - k - 1`. -/
-theorem rightcut_exists {a : Tab K} {r k : ℕ} (hI : Irred a r) (hk : k + 2 ≤ r) (hr : r ≤ 2 * k + 1) :
+theorem rightcut_exists [CharZero K] {a : Tab K} {r k : ℕ} (hI : Irred a r) (hk : k + 2 ≤ r) (hr : r ≤ 2 * k + 1) :
     ∃ (v : Vec K) (h : K[X]), IsRight a k v h ∧ h ≠ 0 ∧ ∀ i, i < r → v i = 0 := by
   have hd := rightcut_dim hI hk
   have hne : Esp a r k ≠ ⊥ := by
@@ -299,14 +299,14 @@ theorem rightcut_exists {a : Tab K} {r k : ℕ} (hI : Irred a r) (hk : k + 2 ≤
   · exact hv i hi0 hi
 
 /-- lem:rightcut at thm:B (p2c's T-right, `k' = 3`, `r = 7`). -/
-theorem rightcut_B {a : Tab K} (hI : Irred a 12) :
+theorem rightcut_B [CharZero K] {a : Tab K} (hI : Irred a 12) :
     ∃ y : Word → K, (∀ i, i ≤ 6 → rcomb a y 3 i = 0) ∧ rpoly y 3 ≠ 0 := by
   obtain ⟨v, h, ⟨y, rfl, rfl⟩, h0, hv⟩ :=
     rightcut_exists (r := 7) (k := 3) (hI.mono (by norm_num)) (by norm_num) (by norm_num)
   exact ⟨y, fun i hi => hv i (by omega), h0⟩
 
 /-- lem:rightcut at thm:A Step 2(a) (p2d's T-rightcut, `k' = 2`, `r = 5`). -/
-theorem rightcut_A {a : Tab K} (hI : Irred a 11) :
+theorem rightcut_A [CharZero K] {a : Tab K} (hI : Irred a 11) :
     ∃ (v : Vec K) (h : K[X]), IsRight a 2 v h ∧ h ≠ 0 ∧ ∀ i, i ≤ 4 → v i = 0 := by
   obtain ⟨v, h, hR, h0, hv⟩ :=
     rightcut_exists (r := 5) (k := 2) (hI.mono (by norm_num)) (by norm_num) (by norm_num)
