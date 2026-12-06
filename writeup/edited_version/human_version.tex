@@ -40,7 +40,6 @@ skew-symmetric tridiagonal polynomial matrix.
 
 To do:
 \begin{itemize}
-    \item mention in the introduction how we get the result over complex numbers!
     \item perhaps discuss general $s\ge p+n$ results
     \item create verification repository and add a link
 \end{itemize}
@@ -169,18 +168,21 @@ differentials, is short but does not seem to have been published before; we
 include it here as part of Theorem~\ref{thm:main}.  In terms of trees, the relevant
 conditions correspond exactly to the set of rooted caterpillars (Definition~\ref{def:spine}).
 
-The result of Theorem 1 is essentially due to Butcher.
-As we show, in his proofs establishing the classical order bounds for RKMs
-applied to nonlinear problems \eqref{ivp-nl} (see
-\cite[Sec.~3]{butcher1975order} and \cite{butcher1985nonexistence}), he uses
-only caterpillar conditions.  Since the caterpillar conditions are necessary
-and sufficient for accuracy on linear non-autonomous problems
-\eqref{ivp-lin-naut}, the lower bounds apply in the latter setting as well.  
-%We show that all of these conditions are
-%caterpillar conditions. This gives Theorem~\ref{thm:stages} and transfers both
-%barriers, at every order, to linear time-dependent systems.
+The lower bounds in Theorem~\ref{thm:stages} follow from two observations
+about Butcher's proofs \cite{butcher1975order,butcher1985nonexistence}.
+First, the proofs use only rooted caterpillar conditions, so the bounds
+already apply to linear non-autonomous problems. Second, the algebraic
+arguments extend to tableaux over any field of characteristic zero.
+For example, Butcher's 1975 proof uses positivity to show that a certain
+matrix is nonsingular. Its determinant is a nonzero rational number and
+therefore remains nonzero over every such field. Corollary~\ref{cor:bounds}
+gives the details for both proofs, including the corrections needed in
+the original arguments. In particular, allowing complex coefficients
+cannot lower the stage counts in Theorem~\ref{thm:stages}, and the known
+real methods attain those counts through order eight.
+
 The extension to $p=9$, for both nonlinear problems and linear time-dependent
-problems, is given in a companion paper.  The proof is inspired by Butcher's
+problems, is given in a companion paper;  its proof is also inspired by Butcher's
 proofs.  We also provide lean-verified statements and proofs of Butcher's two
 results and the $p=9$ result in a verification repository \cite{}.
 
