@@ -1,0 +1,59 @@
+% Rooted caterpillars (top row) and trees that are not rooted caterpillars (bottom row). Input by linear_spine.tex.
+% Filled vertices: root and non-leaf vertices; open vertices: leaves.
+% Thick edges: the spine (path of non-leaf vertices from the root).
+% Square vertex: a vertex with two or more children that are not leaves.
+\tikzset{
+  rk/.style={grow=up, level distance=6.5mm, baseline=(current bounding box.south),
+    every node/.style={circle, draw, inner sep=0pt, minimum size=4pt},
+    level 1/.style={sibling distance=7mm}, level 2/.style={sibling distance=5mm},
+    level 3/.style={sibling distance=4mm}},
+  nl/.style={fill=black},
+  bad/.style={rectangle, fill=black, minimum size=5pt},
+  sp/.style={very thick},
+}
+\centering
+\begin{tabular}{ccccc}
+\begin{tikzpicture}[rk]
+  \node[nl]{} child{node{}} child{node{}} child{node{}};
+\end{tikzpicture}
+&
+\begin{tikzpicture}[rk]
+  \node[nl]{} child{node[nl]{} child{node[nl]{} child{node{}} edge from parent[sp]} edge from parent[sp]};
+\end{tikzpicture}
+&
+\begin{tikzpicture}[rk]
+  \node[nl]{} child{node{}} child{node[nl]{} child{node{}} child{node{}} edge from parent[sp]};
+\end{tikzpicture}
+&
+\begin{tikzpicture}[rk]
+  \node[nl]{} child{node{}} child{node[nl]{} child{node{}} child{node[nl]{} child{node{}} edge from parent[sp]} edge from parent[sp]};
+\end{tikzpicture}
+&
+\begin{tikzpicture}[rk]
+  \node[nl]{} child{node{}} child{node{}} child{node[nl]{} child{node[nl]{} child{node{}} child{node{}} edge from parent[sp]} edge from parent[sp]};
+\end{tikzpicture}
+\\[1mm]
+\small $[\tau^3]$ & \small $[[[\tau]]]$ & \small $[\tau,[\tau^2]]$ & \small $[\tau,[\tau,[\tau]]]$ & \small $[\tau^2,[[\tau^2]]]$ \\
+\small $T(3)$ & \small $T(0,0,1)$ & \small $T(1,2)$ & \small $T(1,1,1)$ & \small $T(2,0,2)$ \\[4mm]
+\begin{tikzpicture}[rk]
+  \node[bad]{} child{node[nl]{} child{node{}}} child{node[nl]{} child{node{}}};
+\end{tikzpicture}
+&
+\begin{tikzpicture}[rk]
+  \node[bad]{} child{node{}} child{node[nl]{} child{node{}}} child{node[nl]{} child{node{}}};
+\end{tikzpicture}
+&
+\begin{tikzpicture}[rk]
+  \node[bad]{} child{node[nl]{} child{node{}} child{node{}}} child{node[nl]{} child{node{}}};
+\end{tikzpicture}
+&
+\begin{tikzpicture}[rk]
+  \node[nl]{} child{node[bad]{} child{node[nl]{} child{node{}}} child{node[nl]{} child{node{}}}};
+\end{tikzpicture}
+&
+\begin{tikzpicture}[rk, level 1/.style={sibling distance=9mm}]
+  \node[bad]{} child{node[nl]{} child{node[nl]{} child{node{}}}} child{node[nl]{} child{node{}}};
+\end{tikzpicture}
+\\[1mm]
+\small $[[\tau],[\tau]]$ & \small $[\tau,[\tau],[\tau]]$ & \small $[[\tau^2],[\tau]]$ & \small $[[[\tau],[\tau]]]$ & \small $[[[\tau]],[\tau]]$
+\end{tabular}
