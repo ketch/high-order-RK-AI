@@ -27,12 +27,11 @@
 We study order conditions and minimum stage count for explicit Runge--Kutta
 methods applied to linear problems with time-dependent coefficients.
 We show that the order conditions for such problems are exactly those corresponding
-to rooted caterpillars, so the number of conditions is much less than for
-nonlinear problems.  Nevertheless, we also show (by a slight extension of
+to rooted caterpillars, so the number of conditions is much fewer than for
+nonlinear problems.  Nevertheless, we also show (by an extension of
 Butcher's original proofs) that, up to order eight, accuracy on such problems
 requires the same minimum number of stages as for nonlinear problems.
-Furthermore, these bounds hold for methods with coefficients in any
-field of characteristic zero (such as the complex numbers).
+The stage lower bounds hold over every field of characteristic zero.
 For each order, all the linear non-autonomous
 conditions can be tested on a single, fixed initial value problem with a
 skew-symmetric tridiagonal polynomial matrix.
@@ -40,7 +39,6 @@ skew-symmetric tridiagonal polynomial matrix.
 
 To do:
 \begin{itemize}
-    \item perhaps discuss general $s\ge p+n$ results
     \item create verification repository and add a link
 \end{itemize}
 
@@ -50,9 +48,9 @@ To do:
 A Runge-Kutta method (RKM) is an algorithm for solving the
 (nonlinear, non-autonomous) initial value problem (IVP)
 \begin{align} \label{ivp-nl}
-    y'(t) & = f(t,y), & y(0) & = y_0.
+    y'(t) & = f(t,y), & y(t_0) & = y_0.
 \end{align}
-Applied to \eqref{ivp-nl} with step size $h$, the method computes
+Applied to \eqref{ivp-nl} with step size $h$, an explicit RKM computes
 \begin{equation}\label{eq:rk}
   Y_i = y_0 + h\sum_{j=1}^{i-1} a_{ij}\,f(t_0+c_jh,Y_j) \quad (i=1,\dots,s), \qquad
   y_1 = y_0 + h\sum_{i=1}^s b_i\,f(t_0+c_ih,Y_i) .
@@ -61,18 +59,20 @@ Throughout this work we assume the row sum condition $c_i = \sum_j a_{ij}$, writ
 as $c=Ae$ for short.
 
 In general, to approximate the solution of \eqref{ivp-nl} to a local 
-accuracy of order $p$, a RKM must satisfy a set of \emph{order conditions};the number of such conditions grows combinatorially with $p$ (see Table \ref{tbl:conditions}).
-However, for specific problems or problem classes, a reduced set of order conditions
+accuracy of order $p$, an RKM must satisfy a set of \emph{order conditions};
+the number of such conditions grows combinatorially with $p$ (see Table
+\ref{tbl:conditions}).  However, for specific problems or problem classes, a
+reduced set of order conditions
 may be enough to guarantee order $p$.  For example, for the class of
 linear autonomous problems
 \begin{align} \label{ivp-lin-aut}
-    y'(t) & = M y, & y(0) & = y_0.
+    y'(t) & = M y, & y(t_0) & = y_0.
 \end{align}
 with $M$ a fixed matrix, order $p$ requires only $p$ order conditions.
 
 \begin{table}
 \centering
-\caption{Number of order conditions through order $p$.}\label{tbl:conditions}
+\caption{Number of order conditions through order $p$; see \cite{ketcheson2026stage} for $p=9$.}\label{tbl:conditions}
 \begin{tabular}{lrrrrrrrrrr}
 \toprule
 $p$ & 1&2&3&4&5&6&7&8&9&10\\
@@ -84,25 +84,26 @@ Linear autonomous systems & 1&2&3&4&5&6&7&8&9&10\\
 \end{tabular}
 \end{table}
 
-The set of required order conditions affects the construction of methods.
-For instance, one can construct an 8th-order explicit RKM for \eqref{ivp-lin-aut}
-using only 8 stages, but an 8th-order method for the whole class \eqref{ivp-nl}
-requires 11 stages \cite{butcher1985nonexistence}.
-It can be very advantageous to use methods tailored specifically to a
-smaller class of problems; see e.g. \cite{zingg1999runge}. 
-One important intermediate class is the set of linear non-autonomous problems
+At order eight, an explicit RKM for linear autonomous problems
+\eqref{ivp-lin-aut} can use just eight stages, while the general
+nonlinear problem \eqref{ivp-nl} requires at least eleven
+\cite{butcher1985nonexistence}. This illustrates one advantage of
+tailoring a method to a smaller class of problems \cite{zingg1999runge}. 
+
+How many stages are needed for the class
 \begin{equation}\label{ivp-lin-naut}
  y'=M(t)y,\qquad y(t_0)=y_0,
 \end{equation}
-with the matrix $M(t)$ varying in time.  The number of required conditions
+in which the problem is linear but its coefficient matrix varies in time?
+The number of required conditions
 is substantially smaller: only 128 for $p=8$, compared with 200 conditions
 required for \eqref{ivp-nl}.  Surprisingly, as we show in this work,
 this reduction in the set of
 conditions on the coefficients does not yield any reduction in the minimum
-number of required stages, at least up to order 9.
-%Here and throughout, we assume the usual row-sum convention $c=Ae$, where
-%$A$ is the stage matrix, $c$ the vector of abscissas, and $e$ the vector of
-%ones.
+number of required stages.  We prove this equality through order eight; the
+companion paper \cite{ketcheson2026stage} extends it to order nine.  For real
+tableaux we consider smooth right-hand sides. For complex tableaux we
+consider right-hand sides holomorphic near the initial time and state.
 
 \begin{theorem}\label{thm:stages}
 The minimum number of stages of an explicit RKM of local order $p\le 8$
@@ -134,7 +135,7 @@ the problem set \eqref{ivp-nl} to the dramatically smaller set \eqref{ivp-lin-na
 one may ask: what is the smallest problem set for which the minimum
 stage numbers coming from \eqref{ivp-nl} still hold?
 Remarkably, as we show herein, one can answer this question with a single linear problem.
-The entire middle row of Table~\ref{tbl:stages} already holds for
+The middle row of Table~\ref{tbl:stages} already holds for
 \emph{a single, fixed skew-symmetric tridiagonal polynomial initial value
 problem}. 
 %Its solutions preserve the Euclidean norm, and each component
@@ -163,10 +164,10 @@ Verner in \cite[Sec.~2]{verner1996}; they are the union of his
 quadrature, subquadrature, and extended subquadrature conditions,
 enumerated up to order ten in Table~2 of that work.  Kennedy and Carpenter
 \cite[Sec.~2.1, eqs.~(7)--(9)]{kennedy2016} write these conditions as products
-of $A$ and $C$ for $y'=M(t)y+g(t)$.  The proof, using Butcher's elementary
-differentials, is short but does not seem to have been published before; we
-include it here as part of Theorem~\ref{thm:main}.  In terms of trees, the relevant
-conditions correspond exactly to the set of rooted caterpillars (Definition~\ref{def:spine}).
+of $A$ and $C$ for $y'=M(t)y+g(t)$.  
+Theorem \ref{thm:main} identifies these conditions with the rooted caterpillar conditions
+and gives, for each such tree, a polynomial initial value problem whose
+first-component error isolates its order residual.  
 
 The lower bounds in Theorem~\ref{thm:stages} follow from two observations
 about Butcher's proofs \cite{butcher1975order,butcher1985nonexistence}.
@@ -180,11 +181,22 @@ gives the details for both proofs, including the corrections needed in
 the original arguments. In particular, allowing complex coefficients
 cannot lower the stage counts in Theorem~\ref{thm:stages}, and the known
 real methods attain those counts through order eight.
+The companion paper, combined with the recent work of Moenius \cite{moenius2026order9},
+extends this shaprly to order nine.
 
-The extension to $p=9$, for both nonlinear problems and linear time-dependent
-problems, is given in a companion paper;  its proof is also inspired by Butcher's
-proofs.  We also provide lean-verified statements and proofs of Butcher's two
-results and the $p=9$ result in a verification repository \cite{}.
+The stage bounds underlying Table~\ref{tbl:stages} also apply beyond
+the orders for which the exact minimum is known. Butcher's results
+require at least one stage beyond $p$ for every $p\ge5$, at least two
+for every $p\ge7$, and at least three for every $p\ge8$.
+Corollary~\ref{cor:bounds} shows that the rooted caterpillar conditions
+alone force each of these bounds. A companion paper
+\cite{ketcheson2026stage} continues this sequence by showing that the
+same conditions require at least four stages beyond $p$ for every
+$p\ge9$. At $p=9$ this gives the sharp lower bound of thirteen stages
+reported in the table.
+
+We provide Lean formalizations of the two stage barriers in Corollary 7 and of
+the companion paper’s \(p+4\) bound.  in a verification repository \cite{}.
 
 Claude (Opus 5.5, Anthropic) and ChatGPT (GPT-6.2 Astra, OpenAI) were used
 to help formulate the theorems, develop their proofs, and write the
@@ -223,8 +235,6 @@ For an autonomous system $z'=f(z)$ the elementary differentials are $F(\tau)=f$ 
   F([T_1,\dots,T_m]) = f^{(m)}\bigl(F(T_1),\dots,F(T_m)\bigr),
 \]
 where $f^{(m)}$ is the $m$th derivative of $f$, a symmetric $m$-linear map.
-%Since $c=Ae$, applying the method to \eqref{ivp-lin-naut} is equivalent to applying it to the autonomous system for
-%$z=(t,y)$ \cite[Sec.~II.2]{hairer1993solving}.
 The exact and the numerical solution of $z'=f(z)$ then have the expansions
 \cite[Thms.~2.6 and~2.11]{hairer1993solving}
 \begin{equation}\label{eq:bseries}
@@ -288,6 +298,16 @@ over $\sigma_r,\dots,\sigma_{j+1}$ the integrand is
 $\sigma_1^{k_1}\cdots\sigma_{j-1}^{k_{j-1}}\sigma_j^{N_j-1}\prod_{i>j}N_i^{-1}$.
 \end{proof}
 
+Thus the order condition associated with \(T(k_1,\ldots,k_r)\) is
+\begin{equation}\label{eq:words}
+  b^TC^{k_1}A\,C^{k_2}A\cdots A\,C^{k_r}e = \prod_{j=1}^r\frac{1}{N_j}.
+\end{equation}
+There is one rooted caterpillar with one vertex, and $2^{q-2}$ rooted caterpillars with $q\ge2$ vertices: subtracting $1$ from
+$k_r$ maps the sequences with $k_r\ge1$ and weight $r+\sum k_i=q$ bijectively onto all sequences of weight $q-1$,
+and there are $2^{q-2}$ of those (they correspond to the compositions of $q-1$).
+So there are $2^{p-1}$ conditions through order $p$.
+Table~\ref{tbl:conditions} compares this with the numbers of conditions for other problem classes.
+
 
 \section{Runge-Kutta order on linear non-autonomous test problems}
 
@@ -319,19 +339,18 @@ $M^{(j_1)}M^{(j_2)}\cdots M^{(j_l)}z^y$.
 The leaves contribute in two ways, through their first component $1$ and through their second component $Mz^y$;
 for example, $F([\tau^2])^y=(M''+2M'M)\,z^y$.
 
-The next result makes use of the IVP
+\begin{theorem}\label{thm:main}
+Let $p\ge1$ and let the method satisfy $c=Ae$.
+For each rooted caterpillar \(T\) with leaf counts \(k_1,\ldots,k_r\), consider the initial value problem
 \begin{equation}\label{eq:test}
   u_j' = t^{k_j}\,u_{j+1}\quad (j=1,\dots,r), \qquad u_{r+1}'=0, \qquad u(0)=(0,\dots,0,1)^T.
 \end{equation}
 Here $(k_1, \dots, k_r)$ is any sequence of positive integers.
-
-\begin{theorem}\label{thm:main}
-Let $p\ge1$ and let the method satisfy $c=Ae$.
 The following are equivalent.
 \begin{enumerate}
 \item The method has local error $O(h^{p+1})$ on \eqref{ivp-lin-naut} for every smooth $M$ over $\R$, respectively holomorphic $M$ over $\C$, in every dimension.
 \item 
-For every sequence $(k_1,\dots,k_r)$ with \(r+\sum_i k_i \le p\), one step of the method from the initial data in \(\eqref{eq:test}\) approximates the exact solution of the corresponding system at time \(h\) with error \(O(h^{p+1})\).
+For every rooted caterpillar \(T\) of order at most \(p\), one step on its test problem, starting from the prescribed initial data, has error \(O(h^{p+1})\).
 \item The coefficients satisfy the \emph{caterpillar conditions}
 \begin{equation}\label{eq:spine}
  b^T\Phi(T)=1/\gamma(T) \qquad (T\text{ a rooted caterpillar},\ |T|\le p).
@@ -343,7 +362,10 @@ $h^{|T|}(b^T\Phi(T)-1/\gamma(T))$.
 \end{theorem}
 
 \begin{proof}
-To prove (3) implies (1), apply \eqref{eq:bseries} and Lemma~\ref{lem:diff}. The derivatives of order $q\le p$ of the exact and the
+To prove (3) implies (1), first note that since $c=Ae$, applying the method to
+\eqref{ivp-lin-naut} is equivalent to applying it to the autonomous system for
+$z=(t,y)$ \cite[Sec.~II.2]{hairer1993solving}.  apply \eqref{eq:bseries} and
+Lemma~\ref{lem:diff}. The derivatives of order $q\le p$ of the exact and the
 numerical solution with respect to $h$ at $h=0$ are sums over rooted caterpillars only, and they agree when
 \eqref{eq:spine} holds.
 Taylor's theorem then gives a local error $O(h^{p+1})$.
@@ -352,8 +374,9 @@ Every test in (2) belongs to the class in (1). To prove (2) implies (3), let
 $T$ be a rooted caterpillar of order at most $p$ with leaf counts $k_1,\dots,k_r$, and take $t_0=0$,
 $d=r+1$, and the problem \eqref{eq:test},
 which is of the form \eqref{ivp-lin-naut} with a bidiagonal $M(t)$.
-It is the problem of \cite[Sec.~II.2, Exercise~4]{hairer1993solving} for the tree $T$, with $u_{\text{father}}'$
-equal to the product of its sons and with each leaf variable, which satisfies $u'=1$, $u(0)=0$, replaced by its exact solution $t$.
+It is the problem of \cite[Sec.~II.2, Exercise~4]{hairer1993solving} for the tree $T$, with 
+the derivative of each parent variable equal to the product of its children’s variables
+and with each leaf variable, which satisfies $u'=1$, $u(0)=0$, replaced by its exact solution $t$.
 Its exact solution has $u_{r+1}\equiv1$, $u_r(h)=h^{k_r+1}/N_r$, and in general
 $u_1(h)=h^{|T|}\prod_jN_j^{-1}=h^{|T|}/\gamma(T)$, by Lemma~\ref{lem:weights}.
 The method, applied to \eqref{eq:test}, has the stage values $U^{(r+1)}=e$ for the last component, and
@@ -378,7 +401,7 @@ $$
 After a step of length \(h\), the numerical value of
 \(u_1\) is \(h^5 b^T C A c^2\), while its exact value is \(h^5/15\). Thus
 dividing the first-component error by \(h^5\) gives the residual \(b^T C A
-c^2-1/15\) for any \(h\ne0\).
+c^2-1/15\) for any \(h\ne0\) (here $c^2$ is the componentwise square).
 In the next proof we combine the individual tests into a single initial value problem. 
 We first make the test problem coefficient matrix skew-symmetric, and show that adding the
 required subdiagonal to each test preserves the leading term of its
@@ -446,28 +469,30 @@ such systems has local error $O(h^{p+1})$ on $u'=M_P(t)u$, $u(0)=v_P$.
 When \eqref{eq:spine} holds, the usual argument (see \cite[Sec.~II.3]{hairer1993solving}) turns the local error
 bound into a global error bound $O(h^p)$ on bounded intervals.
 
-By Lemma~\ref{lem:weights}, the conditions \eqref{eq:spine} can be written without trees as
-\begin{equation}\label{eq:words}
-  b^TC^{k_1}A\,C^{k_2}A\cdots A\,C^{k_r}e = \prod_{j=1}^r\frac{1}{N_j}.
-\end{equation}
-There is one rooted caterpillar with one vertex, and $2^{q-2}$ rooted caterpillars with $q\ge2$ vertices: subtracting $1$ from
-$k_r$ maps the sequences with $k_r\ge1$ and weight $r+\sum k_i=q$ bijectively onto all sequences of weight $q-1$,
-and there are $2^{q-2}$ of those (they correspond to the compositions of $q-1$).
-So there are $2^{p-1}$ conditions through order $p$.
-Table~\ref{tbl:conditions} compares this with the numbers of conditions for other problem classes.
-
 
 Two remarks are in order.  First, the consideration of linear systems,
 rather than scalar problems, is necessary.
 For $y'=m(t)y$, the elementary differentials are
 polynomials in the commuting derivatives of $m$, times $y$, so by \eqref{eq:bseries}
 the number of independent order conditions of order $q$ is the dimension of the span
-of $\{F(T):|T|=q\}$. From order five on these polynomials are linearly dependent;
+of $\{F(T):|T|=q\}$. 
+On scalar problems these two trees contribute the same elementary differential,
+so their order residuals enter the local error only through a weighted sum;
 for example, $F([\tau,[[\tau]]])^y=F([[\tau,[\tau]]])^y=mm'(m^2+m')\,y$.
 Thus the scalar problem alone imposes fewer conditions.
-Second, the theorem applies also to $y'=M(t)y+g(t)$, which can be seen by
-introducing a differential equation for $t$ and recalling the stage consistency
-property $c=Ae$.
+
+Second, Theorem~\ref{thm:main} gives the same order conditions for
+inhomogeneous linear systems $y'=M(t)y+g(t)$. Adjoining a scalar
+variable $w$ with $w(0)=1$ and $w'=0$ gives the homogeneous linear system
+\[
+  \frac{d}{dt}\begin{pmatrix}y\\w\end{pmatrix}
+  =
+  \begin{pmatrix}M(t)&g(t)\\0&0\end{pmatrix}
+  \begin{pmatrix}y\\w\end{pmatrix}.
+\]
+Since $w=1$ at every Runge--Kutta stage, the stages and update for $y$
+coincide with those of the original method. Thus the caterpillar
+conditions suffice, and taking $g=0$ shows that they are necessary.
 
 \section{Stage barriers for linear non-autonomous systems}\label{sec:barriers}
 
