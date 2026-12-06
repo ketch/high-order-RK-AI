@@ -34,7 +34,7 @@
 \usepackage{url}
 
 \title{A stage bound for explicit Runge--Kutta methods of order nine and higher}
-\author{}
+\author{David I. Ketcheson\thanks{King Abdullah University of Science and Technology (KAUST), CEMSE Division, Thuwal, Saudi Arabia}}
 \date{}
 
 \begin{document}
@@ -53,6 +53,13 @@ the remaining cases reduce to orthogonality for beta weights and exact univariat
 \end{abstract}
 
 \tableofcontents
+
+\section*{AI use declaration}
+This work was developed largely through AI agents, and I have not checked
+every detail of the proof.
+I used Claude (Opus 5.5, Anthropic) and ChatGPT (GPT-6.2 Astra, OpenAI)
+in developing the mathematical results and their Lean formalizations.
+I also used both tools to draft and revise the manuscript.
 
 %======================================================================
 \section{Introduction}\label{sec:intro}
@@ -87,6 +94,9 @@ corresponding subset of trees \cite[p.~306]{Butcher1975} and excludes $s=p+3$ fo
 For comparison, Zhang gives an order-nine lower bound over ordered fields using the full
 rooted-tree conditions \cite{Zhang}. Here the tableau coefficients may lie in any
 field of characteristic zero.
+
+A Lean formalization of the main result (the lower bound in part (a)) can be
+found in a verification repository at \url{https://github.com/ketch/rk-stage-bounds}.
 
 \paragraph{How the proof works.} Butcher's proofs \emph{peel} stages off the end of a hypothetical method: the
 row $b^TA$ vanishes at the last stage, so the first $s-1$ stages with weights $b^TA$ satisfy a caterpillar system of

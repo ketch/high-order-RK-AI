@@ -18,7 +18,7 @@
 \newcommand{\C}{\mathbb{C}}
 
 \title{The minimum number of stages for explicit Runge--Kutta methods applied to linear non-autonomous problems}
-\author{David I. Ketcheson}
+\author{David I. Ketcheson\thanks{King Abdullah University of Science and Technology (KAUST), CEMSE Division, Thuwal, Saudi Arabia}}
 
 \begin{document}
 \maketitle
@@ -27,7 +27,7 @@
 We study order conditions and minimum stage count for explicit Runge--Kutta
 methods applied to linear problems with time-dependent coefficients.
 We show that the order conditions for such problems are exactly those corresponding
-to rooted caterpillars, so the number of conditions is much fewer than for
+to rooted caterpillars, so the number of conditions is much smaller than for
 nonlinear problems.  Nevertheless, we also show (by an extension of
 Butcher's original proofs) that, up to order eight, accuracy on such problems
 requires the same minimum number of stages as for nonlinear problems.
@@ -72,7 +72,7 @@ with $M$ a fixed matrix, order $p$ requires only $p$ order conditions.
 
 \begin{table}
 \centering
-\caption{Number of order conditions through order $p$; see \cite{ketcheson2026stage} for $p=9$.}\label{tbl:conditions}
+\caption{Number of order conditions through order $p$.}\label{tbl:conditions}
 \begin{tabular}{lrrrrrrrrrr}
 \toprule
 $p$ & 1&2&3&4&5&6&7&8&9&10\\
@@ -115,7 +115,9 @@ This result holds for methods with real or complex coefficients.
 
 \begin{table}
 \centering
-\caption{Minimum number of explicit stages for order $p$.}\label{tbl:stages}
+\caption{Minimum number of explicit stages for order $p$.  At order nine, the
+    lower bound is proved in \cite{ketcheson2026stage}, and an exact thirteen-stage
+    method is given in \cite{moenius2026order9}.} \label{tbl:stages}
 \begin{tabular}{lrrrrrrrrr}
 \toprule
 $p$ &1&2&3&4&5&6&7&8 & 9 \\
@@ -127,8 +129,8 @@ Linear autonomous systems &1&2&3&4&5&6&7&8 & 9 \\
 \end{tabular}
 \end{table}
 
-In Table~\ref{tbl:stages} we have also included the corresponding result for
-order 9, which is proved in a companion paper \cite{ketcheson2026stage}.
+%In Table~\ref{tbl:stages} we have also included the corresponding result for
+%order 9, which is proved in a companion paper \cite{ketcheson2026stage}.
 
 Given that the required stage count does not decrease when going from
 the problem set \eqref{ivp-nl} to the dramatically smaller set \eqref{ivp-lin-naut},
@@ -141,7 +143,7 @@ problem}.
 %Its solutions preserve the Euclidean norm, and each component
 %interacts only with its neighbors.
 The required order conditions for this one problem are the full set
-of those required for \eqref{ivp-lin-naut}.
+of those required for \eqref{ivp-lin-naut}, up to any chosen order.
 %A single step from the prescribed initial
 %state detects any failure of linear non-autonomous order through nine.
 %In particular, every explicit method with at most 12 stages fails the
@@ -181,8 +183,8 @@ gives the details for both proofs, including the corrections needed in
 the original arguments. In particular, allowing complex coefficients
 cannot lower the stage counts in Theorem~\ref{thm:stages}, and the known
 real methods attain those counts through order eight.
-The companion paper, combined with the recent work of Moenius \cite{moenius2026order9},
-extends this shaprly to order nine.
+%The companion paper, combined with the recent work of Moenius \cite{moenius2026order9},
+%extends this sharply to order nine.
 
 The stage bounds underlying Table~\ref{tbl:stages} also apply beyond
 the orders for which the exact minimum is known. Butcher's results
@@ -196,7 +198,7 @@ $p\ge9$. At $p=9$ this gives the sharp lower bound of thirteen stages
 reported in the table.
 
 We provide Lean formalizations of the two stage barriers in Corollary 7 and of
-the companion paper’s \(p+4\) bound.  in a verification repository \cite{}.
+the companion paper’s \(p+4\) bound in a verification repository \cite{https://github.com/ketch/rk-stage-bounds}.
 
 Claude (Opus 5.5, Anthropic) and ChatGPT (GPT-6.2 Astra, OpenAI) were used
 to help formulate the theorems, develop their proofs, and write the
@@ -345,7 +347,6 @@ For each rooted caterpillar \(T\) with leaf counts \(k_1,\ldots,k_r\), consider 
 \begin{equation}\label{eq:test}
   u_j' = t^{k_j}\,u_{j+1}\quad (j=1,\dots,r), \qquad u_{r+1}'=0, \qquad u(0)=(0,\dots,0,1)^T.
 \end{equation}
-Here $(k_1, \dots, k_r)$ is any sequence of positive integers.
 The following are equivalent.
 \begin{enumerate}
 \item The method has local error $O(h^{p+1})$ on \eqref{ivp-lin-naut} for every smooth $M$ over $\R$, respectively holomorphic $M$ over $\C$, in every dimension.
@@ -364,8 +365,8 @@ $h^{|T|}(b^T\Phi(T)-1/\gamma(T))$.
 \begin{proof}
 To prove (3) implies (1), first note that since $c=Ae$, applying the method to
 \eqref{ivp-lin-naut} is equivalent to applying it to the autonomous system for
-$z=(t,y)$ \cite[Sec.~II.2]{hairer1993solving}.  apply \eqref{eq:bseries} and
-Lemma~\ref{lem:diff}. The derivatives of order $q\le p$ of the exact and the
+$z=(t,y)$ \cite[Sec.~II.2]{hairer1993solving}.  Applying \eqref{eq:bseries} and
+Lemma~\ref{lem:diff}, we see that the derivatives of order $q\le p$ of the exact and the
 numerical solution with respect to $h$ at $h=0$ are sums over rooted caterpillars only, and they agree when
 \eqref{eq:spine} holds.
 Taylor's theorem then gives a local error $O(h^{p+1})$.
@@ -476,9 +477,9 @@ For $y'=m(t)y$, the elementary differentials are
 polynomials in the commuting derivatives of $m$, times $y$, so by \eqref{eq:bseries}
 the number of independent order conditions of order $q$ is the dimension of the span
 of $\{F(T):|T|=q\}$. 
-On scalar problems these two trees contribute the same elementary differential,
-so their order residuals enter the local error only through a weighted sum;
-for example, $F([\tau,[[\tau]]])^y=F([[\tau,[\tau]]])^y=mm'(m^2+m')\,y$.
+On scalar problems, two trees can contribute the same elementary differential,
+so their order residuals enter the local error only through a weighted sum.
+For example, $F([\tau,[[\tau]]])^y=F([[\tau,[\tau]]])^y=mm'(m^2+m')\,y$.
 Thus the scalar problem alone imposes fewer conditions.
 
 Second, Theorem~\ref{thm:main} gives the same order conditions for
@@ -540,19 +541,30 @@ positive on $(0,1)$. Hence $\det H$ is a nonzero rational number, and
 its image under $\mathbb Q\hookrightarrow K$ is nonzero. The homogeneous
 system in (4.1) thus has trivial kernel over $K$.
 
-Two corrections to the proof of \cite[Thm.~4.3]{butcher1975order}
-matter here. First, when $p$ is even and $2s=3p-6$, the bottom-right
-entry of each of the products $U_1V_1$ and $U_2V_2$ involves trees of
-order $p+1$. We leave this entry undetermined. The lower-right block
-then has rank at most one, giving $\operatorname{rank}(U_iV_i)\le q+1$.
-In this boundary case two factors of full rank would give rank at least
-$q+2$ by Sylvester's inequality, so the required rank deficiency still
-follows using only conditions through order $p$. Second, in the formula
-for $V_3$ with $j>q+1$, we replace the power $j-q-1$ of the stage matrix
-by $j-q$. The corrected columns vanish at the omitted third stage, as
-required for the computation of $U_3V_3$. Both corrections use only
-the generalized order conditions on $T'$ and are valid over $K$.
-Butcher's tableau reductions and induction now give the first bound.
+Two corrections are needed in the proof of Theorem~4.3 of
+\cite{butcher1975order}. First, when $p$ is even and $2s=3p-6$,
+the bottom-right entry of each product $U_iV_i$, $i=1,2$, involves
+trees of order $p+1$. We show that this entry may be left undetermined.
+In Butcher's notation, $q=\lfloor(p-1)/2\rfloor$ and
+$r=\lfloor(s-q)/2\rfloor$. The conditions through order $p$ make
+every entry outside the leading $q\times q$ block zero except
+possibly the bottom-right entry. Thus $\operatorname{rank}(U_iV_i)
+\le q+1$. The matrices $U_i$ and $V_i$ have sizes
+$(q+r)\times(s-2)$ and $(s-2)\times(q+r)$, respectively. If both
+had rank $q+r$, Sylvester's rank inequality would give
+\[
+  \operatorname{rank}(U_iV_i) \ge 2(q+r)-(s-2)=q+2,
+\]
+where the equality follows from $p$ even and $2s=3p-6$. Hence at
+least one factor is rank deficient, as Butcher's argument requires.
+
+Second, in the formula for column $j$ of $V_3$ with $j>q+1$, we
+replace the exponent $j-q-1$ of the stage matrix by $j-q$. With this
+change the columns vanish at the third stage, so omitting that stage
+preserves the product used to compute $U_3V_3$. Both corrections are
+valid over $K$ and use only the generalized order conditions on $T'$
+through order $p$. Butcher's tableau reductions and induction then
+give the first bound.
 
 For the second bound, write $p=8+n$ and suppose $s\le10+n$. By appending
 unused stages of weight zero we may take $s=10+n$. Butcher retains the
@@ -618,9 +630,9 @@ triangular tests, since the tall tree of order $p$ is a rooted caterpillar.
 For $p=5,6,7$, the first bound of Corollary~\ref{cor:bounds} gives
 $s\ge6,7,9$ using $u_0=5$ and $u_1=7$. For $p=8$ the second bound gives
 $s\ge11$. Classical methods attaining each of these stage counts
-\cite{butcher1985nonexistence,butcher2016numerical} supply the matching
-upper bounds on all the problem classes in the table. By
-Theorem~\ref{thm:skew}, the norm-preserving chains require every caterpillar
+\cite{butcher1985nonexistence,butcher2016numerical} 
+give matching upper bounds for both the general nonlinear and the linear non-autonomous classes.
+By Theorem~\ref{thm:skew}, the norm-preserving chains require every caterpillar
 condition and hence obey the same lower bounds as the triangular tests.
 These attaining tableaux have real coefficients and hence are available over
 $\C$ as well. Over an arbitrary field $K$ of characteristic zero, attainment
