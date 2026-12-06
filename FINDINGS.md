@@ -498,3 +498,21 @@ by the user on 2026-12-03.
     Revised by another agent to paper style (21 pages; new Gaussian-quadrature + resultant argument for (A) Step 4;
     positivity in a real embedding of Q(x) for Step 2(e)); every step checked by the manager and all computations
     recomputed independently (`writeup/proof/check_proof.py`, 0 failures); notation fixes (d12fa77, 6dcd1f5).
+36. **Zhang's weaker uniform bound s >= ⌈3p/2⌉-2 needs only caterpillar (spine) conditions (Lean supervisor,
+    2026-12-05/06; written check, not formalized, not independently verified).** Source: `dzhang314/RKResearch`
+    HEAD 3bfc18ab (2026-12-05), `ai-generated/lower-bounds/paid-beta/01-PAID-GRADE-FIVE-SURPLUS.md`, inequality (1):
+    for an output row exact for ℓ_m(f) = (1/m!)∫(1-x)^m f on all rooted trees through effective order r >= 5, the last
+    nonzero position is >= ⌈3r/2⌉-2 (fields with the needed factorials nonzero). Each step was rebuilt using only words
+    in A and C applied to **1** (rooted caterpillars): separation E_k = P_{<=k}(c) ⊕ F_k for 2k <= r (tests b C^a v and
+    the moment matrices [(a+i+j)!/(a+b+i+j+1)!], nonsingular by his argument and checked exactly for a <= 3, b <= 7,
+    size <= 8, `gram.py`); strict growth dim F_k >= k-1 (d = Ac - c⊙c/2, A F_k + C F_k ⊆ F_{k+1}, and the nilpotent
+    D^†A lemma); the reverse rows V_j from h1 = (m+1)bA - bY, h2 = (m+2)bYA - bY^2 (Y = I - C), whose pairings with
+    E_q are b·(word)·1 of length <= r-1; the extra column e_s (c_s = 1) in the odd case h1 = 0. Hence, for caterpillar
+    order p over char-0 fields, s >= max(p+4, ⌈3p/2⌉-2); the second exceeds p+4 from p = 13 (both 16 at p = 12).
+    Zhang's stronger ⌈3p/2⌉-1 (01) and ⌈3p/2⌉ (06/07/08) use the grade-five surplus dim F_5 >= 5, which uses
+    d⊙d ∈ F_4 (not a caterpillar), and further files using componentwise products (`erk-dense-width/*`,
+    `REVERSE-CLOCK-CHARTS.md`); whether a caterpillar-only replacement exists is open. Consequence: a p+5 caterpillar
+    theorem would be new only for p = 10, 11, 12 (ties at 13, 14; weaker from 15).
+    Numerical check (`analysis/compare_zhang/caterpillar_ineq1/catsan.py`, scipy TRF, all 2^{p-1} caterpillar
+    conditions, workstation): at s = ⌈3p/2⌉-2 residual ~1e-16 (p = 5, 6, 7 with s = 6, 7, 9); one stage fewer, residual
+    stalls at 4e-7 to 2.5e-6 with coefficients 42-131 (consistent with no solution; not a proof).
