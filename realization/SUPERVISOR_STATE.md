@@ -1,6 +1,6 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, about 02:45.
+Updated 2026-12-08, about 02:55.
 
 ## Standing instructions from the user
 - Agents at most Opus/high. Laptop: at most 25% for the whole team. Workstation: 16 cores, 48-63.
@@ -19,12 +19,14 @@ Explicit: lower bounds 5q-11, 5q-8; growth p^{3/2}; better bounds from p = 32; l
 
 ## Agents running, and what to do with their results
 1. Done and committed (FINDINGS 58): DIRK lower bounds and their check.
-2. `nonneg/structure/`: explicit methods with A, b >= 0: forced structure, lower bounds, and the positivity step-size coefficient gamma of Fekete, Ketcheson and Loczi (2018). The supervisor's argument (lead 8 in `nonneg/LEADS.md`): gamma > 0 implies p <= 5; open at p = 5. Needs an independent check.
+2. `nonneg/structure/` finished; check running in `checks/nonneg_structure/`. Claims: gamma > 0 implies p <= 5, and a rational 7-stage order-5 method has gamma > 0; s_+(5) = 7; s_+(p) >= 8, 10, 12 at p = 6, 7, 8 and 2p-4; growth p^3 log p.
 3. `nonneg/construct/`: constructions with A, b >= 0; s_+(5) <= 7 is known.
 4. `moderate/explicit/`: try to beat Zhang's explicit counts 20, 23, 26, 31, 34, 38, 42, 46, 51 at p = 12..20.
 5. `moderate/dirk/`: try to beat Zhang's DIRK counts 15, 18, 21, 24, 27, 30, 34, 38, 42 at p = 12..20 and his SDIRK counts.
 6. `one_more/order12/`: order 12 with 19 stages (no spare dimension): construct or exclude; why the 18-stage proof fails.
-7. `one_more/pattern/`: how known minimal methods at orders 8 to 11 use the extra stage; a recipe; then 22 stages at order 13 and 24 at order 14.
+7. `one_more/pattern/` finished; check running in `checks/one_more_pattern/`. Claims: for linear problems 22 stages suffice at order 13 (= lower bound) and 25 at order 14 (numerical). The supervisor tested both tableaux with separate code (relative errors below 1e-53).
+8. `writeup/proof/dirk_bounds.tex`: LaTeX note on the DIRK lower bounds, written by the supervisor at the user's request; check running in `checks/dirk_note/`. Commit the .tex after the check. It reads references from `short_proofs.aux`.
+The agent of item 5 was asked at 388k tokens to write its notes and stop; start a fresh agent from `moderate/dirk/NOTES.md` if the notes show a promising way.
 For each: read the notes, verify the key steps, then an independent check if the result is new or better than known ones, then record and commit, then report to the user.
 
 ## Small open points
