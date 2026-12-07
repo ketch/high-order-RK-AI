@@ -1,0 +1,371 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\hypersetup{pdftitle={A three-halves stage bound for explicit Runge--Kutta methods from rooted caterpillar conditions}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\K}{K}
+\newcommand{\Pcal}{\mathcal P}
+\newcommand{\Scal}{\mathcal S}
+\newcommand{\Wt}{\mathcal W}
+\newcommand{\Cat}{\mathrm{Cat}}
+\DeclareMathOperator{\spanK}{span}
+\title{A three-halves stage bound for explicit Runge--Kutta methods\\
+       from rooted caterpillar conditions}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+An explicit Runge--Kutta tableau satisfying the rooted caterpillar conditions
+through order \(p\ge10\) has at least \(\lceil 3p/2\rceil-1\) stages.
+The result holds over every field of characteristic zero and for every
+nonnegative integer shift of the beta weight. We use Zhang's dimension count
+and prove that its space of degree-five defects has dimension at least five
+using only caterpillar conditions. The additional dimension follows from the
+moment classification on the first five stages.
+\end{abstract}
+
+\section{The stage bound}
+
+Let \(\K\) be a field of characteristic zero. Let \(A\in\K^{s\times s}\) be
+strictly lower triangular, \(c=A\one\), \(C=\operatorname{diag}(c)\), and
+\(L\in\K^{1\times s}\) an output row. Number stages from \(1\) to \(s\), and
+write \(P(c)=(P(c_i))_{i=1}^s\). On \(\K[t]\) define the integration operator
+\(J\) and the beta functional \(\ell_m\), for \(m\in\mathbb N_0\), by
+\[
+  Jt^j=\frac{t^{j+1}}{j+1},\qquad
+  \ell_m(t^j)=\frac{j!}{(m+j+1)!}.
+\]
+Thus \(\ell_m(f)=\int_0^1 (1-t)^m f(t)\,dt/m!\) in formal polynomial calculus.
+A word \(w\) in \(A,C\) acts on stage vectors as a matrix product.
+Write \(\widehat w\) for the operator obtained by substituting \(J\) and
+multiplication by \(t\), respectively.
+
+\begin{theorem}\label{thm:main}
+Let \(p\ge5\). Suppose that \(Lw\one=\ell_m(\widehat w1)\) for every word of length at most
+\(p-1\). The last nonzero index \(s_*\) of \(L\) satisfies
+\[
+  s_*\ge\lceil 3p/2\rceil-2\quad(p\ge5),\qquad
+  s_*\ge\lceil 3p/2\rceil-1\quad(p\ge10).
+\]
+\end{theorem}
+
+For \(m=0\), the hypotheses are precisely the order conditions of rooted
+caterpillars, trees in which each vertex has at most one non-leaf child.
+The empty word gives the one-vertex tree. Every nonempty word acting on
+\(\one\) ends in \(A\one=C\one=c\). Starting with the two-vertex tree
+corresponding to \(c\), prepending \(A\) adds a new root and prepending \(C\)
+adds a leaf at the root. These two operations generate every rooted caterpillar.
+Consequently the bound also applies to order on linear non-autonomous systems
+with \(c=A\one\), by the word characterization in \cite{project}.
+For example, orders \(10,11,12,13\) require respectively \(14,16,17,19\) stages.
+
+In the project's notation \(\Cat_m(p,s)\) imposes the positive-length tests
+alone. They imply \(Lc=\ell_m(t)\ne0\). Since \(c_1=0\), some entry of \(L\)
+after the first is nonzero. Changing \(L_1\) to impose \(L\one=\ell_m(1)\)
+therefore preserves \(s_*\) and all positive-length tests. Also, truncation
+at \(s_*\) preserves all tests by triangularity. In the dimension count we
+work on this prefix and write \(s=s_*\).
+
+Zhang proved the same numerical bounds for all rooted-tree conditions
+\cite{zhang}, and states stronger ones for the full order conditions in the
+same repository (for example 17 stages at order 11). Section~\ref{sec:count} gives his count on the caterpillar
+subsystem. Sections~\ref{sec:block} and~\ref{sec:surplus} replace his use
+of the componentwise square of the quadratic stage defect by the five-stage
+classification of \cite{project}.
+
+\section{The dimension count}\label{sec:count}
+
+Let \(\Pcal_k=\K[t]_{\le k}\) and set
+\[
+  \Scal_k=\spanK\{(w\one,\widehat w1):|w|\le k\},\qquad
+  E_k=\{v:(v,P)\in\Scal_k\text{ for some }P\},\qquad
+  F_k=\{v:(v,0)\in\Scal_k\}.
+\]
+These spaces are nested in \(k\). Both \((v,P)\mapsto(Av,JP)\) and
+\((v,P)\mapsto(Cv,tP)\) raise the degree budget by one. For \(P\in\Pcal_k\)
+we have \((P(c),P)\in\Scal_k\), by taking powers of \(C\).
+Every \((v,P)\in\Scal_k\) satisfies \(v_1=P(0)\).
+
+\begin{lemma}[Separation and strict growth]\label{lem:growth}
+If \(2k\le p\), then \((0,P)\in\Scal_k\) implies \(P=0\), and
+\[
+   E_k=\{P(c):P\in\Pcal_k\}\oplus F_k,\qquad
+   \dim E_k=k+1+\dim F_k.
+\]
+For \(q=\lfloor p/2\rfloor\), one has \(\dim F_k\ge k-1\) for
+\(1\le k\le q\), with strict growth from \(F_j\) to \(F_{j+1}\) for
+\(1\le j<q\).
+\end{lemma}
+\begin{proof}
+If \((0,P)\in\Scal_k\), write \(P=tQ\) by the first-coordinate identity.
+For \(k\ge1\), testing with \(LC^a\), \(0\le a<k\), gives
+\(\ell_m(t^{a+1}Q)=0\), since \(k+a\le p-1\). The Gram matrix of
+\(1,t,\ldots,t^{k-1}\) for \(t(1-t)^m/m!\) has positive rational determinant
+by positive definiteness over \(\mathbb R\), hence is nonsingular over \(\K\).
+Thus \(Q=0\). The case \(k=0\) follows at stage one. Subtracting the pair
+\((P(c),P)\) proves the direct sum and the dimension formula.
+
+For a diagonal \(D\), let \(D^\dagger\) invert its nonzero entries and leave
+its zero entries zero. If \(U\) is invariant under \(D,A\), polynomial
+interpolation on the diagonal values gives \(D^\dagger U\subseteq U\).
+Whenever \(z\) is supported on the nonzero entries of \(D\) and
+\(Dz-\alpha Az\in U\), it follows that
+\(z=\alpha D^\dagger A z\bmod U\). The operator \(D^\dagger A\) is strictly
+lower triangular, so iteration gives \(z\in U\). The row version uses
+right multiplication by \(AD^\dagger\).
+
+Now \(F_1=0\) and \(d=Ac-Cc/2\in F_2\). If \(d=0\), the preceding argument
+with \(D=C,\ z=c,\ \alpha=2,\ U=0\) gives \(c=0\), contradicting \(Lc\ne0\).
+If \(F_j=F_{j+1}\) for \(2\le j<q\), then \(U=F_j\) contains \(d\) and
+is invariant under \(A,C\). The same argument gives \(c\in F_j\), contradicting
+separation since \((c,t)\in\Scal_j\).
+\end{proof}
+
+\begin{lemma}[Zhang's count]\label{lem:count}
+Under the hypotheses of Theorem~\ref{thm:main}, let \(q=\lfloor p/2\rfloor\) and suppose
+\(L_s\ne0\). Then
+\begin{equation}\label{eq:count}
+  s\ge\lceil 3p/2\rceil-2+\dim F_q-(q-1).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Put \(Y=I-C\) and form the rows
+\[
+   h_1=(m+1)LA-LY,\qquad h_2=(m+2)LYA-LY^2.
+\]
+Set \(V_0=\spanK\{h_1\}\) and
+\(V_{j+1}=V_j+V_jA+V_jY+\spanK\{h_2\}\).
+The identity
+\[
+ \ell_m((1-t)f)=(m+1)\ell_m(Jf)=(m+1)\ell_{m+1}(f)
+\]
+follows on monomials. It gives \(h_1E_k=0\) for \(k+2\le p\);
+applying it also at \(m+1\) gives \(h_2E_k=0\) for \(k+3\le p\).
+Induction, using \(AE_k+YE_k\subseteq E_{k+1}\), yields
+\[
+      V_j E_k=0\qquad (j+k+2\le p).
+\]
+At any plateau \(V_i=V_{i+1}\) the row space is invariant under \(A,Y\) and
+contains \(h_2\). Apply the row argument in Lemma~\ref{lem:growth} with
+\(z=LY,\ D=Y,\ \alpha=m+2\), so that \(zD-\alpha zA=-h_2\).
+It gives \(LY\in V_i\). This is impossible while \(V_i\one=0\), since
+\(LY\one=\ell_m(1-t)\ne0\). In particular,
+\(\dim V_j\ge j+\mathbf1_{\{h_1\ne0\}}\) for \(j+q+2\le p\).
+
+For \(p=2q\), summing \(\dim E_q\) and \(\dim V_{q-2}\) gives
+\(s\ge2q-1+\dim F_q\). For \(p=2q+1\) and \(h_1\ne0\), the same sum
+with \(V_{q-1}\) gives \(s\ge2q+1+\dim F_q\).
+
+Suppose \(p=2q+1\) and \(h_1=0\). The last coordinate gives \(c_s=1\).
+Since \(Ae_s=Ye_s=0\), all of \(V_{q-1}\) kills \(e_s\).
+We claim \(e_s\notin E_q\). Indeed \(s>1\) by \(Lc\ne0\). If
+\((e_s,P)\in\Scal_q\), then \(P=tQ\), and testing with \(LC^a\) gives
+\(\ell_m(t^aP)=L_s\) for \(0\le a\le q\), since \(2q=p-1\).
+Subtracting adjacent tests yields \(\ell_{m+1}(t^{a+1}Q)=0\) for \(0\le a<q\).
+The Gram argument gives \(Q=0\), which contradicts \(L_s\ne0\).
+We can therefore count \(E_q+\K e_s\) against \(V_{q-1}\) and recover the
+same odd-order bound. The two parity formulas are \eqref{eq:count}.
+\end{proof}
+
+\section{Weights on the first five stages}\label{sec:block}
+
+A tableau is \emph{irreducible} if its positive-length word vectors span
+\(\{v:v_1=0\}\). Every leading block of an irreducible tableau is irreducible,
+by restriction. For fixed \(m,p\), take a solution of \(\Cat_m(p,s)\) with
+the fewest stages. It is irreducible by the redundant-stage lemma of
+\cite{project}. Indeed, a dependence of stage evaluations expresses one
+stage on all positive-length words as a combination of its predecessors.
+Substitute that combination in every later row and in the output, and
+restore each later row sum using its first-column coefficient. This preserves
+all positive-length tests because their vectors vanish at stage one. We
+may likewise normalize the first output weight and drop any unused final
+stages. A lower bound on this minimum bounds the last nonzero index of
+every original solution.
+
+On a prefix of \(r\) stages, let \(\Wt_d\) consist of the rows \(u\) satisfying
+\[
+   u w\one = u\, P_w(c),\qquad P_w=\widehat w1,\qquad |w|\le d-1.
+\]
+Thus \(\Wt_d\) is exactly the annihilator of
+the restriction of \(F_{d-1}\). Write \(m_j(u)=u c^j\). We record the two
+results about these weight spaces from \cite{project} that enter the proof.
+
+\begin{lemma}[Prefix weights]\label{lem:weights}
+On an irreducible \(r\)-stage prefix,
+\(\Wt_{r+1}=\K e_1^\top\). On an irreducible five-stage prefix, each
+\(u\in\Wt_5\) with \(u_1=0\) satisfies at least one of the following:
+\begin{enumerate}
+\item \(m_j(u)=m_{j+1}(u)=0\) for \(j=2\) or \(j=3\).
+\item All four moments \(m_1(u),\ldots,m_4(u)\) are nonzero and \(uC=c_5u\).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For the first assertion, induct on \(r\), starting with \(r=1\).
+If \(u\in\Wt_{r+1}\), put \(x=c_r\). Both \(uA\) and \(u(C-xI)\) vanish
+at stage \(r\) and restrict to \(\Wt_r\) on the preceding prefix. Indeed
+\(AF_{r-1}+CF_{r-1}\subseteq F_r\), and the prefix vectors are the
+restrictions of the full word vectors. By induction these two rows are
+supported at stage one. Thus \(u_i=0\) for \(i\ge2\) with \(c_i\ne x\),
+and \(m_2(u)=2uAc=0\). If \(x=0\), all positive moments vanish; if
+\(x\ne0\), \(m_2(u)=0\) says that the weights on the block \(c_i=x\) sum
+to zero, again giving all positive moments zero. Consequently \(u\) kills
+all positive-length words through length \(r\), since their polynomial
+images are monomials of positive degree. Those through length \(r-1\)
+already span the subspace of columns zero at stage one: their spans begin
+with \(\K c\) at length one and increase strictly until they stabilize,
+because the next span is obtained by adjoining the \(A\)- and \(C\)-images.
+Irreducibility identifies the stabilized span, of dimension \(r-1\).
+Hence \(u\in\K e_1^\top\); the converse follows at stage one.
+
+We next derive the five-stage alternatives.
+For \(u\in\Wt_r\) with some \(m_j(u)\ne0\), \(2\le j\le r-1\), put
+\(v=uA\), \(x=c_r\), and \(m_j=m_j(u)\). Both \(v\) and \(u(C-xI)\) vanish
+at stage \(r\) and belong to \(\Wt_{r-1}\) on the preceding prefix. There,
+modulo \(e_1^\top\), \(\Wt_{r-1}\) has dimension at most one: a member
+vanishing also at stage \(r-1\) is a weight above the stage count on the
+still shorter prefix. Since \(m_j(v)=m_{j+1}/(j+1)\) for \(1\le j\le r-2\),
+\(v\) is nonzero modulo \(e_1^\top\) and \(v_{r-1}\ne0\). Thus
+\begin{equation}\label{eq:cut}
+ u(C-xI)=\lambda v\ \text{on stages }2,\ldots,r,\qquad
+ (j+1)x m_j=(j+1-\lambda)m_{j+1}\quad(1\le j\le r-2).
+\end{equation}
+The restriction and moment identities follow by prepending \(A\) or \(C\)
+to a word and using \(Jt^j=t^{j+1}/(j+1)\).
+
+Now take \(r=5\). If \(m_2=m_3=m_4=0\), the first alternative holds.
+If \(x=0\), \eqref{eq:cut} permits at most one nonzero moment among
+\(m_2,m_3,m_4\). The possibility \(m_3\ne0\) would give \(\lambda=3\)
+and \(m_2(v)\ne0,\ m_3(v)=0\). Applying the moment relation to \(v\) at
+\(j=2\) gives \(c_4=0\). The fourth coordinate of the vector relation
+then gives \(v_4=0\), a contradiction.
+
+If \(x\ne0\), a zero moment forces all preceding positive moments to vanish.
+If \(m_4=0\), then \(m_2=m_3=m_4=0\), and if \(m_3=0\), then \(m_2=m_3=0\); both are in the
+first alternative. So let \(m_3m_4\ne0\). Put \(R=4m_3/m_4,\ S=3m_2/m_3\).
+Applying \eqref{eq:cut} first to \(u\) and then to \(v\) gives
+\[
+ xR=4-\lambda,\quad xS=3-\lambda,\qquad
+ c_4R=3-\mu,\quad c_4S=2-\mu .
+\]
+Hence \(c_4=x\); the fourth coordinate of \eqref{eq:cut} gives
+\(\lambda v_4=0\), so \(\lambda=0\). Thus \(m_{j+1}=xm_j\) and the vector
+identity gives \(uC=xu\), including its first coordinate since \(u_1=0\).
+\end{proof}
+
+\section{An extra dimension at degree five}\label{sec:surplus}
+
+\begin{lemma}\label{lem:abscissae}
+Suppose separation holds through degree four and \(\dim(F_5/F_4)=1\).
+Then \(CF_4\not\subseteq F_4\).
+\end{lemma}
+\begin{proof}
+We use Zhang's argument for this degree \cite{zhang}. Suppose \(U=F_4\)
+is \(C\)-invariant and write \(F_5=U+\K w\). Every coordinate projection
+onto an abscissa block \(\{i:c_i=x\}\) is a polynomial in \(C\) and
+preserves \(U\). Call \(x\) represented if some row supported on its block
+annihilates \(U\) and has sum one. There are at least five such \(x\).
+Indeed the polynomial columns of degree at most four span five dimensions
+modulo \(U\). On each block these columns are constant, and the indicator
+of that block has nonzero class modulo \(U\) exactly when its constant
+column can be detected by a row of sum one annihilating \(U\).
+
+For each represented \(x\), choose a row \(\lambda_x\) as above with smallest
+possible last nonzero index \(i_x\). These indices are distinct because the
+blocks are disjoint. The index for \(0\) is \(1\), since
+\(e_1^\top U=0\). Let \(\xi,\eta\) be the first two nonzero represented
+abscissae in increasing order of their indices. Put
+\(a_x=\lambda_x A\), \(\sigma_x=\lambda_xw\). For \(\deg g\le3\),
+\begin{equation}\label{eq:primitive}
+    a_x g(c)=(Jg)(x),
+\end{equation}
+since \(Ag(c)-(Jg)(c)\in U\). The row
+\(r=\sigma_\xi a_\eta-\sigma_\eta a_\xi\) annihilates \(U\). Indeed for
+\(v\in U\) write \(Av=v'+\rho w\) with \(v'\in U\) and subtract.
+
+Every row annihilating \(U\) splits into single-abscissa rows annihilating
+\(U\), by the projection property. A block can contribute to the action on
+polynomial columns only if its row sum is nonzero, in which case dividing
+by that sum gives a normalized row on the block. The support of \(r\) ends
+strictly before \(i_\eta\), so only evaluation at \(0\) and \(\xi\) can
+contribute. Apply this observation to \(g(t)=(t^2(t-\xi)^2)'\). Then
+\(g(0)=g(\xi)=0\), while \eqref{eq:primitive} gives
+\[
+    0=r g(c)=\sigma_\xi\,\eta^2(\eta-\xi)^2.
+\]
+It follows that \(\sigma_\xi=0\). Hence \(a_\xi\) itself annihilates \(U\),
+and its support ends strictly before \(i_\xi\). Only evaluation at zero can
+contribute, giving \(a_\xi c=0\). But \eqref{eq:primitive} gives
+\(a_\xi c=\xi^2/2\ne0\).
+\end{proof}
+
+\begin{lemma}[Degree-five surplus]\label{lem:surplus}
+For an irreducible tableau exact through the degree budget of
+Theorem~\ref{thm:main} with \(p\ge10\), \(\dim F_5\ge5\).
+\end{lemma}
+\begin{proof}
+If \(\dim F_5\le4\), Lemma~\ref{lem:growth} forces
+\(\dim F_4=3\) and \(\dim F_5=4\). There are at least five stages by
+Lemma~\ref{lem:growth}. For \(k=4,5\), restriction gives an isomorphism
+\begin{equation}\label{eq:restrict}
+ F_k\longrightarrow \K^{k-1},\qquad v\longmapsto(v_2,\ldots,v_k).
+\end{equation}
+Indeed its image has trivial annihilator by Lemma~\ref{lem:weights}:
+a row annihilating this image extends by a zero at stage one to a member
+of \(\Wt_{k+1}\) on the first \(k\) stages. Surjectivity and the stated
+dimensions give \eqref{eq:restrict}.
+
+By \eqref{eq:restrict} for \(k=4\), there is a unique row \(u\) supported
+on stages \(2,\ldots,5\) with \(u_5=1\) and \(uF_4=0\): cancel the
+functional \(v\mapsto v_5\) on \(F_4\) using coordinates \(2,3,4\).
+Its restriction belongs to \(\Wt_5\), so Lemma~\ref{lem:weights} applies.
+
+\paragraph{Two consecutive zero moments.}
+Suppose \(m_j(u)=m_{j+1}(u)=0\), where \(j=2\) or \(3\).
+For \(i=j,j+1\), subtract from \(c^i\) the unique element of \(F_4\) with
+the same entries at stages \(2,3,4\). The result \(v_i\) satisfies
+\((v_i,t^i)\in\Scal_4\) and vanishes on the first four stages.
+Its fifth entry is \(uv_i=uc^i=0\). Thus the two vectors
+\[
+      Cv_j-v_{j+1},\qquad Cv_{j+1}-(j+2)Av_{j+1}
+\]
+vanish through stage five. Both belong to \(F_5\), since
+\(t\,t^j=t^{j+1}\) and \((j+2)Jt^{j+1}=t^{j+2}\). By
+\eqref{eq:restrict} they vanish everywhere. The first identity makes
+\(v_{j+1}=Cv_j\) supported where \(c\ne0\); the second gives
+\(v_{j+1}=(j+2)C^\dagger A v_{j+1}\). Nilpotence forces \(v_{j+1}=0\),
+contradicting separation and its nonzero polynomial \(t^{j+1}\).
+
+\paragraph{Geometric moments.}
+Here \(uC=c_5u\), so \(u\) annihilates \(F_4+CF_4\). It does not annihilate
+\(F_5\), by \eqref{eq:restrict} at \(k=5\) and \(u_5=1\).
+Since \(CF_4\subseteq F_5\) and \(\dim(F_5/F_4)=1\), it follows that
+\(CF_4\subseteq F_4\), contradicting Lemma~\ref{lem:abscissae}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+For \(p\ge5\), substitute \(\dim F_q\ge q-1\) in \eqref{eq:count}.
+For \(p\ge10\), take a minimum-stage solution as in Section~\ref{sec:block}.
+It is irreducible and \(q\ge5\). Lemma~\ref{lem:surplus} and strict growth
+give \(\dim F_q\ge 5+(q-5)=q\). Substituting this into \eqref{eq:count}
+proves the stronger inequality.
+\end{proof}
+
+\begin{thebibliography}{9}
+\bibitem{zhang} D.~K. Zhang, \emph{A fifth-degree defect forces an extra explicit
+stage over every nonzero commutative ring}, RKResearch, revision
+\texttt{3bfc18ab}, inequality (1) and the proof of noninvariance.
+\href{https://github.com/dzhang314/RKResearch/blob/3bfc18ab/ai-generated/lower-bounds/paid-beta/01-PAID-GRADE-FIVE-SURPLUS.md}{Source document}.
+\bibitem{project} \emph{A stage bound for explicit Runge--Kutta methods of
+order nine and higher}, project manuscript, sections on caterpillar conditions,
+irreducible tableaux, weight spaces, and diagonal blocks.
+\path{writeup/proof/proof.tex}.
+\end{thebibliography}
+\end{document}
