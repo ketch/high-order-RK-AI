@@ -184,13 +184,21 @@ tableau irreducible. Separation holds through degree p-1 >= 5, so the surplus le
 
 - Orders 1 to 5: Owren and Zennaro, SIAM J. Sci. Stat. Comput. 13 (1992), Section 1, citing their 1991 paper (project copy
   `literature/owren1992.pdf`) **[Q]**.
-- The general bound 2p-2: Carnicer 1991 for a restricted family, and Verner-Zennaro, BIT 35 (1995) 406-416, for all methods **[Q*]**.
-  The theorem above is therefore not new for nonlinear problems. I could not check whether their proofs use only caterpillars.
-- Order 6 needs at least 11: M. Santo, thesis, Udine 1991, as reported in Verner's 1992 classification paper **[Q*]**.
+- Carnicer, BIT 31 (1991) 364-368 **[Q]**: s >= p-1 + dim span{Phi(tau) : |tau| = p}. He deduces 2p-2 when c_i != 0 for i >= 2, or when
+  a_{i+1,i} != 0 for i <= p-1. The trees he uses for this have weight vectors C^{p-k} A^{k-2} c and A^{k-1} c^{p-k}, so they are caterpillars.
+- Verner and Zennaro, BIT 35 (1995) 406-416 **[Q]**, Corollary 2.4: 2p-2 for every continuous method of order p >= 2, by induction on p. Their
+  proof uses only the rows obtained from lower-order ones by multiplication with A^T or C, and the removal of redundant stages (Owren-Zennaro 1991,
+  Theorem 2.4). Both operations preserve the set of caterpillar conditions. So their proof also gives 2p-2 for the caterpillar conditions, although
+  they do not say so (supervisor's reading, not checked by a second person). **So 2p-2 is essentially known even for y' = M(t)y,
+  and Carnicer's inequality already has the form p + (dimension of a defect space). What is added here is the growth argument, which needs no
+  assumption on the nodes, and the step from 2p-2 to 2p-1 in the corollary.**
+- Order 6 needs at least 11: M. Santo, thesis, Udine 1991, as reported by Verner and Zennaro 1995 **[Q*]**, who add that 11 is attained by
+  appending four stages to a seven-stage method. So the corollary is sharp at p = 6, also for y' = M(t)y.
 
 The order-6 value is a useful independent check. A ten-stage continuous method of order 6 would have contradicted the
 project's surplus theorem, and the literature says there is none.
-I found no published statement of 2p-1 for p >= 7.
+For p >= 7 the best bound stated in these papers is 2p-2. I found no published statement of 2p-1 there, and none in Zhang's repository
+(keyword search), but did not search the literature after 1995 systematically.
 
 **Exact example [X].** For the eight-stage order-5 Owren-Zennaro tableau, dim E_k = 1, 2, 4, 6, 8 and dim F_4 = 3, so the count is
 tight (`check_spaces.py`; tableau taken from Zhang's `erk-continuous-five-eight/prefix.json`).
@@ -359,14 +367,12 @@ only one search for it, so I make no claim of novelty.
 5. **Use Vfull_j at (10,14).** *Answered: equality does force Vfull_j = V_j for j <= 3 (`CHECK_CONNECTIONS.md`).* The question was whether equality in the count forces Vfull_j = V_j; the resulting identities b^T u R v in V_j would be extra
    constraints for the search. *Feasible:* linear algebra on spaces of dimension at most 14.
 
-## 9. Papers that would help (could not be opened)
+## 9. Papers on continuous methods
 
-- B. Owren, M. Zennaro, *Order barriers for continuous explicit Runge-Kutta methods*, Math. Comp. 56 (1991) 645-661, doi:10.1090/S0025-5718-1991-1068811-2.
-- J. H. Verner, M. Zennaro, *The orders of embedded continuous explicit Runge-Kutta methods*, BIT 35 (1995) 406-416, doi:10.1007/BF01732613.
-- J. M. Carnicer, *A lower bound for the number of stages of an explicit continuous Runge-Kutta method to obtain convergence of given order*, BIT 31 (1991) 364-368.
-- J. H. Verner, M. Zennaro, *Continuous explicit Runge-Kutta methods of order 5*, Math. Comp. 64 (1995) 1123-1146, doi:10.1090/S0025-5718-1995-1284672-4.
-
-The first three would settle whether the known continuous bounds already use only caterpillar conditions.
+Owren and Zennaro, Math. Comp. 56 (1991) 645-661 ([doi](https://doi.org/10.1090/S0025-5718-1991-1068811-2)), Verner and Zennaro, BIT 35 (1995) 406-416
+([doi](https://doi.org/10.1007/BF01732613)) and Carnicer, BIT 31 (1991) 364-368 ([doi](https://doi.org/10.1007/BF01931296)) were read on 2026-12-07; Section 2 uses them.
+Owren and Zennaro's own proof that order 5 needs 8 stages uses the non-caterpillar tree [[tau],[tau]]; the later proof of Verner and Zennaro does not need it.
+Not opened: J. H. Verner, M. Zennaro, *Continuous explicit Runge-Kutta methods of order 5*, Math. Comp. 64 (1995) 1123-1146, doi:10.1090/S0025-5718-1995-1284672-4.
 
 ## 10. Reproduction
 
