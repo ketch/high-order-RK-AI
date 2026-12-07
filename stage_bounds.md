@@ -3,7 +3,7 @@
 Notation: $s_{\min}(p)$ is the smallest number of stages $s$ for which an explicit
 Runge–Kutta method of order $p$ exists. (This is OEIS A187102.)
 
-Compiled 2026-12-02, last updated 2026-12-07. Item (†) is supported only by a secondary source; the primary
+Compiled 2026-12-02, last updated 2026-12-08. Item (†) is supported only by a secondary source; the primary
 source could not be accessed.
 
 | order $p$ | lower bound | best known upper bound | status | source of upper bound |
@@ -120,6 +120,17 @@ source could not be accessed.
   Zhang's 16-stage method, which was "found by numerical search".
 - **Order 10, 16 stages.** Zhang (Numer. Algorithms 96, 2024) found this method by
   numerical search, without simplifying assumptions. There is no formal proof of order.
+
+## Diagonally implicit methods (DIRK: $A$ lower triangular, any diagonal)
+
+| order $p$ | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
+|---|---|---|---|---|---|---|---|---|---|
+| lower bound | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 |
+| methods stated by Zhang | 15 | 18 | 21 | 24 | 27 | 30 | 34 | 38 | 42 |
+
+In general at least $5q-15$ stages for $p=2q\ge12$ and $5q-12$ for $p=2q+1\ge13$ (this project, 2026-12-08, FINDINGS 58, checked independently, not peer reviewed; only the
+caterpillar conditions are used). The values 15 and 18 are also Zhang's. Zhang's methods were not checked here, except for tests of those of orders 12 and 13 (FINDINGS 58). If no diagonal entry is zero, as for SDIRK methods, at least
+$p(p+2)/8$ stages are needed (Zhang), and SDIRK methods with at most $p^2/8+15p/8$ stages exist for $p\ge3$ (FINDINGS 57).
 
 ## References
 

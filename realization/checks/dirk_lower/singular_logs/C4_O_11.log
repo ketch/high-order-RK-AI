@@ -1,0 +1,16 @@
+SOLUTIONS xi=0 B: zero [] nonzero [3] dim 2
+    bCB-4,bBA-3,3*kB-lB-kC
+SOLUTIONS xi=0 B: zero [3] nonzero [2] dim 3
+    bCB-2,bBA-2,2*kB-lB
+    bCB-3,kC,bBA-2,2*kB-lB
+SOLUTIONS xi=0 B: zero [2, 3] nonzero [1, 4] dim 3
+    bCB-5,bBA-4,4*kB-lB
+SOLUTIONS th=2 B: zero [] nonzero [3] dim 1
+    kC,bBA-1,kB-lB+1
+SOLUTIONS th=3 B: zero [] nonzero [3] dim 1
+    kC,bBA-2,2*kB-lB+1
+SOLUTIONS th=4 B: zero [] nonzero [3] dim 2
+    bBA-3,3*kB-lB-kC+1
+SOLUTIONS gen dim 2
+    kC,bBA-bCB+1,kB*bCB-kB-lB+1
+RESULT C4_O_11: systems 16 with solutions 7 seconds 0
