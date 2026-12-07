@@ -1,0 +1,163 @@
+Butcher(5,6): p=5 s=6 h1=0:True dim F_1..=[0, 1, 2, 4] dim T_0..=[1, 2, 4] F_3:2<=3
+   reflected (zero entries of eta: 1): p=5 s=6 h1=0:True dim F_1..=[0, 1, 3, 4] dim T_0..=[1, 2, 4] F_3:3<=3
+Butcher(6,7): p=6 s=7 h1=0:True dim F_1..=[0, 1, 2, 4, 5] dim T_0..=[1, 2, 4] F_4:4<=4 F_3:2<=2
+   reflected (zero entries of eta: 1): p=6 s=7 h1=0:True dim F_1..=[0, 1, 2, 4, 5] dim T_0..=[1, 2, 4] F_4:4<=4 F_3:2<=2
+Cooper-Verner(8,11): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 6): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+cat5_6_0.txt: p=5 s=6 h1=0:True dim F_1..=[0, 1, 3, 4] dim T_0..=[1, 2, 4] F_3:3<=3
+   reflected (zero entries of eta: 0): p=5 s=6 h1=0:True dim F_1..=[0, 1, 3, 4] dim T_0..=[1, 2, 4] F_3:3<=3
+cat5_6_1.txt: p=5 s=6 h1=0:True dim F_1..=[0, 1, 3, 4] dim T_0..=[1, 2, 4] F_3:3<=3
+   reflected (zero entries of eta: 0): p=5 s=6 h1=0:True dim F_1..=[0, 1, 3, 4] dim T_0..=[1, 2, 4] F_3:3<=3
+cat5_6_2.txt: p=5 s=6 h1=0:True dim F_1..=[0, 1, 3, 4] dim T_0..=[1, 2, 4] F_3:3<=3
+   reflected (zero entries of eta: 0): p=5 s=6 h1=0:True dim F_1..=[0, 1, 3, 4] dim T_0..=[1, 2, 4] F_3:3<=3
+cat5_6_3.txt: p=5 s=6 h1=0:False dim F_1..=[0, 1, 2, 4] dim T_0..=[1, 3, 5] F_3:2<=2
+   h1 != 0: no reflection
+cat6_7_0.txt: p=6 s=7 h1=0:True dim F_1..=[0, 1, 2, 4, 5] dim T_0..=[1, 2, 4] F_4:4<=4 F_3:2<=2
+   reflected (zero entries of eta: 0): p=6 s=7 h1=0:True dim F_1..=[0, 1, 2, 4, 5] dim T_0..=[1, 2, 4] F_4:4<=4 F_3:2<=2
+cat6_7_1.txt: p=6 s=7 h1=0:True dim F_1..=[0, 1, 2, 4, 5] dim T_0..=[1, 2, 4] F_4:4<=4 F_3:2<=2
+   reflected (zero entries of eta: 0): p=6 s=7 h1=0:True dim F_1..=[0, 1, 2, 4, 5] dim T_0..=[1, 2, 4] F_4:4<=4 F_3:2<=2
+cat6_7_2.txt: p=6 s=7 h1=0:True dim F_1..=[0, 1, 2, 4, 5] dim T_0..=[1, 2, 4] F_4:4<=4 F_3:2<=2
+   reflected (zero entries of eta: 0): p=6 s=7 h1=0:True dim F_1..=[0, 1, 2, 4, 5] dim T_0..=[1, 2, 4] F_4:4<=4 F_3:2<=2
+cat7_9_0.txt: p=7 s=9 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 7] dim T_0..=[1, 2, 4, 6] F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=7 s=9 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 7] dim T_0..=[1, 2, 4, 6] F_5:6<=6 F_4:4<=4
+cat7_9_1.txt: p=7 s=9 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 7] dim T_0..=[1, 2, 4, 6] F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=7 s=9 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 7] dim T_0..=[1, 2, 4, 6] F_5:6<=6 F_4:4<=4
+cat7_9_2.txt: p=7 s=9 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 7] dim T_0..=[1, 2, 4, 6] F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=7 s=9 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 7] dim T_0..=[1, 2, 4, 6] F_5:6<=6 F_4:4<=4
+cat7_9_3.txt: p=7 s=9 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 7] dim T_0..=[1, 2, 4, 6] F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=7 s=9 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 7] dim T_0..=[1, 2, 4, 6] F_5:6<=6 F_4:4<=4
+s11_p8_cat_k0.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k10.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k100.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k103.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k109.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k11.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k110.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k112.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k113.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k121.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k125.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k127.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k129.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k130.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k135.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k136.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k139.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k142.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+SKIPPED s11_p8_cat_k144.txt: not a solution, the header records residual 555.4051107714363
+s11_p8_cat_k150.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k151.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+SKIPPED s11_p8_cat_k154.txt: not a solution, the header records residual 11857214660.314882
+s11_p8_cat_k158.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k163.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+s11_p8_cat_k164.txt: p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+   reflected (zero entries of eta: 0): p=8 s=11 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6] F_6:8<=8 F_5:6<=6 F_4:4<=4
+SKIPPED s11_p8_cat_k165.txt: not a solution, the header records residual 8.563400658461258e+17
+s13_p9_reduced_seed2_57_mp150.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 5, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:5<=6  Lemmas 3,4,g hold
+   reflected (zero entries of eta: 1): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+     pivots: smallest accepted 0.000646 largest rejected 1.94e-128
+s13_p9_typeA_fixed_mp1500.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 5, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:5<=6  Lemmas 3,4,g hold
+   reflected (zero entries of eta: 1): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+     pivots: smallest accepted 0.000646 largest rejected 1.11e-213
+khashin13_order9_refined_S1.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 1): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 6, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:6<=6  Lemmas 3,4,g hold
+     pivots: smallest accepted 0.000794 largest rejected 4.59e-124
+s13_p9_hpproj_khashin_j1.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 3): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 6, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:6<=6  Lemmas 3,4,g hold
+     pivots: smallest accepted 6.39e-6 largest rejected 1.0e-69
+s13_p9_hpproj_khashin_j3.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 3): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 6, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:6<=6  Lemmas 3,4,g hold
+     pivots: smallest accepted 8.93e-7 largest rejected 2.3e-67
+s13_p9_hpproj_khashin_j9.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 3): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 6, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:6<=6  Lemmas 3,4,g hold
+     pivots: smallest accepted 0.00092 largest rejected 8.46e-72
+s13_p9_hpproj_moenius0_j11.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 3): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 6, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:6<=6  Lemmas 3,4,g hold
+     pivots: smallest accepted 3.23e-6 largest rejected 2.65e-65
+s13_p9_hpproj_moenius0_j4.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 3): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 6, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:6<=6  Lemmas 3,4,g hold
+     pivots: smallest accepted 2.05e-7 largest rejected 1.41e-64
+s13_p9_hpproj_moenius10_j11.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 4): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 6, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:6<=6  Lemmas 3,4,g hold
+     pivots: smallest accepted 0.000789 largest rejected 2.36e-72
+s13_p9_hpproj_moenius10_j4.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 3): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 6, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:6<=6  Lemmas 3,4,g hold
+     pivots: smallest accepted 0.000303 largest rejected 4.17e-71
+s13_p9_hpproj_moenius10_j7.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 3): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 6, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:6<=6  Lemmas 3,4,g hold
+     pivots: smallest accepted 9.93e-5 largest rejected 1.79e-69
+s13_p9_hpproj_moenius10_j9.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 3): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 6, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:6<=6  Lemmas 3,4,g hold
+     pivots: smallest accepted 1.7e-8 largest rejected 2.63e-65
+s13_p9_hpproj_moenius15_j10.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 3): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 6, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:6<=6  Lemmas 3,4,g hold
+     pivots: smallest accepted 6.53e-5 largest rejected 9.51e-68
+s13_p9_hpproj_moenius15_j9.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 3): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 6, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:6<=6  Lemmas 3,4,g hold
+     pivots: smallest accepted 1.75e-6 largest rejected 4.91e-66
+s13_p9_hpproj_moenius3_j9.txt: p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 3): p=9 s=13 h1=0:True dim F_1..=[0, 1, 2, 3, 6, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:6<=6  Lemmas 3,4,g hold
+     pivots: smallest accepted 0.000203 largest rejected 1.26e-66
+zhang16_order10_A1.txt: p=10 s=16 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 9] dim T_0..=[1, 2, 4, 6, 9] F_6:9<=9 F_5:6<=7
+   reflected (zero entries of eta: 3): p=10 s=16 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 9] dim T_0..=[1, 2, 4, 6, 9] F_6:9<=9 F_5:6<=7
+     pivots: smallest accepted 0.000347 largest rejected 3.8e-60
+zhang16_order10_A2.txt: p=10 s=16 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 9] dim T_0..=[1, 2, 4, 6, 9] F_6:9<=9 F_5:6<=7
+   reflected (zero entries of eta: 3): p=10 s=16 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 9] dim T_0..=[1, 2, 4, 6, 9] F_6:9<=9 F_5:6<=7
+     pivots: smallest accepted 0.000408 largest rejected 5.17e-61
+s17_p11_zhang_rkresearch.txt: p=11 s=17 h1=0:True dim F_1..=[0, 1, 2, 3, 5, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8  Lemmas 3,4,g hold
+   reflected (zero entries of eta: 5): p=11 s=17 h1=0:True dim F_1..=[0, 1, 2, 3, 5, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8  Lemmas 3,4,g hold
+   both sides minimal: v A^2 x = 0.000491815354028 ; supports of v, x overlap in 7 stages
+     pivots: smallest accepted 0.00072 largest rejected 3.21e-30
+Stepanov(10,15): p=10 s=15 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 8] dim T_0..=[1, 2, 4, 6, 8] F_6:8<=8 F_5:6<=6
+   reflected (zero entries of eta: 7): p=10 s=15 h1=0:True dim F_1..=[0, 1, 2, 3, 5, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=8 F_5:5<=6  Lemmas 3,4,g hold
+(11,18) exact: p=11 s=18 h1=0:True dim F_1..=[0, 1, 2, 4, 6, 9] dim T_0..=[1, 2, 4, 6, 8] F_6:9<=9
+   reflected (zero entries of eta: 8): p=11 s=18 h1=0:True dim F_1..=[0, 1, 2, 3, 5, 8] dim T_0..=[1, 2, 4, 6, 9] F_6:8<=9  Lemmas 3,4,g hold
+ 113  words span K^s
+ 113  separation and strict growth
+ 113  count
+ 113  weights, V_j in T_{j+1}, dim V_j
+ 261  Lemma C
+   9  Lemma 2, r <= 4
+   4  openings (5,6): minimal on 0 side(s)
+   8  Lemma 2, r <= 5
+   4  openings (6,7): minimal on 0 side(s)
+  52  v(CA-AC-A^2)x = 0
+  96  Lemma 2, r <= 6
+  88  dim F_5 >= 5 (p >= 8)
+  24  openings (8,11): minimal on 0 side(s)
+   4  openings (7,9): minimal on 0 side(s)
+   3  files skipped: header residual > 1e-60
+  19  Lemma 3
+  19  Lemma 4
+  19  g = (theta^2)'
+  15  openings (9,13): minimal on 1 side(s)
+  19  x not supported on the last 6 stages
+   2  openings (10,16): minimal on 0 side(s)
+   1  openings (11,17): minimal on 2 side(s)
+   1  v A^2 x = +-<si^2 th^2>
+   1  both sides minimal
+   1  openings (10,15): minimal on 1 side(s)
+   1  openings (11,18): minimal on 1 side(s)
+OK

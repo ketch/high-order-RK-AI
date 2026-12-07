@@ -1,0 +1,19 @@
+Step 5 identities OK
+Step 6 functionals and reflected quartics OK
+case a_76 = 0, both sides: [1]
+case c_6 = c_7, both sides: [1]
+case a_76 = 0, one side only: unit ideal? True ; last element 1
+   with <si^2 th^2> = 0 added: unit ideal? True
+case c_6 = c_7, one side only: unit ideal? False ; last element 294*d**6 - 441*d**5 + 98*d**4 + 133*d**3 - 77*d**2 + 14*d - 1
+   with <si^2 th^2> = 0 added: unit ideal? True
+Res(pi_3, pi_4) = 1/29042496 ; factors of the denominator {2: 6, 3: 3, 7: 5}
+T^2: 5*R + 2*X - 1/12 
+T^0: (336*R*X - 84*R - 1)/336 
+a*T^1: -4*R*X + 2*R/7 - X**2/2 - X/7
+168*X**2 - 49*X + 3 | 231*X**2 - 68*X + 1
+resultant of the quadratics 291900 {2: 2, 3: 1, 5: 2, 7: 1, 139: 1}
+(8,10): [1]
+(8,10), one side only: unit ideal? True
+mod 139, c_6 = c_7, both sides: [d**2 + 5, 11*d + z + 69, c - d - 1]
+   with <si^2 th^2> = 0: [d**2 + 5, 11*d + z + 69, c - d - 1]
+OK

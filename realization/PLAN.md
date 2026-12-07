@@ -53,10 +53,24 @@ for p <= 9. The three-halves note gives lower bounds 14, 16, 17 at orders 10, 11
 | 4 | `realization/connections/` | Connections to other areas; prior art |
 | 5 | `realization/checks/` | Independent checks of every result |
 
-## Phase 2 (after a report to the user)
+## Phase 2 (approved by the user on 2026-12-07)
 
-- Orders 8 and 9: a short proof of the last missing stage. In three (9,13) methods, dim E_4 + dim V_3 + 1 = 13
-  exactly, with the extra dimension sometimes in E_4 and sometimes in V_3 (numerical, three methods only).
-- Stage counts strictly between p and the minimum: how many merged nodes (derivative evaluations) are needed
-  to reach order p?
-- Orders 11 and 12 for the main question.
+Phase 1 is complete; the numerical search (task 1) was stopped at the user's request and is not used.
+
+| Task | Directory | Content |
+|---|---|---|
+| 6 | `realization/order8/` | Short proof that Cat(8,10) is empty |
+| 7 | `realization/order9/` | Short proof that Cat(9,12) is empty |
+| 8 | `realization/order11/` | Is Cat(11,16) empty? (Nonlinear order 11 needs 17 stages, by Zhang.) |
+| 9 | `realization/checks/` | A fresh checker for each result |
+
+**Why tasks 6 and 7 matter.** Both facts are known (Butcher 1985; `writeup/proof/proof.tex`), with long case analyses for all weights (1-t)^m. With the three-halves
+bound, which gives ceil(3p/2)-1 >= p+4 for p >= 10, only the unweighted cases (8,10) and (9,12) are needed to obtain s >= p+3 for p >= 8 and s >= p+4 for p >= 9. Short
+proofs of these two cases would therefore replace both long proofs.
+
+**Equality in the count** (supervisor's leads, to be verified by each agent). At (8,10) the count forces D(1), as at (10,14). At odd order, (9,12) and (11,16), there are two cases:
+h_1 = 0 (D(1), with e_s as the extra dimension) and h_1 != 0.
+
+No numerical searches unless the theory calls for a specific one.
+
+Not scheduled: stage counts strictly between p and the minimum (how many merged nodes are needed to reach order p?); order 12.
