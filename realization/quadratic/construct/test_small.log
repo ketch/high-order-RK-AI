@@ -1,0 +1,16 @@
+prime 2147483579
+base 3 stages 6 (dim E_j, admissible): [(1, True), (2, True), (4, True), (6, True), (6, False), (6, False)]
+base 4 stages 9 (dim E_j, admissible): [(1, True), (2, True), (4, True), (6, True), (9, True), (9, False), (9, False)]
+base 5 stages 12 (dim E_j, admissible): [(1, True), (2, True), (4, True), (6, True), (9, True), (12, True), (12, False), (12, False)]
+sizes {0: 1, 1: 2, 2: 4, 3: 6, 4: 9, 5: 12}
+join 0,0: order 2 with 2 stages (1+1, rest auxiliary); conditions up to order 2: True; order 3: False
+join 1,1: order 4 with 4 stages (2+2, rest auxiliary); conditions up to order 4: True; order 5: False
+join 1,0: order 3 with 3 stages (2+1, rest auxiliary); conditions up to order 3: True; order 4: False
+join 2,2: order 6 with 8 stages (4+4, rest auxiliary); conditions up to order 6: True; order 7: False
+join 2,1: order 5 with 6 stages (4+2, rest auxiliary); conditions up to order 5: True; order 6: False
+join 3,3: order 8 with 12 stages (6+6, rest auxiliary); conditions up to order 8: True; order 9: False
+join 3,2: order 7 with 10 stages (6+4, rest auxiliary); conditions up to order 7: True; order 8: False
+join 4,4: order 10 with 18 stages (9+9, rest auxiliary); conditions up to order 10: True; order 11: False
+join 4,3: order 9 with 15 stages (9+6, rest auxiliary); conditions up to order 9: True; order 10: False
+join 5,5: order 12 with 29 stages (12+12, rest auxiliary); conditions up to order 12: True; order 13: False
+join 5,4: order 11 with 21 stages (12+9, rest auxiliary); conditions up to order 11: True; order 12: False
