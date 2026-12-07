@@ -92,4 +92,4 @@ No numerical searches unless the theory calls for a specific one.
 
 Not scheduled: stage counts strictly between p and the minimum (how many merged nodes are needed to reach order p?).
 
-**Superlinear growth (2026-12-07).** The number of stages is at least of order p^{3/2}: `superlinear/PROOF.md`, checked in `checks/superlinear/`. In progress: the smallest degree from which growth by exactly two is impossible (`superlinear/step_two/`). Open: whether the true rate is p^2.
+**Superlinear growth (2026-12-07).** The number of stages is at least of order p^{3/2}: `superlinear/PROOF.md`, checked in `checks/superlinear/`. Growth by exactly two is excluded twice in a row from degree 14 and once from degree 29, which improves the bounds from order 32 on: `superlinear/step_two/NOTES.md`, checked in `checks/step_two/`. Open: whether the true rate is p^2.

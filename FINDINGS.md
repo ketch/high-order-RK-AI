@@ -594,3 +594,6 @@ counting method, and for the nonlinear bounds at orders 9-11 over the reals and 
     polynomial zero, CA - AC = A^2 with C diagonalizable and A nilpotent, so A^2 = 0 there. Since integration is injective on polynomials, a block has room for few of the j+1 independent polynomials.
     `realization/superlinear/PROOF.md`, independent check `realization/checks/superlinear/CHECK.md` (no error found; the check also improved the constant). With item 49 the bounds improve from p = 62 on
     (267 instead of 239 at p = 100, 7487 instead of 2489 at p = 1000). Open: the true rate, between p^{3/2} and p^2. Not peer reviewed, not in Lean.
+51. **Better bounds from order 32 on (2026-12-07):** 70, 74, 76, 79, 82, 86, 88, 91, 94 stages at orders 32-40, and 127, 164, 238, 326 at orders 50, 60, 80, 100. With F_k as in item 49,
+    dim F_{k+2} >= dim F_k + 5 for 14 <= k <= p-14, and dim F_{k+1} >= dim F_k + 3 for 29 <= k <= p-29. Long case analysis by hand; the bounds from order 46 on and the second statement also use a computed count (two programs agree).
+    `realization/superlinear/step_two/NOTES.md`, independent check `realization/checks/step_two/CHECK.md` (no error found; the check also sharpened one lemma). Nothing changes up to order 31. Not peer reviewed, not in Lean.

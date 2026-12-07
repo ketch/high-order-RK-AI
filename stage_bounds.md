@@ -34,7 +34,8 @@ source could not be accessed.
 
   In general $5q-11$ for $p=2q\ge12$ and $5q-8$ for $p=2q+1\ge11$ (FINDINGS 49, `realization/growth/PROOF.md`).
   The number of stages grows faster than linearly: at least $\frac23(q-3)^{3/2}-\frac q2$ with $q=\lfloor p/2\rfloor$, which improves the bounds from $p=62$ on
-  (FINDINGS 50, `realization/superlinear/PROOF.md`).
+  (FINDINGS 50, `realization/superlinear/PROOF.md`). A longer argument improves them from $p=32$ on (94 at order 40, 326 at order 100; FINDINGS 51,
+  `realization/superlinear/step_two/NOTES.md`).
 
   The values for $p\le 11$ are attained, so up to order 11 explicit methods with $c=A\mathbf 1$ need the same number of
   stages for $y'=M(t)y$ as for nonlinear problems. Whether this continues at order 12 is open. The results up to
