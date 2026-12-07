@@ -41,6 +41,20 @@ changes." This replaces the earlier rule that every session could commit its own
   use before launching** (checking current CPU use misses idle or unpinned jobs), and tell the manager
   when your jobs finish so the cores can be reassigned.
 
+## Shell on the laptop: zsh with `noclobber` (user's instruction, 2026-12-08)
+
+The laptop's shell does not let `>` overwrite a file. Tested 2026-12-08:
+
+- `cmd > f` fails with "file exists" if `f` exists. **`cmd` is not run and `f` keeps its old content**, so
+  `python3 check.py > out.log; cat out.log` shows the results of an earlier run. The same holds for
+  `cat > f <<'EOF'`: the old script stays in place and is then run.
+- `cmd >> f` fails with "no such file or directory" if `f` does not exist. Run `touch f` first.
+- To overwrite a file of your own, use `cmd >| f`. First make sure that it is not another agent's or the
+  user's file. A new file name for each run is safer.
+- Join dependent steps with `&&`, not `;`, so that a failed redirection stops the sequence. If "file exists"
+  appears in the output, discard what was read from that file and rerun.
+- `diff` and `grep` are shell functions here; use `/usr/bin/diff` and `/usr/bin/grep` for the standard programs.
+
 ## Fast evaluation (user's instruction, 2026-12-03)
 
 The user: "any improvement in speed allows us to run more search attempts in the same time, so speed is

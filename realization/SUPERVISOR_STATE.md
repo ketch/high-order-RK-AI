@@ -8,6 +8,8 @@ Updated 2026-12-08, about 03:20.
 - Check every new result at least twice before committing; commit locally, never push; no private information in files.
 - **Do not spend time checking results that are worse than known ones (D. K. Zhang's tables); improve them instead.**
 - `writeup/proof/short_proofs.tex` is the user's working document and is never committed by us. Sections 1 to 9 are theirs. Sections 10 (growth), 11 (superlinear), 12 (methods with few stages) are ours. Edit it only when asked; re-read it first, replace exact strings only, then confirm that nothing else changed, and remind the user to reload.
+- **Tell the user when this session's context reaches 400k tokens, and again at each further multiple of 100k** (500k, 600k, ...). Read it with the usage tool (`context`, session "self") at least once per turn.
+- The laptop shell is zsh with `noclobber`: see the section in the project's `CLAUDE.md`, and mention it in every agent brief.
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 
 ## Done (FINDINGS.md items 46 to 57, `stage_bounds.md`, all committed)
