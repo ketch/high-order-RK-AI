@@ -1,0 +1,11 @@
+PP_generic 563 no tableau ; inconsistent rows: {'eta_i=0': 57} ; stages with eta_i = 0 in the failures: [12, 13] (always)
+   datum with eta = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1]
+PP_generic 251 no tableau ; inconsistent rows: {'eta_i=0': 54} ; stages with eta_i = 0 in the failures: [12, 13] (always)
+   datum with eta = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1]
+PP_generic 73369 no tableau ; inconsistent rows: {'eta_i=0': 60} ; stages with eta_i = 0 in the failures: [12, 13] (always)
+   datum with eta = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1]
+PP_exceptional 73 tableau after 1 attempts ; inconsistent rows: {} ; stages with eta_i = 0 in the failures: [] (always)
+PZ 463 tableau after 248 attempts ; inconsistent rows: {(8, 'C'): 216} ; stages with eta_i = 0 in the failures: [] (always)
+PZ 1231 tableau after 917 attempts ; inconsistent rows: {(8, 'C'): 883} ; stages with eta_i = 0 in the failures: [] (always)
+ZZ 13 tableau, c_6..c_9 = (3, 5, 2, 8) {(6, 'C'): 1008, (8, 'C'): 114}
+timeout 110 python3 construct.py  8.83s user 0.03s system 99% cpu 8.880 total

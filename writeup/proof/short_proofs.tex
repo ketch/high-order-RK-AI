@@ -51,19 +51,53 @@ proof & \S\ref{sec:count} & \S\ref{sec:count} & \S\ref{sec:count} & \S\ref{sec:e
 
 Methods with these numbers of stages are known: classical ones for $p\le7$, Curtis \cite{Curtis1970} for $p=8$, Khashin
 \cite{Khashin2009} and Moenius \cite{Moenius2026} for $p=9$, Stepanov \cite{Stepanov2025} for $p=10$ and Zhang \cite{Zhang} for $p=11$. So the entries for $p\le11$ are the exact minima over the reals.
-The proofs are complete here except at order 10, where the last step is a computation described in
-\cref{sec:ten}.
+The proofs hold over every field of characteristic $0$. At order 10 we give the proof over $\mathbb R$ and refer to separate notes for other fields.
 
-\paragraph{The idea.} An exact method would turn the matrix $A$ into integration and $C=\operatorname{diag}(c)$ into
-multiplication by $t$. A tableau with finitely many stages cannot do this exactly, and the errors are vectors that the
-order conditions cannot see: for instance $Ac-\tfrac12c^2$, which would be $\int_0^t\tau\,d\tau-\tfrac12t^2=0$.
-We call such vectors \emph{defects}. The order conditions say that certain rows are orthogonal to certain columns.
-The proofs count dimensions: the polynomials in $c$, the column defects and the row defects all need room in
-$\K^s$. For $p=5,6,7$ the count alone gives the right answer. For
-$p=8,9,10$ the count is one or two stages too low. It can be tight only if the first and the last stages have a special
-form, and we then find a row on the early stages and a column on the late stages whose product has two different values.
-(At order 8 the row alone is enough.) The same analysis of the first stages gives one more defect from degree five on, and
-for $p\ge11$ the count with this extra defect, for columns and for rows, suffices.
+\subsection*{The idea}
+
+\paragraph{A method is a small model of calculus.} An explicit Runge--Kutta method advances the solution of $y'=f(t,y)$ over one step, which we take to be the interval $[0,1]$. It evaluates $f$ at $s$ \emph{stages}, one after the other. Stage $i$ belongs to the time $c_i$, and it can use only the results
+of the stages before it. The method is given by these times, by a matrix $A$ that says how each stage uses the earlier ones, and by weights $b$ that combine all stages into the final answer.
+
+It helps to think of a function on $[0,1]$ as being replaced by a list of $s$ numbers, one for each stage. The method then imitates the operations of calculus by operations on such lists:
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+calculus & method\\
+\midrule
+the functions $1,\ t,\ t^2$ & the columns $\one,\ c,\ c^2$ (powers of the stage times)\\
+multiply by $t$ & multiply by the diagonal matrix $C$ with entries $c_i$\\
+integrate from $0$ to $t$ & multiply by $A$\\
+integrate from $0$ to $1$ & multiply by the row $b$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example, $\int_0^1\!\int_0^t\tau\,d\tau\,dt=\frac16$ becomes the condition $bAc=\frac16$. The conditions used in these notes say that a method of order $p$ must get the exact \emph{final} answer for every calculation of this kind with at most $p-1$ multiplications and integrations before the last integral.
+
+\paragraph{The final answers are right, but the intermediate results are not.} Integrating $\tau$ from $0$ to $t$ gives $\frac12t^2$, so $Ac$ ought to equal $\frac12c^2$. Look at stage 2. It can use only stage 1, which belongs to the time $0$, where the function $\tau$ is zero. So the method's integral at stage 2 is $0$ instead of $\frac12c_2^2$. The
+difference
+\[
+   d=Ac-\tfrac12c^2
+\]
+is therefore not zero (we may assume $c_2\ne0$; otherwise stage 2 repeats stage 1). We call such a vector a \emph{defect}: it would vanish if the method imitated calculus perfectly. An explicit method cannot avoid defects. But if we continue the calculation from $d$ in any allowed way, the final answer must be the exact one, which is $0$. So
+$bd=0$, $bCd=0$, $bAd=0$, and so on: the defect must be orthogonal to many rows.
+
+The same happens from the other end. Exactly, $\int_t^1d\tau=1-t$, and the corresponding rows are $bA$ and $b(I-C)$. Their difference is a \emph{row defect}, which must be orthogonal to many columns. This first row defect
+may be zero, as it is for the known methods of orders $10$ and $11$. But then the last stage belongs to the time $1$, and this provides one more independent column instead.
+
+\paragraph{Everything needs room.} All these vectors live in a space of dimension $s$. If we find some independent columns, and some independent rows that are orthogonal to all of them, then the number of columns plus the number of rows is at most $s$. For order $5$ the columns $\one$, $c$, $c^2$ and $d$ are independent, and there are always two row
+defects orthogonal to them (or one, together with one more column). So $s\ge4+2=6$: a method of order five needs six stages.
+
+This is the whole proof for orders $5$, $6$ and $7$. For higher orders more defects are forced to exist. Each time $p$ increases by two, we must make room for one more power of $c$, one more column defect and one more row defect, that is, for three more stages. This is why the bounds grow like $\frac32p$.
+
+\paragraph{When counting is not enough.} For orders $8$, $9$ and $10$ the count falls short by one or two stages. Suppose a method had only as many stages as the count allows. Then there is no room to spare, and this nearly determines how the method begins: its first four stages must act like a classical method of order four on a shorter interval $[0,c]$, and stages $4$ and $5$ both
+belong to the time $c$. One also finds that the first row defect must be zero, $bA=b(I-C)$. Then the conditions look the same when the step is read backwards from $t=1$ to $t=0$, so the method must end in the mirror image of such a beginning.
+
+From this we construct a row $v$ that involves only early stages and a column $x$ that involves only late ones. At order $9$ they share just two stages. Multiplying $x$ twice by $A$ moves it to later stages, out of reach of $v$, so $vA^2x=0$. But the order conditions also tell us the exact value of this number, and it is \emph{minus the integral of a square}. It cannot be zero, so the method does
+not exist. 
+At order $8$ the row $v$ alone is enough: the conditions on it determine a cubic polynomial, and two of its roots would have to satisfy a relation that they do not. At order $10$ the special beginning first produces one more defect, which raises the count from $13$ to $14$. If there are exactly $14$ stages, the same row and column
+share four stages, and the order conditions give equations for the times of the middle stages that have no solution.
+
+From order $11$ on the details of the last step are not needed. The analysis of the first stages shows that, from degree five on, there is always one more column defect than the simple argument gives. The other end of the method also takes up enough room, through row defects or through one more column, and the count gives $\lceil\frac32p\rceil$.
 
 \section{Setting}\label{sec:setting}
 
@@ -79,6 +113,9 @@ conditions of order $p$ are
 \end{equation}
 where $w\cdot 1$ is the polynomial obtained from the constant $1$ by reading $A$ as $J$ and $C$ as multiplication by $t$.
 For example, $bCA\one=\ang{t\cdot t}=\frac13$ and $bAC\one=\ang{J t}=\frac16$. Note that $w\cdot1$ is a multiple of $t^{|w|}$.
+
+The empty word gives the condition $b\one=1$ of order one. It is not needed for the bounds. Since $c_1=0$ and the first row of $A$ is zero, every column $w\one$ with $|w|\ge1$ vanishes at stage 1. So if a tableau satisfies \eqref{eq:cat} for
+all nonempty words, replacing $b_1$ by $b_1+1-b\one$ enforces $b\one=1$ and changes nothing else. All bounds below therefore follow from the caterpillar conditions of orders $2,\dots,p$.
 
 \paragraph{Generalized tableaux.} Some arguments below read a method backwards, with $A^T$ in place of $A$ and
 $b^T$ in place of $\one$. If no entry of $b$ is zero, rescaling the stages by the $b_i$
@@ -229,7 +266,7 @@ and the spaces $E_k$, $F_k$ become $\hE_k$, $\hF_k$.
 We study rows that live on the first few stages and are orthogonal to defects. Because defects and all columns $f(C)\eta$ with $f(0)=0$ vanish at stage 1, we
 consider such rows only at stages $2,3,\dots$; equations between them, such as $vA=\kappa u$ below, are meant at these stages. This loses nothing, since these rows are applied only to
 columns that vanish at stage 1. Rows determined by orthogonality conditions are unique only up to a nonzero factor, which we fix when convenient. These rows need not be combinations of the rows $bw$. The two kinds meet at
-orders 8 and 9, where a combination of rows $bw$ happens to live on the first stages.
+orders 8 to 10, where a combination of rows $bw$ happens to live on the first stages.
 
 The simplest case of the next lemma is familiar. For a tableau, $F_2$ is spanned by $Ac-\frac12c^2$, whose entry at stage 2 is $-\frac12c_2^2$. The lemma for $r=2$ says that this entry is not zero.
 
@@ -239,8 +276,7 @@ Consequently $F_r$ takes all values on stages $2,\dots,r$. The rows on stages $2
 stage $r+1$.
 \end{lemma}
 \begin{proof}
-The spans of the words of length $1,\dots,k$, restricted to stages $2,\dots,r$, grow strictly with $k$ until they are constant. By \cref{lem:min} they end with all of
-$\K^{r-1}$, because all words of positive length vanish at stage 1 and, together with $\eta$, span $\K^n$. So words of length at most $r-1$ suffice. $(*)$
+All words of positive length vanish at stage 1, while $\eta_1\ne0$. Together they span $\K^n$ by \cref{lem:min}, so the words of positive length span exactly $\{x:x_1=0\}$, and their restrictions to stages $2,\dots,r$ span $\K^{r-1}$. $(*)$
 
 Now induct on $r$; for $r=1$ there is nothing to prove. The rows $uA$ and $u(C-c_r)$, at stages $2,\dots,r-1$, are orthogonal to $F_{r-1}$, so they are zero there. Since $C$ is diagonal and $u$ has no entry at
 stage 1, $uC=c_ru$ holds at all stages; $uA$ may still have an entry at stage 1. As $2AC\eta-C^2\eta\in F_2$ and $C\eta$ vanishes at stage 1, $0=2uAC\eta=uC^2\eta=c_r\,uC\eta$. If $c_r=0$, then $uC=0$. So $uC\eta=0$ in any case, and
@@ -447,16 +483,121 @@ If $p\ge8$, then $\dim F_5\ge5$. Hence $\dim F_k\ge k$ for $5\le k\le p-1$.
 If $\dim F_4\ge4$, this is \cref{lem:growth}. If $\dim F_4=3$, then $\dim F_j=j-1$ for $j\le4$, and \cref{lem:six} applies.
 \end{proof}
 
-For $p=10$, \cref{thm:count} now gives $n\ge(6+5)+3+[h\ne0]\ge14$. Suppose $n=14$. Then $h=0$ and $\dim F_5=5$. Applying \cref{cor:surplus} to the reflection, $\dim\hE_5\ge11$; since $\hE_5$ is orthogonal to $F_4$, $\dim F_4\le3$. So \cref{lem:opening} applies at both
-ends: $c_4=c_5=c$ and $c_{10}=c_{11}=c'$. Since $\dim\hE_4=\dim E_4=8$, there are a row in $\hE_4$ on stages $1,\dots,7$ and a column in $E_4$ on stages $8,\dots,14$.
-
-Their weight and polynomial are no longer determined by $c$ and $c'$ alone. Up to a factor, the polynomial of the column depends on $c$, $c_6$ and one free coefficient, and the weight of the row on $c'$, $c_9$ and one free coefficient. The orthogonality relations between them, together with the fact that $C$ is diagonal at stages $6,7$ and $8,9$, form a small system of
-polynomial equations with no solution. At present this last step is an exact computer calculation (Gr\"obner bases and resultants over $\mathbb Q$). It is documented in \texttt{realization/cat10\_theory/NOTES.md} and was repeated independently in
-\texttt{realization/checks/cat10/CHECK\_CAT10.md}. The conclusion is:
+For $p=10$, \cref{thm:count} now gives
+\begin{equation}\label{eq:fourteen}
+   n\ \ge\ (6+5)+3+[h\ne0]\ \ge\ 14 .
+\end{equation}
 
 \begin{theorem}\label{thm:ten}
 Order $10$ needs at least $15$ stages.
 \end{theorem}
+
+We prove this for $\K=\mathbb R$. Over other fields of characteristic $0$ the number $E$ below can be zero, so that $a_{76}=0$ or $a_{98}=0$ is possible. These further cases are treated in separate notes (\texttt{PROOF.md} in the folder \texttt{realization/order10\_short}).
+
+Suppose $n=14$. Then equality holds in \eqref{eq:fourteen}, so $h=0$ and $\dim\hF_4=3$. By reflection also $\dim F_4=3$. So \cref{lem:opening,cor:g,lem:six} apply to the method and to its reflection.
+Let $c=c_4=c_5\ne0$ and, from the reflection, $c'=c_{10}=c_{11}\ne1$.
+
+\paragraph{Step 1: the row and the column again.} As at order 9, there are
+\begin{itemize}
+\item $x\ne0$ in $E_3$ on stages $6,\dots,14$, with polynomial $(\vartheta^2)'$, $\vartheta=t(t-c)$;
+\item $v\ne0$ in $\hE_3$ on stages $1,\dots,9$, with weight $(\sigma^2)'$, $\sigma=(1-t)(t-c')$.
+\end{itemize}
+They now overlap on the four stages $6,7,8,9$ (\cref{fig:ten}). Since $3+3+3=9$, \eqref{eq:pair} gives $v\,w\,x$ for all words with $|w|\le3$. We shall need the two numbers
+\[
+   N=\ang{\sigma^2\vartheta^2}>0,\qquad E=\ang{\sigma^2J\vartheta^2}>0 .
+\]
+Both are positive for all real $c$ and $c'$, because $\sigma^2$, $\vartheta^2$ and $J\vartheta^2$ are nonnegative on $[0,1]$ and zero at finitely many points only.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=0.95cm,y=1cm]
+\foreach \i in {1,...,14} \node[circle,draw,inner sep=1pt,font=\scriptsize,minimum size=15pt] at (\i,0) {\i};
+\draw[decorate,decoration={brace,amplitude=5pt}] (0.6,0.4)--(9.4,0.4) node[midway,above=5pt,font=\small] {row $v$};
+\draw[decorate,decoration={brace,amplitude=5pt,mirror}] (5.6,-0.4)--(14.4,-0.4) node[midway,below=5pt,font=\small] {column $x$};
+\draw[decorate,decoration={brace,amplitude=5pt}] (0.6,1.15)--(7.4,1.15) node[midway,above=5pt,font=\small] {row $V=v(C-c_9)$};
+\draw[decorate,decoration={brace,amplitude=5pt,mirror}] (7.6,-1.15)--(14.4,-1.15) node[midway,below=5pt,font=\small] {column $X=(C-c_6)x$};
+\end{tikzpicture}
+\caption{Supports at order 10. The supports of $V$ and $X$ are a consequence of $c_8=c_9$ and $c_6=c_7$ (Step 2).}
+\label{fig:ten}
+\end{figure}
+
+\paragraph{Step 2: the nodes come in pairs, $c_6=c_7$ and $c_8=c_9$.} We first note that
+\begin{equation}\label{eq:noshort}
+   \text{a row in $\hE_4$ that lives on stages $1,\dots,6$ is zero.}
+\end{equation}
+It is orthogonal to $F_5$, since $4+5=9$, so it is a multiple of $e_1^T$ by \cref{lem:six}, and then it is zero as in Step 1 at order 9. (Its weight is now in $\PP_4$, and the conditions $\ang{\omega t^k}=0$ for $1\le k\le5$ are still enough.) Reflected: a column in $E_4$ that lives on stages $9,\dots,14$ is zero.
+
+The rows $vA$ and $v(C-c_9)$ are in $\hE_4$ and live on stages $1,\dots,8$. A combination $V_0\ne0$ of them vanishes at stage $8$ as well. (They are linearly independent, because their weights $-\sigma^2$ and $(t-c_9)(\sigma^2)'$ are.) By \eqref{eq:noshort} the entry of $V_0$ at stage $7$ is not zero.
+Integration by parts gives $t\,Jf-J(tf)=J^2f$ for every polynomial $f$. So $(CA-AC-A^2)x$ has polynomial zero, and since $4+2+3=9$, $V_0(CA-AC-A^2)x=0$. The column $A^2x$ vanishes on stages $1,\dots,7$, so $V_0A^2x=0$. Since $V_0$ ends at stage $7$ and $x$ begins at stage $6$, only one term is left:
+\[
+   0=V_0(CA-AC)x=(c_7-c_6)\,(V_0)_7\,a_{76}\,x_6 .
+\]
+On the other hand only one path leads from stage $6$ to stage $9$ in three steps, so
+\[
+   v_9\,a_{98}\,a_{87}\,a_{76}\,x_6=vA^3x=\ang{(\sigma^2)'J^2\vartheta^2}=-E\ne0 .
+\]
+So $a_{76}$ and $x_6$ are not zero, and $c_6=c_7=:a$. By reflection $c_8=c_9=:b$.
+
+Since $C$ is diagonal, it follows that
+\[
+   X=(C-a)x\ \text{ vanishes on stages }1,\dots,7,\qquad V=v(C-b)\ \text{ vanishes on stages }8,\dots,14 .
+\]
+
+\paragraph{Step 3: orthogonality.} The row $V(C-a)$ lives on stages $1,\dots,5$, so it annihilates $x$, $Cx$ and $Ax$. The lengths are at most $5+4=9$. The polynomials of these columns are $2\vartheta\vartheta'$, $2t\vartheta\vartheta'$ and $\vartheta^2$, that is, $\vartheta$ times $2(2t-c)$, $2t(2t-c)$ and $t(t-c)$.
+The last three span $\PP_2$, because $c\ne0$. Hence
+\[
+   \ang{(t-a)(t-b)\,(\sigma^2)'\,\vartheta\,r}=0\qquad\text{for all }r\in\PP_2 .
+\]
+Put $M=(t-a)(t-b)(t-c)(t-c')$. Since $\sigma\vartheta=t(1-t)(t-c)(t-c')$ and $\sigma'=1+c'-2t$, this and its reflection say that
+\begin{equation}\label{eq:quintics}
+   M\cdot\Big(t-\frac{1+c'}2\Big)\quad\text{and}\quad M\cdot\Big(t-\frac c2\Big)\quad\text{are orthogonal to $\PP_2$ for the weight }t(1-t).
+\end{equation}
+
+\paragraph{Step 4: one more relation.} $VA$ lives on stages $1,\dots,6$ and $Ax$ on stages $7,\dots,14$, so $VA^2x=0$. Similarly $vA^2X=0$. Integrating by parts, these two equations are
+\[
+   \ang{\sigma^2\big(J\vartheta^2+(t-b)\vartheta^2\big)}=0,\qquad \ang{\sigma^2\big((t-a)\vartheta^2-J\vartheta^2\big)}=0 ,
+\]
+and their difference is
+\begin{equation}\label{eq:ba}
+   (b-a)\,N=2E .
+\end{equation}
+
+\paragraph{Step 5: the generic case $c\ne1+c'$.} The difference of the two quintics in \eqref{eq:quintics} is then a nonzero multiple of $M$. So $M$ is orthogonal to $\PP_2$, hence $tM$ is too, and $M$ is orthogonal to $\PP_3$. Therefore $M$ is the orthogonal polynomial of degree $4$ for the weight $t(1-t)$:
+\begin{center}
+\emph{$a,b,c,c'$ are the four interior nodes of the six-point Lobatto formula.}
+\end{center}
+With $y=2t-1$ they are the roots $\pm r_1,\pm r_2$ of $21y^4-14y^2+1$, where $r_{1,2}^2=(7\pm2\sqrt7)/21$. It remains to see that \eqref{eq:ba} is false for every assignment of these nodes. This could be checked numerically in each case, but there is a better argument. The field $\mathbb Q(r_1,r_2)$ has degree $8$ over $\mathbb Q$: neither
+$r_1^2$ nor $r_2^2$ is a square in $\mathbb Q(\sqrt7)$, since their norm $\frac1{21}$ is not a square in $\mathbb Q$, and their product $\frac1{21}$ is not a square in $\mathbb Q(\sqrt7)$, since neither $21$ nor $7\cdot21$ is a square in $\mathbb Q$. So every permutation of the four nodes that respects the symmetry $t\mapsto1-t$ is given by a field automorphism. Choose one, $\tau$, that exchanges $a$ and $b$ and either fixes $c$ and $c'$ (if $b=1-a$) or exchanges them
+(otherwise). The number $N$ depends symmetrically on $c$ and $c'$, so $\tau(N)=N$. Adding \eqref{eq:ba} and its image under $\tau$,
+\[
+   0=(b-a)N+(a-b)N=2E+2\tau(E).
+\]
+But $\tau(E)$ is $E$ itself or $E$ with $c$ and $c'$ exchanged, so both terms are positive by Step 1. This is a contradiction. (In other words, if \eqref{eq:ba} held for one assignment of the nodes, it would also hold with $a$ and $b$ exchanged, and possibly $c$ and $c'$. But then the left side has the opposite sign,
+while the right side is still positive.)
+
+\paragraph{Step 6: the exceptional case $c=1+c'$.} Put $c'=m$ and $q=m^2$. The two quintics coincide. In the variable $y=2t-1$ their roots are $2m-1$, $2m+1$, $m$ and the two numbers $2a-1$, $2b-1$; let $y^2-sy+r$ be the quadratic with the last two as roots. Orthogonality to $1,y,y^2$ for the weight $1-y^2$ on $[-1,1]$ gives
+\begin{align*}
+  35m^3\,r+(14m^2-1)\,s+7m^3+2m&=0,\\
+  (42m^2-3)\,r+(21m^3+6m)\,s+18m^2-1&=0,\\
+  (21m^3+6m)\,r+(18m^2-1)\,s+9m^3+4m&=0 .
+\end{align*}
+Moreover $N=(21q^2-6q+1)/630$ and $E=(10q^2-5q+1)/1800$, so \eqref{eq:ba} becomes
+\begin{equation}\label{eq:disc}
+   s^2-4r=\big(2b-2a\big)^2=\Big(\frac{7R}5\Big)^2,\qquad R=\frac{10q^2-5q+1}{21q^2-6q+1}.
+\end{equation}
+If $m=0$, then $s=0$, $r=-\frac13$ and $R=1$, and \eqref{eq:disc} reads $\frac43=\frac{49}{25}$, which is false. If $m\ne0$, solve the first and third equations for $r$ and $s$. The result is
+\[
+   r=\frac{9q-1}{D},\qquad D=168q^2-49q+3 .
+\]
+Here $D\ne0$, because the equations imply $Dr=9q-1$ and $q=\frac19$ is not a root of $D$. The second equation then becomes $126q^3-138q^2+51q-5=0$. This cubic is increasing, and its only real root lies between $0.15$ and $0.16$. On this interval $9q-1\ge0.35$ and $-0.57\le D<0$, so $r<-0.61$. But $0<R<0.83$ there, and \eqref{eq:disc} gives $r\ge-\frac14\big(\frac{7R}5\big)^2>-0.34$. This contradiction completes the proof.\hfill$\qed$
+
+\begin{remark}
+Characteristic $0$ is needed here too. Over the fields with $13$, $73$, $463$ and $1231$ elements there are tableaux with $14$ stages that satisfy all caterpillar conditions of order $10$ (\texttt{realization/checks/order10\_short/}).
+\end{remark}
+
+\begin{remark}
+The bound $n\ge p+4$ for all $p\ge9$ does not need this section beyond \eqref{eq:fourteen}: order 9 needs $13$ stages, order $10$ at least $14$ by \eqref{eq:fourteen}, and $\lceil3p/2\rceil\ge p+4$ for $p\ge11$.
+\end{remark}
 
 \section{Order 11 and higher}\label{sec:general}
 
@@ -509,9 +650,9 @@ By (f), $F_4$ takes all values on the five stages $1,\dots,5$. So $\dim F_4\ge5$
 \paragraph{Where the special form of a tableau enters.} The diagonal form of $C$ is used in four ways: to choose a basis of eigenvectors (\cref{lem:min}); through the matrix $C^+$ (\cref{lem:growth} and Step 1 of \cref{lem:opening}); in \cref{lem:prefix} and after it, where a row without an entry at stage 1 keeps this property when multiplied by $C$; and in \eqref{eq:diag}, where equal nodes force a coefficient to vanish. If $C$ is only required to be lower triangular, polynomials modulo $t^p$, with
 $A=J$ and $C$ multiplication by $t$, satisfy all conditions of order $p$ in dimension $p$. So none of the bounds above $p$ can be proved from triangularity alone.
 
-\paragraph{Why the next stage escapes.} With one more stage the count leaves one spare dimension. At order $8$ with $11$ stages the row $v$ reaches stage $6$, where it is no longer determined by $u_4$. At order $9$ with $13$ stages the row and the column of \cref{fig:nine} overlap in three stages instead of two, so $vA^2x$ need not vanish.
+\paragraph{Why the next stage escapes.} With one more stage the count leaves one spare dimension. At order $8$ with $11$ stages the row $v$ reaches stage $6$, where it is no longer determined by $u_4$. At order $9$ with $13$ stages the row and the column of \cref{fig:nine} overlap in three stages instead of two, so $vA^2x$ need not vanish. At order $10$ with $15$ stages $\dim F_4=3$ is no longer forced at both ends, and Stepanov's method has $\dim F_4=4$ at one end.
 
-\paragraph{Sources.} The bounds for orders $5$ to $8$ are due to Butcher \cite{Butcher1965,Butcher1985}. The dimension count and the growth of defects are adapted from D.~K. Zhang's repository \cite{Zhang}, which also states the bound $\lceil3p/2\rceil$ for $p\ge11$, using all rooted trees. The arguments for orders $8$, $9$ and $11$ in
+\paragraph{Sources.} The bounds for orders $5$ to $8$ are due to Butcher \cite{Butcher1965,Butcher1985}. The dimension count and the growth of defects are adapted from D.~K. Zhang's repository \cite{Zhang}, which also states the bound $\lceil3p/2\rceil$ for $p\ge11$, using all rooted trees. The arguments for orders $8$ to $11$ in
 the present form were found with AI agents in December 2026. The bound $s\ge p+4$ for $p\ge9$ has also been verified in Lean, by a different and longer proof (\texttt{proof.tex}). The proofs in these notes have not been formalized.
 
 \begin{thebibliography}{9}

@@ -1,0 +1,11 @@
+relaxed: dims 0,1,2,3,5 twice; x, v have the stated polynomials; 15 pairings v w x exact (max error 1.59e-60); (2) holds on both sides
+   Step 3: x_6, v_9, a_76, a_98 nonzero; c_7-c_6 = 1.47e-58  c_9-c_8 = -7.2e-58
+   diagonal C would give ((C-a)x)_7 = 0 and (v(C-b))_8 = 0; here they are C_76 x_6 = -0.000123465 and v_9 C_98 = -1.05154
+   v A^3 x = -E with E = 0.00019198505 > 0, N = 0.00039108759 ; (b-a) - 2E/N = -1.0324004 (0 in PROOF.md, Case 1)
+relaxed: dims 0,1,2,3,5 twice; x, v have the stated polynomials; 15 pairings v w x exact (max error 1.52e-55); (2) holds on both sides
+   Step 3: x_6, v_9, a_76, a_98 nonzero; c_7-c_6 = -1.2e-56  c_9-c_8 = 7.51e-54
+   diagonal C would give ((C-a)x)_7 = 0 and (v(C-b))_8 = 0; here they are C_76 x_6 = 0.000700198 and v_9 C_98 = -32.2088
+   v A^3 x = -E with E = 6.0221336e-6 > 0, N = 6.1240406e-5 ; (b-a) - 2E/N = -6.3345615 (0 in PROOF.md, Case 1)
+Zhang (11,17): dims 0,1,2,3,5 twice; x, v have the stated polynomials; 31 pairings v w x exact (max error 2.58e-36); (2) holds on both sides
+Stepanov (10,15) reflected: x has the stated polynomial; x_6 != 0: True ; a_76 = 0: False ; c_6 = c_7: True ; dim{E_4, zero on 1..7} = 1 ; dim{E_4 of the method, zero on 1..7} = 2
+OK
