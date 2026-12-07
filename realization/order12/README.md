@@ -2,6 +2,8 @@
 
 **Update (2026-12-07):** order 13 needs at least 21 stages: `../order13/PROOF.md`. The table below is updated accordingly.
 
+**Superseded (2026-12-07):** `../growth/PROOF.md` proves all bounds below, and better ones from order 13 on, with one lemma.
+
 Date: 2026-12-07. Proofs by hand, not peer reviewed, not formalized in Lean. Only the caterpillar conditions are used (the order conditions for y' = M(t)y), over any field of characteristic 0.
 
 Notation (as in `writeup/proof/short_proofs.tex`): n is the number of stages; F_k and Fh_k are the column and row defects of words of length <= k; h = bA - b(I-C), so h = 0 is D(1); an *end column* is e != 0 with Ae = 0, Ce = e.

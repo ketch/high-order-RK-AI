@@ -580,4 +580,11 @@ counting method, and for the nonlinear bounds at orders 9-11 over the reals and 
     stages 1..12 with weight (sigma^3)'' and a column on stages 11..20 with polynomial (theta^2 T)', T != 0, deg T <= 2. Three vanishing products give
     int_0^1 (sigma theta T)^2 dt = 0, which is impossible over the reals. Over other fields three polynomial equations for x and x' have no
     common solution (13-adic argument by hand; also a Groebner basis over Q). `realization/order13/PROOF.md`, check `realization/checks/order13/`.
-    It uses Lemma E (item 47). Zhang states 20.
+    It uses Lemma E (item 47). Zhang states 20. Superseded by item 49.
+49. **Lower bound growing like 5p/2 (2026-12-07): at least 5q-11 stages for p = 2q >= 12 and 5q-8 for p = 2q+1 >= 11**, that is
+    19, 22, 24, 27, 29, 32, 34, 37, 39 at orders 12-20. From the caterpillar conditions, over every field of characteristic 0, by hand. Let F_k be the columns of
+    words of length <= k with polynomial zero. Then dim F_{k+1} >= dim F_k + 2 for 5 <= k <= p-5, and the same for rows. If F_k grew by one dimension only, there would
+    be rows ending at four consecutive stages that act on polynomials as the second integral up to a node x, the integral, the value at x and the derivative at x;
+    the last two contradict that C is diagonal. `realization/growth/PROOF.md`, independent check `realization/checks/growth/CHECK.md` (no error found).
+    It replaces the proofs of items 46-48 and improves their bounds at order 13 and from order 14 on. The bounds exceed all those stated by Zhang for orders 13-20.
+    Open: whether dim F_{k+1} - dim F_k is unbounded, which would make the number of stages grow faster than linearly in p.

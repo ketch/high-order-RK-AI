@@ -1,5 +1,7 @@
 # Order 13 needs at least 21 stages, over every field of characteristic 0
 
+**Superseded (2026-12-07):** order 13 needs at least 22 stages, by a shorter proof: `../growth/PROOF.md`.
+
 Date: 2026-12-07. Status: **complete proof by hand, given the quoted results in Section 1; checked by the supervisor and independently in `../checks/order13/CHECK.md` (no error found).** Over the real numbers (or any ordered field) it ends with Section 3.
 Labels: [P] proved here; [Q] quoted from another file; [X] computed exactly over Q.
 

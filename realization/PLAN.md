@@ -88,4 +88,6 @@ No numerical searches unless the theory calls for a specific one.
 
 **Phase 3: order 12 (2026-12-07).** Order 12 needs at least 19 stages, and for p >= 14 the bound ceil(3p/2) is improved (22 at order 14, ceil(3p/2)+2 for p >= 15). By hand, from the caterpillar conditions, each part checked independently: `order12/README.md`. Order 13 needs at least 21 stages: `order13/PROOF.md`, checked in `checks/order13/`.
 
-Not scheduled: stage counts strictly between p and the minimum (how many merged nodes are needed to reach order p?); order 14 with 22 stages.
+**Order 14 and a better general bound (2026-12-07).** Order p needs at least 5q-11 stages for p = 2q >= 12 and 5q-8 for p = 2q+1 >= 11 (22 at order 13, 24 at order 14): `growth/PROOF.md`, checked in `checks/growth/`. One lemma on the growth of F_k replaces the proofs of phase 3.
+
+Not scheduled: stage counts strictly between p and the minimum (how many merged nodes are needed to reach order p?); whether the growth of dim F_k per degree is unbounded.
