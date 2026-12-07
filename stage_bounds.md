@@ -16,10 +16,10 @@ source could not be accessed.
 | 9 | 13‡¶ | 13 | exact‡¶ | Khashin 2009 (numerical, with filtrated simplifying assumptions); Moenius 2026 (exact algebraic coefficients, preprint, not peer reviewed; order 9 verified exactly here) |
 | 10 | 15¶ | 15 | exact¶ | Stepanov 2025 (ETNA 63, analytic derivation). Earlier: 16 (Zhang 2024, numerical), 17 (Hairer 1978; Ono 2003; Feagin 2007), 18 (Curtis 1975) |
 | 11 | 17¶ | 17 | exact¶ | Zhang, `RKResearch`, Dec 2026 (AI-generated, not peer reviewed; a real 17-stage tableau with a Lean proof, built and checked with Palomar's comparator here, FINDINGS 31). Before that: 18, 2026-12-04, this project: an EXACT order-11 method with 18 stages (coefficients in the degree-8 field of the Lobatto-7 nodes), all 3047 order conditions verified exactly by two independent scripts (`analysis/certify18/`, `search/solutions/s18_p11_exact_lob18_k156A.txt`); not peer reviewed. Previously 25 (Feagin's order-12 method). Numerical 19- and 18-stage methods: FINDINGS 20, 25 |
-| 12 | 18¶ | 25 (20 claimed§) | open | Feagin 2012 (NPSC 20), with embedded order 10 |
+| 12 | 19¶ | 25 (20 claimed§) | open | Feagin 2012 (NPSC 20), with embedded order 10 |
 | 13 | 20¶ | 35 (23 claimed§) | open | Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
-| 14 | 21¶ | 35 (26 claimed§) | open | Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
-| general $p$ | $\lceil 3p/2\rceil$ for $p\ge 10$¶ | $p(p-1)/2+1$ | | upper: extrapolation of explicit Euler |
+| 14 | 22¶ | 35 (26 claimed§) | open | Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
+| general $p$ | $\lceil 3p/2\rceil+2$ for $p\ge 15$¶ | $p(p-1)/2+1$ | | upper: extrapolation of explicit Euler |
 
 ## Notes
 
@@ -28,23 +28,25 @@ source could not be accessed.
   all products $w$ of at most $p-1$ factors $A$ and $C=\mathrm{diag}(c)$. They are the order conditions for linear systems
   $y'=M(t)y$. Over every field of characteristic 0 they already require
 
-  | order $p$ | 5 | 6 | 7 | 8 | 9 | 10 | 11 | $\ge 12$ |
-  |---|---|---|---|---|---|---|---|---|
-  | stages | 6 | 7 | 9 | 11 | 13 | 15 | 17 | $\ge\lceil 3p/2\rceil$ |
+  | order $p$ | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | $\ge 15$ |
+  |---|---|---|---|---|---|---|---|---|---|---|---|
+  | stages | 6 | 7 | 9 | 11 | 13 | 15 | 17 | $\ge 19$ | $\ge 20$ | $\ge 22$ | $\ge\lceil 3p/2\rceil+2$ |
 
   The values for $p\le 11$ are attained, so up to order 11 explicit methods with $c=A\mathbf 1$ need the same number of
-  stages for $y'=M(t)y$ as for nonlinear problems. Whether this continues at order 12 is open. All of this is in
-  `writeup/proof/short_proofs.tex` (order 10 there over $\mathbb R$ only). The separate proofs, each checked independently,
+  stages for $y'=M(t)y$ as for nonlinear problems. Whether this continues at order 12 is open. The results up to
+  order 11, and $\lceil 3p/2\rceil$ for $p\ge 12$, are in `writeup/proof/short_proofs.tex` (order 10 there over $\mathbb R$ only); the
+  improvements at orders 12 and $\ge 14$ are in `realization/order12/README.md` (FINDINGS 46, 47). The separate proofs, each checked independently,
   are in `realization/order8/`, `order9/`, `order10_short/` and `order11/`; the checks are in `realization/checks/`
   (FINDINGS 37-43).
   *Priority:* for nonlinear methods D. K. Zhang's repository (next note) already stated 13 and 15 at orders 9 and 10
-  over the reals, and $\lceil 3p/2\rceil$ for $p\ge 11$, using the conditions for all rooted trees.
+  over the reals, $\lceil 3p/2\rceil$ for $p\ge 11$, and 19, 26, 29, 32 at orders 12, 16, 18, 20 over the reals, using the conditions for all
+  rooted trees. At orders 14, 15, 17 and 19 the bounds here (22, 25, 28, 31) are larger than those stated there (21, 23, 27, 30).
 
 - **§ External claims: D. K. Zhang's repository `dzhang314/RKResearch` (FINDINGS 31, 33; AI-generated, not peer reviewed).**
   Checked here: the order-11 package (at least 17 stages, and a 17-stage tableau) and $s_{\min}(9)\ge 13$ build in Lean with
-  the standard axioms only. Not checked here: explicit methods of orders 12, 13 and 14 with 20, 23 and 26 stages, and
-  the real lower bound 19 at order 12, which is stronger than the 18 in the table (revision 142293ce, read 2026-12-07).
-  If both order-12 claims are right, $19\le s_{\min}(12)\le 20$.
+  the standard axioms only. Not checked here: explicit methods of orders 12, 13 and 14 with 20, 23 and 26 stages
+  (revision 142293ce, read 2026-12-07). If the order-12 method is right, $19\le s_{\min}(12)\le 20$. The lower bound 19 at order 12 is
+  stated there for the reals; the proof here (¶) is separate and holds in characteristic 0.
 
 - **‡ Earlier proof of p+4 (this project, 2026-12-04; computer-assisted, not peer reviewed; superseded for $p\ge10$ by ¶).** No explicit RK method
   of order 9 has 12 stages, so $s_{\min}(9)=13$ (13-stage order-9 methods exist: Khashin 2009, Moenius 2026,

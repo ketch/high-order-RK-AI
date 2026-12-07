@@ -1,0 +1,26 @@
+Q1
+   tableau_F73_PP_exceptional.txt dims F [0, 0, 1, 2, 3, 5] Fh [0, 0, 1, 2, 3, 5] : (b),(c),(d), Ann(F_5) = Eh_4 + K l hold
+   tableau_F463_PZ.txt dims F [0, 0, 1, 2, 3, 5] Fh [0, 0, 1, 2, 3, 5] : (b),(c),(d), Ann(F_5) = Eh_4 + K l hold
+   tableau_F1231_PZ.txt dims F [0, 0, 1, 2, 3, 5] Fh [0, 0, 1, 2, 3, 5] : (b),(c),(d), Ann(F_5) = Eh_4 + K l hold
+Q2
+   index 2, F_79: first V at stage 5, be/al = 0 (c_4=c_5: True), (*) holds with nonzero right side
+   index 3, F_1613: first V at stage 5, be/al = 0 (c_4=c_5: True), (*) holds with nonzero right side
+   index 4, F_23: first V at stage 5, be/al = 0 (c_4=c_5: True), (*) holds with nonzero right side
+Q3
+   q=4: cleared relation R(c,th) has factors [('c - 1', 1), ('336*c**3 + 126*c**2*th - 504*c**2 + 18*c*th**2 - 126*c*th + ', 1)]
+     th=-0: solvable iff c is a root of -20*(c - 1)*(2*c - 1)*(7*c**2 - 7*c + 1)
+     th=-1: solvable iff c is a root of -20*(56*c**3 - 105*c**2 + 60*c - 10)
+     th=-2: solvable iff c is a root of -60*(28*c**2 - 35*c + 10)
+     th=-3: solvable iff c is a root of -140*(8*c - 5)
+   q=6: cleared relation R(c,th) has factors [('c - 1', 1), ('95040*c**5 + 39600*c**4*th - 237600*c**4 + 7200*c**3*th**2 -', 1)]
+     th=-0: solvable iff c is a root of -42*(c - 1)*(2*c - 1)*(66*c**4 - 132*c**3 + 84*c**2 - 18*c + 1)
+     th=-1: solvable iff c is a root of -42*(792*c**5 - 2310*c**4 + 2520*c**3 - 1260*c**2 + 280*c - 21)
+     th=-2: solvable iff c is a root of -840*(99*c**4 - 231*c**3 + 189*c**2 - 63*c + 7)
+     th=-3: solvable iff c is a root of -2520*(44*c**3 - 77*c**2 + 42*c - 7)
+     th=-4: solvable iff c is a root of -1260*(66*c**2 - 77*c + 21)
+     th=-5: solvable iff c is a root of -2772*(12*c - 7)
+   <(1-t)L_6' g> = -g(0) = 0 for deg g <= 5: each of (*) and its reflection gives one linear relation among the three equations
+Q4
+   normalized A strictly lower triangular, C diagonal with last node 1, in all trials
+Q5
+   weights and Gram determinants used in 5.4: correct for j = 2..6

@@ -548,7 +548,7 @@ counting method, and for the nonlinear bounds at orders 9-11 over the reals and 
     attained by Zhang's 17-stage method. `realization/order11/PROOF.md`; check `realization/checks/order11/CHECK_ORDER11.md`.
     **Consequence of items 37-42:** up to order 11, explicit methods with c = A1 need the same number of stages for
     y' = M(t)y as for nonlinear problems (6, 7, 9, 11, 13, 15, 17 at orders 5-11). Order 12 is open: 18 from caterpillars,
-    19 claimed by Zhang for real nonlinear methods (not checked here).
+    19 claimed by Zhang for real nonlinear methods (not checked here). **Update:** 19 from caterpillars, item 46.
 43. **Document with all these proofs:** `writeup/proof/short_proofs.tex` (15 pages, introduction for non-experts; order 10 over the
     reals only). Checked twice: `realization/checks/order11/CHECK_SHORT_PROOFS.md` and
     `realization/checks/order10_short/CHECK_SHORT_PROOFS_2.md`.
@@ -565,3 +565,13 @@ counting method, and for the nonlinear bounds at orders 9-11 over the reals and 
     (b) If a stage may use a linear combination of values of M at several times, five matrix-vector products give order 5 for y' = M(t)y, and
     O(p log p) products give order p. So the order-five barrier comes from using M at a single time in each stage.
     (c) No published minimum stage count for y' = M(t)y at order 10 or above was found.
+46. **Order 12 needs at least 19 stages (2026-12-07), from the caterpillar conditions, over every field of characteristic 0.** By hand.
+    (a) If bA != b(I-C), there are at least 6 independent row defects of length <= 5, so 18 stages force bA = b(I-C).
+    (b) In that case c_7 = c_8 = x, and a row on stages 2..8 acts as evaluation at x; x and its counterpart x' from the reversed
+    method are zeros of L_6' (interior Lobatto nodes), and int_0^x t L_6'(t)/(t-x') dt = 0, which is false because the integral has 5-adic
+    valuation -1. `realization/order12/` (README, NOTES Sec. 2, PROOF_H0); checks `realization/checks/order12/`,
+    `realization/checks/order12_h0/`. Zhang states 19 over the reals and 18 in characteristic 0.
+47. **Better lower bounds for p >= 14: 22 at order 14, and ⌈3p/2⌉+2 for p >= 15** (25, 26, 28, 29, 31, 32 at orders 15-20), same setting as
+    item 46, from further defects of length 6 and 7. The values at odd orders use Lemma E of `realization/checks/order12_h0/CHECK_H0.md`,
+    proved by the checker and re-derived by the supervisor only; without it they are one smaller. At orders 14, 15, 17, 19 they exceed
+    Zhang's stated bounds (21, 23, 27, 30); at 16, 18, 20 they equal the real ones stated there. Order 13 stays at 20.
