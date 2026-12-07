@@ -1,0 +1,12 @@
+lem:many: D = 1..28, smallest m spans, m-1 does not
+z_i' = -phi(x_i)/prod(x_i-x_u), sign and affinity: layers of 1..6 stages
+eq:back: all words of length <= l, l = 0..5, deg Q = l+3; fails at length l+1
+linear variant: p 5 stages 8 caterpillar order 5 ; nonlinear construction: 7
+linear variant: p 6 stages 12 caterpillar order 6 ; nonlinear construction: 11
+linear variant: p 7 stages 17 caterpillar order 7 ; nonlinear construction: 17
+linear variant: p 8 stages 20 caterpillar order 8 ; nonlinear construction: 20
+linear variant: p 9 stages 24 caterpillar order 9 ; nonlinear construction: 24
+linear variant: p 10 stages 30 caterpillar order 10 ; nonlinear construction: 30
+linear variant: p 11 stages 37 caterpillar order 11 ; nonlinear construction: 36
+linear variant: p 12 stages 41 caterpillar order 12 ; nonlinear construction: 40
+table: [(20, 90), (40, 253), (100, 932), (1000, 24347)]

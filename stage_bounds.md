@@ -16,10 +16,10 @@ source could not be accessed.
 | 9 | 13‡¶ | 13 | exact‡¶ | Khashin 2009 (numerical, with filtrated simplifying assumptions); Moenius 2026 (exact algebraic coefficients, preprint, not peer reviewed; order 9 verified exactly here) |
 | 10 | 15¶ | 15 | exact¶ | Stepanov 2025 (ETNA 63, analytic derivation). Earlier: 16 (Zhang 2024, numerical), 17 (Hairer 1978; Ono 2003; Feagin 2007), 18 (Curtis 1975) |
 | 11 | 17¶ | 17 | exact¶ | Zhang, `RKResearch`, Dec 2026 (AI-generated, not peer reviewed; a real 17-stage tableau with a Lean proof, built and checked with Palomar's comparator here, FINDINGS 31). Before that: 18, 2026-12-04, this project: an EXACT order-11 method with 18 stages (coefficients in the degree-8 field of the Lobatto-7 nodes), all 3047 order conditions verified exactly by two independent scripts (`analysis/certify18/`, `search/solutions/s18_p11_exact_lob18_k156A.txt`); not peer reviewed. Previously 25 (Feagin's order-12 method). Numerical 19- and 18-stage methods: FINDINGS 20, 25 |
-| 12 | 19¶ | 25 (20 claimed§) | open | Feagin 2012 (NPSC 20), with embedded order 10 |
-| 13 | 22¶ | 35 (23 claimed§) | open | Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
-| 14 | 24¶ | 35 (26 claimed§) | open | Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
-| general $p$ | $5q-11$ for $p=2q\ge12$, $5q-8$ for $p=2q+1\ge11$; about $0.236\,p^{3/2}$ for large $p$¶ | $p(p-1)/2+1$ | | upper: extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
+| 12 | 19¶ | 22 (20 claimed§) | open | this project, 2026-12-08, exact rational coefficients, all order conditions checked (FINDINGS 56), not peer reviewed. Published: 25, Feagin 2012 (NPSC 20), with embedded order 10 |
+| 13 | 22¶ | 26 (23 claimed§) | open | this project, 2026-12-08 (as at order 12). Published: 35, Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
+| 14 | 24¶ | 29 (26 claimed§) | open | this project, 2026-12-08 (as at order 12). Published: 35, Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
+| general $p$ | $5q-11$ for $p=2q\ge12$, $5q-8$ for $p=2q+1\ge11$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes
 
@@ -41,6 +41,8 @@ source could not be accessed.
   *Nonlinear problems have the same rate:* M. Moenius (doi:10.5281/zenodo.24887326, 2026-12-06; checked here, not peer reviewed) proves the lower bound with the same leading
   constant, one day before ours, and constructs methods of order $p$ with $\frac43p^{3/2}+O(p^{5/4})$ stages (FINDINGS 54).
   With our methods for linear problems this improves to at most $\frac23p^{3/2}+4p$ stages for every $p\ge3$ (FINDINGS 55, `realization/nonlinear/PROOF.md`).
+  Exact rational methods of orders 12, 13, 14 with 22, 26, 29 stages are in `realization/nonlinear/build/methods/` (FINDINGS 56; all order conditions checked here). Zhang states
+  20, 23, 26 at these orders and 31, 34, 38, 42, 46, 51 at orders 15 to 20 (note §, read again 2026-12-08, not checked here).
 
   The values for $p\le 11$ are attained, so up to order 11 explicit methods with $c=A\mathbf 1$ need the same number of
   stages for $y'=M(t)y$ as for nonlinear problems. Whether this continues at order 12 is open. The results up to
