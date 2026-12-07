@@ -516,3 +516,52 @@ by the user on 2026-12-03.
     Numerical check (`analysis/compare_zhang/caterpillar_ineq1/catsan.py`, scipy TRF, all 2^{p-1} caterpillar
     conditions, workstation): at s = ⌈3p/2⌉-2 residual ~1e-16 (p = 5, 6, 7 with s = 6, 7, 9); one stage fewer, residual
     stalls at 4e-7 to 2.5e-6 with coefficients 42-131 (consistent with no solution; not a proof).
+    **Update (2026-12-07):** the open question is answered: a caterpillar-only proof exists for ⌈3p/2⌉-1 (p >= 10, item 37)
+    and for ⌈3p/2⌉ (p >= 10, items 41 and 42).
+
+**Items 37-45 (2026-12-07, realization team; plan and results table in `realization/PLAN.md`).** They use only the caterpillar
+(spine) conditions, over any field of characteristic 0. Cat(p,s) is the set of explicit s-stage tableaux that satisfy them
+through order p. Each result was checked by a separate agent, and the main ones also by the supervisor. Nothing is peer
+reviewed, and the proofs in items 37-42 are not formalized in Lean. Zhang's repository (items 31, 33) has priority for the
+counting method, and for the nonlinear bounds at orders 9-11 over the reals and ⌈3p/2⌉ at p >= 11, with all rooted trees.
+
+37. **Three-halves bound from caterpillars: s >= ⌈3p/2⌉-2 for p >= 5 and s >= ⌈3p/2⌉-1 for p >= 10.** Also for the weighted
+    conditions with (1-t)^m, m >= 0. The second bound needs dim F_5 >= 5 (F_k: combinations of words of length <= k that are zero
+    in the exact polynomial model), proved without componentwise products of defects. `cgpt/caterpillar-three-halves-bound.md`,
+    `writeup/three_halves/caterpillar_stage_bound.tex`; checked twice (`realization/checks/CHECK_THREE_HALVES.md`,
+    `realization/cat10_theory/NOTES.md` Sec. 1). The count alone gives the minimum 6, 7, 9 at orders 5, 6, 7.
+38. **Order five: what the diagonal matrix C is used for.** Only to exclude Jordan blocks of C at the nodes 0 and 1. If C may
+    be lower triangular, five stages suffice for order 5. `realization/order_five/NOTE.md`; check
+    `realization/checks/CHECK_ORDER_FIVE.md`.
+39. **Short proof that order 8 needs 11 stages (Butcher 1985).** By hand. More generally, every even order 2q >= 8 needs
+    at least 3q-1 stages, for all weights (1-t)^m and without assuming c = A1. Gives s >= p+3 for p >= 8.
+    `realization/order8/PROOF.md`; check `realization/checks/order8/CHECK_ORDER8.md`.
+40. **Short proof that order 9 needs 13 stages.** By hand; with item 37 it gives s >= p+4 for all p >= 9, without the long
+    case analysis and the Gröbner eliminations of items 28 and 29 (which also cover the weighted conditions at (9,12); this
+    proof does not). `realization/order9/PROOF.md`; check `realization/checks/order9/CHECK_ORDER9.md`.
+41. **Order 10 needs 15 stages, so s_min(10) = 15 (attained by Stepanov's method), over R, C and every field of
+    characteristic 0.** First proved with computer algebra (`realization/cat10_theory/NOTES.md`, check
+    `realization/checks/cat10/CHECK_CAT10.md`), then by hand (`realization/order10_short/PROOF.md`, check
+    `realization/checks/order10_short/CHECK_ORDER10_SHORT.md`). Zhang states 15 over the reals and 14 in characteristic 0.
+    Unweighted conditions only. This makes searches at (10,14) (FUTURE_TASKS item 5) pointless.
+42. **Order p >= 11 needs at least ⌈3p/2⌉ stages.** By hand, for all weights (1-t)^m and without c = A1. At order 11 this is 17,
+    attained by Zhang's 17-stage method. `realization/order11/PROOF.md`; check `realization/checks/order11/CHECK_ORDER11.md`.
+    **Consequence of items 37-42:** up to order 11, explicit methods with c = A1 need the same number of stages for
+    y' = M(t)y as for nonlinear problems (6, 7, 9, 11, 13, 15, 17 at orders 5-11). Order 12 is open: 18 from caterpillars,
+    19 claimed by Zhang for real nonlinear methods (not checked here).
+43. **Document with all these proofs:** `writeup/proof/short_proofs.tex` (15 pages, introduction for non-experts; order 10 over the
+    reals only). Checked twice: `realization/checks/order11/CHECK_SHORT_PROOFS.md` and
+    `realization/checks/order10_short/CHECK_SHORT_PROOFS_2.md`.
+44. **The last arithmetic step of these proofs cannot be avoided.** Over some finite fields tableaux with one stage fewer exist:
+    order 8 with 10 stages (weights m = 2, 3, 4; fields with 79, 1613, 23 elements), order 9 with 12 stages (139^2 elements), order 10
+    with 14 stages (13, 73, 463, 1231 elements). They satisfy every step of the proofs except the last one. Diagonal C is
+    needed too: with Jordan blocks of C at two interior double nodes, all 512 conditions hold numerically at (10,14) (residual
+    < 1e-55, `realization/cat10_theory/NOTES.md` Sec. 8). So a numerical search there can show decreasing residuals with
+    growing coefficients although no method exists. Tableaux and scripts: `realization/checks/`.
+45. **Connections to other problems** (`realization/connections/CONNECTIONS.md`; check `realization/checks/CHECK_CONNECTIONS.md`).
+    (a) Continuous explicit methods of order p >= 6 need at least 2p-1 stages, already for y' = M(t)y. The bound 2p-2 is
+    essentially known (Carnicer 1991; Verner and Zennaro 1995), and 11 at order 6 is reported there as attained. No published
+    2p-1 for p >= 7 was found, but the literature after 1995 was not searched systematically.
+    (b) If a stage may use a linear combination of values of M at several times, five matrix-vector products give order 5 for y' = M(t)y, and
+    O(p log p) products give order p. So the order-five barrier comes from using M at a single time in each stage.
+    (c) No published minimum stage count for y' = M(t)y at order 10 or above was found.

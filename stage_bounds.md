@@ -3,7 +3,7 @@
 Notation: $s_{\min}(p)$ is the smallest number of stages $s$ for which an explicit
 Runge–Kutta method of order $p$ exists. (This is OEIS A187102.)
 
-Compiled 2026-12-02. Item (†) is supported only by a secondary source; the primary
+Compiled 2026-12-02, last updated 2026-12-07. Item (†) is supported only by a secondary source; the primary
 source could not be accessed.
 
 | order $p$ | lower bound | best known upper bound | status | source of upper bound |
@@ -13,22 +13,40 @@ source could not be accessed.
 | 6 | 7 | 7 | exact | lower bound: Butcher 1964/1965 (†) |
 | 7 | 9 | 9 | exact | lower bound: Butcher 1965 (†) |
 | 8 | 11 | 11 | exact | Curtis 1970; lower bound Butcher 1985 |
-| 9 | 13‡ | 13 | exact‡ | Khashin 2009 (numerical, with filtrated simplifying assumptions); Moenius 2026 (exact algebraic coefficients, preprint, not peer reviewed; order 9 verified exactly here) |
-| 10 | 14‡ | 15 | open | Stepanov 2025 (ETNA 63, analytic derivation). Earlier: 16 (Zhang 2024, numerical), 17 (Hairer 1978; Ono 2003; Feagin 2007), 18 (Curtis 1975) |
-| 11 | 15‡ | 18§ | open | §2026-12-04, this project: an EXACT order-11 method with 18 stages (coefficients in the degree-8 field of the Lobatto-7 nodes), all 3047 order conditions verified exactly by two independent scripts (`analysis/certify18/`, `search/solutions/s18_p11_exact_lob18_k156A.txt`); not peer reviewed. Previously 25 (Feagin's order-12 method). Numerical 19- and 18-stage methods: FINDINGS 20, 25 |
-| 12 | 16‡ | 25 | open | Feagin 2012 (NPSC 20), with embedded order 10 |
-| 13 | 17‡ | 35 | open | Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
-| 14 | 18‡ | 35 | open | Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
-| general $p$ | $p+4$ for $p\ge 9$‡ | $p(p-1)/2+1$ | | lower: Butcher 1985; upper: extrapolation of explicit Euler |
+| 9 | 13‡¶ | 13 | exact‡¶ | Khashin 2009 (numerical, with filtrated simplifying assumptions); Moenius 2026 (exact algebraic coefficients, preprint, not peer reviewed; order 9 verified exactly here) |
+| 10 | 15¶ | 15 | exact¶ | Stepanov 2025 (ETNA 63, analytic derivation). Earlier: 16 (Zhang 2024, numerical), 17 (Hairer 1978; Ono 2003; Feagin 2007), 18 (Curtis 1975) |
+| 11 | 17¶ | 17 | exact¶ | Zhang, `RKResearch`, Dec 2026 (AI-generated, not peer reviewed; a real 17-stage tableau with a Lean proof, built and checked with Palomar's comparator here, FINDINGS 31). Before that: 18, 2026-12-04, this project: an EXACT order-11 method with 18 stages (coefficients in the degree-8 field of the Lobatto-7 nodes), all 3047 order conditions verified exactly by two independent scripts (`analysis/certify18/`, `search/solutions/s18_p11_exact_lob18_k156A.txt`); not peer reviewed. Previously 25 (Feagin's order-12 method). Numerical 19- and 18-stage methods: FINDINGS 20, 25 |
+| 12 | 18¶ | 25 (20 claimed§) | open | Feagin 2012 (NPSC 20), with embedded order 10 |
+| 13 | 20¶ | 35 (23 claimed§) | open | Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
+| 14 | 21¶ | 35 (26 claimed§) | open | Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
+| general $p$ | $\lceil 3p/2\rceil$ for $p\ge 10$¶ | $p(p-1)/2+1$ | | upper: extrapolation of explicit Euler |
 
 ## Notes
 
-- **External claims, 2026-12-04 (FINDINGS 31; AI-generated, not peer reviewed, not checked here).** D. K. Zhang's
-  repository `dzhang314/RKResearch` claims s_min(11) = 17 (lower bound and a 17-stage witness, Lean, checked on Palomar),
-  s_min(9) >= 13 in Lean, and over ordered fields order 10 >= 15 (so s_min(10) = 15), 12 >= 19, 13 >= 20, 14 >= 21.
-  The table above does not yet include these.
+- **¶ Lower bounds from the caterpillar conditions (this project, 2026-12-07; proofs by hand, not peer reviewed, not
+  formalized in Lean).** The *caterpillar* (or *spine*) conditions are the conditions $b^T w\mathbf 1$ = exact value, for
+  all products $w$ of at most $p-1$ factors $A$ and $C=\mathrm{diag}(c)$. They are the order conditions for linear systems
+  $y'=M(t)y$. Over every field of characteristic 0 they already require
 
-- **‡ Lower bounds p+4 (this project, 2026-12-04; computer-assisted, not peer reviewed).** No explicit RK method
+  | order $p$ | 5 | 6 | 7 | 8 | 9 | 10 | 11 | $\ge 12$ |
+  |---|---|---|---|---|---|---|---|---|
+  | stages | 6 | 7 | 9 | 11 | 13 | 15 | 17 | $\ge\lceil 3p/2\rceil$ |
+
+  The values for $p\le 11$ are attained, so up to order 11 explicit methods with $c=A\mathbf 1$ need the same number of
+  stages for $y'=M(t)y$ as for nonlinear problems. Whether this continues at order 12 is open. All of this is in
+  `writeup/proof/short_proofs.tex` (order 10 there over $\mathbb R$ only). The separate proofs, each checked independently,
+  are in `realization/order8/`, `order9/`, `order10_short/` and `order11/`; the checks are in `realization/checks/`
+  (FINDINGS 37-43).
+  *Priority:* for nonlinear methods D. K. Zhang's repository (next note) already stated 13 and 15 at orders 9 and 10
+  over the reals, and $\lceil 3p/2\rceil$ for $p\ge 11$, using the conditions for all rooted trees.
+
+- **§ External claims: D. K. Zhang's repository `dzhang314/RKResearch` (FINDINGS 31, 33; AI-generated, not peer reviewed).**
+  Checked here: the order-11 package (at least 17 stages, and a 17-stage tableau) and $s_{\min}(9)\ge 13$ build in Lean with
+  the standard axioms only. Not checked here: explicit methods of orders 12, 13 and 14 with 20, 23 and 26 stages, and
+  the real lower bound 19 at order 12, which is stronger than the 18 in the table (revision 142293ce, read 2026-12-07).
+  If both order-12 claims are right, $19\le s_{\min}(12)\le 20$.
+
+- **‡ Earlier proof of p+4 (this project, 2026-12-04; computer-assisted, not peer reviewed; superseded for $p\ge10$ by ¶).** No explicit RK method
   of order 9 has 12 stages, so $s_{\min}(9)=13$ (13-stage order-9 methods exist: Khashin 2009, Moenius 2026,
   and this project's). More generally $\mathrm{Sp}_n(9,12)=\emptyset$ for $0\le n\le 11$, hence $s\ge p+4$ for
   $9\le p\le 20$ (peeling, Lemma 1), and for every $p\ge9$ via a symbolic-$n$ elimination (FINDINGS 29). Proof:
@@ -45,7 +63,7 @@ source could not be accessed.
   $s\ge p+1$ for $p\ge5$; $s\ge p+2$ for $p\ge7$; $s\ge p+3$ for $p\ge8$.
   The 1985 bound is confirmed by the BIT abstract and by Stepanov. The split between the
   1964 and 1965 papers was not checked, because the AMS site refused access (HTTP 403).
-  No stronger lower bound for any $p\ge9$ was found. Zhang says "nothing is currently
+  In the published literature no stronger lower bound for any $p\ge9$ was found. Zhang (2019) says "nothing is currently
   known" beyond these for $p\ge9$.
 - **General upper bound.** Zhang, Prop. 1.28: Richardson extrapolation of $p$ runs of
   explicit Euler with step sizes $h, h/2, \dots, h/p$ is an explicit RK method of order $p$
@@ -54,7 +72,7 @@ source could not be accessed.
   $p\le 14$.
 - **Monotonicity.** $s_{\min}(p)\le s_{\min}(p+1)$, because a method of order $p+1$ also has
   order $p$. So the upper bound for $p$ is the smallest stage count known for any order
-  $\ge p$. This gives the order-11 and order-13 entries. An earlier version of this table
+  $\ge p$. This gives the order-13 entry (35), and gave 25 at order 11 before 2026-12. An earlier version of this table
   wrongly listed the extrapolation bounds 56 and 79 for them.
 - **Order 9, 13 stages.** Khashin (Canad. Appl. Math. Quart. 17(3), 2009) found the
   method numerically. Moenius (Zenodo preprint, Nov 2026) claims exact algebraic
