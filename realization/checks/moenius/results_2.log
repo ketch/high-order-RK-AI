@@ -1,0 +1,147 @@
+== test_sharp.py blocks
+local blocks over Q: 4 blocks have c(N,w,a) probes and realize words through length w-1; not w if N > w
+local blocks over mod P: 77 blocks have c(N,w,a) probes and realize words through length w-1; not w if N > w
+== test_sharp.py join
+over Q, N=4, widths (1, 1): 10 probes, words through length 1 (predicted 1); without K B_1: 0
+over Q, N=4, widths (2, 1): 16 probes, words through length 2 (predicted 2); without K B_1: 0
+over mod P, N=8, widths (1, 1): 20 probes, words through length 1 (predicted 1); without K B_1: 0
+over mod P, N=8, widths (2, 3): 38 probes, words through length 4 (predicted 4); without K B_1: 0
+over mod P, N=8, widths (3, 1): 35 probes, words through length 3 (predicted 3); without K B_1: 0
+over mod P, N=9, widths (1, 2, 1): 37 probes, words through length 3 (predicted 3); without K B_1: 0
+over mod P, N=10, widths (2, 2, 2): 51 probes, words through length 5 (predicted 5); without K B_1: 0
+over mod P, N=11, widths (3, 2, 2): 67 probes, words through length 6 (predicted 6); without K B_1: 0
+over mod P, N=12, widths (1, 1, 1, 1, 1, 1, 1): 98 probes, words through length 6 (predicted 6); without K B_1: 0
+== test_sharp.py tableaux Q 7
+Q p=2, R = k^(3/4): endpoint method 1+2+0 calls, 2 distinct stages, all trees through order p: True, failing at p+1: 2/2; continuous method of order 2, 2 stages: True; 0.0s
+Q p=2, R = k+1, blocks of width 1: endpoint method 1+2+0 calls, 2 distinct stages, all trees through order p: True, failing at p+1: 2/2; continuous method of order 2, 2 stages: True; 0.0s
+Q p=2, R = k+2, blocks of width <= 2: endpoint method 1+2+0 calls, 2 distinct stages, all trees through order p: True, failing at p+1: 2/2; continuous method of order 2, 2 stages: True; 0.0s
+Q p=3, R = k^(3/4): endpoint method 1+3+1 calls, 4 distinct stages, all trees through order p: True, failing at p+1: 3/4; continuous method of order 3, 4 stages: True; 0.1s
+Q p=3, R = k+1, blocks of width 1: endpoint method 1+3+1 calls, 4 distinct stages, all trees through order p: True, failing at p+1: 3/4; continuous method of order 3, 9 stages: True; 0.1s
+Q p=3, R = k+2, blocks of width <= 2: endpoint method 1+3+1 calls, 4 distinct stages, all trees through order p: True, failing at p+1: 3/4; continuous method of order 3, 9 stages: True; 0.1s
+Q p=4, R = k^(3/4): endpoint method 3+4+1 calls, 6 distinct stages, all trees through order p: True, failing at p+1: 7/9; continuous method of order 4, 7 stages: True; 0.1s
+Q p=4, R = k+1, blocks of width 1: endpoint method 3+4+1 calls, 6 distinct stages, all trees through order p: True, failing at p+1: 7/9; continuous method of order 4, 12 stages: True; 0.2s
+Q p=4, R = k+2, blocks of width <= 2: endpoint method 3+4+1 calls, 6 distinct stages, all trees through order p: True, failing at p+1: 7/9; continuous method of order 4, 19 stages: True; 0.4s
+Q p=5, R = k^(3/4): endpoint method 3+5+3 calls, 9 distinct stages, all trees through order p: True, failing at p+1: 13/20; continuous method of order 5, 16 stages: True; 0.3s
+Q p=5, R = k+1, blocks of width 1: endpoint method 3+5+3 calls, 9 distinct stages, all trees through order p: True, failing at p+1: 13/20; continuous method of order 5, 21 stages: True; 0.4s
+Q p=5, R = k+2, blocks of width <= 2: endpoint method 3+5+3 calls, 9 distinct stages, all trees through order p: True, failing at p+1: 13/20; continuous method of order 5, 23 stages: True; 0.4s
+Q p=6, R = k^(3/4): endpoint method 6+6+3 calls, 12 distinct stages, all trees through order p: True, failing at p+1: 31/48; continuous method of order 6, 21 stages: True; 0.4s
+Q p=6, R = k+1, blocks of width 1: endpoint method 10+6+3 calls, 17 distinct stages, all trees through order p: True, failing at p+1: 31/48; continuous method of order 6, 38 stages: True; 1.1s
+Q p=6, R = k+2, blocks of width <= 2: endpoint method 10+6+3 calls, 17 distinct stages, all trees through order p: True, failing at p+1: 31/48; continuous method of order 6, 34 stages: True; 0.8s
+Q p=7, R = k^(3/4): endpoint method 6+7+6 calls, 16 distinct stages, all trees through order p: True, failing at p+1: 65/115; continuous method of order 7, 34 stages: True; 0.9s
+Q p=7, R = k+1, blocks of width 1: endpoint method 10+7+10 calls, 25 distinct stages, all trees through order p: True, failing at p+1: 65/115; continuous method of order 7, 51 stages: True; 2.1s
+Q p=7, R = k+2, blocks of width <= 2: endpoint method 10+7+10 calls, 25 distinct stages, all trees through order p: True, failing at p+1: 65/115; continuous method of order 7, 42 stages: True; 1.3s
+== test_sharp.py tableaux P 12
+mod P p=2, R = k^(3/4): endpoint method 1+2+0 calls, 2 distinct stages, all trees through order p: True, failing at p+1: 2/2; continuous method of order 2, 2 stages: True; 0.0s
+mod P p=2, R = k+1, blocks of width 1: endpoint method 1+2+0 calls, 2 distinct stages, all trees through order p: True, failing at p+1: 2/2; continuous method of order 2, 2 stages: True; 0.0s
+mod P p=2, R = k+2, blocks of width <= 2: endpoint method 1+2+0 calls, 2 distinct stages, all trees through order p: True, failing at p+1: 2/2; continuous method of order 2, 2 stages: True; 0.0s
+mod P p=3, R = k^(3/4): endpoint method 1+3+1 calls, 4 distinct stages, all trees through order p: True, failing at p+1: 3/4; continuous method of order 3, 4 stages: True; 0.0s
+mod P p=3, R = k+1, blocks of width 1: endpoint method 1+3+1 calls, 4 distinct stages, all trees through order p: True, failing at p+1: 3/4; continuous method of order 3, 9 stages: True; 0.0s
+mod P p=3, R = k+2, blocks of width <= 2: endpoint method 1+3+1 calls, 4 distinct stages, all trees through order p: True, failing at p+1: 3/4; continuous method of order 3, 9 stages: True; 0.0s
+mod P p=4, R = k^(3/4): endpoint method 3+4+1 calls, 6 distinct stages, all trees through order p: True, failing at p+1: 7/9; continuous method of order 4, 7 stages: True; 0.0s
+mod P p=4, R = k+1, blocks of width 1: endpoint method 3+4+1 calls, 6 distinct stages, all trees through order p: True, failing at p+1: 7/9; continuous method of order 4, 12 stages: True; 0.0s
+mod P p=4, R = k+2, blocks of width <= 2: endpoint method 3+4+1 calls, 6 distinct stages, all trees through order p: True, failing at p+1: 7/9; continuous method of order 4, 19 stages: True; 0.0s
+mod P p=5, R = k^(3/4): endpoint method 3+5+3 calls, 9 distinct stages, all trees through order p: True, failing at p+1: 13/20; continuous method of order 5, 16 stages: True; 0.0s
+mod P p=5, R = k+1, blocks of width 1: endpoint method 3+5+3 calls, 9 distinct stages, all trees through order p: True, failing at p+1: 13/20; continuous method of order 5, 21 stages: True; 0.0s
+mod P p=5, R = k+2, blocks of width <= 2: endpoint method 3+5+3 calls, 9 distinct stages, all trees through order p: True, failing at p+1: 13/20; continuous method of order 5, 23 stages: True; 0.0s
+mod P p=6, R = k^(3/4): endpoint method 6+6+3 calls, 12 distinct stages, all trees through order p: True, failing at p+1: 31/48; continuous method of order 6, 21 stages: True; 0.0s
+mod P p=6, R = k+1, blocks of width 1: endpoint method 10+6+3 calls, 17 distinct stages, all trees through order p: True, failing at p+1: 31/48; continuous method of order 6, 38 stages: True; 0.0s
+mod P p=6, R = k+2, blocks of width <= 2: endpoint method 10+6+3 calls, 17 distinct stages, all trees through order p: True, failing at p+1: 31/48; continuous method of order 6, 34 stages: True; 0.0s
+mod P p=7, R = k^(3/4): endpoint method 6+7+6 calls, 16 distinct stages, all trees through order p: True, failing at p+1: 65/115; continuous method of order 7, 34 stages: True; 0.0s
+mod P p=7, R = k+1, blocks of width 1: endpoint method 10+7+10 calls, 25 distinct stages, all trees through order p: True, failing at p+1: 65/115; continuous method of order 7, 51 stages: True; 0.0s
+mod P p=7, R = k+2, blocks of width <= 2: endpoint method 10+7+10 calls, 25 distinct stages, all trees through order p: True, failing at p+1: 65/115; continuous method of order 7, 42 stages: True; 0.0s
+mod P p=8, R = k^(3/4): endpoint method 10+8+6 calls, 20 distinct stages, all trees through order p: True, failing at p+1: 164/286; continuous method of order 8, 44 stages: True; 0.0s
+mod P p=8, R = k+1, blocks of width 1: endpoint method 14+8+10 calls, 29 distinct stages, all trees through order p: True, failing at p+1: 164/286; continuous method of order 8, 58 stages: True; 0.0s
+mod P p=8, R = k+2, blocks of width <= 2: endpoint method 20+8+10 calls, 36 distinct stages, all trees through order p: True, failing at p+1: 164/286; continuous method of order 8, 62 stages: True; 0.0s
+mod P p=9, R = k^(3/4): endpoint method 10+9+10 calls, 25 distinct stages, all trees through order p: True, failing at p+1: 376/719; continuous method of order 9, 52 stages: True; 0.0s
+mod P p=9, R = k+1, blocks of width 1: endpoint method 14+9+14 calls, 34 distinct stages, all trees through order p: True, failing at p+1: 376/719; continuous method of order 9, 71 stages: True; 0.0s
+mod P p=9, R = k+2, blocks of width <= 2: endpoint method 20+9+20 calls, 47 distinct stages, all trees through order p: True, failing at p+1: 376/719; continuous method of order 9, 75 stages: True; 0.0s
+mod P p=10, R = k^(3/4): endpoint method 19+10+10 calls, 35 distinct stages, all trees through order p: True, failing at p+1: 935/1842; continuous method of order 9, 52 stages: True; 0.0s
+mod P p=10, R = k+1, blocks of width 1: endpoint method 23+10+14 calls, 44 distinct stages, all trees through order p: True, failing at p+1: 935/1842; continuous method of order 9, 71 stages: True; 0.0s
+mod P p=10, R = k+2, blocks of width <= 2: endpoint method 25+10+20 calls, 52 distinct stages, all trees through order p: True, failing at p+1: 935/1842; continuous method of order 9, 75 stages: True; 0.0s
+mod P p=11, R = k^(3/4): endpoint method 19+11+19 calls, 45 distinct stages, all trees through order p: True, failing at p+1: 2241/4766; continuous method of order 9, 52 stages: True; 0.0s
+mod P p=11, R = k+1, blocks of width 1: endpoint method 23+11+23 calls, 54 distinct stages, all trees through order p: True, failing at p+1: 2241/4766; continuous method of order 9, 71 stages: True; 0.0s
+mod P p=11, R = k+2, blocks of width <= 2: endpoint method 25+11+25 calls, 58 distinct stages, all trees through order p: True, failing at p+1: 2241/4766; continuous method of order 9, 75 stages: True; 0.1s
+mod P p=12, R = k^(3/4): endpoint method 25+12+19 calls, 51 distinct stages, all trees through order p: True, failing at p+1: 5861/12486; continuous method of order 9, 52 stages: True; 0.1s
+mod P p=12, R = k+1, blocks of width 1: endpoint method 40+12+23 calls, 72 distinct stages, all trees through order p: True, failing at p+1: 5861/12486; continuous method of order 9, 71 stages: True; 0.1s
+mod P p=12, R = k+2, blocks of width <= 2: endpoint method 36+12+25 calls, 70 distinct stages, all trees through order p: True, failing at p+1: 5861/12486; continuous method of order 9, 75 stages: True; 0.1s
+== test_sharp.py noreflect
+V(s) paired with F(s), p=2: failing conditions by order {1: 0, 2: 0}
+V(s) paired with F(s), p=3: failing conditions by order {1: 0, 2: 0, 3: 1}
+V(s) paired with F(s), p=4: failing conditions by order {1: 0, 2: 0, 3: 0, 4: 2}
+V(s) paired with F(s), p=5: failing conditions by order {1: 0, 2: 0, 3: 0, 4: 2, 5: 6}
+V(s) paired with F(s), p=6: failing conditions by order {1: 0, 2: 0, 3: 0, 4: 0, 5: 4, 6: 13}
+V(s) paired with F(s), p=7: failing conditions by order {1: 0, 2: 0, 3: 0, 4: 0, 5: 4, 6: 13, 7: 37}
+V(s) paired with F(s), p=8: failing conditions by order {1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 9, 7: 29, 8: 86}
+== test_sharp.py series 16 20 30 40
+p=16, R = k^(3/4): 48+16+38 calls, 97 distinct stages, first wrong power of h: 17; 0.1s
+p=16, R = k+1, blocks of width <= 2: 58+16+50 calls, 120 distinct stages, first wrong power of h: 17; 0.1s
+p=20, R = k^(3/4): 73+20+57 calls, 144 distinct stages, first wrong power of h: 21; 0.1s
+p=20, R = k+1, blocks of width <= 2: 81+20+71 calls, 168 distinct stages, first wrong power of h: 21; 0.1s
+p=30, R = k^(3/4): 139+30+128 calls, 290 distinct stages, first wrong power of h: 31; 0.3s
+p=30, R = k+1, blocks of width <= 2: 197+30+157 calls, 380 distinct stages, first wrong power of h: 31; 0.5s
+p=40, R = k^(3/4): 228+40+203 calls, 463 distinct stages, first wrong power of h: 41; 0.7s
+p=40, R = k+1, blocks of width <= 2: 289+40+276 calls, 600 distinct stages, first wrong power of h: 41; 1.1s
+== test_sharp.py counts
+{48: (600, 600), 64: (948, 948), 96: (1783, 1783), 128: (2758, 2758), 256: (7922, 7922)}
+p with count >= ceil(p/2)^2+1: [46, 47, 48, 50, 52, 54, 56, 58] (largest ones, p <= 3000); smallest p with count below: 49
+largest p <= 3000 with count >= min of both published bounds: 60
+160 3887 1.921  (c-4/3) p^(1/4) = 2.089
+256 7922 1.934  (c-4/3) p^(1/4) = 2.403
+1000 56147 1.776  (c-4/3) p^(1/4) = 2.487
+10000 1570308 1.57  (c-4/3) p^(1/4) = 2.37
+100000 46396693 1.467  (c-4/3) p^(1/4) = 2.38
+1000000 1408017684 1.408  (c-4/3) p^(1/4) = 2.362
+== block_charge.py
+1000 2.82497 at w, a = 45 21 (range searched: w range(22, 75) , a range(12, 37) )
+10000 2.82914 at w, a = 140 65 (range searched: w range(70, 240) , a range(40, 120) )
+100000 2.82939 at w, a = 447 232 (range searched: w range(395, 505) , a range(189, 268) )
+bounds of Lemmas 'local block' (N < 400) and 'driven solver' (D < 150, R < 60): ok
+== test_lower.py
+matrix lemma: N = (2q+1) rho attained for q <= 3, rho <= 4
+matrix lemma: 3000 random matrices with distinct nodes, no violation; largest N/((2q+1) rho) = 1.0
+finite construction, order 4, 14 stages, all trees: dim D_j = [0, 0, 1, 3, 8]; (g,u,q,rho) = [(0, 0, 0, 1), (1, 0, 1, 1), (2, 0, 1, 1), (5, 2, 0, 1)]
+finite construction, order 4, 14 stages, caterpillar words only: dim D_j = [0, 0, 1, 3, 8]; (g,u,q,rho) = [(0, 0, 0, 1), (1, 0, 1, 1), (2, 0, 1, 1), (5, 2, 0, 1)]
+finite construction, order 6, 52 stages, all trees: dim D_j = [0, 0, 1, 3, 6, 11, 20]; (g,u,q,rho) = [(0, 0, 0, 1), (1, 0, 1, 1), (2, 0, 1, 1), (3, 0, 1, 1), (5, 2, 1, 2), (9, 5, 0, 1)]
+finite construction, order 6, 52 stages, caterpillar words only: dim D_j = [0, 0, 1, 3, 6, 11, 20]; (g,u,q,rho) = [(0, 0, 0, 1), (1, 0, 1, 1), (2, 0, 1, 1), (3, 0, 1, 1), (5, 2, 1, 2), (9, 5, 0, 1)]
+finite construction, order 8, 76 stages, all trees: dim D_j = [0, 0, 1, 3, 6, 11, 20, 31, 49]; (g,u,q,rho) = [(0, 0, 0, 1), (1, 0, 1, 1), (2, 0, 1, 1), (3, 0, 2, 1), (5, 2, 1, 3), (9, 5, 1, 3), (11, 8, 1, 2), (18, 9, 0, 1)]
+finite construction, order 8, 76 stages, caterpillar words only: dim D_j = [0, 0, 1, 3, 6, 11, 20, 31, 48]; (g,u,q,rho) = [(0, 0, 0, 1), (1, 0, 1, 1), (2, 0, 1, 1), (3, 0, 2, 1), (5, 2, 1, 3), (9, 5, 1, 3), (11, 8, 1, 2), (17, 9, 0, 1)]
+endpoint construction, order 6, 12 stages, all trees: dim D_j = [0, 0, 1, 3, 6, 9, 11]; (g,u,q,rho) = [(0, 0, 0, 1), (1, 0, 1, 1), (2, 0, 1, 1), (3, 0, 1, 1), (3, 2, 1, 2), (2, 2, 0, 1)]
+endpoint construction, order 6, 12 stages, caterpillar words only: dim D_j = [0, 0, 1, 3, 6, 9, 11]; (g,u,q,rho) = [(0, 0, 0, 1), (1, 0, 1, 1), (2, 0, 1, 1), (3, 0, 1, 1), (3, 2, 1, 2), (2, 2, 0, 1)]
+endpoint construction, order 8, 20 stages, all trees: dim D_j = [0, 0, 1, 3, 6, 10, 14, 17, 19]; (g,u,q,rho) = [(0, 0, 0, 1), (1, 0, 1, 1), (2, 0, 1, 1), (3, 0, 2, 1), (4, 0, 2, 1), (4, 2, 1, 3), (3, 2, 1, 2), (2, 2, 0, 1)]
+endpoint construction, order 8, 20 stages, caterpillar words only: dim D_j = [0, 0, 1, 3, 6, 10, 14, 17, 19]; (g,u,q,rho) = [(0, 0, 0, 1), (1, 0, 1, 1), (2, 0, 1, 1), (3, 0, 2, 1), (4, 0, 2, 1), (4, 2, 1, 3), (3, 2, 1, 2), (2, 2, 0, 1)]
+endpoint construction, order 10, 35 stages, all trees: dim D_j = [0, 0, 1, 3, 6, 10, 17, 26, 30, 33, 34]; (g,u,q,rho) = [(0, 0, 0, 1), (1, 0, 1, 1), (2, 0, 1, 1), (3, 0, 2, 1), (4, 3, 2, 5), (7, 2, 2, 5), (9, 6, 2, 4), (4, 2, 1, 3), (3, 2, 1, 2), (1, 1, 0, 1)]
+endpoint construction, order 10, 35 stages, caterpillar words only: dim D_j = [0, 0, 1, 3, 6, 10, 17, 26, 30, 33, 34]; (g,u,q,rho) = [(0, 0, 0, 1), (1, 0, 1, 1), (2, 0, 1, 1), (3, 0, 2, 1), (4, 3, 2, 5), (7, 2, 2, 5), (9, 6, 2, 4), (4, 2, 1, 3), (3, 2, 1, 2), (1, 1, 0, 1)]
+circuit, order 6, 42 stages, caterpillar words only: dim D_j = [0, 1, 4, 8, 13, 20, 33]; (g,u,q,rho) = [(1, 0, 0, 1), (3, 1, 1, 2), (4, 3, 1, 3), (5, 2, 1, 3), (7, 4, 0, 2), (13, 7, 0, 1)]
+   the same method with all trees: not of order p
+circuit, order 9, 69 stages, caterpillar words only: dim D_j = [0, 1, 4, 8, 13, 20, 33, 48, 59, 64]; (g,u,q,rho) = [(1, 0, 0, 1), (3, 1, 1, 2), (4, 3, 1, 3), (5, 2, 2, 3), (7, 4, 2, 5), (13, 7, 1, 3), (15, 11, 1, 3), (11, 8, 1, 2), (5, 5, 0, 1)]
+circuit, order 12, 111 stages, caterpillar words only: dim D_j = [0, 1, 4, 10, 15, 19, 26, 39, 58, 72, 90, 98, 104]; (g,u,q,rho) = [(1, 0, 0, 1), (3, 1, 1, 2), (6, 3, 1, 3), (5, 4, 2, 4), (4, 2, 2, 3), (7, 4, 2, 6), (13, 7, 2, 6), (19, 13, 1, 5), (14, 10, 2, 4), (18, 10, 1, 3), (8, 8, 1, 2), (6, 6, 0, 1)]
+== test_join.py
+e=2, e'=2: 8 stages; our A and b equal the preprint's formulas entry by entry: True; order 6 for the caterpillars: True; next order: False
+e=3, e'=2: 11 stages; our A and b equal the preprint's formulas entry by entry: True; order 7 for the caterpillars: True; next order: False
+e=3, e'=3: 14 stages; our A and b equal the preprint's formulas entry by entry: True; order 8 for the caterpillars: True; next order: False
+e=4, e'=3: 18 stages; our A and b equal the preprint's formulas entry by entry: True; order 9 for the caterpillars: True; next order: False
+== check_numbers.py
+Theorem 1.1 above p+3 for all p >=, and before: (389, [387])
+Theorem 1.1 above Butcher 1975: (401, [399])
+sharper bound above p+3: (118, [116])
+sharper bound above Butcher 1975: (122, [120])
+sharper bound > Theorem 1.1 for all p >=: 38
+p, preprint closed form (rounded up), preprint with the integer recursion, our closed form (rounded up), our recursion
+12 -8 0 1 19
+13 -9 0 1 22
+14 -8 0 2 24
+15 -10 0 2 27
+16 -8 0 4 29
+20 -8 2 8 39
+40 0 22 37 89
+100 86 134 190 267
+200 367 472 587 699
+400 1286 1492 1744 1919
+1000 5954 6460 7137 7487
+10000 220703 225692 232991 235749
+closed forms: ours larger for all 12 <= p <= 20000: True
+repeated nodes: N=4, rho=2, q=1, eta=1; N <= rho q + eta: False
+repeated nodes: N=6, rho=3, q=1, eta=1; N <= rho q + eta: False
+repeated nodes: N=8, rho=4, q=1, eta=1; N <= rho q + eta: False
+repeated nodes: N=10, rho=5, q=1, eta=1; N <= rho q + eta: False
+ALL COMMANDS FINISHED
