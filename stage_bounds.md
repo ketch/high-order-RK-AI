@@ -17,7 +17,7 @@ source could not be accessed.
 | 10 | 15¶ | 15 | exact¶ | Stepanov 2025 (ETNA 63, analytic derivation). Earlier: 16 (Zhang 2024, numerical), 17 (Hairer 1978; Ono 2003; Feagin 2007), 18 (Curtis 1975) |
 | 11 | 17¶ | 17 | exact¶ | Zhang, `RKResearch`, Dec 2026 (AI-generated, not peer reviewed; a real 17-stage tableau with a Lean proof, built and checked with Palomar's comparator here, FINDINGS 31). Before that: 18, 2026-12-04, this project: an EXACT order-11 method with 18 stages (coefficients in the degree-8 field of the Lobatto-7 nodes), all 3047 order conditions verified exactly by two independent scripts (`analysis/certify18/`, `search/solutions/s18_p11_exact_lob18_k156A.txt`); not peer reviewed. Previously 25 (Feagin's order-12 method). Numerical 19- and 18-stage methods: FINDINGS 20, 25 |
 | 12 | 19¶ | 25 (20 claimed§) | open | Feagin 2012 (NPSC 20), with embedded order 10 |
-| 13 | 20¶ | 35 (23 claimed§) | open | Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
+| 13 | 21¶ | 35 (23 claimed§) | open | Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
 | 14 | 22¶ | 35 (26 claimed§) | open | Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
 | general $p$ | $\lceil 3p/2\rceil+2$ for $p\ge 15$¶ | $p(p-1)/2+1$ | | upper: extrapolation of explicit Euler |
 
@@ -30,17 +30,18 @@ source could not be accessed.
 
   | order $p$ | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | $\ge 15$ |
   |---|---|---|---|---|---|---|---|---|---|---|---|
-  | stages | 6 | 7 | 9 | 11 | 13 | 15 | 17 | $\ge 19$ | $\ge 20$ | $\ge 22$ | $\ge\lceil 3p/2\rceil+2$ |
+  | stages | 6 | 7 | 9 | 11 | 13 | 15 | 17 | $\ge 19$ | $\ge 21$ | $\ge 22$ | $\ge\lceil 3p/2\rceil+2$ |
 
   The values for $p\le 11$ are attained, so up to order 11 explicit methods with $c=A\mathbf 1$ need the same number of
   stages for $y'=M(t)y$ as for nonlinear problems. Whether this continues at order 12 is open. The results up to
   order 11, and $\lceil 3p/2\rceil$ for $p\ge 12$, are in `writeup/proof/short_proofs.tex` (order 10 there over $\mathbb R$ only); the
-  improvements at orders 12 and $\ge 14$ are in `realization/order12/README.md` (FINDINGS 46, 47). The separate proofs, each checked independently,
+  improvements at orders 12 and $\ge 14$ are in `realization/order12/README.md` (FINDINGS 46, 47), and the one at order 13 is in
+  `realization/order13/PROOF.md` (FINDINGS 48). The separate proofs, each checked independently,
   are in `realization/order8/`, `order9/`, `order10_short/` and `order11/`; the checks are in `realization/checks/`
   (FINDINGS 37-43).
   *Priority:* for nonlinear methods D. K. Zhang's repository (next note) already stated 13 and 15 at orders 9 and 10
   over the reals, $\lceil 3p/2\rceil$ for $p\ge 11$, and 19, 26, 29, 32 at orders 12, 16, 18, 20 over the reals, using the conditions for all
-  rooted trees. At orders 14, 15, 17 and 19 the bounds here (22, 25, 28, 31) are larger than those stated there (21, 23, 27, 30).
+  rooted trees. At orders 13, 14, 15, 17 and 19 the bounds here (21, 22, 25, 28, 31) are larger than those stated there (20, 21, 23, 27, 30).
 
 - **§ External claims: D. K. Zhang's repository `dzhang314/RKResearch` (FINDINGS 31, 33; AI-generated, not peer reviewed).**
   Checked here: the order-11 package (at least 17 stages, and a 17-stage tableau) and $s_{\min}(9)\ge 13$ build in Lean with

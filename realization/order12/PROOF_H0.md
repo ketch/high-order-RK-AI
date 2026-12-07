@@ -132,7 +132,7 @@ The numbers a, b are algebraic over Q. Extend the 5-adic valuation v (v(5) = 1) 
 
 ## 6. Remarks
 
-**Where characteristic 0 is used.** In Section 3 only through small integers. Section 5 is the arithmetic step. The product of I(a,b) over all 25 pairs of zeros of P is 2^38 3^18 7^6 11^35 283^2 293^2 11369^2 58913 / 5^25 [X]. So modulo 283, 293, 11369 and 58913 equation (10) has solutions, and the proof does not exclude 18 stages there. I did not look for tableaux over these fields.
+**Where characteristic 0 is used.** In Section 3 only through small integers. Section 5 is the arithmetic step. The resultant that is the product of I(a,b) over all 25 pairs of zeros of P, times 33^50, is 2^38 3^18 7^6 11^35 283^2 293^2 11369^2 58913 / 5^25 [X]. So modulo 283, 293, 11369 and 58913 equation (10) has solutions, and the proof does not exclude 18 stages there. I did not look for tableaux over these fields.
 (Added after the check: VX = 0 gives Om(x) = 0, so x != x'. The prime 283 comes only from pairs with x = x', so it is excluded too, and 293, 11369 and 58913 remain.)
 
 **Over the real numbers** nothing becomes much shorter, except that type A3 ends at 2rho^2 - 6rho + 5 = 0. Instead of the valuation one can use numbers: |I(a,b)| >= 0.0153 for all pairs.

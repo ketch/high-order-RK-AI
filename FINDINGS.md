@@ -573,5 +573,11 @@ counting method, and for the nonlinear bounds at orders 9-11 over the reals and 
     `realization/checks/order12_h0/`. Zhang states 19 over the reals and 18 in characteristic 0.
 47. **Better lower bounds for p >= 14: 22 at order 14, and ⌈3p/2⌉+2 for p >= 15** (25, 26, 28, 29, 31, 32 at orders 15-20), same setting as
     item 46, from further defects of length 6 and 7. The values at odd orders use Lemma E of `realization/checks/order12_h0/CHECK_H0.md`,
-    proved by the checker and re-derived by the supervisor only; without it they are one smaller. At orders 14, 15, 17, 19 they exceed
-    Zhang's stated bounds (21, 23, 27, 30); at 16, 18, 20 they equal the real ones stated there. Order 13 stays at 20.
+    proved by that checker, re-derived by the supervisor and proved again independently in `realization/checks/short_proofs_12/CHECK.md`. At orders 14, 15, 17, 19 they exceed
+    Zhang's stated bounds (21, 23, 27, 30); at 16, 18, 20 they equal the real ones stated there. Order 13: item 48.
+48. **Order 13 needs at least 21 stages (2026-12-07), from the caterpillar conditions, over every field of characteristic 0.** By hand. 20 stages
+    force bA = b(I-C) and the structure of item 46(b) at both ends, with nodes x != 0 and x' != 1. With theta = t(t-x) and sigma = (1-t)(t-x'), there are a row on
+    stages 1..12 with weight (sigma^3)'' and a column on stages 11..20 with polynomial (theta^2 T)', T != 0, deg T <= 2. Three vanishing products give
+    int_0^1 (sigma theta T)^2 dt = 0, which is impossible over the reals. Over other fields three polynomial equations for x and x' have no
+    common solution (13-adic argument by hand; also a Groebner basis over Q). `realization/order13/PROOF.md`, check `realization/checks/order13/`.
+    It uses Lemma E (item 47). Zhang states 20.

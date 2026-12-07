@@ -81,11 +81,11 @@ No numerical searches unless the theory calls for a specific one.
 | 8 | 11 (and 3q-1 at every even order 2q >= 8) | `order8/PROOF.md` |
 | 9 | 13 | `order9/PROOF.md` |
 | 10 | 15 | `order10_short/PROOF.md` (replaces the computations of `cat10_theory/`) |
-| p >= 11 | at least ceil(3p/2) (improved for p = 12 and p >= 14 in phase 3) | `order11/PROOF.md` |
+| p >= 11 | at least ceil(3p/2) (improved for p >= 12 in phase 3) | `order11/PROOF.md` |
 
 `writeup/proof/short_proofs.tex` proves all of them in one framework (order 10 over the reals only). In each of orders 8, 9 and 10 the checkers constructed tableaux over finite fields with one stage fewer
 (order 8 for weighted conditions), so the last arithmetic step of each proof is needed. Nothing here is formalized in Lean.
 
-**Phase 3: order 12 (2026-12-07).** Order 12 needs at least 19 stages, and for p >= 14 the bound ceil(3p/2) is improved (22 at order 14, ceil(3p/2)+2 for p >= 15). By hand, from the caterpillar conditions, each part checked independently: `order12/README.md`.
+**Phase 3: order 12 (2026-12-07).** Order 12 needs at least 19 stages, and for p >= 14 the bound ceil(3p/2) is improved (22 at order 14, ceil(3p/2)+2 for p >= 15). By hand, from the caterpillar conditions, each part checked independently: `order12/README.md`. Order 13 needs at least 21 stages: `order13/PROOF.md`, checked in `checks/order13/`.
 
-Not scheduled: stage counts strictly between p and the minimum (how many merged nodes are needed to reach order p?); order 13.
+Not scheduled: stage counts strictly between p and the minimum (how many merged nodes are needed to reach order p?); order 14 with 22 stages.
