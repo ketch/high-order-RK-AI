@@ -1,0 +1,41 @@
+# controls (local): minimal dimensions can occur
+P=5 eps=0 m=0 k=3 part 0/1: prefixes 996 (skipped with exceptional row: 353); separation needs rank 7
+  closure rank histogram, all nodes: 5:252 7:744
+  no further node 0: 3:776 4:72 7:148
+P=7 eps=0 m=0 k=3 part 0/1: prefixes 4650 (skipped with exceptional row: 1153); separation needs rank 7
+  closure rank histogram, all nodes: 5:990 7:3660
+  no further node 0: 3:3876 4:300 7:474
+P=7 eps=0 m=1 k=3 part 0/1: prefixes 4650 (skipped with exceptional row: 1153); separation needs rank 7
+  closure rank histogram, all nodes: 5:990 7:3660
+  no further node 0: 3:3816 4:300 7:534
+P=5 eps=1 m=0 k=4 part 0/1: prefixes 904 (skipped with exceptional row: 0); separation needs rank 8
+  closure rank histogram, all nodes: 4:712 6:48 8:144
+  no further node 0: 4:712 5:48 8:144
+P=7 eps=1 m=0 k=4 part 0/1: prefixes 4428 (skipped with exceptional row: 0); separation needs rank 8
+  closure rank histogram, all nodes: 4:3672 6:240 8:516
+  no further node 0: 4:3672 5:240 8:516
+P=7 eps=1 m=1 k=4 part 0/1: prefixes 4488 (skipped with exceptional row: 0); separation needs rank 8
+  closure rank histogram, all nodes: 4:3732 6:240 8:516
+  no further node 0: 4:3732 5:240 8:516
+P=7 eps=1 m=2 k=4 part 0/1: prefixes 4428 (skipped with exceptional row: 0); separation needs rank 8
+  closure rank histogram, all nodes: 4:3732 6:240 8:456
+  no further node 0: 4:3732 5:240 8:456
+# tests of Theorem 2: they cannot
+P=5 eps=0 m=0 k=4 part 0/1: prefixes 2640 (skipped with exceptional row: 3409); separation needs rank 9
+  closure rank histogram, all nodes: 5:2160 6:480
+  no further node 0: 4:2568 5:72
+P=7 eps=0 m=0 k=4 part 0/1: prefixes 14532 (skipped with exceptional row: 17425); separation needs rank 9
+  closure rank histogram, all nodes: 5:10692 6:3840
+  no further node 0: 4:13452 5:1080
+P=7 eps=0 m=1 k=4 part 0/1: prefixes 14892 (skipped with exceptional row: 17425); separation needs rank 9
+  closure rank histogram, all nodes: 5:11052 6:3840
+  no further node 0: 4:13812 5:1080
+P=7 eps=0 m=2 k=4 part 0/1: prefixes 14892 (skipped with exceptional row: 17485); separation needs rank 9
+  closure rank histogram, all nodes: 5:11052 6:3840
+  no further node 0: 4:13812 5:1080
+P=7 eps=1 m=0 k=5 part 0/1: prefixes 14616 (skipped with exceptional row: 0); separation needs rank 10
+  closure rank histogram, all nodes: 5:13896 7:720
+  no further node 0: 5:13896 6:720
+P=7 eps=1 m=1 k=5 part 0/1: prefixes 14616 (skipped with exceptional row: 0); separation needs rank 10
+  closure rank histogram, all nodes: 5:13896 7:720
+  no further node 0: 5:13896 6:720

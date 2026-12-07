@@ -1,0 +1,527 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage{tikz}
+\usetikzlibrary{decorations.pathreplacing}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage[nameinlink,capitalise]{cleveref}
+\setlist{topsep=2pt,itemsep=2pt}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\K}{\mathbb{K}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\ang}[1]{\langle #1\rangle}
+\newcommand{\hE}{\widehat E}
+\newcommand{\hF}{\widehat F}
+\newcommand{\hS}{\widehat S}
+\DeclareMathOperator{\spn}{span}
+
+\title{Short proofs of the stage bounds for explicit Runge--Kutta methods}
+\author{Working notes}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\section{What is proved}
+
+How many stages does an explicit Runge--Kutta method of order $p$ need? These notes give short proofs of the
+lower bounds in the following table. They use only the order conditions of the rooted caterpillars, so the
+bounds already hold for linear problems $y'=M(t)y$.
+
+\begin{center}
+\begin{tabular}{lcccccccc}
+\toprule
+$p$ & 5 & 6 & 7 & 8 & 9 & 10 & 11 & $\ge 12$\\
+\midrule
+stages needed & 6 & 7 & 9 & 11 & 13 & 15 & 17 & $\ge\lceil 3p/2\rceil$\\
+proof & \S\ref{sec:count} & \S\ref{sec:count} & \S\ref{sec:count} & \S\ref{sec:eight} & \S\ref{sec:nine} &
+\S\ref{sec:ten} & \S\ref{sec:general} & \S\ref{sec:general}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Methods with these numbers of stages are known: classical ones for $p\le7$, Curtis \cite{Curtis1970} for $p=8$, Khashin
+\cite{Khashin2009} and Moenius \cite{Moenius2026} for $p=9$, Stepanov \cite{Stepanov2025} for $p=10$ and Zhang \cite{Zhang} for $p=11$. So the entries for $p\le11$ are the exact minima over the reals.
+The proofs are complete here except at order 10, where the last step is a computation described in
+\cref{sec:ten}.
+
+\paragraph{The idea.} An exact method would turn the matrix $A$ into integration and $C=\operatorname{diag}(c)$ into
+multiplication by $t$. A tableau with finitely many stages cannot do this exactly, and the errors are vectors that the
+order conditions cannot see: for instance $Ac-\tfrac12c^2$, which would be $\int_0^t\tau\,d\tau-\tfrac12t^2=0$.
+We call such vectors \emph{defects}. The order conditions say that certain rows are orthogonal to certain columns.
+The proofs count dimensions: the polynomials in $c$, the column defects and the row defects all need room in
+$\K^s$. For $p=5,6,7$ the count alone gives the right answer. For
+$p=8,9,10$ the count is one or two stages too low. It can be tight only if the first and the last stages have a special
+form, and we then find a row on the early stages and a column on the late stages whose product has two different values.
+(At order 8 the row alone is enough.) The same analysis of the first stages gives one more defect from degree five on, and
+for $p\ge11$ the count with this extra defect, for columns and for rows, suffices.
+
+\section{Setting}\label{sec:setting}
+
+Let $\K$ be a field of characteristic $0$; the reader may take $\K=\mathbb R$ throughout. Write $\ang f=\int_0^1f\,dt$,
+$(Jf)(t)=\int_0^tf$ and $(J^*f)(t)=\int_t^1f$, so that $\ang{(J^*f)g}=\ang{f\,Jg}$. (Over a general field these are defined on
+monomials.) $\PP_k$ is the space of polynomials of degree at most $k$.
+
+\paragraph{Caterpillar conditions as words.} Let $A$ be strictly lower triangular, $c=A\one$, $C=\operatorname{diag}(c)$, and let $b$
+be the row of weights. A \emph{word} $w$ is a product of letters $A$ and $C$, and $|w|$ is its length. The caterpillar
+conditions of order $p$ are
+\begin{equation}\label{eq:cat}
+  b\,w\,\one=\ang{w\cdot1}\qquad\text{for all words with }|w|\le p-1,
+\end{equation}
+where $w\cdot 1$ is the polynomial obtained from the constant $1$ by reading $A$ as $J$ and $C$ as multiplication by $t$.
+For example, $bCA\one=\ang{t\cdot t}=\frac13$ and $bAC\one=\ang{J t}=\frac16$. Note that $w\cdot1$ is a multiple of $t^{|w|}$.
+
+\paragraph{Generalized tableaux.} Some arguments below read a method backwards, with $A^T$ in place of $A$ and
+$b^T$ in place of $\one$. If no entry of $b$ is zero, rescaling the stages by the $b_i$
+turns this into an ordinary tableau. Since $b$ can have zero entries, we allow any starting vector instead.
+
+\begin{definition}
+A \emph{generalized tableau} of order $p$ with $n$ stages is $(A,C,\eta,b)$, where $A$ is a strictly lower triangular
+$n\times n$ matrix, $C=\operatorname{diag}(c_1,\dots,c_n)$, $\eta$ is a column with $A\eta=C\eta$, $b$ is a row, and
+$b\,w\,\eta=\ang{w\cdot1}$ for all words with $|w|\le p-1$.
+\end{definition}
+
+A tableau that satisfies \eqref{eq:cat} is the case $\eta=\one$. We prove each bound for generalized tableaux. Fix $p$, and from now
+on let $(A,C,\eta,b)$ be one \textbf{with the fewest possible stages} $n$ among all generalized tableaux of order $p$ over $\K$. A method of
+order $p$ with $s$ stages then has $s\ge n$.
+
+\begin{lemma}\label{lem:min}
+The columns $w\eta$ span $\K^n$, and the rows $bw$ span the space of rows. Hence $\eta_1\ne0$, $c_1=0$ and $b_n\ne0$.
+\end{lemma}
+\begin{proof}
+Let $U$ be the span of the columns $w\eta$, and let $U_r$ be the subspace of those that vanish on stages $1,\dots,r$.
+Both $A$ and $C$ map $U$ to itself, $C$ maps $U_r$ to itself, and $A$ maps $U_r$ into $U_{r+1}$. Since $C$ is
+diagonalizable, $U_{r}$ has a $C$-invariant complement in $U_{r-1}$, of dimension at most one. These complements give a basis of
+$U$ consisting of eigenvectors of $C$ with different first nonzero stages. Order this basis by the first nonzero stage. Then $A$ is again strictly lower triangular, $C$ is diagonal, and $A\eta=C\eta$ still holds, so $(A,C,\eta,b)$ restricted to $U$ is a generalized tableau with $\dim U$ stages. By minimality $U=\K^n$.
+For the rows, use in the same way the quotient of $\K^n$ by $\{x: bwx=0\text{ for all }w\}$.
+
+Every $w\eta$ has first entry a multiple of $\eta_1$, so $\eta_1\ne0$; then the first entry of $A\eta=C\eta$ gives $c_1=0$. Likewise $b_n\ne0$.
+\end{proof}
+
+\paragraph{Columns and rows with their polynomials.} Let $S_k$ be the span of the pairs $(w\eta,\,w\cdot1)$ with $|w|\le k$. If
+$(x,P)\in S_k$ we say that $x$ has polynomial $P$. Then $Ax$ has polynomial $JP$ and $Cx$ has polynomial $tP$, both in $S_{k+1}$.
+Let
+\[
+  E_k=\{x:(x,P)\in S_k\text{ for some }P\},\qquad F_k=\{x:(x,0)\in S_k\}.
+\]
+$F_k$ is the space of \emph{defects}: combinations of words that would vanish for an exact method. For example
+$AC\eta-\frac12C^2\eta\in F_2$. Clearly $AF_k+CF_k\subseteq F_{k+1}$. For $f\in\PP_k$ the column $f(C)\eta$ lies in $E_k$ and has polynomial $f$.
+
+Similarly, let $\hS_k$ be the span of the pairs $(bw,\omega)$, $|w|\le k$, where the \emph{weight} $\omega$ is obtained from $1$ by
+reading $A$ as $J^*$ and $C$ as multiplication by $t$, starting with the leftmost letter. Define the row spaces $\hE_k$ and
+$\hF_k$ as above. The conditions \eqref{eq:cat} then say
+\begin{equation}\label{eq:pair}
+  v\,x=\ang{\omega P}\qquad\text{if $v\in\hE_k$ has weight $\omega$, $x\in E_l$ has polynomial $P$, and }k+l\le p-1 .
+\end{equation}
+In particular \textbf{$\hF_k$ is orthogonal to $E_l$, and $\hE_k$ to $F_l$, when $k+l\le p-1$.} Equation \eqref{eq:pair} is all we use from the order conditions. (``$x$ has polynomial
+$P$'' always refers to a pair $(x,P)\in S_l$. For large $l$ a column may have several polynomials, and \eqref{eq:pair} holds for each of them.)
+
+Two simple facts will be used often. Since $c_1=0$ and the first row of $A$ is zero, a column with polynomial $P$ has first entry $P(0)\,\eta_1$; in particular
+all defects vanish at stage 1. And a polynomial $Q\in\PP_k$ with $\ang{t^i(1-t)^jQ\,r}=0$ for all $r\in\PP_k$ is zero, because the
+weight $t^i(1-t)^j$ is positive. (Over a general $\K$: the Gram matrix is rational with nonzero determinant.)
+
+\section{Counting dimensions: orders 5, 6 and 7}\label{sec:count}
+
+Put $Y=I-C$ and
+\[
+   h=bA-bY .
+\]
+This row has weight $J^*1-(1-t)=0$, so $h\in\hF_1$. The condition $h=0$ is the simplifying assumption $D(1)$.
+
+\begin{lemma}[Polynomials are visible]\label{lem:sep}
+If $2k\le p$, the zero column has only the polynomial $0$ in $S_k$, and $\dim E_k=k+1+\dim F_k$. If $2k\le p-1$, the zero
+row has only the weight $0$ in $\hS_k$, and $\dim\hE_k=k+1+\dim\hF_k$.
+\end{lemma}
+\begin{proof}
+Let $(0,P)\in S_k$. Then $P(0)\eta_1=0$, so $P=tQ$ with $Q\in\PP_{k-1}$. Pairing with the rows $bC^a$, $a\le k-1$, gives $\ang{t\,Q\,t^a}=0$, so
+$Q=0$. The map $x\mapsto P$ is therefore well defined on $E_k$; it is onto $\PP_k$, with kernel $F_k$. For the rows, pair
+$(0,\omega)\in\hS_k$ with the columns $C^a\eta$, $a\le k$.
+\end{proof}
+
+\begin{lemma}[Defects grow]\label{lem:growth}
+$F_1=0$ and $\hF_1=\spn\{h\}$. For $1\le j\le p-2$ we have $F_j\ne F_{j+1}$ and $\hF_j\ne\hF_{j+1}$. Hence, for $1\le k\le p-1$,
+\[
+  \dim F_k\ge k-1,\qquad \dim\hF_k\ge k-1+[h\ne0],
+\]
+where $[h\neq 0]$ is $1$ if $h\ne0$ and $0$ otherwise.
+\end{lemma}
+\begin{proof}
+Since $A\eta=C\eta$, the space $S_1$ is spanned by $(\eta,1)$ and $(C\eta,t)$, so $F_1=0$; similarly for $\hF_1$.
+Suppose $F_j=F_{j+1}=:U$. Then $U$ is invariant under $A$ and $C$, and it contains $2AC\eta-C^2\eta$. Put $z=C\eta$, so that
+$Cz-2Az\in U$. Let $C^+$ be the diagonal matrix that inverts the nonzero $c_i$ and is zero where $c_i=0$. It is a polynomial in $C$, so it maps $U$ to
+itself, and $C^+Cz=z$. Therefore $z-2C^+Az\in U$. Since $C^+A$ is nilpotent, iterating gives $z\in U$. But $b$ is orthogonal to $F_j$, while $bz=bC\eta=\frac12$.
+
+For the rows use $z=bY$, the defect $zY-2zA\in\hF_2$, and $z\eta=\frac12$.
+\end{proof}
+
+The last lemma supplies one more column when $h=0$. Call $e\ne0$ an \emph{end column} if $Ae=0$ and $Ce=e$. The typical example is the last unit vector when $c_n=1$.
+
+\begin{lemma}[End columns]\label{lem:end}
+\begin{enumerate}[label=(\alph*)]
+\item If $h=0$, then $c_n=1$ and the last unit vector $e_n$ is an end column.
+\item If $e$ is an end column, then $be\ne0$ and $ve=\omega(1)\,be$ for every row $v$ with weight $\omega$. So $\hF_ke=0$ for all $k$.
+\item An end column is not in $E_q$ if $2q\le p-1$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) The last entry of $h$ is $-b_n(1-c_n)$, and $b_n\ne0$. (b) The formula holds for $v=b$. It is preserved by $v\mapsto vA$, since
+$vAe=0=(J^*\omega)(1)$, and by $v\mapsto vC$. If $be=0$, all rows $bw$ would annihilate $e$, contradicting \cref{lem:min}.
+(c) Let $e\in E_q$ have polynomial $P$. Since $c_1=0$ and $Ce=e$, $e_1=0$ and $P=tQ$ with $Q\in\PP_{q-1}$. By \eqref{eq:pair}, $\ang{t^aP}=bC^ae=be$ for
+$0\le a\le q$. Subtracting consecutive equations gives $\ang{t(1-t)\,Q\,t^a}=0$ for $a\le q-1$. So $Q=0$ and $be=\ang P=0$, a contradiction.
+\end{proof}
+
+\begin{theorem}[The count]\label{thm:count}
+Let $q\ge2$.
+\[
+ \begin{aligned}
+ \text{If }p=2q:&\qquad n\ \ge\ \big(q+1+\dim F_q\big)+\big(q-2+[h\ne0]\big)\ \ge\ 3q-2 .\\
+ \text{If }p=2q+1:&\qquad n\ \ge\ \big(q+1+\dim F_q\big)+q\ \ge\ 3q .
+ \end{aligned}
+\]
+In particular orders $5,6,7$ need at least $6,7,9$ stages.
+\end{theorem}
+\begin{proof}
+If $p=2q$, then $\hF_{q-1}$ is orthogonal to $E_q$. Use \cref{lem:sep,lem:growth}.
+If $p=2q+1$, then $\hF_q$ is orthogonal to $E_q$. If $h\ne0$, then $\dim\hF_q\ge q$. If $h=0$, then $\dim\hF_q\ge q-1$, but $\hF_q$ is also orthogonal
+to $e_n\notin E_q$. In both cases we gain $q$.
+\end{proof}
+
+It is worth seeing which vectors take up the room (written for $\eta=\one$, with the smallest possible numbers of defects). The columns listed are
+independent, and the row defects are orthogonal to them. If $h=0$, there is one row defect less, but the row defects are also orthogonal to the further column $e_n$.
+
+\begin{center}
+\begin{tabular}{clll}
+\toprule
+$p$ & columns & row defects & total\\
+\midrule
+5 & $\one,\ c,\ c^2$ and one defect $Ac-\frac12c^2$ & two defects, or one and $e_n$ & $4+2=6$\\
+6 & $\one,\ c,\ c^2,\ c^3$ and two defects & one defect & $6+1=7$\\
+7 & $\one,\ c,\ c^2,\ c^3$ and two defects & three defects, or two and $e_n$ & $6+3=9$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For orders $8$, $9$, $10$ the count gives $10$, $12$, $13$. We now improve this.
+
+\section{Reading the method backwards}\label{sec:reflect}
+
+Suppose $h=0$, that is, $bA=b(I-C)$. Number the stages in reverse order and replace
+\[
+  A,\ C,\ \eta,\ b\qquad\text{by}\qquad A^T,\ I-C,\ b^T,\ \eta^T .
+\]
+Then $A^T$ is strictly lower triangular in the new numbering, and $A^Tb^T=(I-C)b^T$ is the transpose of $h=0$. Transposing $b\,w\,\eta$ and substituting
+$t\mapsto1-t$, which exchanges $J$ and $J^*$, shows that the order conditions hold. So the \emph{reflected} method is again a generalized tableau of order $p$ with $n$
+stages, and $n$ is still minimal. It also satisfies $h=0$, because that is the transpose of $A\eta=C\eta$. A polynomial $P(t)$ of the reflected method is the
+weight $P(1-t)$ of the original one. \textbf{Whenever $h=0$, every statement proved for the method also holds for its reflection.} Stage $i$ becomes stage $n+1-i$, a node $c_i$ becomes $1-c_i$,
+and the spaces $E_k$, $F_k$ become $\hE_k$, $\hF_k$.
+
+\section{The first five stages}\label{sec:opening}
+
+We study rows that live on the first few stages and are orthogonal to defects. Because defects and all columns $f(C)\eta$ with $f(0)=0$ vanish at stage 1, we
+consider such rows only at stages $2,3,\dots$; equations between them, such as $vA=\kappa u$ below, are meant at these stages. This loses nothing, since these rows are applied only to
+columns that vanish at stage 1. Rows determined by orthogonality conditions are unique only up to a nonzero factor, which we fix when convenient. These rows need not be combinations of the rows $bw$. The two kinds meet at
+orders 8 and 9, where a combination of rows $bw$ happens to live on the first stages.
+
+The simplest case of the next lemma is familiar. For a tableau, $F_2$ is spanned by $Ac-\frac12c^2$, whose entry at stage 2 is $-\frac12c_2^2$. The lemma for $r=2$ says that this entry is not zero.
+
+\begin{lemma}\label{lem:prefix}
+Let $1\le r\le n$. A row $u$ on stages $2,\dots,r$ that is orthogonal to $F_r$ is zero.
+Consequently $F_r$ takes all values on stages $2,\dots,r$. The rows on stages $2,\dots,r+1$ that are orthogonal to $F_r$ form a space of dimension at most one, and a nonzero one has a nonzero entry at
+stage $r+1$.
+\end{lemma}
+\begin{proof}
+The spans of the words of length $1,\dots,k$, restricted to stages $2,\dots,r$, grow strictly with $k$ until they are constant. By \cref{lem:min} they end with all of
+$\K^{r-1}$, because all words of positive length vanish at stage 1 and, together with $\eta$, span $\K^n$. So words of length at most $r-1$ suffice. $(*)$
+
+Now induct on $r$; for $r=1$ there is nothing to prove. The rows $uA$ and $u(C-c_r)$, at stages $2,\dots,r-1$, are orthogonal to $F_{r-1}$, so they are zero there. Since $C$ is diagonal and $u$ has no entry at
+stage 1, $uC=c_ru$ holds at all stages; $uA$ may still have an entry at stage 1. As $2AC\eta-C^2\eta\in F_2$ and $C\eta$ vanishes at stage 1, $0=2uAC\eta=uC^2\eta=c_r\,uC\eta$. If $c_r=0$, then $uC=0$. So $uC\eta=0$ in any case, and
+$uA\eta=uC\eta=0$. Any other word of positive length is $Aw'\eta$ or $Cw'\eta$, where $w'\eta$ vanishes at stage 1, so $uAw'\eta=0$ and $uCw'\eta=c_r\,uw'\eta$. By induction on the length, $u$ annihilates all words of positive length, and $u=0$ by $(*)$. The consequences follow.
+\end{proof}
+
+The next lemma is the heart of the matter. It says that if there are as few defects as possible, the method must start like the classical four-stage methods of order four: stages
+$4$ and $5$ have the same node $c$, and the first four stages provide a quadrature formula on $[0,c]$.
+
+\begin{lemma}[Opening]\label{lem:opening}
+Let $p\ge8$ and suppose $\dim F_j=j-1$ for $j\le4$. Then $c_4=c_5=:c\ne0$. There are rows $u_4$ on stages $2,\dots,5$, orthogonal to $F_4$, and $u_3$ on stages $2,3,4$,
+orthogonal to $F_3$, each unique up to a factor, and after scaling
+\[
+  u_4\,f(C)\eta=f(c)\quad(\deg f\le4),\qquad u_3\,f(C)\eta=\int_0^cf\quad(\deg f\le3),\qquad\text{for all $f$ with }f(0)=0 .
+\]
+Moreover $u_4C=c\,u_4$.
+\end{lemma}
+\begin{proof}
+For $j=2,3,4$ let $u_j\ne0$ be the row on stages $2,\dots,j+1$ orthogonal to $F_j$. It exists since $\dim F_j=j-1$ (and $n\ge10$ by \cref{thm:count}). By \cref{lem:prefix} it is unique up to a factor, with nonzero entry at stage $j+1$.
+For $j=3,4$, the rows $u_jA$ and $u_j(C-c_{j+1})$ live on stages $2,\dots,j$ and are orthogonal to $F_{j-1}$. So
+\begin{equation}\label{eq:ab}
+  u_jA=\alpha_ju_{j-1},\qquad u_j(C-c_{j+1})=\beta_ju_{j-1} .
+\end{equation}
+Comparing the entries of the second equation at stage $j$ shows that
+\begin{equation}\label{eq:diag}
+   c_j=c_{j+1}\ \Longrightarrow\ \beta_j=0 .
+\end{equation}
+(This uses that $C$ is diagonal.) Put $\nu_k(u)=u\,C^k\eta/k!$. Since $(k+1)AC^k\eta-C^{k+1}\eta$ is a defect, \eqref{eq:ab} gives for $1\le k\le j-1$
+\begin{equation}\label{eq:nu}
+  \nu_{k+1}(u_j)=\alpha_j\,\nu_k(u_{j-1}),\qquad (k+1)\,\nu_{k+1}(u_j)-c_{j+1}\,\nu_k(u_j)=\beta_j\,\nu_k(u_{j-1}) .
+\end{equation}
+Write $a_k=\nu_k(u_3)$ for $k=1,2,3$.
+
+\emph{Step 1: neither $a_1=a_2=0$ nor $a_2=a_3=0$.} Two consecutive zeros would produce a column that starts too late, and nilpotency then makes it vanish. In detail, for $i\le 3$ subtract from $C^i\eta$ the defect in $F_3$ that agrees with it on stages $2,3$. The result $y_i$ has polynomial $t^i$, vanishes on
+stages $1,2,3$, and $u_3y_i=i!\,a_i$. If $a_i=a_{i+1}=0$, then $y_i$ and $y_{i+1}$ also vanish at stage $4$. The columns
+\[
+  Cy_i-y_{i+1}\qquad\text{and}\qquad Cy_{i+1}-(i+2)Ay_{i+1}
+\]
+have polynomial zero, so they are in $F_4$, and they vanish on stages $1,\dots,4$. As $\dim F_4=3$, a defect in $F_4$ is determined by its entries at stages $2,3,4$ (\cref{lem:prefix}). So both
+columns are zero. The first equation shows that $y_{i+1}$ vanishes where $C$ does, and the second then gives $y_{i+1}=(i+2)C^+Ay_{i+1}$. Since $C^+A$ is nilpotent, $y_{i+1}=0$. But its polynomial is
+$t^{i+1}$, contradicting \cref{lem:sep}.
+
+\emph{Step 2: $\alpha_3\ne0$ and $\alpha_4\ne0$.} If $\alpha_3=0$, then $a_2=a_3=0$. Suppose $\alpha_4=0$. Then $\nu_2,\nu_3,\nu_4$ of $u_4$ vanish, and \eqref{eq:nu} with $j=4$, $k=2,3$ gives $\beta_4a_2=\beta_4a_3=0$, so $\beta_4=0$.
+Hence $u_4A=0$ and $u_4C=c_5u_4$, and $k=1$ gives $c_5\,u_4C\eta=0$. As in the proof of \cref{lem:prefix}, $u_4$ annihilates all words of positive length and must be zero, a contradiction.
+
+\emph{Step 3: $c_4=c_5$.} Put $\theta=\beta_4/\alpha_4$ and $\theta'=\beta_3/\alpha_3$. Inserting the first equation of \eqref{eq:nu} in the second, for $j=4$ (with $k+1$ in place of $k$) and for $j=3$, we get for $k=1,2$
+\begin{equation}\label{eq:two}
+  (k+2-\theta)\,a_{k+1}=c_5\,a_k,\qquad (k+1-\theta')\,a_{k+1}=c_4\,a_k .
+\end{equation}
+Suppose $c_4\ne c_5$ and subtract: $(1-\theta+\theta')\,a_{k+1}=(c_5-c_4)\,a_k$. If the factor on the left is zero, then $a_1=a_2=0$, contradicting Step 1. Otherwise $a_{k+1}=\rho\,a_k$ for $k=1,2$ with the same $\rho\ne0$, and $a_1\ne0$ by Step 1. Then \eqref{eq:two} says
+$(k+2-\theta)\rho=c_5$ for both $k=1$ and $k=2$, which is impossible.
+
+\emph{Step 4.} So $c_4=c_5=c$, and $\beta_4=0$ by \eqref{eq:diag}. That is $u_4C=cu_4$, so $u_4C^k\eta=c^{k-1}u_4C\eta$. Also \eqref{eq:two} becomes $(k+2)a_{k+1}=c\,a_k$. By Step 1, $c\ne0$ and $a_1\ne0$, and $k!\,a_k$ is proportional to
+$c^{k+1}/(k+1)=\int_0^ct^k$. Since $\nu_2(u_4)=\alpha_4a_1\ne0$, also $u_4C\eta\ne0$. Now scale.
+\end{proof}
+
+\begin{corollary}\label{cor:g}
+In the situation of \cref{lem:opening}, a nonzero column $x\in E_3$ that vanishes on stages $1,\dots,5$ has, up to a factor, the polynomial
+\[
+   g=(\vartheta^2)',\qquad \vartheta=t(t-c).
+\]
+\end{corollary}
+\begin{proof}
+Since $x_1=0$, $g(0)=0$. The column $x-g(C)\eta$ lies in $F_3\subseteq F_4$, so $u_3$ and $u_4$ annihilate it. Since $x$ vanishes on the stages of $u_3$ and $u_4$, \cref{lem:opening} gives $0=u_3x=\int_0^cg$ and $0=u_4x=g(c)$. So $\int_0^tg$, which has degree at most four, has double zeros at $0$ and at $c$. It is not zero, because a defect in $F_3$ that
+vanishes at stages $2,3$ is zero.
+\end{proof}
+
+\section{Order 8}\label{sec:eight}
+
+\begin{theorem}\label{thm:eight}
+Order $8$ needs at least $11$ stages.
+\end{theorem}
+\begin{proof}
+By \cref{thm:count}, $n\ge10$. Suppose $n=10$. Then all inequalities in the count are equalities: $h=0$ and $\dim F_4=3$, so $\dim F_j=j-1$ for $j\le4$ by \cref{lem:growth}. By \cref{sec:reflect} the same holds for the reflection,
+and \cref{lem:opening,cor:g} apply to both. In the reflection, stages $4$ and $5$ are stages $7$ and $6$ of the method; let $c'=c_6=c_7$, so that $c'\ne1$.
+
+The space $\hE_3$ has dimension $4+2=6$. So it contains a row $v\ne0$ that vanishes on the last five stages. By the reflected \cref{cor:g} its weight is, up to a factor,
+\[
+   \omega=(\sigma^2)',\quad\sigma=(1-t)(t-c'),\qquad\text{that is,}\quad \omega=-4\,(1-t)\,(t-c')\Big(t-\frac{1+c'}2\Big).
+\]
+The row $v$ lives on stages $1,\dots,5$ and is orthogonal to $F_4$, since $3+4=7$. By \cref{lem:prefix}, $v=\kappa u_4$ at stages $2,\dots,5$ for some $\kappa\in\K$. So \eqref{eq:pair} and \cref{lem:opening} give
+\[
+   \ang{\omega f}=v\,f(C)\eta=\kappa f(c)\qquad\text{for }\deg f\le4,\ f(0)=0 .
+\]
+Take $f=t(t-c)r$ with $r\in\PP_2$. The cubic $(t-c)(t-c')\big(t-\frac{1+c'}2\big)$ is orthogonal to $\PP_2$ for the weight $t(1-t)$, so it is
+\[
+   \pi_3=\Big(t-\frac12\Big)\Big(t^2-t+\frac17\Big).
+\]
+Hence $c'$ and $\frac{1+c'}2$ are roots of $\pi_3$, and they are different because $c'\ne1$. The roots are $\frac12$ and two numbers with sum $1$ and product $\frac17$.
+\begin{itemize}
+\item If $c'=\frac12$, the other number is $\frac34$, and $\pi_3(\frac34)=-\frac{5}{448}\ne0$.
+\item If $\frac{1+c'}2=\frac12$, then $c'=0$, and $\pi_3(0)\ne0$.
+\item Otherwise $c'+\frac{1+c'}2=1$, so $c'=\frac13$, and the product is $\frac13\cdot\frac23=\frac29\ne\frac17$.\qedhere
+\end{itemize}
+\end{proof}
+
+\section{Order 9}\label{sec:nine}
+
+\begin{lemma}[Six stages]\label{lem:six}
+In the situation of \cref{lem:opening}, a row on stages $2,\dots,6$ that is orthogonal to $F_5$ is zero. So $\dim F_5\ge5$.
+\end{lemma}
+\begin{proof}
+Let $v$ be such a row. The rows $vA$ and $v(C-c_6)$ live on stages $2,\dots,5$ and are orthogonal to $F_4$, so $vA=\kappa u_4$ and $v(C-c_6)=\rho u_4$. With $n_k=vC^k\eta$ and \cref{lem:opening}, for $1\le k\le4$,
+\[
+   n_{k+1}=(k+1)\,\kappa\,c^k,\qquad n_{k+1}-c_6\,n_k=\rho\,c^k .
+\]
+For $k=2$ and $k=3$ these give $3\kappa c-2\kappa c_6=\rho c$ and $4\kappa c-3\kappa c_6=\rho c$. Subtracting, $\kappa(c-c_6)=0$.
+
+If $\kappa\ne0$, then $c_6=c=c_5$ and $\rho=\kappa$. But the entry of $v(C-c_6)=\rho u_4$ at stage $5$ is $v_5(c_5-c_6)=0$, while $u_4$ is not zero there, a contradiction. So $\kappa=0$, and then $\rho=0$. Thus $vA=0$, $vC=c_6v$ and
+$c_6n_1=n_2=0$. As in \cref{lem:prefix}, $v$ annihilates all words of positive length, so $v=0$. Hence $F_5$ takes all values on the five stages $2,\dots,6$.
+\end{proof}
+
+\begin{theorem}\label{thm:nine}
+Order $9$ needs at least $13$ stages.
+\end{theorem}
+
+By \cref{thm:count}, $n\ge12$. Suppose $n=12$. Then $\dim F_4=3$, so $\dim F_j=j-1$ for $j\le4$, and \cref{lem:opening,lem:six} apply.
+
+\paragraph{Step 1: $h=0$.} The rows in $\hE_3$ are orthogonal to $F_5$, since $3+5=8$. So is the first unit row $e_1^T$, since defects vanish at stage 1. Moreover $e_1^T\notin\hE_3$: if a nonzero multiple of $e_1^T$ were in $\hE_3$, with weight $\omega\in\PP_3$, then $\ang{\omega t^k}=0$ for
+$1\le k\le5$, so $\omega=0$, and the row would annihilate $\eta$ as well, which forces it to be zero. Therefore
+\[
+   \dim\hE_3\le12-\dim F_5-1\le6 .
+\]
+On the other hand $\dim\hE_3=4+\dim\hF_3\ge4+2+[h\ne0]$. So $h=0$.
+
+By \cref{sec:reflect}, \cref{lem:opening,cor:g,lem:six} hold for the reflection too. Let $c=c_4=c_5\ne0$ and, from the reflection, $c'=c_8=c_9\ne1$.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=0.95cm,y=1cm]
+\foreach \i in {1,...,12} \node[circle,draw,inner sep=1pt,font=\scriptsize,minimum size=15pt] at (\i,0) {\i};
+\draw[decorate,decoration={brace,amplitude=5pt}] (0.6,0.4)--(7.4,0.4) node[midway,above=5pt,font=\small]
+ {row $v$, weight $(\sigma^2)'$, $\sigma=(1-t)(t-c')$};
+\draw[decorate,decoration={brace,amplitude=5pt,mirror}] (5.6,-0.4)--(12.4,-0.4) node[midway,below=5pt,font=\small]
+ {column $x$, polynomial $(\vartheta^2)'$, $\vartheta=t(t-c)$};
+\end{tikzpicture}
+\caption{The row and the column used at order 9. The stages are the 12 stages of the hypothetical method. Multiplying $x$ by $A$ twice moves its first nonzero stage from 6 to at least 8, beyond the last stage of $v$, so $vA^2x=0$.}
+\label{fig:nine}
+\end{figure}
+
+\paragraph{Step 2: one row and one column.} Since $\dim E_3=6$, there is $x\ne0$ in $E_3$ that vanishes on stages $1,\dots,5$, with polynomial $g=(\vartheta^2)'$, $\vartheta=t(t-c)$ (\cref{cor:g}). Reflecting, there is $v\ne0$ in $\hE_3$ that vanishes on
+stages $8,\dots,12$, with weight $\omega=(\sigma^2)'$, $\sigma=(1-t)(t-c')$. See \cref{fig:nine}.
+
+Since $A$ is strictly lower triangular, $A^2x$ vanishes on stages $1,\dots,7$. So $vA^2x=0$. But $3+2+3=8$, so the order conditions also determine this number. Integrating by parts,
+\begin{equation}\label{eq:square}
+   vA^2x=\ang{\omega\,J^2g}=\ang{(\sigma^2)'\,J(\vartheta^2)}=-\ang{\sigma^2\vartheta^2}=-\int_0^1(1-t)^2(t-c')^2\,t^2(t-c)^2\,dt .
+\end{equation}
+\textbf{If $\K=\mathbb R$, this is negative, and the proof is finished.}
+
+\paragraph{Step 3: other fields of characteristic $0$.} Over $\mathbb C$, for example, the integral in \eqref{eq:square} can vanish, and we need a little more.
+
+First, $v_7\ne0$. Otherwise $v$ lives on stages $1,\dots,6$ and is orthogonal to $F_5$, so it is a multiple of $e_1^T$ by \cref{lem:six}, contradicting Step 1. By reflection, $x_6\ne0$.
+Next, $tJ-Jt=J^2$ and \eqref{eq:pair} give $v(CA-AC-A^2)x=0$, hence $v(CA-AC)x=0$. Only the entry $a_{76}$ contributes, and we get $(c_7-c_6)\,v_7a_{76}x_6=0$. So
+\[
+   a_{76}=0\qquad\text{or}\qquad c_6=c_7 .
+\]
+Both cases are unchanged by the reflection, which maps $a_{76}$ to itself, $(c,c')$ to $(1-c',1-c)$, and, if $c_6=c_7=z$, $z$ to $1-z$.
+
+Let $\pi_3,\pi_4$ be the monic orthogonal polynomials of degrees $3$ and $4$ for the weight $t(1-t)$. With $T=t-\frac12$,
+\[
+   \pi_3=T^3-\tfrac3{28}T,\qquad \pi_4=T^4-\tfrac16T^2+\tfrac1{336},
+\]
+and they have no common root. We use the following fact. \emph{If two monic quartics are orthogonal to $\PP_2$ for the weight $t(1-t)$ and both vanish at $c$, they are equal.} Indeed they are
+$\pi_4+\lambda\pi_3$ and $\pi_4+\lambda'\pi_3$; if $\lambda\ne\lambda'$, then $\pi_3(c)=0$ and so $\pi_4(c)=0$.
+
+\emph{Case $a_{76}=0$.} Then $vA$ lives on stages $1,\dots,5$ and is orthogonal to $F_4$, so $vA=\kappa u_4$. Hence $\ang{\omega Jf}=-\ang{\sigma^2f}=\kappa f(c)$ for $\deg f\le4$, $f(0)=0$. With $f=t(t-c)r$, $r\in\PP_2$, we find that
+\[
+   (t-1)(t-c')^2(t-c)\qquad\text{and, by reflection,}\qquad t\,(t-c)^2(t-c')
+\]
+are orthogonal to $\PP_2$. By the fact above they are equal. So $(t-1)(t-c')=t(t-c)$, which means $c'=0$ and $c=1$. But then the quartic is $t^2(1-t)^2$, and $\ang{t(1-t)\cdot t^2(1-t)^2}=\frac1{140}\ne0$, a contradiction.
+
+\emph{Case $c_6=c_7=z$.} Then $v(C-z)$ lives on stages $1,\dots,5$ and is orthogonal to $F_4$, so $v(C-z)=\rho u_4$ and $\ang{(t-z)\omega f}=\rho f(c)$. As before,
+\[
+  (t-c)(t-c')(t-z)\Big(t-\frac{1+c'}2\Big)\qquad\text{and, by reflection,}\qquad (t-c)(t-c')(t-z)\Big(t-\frac c2\Big)
+\]
+are orthogonal to $\PP_2$ and vanish at $c$, so they are equal and $c=1+c'$. Put $a=c'$, $Z=z-\frac12$, $X=a^2$ and $R=aZ/2$. In the variable $T$ the quartic is
+\[
+   \Big((T-a)^2-\tfrac14\Big)\Big(T-\tfrac a2\Big)(T-Z)=\pi_4+\lambda\pi_3,\qquad \lambda=-\Big(\frac{5a}2+Z\Big).
+\]
+Comparing the coefficients of $T^2$, of $1$, and of $T$ (the last multiplied by $a$) gives
+\[
+   5R+2X-\tfrac14=-\tfrac16,\qquad R\big(X-\tfrac14\big)=\tfrac1{336},\qquad
+   -2XR-\Big(\frac X2+2R\Big)\Big(X-\tfrac14\Big)=\tfrac3{28}\Big(\frac{5X}2+2R\Big).
+\]
+Eliminating $R$ with the first equation, the other two become
+\[
+   168X^2-49X+3=0,\qquad 231X^2-68X+1=0 .
+\]
+Together they imply $-105X-525=0$, so $X=-5$. But $168\cdot25+49\cdot5+3=4448\ne0$. This contradiction completes the proof of \cref{thm:nine}.\hfill$\qed$
+
+\begin{remark}
+The last step really uses characteristic $0$: $4448=2^5\cdot139$, and over the field with $139^2$ elements there is a tableau with $12$ stages that satisfies all caterpillar conditions of order $9$. It was found while this proof was being
+checked (\texttt{realization/checks/order9/tableau\_F139sq.txt}).
+\end{remark}
+
+\section{Order 10}\label{sec:ten}
+
+\Cref{lem:six} gives one more defect than \cref{lem:growth}.
+
+\begin{corollary}[A fifth defect]\label{cor:surplus}
+If $p\ge8$, then $\dim F_5\ge5$. Hence $\dim F_k\ge k$ for $5\le k\le p-1$.
+\end{corollary}
+\begin{proof}
+If $\dim F_4\ge4$, this is \cref{lem:growth}. If $\dim F_4=3$, then $\dim F_j=j-1$ for $j\le4$, and \cref{lem:six} applies.
+\end{proof}
+
+For $p=10$, \cref{thm:count} now gives $n\ge(6+5)+3+[h\ne0]\ge14$. Suppose $n=14$. Then $h=0$ and $\dim F_5=5$. Applying \cref{cor:surplus} to the reflection, $\dim\hE_5\ge11$; since $\hE_5$ is orthogonal to $F_4$, $\dim F_4\le3$. So \cref{lem:opening} applies at both
+ends: $c_4=c_5=c$ and $c_{10}=c_{11}=c'$. Since $\dim\hE_4=\dim E_4=8$, there are a row in $\hE_4$ on stages $1,\dots,7$ and a column in $E_4$ on stages $8,\dots,14$.
+
+Their weight and polynomial are no longer determined by $c$ and $c'$ alone. Up to a factor, the polynomial of the column depends on $c$, $c_6$ and one free coefficient, and the weight of the row on $c'$, $c_9$ and one free coefficient. The orthogonality relations between them, together with the fact that $C$ is diagonal at stages $6,7$ and $8,9$, form a small system of
+polynomial equations with no solution. At present this last step is an exact computer calculation (Gr\"obner bases and resultants over $\mathbb Q$). It is documented in \texttt{realization/cat10\_theory/NOTES.md} and was repeated independently in
+\texttt{realization/checks/cat10/CHECK\_CAT10.md}. The conclusion is:
+
+\begin{theorem}\label{thm:ten}
+Order $10$ needs at least $15$ stages.
+\end{theorem}
+
+\section{Order 11 and higher}\label{sec:general}
+
+\begin{theorem}\label{thm:general}
+For $p\ge11$, order $p$ needs at least $\lceil3p/2\rceil$ stages.
+\end{theorem}
+
+For even $p$ this follows at once. Let $p=2q$ with $q\ge6$. By \cref{cor:surplus}, $\dim E_q\ge2q+1$. Also $\dim\hF_{q-1}\ge q-1$: if $h\ne0$ this is \cref{lem:growth}, and if $h=0$ it is \cref{cor:surplus} for the reflection, since $q-1\ge5$. These spaces are orthogonal, so $n\ge3q$.
+
+Let $p=2q+1$ with $q\ge5$. Again $\dim E_q\ge2q+1$, and $\hF_q$ is orthogonal to $E_q$. We need $n\ge3q+2$.
+\begin{itemize}
+\item If $h=0$, then $\dim\hF_q\ge q$ by \cref{cor:surplus} for the reflection, and $\hF_q$ is also orthogonal to $e_n\notin E_q$ (\cref{lem:end}). So $n\ge(2q+1)+1+q$.
+\item If $h\ne0$ and there is an end column $e$, then $\dim\hF_q\ge q$ by \cref{lem:growth}, and $\hF_q$ is also orthogonal to $e\notin E_q$. So again $n\ge(2q+1)+1+q$.
+\item If $h\ne0$ and there is no end column, we show below that $\dim\hF_4\ge5$. Then $\dim\hF_q\ge q+1$ by \cref{lem:growth}, and $n\ge(2q+1)+(q+1)$.
+\end{itemize}
+In every case $n\ge3q+2=\lceil3p/2\rceil$. It remains to prove the claim in the last case. It is the analogue of \cref{cor:surplus} for the rows when there is no reflected tableau, and the proof is that of \cref{lem:opening,lem:six} with all indices lowered by one.
+
+\begin{lemma}\label{lem:typezero}
+Let $p\ge9$ and $h\ne0$, and suppose that there is no end column. Then $\dim\hF_4\ge5$.
+\end{lemma}
+\begin{proof}
+To keep the notation of the earlier proofs, we transpose and reverse the stages: let $D=I-C$ and $z=b^T$, and write $A$ for $A^T$. In the new numbering $A$ is strictly lower triangular, the columns $wz$ ($w$ a word in $A$ and $D$) span everything, and with $A\mapsto J$,
+$D\mapsto t$ (this $t$ is $1-t$ in the old variable) their defect spaces $F_k$ are the transposes of $\hF_k$. In this proof $A$, $F_k$, $u_j$ and $a_k$ have this new meaning. Now $Az-Dz\ne0$ is a defect in $F_1$, and stage $1$ is no longer special. That there is no end column means:
+\begin{equation}\label{eq:noend}
+   \text{no row }\lambda\ne0\text{ satisfies }\lambda A=0\text{ and }\lambda D=0 .
+\end{equation}
+By \cref{lem:growth}, $\dim F_4\ge4$. \emph{Suppose $\dim F_4=4$.} Then $\dim F_j=j$ for $1\le j\le4$.
+
+\emph{(a) For $1\le r\le4$, a row $u$ on stages $1,\dots,r$ that is orthogonal to $F_r$ is zero.} By induction (or triangularity if $r=1$), $uA=0$ and $uD=d_ru$. So $0=u(Az-Dz)=-d_r\,uz$. If $d_r=0$, then $u=0$ by \eqref{eq:noend}. If $uz=0$, then $u$ annihilates all words, and $u=0$. Consequently, for $1\le j\le3$ there is a unique row
+$u_j\ne0$ (up to a factor) on stages $1,\dots,j+1$ orthogonal to $F_j$, its entry at stage $j+1$ is not zero, and a defect in $F_j$ is determined by its entries at stages $1,\dots,j$.
+
+\emph{(b) Relations.} As in \eqref{eq:ab}--\eqref{eq:nu}, for $j=2,3$ we have $u_jA=\alpha_ju_{j-1}$ and $u_j(D-d_{j+1})=\beta_ju_{j-1}$, and $d_j=d_{j+1}$ implies $\beta_j=0$. With $\nu_k(u)=uD^kz/k!$, \eqref{eq:nu} holds for $0\le k\le j-1$. Let $a_k=\nu_k(u_2)$, $k=0,1,2$.
+
+\emph{(c) Neither $a_0=a_1=0$ nor $a_1=a_2=0$.} This is Step 1 of \cref{lem:opening} with $y_i=D^iz$ minus the defect in $F_2$ that agrees with it on stages $1,2$, for $i\le2$. If $a_i=a_{i+1}=0$, the columns $Dy_i-y_{i+1}$ and $Dy_{i+1}-(i+2)Ay_{i+1}$ are in $F_3$ and vanish on stages $1,2,3$, so they are zero, and
+$y_{i+1}=0$ although its polynomial is $t^{i+1}$. This contradicts \cref{lem:sep} for rows, since $2\cdot2\le p-1$.
+
+\emph{(d) $\alpha_2,\alpha_3\ne0$.} If $\alpha_2=0$, then $a_1=a_2=0$. If $\alpha_3=0$, then \eqref{eq:nu} with $j=3$, $k=1,2$ gives $\beta_3a_1=\beta_3a_2=0$, so $\beta_3=0$, and $k=0$ gives $d_4\,u_3z=0$. So $u_3A=0$ and $u_3D=d_4u_3$, and as in (a) $u_3=0$, a contradiction.
+
+\emph{(e) $d_3=d_4=:d\ne0$, and $u_3f(D)z=f(d)$ for $\deg f\le3$ after scaling.} Equations \eqref{eq:two} hold for $k=0,1$, with $d_4$ and $d_3$ in place of $c_5$ and $c_4$. Steps 3 and 4 of \cref{lem:opening} apply without change and give $d_3=d_4$, $\beta_3=0$, $u_3D=d\,u_3$ and $d\ne0$.
+Finally $u_3z\ne0$, since $u_3Dz=\alpha_3a_0$ and $a_0\neq 0$.
+
+\emph{(f) A row $v$ on stages $1,\dots,5$ that is orthogonal to $F_4$ is zero.} We have $vA=\kappa u_3$ and $v(D-d_5)=\rho u_3$. With $n_k=vD^kz$, $n_{k+1}=(k+1)\kappa d^k$ and $n_{k+1}-d_5n_k=\rho d^k$ for $0\le k\le3$. For $k=1,2$ these give $2\kappa d-\kappa d_5=\rho d$ and
+$3\kappa d-2\kappa d_5=\rho d$, so $\kappa(d-d_5)=0$. If $\kappa\ne0$, then $d_5=d=d_4$ and $\rho=\kappa$, but the entry of $v(D-d_5)=\rho u_3$ at stage $4$ is $v_4(d_4-d_5)=0$, a contradiction. So $\kappa=\rho=0$, that is $vA=0$ and $vD=d_5v$, and $v=0$ as in (a), since $Az-Dz\in F_1\subseteq F_4$.
+
+By (f), $F_4$ takes all values on the five stages $1,\dots,5$. So $\dim F_4\ge5$, contradicting the assumption.
+\end{proof}
+
+\section{Remarks}
+
+\paragraph{Where the special form of a tableau enters.} The diagonal form of $C$ is used in four ways: to choose a basis of eigenvectors (\cref{lem:min}); through the matrix $C^+$ (\cref{lem:growth} and Step 1 of \cref{lem:opening}); in \cref{lem:prefix} and after it, where a row without an entry at stage 1 keeps this property when multiplied by $C$; and in \eqref{eq:diag}, where equal nodes force a coefficient to vanish. If $C$ is only required to be lower triangular, polynomials modulo $t^p$, with
+$A=J$ and $C$ multiplication by $t$, satisfy all conditions of order $p$ in dimension $p$. So none of the bounds above $p$ can be proved from triangularity alone.
+
+\paragraph{Why the next stage escapes.} With one more stage the count leaves one spare dimension. At order $8$ with $11$ stages the row $v$ reaches stage $6$, where it is no longer determined by $u_4$. At order $9$ with $13$ stages the row and the column of \cref{fig:nine} overlap in three stages instead of two, so $vA^2x$ need not vanish.
+
+\paragraph{Sources.} The bounds for orders $5$ to $8$ are due to Butcher \cite{Butcher1965,Butcher1985}. The dimension count and the growth of defects are adapted from D.~K. Zhang's repository \cite{Zhang}, which also states the bound $\lceil3p/2\rceil$ for $p\ge11$, using all rooted trees. The arguments for orders $8$, $9$ and $11$ in
+the present form were found with AI agents in December 2026. The bound $s\ge p+4$ for $p\ge9$ has also been verified in Lean, by a different and longer proof (\texttt{proof.tex}). The proofs in these notes have not been formalized.
+
+\begin{thebibliography}{9}
+\bibitem{Butcher1965} J.~C. Butcher, On the attainable order of Runge--Kutta methods, \emph{Math. Comp.} 19 (1965) 408--417.
+\bibitem{Butcher1985} J.~C. Butcher, The non-existence of ten stage eighth order explicit Runge--Kutta methods, \emph{BIT} 25 (1985) 521--540.
+\bibitem{Curtis1970} A.~R. Curtis, An eighth order Runge--Kutta process with eleven function evaluations per step, \emph{Numer. Math.} 16 (1970) 268--277.
+\bibitem{Khashin2009} S.~I. Khashin, A symbolic-numeric approach to the solution of the Butcher equations, \emph{Canad. Appl. Math. Quart.} 17(3) (2009).
+\bibitem{Moenius2026} M. Moenius, An explicit 13-stage Runge--Kutta method of order 9 with exact algebraic coefficients, unpublished manuscript (2026).
+\bibitem{Stepanov2025} M. Stepanov, On Runge--Kutta methods of order 10, \emph{Electron. Trans. Numer. Anal.} 63 (2025) 609--626.
+\bibitem{Zhang} D.~K. Zhang, \emph{RKResearch}, \url{https://github.com/dzhang314/RKResearch}, revision \texttt{142293ce}.
+\end{thebibliography}
+
+\end{document}
