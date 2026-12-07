@@ -5,7 +5,7 @@ Updated 2026-12-08, about 02:55.
 ## Standing instructions from the user
 - Agents at most Opus/high. Laptop: at most 25% for the whole team. Workstation: 16 cores, 48-63.
 - **Numerical searches are fine when a success would improve on the best known result** (user, 2026-12-08). Do not search where the result would be worse than something Zhang already claims. This replaces the supervisor's earlier, too strict rule "no blind numerical searches".
-- **Stop all work if weekly usage reaches 40%** (18% now; check with the usage tool before starting agents and when one finishes).
+- **Stop all work if weekly usage reaches 40%** (20% on 2026-12-08 at 02:55; check with the usage tool before starting agents and when one finishes).
 - Check every new result at least twice before committing; commit locally, never push; no private information in files.
 - **Do not spend time checking results that are worse than known ones (D. K. Zhang's tables); improve them instead.**
 - `writeup/proof/short_proofs.tex` is the user's working document and is never committed by us. Sections 1 to 9 are theirs. Sections 10 (growth), 11 (superlinear), 12 (methods with few stages) are ours. Edit it only when asked; re-read it first, replace exact strings only, then confirm that nothing else changed, and remind the user to reload.
@@ -22,11 +22,10 @@ Explicit: lower bounds 5q-11, 5q-8; growth p^{3/2}; better bounds from p = 32; l
 2. `nonneg/structure/` finished; check running in `checks/nonneg_structure/`. Claims: gamma > 0 implies p <= 5, and a rational 7-stage order-5 method has gamma > 0; s_+(5) = 7; s_+(p) >= 8, 10, 12 at p = 6, 7, 8 and 2p-4; growth p^3 log p.
 3. `nonneg/construct/`: constructions with A, b >= 0; s_+(5) <= 7 is known.
 4. `moderate/explicit/`: try to beat Zhang's explicit counts 20, 23, 26, 31, 34, 38, 42, 46, 51 at p = 12..20.
-5. `moderate/dirk/`: try to beat Zhang's DIRK counts 15, 18, 21, 24, 27, 30, 34, 38, 42 at p = 12..20 and his SDIRK counts.
+5. `moderate/dirk/` finished: a DIRK method of order 19 with 37 stages (Zhang: 38), numerical; the supervisor confirmed it with a separate series test (defects at most 3e-45). Check and certification running in `checks/moderate_dirk/`. A fresh agent continues in `moderate/dirk2/`: order 20 with 41 stages, then other orders and SDIRK.
 6. `one_more/order12/` finished; check running in `checks/one_more_order12/`. Claim: for linear problems 19 stages suffice at order 12 (= lower bound). The supervisor tested the tableau with separate code (relative errors below 1e-55). Nonlinear order 12 with 19 stages: open.
 7. `one_more/pattern/` finished; check running in `checks/one_more_pattern/`. Claims: for linear problems 22 stages suffice at order 13 (= lower bound) and 25 at order 14 (numerical). The supervisor tested both tableaux with separate code (relative errors below 1e-53).
 8. `writeup/proof/dirk_bounds.tex`: LaTeX note on the DIRK lower bounds, written by the supervisor at the user's request; check running in `checks/dirk_note/`. Commit the .tex after the check. It reads references from `short_proofs.aux`.
-The agent of item 5 was asked at 388k tokens to write its notes and stop; start a fresh agent from `moderate/dirk/NOTES.md` if the notes show a promising way.
 For each: read the notes, verify the key steps, then an independent check if the result is new or better than known ones, then record and commit, then report to the user.
 
 ## Small open points
