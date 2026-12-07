@@ -1,0 +1,47 @@
+1. One generation with K = 2q+1 (allowed) and K = 2q+2 (not allowed): dense order obtained, K+1 wanted
+  q 1 (K, wanted, obtained) [(3, 4, 4), (4, 5, 4)]
+  q 2 (K, wanted, obtained) [(5, 6, 6), (6, 7, 6)]
+  q 3 (K, wanted, obtained) [(7, 8, 8), (8, 9, 8)]
+  q 4 (K, wanted, obtained) [(9, 10, 10), (10, 11, 10)]
+  q 5 (K, wanted, obtained) [(11, 12, 12), (12, 13, 12)]
+  q 6 (K, wanted, obtained) [(13, 14, 14), (14, 15, 14)]
+  q 7 (K, wanted, obtained) [(15, 16, 16), (16, 17, 16)]
+2. Inaccurate stages in m': the k-rows of the old method (front q-1) used as if they were good rows, without pool
+  old dense order 3 wanted 5 obtained 4
+  old dense order 4 wanted 6 obtained 4
+  old dense order 5 wanted 8 obtained 6
+  old dense order 6 wanted 9 obtained 6
+  old dense order 7 wanted 11 obtained 8
+2b. One wrong ingredient only: in the pool of a correct generation one evaluation stage has order q-1 (valuation q)
+  q 2 wanted 6 control obtained 6
+  q 2 wanted 6 wrong stage obtained 4
+  q 3 wanted 8 control obtained 8
+  q 3 wanted 8 wrong stage obtained 6
+  q 4 wanted 10 control obtained 10
+  q 4 wanted 10 wrong stage obtained 8
+  q 5 wanted 12 control obtained 12
+  q 5 wanted 12 wrong stage obtained 10
+2c. One stage of order j = n by Lemma A; g always from the old stages. Old stages have v >= q'+1, q' = ceil(n/2)-1:
+    so 2v >= n+1 fails for even n and holds for odd n, and m' from the old stages should fail exactly for even n
+  order 4 m' from pool : r k = nu(y') holds mod h^6, wanted at least mod h^6
+  order 4 m' from old stages : r k = nu(y') holds mod h^5, wanted at least mod h^6
+  order 5 m' from pool : r k = nu(y') holds mod h^7, wanted at least mod h^7
+  order 5 m' from old stages : r k = nu(y') holds mod h^7, wanted at least mod h^7
+  order 6 m' from pool : r k = nu(y') holds mod h^8, wanted at least mod h^8
+  order 6 m' from old stages : r k = nu(y') holds mod h^7, wanted at least mod h^8
+  order 7 m' from pool : r k = nu(y') holds mod h^9, wanted at least mod h^9
+  order 7 m' from old stages : r k = nu(y') holds mod h^9, wanted at least mod h^9
+3. Endpoint with e = n (allowed) and e = n+1, n+2 (not allowed): order obtained, n+e+2 wanted
+  n 1 (e, wanted, obtained) [(1, 4, 4), (2, 5, 4), (3, 6, 4)]
+  n 2 (e, wanted, obtained) [(2, 6, 6), (3, 7, 6), (4, 8, 6)]
+  n 3 (e, wanted, obtained) [(3, 8, 8), (4, 9, 8), (5, 10, 8)]
+  n 4 (e, wanted, obtained) [(4, 10, 10), (5, 11, 10), (6, 12, 10)]
+  n 5 (e, wanted, obtained) [(5, 12, 12), (6, 13, 12), (7, 14, 12)]
+  n 6 (e, wanted, obtained) [(6, 14, 14), (7, 15, 14), (8, 16, 14)]
+  n 7 (e, wanted, obtained) [(7, 16, 16), (8, 17, 16), (9, 18, 16)]
+  n 8 (e, wanted, obtained) [(8, 18, 18), (9, 19, 18), (10, 20, 18)]
+4. Sensitivity: two entries of one row of the second part changed, row sum kept, e = n
+  n 2 correct 6 changed 2
+  n 3 correct 8 changed 2
+  n 4 correct 10 changed 2
+  n 5 correct 12 changed 2
