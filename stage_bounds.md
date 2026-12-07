@@ -19,7 +19,7 @@ source could not be accessed.
 | 12 | 19¶ | 25 (20 claimed§) | open | Feagin 2012 (NPSC 20), with embedded order 10 |
 | 13 | 22¶ | 35 (23 claimed§) | open | Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
 | 14 | 24¶ | 35 (26 claimed§) | open | Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
-| general $p$ | $5q-11$ for $p=2q\ge12$, $5q-8$ for $p=2q+1\ge11$¶ | $p(p-1)/2+1$ | | upper: extrapolation of explicit Euler |
+| general $p$ | $5q-11$ for $p=2q\ge12$, $5q-8$ for $p=2q+1\ge11$; about $0.236\,p^{3/2}$ for large $p$¶ | $p(p-1)/2+1$ | | upper: extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes
 
@@ -33,6 +33,8 @@ source could not be accessed.
   | stages | 6 | 7 | 9 | 11 | 13 | 15 | 17 | $\ge 19$ | $\ge 22$ | $\ge 24$ | $\ge 27$ | $\ge 29$ | $\ge 32$ | $\ge 34$ | $\ge 37$ | $\ge 39$ |
 
   In general $5q-11$ for $p=2q\ge12$ and $5q-8$ for $p=2q+1\ge11$ (FINDINGS 49, `realization/growth/PROOF.md`).
+  The number of stages grows faster than linearly: at least $\frac23(q-3)^{3/2}-\frac q2$ with $q=\lfloor p/2\rfloor$, which improves the bounds from $p=62$ on
+  (FINDINGS 50, `realization/superlinear/PROOF.md`).
 
   The values for $p\le 11$ are attained, so up to order 11 explicit methods with $c=A\mathbf 1$ need the same number of
   stages for $y'=M(t)y$ as for nonlinear problems. Whether this continues at order 12 is open. The results up to

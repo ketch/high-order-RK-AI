@@ -90,4 +90,6 @@ No numerical searches unless the theory calls for a specific one.
 
 **Order 14 and a better general bound (2026-12-07).** Order p needs at least 5q-11 stages for p = 2q >= 12 and 5q-8 for p = 2q+1 >= 11 (22 at order 13, 24 at order 14): `growth/PROOF.md`, checked in `checks/growth/`. One lemma on the growth of F_k replaces the proofs of phase 3.
 
-Not scheduled: stage counts strictly between p and the minimum (how many merged nodes are needed to reach order p?); whether the growth of dim F_k per degree is unbounded.
+Not scheduled: stage counts strictly between p and the minimum (how many merged nodes are needed to reach order p?).
+
+**Superlinear growth (2026-12-07).** The number of stages is at least of order p^{3/2}: `superlinear/PROOF.md`, checked in `checks/superlinear/`. In progress: the smallest degree from which growth by exactly two is impossible (`superlinear/step_two/`). Open: whether the true rate is p^2.

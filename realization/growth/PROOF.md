@@ -135,4 +135,4 @@ The checker's tests (`../checks/growth/`, own code): no violation of Lemma 2 in 
 - The bounds at orders 12, 13 and 14 (19, 22, 24) are below the numbers of stages 20, 23, 26 of the methods stated in D. K. Zhang's repository (not checked here), so there is no conflict.
 - Lemma 2 fails for k = 2, 3 (dimensions 1,2,3,5). For k = 4 the proof does not apply: (6) is then available only for j = 2, 3, 4, which leaves the node c_{m+4} free.
 - Lemma 2 holds beyond k = p/2, but this does not improve the count: for k > q the bound for dim E_k loses more than the growth gains.
-- Open: whether d_{k+1} - d_k is unbounded. If it is, the number of stages grows faster than linearly in p. Growth by a fixed number g of dimensions would have to be excluded for all large k.
+- (Answered later: yes, `../superlinear/PROOF.md`.) Open: whether d_{k+1} - d_k is unbounded. If it is, the number of stages grows faster than linearly in p. Growth by a fixed number g of dimensions would have to be excluded for all large k.

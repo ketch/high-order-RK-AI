@@ -587,4 +587,10 @@ counting method, and for the nonlinear bounds at orders 9-11 over the reals and 
     be rows ending at four consecutive stages that act on polynomials as the second integral up to a node x, the integral, the value at x and the derivative at x;
     the last two contradict that C is diagonal. `realization/growth/PROOF.md`, independent check `realization/checks/growth/CHECK.md` (no error found).
     It replaces the proofs of items 46-48 and improves their bounds at order 13 and from order 14 on. The bounds exceed all those stated by Zhang for orders 13-20.
-    Open: whether dim F_{k+1} - dim F_k is unbounded, which would make the number of stages grow faster than linearly in p.
+    Whether the growth per degree is unbounded: yes, item 50.
+50. **The number of stages grows faster than linearly in p (2026-12-07): at least (2/3)(q-3)^{3/2} - q/2 stages, q = floor(p/2) >= 3**, that is about
+    0.236 p^{3/2} for large p. From the caterpillar conditions, over every field of characteristic 0, by hand. If delta = dim F_{j+2} - dim F_j and 2(j+2) <= p, then
+    j+1 <= delta^2 + 3 delta + 1. The new pivots (first nonzero positions) of E and F between degrees j and j+2 cut the stages into at most 2 delta + 3 blocks. On a block, modulo columns with
+    polynomial zero, CA - AC = A^2 with C diagonalizable and A nilpotent, so A^2 = 0 there. Since integration is injective on polynomials, a block has room for few of the j+1 independent polynomials.
+    `realization/superlinear/PROOF.md`, independent check `realization/checks/superlinear/CHECK.md` (no error found; the check also improved the constant). With item 49 the bounds improve from p = 62 on
+    (267 instead of 239 at p = 100, 7494 instead of 2489 at p = 1000). Open: the true rate, between p^{3/2} and p^2. Not peer reviewed, not in Lean.
