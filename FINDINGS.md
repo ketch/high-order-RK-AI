@@ -593,4 +593,4 @@ counting method, and for the nonlinear bounds at orders 9-11 over the reals and 
     j+1 <= delta^2 + 3 delta + 1. The new pivots (first nonzero positions) of E and F between degrees j and j+2 cut the stages into at most 2 delta + 3 blocks. On a block, modulo columns with
     polynomial zero, CA - AC = A^2 with C diagonalizable and A nilpotent, so A^2 = 0 there. Since integration is injective on polynomials, a block has room for few of the j+1 independent polynomials.
     `realization/superlinear/PROOF.md`, independent check `realization/checks/superlinear/CHECK.md` (no error found; the check also improved the constant). With item 49 the bounds improve from p = 62 on
-    (267 instead of 239 at p = 100, 7494 instead of 2489 at p = 1000). Open: the true rate, between p^{3/2} and p^2. Not peer reviewed, not in Lean.
+    (267 instead of 239 at p = 100, 7487 instead of 2489 at p = 1000). Open: the true rate, between p^{3/2} and p^2. Not peer reviewed, not in Lean.

@@ -13,12 +13,13 @@ Date: 2026-12-07. Proof by hand. Not peer reviewed, not formalized in Lean. Only
 
 **Corollary 2.** *d_k >= (k-2)^{3/2}/3 - 3k/4 for k >= 2 and 2k <= p. Order p needs at least (2/3)(q-3)^{3/2} - q/2 stages, q = floor(p/2) >= 3. This is p^{3/2}/(3 sqrt 2), about 0.236 p^{3/2}, to leading order.*
 
-With d_5 >= 5 and growth by at least two per degree (`../growth/PROOF.md`), the recursions give, for even p (computed exactly, `../checks/superlinear/table.py`):
+With d_5 >= 5 and growth by at least two per degree (`../growth/PROOF.md`), the recursions give, for even p (computed exactly, `../checks/superlinear/table.py` and `../checks/short_proofs_growth/check_superlinear.py`):
 
 | p | 60 | 80 | 100 | 200 | 500 | 1000 |
 |---|---|---|---|---|---|---|
 | 5q-11 | 139 | 189 | 239 | 489 | 1239 | 2489 |
-| with Theorem 1 | 139 | 199 | 267 | 701 | 2673 | 7494 |
+| with Theorem 1 | 139 | 199 | 267 | 699 | 2669 | 7487 |
+| with Theorem 1 and the single-step Theorem 2 of `general/NOTES.md` | 139 | 199 | 267 | 701 | 2673 | 7494 |
 
 The first improvements are at p = 62 and 63. Nothing changes at lower orders. Extrapolation of Euler's method gives order p with p(p-1)/2+1 stages, so the minimum lies between orders of growth p^{3/2} and p^2.
 
