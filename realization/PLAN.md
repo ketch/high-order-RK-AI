@@ -71,7 +71,7 @@ proofs of these two cases would therefore replace both long proofs.
 **Equality in the count** (supervisor's leads, to be verified by each agent). At (8,10) the count forces D(1), as at (10,14). At odd order, (9,12) and (11,16), there are two cases:
 h_1 = 0 (D(1), with e_s as the extra dimension) and h_1 != 0.
 
-No numerical searches unless the theory calls for a specific one.
+No numerical searches unless the theory calls for a specific one. (Replaced on 2026-12-08: searches are fine where a success would improve on the best known result.)
 
 **Results of phase 2 (2026-12-07).** All by hand, from the caterpillar conditions, each checked independently:
 

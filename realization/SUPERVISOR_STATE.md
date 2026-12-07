@@ -3,7 +3,8 @@
 Updated 2026-12-08, about 03:20.
 
 ## Standing instructions from the user
-- Agents at most Opus/high. Laptop: at most 25% for the whole team. Workstation: 16 cores, 48-63. No blind numerical searches.
+- Agents at most Opus/high. Laptop: at most 25% for the whole team. Workstation: 16 cores, 48-63.
+- **Numerical searches are fine when a success would improve on the best known result** (user, 2026-12-08). Do not search where the result would be worse than something Zhang already claims. This replaces the supervisor's earlier, too strict rule "no blind numerical searches".
 - **Stop all work if weekly usage reaches 40%** (18% now; check with the usage tool before starting agents and when one finishes).
 - Check every new result at least twice before committing; commit locally, never push; no private information in files.
 - **Do not spend time checking results that are worse than known ones (D. K. Zhang's tables); improve them instead.**
