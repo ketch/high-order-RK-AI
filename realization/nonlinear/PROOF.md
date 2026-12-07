@@ -17,6 +17,8 @@ With the lower bound, 0.236 p^{3/2} - O(p) <= a(p) <= 0.667 p^{3/2} + O(p). The 
 
 **Where the constant comes from.** In a step from dense order q to dense order K'+1 <= 2q+2, q+1 evaluations at points of the predictor already represent all functionals on polynomials of degree <= q, with stage errors O(h^{q+1}). Only squares of these errors are neglected. So the orders up to q need not be built again, and the costs of the steps add up without overlap.
 
+**Fewer auxiliary stages** (note in `cgpt/`, `lower-bound-slack-constructions.md`; argument read by the supervisor): in step 4 a free stage is needed only when the front f is a triangular number, q < f < K', because otherwise the T(r_f) + 1 > f+1 rows of order f already contain a null row, and property (b) is not needed for dense output. This gives a(p) <= (2/3)p^{3/2} + 3p + O(sqrt p).
+
 **Tests** (in the check, own implementation): all rooted trees for p = 3..13 modulo a prime and p = 3..11 over Q; power series for a nonlinear system at orders up to 100; the limits K' <= 2q+1 and e <= n are sharp in the tests.
 
 LOWER, CONSTRUCT and ORDINARY are the files `../quadratic/lower/NOTES.md`, `../quadratic/construct/NOTES.md` and `../quadratic/construct/ORDINARY.md`. P_j: polynomials in t of degree <= j. J: integral from 0. T(m) = m(m+1)/2. r_i: the least integer with T(r_i) >= i. D(n): least number of stages for dense order n (step 4).
