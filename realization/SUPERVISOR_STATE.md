@@ -5,6 +5,7 @@ Updated 2026-12-08, about 02:55.
 ## Standing instructions from the user
 - Agents at most Opus/high. Laptop: at most 25% for the whole team. Workstation: 16 cores, 48-63.
 - **Numerical searches are fine when a success would improve on the best known result** (user, 2026-12-08). Do not search where the result would be worse than something Zhang already claims. This replaces the supervisor's earlier, too strict rule "no blind numerical searches".
+- **For methods with numerical coefficients and more than 30 stages, do not look for exact values or existence proofs for now** (user, 2026-12-08; `FUTURE_TASKS.md`, item 8b). High precision and two separate numerical tests are enough; label them numerical.
 - **Stop all work if weekly usage reaches 40%** (20% on 2026-12-08 at 02:55; check with the usage tool before starting agents and when one finishes).
 - Check every new result at least twice before committing; commit locally, never push; no private information in files.
 - **Do not spend time checking results that are worse than known ones (D. K. Zhang's tables); improve them instead.**
@@ -14,7 +15,7 @@ Updated 2026-12-08, about 02:55.
 - The laptop shell is zsh with `noclobber`: see the section in the project's `CLAUDE.md`, and mention it in every agent brief.
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 
-## Done (FINDINGS.md items 46 to 58, `stage_bounds.md`, all committed)
+## Done (FINDINGS.md items 46 to 59, `stage_bounds.md`, all committed)
 Explicit: lower bounds 5q-11, 5q-8; growth p^{3/2}; better bounds from p = 32; linear methods with (2/3)p^{3/2}; nonlinear methods with (2/3)p^{3/2} + 3p + O(sqrt p) (`nonlinear/PROOF.md`); exact methods of orders 8, 10 to 14 with 11, 16, 19, 22, 26, 29 stages. Moenius's preprint checked; priority for the p^{3/2} theorem is theirs (published 2026-12-06). SDIRK: at most p^2/8 + 15p/8 stages; the lower bound p(p+2)/8 is Zhang's.
 
 ## Agents running, and what to do with their results
@@ -22,7 +23,7 @@ Explicit: lower bounds 5q-11, 5q-8; growth p^{3/2}; better bounds from p = 32; l
 2. `nonneg/structure/` finished; check running in `checks/nonneg_structure/`. Claims: gamma > 0 implies p <= 5, and a rational 7-stage order-5 method has gamma > 0; s_+(5) = 7; s_+(p) >= 8, 10, 12 at p = 6, 7, 8 and 2p-4; growth p^3 log p.
 3. `nonneg/construct/`: constructions with A, b >= 0; s_+(5) <= 7 is known.
 4. `moderate/explicit/`: try to beat Zhang's explicit counts 20, 23, 26, 31, 34, 38, 42, 46, 51 at p = 12..20.
-5. `moderate/dirk/` finished: a DIRK method of order 19 with 37 stages (Zhang: 38), numerical; the supervisor confirmed it with a separate series test (defects at most 3e-45). Check and certification running in `checks/moderate_dirk/`. A fresh agent continues in `moderate/dirk2/`: order 20 with 41 stages, then other orders and SDIRK.
+5. `moderate/dirk/` finished: a DIRK method of order 19 with 37 stages (Zhang: 38), numerical; the supervisor confirmed it with a separate series test (defects at most 3e-45). Committed as numerical (FINDINGS 59); no certification for now (see the instructions above). A fresh agent continues in `moderate/dirk2/`: order 20 with 41 stages, then other orders and SDIRK.
 6. `one_more/order12/` finished; check running in `checks/one_more_order12/`. Claim: for linear problems 19 stages suffice at order 12 (= lower bound). The supervisor tested the tableau with separate code (relative errors below 1e-55). Nonlinear order 12 with 19 stages: open.
 7. `one_more/pattern/` finished; check running in `checks/one_more_pattern/`. Claims: for linear problems 22 stages suffice at order 13 (= lower bound) and 25 at order 14 (numerical). The supervisor tested both tableaux with separate code (relative errors below 1e-53).
 8. `writeup/proof/dirk_bounds.tex`: LaTeX note on the DIRK lower bounds, written by the supervisor at the user's request; check running in `checks/dirk_note/`. Commit the .tex after the check. It reads references from `short_proofs.aux`.

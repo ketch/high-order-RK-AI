@@ -127,6 +127,7 @@ source could not be accessed.
 |---|---|---|---|---|---|---|---|---|---|
 | lower bound | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 |
 | methods stated by Zhang | 15 | 18 | 21 | 24 | 27 | 30 | 34 | 38 | 42 |
+| this project, numerical (FINDINGS 59) | | | | | | | | 37 | |
 
 In general at least $5q-15$ stages for $p=2q\ge12$ and $5q-12$ for $p=2q+1\ge13$ (this project, 2026-12-08, FINDINGS 58, checked independently, not peer reviewed; only the
 caterpillar conditions are used). The values 15 and 18 are also Zhang's. Zhang's methods were not checked here, except for tests of those of orders 12 and 13 (FINDINGS 58). If no diagonal entry is zero, as for SDIRK methods, at least
