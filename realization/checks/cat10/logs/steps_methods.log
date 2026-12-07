@@ -1,0 +1,29 @@
+Butcher(6,7): p=6 s=7 residual 0.0 (32 conditions) D(1) True irreducible True E [1, 2, 4, 6, 7, 7] F [0, 0, 1, 2, 4, 5] separated [True, True, True, True, False, False] Lemma2 True
+   reflection: irreducible True E [1, 2, 4, 6, 7, 7] F [0, 0, 1, 2, 4, 5] separated [True, True, True, True, False, False] Lemma2 True
+Cooper-Verner(8,11): p=8 s=11 residual 0.0 (128 conditions) D(1) True irreducible True E [1, 2, 4, 6, 9, 10] F [0, 0, 1, 2, 4, 6] separated [True, True, True, True, True, False] Lemma2 True
+   reflection: irreducible True E [1, 2, 4, 6, 9, 10] F [0, 0, 1, 2, 4, 6] separated [True, True, True, True, True, False] Lemma2 True
+Stepanov(10,15) mod P: p=10 s=15 residual 0.0 (512 conditions) D(1) True irreducible True E [1, 2, 4, 6, 9, 12] F [0, 0, 1, 2, 4, 6] separated [True, True, True, True, True, True] Lemma2 True
+   reflection: irreducible True E [1, 2, 4, 6, 8, 11] F [0, 0, 1, 2, 3, 5] separated [True, True, True, True, True, True] Lemma2 True
+   row v in T_4 supported on 1..8; column x in E_4 supported on 9..15; clean cut: True
+   <om g> = 0  <t om g> zero: True
+   left half (point): dim F_4 = 4, Lemmas 3,4 do not apply
+   right half (reflection): opening type G1 [1638975172200360071, 1374417050200636166] , partner supported on stages 1..7
+      <om J h>=0: True  <(t-c7) om h>=0: True
+      (I): True  (II): False  c_7=c_6: True  C[7,6] = 0
+      weight of the element on the far side lies in G: True
+  the reflected method:
+   row v in T_4 supported on 1..7; column x in E_4 supported on 8..15; clean cut: True
+   <om g> = 0  <t om g> zero: True
+   left half (point): opening type G1 [1638975172200360071, 1374417050200636166] , partner supported on stages 1..7
+      <om J h>=0: True  <(t-c7) om h>=0: True
+      (I): True  (II): False  c_7=c_6: True  C[7,6] = 0
+      weight of the element on the far side lies in G: True
+   right half (reflection): dim F_4 = 4, Lemmas 3,4 do not apply
+cat6_7_0: p=6 s=7 residual 1.21e-90 (32 conditions) D(1) True irreducible True E [1, 2, 4, 6, 7, 7] F [0, 0, 1, 2, 4, 5] separated [True, True, True, True, False, False] Lemma2 True
+   reflection: irreducible True E [1, 2, 4, 6, 7, 7] F [0, 0, 1, 2, 4, 5] separated [True, True, True, True, False, False] Lemma2 True
+cat6_7_1: p=6 s=7 residual 2.62e-90 (32 conditions) D(1) True irreducible True E [1, 2, 4, 6, 7, 7] F [0, 0, 1, 2, 4, 5] separated [True, True, True, True, False, False] Lemma2 True
+   reflection: irreducible True E [1, 2, 4, 6, 7, 7] F [0, 0, 1, 2, 4, 5] separated [True, True, True, True, False, False] Lemma2 True
+cat6_7_2: p=6 s=7 residual 1.22e-90 (32 conditions) D(1) True irreducible True E [1, 2, 4, 6, 7, 7] F [0, 0, 1, 2, 4, 5] separated [True, True, True, True, False, False] Lemma2 True
+   reflection: irreducible True E [1, 2, 4, 6, 7, 7] F [0, 0, 1, 2, 4, 5] separated [True, True, True, True, False, False] Lemma2 True
+Cooper-Verner: row of T_3 on stages 1..6, column of E_3 on stages 7..11, <om g> = 0: True
+Butcher(6,7): row of T_2 on stages 1..4, column of E_2 on stages 4..7, <om g> = 0: False

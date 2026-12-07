@@ -1,0 +1,36 @@
+1. equality cases
+(5,6) D(1) residual 1.4e-17 c_s=1.000000 dim E=[1, 2, 4, 6, 6] dim F=[0, 0, 1, 3, 4] dual E=[1, 2, 4, 6, 6] dual F=[0, 0, 1, 3, 4]
+(5,6) D(1) residual 8.3e-17 c_s=1.000000 dim E=[1, 2, 4, 6, 6] dim F=[0, 0, 1, 3, 4] dual E=[1, 2, 4, 6, 6] dual F=[0, 0, 1, 3, 4]
+(5,6) D(1) residual 1.1e-16 c_s=1.000000 dim E=[1, 2, 4, 6, 6] dim F=[0, 0, 1, 3, 4] dual E=[1, 2, 4, 6, 6] dual F=[0, 0, 1, 3, 4]
+(5,6) D(1) residual 2.1e-03 c_s=0.970313 dim E=[1, 2, 4, 5, 6] dim F=[0, 0, 1, 2, 4] dual E=None dual F=None
+(6,7) D(1) residual 5.6e-17 c_s=1.000000 dim E=[1, 2, 4, 6, 7, 7] dim F=[0, 0, 1, 2, 4, 5] dual E=[1, 2, 4, 6, 7, 7] dual F=[0, 0, 1, 2, 4, 5]
+   P/P3 = [ 3.37572777e-16  2.00000000e-01 -1.00000000e+00  1.00000000e+00]  P(1)/b_7 = 12.000000000000055
+(6,7) D(1) residual 1.1e-16 c_s=1.000000 dim E=[1, 2, 4, 6, 7, 7] dim F=[0, 0, 1, 2, 4, 5] dual E=[1, 2, 4, 6, 7, 7] dual F=[0, 0, 1, 2, 4, 5]
+   P/P3 = [ 1.43903071e-17  2.00000000e-01 -1.00000000e+00  1.00000000e+00]  P(1)/b_7 = 12.000000000000004
+(6,7) D(1) residual 2.8e-17 c_s=1.000000 dim E=[1, 2, 4, 6, 7, 7] dim F=[0, 0, 1, 2, 4, 5] dual E=[1, 2, 4, 6, 7, 7] dual F=[0, 0, 1, 2, 4, 5]
+   P/P3 = [ 4.11622075e-17  2.00000000e-01 -1.00000000e+00  1.00000000e+00]  P(1)/b_7 = 11.999999999999984
+(7,9) D(1) residual 5.6e-17 c_s=1.000000 dim E=[1, 2, 4, 6, 8, 9, 9] dim F=[0, 0, 1, 2, 4, 6, 7] dual E=[1, 2, 4, 6, 8, 9, 9] dual F=[0, 0, 1, 2, 4, 6, 7]
+(7,9) D(1) residual 3.5e-17 c_s=1.000000 dim E=[1, 2, 4, 6, 8, 9, 9] dim F=[0, 0, 1, 2, 4, 6, 7] dual E=[1, 2, 4, 6, 8, 9, 9] dual F=[0, 0, 1, 2, 4, 6, 7]
+(7,9) D(1) residual 5.9e-17 c_s=1.000000 dim E=[1, 2, 4, 6, 8, 9, 9] dim F=[0, 0, 1, 2, 4, 6, 7] dual E=[1, 2, 4, 6, 8, 9, 9] dual F=[0, 0, 1, 2, 4, 6, 7]
+(7,9) D(1) residual 5.6e-17 c_s=1.000000 dim E=[1, 2, 4, 6, 8, 9, 9] dim F=[0, 0, 1, 2, 4, 6, 7] dual E=[1, 2, 4, 6, 8, 9, 9] dual F=[0, 0, 1, 2, 4, 6, 7]
+2. stored methods of order >= 10
+s15_p10_structgeo_k0.txt                   res 8e-15 D(1) 4e-13 dim F_0..5 = [0, 0, 1, 2, 4, 6]  dual = [0, 0, 1, 2, 3, 5]
+s15_p10_structgeo_k1303.txt                res 7e-16 D(1) 1e-13 dim F_0..5 = [0, 0, 1, 2, 4, 6]  dual = [0, 0, 1, 2, 3, 5]
+s15_p10_structgeo_k2187.txt                res 2e-15 D(1) 8e-14 dim F_0..5 = [0, 0, 1, 2, 4, 6]  dual = [0, 0, 1, 2, 3, 5]
+s15_p10_structperf_k1275.txt               res 1e-13 D(1) 9e-12 dim F_0..5 = [0, 0, 1, 2, 4, 6]  dual = [0, 0, 1, 2, 3, 5]
+s17_p11_zhang_rkresearch.txt               res 3e-14 D(1) 3e-14 dim F_0..5 = [0, 0, 1, 2, 3, 5]  dual = [0, 0, 1, 2, 3, 5]
+s18_p11_exact_lob18_k156A.txt              res 1e-16 D(1) 6e-17 dim F_0..5 = [0, 0, 1, 2, 4, 6]  dual = [0, 0, 1, 2, 3, 5]
+s18_p11_nsgeo_lob18_k156.txt               res 8e-16 D(1) 3e-14 dim F_0..5 = [0, 0, 1, 2, 4, 6]  dual = [0, 0, 1, 2, 3, 5]
+2b. opening type of stored methods with dim F_4 = 3, and of reflected methods with dim F_4 = 3
+s15_p10_structgeo_k0.txt                   reflected  type ['G1'], first six nodes [-0.        0.117472  0.357384  0.642616  0.642616  0.882528]
+s15_p10_structgeo_k1303.txt                reflected  type ['G1'], first six nodes [0.       0.117472 0.357384 0.642616 0.642616 0.882528]
+s15_p10_structgeo_k2187.txt                reflected  type ['G1'], first six nodes [-0.        0.117472  0.357384  0.642616  0.642616  0.882528]
+s15_p10_structperf_k1275.txt               reflected  type ['G1'], first six nodes [0.       0.117472 0.357384 0.642616 0.642616 0.882528]
+s17_p11_zhang_rkresearch.txt               method     type ['G1'], first six nodes [0.       0.257572 0.386358 0.772717 0.772717 0.333333]
+s17_p11_zhang_rkresearch.txt               reflected  type ['G1'], first six nodes [-0.        0.279015  0.5       0.339054  0.339054  0.115715]
+s18_p11_exact_lob18_k156A.txt              reflected  type ['G1'], first six nodes [0.       0.084888 0.265576 0.5      0.5      0.734424]
+s18_p11_nsgeo_lob18_k156.txt               reflected  type ['G1'], first six nodes [0.       0.084888 0.265576 0.5      0.5      0.734424]
+3. openings with dim F_4 = 3 on six stages
+   {'G1': 4, 'reducible or smaller F_4': 28}
+   sample nodes [[np.float64(0.0), np.float64(0.117), np.float64(0.146), np.float64(0.337), np.float64(0.337), np.float64(0.024)], [np.float64(0.0), np.float64(0.188), np.float64(0.314), np.float64(0.567), np.float64(0.567), np.float64(0.313)], [np.float64(0.0), np.float64(0.049), np.float64(-0.007), np.float64(0.065), np.float64(0.065), np.float64(0.071)], [np.float64(0.0), np.float64(0.022), np.float64(0.041), np.float64(0.177), np.float64(0.177), np.float64(0.119)]]
+ALL TESTS PASSED

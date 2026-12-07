@@ -1,0 +1,13 @@
+R1=Res_d(S(c,d),S(d,c)) degree 225 factor degrees [(4, 12), (5, 1), (8, 1), (52, 1), (112, 1)]
+0.1554124355316162
+R2=Res_d(S(c,d),U(c,d)) degree 648 factor degrees [(12, 7), (132, 1), (432, 1)]
+3.474487543106079
+gcd(R1,R2) = 2250423000000000000000000000
+T1 degree 48 factor degrees [(4, 6), (8, 3)]
+T2 degree 144 factor degrees [(48, 1), (96, 1)]
+gcd(T1,T2) = 5184
+common factor of minors 3
+F factors (1/5, [(210*a**3*c**4 - 504*a**3*c**3 + 336*a**3*c**2 - 84*a**3*c + 6*a**3 - 420*a**2*c**5 + 840*a**2*c**4 - 504*a**2*c**3 + 126*a**2*c**2 - 9*a**2*c - 14*a*c**3 + a*c**2 + c**3, 1)])
+42F - lc_a(F)*(Q(a)-Q(c))/(a-c) mod Q(c) = 0
+Res(lc_a F,Q) = 3111696/625
+generic and mixed parts: EMPTY over Q-bar

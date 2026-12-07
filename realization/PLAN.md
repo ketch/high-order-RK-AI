@@ -40,6 +40,9 @@ for p <= 9. The three-halves note gives lower bounds 14, 16, 17 at orders 10, 11
 - A proof that Cat(10,14) is empty over every field of characteristic 0 would also give s >= 15 for order 10
   over C, where only 14 is known.
 
+**Answer (2026-12-07): yes at order 10.** Cat(10,14) is empty over every field of characteristic 0 (`cat10_theory/NOTES.md`; independent check in
+`checks/cat10/CHECK_CAT10.md`). So order 10 needs 15 stages for both problem classes, over R and C. Orders 11 and above are open.
+
 ## Phase 1
 
 | Task | Directory | Content |

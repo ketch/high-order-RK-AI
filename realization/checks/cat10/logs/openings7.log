@@ -1,0 +1,12 @@
+example type 1 G1: c=1 0 2 2 3 y=1 0 1 0 1 A=1 | 5 1 | 1 1 1 | 1 2 1 1 | 
+example type 2 G2: c=1 2 3 0 4 y=1 1 1 0 1 A=0 | 0 0 | 3 4 1 | 0 0 0 0 | 
+example type 3 G2: c=1 2 3 4 0 y=1 1 1 1 0 A=0 | 0 0 | 0 0 0 | 3 4 1 0 | 
+example type 3 G4: c=1 2 3 4 0 y=1 1 1 1 0 A=0 | 0 0 | 0 0 0 | 6 3 4 1 | 
+example type 4 G3: c=1 2 3 0 4 y=1 1 1 0 1 A=4 | 5 3 | 1 1 1 | 2 4 6 0 | 
+example type 4 G5: c=1 2 3 4 0 y=1 1 1 1 0 A=4 | 5 3 | 2 4 6 | 6 3 4 1 | 
+p=7: prefixes 3,4,5,6 stages: 83 648 2124 22932
+type G: five-stage 1764; six-stage by G: G1:7572 G2:0 G3:0 G4:0 G5:0
+type a1: five-stage 120; six-stage by G: G1:0 G2:360 G3:0 G4:0 G5:0
+type a2: five-stage 60; six-stage by G: G1:0 G2:2520 G3:0 G4:4800 G5:0
+type b: five-stage 180; six-stage by G: G1:0 G2:0 G3:2880 G4:0 G5:4800
+no violation
