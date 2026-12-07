@@ -1,0 +1,18 @@
+Theorem 3, 48 random pairs of blocks, p = 1..5: solvable exactly if (O) holds; largest p with solution -> number of pairs: {2: 3, 3: 12, 4: 18, 5: 15}
+   SDIRK systems admissible at 0, 0: solvable for p <= 2 (e+e'+2 = 2)
+   SDIRK systems admissible at 1, 0: solvable for p <= 3 (e+e'+2 = 3)
+   SDIRK systems admissible at 1, 1: solvable for p <= 4 (e+e'+2 = 4)
+   SDIRK systems admissible at 2, 1: solvable for p <= 5 (e+e'+2 = 5)
+   SDIRK systems admissible at 2, 2: solvable for p <= 6 (e+e'+2 = 6)
+   midpoint extrapolation (6 stages) cut after 1: solvable for p <= 6
+   midpoint extrapolation (6 stages) cut after 2: solvable for p <= 6
+   midpoint, cut after 3: common node, skipped
+   midpoint extrapolation (6 stages) cut after 4: solvable for p <= 6
+   midpoint extrapolation (6 stages) cut after 5: solvable for p <= 6
+Theorem 8, SDIRK system k=1: 2 stages (2 implicit) -> explicit, 3 stages (bound 4); numbers of useful orders [2, 1]
+Theorem 8, SDIRK system k=2: 4 stages (4 implicit) -> explicit, 8 stages (bound 8); numbers of useful orders [2, 2, 1, 1]
+Theorem 8, SDIRK system k=3: 7 stages (7 implicit) -> explicit, 14 stages (bound 14); numbers of useful orders [2, 2, 1, 2, 1, 1, 1]
+Theorem 8, SDIRK system k=4: 10 stages (10 implicit) -> explicit, 20 stages (bound 20); numbers of useful orders [2, 2, 1, 2, 1, 2, 2, 1, 1, 1]
+Theorem 8, SDIRK system k=5: 14 stages (14 implicit) -> explicit, 28 stages (bound 28); numbers of useful orders [2, 2, 1, 2, 1, 2, 2, 1, 2, 2, 1, 1, 1, 1]
+Theorem 8, SDIRK system k=6: 18 stages (18 implicit) -> explicit, 36 stages (bound 36); numbers of useful orders [2, 2, 1, 2, 1, 2, 2, 1, 2, 2, 1, 2, 2, 2, 1, 1, 1, 1]
+Theorem 8, SDIRK system k=7: 23 stages (23 implicit) -> explicit, 46 stages (bound 46); numbers of useful orders [2, 2, 1, 2, 1, 2, 2, 1, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2, 1, 1, 1, 1, 1]

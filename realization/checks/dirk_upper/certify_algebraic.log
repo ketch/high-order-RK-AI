@@ -1,0 +1,24 @@
+p=5: matched with certified ranks 5, plain join 6, NOTES 5; failures {}
+p=6: matched with certified ranks 7, plain join 8, NOTES 7; failures {}
+p=7: matched with certified ranks 9, plain join 10, NOTES 9; failures {}
+p=8: matched with certified ranks 11, plain join 12, NOTES 11; failures {}
+p=9: matched with certified ranks 14, plain join 15, NOTES 14; failures {}
+p=10: matched with certified ranks 17, plain join 18, NOTES 17; failures {}
+p=11: matched with certified ranks 20, plain join 21, NOTES 20; failures {}
+p=12: matched with certified ranks 23, plain join 24, NOTES 23; failures {}
+p=13: matched with certified ranks 26, plain join 28, NOTES 26; failures {'no root': 1}
+p=14: matched with certified ranks 30, plain join 32, NOTES 30; failures {}
+p=15: matched with certified ranks 34, plain join 36, NOTES 34; failures {'no root': 1}
+p=16: matched with certified ranks 38, plain join 40, NOTES 38; failures {'no root': 1}
+p=17: matched with certified ranks 43, plain join 45, NOTES 43; failures {}
+p=18: matched with certified ranks 48, plain join 50, NOTES 48; failures {}
+p=19: matched with certified ranks 53, plain join 55, NOTES 53; failures {}
+p=20: matched with certified ranks 58, plain join 60, NOTES 58; failures {}
+p=24: matched with certified ranks 81, plain join 84, NOTES 81; failures {'no root': 2}
+timeout 58 python3 certify_algebraic.py 5 6 7 8 9 10 11 12 13 14 15 16 17 18   1.89s user 0.16s system 99% cpu 2.071 total
+p=30: matched with certified ranks 124, plain join 128, NOTES 124; failures {}
+timeout 58 python3 certify_algebraic.py 30  0.84s user 0.08s system 96% cpu 0.957 total
+p=36: matched with certified ranks 176, plain join 180, NOTES 176; failures {}
+timeout 58 python3 certify_algebraic.py 36  1.03s user 0.09s system 97% cpu 1.153 total
+p=40: matched with certified ranks 215, plain join 220, NOTES 215; failures {}
+timeout 58 python3 certify_algebraic.py 40  2.52s user 0.16s system 99% cpu 2.702 total

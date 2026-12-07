@@ -1,0 +1,63 @@
+p 4 stages 4 implicit 0 {'n': 1, 'e': 1, 'dense': 1, 'pool': 1, 'I': 0, 'second': 2} series order 4, trees to order 5, violated at p+1: 9
+p 5 stages 6 implicit 0 {'n': 2, 'e': 1, 'dense': 2, 'pool': 2, 'I': 0, 'second': 2} series order 5, trees to order 6, violated at p+1: 20
+p 6 stages 7 implicit 1 {'n': 2, 'e': 2, 'dense': 2, 'pool': 2, 'I': 0, 'second': 3} series order 6, trees to order 7, violated at p+1: 48
+p 7 stages 9 implicit 2 {'n': 3, 'e': 2, 'dense': 3, 'pool': 3, 'I': 0, 'second': 3} series order 7, trees to order 8, violated at p+1: 115
+p 8 stages 11 implicit 2 {'n': 3, 'e': 3, 'dense': 3, 'pool': 3, 'I': 0, 'second': 5} series order 8, trees to order 9, violated at p+1: 286
+p 9 stages 13 implicit 2 {'n': 4, 'e': 3, 'dense': 5, 'pool': 3, 'I': 0, 'second': 5} series order 9, trees to order 9, violated at p+1: None
+p 10 stages 15 implicit 2 {'n': 4, 'e': 4, 'dense': 5, 'pool': 3, 'I': 0, 'second': 7} series order 10, trees to order 9, violated at p+1: None
+p 11 stages 19 implicit 2 {'n': 5, 'e': 4, 'dense': 8, 'pool': 4, 'I': 0, 'second': 7} series order 11, trees to order 9, violated at p+1: None
+p 12 stages 21 implicit 3 {'n': 5, 'e': 5, 'dense': 8, 'pool': 3, 'I': 1, 'second': 10} series order 12, trees to order 9, violated at p+1: None
+p 13 stages 25 implicit 3 {'n': 6, 'e': 5, 'dense': 11, 'pool': 4, 'I': 1, 'second': 10} series order 13, trees to order 9, violated at p+1: None
+p 14 stages 28 implicit 3 {'n': 6, 'e': 6, 'dense': 11, 'pool': 4, 'I': 1, 'second': 13} series order 14, trees to order 9, violated at p+1: None
+p 15 stages 32 implicit 5 {'n': 7, 'e': 6, 'dense': 14, 'pool': 5, 'I': 1, 'second': 13} series order 15, trees to order 9, violated at p+1: None
+p 16 stages 35 implicit 7 {'n': 7, 'e': 7, 'dense': 14, 'pool': 5, 'I': 1, 'second': 16} series order 16, trees to order 9, violated at p+1: None
+p 17 stages 39 implicit 9 {'n': 8, 'e': 7, 'dense': 17, 'pool': 6, 'I': 1, 'second': 16} series order 17, trees to order 9, violated at p+1: None
+p 18 stages 43 implicit 10 {'n': 8, 'e': 8, 'dense': 17, 'pool': 6, 'I': 1, 'second': 20} series order 18, trees to order 9, violated at p+1: None
+p 19 stages 47 implicit 9 {'n': 9, 'e': 8, 'dense': 21, 'pool': 6, 'I': 1, 'second': 20} series order 19, trees to order 9, violated at p+1: None
+p 20 stages 51 implicit 10 {'n': 9, 'e': 9, 'dense': 21, 'pool': 6, 'I': 1, 'second': 24} series order 20, trees to order 9, violated at p+1: None
+p 21 stages 56 implicit 11 {'n': 10, 'e': 9, 'dense': 25, 'pool': 7, 'I': 1, 'second': 24} series order 21, trees to order 9, violated at p+1: None
+p 22 stages 60 implicit 12 {'n': 10, 'e': 10, 'dense': 25, 'pool': 6, 'I': 2, 'second': 29} series order 22, trees to order 9, violated at p+1: None
+p 23 stages 67 implicit 13 {'n': 11, 'e': 10, 'dense': 31, 'pool': 7, 'I': 2, 'second': 29} series order 23, trees to order 9, violated at p+1: None
+p 24 stages 72 implicit 13 {'n': 11, 'e': 11, 'dense': 31, 'pool': 7, 'I': 2, 'second': 34} series order 24, trees to order 9, violated at p+1: None
+p 4 stages 4 (1+1), implicit stages 0, linear order 4, seed 1
+p 5 stages 5 (2+1), implicit stages 1, linear order 5, seed 1
+p 6 stages 6 (2+2), implicit stages 2, linear order 6, seed 1
+p 7 stages 8 (3+2), implicit stages 2, linear order 7, seed 1
+p 8 stages 10 (3+3), implicit stages 2, linear order 8, seed 1
+p 9 stages 12 (4+3), implicit stages 2, linear order 9, seed 1
+p 10 stages 14 (4+4), implicit stages 2, linear order 10, seed 1
+p 11 stages 17 (5+4), implicit stages 3, linear order 11, seed 1
+p 12 stages 20 (5+5), implicit stages 4, linear order 12, seed 1
+p 13 stages 23 (6+5), implicit stages 4, linear order 13, seed 1
+p 14 stages 26 (6+6), implicit stages 4, linear order 14, seed 1
+p 15 stages 29 (7+6), implicit stages 6, linear order 15, seed 1
+p 16 stages 32 (7+7), implicit stages 8, linear order 16, seed 1
+p 17 stages 36 (8+7), implicit stages 9, linear order 17, seed 1
+p 18 stages 40 (8+8), implicit stages 10, linear order 18, seed 1
+p 19 stages 44 (9+8), implicit stages 11, linear order 19, seed 1
+p 20 stages 48 (9+9), implicit stages 12, linear order 20, seed 1
+p 21 stages 53 (10+9), implicit stages 13, linear order 21, seed 1
+p 22 stages 58 (10+10), implicit stages 14, linear order 22, seed 1
+p 23 stages 63 (11+10), implicit stages 14, linear order 23, seed 1
+p 24 stages 68 (11+11), implicit stages 14, linear order 24, seed 1
+p 25 stages 74 (12+11), implicit stages 16, linear order 25, seed 1
+p 26 stages 80 (12+12), implicit stages 18, linear order 26, seed 1
+p 27 stages 86 (13+12), implicit stages 19, linear order 27, seed 1
+p 28 stages 92 (13+13), implicit stages 20, linear order 28, seed 1
+p 29 stages 97 (14+13), implicit stages 18, linear order 29, seed 1
+p 30 stages 102 (14+14), implicit stages 16, linear order 30, seed 1
+p 7 stages 7 (4+3), implicit 3, linear order 7, seed 1
+p 8 stages 9 (4+5), implicit 3, linear order 8, seed 1
+p 9 stages 11 (6+5), implicit 3, linear order 9, seed 1
+p 10 stages 13 (8+5), implicit 4, linear order 10, seed 1
+p 11 stages 16 (9+7), implicit 4, linear order 11, seed 1
+p 12 stages 19 (9+10), implicit 4, linear order 12, seed 1
+p 13 stages 22 (11+11), implicit 7, linear order 13, seed 1
+p 14 stages 25 (12+13), implicit 6, linear order 14, seed 1
+p 15 stages 28 (14+14), implicit 9, linear order 15, seed 1
+p 16 stages 31 (15+16), implicit 10, linear order 16, seed 1
+p 17 stages 34 (18+16), implicit 10, linear order 17, seed 1
+p 18 stages 38 (18+20), implicit 11, linear order 18, seed 1
+p 19 stages 42 (22+20), implicit 12, linear order 19, seed 3
+p 20 stages 46 (26+20), implicit 12, linear order 20, seed 1
+p 22 stages 55 (31+24), implicit 16, linear order 22, seed 1

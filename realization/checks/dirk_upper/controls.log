@@ -1,0 +1,15 @@
+(a) classical method of order 4: all three tests give 4
+(b) p=8: one row changed with its sum kept: series order 2, linear order 2
+(b) p=13: one row changed with its sum kept: series order 2, linear order 2
+(c) counts for 3 <= p <= 4000: at most p^2/8 + 15p/8; largest (count - p^2/8)/p = 1.7457
+    counts p=3..20: [4, 5, 7, 9, 14, 17, 21, 24, 28, 32, 37, 41, 49, 54, 60, 65, 72, 78]  24, 30, 40: [106, 155, 262]
+(d) midpoint extrapolation q=1: 1 stages, all trees of order <= 2, 2 of 2 fail at 3; linear order 2
+(d) midpoint extrapolation q=2: 3 stages, all trees of order <= 4, 9 of 9 fail at 5; linear order 4
+(d) midpoint extrapolation q=3: 6 stages, all trees of order <= 6, 48 of 48 fail at 7; linear order 6
+(d) midpoint extrapolation q=4: 10 stages, all trees of order <= 8, 286 of 286 fail at 9; linear order 8
+(d) midpoint extrapolation q=5: 15 stages, all trees of order <= 10, 1842 of 1842 fail at 11; linear order 10
+(e) Lemma 4, gamma = 1 k <= 26 : (stages, values of c used) (182, {0})
+(e) Lemma 4, gamma = -2/3 k <= 20 : (stages, values of c used) (110, {0})
+(f) n=1, e=2=n+1: order 4 instead of 5
+(f) n=2, e=3=n+1: order 6 instead of 7
+(f) n=3, e=4=n+1: order 8 instead of 9

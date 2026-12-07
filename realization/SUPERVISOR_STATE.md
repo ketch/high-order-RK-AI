@@ -8,3 +8,7 @@ Updated 2026-12-08, 01:30. **Stop all work if weekly usage reaches 40%** (16% at
 - Open on the explicit side: `nonlinear/build/` (tables of optimized nonlinear methods, agent finishing), then an independent check of its Sections 4 to 6 and of `methods/`, then commit. Zhang's explicit methods up to order 20 have fewer stages than ours; say so in all tables.
 - 2026-12-08 01:45: the user is back (the 40% usage limit still holds). DIRK lower bounds written (`dirk/lower/NOTES.md`), being checked in `checks/dirk_lower/`.
 - Current task: DIRK methods, `dirk/LEADS.md` (questions, Zhang's results, leads). Agents: `dirk/lower/`, `dirk/upper/`. Then independent checks in `checks/dirk_*`, then FINDINGS, `stage_bounds.md`, PLAN, commit. Then a report to the user when they are back.
+
+- 2026-12-08 02:20: DIRK constructions written (`dirk/upper/NOTES.md`), being checked in `checks/dirk_upper/`. DIRK lower bounds being checked in `checks/dirk_lower/`. After both: FINDINGS, `stage_bounds.md`, PLAN, commit, report.
+- 2026-12-08 02:20: new task from the user: explicit methods with all coefficients nonnegative (structure, minimal stages at each order): `nonneg/LEADS.md`; agents in `nonneg/structure/` and `nonneg/construct/`; then independent checks.
+- The remark on (2/3)p^{3/2} + 3p was added to Section 12 of `short_proofs.tex` on 2026-12-08 at the user's request.

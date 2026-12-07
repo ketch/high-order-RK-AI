@@ -1,0 +1,29 @@
+p=5: SDIRK linear rational, matched with certified ranks 6, plain join 6, NOTES 6
+p=6: SDIRK linear rational, matched with certified ranks 8, plain join 8, NOTES 8
+p=7: SDIRK linear rational, matched with certified ranks 10, plain join 11, NOTES 10
+p=8: SDIRK linear rational, matched with certified ranks 13, plain join 14, NOTES 13
+p=9: SDIRK linear rational, matched with certified ranks 16, plain join 17, NOTES 16
+p=10: SDIRK linear rational, matched with certified ranks 19, plain join 20, NOTES 19
+p=11: SDIRK linear rational, matched with certified ranks 23, plain join 24, NOTES 23
+p=12: SDIRK linear rational, matched with certified ranks 27, plain join 28, NOTES 27
+p=13: SDIRK linear rational, matched with certified ranks 31, plain join 32, NOTES 31
+p=14: SDIRK linear rational, matched with certified ranks 35, plain join 36, NOTES 35
+p=15: SDIRK linear rational, matched with certified ranks 39, plain join 41, NOTES 39
+p=16: SDIRK linear rational, matched with certified ranks 44, plain join 46, NOTES 44
+p=17: SDIRK linear rational, matched with certified ranks 49, plain join 51, NOTES 49
+p=18: SDIRK linear rational, matched with certified ranks 54, plain join 56, NOTES 54
+p=19: SDIRK linear rational, matched with certified ranks 60, plain join 62, NOTES 60
+p=20: SDIRK linear rational, matched with certified ranks 66, plain join 68, NOTES 66
+p=24: SDIRK linear rational, matched with certified ranks 91, plain join 94, NOTES 91
+p=30: SDIRK linear rational, matched with certified ranks 137, plain join 140, NOTES 137
+p=36: SDIRK linear rational, matched with certified ranks 192, plain join 196, NOTES 192
+p=40: SDIRK linear rational, matched with certified ranks 233, plain join 238, NOTES 233
+SDIRK systems with algebraic nodes, admissible at k (own test): [(1, 2), (2, 4), (3, 6), (4, 9), (5, 12), (6, 16), (7, 20), (8, 25), (9, 30), (10, 36), (11, 42), (12, 49), (16, 81), (19, 110)]
+DIRK systems admissible at k (own test), as in NOTES: [(1, 2), (2, 3), (3, 5), (4, 7), (5, 10), (6, 13), (7, 16), (8, 20), (9, 24), (10, 29), (11, 34), (12, 40), (13, 46), (14, 51), (16, 64), (18, 77), (20, 90)]
+('SDIRK', 'linear', 'optimal') agrees with NOTES at p = [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 30]
+('SDIRK', 'linear', 'rational') agrees with NOTES at p = [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 30]
+('SDIRK', 'nonlinear', 'optimal') agrees with NOTES at p = [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 24, 30]
+('SDIRK', 'nonlinear', 'rational') agrees with NOTES at p = [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 24, 30]
+('DIRK', 'linear', None) agrees with NOTES at p = [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 30]
+('DIRK', 'nonlinear', None) agrees with NOTES at p = [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 30]
+104 table entries rebuilt and tested

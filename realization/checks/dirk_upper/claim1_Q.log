@@ -1,0 +1,13 @@
+Q gamma=1/4 p=3 n=1 e=0 stages=4=1+2+1 bound=7.5; all 4 trees of order <= p hold; order p+1: 4 of 4 fail; 0.0s
+Q gamma=1/4 p=4 n=1 e=1 stages=5=1+2+2 bound=10.5; all 8 trees of order <= p hold; order p+1: 9 of 9 fail; 0.0s
+Q gamma=1/4 p=5 n=2 e=1 stages=7=2+3+2 bound=13.8; all 17 trees of order <= p hold; order p+1: 20 of 20 fail; 0.0s
+Q gamma=1/4 p=6 n=2 e=2 stages=9=2+3+4 bound=17.2; all 37 trees of order <= p hold; order p+1: 48 of 48 fail; 0.0s
+Q gamma=1/4 p=7 n=3 e=2 stages=14=6+4+4 bound=21.0; all 85 trees of order <= p hold; order p+1: 115 of 115 fail; 0.0s
+Q gamma=1/4 p=8 n=3 e=3 stages=17=6+4+7 bound=25.0; all 200 trees of order <= p hold; order p+1: 286 of 286 fail; 0.1s
+Q gamma=-2 p=3 n=1 e=0 stages=4=1+2+1 bound=7.5; all 4 trees of order <= p hold; order p+1: 4 of 4 fail; 0.0s
+Q gamma=-2 p=4 n=1 e=1 stages=5=1+2+2 bound=10.5; all 8 trees of order <= p hold; order p+1: 9 of 9 fail; 0.0s
+Q gamma=-2 p=5 n=2 e=1 stages=7=2+3+2 bound=13.8; all 17 trees of order <= p hold; order p+1: 20 of 20 fail; 0.0s
+Q gamma=-2 p=6 n=2 e=2 stages=9=2+3+4 bound=17.2; all 37 trees of order <= p hold; order p+1: 48 of 48 fail; 0.0s
+Q gamma=-2 p=7 n=3 e=2 stages=14=6+4+4 bound=21.0; all 85 trees of order <= p hold; order p+1: 115 of 115 fail; 0.0s
+Q gamma=1/4 p=9 n=4 e=3 stages=21=9+5+7 bound=29.2; all 486 trees of order <= p hold; order p+1: 719 of 719 fail; 0.4s
+Q gamma=1/4 p=10 n=4 e=4 stages=24=9+5+10 bound=33.8; all 1205 trees of order <= p hold; order p+1: 1842 of 1842 fail; 2.1s

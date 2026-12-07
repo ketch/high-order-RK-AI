@@ -1,0 +1,28 @@
+implicit Euler
+  g=1 dim E_k: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]  admissible at k <= 1
+  g=2 dim E_k: [1, 2, 4, 6, 8, 10, 12, 14, 16, 18]  admissible at k <= 2
+  g=3 dim E_k: [1, 2, 4, 7, 10, 13, 16, 19, 22, 25]  admissible at k <= 3
+  g=4 dim E_k: [1, 2, 4, 7, 11, 15, 19, 23, 27, 31]  admissible at k <= 4
+  g=5 dim E_k: [1, 2, 4, 7, 11, 16, 21, 26, 31, 36]  admissible at k <= 5
+  g=6 dim E_k: [1, 2, 4, 7, 11, 16, 22, 28, 34, 40]  admissible at k <= 6
+  g=7 dim E_k: [1, 2, 4, 7, 11, 16, 22, 29, 36, 43]  admissible at k <= 7
+  g=8 dim E_k: [1, 2, 4, 7, 11, 16, 22, 29, 37, 45]  admissible at k <= 8
+  g=9 dim E_k: [1, 2, 4, 7, 11, 16, 22, 29, 37, 46]  admissible at k <= 9
+midpoint
+  g=1 dim E_k: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]  admissible at k <= 1
+  g=2 dim E_k: [1, 2, 4, 6, 8, 10, 12, 14, 16, 18]  admissible at k <= 3
+  g=3 dim E_k: [1, 2, 4, 6, 9, 12, 15, 18, 21, 24]  admissible at k <= 5
+  g=4 dim E_k: [1, 2, 4, 6, 9, 12, 16, 20, 24, 28]  admissible at k <= 7
+  g=5 dim E_k: [1, 2, 4, 6, 9, 12, 16, 20, 25, 30]  admissible at k <= 9
+trapezoidal
+  g=1 dim E_k: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]  admissible at k <= 2
+  g=2 dim E_k: [1, 2, 3, 5, 7, 9, 11, 13, 15, 17]  admissible at k <= 4
+  g=3 dim E_k: [1, 2, 3, 5, 7, 10, 13, 16, 19, 22]  admissible at k <= 6
+  g=4 dim E_k: [1, 2, 3, 5, 7, 10, 13, 17, 21, 25]  admissible at k <= 8
+  g=5 dim E_k: [1, 2, 3, 5, 7, 10, 13, 17, 21, 26]  admissible at k <= 9
+floor((k+2)^2/4): [1, 2, 4, 6, 9, 12, 16, 20, 25, 30]    (k+1)(k+2)/2: [1, 3, 6, 10, 15, 21, 28, 36, 45, 55]
+midpoint extrapolation q=1 stages 1: linear order 2, series order 2, failing trees [0, 0, 2]
+midpoint extrapolation q=2 stages 3: linear order 4, series order 4, failing trees [0, 0, 0, 0, 9]
+midpoint extrapolation q=3 stages 6: linear order 6, series order 6, failing trees [0, 0, 0, 0, 0, 0, 48]
+midpoint extrapolation q=4 stages 10: linear order 8, series order 8, failing trees [0, 0, 0, 0, 0, 0, 0, 0, 286]
+midpoint extrapolation q=5 stages 15: linear order 10, series order 10, failing trees [0, 0, 0, 0, 0, 0, 0, 0, 0]

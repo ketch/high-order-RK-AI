@@ -1,0 +1,14 @@
+special point: all claims hold for k <= 24
+DIRK system K=4, 7 stages: orders at which a stage is useful: implicit [2] explicit [5, 2, 2, 2, 1, 1]
+DIRK system K=6, 13 stages: orders at which a stage is useful: implicit [2, 2] explicit [7, 2, 2, 2, 3, 1, 2, 2, 1, 1, 1]
+DIRK system K=8, 20 stages: orders at which a stage is useful: implicit [2, 2, 2, 2, 2] explicit [9, 2, 2, 2, 2, 3, 2, 3, 2, 2, 2, 1, 1, 1, 1]
+DIRK system K=10, 29 stages: orders at which a stage is useful: implicit [2, 2, 2, 2, 2, 2, 2] explicit [11, 2, 2, 2, 2, 3, 2, 3, 2, 3, 2, 3, 3, 1, 2, 2, 2, 1, 1, 1, 1, 1]
+SDIRK rational K=7: [2, 2, 1, 2, 1, 2, 2, 1, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2, 1, 1, 1, 1, 1]
+SDIRK optimal K=7: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1]
+K=3: DIRK 5 stages (1 implicit) -> explicit 6 stages, admissible at K
+K=4: DIRK 7 stages (1 implicit) -> explicit 8 stages, admissible at K
+K=6: DIRK 13 stages (2 implicit) -> explicit 15 stages, admissible at K
+K=8: DIRK 20 stages (5 implicit) -> explicit 25 stages, admissible at K
+K=10: DIRK 29 stages (7 implicit) -> explicit 36 stages, admissible at K
+order 6 ; after a change of two entries: 2  failing trees [0, 0, 1, 3, 8, 19]
+e = n+1 = 3: nominal order 7 actual order 6 linear order 7
