@@ -1,0 +1,113 @@
+Butcher (6,7): p=6 s=7 D(1)=True dim E [1, 2, 4, 6] dim F [0, 0, 1, 2]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+     point: no row on 2..7 kills F_6
+     reflection: no row on 2..5 kills F_4
+     reflection: no row on 2..6 kills F_5
+     reflection: no row on 2..7 kills F_6
+     v in T_2 on 1..4, x in E_2 on 4..7: <om g> != 0
+     v in T_2 on 1..4, x in E_2 on 4..7: <t om g> != 0
+     v in T_2 on 1..4, x in E_2 on 4..7: <om Jg> = 0
+     v is on q+1 stages, kills F_3; moments zero? [True, False, False], geometric with the last node? False; c_3 = c_4? False; rows on 2..3 killing F_2: dimension 1
+Cooper-Verner (8,11): p=8 s=11 D(1)=True dim E [1, 2, 4, 6, 9] dim F [0, 0, 1, 2, 4]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+     point: no row on 2..7 kills F_6
+     reflection: row on 2..5 killing F_4: type ['iii']
+     reflection: no row on 2..6 kills F_5
+     reflection: no row on 2..7 kills F_6
+     v in T_3 on 1..6, x in E_3 on 7..11: <om g> = 0
+     v in T_3 on 1..6, x in E_3 on 7..11: <t om g> = 0
+     v in T_3 on 1..6, x in E_3 on 7..11: <om Jg> = 0
+     v is on q+2 stages, kills F_4; moments zero? [False, False, False, False], geometric with the last node? False; c_5 = c_6? False; rows on 2..5 killing F_3: dimension 2
+Stepanov (10,15): p=10 s=15 D(1)=True dim E [1, 2, 4, 6, 9, 12] dim F [0, 0, 1, 2, 4, 6]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+     point: no row on 2..7 kills F_6
+     reflection: row on 2..5 killing F_4: type ['iii']
+     reflection: no row on 2..6 kills F_5
+     reflection: no row on 2..7 kills F_6
+     v in T_4 on 1..8, x in E_4 on 9..15: <om g> = 0
+     v in T_4 on 1..8, x in E_4 on 9..15: <t om g> = 0
+     v in T_4 on 1..8, x in E_4 on 9..15: <om Jg> = 0
+     v is on q+3 stages, kills F_5; moments zero? [False, False, False, False, False], geometric with the last node? False; c_7 = c_8? False; rows on 2..7 killing F_4: dimension 2
+cat5_6_0: p=5 s=6 D(1)=True dim E [1, 2, 4] dim F [0, 0, 1]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+     reflection: no row on 2..5 kills F_4
+     reflection: no row on 2..6 kills F_5
+cat5_6_1: p=5 s=6 D(1)=True dim E [1, 2, 4] dim F [0, 0, 1]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+     reflection: no row on 2..5 kills F_4
+     reflection: no row on 2..6 kills F_5
+cat5_6_2: p=5 s=6 D(1)=True dim E [1, 2, 4] dim F [0, 0, 1]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+     reflection: no row on 2..5 kills F_4
+     reflection: no row on 2..6 kills F_5
+cat5_6_3: p=5 s=6 D(1)=False dim E [1, 2, 4] dim F [0, 0, 1]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+cat6_7_0: p=6 s=7 D(1)=True dim E [1, 2, 4, 6] dim F [0, 0, 1, 2]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+     point: no row on 2..7 kills F_6
+     reflection: no row on 2..5 kills F_4
+     reflection: no row on 2..6 kills F_5
+     reflection: no row on 2..7 kills F_6
+     v in T_2 on 1..4, x in E_2 on 4..7: <om g> != 0
+     v in T_2 on 1..4, x in E_2 on 4..7: <t om g> != 0
+     v in T_2 on 1..4, x in E_2 on 4..7: <om Jg> = 0
+     v is on q+1 stages, kills F_3; moments zero? [False, False, False], geometric with the last node? False; c_3 = c_4? False; rows on 2..3 killing F_2: dimension 1
+cat6_7_1: p=6 s=7 D(1)=True dim E [1, 2, 4, 6] dim F [0, 0, 1, 2]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+     point: no row on 2..7 kills F_6
+     reflection: no row on 2..5 kills F_4
+     reflection: no row on 2..6 kills F_5
+     reflection: no row on 2..7 kills F_6
+     v in T_2 on 1..4, x in E_2 on 4..7: <om g> != 0
+     v in T_2 on 1..4, x in E_2 on 4..7: <t om g> != 0
+     v in T_2 on 1..4, x in E_2 on 4..7: <om Jg> = 0
+     v is on q+1 stages, kills F_3; moments zero? [False, False, False], geometric with the last node? False; c_3 = c_4? False; rows on 2..3 killing F_2: dimension 1
+cat6_7_2: p=6 s=7 D(1)=True dim E [1, 2, 4, 6] dim F [0, 0, 1, 2]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+     point: no row on 2..7 kills F_6
+     reflection: no row on 2..5 kills F_4
+     reflection: no row on 2..6 kills F_5
+     reflection: no row on 2..7 kills F_6
+     v in T_2 on 1..4, x in E_2 on 4..7: <om g> != 0
+     v in T_2 on 1..4, x in E_2 on 4..7: <t om g> != 0
+     v in T_2 on 1..4, x in E_2 on 4..7: <om Jg> = 0
+     v is on q+1 stages, kills F_3; moments zero? [False, False, False], geometric with the last node? False; c_3 = c_4? False; rows on 2..3 killing F_2: dimension 1
+cat7_9_0: p=7 s=9 D(1)=True dim E [1, 2, 4, 6] dim F [0, 0, 1, 2]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+     point: no row on 2..7 kills F_6
+     reflection: no row on 2..5 kills F_4
+     reflection: no row on 2..6 kills F_5
+     reflection: no row on 2..7 kills F_6
+cat7_9_1: p=7 s=9 D(1)=True dim E [1, 2, 4, 6] dim F [0, 0, 1, 2]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+     point: no row on 2..7 kills F_6
+     reflection: no row on 2..5 kills F_4
+     reflection: no row on 2..6 kills F_5
+     reflection: no row on 2..7 kills F_6
+cat7_9_2: p=7 s=9 D(1)=True dim E [1, 2, 4, 6] dim F [0, 0, 1, 2]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+     point: no row on 2..7 kills F_6
+     reflection: no row on 2..5 kills F_4
+     reflection: no row on 2..6 kills F_5
+     reflection: no row on 2..7 kills F_6
+cat7_9_3: p=7 s=9 D(1)=True dim E [1, 2, 4, 6] dim F [0, 0, 1, 2]
+     point: no row on 2..5 kills F_4
+     point: no row on 2..6 kills F_5
+     point: no row on 2..7 kills F_6
+     reflection: no row on 2..5 kills F_4
+     reflection: no row on 2..6 kills F_5
+     reflection: no row on 2..7 kills F_6
+all assertions passed

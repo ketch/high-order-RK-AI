@@ -1,0 +1,26 @@
+m=2, P=79
+  attempts: {} | last: pairing system solvable, 0 free parameters; system for A solvable, 0 free parameters
+  violations by word length 0..8: [0, 0, 0, 0, 0, 0, 0, 0, 256]
+  columns: s=10 shift=0 irreducible=True [first relation holds: True] dim E [1, 2, 4, 6, 8, 9] dim F [0, 0, 1, 2, 3, 5] separated 4; rows on q+1 stages killing F_q (q, type): [(4, ['iii'])]
+  rows: s=10 shift=2 irreducible=True [first relation holds: True] dim E [1, 2, 4, 6, 8, 9] dim F [0, 0, 1, 2, 3, 5] separated 4; rows on q+1 stages killing F_q (q, type): [(4, ['iii'])]
+  v: ['iii']  x: ['iii']
+  all statements of the proof up to the last line hold; c_4=c_5=78, c_6=c_7=58, third root c/2=39
+m=3, P=1613
+  attempts: {} | last: pairing system solvable, 0 free parameters; system for A solvable, 0 free parameters
+  violations by word length 0..8: [0, 0, 0, 0, 0, 0, 0, 0, 256]
+  columns: s=10 shift=0 irreducible=True [first relation holds: True] dim E [1, 2, 4, 6, 8, 9] dim F [0, 0, 1, 2, 3, 5] separated 4; rows on q+1 stages killing F_q (q, type): [(4, ['iii'])]
+  rows: s=10 shift=3 irreducible=True [first relation holds: True] dim E [1, 2, 4, 6, 8, 9] dim F [0, 0, 1, 2, 3, 5] separated 4; rows on q+1 stages killing F_q (q, type): [(4, ['iii'])]
+  v: ['iii']  x: ['iii']
+  all statements of the proof up to the last line hold; c_4=c_5=54, c_6=c_7=360, third root c/2=27
+m=4, P=23
+  attempts: {None: 2} | last: pairing system solvable, 0 free parameters; system for A solvable, 0 free parameters
+  violations by word length 0..8: [0, 0, 0, 0, 0, 0, 0, 0, 236]
+  columns: s=10 shift=0 irreducible=True [first relation holds: True] dim E [1, 2, 4, 6, 8, 9] dim F [0, 0, 1, 2, 3, 5] separated 4; rows on q+1 stages killing F_q (q, type): [(4, ['iii'])]
+  rows: s=10 shift=4 irreducible=True [first relation holds: True] dim E [1, 2, 4, 6, 8, 9] dim F [0, 0, 1, 2, 3, 5] separated 4; rows on q+1 stages killing F_q (q, type): [(4, ['iii'])]
+  v: ['iii']  x: ['iii']
+  all statements of the proof up to the last line hold; c_4=c_5=13, c_6=c_7=16, third root c/2=18
+control m=2, P=83: {'pairing system inconsistent': 149, None: 51}
+control m=0, P=79: {None: 200}
+control m=1, P=101: {'pairing system inconsistent': 165, None: 35}
+control m=3, P=79: {None: 54, 'pairing system inconsistent': 146}
+m=2, P=79, random c, d: {'pairing system inconsistent': 2139, None: 861}
