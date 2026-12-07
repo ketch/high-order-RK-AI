@@ -1,0 +1,34 @@
+# Explicit methods with nonnegative coefficients: questions and leads
+
+Supervisor, 2026-12-08. User's request: "investigate construction of ERK methods with all coefficients non-negative. I think these methods have a lot of forced structure. Determine their structure and the minimum number of stages for each order."
+Class: A strictly lower triangular, A >= 0, b >= 0 (so c = A1 >= 0), real. Classical order (all rooted trees). s_+(p): least number of stages. Notation as in `writeup/proof/short_proofs.tex`, but **E_k and F_k now include componentwise products** (all rooted trees with at most k+1 vertices): E_k = span of the stage vectors of trees of degree <= k, F_k = those combinations whose polynomial is zero. E_i E_j in E_{i+j}, A E_i in E_{i+1}, F_i E_j in F_{i+j}. If v in F_k then b w v = 0 for k + |w| <= p-1.
+**Unchecked unless stated.**
+
+## Background
+
+- For a positive SSP coefficient one needs more than A, b >= 0: after reduction b > 0 and incidence conditions (Kraaijevanger 1991), and then p <= 4 for explicit methods. Without them there is no such barrier, see 1. (Secondary sources sometimes state "nonnegative coefficients imply p <= 4"; this is about SSP methods.)
+- Recent paper on nonnegative coefficients: S. Gottlieb et al., arXiv:2611.07981 (SSP bounds, algebraic stability; only its first part was read here). It does not seem to treat minimal stage numbers of explicit methods.
+- RK4 and methods with p = 1..4 and s = p stages with A, b >= 0 exist (classical RK4).
+
+## Leads
+
+1. **Existence at every order.** A value Y(x) of order q at x (error O(h^{q+1})) is y0 + h * (positive quadrature on [0,x], degree of exactness >= q-1) applied to f at values of order q-1. Recursion gives nonnegative methods of every order. The number of stages depends on how nodes are shared.
+2. **Squares.** If v in F_k and 2k + l <= p-1, then b A^l (v*v) = 0 and b A^l >= 0, so *v vanishes at every stage from which a path of length l leads to the output* (b_{i_0} a_{i_0 i_1} ... a_{i_{l-1} j} > 0). So with dist(j) = length of the shortest such path: **stage j has order >= floor((p-1-dist(j))/2)**, meaning that all tree conditions up to this order hold for the row a_j on [0,c_j]. Equivalently, a stage whose order is exactly m has dist >= p-2m-2. In particular a stage with (Ac)_j != c_j^2/2, like the second stage, has distance >= p-4 from the output.
+   So the stages are layered by their order: order-1 stages at distance >= p-4, order-2 stages at distance >= p-6, and so on.
+3. The same argument applies to each row a_j, which is itself a nonnegative method of order m_j on the earlier stages; and to all rows b w with w a product of A and diagonal matrices of nonnegative columns. Combine squares with products of different columns: v*v*g with g >= 0 of E. What is the strongest statement?
+4. **Counting.** b A^l is a positive functional, exact for the weight (1-t)^l/l! up to degree p-1-l, so its support contains at least about (p-l)/2 different nodes (node 0 is available). Every a_j is a positive quadrature formula on [0,c_j]. Lower bounds for s_+(p): low orders by hand, then in general. Is the growth quadratic, p^{3/2}, or linear? (For general explicit methods: at least 0.236 p^{3/2}; nonnegative methods satisfy all these bounds too: 1,2,3,4,6,7,9,11,13,15,17,19,22,24.)
+   Generic functionals with signs, which give p^{3/2} (`../nonlinear/PROOF.md`), are not available here. It seems likely that s_+(p) grows faster.
+5. **Order 5.** Stages with b_i > 0 have Ac = c^2/2. The second stage has b_2 = 0, and (bA)(Ac - c^2/2) = 0 requires stages with both signs of Ac - c^2/2, each with b_i = 0. So at least two stages have b_i = 0. Positive quadrature of degree 4 needs three nodes (Radau with the node 0) or more. Find s_+(5) exactly; then orders 6, 7, 8 as far as possible.
+6. **Constructions.** Layers of nodes X_0 (output), X_1, ..., with positive quadrature on each [0,x], x in X_i, using nodes of X_{i+1} and earlier accurate stages; by lead 2 only about half of the order is needed at distance 0 if suitable orthogonality conditions hold instead. How few stages are possible for large p? Reuse of one set of nodes for many layers (Picard iteration on a fixed grid needs nonnegative integration matrices: for which grids and degrees do they exist?).
+7. Linear problems y' = M(t)y: the squares v*v are not available. What changes? Also: only b >= 0 and c >= 0, or only A >= 0.
+
+## Motivation from the user, and a consequence (added 2026-12-08)
+
+I. Fekete, D. I. Ketcheson, L. Loczi, Positivity for convective semi-discretizations, J. Sci. Comput. 74 (2018) 244-266, doi:10.1007/s10915-017-0432-9 (read by the supervisor: the statements below, not every proof). For u_k' = q_k(u_{k-1} - u_k), q_k >= 0, an explicit method gives u^{n+1}_k = sum_i P_i(xi) u^n_{k-i}, where the P_i are multilinear in independent variables xi^j_l >= 0 (step size times q at stage j in cell l). The *positivity step-size coefficient* gamma(A,b) is the largest delta such that all P_i >= 0 on [0,delta]^N.
+- Their Theorem 3: a DJ-irreducible nonconfluent explicit method with a negative coefficient has gamma = 0. So nonnegative coefficients are necessary for gamma > 0.
+- Their Proposition 6 (from Kraaijevanger 1991, proof of Theorem 9.6): the only 4-stage method of order 4 with A, b >= 0 is the classical RK4. It has gamma = 0 (Proposition 8).
+- "We have constructed some ERK(5,7) methods with nonnegative tableau (see [18] also)"; [18]: S. J. Ruuth, R. J. Spiteri, Two barriers on strong-stability-preserving time discretization methods, J. Sci. Comput. 17 (2002) 211-220. **So s_+(5) <= 7 is known.** Their question whether gamma > 0 is possible for such methods was left open because the polynomials are too large.
+
+**Lead 8 (supervisor, tested on one example): an order barrier for gamma.** Let A, b >= 0 and let a stage j have distance d >= 2 from the output (lead 2), with a shortest path i_0 -> i_1 -> ... -> i_d = j, so b_{i_0} a_{i_0 i_1} ... a_{i_{d-1} i_d} > 0. Set xi = 0 except for the variables of i_0 and i_1 in cell k, i_2 in cell k-1, ..., i_d in cell k-d+1. In P_d only the chain "i_0 stays, i_1, ..., i_d move one cell each" contributes: any other contribution needs d moves in the cells k, ..., k-d+1, hence a path of length d-1 from j to the output, which does not exist. Its sign is negative. So P_d < 0 for arbitrarily small xi > 0, and **gamma = 0 if some stage has distance >= 2**.
+By lead 2 the second stage has distance >= p-4. So **gamma > 0 implies p <= 5.**
+Open: order 5. Is there an explicit method of order 5 with gamma > 0? All stages must then have distance <= 1. Which further conditions follow from small xi (for example for paths i > j > l with b_i a_ij a_jl > 0: one of b_j a_jl, b_i a_il must be positive), and are they compatible with the structure at order 5?

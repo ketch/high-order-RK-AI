@@ -1,0 +1,25 @@
+# One stage beyond nonexistence
+
+Supervisor, 2026-12-08. User's request: "Have one or more agents continue the approach of constructing ERKs by adding one stage beyond the non-existence result and investigating why the non-existence proof fails." The approach started in `cgpt/lower-bound-slack-constructions.md`: keep the structure that the nonexistence proof forces, and find out which equation the extra stage makes solvable.
+Notation: `writeup/proof/short_proofs.tex` (n stages, E_k, F_k, hat spaces, h = bA - b(I-C), end column e, reflection). d_k = dim F_k, dh_k = dim hat-F_k. **The table and the leads are unchecked arithmetic from proved bounds.**
+
+Proved lower bounds on dimensions: d_k >= 0,0,1,2,3,5,7,9,11 for k = 0..8 (two per degree from 5 on), the same for dh_k if h = 0. If h != 0: dh_k >= k for k <= 5, dh_5 >= 6 (lem:hsix in the notes, `../order12/NOTES.md`), then two per degree; without an end column dh_4 >= 5, dh_5 >= 6.
+
+| order p | nonexistence | next n | smallest known | the count at this n |
+|---|---|---|---|---|
+| 8 | 10 | 11 | 11 | (5+3)+2 = 10, one spare dimension |
+| 9 | 12 | 13 | 13 | (5+3)+1+3 = 12, one spare |
+| 10 | 14 | 15 | 15 (Stepanov) | (6+5)+3 = 14, one spare |
+| 11 | 16 | 17 | 17 (Zhang) | (6+5)+1+5 = 17, **no spare** |
+| 12 | 18 | 19 | 20 (Zhang, stated) | h = 0: (7+7)+5 = 19, **no spare**; h != 0: at least 20 |
+| 13 | 21 | 22 | 23 (Zhang, stated) | h = 0: (7+7)+1+7 = 22, **no spare**; h != 0 with an end column: 14+1+8 = 23; without: 14+8 = 22, no spare |
+| 14 | 23 | 24 | 26 (Zhang, stated) | h = 0: (8+9)+7 = 24, **no spare**; h != 0: 17+8 = 25 |
+
+So at orders 12 and 14 one more stage means: h = 0, the method can be reflected, and all dimensions are determined at both ends: order 12 with 19 stages: d_6 = dh_6 = 7, d_5 = dh_5 = 5, E_6 = Ann(hat-F_5) and hat-E_6 = Ann(F_5); order 14 with 24 stages: d_7 = dh_7 = 9, d_6 = dh_6 = 7, E_7 = Ann(hat-F_6).
+Either these structures can be completed to a method (a new record), or they lead to a contradiction (a better lower bound). Both outcomes are valuable. Two versions: caterpillar conditions only (linear problems) and all rooted trees.
+
+Leads.
+1. Classify the openings: first stages with d_4 in {3,4}, d_5 = 5, d_6 = 7 (and d_7 = 9): rows on the first stages orthogonal to F_5, F_6, their functionals on polynomials, equal nodes. Growth by two has fewer consequences than growth by one (`../superlinear/step_two/NOTES.md`), but both ends are constrained.
+2. The last unit column e is in E_6 for (12,19), with the polynomial t L_6' (Legendre; as in the proof for 18 stages, `../order12/PROOF_H0.md`). Rows on the first stages that are orthogonal to F_6 annihilate e: which equations for nodes and functionals follow?
+3. Known minimal methods as models: compute all dimensions, rows and supports for Curtis or Cooper-Verner (8,11), Khashin/Moenius (9,13), Stepanov (10,15), Zhang (11,17), and say in each case which step of the nonexistence proof for one stage fewer fails and how the extra stage is used. Order 11 is the model for "no spare".
+4. Zhang's methods with 20, 23, 26 stages at orders 12, 13, 14 have one or two spare dimensions: where?
