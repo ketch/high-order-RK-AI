@@ -1,0 +1,16 @@
+# 8 stages, order 4, from the construction with M = 2 (rational.py). A strictly lower triangular, c = A 1.
+# Conditions: b.1=1, b.c=1/2, b.c^2=1/3, b.Ac=1/6, b.c^3=1/4, b.(c*Ac)=1/8, b.Ac^2=1/12, b.AAc=1/24.
+# These 8 are also the 8 order conditions of order <= 4 for nonlinear problems.
+c = 0  1  1/2  -1/2  5/4  3/4  -1  2
+b = -1113/80  -2107/96  0  43/12  -86/15  3796/105  319/672  143/60
+A[1] = 
+A[2] = 1
+A[3] = 1/2  0
+A[4] = -6/7  5/14  0
+A[5] = 55/28  15/28  -5/4  0
+A[6] = 81/104  -3/104  0  0  0
+A[7] = -32/15  19/11  -56/33  70/33  -56/55  0
+A[8] = 91/33  -12/11  -20/33  -5/33  12/11  0  0
+
+# A c = 0  0  0  5/14  -5/56  -3/104  -16/11  1/22
+# b.(Ac)^2 = 325279/224224 (order 5 needs 1/20)

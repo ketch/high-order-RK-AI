@@ -36,6 +36,8 @@ source could not be accessed.
   The number of stages grows faster than linearly: at least $\frac23(q-3)^{3/2}-\frac q2$ with $q=\lfloor p/2\rfloor$, which improves the bounds from $p=62$ on
   (FINDINGS 50, `realization/superlinear/PROOF.md`). A longer argument improves them from $p=32$ on (94 at order 40, 326 at order 100; FINDINGS 51,
   `realization/superlinear/step_two/NOTES.md`).
+  *The rate is optimal for linear problems:* explicit methods with about $1.886\,p^{3/2}$ stages satisfy all caterpillar conditions of order $p$
+  (FINDINGS 52, `realization/quadratic/lower/NOTES.md`). They do not have this order for nonlinear problems, so the upper bounds in the table above are not affected.
 
   The values for $p\le 11$ are attained, so up to order 11 explicit methods with $c=A\mathbf 1$ need the same number of
   stages for $y'=M(t)y$ as for nonlinear problems. Whether this continues at order 12 is open. The results up to
