@@ -1,0 +1,75 @@
+marks (balls): [0.4043160935721709433742128 +/- 1.63e-26] [0.9101841595457590999224880 +/- 3.78e-26] [0.5648805469300238759883389 +/- 2.95e-26] [0.1653230099675355637230378 +/- 8.42e-27] ; radii 4.3e-781 7.2e-781 1.8e-780 1.9e-774 ; distance from the marks of the stored data 8.3e-91 2.5e-90 1.5e-90 8.3e-91
+   Krawczyk n=1: radius 1.00e-600, max|K-x0| <= 2.57e-1200, norm(1-YF') <= 2.57e-600 : PASSED
+k = [0.149309017619135605044906894274 +/- 4.39e-31]
+[N] s b - 2Jb - L0 u - L1 s u - L2 Ju: 0
+24 equations, start: max|F| 4.1e-87
+   Newton: max|F| 4.07e-87  max|step| 4.67e-85
+   Newton: max|F| 4.66e-174  max|step| 4.43e-172
+   Newton: max|F| 2.34e-348  max|step| 4.00e-347
+   Newton: max|F| 7.32e-698  max|step| 9.84e-696
+   Newton: max|F| 0e-1200  max|step| 7.90e-1191
+   Newton: max|F| 0e-1200  max|step| 3.18e-1189
+   Krawczyk n=24: radius 1.00e-95, max|K-x0| <= 5.46e-170, norm(1-YF') <= 5.46e-75 : PASSED
+   Krawczyk n=24: radius 1.00e-380, max|K-x0| <= 5.46e-740, norm(1-YF') <= 5.46e-360 : PASSED
+     d    [0.652737649421319138871507168590 +/- 1.70e-31]
+     a    [1.17801958430216036682791544945 +/- 7.00e-32]
+     x2   [0.301218714191850689169085439521 +/- 2.35e-31]
+     x3   [0.885619034325114500234354398686 +/- 2.81e-32]
+     x4   [0.451369412719189444839117230630 +/- 3.83e-31]
+     x5   [0.898770651217531508942013059225 +/- 2.14e-31]
+     x6   [0.679956888105878541405582143738 +/- 1.55e-31]
+     y1   [0.621128672207239651643846907091 +/- 4.93e-31]
+     y2   [0.0315734367584601126947132940667 +/- 1.21e-32]
+     b1   [4.58162078486392408637774959163 +/- 1.54e-30]
+     rh   [566.820071121217101894013888134 +/- 3.21e-28]
+     th   [-919.940935709103422182903964908 +/- 1.98e-28]
+     al   [372.340450233427390759681642551 +/- 2.31e-28]
+     be   [-78.5079452463073164650030659900 +/- 2.93e-29]
+     X    [0.965426067835122566221921488581 +/- 3.45e-33]
+     k1   [-0.00372642491350976009696724987840 +/- 1.53e-33]
+     k3   [0.0235285390971925076910032740252 +/- 2.46e-32]
+     k4   [0.00175985031221374382488320448183 +/- 1.54e-33]
+     z21  [0.330987626898977156472411238252 +/- 4.45e-31]
+     z31  [0.757486862980987148897413882026 +/- 1.34e-32]
+     z32  [0.123169968862289824968118840742 +/- 3.40e-31]
+     z41  [6.72958963017639389162607562224 +/- 1.06e-30]
+     z42  [-0.537812351894043321314824988949 +/- 2.30e-31]
+     z43  [-0.555683189352950833305077253116 +/- 9.53e-32]
+   distance from the stored data: d 7.0e-91 a 2.0e-90 x2..x6 2.8e-90
+   nodes y1, y2, y4, X = [0.621128672207240 +/- 3.49e-16] [0.0315734367584601 +/- 1.27e-17] [-0.143855277547279 +/- 5.64e-17] [0.965426067835123 +/- 4.34e-16]
+   det f_i(U_j), i, j = 1..4: [-9.6099e-34 +/- 4.94e-39] (nonzero: U has dimension 4 and the chain reaches it)
+   [N] entry of the multiplication row of 18' at stage 16 (0 by proof): [+/- 3.51e-730]; next entries: [0.18446 +/- 1.78e-6]
+   second part: 26 stages; [N] largest residual of the overdetermined systems: 3.6e-739
+   ten rows of order >= 9 are independent on P_9 (regular solve): admissible at e = 9
+   (H3): all 26 entries of rho nonzero, smallest [7.8338e-10 +/- 3.08e-16]; smallest distance node - mark [0.0016655 +/- 2.34e-10]
+   stages with equal nodes: [(5, 4), (7, 6), (14, 13), (15, 12), (18, 16)] ; smallest other distance [0.012074 +/- 3.19e-7]
+   [N] 300 random words: (H1), (H2) defect 3.5e-736 ; coefficient rows 2.1e-727 ; control (i = 6, length 10) 2.4e-12
+   stages: 30 + 26 = 56; strictly lower triangular: True; largest radius [1.5e-717 +/- 3.21e-719]
+   scaled distance from s56-p22.txt: A 0.20 b 1.8e-85 ; max|a| 1.2e+5 max|b| 1.2e+2
+   order 23, bush: 23 b c^22 - 1 = [-1.496574468e-10 +/- 6.72e-21] (nonzero: the order is exactly 22)
+   all rooted trees by spans:
+   order 1: defect 1.8e-1196
+   order 2: dim S_1 = 1, max defect on the basis 3.3e-1196, rank gap - / -
+   order 3: dim S_2 = 2, max defect on the basis 6.3e-1196, rank gap 0.14 / 0
+   order 4: dim S_3 = 3, max defect on the basis 1.2e-1195, rank gap 0.72 / 1.9e-743
+   order 5: dim S_4 = 4, max defect on the basis 2.2e-1195, rank gap 0.25 / 2.8e-743
+   order 6: dim S_5 = 6, max defect on the basis 4.2e-1195, rank gap 0.22 / 4.2e-743
+   order 7: dim S_6 = 8, max defect on the basis 7.7e-1195, rank gap 0.096 / 8.5e-743
+   order 8: dim S_7 = 11, max defect on the basis 4.9e-1194, rank gap 0.068 / 1.4e-742
+   order 9: dim S_8 = 13, max defect on the basis 1.8e-1192, rank gap 0.011 / 1.3e-739
+   order 10: dim S_9 = 16, max defect on the basis 1.8e-1191, rank gap 0.0086 / 7.3e-739
+   order 11: dim S_10 = 20, max defect on the basis 1.4e-1190, rank gap 0.019 / 2.1e-737
+   order 12: dim S_11 = 24, max defect on the basis 4.9e-731, rank gap 0.0082 / 3.7e-736
+   order 13: dim S_12 = 30, max defect on the basis 4.2e-731, rank gap 4.9e-6 / 6.3e-738
+   order 14: dim S_13 = 36, max defect on the basis 6.1e-731, rank gap 1.5e-6 / 6.3e-730
+   order 15: dim S_14 = 39, max defect on the basis 1.8e-730, rank gap 7.7e-7 / 2.8e-727
+   order 16: dim S_15 = 42, max defect on the basis 6.9e-730, rank gap 7.7e-7 / 5.2e-728
+   order 17: dim S_16 = 45, max defect on the basis 1.1e-727, rank gap 4.0e-7 / 9.0e-727
+   order 18: dim S_17 = 48, max defect on the basis 1.7e-726, rank gap 7.7e-7 / 6.5e-726
+   order 19: dim S_18 = 50, max defect on the basis 9.1e-726, rank gap 1.9e-10 / 3.2e-725
+   order 20: dim S_19 = 52, max defect on the basis 3.4e-725, rank gap 2.4e-9 / 1.3e-724
+   order 21: dim S_20 = 54, max defect on the basis 3.6e-724, rank gap 1.1e-8 / 5.2e-725
+   order 22: dim S_21 = 55, max defect on the basis 6.0e-724, rank gap 1.6e-8 / 2.0e-725
+   order 23: dim S_22 = 56, max defect on the basis 1.2e+2, rank gap 1.2e-7 / 2.1e-1198
+time 12.49 s, peak memory 92052 kB
+exit 0

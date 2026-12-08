@@ -1,0 +1,38 @@
+fixed: c_11 = 93/250, r_2 = h_2/d = 427/1000, c_2/a = 191/500
+  Newton: |F| 3.46e-107, |dx| 2.96e-108
+  Newton: |F| 6.28e-216, |dx| 2.19e-216
+  Newton: |F| 2.11e-433, |dx| 1.40e-432
+  Newton: |F| 7.98e-478, |dx| 2.04e-474
+  Newton: |F| 1.95e-477, |dx| 9.09e-474
+  Newton: |F| 2.50e-477, |dx| 8.33e-474
+Step 1: 9 equations for (a, c_6, c_8, c_9, c_10, d, h_8, rho, sigma)
+  Krawczyk: box radius 1.00e-60, largest image radius 5.19e-100, largest shift 1.58e-473: PASSED
+  Krawczyk: box radius 1.00e-220, largest image radius 5.19e-420, largest shift 1.58e-473: PASSED
+  Newton: |F| 2.81e-110, |dx| 5.21e-109
+  Newton: |F| 2.80e-218, |dx| 1.03e-216
+  Newton: |F| 1.75e-434, |dx| 5.72e-433
+  Newton: |F| 3.47e-479, |dx| 1.77e-477
+  Newton: |F| 7.70e-479, |dx| 3.94e-477
+  Newton: |F| 1.17e-478, |dx| 6.11e-477
+  Newton: |F| 1.28e-478, |dx| 7.63e-477
+  Newton: |F| 9.22e-479, |dx| 4.91e-477
+  Newton: |F| 2.94e-479, |dx| 6.04e-478
+Step 2: 3 equations t_19 = sum b t^2 = sum b c t^2 = 0 for (r_3, h_6, theta)
+  Krawczyk: box radius 1.00e-60, largest image radius 2.73e-104, largest shift 5.70e-478: PASSED
+  Krawczyk: box radius 1.00e-150, largest image radius 2.73e-284, largest shift 5.70e-478: PASSED
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+131 numbers certified nonzero; the smallest: c_4 - c_12 9.11e-3, c_5 - c_12 9.11e-3, c_9 - c_13 1.77e-2, eta_16 2.06e-2, c_11 - c_15 2.70e-2
+largest radius of a coefficient: A 2.17e-269, b 5.11e-275
+sum |b_i| 1.77e0
+nodes 0.000000 0.395678 0.517904 1.035807 1.035807 0.180834 0.180834 0.517904 0.859428 0.063813 0.372000 1.026697 0.877162 0.122309 0.344970 0.344970 0.592852 0.720302 1.000000
+max |a_ij| 4.18e0, max |b_i| 4.08e-1
+pairs of nodes not certified different: [(5, 4), (7, 6), (8, 3), (16, 15)]
+sanity test, orders 1..12: 7813 trees; residuals excluding 0: 0 of 2048 caterpillars, 0 of 5765 other trees; largest |residual| bound 2.12e-266; order 13: 1000 of the first 1000 exclude 0
+time 7 s
+  Newton: max|F| 3.71e-16, max|step| 2.71e-9
+  Newton: max|F| 1.17e-25, max|step| 1.78e-18
+  Newton: max|F| 2.92e-45, max|step| 1.01e-37
+  Newton: max|F| 4.33e-83, max|step| 9.66e-76
+  Newton: max|F| 2.84e-159, max|step| 8.76e-152
+  Krawczyk: box radius 1.00e-115; image radius <= 3.87e-197; norm of 1-YF' <= 3.87e-82; max|Y F(x0)| <= 7.28e-304: PASSED
+All 3047 trees, eleven dense rows and five noninitial marks: residuals enclose zero; maximum absolute upper bound 7.27e-164

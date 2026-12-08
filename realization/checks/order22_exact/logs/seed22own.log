@@ -1,0 +1,67 @@
+fixed: c_11 = 93/250, r_2 = h_2/d = 427/1000, c_2/a = 191/500
+  Newton: |F| 3.46e-107, |dx| 2.96e-108
+  Newton: |F| 6.28e-216, |dx| 2.19e-216
+  Newton: |F| 2.11e-433, |dx| 1.40e-432
+  Newton: |F| 6.86e-866, |dx| 2.08e-865
+  Newton: |F| 0e-1196, |dx| 6.66e-1201
+  Newton: |F| 0e-1196, |dx| 6.11e-1201
+  Newton: |F| 0e-1196, |dx| 1.27e-1200
+  Newton: |F| 0e-1196, |dx| 1.05e-1200
+Step 1: 9 equations for (a, c_6, c_8, c_9, c_10, d, h_8, rho, sigma)
+  Krawczyk (arb): n = 9, box radius 1.00e-60, max|K-x0| <= 5.19e-100: PASSED
+  Krawczyk (arb): n = 9, box radius 1.00e-500, max|K-x0| <= 5.19e-980: PASSED
+  Newton: |F| 2.81e-110, |dx| 5.21e-109
+  Newton: |F| 2.80e-218, |dx| 1.03e-216
+  Newton: |F| 1.75e-434, |dx| 5.72e-433
+  Newton: |F| 3.88e-867, |dx| 9.47e-866
+  Newton: |F| 0e-960, |dx| 6.01e-969
+  Newton: |F| 0e-960, |dx| 3.65e-968
+  Newton: |F| 0e-960, |dx| 2.24e-968
+  Newton: |F| 0e-960, |dx| 1.68e-968
+  Newton: |F| 0e-960, |dx| 3.29e-969
+Step 2: 3 equations t_19 = sum b t^2 = sum b c t^2 = 0 for (r_3, h_6, theta)
+  Krawczyk (arb): n = 3, box radius 1.00e-60, max|K-x0| <= 2.73e-104: PASSED
+  Krawczyk (arb): n = 3, box radius 1.00e-480, max|K-x0| <= 2.73e-944: PASSED
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+131 numbers certified nonzero; the smallest: c_4 - c_12 9.11e-3, c_5 - c_12 9.11e-3, c_9 - c_13 1.77e-2, eta_16 2.06e-2, c_11 - c_15 2.70e-2
+largest radius of a coefficient: A 2.17e-929, b 5.11e-935
+sum |b_i| 1.77e0
+nodes 0.000000 0.395678 0.517904 1.035807 1.035807 0.180834 0.180834 0.517904 0.859428 0.063813 0.372000 1.026697 0.877162 0.122309 0.344970 0.344970 0.592852 0.720302 1.000000
+max |a_ij| 4.18e0, max |b_i| 4.08e-1
+pairs of nodes not certified different: [(5, 4), (7, 6), (8, 3), (16, 15)]
+sanity test, orders 1..12: 7813 trees; residuals excluding 0: 0 of 2048 caterpillars, 0 of 5765 other trees; largest |residual| bound 2.12e-926; order 13: 1000 of the first 1000 exclude 0
+time 5 s
+largest radius [2.17e-929 +/- 5.85e-933] stored with rounding: see p22.py
+entries 380; my ball strictly inside the transferred interval, or both exactly 0: 380 (exactly 0: 208); widest transferred interval [4.34e-269 +/- 2.83e-272]
+b is exactly 0 on stages 2, 3, 4, 6 (both enclosures): True
+stages where b = 0 exactly: [2, 3, 4, 6]
+[N] word columns: dim F_2 = 1 (gap 0.15 / 0); largest entry off Z: 2.5e-937
+[N] word columns: dim F_3 = 2 (gap 0.67 / 2.5e-937); largest entry off Z: 2.5e-937
+[N] word columns: dim F_4 = 3 (gap 0.25 / 8.8e-937); largest entry off Z: 1.1e-936
+[N] word columns: dim F_5 = 5 (gap 0.054 / 2.5e-936); largest entry off Z: 1.0
+[N] word columns: dim F_6 = 7 (gap 0.096 / 6.5e-936); largest entry off Z: 1.1
+[N] rank of F_5 on the other stages: 1 ; F_4: 0
+[N] forests with 1 vertices: largest error at live stages 0, rank 0
+[N] forests with 2 vertices: largest error at live stages 2.5e-937, rank 0
+[N] forests with 3 vertices: largest error at live stages 4.1e-937, rank 0
+[N] forests with 4 vertices: largest error at live stages 1.1e-936, rank 0
+[N] forests with 5 vertices: largest error at live stages 1.1, rank 1
+t = Ac^4 - c^5/5 at stage 5: [0.0099360342 +/- 9.75e-12] (nonzero)
+b t^2, b c t^2, b c^2 t^2: [+/- 2.60e-932] [+/- 2.03e-932] [4.5440466e-9 +/- 4.22e-17]
+b_i, live stages: smallest abs [0.0073190 +/- 3.91e-8]
+[N] all trees of the seed:
+   order 1: defect 2.7e-945
+   order 2: dim S_1 = 1, max defect on the basis 5.7e-939, rank gap - / -
+   order 3: dim S_2 = 2, max defect on the basis 1.6e-938, rank gap 0.15 / 0
+   order 4: dim S_3 = 3, max defect on the basis 2.6e-938, rank gap 0.67 / 1.2e-938
+   order 5: dim S_4 = 4, max defect on the basis 4.5e-938, rank gap 0.25 / 1.0e-936
+   order 6: dim S_5 = 6, max defect on the basis 7.7e-938, rank gap 0.22 / 2.6e-936
+   order 7: dim S_6 = 8, max defect on the basis 2.1e-937, rank gap 0.096 / 6.7e-936
+   order 8: dim S_7 = 11, max defect on the basis 7.2e-936, rank gap 0.054 / 5.3e-935
+   order 9: dim S_8 = 13, max defect on the basis 2.9e-934, rank gap 0.021 / 9.5e-935
+   order 10: dim S_9 = 15, max defect on the basis 5.3e-933, rank gap 0.012 / 2.8e-933
+   order 11: dim S_10 = 17, max defect on the basis 5.6e-932, rank gap 0.021 / 1.7e-932
+   order 12: dim S_11 = 18, max defect on the basis 6.4e-931, rank gap 0.021 / 9.7e-932
+   order 13: dim S_12 = 19, max defect on the basis 0.41, rank gap 0.016 / 9.8e-1203
+time 5.34 s, peak memory 102800 kB
+exit 0

@@ -1,0 +1,59 @@
+representative of the functionals of S, T, H: top
+seed: largest radius [2.17e-929 +/- 5.85e-933]; stages with weight exactly 0: [2, 3, 4, 6]
+   Newton: max|F| 3.53e-13  max|step| 2.71e-9
+   Newton: max|F| 2.57e-23  max|step| 2.11e-18
+   Newton: max|F| 1.84e-41  max|step| 8.07e-37
+   Newton: max|F| 4.05e-78  max|step| 4.36e-74
+   Newton: max|F| 1.56e-152  max|step| 1.73e-148
+   Newton: max|F| 2.33e-301  max|step| 3.64e-297
+   Newton: max|F| 9.42e-599  max|step| 1.40e-594
+   Newton: max|F| 1.42e-1193  max|step| 6.43e-929
+   Newton: max|F| 0e-1198  max|step| 4.38e-929
+   Krawczyk n=17: radius 1.00e-100, max|K-x0| <= 8.17e-178, norm(1-YF') <= 8.17e-78 : PASSED
+   Krawczyk n=17: radius 1.00e-400, max|K-x0| <= 8.17e-778, norm(1-YF') <= 8.17e-378 : PASSED
+     s      0.640857782030472099068650661737   radius 2.2e-780
+     h      0.0534381683116686222774545559767   radius 1.4e-780
+     eta    0.0397313090797849139021179045124   radius 2.0e-781
+     x1     0.404316093572170943374212816274   radius 4.3e-781
+     x2     0.910184159545759099922488037758   radius 7.2e-781
+     x3     0.564880546930023875988338870556   radius 1.8e-780
+     y1     0.991843031688636702232707116259   radius 2.1e-781
+     y2     1.06133059500010305745481952346   radius 4.7e-780
+     y3     0.404316093572170943374212816274   radius 4.3e-781
+     a1     0.0493352995755920642315803338479   radius 8.1e-781
+     a2     -0.00593033015654073546061153791452   radius 2.2e-781
+     g1     -0.0776713303356379557888430042264   radius 2.2e-779
+     g2     -0.253024513640717928033113655103   radius 2.8e-780
+     g3     -25.7889291827552710629787267769   radius 8.2e-778
+     g4     -1.41967771710706148863986478754   radius 2.6e-779
+     alpha  0.0475304361138839689459561529158   radius 3.8e-781
+     beta   6.36958275546213705975399035644   radius 4.5e-779
+     nonzero: T1(A1)          [0.26587966 +/- 4.27e-9]
+     nonzero: T2(w)           [-7.1345984e-5 +/- 3.34e-13]
+     nonzero: T3(u)           [0.00062118124 +/- 4.13e-12]
+     nonzero: y1-h            [0.93840486 +/- 3.38e-9]
+     nonzero: S(q) row entry  [0.86477068 +/- 4.44e-9]
+   marks: [0.404316093572170943374212816274 +/- 6.99e-32] [0.910184159545759099922488037758 +/- 3.00e-31] [0.564880546930023875988338870556 +/- 9.33e-32] [0.165323009967535563723037791590 +/- 1.57e-32] ; radii 4.3e-781 7.2e-781 1.8e-780 1.9e-774
+   entry of the multiplication row of T at S (0 by proof): [+/- 1.49e-770]
+   stages 30 ; largest |a| [7.5503 +/- 1.23e-5] ; largest |entry of the dense rows| [1.3196e+8 +/- 3.80e+3] ; largest radius [4.2e-757 +/- 3.01e-759]
+   nodes of stages 21 to 30: [0.6408577820 +/- 3.05e-11] [0.6408577820 +/- 3.05e-11] [0.05343816831 +/- 1.67e-12] [0.9918430317 +/- 1.14e-11] [1.061330595 +/- 1.2e-13] [0.4043160936 +/- 2.79e-11] [0.4043160936 +/- 2.79e-11] [0.9101841595 +/- 4.58e-11] [0.5648805469 +/- 3.01e-11] [0.1653230100 +/- 3.25e-11]
+   nodes not certified different: [(5, 4), (7, 6), (8, 3), (16, 15), (20, 19), (22, 21), (27, 26)] ; smallest other distance [0.0081570 +/- 3.18e-8]
+   smallest distance of two marks [0.089816 +/- 1.60e-7]
+   profile t = Ac^4 - c^5/5 at stages 20 to 30: [+/- 2.39e-929] [0.00045562 +/- 1.76e-9] [-0.0029109 +/- 1.39e-8] [4.5597e-5 +/- 1.66e-10] [1.6284e-5 +/- 1.45e-10] [0.0082795 +/- 1.34e-8] [0.00081543 +/- 8.87e-10] [+/- 4.28e-769] [+/- 5.80e-769] [+/- 2.03e-767] [+/- 2.03e-764]
+   r t^2 for T1, T2, T3: [+/- 3.45e-772] [+/- 4.33e-770] [+/- 1.61e-770] ; sum |r| t^2: [0.000272 +/- 1.53e-7] [5.52e-6 +/- 4.96e-9] [2.80e-6 +/- 6.15e-10]
+   [N] all rooted trees (forests by spans):
+     order  1: dimension  1, dense rows 2.4e-776, marks 3.5e-783
+     order  2: dimension  1, dense rows 2.2e-768, marks 3.9e-776
+     order  3: dimension  2, dense rows 2.5e-767, marks 4.1e-775
+     order  4: dimension  3, dense rows 6.4e-767, marks 1.1e-774
+     order  5: dimension  4, dense rows 1.7e-766, marks 2.9e-774
+     order  6: dimension  6, dense rows 4.5e-766, marks 7.8e-774
+     order  7: dimension  8, dense rows 1.2e-765, marks 2.1e-773
+     order  8: dimension 11, dense rows 3.2e-765, marks 5.1e-772
+     order  9: dimension 13, dense rows 2.1e-763, marks 1.2e-770
+     order 10: dimension 16, dense rows 1.8e-762, marks 5.5e-770
+     order 11: dimension 20, dense rows 1.7e-761, marks 3.8e-769
+     order 12: dimension 24, dense rows 1.5e+8, marks 2.7
+   authors' intervals that contain my ball / number / largest scaled distance: marks (4, 4, '3.7e-194') ; A (816, 900, '0.20') ; first 20 rows of A (600, 600, '2.2e-269') ; dense rows (330, 330, '5.0e-171')
+time 2.75 s, peak memory 34208 kB
+exit 0

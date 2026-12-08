@@ -1,0 +1,11 @@
+dimension of the common kernel of the seed rows of order >= j on P_j, j = 6..10: [0, 1, 3, 5, 7]
+q in U(7): True
+Q = (t-s)q, Jq in U(8): True
+Q, Jq, J^2q, JQ, tQ in the kernel in degree 9: True
+their determinant on t^5..t^9: 3486907415376*s*(s - 1)
+(t-s)Jq = JQ + J^2 q (so T needs no further condition): True
+J((t-h)Q) = (t-y)JQ + (y-h)JQ - J^2 Q (so T((t-y)JQ) = T(J^2 Q) = T(JQ) = 0 gives T(J((t-h)Q)) = 0): True
+int_0^x t u = x int_0^x u - int_0^x Ju (so T3 = int_0^x1 with T3(Ju) = 0 has the node x1): True
+int_0^1 t u = int_0^1 u - int_0^1 Ju (formula for the fourth mark): True
+time 0.90 s, peak memory 51396 kB
+exit 0

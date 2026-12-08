@@ -1,0 +1,23 @@
+quintic irreducible over Q: True
+norm of disc is positive: True ; a square in Q: False (not a square => Q(k)[T] is a field)
+stages 15 ; strictly lower triangular: True ; A z = C z: True
+rows (order): [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]
+  length 0 words 1 all rows of order >= length exact so far: True
+  length 1 words 2 all rows of order >= length exact so far: True
+  length 2 words 4 all rows of order >= length exact so far: True
+  length 3 words 8 all rows of order >= length exact so far: True
+  length 4 words 16 all rows of order >= length exact so far: True
+  length 5 words 32 all rows of order >= length exact so far: True
+  length 6 words 64 all rows of order >= length exact so far: True
+  length 7 words 128 all rows of order >= length exact so far: True
+  length 8 words 256 all rows of order >= length exact so far: True
+  length 9 words 512 all rows of order >= length exact so far: True
+words tested: 1023
+s^2 a in <s a, a, u, s u, J u>, a = s v0 - 2 om: rank 5 consistent (all 9 coefficients): True
+s b - 2 J b = L0 u + L1 s u + L2 J u: True
+discriminant of g equals disc: True
+U(7): 7 rows of order >= 7, rank 6, kernel dimension 2; the listed polynomials are killed: True, their rank: 2
+U(8): 5 rows of order >= 8, rank 4, kernel dimension 5; the listed polynomials are killed: True, their rank: 5
+U(9): 2 rows of order >= 9, rank 2, kernel dimension 8; the listed polynomials are killed: True, their rank: 8
+time 1.30 s, peak memory 36164 kB
+exit 0
