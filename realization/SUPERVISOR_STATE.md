@@ -2,16 +2,17 @@
 
 Updated 2026-12-08, after the user's return.
 
-## Agents running (five)
+## Agents running (six)
 | Task | Directory | Notes |
 |---|---|---|
 | Linear order 14 with 24 stages: nonexistence proof, part 5 (continued at the user's request) | `one_more/order14_proof5/` | Cores 55-59, and 54 when the old job ends. First: dependency list, (S) and the classification, a formulation with fewer cases. If proved: independent check of everything used. |
 | Explicit order 16 with 31 stages (32: FINDINGS 86, numerical, checked, pushed; lower bound 29) | `one_more/order16_31/` | Cores 48-50. Follows `one_more/order16/` (finished): the linear part with 31 stages is solved numerically, eight tree equations in eight unknowns remain (its NOTES.md, Section 7; the new version of that file and the programs for 31 stages are not checked and not committed). |
 | Existence proof for DIRK order 17 with 29 stages (FINDINGS 88, numerical, pushed) | `checks/dirk_order17/` | Core 60. Follows `dirk/order17/` (finished). When done: read line by line, rerun, record. |
 | DIRK order 18 with at most 33 stages (Zhang 34; lower bound 30) | `dirk/order18/` | Cores 61-62. 11:10: structure with 32 stages with a favorable count, no method yet. |
-| Techniques of ChatGPT's methods of orders 21 to 23 (FINDINGS 83 to 85, 87; order 23 with 68 stages in `cgpt/order23/`): further gains at the same or other orders (asked by the user) | `moderate/explicit3/` | Cores 51-53. Targets: order 21 below 56, 22 below 60, 23 below 68; orders 17 to 20; general count. |
+| Explicit orders 17 to 21 below 37, 41, 45, 49, 54 stages | `moderate/explicit17to21/` | Cores 51-52. Dense-output structure with w = 5, and the two-ended structure of order 16 extended. |
+| Explicit orders 22 to 30 below 58, 62, 67, 74, 79, 88 (orders 22 to 27), general count | `moderate/explicit4/` | Core 53, then also 63. Follows `moderate/explicit3/` (finished; FINDINGS 90, 91: orders 21 to 26). |
 
-**In progress by the supervisor:** `cgpt/order23/` (68 stages, order 23; best before 71 modulo a prime, `nonlinear/build/`; lower bound 47). Power series and all trees modulo two primes passed; exact rebuild on core 63 of the workstation, folder `rk_sup_dec8` (`job23.done`, `cmp68.log`). Then record as FINDINGS 89 with credit to ChatGPT, add to THIRD_PARTY, README and `stage_bounds.md`, commit (not the 183 MB exact file), push.
+**In progress by the supervisor:** `cgpt/order24/` (74 stages, order 24, exact; our numerical method has 67). Passes `forest_random.py`; exact rebuild on core 63 of the workstation, folder `rk_sup_dec8` (`job24.done`, `cmp74.log`, `check74.log`). Then commit the folder (not the 45 MB exact file) with a short note in FINDINGS. New tool for all rooted trees at any order, in seconds: `checks/tools/forest_random.py FILE STAGES ORDER [SEED] [DIGITS]`.
 
 **Finished 2026-12-08, 10:30: nonexistence at linear order 14 with 24 stages (`one_more/order14_proof4/NOTES.md`). Not proved, no method found, nothing checked or committed.** In characteristic 0 (by the agent, conditional on (S) and the earlier classification): B-B for S against S (except 2x^2-7x+7 = 0), A-A for 21 pairs, A-B for A in a list of six families. Open: IIb-F2, II beta and II gamma, v0 in t^2 P over II beta, special points, gamma; many other cases only modulo one prime. Known problems in the earlier parts: `IIb.py` misses points (do not use it); "A != 0 on Q" in proof3 needs dim(V+JV+tV) = 5; 42 A1 solutions for Ia-F2 in proof3 are unexplained. The agent expects several more sessions. One refused command (inline workstation loop, minimal primes of four A1 systems), not repeated. Part 5 continues it. Job 3039318 on core 54 runs for some hours (`logs/d5mid.txt`), 3079830 on core 58 ends by 11:00.
 
