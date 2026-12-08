@@ -1,0 +1,11 @@
+# words35.jl LIN LINE: word test of the 35-stage tableau with random hidden parameters, dimensions of F_k, and the tree conditions of type (9,1) with one dead stage
+include("tab35.jl"); setprecision(BigFloat, 600); q = split(readlines(ARGS[1])[parse(Int, ARGS[2])]); de = parse(Int, q[1]); v = parse.(BigFloat, q[2:14])
+function newt(f, x; it=40, tol=big(10.)^(-150)); for k in 1:it; r = f(x); w = max.(big(.1), abs.(x)); M = ForwardDiff.jacobian(f, x).*w'; n = [sqrt(sum(abs2, M[i,:])) for i in eachindex(r)]; M = M./n; d = M'*(lu(M*M')\(r./n)); x -= w.*d; norm(d) < tol && return x; end; error("no convergence"); end
+v = newt(v->eq35(v, de), v); h = big.([.31,.83,.43,1.3,.71,.6,.37,1.17]); A, b, c, nod, P = tableau(v, de, h); n = length(b); println("stages ", n, " row sums ", Float64(maximum(abs.(vec(sum(A, dims=2))-c)))); println("c ", round.(Float64.(c), digits=4)); println("b ", round.(Float64.(b), sigdigits=2))
+g = MersenneTwister(1); C = Diagonal(c); worst = zeros(17)
+for L in 1:17, _ in 1:150; x = ones(BigFloat, n); w = big(1.); d = 0; for i in 1:L; if rand(g) < .5; x = A*x; w = w/(d+1); else; x = c.*x; end; d += 1; end; s = b.*x; worst[L] = max(worst[L], Float64(abs(sum(s)-w/(d+1))/maximum(abs.(s)))); end; println("words, relative errors, lengths 1..17: ", round.(worst, sigdigits=2))
+"defects F_k: columns of words of length k with polynomial 0"
+function defs(A, c, K); n = length(c); E = [ones(BigFloat, n, 1)]; F = [zeros(BigFloat, n, 0)]; o = ones(BigFloat, n); for k in 1:K; G = F[end]; B = hcat(G, A*G, c.*G, A*(c.^(k-1))-c.^k/k); push!(F, orth(B)); end; F[2:end]; end
+function orth(B); Q = Vector{BigFloat}[]; B = copy(B); for j in axes(B, 2); m = maximum(abs.(B[:,j])); m > 0 && (B[:,j] /= m); end
+    while true; nn = [norm(B[:,j]) for j in axes(B, 2)]; (isempty(nn) || maximum(nn) < 1e-60) && break; j = argmax(nn); x = B[:,j]/nn[j]; for y in Q; x -= dot(y, x)*y; end; x /= norm(x); push!(Q, x); for l in axes(B, 2); B[:,l] -= dot(x, B[:,l])*x; end; end; isempty(Q) ? zeros(BigFloat, size(B, 1), 0) : reduce(hcat, Q); end
+F = defs(A, c, 9); println("dim F_1..F_9: ", [size(f, 2) for f in F]); lv = [i for i in 1:n if abs(b[i]) > 1e-60]; println("live ", length(lv), " dead ", setdiff(1:n, lv)); li(M) = orth(M[lv,:]); println("live dims ", [size(li(f), 2) for f in F])

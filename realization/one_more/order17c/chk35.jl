@@ -1,0 +1,4 @@
+# chk35.jl LIN LINE: sums of core35.h against the direct sums of z35.jl (cols35); prints the reference values for hidden parameters HH0
+include("export35.jl"); q = split(readlines(ARGS[1])[parse(Int, ARGS[2])]); de = parse(Int, q[1]); v = parse.(BigFloat, q[2:14]); G, Tt, Tu, nod, P, er = setup35(v, de); h = big.([.31,.83,.43,1.3,.71,0.,.37,1.17]); z = cols35(nod, P, v[11], v[12], v[13], h); lv = [p for p in 1:4 if p != de]
+w = nod[lv]; t = vec(sum(ev(Tt, w[i])*z.t[lv[i],:] for i in 1:3)); u = vec(sum(ev(Tu, w[i])*z.t[lv[i],:] for i in 1:3)); l = z.n .- (1-v[11]); b = z.b; i4, i5 = 13, 14; g(x, y) = b[i4]*b[i5]/(b[i4]+b[i5])*(x[i4]-x[i5])*(y[i4]-y[i5])
+println("S ", Float64.([sum(b.*t.*t)-g(t,t), sum(b.*l.*t.*t), sum(b.*l.*l.*t.*t), sum(b.*t.*u)-g(t,u), sum(b.*l.*t.*u), sum(b.*u.*u)-g(u,u)])); println("t(1'), t(2') ", Float64.(t[10:11]), " De ratio ", Float64((t[i4]-t[i5])/(u[i4]-u[i5]))); println("W ", round.(Float64.(b[10:end]), sigdigits=5))
