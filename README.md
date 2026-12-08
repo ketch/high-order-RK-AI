@@ -42,7 +42,7 @@ For large p the smallest number of stages of explicit methods grows like p^(3/2)
 Coefficients of the new methods:
 
 - Explicit, order 12: `realization/one_more/order12_opt/methods/` (the most practical ones) and `realization/one_more/order12_nonlinear/methods/`
-- Explicit, orders 13 and 14: `realization/one_more/order13_nonlinear/methods/`, `realization/one_more/order14_nonlinear2/methods/`
+- Explicit, orders 13 and 14: `realization/one_more/order13_nonlinear/methods/`, `realization/one_more/order14_nonlinear2/methods/`; numerical methods of order 14 with smaller errors or coefficients: `realization/one_more/order13_14_opt/methods/`
 - Explicit, order 15: `realization/one_more/order15/methods/` (28 and 29 stages, numerical) and `realization/moderate/cert15/erk15_30_cert.txt` (30 stages)
 - Explicit, orders 17 to 20: `realization/moderate/explicit2/methods/`
 - DIRK, orders 14 and 15: `realization/dirk/order14_nonlinear/methods/`, `realization/dirk/order15/methods/`

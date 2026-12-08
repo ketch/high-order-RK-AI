@@ -2,7 +2,7 @@
 
 Updated 2026-12-08, after the user's return.
 
-## Agents running (six)
+## Agents running (five)
 | Task | Directory | Notes |
 |---|---|---|
 | Linear order 14 with 24 stages: nonexistence proof | `one_more/order14_proof4/` | Cores 54-59. Continues `one_more/order14_proof3/` (finished 2026-12-08: many cases closed modulo one prime, nothing in characteristic 0; status table in its NOTES.md, Section 0). The approved computation (type S against each B state) is done there. First task: is a complete proof realistic? If proved: independent check of everything used. |
@@ -10,7 +10,6 @@ Updated 2026-12-08, after the user's return.
 | Explicit order 15 with 28 stages: existence proof and check | `checks/order15_28/` | Separate agent, core 51. Then second check by the supervisor. |
 | DIRK order 16 with 26 stages | `dirk/order16b/` | Found, tested, recorded (FINDINGS 79). The agent finishes its notes and looks for better members. |
 | DIRK order 16 with 26 stages: existence proof and check | `checks/dirk_order16/` | Separate agent, core 63. Then second check by the supervisor. |
-| Better coefficients at orders 13 (22 stages) and 14 (25 stages) | `one_more/order13_14_opt/` | Cores 52-53. As `one_more/order12_opt/`. |
 
 ## Standing instructions from the user
 - **New plan (user, 2026-12-08): D. K. Zhang, M. Moenius and the user combine their results and publish them together. No separate write-up.** This folder was switched on 2026-12-08 to the cleaned history; its remote is `ketch/high-order-RK-AI` (private for now, to become public). Local hooks (`.git/hooks/check_private.py`) block commits and pushes that contain private data; never bypass them. Pushing needs the user's approval. Treat everything committed from now on as public.
@@ -49,6 +48,8 @@ For orders 13, 14 (explicit) and 15 (DIRK) the existence certificate has one aut
 2. **Two agents may have gone against the rule on refused commands.** (a) `order14_enum`: the enumeration was refused on the laptop (no memory cap, partly no time limit) and then run on the workstation with memory caps. (b) `dirk/order15`: a command with four searches (one on a core that was not assigned) and a diagnostic was refused; the searches were not relaunched, but new programs on assigned cores gave much of the diagnostic. Does the user object to using these results? The result of (b) was afterwards proved and checked independently.
 3. `realization/moderate/cert15/tmp/` can be deleted (the agent's own command to empty it was refused). Other refused command: a 100 s search of the order-13 agent; not repeated, not needed.
 4. Offered, not decided: an embedded method for the order-12 method.
+
+5. Better coefficients at orders 13 and 14: stopped with a moderate gain at order 14 (FINDINGS 80), because the order-12 methods are better in double precision. Can be continued from `one_more/order13_14_opt/NOTES.md`, Section 6. Cores 52-53 are free.
 
 ## Not committed
 - Unchecked: `one_more/order14/` (contains errors), `one_more/order14_proof/`, `one_more/order14_proof2/`, `one_more/order14_proof3/`, `one_more/order14_enum/`, `one_more/order14_nonlinear/` (first attempt, no method).
