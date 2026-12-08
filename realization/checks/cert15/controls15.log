@@ -1,0 +1,15 @@
+unchanged -> PASSES
+d + 1e-30 -> stops: should be 0: second (A) Jq
+w + 1e-30 -> stops: should be 0: second (A) Jq
+m1 + 1e-30 -> stops: should be 0: second (A) Jq
+m2 + 1e-30 -> stops: should be 0: second (A) Jq
+m3 + 1e-30 -> stops: should be 0: second (A) Jq
+X2 + 1e-30 -> stops: should be 0: second (A) Jq
+X3 + 1e-30 -> stops: should be 0: second (A) Jq
+X4 + 1e-30 -> stops: should be 0: second (A) Jq
+sqrt 21 -> sqrt 21 + 1e-30 -> stops: should be 0: first S: row sum
+-sqrt 21 (the conjugate method is also allowed) -> PASSES
+s1 = 1 (a node in use) -> stops: not certified nonzero: first S: node minus node of stage 12
+another free parameter X1 = 1/5 -> PASSES
+equations: all 20 balls contain 0 at the zero; after a change of any unknown by 1e-30 at least one does not
+null row of order 5 only, over F_131: failing conditions by order [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30130]

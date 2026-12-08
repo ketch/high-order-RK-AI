@@ -46,7 +46,7 @@ First parts: all trees through order K+1, for the dense output and for the marks
 ## 4. One mark of order K instead of K+1 (orders 15 and 20)
 
 OLD, Section 6, item 1: if e <= K-1, one mark may have order K only, provided the evaluation at t = 1 is one of the functionals <pi r .> on P_{e+1}. Here pi has the marks of order K+1 as zeros and r is in P_I, I = length of the chain. This shortens the chain by one.
-[N] It holds in both cases tried. `joinlin.py` solves the order conditions, which are linear in the scalings z, the coefficients of null rows and the weights of the first part: order 15, 522 equations, 66 unknowns, inconsistency 1e-132; order 20, 542 equations, 141 unknowns, 2e-121. The solution is unique. With stage errors O(h^(K+2)) in the second part, as in Theorem E, there is no solution at order 15 (inconsistency 2e-5); O(h^(K+1)) is needed. **A general proof is missing [C].**
+[N] It holds in both cases tried. `joinlin.py` solves the order conditions, which are linear in the scalings z, the coefficients of null rows and the weights of the first part: order 15, 522 equations, 66 unknowns, inconsistency 1e-132; order 20, 542 equations, 141 unknowns, 2e-121. The solution is unique. With stage errors O(h^(K+2)) in the second part, as in Theorem E, there is no solution at order 15 (inconsistency 2e-5); O(h^(K+1)) is needed. [Added by the supervisor: proved and checked as Theorem F in `../cert15/NOTES.md`. At order 15 the existence of an exact 30-stage method is proved there, with a better tableau, `../cert15/erk15_30_cert.txt`. For the 49 stages at order 20 the theorem has the right form, but no zero of the equations has been certified.]
 
 ## 5. Order 20 with 49 stages
 

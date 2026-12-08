@@ -1,0 +1,41 @@
+zero of the 20 equations
+  Newton step 0 4.64e-5
+  Newton step 1 6.18e-15
+  Newton step 2 2.86e-34
+  Newton step 3 9.44e-73
+  Newton step 4 6.53e-148
+  Newton step 5 2.08e-300
+  Newton step 6 1.42e-367
+  R = 2^-700: |Y F(x0)| <= 9.59e-345, |1 - Y F'| <= 5.04e-196 on the box: zero proved
+  d   =     0.466238504357279784933845560019  radius 9.59e-345
+  w   =     0.793610835686461548221972367721  radius 9.59e-345
+  m1  =     0.196347574937087978554962672646  radius 9.59e-345
+  m2  =     0.382917447050706459795325256287  radius 9.59e-345
+  m3  =       0.5908954907522130865946813623  radius 9.59e-345
+  X2  =     0.585928676043804627685972048459  radius 9.59e-345
+  X3  =   -0.0465516451966192570027432437544  radius 9.59e-345
+  X4  =     0.938886847590570179365196865518  radius 9.59e-345
+  l1  =     -4.07855749357568520684470806265  radius 9.59e-345
+  l2  =      1.14886920764349491796683480729  radius 9.59e-345
+  l3  =   0.00339956638256981840454739823622  radius 9.59e-345
+  k1  =     -21.4649379633941977272138990444  radius 9.59e-345
+  k2  =      5.45415926584614586162102745192  radius 9.59e-345
+  k3  =    -0.662402045046190936429178386283  radius 9.59e-345
+  k4  =    -0.222121973642073058414548068363  radius 9.59e-345
+  r0  =     -1958.19025114332537414014775804  radius 9.59e-345
+  r1  =      37609.8050732422924284504953349  radius 9.59e-345
+  r2  =     -98391.5896244059767890582706259  radius 9.59e-345
+  r3  =      87928.8186074438735107012023086  radius 9.59e-345
+  r4  =     -24931.9195701564602955896070854  radius 9.59e-345
+singular values of F' (not rigorous): largest 19.6  smallest 1.83e-15
+the same zero in large boxes (region of uniqueness):
+  R = 2^-60: |Y F(x0)| <= 9.59e-345, |1 - Y F'| <= 0.0023 on the box: zero proved
+  R = 2^-50: |Y F(x0)| <= 9.59e-345, |1 - Y F'| <= 2.36 on the box: TEST FAILS
+  R = 2^-40: |Y F(x0)| <= 9.59e-345, |1 - Y F'| <= 2.41e+3 on the box: TEST FAILS
+  R = 2^-30: |Y F(x0)| <= 9.59e-345, |1 - Y F'| <= 2.47e+6 on the box: TEST FAILS
+negative controls (all must fail):
+  R = 2^-700: |Y F(x0)| <= 1.0e-30, |1 - Y F'| <= 1.06e-21 on the box: TEST FAILS
+  R = 2^-700: |Y F(x0)| <= 9.84e-56, |1 - Y F'| <= 5.04e-196 on the box: TEST FAILS
+  R = 2^-700: |Y F(x0)| <= 4.62e-13, |1 - Y F'| <= 0.00109 on the box: TEST FAILS
+comparison with the center in param.json (data only):
+  largest difference 3.21e-286
