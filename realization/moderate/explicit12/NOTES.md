@@ -1,6 +1,6 @@
-# Order 29 with 95 and 94 stages, order 30 with 101; first parts for order 28 with 88
+# Order 29 with 95 and 94 stages, order 30 with 101 and 100; first parts for order 28 with 88
 
-**Result: three methods (Section 1) and two first parts K = 12 with four marks (Section 5).** Orders 28 with 88, 30 with 100, 31 with 107 are open. Jobs, commands and next steps: Section 7.
+**Result: four methods (Section 1) and two first parts K = 12 with four marks (Section 5).** Orders 28 with 88 and 31 with 107 are open. Jobs, commands and next steps: Section 7.
 
 Date: 2026-12-08. Continues `../explicit11/NOTES.md` (E11), `../explicit10/NOTES.md` (E10), `../explicit9/NOTES.md` (E9), `../explicit8/NOTES.md` (E8), `../explicit7/NOTES.md` (E7), `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified. The derivations were not checked by anyone else.
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
@@ -12,6 +12,9 @@ Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quote
 | 29 | 96 (E6) | 95 | 13, 13 | 42, 40 | TTt | `erk29_95_a.txt` | 4.0e-53; 9.2e-11 | 1.4e-53, 1.1e-52, 3.6e-45; 2.7e-4, 2.2e-4, 3.1e3 | 2.0e21, 1.5e7 |
 | 29 | 96 (E6) | **94** | 13, 13 | 42, 39 | TEt | `erk29_94_a.txt` | 9.5e-57; 5.9e-9 | 2.6e-60, 2.9e-59, 4.2e-51; 8.7e-6, 1.3e-5, 1.2 | 1.6e18, 1.4e10 |
 | 30 | 102 (E6) | **101** | 14, 13 | 48, 39 | TEt | `erk30_101_a.txt` | 4.7e-52; 4.2e-7 | 1.4e-45, 1.0e-44, 3.4e-37; 82, 3.3, 3.2e8 | 4.0e24, 1.7e7 |
+| 30 | 101 | **100** | 13, 14 | 42, 45 | TEPt | `erk30_100_a.txt` | 6.3e-53 (seed 4711); 1.0e-9 | 2.3e-48, 1.4e-47, 8.4e-41; 5.0e7, 2.8e8, 2.7e17 | 1.5e28, 1.8e10 |
+
+*Added by the supervisor, 2026-12-08, 19:00:* the method with 100 stages came from the job `u30P_1` of Section 7 (one core, first zero after about 9,800 s) and was built by `auto12.sh`. Zero: `data/u30P_zero1.jsonl`; high precision: `data/u30P_1.json`; logs `*u30P_1*`. First part `k13_A1.json`. The sentences below and Section 7 describe the state of 16:17.
 
 80 digits are stored. Both tests were run from the project root. First parts `k13_A1.json` (29) and `k14_E1.json` (30), seed `s31_p16_first.txt`, opening 5. Zeros: `data/P29T_fit.zeros.jsonl`, `data/P29E_fit.zeros.jsonl`, line 1 of each, and `data/u30E_1.jsonl`; high precision `data/P29T_fit_1.json`, `P29E_fit_1.json`, `u30E_1.json`.
 
