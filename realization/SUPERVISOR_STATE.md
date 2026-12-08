@@ -29,7 +29,8 @@ Updated 2026-12-08, about 03:50.
 | Nonlinear order 12 with 19 stages: exclude or construct | `one_more/order12_nonlinear/` | Started 03:45, cores 50-51. Zhang: 20. Uses the Proposition in Section 5 of `checks/one_more_order12/CHECK.md`. |
 | Nonlinear DIRK order 14: 20 or 21 stages | `dirk/order14_nonlinear/` | Started 04:50, cores 62-63. Starts from Theorem 3, Lemma 4 and Section 8 of `dirk/order14/NOTES.md` (checked, committed, FINDINGS 65). Zhang: 21. |
 | Check: nonnegative methods of order 6 need at least 9 stages | `checks/nonneg_order6/` | Started 05:05, cores 48-49. Checks `nonneg/order6/` (finished, not committed): 8 stages excluded with computer assistance, 9 stages reduced to six stage orders. If it passes: FINDINGS 67, PLAN, commit. Then possibly an agent on the six patterns. |
-| Linear order 14 with 24 stages: prove that it is impossible | `one_more/order14_proof/` | Started 04:00, cores 54-55. Follows `one_more/order14/` (finished, not committed, unchecked): overdetermined by 2, not 6 equations for 6 unknowns; generic types of halves excluded, mostly only modulo two primes; forced structure and degenerate nodes open. The new agent also checks these notes. If proved: lower bound 25 at order 14, also for nonlinear methods; needs its own independent check. |
+| Linear order 14 with 24 stages: complete the nonexistence proof | `one_more/order14_proof2/` | Started 05:15, cores 54-55. Continues `one_more/order14_proof/` (finished at 383k tokens; unchecked, not committed): forced structure up to special points, corrected list of half types, some pairs excluded, many types open (table 7a there). `one_more/order14/` contains errors (its types A, B, C do not exist). If proved: independent check, then lower bound 25 at order 14. |
+| The same question, exhaustive enumeration of halves over finite fields | `one_more/order14_enum/` | Started 05:15, cores 56-61. Independent test of the classification; must be calibrated on order 12 with 19 stages. |
 
 For each: read the notes, verify the key steps, then an independent check if the result is new or better than known ones, then record and commit, then report to the user. Say it if a command of an agent was refused; never run a refused command for an agent.
 
@@ -48,3 +49,4 @@ Scratchpad: `agents.txt` (agent ids), `agent_context.py` (context sizes), `cat_o
 - DIRK, linear problems: order 14 needs exactly 20 stages (FINDINGS 65, checked, committed). Nonlinear: open, agent started.
 - Explicit methods with 30, 37, 41, 45, 49 stages at orders 15, 17, 18, 19, 20 (Zhang 31, 38, 42, 46, 51), numerical, two separate tests, committed (FINDINGS 66). Order 16 not improved.
 - Nonnegative methods of order 6: a proof that 8 stages are impossible (so 9 or 10) is being checked.
+- Linear order 14 with 24 stages: no proof yet, but the possible structures are reduced to a finite list of cases; two agents continue (symbolic, and exhaustive over finite fields).
