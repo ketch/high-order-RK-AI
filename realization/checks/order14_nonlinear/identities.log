@@ -1,0 +1,11 @@
+opening general : stage 5 has order 4 for all 31 words of length <= 4; class Half agrees
+opening c_3 = c_4/2 : stage 5 has order 4 for all 31 words of length <= 4; class Half agrees
+left opening: Ac - c^2/2 = [0, -alpha**2/2, 0, 0, 0] (c_4 = 1)
+left half: conditions for nu_6, nu_7 (node c_6 = c_7 = k), B_4 = <(t-k)qq'>
+right half: nu_7, nu_8 (nodes x_7, x_8 = partners), nu_9 J = nu_7, nu_9(s-x_9) = 2nu_7 + nu_8
+right half: nu_10 (node x_10 = partner of x_11), nu_11 J = nu_9 + g delta_0, nu_11(s-x_11) = 3nu_9 + nu_10 + g delta_0
+B_6 after stage 11 contains om = Jv0, v0, sv0;  J(sv0) = s om - J om
+K = t L/56, <56 g K> = g(1) for deg g <= 6; 12 c^2 nu_11(K) / (equation of the notes) = 1
+halves.py: om, v0, nu_11, partner agree with these formulas
+ball arithmetic (40 bits): 479532 random operations contain the exact result
+control: singular 2 x 2 systems are rejected

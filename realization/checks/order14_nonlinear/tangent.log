@@ -1,0 +1,22 @@
+matrix (53272, 325) time 5 s
+[N] singular values 316..325 of the scaled Jacobian: 3.4e-10 2.3e-10 9.9e-11 6.1e-11 2.7e-11 5.7e-12 5.5e-12 7.1e-14 8.4e-15 5.3e-15
+candidates 600 time 9 s
+  rank >= 310 after 310 candidates, pivot -1.70e-13 +/- 9.35e-146
+  rank >= 311 after 311 candidates, pivot 4.97e-12 +/- 3.14e-144
+  rank >= 312 after 312 candidates, pivot -1.29e-12 +/- 9.59e-144
+  rank >= 313 after 313 candidates, pivot -3.62e-13 +/- 8.05e-144
+  rank >= 314 after 314 candidates, pivot -1.78e-13 +/- 7.20e-144
+  rank >= 315 after 315 candidates, pivot -2.21e-13 +/- 4.58e-143
+  rank >= 316 after 316 candidates, pivot -8.25e-14 +/- 5.59e-143
+  rank >= 317 after 317 candidates, pivot -5.92e-13 +/- 4.07e-141
+  rank >= 318 after 318 candidates, pivot -1.16e-12 +/- 2.25e-140
+  rank >= 319 after 319 candidates, pivot -2.34e-14 +/- 1.31e-141
+  rank >= 320 after 320 candidates, pivot -7.41e-15 +/- 6.16e-142
+  rank >= 321 after 321 candidates, pivot -5.08e-17 +/- 1.62e-142
+  rank >= 322 after 322 candidates, pivot -8.19e-19 +/- 3.65e-143
+gradients in ball arithmetic agree with double precision: 2.6e-11
+[I] 322 independent gradients: rank >= 322 of 325; smallest pivot 8.19e-19, radius 3.65e-143; 0 candidates skipped; time 43 s
+
+## control: rank 323 requested, 600 candidates
+gradients in ball arithmetic agree with double precision: 2.6e-11
+[I] 322 independent gradients: rank >= 322 of 325; smallest pivot 8.19e-19, radius 3.65e-143; 278 candidates skipped; time 86 s

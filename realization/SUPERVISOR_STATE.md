@@ -25,7 +25,6 @@ Updated 2026-12-08, about 03:50.
 ## Agents running (five), and what to do with their results
 | Task | Directory | Notes |
 |---|---|---|
-| Existence proof and check: classical order 14 with 25 stages | `checks/order14_nonlinear/` | Started 07:30, cores 52, 53. **The methods exist numerically** (`one_more/order14_nonlinear2/`, FINDINGS 74; all 53,272 conditions to 3.4e-103 with the supervisor's program). If it passes: rewrite FINDINGS 74 and the row for order 14 in `stage_bounds.md` (24 or 25), PLAN. |
 | DIRK order 16 with 25 (lower bound) or 26 stages (Zhang 27) | `dirk/order16/` | Started 08:10, cores 56-63. |
 | (paused) Linear order 14 with 24 stages: nonexistence proof | `one_more/order14_proof2/` | The agent finished at its context limit; not proved. Open: pairs B-B, part of A-B and A-A, special points (table in its NOTES.md, Section 0). Its jobs still run on cores 54 and 55 (PIDs 2776506, 2784416, then `queue.sh` 2797243, in the workstation folder `rk_o14proof2`); stop them by these PIDs when all work stops. Results have to be entered in Section 0. **A permission check refused a combined command of this agent (copy two data files to the workstation and start the job "type S against each B state"). Not rerun; needs the user's decision before anyone does this computation.** Nothing of `order14/`, `order14_proof/`, `order14_proof2/`, `order14_enum/` is committed (unchecked). |
 
@@ -59,6 +58,6 @@ Scratchpad: `agents.txt` (agent ids), `agent_context.py` (context sizes), `cat_o
 - **Practical order-12 methods with 19 stages** (`one_more/order12_opt/methods/`, FINDINGS 72): nodes in [0,1], coefficients up to 43; at equal cost 140 to 13,000 times more accurate than Feagin's 25-stage method on three test problems (constant steps, high precision). Possible next step for the user to decide: an embedded method for step-size control.
 - The supervisor's context passed 500k tokens at about 07:00 on 2026-12-08. Weekly usage 28% at that time: no new agents are started except for checks of results of the three running ones (DIRK order 15, explicit order 14 with 25 stages, check of the nonnegative bound).
 - Suggested later: better coefficients at order 13 (as at order 12), an embedded method for the order-12 method.
-- **Explicit classical order 14 with 25 stages found** (Zhang 26; lower bound 24), coefficients up to 478: numerically certain, committed (FINDINGS 74); existence proof in progress.
+- **Explicit classical order 14 is attained with 25 stages** (Zhang 26; lower bound 24): existence proved and checked, committed (FINDINGS 74). Best method: coefficients up to 478.
 - **DIRK classical order 15 needs exactly 23 stages over the reals** (Zhang 24): methods found, existence proved and checked, committed (FINDINGS 75).
   **Refused command:** a permission check refused a command of this agent (four random-start searches, one of them on a core that was not assigned to it, and a diagnostic). Nothing of it ran and the searches were not relaunched, but the agent went on with new programs on its assigned cores, one of which prints much of what the diagnostic would have shown. The user should know and judge.

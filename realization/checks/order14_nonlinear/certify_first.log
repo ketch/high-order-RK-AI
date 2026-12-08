@@ -1,0 +1,24 @@
+start: nu_12(J.), nu_12((t-w3).) in <values at w0, w0', w1, w2>: errors 4.39e-109 8.15e-108
+file s25_p14_first.txt | fixed: c_2 = c_4/3 | 1600 bits
+  Newton: |F| 9.55e-91, |dx| 3.81e-101
+  Newton: |F| 1.45e-182, |dx| 2.39e-191
+  Newton: |F| 3.33e-366, |dx| 2.43e-376
+18 equations for d k w0 w0' w1 w2 w3 s0 c D w w' r2 r3 x6 x8 x10 theta
+  Krawczyk: box radius 1.00e-90, largest image radius 2.47e-147, largest shift 4.23e-470: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 2.47e-427, largest shift 4.23e-470: PASSED
+  d     = 0.337434305060334  k     = 0.385376564305475  w0    = 0.464256683259464  w0'   = 0.740869439215357
+  w1    = 0.067025918145830  w2    = 0.218455231669365  w3    = 0.995240252093227  s0    = -0.693977302364435
+  c     = 0.293823569943755  D     = 0.014507832906983  w     = 0.278682169497052  w'    = -0.009293617140959
+  r2    = -0.078147886065470  r3    = 0.920046149665436  x6    = 0.124910721567200  x8    = 0.136206964475911
+  x10   = -0.097240136933491  theta = -0.116080536691914
+F_6 has dimension 8 (left half) and 7 (right half)
+  t_1 at stage 25: [-3.28e-472 +/- 1.64e-411]; relation of Lemma D: [-7.43e-472 +/- 3.63e-404]
+  t_2 at stage 25: [-1.70e-472 +/- 7.42e-412]; relation of Lemma D: [-2.68e-472 +/- 1.57e-404]
+tree equations on the enclosure that exclude 0: [] | b_25 - 1/56: [-5.06e-477 +/- 7.95e-415]
+353 numbers certified nonzero; the smallest: minor of F_6, right 1.23e-10, left f_5(w2) 7.81e-9, minor of F_6, left 7.00e-7, left zeta_12 1.43e-4, c_17-c_19 5.44e-4, det [t1, t2, ct1, ct2] on stages 8..11 6.48e-4, c_15-c_21 1.06e-3, c_15-c_22 1.06e-3, c_19-c_21 3.19e-3
+largest radius of a coefficient: A 2.65e-401, b 1.39e-409
+largest distance from the stored tableau: A 4.35e-103, b 4.72e-104
+max |a_ij| 8.17e7, max |b_i| 3.47e6 (time 3 s)
+trees of orders 1..14: 53272; residuals that exclude 0: 0; 0 of 8192 caterpillars, 0 of 43490 other trees, 0 of 1590 trees that use (13)-(18) | by order: {}
+largest |residual| bound 1.37e-281; order 15: 1000 of 1000 trees exclude 0
+time 20 s

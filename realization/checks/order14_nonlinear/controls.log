@@ -1,0 +1,111 @@
+CONTROL shift
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 1.00e-40: failed; box contains no zero
+
+CONTROL moment
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 2.47e-33: failed; box contains no zero
+
+CONTROL const
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 5.18e-41: failed; box contains no zero
+
+CONTROL sixdep
+  Jacobian not certified regular: divisor ball contains 0
+
+CONTROL notes
+  Krawczyk: box radius 1.00e-90, largest image radius 1.44e-155, largest shift 4.04e-473: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 1.44e-435, largest shift 4.04e-473: PASSED
+  t_1 at stage 25: [8.78e-472 +/- 9.95e-421]; relation of Lemma D: [5.86e-472 +/- 7.48e-416]
+  t_2 at stage 25: [7.10e-472 +/- 6.34e-421]; relation of Lemma D: [7.30e-472 +/- 4.70e-416]
+tree equations on the enclosure that exclude 0: [] | b_25 - 1/56: [-2.59e-477 +/- 2.95e-423]
+trees of orders 1..14: 53272; residuals that exclude 0: 0; 0 of 8192 caterpillars, 0 of 43490 other trees, 0 of 1590 trees that use (13)-(18) | by order: {}
+largest |residual| bound 5.59e-286; order 15: 1000 of 1000 trees exclude 0
+
+CONTROL EQ1
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 2.46e-473: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 4.69e-434, largest shift 2.46e-473: PASSED
+  t_1 at stage 25: [2.84e-40 +/- 3.41e-418]; relation of Lemma D: [2.84e-40 +/- 3.08e-413]
+  t_2 at stage 25: [7.60e-41 +/- 2.18e-418]; relation of Lemma D: [7.60e-41 +/- 1.94e-413]
+tree equations on the enclosure that exclude 0: [] | b_25 - 1/56: [2.80e-43 +/- 1.01e-420]
+trees of orders 1..14: 53272; residuals that exclude 0: 32973; 4096 of 8192 caterpillars, 27497 of 43490 other trees, 1380 of 1590 trees that use (13)-(18) | by order: {'order 14': 32973}
+largest |residual| bound 1.00e-40; order 15: 1000 of 1000 trees exclude 0
+
+CONTROL EQ2
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 4.22e-474: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 4.69e-434, largest shift 4.22e-474: PASSED
+  t_1 at stage 25: [1.78e-472 +/- 3.41e-418]; relation of Lemma D: [1.18e-472 +/- 3.08e-413]
+  t_2 at stage 25: [1.57e-472 +/- 2.18e-418]; relation of Lemma D: [1.61e-472 +/- 1.94e-413]
+tree equations on the enclosure that exclude 0: [] | b_25 - 1/56: [-6.76e-477 +/- 1.01e-420]
+trees of orders 1..14: 53272; residuals that exclude 0: 17055; 2048 of 8192 caterpillars, 14044 of 43490 other trees, 963 of 1590 trees that use (13)-(18) | by order: {'order 13': 594, 'order 14': 16461}
+largest |residual| bound 8.42e-36; order 15: 1000 of 1000 trees exclude 0
+
+CONTROL EQ5
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 1.64e-473: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 4.69e-434, largest shift 1.64e-473: PASSED
+  t_1 at stage 25: [2.25e-32 +/- 3.41e-418]; relation of Lemma D: [2.25e-32 +/- 3.08e-413]
+  t_2 at stage 25: [1.76e-33 +/- 2.18e-418]; relation of Lemma D: [1.76e-33 +/- 1.94e-413]
+tree equations on the enclosure that exclude 0: [] | b_25 - 1/56: [5.04e-36 +/- 1.01e-420]
+trees of orders 1..14: 53272; residuals that exclude 0: 49822; 7744 of 8192 caterpillars, 40488 of 43490 other trees, 1590 of 1590 trees that use (13)-(18) | by order: {'order 9': 100, 'order 10': 400, 'order 11': 1299, 'order 12': 3906, 'order 13': 11144, 'order 14': 32973}
+largest |residual| bound 3.08e-33; order 15: 1000 of 1000 trees exclude 0
+
+CONTROL EQ11
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 2.47e-473: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 4.69e-434, largest shift 2.47e-473: PASSED
+  t_1 at stage 25: [-4.84e-37 +/- 3.41e-418]; relation of Lemma D: [-4.84e-37 +/- 3.08e-413]
+  t_2 at stage 25: [-2.37e-37 +/- 2.18e-418]; relation of Lemma D: [-2.37e-37 +/- 1.94e-413]
+tree equations on the enclosure that exclude 0: [] | b_25 - 1/56: [-9.14e-41 +/- 1.01e-420]
+trees of orders 1..14: 53272; residuals that exclude 0: 45185; 5632 of 8192 caterpillars, 37963 of 43490 other trees, 1590 of 1590 trees that use (13)-(18) | by order: {'order 12': 3086, 'order 13': 10806, 'order 14': 31293}
+largest |residual| bound 1.73e-38; order 15: 1000 of 1000 trees exclude 0
+
+CONTROL EQ13
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 1.85e-473: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 4.69e-434, largest shift 1.85e-473: PASSED
+  t_1 at stage 25: [2.03e-40 +/- 3.41e-418]; relation of Lemma D: [4.89e-472 +/- 3.08e-413]
+  t_2 at stage 25: [5.94e-472 +/- 2.18e-418]; relation of Lemma D: [6.11e-472 +/- 1.94e-413]
+tree equations on the enclosure that exclude 0: ['S11'] | b_25 - 1/56: [6.11e-44 +/- 1.01e-420]
+trees of orders 1..14: 53272; residuals that exclude 0: 1380; 0 of 8192 caterpillars, 0 of 43490 other trees, 1380 of 1590 trees that use (13)-(18) | by order: {'order 13': 210, 'order 14': 1170}
+largest |residual| bound 3.11e-40; order 15: 1000 of 1000 trees exclude 0
+
+CONTROL EQ16
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 1.67e-473: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 4.69e-434, largest shift 1.67e-473: PASSED
+  t_1 at stage 25: [-2.97e-40 +/- 3.41e-418]; relation of Lemma D: [4.63e-472 +/- 3.08e-413]
+  t_2 at stage 25: [5.63e-472 +/- 2.18e-418]; relation of Lemma D: [5.79e-472 +/- 1.94e-413]
+tree equations on the enclosure that exclude 0: ['C11'] | b_25 - 1/56: [-8.95e-44 +/- 1.01e-420]
+trees of orders 1..14: 53272; residuals that exclude 0: 1380; 0 of 8192 caterpillars, 0 of 43490 other trees, 1380 of 1590 trees that use (13)-(18) | by order: {'order 14': 1380}
+largest |residual| bound 7.47e-40; order 15: 1000 of 1000 trees exclude 0
+
+CONTROL theta
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 3.84e-473: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 4.69e-434, largest shift 3.84e-473: PASSED
+  t_1 at stage 25: [8.61e-472 +/- 3.41e-418]; relation of Lemma D: [5.86e-472 +/- 3.08e-413]
+  t_2 at stage 25: [7.11e-472 +/- 2.18e-418]; relation of Lemma D: [7.30e-472 +/- 1.94e-413]
+tree equations on the enclosure that exclude 0: ['S11', 'S12', 'S22', 'C11', 'C12', 'C22'] | b_25 - 1/56: [-9.31e-477 +/- 1.01e-420]
+trees of orders 1..14: 53272; residuals that exclude 0: 1590; 0 of 8192 caterpillars, 0 of 43490 other trees, 1590 of 1590 trees that use (13)-(18) | by order: {'order 13': 210, 'order 14': 1380}
+largest |residual| bound 1.92e-35; order 15: 1000 of 1000 trees exclude 0
+
+CONTROL x6
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 3.84e-473: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 4.69e-434, largest shift 3.84e-473: PASSED
+  t_1 at stage 25: [1.49e-35 +/- 3.41e-418]; relation of Lemma D: [5.86e-472 +/- 3.08e-413]
+  t_2 at stage 25: [9.58e-36 +/- 2.18e-418]; relation of Lemma D: [7.30e-472 +/- 1.94e-413]
+tree equations on the enclosure that exclude 0: ['S11', 'S12', 'S22', 'C11', 'C12', 'C22'] | b_25 - 1/56: [-4.85e-39 +/- 1.01e-420]
+trees of orders 1..14: 53272; residuals that exclude 0: 1590; 0 of 8192 caterpillars, 0 of 43490 other trees, 1590 of 1590 trees that use (13)-(18) | by order: {'order 13': 210, 'order 14': 1380}
+largest |residual| bound 7.54e-35; order 15: 1000 of 1000 trees exclude 0
+
+CONTROL r3
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 3.84e-473: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 4.69e-434, largest shift 3.84e-473: PASSED
+  t_1 at stage 25: [1.29e-37 +/- 3.41e-418]; relation of Lemma D: [5.86e-472 +/- 3.08e-413]
+  t_2 at stage 25: [8.27e-38 +/- 2.18e-418]; relation of Lemma D: [7.30e-472 +/- 1.94e-413]
+tree equations on the enclosure that exclude 0: ['S11', 'S12', 'S22', 'C11', 'C12', 'C22'] | b_25 - 1/56: [-4.19e-41 +/- 1.01e-420]
+trees of orders 1..14: 53272; residuals that exclude 0: 1590; 0 of 8192 caterpillars, 0 of 43490 other trees, 1590 of 1590 trees that use (13)-(18) | by order: {'order 13': 210, 'order 14': 1380}
+largest |residual| bound 1.01e-35; order 15: 1000 of 1000 trees exclude 0
+
+CONTROL w1
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 3.84e-473: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 4.69e-434, largest shift 3.84e-473: PASSED
+  t_1 at stage 25: [3.13e-36 +/- 3.41e-418]; relation of Lemma D: [1.81e-36 +/- 3.08e-413]
+  t_2 at stage 25: [2.43e-36 +/- 2.18e-418]; relation of Lemma D: [2.22e-36 +/- 1.94e-413]
+tree equations on the enclosure that exclude 0: ['S11', 'S12', 'S22', 'C11', 'C12', 'C22'] | b_25 - 1/56: [-1.53e-40 +/- 1.01e-420]
+trees of orders 1..14: 53272; residuals that exclude 0: 53169; 8128 of 8192 caterpillars, 43451 of 43490 other trees, 1590 of 1590 trees that use (13)-(18) | by order: {'order 7': 20, 'order 8': 77, 'order 9': 286, 'order 10': 719, 'order 11': 1842, 'order 12': 4766, 'order 13': 12486, 'order 14': 32973}
+largest |residual| bound 2.79e-34; order 15: 1000 of 1000 trees exclude 0
+
