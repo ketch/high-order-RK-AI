@@ -1,0 +1,41 @@
+a seed 0 order conditions 4e-16, p-3eps/2 -5e-15, equations of the linear program 1e-16 (largest term 0.091), smallest variable -0.062, nodes [0.218 0.598 0.914 0.554 0.793 0.468]
+a seed 9 order conditions 4e-16, p-3eps/2 -4e-15, equations of the linear program 6e-17 (largest term 0.044), smallest variable -0.0074, nodes [0.186 0.557 0.901 0.466 0.812 0.467]
+a seed 11 order conditions 4e-16, p-3eps/2 -3e-15, equations of the linear program 2e-16 (largest term 0.065), smallest variable -0.013, nodes [0.276 0.724 1.    0.627 0.823 0.323]
+a seed 12 order conditions 2e-16, p-3eps/2 3e-16, equations of the linear program 1e-16 (largest term 0.061), smallest variable -0.01, nodes [0.276 0.724 1.    0.638 0.815 0.458]
+b2 seed 3 order conditions 4e-16, p-3eps/2 6e-16, equations of the linear program 2e-16 (largest term 0.083), smallest variable -0.029, nodes [0.276 0.724 1.    0.624 0.706 0.251]
+b2 seed 6 order conditions 2e-16, p-3eps/2 -2e-15, equations of the linear program 6e-17 (largest term 0.06), smallest variable -0.021, nodes [0.276 0.724 1.    0.413 0.759 0.525]
+b2 seed 13 order conditions 6e-16, p-3eps/2 2e-16, equations of the linear program 1e-16 (largest term 0.083), smallest variable -0.073, nodes [0.276 0.724 1.    0.374 0.614 0.172]
+b2 seed 14 order conditions 4e-16, p-3eps/2 -1e-15, equations of the linear program 8e-17 (largest term 0.11), smallest variable -0.044, nodes [0.264 0.965 0.691 0.607 0.72  0.243]
+b3 seed 0 order conditions 4e-16, p-3eps/2 -8e-16, equations of the linear program 2e-16 (largest term 0.083), smallest variable -0.055, nodes [0.276 1.    0.724 0.45  0.665 0.062]
+b3 seed 4 order conditions 4e-16, p-3eps/2 -4e-16, equations of the linear program 2e-16 (largest term 0.083), smallest variable -0.055, nodes [0.276 1.    0.724 0.416 0.66  0.026]
+b3 seed 6 order conditions 9e-15, p-3eps/2 -8e-16, equations of the linear program 1e-16 (largest term 0.083), smallest variable -0.058, nodes [0.276 1.    0.724 0.213 0.651 0.346]
+b3 seed 9 order conditions 7e-16, p-3eps/2 9e-16, equations of the linear program 1e-16 (largest term 0.083), smallest variable -0.053, nodes [0.276 1.    0.724 0.382 0.666 0.049]
+a expressions of verify.cpp and of the Python model at 41 points: largest distance 0.0e+00, width of the enclosures 9.5e-13
+b2 expressions of verify.cpp and of the Python model at 41 points: largest distance 0.0e+00, width of the enclosures 8.9e-13
+b3 expressions of verify.cpp and of the Python model at 41 points: largest distance 0.0e+00, width of the enclosures 1.7e-12
+II0 expressions of verify.cpp and of the Python model at 41 points: largest distance 0.0e+00, width of the enclosures 1.4e-13
+II1 expressions of verify.cpp and of the Python model at 41 points: largest distance 0.0e+00, width of the enclosures 2.0e-13
+II2 expressions of verify.cpp and of the Python model at 41 points: largest distance 0.0e+00, width of the enclosures 1.4e-13
+II3 expressions of verify.cpp and of the Python model at 42 points: largest distance 0.0e+00, width of the enclosures 2.1e-13
+II4 expressions of verify.cpp and of the Python model at 40 points: largest distance 0.0e+00, width of the enclosures 2.0e-13
+II5 expressions of verify.cpp and of the Python model at 41 points: largest distance 0.0e+00, width of the enclosures 2.0e-13
+II6 expressions of verify.cpp and of the Python model at 41 points: largest distance 0.0e+00, width of the enclosures 1.4e-13
+II7 expressions of verify.cpp and of the Python model at 41 points: largest distance 0.0e+00, width of the enclosures 1.6e-13
+II8 expressions of verify.cpp and of the Python model at 44 points: largest distance 0.0e+00, width of the enclosures 2.2e-13
+II9 expressions of verify.cpp and of the Python model at 43 points: largest distance 0.0e+00, width of the enclosures 3.1e-13
+II10 expressions of verify.cpp and of the Python model at 41 points: largest distance 0.0e+00, width of the enclosures 3.8e-13
+II11 expressions of verify.cpp and of the Python model at 42 points: largest distance 0.0e+00, width of the enclosures 2.2e-13
+10-stage method: smallest variable 1.53e-04, largest deviation in the equations 1.4e-17, inequality -2.6e-04
+general program with three stages in U_0 against model3, 300 points: largest relative difference of the smallest violation 1.6e-13
+slice of 4 parameters around the 10-stage method: 5 of 2000 random points feasible
+boxes that contain the method: POINT LEFT 57
+60 points, half of them near the method: 5 feasible, all kept; 55 infeasible, of which 54 excluded
+42 planted solutions, all kept by search.py and verify.cpp; without the shift the same points are excluded. Relative shifts: smallest 0.0020, median 0.048
+a    without sig: smallest violation -0.00058; 5 points with a solution, all kept, e.g. [1.0854 0.556  0.6557 0.9532]
+a    without kap: smallest violation -0.00137; 7 points with a solution, all kept, e.g. [1.0921 0.4222 0.3898 0.8504]
+b2   without sig,kap: smallest violation -0.00047; 7 points with a solution, all kept, e.g. [1.0664 0.5793 0.3093 0.8063]
+b3   without sig,kap: smallest violation -0.00038; 7 points with a solution, all kept, e.g. [1.0564 0.4545 0.2811 0.707 ]
+II0  mu/eps up to 3.4: smallest violation -0.00043; 2 points with a solution, all kept, e.g. [0.8089 0.653  3.3995 0.3983]
+II6  mu/eps up to 3.4: smallest violation -0.00122; 2 points with a solution, all kept, e.g. [0.981  0.5888 3.2558 0.1947]
+II9  mu/eps up to 3.4: smallest violation -0.00020; 7 points with a solution, all kept, e.g. [1.0175 0.6035 3.3992 0.6213]
+II11 mu/eps up to 3.4: smallest violation -0.00033; 6 points with a solution, all kept, e.g. [1.0488 0.6098 3.3925 0.5867]
