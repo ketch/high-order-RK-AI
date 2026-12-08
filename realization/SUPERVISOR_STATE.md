@@ -1,15 +1,16 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, 12:30. FINDINGS go up to 110; the next number is 111.
+Updated 2026-12-08, 12:27. FINDINGS go up to 110; the next number is 111.
 
-## Agents running (five)
+## Agents running
 | Task | Directory | Notes |
 |---|---|---|
-| Linear order 14 with 24 stages: nonexistence proof, part 6 (continued at the user's request) | `one_more/order14_proof6/` | Cores 55-59, and 54 when the old job ends. Follows `order14_proof5/` (finished): (S) derived at both ends, gamma excluded, most of type A settled in characteristic 0, all unchecked; main obstacle B-B. The computation `N1.py` with saturations (proof5, Section 11) was refused by a permission check; the user allowed it on 2026-12-08 (this computation only, on the workstation), and the agent was told. If proved: independent check of everything used. |
+| Linear order 14 with 24 stages: nonexistence proof, part 7 (continued at the user's request) | `one_more/order14_proof7/` | Cores 34-39, 54, 56, 57, 59. Follows `order14_proof6/` (finished; its Section 0 lists all cases with status; unchecked, not committed). Closed equations for B-B; I alpha against itself nearly settled; other B-B pairs and parts of type A open. If proved: independent check of everything used. |
+| Check of the closed system of this proof (parts 5 and 6) | `checks/order14_lower_closed/` | Cores 32, 33, 55, 58. Pass errors on to the agent of part 7. |
 | Explicit order 17 with at most 36 stages (now 37; lower bound 32) | `one_more/order17/` (second agent in the same folder) | Two-ended structure, opening (10,0). Order 16 with 31 stages is finished (FINDINGS 95; `one_more/order16/`, `one_more/order16_31/`, pushed). |
 | DIRK order 20 with 40, then 39 stages (now 41; lower bound 35), then counts for orders 21, 22 | `dirk/order20/` (second agent in the same folder) | Order 19 with 36 stages is finished (FINDINGS 104, pushed). The live part needs an explicit form; the old solver was not good enough. |
 | Explicit orders 20, 21, 22 with 47, 52, 56 stages (now 48, 53, 57: FINDINGS 108, 100, 109) | `moderate/explicit20to22/` (new agent) | Follows `moderate/explicit17to21/` (finished, pushed), Section 7, item 1. Cores 12-23, 51, 52, 60. |
-| Explicit orders 28, 29, 30 with 90, 96, 102 stages (running), then 31, 32; known: orders 23 to 30 with 62, 66, 73, 78, 85, 91, 97, 103 | `moderate/explicit5/` | Found here: order 24 with 66, orders 25, 26, 27 with 73, 78, 85 (FINDINGS 105, 106, 110, 107, pushed; only the methods are committed so far, notes and programs when the agent finishes). |
+| Explicit order 23 with 61, orders 25 to 27 with 72, 77, 84, orders 28 to 30 with 90, 96, 102 stages, then 31, 32 (now 62, 73, 78, 85, 91, 97, 103) | `moderate/explicit6/` (new agent) | Cores 24-31, 53, 63. Follows `moderate/explicit5/` (finished: FINDINGS 105, 106, 107, 110; its searches still run, see its NOTES.md). |
 
 **Finished 2026-12-08, 11:50:** existence proof for DIRK order 17 with 29 stages (`checks/dirk_order17/`, FINDINGS 93, checked, pushed).
 `cgpt/order21` to `order24`, `order27` are checked, recorded and pushed. Tool for all rooted trees at any order, in seconds: `checks/tools/forest_random.py FILE STAGES ORDER [SEED] [DIGITS]`.
@@ -31,7 +32,8 @@ Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 - If a command of an agent is refused by a permission check, nobody runs it in another form; tell the user.
 - `cgpt/` (ChatGPT's work) is the user's folder: do not edit it; its methods and notes are committed once checked, without the large exact tableaux. The two deleted scripts there (`order15-extension-test.py`, `order15-stage-replacement.py`) are the user's matter; leave them. `literature/` is never committed.
-- Order-14 agent at 380k tokens at 12:30: replace it from its notes soon.
+- The order-17 agent finished a turn and waits for its jobs on the workstation: read `out/pfl8.log` to `pfl11.log`, `gP48.log`, `gR49.log` there, then resume it or start a successor from its notes (333k tokens).
+- `cgpt/order31/` (113 stages numerical, 116 exact) and `cgpt/certified-gaps/` are new; ChatGPT was still writing there. Check them when the user says they are finished; then exact counts at orders 28 to 31 change in the plots.
 
 ## Results: where they are
 README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 110 are from 2026-12-08). Best counts now: explicit, orders 12 to 30: 19, 22, 25, 28, 31, 37, 40, 44, 48, 53, 57, 62, 66, 73, 78, 85, 91, 97, 103 (orders 12 to 15 proved, the others numerical); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 41 (orders 14 to 17 proved).
