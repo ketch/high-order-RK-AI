@@ -15,7 +15,7 @@ Updated 2026-12-08, about 02:55.
 - The laptop shell is zsh with `noclobber`: see the section in the project's `CLAUDE.md`, and mention it in every agent brief.
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 
-## Done (FINDINGS.md items 46 to 59, `stage_bounds.md`, all committed)
+## Done (FINDINGS.md items 46 to 60, `stage_bounds.md`, all committed)
 Explicit: lower bounds 5q-11, 5q-8; growth p^{3/2}; better bounds from p = 32; linear methods with (2/3)p^{3/2}; nonlinear methods with (2/3)p^{3/2} + 3p + O(sqrt p) (`nonlinear/PROOF.md`); exact methods of orders 8, 10 to 14 with 11, 16, 19, 22, 26, 29 stages. Moenius's preprint checked; priority for the p^{3/2} theorem is theirs (published 2026-12-06). SDIRK: at most p^2/8 + 15p/8 stages; the lower bound p(p+2)/8 is Zhang's.
 
 ## Agents running, and what to do with their results
@@ -25,7 +25,7 @@ Explicit: lower bounds 5q-11, 5q-8; growth p^{3/2}; better bounds from p = 32; l
 4. `moderate/explicit/`: try to beat Zhang's explicit counts 20, 23, 26, 31, 34, 38, 42, 46, 51 at p = 12..20.
 5. `moderate/dirk/` finished: a DIRK method of order 19 with 37 stages (Zhang: 38), numerical; the supervisor confirmed it with a separate series test (defects at most 3e-45). Committed as numerical (FINDINGS 59); no certification for now (see the instructions above). A fresh agent continues in `moderate/dirk2/`: order 20 with 41 stages, then other orders and SDIRK.
 6. `one_more/order12/` finished; check running in `checks/one_more_order12/`. Claim: for linear problems 19 stages suffice at order 12 (= lower bound). The supervisor tested the tableau with separate code (relative errors below 1e-55). Nonlinear order 12 with 19 stages: open.
-7. `one_more/pattern/` finished; check running in `checks/one_more_pattern/`. Claims: for linear problems 22 stages suffice at order 13 (= lower bound) and 25 at order 14 (numerical). The supervisor tested both tableaux with separate code (relative errors below 1e-53).
+7. Done and committed (FINDINGS 60): linear problems, order 13 with exactly 22 stages, order 14 with 25 (`one_more/pattern/`, `checks/one_more_pattern/`). Open: 24 stages at order 14; nonlinear problems.
 8. Done: `writeup/proof/dirk_bounds.tex`, the LaTeX note on the DIRK lower bounds, checked in `checks/dirk_note/`, corrected and committed. It reads references from `short_proofs.aux`. From now on the user may edit it: re-read it before any change.
 For each: read the notes, verify the key steps, then an independent check if the result is new or better than known ones, then record and commit, then report to the user.
 

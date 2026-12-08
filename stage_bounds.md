@@ -38,6 +38,7 @@ source could not be accessed.
   `realization/superlinear/step_two/NOTES.md`).
   *The rate is optimal for linear problems:* explicit methods with about $\frac23p^{3/2}$ stages satisfy all caterpillar conditions of order $p$
   (FINDINGS 52, 53, `realization/quadratic/`), for example 24, 61 and 184 stages at orders 12, 20 and 40. They do not have this order for nonlinear problems, so the upper bounds in the table above are not affected.
+  *Order 13 needs exactly 22 stages for linear problems*, and order 14 needs 24 or 25 (FINDINGS 60; existence proved with interval arithmetic).
   *Nonlinear problems have the same rate:* M. Moenius (doi:10.5281/zenodo.24887326, 2026-12-06; checked here, not peer reviewed) proves the lower bound with the same leading
   constant, one day before ours, and constructs methods of order $p$ with $\frac43p^{3/2}+O(p^{5/4})$ stages (FINDINGS 54).
   With our methods for linear problems this improves to at most $\frac23p^{3/2}+4p$ stages for every $p\ge3$ (FINDINGS 55, `realization/nonlinear/PROOF.md`).
