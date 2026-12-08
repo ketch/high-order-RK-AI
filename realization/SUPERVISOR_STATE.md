@@ -1,6 +1,6 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, 12:27. FINDINGS go up to 124; the next number is 125.
+Updated 2026-12-08, 12:27. FINDINGS go up to 125; the next number is 126.
 
 ## Agents running
 | Task | Directory | Notes |
@@ -8,7 +8,7 @@ Updated 2026-12-08, 12:27. FINDINGS go up to 124; the next number is 125.
 | Linear order 14 with 24 stages: nonexistence proof, part 8 (continued at the user's request) | `one_more/order14_proof8/` | Cores 32-39, 54-59. Follows `order14_proof7/` (finished, not committed; Section 0 lists all cases with status). Three of ten B-B pairs settled; other pairs and parts of type A open. If proved: independent check of all computations. |
 | (finished) Check of the closed system of this proof (parts 5 and 6): correct after small repairs | `checks/order14_lower_closed/` | Not committed, as the proof is not complete. |
 | Explicit order 17: 36 stages found (FINDINGS 118); now notes and the question of 35 (lower bound 32) | `one_more/order17b/` | Cores 0-11, 48-50. |
-| DIRK order 20 with 39 stages (now 40, FINDINGS 111; lower bound 35), order 21 with 44 | `dirk/order20c/` (new agent) | Cores 40-47, 61, 62. Follows `dirk/order20/` (finished, pushed; Sections 6d, 6e). Everything except four tree equations is solved for 39 stages; jobs of the old folder `rk_dirk20` still run. |
+| DIRK order 21 with 44 stages (order 20 with 39 is found, FINDINGS 125; lower bound 35) | `dirk/order20c/` | Cores 40-47, 61, 62. Follows `dirk/order20/` (finished, pushed; Section 6e: counts for order 21). |
 | Explicit order 20 with 47 stages (now 48: FINDINGS 108); orders 21, 22 with 52, 56 are found (FINDINGS 115, 116) | `moderate/explicit20to22/` (new agent) | Follows `moderate/explicit17to21/` (finished, pushed), Section 7, item 1. Cores 12-23, 51, 52, 60. |
 | Explicit order 23 with 60 or 61, order 24 with 64 or 65, then 31, 32 (now 62, 66; orders 25 to 30 with 72, 77, 84, 90, 96, 102 are found) | `moderate/explicit6/` (new agent) | Cores 24-31, 53, 63. Follows `moderate/explicit5/` (finished: FINDINGS 105, 106, 107, 110; its searches still run, see its NOTES.md). |
 
@@ -35,7 +35,7 @@ Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
 - `cgpt/order31/` and `cgpt/exact-stage-gaps/` are checked and recorded (FINDINGS 112, 113, 122, 123).
 
 ## Results: where they are
-README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 124 are from 2026-12-08). Best counts now: explicit, orders 12 to 31: 19, 22, 25, 28, 31, 36, 40, 44, 48, 52, 56, 62, 66, 72, 77, 84, 90, 96, 102, 113 (orders 12 to 15, 18, 19 proved, the others numerical; exact at orders 20 to 31: 49, 56, 60, 68, 73, 76, 81, 88, 94, 100, 106, 116); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 40 (orders 14 to 17 proved).
+README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 125 are from 2026-12-08). Best counts now: explicit, orders 12 to 31: 19, 22, 25, 28, 31, 36, 40, 44, 48, 52, 56, 62, 66, 72, 77, 84, 90, 96, 102, 113 (orders 12 to 15, 18, 19 proved, the others numerical; exact at orders 20 to 31: 49, 56, 60, 68, 73, 76, 81, 88, 94, 100, 106, 116); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 39 (orders 14 to 17 proved).
 **Procedure for a new numerical method:** `python3 realization/checks/tools/forest_random.py FILE STAGES ORDER SEED 110` and `realization/checks/tools/series_test_own.py FILE STAGES ORDER`; both must hold through the order and fail at the next. Then FINDINGS, README (table and list of locations), `stage_bounds.md`, rerun `python3 figures/stage_bounds.py` and `python3 figures/stage_bounds_large.py` (they read the two README tables for explicit methods, best and exact), commit, push. Commit notes and programs when the agent has finished (its NOTES.md lists the files).
 **Permissions given by the user on 2026-12-08:** `N1.py` (order-14 agent), `typeA.py` (order-14 agent) and the precision test `k1.jl` (order-17 agent), all on the workstation only. Also `bb5.py` with the edits of `st7.py` and `aux7.py`, the copy to the workstation and the two jobs (order-14 agent, part 7): one job per core, assigned cores only. Any other refused command: nobody repeats it in another form; ask the user.
 
