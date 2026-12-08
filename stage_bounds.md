@@ -20,7 +20,7 @@ source could not be accessed.
 | 13 | 22¶ | **22** | exact¶ | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, checked (FINDINGS 71), not peer reviewed; stored to 110 digits. Before that: 23 stated by Zhang (§), 26 with rational coefficients (FINDINGS 56). Published: 35, Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
 | 14 | 24¶ | **25** | open | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, checked (FINDINGS 74), not peer reviewed; stored to 110 digits. Before that: 26 stated by Zhang (§), 29 with rational coefficients (FINDINGS 56). Published: 35, Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
 | 15 | 27¶ | **28** | open | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with interval arithmetic, checked (FINDINGS 82), not peer reviewed; stored to 129 digits. Before that: 30 (FINDINGS 68), 31 stated by Zhang (§) |
-| 16 | 29¶ | **31** | open | this project, 2026-12-08: found numerically (FINDINGS 95); existence of a method with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 137), not peer reviewed. Before that: 34, stated by Zhang (§) |
+| 16 | 30¶ | **31** | open | lower: FINDINGS 151. Upper: this project, 2026-12-08: found numerically (FINDINGS 95); existence of a method with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 137), not peer reviewed. Before that: 34, stated by Zhang (§) |
 | 17 | 32¶ | **35** | open | this project, 2026-12-08: found numerically (FINDINGS 132); existence of methods with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 145), not peer reviewed. Stated by Zhang (§): 38 |
 | 18 | 34¶ | **39** | open | this project, 2026-12-08: found numerically (FINDINGS 142); existence of a method with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 148), not peer reviewed. Before that, exact: 40 (FINDINGS 122). Stated by Zhang (§): 42 |
 | 19 | 37¶ | **43** | open | this project, 2026-12-08: found numerically (FINDINGS 144); existence of a method with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 149), not peer reviewed. Before that, exact: 44 (FINDINGS 122). Stated by Zhang (§): 46 |
@@ -43,9 +43,10 @@ source could not be accessed.
 
   | order $p$ | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
   |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-  | stages | 6 | 7 | 9 | 11 | 13 | 15 | 17 | 19 | 22 | $\ge 24$ | $\ge 27$ | $\ge 29$ | $\ge 32$ | $\ge 34$ | $\ge 37$ | $\ge 39$ |
+  | stages | 6 | 7 | 9 | 11 | 13 | 15 | 17 | 19 | 22 | $\ge 24$ | $\ge 27$ | $\ge 30$ | $\ge 32$ | $\ge 34$ | $\ge 37$ | $\ge 39$ |
 
   In general $5q-11$ for $p=2q\ge12$ and $5q-8$ for $p=2q+1\ge11$ (FINDINGS 49, `realization/growth/PROOF.md`).
+  At order 16 this gives 29; a separate proof excludes 29 stages (2026-12-08, FINDINGS 151, `realization/one_more/order16_29b/NOTES.md`, three separate checks).
   The number of stages grows faster than linearly: at least $\frac23(q-3)^{3/2}-\frac q2$ with $q=\lfloor p/2\rfloor$
   (FINDINGS 50, `realization/superlinear/PROOF.md`). This formula is larger than the linear bounds at $p=148$ and from $p=150$ on; the count behind it, combined with that of FINDINGS 49, improves them from $p=62$ on. A longer argument improves them from $p=32$ on (94 at order 40, 326 at order 100; FINDINGS 51,
   `realization/superlinear/step_two/NOTES.md`).

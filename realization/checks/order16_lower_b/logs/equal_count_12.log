@@ -1,0 +1,110 @@
+s19_p12_realization_smallcoef.txt  n, p, q = 19 12 6  bA = b(1-C): True
+END L  dim F_k, k=2..6: [1, 2, 3, 5, 7]  Piv F_5 [2, 3, 4, 5, 6]  Piv F_6 [2, 3, 4, 5, 6, 7, 8]
+  2.2, all s: dim T_q(s) True  dim T_(q-1)(s) True
+  2.2, all s: Ann(hat-E_4) True
+  2.2, all s: Ann(hat-E_3) True
+  e_n in E_q: True
+  ze_q = 8;  needed for Lemma 4: <= 3q-11 = 7;  needed for (T): <= 2q-3 = 9;  ze_(q-1) = 6, needed <= 3q-13 = 5
+  v in T_3(5): dim Q_2(v0) = 5; nonzero: Zv False, ZAv True, ZCv False
+  dim T_4(7) = 1 (Proposition 5: 1);  dim T_3(5) = 1 (Prop. 9: 1);  dim T_5(11) = 0 (Cor. 6(c): 0)
+  Cor. 6(a): columns of ZE_5 that vanish on 1..10: dim 1; bound 7-q+dim T'_4(9) = 1
+  W = T_5(9): dim 2, dim ZW = 1, dim ZAW = 1, rank(e_n,W,CW,AW) = 5 of 7;  bound for ZAW: 8-q+dim T'_3(7) = 2
+END R  dim F_k, k=2..6: [1, 2, 3, 5, 7]  Piv F_5 [2, 3, 4, 5, 6]  Piv F_6 [2, 3, 4, 5, 6, 7, 8]
+  2.2, all s: dim T_q(s) True  dim T_(q-1)(s) True
+  2.2, all s: Ann(hat-E_4) True
+  2.2, all s: Ann(hat-E_3) True
+  e_n in E_q: True
+  ze_q = 8;  needed for Lemma 4: <= 3q-11 = 7;  needed for (T): <= 2q-3 = 9;  ze_(q-1) = 6, needed <= 3q-13 = 5
+  v in T_3(5): dim Q_2(v0) = 5; nonzero: Zv False, ZAv False, ZCv True
+  dim T_4(7) = 1 (Proposition 5: 1);  dim T_3(5) = 1 (Prop. 9: 1);  dim T_5(11) = 0 (Cor. 6(c): 0)
+  Cor. 6(a): columns of ZE_5 that vanish on 1..10: dim 1; bound 7-q+dim T'_4(9) = 1
+  W = T_5(9): dim 2, dim ZW = 1, dim ZAW = 1, rank(e_n,W,CW,AW) = 5 of 7;  bound for ZAW: 8-q+dim T'_3(7) = 2
+smallest accepted / largest rejected entry: 7.22e-5 1.1e-97
+s19_p12_realization_first.txt  n, p, q = 19 12 6  bA = b(1-C): True
+END L  dim F_k, k=2..6: [1, 2, 3, 5, 7]  Piv F_5 [2, 3, 4, 5, 6]  Piv F_6 [2, 3, 4, 5, 6, 7, 8]
+  2.2, all s: dim T_q(s) True  dim T_(q-1)(s) True
+  2.2, all s: Ann(hat-E_4) True
+  2.2, all s: Ann(hat-E_3) True
+  e_n in E_q: True
+  ze_q = 8;  needed for Lemma 4: <= 3q-11 = 7;  needed for (T): <= 2q-3 = 9;  ze_(q-1) = 6, needed <= 3q-13 = 5
+  v in T_3(5): dim Q_2(v0) = 5; nonzero: Zv False, ZAv True, ZCv False
+  dim T_4(7) = 1 (Proposition 5: 1);  dim T_3(5) = 1 (Prop. 9: 1);  dim T_5(11) = 0 (Cor. 6(c): 0)
+  Cor. 6(a): columns of ZE_5 that vanish on 1..10: dim 1; bound 7-q+dim T'_4(9) = 1
+  W = T_5(9): dim 2, dim ZW = 1, dim ZAW = 1, rank(e_n,W,CW,AW) = 5 of 7;  bound for ZAW: 8-q+dim T'_3(7) = 2
+END R  dim F_k, k=2..6: [1, 2, 3, 5, 7]  Piv F_5 [2, 3, 4, 5, 6]  Piv F_6 [2, 3, 4, 5, 6, 7, 8]
+  2.2, all s: dim T_q(s) True  dim T_(q-1)(s) True
+  2.2, all s: Ann(hat-E_4) True
+  2.2, all s: Ann(hat-E_3) True
+  e_n in E_q: True
+  ze_q = 8;  needed for Lemma 4: <= 3q-11 = 7;  needed for (T): <= 2q-3 = 9;  ze_(q-1) = 6, needed <= 3q-13 = 5
+  v in T_3(5): dim Q_2(v0) = 5; nonzero: Zv False, ZAv False, ZCv True
+  dim T_4(7) = 1 (Proposition 5: 1);  dim T_3(5) = 1 (Prop. 9: 1);  dim T_5(11) = 0 (Cor. 6(c): 0)
+  Cor. 6(a): columns of ZE_5 that vanish on 1..10: dim 1; bound 7-q+dim T'_4(9) = 1
+  W = T_5(9): dim 2, dim ZW = 1, dim ZAW = 1, rank(e_n,W,CW,AW) = 5 of 7;  bound for ZAW: 8-q+dim T'_3(7) = 2
+smallest accepted / largest rejected entry: 1.69e-8 2.02e-90
+s19_p12_realization_small.txt  n, p, q = 19 12 6  bA = b(1-C): True
+END L  dim F_k, k=2..6: [1, 2, 3, 5, 7]  Piv F_5 [2, 3, 4, 5, 6]  Piv F_6 [2, 3, 4, 5, 6, 7, 8]
+  2.2, all s: dim T_q(s) True  dim T_(q-1)(s) True
+  2.2, all s: Ann(hat-E_4) True
+  2.2, all s: Ann(hat-E_3) True
+  e_n in E_q: True
+  ze_q = 8;  needed for Lemma 4: <= 3q-11 = 7;  needed for (T): <= 2q-3 = 9;  ze_(q-1) = 6, needed <= 3q-13 = 5
+  v in T_3(5): dim Q_2(v0) = 5; nonzero: Zv False, ZAv True, ZCv False
+  dim T_4(7) = 1 (Proposition 5: 1);  dim T_3(5) = 1 (Prop. 9: 1);  dim T_5(11) = 0 (Cor. 6(c): 0)
+  Cor. 6(a): columns of ZE_5 that vanish on 1..10: dim 1; bound 7-q+dim T'_4(9) = 1
+  W = T_5(9): dim 2, dim ZW = 1, dim ZAW = 1, rank(e_n,W,CW,AW) = 5 of 7;  bound for ZAW: 8-q+dim T'_3(7) = 2
+END R  dim F_k, k=2..6: [1, 2, 3, 5, 7]  Piv F_5 [2, 3, 4, 5, 6]  Piv F_6 [2, 3, 4, 5, 6, 7, 8]
+  2.2, all s: dim T_q(s) True  dim T_(q-1)(s) True
+  2.2, all s: Ann(hat-E_4) True
+  2.2, all s: Ann(hat-E_3) True
+  e_n in E_q: True
+  ze_q = 8;  needed for Lemma 4: <= 3q-11 = 7;  needed for (T): <= 2q-3 = 9;  ze_(q-1) = 6, needed <= 3q-13 = 5
+  v in T_3(5): dim Q_2(v0) = 5; nonzero: Zv False, ZAv False, ZCv True
+  dim T_4(7) = 1 (Proposition 5: 1);  dim T_3(5) = 1 (Prop. 9: 1);  dim T_5(11) = 0 (Cor. 6(c): 0)
+  Cor. 6(a): columns of ZE_5 that vanish on 1..10: dim 1; bound 7-q+dim T'_4(9) = 1
+  W = T_5(9): dim 2, dim ZW = 1, dim ZAW = 1, rank(e_n,W,CW,AW) = 5 of 7;  bound for ZAW: 8-q+dim T'_3(7) = 2
+smallest accepted / largest rejected entry: 6.37e-6 4.54e-93
+s19_p12_realization_balanced.txt  n, p, q = 19 12 6  bA = b(1-C): True
+END L  dim F_k, k=2..6: [1, 2, 3, 5, 7]  Piv F_5 [2, 3, 4, 5, 6]  Piv F_6 [2, 3, 4, 5, 6, 7, 8]
+  2.2, all s: dim T_q(s) True  dim T_(q-1)(s) True
+  2.2, all s: Ann(hat-E_4) True
+  2.2, all s: Ann(hat-E_3) True
+  e_n in E_q: True
+  ze_q = 8;  needed for Lemma 4: <= 3q-11 = 7;  needed for (T): <= 2q-3 = 9;  ze_(q-1) = 6, needed <= 3q-13 = 5
+  v in T_3(5): dim Q_2(v0) = 5; nonzero: Zv False, ZAv True, ZCv False
+  dim T_4(7) = 1 (Proposition 5: 1);  dim T_3(5) = 1 (Prop. 9: 1);  dim T_5(11) = 0 (Cor. 6(c): 0)
+  Cor. 6(a): columns of ZE_5 that vanish on 1..10: dim 1; bound 7-q+dim T'_4(9) = 1
+  W = T_5(9): dim 2, dim ZW = 1, dim ZAW = 1, rank(e_n,W,CW,AW) = 5 of 7;  bound for ZAW: 8-q+dim T'_3(7) = 2
+END R  dim F_k, k=2..6: [1, 2, 3, 5, 7]  Piv F_5 [2, 3, 4, 5, 6]  Piv F_6 [2, 3, 4, 5, 6, 7, 8]
+  2.2, all s: dim T_q(s) True  dim T_(q-1)(s) True
+  2.2, all s: Ann(hat-E_4) True
+  2.2, all s: Ann(hat-E_3) True
+  e_n in E_q: True
+  ze_q = 8;  needed for Lemma 4: <= 3q-11 = 7;  needed for (T): <= 2q-3 = 9;  ze_(q-1) = 6, needed <= 3q-13 = 5
+  v in T_3(5): dim Q_2(v0) = 5; nonzero: Zv False, ZAv False, ZCv True
+  dim T_4(7) = 1 (Proposition 5: 1);  dim T_3(5) = 1 (Prop. 9: 1);  dim T_5(11) = 0 (Cor. 6(c): 0)
+  Cor. 6(a): columns of ZE_5 that vanish on 1..10: dim 1; bound 7-q+dim T'_4(9) = 1
+  W = T_5(9): dim 2, dim ZW = 1, dim ZAW = 1, rank(e_n,W,CW,AW) = 5 of 7;  bound for ZAW: 8-q+dim T'_3(7) = 2
+smallest accepted / largest rejected entry: 3.48e-5 2.1e-95
+s19_p12_realization_minerr.txt  n, p, q = 19 12 6  bA = b(1-C): True
+END L  dim F_k, k=2..6: [1, 2, 3, 5, 7]  Piv F_5 [2, 3, 4, 5, 6]  Piv F_6 [2, 3, 4, 5, 6, 7, 8]
+  2.2, all s: dim T_q(s) True  dim T_(q-1)(s) True
+  2.2, all s: Ann(hat-E_4) True
+  2.2, all s: Ann(hat-E_3) True
+  e_n in E_q: True
+  ze_q = 8;  needed for Lemma 4: <= 3q-11 = 7;  needed for (T): <= 2q-3 = 9;  ze_(q-1) = 6, needed <= 3q-13 = 5
+  v in T_3(5): dim Q_2(v0) = 5; nonzero: Zv False, ZAv True, ZCv False
+  dim T_4(7) = 1 (Proposition 5: 1);  dim T_3(5) = 1 (Prop. 9: 1);  dim T_5(11) = 0 (Cor. 6(c): 0)
+  Cor. 6(a): columns of ZE_5 that vanish on 1..10: dim 1; bound 7-q+dim T'_4(9) = 1
+  W = T_5(9): dim 2, dim ZW = 1, dim ZAW = 1, rank(e_n,W,CW,AW) = 5 of 7;  bound for ZAW: 8-q+dim T'_3(7) = 2
+END R  dim F_k, k=2..6: [1, 2, 3, 5, 7]  Piv F_5 [2, 3, 4, 5, 6]  Piv F_6 [2, 3, 4, 5, 6, 7, 8]
+  2.2, all s: dim T_q(s) True  dim T_(q-1)(s) True
+  2.2, all s: Ann(hat-E_4) True
+  2.2, all s: Ann(hat-E_3) True
+  e_n in E_q: True
+  ze_q = 8;  needed for Lemma 4: <= 3q-11 = 7;  needed for (T): <= 2q-3 = 9;  ze_(q-1) = 6, needed <= 3q-13 = 5
+  v in T_3(5): dim Q_2(v0) = 5; nonzero: Zv False, ZAv False, ZCv True
+  dim T_4(7) = 1 (Proposition 5: 1);  dim T_3(5) = 1 (Prop. 9: 1);  dim T_5(11) = 0 (Cor. 6(c): 0)
+  Cor. 6(a): columns of ZE_5 that vanish on 1..10: dim 1; bound 7-q+dim T'_4(9) = 1
+  W = T_5(9): dim 2, dim ZW = 1, dim ZAW = 1, rank(e_n,W,CW,AW) = 5 of 7;  bound for ZAW: 8-q+dim T'_3(7) = 2
+smallest accepted / largest rejected entry: 5.98e-5 7.48e-94

@@ -1,0 +1,92 @@
+== L3 3 5
+L3 P=3 M=5 drop=-: blocks by length 90 396 3960 103248 7529760; COUNTEREXAMPLES: 0
+real 0.87
+== L3 5 4
+L3 P=5 M=4 drop=-: blocks by length 900 8400 251200 32569600; COUNTEREXAMPLES: 0
+real 1.96
+== L3 7 3
+L3 P=7 M=3 drop=-: blocks by length 3822 54684 3249288; COUNTEREXAMPLES: 0
+real 0.23
+== L3 5 4 zc
+  example A^2x != 0: nodes 0 4 1 1; A: 0 | 1 2 | 1 0 2 | col0: 1 1 1 1
+L3 P=5 M=4 drop=zc: blocks by length 900 8400 289600 40203520; COUNTEREXAMPLES: 1105920
+real 2.36
+== L3 5 4 za
+  example A^2x != 0: nodes 0 4 4 0; A: 0 | 0 1 | 1 4 4 | col0: 1 1 0 1
+L3 P=5 M=4 drop=za: blocks by length 900 8400 276800 38800640; COUNTEREXAMPLES: 6256640
+real 2.13
+== L3 5 3 z
+  example A^2x != 0: nodes 0 1 1; A: 1 | 0 1 | col0: 1 4 1
+L3 P=5 M=3 drop=z: blocks by length 900 16400 916800; COUNTEREXAMPLES: 153600
+real 0.05
+== L3 5 4 b0
+L3 P=5 M=4 drop=b0: blocks by length 225 4600 196800 31206400; COUNTEREXAMPLES: 0
+real 1.46
+== MO 3 5
+MO P=3 M=5 drop=-: blocks by length 6 24 288 10368 1119744; COUNTEREXAMPLES: 0
+real 0.05
+== MO 7 4
+MO P=7 M=4 drop=-: blocks by length 42 504 42336 24893568; COUNTEREXAMPLES: 0
+real 1.19
+== MO 5 3 z
+  example Cx != 0: nodes 0 0 1; A: 0 | 0 1 | col0: 1 1 1
+MO P=5 M=3 drop=z: blocks by length 20 480 38400; COUNTEREXAMPLES: 5376
+real 0.02
+== S1 13 2
+S1 P=13 M=2 drop=-: blocks by length 24336 0; COUNTEREXAMPLES: 0
+real 0.20
+== P5 3 4
+P5 P=3 M=4 drop=-: blocks by length 396 864 1728 2304; COUNTEREXAMPLES: 0
+    blocks 14..16 with a_(15,14) != 0: 576
+    blocks 14..16 with a_(15,14) = 0: 1152
+real 0.04
+== P5 5 3
+P5 P=5 M=3 drop=-: blocks by length 14800 76800 307200; COUNTEREXAMPLES: 0
+    blocks 14..16 with a_(15,14) != 0: 102400
+    blocks 14..16 with a_(15,14) = 0: 204800
+real 1.47
+== P5 5 3 mo
+  example 16 coupled: nodes 1 1 0; A: 1 | 1 4 | col0: 1 0 0 col1: 0 0 1
+P5 P=5 M=3 drop=mo: blocks by length 18500 106000 486400; COUNTEREXAMPLES: 102400
+    blocks 14..16 with a_(15,14) != 0: 230400
+    blocks 14..16 with a_(15,14) = 0: 256000
+real 2.30
+== P5 3 3 rk
+  example other nodes: nodes 0 0 0; A: 0 | 0 0 | col0: 0 0 0 col1: 0 0 0
+P5 P=3 M=3 drop=rk: blocks by length 774 9810 316458; COUNTEREXAMPLES: 290898
+    blocks 14..16 with a_(15,14) != 0: 22032
+    blocks 14..16 with a_(15,14) = 0: 20808
+real 0.19
+== L7 11 3
+L7 P=11 M=3 drop=-: blocks by length 0 231 7161; COUNTEREXAMPLES: 0
+    blocks with a != 0: 2310
+real 0.02
+== L8 3 4
+L8 P=3 M=4 drop=-: blocks by length 2916 25272 474336 21461760; COUNTEREXAMPLES: 0
+real 0.86
+== L8 3 4 za
+  example A^2W != 0: nodes 0 0 0 1; A: 0 | 0 1 | 0 1 1 | col0: 0 0 0 0 col1: 1 1 0 0
+L8 P=3 M=4 drop=za: blocks by length 2916 25272 484704 22612608; COUNTEREXAMPLES: 1161216
+real 0.93
+== L10 5 4
+L10 P=5 M=4 drop=-: blocks by length 5 180 4800 96000; COUNTEREXAMPLES: 0
+    blocks 12..15 as in Lemma 10: 96000
+real 0.44
+== L10 7 4
+L10 P=7 M=4 drop=-: blocks by length 7 546 31752 1333584; COUNTEREXAMPLES: 0
+    blocks 12..15 as in Lemma 10: 1333584
+real 5.97
+== L10 5 4 k
+  example other structure: nodes 0 0 1 2; A: 1 | 0 0 | 0 0 0 | col0: 1 0 1 1
+L10 P=5 M=4 drop=k: blocks by length 5 180 5760 249600; COUNTEREXAMPLES: 153600
+    blocks 12..15 as in Lemma 10: 96000
+real 0.54
+== L10 3 5
+L10 P=3 M=5 drop=-: blocks by length 3 30 216 1296 2592; COUNTEREXAMPLES: 0
+    blocks 12..15 as in Lemma 10: 1296
+real 0.03
+== L8 5 3
+L8 P=5 M=3 drop=-: blocks by length 125000 2700000 172000000; COUNTEREXAMPLES: 0
+== L10 5 5
+L10 P=5 M=5 drop=-: blocks by length 5 180 4800 96000 1152000; COUNTEREXAMPLES: 0
+    blocks 12..15 as in Lemma 10: 96000

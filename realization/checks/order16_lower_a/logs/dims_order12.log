@@ -1,0 +1,51 @@
+s19_p12_first.txt n 19 p 12  |bA-b(1-C)| = 3.27e-80
+ side L  d_2.. = [1, 2, 3, 5, 7]
+   Piv F_4 [2, 3, 4]  Piv E_4 [1, 2, 3, 4, 5, 6, 7, 8]
+   Piv F_5 [2, 3, 4, 5, 6]  Piv E_5 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+   Piv F_6 [2, 3, 4, 5, 6, 7, 8]  Piv E_6 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 19]
+   2.2: dim T_6(s) ok for all s: True ; dim T_5(s) ok for all s: True
+   dim T_5(9) = 2 ; rank of ZW = 1 , size ['0.0015', '5.77e-75'] ; dimension of the space that contains ZW (at order 16 it is 0): 1
+   rank of e_n, W, CW, AW (7 columns): 5
+ side R  d_2.. = [1, 2, 3, 5, 7]
+   Piv F_4 [2, 3, 4]  Piv E_4 [1, 2, 3, 4, 5, 6, 7, 8]
+   Piv F_5 [2, 3, 4, 5, 6]  Piv E_5 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+   Piv F_6 [2, 3, 4, 5, 6, 7, 8]  Piv E_6 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 19]
+   2.2: dim T_6(s) ok for all s: True ; dim T_5(s) ok for all s: True
+   dim T_5(9) = 2 ; rank of ZW = 1 , size ['4.48e+3', '1.95e-69'] ; dimension of the space that contains ZW (at order 16 it is 0): 1
+   rank of e_n, W, CW, AW (7 columns): 5
+ smallest accepted / largest rejected pivot: 2.47e-7 2.06e-70
+python3 dims.py $f 19 12 6 80 40  0.14s user 0.02s system 81% cpu 0.194 total
+s19_p12_small.txt n 19 p 12  |bA-b(1-C)| = 2.11e-81
+ side L  d_2.. = [1, 2, 3, 5, 7]
+   Piv F_4 [2, 3, 4]  Piv E_4 [1, 2, 3, 4, 5, 6, 7, 8]
+   Piv F_5 [2, 3, 4, 5, 6]  Piv E_5 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+   Piv F_6 [2, 3, 4, 5, 6, 7, 8]  Piv E_6 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 19]
+   2.2: dim T_6(s) ok for all s: True ; dim T_5(s) ok for all s: True
+   dim T_5(9) = 2 ; rank of ZW = 1 , size ['0.0107', '1.39e-78'] ; dimension of the space that contains ZW (at order 16 it is 0): 1
+   rank of e_n, W, CW, AW (7 columns): 5
+ side R  d_2.. = [1, 2, 3, 5, 7]
+   Piv F_4 [2, 3, 4]  Piv E_4 [1, 2, 3, 4, 5, 6, 7, 8]
+   Piv F_5 [2, 3, 4, 5, 6]  Piv E_5 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+   Piv F_6 [2, 3, 4, 5, 6, 7, 8]  Piv E_6 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 19]
+   2.2: dim T_6(s) ok for all s: True ; dim T_5(s) ok for all s: True
+   dim T_5(9) = 2 ; rank of ZW = 1 , size ['9.05', '1.69e-79'] ; dimension of the space that contains ZW (at order 16 it is 0): 1
+   rank of e_n, W, CW, AW (7 columns): 5
+ smallest accepted / largest rejected pivot: 0.000336 4.64e-75
+python3 dims.py $f 19 12 6 80 40  0.14s user 0.01s system 84% cpu 0.175 total
+s19_p12_balanced.txt n 19 p 12  |bA-b(1-C)| = 1.58e-80
+ side L  d_2.. = [1, 2, 3, 5, 7]
+   Piv F_4 [2, 3, 4]  Piv E_4 [1, 2, 3, 4, 5, 6, 7, 9]
+   Piv F_5 [2, 3, 4, 5, 6]  Piv E_5 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+   Piv F_6 [2, 3, 4, 5, 6, 7, 8]  Piv E_6 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 19]
+   2.2: dim T_6(s) ok for all s: True ; dim T_5(s) ok for all s: True
+   dim T_5(9) = 2 ; rank of ZW = 1 , size ['0.029', '5.42e-76'] ; dimension of the space that contains ZW (at order 16 it is 0): 1
+   rank of e_n, W, CW, AW (7 columns): 5
+ side R  d_2.. = [1, 2, 3, 5, 7]
+   Piv F_4 [2, 3, 4]  Piv E_4 [1, 2, 3, 4, 5, 6, 7, 8]
+   Piv F_5 [2, 3, 4, 5, 6]  Piv E_5 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+   Piv F_6 [2, 3, 4, 5, 6, 7, 8]  Piv E_6 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 19]
+   2.2: dim T_6(s) ok for all s: True ; dim T_5(s) ok for all s: True
+   dim T_5(9) = 2 ; rank of ZW = 1 , size ['7.96', '38.0'] ; dimension of the space that contains ZW (at order 16 it is 0): 1
+   rank of e_n, W, CW, AW (7 columns): 5
+ smallest accepted / largest rejected pivot: 4.53e-5 1.53e-75
+python3 dims.py $f 19 12 6 80 40  0.14s user 0.01s system 89% cpu 0.176 total

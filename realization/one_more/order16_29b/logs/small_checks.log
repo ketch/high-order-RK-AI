@@ -1,0 +1,13 @@
+(1) K = -1430*t**8 + 5005*t**7 - 7007*t**6 + 5005*t**5 - 1925*t**4 + 385*t**3 - 35*t**2 + t
+(2) gcd(K, JK) = t   (must be a power of t)
+(3) I: dim Q_2(q) = 5 , kernel (functional on t..t^6): [[1, 0, 0, 0, 0, 0]]
+(4) II: det Q_2(q) = -k**2*(18*k**3 - 39*k**2 + 25*k - 3)/691200
+    factor k
+      k = 0 rank 5 [[1, 0, 0, 0, 0, 0]]
+    factor 18*k**3 - 39*k**2 + 25*k - 3
+      rank 5; rho(t^j), j = 1..6: [-k**2/10800 + k/10800 - 1/57600, -37*k**2/172800 + 157*k/1036800 - 7/345600, -7*k**2/17280 + 97*k/345600 - 1/28800, -59*k**2/86400 + 133*k/259200 - 11/172800, -29*k**2/27648 + 119*k/138240 - 1/9216, -619*k**2/414720 + 821*k/622080 - 7/41472]
+      minor [0, 1, 2] : 0  resultant with the factor: 0
+      minor [1, 2, 3] : 0  resultant with the factor: 0
+      minor [2, 3, 4] : 0  resultant with the factor: 0
+(5) cubic: theta = -252*k**2/17 + 492*k/17 - 213/17 , xi = 36*k**2/17 - 63*k/17 + 45/17 ; all a_j nonzero: True ; F irreducible: True
+    theta+1 mod F = -252*k**2/17 + 492*k/17 - 196/17

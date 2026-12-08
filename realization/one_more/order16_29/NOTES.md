@@ -1,6 +1,6 @@
 # Order 16 with 29 stages: a reduction to one end, and the exclusion of type B
 
-Date: 2026-12-08. **Nonexistence of 29 stages is NOT proved. The lower bound stays 29.** Not formalized.
+Date: 2026-12-08. **Nonexistence of 29 stages is NOT proved in this file; it is proved in `../order16_29b/NOTES.md`, which uses Proposition 1 below.** Not formalized.
 **Checked by a separate agent in `../../checks/order16_end/CHECK.md`: Proposition 1 and Theorem 2 are correct** over every field of characteristic 0. That file proves the facts that are quoted below for the first ten stages, gives a proof of equation (E) without exceptional values, and shows that the remaining cases cannot be closed without K (the methods of orders 20 to 23 have d_8 = 11 at the right end). The rest of this file is not checked. Some notes that it refers to are not in the repository.
 1. [P] With 29 stages, *each* end alone must have dim F_5, ..., F_8 = 5, 7, 9, 11, and its rows of order 8 must kill the polynomial K (Section 2). So it is enough to exclude such an end; no pair of ends and no
  products of defects are needed. This would give the bound 30 already for linear problems y' = M(t)y.
