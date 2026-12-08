@@ -2,13 +2,16 @@
 
 Updated 2026-12-08, after the user's return.
 
-## Agents running (four)
+## Agents running (five)
 | Task | Directory | Notes |
 |---|---|---|
 | Linear order 14 with 24 stages: nonexistence proof, part 5 (continued at the user's request) | `one_more/order14_proof5/` | Cores 55-59, and 54 when the old job ends. First: dependency list, (S) and the classification, a formulation with fewer cases. If proved: independent check of everything used. |
 | Explicit order 16: 32 stages found (FINDINGS 86, numerical, checked, pushed); now judging 31 (lower bound 29) | `one_more/order16/` | Cores 48-50. Context about 400k on 2026-12-08, 10:15; replace from its notes if much work remains. |
-| DIRK order 17 with 29 stages (Zhang 30; lower bound 28), then order 18 with at most 33 | `dirk/order17/` | Cores 60-62. Follows `dirk/order16b/` (finished: 26 stages at order 16, FINDINGS 79; existence proved and checked twice, FINDINGS 81; no promising structure for 25 stages). |
-| Techniques of ChatGPT's methods of orders 21 and 22 (FINDINGS 83, 84): further gains at the same or other orders (asked by the user) | `moderate/explicit3/` | Cores 51-53. Explicit orders 17 to 30, DIRK 19 to 22, general count. |
+| Existence proof for DIRK order 17 with 29 stages (FINDINGS 88, numerical, pushed) | `checks/dirk_order17/` | Core 60. Follows `dirk/order17/` (finished). When done: read line by line, rerun, record. |
+| DIRK order 18 with at most 33 stages (Zhang 34; lower bound 30) | `dirk/order18/` | Cores 61-62. |
+| Techniques of ChatGPT's methods of orders 21 to 23 (FINDINGS 83 to 85, 87; order 23 with 68 stages in `cgpt/order23/`): further gains at the same or other orders (asked by the user) | `moderate/explicit3/` | Cores 51-53. Targets: order 21 below 56, 22 below 60, 23 below 68; orders 17 to 20; general count. |
+
+**In progress by the supervisor:** `cgpt/order23/` (68 stages, order 23; best before 71 modulo a prime, `nonlinear/build/`; lower bound 47). Power series and all trees modulo two primes passed; exact rebuild on core 63 of the workstation, folder `rk_sup_dec8` (`job23.done`, `cmp68.log`). Then record as FINDINGS 89 with credit to ChatGPT, add to THIRD_PARTY, README and `stage_bounds.md`, commit (not the 183 MB exact file), push.
 
 **Finished 2026-12-08, 10:30: nonexistence at linear order 14 with 24 stages (`one_more/order14_proof4/NOTES.md`). Not proved, no method found, nothing checked or committed.** In characteristic 0 (by the agent, conditional on (S) and the earlier classification): B-B for S against S (except 2x^2-7x+7 = 0), A-A for 21 pairs, A-B for A in a list of six families. Open: IIb-F2, II beta and II gamma, v0 in t^2 P over II beta, special points, gamma; many other cases only modulo one prime. Known problems in the earlier parts: `IIb.py` misses points (do not use it); "A != 0 on Q" in proof3 needs dim(V+JV+tV) = 5; 42 A1 solutions for Ia-F2 in proof3 are unexplained. The agent expects several more sessions. One refused command (inline workstation loop, minimal primes of four A1 systems), not repeated. Part 5 continues it. Job 3039318 on core 54 runs for some hours (`logs/d5mid.txt`), 3079830 on core 58 ends by 11:00.
 
