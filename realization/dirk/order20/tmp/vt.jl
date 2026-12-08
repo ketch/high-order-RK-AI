@@ -1,0 +1,5 @@
+# vt.jl VISZEROS POOL.. : test of conte (vw.jl) without trycatch: from a pool entry to small changes of its own (g',nu'), and to (g',nu') of a visible zero
+src = replace(read(joinpath(@__DIR__,"vw.jl"),String),"\nmain()\n"=>"\n"); A = copy(ARGS); empty!(ARGS); append!(ARGS,["1","0","/dev/null",A[1],A[2:end]...]); include_string(Main,src,joinpath(@__DIR__,"vw.jl"))
+P = reduce(vcat,rd.(A[2:end])); Z = rd(A[1]); p = P[7]; f(e,g) = (r = genE3(e); U = ker(r[2][7:10],6); [r[1];vec(compl(U6of(gg(g[1:5]),g[6]))'*U)]); println("own residual ",norm(f(p[1:10],p[11:16])))
+for s in (1e-3,1e-2,.03,.1), i in (7,100,900); g0 = P[i][11:16]; e = conte(P[i][1:10],g0,g0+s*SC.*unit(randn(rng,6))); print(s," ",e===nothing ? "no" : "yes","; "); end; println()
+for y in Z; for o in planes(y); dd = vec(sum(abs2,(hc([p[11:16] for p in P]).-o.g)./SC;dims=1)); i = argmin(dd); dd[i]<.1 || continue; e = conte(P[i][1:10],P[i][11:16],o.g); println("d ",round(sqrt(dd[i]),digits=3)," ",e===nothing ? "no" : "yes"," disc ",round(o.disc,sigdigits=2)," dg ",round.((o.g-P[i][11:16])./SC,digits=3)); end; end
