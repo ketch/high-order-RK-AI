@@ -1,0 +1,9 @@
+# findn.jl SEED SECONDS OUT: zeros of nod46.jl (one-parameter family), in stages
+include("blib.jl"); include("pol.jl"); include("nod46.jl"); Random.seed!(parse(Int, ARGS[1])); const SEC = parse(Float64, ARGS[2]); const T0 = time(); const CT = zeros(Int, 6); const LS = [Float64[] for _ in 1:3]; tr(f) = try f() catch e; e isa EX ? nothing : rethrow() end
+farn(v) = !(0.03 < v[7] < 2 && abs(v[8]) < 60 && maximum(abs.(v[5]*v[2:4])) < 3 && abs(v[5]*v[6]) < 3 && abs(v[5]) < 3)
+while time()-T0 < SEC
+    k = 2.6rand()-0.8; g = Groots(v0k(k)[1]); r = [i for i in eachindex(g) if abs(g[i]) < 8]; (length(r) >= 2 && !isempty(x8s(k))) || continue; i = r[randperm(length(r))[1:2]]; d0 = (0.1+0.9rand())/maximum(abs.(g[i])); x = (1.3*rand(3).-0.15)/d0; L = leftS(k, i[1], i[2], x...); L === nothing && continue; ys = tr(()->rroots(quart5(L.x, L.s).q)); (ys === nothing || isempty(ys)) && continue
+    CT[1] += 1; u = [k; x; d0; rand(ys); 0.15+0.8rand(); (rand() < 0.5 ? -1 : 1)*exp(1.2randn())-1]; ok = true; e = Inf; for (st, m) in enumerate((4, 5, 7)); q = tr(()->newtn(v->nod(v, i), u, m; it=(st == 3 ? 100 : 40), tol=(st == 3 ? 1e-9 : 1e-6))); if q === nothing; ok = false; break; end; push!(LS[st], q[2]); e = q[2]; if q[2] > 1e-4 || farn(q[1]); ok = false; break; end; u = q[1]; CT[st+1] += 1; end
+    ok || continue; s = nod(u, i); J = svdvals(ForwardDiff.jacobian(v->nod(v, i).eq, u)); CT[4] <= 15 && println("ZERO ", i, " corr ", round(e, sigdigits=2), " sv ", round.(J, sigdigits=2), " v ", rd(u), " x ", rd(u[5]*s.L.x), " s ", rd(s.L.s), " y5 y4 y3 ", rd([u[5]*u[6], s.y4, s.y3]), " di ", s.L.di > 0); flush(stdout); open(ARGS[3], "a") do io; println(io, join([i; u; s.y4; s.y3], " ")); end
+end
+println("starts, zeros of 4, 5, 7: ", CT[1:4]); for l in LS; isempty(l) || println("  last corrections ", round.(sort(l)[round.(Int, range(1, length(l), length=min(10, length(l))))], sigdigits=2)); end
