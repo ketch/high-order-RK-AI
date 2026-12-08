@@ -1,0 +1,8 @@
+mode shift:
+|Y F(c)| <= 1.0e-120, |I - Y F'(c)| <= 1.3e-32, second order term <= 2.9e-11
+UNIQUE ZERO within 1e-130 of the center: False
+AssertionError: certificate fails
+mode form:
+|Y F(c)| <= 9.9e-36, |I - Y F'(c)| <= 1.3e-32, second order term <= 2.9e-11
+UNIQUE ZERO within 1e-130 of the center: False
+AssertionError: certificate fails
