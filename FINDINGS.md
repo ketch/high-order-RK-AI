@@ -1,7 +1,8 @@
 # Interesting results found
 
-Maintained by the manager session. Notation: (p, s) = (order, stages). All items were reviewed
-by the user on 2026-12-03.
+Maintained by the AI agents that did most of the work. Notation: (p, s) = (order, stages). D. I. Ketcheson reviewed the
+items that existed on 2026-12-03; the later ones have not all been read by a person. Each item says how it was checked.
+Nothing here is peer reviewed.
 
 1. **A 13-stage order-9 method that breaks the Khashin-type pattern.** Found by the reduced
    (Khashin-assumption) search; type $[1,1,1,2,3,2,1,1]$, where all earlier record methods have

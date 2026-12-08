@@ -19,6 +19,9 @@ source could not be accessed.
 | 12 | 19¶ | **19** | exact¶ | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, independently checked (FINDINGS 67), not peer reviewed; stored to 100 digits. Before that: 20 stated by Zhang (§), 22 with rational coefficients (FINDINGS 56). Published: 25, Feagin 2012 (NPSC 20), with embedded order 10 |
 | 13 | 22¶ | **22** | exact¶ | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, checked (FINDINGS 71), not peer reviewed; stored to 110 digits. Before that: 23 stated by Zhang (§), 26 with rational coefficients (FINDINGS 56). Published: 35, Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
 | 14 | 24¶ | **25** | open | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, checked (FINDINGS 74), not peer reviewed; stored to 110 digits. Before that: 26 stated by Zhang (§), 29 with rational coefficients (FINDINGS 56). Published: 35, Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
+| 15 | 27¶ | **30** | open | this project, 2026-12-08: real algebraic coefficients, existence proved with interval arithmetic, independently checked (FINDINGS 68), not peer reviewed. Before that: 31 stated by Zhang (§) |
+| 16 | 29¶ | 34 | open | stated by Zhang (§), not checked here |
+| 17, 18, 19, 20 | 32, 34, 37, 39¶ | **37, 41, 45, 49** (numerical) | open | this project, 2026-12-08: coefficients to 80 digits, all order conditions tested numerically, existence of exact methods not proved (FINDINGS 66). Stated by Zhang (§): 38, 42, 46, 51 |
 | general $p$ | $5q-11$ for $p=2q\ge12$, $5q-8$ for $p=2q+1\ge11$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes
@@ -59,7 +62,7 @@ source could not be accessed.
 - **§ External claims: D. K. Zhang's repository `dzhang314/RKResearch` (FINDINGS 31, 33; AI-generated, not peer reviewed).**
   Checked here: the order-11 package (at least 17 stages, and a 17-stage tableau) and $s_{\min}(9)\ge 13$ build in Lean with
   the standard axioms only. Not checked here: explicit methods of orders 12, 13 and 14 with 20, 23 and 26 stages
-  (revision 142293ce, read 2026-12-07). If the order-12 method is right, $19\le s_{\min}(12)\le 20$, and likewise $22\le s_{\min}(13)\le 23$ and $24\le s_{\min}(14)\le 26$ if those methods are right. The lower bound 19 at order 12 is
+  (revision 142293ce, read 2026-12-07), and of orders 15 to 20 with 31, 34, 38, 42, 46 and 51 stages. Methods with fewer stages were found in this project at all these orders except 16 (table above). The lower bound 19 at order 12 is
   stated there for the reals; the proof here (¶) is separate and holds in characteristic 0.
 
 - **‡ Earlier proof of p+4 (this project, 2026-12-04; computer-assisted, not peer reviewed; superseded for $p\ge10$ by ¶).** No explicit RK method
@@ -129,7 +132,9 @@ source could not be accessed.
 |---|---|---|---|---|---|---|---|---|---|
 | lower bound | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 |
 | methods stated by Zhang | 15 | 18 | 21 | 24 | 27 | 30 | 34 | 38 | 42 |
-| this project, numerical (FINDINGS 59) | | | | | | | | 37 | |
+| this project (FINDINGS 70, 75, 59, 64) | | | **20** | **23** | | | | 37 (numerical) | 41 (numerical) |
+
+The methods with 20 and 23 stages at orders 14 and 15 have real algebraic coefficients, and their existence is proved and checked here (not peer reviewed), so these numbers are the minimum over the reals.
 
 In general at least $5q-15$ stages for $p=2q\ge12$ and $5q-12$ for $p=2q+1\ge13$ (this project, 2026-12-08, FINDINGS 58, checked independently, not peer reviewed; only the
 caterpillar conditions are used). The values 15 and 18 are also Zhang's. Zhang's methods were not checked here, except for tests of those of orders 12 and 13 (FINDINGS 58). If no diagonal entry is zero, as for SDIRK methods, at least
