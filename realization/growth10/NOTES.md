@@ -13,7 +13,7 @@ The places are marked **[corrected]** below. In all statements the tableau has t
 - With d_9 >= 14 this gives **d_11 >= 19** (p >= 20), d_12 >= 21, d_13 >= 24, d_14 >= 26, ... This is candidate (a) of the task.
 - Before: the same statement for k >= 14 (`../superlinear/step_two/NOTES.md`, Theorem A).
 - **Lower bounds that follow [X]** (`count10.py`, Section 8): nothing new up to order 21; **47, 51, 53, 56, 59, 63, 65, 68, 71 at orders 22 to 30** (now 46, 49, 51, 54, 56, 59, 61, 64, 66).
-- In formulas: at least 6q-19 stages for p = 2q >= 18 and 6q-16 for p = 2q+1 >= 19, one more if q is odd (equal to the count up to order 40, smaller later).
+- In formulas: at least 6q-19 stages for p = 2q >= 18 and 6q-16 for p = 2q+1 >= 19, one more if q is odd (equal to the count below up to order 40, smaller later).
 - **Open:** d_10 >= 17 (b) and growth >= 3 in every single step from k = 8 or 9 on (c). Section 9 says what is missing for (c).
 
 The first stages are not used, and no faithfulness is assumed. The argument follows the spaces of polynomials that are still to be killed, and shows that little can be left once a row acts as 0.
@@ -234,7 +234,6 @@ An error on the way: the first version of `seven_rows.py` did not use x != x' an
 
 ## 11. Programs (laptop, one thread)
 
-    python3 count10.py write      (writes ../../figures/lower_bounds.txt)
     python3 count10.py 9;  python3 count10.py 10                                logs/count10.log
     python3 seven_rows.py 9;  python3 seven_rows.py 9 nodet 6                   logs/seven_rows.log
     clang++ -O2 -std=c++17 tail2.cpp -o tail2    (build outside the repository; also front7, rows7)

@@ -1,0 +1,34 @@
+last beta after last alpha:  largest k = 13
+  alpha, beta before s_X, kind of s_X (0, 0, 'old alpha') : k <= 6 = 0 rows + 6 later; Bn An Bn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (1, 0, 'down B') : k <= 7 = 1 rows + 6 later; Bn An rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (1, 0, 'old alpha') : k <= 5 = 1 rows + 4 later; Bn Bn Bn rn 
+  alpha, beta before s_X, kind of s_X (1, 1, 'down B') : k <= 9 = 3 rows + 6 later; rn An rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (1, 1, 'down r') : k <= 9 = 3 rows + 6 later; Bn An rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (1, 1, 'old alpha') : k <= 7 = 3 rows + 4 later; Bn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (1, 2, 'down r') : k <= 9 = 3 rows + 6 later; rn An rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (1, 2, 'old alpha') : k <= 7 = 3 rows + 4 later; rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (2, 0, 'down B') : k <= 6 = 2 rows + 4 later; Bn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (2, 1, 'down B') : k <= 8 = 4 rows + 4 later; rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (2, 1, 'down r') : k <= 8 = 4 rows + 4 later; Bn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (2, 2, 'down B') : k <= 9 = 7 rows + 2 later; rn rn 
+  alpha, beta before s_X, kind of s_X (2, 2, 'down r') : k <= 11 = 7 rows + 4 later; rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (2, 3, 'down r') : k <= 13 = 11 rows + 2 later; rn rn 
+  alpha, beta before s_X, kind of s_X (2, 3, 'never') : k <= 11 = 11 rows + 0 later; 
+without this condition:  largest k = 13
+  alpha, beta before s_X, kind of s_X (0, 0, 'old alpha') : k <= 6 = 0 rows + 6 later; Bn An Bn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (1, 0, 'down B') : k <= 7 = 1 rows + 6 later; Bn An rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (1, 0, 'old alpha') : k <= 5 = 1 rows + 4 later; Bn Bn Bn rn 
+  alpha, beta before s_X, kind of s_X (1, 1, 'down B') : k <= 9 = 3 rows + 6 later; rn An rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (1, 1, 'down r') : k <= 9 = 3 rows + 6 later; Bn An rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (1, 1, 'old alpha') : k <= 7 = 3 rows + 4 later; Bn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (1, 2, 'down B') : k <= 7 = 3 rows + 4 later; rn An rn rn 
+  alpha, beta before s_X, kind of s_X (1, 2, 'down r') : k <= 9 = 3 rows + 6 later; rn An rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (1, 2, 'old alpha') : k <= 7 = 3 rows + 4 later; rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (2, 0, 'down B') : k <= 6 = 2 rows + 4 later; Bn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (2, 1, 'down B') : k <= 8 = 4 rows + 4 later; rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (2, 1, 'down r') : k <= 8 = 4 rows + 4 later; Bn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (2, 2, 'down B') : k <= 9 = 7 rows + 2 later; rn rn 
+  alpha, beta before s_X, kind of s_X (2, 2, 'down r') : k <= 11 = 7 rows + 4 later; rn Bn rn rn 
+  alpha, beta before s_X, kind of s_X (2, 3, 'down r') : k <= 13 = 11 rows + 2 later; rn rn 
+  alpha, beta before s_X, kind of s_X (2, 3, 'never') : k <= 11 = 11 rows + 0 later; 
+control: 12 rows instead of 11: 14 ; Lemma 5 not used: 15 ; two beta: 9

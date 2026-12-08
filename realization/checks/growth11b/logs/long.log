@@ -1,0 +1,29 @@
+k 13 P 19 form (a), planes [66,78): rows needed 11, v tried 718410, largest closure 6; planes by largest closure: 2:7 3:1 5:1 6:2  (141.4 s)
+k 13 P 19 form (a), planes [0,66): rows needed 11, v tried 832828, largest closure 4; planes by largest closure: 2:38 3:16 4:1  (178.1 s)
+k 13 P 23 form (a), planes [66,78): rows needed 11, v tried 774434, largest closure 5; planes by largest closure: 2:7 3:1 4:1 5:2  (216.6 s)
+k 13 P 23 form (a), planes [0,66): rows needed 11, v tried 1819232, largest closure 5; planes by largest closure: 2:38 3:15 4:1 5:1  (519.4 s)
+P 7 types aabb maxq 5 drop 0 sample 0 keep 1: base states 5188758; rows reached: 4:5188758 5:2816441 6:815050 7:103404  (54.3 s)
+P 7 types aabbrrrM maxq 5 drop 0 sample 0 keep 0.02 TIME LIMIT: base states 1677291; rows reached: 8:1677291 9:4385184 10:2529332 11:2323338  (300.0 s)
+example, 11 rows, types aabbrrrbrrr, nodes 0 0 1 2 4 2 4 1 0 1 0
+  beta row 6 0 1 0 0 0 0 0 0 0 0  A: 1 1 0 0 0 0 0 0 0 0 0
+  beta row 5 0 4 1 0 0 0 0 0 0 0  A: 0 1 6 0 0 0 0 0 0 0 0
+  rho  row 6 0 1 5 1 0 0 0 0 0 0  A: 1 0 6 0 0 0 0 0 0 0 0
+  rho  row 4 0 4 0 2 1 0 0 0 0 0  A: 0 0 1 4 0 0 0 0 0 0 0
+  rho  row 3 0 1 2 0 2 1 0 0 0 0  A: 0 0 0 1 3 0 0 0 0 0 0
+  beta row 0 0 0 0 0 3 5 1 0 0 0  A: 2 2 2 4 3 2 4 0 0 0 0
+  rho  row 0 0 0 0 0 5 3 1 1 0 0  A: 0 0 0 0 0 1 1 0 0 0 0
+  rho  row 0 0 0 0 0 2 4 0 3 1 0  A: 0 0 0 0 0 0 1 5 0 0 0
+  rho  row 0 0 0 0 0 2 2 6 0 3 1  A: 0 0 0 0 0 0 0 1 2 0 0
+P 7 types aabbrrM maxq 5 drop 0 sample 0 keep 0.004 TIME LIMIT: base states 1564739; rows reached: 7:1564739 8:4496845 9:2614196 10:2132145  (240.0 s)
+P 7 types ababrrM maxq 5 drop 0 sample 0 keep 0.004: base states 468979; rows reached: 7:468979 8:1335492 9:795605 10:718614  (73.4 s)
+P 7 types abbarrM maxq 5 drop 0 sample 0 keep 0.004: base states 0; rows reached:  (0.2 s)
+P 7 types aabrbrM maxq 5 drop 0 sample 0 keep 0.004 TIME LIMIT: base states 1192175; rows reached: 7:1192175 8:4083219 9:2562102 10:2511176  (240.0 s)
+P 7 types abarbrM maxq 5 drop 0 sample 0 keep 0.004 TIME LIMIT: base states 1325912; rows reached: 7:1325912 8:4545028 9:2476539 10:2355200  (240.0 s)
+P 7 types abrabrM maxq 5 drop 0 sample 0 keep 0.004 TIME LIMIT: base states 1247069; rows reached: 7:1247069 8:4472205 9:2435498 10:2340794  (240.0 s)
+P 5 types aabbrrM maxq 5 drop 0 sample 0 keep 0.02: base states 1075411; rows reached: 7:1075411 8:1517448 9:400680 10:320642  (44.0 s)
+P 5 types ababrrM maxq 5 drop 0 sample 0 keep 0.02: base states 53551; rows reached: 7:53551 8:88640 9:33290 10:28245  (2.7 s)
+P 5 types abbarrM maxq 5 drop 0 sample 0 keep 0.02: base states 0; rows reached:  (0.0 s)
+P 5 types aabrbrM maxq 5 drop 0 sample 0 keep 0.02: base states 582338; rows reached: 7:582338 8:1142894 9:288117 10:251906  (28.8 s)
+P 5 types abarbrM maxq 5 drop 0 sample 0 keep 0.02: base states 154749; rows reached: 7:154749 8:330456 9:81062 10:69437  (8.4 s)
+P 5 types abrabrM maxq 5 drop 0 sample 0 keep 0.02: base states 142119; rows reached: 7:142119 8:327043 9:61952 10:52998  (7.0 s)
+P 5 types aabbrrrM maxq 5 drop 0 sample 0 keep 0.02: base states 383263; rows reached: 8:383263 9:434511 10:93785 11:83012  (17.5 s)

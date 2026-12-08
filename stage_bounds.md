@@ -50,10 +50,10 @@ source could not be accessed.
   In general $5q-11$ for $p=2q\ge12$ and $5q-8$ for $p=2q+1\ge11$ (FINDINGS 49, `realization/growth/PROOF.md`).
   At order 16 this gives 29; a separate proof excludes 29 stages (2026-12-08, FINDINGS 151, `realization/one_more/order16_29b/NOTES.md`, three separate checks).
   From order 18 on the bounds are larger: 35 at order 18, $5q-9$ for $p=2q\ge20$ and $5q-6$ for $p=2q+1\ge19$ (2026-12-08, FINDINGS 153, `realization/growth9b/NOTES.md`, two separate checks of the whole proof).
-  From order 22 on they are larger again: $6q-19$ for $p=2q\ge18$ and $6q-16$ for $p=2q+1\ge19$, one more if $q$ is odd (2026-12-08, FINDINGS 160, `realization/growth10/NOTES.md`, two separate checks, which also closed two gaps).
+  From order 22 on they are larger again: $6q-19$ for $p=2q\ge18$ and $6q-16$ for $p=2q+1\ge19$, one more if $q$ is odd (2026-12-08, FINDINGS 160, `realization/growth10/NOTES.md`, two separate checks, which also closed two gaps). From order 32 on a further theorem gives more (2026-12-08, FINDINGS 161, `realization/growth11/NOTES.md`, two separate checks).
   The number of stages grows faster than linearly: at least $\frac23(q-3)^{3/2}-\frac q2$ with $q=\lfloor p/2\rfloor$
   (FINDINGS 50, `realization/superlinear/PROOF.md`). This formula is larger than the linear bounds at $p=148$ and from $p=150$ on; the count behind it, combined with that of FINDINGS 49, improves them from $p=62$ on. A longer argument improves them from $p=32$ on (FINDINGS 51,
-  `realization/superlinear/step_two/NOTES.md`); together with FINDINGS 153 and 160 it gives 101 at order 40 and 334 at order 100 (all orders up to 100: `figures/lower_bounds.txt`).
+  `realization/superlinear/step_two/NOTES.md`); together with FINDINGS 153, 160 and 161 it gives 106 at order 40 and 340 at order 100 (all orders up to 100: `figures/lower_bounds.txt`).
   *The rate is optimal for linear problems:* explicit methods with about $\frac23p^{3/2}$ stages satisfy all caterpillar conditions of order $p$
   (FINDINGS 52, 53, `realization/quadratic/`), for example 24, 61 and 184 stages at orders 12, 20 and 40. They do not have this order for nonlinear problems, so the upper bounds in the table above are not affected.
   *For linear problems, order 12 needs exactly 19 stages and order 13 exactly 22*, and order 14 needs 24 or 25 (FINDINGS 60, 63; existence proved with interval arithmetic).
