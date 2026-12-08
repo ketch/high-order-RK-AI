@@ -19,9 +19,9 @@ CLASSICAL = {1: 1, 2: 2, 3: 3, 4: 4, 5: 6, 6: 7, 7: 9, 8: 11}
 # Fewest stages with exact (real algebraic) coefficients or a proof of existence, where
 # the best known method is only numerical. Orders 16 to 20: stated by D. K. Zhang
 # (RKResearch, ai-generated/upper-bounds/README.md), not checked here. Orders 21 to 24
-# and 27: FINDINGS 85, 87, 89, 96, 92.
+# and 27, 31: FINDINGS 85, 87, 89, 96, 92, 112.
 ZHANG = {16: 34, 17: 38, 18: 42, 19: 46, 20: 51}
-EXACT = ZHANG | {21: 56, 22: 60, 23: 68, 24: 74, 27: 88}
+EXACT = ZHANG | {21: 56, 22: 60, 23: 68, 24: 74, 27: 88, 31: 116}
 
 
 def construction(p):

@@ -1,6 +1,6 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, 12:27. FINDINGS go up to 111; the next number is 112.
+Updated 2026-12-08, 12:27. FINDINGS go up to 113; the next number is 114.
 
 ## Agents running
 | Task | Directory | Notes |
@@ -33,11 +33,11 @@ Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
 - If a command of an agent is refused by a permission check, nobody runs it in another form; tell the user.
 - `cgpt/` (ChatGPT's work) is the user's folder: do not edit it; its methods and notes are committed once checked, without the large exact tableaux. The two deleted scripts there (`order15-extension-test.py`, `order15-stage-replacement.py`) are the user's matter; leave them. `literature/` is never committed.
 - The order-17 agent finished a turn and waits for its jobs on the workstation: read `out/pfl8.log` to `pfl11.log`, `gP48.log`, `gR49.log` there, then resume it or start a successor from its notes (333k tokens).
-- `cgpt/order31/` (113 stages numerical, 116 exact) and `cgpt/certified-gaps/` are new; ChatGPT was still writing there. Check them when the user says they are finished; then exact counts at orders 28 to 31 change in the plots.
+- `cgpt/order31/` is checked and recorded (FINDINGS 112, 113). `cgpt/certified-gaps/` is new (exact methods: 73, 76, 81, 94 stages at orders 24, 25, 26, 28; 29, 30 to come); ChatGPT is still writing there. Check it when it has a README or the user says it is finished; then the exact counts in README, plots and `stage_bounds.md` change.
 
 ## Results: where they are
-README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 111 are from 2026-12-08). Best counts now: explicit, orders 12 to 30: 19, 22, 25, 28, 31, 37, 40, 44, 48, 53, 57, 62, 66, 73, 78, 85, 91, 97, 103 (orders 12 to 15 proved, the others numerical); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 40 (orders 14 to 17 proved).
-**Procedure for a new numerical method:** `python3 realization/checks/tools/forest_random.py FILE STAGES ORDER SEED 110` and `realization/checks/tools/series_test_own.py FILE STAGES ORDER`; both must hold through the order and fail at the next. Then FINDINGS, README (table and list of locations), `stage_bounds.md`, rerun `python3 figures/stage_bounds.py` and `python3 figures/stage_bounds_large.py` (they read the README table; exact counts for orders 16 to 27 are typed in the script), commit, push. Commit notes and programs when the agent has finished (its NOTES.md lists the files).
+README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 113 are from 2026-12-08). Best counts now: explicit, orders 12 to 31: 19, 22, 25, 28, 31, 37, 40, 44, 48, 53, 57, 62, 66, 73, 78, 85, 91, 97, 103, 113 (orders 12 to 15 proved, the others numerical); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 40 (orders 14 to 17 proved).
+**Procedure for a new numerical method:** `python3 realization/checks/tools/forest_random.py FILE STAGES ORDER SEED 110` and `realization/checks/tools/series_test_own.py FILE STAGES ORDER`; both must hold through the order and fail at the next. Then FINDINGS, README (table and list of locations), `stage_bounds.md`, rerun `python3 figures/stage_bounds.py` and `python3 figures/stage_bounds_large.py` (they read the README table; exact counts for orders 16 to 31 are typed in the script), commit, push. Commit notes and programs when the agent has finished (its NOTES.md lists the files).
 **Permissions given by the user on 2026-12-08:** `N1.py` (order-14 agent), `typeA.py` (order-14 agent) and the precision test `k1.jl` (order-17 agent), all on the workstation only. Any other refused command: nobody repeats it in another form; ask the user.
 
 ## Not committed

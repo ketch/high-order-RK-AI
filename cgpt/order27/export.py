@@ -9,7 +9,7 @@ from mpmath import mp
 import ball
 import parts
 
-def rigorous_join(A1,st,B,S,rho,H,marks,a,d):
+def rigorous_join(A1,st,B,S,rho,H,marks,a,d,K=12,e=12):
     Q=ball.Q
     BType=ball.B
     upper=lambda x:mp.mpf(x.mag())/ball.ONE
@@ -30,24 +30,25 @@ def rigorous_join(A1,st,B,S,rho,H,marks,a,d):
         L=SimpleNamespace(n=len(A1),A=A1)
         P=SimpleNamespace(d=Q(d),marks=list(map(Q,marks)))
         with redirect_stdout(StringIO()):
-            A,b=parts.join(L,Q(a),[(Q(x),i) for x,i in st],B,12,S,rho,H,P,12)
+            A,b=parts.join(L,Q(a),[(Q(x),i) for x,i in st],B,K,S,rho,H,P,e)
     finally:
         for mod,m,f,tol in patches:mod.mp,mod.mpf,mod.TOL=m,f,tol
     assert all(not A[i][j] for i in range(len(b)) for j in range(i,len(b)))
     c=[sum(row,Q(0)) for row in A]
+    if (K,e)!=(12,12): return A,b
     v=28*sum((bi*ci**27 for bi,ci in zip(b,c)),Q(0))-1
     assert (v-Q('0.00227')).m > (v-Q('0.00227')).r
     assert (Q('0.00228')-v).m > (Q('0.00228')-v).r
     print('Order-28 bush residual is strictly between 0.00227 and 0.00228.',flush=True)
     return A,b
 
-def write(path,A,b):
+def write(path,A,b,p=27):
     mid=lambda x:mp.mpf(x.m)/ball.ONE
     entries=[(f'a {i+1} {j+1}',x) for i,row in enumerate(A) for j,x in enumerate(row[:i]) if x]
     entries += [(f'b {i+1}',x) for i,x in enumerate(b)]
     err=mp.mpf(0)
-    lines=['# 88-stage explicit RK method of classical order 27 for nonlinear systems.',
-           '# Decimal approximations; construct.py specifies the exact real algebraic coefficients.']
+    lines=[f'# {len(b)}-stage explicit RK method of classical order {p} for nonlinear systems.',
+           '# Decimal approximations of real algebraic coefficients.']
     for key,x in entries:
         value=mp.nstr(mid(x),85)
         rounding=x-ball.Q(value)

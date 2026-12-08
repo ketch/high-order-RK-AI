@@ -55,7 +55,7 @@ def choose(M,n):
     return lin([F(11)**i for i in range(len(N))],N)
 
 def source(q):
-    cfg={15:(28,'order15_28/cert_s28_p15.txt',129),12:(19,'one_more_order12_nonlinear/cert_s19_p12_small.txt',109)}
+    cfg={14:(25,'order14_nonlinear/cert_s25_p14_small.txt',109),15:(28,'order15_28/cert_s28_p15.txt',129),12:(19,'one_more_order12_nonlinear/cert_s19_p12_small.txt',109)}
     s,name,exp=cfg[q]
     A=[[ball.Q(0) for _ in range(s)] for _ in range(s)]
     b=[ball.Q(0) for _ in range(s)]
@@ -122,9 +122,9 @@ class System:
         self.rows.append((j,f[:j+1],r))
         return r
 
-def generic(S,orders):
+def generic(S,orders,node=None):
     for i,j in enumerate(orders):
-        x=F(21+i,17)
+        x=F(21+i,17) if node is None else node(i)
         U=S.U(j-1)
         M=[v for u in U for v in (J(u),tx(u,x))]
         N=kernel(M,j+1)

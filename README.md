@@ -11,14 +11,14 @@ This repository contains proofs, constructed methods, programs and working notes
 
 Lower bounds from this project, and the methods with the fewest stages known to us. Unless marked otherwise, the methods were constructed in this project.
 
-![Lower and upper bounds on the number of stages of explicit Runge–Kutta methods of orders 1 to 30](figures/stage_bounds.svg)
+![Lower and upper bounds on the number of stages of explicit Runge–Kutta methods of orders 1 to 31](figures/stage_bounds.svg)
 
-Explicit methods. The minimum is known up to order 13. Exact methods have exact coefficients or a proof of existence. The exact methods of orders 16 to 20 are stated by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)) and were not checked here. At orders 25 and 26 the exact method is the one of order 27. At orders 28 to 30 the exact counts are those of the general construction described below, which exists for every order.
+Explicit methods. The minimum is known up to order 13. Exact methods have exact coefficients or a proof of existence. The exact methods of orders 16 to 20 are stated by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)) and were not checked here. A method of order p also has every lower order: at orders 25 and 26 the exact method is the one of order 27, and at orders 28 to 30 the one of order 31.
 
-| explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 | 42 | 44 | 47 | 49 | 52 | 54 | 57 | 59 | 62 | 64 |
-| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31\* | 37\* | 40\* | 44\* | 48\* | 53\* | 57\* | 62\* | 66\* | 73\* | 78\* | 85\* | 91\* | 97\* | 103\* |
+| explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 | 42 | 44 | 47 | 49 | 52 | 54 | 57 | 59 | 62 | 64 | 67 |
+| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31\* | 37\* | 40\* | 44\* | 48\* | 53\* | 57\* | 62\* | 66\* | 73\* | 78\* | 85\* | 91\* | 97\* | 103\* | 113ᶜ\* |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -27,9 +27,9 @@ Explicit methods. The minimum is known up to order 13. Exact methods have exact 
 
 \* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods of this project, existence is proved by hand together with interval arithmetic.
 
-ᶻ Methods by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)).  ᵃ S. Khashin (2009, numerical) and M. Moenius (2026, exact coefficients).  ᵇ M. Stepanov (2025).
+ᶻ Methods by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)).  ᵃ S. Khashin (2009, numerical) and M. Moenius (2026, exact coefficients).  ᵇ M. Stepanov (2025).  ᶜ Constructed by ChatGPT for this project.
 
-At orders 21 to 24 and 27 there are also explicit methods with exact coefficients, with 56, 60, 68, 74 and 88 stages (constructed by ChatGPT, `cgpt/order21_56/`, `cgpt/order22_60/`, `cgpt/order23/`, `cgpt/order24/`, `cgpt/order27/`).
+At orders 21 to 24, 27 and 31 there are also explicit methods with exact coefficients, with 56, 60, 68, 74, 88 and 116 stages (constructed by ChatGPT, `cgpt/order21_56/`, `cgpt/order22_60/`, `cgpt/order23/`, `cgpt/order24/`, `cgpt/order27/`, `cgpt/order31/`).
 
 So the minimum is 19 stages at order 12 and 22 at order 13 for explicit methods, and 20 at order 14 and 23 at order 15 for DIRK methods with real coefficients. The lower bounds use only the order conditions for linear problems y′ = M(t)y, and hold over every field of characteristic 0.
 
@@ -37,7 +37,7 @@ For large p the smallest number of stages of explicit methods grows like p^(3/2)
 
 ![Lower and upper bounds on the number of stages of explicit Runge–Kutta methods up to order 100](figures/stage_bounds_large.svg)
 
-Explicit methods up to order 100. Dashed: the bounds given by formulas. Solid: the best bounds known to us at each order. From order 28 on, the solid upper bound is the number of stages of the construction.
+Explicit methods up to order 100. Dashed: the bounds given by formulas. Solid: the best bounds known to us at each order. From order 32 on, the solid upper bound is the number of stages of the construction.
 
 ## Where things are
 
@@ -59,7 +59,7 @@ Coefficients of the new methods:
 - Explicit, order 15: `realization/checks/order15_28/cert_s28_p15.txt`
 - Explicit, order 16: `realization/one_more/order16_31/methods/`
 - Explicit, order 17: `realization/moderate/explicit2/methods/`; orders 18 to 22: `realization/moderate/explicit17to21/methods/`
-- Explicit, order 23: `realization/moderate/explicit3/methods/`; orders 24 to 27: `realization/moderate/explicit5/methods/`; orders 28 to 30: `realization/moderate/explicit4/methods/`
+- Explicit, order 23: `realization/moderate/explicit3/methods/`; orders 24 to 27: `realization/moderate/explicit5/methods/`; orders 28 to 30: `realization/moderate/explicit4/methods/`; order 31: `cgpt/order31/`
 - DIRK, orders 14 and 15: `realization/dirk/order14_nonlinear/methods/`, `realization/dirk/order15/methods/`
 - DIRK, order 16: `realization/dirk/order16b/methods/`
 - DIRK, orders 17 and 18: `realization/dirk/order17/methods/`, `realization/dirk/order18b/methods/`
