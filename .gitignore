@@ -1,3 +1,32 @@
 # PDFs generated from .tex sources
 explainers/*.pdf
 writeup/**/*.pdf
+
+# LaTeX build files
+explainers/*.aux
+explainers/*.log
+explainers/*.out
+explainers/*.toc
+explainers/*.fls
+explainers/*.fdb_latexmk
+explainers/*.synctex.gz
+writeup/**/*.aux
+writeup/**/*.bbl
+writeup/**/*.blg
+writeup/**/*.out
+writeup/**/*.toc
+writeup/**/*.fls
+writeup/**/*.fdb_latexmk
+writeup/**/*.synctex.gz
+
+# Papers and books by others (copyright): never commit
+literature/
+refs/*.pdf
+
+# Scratch
+__pycache__/
+tmp/
+.DS_Store
+
+# Cleaned copy of this repository, prepared for the public release
+/public_release/
