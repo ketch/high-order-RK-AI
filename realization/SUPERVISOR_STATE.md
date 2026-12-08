@@ -7,7 +7,7 @@ Updated 2026-12-08, 12:27. FINDINGS go up to 114; the next number is 115.
 |---|---|---|
 | Linear order 14 with 24 stages: nonexistence proof, part 7 (continued at the user's request) | `one_more/order14_proof7/` | Cores 34-39, 54, 56, 57, 59. Follows `order14_proof6/` (finished; its Section 0 lists all cases with status; unchecked, not committed). Closed equations for B-B; I alpha against itself nearly settled; other B-B pairs and parts of type A open. If proved: independent check of everything used. |
 | Check of the closed system of this proof (parts 5 and 6) | `checks/order14_lower_closed/` | Cores 32, 33, 55, 58. Pass errors on to the agent of part 7. |
-| Explicit order 17 with at most 36 stages (now 37; lower bound 32) | `one_more/order17/` (second agent in the same folder) | Two-ended structure, opening (10,0). Order 16 with 31 stages is finished (FINDINGS 95; `one_more/order16/`, `one_more/order16_31/`, pushed). |
+| Explicit order 17 with 36 stages (now 37; lower bound 32) | `one_more/order17b/` (new agent) | Cores 0-11, 48-50. Follows `one_more/order17/` (finished, no method; 36 stages solved for linear problems, ten tree equations left). First counts a dense first part with the end I alpha, as at orders 18 to 22. |
 | DIRK order 20 with 39 stages (now 40, FINDINGS 111; lower bound 35), order 21 with 44 | `dirk/order20c/` (new agent) | Cores 40-47, 61, 62. Follows `dirk/order20/` (finished, pushed; Sections 6d, 6e). Everything except four tree equations is solved for 39 stages; jobs of the old folder `rk_dirk20` still run. |
 | Explicit orders 20, 21, 22 with 47, 52, 56 stages (now 48, 53, 57: FINDINGS 108, 100, 109) | `moderate/explicit20to22/` (new agent) | Follows `moderate/explicit17to21/` (finished, pushed), Section 7, item 1. Cores 12-23, 51, 52, 60. |
 | Explicit order 23 with 61, orders 26, 27 with 77, 84, orders 28 to 30 with 90, 96, 102 stages, then 31, 32 (now 62, 78, 85, 91, 97, 103) | `moderate/explicit6/` (new agent) | Cores 24-31, 53, 63. Follows `moderate/explicit5/` (finished: FINDINGS 105, 106, 107, 110; its searches still run, see its NOTES.md). |
@@ -32,7 +32,6 @@ Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 - If a command of an agent is refused by a permission check, nobody runs it in another form; tell the user.
 - `cgpt/` (ChatGPT's work) is the user's folder: do not edit it; its methods and notes are committed once checked, without the large exact tableaux. The two deleted scripts there (`order15-extension-test.py`, `order15-stage-replacement.py`) are the user's matter; leave them. `literature/` is never committed.
-- The order-17 agent finished a turn and waits for its jobs on the workstation: read `out/pfl8.log` to `pfl11.log`, `gP48.log`, `gR49.log` there, then resume it or start a successor from its notes (333k tokens).
 - `cgpt/order31/` is checked and recorded (FINDINGS 112, 113). `cgpt/certified-gaps/` is new (exact methods: 73, 76, 81, 94 stages at orders 24, 25, 26, 28; 29, 30 to come); ChatGPT is still writing there. Check it when it has a README or the user says it is finished; then the exact counts in README, plots and `stage_bounds.md` change.
 
 ## Results: where they are
