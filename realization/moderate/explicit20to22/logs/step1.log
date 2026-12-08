@@ -1,0 +1,94 @@
+D 0.7 w 0.45: p = 2.34042553191, A(p) = 17.7166186683, A(w) = -6.71318617021
+  after I alpha {5: 1, 6: 3, 7: 6, 8: 8, 9: 9}
+  12' order 7: conditions 3.27e-60
+     built {5: 0, 6: 2, 7: 5, 8: 8, 9: 9}
+  13' order 8, node p: conditions 2.96e-56
+     built {5: 0, 6: 1, 7: 4, 8: 7, 9: 9}
+  14' order 8, node p : conditions 9.72e-56
+     14' fails: inconsistent 7.57
+D 0.7 w 0.45: p = 2.34042553191, A(p) = 17.7166186683, A(w) = -6.71318617021
+  after I alpha {5: 1, 6: 3, 7: 6, 8: 8, 9: 9}
+  12' order 7: conditions 3.27e-60
+     built {5: 0, 6: 2, 7: 5, 8: 8, 9: 9}
+  13' order 8, node p: conditions 2.96e-56
+     built {5: 0, 6: 1, 7: 4, 8: 7, 9: 9}
+  14' order 8, node w : conditions 3.9e-55
+     14' fails: inconsistent 7.89
+--- 14' with the node p: zero of A
+D 0.7 w 0.678704077907: p = -2.08909187583, A(p) = 2.09093313336e-58, A(w) = 13.9908459232
+  after I alpha {5: 1, 6: 3, 7: 6, 8: 8, 9: 9}
+  12' order 7: conditions 7.47e-60
+     built {5: 0, 6: 2, 7: 5, 8: 8, 9: 9}
+  13' order 8, node p: conditions 1.8e-56
+     built {5: 0, 6: 1, 7: 4, 8: 7, 9: 9}
+  14' order 8, node p : conditions 3.05e-56
+     built {5: 0, 6: 0, 7: 3, 8: 6, 9: 9}
+  15' order 8: possible nodes ['-2.089091876', '0.0', '0.6787040779']
+     node -2.0890919 fails: inconsistent -0.000988
+     node 0.0 fails: inconsistent 0.00014
+     node 0.67870408 fails: inconsistent -0.255
+--- 14' with the node p: zero of A
+D -2.3 w -0.209321252018: p = 1.66142401288, A(p) = -4.43078687784e-58, A(w) = 1.21945091394
+  after I alpha {5: 1, 6: 3, 7: 6, 8: 8, 9: 9}
+  12' order 7: conditions 2.36e-60
+     built {5: 0, 6: 2, 7: 5, 8: 8, 9: 9}
+  13' order 8, node p: conditions 1.11e-57
+     built {5: 0, 6: 1, 7: 4, 8: 7, 9: 9}
+  14' order 8, node p : conditions 1.06e-56
+     built {5: 0, 6: 0, 7: 3, 8: 6, 9: 9}
+  15' order 8: possible nodes ['-0.209321252', '0.0', '1.661424013']
+     node -0.20932125 fails: inconsistent -0.00165
+     node 0.0 fails: inconsistent 1.27e-5
+     node 1.661424 fails: inconsistent 0.0115
+--- 14' with the node p: zero of A
+D -2.3 w 0.420065915374: p = 0.375098281022, A(p) = -1.36906336113e-59, A(w) = 0.247824892387
+  after I alpha {5: 1, 6: 3, 7: 6, 8: 8, 9: 9}
+  12' order 7: conditions 9.18e-60
+     built {5: 0, 6: 2, 7: 5, 8: 8, 9: 9}
+  13' order 8, node p: conditions 6.66e-59
+     built {5: 0, 6: 1, 7: 4, 8: 7, 9: 9}
+  14' order 8, node p : conditions 1.96e-57
+     built {5: 0, 6: 0, 7: 3, 8: 6, 9: 9}
+  15' order 8: possible nodes ['0.0', '0.375098281', '0.4200659154']
+     node 0.0 fails: inconsistent -0.00042
+     node 0.37509828 fails: inconsistent -0.00438
+     node 0.42006592 fails: inconsistent -0.0122
+--- 14' with the node w: zero of A
+D -2.3 w -0.405209162586: p = 2.96941199461, A(p) = -138.525458746, A(w) = -5.32067806257e-59
+  after I alpha {5: 1, 6: 3, 7: 6, 8: 8, 9: 9}
+  12' order 7: conditions 1.09e-59
+     built {5: 0, 6: 2, 7: 5, 8: 8, 9: 9}
+  13' order 8, node p: conditions 1.1e-56
+     built {5: 0, 6: 1, 7: 4, 8: 7, 9: 9}
+  14' order 8, node w : conditions 1.59e-58
+     built {5: 0, 6: 0, 7: 3, 8: 6, 9: 9}
+  15' order 8: possible nodes ['-0.4052091626', '0.0', '2.969411995']
+     node -0.40520916 fails: inconsistent 0.0121
+     node 0.0 fails: inconsistent 7.92e-6
+     node 2.969412 fails: inconsistent -0.0199
+--- 14' with the node w: zero of A
+D -2.3 w 0.375098281022: p = 0.420065915374, A(p) = 0.247824892387, A(w) = 1.40017843752e-59
+  after I alpha {5: 1, 6: 3, 7: 6, 8: 8, 9: 9}
+  12' order 7: conditions 8.17e-60
+     built {5: 0, 6: 2, 7: 5, 8: 8, 9: 9}
+  13' order 8, node p: conditions 8.38e-59
+     built {5: 0, 6: 1, 7: 4, 8: 7, 9: 9}
+  14' order 8, node w : conditions 3.07e-57
+     built {5: 0, 6: 0, 7: 3, 8: 6, 9: 9}
+  15' order 8: possible nodes ['0.0', '0.375098281', '0.4200659154']
+     node 0.0 fails: inconsistent -0.00042
+     node 0.37509828 fails: inconsistent 0.0035
+     node 0.42006592 fails: inconsistent 0.00778
+--- 14' with the node w: zero of A
+D -2.3 w 1.66142401288: p = -0.209321252018, A(p) = 1.21945091394, A(w) = 2.33985374448e-58
+  after I alpha {5: 1, 6: 3, 7: 6, 8: 8, 9: 9}
+  12' order 7: conditions 4.23e-59
+     built {5: 0, 6: 2, 7: 5, 8: 8, 9: 9}
+  13' order 8, node p: conditions 3.45e-59
+     built {5: 0, 6: 1, 7: 4, 8: 7, 9: 9}
+  14' order 8, node w : conditions 2.31e-57
+     built {5: 0, 6: 0, 7: 3, 8: 6, 9: 9}
+  15' order 8: possible nodes ['-0.209321252', '0.0', '1.661424013']
+     node -0.20932125 fails: inconsistent -0.00165
+     node 0.0 fails: inconsistent 1.27e-5
+     node 1.661424 fails: inconsistent 0.00268
