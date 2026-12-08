@@ -1,0 +1,6 @@
+2 f U o mu U nu U    nodes of U_0 in order: ['x1 x2 x3']
+2 f U o mu nu U U    nodes of U_0 in order: ['x1 x2 x3', 'x1 x3 x2']
+2 f o mu U U nu U    nodes of U_0 in order: ['x1 x2 x3', 'x2 x1 x3']
+2 f o mu U nu U U    nodes of U_0 in order: ['x1 x2 x3', 'x1 x3 x2', 'x2 x1 x3', 'x2 x3 x1']
+2 f o mu nu U U U    nodes of U_0 in order: ['x1 x2 x3', 'x1 x3 x2', 'x2 x1 x3', 'x2 x3 x1', 'x3 x1 x2', 'x3 x2 x1']
+5 orders; 15 with the nodes of U_0 assigned;  excluded: {'upper bound for mu': 12, 'nu before x3': 420, 'upper bound for nu': 92, 'every stage of R is used by U_0': 72, 'upper bound for x2': 10, 'a stage of U_0 after eps only is x1': 36, 'first stage of N2 has node eps': 4200, 'exchange o and x1 (same method)': 3, 'mu uses o': 180}
