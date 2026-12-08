@@ -1,6 +1,6 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, 12:27. FINDINGS go up to 113; the next number is 114.
+Updated 2026-12-08, 12:27. FINDINGS go up to 114; the next number is 115.
 
 ## Agents running
 | Task | Directory | Notes |
@@ -10,7 +10,7 @@ Updated 2026-12-08, 12:27. FINDINGS go up to 113; the next number is 114.
 | Explicit order 17 with at most 36 stages (now 37; lower bound 32) | `one_more/order17/` (second agent in the same folder) | Two-ended structure, opening (10,0). Order 16 with 31 stages is finished (FINDINGS 95; `one_more/order16/`, `one_more/order16_31/`, pushed). |
 | DIRK order 20 with 39 stages (now 40, FINDINGS 111; lower bound 35), then counts for orders 21, 22 | `dirk/order20/` (second agent in the same folder) | Order 19 with 36 stages is finished (FINDINGS 104, pushed). The live part needs an explicit form; the old solver was not good enough. |
 | Explicit orders 20, 21, 22 with 47, 52, 56 stages (now 48, 53, 57: FINDINGS 108, 100, 109) | `moderate/explicit20to22/` (new agent) | Follows `moderate/explicit17to21/` (finished, pushed), Section 7, item 1. Cores 12-23, 51, 52, 60. |
-| Explicit order 23 with 61, orders 25 to 27 with 72, 77, 84, orders 28 to 30 with 90, 96, 102 stages, then 31, 32 (now 62, 73, 78, 85, 91, 97, 103) | `moderate/explicit6/` (new agent) | Cores 24-31, 53, 63. Follows `moderate/explicit5/` (finished: FINDINGS 105, 106, 107, 110; its searches still run, see its NOTES.md). |
+| Explicit order 23 with 61, orders 26, 27 with 77, 84, orders 28 to 30 with 90, 96, 102 stages, then 31, 32 (now 62, 78, 85, 91, 97, 103) | `moderate/explicit6/` (new agent) | Cores 24-31, 53, 63. Follows `moderate/explicit5/` (finished: FINDINGS 105, 106, 107, 110; its searches still run, see its NOTES.md). |
 
 **Finished 2026-12-08, 11:50:** existence proof for DIRK order 17 with 29 stages (`checks/dirk_order17/`, FINDINGS 93, checked, pushed).
 `cgpt/order21` to `order24`, `order27` are checked, recorded and pushed. Tool for all rooted trees at any order, in seconds: `checks/tools/forest_random.py FILE STAGES ORDER [SEED] [DIGITS]`.
@@ -36,7 +36,7 @@ Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
 - `cgpt/order31/` is checked and recorded (FINDINGS 112, 113). `cgpt/certified-gaps/` is new (exact methods: 73, 76, 81, 94 stages at orders 24, 25, 26, 28; 29, 30 to come); ChatGPT is still writing there. Check it when it has a README or the user says it is finished; then the exact counts in README, plots and `stage_bounds.md` change.
 
 ## Results: where they are
-README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 113 are from 2026-12-08). Best counts now: explicit, orders 12 to 31: 19, 22, 25, 28, 31, 37, 40, 44, 48, 53, 57, 62, 66, 73, 78, 85, 91, 97, 103, 113 (orders 12 to 15 proved, the others numerical); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 40 (orders 14 to 17 proved).
+README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 114 are from 2026-12-08). Best counts now: explicit, orders 12 to 31: 19, 22, 25, 28, 31, 37, 40, 44, 48, 53, 57, 62, 66, 72, 78, 85, 91, 97, 103, 113 (orders 12 to 15 proved, the others numerical); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 40 (orders 14 to 17 proved).
 **Procedure for a new numerical method:** `python3 realization/checks/tools/forest_random.py FILE STAGES ORDER SEED 110` and `realization/checks/tools/series_test_own.py FILE STAGES ORDER`; both must hold through the order and fail at the next. Then FINDINGS, README (table and list of locations), `stage_bounds.md`, rerun `python3 figures/stage_bounds.py` and `python3 figures/stage_bounds_large.py` (they read the README table; exact counts for orders 16 to 31 are typed in the script), commit, push. Commit notes and programs when the agent has finished (its NOTES.md lists the files).
 **Permissions given by the user on 2026-12-08:** `N1.py` (order-14 agent), `typeA.py` (order-14 agent) and the precision test `k1.jl` (order-17 agent), all on the workstation only. Any other refused command: nobody repeats it in another form; ask the user.
 
