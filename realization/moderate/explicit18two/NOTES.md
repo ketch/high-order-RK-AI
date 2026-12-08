@@ -1,6 +1,6 @@
 # Explicit method of order 18 with 39 stages, all rooted trees (found, numerical); order 19 with 43 stages prepared
 
-Date: 2026-12-08. One agent; the supervisor repeated the tests of the method. No existence certificate, not peer reviewed, not formalized.
+Date: 2026-12-08. One agent; the supervisor repeated the tests of the method. Existence was proved later (`../../checks/orders18_19_exact/`). Not peer reviewed, not formalized.
 Labels: [P] proved here by hand (short, not checked by anyone else); [X] exact; [N] numerical; [Q] quoted; [C] count or conjecture.
 
 ## 1. Result [N]

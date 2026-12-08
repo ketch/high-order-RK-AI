@@ -1,6 +1,6 @@
 # Explicit method of order 19 with 43 stages, all rooted trees (found, numerical); order 20 with 46 stages: overdetermined by one with these ends
 
-Date: 2026-12-08. One agent. Continues `../explicit18two/NOTES.md` (N18). No existence certificate, not peer reviewed, not formalized.
+Date: 2026-12-08. One agent. Continues `../explicit18two/NOTES.md` (N18). Existence was proved later (`../../checks/orders18_19_exact/`). Not peer reviewed, not formalized.
 Labels: [P] proved here by hand (short, not checked by anyone else); [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] count or conjecture.
 
 ## 1. Result [N]

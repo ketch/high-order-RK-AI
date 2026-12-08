@@ -4,7 +4,7 @@ Run from any directory: python3 figures/stage_bounds_large.py
 Writes figures/stage_bounds_large.svg. Known methods are read from README.md (see stage_bounds.py),
 lower bounds from lower_bounds_100.txt.
 """
-from stage_bounds import AQUA, BLUE, GRID, ORANGE, best, construction, here, line, lower, plt, proved
+from stage_bounds import AQUA, BLUE, GRID, ORANGE, best, construction, here, line, lower, numerical, plt, proved
 
 PMAX = 100
 low = {p: s for p, s in lower.items() if p < 12}
@@ -30,14 +30,14 @@ assert all(up[p] <= upper_formula[p] for p in upper_formula)
 assert all(best[p] <= upper_formula[p] for p in best if p >= 3)
 
 fig, ax = plt.subplots(figsize=(8, 5.2), facecolor="white")
-known = sorted(p for p in best if p >= 15)
+known = sorted(p for p in best if p >= min(numerical) - 1)
 P = sorted(up)
 dashed = dict(linewidth=1.5, linestyle=(0, (4, 3)))
 ax.fill_between(P, [low[p] for p in P], [up[p] for p in P], color=BLUE, alpha=0.14, linewidth=0)
 ax.plot(list(upper_formula), list(upper_formula.values()), color=ORANGE,
         label=r"upper bound for every $p \geq 3$:  $\frac{2}{3}p^{3/2}+4p$", **dashed)
 ax.plot(P, [up[p] for p in P], color=ORANGE, label="best upper bound, exact methods", **line)
-ax.plot(known, [best[p] for p in known], color=AQUA, label=f"best numerical methods, orders 16 to {known[-1]}", **line)
+ax.plot(known, [best[p] for p in known], color=AQUA, label=f"best numerical methods, orders {min(numerical)} to {known[-1]}", **line)
 ax.plot(P, [low[p] for p in P], color=BLUE, label="best lower bound", **line)
 ax.plot(list(lower_formula), list(lower_formula.values()), color=BLUE,
         label=r"lower bound for every $p \geq 6$:  $\frac{2}{3}(q-3)^{3/2}-\frac{q}{2}$,  $q=\lfloor p/2\rfloor$", **dashed)

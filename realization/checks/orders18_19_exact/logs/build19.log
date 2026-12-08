@@ -1,0 +1,34 @@
+order 19
+   Newton: max|F| 6.06e-106  max|step| 2.21e-106
+   Newton: max|F| 2.36e-211  max|step| 1.18e-211
+   Krawczyk n=4: radius 1.00e-150, max|K-x0| <= 1.77e-298, norm(1-YF') <= 1.77e-148 : PASSED
+   Newton: max|F| 6.76e-422  max|step| 3.40e-422
+   Newton: max|F| 5.55e-843  max|step| 2.79e-843
+   Krawczyk n=4: radius 1.00e-320, max|K-x0| <= 1.77e-638, norm(1-YF') <= 1.77e-318 : PASSED
+   Newton: max|F| 2.37e-106  max|step| 4.49e-106
+   Newton: max|F| 2.30e-211  max|step| 5.13e-212
+   Krawczyk n=6: radius 1.00e-110, max|K-x0| <= 2.27e-216, norm(1-YF') <= 2.27e-106 : PASSED
+   Newton: max|F| 9.53e-423  max|step| 2.67e-423
+   Newton: max|F| 1.07e-625  max|step| 5.84e-846
+   Krawczyk n=6: radius 1.00e-280, max|K-x0| <= 2.27e-556, norm(1-YF') <= 2.27e-276 : PASSED
+   Newton: max|F| 3.06  max|step| 0.545
+   Newton: max|F| 2.62e-107  max|step| 3.00e-105
+   Newton: max|F| 7.09e-211  max|step| 4.94e-209
+   Krawczyk n=32: radius 1.00e-90, max|K-x0| <= 2.01e-161, norm(1-YF') <= 2.01e-71 : PASSED
+   Newton: max|F| 3.98e-417  max|step| 3.64e-417
+   Newton: max|F| 7.26e-548  max|step| 2.64e-553
+   Krawczyk n=32: radius 1.00e-260, max|K-x0| <= 2.01e-501, norm(1-YF') <= 2.01e-241 : PASSED
+   left half: 22 stages, pairs of equal nodes met in Lemma A [(7, 6)], smallest abs zeta 0.949
+   right half: 21 stages, equal nodes [], smallest abs zeta 3.10e-10; 33 linear systems, all with certified independent functionals; largest residual bound 2.06e-489
+   dim F_5 >= 5, dim F_9 >= 16 on the left half
+   the nine functionals of order >= 8 on the right are independent on P_8
+   the five functionals B(.,V_i) are independent on P_8
+   the functionals of order >= 8 on the left have rank 9 on P_8, so U_8 = 0 there
+   sum b t^2 at theta1 -+ 1e-250: [1.0027e-247 +/- 8.47e-253], [-1.0027e-247 +/- 8.47e-253]; theta1 - stored theta = 1.71e-100
+   on the whole interval all denominators exclude 0 (so there is a zero); there sum b t^2 is in [+/- 2.99e-184]; 1-theta = [1.1639866 +/- 4.33e-8]
+   bases of words certified (left 22 of length <= 9, right 21 of length <= 8); closest left and right nodes 0.108; smallest abs weight on the right 3.62e-23
+   consistency: max abs b on Z 3.50e-184, max abs rho on Z 2.32e-193
+   consistency: row sums minus nodes 5.77e-171; largest radius of an entry 1.72e-171
+   distance to the stored tableau, scaled: 6.96e-98 (946 numbers)
+   (p+1) b c^p - 1 = [-1.7536757e-5 +/- 3.20e-13]
+   time 7.2 s

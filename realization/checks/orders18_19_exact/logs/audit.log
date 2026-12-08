@@ -1,0 +1,12 @@
+order 18: output equal to the stored log: True
+   predecessor systems: 74; all functionals used are certified independent; (functionals, equations): [(3, 4), (3, 5), (3, 6), (3, 7), (4, 5), (4, 6), (4, 7), (4, 8), (5, 7), (5, 8), (5, 9), (6, 7), (6, 8), (6, 9), (7, 8), (7, 9), (8, 8), (8, 9)]
+   stages with an equal earlier node or the argument omit (stage, equal nodes, omit): [(7, [6], 6), (15, [12], 12)]
+   refit at 14'..17': second functional, abs value at 1 and largest value on z..z^8: [('3.72e-7', '3.34e-249'), ('3.72e-7', '3.34e-249'), ('3.72e-7', '3.34e-249'), ('3.72e-7', '2.56e-249')]
+   rank of the five functionals of V on P_8 is 5 (not tested by certify.py at order 18)
+   780 coefficients: my ball inside their interval 766, not inside because theirs is narrower than mine 14, disjoint 0, largest difference bound 8.52e-203
+order 19: output equal to the stored log: True
+   predecessor systems: 82; all functionals used are certified independent; (functionals, equations): [(3, 4), (3, 5), (3, 6), (3, 7), (4, 5), (4, 6), (4, 7), (4, 8), (5, 7), (5, 8), (5, 9), (6, 8), (6, 9), (7, 8), (7, 9), (8, 9), (9, 9)]
+   stages with an equal earlier node or the argument omit (stage, equal nodes, omit): [(7, [6], 6)]
+   refit at 14'..17': second functional, abs value at 1 and largest value on z..z^8: [('2.07e-2', '4.79e-169'), ('2.07e-2', '4.79e-169'), ('2.07e-2', '4.79e-169'), ('2.07e-2', '8.18e-169')]
+   rank of the five functionals of V on P_8 is 5 (not tested by certify.py at order 18)
+   946 coefficients: my ball inside their interval 845, not inside because theirs is narrower than mine 101, disjoint 0, largest difference bound 9.93e-117
