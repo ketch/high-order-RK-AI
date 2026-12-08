@@ -1,0 +1,21 @@
+file s23_p15_first.txt | a_33 = 1/10 | a_44 = 3/20 | 1600 bits
+fixed parameters (the rational numbers given by the file): k11 = -1.813695225343..., k3^ = 0.645036829499...
+omitted equations (E): rows of the stages 1 12 of the right half
+  Newton: |F| 4.96e-100, |dx| 4.43e-109
+  Newton: |F| 3.01e-202, |dx| 1.45e-205
+  Newton: |F| 3.82e-402, |dx| 1.20e-408
+  Newton: |F| 1.96e-468, |dx| 9.76e-470
+  Newton: |F| 1.79e-468, |dx| 1.24e-469
+20 equations (5 nodes, 9 pairings, 5 of (E), (H)) for 20 unknowns
+  Krawczyk: box radius 1.00e-90, largest image radius 2.19e-124, largest shift 1.29e-469: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 2.19e-404, largest shift 1.29e-469: PASSED
+consistency: equations excluding 0: nodes+pairings 0 of 14, all numbers of the join 0 of 12, (E) [], (H) 0; the two relations between the (E): contains 0 contains 0, largest term 3.29e-360
+298 numbers certified nonzero; the smallest: 5 x 5 minor of F_6 (left) on stages 2..6 1.10e-23, 5 x 5 minor of F_6 (right) on stages 2..6 1.17e-9, right B(u,v) 2.02e-9, eta_21 5.55e-8, 2 x 2 determinant of the omitted equations (E) 9.32e-8, eta_18 2.33e-5, right z of stage 12 4.37e-5, right nu_9 on U(5) 3.74e-3, left z of stage 2 3.75e-3
+smallest node difference 5.72e-3 | right B(u,v) 2.02e-9 | 2 x 2 determinant of the omitted equations (E) 9.32e-8 | left coordinates of u, Ju, tu (3 x 3 minor) 4.51e-3 | right coordinates of u, Ju, tu (3 x 3 minor) 4.63e-3 | t_7 1.92e1
+explicit stages: [1, 5, 7, 9, 12, 15, 17, 19, 23] | row sums equal nodes: True
+largest radius of a coefficient: A 6.32e-349, b 6.27e-359
+largest distance from the stored tableau: A 1.13e-73, b 5.86e-111
+max |a_ij| 8.48e5, max |b_i| 2.82e1 | time 23 s
+trees of orders 1..15: 141083; residuals excluding 0: 0 of 16384 caterpillars, 0 of 124699 other trees; by order: {}; largest |residual| bound 1.11e-93
+order 16: 1000 of 1000 trees (two or more subtrees) exclude 0; largest |residual| bound 3.25e-6
+time 42 s

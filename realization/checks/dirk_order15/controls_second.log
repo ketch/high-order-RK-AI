@@ -1,0 +1,57 @@
+== control shift
+CONTROL: center shifted by 1e-40
+  Krawczyk: box radius 1.00e-90, largest image radius 2.15e-123, largest shift 1.00e-40: failed; box contains no zero
+== control moment
+CONTROL: int (1-t)^3 t^4 changed by 1e-40 after Newton's method
+  Krawczyk: box radius 1.00e-90, largest image radius 2.15e-123, largest shift 5.30e-31: failed; box contains no zero
+== control const
+CONTROL: (H) - 1e-40 = 0 after Newton's method
+  Krawczyk: box radius 1.00e-90, largest image radius 2.15e-123, largest shift 8.28e-43: failed; box contains no zero
+== control sixE
+CONTROL: six equations (E), without (H)
+  Jacobian not certified regular: divisor ball contains 0
+== control node
+  Krawczyk: box radius 1.00e-90, largest image radius 2.15e-123, largest shift 5.20e-470: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 2.15e-403, largest shift 5.20e-470: PASSED
+CONTROL: c_9 changed by 1e-40 after the certificate
+consistency: equations excluding 0: nodes+pairings 11 of 14, all numbers of the join 10 of 12, (E) [1, 7, 8, 9, 10, 11, 12], (H) 1; the two relations between the (E): excludes 0 excludes 0, largest term 1.68e-39
+largest radius of a coefficient: A 5.98e-351, b 1.17e-357
+largest distance from the stored tableau: A 4.65e-34, b 2.74e-37
+max |a_ij| 1.08e3, max |b_i| 4.95e0 | time 22 s
+trees of orders 1..13: 20299; residuals excluding 0: 3712 of 4096 caterpillars, 15642 of 16203 other trees; by order: {10: 260, 11: 1842, 12: 4766, 13: 12486}; largest |residual| bound 2.01e-37
+== control diag
+  Krawczyk: box radius 1.00e-90, largest image radius 2.15e-123, largest shift 5.20e-470: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 2.15e-403, largest shift 5.20e-470: PASSED
+consistency: equations excluding 0: nodes+pairings 0 of 14, all numbers of the join 0 of 12, (E) [], (H) 0; the two relations between the (E): contains 0 contains 0, largest term 9.63e-360
+largest radius of a coefficient: A 5.98e-351, b 1.17e-357
+largest distance from the stored tableau: A 3.23e-75, b 3.60e-111
+max |a_ij| 1.08e3, max |b_i| 4.95e0 | time 22 s
+CONTROL: a_13,13 + 1e-40, a_13,12 - 1e-40
+trees of orders 1..13: 20299; residuals excluding 0: 4083 of 4096 caterpillars, 16203 of 16203 other trees; by order: {3: 1, 4: 3, 5: 8, 6: 19, 7: 47, 8: 114, 9: 285, 10: 718, 11: 1841, 12: 4765, 13: 12485}; largest |residual| bound 1.02e-35
+== control k3
+  Krawczyk: box radius 1.00e-90, largest image radius 2.15e-123, largest shift 5.20e-470: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 2.15e-403, largest shift 5.20e-470: PASSED
+CONTROL: k3^ changed by 1e-40 after the certificate
+consistency: equations excluding 0: nodes+pairings 0 of 14, all numbers of the join 0 of 12, (E) [1, 7, 8, 9, 10, 11, 12], (H) 1; the two relations between the (E): contains 0 contains 0, largest term 1.03e-41
+largest radius of a coefficient: A 5.98e-351, b 1.17e-357
+largest distance from the stored tableau: A 3.84e-37, b 1.45e-38
+max |a_ij| 1.08e3, max |b_i| 4.95e0 | time 23 s
+trees of orders 1..15: 141083; residuals excluding 0: 0 of 16384 caterpillars, 8036 of 124699 other trees; by order: {13: 210, 14: 1380, 15: 6446}; largest |residual| bound 1.80e-40
+== control E
+CONTROL: equation R_kT, k = 9, set to 1e-40, all others kept
+  Krawczyk: box radius 1.00e-90, largest image radius 2.15e-123, largest shift 6.47e-471: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 2.15e-403, largest shift 6.47e-471: PASSED
+consistency: equations excluding 0: nodes+pairings 0 of 14, all numbers of the join 0 of 12, (E) [1, 9, 12], (H) 0; the two relations between the (E): contains 0 contains 0, largest term 2.05e-45
+largest radius of a coefficient: A 5.98e-351, b 1.17e-357
+largest distance from the stored tableau: A 9.12e-37, b 9.35e-40
+max |a_ij| 1.08e3, max |b_i| 4.95e0 | time 25 s
+trees of orders 1..15: 141083; residuals excluding 0: 0 of 16384 caterpillars, 8036 of 124699 other trees; by order: {13: 210, 14: 1380, 15: 6446}; largest |residual| bound 1.28e-43
+== control H
+CONTROL: equation (H) set to 1e-40, all others kept
+  Krawczyk: box radius 1.00e-90, largest image radius 2.15e-123, largest shift 3.30e-470: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 2.15e-403, largest shift 3.30e-470: PASSED
+consistency: equations excluding 0: nodes+pairings 0 of 14, all numbers of the join 0 of 12, (E) [], (H) 1; the two relations between the (E): contains 0 contains 0, largest term 9.63e-360
+largest radius of a coefficient: A 5.98e-351, b 1.17e-357
+largest distance from the stored tableau: A 3.75e-38, b 3.74e-41
+max |a_ij| 1.08e3, max |b_i| 4.95e0 | time 25 s
+trees of orders 1..15: 141083; residuals excluding 0: 0 of 16384 caterpillars, 1176 of 124699 other trees; by order: {15: 1176}; largest |residual| bound 7.88e-45

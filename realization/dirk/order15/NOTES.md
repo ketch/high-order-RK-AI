@@ -1,6 +1,7 @@
 # DIRK methods of order 15 for all rooted trees with 23 stages
 
 Date: 2026-12-08. One agent. **Not checked independently; there is no existence certificate yet.** Not peer reviewed, not formalized.
+**Added by the supervisor:** Lemma 1 is confirmed and the existence of exact methods near both stored ones is proved in `../../checks/dirk_order15/CHECK.md`, which lists five small corrections (none changes a result).
 Labels: [P] proved here by hand; [X] exact; [I] interval arithmetic; [N] numerical; [Q] quoted; [C] conjecture or count.
 O14 = `../order14_nonlinear/NOTES.md`, CHECK14 = `../../checks/dirk_order14_nonlinear/CHECK.md`, LIN14 = `../order14/NOTES.md`, LOWER = `../lower/NOTES.md`, UPPER = `../upper/NOTES.md`, E13 = `../../one_more/order13_nonlinear/NOTES.md`.
 Notation of O14: E_k = columns of words of length <= k, F_k = those with polynomial 0 ("defects"), hats for rows, U(j) = residual polynomials of a half in tP_{j-1}, J = integral from 0, B(f,g) = int f(1-t)g(t)dt, K^Z = columns supported on the stages in Z. Primes or "reflected": quantities of the right half in the variable 1-t.
