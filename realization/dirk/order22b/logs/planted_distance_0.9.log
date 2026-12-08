@@ -1,0 +1,26 @@
+zeros 94
+run 1 zero 35 distance 0.92 |c| -> 2.35e-6 it 8 rejected [0, 0, 10] time 14.1
+run 2 zero 35 distance 1.4 |c| -> 5.0e-8 it 9 rejected [0, 0, 0] time 0.7
+run 3 zero 84 distance 1.3 |c| -> 0.419 it 3 rejected [0, 0, 5] time 0.9
+run 4 zero 37 distance 1.2 |c| -> Inf it 1 rejected [0, 0, 0] time 0.2
+run 5 zero 37 distance 1.3 |c| -> 0.000125 it 5 rejected [0, 0, 9] time 0.7
+run 6 zero 45 distance 2.1 |c| -> 0.000203 it 4 rejected [0, 0, 9] time 1.6
+run 7 zero 45 distance 2.3 |c| -> 0.00059 it 7 rejected [0, 0, 9] time 1.9
+run 8 zero 74 distance 0.76 |c| -> 0.000636 it 4 rejected [0, 0, 8] time 1.5
+run 9 zero 74 distance 2.2 |c| -> 0.000369 it 8 rejected [1, 0, 8] time 2.9
+t 95.0 runs 9 sol 2 |c| at the end [5.0e-8, 2.3e-6, 0.00012, 0.0002, 0.00037] median 0.00037 infinite 1
+run 10 zero 71 distance 0.02 |c| -> NaN it 1 rejected [0, 0, 0] time 0.4
+run 11 zero 71 distance 0.03 |c| -> NaN it 1 rejected [0, 0, 0] time 0.3
+run 12 zero 47 distance 0.57 |c| -> 0.000122 it 5 rejected [0, 0, 8] time 2.2
+run 13 zero 76 distance 0.34 |c| -> 0.373 it 1 rejected [0, 0, 8] time 1.4
+run 14 zero 76 distance 0.62 |c| -> 0.145 it 4 rejected [3, 0, 6] time 3.6
+run 15 zero 4 distance 2.1 |c| -> 6.59e-5 it 6 rejected [0, 0, 9] time 2.1
+run 16 zero 4 distance 2.2 |c| -> 6.26e-5 it 7 rejected [4, 0, 8] time 4.9
+run 17 zero 86 distance 0.86 |c| -> 0.61 it 4 rejected [0, 0, 8] time 0.9
+run 18 zero 86 distance 1.9 |c| -> 0.474 it 5 rejected [0, 0, 6] time 0.9
+run 19 zero 81 distance 0.22 |c| -> 0.158 it 3 rejected [0, 0, 8] time 2.6
+run 20 zero 81 distance 0.57 |c| -> 0.0399 it 7 rejected [0, 0, 9] time 1.5
+run 21 zero 44 distance 0.41 |c| -> 337.0 it 4 rejected [2, 0, 0] time 1.0
+run 22 zero 44 distance 0.6 |c| -> 272.0 it 15 rejected [0, 0, 6] time 2.0
+run 23 zero 50 distance 1.9 |c| -> 0.248 it 9 rejected [0, 0, 6] time 1.1
+run 24 zero 50 distance 2.3 |c| -> 0.00882 it 9 rejected [0, 0, 8] time 1.2

@@ -137,11 +137,11 @@ source could not be accessed.
 
 ## Diagonally implicit methods (DIRK: $A$ lower triangular, any diagonal)
 
-| order $p$ | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| lower bound | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 | 38 |
-| methods stated by Zhang | 15 | 18 | 21 | 24 | 27 | 30 | 34 | 38 | 42 | |
-| this project (FINDINGS 70, 75, 81, 93, 94, 104, 125, 135) | | | **20** | **23** | **26** | **29** | 32 (numerical) | 36 (numerical) | 39 (numerical) | 43 (numerical) |
+| order $p$ | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| lower bound | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 | 38 | 40 |
+| methods stated by Zhang | 15 | 18 | 21 | 24 | 27 | 30 | 34 | 38 | 42 | | |
+| this project (FINDINGS 70, 75, 81, 93, 94, 104, 125, 135, 139) | | | **20** | **23** | **26** | **29** | 32 (numerical) | 36 (numerical) | 39 (numerical) | 43 (numerical) | 47 (numerical) |
 
 The methods with 20 and 23 stages at orders 14 and 15 have real algebraic coefficients, and their existence is proved and checked here (not peer reviewed), so these numbers are the minimum over the reals. The method with 26 stages at order 16 is proved to exist in the same way, so the minimum there is 25 or 26; the same holds for 29 stages at order 17, where the minimum is 28 or 29.
 

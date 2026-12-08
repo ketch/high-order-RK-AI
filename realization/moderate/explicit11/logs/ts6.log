@@ -1,0 +1,19 @@
+e 15 m 5 I 8 unknowns 45 hom [1, 1, 2, 1, 2, 3, 1, 2, 4, 1, 2, 1, 2] nodes 13 groups [3, 6, 14, 20, 22, 23] independent [3, 6, 9, 12, 14, 15]
+equations 23 double - 300 bits 0.09954330236033886 double-double 0.13932197070323057
+derivatives 1.0
+Jacobian ms 2.59631475, residual in double-double ms 0.78475635
+stages [(:single, 10), (:single, 11), (:single, 11), (:single, 12), (:single, 12), (:single, 12), (:single, 13), (:single, 13), (:triple, 14), (:single, 14), (:single, 14), (:top, 15), (:single, 15), (:single, 15)]
+top level: pivots of A on R [0.72, 0.63, 0.31, 2.9e-6, 1.5e-87]
+single 10: dim U(H-2..H) [0, 1, 3] g J, g(s-y) on U(H-1): 7.09517414906312e-92 2.508239942425557e-90 g on it 0.01528623564463936
+single 11: dim U(H-2..H) [0, 2, 5] g J, g(s-y) on U(H-1): 2.1908747203525987e-91 1.4988075986237121e-89 g on it 0.2723599222942652
+single 11: dim U(H-2..H) [0, 1, 4] g J, g(s-y) on U(H-1): 1.152965799222757e-91 1.346165473687111e-90 g on it 0.0020953205576844675
+single 12: dim U(H-2..H) [0, 3, 7] g J, g(s-y) on U(H-1): 3.068183415811079e-91 1.0299508203950816e-89 g on it 0.035441931857234814
+single 12: dim U(H-2..H) [0, 2, 6] g J, g(s-y) on U(H-1): 8.821027320456852e-92 1.2011938072900375e-89 g on it 0.0018823758505157736
+single 12: dim U(H-2..H) [0, 1, 5] g J, g(s-y) on U(H-1): 1.4720089341012372e-90 6.843169623310966e-89 g on it 0.00612038763321133
+single 13: dim U(H-2..H) [0, 4, 9] g J, g(s-y) on U(H-1): 2.761365074229971e-91 3.405683591550298e-90 g on it 0.029987734839505613
+single 13: dim U(H-2..H) [0, 3, 8] g J, g(s-y) on U(H-1): 1.536488726199142e-91 4.502559162702759e-90 g on it 8.591382517819206e-6
+triple 14: dim U(H-2..H) [2, 7, 11] n J, zn J on S: 1.7066770250449127e-91 2.716121353938226e-91 zn - n s on S 3.695933742686026e-87; singular values of n, zn, z^2 n on S [0.7213735444623853, 0.044842132187703394, 4.7590815257910106e-17] angles of n with f'(0), f'(1): n, zn on S modulo them
+single 14: dim U(H-2..H) [0, 4, 9] g J, g(s-y) on U(H-1): 6.718842276967543e-91 3.1122885524133634e-89 g on it 6.206211150661145e-86
+single 14: dim U(H-2..H) [0, 3, 8] g J, g(s-y) on U(H-1): 3.9472494320558955e-9 2.3007278872692196e-6 g on it 0.00029886400172474375
+single 15: dim U(H-2..H) [2, 7, 13] g J, g(s-y) on U(H-1): 0.0018003439496956197 0.005581498330758224 g on it 0.04108847206055817
+single 15: dim U(H-2..H) [1, 6, 12] g J, g(s-y) on U(H-1): 0.03364163069032319 0.03279167746093025 g on it 0.2420592756047913

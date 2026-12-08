@@ -1,0 +1,7 @@
+# qh.jl SEED M IN LINES.. : for single joint zeros (z (45) | merit or w (53)): distance dlog for M random pairs (k3',k4'), then Newton corrections and Newton's method from the pairs with the smallest distances
+using Random, Printf; rng = MersenneTwister(parse(Int,ARGS[1])); include("../dbl22.jl"); BLAS.set_num_threads(1); M = parse(Int,ARGS[2]); L = readlines(ARGS[3])
+for l in (length(ARGS)>3 ? parse.(Int,ARGS[4:end]) : eachindex(L))
+    s = split(L[l]); z = length(s)==46 ? parse.(Float64,s[1:45]) : (w = zofw(rdd.(s)); setz!(w); f64(projD(Fz,w,RZ,pinvF(Fz,f64(w),RZ))[1])); trycatch(()->setz!(z)); c = Tuple{Float64,Vector{Float64},Int}[]; t = time(); for _ in 1:M; y = rkw!(copy(z)); Q = trycatch(()->lv(y)); Q===nothing && continue; V = vecs(Q); all(isfinite,V) || continue; push!(c,(dlog(V)[1],y,sum([Q.b1;Q.eta].<0))); end
+    d = sort(first.(c)); println("== ",l," merit ",round(merit(z),digits=1)," finite ",sum(isfinite,d)," of ",length(d)," quantiles ",round.(d[[1;max.(1,round.(Int,length(d)*[.01,.05,.25,.5,.75]))]],sigdigits=2)," time ",round(time()-t,digits=1)); sort!(c,by=first)
+    for q in c[[1,2,3,4,5,6]]; setz!(q[2]); T = newt64(q[2]); r = trycatch(()->nat64(q[2];good=goodfrom(q[2]),maxit=60,tmax=15.)); println("   distance ",round(q[1],sigdigits=3)," k ",round.(q[2][44:45],digits=2)," negative ",q[3]," |c| ",round(T.n,sigdigits=3)," sv ",round(T.s[5],sigdigits=2),r===nothing ? " failed" : " -> $(round(r[2],sigdigits=3)) it $(r[3]) rejected $(r[4]) distance $(round(dlog(vecs(lv(r[1])))[1],sigdigits=3))"); flush(stdout); end
+end

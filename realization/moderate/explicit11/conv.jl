@@ -1,0 +1,7 @@
+# julia conv.jl in.ser WORD op K marks level NAME: points of dump.jl in the coordinates of redw.jl, written to data/NAME.pool.jsonl (level j; groups of redw.jl have the same meaning)
+include(get(ENV, "RED", "redu")*".jl"); include("dd.jl"); using Serialization; setprecision(300)
+wd = ARGS[2]; op = parse(Int, ARGS[3]); K = parse(Int, ARGS[4]); mk = [parse.(Float64, split(l)[2:end]) for l in eachline(ARGS[5]) if startswith(l, "$K ")][1]; lev = parse(Int, ARGS[6]); Q = RK(BigFloat, op, wd, K, BigFloat.(mk)); P = RK(Float64, op, wd, K, mk); D2 = RK(DD, op, wd, K, DD.(mk)); G = groups(P); r2(x) = round.(Float64.(x), sigdigits=2)
+for a in deserialize(ARGS[1])
+    h = sum(P.hom); v = BigFloat.([a.chain; ones(h); a.nodes[1:P.ny]]); GT[] = copy(a.targets); empty!(GC); empty!(GE); eqs(Q, v); GT[] = nothing; v[length(a.chain)+1:length(a.chain)+h] = reduce(vcat, GC); n = lev == 0 ? G[end] : lev < 0 ? G[end+lev] : G[lev]; r0 = Float64.(eqs(Q, v)); z, r = lmd(QF(P, n), ddres(z -> eqs(D2, z)[1:n]), Float64.(v); it=40, tol=1e-12); q = Float64.(eqs(Q, BigFloat.(z)))
+    println("errors of the coordinates ", r2(GE), " r0 ", r2(r0), " dump ", r2(a.r), " residual ", r2(norm(r0[1:n])), " -> ", r2(r), " new equations ", r2(q[n+1:end]), " sizes ", r2(eqs(D2, DD.(z); detail=true).sizes)); r < 1e-10 && open("data/$(ARGS[7]).pool.jsonl", "a") do o; println(o, "{\"s\":0,\"j\":$(lev == 0 ? length(G) : lev < 0 ? length(G)+lev : lev),\"v\":$z,\"end\":1}"); end
+end
