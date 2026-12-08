@@ -1,0 +1,43 @@
+{
+  "title": "How many stages does a Runge–Kutta method of order p need? Lower bounds, methods and proofs",
+  "upload_type": "software",
+  "version": "1.0",
+  "access_right": "open",
+  "license": "bsd-2-clause",
+  "language": "eng",
+  "description": "<p>Proofs, constructed methods, programs and working notes on the smallest number of stages of explicit and diagonally implicit (DIRK) Runge–Kutta methods of a given order. The repository contains lower bounds from the order conditions for linear problems, explicit methods of orders 12 to 27 and DIRK methods of orders 14 to 20 with few stages. The files README.md, stage_bounds.md and FINDINGS.md state which results are proved, which are numerical, and how each was checked.</p><p>Nothing here is peer reviewed. Most of the programs, proofs and notes were written by AI agents (mainly Claude, with some by ChatGPT), directed by David I. Ketcheson.</p><p>The work of this project is under the BSD 2-clause license, except for the manuscripts in writeup/, for which no license is given yet. Material by others (D. K. Zhang, M. Moenius, S. Khashin, M. Stepanov and others) keeps its own license; see THIRD_PARTY.md.</p>",
+  "creators": [
+    {
+      "name": "Ketcheson, David I.",
+      "affiliation": "King Abdullah University of Science and Technology (KAUST)"
+    }
+  ],
+  "keywords": [
+    "Runge-Kutta methods",
+    "order conditions",
+    "minimal number of stages",
+    "explicit Runge-Kutta methods",
+    "diagonally implicit Runge-Kutta methods",
+    "numerical analysis",
+    "computer-assisted proof",
+    "AI-generated research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24887326",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.5281/zenodo.23874041",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.5281/zenodo.15429897",
+      "relation": "references"
+    },
+    {
+      "identifier": "https://github.com/dzhang314/RKResearch",
+      "relation": "references"
+    }
+  ]
+}
