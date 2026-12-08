@@ -134,7 +134,7 @@ source could not be accessed.
 |---|---|---|---|---|---|---|---|---|---|
 | lower bound | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 |
 | methods stated by Zhang | 15 | 18 | 21 | 24 | 27 | 30 | 34 | 38 | 42 |
-| this project (FINDINGS 70, 75, 81, 59, 64) | | | **20** | **23** | **26** | | | 37 (numerical) | 41 (numerical) |
+| this project (FINDINGS 70, 75, 81, 88, 59, 64) | | | **20** | **23** | **26** | 29 (numerical) | | 37 (numerical) | 41 (numerical) |
 
 The methods with 20 and 23 stages at orders 14 and 15 have real algebraic coefficients, and their existence is proved and checked here (not peer reviewed), so these numbers are the minimum over the reals. The method with 26 stages at order 16 is proved to exist in the same way, so the minimum there is 25 or 26.
 

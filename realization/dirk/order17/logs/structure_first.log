@@ -1,0 +1,13 @@
+zero weights: stages [2, 3, 4, 5, 6, 7, 8]
+columns d_1..d_9 = [0, 0, 1, 2, 3, 5, 8, 10, 13]
+F_3: largest entry on live stages 3.1e-104, rank on live stages 0, rank on Z 1
+F_4: largest entry on live stages 3.1e-104, rank on live stages 0, rank on Z 2
+F_5: largest entry on live stages 2.7e-103, rank on live stages 0, rank on Z 3
+F_6: largest entry on live stages 4.5e-102, rank on live stages 0, rank on Z 5
+F_7: largest entry on live stages 1.0e+00, rank on live stages 1, rank on Z 7
+F_8: largest entry on live stages 1.0e+00, rank on live stages 3, rank on Z 7
+F_9: largest entry on live stages 1.0e+00, rank on live stages 6, rank on Z 7
+m^2 in F_6: True  m^2 in F_5: False
+largest |sum b t x| (relative), x in F_8: 3.6e-104;  t_26 = 1.9e-04
+max |bA - b(1-c)| = 2.7e-107
+rows d_1..d_9 = [0, 0, 1, 2, 3, 5, 7, 9, 12]
