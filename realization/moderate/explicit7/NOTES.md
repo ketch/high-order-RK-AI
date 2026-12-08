@@ -1,6 +1,6 @@
 # Orders 24 and 31 with 65 and 109 stages; reduced equations for second parts that start with the openings of `../explicit20to22`
 
-Date: 2026-12-08. Continues `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified. The derivations were not checked by anyone else.
+Date: 2026-12-08. Continues `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified here. The existence of the method of order 24 with 65 stages was proved later (`../../checks/orders24_25_exact/`). The derivations were not checked by anyone else.
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 
 ## 1. Results [N]

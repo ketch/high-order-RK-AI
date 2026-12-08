@@ -1,0 +1,45 @@
+   101 equations, 101 unknowns; start: max|F| 1.35e-75; fixed numbers: y2 y6 y8 x2 x3 y10
+   Newton: max|F| 1.35e-75  max|step| 9.73e-70
+   Newton: max|F| 3.95e-140  max|step| 5.22e-138
+   Newton: max|F| 4.59e-259  max|step| 4.57e-264
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 8.98e-169, norm(1-YF') <= 8.98e-69 : PASSED
+   CONTROL unchanged : PASSED
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 8.98e-69 : FAILED
+   CONTROL center, unknown y1 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 8.98e-69 : FAILED
+   CONTROL center, unknown f3[9] + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 8.98e-69 : FAILED
+   CONTROL center, unknown f6[5] + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 8.98e-69 : FAILED
+   CONTROL center, unknown f8[11] + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 8.98e-69 : FAILED
+   CONTROL center, unknown x4 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 8.98e-69 : FAILED
+   CONTROL 1e-40 added to equation 1 : rejected, Krawczyk test failed
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 2.87e-39, norm(1-YF') <= 8.98e-69 : FAILED
+   CONTROL 1e-40 added to equation 21 : rejected, Krawczyk test failed
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 3.78e-31, norm(1-YF') <= 8.98e-69 : FAILED
+   CONTROL 1e-40 added to equation 51 : rejected, Krawczyk test failed
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 1.77e-32, norm(1-YF') <= 8.98e-69 : FAILED
+   CONTROL 1e-40 added to equation 88 : rejected, Krawczyk test failed
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 1.11e-31, norm(1-YF') <= 8.98e-69 : FAILED
+   CONTROL 1e-40 added to equation 89 : rejected, Krawczyk test failed
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 3.47e-35, norm(1-YF') <= 8.98e-69 : FAILED
+   CONTROL 1e-40 added to equation 91 : rejected, Krawczyk test failed
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 7.32e-32, norm(1-YF') <= 8.98e-69 : FAILED
+   CONTROL 1e-40 added to equation 93 : rejected, Krawczyk test failed
+   Krawczyk n=101: radius 1.00e-100, max|K-x0| <= 8.84e-36, norm(1-YF') <= 8.98e-69 : FAILED
+   CONTROL 1e-40 added to equation 101 : rejected, Krawczyk test failed
+   CONTROL r t^2, stage 24 = 1e-20, other 100 equations solved again: words of length <= 11: 3.35e-252; forests with <= 9, 10, 11 vertices: 6.03e-250 6.67e-250 1.19e-9
+   CONTROL r t^2, stage 25 = 1e-20, other 100 equations solved again: words of length <= 11: 1.86e-252; forests with <= 9, 10, 11 vertices: 6.03e-250 6.67e-250 5.19e-12
+   CONTROL r t^2, stage 26 = 1e-20, other 100 equations solved again: words of length <= 11: 1.08e-252; forests with <= 9, 10, 11 vertices: 6.03e-250 6.67e-250 2.24e-12
+   CONTROL r t^2, stage 27 = 1e-20, other 100 equations solved again: words of length <= 11: 4.79e-252; forests with <= 9, 10, 11 vertices: 6.03e-250 1.44e-13 1.60e-9
+   CONTROL r t t6, stage 27 = 1e-20, other 100 equations solved again: words of length <= 11: 5.79e-252; forests with <= 9, 10, 11 vertices: 6.03e-250 6.67e-250 2.02e-12
+   CONTROL r t^2, stage 28 = 1e-20, other 100 equations solved again: words of length <= 11: 7.06e-253; forests with <= 9, 10, 11 vertices: 6.03e-250 1.12e-12 4.70e-11
+   CONTROL r t t6, stage 28 = 1e-20, other 100 equations solved again: words of length <= 11: 8.08e-253; forests with <= 9, 10, 11 vertices: 6.03e-250 6.67e-250 1.58e-11
+   CONTROL r t^2, stage 29 = 1e-20, other 100 equations solved again: words of length <= 11: 5.48e-252; forests with <= 9, 10, 11 vertices: 6.03e-250 1.01e-13 3.62e-12
+   CONTROL r t t6, stage 29 = 1e-20, other 100 equations solved again: words of length <= 11: 3.30e-252; forests with <= 9, 10, 11 vertices: 6.03e-250 6.67e-250 1.42e-12
+   CONTROL r t^2, stage 30 = 1e-20, other 100 equations solved again: words of length <= 11: 7.93e-253; forests with <= 9, 10, 11 vertices: 6.03e-250 9.03e-14 3.04e-12
+   CONTROL r t t6, stage 30 = 1e-20, other 100 equations solved again: words of length <= 11: 2.06e-252; forests with <= 9, 10, 11 vertices: 6.03e-250 6.67e-250 1.27e-12
+   CONTROL r t^2, stage 31 = 1e-20, other 100 equations solved again: words of length <= 11: 3.36e-252; forests with <= 9, 10, 11 vertices: 6.03e-250 9.10e-14 2.58e-12
+   CONTROL r t t6, stage 31 = 1e-20, other 100 equations solved again: words of length <= 11: 4.52e-252; forests with <= 9, 10, 11 vertices: 6.03e-250 6.67e-250 1.28e-12

@@ -1,0 +1,9 @@
+224244 values and derivatives compared, ball without the exact number: 0
+   Krawczyk n=2: radius 0.00100, max|K-x0| <= 2.00e-6, norm(1-YF') <= 0.00200 : PASSED
+root (1, 2) enclosed: True
+   Krawczyk n=2: radius 0.00100, max|K-x0| <= 0.102, norm(1-YF') <= 0.00222 : FAILED
+no zero in the box : rejected, Krawczyk test failed
+   Krawczyk n=2: radius 0.00100, max|K-x0| <= 0.100, norm(1-YF') <= 1.00e+2 : FAILED
+double zero : rejected, Krawczyk test failed
+   Krawczyk n=2: radius 2.00, max|K-x0| <= 8.00, norm(1-YF') <= 4.00 : FAILED
+box too large : rejected, Krawczyk test failed

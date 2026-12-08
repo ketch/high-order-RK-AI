@@ -1,0 +1,45 @@
+   order 25: 109 equations, 109 unknowns, 11 fixed (x1 y16 y19 y23 x7 y27 y17 f20[2] f20[10] y21 f21[7]); start: max|F| 8.10e-78
+   Newton: max|F| 8.10e-78  max|step| 4.18e-71
+   Newton: max|F| 2.24e-143  max|step| 9.19e-139
+   Newton: max|F| 2.12e-243  max|step| 8.56e-246
+   Newton: max|F| 2.12e-243  max|step| 1.40e-246
+   Krawczyk n=109: radius 1.00e-120, max|K-x0| <= 6.64e-210, norm(1-YF') <= 6.64e-90 : PASSED
+   Krawczyk n=109: radius 1.00e-170, max|K-x0| <= 3.93e-232, norm(1-YF') <= 6.64e-140 : PASSED
+   equation left out at stage 24': multiplication, monomial s^7; coefficient of J f there: [0.142857 +/- 1.43e-7] (nonzero)
+   equation left out at stage 17': multiplication, monomial s^4; coefficient of J f there: [-0.161227 +/- 3.21e-7] (nonzero)
+   equation left out at stage 20': multiplication, monomial s^7; coefficient of J f there: [0.142857 +/- 1.43e-7] (nonzero)
+   my enclosures against the authors' (nodes, moments, d, a, x): 82 of 118 inside, 0 disjoint, largest distance of the midpoints 9.98e-141
+   second part: 36 stages, twelve independent rows of order >= 11 on P_11; every overdetermined system consistent (all balls contain 0, <= 1.44e-200); equal nodes [(5, 4), (7, 6), (14, 13), (15, 12)], smallest other distance (physical) 0.00422
+   [N] 200 random words: (H1), (H2) 2.39e-219; coefficient rows 6.79e-198; control, one letter more: 4.07e-11
+   (H3): smallest |rho| 7.24e-9, smallest distance node - mark 0.0102, smallest distance of two marks 0.0111
+   tableau: 71 stages, strictly lower triangular, largest radius 2.33e-191; max|a|, |b|: 1.73e+20, 1.79e+3
+   against the authors' balls: 2549 of 2556 inside, 0 disjoint; largest distance relative to max(1, |a|): from their text file 2.86e-120, from the stored numerical method 5.33e-68
+   (j+1) b c^j - 1, j = 0..24: all contain 0: True
+   26 b c^25 - 1 = [2.16668143000e-10 +/- 2.54e-22]: nonzero
+   [N] all rooted trees by spans:
+     order  1: dim S_0 = 1, largest defect 5.12e-242, gap of the rank decisions 2^0 / 2^-999999
+     order  2: dim S_1 = 1, largest defect 2.68e-242, gap of the rank decisions 2^0 / 2^-999999
+     order  3: dim S_2 = 2, largest defect 1.40e-242, gap of the rank decisions 2^-9 / 2^-999999
+     order  4: dim S_3 = 3, largest defect 7.31e-243, gap of the rank decisions 2^0 / 2^-759
+     order  5: dim S_4 = 4, largest defect 3.82e-243, gap of the rank decisions 2^-2 / 2^-742
+     order  6: dim S_5 = 6, largest defect 2.00e-243, gap of the rank decisions 2^-19 / 2^-738
+     order  7: dim S_6 = 8, largest defect 1.04e-243, gap of the rank decisions 2^-23 / 2^-734
+     order  8: dim S_7 = 11, largest defect 5.46e-244, gap of the rank decisions 2^-22 / 2^-730
+     order  9: dim S_8 = 13, largest defect 2.85e-244, gap of the rank decisions 2^-29 / 2^-725
+     order 10: dim S_9 = 16, largest defect 1.49e-244, gap of the rank decisions 2^-34 / 2^-722
+     order 11: dim S_10 = 20, largest defect 7.79e-245, gap of the rank decisions 2^-32 / 2^-716
+     order 12: dim S_11 = 24, largest defect 4.07e-245, gap of the rank decisions 2^-33 / 2^-709
+     order 13: dim S_12 = 30, largest defect 2.98e-214, gap of the rank decisions 2^-37 / 2^-704
+     order 14: dim S_13 = 37, largest defect 2.98e-214, gap of the rank decisions 2^-76 / 2^-707
+     order 15: dim S_14 = 42, largest defect 8.87e-209, gap of the rank decisions 2^-76 / 2^-680
+     order 16: dim S_15 = 47, largest defect 1.32e-204, gap of the rank decisions 2^-78 / 2^-673
+     order 17: dim S_16 = 51, largest defect 5.05e-200, gap of the rank decisions 2^-82 / 2^-657
+     order 18: dim S_17 = 54, largest defect 4.13e-196, gap of the rank decisions 2^-78 / 2^-649
+     order 19: dim S_18 = 57, largest defect 3.77e-192, gap of the rank decisions 2^-78 / 2^-637
+     order 20: dim S_19 = 60, largest defect 1.57e-188, gap of the rank decisions 2^-77 / 2^-626
+     order 21: dim S_20 = 63, largest defect 3.68e-185, gap of the rank decisions 2^-77 / 2^-614
+     order 22: dim S_21 = 65, largest defect 4.34e-182, gap of the rank decisions 2^-77 / 2^-605
+     order 23: dim S_22 = 67, largest defect 1.85e-179, gap of the rank decisions 2^-82 / 2^-597
+     order 24: dim S_23 = 69, largest defect 2.54e-175, gap of the rank decisions 2^-78 / 2^-588
+     order 25: dim S_24 = 70, largest defect 5.09e-171, gap of the rank decisions 2^-77 / 2^-576
+     order 26: dim S_25 = 71, largest defect 1.79e+3, gap of the rank decisions 2^-77 / 2^-1152

@@ -1,0 +1,32 @@
+   k = [0.1493090176191356050449069 +/- 5.73e-27]; residual of s b - 2 J b = L0 u + L1 s u + L2 J u (exact by exact_opening.py): 1.14e-1191
+   Newton: max|F| 3.72e-100  max|step| 4.86e-90
+   Newton: max|F| 2.13e-188  max|step| 1.44e-177
+   Newton: max|F| 1.26e-210  max|step| 1.46e-210
+   Newton: max|F| 1.26e-210  max|step| 1.25e-210
+   Newton: new choices 0, recorded choices before and after 24 24
+   Krawczyk n=11: radius 1.00e-135, max|K-x0| <= 5.57e-198, norm(1-YF') <= 9.50e-75 : PASSED
+   Krawczyk: new choices 0, recorded choices before and after 24 24
+   coordinates kept fixed: ['x3']
+triple at 16 discriminant 0.975 node ball distance 3.47e-121
+triple at 19 discriminant 0.866 node ball distance 3.49e-121
+triple at 23 discriminant 0.231 node ball distance 1.83e-90
+stage 16 order 8 distance to numerical node 0e-1204 kernel dimensions [1, 4, 8, 10, 11]
+stage 17 order 9 distance to numerical node 7.26e-122 kernel dimensions [0, 3, 7, 10, 11]
+stage 18 order 9 distance to numerical node 3.47e-121 kernel dimensions [0, 2, 6, 10, 11]
+stage 19 order 9 distance to numerical node 0e-1204 kernel dimensions [0, 1, 5, 10, 11]
+stage 20 order 10 distance to numerical node 9.91e-122 kernel dimensions [0, 0, 4, 9, 11]
+stage 21 order 10 distance to numerical node 3.49e-121 kernel dimensions [0, 0, 3, 8, 11]
+stage 22 order 10 distance to numerical node 1.20e-91 kernel dimensions [0, 0, 2, 7, 11]
+stage 23 order 10 distance to numerical node 0e-1204 kernel dimensions [0, 0, 1, 6, 11]
+stage 24 order 11 distance to numerical node 1.83e-90 kernel dimensions [0, 0, 0, 5, 10]
+stage 25 order 11 distance to numerical node 1.31e-90 kernel dimensions [0, 0, 0, 4, 9]
+stage 26 order 11 distance to numerical node 4.34e-92 kernel dimensions [0, 0, 0, 3, 8]
+stage 27 order 11 distance to numerical node 3.76e-92 kernel dimensions [0, 0, 0, 2, 7]
+stage 28 order 11 distance to numerical node 4.06e-91 kernel dimensions [0, 0, 0, 1, 6]
+stage 29 order 11 distance to numerical node 8.07e-91 kernel dimensions [0, 0, 0, 0, 5]
+   (H3): all 35 entries of rho nonzero, smallest 5.22e-10; smallest distance node - mark 0.00305; smallest distance of two marks 0.0383
+   stages: 30 + 35 = 65, strictly lower triangular; largest radius 4.10e-116
+scaled coefficient distance 4.74e-80
+next quadrature defect [1.710499939100e-9 +/- 4.54e-22]
+largest relative rounding/enclosure error of nonzero exports 7.09e-122
+   files opened: cgpt/certify-24/build.py cgpt/certify-24/certificate.py cgpt/certify-24/chart.json cgpt/certify-24/opening.json cgpt/certify-24/predictor.pkl cgpt/certify-24/tail.pkl realization/checks/orders20_23_exact/adj23.py realization/checks/orders20_23_exact/ballc.py realization/checks/orders20_23_exact/opening.py realization/moderate/explicit7/data/s24b_1.json realization/moderate/explicit7/methods/erk24_65_a.txt

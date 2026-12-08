@@ -1,0 +1,13 @@
+   k = [0.1493090176191356050449069 +/- 5.73e-27]; residual of s b - 2 J b = L0 u + L1 s u + L2 J u (exact by exact_opening.py): 1.14e-1191
+initial residuals ['1.62e-78', '2.42e-77', '9.29e-76', '5.83e-79', '9.62e-79', '1.26e-76', '2.07e-76', '7.98e-76', '1.35e-75', '6.07e-76', '9.93e-76', '4.24e-77', '7.01e-77']
+active parameters [9, 3, 8, 13, 6, 12, 0, 10, 16, 18, 5, 2, 4]
+   Newton: max|F| 1.35e-75  max|step| 1.32e-70
+   Newton: max|F| 3.97e-140  max|step| 8.27e-140
+   Newton: max|F| 6.65e-264  max|step| 3.53e-270
+   Newton: max|F| 6.65e-264  max|step| 7.06e-270
+   Newton: max|F| 6.65e-264  max|step| 8.56e-271
+   Newton: new choices 0, recorded choices before and after 37 37
+   Krawczyk n=13: radius 1.00e-185, max|K-x0| <= 4.61e-260, norm(1-YF') <= 8.60e-103 : PASSED
+   Krawczyk: new choices 0, recorded choices before and after 37 37
+fourth mark [0.860120211337216841 +/- 4.02e-19] certified radius 1.77e-252 max coefficient radius 4.30e-176
+   files opened: cgpt/certify-24/certificate.py cgpt/certify-24/coordinates25.json cgpt/certify-24/opening.json cgpt/certify-24/predict25.py cgpt/certify-24/predictor.pkl cgpt/certify-24/predictor25.pkl realization/checks/orders20_23_exact/adj23.py realization/checks/orders20_23_exact/ballc.py realization/checks/orders20_23_exact/opening.py realization/checks/orders20_23_exact/p23.py realization/moderate/explicit7/data/k11_C1b.json realization/moderate/explicit7/data/s24b_1.json
