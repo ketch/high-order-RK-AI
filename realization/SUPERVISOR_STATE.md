@@ -1,6 +1,6 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, 16:20. FINDINGS go up to 142; the next number is 143.
+Updated 2026-12-08, 16:25. FINDINGS go up to 142; the next number is 143.
 
 ## Agents running
 | Task | Directory | Notes |
@@ -11,9 +11,9 @@ Updated 2026-12-08, 16:20. FINDINGS go up to 142; the next number is 143.
 | (finished) Check of the closed system of this proof (parts 5 and 6): correct after small repairs | `checks/order14_lower_closed/` | Not committed, as the proof is not complete. |
 | (finished 2026-12-08, 14:43) Order 16 with 30 stages (now 31; lower bound 29): the special (9,11) ends are accidents of a few primes, no solution over Q for both kinds that occur; no method, nonexistence not proved | `one_more/order16_30b/` | Not committed (unchecked, no result). Not continued. Open: ends without an end column; check the family in `order16_30/NOTES.md`, Section 6, before using it. Cores 0-7 went to the order-14 proof. |
 | (finished 2026-12-08, 15:38) DIRK order 22 with 47 stages: found (FINDINGS 139; lower bound 40) | `dirk/order22b/` (pushed) | Jobs end by 16:04; then cores 40-47, 61, 62 are free. Order 23: counts only in `dirk/order22/NOTES.md`, Sections 6 and 8. |
-| Explicit orders 18, 19 (20) with the two-ended structure of the DIRK methods of orders 20, 21 (22). **Order 18 with 39 stages is found (FINDINGS 142).** Next: order 19 with 43 (now 44; one tree equation), then 42, 38, and 46 at order 20 | `moderate/explicit18two/` (new agent) | Cores 47, 61, and 40-43 from 16:10. Idea: `figures/structure/`, figure 2. |
+| Explicit order 19 with 43 stages (now 44), then order 20 with 46 (now 47), with the two-ended structure of the DIRK methods; 38 at order 18 and 42 at order 19 have negative counts with the known ends | `moderate/explicit19two/` (new agent) | Cores 8-10, 40-43, 47, 61. Follows `moderate/explicit18two/` (pushed; order 18 with 39, FINDINGS 142; its Section 6 prepares 43 stages: live zeros exist, join and one tree equation are left). |
 | (finished) Explicit order 20 with 47 stages (FINDINGS 127); one stage fewer at orders 18, 19, 21, 22: counts negative or not realistic, not searched | `moderate/explicit20b/` (pushed) | Cores 12-23, 51, 52, 60 are free. |
-| Explicit orders 28 to 32, part 9. Order 29 with 94 is found (FINDINGS 140; second part e = 13 with 39 stages). Now order 30 with 101 (K = 14, e = 13) or 100, order 31 with 107, order 28 with 88 (K = 12, e = 13 by count) | `moderate/explicit12/` (new agent; follows `moderate/explicit11/`, pushed) | Cores 8-31, 48-53, 60, 63 (8-10 shared with the order-22 checker: the checker has priority), and 44-46, 62 from 16:10. The searches for order 29 in `rk_explicit10` are stopped, the others run until about 19:00; `auto_49` builds and tests every zero until 20:35. |
+| Explicit orders 28 to 32, part 9. Order 29 with 94 is found (FINDINGS 140; second part e = 13 with 39 stages). Now order 30 with 101 (K = 14, e = 13) or 100, order 31 with 107, order 28 with 88 (K = 12, e = 13 by count) | `moderate/explicit12/` (new agent; follows `moderate/explicit11/`, pushed) | Cores 11-31, 48-53, 60, 63, and 44-46, 62 from 16:10. The searches for order 29 in `rk_explicit10` are stopped, the others run until about 19:00; `auto_49` builds and tests every zero until 20:35. |
 | (finished 2026-12-08) Graphics 4, 6, 8, 9, 10 of the structure of high-order methods, data checked for all 35 methods | `figures/structure/final/` (NOTES.md) | Pushed, with the page `figures/structure/README.md`. **Do not update the page or the figures for new methods; update them once, when the project is finished** (user, 2026-12-08; `FUTURE_TASKS.md`, top). |
 
 **Finished 2026-12-08, 11:50:** existence proof for DIRK order 17 with 29 stages (`checks/dirk_order17/`, FINDINGS 93, checked, pushed).
