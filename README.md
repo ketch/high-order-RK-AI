@@ -18,7 +18,7 @@ Explicit methods. The minimum is known up to order 13. Exact methods have exact 
 | explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 | 42 | 44 | 47 | 49 | 52 | 54 | 57 | 59 | 62 | 64 |
-| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31\* | 37\* | 40\* | 44\* | 48\* | 53\* | 57\* | 62\* | 66\* | 73\* | 79\* | 85\* | 91\* | 97\* | 103\* |
+| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31\* | 37\* | 40\* | 44\* | 48\* | 53\* | 57\* | 62\* | 66\* | 73\* | 78\* | 85\* | 91\* | 97\* | 103\* |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -59,7 +59,7 @@ Coefficients of the new methods:
 - Explicit, order 15: `realization/checks/order15_28/cert_s28_p15.txt`
 - Explicit, order 16: `realization/one_more/order16_31/methods/`
 - Explicit, order 17: `realization/moderate/explicit2/methods/`; orders 18 to 22: `realization/moderate/explicit17to21/methods/`
-- Explicit, orders 23 and 26: `realization/moderate/explicit3/methods/`; orders 24, 25 and 27: `realization/moderate/explicit5/methods/`; orders 28 to 30: `realization/moderate/explicit4/methods/`
+- Explicit, order 23: `realization/moderate/explicit3/methods/`; orders 24 to 27: `realization/moderate/explicit5/methods/`; orders 28 to 30: `realization/moderate/explicit4/methods/`
 - DIRK, orders 14 and 15: `realization/dirk/order14_nonlinear/methods/`, `realization/dirk/order15/methods/`
 - DIRK, order 16: `realization/dirk/order16b/methods/`
 - DIRK, orders 17 and 18: `realization/dirk/order17/methods/`, `realization/dirk/order18b/methods/`

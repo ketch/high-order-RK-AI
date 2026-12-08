@@ -1,6 +1,6 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, 12:30. FINDINGS go up to 109; the next number is 110.
+Updated 2026-12-08, 12:30. FINDINGS go up to 110; the next number is 111.
 
 ## Agents running (five)
 | Task | Directory | Notes |
@@ -9,7 +9,7 @@ Updated 2026-12-08, 12:30. FINDINGS go up to 109; the next number is 110.
 | Explicit order 17 with at most 36 stages (now 37; lower bound 32) | `one_more/order17/` (second agent in the same folder) | Two-ended structure, opening (10,0). Order 16 with 31 stages is finished (FINDINGS 95; `one_more/order16/`, `one_more/order16_31/`, pushed). |
 | DIRK order 20 with 40, then 39 stages (now 41; lower bound 35), then counts for orders 21, 22 | `dirk/order20/` (second agent in the same folder) | Order 19 with 36 stages is finished (FINDINGS 104, pushed). The live part needs an explicit form; the old solver was not good enough. |
 | Explicit orders 20, 21, 22 with 47, 52, 56 stages (now 48, 53, 57: FINDINGS 108, 100, 109) | `moderate/explicit17to21/` (second agent in the same folder) | New second part for e = 9. |
-| Explicit orders 26, 27, 28 with 78, 85, 90 stages (running), then 29 to 32; known: orders 23 to 30 with 62, 66, 73, 79, 85, 91, 97, 103 | `moderate/explicit5/` | Found here: order 24 with 66, order 25 with 73, order 27 with 85 (FINDINGS 105, 106, 107, pushed; only the methods are committed so far, notes and programs when the agent finishes). |
+| Explicit orders 28, 29, 30 with 90, 96, 102 stages (running), then 31, 32; known: orders 23 to 30 with 62, 66, 73, 78, 85, 91, 97, 103 | `moderate/explicit5/` | Found here: order 24 with 66, orders 25, 26, 27 with 73, 78, 85 (FINDINGS 105, 106, 110, 107, pushed; only the methods are committed so far, notes and programs when the agent finishes). |
 
 **Finished 2026-12-08, 11:50:** existence proof for DIRK order 17 with 29 stages (`checks/dirk_order17/`, FINDINGS 93, checked, pushed).
 `cgpt/order21` to `order24`, `order27` are checked, recorded and pushed. Tool for all rooted trees at any order, in seconds: `checks/tools/forest_random.py FILE STAGES ORDER [SEED] [DIGITS]`.
@@ -34,7 +34,7 @@ Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
 - Order-14 agent at 380k tokens at 12:30: replace it from its notes soon.
 
 ## Results: where they are
-README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 109 are from 2026-12-08). Best counts now: explicit, orders 12 to 30: 19, 22, 25, 28, 31, 37, 40, 44, 48, 53, 57, 62, 66, 73, 79, 85, 91, 97, 103 (orders 12 to 15 proved, the others numerical); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 41 (orders 14 to 17 proved).
+README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 110 are from 2026-12-08). Best counts now: explicit, orders 12 to 30: 19, 22, 25, 28, 31, 37, 40, 44, 48, 53, 57, 62, 66, 73, 78, 85, 91, 97, 103 (orders 12 to 15 proved, the others numerical); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 41 (orders 14 to 17 proved).
 **Procedure for a new numerical method:** `python3 realization/checks/tools/forest_random.py FILE STAGES ORDER SEED 110` and `realization/checks/tools/series_test_own.py FILE STAGES ORDER`; both must hold through the order and fail at the next. Then FINDINGS, README (table and list of locations), `stage_bounds.md`, rerun `python3 figures/stage_bounds.py` and `python3 figures/stage_bounds_large.py` (they read the README table; exact counts for orders 16 to 27 are typed in the script), commit, push. Commit notes and programs when the agent has finished (its NOTES.md lists the files).
 **Permissions given by the user on 2026-12-08:** `N1.py` (order-14 agent), `typeA.py` (order-14 agent) and the precision test `k1.jl` (order-17 agent), all on the workstation only. Any other refused command: nobody repeats it in another form; ask the user.
 
