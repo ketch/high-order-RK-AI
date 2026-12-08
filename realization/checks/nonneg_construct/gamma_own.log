@@ -1,0 +1,18 @@
+RK4 : polynomials P_0..P_4 monomials 53 variables 10 of 10
+  lower bound, equal parts: 0 0.0 (3, [(1, 2), (2, 1), (3, 1), (4, 0)])
+  threshold factor R(phi): 1.0
+s7_p5_rational.txt : polynomials P_0..P_7 monomials 1229 variables 28 of 28
+  lower bound, equal parts: 0 0.0 (2, [(5, 1), (6, 0), (7, 0)])
+  threshold factor R(phi): 1.3264516128983814
+s7_p5_positive_rational.txt : polynomials P_0..P_7 monomials 1641 variables 28 of 28
+  lower bound, equal parts: 3886468/25572179 0.15198032205233664 3
+  lower bound, parts from a linear program: 0.31999999998976 (polynomial 3 ); >= 0.2: True
+  the same for the polynomials of all stages: equal parts 0.15198032205233664 linear program 0.6546168715200722 (7, 2)
+  upper bound: 2/5 polynomial 2 value -2.0110608345902464e-05 variables (stage, l) equal to delta: [(2, 0), (3, 1), (3, 2), (4, 0), (5, 0), (6, 0), (6, 1)]
+  threshold factor R(phi): 1.2333612869260833
+nonconfluent.txt : polynomials P_0..P_7 monomials 1641 variables 28 of 28
+  lower bound, equal parts: 761797286624/3711190751383 0.2052703128612053 3
+  lower bound, parts from a linear program: 0.3851166738883873 (polynomial 3 ); >= 0.2: True
+  the same for the polynomials of all stages: equal parts 0.2763031140405569 linear program 0.7115621683459251 (7, 2)
+  upper bound: 13/25 polynomial 3 value -4.258012853714171e-05 variables (stage, l) equal to delta: [(2, 1), (2, 2), (3, 0), (3, 1), (3, 2), (3, 3), (4, 0), (4, 3), (6, 0), (7, 0)]
+  threshold factor R(phi): 1.2302468406851403

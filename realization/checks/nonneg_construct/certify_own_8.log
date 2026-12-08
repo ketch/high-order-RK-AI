@@ -1,0 +1,9 @@
+p 8 stages 20: equations (T) 23 (S) 42, unknowns 65, fixed 25, least positive entry 2.50e-06
+  contraction proved: True  eta 6.1e-77  max |1 - B G'| on the box 1.9e-07
+  all trees |t| <= 8, evaluated directly: 0 in every enclosure: True, widest 2.0e-38; conditions of order 9 that fail on the whole box: 286 of 286
+  negative controls:
+   one unknown changed by 1e-30: (False, 1.0000000000000003e-30)
+   one fixed decimal changed by 1e-30: (False, 1.2877637008077856e-30)
+   right-hand side of the last (T) equation changed by 1e-30: (False, 3.0508058426872616e-27)
+   entry ('a', 10, 2) outside the pattern: rejected
+   one equation replaced by a copy of another: (False, 'singular matrix')
