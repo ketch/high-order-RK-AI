@@ -1,0 +1,9 @@
+# cont35.jl LINFILE OUT STEPS: the linear solutions of type (9,1) with one dead stage form curves; follows each curve in both directions (200 bits, weighted arclength) and writes usable points: de v[1:13]
+include("nl35.jl")
+out = ARGS[2]; isfile(out) && error("exists"); io = open(out, "w"); NS = parse(Int, ARGS[3])
+sj(f, x) = try M = ForwardDiff.jacobian(f, x); all(isfinite, M) ? M : nothing catch e; e isa ERRS || rethrow(); nothing end
+function tang(M, w); A = M.*w'; q = [norm(A[i,:]) for i in axes(A, 1)]; A = A./q; x = [big(1.)*sin(3.7i+1) for i in eachindex(w)]; for _ in 1:2; x -= A'*((A*A')\(A*x)); end; x/norm(x); end
+for (i, l) in enumerate(readlines(ARGS[1])); q = split(l); de = parse(Int, q[1]); f(v) = eq35(v, de); v0 = try hpn(f, parse.(BigFloat, q[2:14])) catch e; e isa ERRS || rethrow(); nothing end; v0 === nothing && (println("linear ", i, " does not converge"); continue)
+    for sg in (1, -1); v = v0; last = nothing; s = big(.02); np = 0; for k in 1:NS; M = sj(f, v); M === nothing && break; w = max.(big(.1), abs.(v)); t = tang(M, w); last === nothing ? (t *= sg) : (dot(t, last) < 0 && (t = -t)); z = try hpn(f, v+s*w.*t, it=6, tol=big(1e-25)) catch e; e isa ERRS || rethrow(); nothing end
+            if z === nothing || norm((z-v)./w) > 2s; s /= 3; s < 1e-6 && break; continue; end; last = t; v = z; s = min(1.5s, big(.08)); g = try info35(v, de) catch e; e isa ERRS || rethrow(); nothing end; g === nothing && continue; (g.gap > 1e-3 && g.mo < 1e-20 && g.Mb < 1e8) || continue; np += 1
+            println("curve ", i, " ", sg, " step ", k, " dead ", de, " v ", round.(Float64.(v), digits=3), " gap ", round(g.gap, sigdigits=2), " b ", round(g.mb, sigdigits=2), " to ", round(g.Mb, sigdigits=2), " P ", round(g.P, sigdigits=2)); println(io, de, " ", join(string.(v), " ")); flush(io); flush(stdout); end; println("curve ", i, " ", sg, " points ", np, " last step ", Float64(s)); flush(stdout); end; end

@@ -7,7 +7,7 @@ Updated 2026-12-08, 12:27. FINDINGS go up to 126; the next number is 127.
 |---|---|---|
 | Linear order 14 with 24 stages: nonexistence proof, part 8 (continued at the user's request) | `one_more/order14_proof8/` | Cores 32-39, 54-59. Follows `order14_proof7/` (finished, not committed; Section 0 lists all cases with status). Three of ten B-B pairs settled; other pairs and parts of type A open. If proved: independent check of all computations. |
 | (finished) Check of the closed system of this proof (parts 5 and 6): correct after small repairs | `checks/order14_lower_closed/` | Not committed, as the proof is not complete. |
-| Explicit order 17: 36 stages found (FINDINGS 118); now notes and the question of 35 (lower bound 32) | `one_more/order17b/` | Cores 0-11, 48-50. |
+| Explicit order 17 with 35 stages (now 36, FINDINGS 118; lower bound 32) | `one_more/order17c/` (new agent) | Cores 0-11, 48-50. Follows `one_more/order17b/` (finished, pushed). Left type (9,1) with one stage of weight zero, heuristic count +1. |
 | DIRK order 21 with 44 stages (order 20 with 39 is found, FINDINGS 125; lower bound 35) | `dirk/order20c/` | Cores 40-47, 61, 62. Follows `dirk/order20/` (finished, pushed; Section 6e: counts for order 21). |
 | Explicit order 20 with 47 stages (now 48, FINDINGS 108) | `moderate/explicit20b/` (new agent) | Cores 12-23, 51, 52, 60. Follows `moderate/explicit20to22/` (finished, pushed; Section 7). |
 | Explicit order 23 with 60 (now 61, FINDINGS 126), order 24 with 65 or 64 (now 66), order 31 with 110 (now 113), order 32 with 116 | `moderate/explicit6/` | Cores 24-31, 53, 63. Agent at 439k tokens: asked to finish; then start a successor in `moderate/explicit7/`. |
