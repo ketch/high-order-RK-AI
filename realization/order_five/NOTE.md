@@ -1,6 +1,6 @@
 # Why order five needs six explicit stages: where the diagonal matrix C enters
 
-This note is mainly explanation. It answers the question in `rk-realization.md`: which step of the order-five
+This note is mainly explanation. It answers the question in `cgpt/rk-realization.md`: which step of the order-five
 barrier forces more stages than the dimension visible in the prescribed data, and which feature of a tableau is
 responsible? Labels: **[P]** proved here, **[E]** computed exactly by `check_order_five.py`
 (`python3 check_order_five.py`, a few seconds), **[Q]** quoted from a source that I read.
@@ -33,7 +33,7 @@ $p\le8$]. On $K[t]/(t^p)$ take $A=J$, $C=t\,\cdot$ and $b=\ell$. All conditions 
 triangular in the basis $1,t,\dots,t^{p-1}$, and $C$ is lower triangular and nilpotent. So no argument that uses
 only triangularity and the prescribed weights can prove more than $s\ge p$.
 
-**A single Hankel block.** The claim in `rk-realization.md` is correct [P]. Let every prefix contain at least $a$ letters $A$, every
+**A single Hankel block.** The claim in `cgpt/rk-realization.md` is correct [P]. Let every prefix contain at least $a$ letters $A$, every
 suffix at least $d$, and let $V$ be the longest suffix length. A suffix of length $j$ gives a multiple of $t^j$ with $d\le j\le V$, so
 the rank is $r\le V-d+1$. The longest suffix meets every prefix within the order, so $1+V+a\le p$. Hence
 $a+d+r\le p$. Exhaustive computation for $p\le7$ gives a maximum of exactly $p$ [E]. Zhang's

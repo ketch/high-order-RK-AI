@@ -303,7 +303,7 @@ A, and a self-loop of weight c_i on the letter C at each state.
   so approximation cannot reduce width.
 - For RK, approximation **does** reduce the stage count (p in the limit, more than p exactly, for p >= 5). So the stage count is not a
   branching-program width. It counts rank-one terms in the transitions (Section 1), and that set is not closed. This is the precise reason
-  why the Hankel approach in `rk-realization.md` stops at p.
+  why the Hankel approach in `cgpt/rk-realization.md` stops at p.
 - **Triangular representations.** Over an algebraically closed field, a minimal representation generates a solvable Lie algebra iff the series is a
   combination of products E_1 x_{i1} E_2 ... with exchangeable rational E_i (Duchamp et al., [arXiv:2008.10872](https://arxiv.org/abs/2008.10872),
   Theorem 3.10(iii)) **[Q]**. RK series have this form, with E_i = 1/(1 - c_i C). The theorem describes the class but gives no minimal size once

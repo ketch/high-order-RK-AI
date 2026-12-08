@@ -1,6 +1,6 @@
 # Realization theory and stage counts: research plan
 
-Approved by the user on 2026-12-07. Starting point: `rk-realization.md` at the project root.
+Approved by the user on 2026-12-07. Starting point: `cgpt/rk-realization.md`.
 
 ## Notation
 
