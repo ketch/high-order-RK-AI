@@ -13,7 +13,7 @@ Lower bounds from this project, and the methods with the fewest stages known to 
 
 ![Lower and upper bounds on the number of stages of explicit Runge–Kutta methods of orders 1 to 30](figures/stage_bounds.svg)
 
-Explicit methods. The minimum is known up to order 13. Exact methods have exact coefficients or a proof of existence. The exact methods of orders 16 to 20 are stated by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)) and were not checked here. At orders 25 and 26 the exact method is the one of order 27.
+Explicit methods. The minimum is known up to order 13. Exact methods have exact coefficients or a proof of existence. The exact methods of orders 16 to 20 are stated by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)) and were not checked here. At orders 25 and 26 the exact method is the one of order 27. At orders 28 to 30 the exact counts are those of the general construction described below, which exists for every order.
 
 | explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -33,7 +33,11 @@ At orders 21 to 24 and 27 there are also explicit methods with exact coefficient
 
 So the minimum is 19 stages at order 12 and 22 at order 13 for explicit methods, and 20 at order 14 and 23 at order 15 for DIRK methods with real coefficients. The lower bounds use only the order conditions for linear problems y′ = M(t)y, and hold over every field of characteristic 0.
 
-For large p the smallest number of stages of explicit methods grows like p^(3/2). This theorem is due to M. Moenius ([doi:10.5281/zenodo.24887326](https://doi.org/10.5281/zenodo.24887326)); a separate proof of the lower bound and a construction with about (2/3)p^(3/2) stages are in this repository.
+For large p the smallest number of stages of explicit methods grows like p^(3/2). This theorem is due to M. Moenius ([doi:10.5281/zenodo.24887326](https://doi.org/10.5281/zenodo.24887326)); a separate proof of the lower bound and a construction with about (2/3)p^(3/2) stages, which uses ideas of Moenius, are in this repository.
+
+![Lower and upper bounds on the number of stages of explicit Runge–Kutta methods up to order 100](figures/stage_bounds_large.svg)
+
+Explicit methods up to order 100. Dashed: the bounds given by formulas. Solid: the best bounds known to us at each order. From order 28 on, the solid upper bound is the number of stages of the construction.
 
 ## Where things are
 
@@ -44,7 +48,7 @@ For large p the smallest number of stages of explicit methods grows like p^(3/2)
 | `lean/` | Lean 4 proof that order p ≥ 9 needs at least p+4 stages, and that 13 is the minimum at order 9 |
 | `search/` | numerical searches; methods found in `search/solutions/` |
 | `analysis/` | earlier analysis and certificates, including an exact 18-stage method of order 11 |
-| `figures/` | the plot above and the script that draws it |
+| `figures/` | the plots above and the scripts that draw them |
 | `data/` | published methods by other authors, with sources |
 | `cgpt/` | notes and scripts written by ChatGPT, kept for the record; not all of them were checked |
 

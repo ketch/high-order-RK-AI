@@ -24,6 +24,34 @@ ZHANG = {16: 34, 17: 38, 18: 42, 19: 46, 20: 51}
 EXACT = ZHANG | {21: 56, 22: 60, 23: 68, 24: 74, 27: 88}
 
 
+def construction(p):
+    """Stages of the rational methods that exist for every order p >= 3 (FINDINGS 55).
+
+    Count of the proof in realization/nonlinear/PROOF.md, as in realization/checks/nonlinear/bounds.py.
+    """
+    def rho(i):  # least m with m(m+1)/2 >= i
+        m = 0
+        while m * (m + 1) // 2 < i:
+            m += 1
+        return m
+
+    def layers(q, k):
+        return sum(rho(i) for i in range(q + 1, k + 1)) + rho(k) * (rho(k) - 1) // 2
+
+    def dense(n):
+        if n <= 2:
+            return n
+        k, q = n - 1, (n + 1) // 2 - 1
+        return dense(q) + layers(q, k) + k + 1
+
+    n = (p - 1) // 2
+    e = p - n - 2
+    return dense(n) + n + 1 + (layers(0, e) + e if e else 0)
+
+
+assert [construction(p) for p in (12, 20, 30, 40, 60, 100)] == [40, 90, 163, 253, 449, 932]
+
+
 def read_table():
     """Return lower bounds, best methods, and the orders whose best method is numerical."""
     lines = (here.parent / "README.md").read_text().splitlines()
@@ -45,6 +73,8 @@ orders = sorted(best)
 assert orders == list(range(1, orders[-1] + 1))
 
 proved = {p: s for p, s in best.items() if p not in numerical} | EXACT
+for p in range(max(proved) + 1, orders[-1] + 1):
+    proved[p] = construction(p)
 assert all(proved[p] >= best[p] for p in proved)
 assert min(numerical) == max(p for p in orders if p not in numerical) + 1
 # A method of order q also has every lower order.
@@ -94,7 +124,7 @@ ax.set_xlabel("order p")
 ax.set_ylabel("number of stages")
 ax.set_title("Stages needed by explicit Runge–Kutta methods", loc="left", fontsize=13)
 ax.set_xlim(0.5, last + 0.7)
-ax.set_ylim(0, 1.12 * best[last])
+ax.set_ylim(0, 1.1 * exact[last])
 ax.set_xticks([1] + list(range(5, last + 1, 5)))
 ax.grid(color=GRID, linewidth=1)
 ax.set_axisbelow(True)
