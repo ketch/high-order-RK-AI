@@ -26,6 +26,7 @@ Updated 2026-12-08, about 03:50.
 | Task | Directory | Notes |
 |---|---|---|
 | Existence proof and check: classical order 13 with 22 stages | `checks/order13_nonlinear/` | Started 06:10, cores 51, 60, 61. **The method exists numerically** (`one_more/order13_nonlinear/`, FINDINGS 71; all 20,299 conditions to 3.1e-104 with the supervisor's program). If it passes: rewrite FINDINGS 71 and the row for order 13 in `stage_bounds.md` (minimum 22). Later: smaller coefficients (`efast.py` there). |
+| DIRK order 15 with 23 stages (= lower bound; Zhang 24), linear first, then all trees | `dirk/order15/` | Started 06:15, cores 56-59, 62, 63. |
 | Nonlinear order 14 with 25 stages (Zhang 26) | `one_more/order14_nonlinear/` | Started 05:20, cores 52-53. Same idea as at order 12. |
 | Order 12 with 19 stages: choose the free parameters well | `one_more/order12_opt/` | Started 05:25, core 50. |
 | Nonnegative order 6: exclude 9 stages completely | `nonneg/order6b/` | Started 05:35, cores 48-49. Patterns IIIa, IIIb are open; I and II are excluded by the checker of `nonneg/order6/` and need a second look. If complete: the minimum is 10. |
