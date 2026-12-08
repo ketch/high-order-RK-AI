@@ -1,6 +1,6 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, 16:25. FINDINGS go up to 142; the next number is 143.
+Updated 2026-12-08, 16:20. FINDINGS go up to 142; the next number is 143.
 
 ## Agents running
 | Task | Directory | Notes |
@@ -25,7 +25,7 @@ Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
 - Zenodo: `.zenodo.json` and `CITATION.cff` are prepared for release v1.0. **The user wants to finish cleaning up `writeup/proof/short_proofs.tex` before getting a DOI (2026-12-08); do not ask about the release again until they bring it up.** Then: the user enables the repository in Zenodo, update version and date in both files, create the GitHub release.
 - **New plan (user, 2026-12-08): D. K. Zhang, M. Moenius and the user combine their results and publish them together. No separate write-up.** This folder was switched on 2026-12-08 to the cleaned history; its remote is `ketch/high-order-RK-AI` (**public since 2026-12-08**; every push is visible at once). Local hooks (`.git/hooks/check_private.py`) block commits and pushes that contain private data; never bypass them. New results that have been checked may be pushed to this repository without asking (user, 2026-12-08); unchecked results, history rewrites and changes of visibility need approval. Treat everything committed from now on as public.
 - No limit on weekly usage for now (user, 2026-12-08, about 10:35: "It's okay to keep going past 40%. I'll let you know if there is a limit later on."). The earlier limits of 30% and 40% no longer apply.
-- Agents at most Opus/high. Laptop: at most 25% for the whole team. Workstation: all 64 cores (user, 2026-12-08: no other teams use it now; before: 16). Allocation: order 17: 0-11, 48-50; explicit 18-21: 12-23, 51, 52, 60; explicit 22-30: 24-31, 53, 63; order-14 proof: 32-39, 54-59; DIRK 19, 20: 40-47, 61, 62. Memory limits per agent 30 to 70 GB (251 GB in all).
+- Agents at most Opus/high. Laptop: at most 25% for the whole team. **Workstation: at most 32 of the 64 cores for the whole team (user, 2026-12-08, about 16:10, because of another research team; before: 64). Go down gradually: kill no running jobs, start no new ones until the team is below 32.** `~/rk_sup_dec8/team_cores.sh` on the workstation prints the number of cores in use (52 at 16:14). New allocation, for new jobs only: order 14: 0-7; explicit order 19 and 20: 8-15 (first in line); explicit orders 28 to 31: 16-31. The core numbers in the table above are from before. Put the cap into every agent brief. Memory limits per agent 30 to 70 GB (251 GB in all).
 - Numerical searches are fine when a success would improve on the best known result. Do not search where the result would be worse than something Zhang already claims, and do not spend time checking such results; improve them instead.
 - For methods with numerical coefficients and more than 30 stages, do not look for exact values or existence proofs for now (`FUTURE_TASKS.md`, item 8b).
 - **Only bounds on the number of stages matter now (user, 2026-12-08).** No searches for smaller error constants or coefficients; mention them at most as a minor note for methods of the same order and number of stages.
