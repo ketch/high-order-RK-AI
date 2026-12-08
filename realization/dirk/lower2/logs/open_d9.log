@@ -1,0 +1,23 @@
+## d_9 = 11 occurs (type O, d_6..d_9 = 5,7,9,11; test (T) at F_6..F_9)
+P=17 time 46 complete openings 918; stages reached: 2(2):0 3(3):0 4(4):0 5(5):0 6(5):0 7(6):0 8(6):0 9(7):152 10(7):1125 11(8):530 12(8):200 13(9):57 14(9):919
+       2  2* 3* 4* 5 5* 6 6 7 7* 8 8* 9 9  K:5 7 9 11 14 14 
+       4  2* 3* 4* 5 5* 6 6* 7 7* 8 8* 9 9  K:5 7 9 11 14 14 
+       2  2* 3* 4* 5 5* 6 6* 7 7* 8* 8 9 9  K:5 7 9 10 14 14 
+      11  2* 3* 4* 5 5* 6 6* 7 7* 8* 8 9 9*  K:5 7 9 10 13 14 
+      52  2* 3* 4* 5 5* 6 6* 7 7* 8* 8 9* 9  K:5 7 9 10 12 13 
+      13  2* 3* 4* 5 5* 6 6* 7 7* 8* 8 9* 9  K:5 7 9 10 12 14 
+     832  2* 3* 4* 5 5* 6 6* 7 7* 8* 8 9* 9*  K:5 7 9 10 12 13 
+       2  2* 3* 4* 5 5* 6 6* 7* 7 8 8* 9 9  K:5 7 8 11 14 14 
+rejected by test (T):
+    1391  k=6 at stage 6 defect 3
+    4178  k=7 at stage 8 defect 3
+      25  k=7 at stage 8 defect 4
+    1106  k=8 at stage 10 defect 3
+       8  k=8 at stage 10 defect 4
+     191  k=8 at stage 10 defect 5
+      48  k=8 at stage 10 defect 7
+      41  k=9 at stage 12 defect 3
+     211  k=9 at stage 12 defect 5
+    1777  k=9 at stage 12 defect 6
+       8  k=9 at stage 12 defect 7
+      35  k=9 at stage 12 defect 8

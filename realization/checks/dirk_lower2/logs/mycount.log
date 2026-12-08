@@ -1,0 +1,14 @@
+A: new a-stage, a: old a-stage, B/C: new b-/c-stage
+Theorem 1, all rules               (14, 'A A B C C B C C C C downc C C C downc C ')
+first a-stage new                  (14, 'A A B C C B C C C C downc C C C downc C ')
+first a-stage old, window rules    (10, 'a A B C C C B C C C downc C ')
+new, down, then second a-stage     (14, 'A B C C downc C A C C C B C C C downc C ')
+controls:
+  without Lemma 6                  (16, 'A B C C B C C A C C C C downc C C C downc C ')
+  without Lemma 5                  (18, 'A B C C A C C C C B C C C C downc C C C downc C ')
+  without Lemma 4 (ii)             (14, 'A A B C C B C C C C downc C C C downc C ')
+  window rules without Lemma 4(ii) (11, 'a B C A C C C B C C C downc C ')
+  Lemma 4 only                     (21, 'A B C C C A C C C C C B C C C C C downc C C C downc C ')
+  explicit rules (Lemma 5: 2, Lemma 6: 3), [S2] has 13 (13, 'A A B C B C C C C downc C C C downc C ')
+N(g,h), all rules: {(2, 2): 14, (2, 3): 19, (2, 4): 24, (2, 5): 29, (3, 2): 26, (3, 3): 33, (3, 4): 40, (3, 5): 47}
+the same with the explicit rules ([S2]: 13, 18, 23, 28 and 25 for (3,2)): {(2, 2): 13, (2, 3): 18, (2, 4): 23, (2, 5): 28, (3, 2): 25}

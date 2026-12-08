@@ -151,7 +151,7 @@ source could not be accessed.
 The methods with 20 and 23 stages at orders 14 and 15 have real algebraic coefficients, and their existence is proved and checked here (not peer reviewed), so these numbers are the minimum over the reals. The method with 26 stages at order 16 is proved to exist in the same way, so the minimum there is 25 or 26; the same holds for 29 stages at order 17, where the minimum is 28 or 29.
 
 In general at least $5q-15$ stages for $p=2q\ge12$ and $5q-12$ for $p=2q+1\ge13$ (this project, 2026-12-08, FINDINGS 58, checked independently, not peer reviewed; only the
-caterpillar conditions are used). The values 15 and 18 are also Zhang's. Zhang's methods were not checked here, except for tests of those of orders 12 and 13 (FINDINGS 58). If no diagonal entry is zero, as for SDIRK methods, at least
+caterpillar conditions are used). From order 34 on the bounds are better: 71, 75, 77, 80, 83, 87, 89 at orders 34 to 40, 121 at order 50, 317 at order 100 (FINDINGS 157, all values in `realization/checks/dirk_lower2b/dirk_bounds_100.txt`). The values 15 and 18 are also Zhang's. Zhang's methods were not checked here, except for tests of those of orders 12 and 13 (FINDINGS 58). If no diagonal entry is zero, as for SDIRK methods, at least
 $p(p+2)/8$ stages are needed (Zhang), and SDIRK methods with at most $p^2/8+15p/8$ stages exist for $p\ge3$ (FINDINGS 57).
 
 ## References

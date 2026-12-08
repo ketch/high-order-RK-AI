@@ -1,0 +1,6 @@
+lin16_s25_2.txt: 25 stages, 65535 conditions of length <= 15, largest error 4.45e-107; length 16: 65536 conditions, 65536 fail, largest error 1.14e-8
+  left  d_1..d_8 = [0, 0, 1, 2, 3, 5, 7, 9]; a_11, c_1 = 0.0, 0.0 (type O); last stage: a_nn 0.0, 1-c_n -1.8e-106, |column n of A| 0.0; 14 rows on 2..24, |r(P_8)| <= 2.06e-99, control |r(P_7)| up to 0.0282; row of stage 25 on P_8: -7.64e-5
+  right d_1..d_8 = [0, 0, 1, 2, 3, 5, 7, 9]; a_11, c_1 = 0.0, -1.8e-106 (type O); last stage: a_nn 0.0, 1-c_n 0.0, |column n of A| 0.0; 14 rows on 2..24, |r(P_8)| <= 5.47e-103, control |r(P_7)| up to 2.51e-5; row of stage 25 on P_8: -1.3e-6
+lin16_s25_4.txt: 25 stages, 65535 conditions of length <= 15, largest error 5.6e-105; length 16: 65536 conditions, 65536 fail, largest error 4.52e-9
+  left  d_1..d_8 = [0, 0, 1, 2, 3, 5, 7, 9]; a_11, c_1 = 0.0, 0.0 (type O); last stage: a_nn 0.0, 1-c_n -3.2e-105, |column n of A| 0.0; 14 rows on 2..24, |r(P_8)| <= 3.46e-101, control |r(P_7)| up to 0.00126; row of stage 25 on P_8: -3.03e-5
+  right d_1..d_8 = [0, 0, 1, 2, 3, 5, 7, 9]; a_11, c_1 = 0.0, -3.2e-105 (type O); last stage: a_nn 0.0, 1-c_n 0.0, |column n of A| 0.0; 14 rows on 2..24, |r(P_8)| <= 9.34e-103, control |r(P_7)| up to 0.000131; row of stage 25 on P_8: -4.45e-8
