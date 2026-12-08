@@ -8,7 +8,7 @@ Updated 2026-12-08, after the user's return.
 | Linear order 14 with 24 stages: nonexistence proof | `one_more/order14_proof4/` | Cores 54-59. Continues `one_more/order14_proof3/` (finished 2026-12-08: many cases closed modulo one prime, nothing in characteristic 0; status table in its NOTES.md, Section 0). The approved computation (type S against each B state) is done there. First task: is a complete proof realistic? If proved: independent check of everything used. |
 | Explicit order 16 with at most 33 stages (Zhang 34; lower bound 29) | `one_more/order16/` | Cores 48-50. Follows `one_more/order15/` (finished: 29 and 28 stages, FINDINGS 77, 78; commit its notes and programs after the check in `checks/order15_28/`; 27 stages look out of reach). |
 | Explicit order 15 with 28 stages: existence proof and check | `checks/order15_28/` | Separate agent, core 51. Then second check by the supervisor. |
-| DIRK order 16 with 26 stages | `dirk/order16b/` | Found, tested, recorded (FINDINGS 79). The agent finishes its notes and looks for better members. |
+| DIRK order 17 with 29 stages (Zhang 30; lower bound 28), then order 18 with at most 33 | `dirk/order17/` | Cores 60-62. Follows `dirk/order16b/` (finished: 26 stages at order 16, FINDINGS 79; commit its notes, programs and second method after the check in `checks/dirk_order16/`; no promising structure for 25 stages). |
 | DIRK order 16 with 26 stages: existence proof and check | `checks/dirk_order16/` | Separate agent, core 63. Then second check by the supervisor. |
 
 ## Standing instructions from the user
