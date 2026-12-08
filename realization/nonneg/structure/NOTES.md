@@ -110,7 +110,7 @@ Open splittings (|S1|,|N2|): s = 8: (2,5). s = 9: (3,5), (2,6), (1,7). (With S1 
 ## 4. Order 5 needs 7 stages
 
 **Theorem 6 [P, with one-variable inequalities verified exactly].** *s_+(5) = 7.*
-Upper bound: Section 2 (known before: LEADS.md). s >= 6 is known [Q]. Let s = 6. All identities marked (X) below are in `check_order5_lower.py`.
+Upper bound: Section 2 (stated before, without a tableau, by Fekete, Ketcheson and Loczi 2018; see LEADS.md for the comparison with Ruuth and Spiteri). s >= 6 is known [Q]. Let s = 6. All identities marked (X) below are in `check_order5_lower.py`.
 
 *Setting.* beta = bA; m_k = sum over S1 of beta_j c_j^k. b_j = 0 on S1. The remaining conditions are the quadrature conditions and
  beta z = beta C z = 0, b y = b C y = beta y = 0, b u = b C u = beta u = 0, beta c^k = 1/((k+1)(k+2)), k <= 3.
