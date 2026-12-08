@@ -1,0 +1,61 @@
+== form
+file s19_p12_small.txt | fixed: c_11 = 40292728377486053/100000000000000000 | r_2 = h_2/d = 11734821706923197/10000000000000000 | c_2 = a/3
+CONTROL: coefficient of t^3 in t L(t) changed by 1e-40
+Step 1: 9 equations for (a, c_6, c_8, c_9, c_10, d, h_8, rho, sigma)
+  Krawczyk: box radius 1.00e-60, largest image radius 1.55e-99, largest shift 2.29e-42: failed; box contains no zero
+== shift1
+file s19_p12_small.txt | fixed: c_11 = 40292728377486053/100000000000000000 | r_2 = h_2/d = 11734821706923197/10000000000000000 | c_2 = a/3
+CONTROL: center of step 1 shifted by 1e-40
+Step 1: 9 equations for (a, c_6, c_8, c_9, c_10, d, h_8, rho, sigma)
+  Krawczyk: box radius 1.00e-60, largest image radius 1.55e-99, largest shift 1.00e-40: failed; box contains no zero
+== shift2
+file s19_p12_small.txt | fixed: c_11 = 40292728377486053/100000000000000000 | r_2 = h_2/d = 11734821706923197/10000000000000000 | c_2 = a/3
+Step 1: 9 equations for (a, c_6, c_8, c_9, c_10, d, h_8, rho, sigma)
+  Krawczyk: box radius 1.00e-60, largest image radius 1.55e-99, largest shift 4.68e-476: PASSED
+CONTROL: center of step 2 shifted by 1e-40
+Step 2: 3 equations t_19 = sum b t^2 = sum b c t^2 = 0 for (r_3, h_6, theta)
+  Krawczyk: box radius 1.00e-60, largest image radius 4.66e-75, largest shift 1.00e-40: failed; box contains no zero
+== node10
+file s19_p12_small.txt | fixed: c_11 = 40292728377486053/100000000000000000 | r_2 = h_2/d = 11734821706923197/10000000000000000 | c_2 = a/3
+Step 1: 9 equations for (a, c_6, c_8, c_9, c_10, d, h_8, rho, sigma)
+  Krawczyk: box radius 1.00e-60, largest image radius 1.55e-99, largest shift 4.68e-476: PASSED
+CONTROL: c_10 changed by 1e-40 after step 1
+Step 2: 3 equations t_19 = sum b t^2 = sum b c t^2 = 0 for (r_3, h_6, theta)
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+131 numbers certified nonzero; the smallest: left normalization of stage 10 9.94e-3, eta_12 1.27e-2, c_10 - c_13 1.28e-2, eta_19 2.26e-2, eta_14 2.50e-2
+largest radius of a coefficient: A 5.42e-73, b 4.45e-78
+largest distance from the stored tableau: A 1.62e-36, b 2.32e-39
+max |a_ij| 1.37e2, max |b_i| 1.50e0
+pairs of nodes not certified different: [(5, 4), (7, 6), (16, 15)]
+sanity test, orders 1..12: 7813 trees; residuals excluding 0: 1984 of 2048 caterpillars, 5744 of 5765 other trees; largest |residual| bound 9.64e-38; order 13: 1000 of the first 1000 exclude 0
+time 12 s
+== theta
+file s19_p12_small.txt | fixed: c_11 = 40292728377486053/100000000000000000 | r_2 = h_2/d = 11734821706923197/10000000000000000 | c_2 = a/3
+Step 1: 9 equations for (a, c_6, c_8, c_9, c_10, d, h_8, rho, sigma)
+  Krawczyk: box radius 1.00e-60, largest image radius 1.55e-99, largest shift 4.68e-476: PASSED
+Step 2: 3 equations t_19 = sum b t^2 = sum b c t^2 = 0 for (r_3, h_6, theta)
+  Krawczyk: box radius 1.00e-60, largest image radius 4.66e-75, largest shift 3.16e-476: PASSED
+CONTROL: theta changed by 1e-40 after step 2
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+131 numbers certified nonzero; the smallest: left normalization of stage 10 9.94e-3, eta_12 1.27e-2, c_10 - c_13 1.28e-2, eta_19 2.26e-2, eta_14 2.50e-2
+largest radius of a coefficient: A 7.43e-62, b 6.86e-68
+largest distance from the stored tableau: A 9.53e-39, b 3.45e-40
+max |a_ij| 1.37e2, max |b_i| 1.50e0
+pairs of nodes not certified different: [(5, 4), (7, 6), (16, 15)]
+sanity test, orders 1..12: 7813 trees; residuals excluding 0: 0 of 2048 caterpillars, 315 of 5765 other trees; largest |residual| bound 1.09e-40; order 13: 1000 of the first 1000 exclude 0
+time 12 s
+== h6
+file s19_p12_small.txt | fixed: c_11 = 40292728377486053/100000000000000000 | r_2 = h_2/d = 11734821706923197/10000000000000000 | c_2 = a/3
+Step 1: 9 equations for (a, c_6, c_8, c_9, c_10, d, h_8, rho, sigma)
+  Krawczyk: box radius 1.00e-60, largest image radius 1.55e-99, largest shift 4.68e-476: PASSED
+Step 2: 3 equations t_19 = sum b t^2 = sum b c t^2 = 0 for (r_3, h_6, theta)
+  Krawczyk: box radius 1.00e-60, largest image radius 4.66e-75, largest shift 3.16e-476: PASSED
+CONTROL: h_6 changed by 1e-40 after step 2
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+131 numbers certified nonzero; the smallest: left normalization of stage 10 9.94e-3, eta_12 1.27e-2, c_10 - c_13 1.28e-2, eta_19 2.26e-2, eta_14 2.50e-2
+largest radius of a coefficient: A 7.43e-62, b 6.86e-68
+largest distance from the stored tableau: A 1.94e-37, b 1.51e-39
+max |a_ij| 1.37e2, max |b_i| 1.50e0
+pairs of nodes not certified different: [(5, 4), (7, 6), (16, 15)]
+sanity test, orders 1..12: 7813 trees; residuals excluding 0: 0 of 2048 caterpillars, 315 of 5765 other trees; largest |residual| bound 5.28e-38; order 13: 1000 of the first 1000 exclude 0
+time 12 s

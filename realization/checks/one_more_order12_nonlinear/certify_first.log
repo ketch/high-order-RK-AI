@@ -1,0 +1,21 @@
+file s19_p12_first.txt | fixed: c_11 = -2013/10000 | r_2 = h_2/d = 2443/6250 | c_2 = a/3
+  Newton: |F| 7.87e-96, |dx| 3.34e-96
+  Newton: |F| 3.13e-192, |dx| 8.06e-192
+  Newton: |F| 1.41e-383, |dx| 3.62e-383
+Step 1: 9 equations for (a, c_6, c_8, c_9, c_10, d, h_8, rho, sigma)
+  Krawczyk: box radius 1.00e-60, largest image radius 9.05e-101, largest shift 3.06e-472: PASSED
+  Krawczyk: box radius 1.00e-220, largest image radius 9.05e-421, largest shift 3.06e-472: PASSED
+  Newton: |F| 2.80e-96, |dx| 1.61e-98
+  Newton: |F| 8.75e-194, |dx| 1.44e-194
+  Newton: |F| 1.00e-387, |dx| 8.99e-389
+Step 2: 3 equations t_19 = sum b t^2 = sum b c t^2 = 0 for (r_3, h_6, theta)
+  Krawczyk: box radius 1.00e-60, largest image radius 6.30e-101, largest shift 7.09e-472: PASSED
+  Krawczyk: box radius 1.00e-150, largest image radius 6.30e-281, largest shift 7.09e-472: PASSED
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+131 numbers certified nonzero; the smallest: left normalization of stage 10 2.59e-5, nu_11(f_5) 1.12e-3, eta_12 2.12e-3, eta_14 3.76e-3, eta_15 4.89e-3
+largest radius of a coefficient: A 1.04e-262, b 2.22e-270
+largest distance from the stored tableau: A 3.09e-96, b 4.22e-101
+max |a_ij| 2.42e4, max |b_i| 2.15e-1
+pairs of nodes not certified different: [(5, 4), (7, 6), (16, 15)]
+sanity test, orders 1..12: 7813 trees; residuals excluding 0: 0 of 2048 caterpillars, 0 of 5765 other trees; largest |residual| bound 1.76e-257; order 13: 1000 of the first 1000 exclude 0
+time 7 s

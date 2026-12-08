@@ -26,7 +26,6 @@ Updated 2026-12-08, about 03:50.
 | Task | Directory | Notes |
 |---|---|---|
 | Check: existence proof, explicit order 15 with 30 stages | `checks/cert15/` | Started 05:05, cores 52-53. Checks `moderate/cert15/` (finished, not committed; new tableau with max abs a = 1688, all 141,083 conditions to 5e-94 with the supervisor's program). If it passes: FINDINGS 68, `stage_bounds.md`, `explicit2/NOTES.md` Section 4 (the [C] is settled by Theorem F), commit. |
-| Check: existence proof for classical order 12 with 19 stages | `checks/one_more_order12_nonlinear/` | Started 05:30, core 50. **The method exists numerically** (`one_more/order12_nonlinear/`, FINDINGS 67; all 7813 conditions to 2.4e-93 with the supervisor's own program). If the proof passes: rewrite FINDINGS 67 and the row for order 12 in `stage_bounds.md` (minimum 19), PLAN. |
 | Nonlinear order 13 with 22 stages (= lower bound; Zhang 23), same idea | `one_more/order13_nonlinear/` | Started 05:30, cores 51, 60, 61. Next candidate: order 14 with 25 stages (Zhang 26). |
 | Nonlinear DIRK order 14: 20 or 21 stages | `dirk/order14_nonlinear/` | Started 04:50, cores 62-63. Starts from Theorem 3, Lemma 4 and Section 8 of `dirk/order14/NOTES.md` (checked, committed, FINDINGS 65). Zhang: 21. |
 | Check: nonnegative methods of order 6 need at least 9 stages | `checks/nonneg_order6/` | Started 05:05, cores 48-49. Checks `nonneg/order6/` (finished, not committed): 8 stages excluded with computer assistance, 9 stages reduced to six stage orders. If it passes: FINDINGS 67, PLAN, commit. Then possibly an agent on the six patterns. |
@@ -51,5 +50,5 @@ Scratchpad: `agents.txt` (agent ids), `agent_context.py` (context sizes), `cat_o
 - Explicit methods with 30, 37, 41, 45, 49 stages at orders 15, 17, 18, 19, 20 (Zhang 31, 38, 42, 46, 51), numerical, two separate tests, committed (FINDINGS 66). Order 16 not improved.
 - Nonnegative methods of order 6: a proof that 8 stages are impossible (so 9 or 10) is being checked.
 - Linear order 14 with 24 stages: no proof yet, but the possible structures are reduced to a finite list of cases; two agents continue (symbolic, and exhaustive over finite fields).
-- **Explicit classical order 12 with 19 stages found** (Zhang 20; equal to the lower bound): numerically certain, existence proof being checked (FINDINGS 67).
+- **Explicit classical order 12 needs exactly 19 stages** (Zhang 20): methods found, existence proved and independently checked, committed (FINDINGS 67). Best method so far: `one_more/order12_nonlinear/methods/s19_p12_small.txt`, coefficients up to 137.5.
 - Explicit order 15 with 30 stages: an existence proof and a better method (coefficients up to 1688) are being checked. The author's command to empty its scratch folder `moderate/cert15/tmp/` was refused by a permission check; the folder is still there and the user may delete it.

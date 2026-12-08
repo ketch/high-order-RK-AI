@@ -1,6 +1,6 @@
 # Order 12 with 19 stages, all rooted trees
 
-Date: 2026-12-08. Status: **a method was found.** Numerically certain (Section 2); the proof that an exact method exists (Sections 3, 4) is written out here but **not checked independently.**
+Date: 2026-12-08. Status: **a method was found.** Numerically certain (Section 2); the existence of an exact method is proved. An independent proof with its own certificates for both stored methods is in `../../checks/one_more_order12_nonlinear/CHECK.md`, which also confirms Lemmas 1 to 4 and fills two small omissions (Lemma 1: al != 0; Lemma 2: the case phi_9 A = 0).
 
 **Result.** *There is an explicit Runge-Kutta method with 19 stages and classical order 12 (all 7813 rooted trees).* `methods/s19_p12_first.txt`, 100 digits. D. K. Zhang states 20 stages. With the lower bound 19 [Q, `../../growth/PROOF.md`], 19 is the minimum.
 Labels: [P] proved here (not checked by others); [I] certified with ball arithmetic; [X] exact computation; [N] numerical; [Q] quoted; [C] conjecture or heuristic count.
@@ -90,7 +90,7 @@ Middle equations (`search_I1.py`, `logs/middle_*.log`, 2 runs of 25 minutes): ab
 
 ## 9. Next steps
 
-1. Independent check, then record 19 as the minimum at order 12. 2. Certify the solution with max |a| = 137.5 (high precision: done, `hp.py OUT DIGITS c11 u1..u9`, order of u: the five middle numbers, r2, r3, r6, rs; the file lists c11, r2, r3, r6, then rs) and certify it. 3. Use the free parameters and c_2 to reduce coefficients and the error constant; study a reflected end of type A-II. 4. The same idea (do not assume that F_(k+1) is <t, ct> on W) at orders 13 and 14.
+1. Done: independent check. 2. Done in the check: certify the solution with max |a| = 137.5 (high precision: done, `hp.py OUT DIGITS c11 u1..u9`, order of u: the five middle numbers, r2, r3, r6, rs; the file lists c11, r2, r3, r6, then rs) and certify it. 3. Use the free parameters and c_2 to reduce coefficients and the error constant; study a reflected end of type A-II. 4. The same idea (do not assume that F_(k+1) is <t, ct> on W) at orders 13 and 14.
 
 ## 10. Files
 
