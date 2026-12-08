@@ -23,7 +23,7 @@ Explicit methods. The minimum is known up to order 13. Exact methods have exact 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 | 38 |
-| method with | 15ᶻ | 18ᶻ | 20 | 23 | 26 | 29 | 32\* | 36\* | 39\* | 45\* |
+| method with | 15ᶻ | 18ᶻ | 20 | 23 | 26 | 29 | 32\* | 36\* | 39\* | 43\* |
 
 \* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods of this project, existence is proved by hand together with interval arithmetic.
 
@@ -69,7 +69,7 @@ Coefficients of the new methods:
 - DIRK, orders 14 and 15: `realization/dirk/order14_nonlinear/methods/`, `realization/dirk/order15/methods/`
 - DIRK, order 16: `realization/dirk/order16b/methods/`
 - DIRK, orders 17 and 18: `realization/dirk/order17/methods/`, `realization/dirk/order18b/methods/`
-- DIRK, order 19: `realization/dirk/order20/methods/`; order 20: `realization/dirk/order20c/methods/`; order 21: `realization/dirk/order21/methods/`
+- DIRK, order 19: `realization/dirk/order20/methods/`; order 20: `realization/dirk/order20c/methods/`; order 21: `realization/dirk/order21b/methods/`
 
 Files such as `CLAUDE.md`, `MANAGER_STATE.md` and `SUPERVISOR_STATE.md` are instructions and status notes of the AI agents, kept as a record. Paths and machine names in the files were replaced by placeholders, so some scripts need their paths adjusted.
 
