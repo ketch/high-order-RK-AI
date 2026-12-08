@@ -11,7 +11,7 @@ Updated 2026-12-08, 12:30. FINDINGS go up to 106; the next number is 107.
 | Explicit orders 20 and 22 with 48 and 57 stages (now 49 and 58); then one stage fewer at 18 to 21 (40, 44, 49, 53: FINDINGS 97, 99, 66, 100) | `moderate/explicit17to21/` (second agent in the same folder) | New second part for e = 9. |
 | Explicit orders 26, 27, 28 with 78, 85, 90 stages (running), then 29 to 32; known: orders 23 to 30 with 62, 66, 73, 79, 86, 91, 97, 103 | `moderate/explicit5/` | Found here: order 24 with 66, order 25 with 73 (FINDINGS 105, 106, pushed; only the methods are committed so far, notes and programs when the agent finishes). |
 
-**Finished 2026-12-08, 11:50:** existence proof for DIRK order 17 with 29 stages (`checks/dirk_order17/`, FINDINGS 93, checked, pushed). Core 60 is free.
+**Finished 2026-12-08, 11:50:** existence proof for DIRK order 17 with 29 stages (`checks/dirk_order17/`, FINDINGS 93, checked, pushed).
 `cgpt/order21` to `order24`, `order27` are checked, recorded and pushed. Tool for all rooted trees at any order, in seconds: `checks/tools/forest_random.py FILE STAGES ORDER [SEED] [DIGITS]`.
 
 Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
@@ -30,7 +30,8 @@ Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
 - The laptop shell is zsh with `noclobber` (see `CLAUDE.md`); mention it in every agent brief.
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 - If a command of an agent is refused by a permission check, nobody runs it in another form; tell the user.
-- `cgpt/` (ChatGPT notes) and `literature/` are the user's folders: do not edit or commit them.
+- `cgpt/` (ChatGPT's work) is the user's folder: do not edit it; its methods and notes are committed once checked, without the large exact tableaux. The two deleted scripts there (`order15-extension-test.py`, `order15-stage-replacement.py`) are the user's matter; leave them. `literature/` is never committed.
+- Order-14 agent at 380k tokens at 12:30: replace it from its notes soon.
 
 ## Results: where they are
 README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 106 are from 2026-12-08). Best counts now: explicit, orders 12 to 30: 19, 22, 25, 28, 31, 37, 40, 44, 49, 53, 58, 62, 66, 73, 79, 86, 91, 97, 103 (orders 12 to 15 proved, the others numerical); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 41 (orders 14 to 17 proved).

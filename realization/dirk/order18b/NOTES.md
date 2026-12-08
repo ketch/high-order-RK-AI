@@ -50,3 +50,4 @@ From `../order18/` (needed: proof of Lemma 1, structure, derivations, the comple
 ## 6. Jobs and refused commands
 `pipe2` and `pipe4` ended by themselves. `pipe3` was stopped here by its PIDs. No command was refused.
 33 stages: not searched, no longer of interest.
+One stop command on the workstation contained `sleep 2`, which the supervisor's instructions exclude; it was reported and not repeated.
