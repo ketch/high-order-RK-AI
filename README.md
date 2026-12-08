@@ -1,6 +1,6 @@
 # How many stages does a Runge–Kutta method of order p need?
 
-This repository contains proofs, constructed methods, programs and working notes on the smallest number of stages of explicit and diagonally implicit (DIRK) Runge–Kutta methods of a given order.
+This repository contains proofs, constructed methods, programs and working notes on the smallest number of stages of explicit and diagonally implicit (DIRK) Runge–Kutta methods of a given order. D. K. Zhang had many strong results on this problem before this project started, and some of the current results in Zhang's repository [RKResearch](https://github.com/dzhang314/RKResearch) may supersede some of those given here.
 
 **Status.** Nothing here is peer reviewed. Most of the programs, proofs and notes were written by AI agents (mainly Claude, with some notes by ChatGPT), directed by David I. Ketcheson. Most results were checked by separate agents, and not all of them have been read by a person. The notes are a dated record of the work, so older files can be superseded by later ones. Start with the two summaries:
 
@@ -9,23 +9,21 @@ This repository contains proofs, constructed methods, programs and working notes
 
 ## Main results
 
-Best known stage counts. Bold: from this project. "Zhang" is the number stated in D. K. Zhang's repository [RKResearch](https://github.com/dzhang314/RKResearch), read in December 2026.
+Stage counts from this project: lower bounds, and the methods constructed here with the fewest stages.
 
 | explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 |
-| Zhang | | | 17 | 20 | 23 | 26 | 31 | 34 | 38 | 42 | 46 | 51 |
-| best known | 13 | 15 | 17 | **19** | **22** | **25** | **29**\* | 34 | **37**\* | **41**\* | **45**\* | **49**\* |
+| stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 |
+| method with | | | | 19 | 22 | 25 | 29\* | | 37\* | 41\* | 45\* | 49\* |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 |---|---|---|---|---|---|---|---|---|---|
-| at least | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 |
-| Zhang | 15 | 18 | 21 | 24 | 27 | 30 | 34 | 38 | 42 |
-| best known | 15 | 18 | **20** | **23** | 27 | 30 | 34 | **37**\* | **41**\* |
+| stages needed, at least | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 |
+| method with | | | 20 | 23 | | | | 37\* | 41\* |
 
-\* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other bold entries, existence is proved by hand together with interval arithmetic. At order 15 this is also done for a method with 30 stages.
+\* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods, existence is proved by hand together with interval arithmetic. At order 15 this is also done for an explicit method with 30 stages.
 
-The methods of order 9 to 11 are due to Khashin and Moenius (9), Stepanov (10) and Zhang (11). The lower bounds in the first table are proved here from the order conditions for linear problems y′ = M(t)y alone, over every field of characteristic 0. For all order conditions, Zhang had stated the bounds at orders 9 to 12 before, over the reals; see `stage_bounds.md` for details.
+So the minimum is 19 stages at order 12 and 22 at order 13 for explicit methods, and 20 at order 14 and 23 at order 15 for DIRK methods with real coefficients. The lower bounds use only the order conditions for linear problems y′ = M(t)y, and hold over every field of characteristic 0.
 
 For large p the smallest number of stages of explicit methods grows like p^(3/2). This theorem is due to M. Moenius ([doi:10.5281/zenodo.24887326](https://doi.org/10.5281/zenodo.24887326)); a separate proof of the lower bound and a construction with about (2/3)p^(3/2) stages are in this repository.
 
