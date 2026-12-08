@@ -45,8 +45,8 @@ source could not be accessed.
   | stages | 6 | 7 | 9 | 11 | 13 | 15 | 17 | 19 | 22 | $\ge 24$ | $\ge 27$ | $\ge 29$ | $\ge 32$ | $\ge 34$ | $\ge 37$ | $\ge 39$ |
 
   In general $5q-11$ for $p=2q\ge12$ and $5q-8$ for $p=2q+1\ge11$ (FINDINGS 49, `realization/growth/PROOF.md`).
-  The number of stages grows faster than linearly: at least $\frac23(q-3)^{3/2}-\frac q2$ with $q=\lfloor p/2\rfloor$, which improves the bounds from $p=62$ on
-  (FINDINGS 50, `realization/superlinear/PROOF.md`). A longer argument improves them from $p=32$ on (94 at order 40, 326 at order 100; FINDINGS 51,
+  The number of stages grows faster than linearly: at least $\frac23(q-3)^{3/2}-\frac q2$ with $q=\lfloor p/2\rfloor$
+  (FINDINGS 50, `realization/superlinear/PROOF.md`). This formula is larger than the linear bounds at $p=148$ and from $p=150$ on; the count behind it, combined with that of FINDINGS 49, improves them from $p=62$ on. A longer argument improves them from $p=32$ on (94 at order 40, 326 at order 100; FINDINGS 51,
   `realization/superlinear/step_two/NOTES.md`).
   *The rate is optimal for linear problems:* explicit methods with about $\frac23p^{3/2}$ stages satisfy all caterpillar conditions of order $p$
   (FINDINGS 52, 53, `realization/quadratic/`), for example 24, 61 and 184 stages at orders 12, 20 and 40. They do not have this order for nonlinear problems, so the upper bounds in the table above are not affected.
