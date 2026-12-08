@@ -9,19 +9,21 @@ This repository contains proofs, constructed methods, programs and working notes
 
 ## Main results
 
-Stage counts from this project: lower bounds, and the methods constructed here with the fewest stages.
+Lower bounds from this project, and the methods with the fewest stages known to us. Unless marked otherwise, the methods were constructed in this project.
 
 | explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 | 42 | 44 | 47 | 49 | 52 | 54 | 57 |
-| method with | | | | 19 | 22 | 25 | 28 | 31\* | 37\* | 41\* | 45\* | 49\* | 54\* | 58\* | 62\* | 67\* | 74\* | 79\* | 88 |
+| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31\* | 37\* | 41\* | 45\* | 49\* | 54\* | 58\* | 62\* | 67\* | 74\* | 79\* | 88 |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 |---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 |
-| method with | | | 20 | 23 | 26 | 29 | 32\* | 37\* | 41\* |
+| method with | 15ᶻ | 18ᶻ | 20 | 23 | 26 | 29 | 32\* | 37\* | 41\* |
 
-\* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods, existence is proved by hand together with interval arithmetic.
+\* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods of this project, existence is proved by hand together with interval arithmetic.
+
+ᶻ Methods by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)).  ᵃ S. Khashin (2009, numerical) and M. Moenius (2026, exact coefficients).  ᵇ M. Stepanov (2025).
 
 The method of order 27 was constructed by ChatGPT (`cgpt/order27/`). At orders 21 to 24 there are also explicit methods with exact coefficients, with 56, 60, 68 and 74 stages (constructed by ChatGPT, `cgpt/order21_56/`, `cgpt/order22_60/`, `cgpt/order23/`, `cgpt/order24/`).
 
@@ -46,9 +48,12 @@ Coefficients of the new methods:
 - Explicit, order 12: `realization/one_more/order12_opt/methods/` (the most practical ones) and `realization/one_more/order12_nonlinear/methods/`
 - Explicit, orders 13 and 14: `realization/one_more/order13_nonlinear/methods/`, `realization/one_more/order14_nonlinear2/methods/`; numerical methods of order 14 with smaller errors or coefficients: `realization/one_more/order13_14_opt/methods/`
 - Explicit, order 15: `realization/checks/order15_28/cert_s28_p15.txt`
+- Explicit, order 16: `realization/one_more/order16_31/methods/`
 - Explicit, orders 17 to 20: `realization/moderate/explicit2/methods/`
+- Explicit, orders 21 to 26: `realization/moderate/explicit3/methods/`; order 27: `cgpt/order27/`
 - DIRK, orders 14 and 15: `realization/dirk/order14_nonlinear/methods/`, `realization/dirk/order15/methods/`
 - DIRK, order 16: `realization/dirk/order16b/methods/`
+- DIRK, orders 17 and 18: `realization/dirk/order17/methods/`, `realization/dirk/order18b/methods/`
 - DIRK, orders 19 and 20: `realization/moderate/dirk2/methods/`
 
 Files such as `CLAUDE.md`, `MANAGER_STATE.md` and `SUPERVISOR_STATE.md` are instructions and status notes of the AI agents, kept as a record. Paths and machine names in the files were replaced by placeholders, so some scripts need their paths adjusted.
