@@ -2,12 +2,13 @@
 
 Updated 2026-12-08, after the user's return.
 
-## Agents running (three)
+## Agents running (four)
 | Task | Directory | Notes |
 |---|---|---|
 | Linear order 14 with 24 stages: nonexistence proof | `one_more/order14_proof4/` | Cores 54-59. Continues `one_more/order14_proof3/` (finished 2026-12-08: many cases closed modulo one prime, nothing in characteristic 0; status table in its NOTES.md, Section 0). The approved computation (type S against each B state) is done there. First task: is a complete proof realistic? If proved: independent check of everything used. |
 | Explicit order 16 with at most 33 stages (Zhang 34; lower bound 29) | `one_more/order16/` | Cores 48-50. Follows `one_more/order15/` (finished: 28 stages, existence proved and checked twice, FINDINGS 82; 27 stages look out of reach). |
 | DIRK order 17 with 29 stages (Zhang 30; lower bound 28), then order 18 with at most 33 | `dirk/order17/` | Cores 60-62. Follows `dirk/order16b/` (finished: 26 stages at order 16, FINDINGS 79; existence proved and checked twice, FINDINGS 81; no promising structure for 25 stages). |
+| Techniques of ChatGPT's methods of orders 21 and 22 (FINDINGS 83, 84): further gains at the same or other orders (asked by the user) | `moderate/explicit3/` | Cores 51-53. Explicit orders 17 to 30, DIRK 19 to 22, general count. |
 
 ## Standing instructions from the user
 - **New plan (user, 2026-12-08): D. K. Zhang, M. Moenius and the user combine their results and publish them together. No separate write-up.** This folder was switched on 2026-12-08 to the cleaned history; its remote is `ketch/high-order-RK-AI` (private for now, to become public). Local hooks (`.git/hooks/check_private.py`) block commits and pushes that contain private data; never bypass them. Pushing needs the user's approval. Treat everything committed from now on as public.
