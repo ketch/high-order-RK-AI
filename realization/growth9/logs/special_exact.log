@@ -1,0 +1,11 @@
+I dim Q_2 = 5  dim Q_3 = 6
+   x = [1]  e = [4]  order at 0: 1+l0/x = [4]
+   x != 0: True  e != 0: True  e != 1: True  u(x) != 0: True  Ju(x) != 0: True
+II, cubic dim Q_2 = 5  dim Q_3 = 7
+   x = [45/17 -63/17 36/17]  e = [-179/17 492/17 -252/17]  order at 0: 1+l0/x = [3 0 0]
+   x != 0: True  e != 0: True  e != 1: True  u(x) != 0: True  Ju(x) != 0: True
+quartic: s = [1071/628 -4141/628 4515/628 -637/314]
+   check: N_7 on q, tq, Jq; I_2, I_3 on q are 0: True True True   I_1(q) != 0: True
+   rank of N_7, I_2, I_1, value at s on V_5: 4
+   dim Q_2(v0) = 6
+perl -e 'alarm 60; exec @ARGV' python3 -u special_exact.py  0.19s user 0.03s system 95% cpu 0.230 total

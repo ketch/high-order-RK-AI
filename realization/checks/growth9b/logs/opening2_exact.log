@@ -1,0 +1,29 @@
+Part 1 (opening I)
+ rank Q_2 = 5  column of t^1 zero: True  rank Q_3 = 6
+ relation on (t^2q, tq, tJq, Jq, J^2q): [1, -1, -6, 3, 6]
+Part 2 (opening II)
+ det = -k**2*(18*k**3 - 39*k**2 + 25*k - 3)/691200
+ cubic irreducible over Q: True  discriminant -17235  value at 1: 1
+ a2, a1, a0, b1, b0, g modulo the cubic (common factor): [-7*k**2/86400 + 37*k/518400 - 1/86400, k**2/10800 - k/10800 + 1/57600, 0, 17*k**2/43200 - 77*k/259200 + 1/43200, -k**2/5400 + k/5400 - 1/28800, k**2/14400 - 31*k/86400 + 1/4800]
+  resultant of a2           with the cubic: -17/25798901760000
+  resultant of a1 (z != 0)  with the cubic: 7/5733089280000
+  resultant of b(0)         with the cubic: -7/716636160000
+  resultant of a2 b(z)      with the cubic: 7/92442129447518208000000
+ a 7x7 minor of Q_3 modulo the cubic: ((0, 1, 2, 3, 4, 7, 8), -223*k**2/7838208000 + 163*k/7838208000 - 53/20901888000)
+Part 3 (opening II, planes)
+ (Jq)(1) = -1/120
+ a = 2, Jq    : equations 3  k from membership: [(k, 1)]
+      with r_7(V) = 0: k from [(k, 1)]
+ a = 2, (t-h)q: equations 2  k from membership: [(k, 4), (5*k**2 + 15*k - 1, 1), (518400*k**12 - 6583680*k**11 + 36754848*k**10 - 116838000*k**9 + 231290320*k**8 - 294649260*k**7 + 242748710*k**6 - 127886178*k**5 + 42241465*k**4 - 8563275*k**3 + 1025325*k**2 - 66150*k + 1764, 1)]
+      with r_7(V) = 0: k from [(k, 2)]
+ a = 3, Jq    : equations 2  k from membership: [(k, 1), (108*k**4 - 396*k**3 + 456*k**2 - 108*k + 7, 1)]
+      with r_7(V) = 0: k from []
+ a = 3, (t-h)q: equations 2  k from membership: [(k, 1), (16*k**4 - 33*k**3 - 4*k**2 + 33*k - 7, 1)]
+      with r_7(V) = 0: k from []
+ a = 4, Jq    : a membership equation is a nonzero constant: not in V
+ a = 4, (t-h)q: equations 2  k from membership: []
+      with r_7(V) = 0: k from []
+ a = 5, Jq    : a membership equation is a nonzero constant: not in V
+ a = 5, (t-h)q: equations 2  k from membership: []
+      with r_7(V) = 0: k from []
+In every case the only common roots are k = 0 (excluded, c_6 = c_7 = k != 0) or none: no such plane is killed by r_7.

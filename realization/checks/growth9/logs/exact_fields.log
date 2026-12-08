@@ -1,0 +1,19 @@
+Part 1
+opening I : resultant of J^2q/t^4 and J^3q/t^5 = 1/317520000
+opening II: resultant of J^2q/t^3 and J^3q/t^4 = -k*(196*k**4 - 672*k**3 + 713*k**2 - 147*k + 7)/409677004800000
+   factor k excluded: k != 0
+   on 196*k**4 - 672*k**3 + 713*k**2 - 147*k + 7 = 0 (irreducible: True): J^2q(s) = J^3q(s) = 0: True; s = 0, 1, k: False False False
+   rank of N_7, I_2, I_1, I_0 on V_5: 4   dim Q_2(v0) = 6
+Part 2
+opening I
+   dim Q_1, Q_2, Q_3(q) = [3, 5, 6]   relations: 1
+   coefficient of q is 0: True;  q1, q2 nonzero: True True
+   e = 0: False  e = 1: False  (J^2q)(x) = 0: False  x = 1: True
+   x, e, J^2q(x) = 1 4 1/60
+opening II: det of Q_2(q) in V_6 = -k**2*(18*k**3 - 39*k**2 + 25*k - 3)/691200
+   factor k excluded: k != 0
+   on 18*k**3 - 39*k**2 + 25*k - 3 = 0, irreducible: True
+   dim Q_1, Q_2, Q_3(q) = [3, 5, 7]   relations: 1
+   coefficient of q is 0: True;  q1, q2 nonzero: True True
+   e = 0: False  e = 1: False  (J^2q)(x) = 0: False  x = 1: False
+   x = 45/17 -63/17 36/17  e = -179/17 492/17 -252/17  (coefficients of 1, k, k^2)

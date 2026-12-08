@@ -1,0 +1,26 @@
+mode O2 P = 17 seed 1
+  no stage 7                                         6566
+  stage 7, d_3=2                                     103
+    no stage 8 of order >= 5                         173
+  skipped: two neighbors w_j = w_(j+1) = 0           345
+  stage 7, d_3=3                                     74
+  stage 8 of order >= 5                              4
+  stage 9 of order 5                                 29
+  stage 10 of order 6                                29
+  stage 11 of order >= 7                             237
+  stage 12 of order 7                                1938
+    not continued: dim Q_2(v0) <= 5 (Lemma 2)        1720
+  all asserts passed
+mode O2 P = 29 seed 2
+  no stage 7                                         4189
+  stage 7, d_3=2                                     34
+    no stage 8 of order >= 5                         64
+  skipped: two neighbors w_j = w_(j+1) = 0           122
+  stage 7, d_3=3                                     33
+  stage 8 of order >= 5                              3
+  stage 9 of order 5                                 22
+  stage 10 of order 6                                22
+  stage 11 of order >= 7                             415
+  stage 12 of order 7                                8203
+    not continued: dim Q_2(v0) <= 5 (Lemma 2)        7806
+  all asserts passed

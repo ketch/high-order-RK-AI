@@ -1,0 +1,19 @@
+P=3 r=1 drop=none    blocks b1..b4: 7344 (al=0: 7344, al!=0: 0)   with f1: 5904 (5904, 0)   with f1 and f2: 0   [exhaustive: 205 of 205 configurations]
+P=3 r=2 drop=none    blocks b1..b4: 310392 (al=0: 297072, al!=0: 13320)   with f1: 209232 (201456, 7776)   with f1 and f2: 0   [exhaustive: 2375 of 2375 configurations]
+P=5 r=1 drop=none    blocks b1..b4: 281200 (al=0: 281200, al!=0: 0)   with f1: 721600 (721600, 0)   with f1 and f2: 0   [time limit: 138 of 1099 configurations]
+P=3 r=2 drop=Eg      blocks b1..b4: 745032 (al=0: 695796, al!=0: 49236)   with f1: 184032 (177552, 6480)   with f1 and f2: 0   [time limit: 1960 of 2375 configurations]
+P=3 r=2 drop=Ef      blocks b1..b4: 310392 (al=0: 297072, al!=0: 13320)   with f1: 209232 (201456, 7776)   with f1 and f2: 0   [exhaustive: 2375 of 2375 configurations]
+P=3 r=2 drop=injM    blocks b1..b4: 879600 (al=0: 736656, al!=0: 142944)   with f1: 381312 (232416, 148896)   with f1 and f2: 0   [time limit: 1027 of 2375 configurations]
+P=3 r=2 drop=injG    blocks b1..b4: 8562 (al=0: 8562, al!=0: 0)   with f1: 1670562 (1670562, 0)   with f1 and f2: 0   [time limit: 52 of 2375 configurations]
+P=3 r=2 drop=injf    blocks b1..b4: 310392 (al=0: 297072, al!=0: 13320)   with f1: 209232 (201456, 7776)   with f1 and f2: 14143248   [exhaustive: 2375 of 2375 configurations]   first: nodes 0 0 0 1 1 2 2 0, al=0 a=0
+P=3 r=2 drop=Zg1     blocks b1..b4: 116652 (al=0: 58680, al!=0: 57972)   with f1: 1546560 (1006992, 539568)   with f1 and f2: 76896   [time limit: 18 of 2375 configurations]   first: nodes 1 2 0 2 0 1 0 1, al=0 a=0
+P=3 r=2 drop=Zg2     blocks b1..b4: 150696 (al=0: 46368, al!=0: 104328)   with f1: 1249776 (797472, 452304)   with f1 and f2: 1303776   [time limit: 30 of 2375 configurations]   first: nodes 1 2 0 2 0 1 1 2, al=1 a=0
+P=3 r=2 drop=Zf1     blocks b1..b4: 5184 (al=0: 5184, al!=0: 0)   with f1: 1005696 (1005696, 0)   with f1 and f2: 8494848   [time limit: 65 of 2375 configurations]   first: nodes 1 1 0 2 2 0 0 0, al=0 a=1
+P=3 r=2 drop=Zf2     blocks b1..b4: 264972 (al=0: 253152, al!=0: 11820)   with f1: 190368 (183888, 6480)   with f1 and f2: 408457728   [time limit: 2084 of 2375 configurations]   first: nodes 0 0 0 1 1 2 2 0, al=0 a=1
+P=3 r=2 drop=diagf   blocks b1..b4: 17736 (al=0: 17400, al!=0: 336)   with f1: 937872 (914544, 23328)   with f1 and f2: 961632   [time limit: 182 of 2375 configurations]   first: nodes 0 0 0 1 1 2 1 2, al=0 a=0
+P=5 r=2 drop=none    blocks b1..b4: 407360 (al=0: 353600, al!=0: 53760)   with f1: 1200000 (1017600, 182400)   with f1 and f2: 0   [time limit: 121 of 32193 configurations]
+INTER P=3 r=1 drop=none    blocks b1..b4: 6480 (al=0: 0, al!=0: 6480)   with f1: 0 (0, 0)   with f1 and f2: 0   [exhaustive: 205 of 205 configurations]
+INTER P=3 r=2 drop=none    blocks b1..b4: 263088 (al=0: 27216, al!=0: 235872)   with f1: 0 (0, 0)   with f1 and f2: 0   [exhaustive: 2375 of 2375 configurations]
+INTER P=3 r=2 drop=Zg2     blocks b1..b4: 48204 (al=0: 14832, al!=0: 33372)   with f1: 677160 (57024, 620136)   with f1 and f2: 1279152   [time limit: 82 of 2375 configurations]   first: nodes 1 1 0 0 1 1 1 2, al=1 a=0
+INTER P=3 r=2 drop=Zf1     blocks b1..b4: 1944 (al=0: 0, al!=0: 1944)   with f1: 4339008 (0, 4339008)   with f1 and f2: 155224512   [time limit: 18 of 2375 configurations]   first: nodes 1 1 0 0 1 1 0 0, al=1 a=2
+INTER P=5 r=1 drop=none    blocks b1..b4: 664000 (al=0: 0, al!=0: 664000)   with f1: 0 (0, 0)   with f1 and f2: 0   [time limit: 431 of 1099 configurations]

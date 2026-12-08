@@ -1,0 +1,42 @@
+mode O1 P = 31 seed 1
+  skipped: two neighbors w_j = w_(j+1) = 0           427
+  no stage 7                                         7070
+  opening I, stage 7                                 235
+  stage 8, gamma                                     235
+  stage 9 of order 6, q_9 = 0                        235
+  complete samples                                   235
+    with q != 0 before the stage of order 6          192
+    with q != 0 somewhere                            214
+    with q != 0 at a nonzero node                    0
+    with Aq != 0 somewhere                           0
+  opening II                                         10
+   number of stages of the samples: {17: 44, 18: 45, 19: 45, 20: 53, 21: 48}
+  all asserts passed
+mode O1 P = 19 seed 2
+  no stage 7                                         6286
+  skipped: two neighbors w_j = w_(j+1) = 0           633
+  opening I, stage 7                                 337
+  stage 8, gamma                                     337
+  stage 9 of order 6, q_9 = 0                        337
+  complete samples                                   337
+    with q != 0 before the stage of order 6          265
+    with q != 0 somewhere                            298
+    with q != 0 at a nonzero node                    0
+    with Aq != 0 somewhere                           0
+  opening II                                         21
+   number of stages of the samples: {17: 65, 18: 59, 19: 59, 20: 75, 21: 79}
+  all asserts passed
+mode O1c P = 31 seed 1
+  skipped: two neighbors w_j = w_(j+1) = 0           429
+  no stage 7                                         7038
+  opening I, stage 7                                 230
+  stage 8, gamma                                     230
+  stage 9 of order 6, q_9 = 0                        230
+  complete samples                                   230
+    with q != 0 before the stage of order 6          183
+    with q != 0 somewhere                            229
+    with q != 0 at a nonzero node                    209
+    with Aq != 0 somewhere                           180
+  opening II                                         11
+   number of stages of the samples: {17: 45, 18: 47, 19: 43, 20: 48, 21: 47}
+  all asserts passed
