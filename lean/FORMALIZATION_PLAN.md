@@ -77,7 +77,7 @@ The labels below refer to `proof.tex`. I.1 provides the ten-stage obstruction an
 
 ## Phase II certificate strategy
 
-Follow the revised proof.tex (commits d12fa77, 6dcd1f5, 734e54d). The weight exponent in `thm:A` is n (earlier drafts used m; `StatementA` in `Main.lean` still names its bound variable m). The exact computations are generated and checked by [check_proof.py](../writeup/proof/check_proof.py); the parameter is ν during elimination and is specialized to n ≥ 0 at the end.
+Follow the revised proof.tex (commits c05aadc, 8ea6465, 9ce5124). The weight exponent in `thm:A` is n (earlier drafts used m; `StatementA` in `Main.lean` still names its bound variable m). The exact computations are generated and checked by [check_proof.py](../writeup/proof/check_proof.py); the parameter is ν during elimination and is specialized to n ≥ 0 at the end.
 
 * Every elimination step is a univariate resultant (Sylvester determinant identity: a common zero forces the resultant to vanish) or, in R2/R3, a univariate gcd in ℚ[ν] with an explicit Bézout combination. Lean only needs the necessary vanishing identities, e.g. cofactors U, V with U·A + V·B = R after clearing denominators; minimal eliminants and multiplicities are optional.
 * Record units, cleared denominators and every removed content factor. Removed factors are nonzero constants times products of ν+ℓ with ℓ ≥ 1, nonzero in K. After substituting y = Y the only new denominator is U_j, proved nonzero in Step 5. Never specialize an identity in a fraction field until these obligations have been discharged.

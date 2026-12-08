@@ -374,7 +374,7 @@ the elaborator (use arrays). Build-time budget: < 2 min for the geometric certif
 
 ## Errata after the independent check (`p2e_thmA_steps45_blueprint_check.md`)
 
-- F1: the eq:evaluation misprint (⟨tpF⟩) is already fixed in proof.tex (commit 5d80fc1).
+- F1: the eq:evaluation misprint (⟨tpF⟩) is already fixed in proof.tex (commit 0f5cf11).
 - F2: the §4.1 table mixes two kinds of removed content. Contents removed from *equations* must be
   nonzero; all are harmless. Contents removed from *cofactors* need no condition (the R1 and R3 cofactor
   contents contain g*; that is fine because the reduced identities are checked as they stand).

@@ -8,7 +8,7 @@ strategy"): prove in Lean 4 / Mathlib, over every field `K` with `[Field K] [Cha
   (`butcher1985_holds` is already proved in `RKBound/B85/Main.lean`);
 - separately, a real 13-stage order-9 witness (sharpness).
 
-Source: `writeup/proof/proof.tex` (revised; commits d12fa77, 6dcd1f5, 734e54d), its exact check script
+Source: `writeup/proof/proof.tex` (revised; commits c05aadc, 8ea6465, 9ce5124), its exact check script
 `writeup/proof/check_proof.py`. In proof.tex, `\Sp_n(p,s)` is `Cat n p s` in Lean; the weight exponent of
 Thm A is n (Lean's `StatementA` calls it m).
 

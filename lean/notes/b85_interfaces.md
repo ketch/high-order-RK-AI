@@ -3,7 +3,7 @@
 Target: `RK.B85.not_cat_8_10 : ¬ Cat n 8 10 a b` for every `n`, tableau `a`, weights `b` over a field
 `K` of characteristic 0, and `RK.B85.butcher1985_holds : Butcher1985 K` (the hypothesis of
 `RKBound/Main.lean`). Blueprint: `notes/butcher1985_blueprint.md` (§ numbers below refer to it),
-check: `notes/butcher1985_blueprint_check.md`. Infrastructure (checked, committed 8c03784):
+check: `notes/butcher1985_blueprint_check.md`. Infrastructure (checked, committed 5c9572c):
 `B85/Ops.lean` (operators `Op`, `cat_eval`, moment calculus, `ifac`), `B85/CaseData.lean` (B-, D-cases,
 `B̄`, `B̃`, `D̄`, zero patterns, `uu`/`ubar`/`util`).
 

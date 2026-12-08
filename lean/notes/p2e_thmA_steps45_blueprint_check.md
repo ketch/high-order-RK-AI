@@ -5,8 +5,8 @@
 `sorry` and uses only the standard axioms. The fixes are four wording or normalization points (§6); none of
 them changes a node's mathematics.
 
-Sources checked: proof.tex at HEAD. Commit 5d80fc1 is the last change to Section 7 and Appendix A; the later
-commit 905f976 changes only the proof of the main theorem. Also checked: part d's `SystemA` interface
+Sources checked: proof.tex at HEAD. Commit 0f5cf11 is the last change to Section 7 and Appendix A; the later
+commit bb5d024 changes only the proof of the main theorem. Also checked: part d's `SystemA` interface
 (`p2d_thmA_steps123_blueprint.md` §4.1), the blueprint, the JSON certificate files, and the chain prototype.
 
 Scripts (own code; they do not import `p2e_*.py`) and logs, in `lean/scripts/`:
@@ -76,7 +76,7 @@ Step 4 statements checked:
 | sparse cubic resultants | ok: Res_t(π_1(t), π_1(2t)) = −(ν+5)³(ν+6)²(ν+7)f/13824 and Res_t(π_2(t), π_2(5t/3)) = −(ν+6)³(ν+7)²(ν+8)e/132860250, exactly as displayed (Sylvester determinant) |
 | nonvanishing at ν ∈ ℕ | ok. f(ν) = g*(ν−1). f(9+m) = g*(8+m) = 17m³+403m²+2504m+1344. e(4+m) = 1019m³+13615m²+46977m+9621. f(0..8) and e(0..3) as listed. Sign changes f(8)/f(9), g*(7)/g*(8), e(3)/e(4) as printed. P10 has positive coefficients. Real roots: 8.40832, 7.40832, 3.78160; P10 has none |
 | Hankel det [M_{1+i+j}] (blueprint §4.1) | ok: 3456/((ν+1)(ν+2)²(ν+3)³(ν+4)⁴(ν+5)⁴(ν+6)³(ν+7)²(ν+8)) |
-| eq:evaluation | ⟨tψF⟩ = F(x) on P_3 holds. proof.tex now prints it correctly (fixed in 5d80fc1) |
+| eq:evaluation | ⟨tψF⟩ = F(x) on P_3 holds. proof.tex now prints it correctly (fixed in 0f5cf11) |
 
 Every content removed from an *equation* is harmless. These are the ones whose nonvanishing the proof needs:
 
@@ -165,8 +165,8 @@ Neither file contains `sorry`, `admit`, `native_decide` or `axiom`. The figures 
 
 ## 6. Issues and fixes
 
-- **F1 (stale statement).** §0 item 2 and §6 item 1 call "⟨tpF⟩" in eq:evaluation a misprint. Commit 5d80fc1
-  has already fixed it in proof.tex. Say "fixed in 5d80fc1".
+- **F1 (stale statement).** §0 item 2 and §6 item 1 call "⟨tpF⟩" in eq:evaluation a misprint. Commit 0f5cf11
+  has already fixed it in proof.tex. Say "fixed in 0f5cf11".
 - **F2 (wording).** The §4.1 table is headed "all harmless", but its row "R1 cofactor content g" contains g*, so
   by the blueprint's own definition it is not harmless. The R3 ψ cofactor content, which is not listed, also
   contains g*. Neither needs to be nonzero. Suggested rewording: separate "contents removed from equations

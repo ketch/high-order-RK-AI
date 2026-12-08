@@ -37,5 +37,5 @@ about 0.18. (The session's report had these the other way round.) So the screen 
 evidence** against each individual design. Even 300 starts per design would miss with probability
 about 0.13.
 
-The reduced (Khashin-assumption) search found 13-stage order-9 methods (commit 3fbb8b4), so 13
+The reduced (Khashin-assumption) search found 13-stage order-9 methods (commit 6482910), so 13
 stages are reachable by other designs. The failure here concerns this design family at this effort.

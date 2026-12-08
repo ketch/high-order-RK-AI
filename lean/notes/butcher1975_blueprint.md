@@ -11,7 +11,7 @@ consulted only for pp. 313-314 (U_3, V_3).
   mathematical error found; minor fixes to wording and bookkeeping). Those fixes are applied in
   this version: wording of correction (b) in §2.4, the V_3 reading in §2.6/§6, NOTE numbering,
   the scaling factor in §3, and the work packages in §8.
-- **WP5 (Hankel) and WP6 (rank dichotomy, staircases) are done** and committed (e585e24):
+- **WP5 (Hankel) and WP6 (rank dichotomy, staircases) are done** and committed (38246cc):
   `RKBound/Gen/Hankel.lean`, `RKBound/Gen/Rank.lean`. §8 gives their actual interfaces.
 - **NOTE numbers** refer to the `\note` markers of [R] counted in order, not counting the
   example `\note{\dots}` in the introductory paragraph: 4 = "Runge-Kutta scheme" in Thm 4.3,
@@ -603,7 +603,7 @@ Deps: WP0, WP1.
 2. `thm42 : AllDegen K N p → NoGen K (N+1) (p+1)`; `thm42_iter : 1 ≤ l → … → NoGen K (N+l) (p+l)`.
 Deps: WP2 statements.
 
-### WP5 — Hankel (§3) — **DONE** (commit e585e24) `Gen/Hankel.lean`
+### WP5 — Hankel (§3) — **DONE** (commit 38246cc) `Gen/Hankel.lean`
 Actual interface (namespace `RK`; `K` any `[Field K] [CharZero K]` unless stated; ι a `Fintype`,
 `e : ι → ℕ` injective exponents):
 - `integral_beta (b k : ℕ) : ∫ x in (0:ℝ)..1, x^k * (1-x)^b / (b.factorial : ℝ) = (catMom b k : ℝ)`.
@@ -621,7 +621,7 @@ Actual interface (namespace `RK`; `K` any `[Field K] [CharZero K]` unless stated
 There is no separate unscaled `hank` over K; over K use `gram K (fun i : Fin q => (i : ℕ)) a b`
 (definitionally `catMom b (i + j + a)`), which is the image of `hankQ a b q` under `gram_map`.
 
-### WP6 — abstract linear algebra — **DONE** (commit e585e24) `Gen/Rank.lean`
+### WP6 — abstract linear algebra — **DONE** (commit 38246cc) `Gen/Rank.lean`
 Actual interface (namespace `RK`, any field `K`, no characteristic assumption). Rows of U are
 split as `u₀ : Fin q → _ → K` (first q) and `u₁ : Fin r → _ → K` (last r); columns of V as
 `v₀ : Fin q → _`, `v₁ : Fin r → _`. Pairings are `∑ k, x k * y k`.

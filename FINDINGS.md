@@ -498,7 +498,7 @@ Nothing here is peer reviewed.
     12, 13, 16, and a human read.
     Revised by another agent to paper style (21 pages; new Gaussian-quadrature + resultant argument for (A) Step 4;
     positivity in a real embedding of Q(x) for Step 2(e)); every step checked by the manager and all computations
-    recomputed independently (`writeup/proof/check_proof.py`, 0 failures); notation fixes (d12fa77, 6dcd1f5).
+    recomputed independently (`writeup/proof/check_proof.py`, 0 failures); notation fixes (c05aadc, 8ea6465).
 36. **Zhang's weaker uniform bound s >= ⌈3p/2⌉-2 needs only caterpillar (spine) conditions (Lean supervisor,
     2026-12-05/06; written check, not formalized, not independently verified).** Source: `dzhang314/RKResearch`
     HEAD 3bfc18ab (2026-12-05), `ai-generated/lower-bounds/paid-beta/01-PAID-GRADE-FIVE-SURPLUS.md`, inequality (1):

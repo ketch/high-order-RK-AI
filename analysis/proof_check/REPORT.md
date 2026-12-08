@@ -1,7 +1,7 @@
 # Independent check of the two-kill reduction of (9,12) (2026-12-03)
 
 Report of the independent proof-checker agent, saved by the manager. It checked
-`analysis/lower_bound/NOTES.md` as committed in 11cb105 (the later working copy was only skimmed; it
+`analysis/lower_bound/NOTES.md` as committed in 061be13 (the later working copy was only skimmed; it
 already adopts the corrections below). Notation as in NOTES.md: Sp$_n$(p,s) is Butcher's spine system
 with weight $(1-t)^n/n!$; G($\omega$;p,s) the same with weight $\omega$; $\mathcal W_d$ the nonzero
 polynomials of degree $\le d$; chart cK = the part of $\mathcal W_3$ with $r$ monic of degree K.

@@ -20,7 +20,7 @@ $J_x(x(z))\,dx/dz$, using the triangular kernel and ForwardDiff.
 ## Files
 
 - `ns_reduced_driver.jl`, `rkeval.jl`, `trijac_kernel.jl`: identical to
-  `analysis/optlib_code/followup/` as of commit 1b7d0a5, checked with `cmp`. At its first start the
+  `analysis/optlib_code/followup/` as of commit 0d46640, checked with `cmp`. At its first start the
   driver asserts that it agrees with the JAX implementation in `../reduced.py` to $10^{-12}$.
 - `gen_starts.py`: writes `data/table_s{s}_p{p}.json`, the instruction table the driver needs. Its
   `starts_*` output is not used here.

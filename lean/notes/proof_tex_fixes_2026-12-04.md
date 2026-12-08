@@ -53,5 +53,5 @@ Checks: scratch build (pdflatex + bibtex + 2x pdflatex) has no errors, no undefi
   are the multiples of ψ, so Δ_j = 0 exactly when ψ(Y) = 0. Superseded: `p2e_gen_cert.py`, `peG_gen.py`,
   `peG_fill.py`, `p2stub_e_check.py`, `check_p2e_geom.py` read the removed arrays and no longer run
   against the current `GeoInput.lean`; kept as the record of the previous route.
-  Integrated build of `RKBound` and `RKBound.Witness` (HEAD 71de788 + these files): success, standard
+  Integrated build of `RKBound` and `RKBound.Witness` (HEAD d263174 + these files): success, standard
   axioms only for the top results, no `sorry`.

@@ -59,7 +59,7 @@ The stub agent must resolve all of these when it fixes definitions and statement
 ## Statement corrections found by proof agents (2026-12-05)
 
 20. Part a `lemW`, `Wdim_inj`, `Wdim_inj_self`, `Wdim` (and `rightcut_dim/_exists/_A/_B`) need
-    `[CharZero K]`: false in characteristic 2 (`scripts/paW_charp_counterexample.lean`). Fixed in 4cd5f2b.
+    `[CharZero K]`: false in characteristic 2 (`scripts/paW_charp_counterexample.lean`). Fixed in 62b3f07.
 21. Part d `D2.overlap` lacked `(hu6 : u 6 = 1)`: false with u = 0, q = 0
     (`D2.d2_overlap_counterexample`, over ℚ). Fixed in Step2.lean; `D2e.c5_eq_c6` gains the same
     hypothesis, and `thmA_reduction` passes `hu6` (from `step2b`) to both.

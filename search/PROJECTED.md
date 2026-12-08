@@ -77,8 +77,8 @@ The other runs ended with $\phi_j$ between $10^{-2}$ and $10^{4}$.
 
 # High-precision projected search (2026-12-03)
 
-Script: `hp_projected.py`, version 10fbb7b. The runs used that version. The null-dimension stop added in
-9b9a371 came after they started. Logs and final points are in `hp_ws/`. The workstation runs used
+Script: `hp_projected.py`, version ca03466. The runs used that version. The null-dimension stop added in
+c0d0c08 came after they started. Logs and final points are in `hp_ws/`. The workstation runs used
 CPUs 14–31 and 36–53, one process per physical core, with up to 5000 steps each, at 320 bits.
 
 ## Method
@@ -158,7 +158,7 @@ Totals: 18 L, 8 S, 28 M, 11 N8.
     on the same component.
   - At the N8 points the 5-coordinate chart is invalid, so the float stopping tests there mean nothing.
     For example, Khashin stage 9 stopped with float projected gradient $10^{-6}$, while the exact one
-    is 8.8. Since 9b9a371, the script stops when the null dimension changes.
+    is 8.8. Since c0d0c08, the script stops when the null dimension changes.
   - In most N8 points, stages 5 and 11 nearly coincide ($|c_5 - c_{11}|$ between $2^{-15}$ and $2^{-4}$)
     and have large weights of opposite sign. For example, moenius0 stage 4 has $b_5 = 164.5$ and
     $b_{11} = -164.2$. This looks like two stages merging, a limit at infinity.
