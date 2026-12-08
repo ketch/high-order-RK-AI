@@ -1,0 +1,23 @@
+ first part, dimensions of U(j): {5: 0, 6: 1, 7: 3, 8: 5, 9: 7, 10: 9}
+  after the prefix (20 stages): {5: 0, 6: 0, 7: 0, 8: 2, 9: 6, 10: 9}
+  coefficients ['nonzero', 'nonzero', 'nonzero', 'nonzero']
+  coefficients ['nonzero', 'nonzero']
+  front complete: {5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 6} stages 26 max|a| nonzero
+ TEST first part: 1205 trees through order 10; dense output defect 0, defect at the marks 0
+  valuations of the stage errors (99: more than 10): [99, 2, 3, 4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 6, 6, 99, 8, 8, 8, 9, 6, 6, 6, 99, 99, 99]
+Free coordinate indices (1, 2, 4, 5, 6, 7)
+  Newton: |F| 9.61e-4, |dx| 1.10e-3
+  Newton: |F| 9.64e-5, |dx| 9.64e-4
+  Newton: |F| 7.52e-5, |dx| 1.17e-4
+  Newton: |F| 1.10e-6, |dx| 1.88e-5
+  Newton: |F| 2.87e-8, |dx| 2.85e-8
+  Newton: |F| 6.51e-14, |dx| 2.13e-12
+  Newton: |F| 3.66e-22, |dx| 1.80e-22
+  Newton: |F| 2.52e-42, |dx| 2.54e-40
+  Newton: |F| 5.24e-78, |dx| 6.76e-79
+  Newton: |F| 1.77e-155, |dx| 3.85e-152
+  Newton: |F| 1.20e-301, |dx| 3.81e-303
+  Newton: |F| 2.76e-471, |dx| 3.60e-471
+  Krawczyk: box radius 1.00e-90, largest image radius 7.55e-149, largest shift 5.71e-471: PASSED
+Order 20, 26 predictor + 23 adjoint = 49 stages; order-21 bush defect [2.47e-2 +/- 2.80e-31]
+Maximum certified scaled decimal coefficient error < 4.7344e-85

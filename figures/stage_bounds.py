@@ -1,8 +1,8 @@
 """Plot of the bounds on the number of stages of explicit Runge-Kutta methods.
 
 Run from any directory: python3 figures/stage_bounds.py
-Writes figures/stage_bounds.svg. The lower bounds and the best known methods are read
-from the table in README.md, so rerun this script whenever that table changes.
+Writes figures/stage_bounds.svg. The lower bounds, the best known methods and the exact
+methods are read from two tables in README.md, so rerun this script whenever they change.
 """
 import re
 from pathlib import Path
@@ -16,12 +16,9 @@ here = Path(__file__).resolve().parent
 # Orders 1 to 8: minimum numbers of stages, classical (stage_bounds.md).
 CLASSICAL = {1: 1, 2: 2, 3: 3, 4: 4, 5: 6, 6: 7, 7: 9, 8: 11}
 
-# Fewest stages with exact (real algebraic) coefficients or a proof of existence, where
-# the best known method is only numerical. Orders 16 to 20: stated by D. K. Zhang
-# (RKResearch, ai-generated/upper-bounds/README.md), not checked here. Orders 21 to 24
-# and 27, 31: FINDINGS 85, 87, 89, 96, 92, 112.
-ZHANG = {16: 34, 17: 38, 18: 42, 19: 46, 20: 51}
-EXACT = ZHANG | {21: 56, 22: 60, 23: 68, 24: 74, 27: 88, 31: 116}
+# Exact methods stated by D. K. Zhang (RKResearch, ai-generated/upper-bounds/README.md),
+# not checked here, at orders where no other exact method is as good.
+ZHANG = {16: 34, 17: 38}
 
 
 def construction(p):
@@ -52,13 +49,19 @@ def construction(p):
 assert [construction(p) for p in (12, 20, 30, 40, 60, 100)] == [40, 90, 163, 253, 449, 932]
 
 
+def read_rows(head, rows):
+    """Return the cells, without the first column, of some rows of the table that starts with head."""
+    lines = (here.parent / "README.md").read_text().splitlines()
+    start = [i for i, s in enumerate(lines) if s.startswith(head)]
+    assert len(start) == 1
+    cells = [[c.strip() for c in lines[start[0] + k].strip("|").split("|")[1:]] for k in rows]
+    assert len({len(r) for r in cells}) == 1
+    return cells
+
+
 def read_table():
     """Return lower bounds, best methods, and the orders whose best method is numerical."""
-    lines = (here.parent / "README.md").read_text().splitlines()
-    start = [i for i, s in enumerate(lines) if s.startswith("| explicit, order |")]
-    assert len(start) == 1
-    cells = [[c.strip() for c in lines[start[0] + k].strip("|").split("|")[1:]] for k in (0, 2, 3)]
-    assert len({len(r) for r in cells}) == 1
+    cells = read_rows("| explicit, order |", (0, 2, 3))
     orders = [int(c) for c in cells[0]]
     lower = {p: int(c) for p, c in zip(orders, cells[1])}
     best = {p: int(re.match(r"\d+", c).group()) for p, c in zip(orders, cells[2])}
@@ -72,11 +75,12 @@ best.update(CLASSICAL)
 orders = sorted(best)
 assert orders == list(range(1, orders[-1] + 1))
 
+EXACT = ZHANG | {int(p): int(s) for p, s in zip(*read_rows("| exact, order |", (0, 2)))}
+assert set(EXACT) == numerical
 proved = {p: s for p, s in best.items() if p not in numerical} | EXACT
 for p in range(max(proved) + 1, orders[-1] + 1):
     proved[p] = construction(p)
 assert all(proved[p] >= best[p] for p in proved)
-assert min(numerical) == max(p for p in orders if p not in numerical) + 1
 # A method of order q also has every lower order.
 exact_orders = range(1, max(proved) + 1)
 exact = {p: min(s for q, s in proved.items() if q >= p) for p in exact_orders}

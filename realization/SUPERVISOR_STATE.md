@@ -1,6 +1,6 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, 12:27. FINDINGS go up to 119; the next number is 120.
+Updated 2026-12-08, 12:27. FINDINGS go up to 124; the next number is 125.
 
 ## Agents running
 | Task | Directory | Notes |
@@ -10,7 +10,7 @@ Updated 2026-12-08, 12:27. FINDINGS go up to 119; the next number is 120.
 | Explicit order 17: 36 stages found (FINDINGS 118); now notes and the question of 35 (lower bound 32) | `one_more/order17b/` | Cores 0-11, 48-50. |
 | DIRK order 20 with 39 stages (now 40, FINDINGS 111; lower bound 35), order 21 with 44 | `dirk/order20c/` (new agent) | Cores 40-47, 61, 62. Follows `dirk/order20/` (finished, pushed; Sections 6d, 6e). Everything except four tree equations is solved for 39 stages; jobs of the old folder `rk_dirk20` still run. |
 | Explicit order 20 with 47 stages (now 48: FINDINGS 108); orders 21, 22 with 52, 56 are found (FINDINGS 115, 116) | `moderate/explicit20to22/` (new agent) | Follows `moderate/explicit17to21/` (finished, pushed), Section 7, item 1. Cores 12-23, 51, 52, 60. |
-| Explicit order 23 with 60 or 61, order 24 with 64 or 65, order 26 with 77, orders 29, 30 with 96, 102 stages, then 31, 32 (now 62, 66, 78, 97, 103) | `moderate/explicit6/` (new agent) | Cores 24-31, 53, 63. Follows `moderate/explicit5/` (finished: FINDINGS 105, 106, 107, 110; its searches still run, see its NOTES.md). |
+| Explicit order 23 with 60 or 61, order 24 with 64 or 65, then 31, 32 (now 62, 66; orders 25 to 30 with 72, 77, 84, 90, 96, 102 are found) | `moderate/explicit6/` (new agent) | Cores 24-31, 53, 63. Follows `moderate/explicit5/` (finished: FINDINGS 105, 106, 107, 110; its searches still run, see its NOTES.md). |
 
 **Finished 2026-12-08, 11:50:** existence proof for DIRK order 17 with 29 stages (`checks/dirk_order17/`, FINDINGS 93, checked, pushed).
 `cgpt/order21` to `order24`, `order27` are checked, recorded and pushed. Tool for all rooted trees at any order, in seconds: `checks/tools/forest_random.py FILE STAGES ORDER [SEED] [DIGITS]`.
@@ -32,11 +32,11 @@ Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 - If a command of an agent is refused by a permission check, nobody runs it in another form; tell the user.
 - `cgpt/` (ChatGPT's work) is the user's folder: do not edit it; its methods and notes are committed once checked, without the large exact tableaux. The two deleted scripts there (`order15-extension-test.py`, `order15-stage-replacement.py`) are the user's matter; leave them. `literature/` is never committed.
-- `cgpt/order31/` is checked and recorded (FINDINGS 112, 113). `cgpt/certified-gaps/` is new (exact methods: 73, 76, 81, 94 stages at orders 24, 25, 26, 28; 29, 30 to come); ChatGPT is still writing there. Check it when it has a README or the user says it is finished; then the exact counts in README, plots and `stage_bounds.md` change.
+- `cgpt/order31/` and `cgpt/exact-stage-gaps/` are checked and recorded (FINDINGS 112, 113, 122, 123).
 
 ## Results: where they are
-README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 119 are from 2026-12-08). Best counts now: explicit, orders 12 to 31: 19, 22, 25, 28, 31, 36, 40, 44, 48, 52, 56, 62, 66, 72, 78, 84, 90, 97, 103, 113 (orders 12 to 15 proved, the others numerical); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 40 (orders 14 to 17 proved).
-**Procedure for a new numerical method:** `python3 realization/checks/tools/forest_random.py FILE STAGES ORDER SEED 110` and `realization/checks/tools/series_test_own.py FILE STAGES ORDER`; both must hold through the order and fail at the next. Then FINDINGS, README (table and list of locations), `stage_bounds.md`, rerun `python3 figures/stage_bounds.py` and `python3 figures/stage_bounds_large.py` (they read the README table; exact counts for orders 16 to 31 are typed in the script), commit, push. Commit notes and programs when the agent has finished (its NOTES.md lists the files).
+README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 124 are from 2026-12-08). Best counts now: explicit, orders 12 to 31: 19, 22, 25, 28, 31, 36, 40, 44, 48, 52, 56, 62, 66, 72, 77, 84, 90, 96, 102, 113 (orders 12 to 15, 18, 19 proved, the others numerical; exact at orders 20 to 31: 49, 56, 60, 68, 73, 76, 81, 88, 94, 100, 106, 116); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 40 (orders 14 to 17 proved).
+**Procedure for a new numerical method:** `python3 realization/checks/tools/forest_random.py FILE STAGES ORDER SEED 110` and `realization/checks/tools/series_test_own.py FILE STAGES ORDER`; both must hold through the order and fail at the next. Then FINDINGS, README (table and list of locations), `stage_bounds.md`, rerun `python3 figures/stage_bounds.py` and `python3 figures/stage_bounds_large.py` (they read the two README tables for explicit methods, best and exact), commit, push. Commit notes and programs when the agent has finished (its NOTES.md lists the files).
 **Permissions given by the user on 2026-12-08:** `N1.py` (order-14 agent), `typeA.py` (order-14 agent) and the precision test `k1.jl` (order-17 agent), all on the workstation only. Also `bb5.py` with the edits of `st7.py` and `aux7.py`, the copy to the workstation and the two jobs (order-14 agent, part 7): one job per core, assigned cores only. Any other refused command: nobody repeats it in another form; ask the user.
 
 ## Not committed
