@@ -1,0 +1,23 @@
+== d_10 = 16: pair, 200 random starts, P = 13, PER=15 KEEP=400
+P=13 KMAX=10 pair tokens n7=2 n8=3 n9=2; 200 of 472972 starts; f0=5, orders before <= 6, first=-1
+5:12,10,9,1,1/6:0,0,0,1,1,1/8:0,0,0,0,0,0,0,0/8:0,0,0,0,0,0,0,0 rank 10 states 1 2 15 16 6 2 18 90 14  smallest rest 9 CUT
+starts 200; states by rank of S: 0:200(rest>=10) 1:204(rest>=10) 2:361(rest>=10) 3:191(rest>=10) 4:24(rest>=10) 5:2(rest>=10) 6:18(rest>=10) 7:90(rest>=10) 8:14(rest>=9)
+starts by smallest rest: 9:1 10:199
+pruned by (L2) 209, by Lemma 3 (a) 125; special planes kept 0, K_6(13) != 0: 0; states of type O1 (opening I, q = 0 at the stages 8, 9) not followed: 0
+complete states 0, cut starts 23
+== d_10 = 17: pair, 200 random starts, P = 13, PER=15 KEEP=400
+P=13 KMAX=10 pair tokens n7=2 n8=3 n9=3; 200 of 472972 starts; f0=5, orders before <= 6, first=-1
+complete, node^order(v: nonzero at the first generator): 9^7 10^7v 1^8v 1^8 10^9 2^8v 2^9 9^9v 6^10v 4^10v 12^10v 12^10 8^10v 3^10v 6^10 6^10 3^10 12^10
+5:12,10,9,1,1/6:0,0,0,1,1,1/8:0,0,0,0,0,0,0,0/8:0,0,0,0,0,0,0,0 rank 10 states 1 2 15 16 6 2 18 90 337 400 400 23 75 400 400 400 400 400 8  smallest rest 0 COMPLETE CUT
+starts 200; states by rank of S: 0:200(rest>=10) 1:204(rest>=10) 2:361(rest>=10) 3:191(rest>=10) 4:24(rest>=10) 5:2(rest>=10) 6:18(rest>=10) 7:90(rest>=10) 8:337(rest>=9) 9:400(rest>=9) 10:400(rest>=8) 11:23(rest>=7) 12:75(rest>=6) 13:400(rest>=5) 14:400(rest>=4) 15:400(rest>=3) 16:400(rest>=2) 17:400(rest>=1) 18:8(rest>=0)
+starts by smallest rest: 0:1 10:199
+pruned by (L2) 209, by Lemma 3 (a) 125; special planes kept 0, K_6(13) != 0: 0; states of type O1 (opening I, q = 0 at the stages 8, 9) not followed: 0
+complete states 8, cut starts 23
+== d_10 = 18: pair, 200 random starts, P = 13, PER=15 KEEP=400
+P=13 KMAX=10 pair tokens n7=2 n8=3 n9=4; 200 of 472972 starts; f0=5, orders before <= 6, first=-1
+complete, node^order(v: nonzero at the first generator): 9^7 10^7v 1^8v 1^8 10^9 6^8v 12^9v 6^9 4^9v 7^10v 8^10v 5^10v 5^10 4^10 8^10 9^10v 2^10 4^10 3^10
+5:12,10,9,1,1/6:0,0,0,1,1,1/8:0,0,0,0,0,0,0,0/8:0,0,0,0,0,0,0,0 rank 10 states 1 2 15 16 6 2 18 90 337 400 400 400 400 400 400 400 400 400 400 60  smallest rest 0 COMPLETE CUT
+starts 200; states by rank of S: 0:200(rest>=10) 1:204(rest>=10) 2:361(rest>=10) 3:191(rest>=10) 4:24(rest>=10) 5:2(rest>=10) 6:18(rest>=10) 7:90(rest>=10) 8:337(rest>=9) 9:400(rest>=9) 10:400(rest>=8) 11:400(rest>=8) 12:400(rest>=7) 13:400(rest>=6) 14:400(rest>=5) 15:400(rest>=4) 16:400(rest>=3) 17:400(rest>=2) 18:400(rest>=1) 19:60(rest>=0)
+starts by smallest rest: 0:1 10:199
+pruned by (L2) 209, by Lemma 3 (a) 125; special planes kept 0, K_6(13) != 0: 0; states of type O1 (opening I, q = 0 at the stages 8, 9) not followed: 0
+complete states 60, cut starts 23

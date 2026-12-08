@@ -1,5 +1,5 @@
 """count11.py K23: stage bounds from growth10 (no 2,2 from k = 9 on) and from Theorem 1 (no growth 2,3 for k >= K23). Uses ../growth10/count10.py, both minimizations.
-python3 count11.py 13;  python3 count11.py 13 write: also writes ../../figures/lower_bounds.txt (orders 12 to 17 from lower_bounds_100.txt)"""
+python3 count11.py 13;  python3 count11.py 13 write: also writes lower_bounds_161.txt (the table of FINDINGS 161; the current one is written by ../growth12/count12.py; orders 12 to 17 from lower_bounds_100.txt)"""
 import sys
 from pathlib import Path
 sys.dont_write_bytecode = True; sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'growth10'))
@@ -16,7 +16,7 @@ if sys.argv[2:] == ['write']:
     assert K23 == 13
     stored = {int(l.split()[0]): int(l.split()[1]) for l in open(c.ROOT/'figures/lower_bounds_100.txt') if l[0] != '#'}
     assert all(new[p] >= before[p] >= stored[p] for p in new)
-    (c.ROOT/'figures/lower_bounds.txt').write_text('''# Lower bounds on the number of stages of explicit methods of order p (FINDINGS 49, 50, 51, 151, 153, 160, 161).
+    (c.ROOT/'realization/growth11/lower_bounds_161.txt').write_text('''# Lower bounds on the number of stages of explicit methods of order p (FINDINGS 49, 50, 51, 151, 153, 160, 161).
 # Written by realization/growth11/count11.py, which compares two programs for every p >= 18.
 # Order 16: 30 instead of 29 by a separate proof (FINDINGS 151).
 # p stages

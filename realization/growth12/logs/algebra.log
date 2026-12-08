@@ -1,0 +1,9 @@
+g3A = {'h1': 0, 'f2': 0, 'f1': (x - x2)*(x - z), 'g3': 0, 'g2': x - x2 + y - z, 'g1': x - z, 'l2': 1, 'l1': et}
+eA = f1: {e_f1: 1/(y - z), e_f2: (x - x2 + y - z)/((x - z)*(y - z)), e_g1: et/((x - z)*(y - z)), e_g2: 1/((x - z)*(y - z)), e_g3: -1/((x - z)*(y - z))}
+h2: remaining equation: (x - zz)*(y - zz)/((x - z)*(y - z)) | be = (z - zz)/((x - z)*(y - z)) | al = -2/(z - zz) | m2 = -2*(x*y - x*z - y*z + 2*z*zz - zz**2)/((x - z)*(y - z)*(z - zz))
+h3 with the node of h2 = x : m2+be+1/(zz-z) = -3*(x - y)/((x - z)*(y - z)) (must be 0)
+h3 with the node of h2 = y : m2+be+1/(zz-z) = 3*(x - y)/((x - z)*(y - z)) (must be 0)
+functionals with h1 in <f1,f2,g1,g2,g3> on V_8: 17157  of these with nu != 0: 2413
+  741 cases: h1 kills Q_3(nu): True  dim Q_2, Q_3 = 6 9  roots of a are 0, x, y: True  b at x, y not 0: True  nu of order 1: True
+  1672 cases: h1 kills Q_3(nu): True  dim Q_2, Q_3 = 5 7  roots of a are 0, x, y: False  b at x, y not 0: True  nu of order 1: False
+perl -e 'alarm 58; exec @ARGV' python3 algebra.py  14.05s user 0.06s system 99% cpu 14.246 total

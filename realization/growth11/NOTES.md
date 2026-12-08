@@ -153,6 +153,6 @@ It is a system of functionals at a single degree k, not an opening of a method. 
 
 ## 11. Programs (laptop, one thread, each under 1 minute)
 
-    python3 count11.py 13 write            (also writes ../../figures/lower_bounds.txt)
+    python3 count11.py 13 write            (also writes lower_bounds_161.txt)
     python3 example8.py;  python3 count11.py 13                           logs/example8.log, logs/count11.log
     python3 flags.py P M r NR                                             logs/flags.log (parameters in each line)

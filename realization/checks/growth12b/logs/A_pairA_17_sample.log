@@ -1,0 +1,17 @@
+1709376 starts, 5904 of them rejected: e_1 kills U_(f0+1), against (K0)
+P=17 KMAX=10 pair tokens n7=2 n8=3 n9=2; 60000 of 1703472 starts; f0=5, orders before <= 6, first=0
+starts 60000; states by rank of S: 0:60000(rest>=10) 1:4488(rest>=10) 2:46070(rest>=10) 3:37313(rest>=10) 4:3991(rest>=10) 5:126(rest>=10) 6:1918(rest>=10) 7:15384(rest>=10) 8:3870(rest>=9) 9:2(rest>=8)
+starts by smallest rest: 8:1 9:62 10:59937
+1 stages, orders 7; u_5..u_8 = 1 3 6 8: 4488
+2 stages, orders 7 7; u_5..u_8 = 0 2 5 8: 46070
+3 stages, orders 7 7 8; u_5..u_8 = 0 1 4 7: 37313
+4 stages, orders 7 7 8 8; u_5..u_8 = 0 0 3 6: 3991
+5 stages, orders 7 7 8 8 9; u_5..u_8 = 0 0 2 5: 126
+6 stages, orders 7 7 8 8 9 8; u_5..u_8 = 0 0 1 4: 1918
+7 stages, orders 7 7 8 8 9 8 9; u_5..u_8 = 0 0 0 3: 13730
+7 stages, orders 7 7 8 8 9 8 9; u_5..u_8 = 0 0 1 3: 1654
+8 stages, orders 7 7 8 8 9 8 9 10; u_5..u_8 = 0 0 0 2: 3494
+8 stages, orders 7 7 8 8 9 8 9 10; u_5..u_8 = 0 0 1 3: 376
+9 stages, orders 7 7 8 8 9 8 9 10 10; u_5..u_8 = 0 0 0 2: 2
+pruned by (L2) 439134, by Lemma 3 (a) 0; special planes kept 0, K_6(13) != 0: 0; states of type O1 (opening I, q = 0 at the stages 8, 9) not followed: 0
+complete states 0, cut starts 0
