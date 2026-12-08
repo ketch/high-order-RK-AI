@@ -1,6 +1,6 @@
 # How many stages does a Runge–Kutta method of order p need?
 
-This repository contains proofs, constructed methods, programs and working notes on the smallest number of stages of explicit and diagonally implicit (DIRK) Runge–Kutta methods of a given order. D. K. Zhang had many strong results on this problem before this project started, and some of the current results in Zhang's repository [RKResearch](https://github.com/dzhang314/RKResearch) may supersede some of those given here.
+This repository contains proofs, constructed methods, programs and working notes on the smallest number of stages of explicit and diagonally implicit (DIRK) Runge–Kutta methods of a given order. David I. Ketcheson had the idea to start this work after being contacted by Marlon Moenius, who shared surprising new results. D. K. Zhang had many strong results on this problem before this project started, and some of the current results in Zhang's repository [RKResearch](https://github.com/dzhang314/RKResearch) may supersede some of those given here.
 
 **Status.** Nothing here is peer reviewed. Most of the programs, proofs and notes were written by AI agents (mainly Claude, with some notes by ChatGPT), directed by David I. Ketcheson. Most results were checked by separate agents, and not all of them have been read by a person. The notes are a dated record of the work, so older files can be superseded by later ones. Start with the two summaries:
 
