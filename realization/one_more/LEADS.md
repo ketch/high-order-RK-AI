@@ -30,3 +30,11 @@ Leads.
 - **A sign condition for nonlinear order near the minimum.** Let 2k+1 <= p, and let r be the rank of F_k restricted to the stages with b_i != 0. The form sum b_i x_i y_i equals int fg on columns with polynomials f, g of degree <= k, so it is positive definite on P_k, and F_k is isotropic and orthogonal to it. Hence *at least k+1+r weights are positive and at least r are negative.*
   With the weights b_i(c_i - a) and 2k+2 <= p the same holds with the numbers of Gauss nodes g_1..g_{k+1} above and below a in place of k+1 and 0. For b >= 0 this gives r = 0, which is the case l = 0 of the distance theorem for nonnegative methods.
   Use for order 12 with 19 stages: it excludes whole regions of the 9-parameter family of linear methods by signs, before any branching equation is solved. The stored linear tableau violates it (nine positive weights, ten are needed; numerical, stated in the note). It is not a proof that no nonlinear method exists.
+
+## Added 2026-12-08, 04:20 (from `cgpt/all-cuts-and-lobatto.md`; proof read by the supervisor)
+
+- **Equality at every cut.** Let p = 2q, and let an explicit method have n = dim E_q + dim hat-F_{q-1} stages and n - 1 = dim F_q + dim hat-E_{q-1}, with h = 0 (the case of 19 stages at order 12 and 24 at order 14). For a cut after stage s, 1 <= s <= n-1, let U_q(s) be the polynomials of the columns of E_q that vanish up to s, and W_{q-1}(s) the reflected weights of the rows of hat-E_{q-1} that vanish after s.
+  Then dim U_q(s) + dim W_{q-1}(s) = q, and each space is determined by the other: U_q(s) is the annihilator of W_{q-1}(s) for int v(1-t)u(t) dt. No assumption on pivots is needed.
+  Reason: the first nonzero positions of a space and the last nonzero positions of its annihilator are complementary.
+  Test: the 19-stage method of order 12 has dimensions 6+0 for s <= 8, then 5+1, 4+2, 3+3, 2+4, and 1+5 for s >= 13 (70 digits).
+  This replaces the unproved assumption on the 12+12 cut in `order14/NOTES.md` as far as degree 7 is concerned; the possible jumps of the spaces of degree 6 still have to be classified.
