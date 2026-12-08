@@ -1,0 +1,127 @@
+=== shift
+CONTROL shift
+17 equations for a c6 c8 c9 c10 c11 s C ka v h10 h11 s' h6 h9 r3 theta
+  Krawczyk: box radius 1.00e-90, largest image radius 5.98e-151, largest shift 1.00e-40: failed; box contains no zero
+=== moment
+CONTROL moment
+17 equations for a c6 c8 c9 c10 c11 s C ka v h10 h11 s' h6 h9 r3 theta
+  Krawczyk: box radius 1.00e-90, largest image radius 5.98e-151, largest shift 8.01e-31: failed; box contains no zero
+=== const
+CONTROL const
+17 equations for a c6 c8 c9 c10 c11 s C ka v h10 h11 s' h6 h9 r3 theta
+  Krawczyk: box radius 1.00e-90, largest image radius 5.98e-151, largest shift 2.72e-36: failed; box contains no zero
+=== sixE
+CONTROL sixE
+17 equations for a c6 c8 c9 c10 c11 s C ka v h10 h11 s' h6 h9 r3 theta
+  Jacobian not certified regular: divisor ball contains 0
+=== c10
+CONTROL c10
+17 equations for a c6 c8 c9 c10 c11 s C ka v h10 h11 s' h6 h9 r3 theta
+  Krawczyk: box radius 1.00e-90, largest image radius 5.98e-151, largest shift 2.61e-471: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 5.98e-431, largest shift 2.61e-471: PASSED
+  c10   = 2.090504119310948  c11   = -0.124191724148873  s     = 3.065289338378717  C     = 0.632032297971408
+  s'    = 2.499212965142251  h6    = 1.148320548204264  h9    = 0.865931347408263  r3    = 0.124345512458235
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+(E), (H), (M) on the enclosure: excluding 0: ['E0', 'E1', 'E2', 'E3', 'E4', 'E5', 'H', 'M']; relation between the six (E): [1.52e-44 +/- 2.33e-413], largest term 3.04e-42
+271 numbers certified nonzero; the smallest: left zeta_10 4.10e-6, left nu_11(f_5) 1.05e-5, left nu_10 on <f1,f2> 1.58e-4, right nu_11(f_5) 4.84e-4, c_13-c_20 3.82e-3, coefficient of the omitted equation (E) 4.21e-3, eta_17 7.75e-3
+largest radius of a coefficient: A 9.74e-409, b 4.30e-414
+largest distance from the stored tableau: A 3.74e-35, b 5.34e-42
+max |a_ij| 1.19e5, max |b_i| 5.96e-1
+trees of orders 1..13: 20299; residuals excluding 0: 2048 of 4096 caterpillars, 8636 of 16203 other trees; by order: {11: 45, 12: 2205, 13: 8434}
+largest |residual| bound 1.18e-39; order 14: 1000 of 1000 trees exclude 0
+time 13 s
+=== theta
+CONTROL theta
+17 equations for a c6 c8 c9 c10 c11 s C ka v h10 h11 s' h6 h9 r3 theta
+  Krawczyk: box radius 1.00e-90, largest image radius 5.98e-151, largest shift 2.61e-471: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 5.98e-431, largest shift 2.61e-471: PASSED
+  c10   = 2.090504119310948  c11   = -0.124191724148873  s     = 3.065289338378717  C     = 0.632032297971408
+  s'    = 2.499212965142251  h6    = 1.148320548204264  h9    = 0.865931347408263  r3    = 0.124345512458235
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+(E), (H), (M) on the enclosure: excluding 0: ['E1', 'E2', 'E3', 'E4', 'E5', 'H', 'M']; relation between the six (E): [2.88e-478 +/- 2.33e-413], largest term 8.77e-44
+271 numbers certified nonzero; the smallest: left zeta_10 4.10e-6, left nu_11(f_5) 1.05e-5, left nu_10 on <f1,f2> 1.58e-4, right nu_11(f_5) 4.84e-4, c_13-c_20 3.82e-3, coefficient of the omitted equation (E) 4.21e-3, eta_17 7.75e-3
+largest radius of a coefficient: A 9.74e-409, b 4.30e-414
+largest distance from the stored tableau: A 2.28e-39, b 2.80e-41
+max |a_ij| 1.19e5, max |b_i| 5.96e-1
+trees of orders 1..13: 20299; residuals excluding 0: 0 of 4096 caterpillars, 1542 of 16203 other trees; by order: {11: 45, 12: 270, 13: 1227}
+largest |residual| bound 1.15e-41; order 14: 1000 of 1000 trees exclude 0
+time 13 s
+=== h6
+CONTROL h6
+17 equations for a c6 c8 c9 c10 c11 s C ka v h10 h11 s' h6 h9 r3 theta
+  Krawczyk: box radius 1.00e-90, largest image radius 5.98e-151, largest shift 2.61e-471: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 5.98e-431, largest shift 2.61e-471: PASSED
+  c10   = 2.090504119310948  c11   = -0.124191724148873  s     = 3.065289338378717  C     = 0.632032297971408
+  s'    = 2.499212965142251  h6    = 1.148320548204264  h9    = 0.865931347408263  r3    = 0.124345512458235
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+(E), (H), (M) on the enclosure: excluding 0: ['E0', 'E1', 'E2', 'E3', 'E4', 'E5', 'H', 'M']; relation between the six (E): [3.20e-478 +/- 2.33e-413], largest term 1.97e-39
+271 numbers certified nonzero; the smallest: left zeta_10 4.10e-6, left nu_11(f_5) 1.05e-5, left nu_10 on <f1,f2> 1.58e-4, right nu_11(f_5) 4.84e-4, c_13-c_20 3.82e-3, coefficient of the omitted equation (E) 4.21e-3, eta_17 7.75e-3
+largest radius of a coefficient: A 9.74e-409, b 4.30e-414
+largest distance from the stored tableau: A 6.32e-37, b 3.64e-40
+max |a_ij| 1.19e5, max |b_i| 5.96e-1
+trees of orders 1..13: 20299; residuals excluding 0: 0 of 4096 caterpillars, 1542 of 16203 other trees; by order: {11: 45, 12: 270, 13: 1227}
+largest |residual| bound 1.06e-37; order 14: 1000 of 1000 trees exclude 0
+time 13 s
+=== E
+CONTROL E
+  Newton: |F| 1.00e-40, |dx| 8.33e-41
+  Newton: |F| 5.56e-79, |dx| 1.15e-82
+  Newton: |F| 1.38e-161, |dx| 3.03e-163
+  Newton: |F| 1.02e-323, |dx| 3.91e-326
+  Newton: |F| 2.33e-472, |dx| 9.23e-471
+17 equations for a c6 c8 c9 c10 c11 s C ka v h10 h11 s' h6 h9 r3 theta
+  Krawczyk: box radius 1.00e-90, largest image radius 5.98e-151, largest shift 9.91e-472: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 5.98e-431, largest shift 9.91e-472: PASSED
+  c10   = 2.090504119310948  c11   = -0.124191724148873  s     = 3.065289338378717  C     = 0.632032297971408
+  s'    = 2.499212965142251  h6    = 1.148320548204264  h9    = 0.865931347408263  r3    = 0.124345512458235
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+(E), (H), (M) on the enclosure: excluding 0: ['E0', 'E3']; relation between the six (E): [1.39e-478 +/- 2.33e-413], largest term 4.38e-46
+271 numbers certified nonzero; the smallest: left zeta_10 4.10e-6, left nu_11(f_5) 1.05e-5, left nu_10 on <f1,f2> 1.58e-4, right nu_11(f_5) 4.84e-4, c_13-c_20 3.82e-3, coefficient of the omitted equation (E) 4.21e-3, eta_17 7.75e-3
+largest radius of a coefficient: A 9.74e-409, b 4.30e-414
+largest distance from the stored tableau: A 2.44e-37, b 1.14e-41
+max |a_ij| 1.19e5, max |b_i| 5.96e-1
+trees of orders 1..13: 20299; residuals excluding 0: 0 of 4096 caterpillars, 1542 of 16203 other trees; by order: {11: 45, 12: 270, 13: 1227}
+largest |residual| bound 5.54e-44; order 14: 1000 of 1000 trees exclude 0
+time 15 s
+=== H
+CONTROL H
+  Newton: |F| 1.00e-40, |dx| 2.72e-36
+  Newton: |F| 6.33e-70, |dx| 8.12e-73
+  Newton: |F| 3.00e-143, |dx| 1.80e-145
+  Newton: |F| 8.29e-287, |dx| 4.51e-289
+  Newton: |F| 7.29e-474, |dx| 7.58e-471
+17 equations for a c6 c8 c9 c10 c11 s C ka v h10 h11 s' h6 h9 r3 theta
+  Krawczyk: box radius 1.00e-90, largest image radius 5.98e-151, largest shift 2.73e-471: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 5.98e-431, largest shift 2.73e-471: PASSED
+  c10   = 2.090504119310948  c11   = -0.124191724148873  s     = 3.065289338378717  C     = 0.632032297971408
+  s'    = 2.499212965142251  h6    = 1.148320548204264  h9    = 0.865931347408263  r3    = 0.124345512458235
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+(E), (H), (M) on the enclosure: excluding 0: ['H']; relation between the six (E): [7.72e-478 +/- 2.33e-413], largest term 7.41e-414
+271 numbers certified nonzero; the smallest: left zeta_10 4.10e-6, left nu_11(f_5) 1.05e-5, left nu_10 on <f1,f2> 1.58e-4, right nu_11(f_5) 4.84e-4, c_13-c_20 3.82e-3, coefficient of the omitted equation (E) 4.21e-3, eta_17 7.75e-3
+largest radius of a coefficient: A 9.74e-409, b 4.30e-414
+largest distance from the stored tableau: A 1.54e-32, b 4.74e-37
+max |a_ij| 1.19e5, max |b_i| 5.96e-1
+trees of orders 1..13: 20299; residuals excluding 0: 0 of 4096 caterpillars, 210 of 16203 other trees; by order: {13: 210}
+largest |residual| bound 1.21e-38; order 14: 1000 of 1000 trees exclude 0
+time 15 s
+=== M
+CONTROL M
+  Newton: |F| 1.00e-40, |dx| 9.18e-41
+  Newton: |F| 3.66e-80, |dx| 1.34e-81
+  Newton: |F| 9.26e-161, |dx| 3.56e-162
+  Newton: |F| 1.06e-321, |dx| 1.14e-324
+  Newton: |F| 3.74e-472, |dx| 4.84e-471
+17 equations for a c6 c8 c9 c10 c11 s C ka v h10 h11 s' h6 h9 r3 theta
+  Krawczyk: box radius 1.00e-90, largest image radius 5.98e-151, largest shift 5.03e-471: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 5.98e-431, largest shift 5.03e-471: PASSED
+  c10   = 2.090504119310948  c11   = -0.124191724148873  s     = 3.065289338378717  C     = 0.632032297971408
+  s'    = 2.499212965142251  h6    = 1.148320548204264  h9    = 0.865931347408263  r3    = 0.124345512458235
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+(E), (H), (M) on the enclosure: excluding 0: ['M']; relation between the six (E): [9.36e-478 +/- 2.33e-413], largest term 7.41e-414
+271 numbers certified nonzero; the smallest: left zeta_10 4.10e-6, left nu_11(f_5) 1.05e-5, left nu_10 on <f1,f2> 1.58e-4, right nu_11(f_5) 4.84e-4, c_13-c_20 3.82e-3, coefficient of the omitted equation (E) 4.21e-3, eta_17 7.75e-3
+largest radius of a coefficient: A 9.74e-409, b 4.30e-414
+largest distance from the stored tableau: A 3.29e-36, b 8.04e-42
+max |a_ij| 1.19e5, max |b_i| 5.96e-1
+trees of orders 1..13: 20299; residuals excluding 0: 0 of 4096 caterpillars, 90 of 16203 other trees; by order: {13: 90}
+largest |residual| bound 1.22e-40; order 14: 1000 of 1000 trees exclude 0
+time 14 s

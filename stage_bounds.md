@@ -17,8 +17,8 @@ source could not be accessed.
 | 10 | 15¶ | 15 | exact¶ | Stepanov 2025 (ETNA 63, analytic derivation). Earlier: 16 (Zhang 2024, numerical), 17 (Hairer 1978; Ono 2003; Feagin 2007), 18 (Curtis 1975) |
 | 11 | 17¶ | 17 | exact¶ | Zhang, `RKResearch`, Dec 2026 (AI-generated, not peer reviewed; a real 17-stage tableau with a Lean proof, built and checked with Palomar's comparator here, FINDINGS 31). Before that: 18, 2026-12-04, this project: an EXACT order-11 method with 18 stages (coefficients in the degree-8 field of the Lobatto-7 nodes), all 3047 order conditions verified exactly by two independent scripts (`analysis/certify18/`, `search/solutions/s18_p11_exact_lob18_k156A.txt`); not peer reviewed. Previously 25 (Feagin's order-12 method). Numerical 19- and 18-stage methods: FINDINGS 20, 25 |
 | 12 | 19¶ | **19** | exact¶ | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, independently checked (FINDINGS 67), not peer reviewed; stored to 100 digits. Before that: 20 stated by Zhang (§), 22 with rational coefficients (FINDINGS 56). Published: 25, Feagin 2012 (NPSC 20), with embedded order 10 |
-| 13 | 22¶ | 26 (23 claimed§; **22 numerically**, FINDINGS 71) | open | this project, 2026-12-08, exact rational coefficients, all order conditions checked (FINDINGS 56), not peer reviewed. Published: 35, Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
-| 14 | 24¶ | 29 (26 claimed§) | open | this project, 2026-12-08 (as at order 13). Published: 35, Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
+| 13 | 22¶ | **22** | exact¶ | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, checked (FINDINGS 71), not peer reviewed; stored to 110 digits. Before that: 23 stated by Zhang (§), 26 with rational coefficients (FINDINGS 56). Published: 35, Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
+| 14 | 24¶ | 29 (26 claimed§) | open | this project, 2026-12-08, exact rational coefficients, all order conditions checked (FINDINGS 56), not peer reviewed. Published: 35, Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
 | general $p$ | $5q-11$ for $p=2q\ge12$, $5q-8$ for $p=2q+1\ge11$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes
@@ -30,7 +30,7 @@ source could not be accessed.
 
   | order $p$ | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
   |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-  | stages | 6 | 7 | 9 | 11 | 13 | 15 | 17 | 19 | $\ge 22$ | $\ge 24$ | $\ge 27$ | $\ge 29$ | $\ge 32$ | $\ge 34$ | $\ge 37$ | $\ge 39$ |
+  | stages | 6 | 7 | 9 | 11 | 13 | 15 | 17 | 19 | 22 | $\ge 24$ | $\ge 27$ | $\ge 29$ | $\ge 32$ | $\ge 34$ | $\ge 37$ | $\ge 39$ |
 
   In general $5q-11$ for $p=2q\ge12$ and $5q-8$ for $p=2q+1\ge11$ (FINDINGS 49, `realization/growth/PROOF.md`).
   The number of stages grows faster than linearly: at least $\frac23(q-3)^{3/2}-\frac q2$ with $q=\lfloor p/2\rfloor$, which improves the bounds from $p=62$ on
@@ -46,8 +46,8 @@ source could not be accessed.
   20, 23, 26 at these orders and 31, 34, 38, 42, 46, 51 at orders 15 to 20 (note §, read again 2026-12-08, not checked here).
   *Order 15:* a method with 30 stages and algebraic coefficients exists (proved and checked here, FINDINGS 68). *Numerical methods of this project* (80 digits, all order conditions tested, existence of exact methods not proved) have 37, 41, 45, 49 stages at orders 17, 18, 19, 20 (FINDINGS 66).
 
-  The values for $p\le 12$ are attained, so up to order 12 explicit methods with $c=A\mathbf 1$ need the same number of
-  stages for $y'=M(t)y$ as for nonlinear problems. (Order 12: FINDINGS 63, 67.) Whether this continues at order 13 is open: 22 stages are the minimum for linear problems; for nonlinear problems a 22-stage method is known numerically (110 digits, FINDINGS 71), and a proof that an exact one exists is in progress. The results up to
+  The values for $p\le 13$ are attained, so up to order 13 explicit methods with $c=A\mathbf 1$ need the same number of
+  stages for $y'=M(t)y$ as for nonlinear problems. (Order 12: FINDINGS 63, 67; order 13: FINDINGS 60, 71.) Whether this continues at order 14 is open: linear problems need 24 or 25 stages, and for nonlinear problems 26 are claimed (Zhang). The results up to
   order 11, and $\lceil 3p/2\rceil$ for $p\ge 12$, are in `writeup/proof/short_proofs.tex` (order 10 there over $\mathbb R$ only); earlier,
   weaker improvements from order 12 on are in `realization/order12/README.md` and `realization/order13/PROOF.md` (FINDINGS 46-48). The separate proofs, each checked independently,
   are in `realization/order8/`, `order9/`, `order10_short/` and `order11/`; the checks are in `realization/checks/`

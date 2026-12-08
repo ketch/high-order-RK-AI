@@ -3,6 +3,7 @@
 Date: 2026-12-08. Status: **a method was found.** Numerically certain (Section 3). There is no certificate yet that an exact method exists, and nothing here was checked independently.
 
 **Result [N].** *An explicit Runge-Kutta method with 22 stages satisfies all 20,299 order conditions of orders 1 to 13 (all rooted trees):* `methods/s22_p13_first.txt`, 110 digits. D. K. Zhang states 23 stages. The lower bound is 22 [Q, `../../growth/PROOF.md`], so once existence is certified, 22 is the minimum at order 13.
+**Added by the supervisor:** Lemma 1 is confirmed and the existence of an exact method is proved in `../../checks/order13_nonlinear/CHECK.md`, which lists a few omissions here (its Section 8; no statement is wrong).
 Labels: [P] proved here; [X] exact computation; [I] interval arithmetic; [N] numerical; [Q] quoted; [C] heuristic count.
 Notation: `../order12_nonlinear/NOTES.md`, `../../checks/one_more_order12_nonlinear/CHECK.md`, `../pattern/NOTES.md`. E_k, F_k: columns of words of length <= k, and those with polynomial 0. Fn_k: the same for forests with at most k vertices. Primes: reflected stages 1'..11' (stage i' is stage 23-i). <f>: integral over [0,1].
 D_m, d_m: f -> f^(m)(C), f^(m)(0). P_k: polynomials of degree <= k. J: integral from 0. r_i' (right stages): the row of hat-E_5 that is the unit row e_i' on the right half; P_i' its weight, a polynomial in s = 1-x.

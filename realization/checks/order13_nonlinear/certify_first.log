@@ -1,0 +1,34 @@
+left half:
+  dim F_2 = 1
+  dim F_3 = 2
+  dim F_4 = 3
+  dim F_5 = 5
+  dim F_6 = 7
+right half (reflected):
+  dim F_2 = 1
+  dim F_3 = 2
+  dim F_4 = 3
+  dim F_5 = 5
+  dim F_6 = 7
+  test: nu_9 in the span, error 3.38e-105; h_8 5.66e-108
+file s22_p13_first.txt | fixed: r_2 = 0.371914, c_2 = a/3 | 1600 bits
+  Newton: |F| 3.69e-98, |dx| 2.51e-103
+  Newton: |F| 3.15e-202, |dx| 2.31e-202
+  Newton: |F| 4.76e-402, |dx| 7.36e-405
+17 equations for a c6 c8 c9 c10 c11 s C ka v h10 h11 s' h6 h9 r3 theta
+  Krawczyk: box radius 1.00e-90, largest image radius 5.98e-151, largest shift 2.61e-471: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 5.98e-431, largest shift 2.61e-471: PASSED
+  a     = 0.484417890623212  c6    = 0.107929073567646  c8    = 0.814394003092059  c9    = 0.266019993375449
+  c10   = 2.090504119310948  c11   = -0.124191724148873  s     = 3.065289338378717  C     = 0.632032297971408
+  ka    = 5.445171873758310  v     = 225.544348652694367  h10   = 0.074769036242924  h11   = 0.436366061906194
+  s'    = 2.499212965142251  h6    = 1.148320548204264  h9    = 0.865931347408263  r3    = 0.124345512458235
+  theta = -0.217096580411771
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+(E), (H), (M) on the enclosure: excluding 0: []; relation between the six (E): [2.89e-478 +/- 2.33e-413], largest term 7.41e-414
+271 numbers certified nonzero; the smallest: left zeta_10 4.10e-6, left nu_11(f_5) 1.05e-5, left nu_10 on <f1,f2> 1.58e-4, right nu_11(f_5) 4.84e-4, c_13-c_20 3.82e-3, coefficient of the omitted equation (E) 4.21e-3, eta_17 7.75e-3
+largest radius of a coefficient: A 9.74e-409, b 4.30e-414
+largest distance from the stored tableau: A 3.56e-105, b 4.71e-111
+max |a_ij| 1.19e5, max |b_i| 5.96e-1
+trees of orders 1..13: 20299; residuals excluding 0: 0 of 4096 caterpillars, 0 of 16203 other trees; by order: {}
+largest |residual| bound 3.22e-404; order 14: 1000 of 1000 trees exclude 0
+time 13 s
