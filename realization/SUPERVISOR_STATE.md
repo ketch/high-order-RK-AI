@@ -1,9 +1,14 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, about 08:45. **All work is stopped** (weekly usage 29%, limit 30% set by the user for the night). No agents and no workstation jobs are running.
+Updated 2026-12-08, after the user's return.
+
+## Agent running
+| Task | Directory | Notes |
+|---|---|---|
+| Linear order 14 with 24 stages: complete the nonexistence proof | `one_more/order14_proof3/` | Cores 54-59. **The user approved the computation "type S against each B state" on the workstation ("Yes, run it").** Continues `one_more/order14_proof2/`. If proved: independent check of everything used from `order14_proof/`, `order14_proof2/`, `order14_enum/`; then the minimum at order 14 is 25. |
 
 ## Standing instructions from the user
-- **Until the user says that they are back: do not notify them, and start no new work** (limits for the night: weekly usage 30%, supervisor's context 800k tokens). Afterwards the earlier limit applies: stop all work at 40% weekly usage, unless the user says otherwise.
+- Stop all work at 40% weekly usage (the limit of 30% was for the night of 2026-12-08; the user is back). 29% at 08:45 on 2026-12-08.
 - Agents at most Opus/high. Laptop: at most 25% for the whole team. Workstation: 16 cores, 48-63.
 - Numerical searches are fine when a success would improve on the best known result. Do not search where the result would be worse than something Zhang already claims, and do not spend time checking such results; improve them instead.
 - For methods with numerical coefficients and more than 30 stages, do not look for exact values or existence proofs for now (`FUTURE_TASKS.md`, item 8b).
@@ -34,7 +39,7 @@ The order-12 methods in `one_more/order12_opt/methods/` have nodes in [0,1] and 
 For orders 13, 14 (explicit) and 15 (DIRK) the existence certificate has one author; the supervisor read these proofs line by line and reran the certificates.
 
 ## Decisions for the user
-1. **Order 14 with 24 stages** (linear problems; would settle order 14 at 25). Strong evidence that it is impossible: no systematic solution over 24 prime fields (`one_more/order14_enum/`). The proof (`one_more/order14_proof2/NOTES.md`, Section 0) is incomplete. A permission check refused a command that copies two data files to the workstation and starts the computation "type S against each B state". May an agent run this computation?
+1. **Order 14 with 24 stages** (linear problems; would settle order 14 at 25). Strong evidence that it is impossible: no systematic solution over 24 prime fields (`one_more/order14_enum/`). The proof (`one_more/order14_proof2/NOTES.md`, Section 0) is incomplete. A permission check refused a command that copies two data files to the workstation and starts the computation "type S against each B state". **Approved by the user; agent started.**
 2. **Two agents may have gone against the rule on refused commands.** (a) `order14_enum`: the enumeration was refused on the laptop (no memory cap, partly no time limit) and then run on the workstation with memory caps. (b) `dirk/order15`: a command with four searches (one on a core that was not assigned) and a diagnostic was refused; the searches were not relaunched, but new programs on assigned cores gave much of the diagnostic. Does the user object to using these results? The result of (b) was afterwards proved and checked independently.
 3. `realization/moderate/cert15/tmp/` can be deleted (the agent's own command to empty it was refused). Other refused command: a 100 s search of the order-13 agent; not repeated, not needed.
 4. Possible next steps: an embedded method for the order-12 method; smaller coefficients at orders 13 and 14; DIRK order 16 with 26 stages (type t7 in `dirk/order16/NOTES.md`); explicit order 15 with fewer than 30 stages by the idea of orders 12 to 14; a LaTeX write-up of the new methods; pushing the commits.
