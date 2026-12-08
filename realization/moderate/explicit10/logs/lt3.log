@@ -1,0 +1,15 @@
+relation 9.004661778531644e-15 unknowns 59 equations 47
+sv [330.0, 72.0, 47.0, 28.0, 13.0, 11.0, 7.3, 6.3, 5.2, 4.7, 3.8, 3.2, 2.3, 1.8, 1.7, 1.5, 1.1, 1.1, 0.83, 0.74, 0.74, 0.67, 0.6, 0.51, 0.39, 0.36, 0.25, 0.21, 0.2, 0.13, 0.11, 0.094, 0.074, 0.063, 0.055, 0.038, 0.03, 0.025, 0.019, 0.015, 0.011, 0.0075, 0.0064, 0.0038, 0.0021, 0.00083, 0.00058]
+Jacobian 1.2921160500000002 ms
+114 starts, zeros 0, quantiles 3e-09 3e-09 9e-01 5e+00, 20 s Dict(:lambda => 64, :it => 21, :large => 29) steps 14624
+229 starts, zeros 0, quantiles 1e-09 3e-09 6e-01 5e+00, 41 s Dict(:lambda => 127, :it => 44, :large => 58) steps 29482
+zero t 250 r 6e-10 sv 3e+03 3e-15 chain [0.633, 0.34, 0.697, 1.54, 0.173, 0.676, 1.214, 0.401] y [0.956, 0.248, 1.131, 2.203] sizes 2e-02 2e-02 3e-03 -3e-04 1e+00 5e-16 4e+00 5e+00 44 s
+zero t 319 r 2e-10 sv 9e+02 4e-15 chain [0.831, 0.89, 0.018, 0.145, -0.383, 0.815, 0.21, 0.483] y [0.652, 1.406, 0.973, -0.642] sizes 3e-02 3e-02 2e-01 -1e-01 -1e+00 2e-16 3e-01 2e-02 57 s
+342 starts, zeros 2, quantiles 2e-10 1e-09 6e-01 5e+00, 61 s Dict(:lambda => 190, :it => 62, :large => 90) steps 44288
+415 starts, zeros 2, quantiles 2e-10 3e-09 6e-01 4e+00, 81 s Dict(:lambda => 232, :it => 72, :large => 111) steps 53465
+486 starts, zeros 2, quantiles 2e-10 3e-09 6e-01 4e+00, 101 s Dict(:lambda => 274, :it => 82, :large => 130) steps 62363
+zero t 551 r 6e-10 sv 3e+03 2e-14 chain [0.619, 0.764, 1.143, 0.01, 1.314, 0.774, 1.164, 0.262] y [0.84, 1.509, -0.313, 6.866] sizes 4e-03 4e-03 -3e-04 2e-04 7e+00 2e-16 6e-01 8e-01 120 s
+558 starts, zeros 3, quantiles 2e-10 1e-09 6e-01 4e+00, 121 s Dict(:lambda => 318, :ok => 1, :it => 91, :large => 148) steps 70863
+613 starts, zeros 3, quantiles 2e-10 3e-09 7e-01 4e+00, 141 s Dict(:lambda => 348, :ok => 1, :it => 102, :large => 162) steps 79585
+679 starts, zeros 3, quantiles 2e-10 3e-09 7e-01 5e+00, 161 s Dict(:lambda => 392, :ok => 1, :it => 109, :large => 177) steps 88174
+738 starts, zeros 3, quantiles 2e-10 1e-08 7e-01 5e+00, 182 s Dict(:lambda => 426, :ok => 1, :it => 121, :large => 190) steps 96618

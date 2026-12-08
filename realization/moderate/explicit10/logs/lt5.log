@@ -1,0 +1,19 @@
+relation 9.004661778531644e-15 unknowns 59 equations 47
+sv [330.0, 74.0, 47.0, 29.0, 18.0, 12.0, 9.7, 7.5, 6.3, 6.0, 4.6, 3.5, 2.7, 2.3, 1.8, 1.6, 1.4, 1.2, 1.2, 0.95, 0.88, 0.81, 0.79, 0.72, 0.51, 0.44, 0.3, 0.25, 0.22, 0.14, 0.12, 0.11, 0.088, 0.073, 0.063, 0.054, 0.033, 0.031, 0.025, 0.018, 0.014, 0.0098, 0.0094, 0.0037, 0.0025, 0.0011, 0.0007]
+Jacobian 2.44492855 ms
+62 starts, zeros 0, quantiles 1e-01 1e-01 2e+00 5e+00, 20 s Dict(:lambda => 38, :it => 7, :large => 17) steps 6680
+122 starts, zeros 0, quantiles 1e-01 1e-01 2e+00 6e+00, 41 s Dict(:lambda => 72, :it => 13, :large => 37) steps 13239
+182 starts, zeros 0, quantiles 6e-07 6e-07 2e+00 6e+00, 61 s Dict(:lambda => 113, :it => 18, :large => 51) steps 20199
+286 starts, zeros 0, quantiles 6e-07 2e-02 1e+00 6e+00, 81 s Dict(:lambda => 164, :it => 33, :large => 89) steps 33787
+417 starts, zeros 0, quantiles 6e-07 1e-01 1e+00 6e+00, 101 s Dict(:lambda => 231, :it => 54, :large => 132) steps 50727
+zero t 496 r 1e-10 sv 1e+03 9e-05 chain [0.66, 0.748, 1.327, 1.114, 0.987, 0.127, 0.094, -0.137] y [0.707, -0.632, 1.43, 0.023] sizes 7e-04 3e-02 9e-01 1e-02 -3e-03 -4e-01 4e-16 5e-01 6e-01 115 s
+528 starts, zeros 1, quantiles 3e-10 9e-02 1e+00 6e+00, 122 s Dict(:lambda => 291, :ok => 1, :it => 72, :large => 164) steps 65574
+zero t 559 r 3e-10 sv 7e+03 7e-06 chain [0.564, 0.679, 1.642, 0.035, 0.93, 0.092, 0.516, 1.362] y [0.252, -0.25, 0.749, 0.207] sizes 1e-02 3e-02 3e-01 -3e-03 5e-04 -9e-02 2e-16 1e+00 2e+00 126 s
+648 starts, zeros 2, quantiles 3e-10 3e-02 1e+00 6e+00, 142 s Dict(:lambda => 356, :ok => 2, :it => 87, :large => 203) steps 81105
+766 starts, zeros 2, quantiles 3e-10 3e-02 1e+00 6e+00, 162 s Dict(:lambda => 419, :ok => 2, :it => 102, :large => 243) steps 96602
+873 starts, zeros 2, quantiles 3e-10 3e-02 1e+00 6e+00, 182 s Dict(:lambda => 473, :ok => 2, :it => 113, :large => 285) steps 109568
+943 starts, zeros 2, quantiles 3e-10 6e-02 1e+00 6e+00, 203 s Dict(:lambda => 514, :ok => 2, :it => 122, :large => 305) steps 117971
+1011 starts, zeros 2, quantiles 3e-10 9e-02 1e+00 6e+00, 223 s Dict(:lambda => 551, :ok => 2, :it => 129, :large => 329) steps 126478
+1066 starts, zeros 2, quantiles 3e-10 6e-02 1e+00 6e+00, 243 s Dict(:lambda => 572, :ok => 2, :it => 142, :large => 350) steps 134875
+1111 starts, zeros 2, quantiles 3e-10 6e-02 1e+00 6e+00, 263 s Dict(:lambda => 594, :ok => 2, :it => 149, :large => 366) steps 141208
+1164 starts, zeros 2, quantiles 3e-10 3e-02 1e+00 6e+00, 284 s Dict(:lambda => 627, :ok => 2, :it => 154, :large => 381) steps 147757
