@@ -6,9 +6,9 @@ Updated 2026-12-08, after the user's return.
 | Task | Directory | Notes |
 |---|---|---|
 | Linear order 14 with 24 stages: nonexistence proof, part 5 (continued at the user's request) | `one_more/order14_proof5/` | Cores 55-59, and 54 when the old job ends. First: dependency list, (S) and the classification, a formulation with fewer cases. If proved: independent check of everything used. |
-| Explicit order 16: 32 stages found (FINDINGS 86, numerical, checked, pushed); now judging 31 (lower bound 29) | `one_more/order16/` | Cores 48-50. Context about 400k on 2026-12-08, 10:15; replace from its notes if much work remains. |
+| Explicit order 16 with 31 stages (32: FINDINGS 86, numerical, checked, pushed; lower bound 29) | `one_more/order16_31/` | Cores 48-50. Follows `one_more/order16/` (finished): the linear part with 31 stages is solved numerically, eight tree equations in eight unknowns remain (its NOTES.md, Section 7; the new version of that file and the programs for 31 stages are not checked and not committed). |
 | Existence proof for DIRK order 17 with 29 stages (FINDINGS 88, numerical, pushed) | `checks/dirk_order17/` | Core 60. Follows `dirk/order17/` (finished). When done: read line by line, rerun, record. |
-| DIRK order 18 with at most 33 stages (Zhang 34; lower bound 30) | `dirk/order18/` | Cores 61-62. |
+| DIRK order 18 with at most 33 stages (Zhang 34; lower bound 30) | `dirk/order18/` | Cores 61-62. 11:10: structure with 32 stages with a favorable count, no method yet. |
 | Techniques of ChatGPT's methods of orders 21 to 23 (FINDINGS 83 to 85, 87; order 23 with 68 stages in `cgpt/order23/`): further gains at the same or other orders (asked by the user) | `moderate/explicit3/` | Cores 51-53. Targets: order 21 below 56, 22 below 60, 23 below 68; orders 17 to 20; general count. |
 
 **In progress by the supervisor:** `cgpt/order23/` (68 stages, order 23; best before 71 modulo a prime, `nonlinear/build/`; lower bound 47). Power series and all trees modulo two primes passed; exact rebuild on core 63 of the workstation, folder `rk_sup_dec8` (`job23.done`, `cmp68.log`). Then record as FINDINGS 89 with credit to ChatGPT, add to THIRD_PARTY, README and `stage_bounds.md`, commit (not the 183 MB exact file), push.
