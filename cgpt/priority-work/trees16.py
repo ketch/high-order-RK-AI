@@ -33,7 +33,7 @@ def prepare(V):
     funcs=[fn(f) for f in (hs,add_poly([u1,u2],[1,a]),add_poly([u1,u2],[1,h]),u4)]
     return c,D,X,nodes,pv,qv,ve,om,u,a,h,funcs
 
-def equations(pre,hid,full=False):
+def right_for_products(pre,hid,full=False):
     c,D,X,nd,pv,qv,ve,om,u,a,h,fs=pre
     r2,r3,x6,x8,x10,th,w1,w2=hid
     g=6*r2*r3-4*(r2+r3)+3
@@ -59,6 +59,11 @@ def equations(pre,hid,full=False):
     yy=b.mul(b.mul(ve,b.lin(w1)),b.lin(w2))
     for x,f in zip([b.dot(fs[0],[0]+yy)/b.dot(fs[0],yy),a,h,X/c],fs): H.add(8,x,f)
     H.mix45(th)
+    return H
+
+def equations(pre,hid,full=False):
+    c,D,X,nd,pv,qv,ve,om,u,a,h,fs=pre
+    H=right_for_products(pre,hid,full)
     rr=[r for o,r,f in H.rows if o>=7]
     mm=[[t*p for t,p in zip(f,b.pw(c,7))] for o,r,f in H.rows if o>=7]
     rows=solve(mm,rr)

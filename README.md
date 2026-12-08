@@ -13,12 +13,12 @@ Lower bounds from this project, and the methods with the fewest stages known to 
 
 ![Lower and upper bounds on the number of stages of explicit Runge–Kutta methods of orders 1 to 31](figures/stage_bounds.svg)
 
-Explicit methods. The minimum is known up to order 13. Exact methods have exact coefficients or a proof of existence. The exact method of order 17 (38 stages) is stated by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)) and was not checked here.
+Explicit methods. The minimum is known up to order 13. Exact methods have exact coefficients or a proof of existence.
 
 | explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 | 42 | 44 | 47 | 49 | 52 | 54 | 57 | 59 | 62 | 64 | 67 |
-| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31 | 35\* | 39\* | 43\* | 47\* | 52 | 56 | 60\* | 65\* | 71\* | 76\* | 83\* | 89\* | 94\* | 101\* | 109\* |
+| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31 | 35 | 39\* | 43\* | 47\* | 52 | 56 | 60\* | 65\* | 71\* | 76\* | 83\* | 89\* | 94\* | 101\* | 109\* |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -29,7 +29,7 @@ Explicit methods. The minimum is known up to order 13. Exact methods have exact 
 
 ᶻ Methods by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)).  ᵃ S. Khashin (2009, numerical) and M. Moenius (2026, exact coefficients).  ᵇ M. Stepanov (2025).
 
-Where the best explicit method is numerical, exact methods (real algebraic coefficients) need a few more stages. Those in the table, and the existence proofs at orders 16, 21 and 22, were constructed by ChatGPT for this project:
+Where the best explicit method is numerical, exact methods (real algebraic coefficients) need a few more stages. Those in the table, and the existence proofs at orders 16, 17, 21 and 22, were constructed by ChatGPT for this project:
 
 | exact, order | 18 | 19 | 20 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -64,7 +64,7 @@ Coefficients of the new methods:
 - Explicit, orders 13 and 14: `realization/one_more/order13_nonlinear/methods/`, `realization/one_more/order14_nonlinear2/methods/`; numerical methods of order 14 with smaller errors or coefficients: `realization/one_more/order13_14_opt/methods/`
 - Explicit, order 15: `realization/checks/order15_28/cert_s28_p15.txt`
 - Explicit, order 16: `realization/one_more/order16_31/methods/` (existence proof: `realization/checks/orders16_21_exact/`)
-- Explicit, order 17: `realization/one_more/order17c/methods/`; order 18: `realization/moderate/explicit18two/methods/`; order 19: `realization/moderate/explicit19two/methods/`; order 20: `realization/moderate/explicit20b/methods/`; order 21: `cgpt/priority-work/s52-p21.txt` (existence proof: `realization/checks/orders16_21_exact/`); order 22: `cgpt/priority-work/s56-p22.txt` (existence proof: `realization/checks/order22_exact/`)
+- Explicit, order 17: `realization/one_more/order17c/methods/` (existence proof: `realization/checks/order17_exact/`); order 18: `realization/moderate/explicit18two/methods/`; order 19: `realization/moderate/explicit19two/methods/`; order 20: `realization/moderate/explicit20b/methods/`; order 21: `cgpt/priority-work/s52-p21.txt` (existence proof: `realization/checks/orders16_21_exact/`); order 22: `cgpt/priority-work/s56-p22.txt` (existence proof: `realization/checks/order22_exact/`)
 - Explicit, order 23: `realization/moderate/explicit9/methods/`; orders 29 and 30: `realization/moderate/explicit12/methods/`; orders 24 and 31: `realization/moderate/explicit7/methods/`; orders 25 to 28: `realization/moderate/explicit8/methods/`
 - DIRK, orders 14 and 15: `realization/dirk/order14_nonlinear/methods/`, `realization/dirk/order15/methods/`
 - DIRK, order 16: `realization/dirk/order16b/methods/`

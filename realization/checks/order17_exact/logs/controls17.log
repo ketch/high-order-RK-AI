@@ -1,0 +1,56 @@
+   Krawczyk n=65: radius 1.00e-60, max|K-x0| <= 1.00e-40, norm(1-YF') <= 5.94e-46: FAILED (image and box disjoint: no zero)
+visible, center of c shifted by 1e-40, box 1e-60 : rejected
+   Krawczyk n=65: radius 1.00e-60, max|K-x0| <= 6.87e-36, norm(1-YF') <= 5.94e-46: FAILED (image and box disjoint: no zero)
+visible, 1e-40 added to equation 1, box 1e-60 : rejected
+   Krawczyk n=65: radius 1.00e-60, max|K-x0| <= 1.95e-33, norm(1-YF') <= 5.94e-46: FAILED (image and box disjoint: no zero)
+visible, 1e-40 added to equation 13, box 1e-60 : rejected
+   Krawczyk n=65: radius 1.00e-60, max|K-x0| <= 8.89e-32, norm(1-YF') <= 5.94e-46: FAILED (image and box disjoint: no zero)
+visible, 1e-40 added to equation 65, box 1e-60 : rejected
+   Krawczyk n=8: radius 1.00e-70, max|K-x0| <= 1.00e-40, norm(1-YF') <= 4.72e-46: FAILED (image and box disjoint: no zero)
+hidden, center of r2 shifted by 1e-40, box 1e-70 : rejected
+   Krawczyk n=8: radius 1.00e-70, max|K-x0| <= 4.38e-39, norm(1-YF') <= 4.72e-46: FAILED (image and box disjoint: no zero)
+hidden, 1e-40 added to "b t t", box 1e-70 : rejected
+   Krawczyk n=8: radius 1.00e-70, max|K-x0| <= 4.94e-42, norm(1-YF') <= 4.72e-46: FAILED (image and box disjoint: no zero)
+hidden, 1e-40 added to "t(1')", box 1e-70 : rejected
+   Krawczyk n=8: radius 1.00e-70, max|K-x0| <= 4.85e-42, norm(1-YF') <= 4.72e-46: FAILED (image and box disjoint: no zero)
+hidden, 1e-40 added to "bCA t^2", box 1e-70 : rejected
+unchanged                                    orders that fail: none (1..17)
+changed: b t t                               orders that fail: [15, 16, 17]
+        order 15: 7|7 (2.5e-37)
+        order 16: T (1.2e+02), 8|7 (1.9e-35)
+        order 17: T (7.2e+05), 15|1 (1.9e+06), 9|7 (2.1e-33), 8|8 (1.4e-33)
+changed: b t ct                              orders that fail: [16, 17]
+        order 16: T (4.3e+01), 14|1 (4.3e+01), 8|7 (3.3e-35)
+        order 17: T (7.2e+05), 15|1 (1.9e+06), 9|7 (6.4e-33), 8|8 (2.7e-33)
+changed: b ct ct                             orders that fail: [17]
+        order 17: T (4.5e+03), 15|1 (4.5e+03), 14|2 (3.9e+01), 9|7 (4.6e-33), 8|8 (4.5e-33)
+changed: b t u                               orders that fail: [16, 17]
+        order 16: 8|7 (1.0e-36)
+        order 17: T (5.5e+03), 9|7 (8.1e-35), 8|8 (7.5e-35)
+changed: b ct u                              orders that fail: [17]
+        order 17: T (3.9e+03), 15|1 (3.9e+03), 9|7 (9.5e-35), 8|8 (2.7e-34)
+changed: b u u                               orders that fail: [17]
+        order 17: 8|8 (4.1e-36)
+changed: t(1')                               orders that fail: [17]
+        order 17: 9|7 (3.2e-35)
+changed: bCA t^2                             orders that fail: [17]
+        order 17: T (4.5e+03), 15|1 (4.5e+03)
+hidden parameter r2 + 1e-30                  orders that fail: [15, 16, 17]
+        order 15: 7|7 (5.0e-28)
+        order 16: T (4.9e+03), 14|1 (1.3e+04), 8|7 (2.7e-26)
+        order 17: T (7.2e+05), 15|1 (1.9e+06), 14|2 (5.9e+03), 9|7 (1.0e-25), 8|8 (1.4e-24)
+left mixing of 4, 5 + 1e-30                  orders that fail: [16, 17]
+        order 16: T (3.9e+03), 14|1 (3.9e+03), 8|7 (2.8e-02)
+        order 17: T (7.2e+05), 15|1 (1.9e+06), 14|2 (3.7e+03), 13|3 (2.7e-01), 12|4 (3.4e-02), 11|5 (8.5e-03), 10|6 (1.1e-03), 9|7 (2.1e-01), 8|8 (5.2e-01)
+left mixing of 6, 7 + 1e-30                  orders that fail: [16, 17]
+        order 16: T (3.9e+03), 14|1 (3.9e+03), 8|7 (2.8e-02)
+        order 17: T (7.2e+05), 15|1 (1.9e+06), 14|2 (3.7e+03), 13|3 (2.7e-01), 12|4 (3.4e-02), 11|5 (8.5e-03), 10|6 (1.1e-03), 9|7 (2.0e-01), 8|8 (5.2e-01)
+a_20,15 + 1e-30                              orders that fail: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+        order 2: 
+        order 3: T (2.6e-30), 1|1 (2.6e-29)
+        order 4: T (7.2e-30), 2|1 (9.7e-28)
+a_35,34 + 1e-30                              orders that fail: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+        order 2: 
+        order 3: T (3.4e-32), 1|1 (9.3e-32)
+        order 4: T (1.6e-32), 2|1 (1.1e-30)
+python3 -B controls17.py tmp/a17_first.pkl  23.58s user 0.03s system 99% cpu 23.629 total

@@ -18,7 +18,8 @@ CLASSICAL = {1: 1, 2: 2, 3: 3, 4: 4, 5: 6, 6: 7, 7: 9, 8: 11}
 
 # Exact methods stated by D. K. Zhang (RKResearch, ai-generated/upper-bounds/README.md),
 # not checked here, at orders where no other exact method is as good.
-ZHANG = {17: 38}
+# None at present (until 2026-12-08: orders 16 and 17 with 34 and 38 stages).
+ZHANG = {}
 
 
 def construction(p):
@@ -119,9 +120,10 @@ ax.annotate(f"minimum known\nup to order {tight}", (tight, best[tight]), (-14, 3
             ha="right", va="bottom", color=MUTED, arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=1, shrinkB=5))
 
 handles = [plt.Line2D([], [], color=ORANGE, marker="s", markeredgecolor="white", linewidth=2, label="upper bound, exact methods"),
-           plt.Line2D([], [], marker="s", label="exact methods stated by D. K. Zhang, not checked here", **hollow),
            plt.Line2D([], [], color=AQUA, marker="o", markeredgecolor="white", linewidth=2, label="best numerical methods (existence not proved)"),
            plt.Line2D([], [], color=BLUE, linewidth=2, label="lower bound")]
+if quoted:
+    handles.insert(1, plt.Line2D([], [], marker="s", label="exact methods stated by D. K. Zhang, not checked here", **hollow))
 ax.legend(handles=handles, loc="upper left", fontsize=10, facecolor="white", edgecolor="none", framealpha=1)
 
 ax.set_xlabel("order p")
