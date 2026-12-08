@@ -1,0 +1,9 @@
+   Krawczyk n=19: radius 1.00e-60, max|K-x0| <= 1.00e-40, norm(1-YF') <= 2.00e-45 : FAILED
+visible system, center shifted by 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=19: radius 1.00e-60, max|K-x0| <= 2.59e-37, norm(1-YF') <= 2.00e-45 : FAILED
+visible system, 1e-40 added to the last equation : rejected, Krawczyk test failed
+   Krawczyk n=8: radius 1.00e-70, max|K-x0| <= 1.70e-45, norm(1-YF') <= 1.06e-49 : FAILED
+hidden system, 1e-40 added to S_12 : rejected, Krawczyk test failed
+file s31_320.txt unchanged: max defect through order 16 1.2e-291 ; order 17 7.0e+3 ; a_20,15 + 1e-40: [(1, '7.9e-319'), (5, '9.6'), (9, '7.0e+3'), (13, '7.0e+3')] max 7.0e+3
+file s52_310.txt unchanged: max defect through order 21 5.1e-272 ; order 22 6.3e+3 ; a_41,31 + 1e-40: [(1, '8.3e-307'), (5, '0.062'), (9, '6.2e+2'), (13, '6.2e+2'), (17, '6.3e+3'), (21, '6.3e+3')] max 6.3e+3
+done

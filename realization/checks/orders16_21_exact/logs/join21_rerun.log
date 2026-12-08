@@ -1,0 +1,27 @@
+  Newton: max|F| 2.57e-3, max|step| 9.02e-6
+  Newton: max|F| 2.47e-8, max|step| 8.67e-11
+  Newton: max|F| 2.29e-18, max|step| 8.01e-21
+  Newton: max|F| 1.95e-38, max|step| 6.85e-41
+  Newton: max|F| 1.43e-78, max|step| 5.00e-81
+  Newton: max|F| 7.60e-159, max|step| 2.66e-161
+  Newton: max|F| 2.16e-319, max|step| 7.57e-322
+  Newton: max|F| 9.45e-481, max|step| 2.25e-482
+  Krawczyk: box radius 1.00e-160; image radius <= 2.57e-320; norm of 1-YF' <= 2.57e-160; max|Y F(x0)| <= 0: PASSED
+  Newton: max|F| 1.83e-22, max|step| 8.69e-24
+  Newton: max|F| 1.95e-44, max|step| 1.07e-46
+  Newton: max|F| 3.08e-88, max|step| 2.13e-91
+  Newton: max|F| 1.92e-177, max|step| 3.35e-179
+  Krawczyk: box radius 1.00e-95; image radius <= 2.69e-159; norm of 1-YF' <= 2.69e-64; max|Y F(x0)| <= 3.60e-357: PASSED
+ first part, dimensions of U(j): {5: 0, 6: 1, 7: 3, 8: 5, 9: 7, 10: 9}
+  after the prefix (20 stages): {5: 0, 6: 0, 7: 0, 8: 2, 9: 6, 10: 9}
+  coefficients ['nonzero', 'nonzero', 'nonzero', 'nonzero']
+  coefficients ['nonzero', 'nonzero']
+  front complete: {5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 6} stages 26 max|a| nonzero
+ TEST first part: 1205 trees through order 10; dense output defect 0, defect at the marks 0
+  valuations of the stage errors (99: more than 10): [99, 2, 3, 4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 6, 6, 99, 8, 8, 8, 9, 6, 6, 6, 99, 99, 99]
+Order-22 bush defect [2.06e-8 +/- 1.07e-98]
+Maximum certified scaled decimal coefficient error < 4.3955e-85
+Exact opening kernel in degree 7 has dimension 2
+Exact opening kernel in degree 8 has dimension 5
+Exact opening kernel in degree 9 has dimension 8
+All 1023 words through length nine covered; all declared rows and the additional degree-nine row verified.

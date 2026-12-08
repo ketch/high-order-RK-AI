@@ -1,0 +1,52 @@
+  Newton: max|F| 2.57e-3, max|step| 9.02e-6
+  Newton: max|F| 2.47e-8, max|step| 8.67e-11
+  Newton: max|F| 2.29e-18, max|step| 8.01e-21
+  Newton: max|F| 1.95e-38, max|step| 6.85e-41
+  Newton: max|F| 1.43e-78, max|step| 5.00e-81
+  Newton: max|F| 7.60e-159, max|step| 2.66e-161
+  Newton: max|F| 2.16e-319, max|step| 7.57e-322
+  Newton: max|F| 9.45e-481, max|step| 2.25e-482
+  Krawczyk: box radius 1.00e-160; image radius <= 2.57e-320; norm of 1-YF' <= 2.57e-160; max|Y F(x0)| <= 0: PASSED
+  Newton: max|F| 1.83e-22, max|step| 8.69e-24
+  Newton: max|F| 1.95e-44, max|step| 1.07e-46
+  Newton: max|F| 3.08e-88, max|step| 2.13e-91
+  Newton: max|F| 1.92e-177, max|step| 3.35e-179
+  Krawczyk: box radius 1.00e-95; image radius <= 2.69e-159; norm of 1-YF' <= 2.69e-64; max|Y F(x0)| <= 3.60e-357: PASSED
+Exact opening kernel in degree 7 has dimension 2
+Exact opening kernel in degree 8 has dimension 5
+Exact opening kernel in degree 9 has dimension 8
+All 1023 words through length nine covered; all declared rows and the additional degree-nine row verified.
+systems: 32 expected: 32
+   (5, 8, 5) (5, 8, 5) ok
+   (8, 7, 6) (8, 7, 6) ok
+   (8, 7, 6) (8, 7, 6) ok
+   (8, 9, 8) (8, 9, 8) ok
+   (9, 6, 5) (9, 6, 5) ok
+   (9, 6, 5) (9, 6, 5) ok
+   (7, 9, 7) (7, 9, 7) ok
+   (9, 7, 6) (9, 7, 6) ok
+   (10, 7, 6) (10, 7, 6) ok
+   (6, 9, 6) (6, 9, 6) ok
+   (9, 8, 7) (9, 8, 7) ok
+   (9, 8, 7) (9, 8, 7) ok
+   (5, 9, 5) (5, 9, 5) ok
+   (9, 9, 8) (9, 9, 8) ok
+   (9, 9, 8) (9, 9, 8) ok
+   (10, 6, 6) (10, 6, 6) ok
+   (10, 6, 6) (10, 6, 6) ok
+   (10, 7, 7) (10, 7, 7) ok
+   (10, 8, 8) (10, 8, 8) ok
+   (10, 9, 9) (10, 9, 9) ok
+   (10, 10, 10) (10, 10, 10) ok
+   (10, 11, 10) (10, 11, 10) ok
+   (10, 12, 10) (10, 12, 10) ok
+   (10, 12, 10) (10, 12, 10) ok
+   (10, 12, 10) (10, 12, 10) ok
+   (10, 12, 10) (10, 12, 10) ok
+   (10, 12, 10) (10, 12, 10) ok
+   (10, 12, 10) (10, 12, 10) ok
+   (10, 12, 10) (10, 12, 10) ok
+   (10, 12, 10) (10, 12, 10) ok
+   (10, 12, 10) (10, 12, 10) ok
+   (10, 12, 10) (10, 12, 10) ok
+all ranks as expected: True

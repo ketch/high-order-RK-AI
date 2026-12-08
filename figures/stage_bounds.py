@@ -18,7 +18,7 @@ CLASSICAL = {1: 1, 2: 2, 3: 3, 4: 4, 5: 6, 6: 7, 7: 9, 8: 11}
 
 # Exact methods stated by D. K. Zhang (RKResearch, ai-generated/upper-bounds/README.md),
 # not checked here, at orders where no other exact method is as good.
-ZHANG = {16: 34, 17: 38}
+ZHANG = {17: 38}
 
 
 def construction(p):

@@ -13,12 +13,12 @@ Lower bounds from this project, and the methods with the fewest stages known to 
 
 ![Lower and upper bounds on the number of stages of explicit Runge–Kutta methods of orders 1 to 31](figures/stage_bounds.svg)
 
-Explicit methods. The minimum is known up to order 13. Exact methods have exact coefficients or a proof of existence. The exact methods of orders 16 and 17 are stated by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)) and were not checked here.
+Explicit methods. The minimum is known up to order 13. Exact methods have exact coefficients or a proof of existence. The exact method of order 17 (38 stages) is stated by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)) and was not checked here.
 
 | explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 | 42 | 44 | 47 | 49 | 52 | 54 | 57 | 59 | 62 | 64 | 67 |
-| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31\* | 35\* | 40 | 44 | 47\* | 52\* | 56\* | 60\* | 65\* | 71\* | 76\* | 83\* | 89\* | 96\* | 102\* | 109\* |
+| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31 | 35\* | 40 | 44 | 47\* | 52 | 56\* | 60\* | 65\* | 71\* | 76\* | 83\* | 89\* | 96\* | 102\* | 109\* |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -29,13 +29,13 @@ Explicit methods. The minimum is known up to order 13. Exact methods have exact 
 
 ᶻ Methods by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)).  ᵃ S. Khashin (2009, numerical) and M. Moenius (2026, exact coefficients).  ᵇ M. Stepanov (2025).
 
-Where the best explicit method is numerical, exact methods (real algebraic coefficients) need a few more stages. Those of orders 20 to 31, and the existence proofs at orders 18 and 19, were constructed by ChatGPT for this project:
+Where the best explicit method is numerical, exact methods (real algebraic coefficients) need a few more stages. Those in the table, and the existence proofs at orders 16, 18, 19 and 21, were constructed by ChatGPT for this project:
 
-| exact, order | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| method with | 49 | 56 | 60 | 68 | 73 | 76 | 81 | 88 | 94 | 100 | 106 | 116 |
+| exact, order | 20 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| method with | 49 | 60 | 68 | 73 | 76 | 81 | 88 | 94 | 100 | 106 | 116 |
 
-They are in `cgpt/order21_56/`, `cgpt/order22_60/`, `cgpt/order23/`, `cgpt/order27/`, `cgpt/order31/`, and for the other orders in `cgpt/exact-stage-gaps/`.
+They are in `cgpt/order22_60/`, `cgpt/order23/`, `cgpt/order27/`, `cgpt/order31/`, and for the other orders in `cgpt/exact-stage-gaps/`.
 
 So the minimum is 19 stages at order 12 and 22 at order 13 for explicit methods, and 20 at order 14 and 23 at order 15 for DIRK methods with real coefficients. The lower bounds use only the order conditions for linear problems y′ = M(t)y, and hold over every field of characteristic 0.
 
@@ -63,8 +63,8 @@ Coefficients of the new methods:
 - Explicit, order 12: `realization/one_more/order12_opt/methods/` (the most practical ones) and `realization/one_more/order12_nonlinear/methods/`
 - Explicit, orders 13 and 14: `realization/one_more/order13_nonlinear/methods/`, `realization/one_more/order14_nonlinear2/methods/`; numerical methods of order 14 with smaller errors or coefficients: `realization/one_more/order13_14_opt/methods/`
 - Explicit, order 15: `realization/checks/order15_28/cert_s28_p15.txt`
-- Explicit, order 16: `realization/one_more/order16_31/methods/`
-- Explicit, order 17: `realization/one_more/order17c/methods/`; orders 18 and 19: `realization/moderate/explicit17to21/methods/` (existence proofs for similar methods: `cgpt/exact-stage-gaps/`); order 20: `realization/moderate/explicit20b/methods/`; orders 21 and 22: `realization/moderate/explicit20to22/methods/`
+- Explicit, order 16: `realization/one_more/order16_31/methods/` (existence proof: `realization/checks/orders16_21_exact/`)
+- Explicit, order 17: `realization/one_more/order17c/methods/`; orders 18 and 19: `realization/moderate/explicit17to21/methods/` (existence proofs for similar methods: `cgpt/exact-stage-gaps/`); order 20: `realization/moderate/explicit20b/methods/`; order 21: `cgpt/priority-work/s52-p21.txt` (existence proof: `realization/checks/orders16_21_exact/`); order 22: `realization/moderate/explicit20to22/methods/`
 - Explicit, order 23: `realization/moderate/explicit9/methods/`; orders 29 and 30: `realization/moderate/explicit6/methods/`; orders 24 and 31: `realization/moderate/explicit7/methods/`; orders 25 to 28: `realization/moderate/explicit8/methods/`
 - DIRK, orders 14 and 15: `realization/dirk/order14_nonlinear/methods/`, `realization/dirk/order15/methods/`
 - DIRK, order 16: `realization/dirk/order16b/methods/`
