@@ -1,0 +1,50 @@
+   line 2; representative moments; seed: largest radius 2.17e-269; weight exactly 0 at stages [2, 3, 4, 6]
+   Newton: max|F| 3.02e-13  max|step| 5.01e-9
+   Newton: max|F| 1.55e-21  max|step| 4.09e-19
+   Newton: max|F| 3.07e-40  max|step| 1.87e-37
+   Newton: max|F| 1.08e-77  max|step| 8.65e-74
+   Newton: max|F| 5.39e-151  max|step| 1.35e-147
+   Newton: max|F| 2.01e-265  max|step| 7.87e-270
+   Newton: max|F| 2.01e-265  max|step| 2.33e-269
+   Krawczyk n=17: radius 1.00e-100, max|K-x0| <= 3.32e-167, norm(1-YF') <= 3.32e-67 : PASSED
+   Krawczyk n=17: radius 1.00e-200, max|K-x0| <= 3.30e-259, norm(1-YF') <= 3.32e-167 : PASSED
+     s      [0.582360257657769383527427910175 +/- 9.82e-32]
+     h      [0.0775470335665894232546589119115 +/- 1.49e-32]
+     eta    [0.0453181947216252960425487969417 +/- 3.59e-32]
+     x1     [0.381082069408286487996296677274 +/- 4.64e-31]
+     x2     [0.855204738225609539132444880434 +/- 3.25e-31]
+     x3     [0.591340455974029725020038086338 +/- 4.77e-31]
+     y1     [0.970649867522647737586665088317 +/- 4.21e-31]
+     y2     [0.410005574616580172531340025049 +/- 1.92e-31]
+     y3     [0.381082069408286487996296677274 +/- 4.64e-31]
+     a1     [7.57469005002151710354627923878 +/- 3.13e-30]
+     a2     [0.580392154733366964732328544398 +/- 3.97e-31]
+     g1     [2.22577863668150441060026012355 +/- 2.52e-30]
+     g2     [-0.635695978003647155711335621186 +/- 4.46e-31]
+     g3     [-4.05432968571383124038374750213 +/- 7.16e-31]
+     g4     [-1.29189796707659957287049917113 +/- 2.64e-30]
+     alpha  [0.0684938275356619580005447250613 +/- 4.37e-32]
+     beta   [3.71331088571308810450024095446 +/- 1.84e-31]
+     nonzero: T1(A1)          [0.20459693 +/- 2.85e-9]
+     nonzero: T2(w)           [0.0039922269 +/- 3.00e-11]
+     nonzero: T3(u)           [-4.5493813e-5 +/- 2.35e-13]
+     nonzero: y1-h            [0.89310283 +/- 3.96e-9]
+     nonzero: S(q) row entry  [-1.8345113 +/- 1.60e-8]
+   marks: [0.3810820694082864879962967 +/- 2.28e-26] [0.8552047382256095391324449 +/- 1.96e-26] [0.5913404559740297250200381 +/- 1.37e-26] [0.1542955097651495666656213 +/- 4.15e-26] ; radius 2.57e-255
+   entry of the multiplication row of T at S (0 by proof): [+/- 3.57e-239]
+   stages 30; nodes not certified different: [(5, 4), (7, 6), (8, 3), (16, 15), (20, 19), (22, 21), (27, 26)]; smallest other distance 0.00151; smallest distance of two marks 0.145; max|a| 53.8; largest radius 8.75e-228
+   r t^2 for T1, T2, T3: [+/- 2.83e-240] [+/- 3.67e-240] [+/- 7.02e-240] ; sum |r| t^2: 0.000103 2.71e-5 4.97e-6
+   [N] all forests by spans:
+      0 vertices: dimension 1, dense rows 1.84e-227, marks 7.06e-235
+      1 vertices: dimension 1, dense rows 7.02e-228, marks 2.69e-235
+      2 vertices: dimension 2, dense rows 2.89e-228, marks 1.10e-235
+      3 vertices: dimension 3, dense rows 1.34e-228, marks 5.08e-236
+      4 vertices: dimension 4, dense rows 7.34e-229, marks 2.77e-236
+      5 vertices: dimension 6, dense rows 2.52e-228, marks 9.64e-236
+      6 vertices: dimension 8, dense rows 6.56e-228, marks 2.52e-235
+      7 vertices: dimension 11, dense rows 1.61e-227, marks 6.19e-235
+      8 vertices: dimension 13, dense rows 1.13e-227, marks 4.35e-235
+      9 vertices: dimension 16, dense rows 7.81e-228, marks 3.00e-235
+     10 vertices: dimension 20, dense rows 1.34e-227, marks 5.15e-235
+     11 vertices: dimension 24, dense rows 1.40e+9, marks 53.8
+   my balls inside the authors' intervals: marks 4 of 4 (largest distance from the interval midpoints 2.57e-255) ; A 900 of 900 (largest distance from the interval midpoints 3.35e-235) ; dense rows 330 of 330 (largest distance from the interval midpoints 8.75e-228)

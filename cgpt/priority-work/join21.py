@@ -1,6 +1,7 @@
 """Enclose the full 52-stage tableau, with a degree-nine adjoint chain."""
 from chain21 import run,ratios
 from trees16 import b,iv,I,P,sqrt,F,square
+from iv import val
 import sys,subprocess,tempfile,json
 from pathlib import Path
 import opening5 as op
@@ -27,10 +28,10 @@ def lin(M,t):
     assert all((b.dot(r,w)-v).has0() for r,v in zip(M,t))
     return w
 
-def build(chain=run, mark_ratios=None, return_blocks=False):
+def build(chain=run, mark_ratios=None, return_blocks=False, opening_args=(), stage_refs=None):
     if mark_ratios is None:mark_ratios=ratios
     d,a,xs,U,fs,(y1,y2,y4,X),c,E,b1,u,bb=chain()
-    S=op.run()
+    S=op.run(*opening_args)
     kpoly=[48,-346,72,723,-738,216]
     lo,hi=op.poly.refine_root(F(149,1000),F(150,1000),eps=op.sy.Rational(1,10**400))
     k=I(iv(F(lo)).a,iv(F(hi)).b)
@@ -69,7 +70,16 @@ def build(chain=run, mark_ratios=None, return_blocks=False):
            (9,y2,U+[c,E,ju,b.mul(b.lin(y1),u)],[0]*7+[1]),
            (9,y1,U+[c,E,ju],[0]*6+[1]),(9,y4,U+[c,E],[0]*5+[1]),(9,X,U+[c],[0]*4+[1])]
     for i,(o,y,pol,values) in enumerate(tests):
-        f=dual(o,pol,values);stage(o,y/d,[t/s for t,s in zip(f,b.pw(d,o))],omit=15 if i==2 else None)
+        f=dual(o,pol,values)
+        if stage_refs is not None:
+            ref=[iv(t)*s for t,s in zip(stage_refs[i],b.pw(d,o))]
+            pick=next(j for j,v in enumerate(values) if not val(v).has0())
+            scale=b.dot(ref,pol[pick])/values[pick]
+            # Set all free coordinates of the correction to zero.
+            m=[[p[j] if j<len(p) else iv(0) for j in range(1,o+1)] for p in pol]
+            correction=[iv(0)]+lin(m,[v*scale-b.dot(ref,p) for v,p in zip(values,pol)])
+            f=[x+y for x,y in zip(ref,correction)]
+        stage(o,y/d,[t/s for t,s in zip(f,b.pw(d,o))],omit=15 if i==2 else None)
     # fs uses q=d*s. Physical chain multiplication contributes one factor
     # of 1/d at each link, and the top functional itself carries 1/d.
     psi=[[v/s for v,s in zip(f,b.pw(d,len(f)+len(xs)+1)[len(xs)-k+1:])] for k,f in enumerate(fs)]

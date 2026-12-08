@@ -1,0 +1,43 @@
+   k = [0.1493090176191356050449069 +/- 5.73e-27]; residual of s b - 2 J b = L0 u + L1 s u + L2 J u (exact by exact_opening.py): 1.14e-1191
+   stored q lies in U6 to 2.93e-133
+   det of J on U(7) after T: 2.38e-119 , trace 1.95e-118
+   distance of the functionals of S6, S7, T, H1, H2 from the stored representatives: 2.19e-100 2.16e-96 2.39e-96 7.28e-97 1.96e-96
+   equations 16 residuals at the stored decimals <= 2.46e-118
+   fixed parameters: c2 c3 c4 c7 a76 th
+   Newton: max|F| 2.46e-118  max|step| 1.13e-111
+   Newton: max|F| 1.99e-225  max|step| 4.39e-223
+   Newton: max|F| 2.38e-448  max|step| 4.05e-445
+   Newton: max|F| 3.40e-776  max|step| 3.91e-780
+   Newton: max|F| 3.40e-776  max|step| 2.48e-779
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 2.02e-123, norm(1-YF') <= 2.02e-51 : PASSED
+   Krawczyk n=16: radius 1.00e-300, max|K-x0| <= 2.02e-579, norm(1-YF') <= 2.02e-279 : PASSED
+   largest distance of the seed from the stored decimals 2.59e-112 ; b = 0 exactly at stages [2, 3, 4] ; smallest other |b| 2.10e-5
+   [I] the five forward actions at the live stages, largest |residual|: 1.89e-570 8.35e-571 4.63e-571 1.33e-572 4.14e-571
+   [I] the six backward actions, all 13 columns: 2.23e-571 1.00e-571 6.55e-572 4.82e-572 1.87e-573 1.12e-573
+   profile t at the live stages: 0 -0.013995 -0.0017446 -0.44286 -0.0046569 -0.0010853 0.0074409 -0.00074268 -0.0017243 -0.0010587
+   entry of the multiplication row of T at S7 (0 by proof): [+/- 2.04e-780]
+   nine independent rows of order >= 8 (regular solve): dense order 9; stages 22
+   r t^2 for T, H1, H2: [+/- 9.16e-573] [+/- 3.32e-573] [+/- 1.44e-572] ; sum |r| t^2: 0.000286 6.69e-5 7.77e-5
+   nodes not certified different: [(10, 9), (14, 13), (17, 16), (20, 19)] ; smallest other distance 0.00618 ; max|a| 75.3 ; largest radius 1.75e-563
+   [N] seed, all rooted trees by spans:
+     order  1: dim S_0 = 1, largest defect 4.74e-1204, gap of the rank decisions 2^0 / 2^-999999
+     order  2: dim S_1 = 1, largest defect 1.13e-585, gap of the rank decisions 2^0 / 2^-999999
+     order  3: dim S_2 = 2, largest defect 2.34e-583, gap of the rank decisions 2^-1 / 2^-999999
+     order  4: dim S_3 = 3, largest defect 6.95e-582, gap of the rank decisions 2^0 / 2^-1924
+     order  5: dim S_4 = 5, largest defect 1.77e-580, gap of the rank decisions 2^-6 / 2^-1919
+     order  6: dim S_5 = 7, largest defect 1.63e-580, gap of the rank decisions 2^-9 / 2^-1915
+     order  7: dim S_6 = 9, largest defect 3.73e-579, gap of the rank decisions 2^-12 / 2^-1915
+     order  8: dim S_7 = 11, largest defect 9.19e-579, gap of the rank decisions 2^-7 / 2^-1916
+     order  9: dim S_8 = 12, largest defect 2.51e-577, gap of the rank decisions 2^-8 / 2^-1915
+     order 10: dim S_9 = 13, largest defect 0.831, gap of the rank decisions 2^-7 / 2^-999999
+   [N] predictor, forests with 0 vertices: dense rows 4.99e-563, marks 5.79e-572
+   [N] predictor, forests with 1 vertices: dense rows 1.46e-563, marks 1.61e-572
+   [N] predictor, forests with 2 vertices: dense rows 4.37e-564, marks 4.61e-573
+   [N] predictor, forests with 3 vertices: dense rows 1.35e-564, marks 1.37e-573
+   [N] predictor, forests with 4 vertices: dense rows 2.46e-564, marks 2.39e-573
+   [N] predictor, forests with 5 vertices: dense rows 6.51e-564, marks 7.94e-573
+   [N] predictor, forests with 6 vertices: dense rows 7.69e-564, marks 8.91e-573
+   [N] predictor, forests with 7 vertices: dense rows 1.90e-563, marks 3.10e-572
+   [N] predictor, forests with 8 vertices: dense rows 2.64e-563, marks 3.22e-572
+   [N] predictor, forests with 9 vertices: dense rows 8.42e+10, marks 75.3
+   my balls inside the authors' intervals: marks 3 of 3 (largest distance from the interval midpoints 1.07e-469) ; A, seed and endpoint 308 of 308 (largest distance from the interval midpoints 2.91e-209) ; A 448 of 484 (largest distance from the interval midpoints 4.45e-97) ; dense rows 198 of 198 (largest distance from the interval midpoints 1.88e-211)

@@ -1,0 +1,54 @@
+   k = [0.1493090176191356050449069 +/- 5.73e-27]; residual of s b - 2 J b = L0 u + L1 s u + L2 J u (exact by exact_opening.py): 1.14e-1191
+   stored q lies in U6 to 2.93e-133
+   det of J on U(7) after T: 2.38e-119 , trace 1.95e-118
+   distance of the functionals of S6, S7, T, H1, H2 from the stored representatives: 2.19e-100 2.16e-96 2.39e-96 7.28e-97 1.96e-96
+   equations 16 residuals at the stored decimals <= 2.46e-118
+   fixed parameters: c2 c3 c4 c7 a76 th
+   Newton: max|F| 2.46e-118  max|step| 1.13e-111
+   Newton: max|F| 1.99e-225  max|step| 4.39e-223
+   Newton: max|F| 2.38e-448  max|step| 4.05e-445
+   Newton: max|F| 3.40e-776  max|step| 3.91e-780
+   Newton: max|F| 3.40e-776  max|step| 2.48e-779
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 2.02e-123, norm(1-YF') <= 2.02e-51 : PASSED
+   CONTROL unchanged : PASSED
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 1.00e-40, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL center, unknown 0 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 1.00e-40, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL center, unknown 5 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 1.00e-40, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL center, unknown 10 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 1.00e-40, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL center, unknown 12 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 1.15e-39, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL 1e-40 added to equation 1 : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 1.39e-37, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL 1e-40 added to equation 7 : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 5.25e-33, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL 1e-40 added to equation 9 : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 3.38e-33, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL 1e-40 added to equation 12 : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 5.10e-34, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL 1e-40 added to equation 13 : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 2.59e-34, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL 1e-40 added to equation 14 : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 7.40e-33, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL 1e-40 added to equation 15 : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 1.16e-34, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL 1e-40 added to equation 16 : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 5.83e-35, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL functional 0 + 1e-40 in one value : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 7.55e-38, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL functional 1 + 1e-40 in one value : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 7.49e-36, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL functional 2 + 1e-40 in one value : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 1.18e-34, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL functional 3 + 1e-40 in one value : rejected, Krawczyk test failed
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 8.57e-36, norm(1-YF') <= 2.02e-51 : FAILED
+   CONTROL functional 4 + 1e-40 in one value : rejected, Krawczyk test failed
+   CONTROL moment 4 of d = 1e-20: seed, largest defects orders 8, 9: 0.831 0.831; dense rows, words of length 7, 8: 8.42e+10 8.42e+10; forests with 7, 8 vertices: 8.42e+10 8.42e+10
+   CONTROL b r^4 t = 1e-20: seed, largest defects orders 8, 9: 8.48e-1183 0.831; dense rows, words of length 7, 8: 1.90e-756 8.42e+10; forests with 7, 8 vertices: 1.90e-756 8.42e+10
+   CONTROL d r^2 t = 1e-20: seed, largest defects orders 8, 9: 1.58e-1183 0.831; dense rows, words of length 7, 8: 4.98e-756 8.42e+10; forests with 7, 8 vertices: 4.98e-756 8.42e+10
+   CONTROL b t^2 = 1e-20: seed, largest defects orders 8, 9: 1.13e-1198 0.831; dense rows, words of length 7, 8: 4.14e-762 6.54e-762; forests with 7, 8 vertices: 4.14e-762 1.90e+8
+   CONTROL T t^2 = 1e-20: seed, largest defects orders 8, 9: 4.24e-1199 8.48e-1198; dense rows, words of length 7, 8: 4.14e-762 6.54e-762; forests with 7, 8 vertices: 4.14e-762 2.83e+9
+   CONTROL H1 t^2 = 1e-20: seed, largest defects orders 8, 9: 6.12e-1199 4.67e-1197; dense rows, words of length 7, 8: 4.14e-762 6.54e-762; forests with 7, 8 vertices: 4.14e-762 8.46e+8
+   CONTROL H2 t^2 = 1e-20: seed, largest defects orders 8, 9: 1.88e-1200 2.66e-1198; dense rows, words of length 7, 8: 4.14e-762 6.54e-762; forests with 7, 8 vertices: 4.14e-762 5.38e+8

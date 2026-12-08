@@ -55,12 +55,12 @@ def sqrt(x):
         z=min(values)+sy.Rational(coeff);w=max(values)+sy.Rational(coeff)
     assert z>0
     return E(0,1)
-def run():
+def run(hidden=('0.28','0.71','0.23','0.41','0.57'), swap=False, order=('w','p','p','w')):
     ops=SimpleNamespace(fsum=lambda x:sum(x,q(0)),fdot=lambda x,y:sum((a*b for a,b in zip(x,y)),q(0)),sqrt=sqrt,
                         ff=lambda d,i:factorial(d)//factorial(d-i) if d>=i else 0)
     for mod in (op,real):mod.mpf=q;mod.mp=ops;mod.TOL=lambda:F(1,10**20)
     op.p3=[q(0),q(F(1,2)),q(F(-3,2)),q(1)]
-    S,W=op.build15('IIa',E(k),list(map(q,['0.28','0.71','0.23','0.41','0.57'])),('w','p','p','w'),False,False)
+    S,W=op.build15('IIa',E(k),list(map(q,hidden)),order,swap,False)
     # Verify by induction on word length, including every pre-existing row.
     # Paired exact stage/monomial columns span all words at each length.
     op.row9(S,W)

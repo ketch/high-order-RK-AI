@@ -84,9 +84,9 @@ def calc(v,sd,build=False):
     for x in marks:stage(11,x,b.pw(x,11),mark=True)
     B=[row(10,[iv(int(i==j)) for i in range(11)]) for j in range(11)]
     return A,B,marks
-def certify():
+def certify(line=0):
     sd=seed()
-    init=json.loads((base/'q10B_sc.jsonl').read_text().splitlines()[0],parse_float=F)['v']
+    init=json.loads((base/'q10B_sc.jsonl').read_text().splitlines()[line],parse_float=F)['v']
     f=lambda v:calc(v,sd)
     center=newton(f,list(map(iv,init)),5)
     verdict,V=krawczyk(f,center,iv('1e-115').mag());assert verdict=='PASSED'
