@@ -19,7 +19,7 @@ source could not be accessed.
 | 12 | 19¶ | **19** | exact¶ | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, independently checked (FINDINGS 67), not peer reviewed; stored to 100 digits. Before that: 20 stated by Zhang (§), 22 with rational coefficients (FINDINGS 56). Published: 25, Feagin 2012 (NPSC 20), with embedded order 10 |
 | 13 | 22¶ | **22** | exact¶ | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, checked (FINDINGS 71), not peer reviewed; stored to 110 digits. Before that: 23 stated by Zhang (§), 26 with rational coefficients (FINDINGS 56). Published: 35, Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
 | 14 | 24¶ | **25** | open | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, checked (FINDINGS 74), not peer reviewed; stored to 110 digits. Before that: 26 stated by Zhang (§), 29 with rational coefficients (FINDINGS 56). Published: 35, Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
-| 15 | 27¶ | **30**, and **29** (numerical) | open | 29: this project, 2026-12-08, 110 digits, all order conditions tested, existence of an exact method not proved (FINDINGS 77). 30: this project, 2026-12-08: real algebraic coefficients, existence proved with interval arithmetic, independently checked (FINDINGS 68), not peer reviewed. Before that: 31 stated by Zhang (§) |
+| 15 | 27¶ | **30**, and **28** (numerical) | open | 28: this project, 2026-12-08, 115 digits, all order conditions tested, existence of an exact method not proved (FINDINGS 78). 30: this project, 2026-12-08: real algebraic coefficients, existence proved with interval arithmetic, independently checked (FINDINGS 68), not peer reviewed. Before that: 31 stated by Zhang (§) |
 | 16 | 29¶ | 34 | open | stated by Zhang (§), not checked here |
 | 17, 18, 19, 20 | 32, 34, 37, 39¶ | **37, 41, 45, 49** (numerical) | open | this project, 2026-12-08: coefficients to 80 digits, all order conditions tested numerically, existence of exact methods not proved (FINDINGS 66). Stated by Zhang (§): 38, 42, 46, 51 |
 | general $p$ | $5q-11$ for $p=2q\ge12$, $5q-8$ for $p=2q+1\ge11$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
@@ -47,7 +47,7 @@ source could not be accessed.
   With our methods for linear problems this improves to at most $\frac23p^{3/2}+4p$ stages for every $p\ge3$ (FINDINGS 55, `realization/nonlinear/PROOF.md`).
   Exact rational methods of orders 12, 13, 14 with 22, 26, 29 stages are in `realization/nonlinear/build/methods/` (FINDINGS 56; all order conditions checked here). Zhang states
   20, 23, 26 at these orders and 31, 34, 38, 42, 46, 51 at orders 15 to 20 (note §, read again 2026-12-08, not checked here).
-  *Order 15:* a method with 30 stages and algebraic coefficients exists (proved and checked here, FINDINGS 68); a numerical one has 29 stages (FINDINGS 77). *Numerical methods of this project* (80 digits, all order conditions tested, existence of exact methods not proved) have 37, 41, 45, 49 stages at orders 17, 18, 19, 20 (FINDINGS 66).
+  *Order 15:* a method with 30 stages and algebraic coefficients exists (proved and checked here, FINDINGS 68); a numerical one has 28 stages (FINDINGS 78). *Numerical methods of this project* (80 digits, all order conditions tested, existence of exact methods not proved) have 37, 41, 45, 49 stages at orders 17, 18, 19, 20 (FINDINGS 66).
 
   The values for $p\le 13$ are attained, so up to order 13 explicit methods with $c=A\mathbf 1$ need the same number of
   stages for $y'=M(t)y$ as for nonlinear problems. (Order 12: FINDINGS 63, 67; order 13: FINDINGS 60, 71.) Whether this continues at order 14 is open: both linear and nonlinear problems need 24 or 25 stages (FINDINGS 60, 74). The results up to
@@ -132,7 +132,7 @@ source could not be accessed.
 |---|---|---|---|---|---|---|---|---|---|
 | lower bound | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 |
 | methods stated by Zhang | 15 | 18 | 21 | 24 | 27 | 30 | 34 | 38 | 42 |
-| this project (FINDINGS 70, 75, 59, 64) | | | **20** | **23** | | | | 37 (numerical) | 41 (numerical) |
+| this project (FINDINGS 70, 75, 79, 59, 64) | | | **20** | **23** | 26 (numerical) | | | 37 (numerical) | 41 (numerical) |
 
 The methods with 20 and 23 stages at orders 14 and 15 have real algebraic coefficients, and their existence is proved and checked here (not peer reviewed), so these numbers are the minimum over the reals.
 
