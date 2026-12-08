@@ -54,7 +54,7 @@ Explicit methods up to order 100. Dashed: the bounds given by formulas. Solid: t
 | `lean/` | Lean 4 proof that order p ≥ 9 needs at least p+4 stages, and that 13 is the minimum at order 9 |
 | `search/` | numerical searches; methods found in `search/solutions/` |
 | `analysis/` | earlier analysis and certificates, including an exact 18-stage method of order 11 |
-| `figures/` | the plots above and the scripts that draw them |
+| `figures/` | the plots above and the scripts that draw them; [`figures/structure/`](figures/structure/README.md) explains the structure of the methods in five figures (as of 2026-12-08) |
 | `data/` | published methods by other authors, with sources |
 | `cgpt/` | notes and scripts written by ChatGPT, kept for the record; not all of them were checked |
 

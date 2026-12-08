@@ -4,6 +4,9 @@ Maintained by the manager session. Notation: (p, s) = (order, stages). Items and
 were reviewed by the user on 2026-12-03.
 Work already in progress is listed at the end for reference.
 
+## When the project is finished
+- **Update `figures/structure/README.md`** (five figures on the structure of the methods, with explanations) to the final best methods: figures, text, date. It is not kept up to date before that, because of the cost (user, 2026-12-08). Start with `FILES` and `PARTS` in `figures/structure/final/common.py`; the commands are in `figures/structure/final/NOTES.md`. The scripts f*.py stop with an error as soon as the main README has a better method; this is intended.
+
 ## High
 0. **Done 2026-12-03** (Julia ports `search/quadstruct_ns/`, `search/structured_ns/`, validated; the
    geodesic solver wins on both). **Fast structured parametrizations** (`structured2.py`, `quadstruct.py`): compute x(z) and
