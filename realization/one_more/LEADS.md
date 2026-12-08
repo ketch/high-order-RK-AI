@@ -23,3 +23,10 @@ Leads.
 2. The last unit column e is in E_6 for (12,19), with the polynomial t L_6' (Legendre; as in the proof for 18 stages, `../order12/PROOF_H0.md`). Rows on the first stages that are orthogonal to F_6 annihilate e: which equations for nodes and functionals follow?
 3. Known minimal methods as models: compute all dimensions, rows and supports for Curtis or Cooper-Verner (8,11), Khashin/Moenius (9,13), Stepanov (10,15), Zhang (11,17), and say in each case which step of the nonexistence proof for one stage fewer fails and how the extra stage is used. Order 11 is the model for "no spare".
 4. Zhang's methods with 20, 23, 26 stages at orders 12, 13, 14 have one or two spare dimensions: where?
+
+## Added 2026-12-08 (from `cgpt/new-results-dec08.md`; arguments read by the supervisor)
+
+- **Order 14 with 24 stages, linear problems.** One-sided conditions for each half (U_7 must contain an explicit polynomial K); then 6 equations in 6 unknowns remain. Work in `order14/`.
+- **A sign condition for nonlinear order near the minimum.** Let 2k+1 <= p, and let r be the rank of F_k restricted to the stages with b_i != 0. The form sum b_i x_i y_i equals int fg on columns with polynomials f, g of degree <= k, so it is positive definite on P_k, and F_k is isotropic and orthogonal to it. Hence *at least k+1+r weights are positive and at least r are negative.*
+  With the weights b_i(c_i - a) and 2k+2 <= p the same holds with the numbers of Gauss nodes g_1..g_{k+1} above and below a in place of k+1 and 0. For b >= 0 this gives r = 0, which is the case l = 0 of the distance theorem for nonnegative methods.
+  Use for order 12 with 19 stages: it excludes whole regions of the 9-parameter family of linear methods by signs, before any branching equation is solved. The stored linear tableau violates it (nine positive weights, ten are needed; numerical, stated in the note). It is not a proof that no nonlinear method exists.
