@@ -1,6 +1,6 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, 14:15. FINDINGS go up to 135; the next number is 136.
+Updated 2026-12-08, 14:30. FINDINGS go up to 135; the next number is 136.
 
 ## Agents running
 | Task | Directory | Notes |
@@ -8,7 +8,7 @@ Updated 2026-12-08, 14:15. FINDINGS go up to 135; the next number is 136.
 | Linear order 14 with 24 stages: nonexistence proof, part 9 | `one_more/order14_proof9/` (new agent) | Cores 32-39, 54-59. Follows `order14_proof8/` (not committed; Section 0 lists all cases). Three of ten B-B pairs settled, I alpha - II beta has one system left; type A partly open. If proved: independent check of all computations. |
 | (finished) Check of the closed system of this proof (parts 5 and 6): correct after small repairs | `checks/order14_lower_closed/` | Not committed, as the proof is not complete. |
 | Order 16 with 30 stages (now 31; lower bound 29): are the special (9,11) ends real? | `one_more/order16_30b/` (new agent) | Cores 0-7. Follows `one_more/order16_30/` (not committed: unchecked, no result). |
-| DIRK order 22 with 47 stages (lower bound 40; order 21 with 43 is found, FINDINGS 135) | `dirk/order22/` (new agent) | Cores 40-47, 61, 62. Follows `dirk/order21b/` (finished, pushed). |
+| DIRK order 22 with 47 stages (lower bound 40; order 21 with 43 is found, FINDINGS 135) | `dirk/order22b/` (new agent) | Cores 40-47, 61, 62. Follows `dirk/order22/` (pushed: 47-stage tableau of order 22 for linear problems and order 20 for all trees, checked with `checks/tools/linear_series.py`; five tree equations left). |
 | (finished) Explicit order 20 with 47 stages (FINDINGS 127); one stage fewer at orders 18, 19, 21, 22: counts negative or not realistic, not searched | `moderate/explicit20b/` (pushed) | Cores 12-23, 51, 52, 60 are free. |
 | Explicit order 23 with 60 (now 61); orders 28 to 32 with 88, 94, 100, 107, 114 by count, or 95, 101, 108 at orders 29 to 31 (now 89, 96, 102, 109, none) | `moderate/explicit9/` (new agent) | Cores 8-31, 48-53, 60, 63. Follows `moderate/explicit8/` (pushed), takes over its 20 pipelines in `rk_explicit8`. |
 
@@ -32,6 +32,7 @@ Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 - If a command of an agent is refused by a permission check, nobody runs it in another form; tell the user.
 - `cgpt/` (ChatGPT's work) is the user's folder: do not edit it; its methods and notes are committed once checked, without the large exact tableaux. The two deleted scripts there (`order15-extension-test.py`, `order15-stage-replacement.py`) are the user's matter; leave them. `literature/` is never committed.
+- `cgpt/rk-research-techniques.md` (read, not committed; links to the untracked `writeup/proof/short_proofs_revised.tex`): the only idea not in use, continuation between first parts with the reduced systems, was sent to the agent of `moderate/explicit9/`.
 - `cgpt/order31/` and `cgpt/exact-stage-gaps/` are checked and recorded (FINDINGS 112, 113, 122, 123).
 
 ## Results: where they are
