@@ -96,4 +96,4 @@ Not scheduled: stage counts strictly between p and the minimum (how many merged 
 
 **Diagonally implicit methods (2026-12-08).** At least 5q-15 stages for p = 2q >= 12 and 5q-12 for p = 2q+1 >= 13: `dirk/lower/NOTES.md`, checked in `checks/dirk_lower/`. SDIRK methods with at most p^2/8 + 15p/8 stages: `dirk/upper/NOTES.md`, checked in `checks/dirk_upper/`. Open: 20 or 21 stages at order 14, 23 or 24 at order 15.
 
-**One more stage (2026-12-08).** For linear problems, 22 stages suffice at order 13 (the lower bound) and 25 at order 14: `one_more/pattern/NOTES.md`, checked and certified in `checks/one_more_pattern/`.
+**One more stage (2026-12-08).** For linear problems, 22 stages suffice at order 13 (the lower bound) and 25 at order 14: `one_more/pattern/NOTES.md`, checked and certified in `checks/one_more_pattern/`. At order 12, 19 stages suffice (the lower bound): `one_more/order12/NOTES.md`, checked in `checks/one_more_order12/`. In progress: order 14 with 24 stages (`one_more/order14/`) and nonlinear order 12 with 19 stages (`one_more/order12_nonlinear/`).

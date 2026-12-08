@@ -1,0 +1,14 @@
+rejected: Krawczyk test around a shifted centre
+rejected, as it must be: c off by 1e-30 -> ('A not triangular', 9, 9, -1.322107246332902e-28)
+rejected, as it must be: x off by 1e-30 -> ('A not triangular', 9, 9, -4.997029290333383e-30)
+   on e1=e2=0: residuals ['-9.4e-204', '8.9e-203', '-9.6e+06']
+rejected, as it must be: e1=e2=0 but e3 != 0 -> ('A not triangular', 10, 10, -0.0016551582574540773)
+rejected, as it must be: old zero with a changed tL -> 
+rejected, as it must be: zero of the system with a changed tL -> ('A not triangular', 9, 9, 0.2523664079123636)
+   T = 1/50: certified zero (c,g,x) = ['0.6406053286', '0.1831647828', '0.6014466308']
+   conditions with the triangular, not diagonalizable C: words 4095, violated 0; entry C(12,11) = -0.0200
+rejected, as it must be: Jordan block (T = 1/50) -> ('Jordan block', 12, 11, -0.02)
+rejected: A changed by 1e-45, violated conditions: 4072
+rejected, as it must be: c9 = c (division by 0) -> interval contains 0
+rejected, as it must be: c2 = c6 -> interval contains 0
+ALL CONTROLS BEHAVE AS EXPECTED

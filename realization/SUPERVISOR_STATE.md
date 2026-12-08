@@ -15,16 +15,15 @@ Updated 2026-12-08, about 03:50.
 - The laptop shell is zsh with `noclobber`: see the section in the project's `CLAUDE.md`, and mention it in every agent brief.
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 
-## Done (FINDINGS.md items 46 to 62, `stage_bounds.md`, `realization/PLAN.md`; all committed, nothing pushed)
+## Done (FINDINGS.md items 46 to 63, `stage_bounds.md`, `realization/PLAN.md`; all committed, nothing pushed)
 - *Explicit:* lower bounds 5q-11, 5q-8 (19, 22, 24, ... at p = 12, 13, 14, ...); growth p^{3/2}; better bounds from p = 32; methods with (2/3)p^{3/2} + 3p + O(sqrt p) stages (`nonlinear/PROOF.md`); exact methods of orders 8, 10 to 14 with 11, 16, 19, 22, 26, 29 stages. Priority for the p^{3/2} theorem is M. Moenius's (preprint of 2026-12-06, checked).
-- *Linear problems (FINDINGS 60):* order 13 needs exactly 22 stages, order 14 needs 24 or 25 (existence certified).
+- *Linear problems (FINDINGS 60, 63):* order 12 needs exactly 19 stages, order 13 exactly 22, order 14 needs 24 or 25 (existence certified).
 - *DIRK (FINDINGS 57 to 59):* lower bounds 15, 18, 20, 23, 25, 28, 30, 33, 35 at p = 12..20, written up in `writeup/proof/dirk_bounds.tex` (checked, committed; it reads references from `short_proofs.aux`; the user may edit it, so re-read it before any change). A method of order 19 with 37 stages (Zhang: 38), numerical. SDIRK: at most p^2/8 + 15p/8 stages; the lower bound p(p+2)/8 is Zhang's.
 - *Nonnegative explicit methods, A, b >= 0 (FINDINGS 61, 62):* order 5 needs exactly 7 stages; methods with 10, 14, 20, 32 stages at orders 6 to 9; lower bounds 8 at order 6 and 2p-4 for p >= 7; growth p^3 log p, upper bound (2/3)p^3 log p (sharper form from a ChatGPT note). Positivity coefficient gamma > 0 only for p <= 5; a 7-stage method of order 5 has 0.385 < gamma < 0.495. No overlap found with Ruuth and Spiteri 2002, 2004 or arXiv:2611.07981. The user thinks that the citation of [18] in the 2018 paper is a mistake.
 
-## Agents running (six), and what to do with their results
+## Agents running (five), and what to do with their results
 | Task | Directory | Notes |
 |---|---|---|
-| Check: linear order 12 with 19 stages (= lower bound) | `checks/one_more_order12/` | Checks `one_more/order12/` (finished, not committed). The supervisor tested the tableau with separate code (relative errors below 1e-55). If it passes: FINDINGS 63, `stage_bounds.md`, PLAN, commit both. **Theorem confirmed** (`CHECK.md`); only the result of a supplementary nonlinear search is still to be filled in. |
 | Explicit: order 17 with 37 stages, then 18 to 20 (41, 45, 50), then 15 (30) | `moderate/explicit2/` | Zhang: 38, 42, 46, 51, 31. Approved by the user after a permission check had refused an earlier build command. `moderate/explicit/` has the candidates and the recipe (not committed; commit it together with the first success, or as unverified notes if the user wants). **Found: 37, 41, 45, 50 stages at orders 17 to 20** (`methods/`); all pass the supervisor's series test; all-trees test done through order 19, running for order 20. Now working on order 15. Test every method from its file with `checks/moderate_dirk/series_test.py` before reporting it. |
 | Nonlinear order 12 with 19 stages: exclude or construct | `one_more/order12_nonlinear/` | Started 03:45, cores 52-53. Zhang: 20. Uses the Proposition in Section 5 of `checks/one_more_order12/CHECK.md`. |
 | DIRK: order 20 with 41 stages, then p = 14 to 18, SDIRK at 19, 20 | `moderate/dirk2/` | Zhang: 42 at order 20. **Found** (`methods/order20_41.txt`), also order 19 with 37 stages and small coefficients; both pass the supervisor's series test. Context 383k tokens: told to finish its notes and stop. A new agent may continue with Section 4 of its notes. |

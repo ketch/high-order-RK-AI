@@ -1,0 +1,17 @@
+ok (20 identities): u4, rho6: recurrences
+   rho6 at stages 2,3,6 (factored): -c*(c - 2*c3)*(c - c6)/(c2*(c - c2)*(c2 - c3)*(c2 - c6)) | c*(c - 2*c2)*(c - c6)/(c3*(c - c3)*(c2 - c3)*(c3 - c6)) | -c*(c**2*c6 - c*c2*c3 - c*c2*c6 - c*c3*c6 + 2*c2*c3*c6)/(c6**2*(c - c6)*(c2 - c6)*(c3 - c6))
+ok (37 identities): u3 (length<=3), u4, rho6 (length<=4) act on all word columns of the opening as the stated functionals
+ok (16 identities): stages 7 and 8 (degrees 1..4), any c6,c7,c8,w
+   alpha8 = -c7*(c6 - c8)/(c8*(c - c6)) ; beta8 = c7*(-2*c**2*c6 + 8*c**2*c8 + c*c6*c8**2*w - 12*c*c6*c8 - 6*c*c8**2 + 12*c6*c8**2)/(c**2*c8*(c - c6)) ; kappa-mu = -c*(c - c6)/(c6*c7)
+ok (10 identities): stage 9: f9 J = z7, f9 (t-c9) = 2 z7 + (c-c9) z8
+ok (5 identities): reflected stage: f9 J = z8 + a z7 for all a, v
+ok (5 identities): reflected stage: f9 (t-x) = theta z7, with a,w,v,theta:
+    a = -3*(-3*g + 2*x)/(g*(-g + x))
+    theta = 6*(5*g**2 - 6*g*x + 2*x**2)/(g**2*(-g + x))
+    v0 = -6*(g**4 + 5*g**2*kappa1*x**2 - g**2*x**2 - 6*g*kappa1*x**3 - 2*g*x**3 + 2*kappa1*x**4 + 2*x**4)/(g**2*x**3*(-g + x))
+    w0 = 3*(-g**3 - 3*g*kappa1*x**2 + 3*g*x**2 + 2*kappa1*x**3 - 2*x**3)/(g*x**2*(-g + x))
+ok (5 identities): the same with f9 (t-x) = theta z7 + T z8 (formulas used in certify_own.py)
+    kappa' numerator -3300*g**6*x**3 + 1320*g**5*x**4 + 6600*g**5*x**3 - 3300*g**4*x**4 - 4200*g**4*x**3 - 120*g**4*x**2 + 20*g**4*x - g**4 + 2400*g**3*x**4 + 1200*g**3*x**3 - 720*g**2*x**4 - 120*g**2*x**3 + g**2*x**2 + 80*g*x**4 + 2*g*x**3 - 2*x**4 
+    kappa' denominator x**2*(5*g**2 - 6*g*x + 2*x**2)
+ok (11 identities): <om tL> = om(1), deg om<=5;  <(1-t)L f> = 0 for f(0)=0, deg f<=5
+ALL EXACT IDENTITIES HOLD

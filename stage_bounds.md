@@ -38,7 +38,7 @@ source could not be accessed.
   `realization/superlinear/step_two/NOTES.md`).
   *The rate is optimal for linear problems:* explicit methods with about $\frac23p^{3/2}$ stages satisfy all caterpillar conditions of order $p$
   (FINDINGS 52, 53, `realization/quadratic/`), for example 24, 61 and 184 stages at orders 12, 20 and 40. They do not have this order for nonlinear problems, so the upper bounds in the table above are not affected.
-  *Order 13 needs exactly 22 stages for linear problems*, and order 14 needs 24 or 25 (FINDINGS 60; existence proved with interval arithmetic).
+  *For linear problems, order 12 needs exactly 19 stages and order 13 exactly 22*, and order 14 needs 24 or 25 (FINDINGS 60, 63; existence proved with interval arithmetic).
   *Nonlinear problems have the same rate:* M. Moenius (doi:10.5281/zenodo.24887326, 2026-12-06; checked here, not peer reviewed) proves the lower bound with the same leading
   constant, one day before ours, and constructs methods of order $p$ with $\frac43p^{3/2}+O(p^{5/4})$ stages (FINDINGS 54).
   With our methods for linear problems this improves to at most $\frac23p^{3/2}+4p$ stages for every $p\ge3$ (FINDINGS 55, `realization/nonlinear/PROOF.md`).
@@ -46,7 +46,7 @@ source could not be accessed.
   20, 23, 26 at these orders and 31, 34, 38, 42, 46, 51 at orders 15 to 20 (note §, read again 2026-12-08, not checked here).
 
   The values for $p\le 11$ are attained, so up to order 11 explicit methods with $c=A\mathbf 1$ need the same number of
-  stages for $y'=M(t)y$ as for nonlinear problems. Whether this continues at order 12 is open. The results up to
+  stages for $y'=M(t)y$ as for nonlinear problems. Whether this continues at order 12 is open: 19 stages are the minimum for linear problems, and for nonlinear problems 20 are claimed (Zhang) and 19 are not excluded. The results up to
   order 11, and $\lceil 3p/2\rceil$ for $p\ge 12$, are in `writeup/proof/short_proofs.tex` (order 10 there over $\mathbb R$ only); earlier,
   weaker improvements from order 12 on are in `realization/order12/README.md` and `realization/order13/PROOF.md` (FINDINGS 46-48). The separate proofs, each checked independently,
   are in `realization/order8/`, `order9/`, `order10_short/` and `order11/`; the checks are in `realization/checks/`
