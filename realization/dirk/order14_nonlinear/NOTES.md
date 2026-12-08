@@ -1,6 +1,6 @@
 # DIRK methods of order 14 for all rooted trees: 20 stages suffice
 
-Date: 2026-12-08. One agent. **Not checked independently, not peer reviewed, not formalized.**
+Date: 2026-12-08. One agent. Checked independently: `../../checks/dirk_order14_nonlinear/CHECK.md` has its own existence proof and certificates for all three stored methods, confirms Lemmas 1 and 2 and the side result, and lists four small corrections in its Section 8 (none changes a result). Not peer reviewed, not formalized.
 Labels: [P] proved here by hand; [I] proved with ball arithmetic (`certify.py`); [N] numerical; [Q] quoted; [C] conjecture or count.
 O14 = `../order14/NOTES.md`, LOWER = `../lower/NOTES.md`, UPPER = `../upper/NOTES.md`, E12 = `../../one_more/order12_nonlinear/NOTES.md` (explicit, order 12, 19 stages).
 Notation of O14: E_k = columns of words of length <= k, F_k = those with polynomial 0 ("defects of degree <= k"), d_k = dim F_k, U(j) = residual polynomials in tP_{j-1}, K = t P_6^{(1,1)}(2t-1), J = integration from 0, delta_y: f -> f(y), J_y: f -> (Jf)(y). K^Z = columns supported on the stages in Z.

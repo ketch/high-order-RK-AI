@@ -1,0 +1,23 @@
+== control shift
+CONTROL: center shifted by 1e-40
+  Krawczyk: box radius 1.00e-90, largest image radius 5.37e-148, largest shift 1.00e-40: failed; box contains no zero
+== control moment
+CONTROL: int (1-t)^3 t^4 changed by 1e-40 after Newton's method
+  Krawczyk: box radius 1.00e-90, largest image radius 5.37e-148, largest shift 3.71e-32: failed; box contains no zero
+== control pairing
+CONTROL: the four numbers X are declared superfluous
+  Krawczyk: box radius 1.00e-90, largest image radius 5.42e-40, largest shift 9.10e-107: failed
+    if must and not ok: raise ArithmeticError('Krawczyk test failed')
+ArithmeticError: Krawczyk test failed
+== control node
+  Krawczyk: box radius 1.00e-90, largest image radius 5.37e-148, largest shift 2.25e-473: PASSED
+CONTROL: c_9 changed by 1e-40 after the certificate
+sanity test, orders 1..13: 20299 trees; residuals excluding 0: 4040 of 4096 caterpillars, 16136 of 16203 other trees; largest |residual| bound 6.49e-40; order 15: 0 of 0 trees (two or more subtrees) exclude 0
+== control k3
+  Krawczyk: box radius 1.00e-90, largest image radius 5.37e-148, largest shift 2.25e-473: PASSED
+CONTROL: k3^ changed by 1e-40 after the certificate
+sanity test, orders 1..13: 20299 trees; residuals excluding 0: 0 of 4096 caterpillars, 210 of 16203 other trees; largest |residual| bound 3.44e-46; order 15: 0 of 0 trees (two or more subtrees) exclude 0
+== control diag
+  Krawczyk: box radius 1.00e-90, largest image radius 5.37e-148, largest shift 2.25e-473: PASSED
+CONTROL: a_13,13 + 1e-40, a_13,12 - 1e-40
+sanity test, orders 1..13: 20299 trees; residuals excluding 0: 4083 of 4096 caterpillars, 16203 of 16203 other trees; largest |residual| bound 2.87e-35; order 15: 0 of 0 trees (two or more subtrees) exclude 0

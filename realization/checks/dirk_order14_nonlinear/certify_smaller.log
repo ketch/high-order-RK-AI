@@ -1,0 +1,20 @@
+file s20_p14_smaller.txt | a_33 = 1/10 | a_44 = 3/20
+fixed parameters (the rational numbers given by the file): k3^ = 0.027799575233..., h6^ = 1.162237818988...
+pairings that are equations: X11 X12 X21 X22 Y11 Z11 Z12 Z22 | that must follow: Y12 Y21 Y22 Z21
+  Newton: |F| 5.09e-85, |dx| 2.72e-88
+  Newton: |F| 1.03e-169, |dx| 2.80e-170
+  Newton: |F| 1.63e-337, |dx| 5.88e-339
+  Newton: |F| 6.44e-474, |dx| 1.06e-472
+  Newton: |F| 1.34e-474, |dx| 4.61e-473
+16 equations (5 nodes, 8 pairings, 3 for the trees) for 16 unknowns
+  Krawczyk: box radius 1.00e-90, largest image radius 5.37e-148, largest shift 2.25e-473: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 5.37e-428, largest shift 2.25e-473: PASSED
+241 numbers certified nonzero; the smallest: 5 x 5 minor of F_6 (left) on stages 2..6 6.20e-27, 5 x 5 minor of F_6 (right) on stages 2..6 4.10e-10, eta_15 7.00e-7, right part of t, stage 15 6.48e-4, right node difference 8, 5 1.60e-3, left z of stage 2 4.19e-3
+smallest node difference 1.60e-3 | det[t, ct, K(c)] 9.66e-1 | determinant for pairings 8.15e-1
+explicit stages: [1, 5, 7, 9, 12, 14, 16, 20] | row sums equal nodes: True
+t_i: 0 0 0 0 1 0 5.779 -3.313 -6.731 -0.8698 -3.559 -0.7562 -0.1675 0.7332 926.4 -0.05914 -12.62 22.81 -4.543 0
+largest radius of a coefficient: A 5.26e-398, b 6.24e-404
+largest distance from the stored tableau: A 4.01e-83, b 6.91e-86
+max |a_ij| 1.15e4, max |b_i| 1.02e1 | time 4 s
+sanity test, orders 1..14: 53272 trees; residuals excluding 0: 0 of 8192 caterpillars, 0 of 45080 other trees; largest |residual| bound 1.28e-390; order 15: 1000 of 1000 trees (two or more subtrees) exclude 0
+time 36 s

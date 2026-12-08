@@ -16,7 +16,7 @@ Updated 2026-12-08, about 03:50.
 - The laptop shell is zsh with `noclobber`: see the section in the project's `CLAUDE.md`, and mention it in every agent brief.
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 
-## Done (FINDINGS.md items 46 to 70, `stage_bounds.md`, `realization/PLAN.md`; all committed, nothing pushed)
+## Done (FINDINGS.md items 46 to 71, `stage_bounds.md`, `realization/PLAN.md`; all committed, nothing pushed)
 - *Explicit:* lower bounds 5q-11, 5q-8 (19, 22, 24, ... at p = 12, 13, 14, ...); growth p^{3/2}; better bounds from p = 32; methods with (2/3)p^{3/2} + 3p + O(sqrt p) stages (`nonlinear/PROOF.md`); exact methods of orders 8, 10 to 14 with 11, 16, 19, 22, 26, 29 stages. Priority for the p^{3/2} theorem is M. Moenius's (preprint of 2026-12-06, checked).
 - *Linear problems (FINDINGS 60, 63):* order 12 needs exactly 19 stages, order 13 exactly 22, order 14 needs 24 or 25 (existence certified).
 - *DIRK (FINDINGS 57 to 59):* lower bounds 15, 18, 20, 23, 25, 28, 30, 33, 35 at p = 12..20, written up in `writeup/proof/dirk_bounds.tex` (checked, committed; it reads references from `short_proofs.aux`; the user may edit it, so re-read it before any change). Methods of order 19 with 37 stages (Zhang: 38) and order 20 with 41 (Zhang: 42), numerical (FINDINGS 59, 64). SDIRK: at most p^2/8 + 15p/8 stages; the lower bound p(p+2)/8 is Zhang's.
@@ -25,10 +25,9 @@ Updated 2026-12-08, about 03:50.
 ## Agents running (five), and what to do with their results
 | Task | Directory | Notes |
 |---|---|---|
-| Nonlinear order 13 with 22 stages (= lower bound; Zhang 23), same idea | `one_more/order13_nonlinear/` | Started 05:30, cores 51, 60, 61. Next candidate: order 14 with 25 stages (Zhang 26). |
+| Existence proof and check: classical order 13 with 22 stages | `checks/order13_nonlinear/` | Started 06:10, cores 51, 60, 61. **The method exists numerically** (`one_more/order13_nonlinear/`, FINDINGS 71; all 20,299 conditions to 3.1e-104 with the supervisor's program). If it passes: rewrite FINDINGS 71 and the row for order 13 in `stage_bounds.md` (minimum 22). Later: smaller coefficients (`efast.py` there). |
 | Nonlinear order 14 with 25 stages (Zhang 26) | `one_more/order14_nonlinear/` | Started 05:20, cores 52-53. Same idea as at order 12. |
 | Order 12 with 19 stages: choose the free parameters well | `one_more/order12_opt/` | Started 05:25, core 50. |
-| Check: existence proof, DIRK classical order 14 with 20 stages | `checks/dirk_order14_nonlinear/` | Started 05:45, cores 62-63. The methods are committed as numerical (FINDINGS 70). If it passes: rewrite FINDINGS 70 (minimum 20), PLAN. Possible next step: orders 15 and 16 (lower bounds 23, 25; Zhang 24, 27), linear problems first. |
 | Nonnegative order 6: exclude 9 stages completely | `nonneg/order6b/` | Started 05:35, cores 48-49. Patterns IIIa, IIIb are open; I and II are excluded by the checker of `nonneg/order6/` and need a second look. If complete: the minimum is 10. |
 | Linear order 14 with 24 stages: complete the nonexistence proof | `one_more/order14_proof2/` | Started 05:15, cores 54-55. Continues `one_more/order14_proof/` (finished at 383k tokens; unchecked, not committed): forced structure up to special points, corrected list of half types, some pairs excluded, many types open (table 7a there). `one_more/order14/` contains errors (its types A, B, C do not exist). If proved: independent check, then lower bound 25 at order 14. |
 
@@ -52,7 +51,8 @@ Scratchpad: `agents.txt` (agent ids), `agent_context.py` (context sizes), `cat_o
 - Linear order 14 with 24 stages: no proof yet, but the possible structures are reduced to a finite list of cases; two agents continue (symbolic, and exhaustive over finite fields).
 - **Explicit classical order 12 needs exactly 19 stages** (Zhang 20): methods found, existence proved and independently checked, committed (FINDINGS 67). Best method so far: `one_more/order12_nonlinear/methods/s19_p12_small.txt`, coefficients up to 137.5.
 - Explicit order 15 with 30 stages: existence proved and checked, committed (FINDINGS 68). The author's command to empty its scratch folder `moderate/cert15/tmp/` was refused by a permission check; the folder is still there and the user may delete it.
-- **DIRK classical order 14 with 20 stages found** (Zhang 21; equal to the lower bound): numerically certain, committed (FINDINGS 70), existence proof being checked.
+- **DIRK classical order 14 needs exactly 20 stages over the reals** (Zhang 21): methods found, existence proved and independently checked, committed (FINDINGS 70).
+- **Explicit classical order 13 with 22 stages found** (Zhang 23; equal to the lower bound): numerically certain, committed (FINDINGS 71); existence proof in progress. One command of its author was refused by a permission check (a 100 s search over the complex numbers on the laptop); it was not repeated and the result does not depend on it.
 - The supervisor's context passed 400k tokens at 05:15 on 2026-12-08.
 - Linear order 14 with 24 stages: an exhaustive enumeration over 24 small prime fields (`one_more/order14_enum/`, unchecked, not committed) finds no systematic solution: strong evidence that 24 stages are impossible, not a proof. The same program finds the known methods at order 12.
   **Refused command:** a permission check refused this agent's run of the enumeration on the laptop (no memory cap, partly no time limit). The agent did not repeat it on the laptop, but ran the same enumeration on the workstation with memory caps, which was the place assigned in its brief. The brief also said not to rerun a refused command in another form, so the user should know and judge.

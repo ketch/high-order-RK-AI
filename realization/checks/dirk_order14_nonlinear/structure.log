@@ -1,0 +1,30 @@
+== smaller
+columns dim F_1..F_7 [0, 0, 1, 2, 3, 5, 7] smallest accepted 0.00325 largest rejected 6.18e-99
+rows, reflected dim F_1..F_7 [0, 0, 1, 2, 3, 5, 7] smallest accepted 0.0172 largest rejected 8.6e-103
+F_5 on W: 1.81e-99
+distance of e_2, e_3, e_4, e_6 from F_6: ['8.51e-100', '1.59e-99', '1.69e-99', '9.72e-100']
+t ['0.0', '0.0', '0.0', '0.0', '1.0', '0.0', '5.779', '-3.313', '-6.731', '-0.8698', '-3.559', '-0.7562', '-0.1675', '0.7332', '926.4', '-0.05914', '-12.62', '22.81', '-4.543', '3.246e-98'] distance from F_6 4.02e-100
+distance from F_7: ct 2.5e-97  K(c)-e_20/b_20 2.44e-97 (size 145.0 , entry 20 1.13 )  K(c) alone 54.9
+b on Z ['0.0', '0.0', '0.0', '0.0']  b t^2 8.05e-99  b c t^2 9.48e-99  b t k 3.88e-99  1/b_20 54.9
+bA - b(1-c): 4.36e-105  Ac - c^2/2: 7.72e-103
+b_i m_i: 5.17e-106  size of m 0.000132  nodes outside [0,1]: [(15, '-0.16224')]
+== second
+columns dim F_1..F_7 [0, 0, 1, 2, 3, 5, 7] smallest accepted 0.000178 largest rejected 1.55e-97
+rows, reflected dim F_1..F_7 [0, 0, 1, 2, 3, 5, 7] smallest accepted 0.0329 largest rejected 1.8e-100
+F_5 on W: 8.41e-98
+distance of e_2, e_3, e_4, e_6 from F_6: ['5.13e-100', '3.86e-100', '6.45e-100', '1.66e-100']
+t ['0.0', '0.0', '0.0', '0.0', '1.0', '0.0', '5.689', '-3.12', '-8.568', '-0.8258', '-1.258', '-0.6922', '0.8952', '8.124', '1.087e+4', '-0.3257', '7.649', '1.708', '-5.203', '6.016e-99'] distance from F_6 7.84e-102
+distance from F_7: ct 7.13e-98  K(c)-e_20/b_20 6.0e-98 (size 4.28e+3 , entry 20 1.05 )  K(c) alone 55.0
+b on Z ['0.0', '0.0', '0.0', '0.0']  b t^2 3.03e-99  b c t^2 -1.24e-99  b t k -5.47e-100  1/b_20 55.0
+bA - b(1-c): 1.12e-105  Ac - c^2/2: 1.73e-101
+b_i m_i: 1.37e-106  size of m 0.000149  nodes outside [0,1]: [(15, '-0.42183')]
+== first
+columns dim F_1..F_7 [0, 0, 1, 2, 3, 5, 7] smallest accepted 0.000278 largest rejected 5.27e-97
+rows, reflected dim F_1..F_7 [0, 0, 1, 2, 3, 5, 7] smallest accepted 0.0114 largest rejected 6.99e-102
+F_5 on W: 4.27e-97
+distance of e_2, e_3, e_4, e_6 from F_6: ['2.33e-98', '1.85e-98', '2.99e-98', '4.46e-99']
+t ['0.0', '0.0', '0.0', '0.0', '1.0', '0.0', '5.703', '-3.178', '-7.871', '-0.8375', '-1.938', '-0.7093', '0.03958', '6.567', '9357.0', '-0.2601', '69.45', '-8.168', '1.323', '-1.442e-98'] distance from F_6 2.9e-100
+distance from F_7: ct 2.76e-97  K(c)-e_20/b_20 2.61e-98 (size 4.06e+3 , entry 20 1.07 )  K(c) alone 54.9
+b on Z ['0.0', '0.0', '0.0', '0.0']  b t^2 -1.22e-98  b c t^2 4.72e-98  b t k 1.77e-98  1/b_20 54.9
+bA - b(1-c): 1.74e-105  Ac - c^2/2: 7.58e-101
+b_i m_i: 8.71e-106  size of m 0.000144  nodes outside [0,1]: [(15, '-0.41646'), (17, '-0.040843')]
