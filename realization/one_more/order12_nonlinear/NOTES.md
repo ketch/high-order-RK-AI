@@ -61,7 +61,7 @@ Middle equations (`search_I1.py`, `logs/middle_*.log`, 2 runs of 25 minutes): ab
 | (c_7/a, c_8/a, c_9/a, a, c_10/a) | methods found |
 |---|---|
 | 0.24354, 0.65891, 3.22211, 0.47684, 4.70690 | first method; 54 starts gave 19 methods (all max abs a = 24197, which comes from the first 11 stages) |
-| 0.15409, 1.83947, 0.47165, 0.58128, 1.56070 | yes, **max abs a = 137.5**, nodes in [0, 1.07]: `logs/small_coefficients.txt`, not yet in high precision |
+| 0.15409, 1.83947, 0.47165, 0.58128, 1.56070 | yes, **max abs a = 137.5**, nodes in [0, 1.07]: `logs/small_coefficients.txt`. Added by the supervisor: refined to 100 digits with `hp.py` (`methods/s19_p12_small.txt`, `logs/hp_small.log`); all 7813 conditions hold to 1.1e-97 in a separate test. Not certified |
 | 0.23603, 0.55234, 1.60182, 0.52686, 1.74284 | one found with max abs a = 3.4e5 |
 | 0.17126, 0.50904, 1.92735, 0.43011, 2.20388 | none; few starts passed the accuracy test, so no conclusion |
 | 0.45350, 0.21363, ...; 0.36302, 0.15183, ...; 0.25613, 0.23224, ...; 1.06257, -0.46496, ... | none or not tried. Nearly all starts were rejected by the accuracy test; the last two were seen to be degenerate or ill-conditioned. No conclusion |
@@ -90,7 +90,7 @@ Middle equations (`search_I1.py`, `logs/middle_*.log`, 2 runs of 25 minutes): ab
 
 ## 9. Next steps
 
-1. Independent check, then record 19 as the minimum at order 12. 2. Put the solution with max |a| = 137.5 in high precision (`hp.py OUT DIGITS c11 u1..u9`, order of u: the five middle numbers, r2, r3, r6, rs; the file lists c11, r2, r3, r6, then rs) and certify it. 3. Use the free parameters and c_2 to reduce coefficients and the error constant; study a reflected end of type A-II. 4. The same idea (do not assume that F_(k+1) is <t, ct> on W) at orders 13 and 14.
+1. Independent check, then record 19 as the minimum at order 12. 2. Certify the solution with max |a| = 137.5 (high precision: done, `hp.py OUT DIGITS c11 u1..u9`, order of u: the five middle numbers, r2, r3, r6, rs; the file lists c11, r2, r3, r6, then rs) and certify it. 3. Use the free parameters and c_2 to reduce coefficients and the error constant; study a reflected end of type A-II. 4. The same idea (do not assume that F_(k+1) is <t, ct> on W) at orders 13 and 14.
 
 ## 10. Files
 
