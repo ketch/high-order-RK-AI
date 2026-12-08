@@ -1,0 +1,24 @@
+it 0 dps 40 |F1..8| 0.00751 F9 1.55 |du| 6.93e-5
+it 1 dps 80 |F1..8| 1.04e-6 F9 -0.000240 |du| 7.07e-9
+it 2 dps 130 |F1..8| 1.40e-14 F9 -3.21e-12 |du| 8.59e-17
+it 3 dps 130 |F1..8| 2.43e-30 F9 -5.59e-28 |du| 1.42e-32
+it 4 dps 130 |F1..8| 6.83e-62 F9 -1.57e-59 |du| 3.99e-64
+it 5 dps 130 |F1..8| 7.35e-116 F9 -4.11e-114 |du| 2.14e-116
+time 30.321488857269287
+sum-of-row check 0
+c ['0', '0.15894757', '0.23842136', '0.47684272', '0.47684272', '0.11612890', '0.11612890', '0.31419848', '1.5364400', '2.2444511', '-0.20130000', '1.7078494', '1.6466667', '-0.11585010', '0.66681572', '0.66681572', '1.2453470', '0.86976493', '1.0000000']
+b ['0.045003', '0e-116', '0e-113', '0e-114', '0.14809', '0e-113', '0.16435', '0.20491', '-0.0047003', '1.4337e-6', '0.00069936', '-0.0021151', '0.0051040', '-0.0037576', '-0.0048905', '0.21504', '0.0051655', '0.19670', '0.030400']
+max|a| 24196.6
+order 1 trees 1 max residual 3.59e-123
+order 2 trees 1 max residual 6.97e-122
+order 3 trees 2 max residual 5.35e-121
+order 4 trees 4 max residual 1.73e-120
+order 5 trees 9 max residual 4.28e-120
+order 6 trees 20 max residual 9.32e-120
+order 7 trees 48 max residual 1.89e-119
+order 8 trees 115 max residual 3.66e-119
+order 9 trees 286 max residual 6.87e-119
+order 10 trees 719 max residual 1.26e-118
+order 11 trees 1842 max residual 2.29e-118
+order 12 trees 4766 max residual 4.10e-118
+order 13 trees 12486 max residual 4.94e-5

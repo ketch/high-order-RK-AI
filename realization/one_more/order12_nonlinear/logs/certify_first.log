@@ -1,0 +1,13 @@
+it 0 dps 40 |F1..8| 6.20e-26 F9 6.32e-24 |du| 1.50e-26
+it 1 dps 80 |F1..8| 6.20e-26 F9 -8.73e-24 |du| 1.50e-26
+it 2 dps 160 |F1..8| 1.55e-50 F9 3.61e-48 |du| 2.25e-52
+it 3 dps 230 |F1..8| 3.58e-102 F9 8.32e-100 |du| 5.32e-104
+it 4 dps 230 |F1..8| 8.31e-182 F9 1.92e-179 |du| 3.81e-184
+it 5 dps 230 |F1..8| 1.58e-215 F9 -2.32e-214 |du| 4.79e-216
+R = 1e-90; |F_i| on the polydisc <= ['1.38e-76', '3.23e-71', '1.33e-68', '1.12e-64', '6.44e-64', '9.18e-37', '1.75e-34', '2.87e-34']
+|F(x0)| <= 3.38e-209
+Krawczyk-type test passed: exact real zero within 1e-170 of x0; largest bound / r = 1.85e-24
+smallest difference of nodes outside the three pairs 0.042819 (2, 6)
+largest radius of an entry of A,b 2.81e-118 5.49e-123
+det [0.00012540 +/- 1.68e-9] gamma [350.94 +/- 3.94e-4]
+all intervals for the 7813 conditions contain 0: True ; all |residuals| <= 1.49e-115

@@ -16,7 +16,7 @@ source could not be accessed.
 | 9 | 13‡¶ | 13 | exact‡¶ | Khashin 2009 (numerical, with filtrated simplifying assumptions); Moenius 2026 (exact algebraic coefficients, preprint, not peer reviewed; order 9 verified exactly here) |
 | 10 | 15¶ | 15 | exact¶ | Stepanov 2025 (ETNA 63, analytic derivation). Earlier: 16 (Zhang 2024, numerical), 17 (Hairer 1978; Ono 2003; Feagin 2007), 18 (Curtis 1975) |
 | 11 | 17¶ | 17 | exact¶ | Zhang, `RKResearch`, Dec 2026 (AI-generated, not peer reviewed; a real 17-stage tableau with a Lean proof, built and checked with Palomar's comparator here, FINDINGS 31). Before that: 18, 2026-12-04, this project: an EXACT order-11 method with 18 stages (coefficients in the degree-8 field of the Lobatto-7 nodes), all 3047 order conditions verified exactly by two independent scripts (`analysis/certify18/`, `search/solutions/s18_p11_exact_lob18_k156A.txt`); not peer reviewed. Previously 25 (Feagin's order-12 method). Numerical 19- and 18-stage methods: FINDINGS 20, 25 |
-| 12 | 19¶ | 22 (20 claimed§) | open | this project, 2026-12-08, exact rational coefficients, all order conditions checked (FINDINGS 56), not peer reviewed. Published: 25, Feagin 2012 (NPSC 20), with embedded order 10 |
+| 12 | 19¶ | 22 (20 claimed§; **19 numerically**, FINDINGS 67) | open | this project, 2026-12-08, exact rational coefficients, all order conditions checked (FINDINGS 56), not peer reviewed. Published: 25, Feagin 2012 (NPSC 20), with embedded order 10 |
 | 13 | 22¶ | 26 (23 claimed§) | open | this project, 2026-12-08 (as at order 12). Published: 35, Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
 | 14 | 24¶ | 29 (26 claimed§) | open | this project, 2026-12-08 (as at order 12). Published: 35, Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
 | general $p$ | $5q-11$ for $p=2q\ge12$, $5q-8$ for $p=2q+1\ge11$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
@@ -47,7 +47,7 @@ source could not be accessed.
   *Numerical methods of this project* (80 digits, all order conditions tested, existence of exact methods not proved) have 30, 37, 41, 45, 49 stages at orders 15, 17, 18, 19, 20 (FINDINGS 66).
 
   The values for $p\le 11$ are attained, so up to order 11 explicit methods with $c=A\mathbf 1$ need the same number of
-  stages for $y'=M(t)y$ as for nonlinear problems. Whether this continues at order 12 is open: 19 stages are the minimum for linear problems, and for nonlinear problems 20 are claimed (Zhang) and 19 are not excluded. The results up to
+  stages for $y'=M(t)y$ as for nonlinear problems. Whether this continues at order 12 is open: 19 stages are the minimum for linear problems; for nonlinear problems a 19-stage method is known numerically (100 digits, FINDINGS 67), and the proof that an exact one exists is being checked. The results up to
   order 11, and $\lceil 3p/2\rceil$ for $p\ge 12$, are in `writeup/proof/short_proofs.tex` (order 10 there over $\mathbb R$ only); earlier,
   weaker improvements from order 12 on are in `realization/order12/README.md` and `realization/order13/PROOF.md` (FINDINGS 46-48). The separate proofs, each checked independently,
   are in `realization/order8/`, `order9/`, `order10_short/` and `order11/`; the checks are in `realization/checks/`

@@ -16,7 +16,7 @@ Updated 2026-12-08, about 03:50.
 - The laptop shell is zsh with `noclobber`: see the section in the project's `CLAUDE.md`, and mention it in every agent brief.
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 
-## Done (FINDINGS.md items 46 to 66, `stage_bounds.md`, `realization/PLAN.md`; all committed, nothing pushed)
+## Done (FINDINGS.md items 46 to 67, `stage_bounds.md`, `realization/PLAN.md`; all committed, nothing pushed)
 - *Explicit:* lower bounds 5q-11, 5q-8 (19, 22, 24, ... at p = 12, 13, 14, ...); growth p^{3/2}; better bounds from p = 32; methods with (2/3)p^{3/2} + 3p + O(sqrt p) stages (`nonlinear/PROOF.md`); exact methods of orders 8, 10 to 14 with 11, 16, 19, 22, 26, 29 stages. Priority for the p^{3/2} theorem is M. Moenius's (preprint of 2026-12-06, checked).
 - *Linear problems (FINDINGS 60, 63):* order 12 needs exactly 19 stages, order 13 exactly 22, order 14 needs 24 or 25 (existence certified).
 - *DIRK (FINDINGS 57 to 59):* lower bounds 15, 18, 20, 23, 25, 28, 30, 33, 35 at p = 12..20, written up in `writeup/proof/dirk_bounds.tex` (checked, committed; it reads references from `short_proofs.aux`; the user may edit it, so re-read it before any change). Methods of order 19 with 37 stages (Zhang: 38) and order 20 with 41 (Zhang: 42), numerical (FINDINGS 59, 64). SDIRK: at most p^2/8 + 15p/8 stages; the lower bound p(p+2)/8 is Zhang's.
@@ -26,7 +26,8 @@ Updated 2026-12-08, about 03:50.
 | Task | Directory | Notes |
 |---|---|---|
 | Explicit order 15 with 30 stages: existence proof | `moderate/cert15/` | Started 05:00, cores 52-53. From `moderate/explicit2/` (finished, committed, FINDINGS 66). |
-| Nonlinear order 12 with 19 stages: exclude or construct | `one_more/order12_nonlinear/` | Started 03:45, cores 50-51. Zhang: 20. Uses the Proposition in Section 5 of `checks/one_more_order12/CHECK.md`. |
+| Check: existence proof for classical order 12 with 19 stages | `checks/one_more_order12_nonlinear/` | Started 05:30, core 50. **The method exists numerically** (`one_more/order12_nonlinear/`, FINDINGS 67; all 7813 conditions to 2.4e-93 with the supervisor's own program). If the proof passes: rewrite FINDINGS 67 and the row for order 12 in `stage_bounds.md` (minimum 19), PLAN. |
+| Nonlinear order 13 with 22 stages (= lower bound; Zhang 23), same idea | `one_more/order13_nonlinear/` | Started 05:30, cores 51, 60, 61. Next candidate: order 14 with 25 stages (Zhang 26). |
 | Nonlinear DIRK order 14: 20 or 21 stages | `dirk/order14_nonlinear/` | Started 04:50, cores 62-63. Starts from Theorem 3, Lemma 4 and Section 8 of `dirk/order14/NOTES.md` (checked, committed, FINDINGS 65). Zhang: 21. |
 | Check: nonnegative methods of order 6 need at least 9 stages | `checks/nonneg_order6/` | Started 05:05, cores 48-49. Checks `nonneg/order6/` (finished, not committed): 8 stages excluded with computer assistance, 9 stages reduced to six stage orders. If it passes: FINDINGS 67, PLAN, commit. Then possibly an agent on the six patterns. |
 | Linear order 14 with 24 stages: complete the nonexistence proof | `one_more/order14_proof2/` | Started 05:15, cores 54-55. Continues `one_more/order14_proof/` (finished at 383k tokens; unchecked, not committed): forced structure up to special points, corrected list of half types, some pairs excluded, many types open (table 7a there). `one_more/order14/` contains errors (its types A, B, C do not exist). If proved: independent check, then lower bound 25 at order 14. |
@@ -50,3 +51,4 @@ Scratchpad: `agents.txt` (agent ids), `agent_context.py` (context sizes), `cat_o
 - Explicit methods with 30, 37, 41, 45, 49 stages at orders 15, 17, 18, 19, 20 (Zhang 31, 38, 42, 46, 51), numerical, two separate tests, committed (FINDINGS 66). Order 16 not improved.
 - Nonnegative methods of order 6: a proof that 8 stages are impossible (so 9 or 10) is being checked.
 - Linear order 14 with 24 stages: no proof yet, but the possible structures are reduced to a finite list of cases; two agents continue (symbolic, and exhaustive over finite fields).
+- **Explicit classical order 12 with 19 stages found** (Zhang 20; equal to the lower bound): numerically certain, existence proof being checked (FINDINGS 67).
