@@ -15,12 +15,12 @@ Updated 2026-12-08, about 02:55.
 - The laptop shell is zsh with `noclobber`: see the section in the project's `CLAUDE.md`, and mention it in every agent brief.
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 
-## Done (FINDINGS.md items 46 to 60, `stage_bounds.md`, all committed)
+## Done (FINDINGS.md items 46 to 61, `stage_bounds.md`, all committed)
 Explicit: lower bounds 5q-11, 5q-8; growth p^{3/2}; better bounds from p = 32; linear methods with (2/3)p^{3/2}; nonlinear methods with (2/3)p^{3/2} + 3p + O(sqrt p) (`nonlinear/PROOF.md`); exact methods of orders 8, 10 to 14 with 11, 16, 19, 22, 26, 29 stages. Moenius's preprint checked; priority for the p^{3/2} theorem is theirs (published 2026-12-06). SDIRK: at most p^2/8 + 15p/8 stages; the lower bound p(p+2)/8 is Zhang's.
 
 ## Agents running, and what to do with their results
 1. Done and committed (FINDINGS 58): DIRK lower bounds and their check.
-2. `nonneg/structure/` finished; check running in `checks/nonneg_structure/`. Claims: gamma > 0 implies p <= 5, and a rational 7-stage order-5 method has gamma > 0; s_+(5) = 7; s_+(p) >= 8, 10, 12 at p = 6, 7, 8 and 2p-4; growth p^3 log p.
+2. Done and committed (FINDINGS 61): `nonneg/structure/` and its check. Open: comparison with Ruuth and Spiteri 2002 (the user was asked for the paper).
 3. `nonneg/construct/` finished; check running in `checks/nonneg_construct/`. Nonnegative methods with 7, 10, 14, 20, 32 stages at orders 5 to 9 (certified; the supervisor tested all files with separate code), upper bound (32/3)(p+1)^3 log(2p) + 3p, gamma >= 0.1519 for a 7-stage order-5 method. `nonneg/order6/`: a new agent tries to exclude 9 stages at order 6. Later, once the definition of gamma is checked: maximize gamma at order 5.
 4. `moderate/explicit/` finished, not committed: no method built. Double-precision solutions of reduced equations that would give 30 stages at order 15 and 37, 41, 45, 50 at orders 17 to 20 (Zhang: 31, 38, 42, 46, 51). The command that would have built and tested the order-15 method was refused by a permission check. The user approved a fresh agent on the workstation, starting with order 17 (2026-12-08). It works in `moderate/explicit2/`: order 17 with 37 stages, then 18 to 20, then 15. Test every stored method with separate code before reporting it.
 5. `moderate/dirk/` finished: a DIRK method of order 19 with 37 stages (Zhang: 38), numerical; the supervisor confirmed it with a separate series test (defects at most 3e-45). Committed as numerical (FINDINGS 59); no certification for now (see the instructions above). A fresh agent continues in `moderate/dirk2/`: order 20 with 41 stages, then other orders and SDIRK.
