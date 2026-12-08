@@ -1,4 +1,4 @@
-# Order 28 with 88 stages; a false branch of the word TEp, a bound on w, searches
+# Order 28 with 88 stages, order 31 with 107 stages; a false branch of the word TEp, a bound on w, searches
 
 **Order 28 with 88 stages: found at 20:39 by the search `b28w` (Section 0, added by the supervisor).** Sections 1 to 8 were written before that, at 19:24, when there was no new method. Two findings there: the two zeros for order 28 with 88 stages lie in a false branch of the equations (Section 2), and TEt with K = 12 is impossible (Section 3). Searches with corrected equations are running. Successor: Sections 5 to 7 have the jobs, the building of zeros, and the commands.
 
@@ -16,6 +16,14 @@ The zero is in `data/b28w.zeros.jsonl`, its high-precision values in `data/b28w_
 | `series_test_own.py`, three systems | 3.0e-61 | 3.1e-3, 2.8e-2, 3.6e5 |
 
 Existence of an exact method near these decimals is not proved.
+
+**Order 31 with 107 stages [N]** (added by the supervisor, 2026-12-09). `methods/erk31_107_a.txt`: word TEPt, K = 14, e = 14; first part `k14_E1` of E7 (dense order 15, 54 stages), second part with 53 stages. Found at about 23:10 by `popup2.jl` (`popup.jl` here) with `INIT=data/u30P.zeros.jsonl` (starting points: the zeros for order 30 with 100 stages), name `j31P`, seeds 31 to 34, four processes with a common pool since 21:32. The same program with seeds 21 to 26 and another pool, and `popu.jl` without these starting points (five processes, up to four hours), had no zero by then.
+Once one zero was found, the pool gave many more (1059 by 00:35). 188 of the first 194 were built with 110 digits (`build12.py` with `digits=110`); their largest coefficients are between 1.9e38 and 8.3e41. Stored: number 94, the smallest one (`data/j31P_zero94.jsonl`, `data/j31P_94.json`, `logs/j31P_94.*`). Largest weight 7.5e8.
+
+| test | through order 31 | at order 32 |
+|---|---|---|
+| `forest_random.py`, 140 digits, seed 4711 | 4.1e-68 | 3.6e-9 |
+| `series_test_own.py`, three systems | 1.6e-43 | 5.4e7, 1.2e5, 8.3e14 |
 
 ## 1. State of the goals (2026-12-08, 19:24)
 
