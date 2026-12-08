@@ -19,7 +19,7 @@ Stage counts from this project: lower bounds, and the methods constructed here w
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 |---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 |
-| method with | | | 20 | 23 | 26 | 29\* | | 37\* | 41\* |
+| method with | | | 20 | 23 | 26 | 29 | 32\* | 37\* | 41\* |
 
 \* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods, existence is proved by hand together with interval arithmetic.
 

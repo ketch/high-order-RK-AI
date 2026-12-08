@@ -1,0 +1,262 @@
+CONTROL shift 
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 1.00e-40: NO ZERO IN THE BOX
+certificate refused
+CONTROL moment 
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+CONTROL: int t^3 (1-t)^4 dt changed by 1e-40
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 1.31e-29: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_M 
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 1.92e-433: PASSED
+  Krawczyk: 25 unknowns, box radius 1.00e-200, largest image radius 4.52e-354, largest shift of the center 1.92e-433: PASSED
+  consistency: equations excluding 0: 0 of 25; consequences excluding 0: omitted E_j: 0 of 1; V7 orthogonal to JG, JJF: 0 of 8; V7 orthogonal to (t-a')G, (t-a)JF: 0 of 12; J p_7, J p_6 orthogonal to V2: 0 of 4; nu_12 on tF, JF: 0 of 2; sum E_j f*(c_j): 0 of 1
+stages 2 to 8: 8 equations, 11 numbers; fixed at the rational values given by the file: th = -0.2693431666.., k3 = -0.2540596280.., k4 = -0.3749662256..
+  Newton: max|F| 3.05e-103, max|dx| 7.98e-109
+  Newton: max|F| 1.03e-209, max|dx| 1.04e-213
+  Newton: max|F| 1.03e-421, max|dx| 3.17e-426
+  Newton: max|F| 7.58e-444, max|dx| 1.97e-446
+  Newton: max|F| 9.77e-444, max|dx| 9.88e-447
+  Krawczyk: 8 unknowns, box radius 1.00e-70, largest image radius 1.85e-123, largest shift of the center 2.10e-44: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_0 e
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 4.01e-39: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_1 B(R,s^1)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 4.62e-31: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_2 B(R,s^2)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 1.00e-29: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_3 B(R,s^3)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 2.13e-28: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_4 B(R,s^4)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 7.06e-28: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_5 B(R,s^5)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 8.41e-28: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_6 B(R,s^6)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 3.22e-28: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_7 B(R,s^7)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 1.78e-29: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_8 E6'
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 4.71e-36: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_9 E9'
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 8.78e-35: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_10 E10'
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 6.48e-35: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_11 B(JG,g1)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 8.42e-27: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_12 B(JG,g2)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 8.17e-27: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_13 B(JJF,g1)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 3.24e-27: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_14 B(JJF,g2)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 4.03e-27: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_15 B(JJG,r)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 1.99e-27: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_16 B(JJJF,r)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 1.93e-25: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_17 B(p8,v1)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 4.17e-30: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_18 B(p8,v2)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 2.85e-30: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_19 E_j (1)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 6.02e-37: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_20 E_j (2)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 7.44e-36: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_21 E_j (3)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 7.96e-36: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_22 E_j (4)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 5.68e-35: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_23 E_j (5)
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 1.31e-36: NO ZERO IN THE BOX
+certificate refused
+CONTROL const_24 H
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 5.41e-108, max|dx| 4.76e-106
+  Newton: max|F| 4.60e-212, max|dx| 1.35e-205
+  Newton: max|F| 2.59e-413, max|dx| 5.27e-410
+  Newton: max|F| 2.17e-444, max|dx| 7.74e-433
+  Newton: max|F| 3.34e-444, max|dx| 1.20e-432
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 3.57e-29: NO ZERO IN THE BOX
+certificate refused

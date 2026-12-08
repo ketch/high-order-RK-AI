@@ -1,0 +1,30 @@
+CONTROL E 
+live system: 25 equations, 25 numbers; nothing is fixed
+  Newton: max|F| 1.00e-40, max|dx| 6.02e-37
+  Newton: max|F| 2.33e-74, max|dx| 4.95e-72
+  Newton: max|F| 3.71e-144, max|dx| 2.53e-138
+  Newton: max|F| 9.27e-279, max|dx| 1.74e-275
+  Newton: max|F| 1.35e-444, max|dx| 4.84e-433
+  Krawczyk: 25 unknowns, box radius 1.00e-70, largest image radius 4.52e-94, largest shift of the center 7.47e-433: PASSED
+  Krawczyk: 25 unknowns, box radius 1.00e-200, largest image radius 4.52e-354, largest shift of the center 7.47e-433: PASSED
+  consistency: equations excluding 0: 1 of 25; consequences excluding 0: omitted E_j: 1 of 1; V7 orthogonal to JG, JJF: 0 of 8; V7 orthogonal to (t-a')G, (t-a)JF: 0 of 12; J p_7, J p_6 orthogonal to V2: 0 of 4; nu_12 on tF, JF: 0 of 2; sum E_j f*(c_j): 0 of 1
+stages 2 to 8: 8 equations, 11 numbers; fixed at the rational values given by the file: th = -0.2693431666.., k3 = -0.2540596280.., k4 = -0.3749662256..
+  Newton: max|F| 2.32e-41, max|dx| 5.88e-40
+  Newton: max|F| 4.15e-74, max|dx| 6.96e-77
+  Newton: max|F| 5.14e-148, max|dx| 9.22e-152
+  Newton: max|F| 8.55e-298, max|dx| 5.14e-302
+  Newton: max|F| 4.57e-445, max|dx| 3.14e-447
+  Krawczyk: 8 unknowns, box radius 1.00e-70, largest image radius 1.85e-123, largest shift of the center 2.27e-446: PASSED
+  Krawczyk: 8 unknowns, box radius 1.00e-200, largest image radius 7.14e-349, largest shift of the center 2.27e-446: PASSED
+  consistency: equations excluding 0: 0 of 8
+consistency: orders and functionals of the rows r_s, left half: 0 of 3114 exclude 0
+consistency: orders and functionals of the rows r_s, right half: 0 of 5545 exclude 0
+460 numbers certified nonzero; the smallest: 7 x 7 minor of F_7, right half, stages 2'..8': 4.54e-34; 8 x 8 minor of F_7, left half, stages 2..9: 3.36e-24; 5 x 5 minor of F_6, left half, stages 2..6: 2.67e-13; right: z of stage 15: 4.61e-9; eta_15: 6.16e-9; right: z of stage 12: 1.36e-6; right: z of stage 13: 1.97e-6; left: f*(c_j), j = 13 (the omitted E_j): 4.35e-6
+405 node differences, the smallest: (right) 19, 25: 6.38e-4; (right) 20, 23: 1.15e-3; (between) 2, 27: 6.19e-3 | smallest eta: eta_15 6.16e-9 | smallest z: right: z of stage 15 4.61e-9
+minors and other numbers: 7 x 7 minor of F_7, right half, stages 2'..8': 4.54e-34; 8 x 8 minor of F_7, left half, stages 2..9: 3.36e-24; 5 x 5 minor of F_6, left half, stages 2..6: 2.67e-13; left: f*(c_j), j = 13 (the omitted E_j): 4.35e-6; left: t_9: 6.31e-6; left: u_5 at c_9: 1.45e-4; left: p_4(c_13): 2.76e-3; left: nu_14(p_5): 1.92e-2; right: independence of p, r: 7.75e-2; right: coordinate of Ju left out at stage 9: 2.00e-1; left: coordinate of Ju left out at stage 7: 2.50e-1; right: coordinate of Ju left out at stage 7: 4.17e-1; left: B_12: 4.32e3
+explicit stages: [1, 5, 7, 14, 15, 16, 17, 18, 19, 21, 23, 25, 29] | row sums contain the nodes: True | nodes: smallest 0.0000, largest 1.3652
+largest radius of a coefficient: A 7.85e-310, b 2.54e-319 | max |a_ij| 3.46e4, max |b_i| 1.29e2, smallest nonzero |b_i| 6.16e-9
+largest distance from the stored decimals: A 4.37e-30 at (29, 23), b 1.74e-32 at 23 | time 9 s
+trees of orders 1..17: 1011311; residuals that exclude 0: 46366, by order {15: 1176, 16: 7872, 17: 37318}; largest bound of |residual| 4.02e-35
+order 18: 1000 trees with at least two subtrees at the root, 1000 exclude 0, largest bound of |residual| 9.18e3
+time 124 s
