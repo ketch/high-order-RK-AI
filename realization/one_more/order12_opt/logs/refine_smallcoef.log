@@ -1,0 +1,31 @@
+fixed: c_11 = 93/250, r_2 = h_2/d = 427/1000, c_2/a = 191/500
+  Newton: |F| 1.41e-13, |dx| 8.15e-15
+  Newton: |F| 7.48e-29, |dx| 3.74e-29
+  Newton: |F| 2.38e-58, |dx| 1.82e-58
+  Newton: |F| 1.30e-117, |dx| 1.47e-118
+  Newton: |F| 1.90e-235, |dx| 1.99e-236
+  Newton: |F| 1.30e-471, |dx| 7.74e-473
+Step 1: 9 equations for (a, c_6, c_8, c_9, c_10, d, h_8, rho, sigma)
+  Krawczyk: box radius 1.00e-60, largest image radius 5.19e-100, largest shift 1.86e-473: PASSED
+  Krawczyk: box radius 1.00e-220, largest image radius 5.19e-420, largest shift 1.86e-473: PASSED
+  Newton: |F| 2.15e-4, |dx| 7.02e-3
+  Newton: |F| 1.38e-5, |dx| 7.73e-4
+  Newton: |F| 2.70e-8, |dx| 1.61e-6
+  Newton: |F| 1.40e-13, |dx| 8.38e-12
+  Newton: |F| 3.82e-24, |dx| 2.28e-22
+  Newton: |F| 2.82e-45, |dx| 1.68e-43
+  Newton: |F| 1.54e-87, |dx| 9.21e-86
+  Newton: |F| 4.61e-172, |dx| 2.75e-170
+  Newton: |F| 4.12e-341, |dx| 2.46e-339
+Step 2: 3 equations t_19 = sum b t^2 = sum b c t^2 = 0 for (r_3, h_6, theta)
+  Krawczyk: box radius 1.00e-60, largest image radius 2.73e-104, largest shift 6.51e-477: PASSED
+  Krawczyk: box radius 1.00e-150, largest image radius 2.73e-284, largest shift 6.51e-477: PASSED
+F_5 of the right half has dimension >= 5 (regular 5 x 5 matrix)
+131 numbers certified nonzero; the smallest: c_4 - c_12 9.11e-3, c_5 - c_12 9.11e-3, c_9 - c_13 1.77e-2, eta_16 2.06e-2, c_11 - c_15 2.70e-2
+largest radius of a coefficient: A 2.17e-269, b 5.11e-275
+sum |b_i| 1.77e0
+nodes 0.000000 0.395678 0.517904 1.035807 1.035807 0.180834 0.180834 0.517904 0.859428 0.063813 0.372000 1.026697 0.877162 0.122309 0.344970 0.344970 0.592852 0.720302 1.000000
+max |a_ij| 4.18e0, max |b_i| 4.08e-1
+pairs of nodes not certified different: [(5, 4), (7, 6), (8, 3), (16, 15)]
+sanity test, orders 1..12: 7813 trees; residuals excluding 0: 0 of 2048 caterpillars, 0 of 5765 other trees; largest |residual| bound 2.12e-266; order 13: 1000 of the first 1000 exclude 0
+time 7 s
