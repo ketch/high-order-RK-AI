@@ -2,17 +2,17 @@
 
 Updated 2026-12-08, after the user's return.
 
-## Agents running (six)
+## Agents running (five)
 | Task | Directory | Notes |
 |---|---|---|
 | Linear order 14 with 24 stages: nonexistence proof, part 6 (continued at the user's request) | `one_more/order14_proof6/` | Cores 55-59, and 54 when the old job ends. Follows `order14_proof5/` (finished): (S) derived at both ends, gamma excluded, most of type A settled in characteristic 0, all unchecked; main obstacle B-B. The computation `N1.py` with saturations (proof5, Section 11) was refused by a permission check and waits for the user's decision. If proved: independent check of everything used. |
-| Explicit order 16 with 31 stages (32: FINDINGS 86, numerical, checked, pushed; lower bound 29) | `one_more/order16_31/` | Cores 48-50. Follows `one_more/order16/` (finished): the linear part with 31 stages is solved numerically, eight tree equations in eight unknowns remain (its NOTES.md, Section 7; the new version of that file and the programs for 31 stages are not checked and not committed). |
-| Existence proof for DIRK order 17 with 29 stages (FINDINGS 88, numerical, pushed) | `checks/dirk_order17/` | Core 60. Follows `dirk/order17/` (finished). When done: read line by line, rerun, record. |
-| DIRK order 18 with at most 33 stages (Zhang 34; lower bound 30) | `dirk/order18/` | Cores 61-62. 11:10: structure with 32 stages with a favorable count, no method yet. |
-| Explicit orders 17 to 21 below 37, 41, 45, 49, 54 stages | `moderate/explicit17to21/` | Cores 51-52. Dense-output structure with w = 5, and the two-ended structure of order 16 extended. |
+| Explicit order 16 with 31 stages: found (FINDINGS 95, numerical, checked, pushed). Now: notes, counts for 30 stages, then order 17 with 34 to 36 stages (two-ended structure) | `one_more/order16_31/`, then `one_more/order17/` | Cores 48-50. The linear part is in `one_more/order16/` (its newer NOTES.md and programs for 31 stages are not committed yet). |
+| DIRK order 18 with 32 stages: found (FINDINGS 94, numerical, checked, pushed). Now: notes, counts, then probably order 19 below 37 stages | `dirk/order18b/`, then `dirk/order19/` | Cores 61-62. Follows `dirk/order18/` (programs not committed yet). |
+| Explicit orders 17 to 21 below 37, 41, 45, 49, 54 stages | `moderate/explicit17to21/` | Cores 51-52. Takes the dense-output structure for 17 to 21 and the two-ended structure from order 18 on. |
 | Explicit orders 22 to 30 below 58, 62, 67, 74, 79, 88 (orders 22 to 27), general count | `moderate/explicit4/` | Core 53, then also 63. Follows `moderate/explicit3/` (finished; FINDINGS 90, 91: orders 21 to 26). |
 
-**In progress by the supervisor:** `cgpt/order24/` (74 stages, order 24, exact; our numerical method has 67). Passes `forest_random.py`; exact rebuild on core 63 of the workstation, folder `rk_sup_dec8` (`job24.done`, `cmp74.log`, `check74.log`). Then commit the folder (not the 45 MB exact file) with a short note in FINDINGS. New tool for all rooted trees at any order, in seconds: `checks/tools/forest_random.py FILE STAGES ORDER [SEED] [DIGITS]`.
+**Finished 2026-12-08, 11:50:** existence proof for DIRK order 17 with 29 stages (`checks/dirk_order17/`, FINDINGS 93, checked, pushed). Core 60 is free.
+`cgpt/order21` to `order24`, `order27` are checked, recorded and pushed. Tool for all rooted trees at any order, in seconds: `checks/tools/forest_random.py FILE STAGES ORDER [SEED] [DIGITS]`.
 
 Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
 

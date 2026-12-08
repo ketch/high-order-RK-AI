@@ -23,7 +23,7 @@ Stage counts from this project: lower bounds, and the methods constructed here w
 
 \* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods, existence is proved by hand together with interval arithmetic.
 
-The method of order 27 was constructed by ChatGPT (`cgpt/order27/`). At orders 21, 22 and 23 there are also explicit methods with exact coefficients, with 56, 60 and 68 stages (constructed by ChatGPT, `cgpt/order21_56/`, `cgpt/order22_60/`, `cgpt/order23/`).
+The method of order 27 was constructed by ChatGPT (`cgpt/order27/`). At orders 21 to 24 there are also explicit methods with exact coefficients, with 56, 60, 68 and 74 stages (constructed by ChatGPT, `cgpt/order21_56/`, `cgpt/order22_60/`, `cgpt/order23/`, `cgpt/order24/`).
 
 So the minimum is 19 stages at order 12 and 22 at order 13 for explicit methods, and 20 at order 14 and 23 at order 15 for DIRK methods with real coefficients. The lower bounds use only the order conditions for linear problems y′ = M(t)y, and hold over every field of characteristic 0.
 
