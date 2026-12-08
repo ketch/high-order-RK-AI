@@ -82,6 +82,8 @@ Work already in progress is listed at the end for reference.
 8b. **Exact values for numerical methods with more than 30 stages** (user, 2026-12-08: not now). Prove that an exact real method exists near the stored numbers (interval Newton for the reduced
    systems, plus a check of the order proof), or find exact algebraic coefficients. First candidate: the DIRK method of order 19 with 37 stages (`realization/moderate/dirk/methods/order19_37.txt`;
    the equations are in `realization/moderate/dirk/NOTES.md`). Its coefficients reach 9e4, so look for a solution with smaller coefficients first.
+8c. **Maximize the positivity step-size coefficient gamma at order 5** (user, 2026-12-08: not now). Explicit methods with A, b >= 0 and 7 or more stages; the best so far has 7 stages and 0.385 < gamma < 0.495, not optimized
+   (`realization/checks/nonneg_construct/nonconfluent.txt`; FINDINGS 61, 62). The 7-stage methods have a rational parametrization (`realization/nonneg/construct/NOTES.md`, Section 3).
 9. **Check the spine/linear-problem correspondence**: the Sp(9,12) agent derived it (Sp plus
    $\sum b=1$ ⟺ order p for all linear $y'=M(t)y$); Zingg & Chisholm (1999) treat only constant $M$.
    The derivation needs an independent check before it is used.
