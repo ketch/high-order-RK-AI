@@ -1,17 +1,17 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, 14:40. FINDINGS go up to 136; the next number is 137.
+Updated 2026-12-08, 15:05. FINDINGS go up to 136; the next number is 137.
 
 ## Agents running
 | Task | Directory | Notes |
 |---|---|---|
-| Linear order 14 with 24 stages: nonexistence proof, part 10 | `one_more/order14_proof10/` (new agent) | Cores 0-7, 32-39, 54-59. Follows `order14_proof9/` (not committed; Section 0 lists all cases). Type A nearly settled except with II beta F2; B-B: II beta - II beta and degenerate strata open. The refused command of `order14_proof9/NOTES.md`, Section 9a, is allowed (see Permissions). If proved: independent check of all computations. |
+| Linear order 14 with 24 stages: nonexistence proof; part 10 finished 2026-12-08, 15:02, jobs run until about 17:20 | `one_more/order14_proof10/` (not committed; Section 0 lists all cases, Section 7 the jobs) | Cores 0-7, 32-39, 54-59. **Start part 11 (new agent) at about 17:25** (timer set). `fibA.py` of part 9 was wrong; its norms are withdrawn. Refused: stopping the useless jobs `qF2`, `qF3`, `fA_2G0` of part 9 (process groups 3669419, 3669423, 3669427); user asked at 15:05, nobody stops them before they allow it. If proved: independent check of all computations. |
 | (finished) Check of the closed system of this proof (parts 5 and 6): correct after small repairs | `checks/order14_lower_closed/` | Not committed, as the proof is not complete. |
 | (finished 2026-12-08, 14:43) Order 16 with 30 stages (now 31; lower bound 29): the special (9,11) ends are accidents of a few primes, no solution over Q for both kinds that occur; no method, nonexistence not proved | `one_more/order16_30b/` | Not committed (unchecked, no result). Not continued. Open: ends without an end column; check the family in `order16_30/NOTES.md`, Section 6, before using it. Cores 0-7 went to the order-14 proof. |
 | DIRK order 22 with 47 stages (lower bound 40; order 21 with 43 is found, FINDINGS 135) | `dirk/order22b/` (new agent) | Cores 40-47, 61, 62. Follows `dirk/order22/` (pushed: 47-stage tableau of order 22 for linear problems and order 20 for all trees, checked with `checks/tools/linear_series.py`; five tree equations left). |
 | (finished) Explicit order 20 with 47 stages (FINDINGS 127); one stage fewer at orders 18, 19, 21, 22: counts negative or not realistic, not searched | `moderate/explicit20b/` (pushed) | Cores 12-23, 51, 52, 60 are free. |
 | Explicit orders 28 to 32 with 88, 94, 100, 107, 114 by count, or 95, 101, 108 at orders 29 to 31 (now 89, 96, 102, 109, none); order 23 with 60 is found (FINDINGS 136) | `moderate/explicit10/` (new agent) | Cores 8-31, 48-53, 60, 63. Follows `moderate/explicit9/` (pushed), takes over its 15 pipelines in `rk_explicit9` (until about 20:15). |
-| A dozen proposed graphics of the structure of high-order methods (user's request, 2026-12-08) | `figures/structure/` | Laptop only, small jobs. Show the drafts to the user; commit only what they choose. |
+| (finished 2026-12-08, 14:55) Twelve draft graphics of the structure of high-order methods | `figures/structure/` | Shown to the user; they choose. Not committed. Then: use the 60-stage method of order 23, fix the subtitle of g10, separate check of the data, text that says what holds by construction. |
 
 **Finished 2026-12-08, 11:50:** existence proof for DIRK order 17 with 29 stages (`checks/dirk_order17/`, FINDINGS 93, checked, pushed).
 `cgpt/order21` to `order24`, `order27` are checked, recorded and pushed. Tool for all rooted trees at any order, in seconds: `checks/tools/forest_random.py FILE STAGES ORDER [SEED] [DIGITS]`.
