@@ -1,0 +1,7 @@
+# julia tk.jl WORD K marksfile: sizes, dimensions, accuracy and derivatives of redk.jl (300 bits), time
+include("redk.jl"); w = ARGS[1]; K = parse(Int, ARGS[2]); mk = [parse.(Float64, split(l)[2:end]) for l in eachline(ARGS[3]) if startswith(l, "$K ")][1]; BLAS.set_num_threads(1); setprecision(300); P = RK(Float64, 5, w, K, mk); Q = RK(BigFloat, 5, w, K, BigFloat.(mk)); rng = MersenneTwister(3); f(z) = eqs(P, z); F(z) = eqs(Q, z); println("word $w e $(P.e) m $(P.m) groups of parameters $(P.hom) nodes $(P.ny) unknowns $(length(start(P, rng))) visible $(length(start(P, rng))-length(P.hom)) groups of equations $(groups(P)), returned ", length(f(start(P, rng))))
+for t in 1:3
+    v = start(P, rng); t > 1 && ((v, _) = lmg(f, v; geo=false, it=30, pat=30)); r = f(v); M = ForwardDiff.jacobian(f, v); tm = @elapsed for _ in 1:20; ForwardDiff.jacobian(f, v); end; V = BigFloat.(v); R = F(V); u = randn(rng, length(v)); h = big"1e-30"; d = Float64.((F(V .+ h .* u) .- F(V .- h .* u)) ./ 2h); D = eqs(Q, V; detail=true); c = Q.p.c
+    @printf("|r| %.1e error of r %.0e, of the derivative %.0e, Jacobian %.2f ms, rank %d\n", norm(r), norm(Float64.(R)-r)/norm(r), norm(M*u-d)/norm(d), 50tm, rank(M; rtol=1e-10))
+    for l in D.L; if l[1] == :eig; k = eigK(c, l); n = size(l[3], 1); println("   block E: multiplication by s leaves the span invariant up to ", Float64(norm(l[3]'*(c.TM[1:n, 1:n]*l[4]) .- k*(l[3]'*l[4]))), ", nodes ", eigvals(Float64.(k))); end; end; flush(stdout)
+end

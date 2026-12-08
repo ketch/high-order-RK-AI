@@ -1,0 +1,43 @@
+# (after hpx.jl of ../explicit7, for redh.jl)
+# julia hph.jl in.jsonl line out.json FIRST.json [which last mark] [x_1]: zero of rsx.jl in high precision, nodes of the triples, list of the stages for build12.py
+include("redh.jl")
+setprecision(430); const B = BigFloat; l = readlines(ARGS[1])[parse(Int, ARGS[2])]; num(k) = parse(Int, match(Regex("\"$k\":(-?\\d+)"), l)[1]); arr(k, T) = parse.(T, split(match(Regex("\"$k\":\\[([^\\]]*)\\]"), l)[1], ","))
+op, e, K, I0 = num.(["op", "e", "K", "I"]); v0 = arr("v", Float64); mk = arr("mk", Float64); n = length(mk); wh = length(ARGS) > 4 ? parse(Int, ARGS[5]) : 0; m2 = [parse(B, strip(x, [' ', '"', '\n'])) for x in split(match(r"\"marks\":\[([^\]]*)\]", read(ARGS[4], String))[1], ",")]; m2 = [m2[1:n-1]; m2[n+wh]]; @assert maximum(abs, m2-mk) < 1e-6
+p = RG(Float64, op, e, K, Float64.(m2)); P = RG(B, op, e, K, m2); v0, r0 = lm(z -> eqs(p, z), v0; it=60, tol=1e-15); w = max.(.2, abs.(v0)); println("double precision residual ", r0)
+function chord(v)
+    pin = nothing
+    for it in 1:120
+        (it-1) % 5 == 0 && it < 20 && (M = Float64.(ForwardDiff.jacobian(z -> eqs(P, z), v))*Diagonal(w); s = svdvals(M); k = argmax([s[i] > 1e-11*s[1] ? s[i]/max(i < length(s) ? s[i+1] : 0.0, 1e-16) : 0.0 for i in eachindex(s)]); pin = pinv(M; rtol=.5*s[k]/s[1]); @printf("unknowns %d equations %d rank %d, singular values %s\n", length(v), size(M, 1), k, join([@sprintf("%.0e", z) for z in s], " ")))
+        r = eqs(P, v); m = maximum(abs, r); v = v .- m .* B.(w .* (pin*Float64.(r ./ m))); it % 4 == 1 && (@printf("it %d residual %.1e\n", it, Float64(m)); flush(stdout)); m < B(10)^-115 && return v
+    end
+    error("no convergence")
+end
+v = chord(B.(v0)); D = eqs(P, v; detail=true); c = P.p.c; O = P.p.O; DD = e+1; TM = c.TM[1:DD, 1:DD]; JM = c.JM[1:DD, 1:DD]; co(L) = L[1:DD, :]; STG = Tuple{Int,B,Vector{B}}[]; x1 = length(ARGS) > 5 ? parse(B, ARGS[6]) : B("0.37"); lowd(f, j) = [k <= j+1 ? f[k] : zero(B) for k in eachindex(f)]
+"nodes (y_g, y, y') of a triple: zeros of z^3 - e1 z^2 + e2 z - e3 with (cubic n) = 0 on F, all real and as far as possible from the nodes in av; n, nz: the functionals n, zn"
+function nodes(n, nz, F, av)
+    s = TM*F; s2 = TM*s; m = hcat(s2'*nz, s2'*n, s'*n, F'*n); M = hcat(-m[:, 2], m[:, 3], -m[:, 4]); b = -m[:, 1]; println("   consistency n(s.) = zn on sF: ", Float64(norm(s'*nz-s2'*n)/norm(s'*nz))); e0 = M'*((M*M') \ b); k = [M[1, 2]*M[2, 3]-M[1, 3]*M[2, 2], M[1, 3]*M[2, 1]-M[1, 1]*M[2, 3], M[1, 1]*M[2, 2]-M[1, 2]*M[2, 1]]; k = k ./ norm(k); best = nothing
+    for t in [tan(pi*(j-.5)/4000-pi/2) for j in 1:4000]
+        q = Float64.(e0 .+ t .* k); R = eigvals([0 0 q[3]; 1 0 -q[2]; 0 1 q[1]]); maximum(abs.(imag.(R))) > 1e-9 && continue; R = sort(real.(R)); ds = minimum([[abs(R[i]-a) for i in 1:3 for a in av]; R[2]-R[1]; R[3]-R[2]]); ql = ds/max(1, maximum(abs, R)/1.5)^2; (best === nothing || ql > best[1]) && (best = (ql, t, R))
+    end
+    best === nothing && error("no real nodes"); q = e0 .+ B(best[2]) .* k; R = B.(best[3]); for j in 1:3, _ in 1:12; z = R[j]; R[j] -= (z^3-q[1]*z^2+q[2]*z-q[3])/(3z^2-2q[1]*z+q[2]); end; println("   nodes ", Float64.(R), " distance ", best[1]); R
+end
+fixed() = Float64[0; 1; D.x[2:end]; x1; [s[2] for s in STG]; [Float64(l[4]) for l in D.L if l[1] == :single]; (1 .- [0; D.m]) ./ D.d]
+"a triple whose last stages have order H; r: W' = zn - r n (any value different from y')"
+function triple!(n, nz, F, H; r=nothing); yg, y, y1 = nodes(n, nz, F, fixed()); W = nz .- y1 .* n; g = TM'*W .- y .* W; push!(STG, (H-1, yg, lowd(g, H-1))); push!(STG, (H, y, lowd(W, H))); push!(STG, (H, y1, lowd(nz .- (r === nothing ? y1+1 : r) .* n, H))); end
+# first triple: n1 in the annihilator <f, g> of S6 in U0(9), with n1(s.) in <f, g> on U0(8)
+S9 = co(O.S9); S8 = co(O.S8); an = S9*compl(gs(S9'*D.S6), P.E[1:8, 1:2]); JF = co(c.JM*O.S7); R = S8*compl(gs(S8'*JF), P.E[1:5, 1:3]); M = hcat(R'*(TM'*an), -(R'*an)); F0 = compl(gs(collect(M')), P.E[1:4, 4:4])[:, 1]; n1 = an*F0[1:2]; n1z = an*F0[3:4]; println("first triple: ", Float64(norm(R'*(TM'*n1 .- n1z))))
+# zn of the first triple acts on U0(9)
+triple!(n1, n1z, co(O.S7), 9)
+for l in D.L; l[1] == :single ? push!(STG, (l[2], l[4], lowd(l[3], l[2]))) : triple!(l[3], l[4], l[5], l[2]; r=l[1] == :top ? l[6] : nothing); end
+if LL                        # one element of U(e-1) is left: x_1 is an eigenvalue; W_0 = psi_0
+    W2 = D.W2; k2 = D.U2*(D.U2'*W2); y2 = dot(W2, TM*k2)/dot(W2, k2); push!(STG, (e, y2, W2)); push!(STG, (e, D.y1, (c.JM'*D.raw[2])[1:DD])); p1 = D.raw[2][1:DD]; q(j) = (f = D.G; for _ in 1:j; f = TM*f; end; f'*p1); M0 = hcat(q(0), q(1))'; M1 = hcat(q(1), q(2))'; Z = M0 \ M1; t = Z[1, 1]+Z[2, 2]; dd = Z[1, 1]*Z[2, 2]-Z[1, 2]*Z[2, 1]; println("eigenvalues: trace, determinant, discriminant ", Float64.((t, dd, t^2/4-dd))); t^2/4 < dd && error("x_1 is not real")
+    ev = [t/2-sqrt(t^2/4-dd), t/2+sqrt(t^2/4-dd)]; global x1 = ev[parse(Int, get(ENV, "EV", "1"))]; println("x_1 in ", Float64.(ev)); W0 = (c.TM'*D.raw[2])[1:DD] .- x1 .* p1; g0 = D.G*(D.G'*W0); push!(STG, (e, dot(W0, TM*g0)/dot(W0, g0), W0))
+else
+    W1 = (c.JM'*D.raw[2])[1:DD]; k1 = D.S2'*W1; f2 = D.S2*k1 ./ norm(k1); y1 = dot(W1, TM*f2)/dot(W1, f2); W0 = (c.TM'*D.raw[2])[1:DD] .- x1 .* D.raw[2][1:DD]; y0 = dot(W0, TM*D.f1)/dot(W0, D.f1); push!(STG, (e, y1, W1)); push!(STG, (e, y0, W0))
+end
+xs = [x1; D.x[2:end]]; mom(nu, k) = (x = zeros(B, c.N+1); x[1] = sqrt(B(12//10)); for _ in 1:k; x = c.TM*x; end; dot(nu, x[1:DD])); str(z) = "\""*string(z)*"\""; nrmz(f) = f ./ norm(f)
+open(ARGS[3], "w") do h
+    println(h, "{\"op\":$op,\"e\":$e,\"K\":$K,\"I\":$I0,\"source\":\"$(basename(ARGS[1]))\",\"line\":$(ARGS[2]),\"d\":$(str(D.d)),\"marks\":[$(join(str.(D.m), ","))],\"x\":[$(join(str.(xs), ","))],")
+    println(h, "\"stages\":[", join(["[$(f[1]),$(str(f[2])),[$(join([str(mom(nrmz(f[3]), k)) for k in 0:f[1]], ","))]]" for f in STG], ",\n"), "]}")
+end
+A = [xs; [s[2] for s in STG]]; println("orders ", [s[1] for s in STG], " nodes ", round.(Float64.([s[2] for s in STG]), digits=4), " least distance ", Float64(mindist([A; B(0); B(1)])))
