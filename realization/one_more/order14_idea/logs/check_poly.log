@@ -1,0 +1,9 @@
+<K t^a>, a=0..7: [1/56, 1/56, 1/56, 1/56, 1/56, 1/56, 1/56, 3217/180180]  (equal for a<=6, different for a=7: True )
+degree of P7 = 8JK-(t-1)K: 7  P7(0) = 0  P7(1) = 1/7  = 8<K>: True
+<P7 t^a>, a=0..6: [0, 0, 0, 0, 0, 0, 1/168168]
+dim P_8, P_9, P_10 (spans generated from (t-1)K, JK by t and J): 2 4 6  maximal possible: 2 4 6
+orthogonality: True True True
+gcd of {P - P(1)/P7(1) P7 : P in P_9}: (1, [(Poly(t - 1, t, domain='ZZ'), 1), (Poly(t, t, domain='ZZ'), 1)])
+gcd(L, JK): 1   gcd(L, J^2 K): 1
+X-type right end: Res(L(t),L(2t)) != 0: True  L(2) = 4279  L(1/2) = -5/64
+L symmetric, L(1-t) = L(t): True   L orthogonal to degree <= 5 for the weight t(1-t): True

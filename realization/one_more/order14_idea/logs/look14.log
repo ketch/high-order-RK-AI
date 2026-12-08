@@ -1,0 +1,46 @@
+c ['0.0', '0.235731', '0.353596', '0.707193', '0.707193', '0.145718', '0.145718', '0.423173', '0.718534', '0.164902', '0.0342161', '0.988113', '0.642829', '1.00642', '0.430438', '0.551268', '0.224008', '0.580661', '0.634484', '0.935128', '0.629733', '0.629733', '0.719978', '0.763661', '1.0']
+b ['0.004456', '0.0', '0.0', '0.0', '0.0', '0.0', '0.0', '16.42', '5.621', '0.224', '0.07549', '0.0166', '-14.66', '-0.008027', '-18.2', '20.77', '-0.09704', '-34.58', '-48.24', '0.0915', '78.09', '0.5967', '-5.773', '0.6329', '0.01786']
+zeros of b [2, 3, 4, 5, 6, 7]
+supp d [2] supp u [3, 4, 6]
+column 1 of A: last nonzero row 25  nonzeros 24
+column 2 of A: last nonzero row 6  nonzeros 3
+column 3 of A: last nonzero row 24  nonzeros 21
+column 4 of A: last nonzero row 24  nonzeros 20
+column 5 of A: last nonzero row 24  nonzeros 19
+column 6 of A: last nonzero row 24  nonzeros 18
+column 7 of A: last nonzero row 24  nonzeros 17
+column 8 of A: last nonzero row 25  nonzeros 17
+column 9 of A: last nonzero row 25  nonzeros 16
+column 10 of A: last nonzero row 25  nonzeros 15
+column 11 of A: last nonzero row 25  nonzeros 13
+column 12 of A: last nonzero row 25  nonzeros 13
+column 13 of A: last nonzero row 25  nonzeros 11
+column 14 of A: last nonzero row 25  nonzeros 11
+column 15 of A: last nonzero row 25  nonzeros 9
+column 16 of A: last nonzero row 25  nonzeros 9
+column 17 of A: last nonzero row 25  nonzeros 7
+column 18 of A: last nonzero row 25  nonzeros 7
+column 19 of A: last nonzero row 25  nonzeros 5
+column 20 of A: last nonzero row 25  nonzeros 5
+column 21 of A: last nonzero row 25  nonzeros 4
+column 22 of A: last nonzero row 25  nonzeros 3
+column 23 of A: last nonzero row 25  nonzeros 2
+column 24 of A: last nonzero row 25  nonzeros 1
+column 25 of A: last nonzero row 0  nonzeros 0
+words dim E [1, 2, 4, 6, 8, 11, 15, 18] dim F [0, 0, 1, 2, 3, 5, 8, 10]
+  k 2 Piv F [2] Last F [2]
+  k 3 Piv F [2, 3] Last F [2, 6]
+  k 4 Piv F [2, 3, 4] Last F [2, 4, 6]
+  k 5 Piv F [2, 3, 4, 5, 6] Last F [2, 3, 4, 6, 7]
+  k 6 Piv F [2, 3, 4, 5, 6, 7, 8, 9] Last F [2, 3, 4, 5, 6, 7, 23, 24]
+  k 7 Piv F [2, 3, 4, 5, 6, 7, 8, 9, 10, 11] Last F [2, 3, 4, 5, 6, 7, 21, 22, 23, 24]
+  Last E_K [2, 3, 4, 5, 6, 7, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+forests dim E [1, 2, 4, 6, 8, 11, 15, 18] dim F [0, 0, 1, 2, 3, 5, 8, 10]
+  k 2 Piv F [2] Last F [2]
+  k 3 Piv F [2, 3] Last F [2, 6]
+  k 4 Piv F [2, 3, 4] Last F [2, 4, 6]
+  k 5 Piv F [2, 3, 4, 5, 6] Last F [2, 3, 4, 6, 7]
+  k 6 Piv F [2, 3, 4, 5, 6, 7, 8, 9] Last F [2, 3, 4, 5, 6, 7, 23, 24]
+  k 7 Piv F [2, 3, 4, 5, 6, 7, 8, 9, 10, 11] Last F [2, 3, 4, 5, 6, 7, 21, 22, 23, 24]
+  Last E_K [2, 3, 4, 5, 6, 7, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+python3 look.py ../order14_nonlinear2/methods/s25_p14_small.txt 25 7  5.61s user 0.02s system 99% cpu 5.649 total

@@ -1,0 +1,13 @@
+J^2-tJ+Jt = 0 on t..t^7
+K = 1430*t**8 - 5005*t**7 + 7007*t**6 - 5005*t**5 + 1925*t**4 - 385*t**3 + 35*t**2 - t   <K> = 1/72   <t^a K> equal for a = 0..7: True   L(0) = -1
+stage 6: N_6((t-c_6)f) = (7-6c_6) f(1) - 12(1-c_6) int_0^1 f on t,t^2,t^3: [0, 0, 0]
+opening II: N_7(Jf) = A f(1) + B N_6(f), B = k**3*(k - 1)**2/2  residuals [0, 0, 0, 0]
+opening II: q killed by f(1), N_6, N_7: [0, 0, 0]
+opening I: q killed by f(1), f'(1), f'(0): [0, 0, 0]
+opening I: j(j+1)(j+2), j = 2..5: [24, 60, 120, 210]  60^2-24*120 = 720
+opening II: coefficients in j all 0 gives the ideal [y, k] so k = 0
+cgpt/certify-17-20-23/s47-p20.txt right end: c_6/c_5 = 0.149309017619  216z^5-738z^4+723z^3+72z^2-346z+48 = 1.46e-76
+cgpt/priority-work/s52-p21.txt right end: c_6/c_5 = 0.149309017619  216z^5-738z^4+723z^3+72z^2-346z+48 = -4.67e-74
+cgpt/priority-work/s56-p22.txt right end: c_6/c_5 = 0.149309017619  216z^5-738z^4+723z^3+72z^2-346z+48 = 3.5e-78
+cgpt/certify-17-20-23/s60-p23.txt right end: c_6/c_5 = 0.149309017619  216z^5-738z^4+723z^3+72z^2-346z+48 = -1.45e-73
+python3 hand.py  0.60s user 0.05s system 88% cpu 0.732 total
