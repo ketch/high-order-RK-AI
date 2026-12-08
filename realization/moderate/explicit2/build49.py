@@ -1,3 +1,4 @@
+# Contains material from D. K. Zhang's RKResearch (Apache License 2.0), modified here; see THIRD_PARTY.md.
 """Order 20 with 49 stages: python3 build49.py cand49.jsonl line seeds8.jsonl line out.txt
 Refines the candidate (a and the marks are known numbers), builds and tests both parts alone, then joins by linear algebra (joinlin.py)."""
 from first9w import *

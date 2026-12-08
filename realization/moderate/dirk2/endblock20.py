@@ -1,3 +1,4 @@
+# Contains material from D. K. Zhang's RKResearch (Apache License 2.0), modified here; see THIRD_PARTY.md.
 """End block with front 8 and 18 stages (order 20) in multiple precision.  Seed: D. K. Zhang's 10-stage linear method of order 9 (33 equations
 `total33` in his replay file, re-implemented); extension: helper at y = 1, steers at Y3, Y5, Y0, targets Y2, Y1, Y8 (his choice)."""
 import numpy as np, mpmath as mp, sys

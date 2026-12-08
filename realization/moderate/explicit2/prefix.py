@@ -1,3 +1,4 @@
+# Contains material from D. K. Zhang's RKResearch (Apache License 2.0), modified here; see THIRD_PARTY.md.
 """A family of prefixes that contains Zhang's 20 stages (NOTES.md, Section 7). Seed: Stepanov, order 10, with its endpoint; q spans U(6).
  f17: order 7, node p1, zero on Jq, (t-p1)q.          f18: order 8, node p2, zero on Jq, J^2 q, J(tq), (t-p2)(t-p1)q.
  C = f19: order 9, node p3, zero on V = {J^2 q, J^3 q, J^2(tq), J((t-p2)(t-p1)q), (t-p3)Jq, (t-p3)J(tq), (t-p3)(t-p2)(t-p1)q}.

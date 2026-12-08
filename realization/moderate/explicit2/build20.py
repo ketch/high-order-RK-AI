@@ -1,3 +1,4 @@
+# Contains material from D. K. Zhang's RKResearch (Apache License 2.0), modified here; see THIRD_PARTY.md.
 """Order 20 with 50 stages: python3 build20.py refined.json seeds.jsonl line out.txt [s1 s2 s3]
 First part: D. K. Zhang's 26 stages (note erk_nested_four_mark_contrasts_order20_51_20261123.md in dzhang314/RKResearch), rebuilt here
 with Lemma A: Stepanov's method and its endpoint; E_{1/2} (order 7); E_u + k E_{1/2} (order 8); E_u + E_z + 2k E_{1/2} (order 9), where

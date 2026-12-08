@@ -1,3 +1,4 @@
+# Contains material from D. K. Zhang's RKResearch (Apache License 2.0), modified here; see THIRD_PARTY.md.
 """First part with 26 stages, dense order 10, marks 1, v, b, c of order 10 and W of order 9 (divided by a), K = 9.
 Prefix of 20 stages: Zhang's (see build20.py). U(8) has dimension 2. Then
   F1 = I_b - h1 E_W - h2 E_v - h3 I_v (order 9): zero on J q1, J q2 and, with its node s1, on (t-s1) q1, (t-s1) q2: a quadratic equation;

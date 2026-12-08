@@ -1,3 +1,4 @@
+# Contains material from D. K. Zhang's RKResearch (Apache License 2.0), modified here; see THIRD_PARTY.md.
 """Joins a first block (front k1, marks of order k1+1) and an end block (front k2) into one tableau.
 Cross block (E J - T E) Pi_f and the replacement of the copies of the marks by the marks themselves: D. K. Zhang,
 rk_first_overlap_primal_dual_gluing_20261123.md (formulas re-implemented)."""

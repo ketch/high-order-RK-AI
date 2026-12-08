@@ -1,3 +1,4 @@
+# Contains material from D. K. Zhang's RKResearch (Apache License 2.0), modified here; see THIRD_PARTY.md.
 """Extension of a seed (linear order P on [0,1], s stages, nodes z, weights w, last node 1) to a system with front k.
 Follows the 'steer' construction in Zhang's file (see zseeds.py), re-implemented.
 Functionals on polynomials are vectors of values on t^0..t^(m-1)."""

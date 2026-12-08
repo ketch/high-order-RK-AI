@@ -1,3 +1,4 @@
+# Contains material from D. K. Zhang's RKResearch (Apache License 2.0), modified here; see THIRD_PARTY.md.
 """End blocks in multiple precision (mpmath): linear seed, extension, data for the assembly.  Formulas as in zseeds.py and extend.py
 (re-implemented from D. K. Zhang's files)."""
 import numpy as np, mpmath as mp

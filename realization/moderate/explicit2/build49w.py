@@ -1,3 +1,4 @@
+# Contains material from D. K. Zhang's RKResearch (Apache License 2.0), modified here; see THIRD_PARTY.md.
 """Order 20 with 49 stages, general prefix (NOTES.md, Section 7).
 python3 build49w.py cand49w.jsonl line seeds8.jsonl line out.txt [p1 p2]
 Marks of order 10: 0 and four interior Lobatto nodes; one mark w of order 9 with w = 1 - d x6 (or x5). First part, 26 stages: Stepanov's method and its

@@ -1,3 +1,4 @@
+# Contains material from D. K. Zhang's RKResearch (Apache License 2.0), modified here; see THIRD_PARTY.md.
 """Linear seeds used in the reflected blocks of D. K. Zhang's DIRK methods of orders 17 to 20.
 Re-implemented here from the formulas in his file
  ai-generated/lower-bounds/conditional/dirk_raw_null_reciprocity_actual_three_grid_reverse_ranks_replay_20261124.md
