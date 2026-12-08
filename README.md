@@ -14,14 +14,14 @@ Stage counts from this project: lower bounds, and the methods constructed here w
 | explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 |
-| method with | | | | 19 | 22 | 25 | 28\* | | 37\* | 41\* | 45\* | 49\* |
+| method with | | | | 19 | 22 | 25 | 28 | | 37\* | 41\* | 45\* | 49\* |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 |---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 |
 | method with | | | 20 | 23 | 26 | | | 37\* | 41\* |
 
-\* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods, existence is proved by hand together with interval arithmetic. At order 15 this is also done for an explicit method with 30 stages.
+\* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods, existence is proved by hand together with interval arithmetic.
 
 So the minimum is 19 stages at order 12 and 22 at order 13 for explicit methods, and 20 at order 14 and 23 at order 15 for DIRK methods with real coefficients. The lower bounds use only the order conditions for linear problems y′ = M(t)y, and hold over every field of characteristic 0.
 
@@ -43,7 +43,7 @@ Coefficients of the new methods:
 
 - Explicit, order 12: `realization/one_more/order12_opt/methods/` (the most practical ones) and `realization/one_more/order12_nonlinear/methods/`
 - Explicit, orders 13 and 14: `realization/one_more/order13_nonlinear/methods/`, `realization/one_more/order14_nonlinear2/methods/`; numerical methods of order 14 with smaller errors or coefficients: `realization/one_more/order13_14_opt/methods/`
-- Explicit, order 15: `realization/one_more/order15/methods/` (28 and 29 stages, numerical) and `realization/moderate/cert15/erk15_30_cert.txt` (30 stages)
+- Explicit, order 15: `realization/checks/order15_28/cert_s28_p15.txt`
 - Explicit, orders 17 to 20: `realization/moderate/explicit2/methods/`
 - DIRK, orders 14 and 15: `realization/dirk/order14_nonlinear/methods/`, `realization/dirk/order15/methods/`
 - DIRK, order 16: `realization/dirk/order16b/methods/`

@@ -1,0 +1,33 @@
+1600 bits; fixed rational numbers: c_2/c_4 = 1/3, r3 = 2738000775754801/2251799813685248, x6/c = 6827623489402253/36028797018963968, theta = 2300164064535045/4503599627370496
+choices: {'z': 0, 'ga': 5, 'om': 2}
+  Newton: max|F| 3.68e-103, max|step| 9.52e-114
+  Newton: max|F| 1.58e-212, max|step| 8.83e-220
+  Newton: max|F| 3.51e-428, max|step| 5.09e-437
+  Newton: max|F| 1.01e-428, max|step| 1.17e-465
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 8.34e-466: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 8.34e-466: PASSED
+  xi     = 1.31007100004995380
+  x      = 0.93147385459720322
+  w      = 0.64984858295855608
+  al     = 0.42374274722916044
+  w3     = 0.05273770821985623
+  w4     = 0.38520727573776431
+  a4     = -0.08114912157538880
+  c      = 0.23161939207909504
+  D      = -0.00860766941447723
+  X      = -0.32655996407943283
+  om1    = 0.20802125384998266
+  r2     = -0.02289985732013937
+  x8/c   = 0.75645805254411391
+  x10/c  = 0.79323323376338539
+smallest difference of nodes: 4.65e-4 c_22-c_24 | all 373 differences except [(4, 5), (6, 7), (8, 9), (11, 12), (24, 25)] are not 0
+F_6 left: dimension >= 7; minor [-3.41e-4 +- 4.32e-428] of q2 Aq2 ACq4 AAq4 q4 CACAq2 CCq4 at the stages [2, 5, 8, 4, 3, 11, 6] (remainder of the other vectors, not used: 4.05e-478)
+F_7 left: dimension >= 10; minor [-3.31e-7 +- 1.75e-430] of q2 Aq2 CACCAq2 AAAAAq2 AACq4 ACAq4 q4 ACCq4 CCAq4 CCq5 at the stages [2, 5, 8, 9, 4, 12, 3, 11, 6, 7] (remainder of the other vectors, not used: 1.12e-473)
+F_6 right: dimension >= 7; minor [-5.48e-8 +- 7.87e-393] of q3 q4 q2 Cq4 ACACq2 AAACq2 CCCCq2 at the stages [3, 14, 6, 4, 7, 8, 12] (remainder of the other vectors, not used: 1.09e-467)
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+theta_L = -1.044259760966936, be = 71.728697595709
+largest radius of a coefficient: A 1.16e-381, b 2.43e-389; max|a_ij| 2.46e4, max|b_i| 3.58e4
+distance from the stored decimals: A <= 3.78e-111, b <= 3.89e-111
+consistency: row sums minus nodes contain 0: True (largest bound 3.19e-381)
+order 16, bushy tree: 16 b c^15 - 1 = [4.24e-7 +- 1.14e-387] (excludes 0: True)
+time 8 s

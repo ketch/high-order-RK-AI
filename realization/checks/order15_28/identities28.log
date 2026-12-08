@@ -1,0 +1,15 @@
+opening right : stage 5 has order 4, 31 words
+opening left : stage 5 has order 4, 31 words
+left opening: Ac - c^2/2 = -(c_2^2/2) e_2 on the stages 1..5, a_52 = 0
+nu_6 kills J(qq'), (t-k)qq'; 2J(u4) = (t-k)q^2 - Jq^2
+I_x((t-x)f) = -I_x(Jf)
+J((t-w)F5') = (t-w)F5 - JF5
+notes, 9b: formula for k/d correct; factors of lam0 lam2 - lam1^2 (degree, multiplicity): [(1, 4), (1, 4), (1, 6), (3, 2), (14, 1)] ; polynomial of degree 14 of the notes is a factor: True
+nu_7', nu_8', nu_9' correct
+nu_10', nu_11' correct; nu_9', nu_10', nu_11' kill om, v0, s v0; J(s v0) = s om - J om
+nu_11' kills J om, s om and s^2 v0: the conditions for h in H do not depend on the complement H of ga
+beta, its inverse, partner, nu_10', nu_11', I_x, delta_x in build28.py agree with the definitions
+iv.py with 40 bits: 1011780 random operations contain the exact result; 68220 divisions by intervals with 0 rejected
+gradient test passed
+control: singular systems rejected
+timeout 59 python3 identities28.py  4.74s user 0.06s system 99% cpu 4.828 total

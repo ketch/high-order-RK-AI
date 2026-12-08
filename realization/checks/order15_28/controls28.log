@@ -1,0 +1,118 @@
+CONTROL shift
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 1.00e-40: NO ZERO IN THE BOX
+CONTROL const
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 7.72e-45: NO ZERO IN THE BOX
+CONTROL moment
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 2.06e-34: NO ZERO IN THE BOX
+CONTROL dependent
+  Jacobian not certified regular: divisor interval contains 0
+CONTROL EQ11
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 3.39e-466: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 3.39e-466: PASSED
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+distance from the stored decimals: A <= 3.07e-36, b <= 5.66e-37
+['tmp/tab_EQ11.pkl'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 1176 | 0 of 16384 caterpillars; 0 of 123523 other trees; 141 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'15': 1176} | largest |residual| bound at orders <= 14: 1e-194.5, at order 15: 1e-38.7 | 30 s
+CONTROL EQ12
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 1.23e-466: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 1.23e-466: PASSED
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+distance from the stored decimals: A <= 2.99e-38, b <= 1.91e-38
+['tmp/tab_EQ12.pkl'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 1176 | 0 of 16384 caterpillars; 0 of 123523 other trees; 141 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'15': 1176} | largest |residual| bound at orders <= 14: 1e-194.5, at order 15: 1e-40.8 | 30 s
+CONTROL EQ13
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 5.74e-466: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 5.74e-466: PASSED
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+distance from the stored decimals: A <= 6.40e-41, b <= 5.52e-41
+['tmp/tab_EQ13.pkl'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 1176 | 0 of 16384 caterpillars; 0 of 123523 other trees; 141 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'15': 1176} | largest |residual| bound at orders <= 14: 1e-194.5, at order 15: 1e-43.4 | 30 s
+CONTROL r2
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 8.34e-466: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 8.34e-466: PASSED
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+distance from the stored decimals: A <= 2.63e-34, b <= 1.24e-37
+['tmp/tab_r2.pkl'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 1176 | 0 of 16384 caterpillars; 0 of 123523 other trees; 141 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'15': 1176} | largest |residual| bound at orders <= 14: 1e-194.5, at order 15: 1e-36.3 | 30 s
+CONTROL x8/c
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 8.34e-466: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 8.34e-466: PASSED
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+distance from the stored decimals: A <= 2.28e-34, b <= 2.77e-34
+['tmp/tab_x8_c.pkl'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 1176 | 0 of 16384 caterpillars; 0 of 123523 other trees; 141 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'15': 1176} | largest |residual| bound at orders <= 14: 1e-194.5, at order 15: 1e-33.5 | 31 s
+CONTROL x10/c
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 8.34e-466: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 8.34e-466: PASSED
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+distance from the stored decimals: A <= 9.47e-34, b <= 1.14e-33
+['tmp/tab_x10_c.pkl'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 1176 | 0 of 16384 caterpillars; 0 of 123523 other trees; 141 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'15': 1176} | largest |residual| bound at orders <= 14: 1e-194.5, at order 15: 1e-33.1 | 31 s
+CONTROL thetaL
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 8.34e-466: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 8.34e-466: PASSED
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+distance from the stored decimals: A <= 2.14e-38, b <= 3.89e-111
+['tmp/tab_thetaL.pkl'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 727 | 0 of 16384 caterpillars; 679 of 123523 other trees; 727 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 48 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'15': 727} | largest |residual| bound at orders <= 14: 1e-194.5, at order 15: 1e-36.7 | 30 s
+CONTROL EQ0
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 1.00e-465: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 1.00e-465: PASSED
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+distance from the stored decimals: A <= 7.74e-30, b <= 1.99e-29
+['tmp/tab_EQ0.pkl'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 57038 | 6144 of 16384 caterpillars; 49718 of 123523 other trees; 3003 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'14': 1380, '15': 55658} | largest |residual| bound at orders <= 14: 1e-71.8, at order 15: 1e-33.6 | 31 s
+CONTROL EQ1
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 9.12e-466: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 9.12e-466: PASSED
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+distance from the stored decimals: A <= 5.66e-38, b <= 9.53e-38
+['tmp/tab_EQ1.pkl'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 120784 | 12288 of 16384 caterpillars; 107320 of 123523 other trees; 5870 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'14': 32973, '15': 87811} | largest |residual| bound at orders <= 14: 1e-47.3, at order 15: 1e-44.0 | 31 s
+CONTROL EQ4
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 9.32e-467: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 9.32e-467: PASSED
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+distance from the stored decimals: A <= 3.86e-28, b <= 5.81e-28
+['tmp/tab_EQ4.pkl'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 102608 | 13312 of 16384 caterpillars; 88120 of 123523 other trees; 4481 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'12': 1680, '13': 6905, '14': 23246, '15': 70777} | largest |residual| bound at orders <= 14: 1e-31.4, at order 15: 1e-30.9 | 31 s
+CONTROL EQ7
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 4.47e-466: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 4.47e-466: PASSED
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+distance from the stored decimals: A <= 2.26e-28, b <= 1.26e-28
+['tmp/tab_EQ7.pkl'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 138036 | 15360 of 16384 caterpillars; 121500 of 123523 other trees; 5870 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'12': 4766, '13': 12486, '14': 32973, '15': 87811} | largest |residual| bound at orders <= 14: 1e-32.3, at order 15: 1e-31.7 | 31 s
+CONTROL EQ10
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 8.84e-466: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 8.84e-466: PASSED
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+distance from the stored decimals: A <= 2.46e-19, b <= 8.34e-20
+['tmp/tab_EQ10.pkl'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 131316 | 13312 of 16384 caterpillars; 116828 of 123523 other trees; 5765 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'12': 3086, '13': 10806, '14': 31293, '15': 86131} | largest |residual| bound at orders <= 14: 1e-24.0, at order 15: 1e-23.3 | 30 s
+CONTROL w3
+  Krawczyk: box radius 1.00e-90; image radius <= 1.25e-128; norm of 1-YF' <= 1.25e-38; max|Y F(x0)| <= 8.34e-466: PASSED
+  Krawczyk: box radius 1.00e-230; image radius <= 1.25e-408; norm of 1-YF' <= 1.25e-178; max|Y F(x0)| <= 8.34e-466: PASSED
+442 numbers certified nonzero; the smallest: nu_13'(v0) 1.43e-14, nu_12'(v0) 1.43e-14, [01] 1.43e-14, Jf6(y) 1.22e-12, f6(w4) 7.21e-12, right zeta_13 2.26e-11, right zeta_12 1.78e-9, minor F_6 right 5.48e-8, minor F_7 left 3.31e-7, JF5(y) 4.61e-6
+distance from the stored decimals: A <= 1.17e-30, b <= 1.38e-30
+['tmp/tab_w3.pkl'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 138036 | 15360 of 16384 caterpillars; 121500 of 123523 other trees; 5870 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'12': 4766, '13': 12486, '14': 32973, '15': 87811} | largest |residual| bound at orders <= 14: 1e-35.0, at order 15: 1e-30.0 | 30 s
+['tmp/tab_cert.pkl', 'change', '13', '9'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 141082 | 16383 of 16384 caterpillars; 123523 of 123523 other trees; 5870 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'2': 1, '3': 2, '4': 4, '5': 9, '6': 20, '7': 48, '8': 115, '9': 286, '10': 719, '11': 1842, '12': 4766, '13': 12486, '14': 32973, '15': 87811} | largest |residual| bound at orders <= 14: 1e-32.8, at order 15: 1e-32.4 | 30 s
+['tmp/tab_cert.pkl', 'change', '28', '27'] | radius of the tableau 1e-270.6
+  141083 trees; residuals gamma*b.Phi - 1 that exclude 0: 141082 | 16383 of 16384 caterpillars; 123523 of 123523 other trees; 5870 of 5870 trees of order 15 with two subtrees of 3 vertices at one vertex; 1176 of 1176 trees with two subtrees of 7 vertices at the root
+  excluded by order: {'2': 1, '3': 2, '4': 4, '5': 9, '6': 20, '7': 48, '8': 115, '9': 286, '10': 719, '11': 1842, '12': 4766, '13': 12486, '14': 32973, '15': 87811} | largest |residual| bound at orders <= 14: 1e-33.8, at order 15: 1e-33.6 | 30 s
