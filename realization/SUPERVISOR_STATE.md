@@ -26,8 +26,9 @@ Updated 2026-12-08, about 03:50.
 | Task | Directory | Notes |
 |---|---|---|
 | Nonlinear order 13 with 22 stages (= lower bound; Zhang 23), same idea | `one_more/order13_nonlinear/` | Started 05:30, cores 51, 60, 61. Next candidate: order 14 with 25 stages (Zhang 26). |
+| Nonlinear order 14 with 25 stages (Zhang 26) | `one_more/order14_nonlinear/` | Started 05:20, cores 52-53. Same idea as at order 12. |
 | Order 12 with 19 stages: choose the free parameters well | `one_more/order12_opt/` | Started 05:25, core 50. |
-| Nonlinear DIRK order 14: 20 or 21 stages | `dirk/order14_nonlinear/` | Started 04:50, cores 62-63. Starts from Theorem 3, Lemma 4 and Section 8 of `dirk/order14/NOTES.md` (checked, committed, FINDINGS 65). Zhang: 21. |
+| Nonlinear DIRK order 14 with 20 stages (= lower bound; Zhang 21) | `dirk/order14_nonlinear/` | **Found** (`methods/s20_p14_first.txt`; all 53,272 conditions to 5.1e-83 with the supervisor's own program). The author is writing the existence proof. Next: independent check, then FINDINGS 69. |
 | Check: nonnegative methods of order 6 need at least 9 stages | `checks/nonneg_order6/` | Started 05:05, cores 48-49. Checks `nonneg/order6/` (finished, not committed): 8 stages excluded with computer assistance, 9 stages reduced to six stage orders. If it passes: FINDINGS 67, PLAN, commit. Then possibly an agent on the six patterns. |
 | Linear order 14 with 24 stages: complete the nonexistence proof | `one_more/order14_proof2/` | Started 05:15, cores 54-55. Continues `one_more/order14_proof/` (finished at 383k tokens; unchecked, not committed): forced structure up to special points, corrected list of half types, some pairs excluded, many types open (table 7a there). `one_more/order14/` contains errors (its types A, B, C do not exist). If proved: independent check, then lower bound 25 at order 14. |
 | The same question, exhaustive enumeration of halves over finite fields | `one_more/order14_enum/` | Started 05:15, cores 56-61. Independent test of the classification; must be calibrated on order 12 with 19 stages. |
@@ -52,3 +53,5 @@ Scratchpad: `agents.txt` (agent ids), `agent_context.py` (context sizes), `cat_o
 - Linear order 14 with 24 stages: no proof yet, but the possible structures are reduced to a finite list of cases; two agents continue (symbolic, and exhaustive over finite fields).
 - **Explicit classical order 12 needs exactly 19 stages** (Zhang 20): methods found, existence proved and independently checked, committed (FINDINGS 67). Best method so far: `one_more/order12_nonlinear/methods/s19_p12_small.txt`, coefficients up to 137.5.
 - Explicit order 15 with 30 stages: existence proved and checked, committed (FINDINGS 68). The author's command to empty its scratch folder `moderate/cert15/tmp/` was refused by a permission check; the folder is still there and the user may delete it.
+- **DIRK classical order 14 with 20 stages found** (Zhang 21; equal to the lower bound): numerically certain, existence proof in progress.
+- The supervisor's context passed 400k tokens at 05:15 on 2026-12-08.
