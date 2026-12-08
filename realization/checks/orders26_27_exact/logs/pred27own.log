@@ -1,0 +1,39 @@
+   45 equations, 45 unknowns; start: max|F| 1.33e-77
+   Newton: max|F| 1.33e-77  max|step| 1.91e-69
+   Newton: max|F| 3.36e-145  max|step| 4.91e-140
+   Newton: max|F| 8.19e-284  max|step| 1.82e-275
+   Newton: max|F| 4.22e-339  max|step| 2.84e-338
+   Newton: max|F| 4.22e-339  max|step| 4.00e-337
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 5.78e-161, norm(1-YF') <= 5.78e-61 : PASSED
+   Krawczyk n=45: radius 1.00e-200, max|K-x0| <= 1.78e-327, norm(1-YF') <= 5.78e-161 : PASSED
+   I_x1..I_x4 available (14 further balls): all contain 0: True, <= 3.88e-317
+   stages 42; thirteen independent rows of order >= 12 on P_12; marks [0.30206471196956214340 +/- 2.13e-21] [0.82463488584387476721 +/- 3.84e-21] [0.049054624907326540153 +/- 2.87e-22] [0.72578480386893845785 +/- 1.65e-21] [0.49306318381269031944 +/- 2.81e-22]; equal nodes [(5, 4), (7, 6), (16, 15), (22, 21), (26, 25)]; smallest other distance 0.00107; smallest distance of two marks 0.0491; smallest |z| 0.00872; max|a| 1.78e+4; largest radius 2.55e-302
+   my balls against the authors' balls: marks 3 of 5 inside, 0 disjoint, largest distance of the midpoints 6.99e-321 ; A 769 of 861 inside, 0 disjoint, largest distance of the midpoints 2.11e-244 ; dense rows 546 of 546 inside, 0 disjoint, largest distance of the midpoints 1.26e-234 (time 4 s)
+   defects of all 48 forests with 6 vertices on the live stages 1 to 37 in the span of two profiles: True, <= 1.96e-310
+   row of order  9: r t1, r t2: 0e-343 0e-343; r t1 t1, r t1 t2, r t2 t2: 9.78e-7 1.12e-6 1.29e-6
+   row of order 10: r t1, r t2: 0e-320 0e-321; r t1 t1, r t1 t2, r t2 t2: -2.00e-7 -2.33e-7 -2.71e-7
+   row of order 10: r t1, r t2: 0e-318 0e-318; r t1 t1, r t1 t2, r t2 t2: -5.14e-6 -6.16e-6 -7.36e-6
+   row of order 11: r t1, r t2: 0e-319 0e-320; r t1 t1, r t1 t2, r t2 t2: 2.15e-8 2.64e-8 3.22e-8
+   row of order 11: r t1, r t2: 0e-317 0e-317; r t1 t1, r t1 t2, r t2 t2: -1.04e-7 -1.19e-7 -1.35e-7
+   row of order 11: r t1, r t2: 0e-315 0e-316; r t1 t1, r t1 t2, r t2 t2: 2.97e-7 3.55e-7 4.25e-7
+   row of order 11: r t1, r t2: 0e-312 0e-312; r t1 t1, r t1 t2, r t2 t2: 1.73e-5 1.65e-5 1.52e-5
+   row of order 12: r t1, r t2: 0e-313 0e-313; r t1 t1, r t1 t2, r t2 t2: 0e-316 0e-317 0e-317
+   row of order 12: r t1, r t2: 0e-312 0e-313; r t1 t1, r t1 t2, r t2 t2: 0e-316 0e-316 0e-317
+   row of order 12: r t1, r t2: 0e-312 0e-313; r t1 t1, r t1 t2, r t2 t2: 0e-316 0e-317 0e-317
+   row of order 12: r t1, r t2: 0e-311 0e-312; r t1 t1, r t1 t2, r t2 t2: 0e-315 0e-315 0e-315
+   every rooted forest separately [I]; residuals of the 13 coefficient rows and of the six marks, divided by kappa (with 13 vertices: a sample):
+      0 vertices:     1 forests, largest bound 1.15e-301, forests with a ball that excludes 0: 0
+      1 vertices:     1 forests, largest bound 9.42e-301, forests with a ball that excludes 0: 0
+      2 vertices:     2 forests, largest bound 1.79e-300, forests with a ball that excludes 0: 0
+      3 vertices:     4 forests, largest bound 2.36e-300, forests with a ball that excludes 0: 0
+      4 vertices:     9 forests, largest bound 2.55e-300, forests with a ball that excludes 0: 0
+      5 vertices:    20 forests, largest bound 2.42e-300, forests with a ball that excludes 0: 0
+      6 vertices:    48 forests, largest bound 2.12e-300, forests with a ball that excludes 0: 0
+      7 vertices:   115 forests, largest bound 2.49e-300, forests with a ball that excludes 0: 0
+      8 vertices:   286 forests, largest bound 9.65e-300, forests with a ball that excludes 0: 0
+      9 vertices:   719 forests, largest bound 4.04e-299, forests with a ball that excludes 0: 0
+     10 vertices:  1842 forests, largest bound 1.12e-298, forests with a ball that excludes 0: 0
+     11 vertices:  4766 forests, largest bound 4.10e-298, forests with a ball that excludes 0: 0
+     12 vertices: 12486 forests, largest bound 1.02e-297, forests with a ball that excludes 0: 0
+     13 vertices:   611 forests, largest bound 2.03e+12, forests with a ball that excludes 0: 611
+   time 31 s

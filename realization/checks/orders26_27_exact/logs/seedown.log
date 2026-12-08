@@ -1,0 +1,13 @@
+   unknowns 60, equations 64; start: max|F| 1.10e-37
+   diagonal of the pivoted QR: largest 3.6e+00, last 4.1e-08; left out: right stage 11 J s^3; right stage 11 mult s^5; right stage 12 J s^3; left stage 7 J s^3
+   Newton: max|F| 1.10e-37  max|step| 2.76e-39
+   Newton: max|F| 5.46e-74  max|step| 3.79e-69
+   Newton: max|F| 2.77e-139  max|step| 1.18e-138
+   Newton: max|F| 1.81e-277  max|step| 8.48e-275
+   Newton: max|F| 1.01e-551  max|step| 5.17e-550
+   Newton: max|F| 6.86e-882  max|step| 1.35e-885
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 6.43e-165, norm(1-YF') <= 6.43e-65 : PASSED
+   Krawczyk n=60: radius 1.00e-200, max|K-x0| <= 6.43e-365, norm(1-YF') <= 6.43e-165 : PASSED
+   the four equations left out, on the enclosure: [+/- 9.91e-389] [+/- 1.56e-387] [+/- 5.40e-386] [+/- 2.65e-388]
+   equal nodes [(5, 4), (7, 6), (16, 15), (22, 21)]; smallest other difference 0.00124; smallest |z| 0.000222; smallest |eta| 0.000176; max|a| 1.78e+4
+   coefficients against the authors' intervals: 244 of 325 inside, 0 disjoint, largest distance of the midpoints 9.46e-357; my largest radius 2.94e-348

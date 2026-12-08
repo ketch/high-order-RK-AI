@@ -1,0 +1,44 @@
+   45 equations, 45 unknowns; start: max|F| 1.33e-77
+   Newton: max|F| 1.33e-77  max|step| 1.91e-69
+   Newton: max|F| 3.36e-145  max|step| 4.91e-140
+   Newton: max|F| 8.19e-284  max|step| 1.82e-275
+   Newton: max|F| 4.22e-339  max|step| 2.84e-338
+   Newton: max|F| 4.22e-339  max|step| 1.39e-337
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 5.78e-161, norm(1-YF') <= 5.78e-61 : PASSED
+   CONTROL unchanged : PASSED
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 5.78e-61 : FAILED
+   CONTROL center, unknown f1[5] + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 5.78e-61 : FAILED
+   CONTROL center, unknown f3[8] + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 5.78e-61 : FAILED
+   CONTROL center, unknown f6[10] + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 5.78e-61 : FAILED
+   CONTROL center, unknown x5 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 1.53e-30, norm(1-YF') <= 5.78e-61 : FAILED
+   CONTROL 1e-40 added to equation 1 : rejected, Krawczyk test failed
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 1.61e-27, norm(1-YF') <= 5.78e-61 : FAILED
+   CONTROL 1e-40 added to equation 11 : rejected, Krawczyk test failed
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 6.41e-31, norm(1-YF') <= 5.78e-61 : FAILED
+   CONTROL 1e-40 added to equation 21 : rejected, Krawczyk test failed
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 1.71e-32, norm(1-YF') <= 5.78e-61 : FAILED
+   CONTROL 1e-40 added to equation 32 : rejected, Krawczyk test failed
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 9.43e-33, norm(1-YF') <= 5.78e-61 : FAILED
+   CONTROL 1e-40 added to equation 33 : rejected, Krawczyk test failed
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 3.15e-30, norm(1-YF') <= 5.78e-61 : FAILED
+   CONTROL 1e-40 added to equation 34 : rejected, Krawczyk test failed
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 1.63e-29, norm(1-YF') <= 5.78e-61 : FAILED
+   CONTROL 1e-40 added to equation 39 : rejected, Krawczyk test failed
+   Krawczyk n=45: radius 1.00e-100, max|K-x0| <= 2.66e-29, norm(1-YF') <= 5.78e-61 : FAILED
+   CONTROL 1e-40 added to equation 45 : rejected, Krawczyk test failed
+   CONTROL condition r u1 u1 of stage 34 = 1e-20, other 44 equations solved again: words of length <= 12: 4.79e-269; the 210 forests of two trees with 6 vertices: largest defect 3.80e-5; all other 20089 forests with at most 12 vertices: 4.10e-273
+   CONTROL condition r u1 u2 of stage 34 = 1e-20, other 44 equations solved again: words of length <= 12: 5.45e-269; the 210 forests of two trees with 6 vertices: largest defect 6.86e-5
+   CONTROL condition r u2 u2 of stage 34 = 1e-20, other 44 equations solved again: words of length <= 12: 4.79e-269; the 210 forests of two trees with 6 vertices: largest defect 3.10e-5
+   CONTROL condition r u1 u1 of stage 35 = 1e-20, other 44 equations solved again: words of length <= 12: 4.79e-269; the 210 forests of two trees with 6 vertices: largest defect 0.00285
+   CONTROL condition r u1 u2 of stage 35 = 1e-20, other 44 equations solved again: words of length <= 12: 4.79e-269; the 210 forests of two trees with 6 vertices: largest defect 0.00515
+   CONTROL condition r u2 u2 of stage 35 = 1e-20, other 44 equations solved again: words of length <= 12: 4.79e-269; the 210 forests of two trees with 6 vertices: largest defect 0.00233
+   CONTROL condition r u1 u1 of stage 36 = 1e-20, other 44 equations solved again: words of length <= 12: 4.79e-269; the 210 forests of two trees with 6 vertices: largest defect 0.00356
+   CONTROL condition r u1 u2 of stage 36 = 1e-20, other 44 equations solved again: words of length <= 12: 4.79e-269; the 210 forests of two trees with 6 vertices: largest defect 0.00643
+   CONTROL condition r u2 u2 of stage 36 = 1e-20, other 44 equations solved again: words of length <= 12: 4.79e-269; the 210 forests of two trees with 6 vertices: largest defect 0.00290
+   CONTROL condition r u1 u1 of stage 37 = 1e-20, other 44 equations solved again: words of length <= 12: 4.79e-269; the 210 forests of two trees with 6 vertices: largest defect 0.00603
+   CONTROL condition r u1 u2 of stage 37 = 1e-20, other 44 equations solved again: words of length <= 12: 4.79e-269; the 210 forests of two trees with 6 vertices: largest defect 0.0109
+   CONTROL condition r u2 u2 of stage 37 = 1e-20, other 44 equations solved again: words of length <= 12: 4.79e-269; the 210 forests of two trees with 6 vertices: largest defect 0.00492; all other 20089 forests with at most 12 vertices: 6.45e-273

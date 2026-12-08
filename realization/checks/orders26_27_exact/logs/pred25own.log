@@ -1,0 +1,42 @@
+   101 equations, 101 unknowns; start: max|F| 1.35e-75; fixed numbers: y2 y6 y8 x2 x3 y10
+   Newton: max|F| 1.35e-75  max|step| 9.73e-70
+   Newton: max|F| 3.95e-140  max|step| 5.22e-138
+   Newton: max|F| 4.59e-259  max|step| 2.88e-263
+   Krawczyk n=101: radius 1.00e-90, max|K-x0| <= 8.98e-149, norm(1-YF') <= 8.98e-59 : PASSED
+   Krawczyk n=101: radius 1.00e-185, max|K-x0| <= 4.26e-253, norm(1-YF') <= 8.98e-154 : PASSED
+   the sets of monomials were fixed at the first evaluation and are the same in all others: True
+   conditions that follow from the equations (I_x1, I_x2, I_x3 available; 9 balls): all contain 0: True, <= 8.35e-245
+   twelve independent rows of order >= 11 on P_11; marks: [0.8197502542940910604218315 +/- 4.29e-26] [0.5166184063799419792116727 +/- 9.10e-27] [0.2266608071145430348815553 +/- 2.94e-26] [0.8601202113372168405982504 +/- 2.96e-26] ; largest radius of a coefficient 1.60e-231
+   stages 35; nodes not certified different: [(5, 4), (7, 6), (8, 3), (16, 15), (20, 19)]; smallest other distance 0.000692; smallest distance of two marks 0.0404; max|a| 2.50e+4; smallest |z| 2.13e-6
+   my balls against the authors' balls: marks 3 of 4 inside, 0 disjoint, largest distance of the midpoints 2.54e-261 ; A 535 of 595 inside, 0 disjoint, largest distance of the midpoints 1.02e-192 ; dense rows 420 of 420 inside, 0 disjoint, largest distance of the midpoints 2.11e-185
+   defects of all 1 forests with 1 vertices on the 31 live stages (seed, endpoint, new): in the span of 0: True, <= 2.57e-238
+   defects of all 2 forests with 2 vertices on the 31 live stages (seed, endpoint, new): in the span of 0: True, <= 2.06e-238
+   defects of all 4 forests with 3 vertices on the 31 live stages (seed, endpoint, new): in the span of 0: True, <= 1.24e-238
+   defects of all 9 forests with 4 vertices on the 31 live stages (seed, endpoint, new): in the span of 0: True, <= 6.63e-239
+   defects of all 20 forests with 5 vertices on the 31 live stages (seed, endpoint, new): in the span of t: True, <= 3.32e-239
+   defects of all 48 forests with 6 vertices on the 31 live stages (seed, endpoint, new): in the span of t, ct, t6: True, <= 2.18e-238
+   row of order  8: r t, r ct, r t6, r t^2, r c t^2, r t t6:  0e-249 0e-249 0e-249 -4.32e-7 -7.05e-7 -1.51e-6
+   row of order  9: r t, r ct, r t6, r t^2, r c t^2, r t t6:  0e-245 0e-245 0e-245 -3.26e-7 -4.32e-7 -1.05e-6
+   row of order  9: r t, r ct, r t6, r t^2, r c t^2, r t t6:  0e-243 0e-243 0e-243 1.16e-5 1.06e-5 3.04e-5
+   row of order 10: r t, r ct, r t6, r t^2, r c t^2, r t t6:  0e-245 0e-245 0e-245 0e-246 2.49e-8 2.02e-8
+   row of order 10: r t, r ct, r t6, r t^2, r c t^2, r t t6:  0e-243 0e-243 0e-243 0e-245 8.67e-7 1.47e-6
+   row of order 10: r t, r ct, r t6, r t^2, r c t^2, r t t6:  0e-242 0e-242 0e-242 0e-243 2.35e-5 2.50e-5
+   row of order 11: r t, r ct, r t6, r t^2, r c t^2, r t t6:  0e-245 0e-245 0e-245 0e-246 0e-247 0e-246
+   row of order 11: r t, r ct, r t6, r t^2, r c t^2, r t t6:  0e-242 0e-243 0e-242 0e-244 0e-244 0e-244
+   row of order 11: r t, r ct, r t6, r t^2, r c t^2, r t t6:  0e-240 0e-240 0e-240 0e-241 0e-241 0e-241
+   row of order 11: r t, r ct, r t6, r t^2, r c t^2, r t t6:  0e-239 0e-239 0e-239 0e-242 0e-242 0e-242
+   row of order 11: r t, r ct, r t6, r t^2, r c t^2, r t t6:  0e-239 0e-239 0e-239 0e-241 0e-242 0e-241
+   every rooted forest separately [I]:
+      0 vertices:     1 forests, dense rows 6.53e-231, marks 1.01e-240, forests with a ball that excludes 0: 0
+      1 vertices:     1 forests, dense rows 4.15e-231, marks 9.25e-239, forests with a ball that excludes 0: 0
+      2 vertices:     2 forests, dense rows 8.24e-231, marks 7.66e-239, forests with a ball that excludes 0: 0
+      3 vertices:     4 forests, dense rows 6.54e-231, marks 4.91e-239, forests with a ball that excludes 0: 0
+      4 vertices:     9 forests, dense rows 4.29e-231, marks 2.97e-239, forests with a ball that excludes 0: 0
+      5 vertices:    20 forests, dense rows 2.74e-231, marks 1.83e-239, forests with a ball that excludes 0: 0
+      6 vertices:    48 forests, dense rows 1.86e-231, marks 1.23e-239, forests with a ball that excludes 0: 0
+      7 vertices:   115 forests, dense rows 1.38e-231, marks 9.11e-240, forests with a ball that excludes 0: 0
+      8 vertices:   286 forests, dense rows 1.22e-231, marks 7.41e-240, forests with a ball that excludes 0: 0
+      9 vertices:   719 forests, dense rows 1.16e-231, marks 6.44e-240, forests with a ball that excludes 0: 0
+     10 vertices:  1842 forests, dense rows 1.18e-231, marks 5.84e-240, forests with a ball that excludes 0: 0
+     11 vertices:  4766 forests, dense rows 1.20e-231, marks 5.42e-240, forests with a ball that excludes 0: 0
+     12 vertices: 12486 forests, dense rows 2.08e+3, marks 2.26e-5, forests with a ball that excludes 0: 12486

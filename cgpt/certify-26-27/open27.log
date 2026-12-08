@@ -1,0 +1,15 @@
+Exact opening kernel in degree 7 has dimension 2
+Exact opening kernel in degree 8 has dimension 5
+Exact opening kernel in degree 9 has dimension 8
+All 1023 words through length nine covered; all declared rows and the additional degree-nine row verified.
+arguments ['1.208933', '0.915763', '0.424258', '0.178537', '-0.18728']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+stages 15 ; strictly lower triangular: True ; A z = C z: True ; pairs of equal nodes: [(5, 4), (7, 6), (14, 13), (15, 12)]
+rows (order): [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]
+words tested: 1023; all rows of order >= length exact: True
+control: on the 1024 words of length 10 the row of order 9 has no common functional value (it is not of order 10): True
+s^2 a in <s a, a, u, s u, J u>: rank 5 consistent in all coefficients: True ; s b - 2 J b = L0 u + L1 s u + L2 J u: True ; discriminant of g equals disc: True
+U(7): kernel dimension 2; the listed polynomials are killed: True, their rank: 2
+U(8): kernel dimension 5; the listed polynomials are killed: True, their rank: 5
+U(9): kernel dimension 8; the listed polynomials are killed: True, their rank: 8
+order 23: G = <J^2u, J^2b, Ju, Jb, sJu> has dimension 5; sJb in G: True; J(U(8)) in G: True

@@ -1,6 +1,6 @@
 # Orders 25 to 28 with 71, 76, 83, 89 stages; one reduced system for all e >= 11; order 24 with 64 stages
 
-Date: 2026-12-08. Continues `../explicit7/NOTES.md` (E7) and `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified here. The existence of the method of order 25 with 71 stages was proved later (`../../checks/orders24_25_exact/`). The derivations were not checked by anyone else.
+Date: 2026-12-08. Continues `../explicit7/NOTES.md` (E7) and `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified here. The existence of the methods with 71, 76 and 83 stages was proved later (`../../checks/orders24_25_exact/`, `../../checks/orders26_27_exact/`). The derivations were not checked by anyone else.
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 
 ## 1. Results [N]

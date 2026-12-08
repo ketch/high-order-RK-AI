@@ -1,0 +1,61 @@
+   order 27: 155 equations, 155 unknowns, 16 fixed (x1 y16 y19 y22 y23 y28 x3 d f17[2] f20[1] f21[2] f22[3] f24[11] f25[2] f25[3] f25[7]); start: max|F| 1.83e-80
+   Newton: max|F| 1.93e-80  max|step| 1.10e-71
+   Newton: max|F| 9.18e-147  max|step| 1.32e-136
+   Newton: max|F| 4.35e-276  max|step| 2.26e-271
+   Newton: max|F| 3.38e-310  max|step| 2.50e-315
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 4.12e-193, norm(1-YF') <= 4.12e-73 : PASSED
+   CONTROL unchanged : PASSED
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 1.00e-40, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL center, unknown a + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 1.00e-40, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL center, unknown x7 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 1.00e-40, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL center, unknown f24[3] + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 1.00e-40, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL center, unknown f34[11] + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 5.30e-33, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL 1e-40 added to equation 1 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 8.40e-34, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL 1e-40 added to equation 31 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 5.99e-33, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL 1e-40 added to equation 61 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 6.90e-31, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL 1e-40 added to equation 91 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 9.50e-34, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL 1e-40 added to equation 121 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 8.97e-34, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL 1e-40 added to equation 128 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 8.75e-28, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL 1e-40 added to equation 129 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 2.28e-26, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL 1e-40 added to equation 135 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 2.34e-26, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL 1e-40 added to equation 141 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 2.42e-25, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL 1e-40 added to equation 146 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 1.84e-25, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL 1e-40 added to equation 150 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 2.36e-25, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL 1e-40 added to equation 153 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 3.01e-27, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL 1e-40 added to equation 155 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 3.20e-39, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL mark 3 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 4.46e-42, norm(1-YF') <= 5.97e-29 : FAILED
+   CONTROL mark 3 known only to 1e-75 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 4.81e-40, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL mark 4 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 5.38e-42, norm(1-YF') <= 7.21e-29 : FAILED
+   CONTROL mark 4 known only to 1e-75 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 4.19e-38, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL mark 5 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 4.11e-42, norm(1-YF') <= 5.52e-29 : FAILED
+   CONTROL mark 5 known only to 1e-75 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 2.21e-39, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL mark 6 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 5.17e-42, norm(1-YF') <= 6.94e-29 : FAILED
+   CONTROL mark 6 known only to 1e-75 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 3.17e-39, norm(1-YF') <= 4.12e-73 : FAILED
+   CONTROL mark 7 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-120, max|K-x0| <= 4.75e-42, norm(1-YF') <= 6.37e-29 : FAILED
+   CONTROL mark 7 known only to 1e-75 : rejected, Krawczyk test failed

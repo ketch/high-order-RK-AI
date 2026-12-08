@@ -1,0 +1,47 @@
+   unknowns 60, equations 64; start: max|F| 1.10e-37
+   diagonal of the pivoted QR: largest 3.6e+00, last 4.1e-08; left out: right stage 11 J s^3; right stage 11 mult s^5; right stage 12 J s^3; left stage 7 J s^3
+   Newton: max|F| 1.10e-37  max|step| 2.76e-39
+   Newton: max|F| 5.46e-74  max|step| 3.79e-69
+   Newton: max|F| 2.77e-139  max|step| 1.18e-138
+   Newton: max|F| 1.81e-277  max|step| 8.48e-275
+   Newton: max|F| 2.50e-460  max|step| 2.47e-464
+   Newton: max|F| 2.45e-460  max|step| 5.77e-464
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 6.43e-165, norm(1-YF') <= 6.43e-65 : PASSED
+   CONTROL unchanged : PASSED
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL center, unknown c2 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL center, unknown c + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL center, unknown f9[5] + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL center, unknown k + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 1.00e-40, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL center, unknown mix4 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 1.18e-36, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL 1e-40 added to the equation "right stage 6 J s^2" : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 1.79e-37, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL 1e-40 added to the equation "right stage 8 J s^3" : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 2.27e-32, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL 1e-40 added to the equation "right stage 9 mult s^2" : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 9.15e-34, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL 1e-40 added to the equation "right stage 11 J s^1" : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 5.34e-33, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL 1e-40 added to the equation "right stage 11 mult s^4" : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 3.97e-36, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL 1e-40 added to the equation "right stage 13 J s^2" : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 5.02e-36, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL 1e-40 added to the equation "right row 11 on K" : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 7.20e-34, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL 1e-40 added to the equation "left stage 8 J s^3" : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 7.95e-28, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL 1e-40 added to the equation "left stage 12 J s^5" : rejected, Krawczyk test failed
+   Krawczyk n=60: radius 1.00e-100, max|K-x0| <= 8.52e-34, norm(1-YF') <= 6.43e-65 : FAILED
+   CONTROL 1e-40 added to the equation "b(u1 u1)" : rejected, Krawczyk test failed
+   CONTROL b(u1 u1) violated by 1e-26, the other 59 equations solved again: failing caterpillars 0 of 8192, trees that use the six equations 1122 of 1590, other trees 0 of 43490
+   CONTROL b(u1 u2) violated by 1e-26, the other 59 equations solved again: failing caterpillars 0 of 8192, trees that use the six equations 1356 of 1590, other trees 0 of 43490
+   CONTROL b(u2 u2) violated by 1e-26, the other 59 equations solved again: failing caterpillars 0 of 8192, trees that use the six equations 1122 of 1590, other trees 0 of 43490
+   CONTROL b(c u1 u1) violated by 1e-26, the other 59 equations solved again: failing caterpillars 0 of 8192, trees that use the six equations 1122 of 1590, other trees 0 of 43490
+   CONTROL b(c u1 u2) violated by 1e-26, the other 59 equations solved again: failing caterpillars 0 of 8192, trees that use the six equations 1356 of 1590, other trees 0 of 43490
+   CONTROL b(c u2 u2) violated by 1e-26, the other 59 equations solved again: failing caterpillars 0 of 8192, trees that use the six equations 1122 of 1590, other trees 0 of 43490
+   CONTROL mixing of the right stages 4, 5 changed by 1e-20: failing caterpillars 0 of 8192, trees that use the six equations 1590 of 1590, other trees 0 of 43490
