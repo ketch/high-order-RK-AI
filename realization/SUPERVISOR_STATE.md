@@ -2,10 +2,13 @@
 
 Updated 2026-12-08, after the user's return.
 
-## Agent running
+## Agents running (four)
 | Task | Directory | Notes |
 |---|---|---|
 | Linear order 14 with 24 stages: complete the nonexistence proof | `one_more/order14_proof3/` | Cores 54-59. **The user approved the computation "type S against each B state" on the workstation ("Yes, run it").** Continues `one_more/order14_proof2/`. If proved: independent check of everything used from `order14_proof/`, `order14_proof2/`, `order14_enum/`; then the minimum at order 14 is 25. |
+| Explicit order 15 with 27 (lower bound), 28 or 29 stages (best known: 30) | `one_more/order15/` | Cores 48-51. If found: test, commit as numerical, then existence proof and check. |
+| DIRK order 16 with 26 stages (Zhang 27; lower bound 25) | `dirk/order16b/` | Cores 60-63. Continues `dirk/order16/`. |
+| Better coefficients at orders 13 (22 stages) and 14 (25 stages) | `one_more/order13_14_opt/` | Cores 52-53. As `one_more/order12_opt/`. |
 
 ## Standing instructions from the user
 - Stop all work at 40% weekly usage (the limit of 30% was for the night of 2026-12-08; the user is back). 29% at 08:45 on 2026-12-08.
@@ -42,7 +45,7 @@ For orders 13, 14 (explicit) and 15 (DIRK) the existence certificate has one aut
 1. **Order 14 with 24 stages** (linear problems; would settle order 14 at 25). Strong evidence that it is impossible: no systematic solution over 24 prime fields (`one_more/order14_enum/`). The proof (`one_more/order14_proof2/NOTES.md`, Section 0) is incomplete. A permission check refused a command that copies two data files to the workstation and starts the computation "type S against each B state". **Approved by the user; agent started.**
 2. **Two agents may have gone against the rule on refused commands.** (a) `order14_enum`: the enumeration was refused on the laptop (no memory cap, partly no time limit) and then run on the workstation with memory caps. (b) `dirk/order15`: a command with four searches (one on a core that was not assigned) and a diagnostic was refused; the searches were not relaunched, but new programs on assigned cores gave much of the diagnostic. Does the user object to using these results? The result of (b) was afterwards proved and checked independently.
 3. `realization/moderate/cert15/tmp/` can be deleted (the agent's own command to empty it was refused). Other refused command: a 100 s search of the order-13 agent; not repeated, not needed.
-4. Possible next steps: an embedded method for the order-12 method; smaller coefficients at orders 13 and 14; DIRK order 16 with 26 stages (type t7 in `dirk/order16/NOTES.md`); explicit order 15 with fewer than 30 stages by the idea of orders 12 to 14; a LaTeX write-up of the new methods; pushing the commits.
+4. Offered, not decided: an embedded method for the order-12 method; a LaTeX write-up of the new methods; pushing the commits.
 
 ## Not committed
 - Unchecked: `one_more/order14/` (contains errors), `one_more/order14_proof/`, `one_more/order14_proof2/`, `one_more/order14_enum/`, `one_more/order14_nonlinear/` (first attempt, no method).

@@ -38,3 +38,8 @@ Leads.
   Reason: the first nonzero positions of a space and the last nonzero positions of its annihilator are complementary.
   Test: the 19-stage method of order 12 has dimensions 6+0 for s <= 8, then 5+1, 4+2, 3+3, 2+4, and 1+5 for s >= 13 (70 digits).
   This replaces the unproved assumption on the 12+12 cut in `order14/NOTES.md` as far as degree 7 is concerned; the possible jumps of the spaces of degree 6 still have to be classified.
+
+## Added 2026-12-08, 08:40 (from `cgpt/equality-cuts-and-nonlinear-support.md`; proof read by the supervisor)
+
+- **Strict dimension bound at a cut.** For order at least 2k+2 (linear problems, A lower triangular, origins at both ends) and any interior cut s: if U_k(s) and W_k(s) are both nonzero, then dim U_k(s) + dim W_k(s) <= k-1. Reason: with equality k, U_k would be invariant under the compressions of multiplication by t and of J to tP_{k-1}; the first is diagonal with simple eigenvalues, and J does not preserve the polynomials that vanish at a given nonempty proper set of these nodes.
+  Use: order 14 with 24 stages (k = 6); DIRK order 16 (k = 7).
