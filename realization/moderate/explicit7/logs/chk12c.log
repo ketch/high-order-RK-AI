@@ -1,0 +1,14 @@
+opening 5 seed 1: unknowns 28 equations 20, double and 256 bits differ by 5.0e-06 (residual 8.1e-06), 10.13 ms per Jacobian
+ singular values 2e+02 1e+01 8e+00 3e+00 1e+00 7e-01 5e-01 3e-01 2e-01 1e-01 8e-02 4e-02 1e-02 7e-03 3e-03 2e-03 4e-04 7e-05 4e-05 1e-05
+ weights of the unknowns in the null space (dimension 8): d:0.0 a:0.0 x2:0.0 x3:0.0 x4:0.0 x5:0.0 x6:0.0 x7:0.0 c:0.191 c:0.941 c:0.053 n2:0.245 n2:0.297 n2:0.559 n2:0.644 g22:0.66 g22:0.443 n3:0.783 n3:0.973 n3:0.997 g27:0.184 g27:0.979 y22:0.026 y26:0.005 y27:0.016 rho:0.003 y3:0.0 y2:0.0
+opening 5 seed 2: unknowns 28 equations 20, double and 256 bits differ by 1.4e-08 (residual 4.3e-08), 2.55 ms per Jacobian
+ singular values 4e+02 6e+01 7e+00 3e+00 1e+00 1e+00 4e-01 3e-01 2e-01 1e-01 8e-02 4e-02 3e-02 2e-02 4e-03 3e-03 2e-03 5e-04 1e-04 8e-05
+ weights of the unknowns in the null space (dimension 8): d:0.0 a:0.0 x2:0.0 x3:0.0 x4:0.001 x5:0.009 x6:0.013 x7:0.001 c:0.76 c:0.724 c:0.005 n2:0.76 n2:0.087 n2:0.349 n2:0.214 g22:0.453 g22:0.562 n3:0.44 n3:0.891 n3:0.352 g27:0.64 g27:0.973 y22:0.001 y26:0.002 y27:0.013 rho:0.746 y3:0.0 y2:0.004
+opening 2 seed 1: unknowns 28 equations 20, double and 256 bits differ by 4.3e-05 (residual 8.4e-06), 2.44 ms per Jacobian
+ singular values 8e+02 1e+01 9e+00 7e+00 6e+00 9e-01 6e-01 6e-01 2e-01 1e-01 7e-02 5e-02 1e-02 9e-03 1e-03 8e-04 3e-04 1e-04 2e-05 1e-06
+ weights of the unknowns in the null space (dimension 8): x4:0.0 c:0.756 c:0.95 c:0.108 n2:0.129 n2:0.358 n2:0.652 n2:0.137 g22:0.629 g22:0.394 n3:0.767 n3:0.947 n3:0.994 g27:0.025 g27:0.975 y22:0.0 y26:0.067 y27:0.114 rho:0.0 y3:0.0 y2:0.0
+opening 2 seed 2: unknowns 28 equations 20, double and 256 bits differ by 1.5e-04 (residual 6.4e-06), 2.34 ms per Jacobian
+ singular values 2e+03 8e+00 3e+00 5e-01 4e-01 2e-01 6e-02 4e-02 1e-02 9e-03 2e-03 1e-03 7e-04 1e-04 5e-05 2e-05 1e-05 2e-06 4e-07 2e-07
+ weights of the unknowns in the null space (dimension 8): a:0.0 x3:0.0 x4:0.0 x5:0.0 x6:0.0 x7:0.0 c:0.992 c:0.985 c:0.006 n2:0.68 n2:0.032 n2:0.163 n2:0.188 g22:0.445 g22:0.555 n3:0.935 n3:0.996 n3:0.996 g27:0.071 g27:0.931 y22:0.0 y26:0.0 y27:0.0 rho:0.023
+┌ Warning: Assignment to `J` in soft scope is ambiguous because a global variable by the same name exists: `J` will be treated as a new local. Disambiguate by using `local J` to suppress this warning or `global J` to assign to the existing global variable.
+└ @ timing.jl:395

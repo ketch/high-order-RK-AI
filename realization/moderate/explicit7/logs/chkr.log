@@ -1,0 +1,14 @@
+opening 5
+ triple 2: dim A 4, A on R: 9.9e-01 8.0e-01 2.5e-01 1.1e-17; As on R: 7.2e-01 2.3e-01 1.8e-02 1.0e-17; zn = n(s.) on S: 2.0e-85; n, zn kill JS: 1.6e-91; JF, sF, F in S: 2.6e-86 2.0e-85 1.0e-90
+ triple 3: dim A 4, A on R: 8.2e-01 4.2e-01 5.3e-02 3.4e-03; As on R: 4.9e-01 5.0e-02 1.3e-03 1.5e-17; zn = n(s.) on S: 4.6e-86; n, zn kill JS: 4.7e-91; JF, sF, F in S: 7.5e-91 5.6e-86 2.8e-85
+ triple 4: dim A 5, A on R: 7.1e-01 1.7e-01 8.5e-02 1.9e-02 1.0e-04; As on R: 1.6e-01 7.1e-02 2.4e-02 1.9e-04 1.8e-18; zn = n(s.) on S: 9.3e-89; n, zn kill JS: 1.1e-91; JF, sF, F in S: 1.3e-90 2.3e-87 2.9e-86
+ parameters of the free stages: 17 unknowns (5 scalings), singular values 9.3e+01 1.2e+01 2.8e+00 1.9e+00 1.5e+00 4.8e-01 2.0e-01 9.4e-02 4.6e-02 3.7e-02 8.5e-03 7.1e-04 3.6e-15 6.6e-16 1.3e-16 5.0e-17 3.6e-17
+ the same after 22': 10 unknowns (3 scalings), singular values 3.4e+01 2.0e+00 6.3e-01 4.5e-01 3.1e-01 2.7e-01 1.6e-01 6.4e-16 1.9e-16 1.2e-16
+opening 2
+ triple 2: dim A 4, A on R: 1.0e+00 1.5e-01 3.1e-02 7.5e-17; As on R: 8.6e-01 6.0e-02 3.2e-04 2.2e-17; zn = n(s.) on S: 1.3e-85; n, zn kill JS: 1.7e-91; JF, sF, F in S: 2.5e-88 2.1e-87 1.1e-90
+ triple 3: dim A 4, A on R: 9.9e-01 9.7e-01 9.8e-02 1.5e-04; As on R: 8.7e-01 5.0e-01 4.2e-04 5.7e-17; zn = n(s.) on S: 6.9e-88; n, zn kill JS: 2.8e-91; JF, sF, F in S: 1.7e-90 3.9e-86 4.7e-87
+ triple 4: dim A 5, A on R: 1.0e+00 6.0e-01 3.4e-02 9.4e-05 2.8e-06; As on R: 5.4e-01 1.2e-01 7.9e-04 1.1e-05 3.9e-17; zn = n(s.) on S: 1.9e-89; n, zn kill JS: 1.8e-91; JF, sF, F in S: 1.8e-90 1.1e-86 8.8e-88
+ parameters of the free stages: 17 unknowns (5 scalings), singular values 6.2e+02 2.7e+01 4.7e+00 1.1e+00 6.5e-01 4.0e-01 1.5e-01 1.2e-01 1.6e-02 7.5e-03 1.2e-04 7.8e-05 1.2e-14 4.8e-15 1.3e-15 2.0e-16 1.1e-16
+ the same after 22': 10 unknowns (3 scalings), singular values 2.4e+02 3.8e+00 8.1e-01 5.5e-01 2.5e-01 5.1e-02 1.3e-03 1.9e-14 3.2e-16 6.3e-17
+┌ Warning: Assignment to `J` in soft scope is ambiguous because a global variable by the same name exists: `J` will be treated as a new local. Disambiguate by using `local J` to suppress this warning or `global J` to assign to the existing global variable.
+└ @ ~/rk_explicit7/chkr.jl:9
