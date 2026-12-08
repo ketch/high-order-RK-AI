@@ -1,0 +1,3 @@
+# c45.jl FILE : checks zeros of o45.jl: rank of F45, moments, weights, tree sums
+include("../joint45.jl"); using Printf
+for (i,l) in enumerate(eachline(ARGS[1])); z,o,ex = from45(parse.(Float64,split(l))); f(z) = F45(z,o,ex); Q = live45(z,o); b = [Q.b1;Q.eta]; s = svdvals(ForwardDiff.jacobian(f,z)); G = raw10(Q); @printf("%d res %.0e sv %s moments %.0e rows %.0e |b| %.0e..%.0e negative %d of %d\n  G %s\n",i,norm(f(z)),string(round.(s[25:27],sigdigits=2)),maximum(abs,consist21(Q)),Q.err,minimum(abs,b),maximum(abs,b),sum(b.<0),length(b),string(round.(G,sigdigits=2))); flush(stdout); i>30 && break; end
