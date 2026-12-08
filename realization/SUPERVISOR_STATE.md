@@ -1,6 +1,6 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, 12:27. FINDINGS go up to 110; the next number is 111.
+Updated 2026-12-08, 12:27. FINDINGS go up to 111; the next number is 112.
 
 ## Agents running
 | Task | Directory | Notes |
@@ -8,7 +8,7 @@ Updated 2026-12-08, 12:27. FINDINGS go up to 110; the next number is 111.
 | Linear order 14 with 24 stages: nonexistence proof, part 7 (continued at the user's request) | `one_more/order14_proof7/` | Cores 34-39, 54, 56, 57, 59. Follows `order14_proof6/` (finished; its Section 0 lists all cases with status; unchecked, not committed). Closed equations for B-B; I alpha against itself nearly settled; other B-B pairs and parts of type A open. If proved: independent check of everything used. |
 | Check of the closed system of this proof (parts 5 and 6) | `checks/order14_lower_closed/` | Cores 32, 33, 55, 58. Pass errors on to the agent of part 7. |
 | Explicit order 17 with at most 36 stages (now 37; lower bound 32) | `one_more/order17/` (second agent in the same folder) | Two-ended structure, opening (10,0). Order 16 with 31 stages is finished (FINDINGS 95; `one_more/order16/`, `one_more/order16_31/`, pushed). |
-| DIRK order 20 with 40, then 39 stages (now 41; lower bound 35), then counts for orders 21, 22 | `dirk/order20/` (second agent in the same folder) | Order 19 with 36 stages is finished (FINDINGS 104, pushed). The live part needs an explicit form; the old solver was not good enough. |
+| DIRK order 20 with 39 stages (now 40, FINDINGS 111; lower bound 35), then counts for orders 21, 22 | `dirk/order20/` (second agent in the same folder) | Order 19 with 36 stages is finished (FINDINGS 104, pushed). The live part needs an explicit form; the old solver was not good enough. |
 | Explicit orders 20, 21, 22 with 47, 52, 56 stages (now 48, 53, 57: FINDINGS 108, 100, 109) | `moderate/explicit20to22/` (new agent) | Follows `moderate/explicit17to21/` (finished, pushed), Section 7, item 1. Cores 12-23, 51, 52, 60. |
 | Explicit order 23 with 61, orders 25 to 27 with 72, 77, 84, orders 28 to 30 with 90, 96, 102 stages, then 31, 32 (now 62, 73, 78, 85, 91, 97, 103) | `moderate/explicit6/` (new agent) | Cores 24-31, 53, 63. Follows `moderate/explicit5/` (finished: FINDINGS 105, 106, 107, 110; its searches still run, see its NOTES.md). |
 
@@ -36,7 +36,7 @@ Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
 - `cgpt/order31/` (113 stages numerical, 116 exact) and `cgpt/certified-gaps/` are new; ChatGPT was still writing there. Check them when the user says they are finished; then exact counts at orders 28 to 31 change in the plots.
 
 ## Results: where they are
-README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 110 are from 2026-12-08). Best counts now: explicit, orders 12 to 30: 19, 22, 25, 28, 31, 37, 40, 44, 48, 53, 57, 62, 66, 73, 78, 85, 91, 97, 103 (orders 12 to 15 proved, the others numerical); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 41 (orders 14 to 17 proved).
+README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 111 are from 2026-12-08). Best counts now: explicit, orders 12 to 30: 19, 22, 25, 28, 31, 37, 40, 44, 48, 53, 57, 62, 66, 73, 78, 85, 91, 97, 103 (orders 12 to 15 proved, the others numerical); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 40 (orders 14 to 17 proved).
 **Procedure for a new numerical method:** `python3 realization/checks/tools/forest_random.py FILE STAGES ORDER SEED 110` and `realization/checks/tools/series_test_own.py FILE STAGES ORDER`; both must hold through the order and fail at the next. Then FINDINGS, README (table and list of locations), `stage_bounds.md`, rerun `python3 figures/stage_bounds.py` and `python3 figures/stage_bounds_large.py` (they read the README table; exact counts for orders 16 to 27 are typed in the script), commit, push. Commit notes and programs when the agent has finished (its NOTES.md lists the files).
 **Permissions given by the user on 2026-12-08:** `N1.py` (order-14 agent), `typeA.py` (order-14 agent) and the precision test `k1.jl` (order-17 agent), all on the workstation only. Any other refused command: nobody repeats it in another form; ask the user.
 
