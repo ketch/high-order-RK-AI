@@ -37,6 +37,10 @@ Where the best explicit method is numerical, exact methods (real algebraic coeff
 
 They are in `cgpt/order27/`, `cgpt/order31/`, and for the other orders in `cgpt/exact-stage-gaps/`.
 
+The next figure shows the first differences of the curves above: the increase in the number of stages from order p−1 to order p.
+
+![Increase in the number of stages from order p−1 to order p, for the lower bound and the best known explicit methods of orders 2 to 31](figures/stage_differences.svg)
+
 So the minimum is 19 stages at order 12 and 22 at order 13 for explicit methods, and 20 at order 14 and 23 at order 15 for DIRK methods with real coefficients. The lower bounds use only the order conditions for linear problems y′ = M(t)y, and hold over every field of characteristic 0.
 
 For large p the smallest number of stages of explicit methods grows like p^(3/2). This theorem is due to M. Moenius ([doi:10.5281/zenodo.24887326](https://doi.org/10.5281/zenodo.24887326)); a separate proof of the lower bound and a construction with about (2/3)p^(3/2) stages, which uses ideas of Moenius, are in this repository.
