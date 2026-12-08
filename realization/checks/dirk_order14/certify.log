@@ -1,0 +1,32 @@
+unknowns 164  equations without pairings 124  smallest singular value 4.69e-06
+with all 12 pairings: singular values ['2.0e-06', '8.7e-07', '2.4e-16', '1.9e-16', '1.8e-16', '1.6e-16'] (rank 132 = 124 + 8 expected)
+square system: 132 equations; smallest singular value 1.52e-07; fixed unknowns: [(0, 'm6', 1), (0, 'm7', 0), (0, 'd', 0), (0, 'g8', 0), (0, 'm8', 2), (0, 'e', 2), (0, 'g9', 0), (0, 'm9', 0), (0, 'm10', 0), (0, 'm10', 1), (0, 'm10', 2), (0, 'u', 4), (0, 'u', 5), (0, 'v', 1), (0, 'v', 4), (1, 'a', 0), (1, 'b', 0), (1, 'm6', 1), (1, 'm7', 1), (1, 'd', 0), (1, 'd', 1), (1, 'g8', 1), (1, 'm8', 0), (1, 'e', 3), (1, 'f', 0), (1, 'g10', 1), (1, 'm10', 0), (1, 'm10', 2), (1, 'u', 4), (1, 'u', 5), (1, 'v', 4), (1, 'v', 5)]
+ Newton step 8.94e-83
+ Newton step 2.77e-164
+ Newton step 2.49e-286
+box radius 1.0e-70, image radius 5.28e-126, contraction 5.28e-56
+[I] unique zero in the box
+ half 1, stage 7: equation left out, enclosure -1.1e-300 +- 4.2e-125
+ half 1, stage 9: equation left out, enclosure 4.8e-299 +- 2.2e-125
+ half 2, stage 7: equation left out, enclosure 1.0e-299 +- 4.8e-124
+ half 2, stage 9: equation left out, enclosure 1.5e-299 +- 4.7e-125
+pairings used: [('X', 'v', 'u'), ('X', 'v', 'v'), ('Y', 'u', 'v'), ('Y', 'v', 'v'), ('Z', 'u', 'u'), ('Z', 'u', 'v'), ('Z', 'v', 'u'), ('Z', 'v', 'v')]  following from the relations: [('X', 'u', 'u'), ('X', 'u', 'v'), ('Y', 'u', 'u'), ('Y', 'v', 'u')]
+certified nonzero, smallest absolute values:
+   minor for the equation left out, stage 7                       4.767e-05
+   minor for the equation left out, stage 9                       5.562e-09
+   Ker_5 = 0                                                      2.440e-11
+   dim Ker_6 = 2                                                  4.978e-07
+   u, v independent                                               1.000e+00
+   dim Ker_7 = 5                                                  1.149e-02
+   dim(U+JU+tU) = 5                                               1.952e-06
+   first moment of r_2                                            4.416e-03
+   determinant for stage 3                                        3.624e-04
+   difference of two nodes of a half                              1.371e-02
+   eta of a stage in its own half                                 3.228e-03
+   determinant for the other four pairings                        6.250e-02
+   difference of nodes of the two halves                          1.307e-02
+   eta of a stage of the second half (= weight)                   1.534e-05
+tableau: widest enclosure of an entry 1.1e-90; zero diagonal entries [1, 5, 7, 9, 12, 14, 16, 20] (exactly 0: k = 0 is a constant there)
+largest difference from the decimal file 5.0e-78
+words of length <= 13: 16383, enclosure of the residual excludes 0 for 0, largest radius 1.5e-93; length 14: 16384 of 16384 exclude 0
+CERTIFIED [I]: real DIRK tableau, 20 stages, eta = 1, c = A1, all 16383 caterpillar conditions of order 14

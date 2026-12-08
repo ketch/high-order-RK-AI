@@ -16,7 +16,7 @@ Updated 2026-12-08, about 03:50.
 - The laptop shell is zsh with `noclobber`: see the section in the project's `CLAUDE.md`, and mention it in every agent brief.
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 
-## Done (FINDINGS.md items 46 to 64, `stage_bounds.md`, `realization/PLAN.md`; all committed, nothing pushed)
+## Done (FINDINGS.md items 46 to 65, `stage_bounds.md`, `realization/PLAN.md`; all committed, nothing pushed)
 - *Explicit:* lower bounds 5q-11, 5q-8 (19, 22, 24, ... at p = 12, 13, 14, ...); growth p^{3/2}; better bounds from p = 32; methods with (2/3)p^{3/2} + 3p + O(sqrt p) stages (`nonlinear/PROOF.md`); exact methods of orders 8, 10 to 14 with 11, 16, 19, 22, 26, 29 stages. Priority for the p^{3/2} theorem is M. Moenius's (preprint of 2026-12-06, checked).
 - *Linear problems (FINDINGS 60, 63):* order 12 needs exactly 19 stages, order 13 exactly 22, order 14 needs 24 or 25 (existence certified).
 - *DIRK (FINDINGS 57 to 59):* lower bounds 15, 18, 20, 23, 25, 28, 30, 33, 35 at p = 12..20, written up in `writeup/proof/dirk_bounds.tex` (checked, committed; it reads references from `short_proofs.aux`; the user may edit it, so re-read it before any change). Methods of order 19 with 37 stages (Zhang: 38) and order 20 with 41 (Zhang: 42), numerical (FINDINGS 59, 64). SDIRK: at most p^2/8 + 15p/8 stages; the lower bound p(p+2)/8 is Zhang's.
@@ -27,7 +27,7 @@ Updated 2026-12-08, about 03:50.
 |---|---|---|
 | Explicit: order 17 with 37 stages, then 18 to 20 (41, 45, 50), then 15 (30) | `moderate/explicit2/` | Zhang: 38, 42, 46, 51, 31. Approved by the user after a permission check had refused an earlier build command. `moderate/explicit/` has the candidates and the recipe (not committed; commit it together with the first success, or as unverified notes if the user wants). **Found: 37, 41, 45, 50 stages at orders 17 to 20** (`methods/`); all pass the supervisor's series test; all-trees test done through order 19, running for order 20. Now working on order 15. Test every method from its file with `checks/moderate_dirk/series_test.py` before reporting it. |
 | Nonlinear order 12 with 19 stages: exclude or construct | `one_more/order12_nonlinear/` | Started 03:45, cores 50-51. Zhang: 20. Uses the Proposition in Section 5 of `checks/one_more_order12/CHECK.md`. |
-| Check: DIRK order 14 with 20 stages, linear problems | `checks/dirk_order14/` | Started 04:30, core 63. Checks `dirk/order14/` (finished, not committed): 20 stages suffice for linear problems (= lower bound); the supervisor's own test of the tableau passes (3e-79). If it passes: FINDINGS 65, `stage_bounds.md` if DIRK is mentioned, PLAN, `dirk_bounds.tex` only if the user wants it, commit. Then an agent for the nonlinear question (20 or 21), starting from Theorem 3 and Section 8 of those notes. |
+| Nonlinear DIRK order 14: 20 or 21 stages | `dirk/order14_nonlinear/` | Started 04:50, cores 62-63. Starts from Theorem 3, Lemma 4 and Section 8 of `dirk/order14/NOTES.md` (checked, committed, FINDINGS 65). Zhang: 21. |
 | Nonnegative: exclude 8 and 9 stages at order 6 | `nonneg/order6/` | 10 stages are known; conjecture: 10 is the minimum. |
 | Linear order 14 with 24 stages: prove that it is impossible | `one_more/order14_proof/` | Started 04:00, cores 54-55. Follows `one_more/order14/` (finished, not committed, unchecked): overdetermined by 2, not 6 equations for 6 unknowns; generic types of halves excluded, mostly only modulo two primes; forced structure and degenerate nodes open. The new agent also checks these notes. If proved: lower bound 25 at order 14, also for nonlinear methods; needs its own independent check. |
 
@@ -45,4 +45,5 @@ Scratchpad: `agents.txt` (agent ids), `agent_context.py` (context sizes), `cat_o
 - `realization/one_more/lin19.npz` is a stray scratch file of the order-12 agent; do not commit it.
 
 ## For the user's return (since 2026-12-08, 04:25)
-- 04:30: DIRK, linear problems: a 20-stage method of order 14 (equal to the lower bound) was found and certified by its author; independent check running.
+- DIRK, linear problems: order 14 needs exactly 20 stages (FINDINGS 65, checked, committed). Nonlinear: open, agent started.
+- Explicit: order 15 with 30 stages (Zhang 31) and order 20 with 49 (Zhang 51) found, besides 37, 41, 45 at orders 17 to 19; numerical, the supervisor's series test passes; to be committed after the all-trees test of order 20.
