@@ -6,6 +6,7 @@ Updated 2026-12-08, about 03:50.
 - Agents at most Opus/high. Laptop: at most 25% for the whole team. Workstation: 16 cores, 48-63.
 - **Numerical searches are fine when a success would improve on the best known result** (user, 2026-12-08). Do not search where the result would be worse than something Zhang already claims. This replaces the supervisor's earlier, too strict rule "no blind numerical searches".
 - **For methods with numerical coefficients and more than 30 stages, do not look for exact values or existence proofs for now** (user, 2026-12-08; `FUTURE_TASKS.md`, item 8b). High precision and two separate numerical tests are enough; label them numerical.
+- **OVERNIGHT (user, 2026-12-08, 04:25), until the user says that they are back:** do not notify the user (no push notifications, no questions). Stop all work, agents and workstation jobs included, when weekly usage reaches **30%**, or no promising leads are left, or the supervisor's context exceeds **800k** tokens. Keep a summary for their return in the section "For the user's return" below. The notices at 400k, 500k, ... tokens go into that section.
 - **Stop all work if weekly usage reaches 40%** (21% on 2026-12-08 at 03:20; check with the usage tool before starting agents and when one finishes).
 - Check every new result at least twice before committing; commit locally, never push; no private information in files.
 - **Do not spend time checking results that are worse than known ones (D. K. Zhang's tables); improve them instead.**
@@ -42,3 +43,6 @@ Scratchpad: `agents.txt` (agent ids), `agent_context.py` (context sizes), `cat_o
 - Suggested but not started: Lean proofs of Sections 10 and 11.
 - `cgpt/` is the user's folder (ChatGPT notes) and `literature/` holds papers: do not edit or commit them. When the user says that there are new suggestions, read the newest files in `cgpt/`.
 - `realization/one_more/lin19.npz` is a stray scratch file of the order-12 agent; do not commit it.
+
+## For the user's return (since 2026-12-08, 04:25)
+- (nothing yet)
