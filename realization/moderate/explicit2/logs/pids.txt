@@ -1,0 +1,57 @@
+2624383 core 52 refine17.log refine17.py candidates/red7b_e7K7br0_51.jsonl 2 140
+2625239 core 52 seed6_free.log seedlin.py 6 7 400 1 data/seed6_free.jsonl
+2625244 core 53 seed6_c2.log seedlin.py 6 7 400 1 data/seed6_c2.jsonl 2=0.38668
+2626777 core 52 build17_1.log build17.py data/refined17_2.json data/seed6_free.jsonl 9 0.35 methods/erk17_37_a.txt
+2627296 core 53 series17_a.log series_test.py methods/erk17_37_a.txt 37 17
+2628618 core 53 trees17_a.log -I verify_trees.py methods/erk17_37_a.txt 37 17
+2630107 core 53 seed8_free.log seedlin.py 8 11 3000 1 data/seed8_free.jsonl
+2630483 core 52 refine18_13.log refine.py candidates/red7b_e7K8br0_51.jsonl 13 data/refined18_13.json 140
+2630847 core 52 build18_a.log build.py data/refined18_13.json data/seed6_free.jsonl 9 methods/erk18_41_a.txt
+2631375 core 52 series18_a.log series_test.py methods/erk18_41_a.txt 41 18
+2632013 core 52 trees18_a.log -I verify_trees.py methods/erk18_41_a.txt 41 18
+2634493 core 53 seed8_cv.log seed8.py 400 1 data/seed8_cv.jsonl 0.1
+2634498 core 52 refine19_9.log refine.py candidates/red7b_e8K8br0_41.jsonl 9 data/refined19_9.json 140
+2635451 core 52 build19_a.log build.py data/refined19_9.json data/seed8_cv.jsonl 1 methods/erk19_45_a.txt
+2636477 core 52 series19_a.log series_test.py methods/erk19_45_a.txt 45 19
+2637183 core 52 trees19_a.log -I verify_trees.py methods/erk19_45_a.txt 45 19
+2638107 core 53 refine20.log refine20.py data/cand20.jsonl data/refined20 140
+2639521 core 53 build20_a.log build20.py data/refined20_2.json data/seed8_cv.jsonl 1 methods/erk20_50_a.txt
+2640932 core 53 series20_a.log series_test.py methods/erk20_50_a.txt 50 20
+2641949 core 53 trees20_a.log -I verify_trees.py methods/erk20_50_a.txt 50 20
+2644537 core 52 seed4_free.log seedlin.py 4 4 200 1 data/seed4_free.jsonl
+2644689 core 52 build15_1a.log build15.py 1 data/seed4_free.jsonl 1 methods/erk15_30_a.txt
+2646102 core 52 series15_a.log series_test.py methods/erk15_30_a.txt 30 15
+2646430 core 52 trees15_a.log -I verify_trees.py methods/erk15_30_a.txt 30 15
+2647168 follow 2641949 trees20_a_full.log
+2649801 core 52 seed7nl.log seednl.py 7 9 4 3 600 1 data/seed7nl.jsonl
+2652350 core 52 free16_1.log search_free.py 7 6 4 2 0 3000 1 data/cand16_br0_1.jsonl
+2656783 core 52 refine16.log refine20.py data/cand16_snap1.jsonl data/refined16 140
+2657931 core 52 free16_2.log search_free.py 7 6 4 2 0 12000 2 data/cand16_br0_2.jsonl
+2662110 core 52 search16_1.log search16.py 20000 1 data/cand16b_1.jsonl
+2664079 core 52 search16_2.log search16.py 20000 1 data/cand16b_1.jsonl
+2666251 core 53 diag16.log diag16.py 500 7
+2669434 core 52 search16k_0.log search16k.py 0 20000 1 data/cand16k_br0_1.jsonl
+2669439 core 53 search16k_1.log search16k.py 1 20000 1 data/cand16k_br1_1.jsonl
+2672745 core 52 search49_1.log search49.py 60000 1 data/cand49_1.jsonl
+2672750 core 53 search49_2.log search49.py 60000 2 data/cand49_2.jsonl
+2674144 core 52 first9w_test.log first9w.py 4 5
+2678331 core 52 t01_7.log t01.py data/seed6_free.jsonl 3 7
+2678336 core 52 t01_8.log t01.py data/seed8_cv.jsonl 3 8
+2679466 core 53 scan15_1.log scan15.py 60 1 methods/erk15_30_b.txt
+2681247 core 53 scan15_2.log scan15.py 60 1 methods/erk15_30_b.txt
+2682486 core 53 scan15_3.log scan15.py 90 1 methods/erk15_30_b.txt
+2683890 core 53 contin49_1.log contin49.py 5000 1 data/cand49c_1.jsonl
+2685347 core 53 contin49_2.log contin49.py 3000 1 data/cand49c_1.jsonl
+2685352 core 53 scan15_4.log scan15.py 90 1 methods/erk15_30_b.txt
+2687236 core 52 contin49w_1.log contin49w.py 3000 1 data/cand49w_1.jsonl
+2688794 core 53 trees15_b.log -I verify_trees.py methods/erk15_30_b.txt 30 15
+2688799 core 53 series15_b.log series_test.py methods/erk15_30_b.txt 30 15
+2688804 core 52 search49w_1.log search49w.py 40000 1 data/cand49w_s1.jsonl
+2689426 core 53 search49w_2.log search49w.py 40000 2 data/cand49w_s2.jsonl
+2690657 core 52 prefix.log prefix.py
+2692052 core 52 build49w_1.log build49w.py data/cand49w_all1.jsonl 1 data/seed8_cv.jsonl 1 methods/erk20_49_a.txt
+2693772 core 52 build49w_2.log build49w.py data/cand49w_all1.jsonl 1 data/seed8_cv.jsonl 1 methods/erk20_49_a.txt
+2696130 core 52 build49w_3.log build49w.py data/cand49w_all1.jsonl 1 data/seed8_cv.jsonl 1 methods/erk20_49_a.txt
+2699785 core 52 series20_49a.log series_test.py methods/erk20_49_a.txt 49 20
+2699790 core 53 trees20_49a.log -I verify_trees.py methods/erk20_49_a.txt 49 20
+2701307 core 52 control15_N16.log -I verify_trees.py methods/erk15_30_b.txt 30 16

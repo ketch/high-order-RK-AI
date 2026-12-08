@@ -1,0 +1,23 @@
+  newton 0 residual 2.34e-15 step 6.72e-12
+  newton 1 residual 1.37e-24 step 3.59e-22
+  newton 2 residual 5.98e-45 step 4.26e-42
+  newton 3 residual 4.08e-85 step 1.63e-82
+  newton 4 residual 4.16e-135 step 1.41e-131
+d 1.09690024564 marks ['0.0', '0.213105366881', '0.0676718338339', '0.407215039178', '0.615513565891'] chain ['-3.93607815982', '1.24420862828', '0.0311142702098', '0.177455398346']
+  nodes s1, s2, s3 of the first part: ['0.3', '0.058365638', '0.097511617'] {4: 0, 5: 0, 6: 0, 7: 3, 8: 7}
+  front complete: {4: 0, 5: 0, 6: 0, 7: 0, 8: 5} stages 18 max|a| 7.554
+ TEST first part: 200 trees through order 8; dense output defect 4.67e-136, defect at the marks 1.71e-140
+  valuations of the stage errors (99: more than 8): [99, 2, 3, 3, 4, 4, 4, 5, 5, 5, 5, 99, 5, 5, 5, 8, 99, 99]
+ seed nodes ['0.0', '0.495821', '0.505212', '1.0'] weights ['0.16664', '0.37004', '0.29669', '0.16664']
+  nodes s1, s2, s3 of the second part: ['0.6', '-0.0044063136', '0.0081847669'] {2: 0, 3: 0, 4: 0, 5: 3, 6: 6}
+  front complete: {2: 0, 3: 0, 4: 0, 5: 0, 6: 2} stages 12
+ TEST second part: 127 words; defect of (H1), (H2) 8.77e-134; coefficient rows 1.19e-126; control (i = I, one letter more) 1.58e-9
+ rho ['0.2271', '-7.139e-7', '-5.91e-7', '1.825e-8', '-6.638e-8', '-1.917e-8', '1.561e+4', '-52.85', '-0.01183', '0.7728', '-6.833', '1.0']
+ nodes 1 - d tau ['1.0', '0.456133', '0.445833', '-0.0969002', '-0.0969002', '0.34186', '1.00483', '0.991022', '5.31749', '-0.364773', '0.965871', '0.805349']
+  joining: n1 18 n2 12, stage errors O(h^9), null rows 0, unknowns 30
+  equations 522 rank 30, solution space 0, inconsistency 2.31e-05
+ ex 8 : no solution
+  joining: n1 18 n2 12, stage errors O(h^8), null rows 3, unknowns 66
+  equations 522 rank 66, solution space 0, inconsistency 1.04e-132
+  z ['41.2', '-58.6', '-12.3', '-3.94e-06', '-371', '9.87e+04', '-9.74e-05', '4.1e-05', '-1.13e-05', '0.00252', '0.00233', '1.49'] not determined: []
+ joined: 30 stages, max|a| 8.543e+13 max|b| 1.49

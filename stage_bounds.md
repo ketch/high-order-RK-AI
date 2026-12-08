@@ -44,6 +44,7 @@ source could not be accessed.
   With our methods for linear problems this improves to at most $\frac23p^{3/2}+4p$ stages for every $p\ge3$ (FINDINGS 55, `realization/nonlinear/PROOF.md`).
   Exact rational methods of orders 12, 13, 14 with 22, 26, 29 stages are in `realization/nonlinear/build/methods/` (FINDINGS 56; all order conditions checked here). Zhang states
   20, 23, 26 at these orders and 31, 34, 38, 42, 46, 51 at orders 15 to 20 (note §, read again 2026-12-08, not checked here).
+  *Numerical methods of this project* (80 digits, all order conditions tested, existence of exact methods not proved) have 30, 37, 41, 45, 49 stages at orders 15, 17, 18, 19, 20 (FINDINGS 66).
 
   The values for $p\le 11$ are attained, so up to order 11 explicit methods with $c=A\mathbf 1$ need the same number of
   stages for $y'=M(t)y$ as for nonlinear problems. Whether this continues at order 12 is open: 19 stages are the minimum for linear problems, and for nonlinear problems 20 are claimed (Zhang) and 19 are not excluded. The results up to
