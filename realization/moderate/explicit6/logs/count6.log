@@ -1,0 +1,33 @@
+first parts
+  K 8 X1 19 surplus 1 q 10 w 3 l 0  7^1 8^2
+  K 9 X1 23 surplus 11 q 10 w 3 l 0  7^1 8^2 9^4
+  K 9 X1 23 surplus 1 q 12 w 3 l 0  8^1 9^2
+  K 10 X1 26 surplus 1 q 12 w 4 l 0  8^1 9^2 10^3
+  K 11 X1 31 surplus 6 q 12 w 4 l 0  8^1 9^2 10^3 11^5
+  K 12 X1 36 surplus -2 q 14 w 5 l 0  9^1 10^2 11^3 12^4
+  K 12 X1 37 surplus 10 q 14 w 5 l 0  9^1 10^2 11^4 12^4
+  K 12 X1 37 surplus 4 q 14 w 4 l 0  9^1 10^2 11^3 12^5
+second parts (w <= I-1: w = I is excluded by the proposition in NOTES.md, Section 3)
+  e 9 I 6 R0 22 surplus 8 q 8 w 5 l 0  6^1 7^2 8^3 9^4
+  e 9 I 6 R0 22 surplus 4 q 9 w 5 l 1  6^1 7^2 8^2 9^3
+  e 9 I 6 R0 22 surplus 4 q 10 w 4 l 0  7^1 8^2 9^3
+  e 9 I 6 R0 22 surplus 2 q 10 w 5 l 0  7^1 8^3 9^2
+  e 9 I 6 R0 22 surplus 2 q 10 w 5 l 1  7^2 8^2 9^2
+  e 10 I 6 R0 26 surplus 8 q 10 w 5 l 0  7^1 8^2 9^3 10^4
+  e 10 I 6 R0 26 surplus 4 q 11 w 5 l 1  7^1 8^2 9^2 10^3
+  e 10 I 6 R0 26 surplus 4 q 12 w 4 l 0  8^1 9^2 10^3
+  e 10 I 6 R0 26 surplus 2 q 12 w 5 l 0  8^1 9^3 10^2
+  e 10 I 6 R0 26 surplus 2 q 12 w 5 l 1  8^2 9^2 10^2
+  e 11 I 6 R0 30 surplus 8 q 12 w 5 l 0  8^1 9^2 10^3 11^4
+  e 11 I 7 R0 30 surplus 9 q 12 w 5 l 0  8^1 9^2 10^3 11^4
+  e 11 I 7 R0 30 surplus 8 q 12 w 6 l 0  8^1 9^2 10^4 11^3
+  e 11 I 7 R0 30 surplus 8 q 12 w 6 l 1  8^1 9^3 10^3 11^3
+  e 11 I 7 R0 30 surplus 5 q 11 w 6 l 1  7^1 8^2 9^2 10^3 11^4
+  e 12 I 7 R0 35 surplus 17 q 12 w 6 l 0  8^1 9^2 10^3 11^4 12^5
+  e 12 I 7 R0 35 surplus 5 q 13 w 6 l 1  8^1 9^2 10^2 11^3 12^4
+  e 12 I 8 R0 34 surplus 6 q 12 w 7 l 1  8^1 9^2 10^3 11^4 12^4
+  e 13 I 8 R0 40 surplus 9 q 13 w 7 l 1  8^1 9^2 10^2 11^3 12^4 13^5
+  e 13 I 8 R0 40 surplus 6 q 14 w 7 l 1  9^1 10^2 11^3 12^4 13^4
+  e 14 I 8 R0 46 surplus 9 q 15 w 7 l 1  9^1 10^2 11^2 12^3 13^4 14^5
+  e 14 I 8 R0 46 surplus 6 q 16 w 7 l 1  10^1 11^2 12^3 13^4 14^4
+python3 -B count6.py  0.08s user 0.01s system 94% cpu 0.094 total

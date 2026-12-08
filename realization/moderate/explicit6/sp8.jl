@@ -1,0 +1,111 @@
+# Second parts, tight top level (../explicit5/sp5.jl), with the ratios of the marks as further unknowns; afterwards the marks are moved to those of the first parts by continuation.
+# julia sp8.jl q e K ords nW marksfile nstarts seed out.jsonl seconds       out.jsonl: solutions with the marks of marksfile, in the format of sp5.jl (use sp5hp.jl, build4.py)
+# environment: PAT, IT, STOPN, DMAX as in sp5.jl; FREE=0: marks fixed from the beginning, as in sp5.jl; NTRY: number of orderings of the marks tried in the continuation
+include("game.jl")
+low(f, j) = [k <= j+1 ? f[k] : zero(f[k]) for k in eachindex(f)]
+kcut(L, f) = (length(L) <= 1 && return empty(L); v = [dot(f, u) for u in L]; n = sqrt(sum(abs2, v)); h = v ./ n; p = argmax(abs.(val.(h))); s = val(h[p]) >= 0 ? 1 : -1; h[p] += s; b = 2/sum(abs2, h); H = sum(h[k] .* L[k] for k in eachindex(L)); [L[k] .- (b*h[k]) .* H for k in eachindex(L) if k != p])
+struct SP{T}; c::Ctx{T}; U0::Vector{Vector{Vector{T}}}; q::Int; e::Int; K::Int; I::Int; ords::Vector{Int}; nW::Int; nf::Int; left::Vector{Int}; mk::Vector{T}; end
+SP(T, q, e, K, ords, nW, mk) = (c = Ctx(T, e+3); U0 = seedU(c, q, e); a = nfree(length.(U0), ords); SP{T}(c, U0, q, e, K, K-length(mk), ords, nW, a[1], a[2], T.(mk)))
+withmk(p::SP{T}, mk) where T = SP{T}(p.c, p.U0, p.q, p.e, p.K, p.I, p.ords, p.nW, p.nf, p.left, T.(mk))
+nun(p::SP) = 2+p.I+p.nf+p.nW-2
+const SAMEY = get(ENV, "SAMEY", "0") == "1"      # 1: first W-stage has the node of the last free stage of order e-1 and its multiplication row vanishes there (branch y = y_r)
+function start(p::SP, rng)
+    f = randn(rng, p.nf); i = 0; uu = length.(p.U0); for H in p.ords; f[i+1] = -.2+1.4rand(rng); i += uu[H+1]-2uu[H]; for j in 0:H; uu[j+1] = max(0, uu[j+1]-1); end; end
+    vcat(.45+.6rand(rng), .3+.65rand(rng), -.1 .+ 1.5rand(rng, p.I), f, -.2 .+ 1.4rand(rng, p.nW-2))
+end
+function indep(g, L)
+    v = [dot(g, u) for u in L]; n = sqrt(sum(abs2, v)); h = v ./ n; p = argmax(abs.(val.(h))); s = val(h[p]) >= 0 ? 1 : -1; h[p] += s; b = 2/sum(abs2, h); H = sum(h[k] .* L[k] for k in eachindex(L)); [L[k] .- (b*h[k]) .* H for k in eachindex(L) if k != p]
+end
+const DMAX = parse(Float64, get(ENV, "DMAX", "4"))       # steps to larger d are rejected
+function eqs(p::SP{T}, v; detail=false) where T
+    S = eltype(v); c = p.c; e, I, nW = p.e, p.I, p.nW; d = v[1]; .2 < val(d) < DMAX || throw(DomainError(val(d), "d")); nm = length(p.mk); n0 = nun(p); m = [v[2]; v[2] .* (length(v) > n0 ? v[n0+1:n0+nm] : p.mk)]; x = v[3:2+I]; i = 2+I; rho = v[n0+nm+1:end]        # rho: further factors 1 - rho t of the weight, t = 1-d y (cont.jl)
+    w(y) = (1-d*y)*prod(1-d*y-a for a in m)*prod(1-r*(1-d*y) for r in rho; init=one(d)); raw = [low(integral(c, 1/d, y -> w(y)*prod(y-x[u] for u in k+1:I; init=one(d))), e+1) for k in 0:I]; psi = nrm.(raw); PJ = [nrm(low(k == 1 ? psi[1] : vec(psi[k]'*c.JM), e)) for k in 1:nW]
+    i, U, info, last = stages(c, p.U0, p.ords, v, i); y = [zeros(S, 2); v[i+1:i+nW-2]]; i += nW-2; r = S[]; L = U[e]; Le = U[e+1]; Jf = nothing; mn = T[]
+    if !isempty(p.ords) && p.ords[end] == e-1 && length(last) == 1; Jf = nrm(J(c, last[1])); L = vcat([Jf], indep(Jf, L)); end
+    for k in nW-1:-1:2
+        g, q, s = elim(c, PJ[k+1], vcat(PJ[1:k], [low(psi[j+1], e) for j in 1:k-1]), L, y[k+1], Jf !== nothing && k == nW-1 && !SAMEY); append!(r, q); isempty(L) && (g = nrm(g)); push!(mn, val(s)); push!(info, (e, y[k+1], g)); L = kcut(L, g); Le = kcut(Le, g)
+    end
+    @assert length(L) == 2
+    P = low(vec(raw[2]'*c.JM), e); q0 = low(raw[1], e); a = [dot(P, u) for u in L]; sa = sqrt(sum(abs2, a)); n1 = sa; for u in L; push!(r, dot(P, J(c, u))/n1); end; push!(mn, val(sa/norm(P)))
+    f = (a[1] .* L[2] .- a[2] .* L[1]) ./ sa; f2 = (a[1] .* L[1] .+ a[2] .* L[2]) ./ sa; z0 = dot(q0, f); push!(r, dot(raw[1], J(c, f))/sqrt(z0^2+T(1e-14)*sum(abs2, q0))); push!(mn, val(z0/norm(q0)))
+    y1 = x[1]+dot(raw[1], J(c, f2))/dot(raw[2], J(c, f2)); y0 = dot(raw[1], c.TM*f)/z0; push!(info, (e, y1, nrm(P))); push!(info, (e, y0, nrm(q0))); for g in (P, q0); Le = kcut(Le, nrm(g)); end
+    w0 = length(Le); for k in 1:I; isempty(Le) && break; if k >= nW; s = sqrt(sum(dot(psi[k+1], u)^2 for u in Le)+T(1e-14)); push!(mn, val(s)); for u in Le; push!(r, dot(psi[k+1], J(c, u))/s); end; end; Le = kcut(Le, nrm(low(psi[k+1], e))); end
+    detail ? (r=r, d=d, m=m, x=x, info=info, w=w0, mn=mn, left=length(Le)) : r
+end
+"""necessary condition on h = (d, a, x): some u in P_e is killed by psi_0, psi_k J (k = 1..w), psi_1..psi_{w-1} and the seed's rows of order e. z: coordinates of u"""
+function top(p::SP{T}, hz, w) where T
+    S = eltype(hz); c = p.c; e, I = p.e, p.I; d = hz[1]; m = [hz[2]; hz[2] .* p.mk]; x = hz[3:2+I]; z = hz[3+I:end]; wt(y) = (1-d*y)*prod(1-d*y-a for a in m); L = [S[i == j ? 1 : 0 for j in 1:c.N+1] for i in 1:e+1]
+    for k in 0:w; g = nrm(low(integral(c, 1/d, y -> wt(y)*prod(y-x[u] for u in k+1:I; init=one(d))), e+1)); L = kcut(L, nrm(low(k == 0 ? g : vec(g'*c.JM), e))); 0 < k < w && (L = kcut(L, nrm(low(g, e)))); end
+    u = nrm(sum(z[i] .* L[i] for i in eachindex(L))); R = [basis(zero(T), c.N, T), basis(one(T), c.N, T)]; for i in 0:p.q-1-e; push!(R, integral(c, one(T), y -> y^i)); end; S[dot(nrm(low(r, e)), u) for r in R]
+end
+"necessary conditions on h = (d, a, x) from the last elements of U(e) (NOTES.md, Section 3): P_e, cut by psi_0..psi_k and psi_1 J..psi_(k+1) J, contains w-k elements killed by the seed's rows of order e. hz = [h; coordinates]"
+function levels(p::SP, w); s = 1+(p.q >= p.e)+max(0, p.q-p.e); o = Tuple{Int,Int}[]; for j in 0:w-1; k = w-1-j; n = p.e+1-2(k+1); n-s >= j+1 && break; push!(o, (k, n)); end; o; end
+function topk(p::SP{T}, hz, w) where T
+    S = eltype(hz); c = p.c; e, I = p.e, p.I; d = hz[1]; .2 < val(d) < 1.6 || throw(DomainError(val(d), "d")); m = [hz[2]; hz[2] .* p.mk]; x = hz[3:2+I]; i = 2+I; wt(y) = (1-d*y)*prod(1-d*y-a for a in m)
+    psi = [nrm(low(integral(c, 1/d, y -> wt(y)*prod(y-x[u] for u in k+1:I; init=one(d))), e+1)) for k in 0:I]; R = [basis(zero(T), c.N, T)]; p.q >= e && push!(R, basis(one(T), c.N, T)); for a in 0:p.q-1-e; push!(R, integral(c, one(T), y -> y^a)); end
+    us = Vector{S}[]; r = S[]
+    for (k, n) in levels(p, w)
+        L = [S[a == b ? 1 : 0 for b in 1:c.N+1] for a in 1:e+1]; for a in 0:k; L = kcut(L, nrm(low(psi[a+1], e))); L = kcut(L, nrm(low(vec(psi[a+2]'*c.JM), e))); end
+        u = sum(hz[i+a] .* L[a] for a in 1:n); i += n; for q in us; u = u .- dot(q, u) .* q; end; u = nrm(u); push!(us, u); for g in R; push!(r, dot(nrm(low(g, e)), u)); end
+    end
+    r
+end
+const TOP = get(ENV, "TOP", "0") == "1"; const TOP2 = get(ENV, "TOP", "0") == "2"
+function start2(p::SP, rng, w)
+    if TOP2
+        for t in 1:500
+            v = start(p, rng); hz = vcat(v[1:2+p.I], randn(rng, sum(b for (a, b) in levels(p, w)))); hz, r = lm(z -> topk(p, z, w), hz; it=80); r < 1e-9 && .3 < hz[1] < 1.5 && .1 < abs(hz[2]) < 1.5 && maximum(abs, hz[3:2+p.I] .- .5) < 2 && mindist([hz[3:2+p.I]; 0; 1]) > 1e-3 && return vcat(hz[1:2+p.I], v[3+p.I:end])
+        end
+        error("top conditions: no start")
+    end
+    TOP || return start(p, rng)
+    for t in 1:200
+        v = start(p, rng); hz = vcat(v[1:2+p.I], randn(rng, p.e+1-2w)); hz, r = lm(z -> top(p, z, w), hz; it=60); r < 1e-10 && .2 < hz[1] < 3 && .1 < abs(hz[2]) < 2 && maximum(abs, hz[3:2+p.I]) < 4 && return vcat(hz[1:2+p.I], v[3+p.I:end])
+    end
+    error("top conditions: no start")
+end
+srt(a, n=6) = join([@sprintf("%.0e", b) for b in sort(a)[1:min(end, n)]], " ")
+const STOPN = parse(Int, get(ENV, "STOPN", "1000000"))      # stop after this many solutions
+mksof(p, v) = v[end-length(p.mk)+1:end]
+admis(D) = (s = [a[2] for a in D.info]; (mindist([0.0; 1.0; D.x; s]), minimum(abs(1-D.d*z-a) for z in [D.x; s] for a in [0; D.m])))
+isgood(D) = (a = admis(D); s = [z[2] for z in D.info]; a[1] > 1e-4 && a[2] > 1e-5 && .05 < abs(D.d) < 4 && abs(D.m[1]) > .02 && D.left == 0 && maximum(abs, [D.x; s; D.m]) < 20)
+"moves the marks of a solution v (with marks as unknowns) to tg: Newton's method with least steps for F = 0, marks = intermediate target"
+function moveto(p, v, tg; maxit=400, verbose=false)
+    nm = length(tg); G(z, t) = [eqs(p, z); z[end-nm+1:end] .- t]; m0 = mksof(p, v); la = 0.0; h = .05; it = 0
+    while la < 1 && it < maxit
+        l1 = min(1, la+h); t = m0 .+ l1 .* (tg .- m0); u = copy(v); r = safe(z -> G(z, t), u); ok = false
+        for k in 1:7
+            r === nothing && break; M = ForwardDiff.jacobian(z -> G(z, t), u); all(isfinite, M) || break; w = max.(.2, abs.(u)); F = svd(M*Diagonal(w)); s = -w .* (F.V*((F.U'*r) .* [a > 1e-9*F.S[1] ? 1/a : 0.0 for a in F.S])); maximum(abs.(s ./ w)) > .3 && break
+            u = u+s; r = safe(z -> G(z, t), u); r === nothing && break; norm(r) < 1e-10 && (ok = true; break)
+        end
+        it += 1; ok ? (v = u; la = l1; h = min(.25, 1.6h)) : (h /= 3; h < 1e-6 && break)
+    end
+    verbose && @printf("   continuation: reached %.4f after %d steps\n", la, it); v, la
+end
+const FREE = get(ENV, "FREE", "1") == "1"; const NTRY = parse(Int, get(ENV, "NTRY", "12"))
+if abspath(PROGRAM_FILE) == @__FILE__
+    q, e, K = parse.(Int, ARGS[1:3]); ords = parse.(Int, split(ARGS[4], ",")); nW = parse(Int, ARGS[5]); MK = [parse.(Float64, split(l)[2:end]) for l in eachline(ARGS[6]) if startswith(l, "$K ")]; ns, sd = parse.(Int, ARGS[7:8]); out = ARGS[9]; lim = parse(Float64, ARGS[10]); BLAS.set_num_threads(1); rng = MersenneTwister(sd)
+    IT = parse(Int, get(ENV, "IT", "200")); PAT = parse(Int, get(ENV, "PAT", "12")); p = SP(Float64, q, e, K, ords, nW, MK[1]); nm = length(MK[1]); st() = (v = start(p, rng); FREE ? [v; -.1 .+ 1.2rand(rng, nm)] : v); v = st(); sv = svdvals(ForwardDiff.jacobian(z -> eqs(p, z), v)); D = eqs(p, v; detail=true)
+    @printf("order %d (K %d e %d q %d ords %s nW %d), I %d w %d, %d sets of marks, unknowns %d equations %d generic rank %d\n", K+e+3, K, e, q, ords, nW, p.I, D.w, length(MK), length(v), length(D.r), count(sv .> 1e-10*sv[1])); flush(stdout)
+    function main()
+        t0 = time(); best = Float64[]; ok = 0; nf = 0
+        for t in 1:ns
+            (time()-t0 > lim || ok >= STOPN) && break
+            P = FREE ? p : withmk(p, rand(rng, MK)); v, r = lm(z -> eqs(P, z), st(); it=IT, pat=PAT); push!(best, r)
+            if r < 1e-10
+                D = eqs(P, v; detail=true); g = isgood(D); a = admis(D); sv = svdvals(ForwardDiff.jacobian(z -> eqs(P, z), v)); rk = count(sv .> 1e-9*sv[1]); nf += g
+                @printf("t %d r %.0e dist %.1e %.1e rank %d sv %.0e %.0e %s d %.4f a %.4f marks %s chain %s s %s; %.0f s\n", t, r, a..., rk, sv[1], sv[min(rk, end)], g ? "FREE" : "-", D.d, D.m[1], round.(D.m[2:end] ./ D.m[1], digits=3), round.(D.x, digits=4), round.([z[2] for z in D.info], digits=4), time()-t0); flush(stdout); g || continue
+                open(out*".free", "a") do h; println(h, "{\"q\":$q,\"e\":$e,\"K\":$K,\"I\":$(p.I),\"nW\":$nW,\"ords\":[$(join(ords, ","))],\"v\":$(collect(v))}"); end
+                todo = FREE ? vcat([[(mk, sortperm(sortperm(mksof(p, v)))) for mk in MK]; [(rand(rng, MK), randperm(rng, nm)) for _ in 1:NTRY]]) : [(P.mk, 0)]
+                for (j, (mk, o)) in enumerate(todo)
+                    z = v; tg = mk; if FREE; tg = j <= length(MK) ? sort(mk)[o] : mk[o]; z, la = moveto(p, v, tg; verbose=true); la < 1 && continue; z = z[1:end-nm]; end
+                    Q = withmk(p, mk); z, r = lm(y -> eqs(Q, y), z; it=50); D = eqs(Q, z; detail=true); g = r < 1e-10 && isgood(D); a = admis(D); @printf("   marks reached: r %.0e dist %.1e %.1e %s\n", r, a..., g ? "GOOD" : "-"); flush(stdout); g || continue
+                    ok += 1; open(out, "a") do h; println(h, "{\"q\":$q,\"e\":$e,\"K\":$K,\"I\":$(p.I),\"nW\":$nW,\"ords\":[$(join(ords, ","))],\"mk\":$(Q.mk),\"v\":$(collect(z)),\"dist\":$(a[1])}"); end; break
+                end
+            end
+            t % 500 == 0 && (@printf("%d starts, free solutions %d, good %d, best %s, %.0f s\n", t, nf, ok, srt(best, 8), time()-t0); flush(stdout))
+        end
+        @printf("end: %d starts, free solutions %d, good %d, best %s, %.0f s\n", length(best), nf, ok, srt(best, 8), time()-t0)
+    end
+    main()
+end

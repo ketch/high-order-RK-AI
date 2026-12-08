@@ -1,0 +1,12 @@
+order 28 (K 13 e 12 q 12 ords [8, 9, 9, 10, 10, 10, 11, 11, 11, 11] nW 5), I 8 w 6, U before W [0, 5, 11], 2 sets of marks, unknowns 30 equations 20 generic rank 20
+500 starts, second round 51, good 0, best 2e-06 3e-06 1e-05 1e-05 2e-05 3e-05 3e-05 4e-05, 98 s
+1000 starts, second round 102, good 0, best 2e-06 2e-06 3e-06 1e-05 1e-05 2e-05 3e-05 3e-05, 176 s
+1500 starts, second round 160, good 0, best 1e-06 2e-06 2e-06 2e-06 3e-06 7e-06 1e-05 1e-05, 258 s
+t 1962 r 9e-13 dist 1.1e-03 2.3e-03 rank 12 sv 1e+01 2e-04 GOOD d 0.7136 a 0.9407 chain [0.0374, 0.3821, 1.3396, 0.1667, 1.2047, 0.3554, 1.1882, 0.6654] s [0.1863, 1.416, 1.5692, -0.1886, -0.1133, 0.6135, 0.5896, 0.3639, 1.0383, 1.0011, 0.0448, -0.004, -0.0114, 1.3928, 1.3739] size 2
+┌ Warning: Assignment to `v` in soft scope is ambiguous because a global variable by the same name exists: `v` will be treated as a new local. Disambiguate by using `local v` to suppress this warning or `global v` to assign to the existing global variable.
+└ @ ~/rk_explicit6/sp10.jl:99
+┌ Warning: Assignment to `D` in soft scope is ambiguous because a global variable by the same name exists: `D` will be treated as a new local. Disambiguate by using `local D` to suppress this warning or `global D` to assign to the existing global variable.
+└ @ ~/rk_explicit6/sp10.jl:99
+┌ Warning: Assignment to `sv` in soft scope is ambiguous because a global variable by the same name exists: `sv` will be treated as a new local. Disambiguate by using `local sv` to suppress this warning or `global sv` to assign to the existing global variable.
+└ @ ~/rk_explicit6/sp10.jl:99
+end: 1962 starts, second round 218, good 1, best 9e-13 1e-06 2e-06 2e-06 2e-06 3e-06 7e-06 1e-05, 342 s

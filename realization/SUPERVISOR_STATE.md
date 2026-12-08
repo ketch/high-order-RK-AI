@@ -10,7 +10,7 @@ Updated 2026-12-08, 12:27. FINDINGS go up to 126; the next number is 127.
 | Explicit order 17 with 35 stages (now 36, FINDINGS 118; lower bound 32) | `one_more/order17c/` (new agent) | Cores 0-11, 48-50. Follows `one_more/order17b/` (finished, pushed). Left type (9,1) with one stage of weight zero, heuristic count +1. |
 | DIRK order 21 with 44 stages (order 20 with 39 is found, FINDINGS 125; lower bound 35) | `dirk/order20c/` | Cores 40-47, 61, 62. Follows `dirk/order20/` (finished, pushed; Section 6e: counts for order 21). |
 | Explicit order 20 with 47 stages (now 48, FINDINGS 108) | `moderate/explicit20b/` (new agent) | Cores 12-23, 51, 52, 60. Follows `moderate/explicit20to22/` (finished, pushed; Section 7). |
-| Explicit order 23 with 60 (now 61, FINDINGS 126), order 24 with 65 or 64 (now 66), order 31 with 110 (now 113), order 32 with 116 | `moderate/explicit6/` | Cores 24-31, 53, 63. Agent at 439k tokens: asked to finish; then start a successor in `moderate/explicit7/`. |
+| Explicit order 23 with 60 (now 61, FINDINGS 126), order 24 with 65 or 64 (now 66), order 31 with 110 (now 113), order 32 with 116 | `moderate/explicit7/` (new agent) | Cores 24-31, 53, 63. Follows `moderate/explicit6/` (finished, pushed; Sections 10, 11); its searches still run in `rk_explicit6`. |
 
 **Finished 2026-12-08, 11:50:** existence proof for DIRK order 17 with 29 stages (`checks/dirk_order17/`, FINDINGS 93, checked, pushed).
 `cgpt/order21` to `order24`, `order27` are checked, recorded and pushed. Tool for all rooted trees at any order, in seconds: `checks/tools/forest_random.py FILE STAGES ORDER [SEED] [DIGITS]`.
