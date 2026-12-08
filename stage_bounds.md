@@ -25,7 +25,7 @@ source could not be accessed.
 | 21 | 42¶ | **54** (numerical) | open | this project, 2026-12-08: coefficients to 80 digits, all order conditions tested numerically, existence of exact methods not proved (FINDINGS 90). With exact real algebraic coefficients: 56, constructed by ChatGPT for this project (hypotheses verified exactly, checked, FINDINGS 85). Not peer reviewed |
 | 22 | 44¶ | **58** (numerical) | open | this project, 2026-12-08: coefficients to 80 digits, all order conditions tested numerically, existence of exact methods not proved (FINDINGS 90). With exact real algebraic coefficients: 60, constructed by ChatGPT for this project (as at order 21, FINDINGS 87). Not peer reviewed |
 | 23 | 47¶ | **62** (numerical) | open | this project, 2026-12-08: coefficients to 80 digits, all order conditions tested numerically, existence of exact methods not proved (FINDINGS 90). With exact real algebraic coefficients: 68, constructed by ChatGPT for this project (as at order 21, FINDINGS 89). Not peer reviewed |
-| 24 | 49¶ | **67** (numerical) | open | this project, 2026-12-08: as at order 21 (FINDINGS 90) |
+| 24, 25, 26 | 49, 52, 54¶ | **67, 74, 79** (numerical) | open | this project, 2026-12-08: as at order 21 (FINDINGS 90, 91) |
 | general $p$ | $5q-11$ for $p=2q\ge12$, $5q-8$ for $p=2q+1\ge11$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes

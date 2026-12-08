@@ -1,0 +1,78 @@
+┌ Warning: Assignment to `v` in soft scope is ambiguous because a global variable by the same name exists: `v` will be treated as a new local. Disambiguate by using `local v` to suppress this warning or `global v` to assign to the existing global variable.
+└ @ ~/rk_explicit3/gen.jl:40
+┌ Warning: Assignment to `D` in soft scope is ambiguous because a global variable by the same name exists: `D` will be treated as a new local. Disambiguate by using `local D` to suppress this warning or `global D` to assign to the existing global variable.
+└ @ ~/rk_explicit3/gen.jl:40
+┌ Warning: Assignment to `sv` in soft scope is ambiguous because a global variable by the same name exists: `sv` will be treated as a new local. Disambiguate by using `local sv` to suppress this warning or `global sv` to assign to the existing global variable.
+└ @ ~/rk_explicit3/gen.jl:42
+order 15 stages 31 (K 7 e 5 q 4 ords [4] nt 2) w 3 I 5 R0 8: unknowns 14 gauge 1 rank 11 surplus 2 left 
+order 16 stages 33 (K 7 e 6 q 4 ords [4, 5, 5] nt 2) w 4 I 5 R0 10: unknowns 26 gauge 4 rank 23 surplus -1 left 
+order 16 stages 34 (K 7 e 6 q 6 ords [5] nt 2) w 3 I 5 R0 11: unknowns 14 gauge 1 rank 11 surplus 2 left 
+order 16 stages 35 (K 7 e 6 q 6 ords [5, 6] nt 2) w 2 I 5 R0 12: unknowns 20 gauge 2 rank 9 surplus 9 left 
+order 17 stages 36 (K 7 e 7 q 4 ords [4, 5, 5, 6, 6, 6] nt 2) w 5 I 5 R0 13: unknowns 47 gauge 10 rank 38 surplus -1 left 
+order 17 stages 36 (K 7 e 7 q 6 ords [5, 6, 6] nt 2) w 5 I 5 R0 13: unknowns 26 gauge 4 rank 23 surplus -1 left 
+order 17 stages 37 (K 7 e 7 q 6 ords [5, 6, 6] nt 3) w 4 I 5 R0 14: unknowns 30 gauge 4 rank 23 surplus 3 left 
+order 17 stages 36 (K 7 e 7 q 4 ords [4, 5, 5, 6, 6] nt 3) w 4 I 5 R0 13: unknowns 44 gauge 7 rank 39 surplus -2 left 
+order 18 stages 40 (K 7 e 8 q 6 ords [5, 6, 6, 7, 7, 7] nt 3) w 5 I 5 R0 17: unknowns 54 gauge 10 rank 44 surplus 0 left 
+order 18 stages 39 (K 7 e 8 q 6 ords [5, 6, 6, 7, 7, 7] nt 2) w 6 I 5 R0 16: unknowns 50 gauge 10 rank 42 surplus -2 left w > I
+order 18 stages 40 (K 7 e 8 q 8 ords [6, 7, 7] nt 2) w 5 I 5 R0 17: unknowns 26 gauge 4 rank 23 surplus -1 left 
+order 18 stages 41 (K 7 e 8 q 8 ords [6, 7, 7] nt 3) w 4 I 5 R0 18: unknowns 30 gauge 4 rank 23 surplus 3 left 
+order 16 stages 35 (K 8 e 5 q 4 ords [4] nt 2) w 3 I 5 R0 8: unknowns 14 gauge 1 rank 11 surplus 2 left 
+order 17 stages 37 (K 8 e 6 q 4 ords [4, 5, 5] nt 2) w 4 I 5 R0 10: unknowns 26 gauge 4 rank 23 surplus -1 left 
+order 17 stages 38 (K 8 e 6 q 6 ords [5] nt 2) w 3 I 5 R0 11: unknowns 14 gauge 1 rank 11 surplus 2 left 
+order 17 stages 39 (K 8 e 6 q 6 ords [5, 6] nt 2) w 2 I 5 R0 12: unknowns 20 gauge 2 rank 9 surplus 9 left 
+order 18 stages 40 (K 8 e 7 q 4 ords [4, 5, 5, 6, 6, 6] nt 2) w 5 I 5 R0 13: unknowns 47 gauge 10 rank 38 surplus -1 left 
+order 18 stages 40 (K 8 e 7 q 6 ords [5, 6, 6] nt 2) w 5 I 5 R0 13: unknowns 26 gauge 4 rank 23 surplus -1 left 
+order 18 stages 41 (K 8 e 7 q 6 ords [5, 6, 6] nt 3) w 4 I 5 R0 14: unknowns 30 gauge 4 rank 23 surplus 3 left 
+order 18 stages 40 (K 8 e 7 q 4 ords [4, 5, 5, 6, 6] nt 3) w 4 I 5 R0 13: unknowns 44 gauge 7 rank 39 surplus -2 left 
+order 19 stages 44 (K 8 e 8 q 6 ords [5, 6, 6, 7, 7, 7] nt 3) w 5 I 5 R0 17: unknowns 54 gauge 10 rank 44 surplus 0 left 
+order 19 stages 43 (K 8 e 8 q 6 ords [5, 6, 6, 7, 7, 7] nt 2) w 6 I 5 R0 16: unknowns 50 gauge 10 rank 42 surplus -2 left w > I
+order 19 stages 44 (K 8 e 8 q 8 ords [6, 7, 7] nt 2) w 5 I 5 R0 17: unknowns 26 gauge 4 rank 23 surplus -1 left 
+order 19 stages 45 (K 8 e 8 q 8 ords [6, 7, 7] nt 3) w 4 I 5 R0 18: unknowns 30 gauge 4 rank 23 surplus 3 left 
+order 20 stages 48 (K 8 e 9 q 8 ords [6, 7, 7, 8, 8, 8] nt 3) w 6 I 5 R0 21: unknowns 54 gauge 10 rank 46 surplus -2 left w > I
+order 20 stages 49 (K 8 e 9 q 8 ords [6, 7, 7, 8, 8, 8, 9] nt 3) w 5 I 5 R0 22: unknowns 64 gauge 11 rank 46 surplus 7 left 
+order 20 stages 48 (K 8 e 9 q 10 ords [7, 8, 8] nt 2) w 5 I 5 R0 21: unknowns 26 gauge 4 rank 23 surplus -1 left 
+order 20 stages 49 (K 8 e 9 q 10 ords [7, 8, 8] nt 3) w 4 I 5 R0 22: unknowns 30 gauge 4 rank 23 surplus 3 left 
+order 17 stages 40 (K 9 e 5 q 4 ords [4] nt 2) w 3 I 6 R0 8: unknowns 18 gauge 1 rank 11 surplus 6 left 
+order 18 stages 42 (K 9 e 6 q 4 ords [4, 5, 5] nt 2) w 4 I 6 R0 10: unknowns 30 gauge 4 rank 24 surplus 2 left 
+order 18 stages 43 (K 9 e 6 q 6 ords [5] nt 2) w 3 I 6 R0 11: unknowns 18 gauge 1 rank 11 surplus 6 left 
+order 18 stages 44 (K 9 e 6 q 6 ords [5, 6] nt 2) w 2 I 6 R0 12: unknowns 24 gauge 2 rank 9 surplus 13 left 
+order 19 stages 45 (K 9 e 7 q 4 ords [4, 5, 5, 6, 6, 6] nt 2) w 5 I 6 R0 13: unknowns 51 gauge 10 rank 40 surplus 1 left 
+order 19 stages 45 (K 9 e 7 q 6 ords [5, 6, 6] nt 2) w 5 I 6 R0 13: unknowns 30 gauge 4 rank 27 surplus -1 left 
+order 19 stages 46 (K 9 e 7 q 6 ords [5, 6, 6] nt 3) w 4 I 6 R0 14: unknowns 34 gauge 4 rank 23 surplus 7 left 
+order 19 stages 45 (K 9 e 7 q 4 ords [4, 5, 5, 6, 6] nt 3) w 4 I 6 R0 13: unknowns 48 gauge 7 rank 39 surplus 2 left 
+order 20 stages 49 (K 9 e 8 q 6 ords [5, 6, 6, 7, 7, 7] nt 3) w 5 I 6 R0 17: unknowns 58 gauge 10 rank 44 surplus 4 left 
+order 20 stages 48 (K 9 e 8 q 6 ords [5, 6, 6, 7, 7, 7] nt 2) w 6 I 6 R0 16: unknowns 54 gauge 10 rank 46 surplus -2 left 
+order 20 stages 49 (K 9 e 8 q 8 ords [6, 7, 7] nt 2) w 5 I 6 R0 17: unknowns 30 gauge 4 rank 27 surplus -1 left 
+order 20 stages 50 (K 9 e 8 q 8 ords [6, 7, 7] nt 3) w 4 I 6 R0 18: unknowns 34 gauge 4 rank 23 surplus 7 left 
+order 21 stages 53 (K 9 e 9 q 8 ords [6, 7, 7, 8, 8, 8] nt 3) w 6 I 6 R0 21: unknowns 58 gauge 10 rank 48 surplus 0 left 
+order 21 stages 54 (K 9 e 9 q 8 ords [6, 7, 7, 8, 8, 8, 9] nt 3) w 5 I 6 R0 22: unknowns 68 gauge 11 rank 46 surplus 11 left 
+order 21 stages 53 (K 9 e 9 q 10 ords [7, 8, 8] nt 2) w 5 I 6 R0 21: unknowns 30 gauge 4 rank 27 surplus -1 left 
+order 21 stages 54 (K 9 e 9 q 10 ords [7, 8, 8] nt 3) w 4 I 6 R0 22: unknowns 34 gauge 4 rank 23 surplus 7 left 
+order 22 stages 57 (K 9 e 10 q 10 ords [7, 8, 8, 9, 9, 9] nt 3) w 6 I 6 R0 25: unknowns 58 gauge 10 rank 48 surplus 0 left 
+order 22 stages 58 (K 9 e 10 q 10 ords [7, 8, 8, 9, 9, 9, 10] nt 3) w 5 I 6 R0 26: unknowns 68 gauge 11 rank 46 surplus 11 left 
+order 22 stages 57 (K 9 e 10 q 12 ords [8, 9, 9] nt 2) w 5 I 6 R0 25: unknowns 30 gauge 4 rank 27 surplus -1 left 
+order 22 stages 58 (K 9 e 10 q 12 ords [8, 9, 9] nt 3) w 4 I 6 R0 26: unknowns 34 gauge 4 rank 23 surplus 7 left 
+order 18 stages 44 (K 10 e 5 q 4 ords [4] nt 2) w 3 I 6 R0 8: unknowns 15 gauge 1 rank 11 surplus 3 left 
+order 19 stages 46 (K 10 e 6 q 4 ords [4, 5, 5] nt 2) w 4 I 6 R0 10: unknowns 27 gauge 4 rank 24 surplus -1 left 
+order 19 stages 47 (K 10 e 6 q 6 ords [5] nt 2) w 3 I 6 R0 11: unknowns 15 gauge 1 rank 11 surplus 3 left 
+order 19 stages 48 (K 10 e 6 q 6 ords [5, 6] nt 2) w 2 I 6 R0 12: unknowns 21 gauge 2 rank 9 surplus 10 left 
+order 20 stages 49 (K 10 e 7 q 4 ords [4, 5, 5, 6, 6, 6] nt 2) w 5 I 6 R0 13: unknowns 48 gauge 10 rank 39 surplus -1 left 
+order 20 stages 49 (K 10 e 7 q 6 ords [5, 6, 6] nt 2) w 5 I 6 R0 13: unknowns 27 gauge 4 rank 24 surplus -1 left 
+order 20 stages 50 (K 10 e 7 q 6 ords [5, 6, 6] nt 3) w 4 I 6 R0 14: unknowns 31 gauge 4 rank 23 surplus 4 left 
+order 20 stages 49 (K 10 e 7 q 4 ords [4, 5, 5, 6, 6] nt 3) w 4 I 6 R0 13: unknowns 45 gauge 7 rank 39 surplus -1 left 
+order 21 stages 53 (K 10 e 8 q 6 ords [5, 6, 6, 7, 7, 7] nt 3) w 5 I 6 R0 17: unknowns 55 gauge 10 rank 44 surplus 1 left 
+order 21 stages 52 (K 10 e 8 q 6 ords [5, 6, 6, 7, 7, 7] nt 2) w 6 I 6 R0 16: unknowns 51 gauge 10 rank 43 surplus -2 left 
+order 21 stages 53 (K 10 e 8 q 8 ords [6, 7, 7] nt 2) w 5 I 6 R0 17: unknowns 27 gauge 4 rank 24 surplus -1 left 
+order 21 stages 54 (K 10 e 8 q 8 ords [6, 7, 7] nt 3) w 4 I 6 R0 18: unknowns 31 gauge 4 rank 23 surplus 4 left 
+order 22 stages 57 (K 10 e 9 q 8 ords [6, 7, 7, 8, 8, 8] nt 3) w 6 I 6 R0 21: unknowns 55 gauge 10 rank 47 surplus -2 left 
+order 22 stages 58 (K 10 e 9 q 8 ords [6, 7, 7, 8, 8, 8, 9] nt 3) w 5 I 6 R0 22: unknowns 65 gauge 11 rank 46 surplus 8 left 
+order 22 stages 57 (K 10 e 9 q 10 ords [7, 8, 8] nt 2) w 5 I 6 R0 21: unknowns 27 gauge 4 rank 24 surplus -1 left 
+order 22 stages 58 (K 10 e 9 q 10 ords [7, 8, 8] nt 3) w 4 I 6 R0 22: unknowns 31 gauge 4 rank 23 surplus 4 left 
+order 23 stages 61 (K 10 e 10 q 10 ords [7, 8, 8, 9, 9, 9] nt 3) w 6 I 6 R0 25: unknowns 55 gauge 10 rank 47 surplus -2 left 
+order 23 stages 62 (K 10 e 10 q 10 ords [7, 8, 8, 9, 9, 9, 10] nt 3) w 5 I 6 R0 26: unknowns 65 gauge 11 rank 46 surplus 8 left 
+order 23 stages 61 (K 10 e 10 q 12 ords [8, 9, 9] nt 2) w 5 I 6 R0 25: unknowns 27 gauge 4 rank 24 surplus -1 left 
+order 23 stages 62 (K 10 e 10 q 12 ords [8, 9, 9] nt 3) w 4 I 6 R0 26: unknowns 31 gauge 4 rank 23 surplus 4 left 
+order 24 stages 65 (K 10 e 11 q 12 ords [8, 9, 9, 10, 10, 10] nt 3) w 6 I 6 R0 29: unknowns 55 gauge 10 rank 47 surplus -2 left 
+order 24 stages 66 (K 10 e 11 q 12 ords [8, 9, 9, 10, 10, 10, 11] nt 3) w 5 I 6 R0 30: unknowns 65 gauge 11 rank 46 surplus 8 left 
+order 24 stages 67 (K 10 e 11 q 12 ords [8, 9, 9, 10, 10, 10, 11, 11] nt 3) w 4 I 6 R0 31: unknowns 75 gauge 13 rank 43 surplus 19 left 
+order 24 stages 68 (K 10 e 11 q 14 ords [9, 10, 10] nt 3) w 4 I 6 R0 32: unknowns 31 gauge 4 rank 23 surplus 4 left 
