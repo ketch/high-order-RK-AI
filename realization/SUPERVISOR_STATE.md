@@ -16,7 +16,7 @@ Updated 2026-12-08, about 03:50.
 - The laptop shell is zsh with `noclobber`: see the section in the project's `CLAUDE.md`, and mention it in every agent brief.
 - Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
 
-## Done (FINDINGS.md items 46 to 73, `stage_bounds.md`, `realization/PLAN.md`; all committed, nothing pushed)
+## Done (FINDINGS.md items 46 to 74, `stage_bounds.md`, `realization/PLAN.md`; all committed, nothing pushed)
 - *Explicit:* lower bounds 5q-11, 5q-8 (19, 22, 24, ... at p = 12, 13, 14, ...); growth p^{3/2}; better bounds from p = 32; methods with (2/3)p^{3/2} + 3p + O(sqrt p) stages (`nonlinear/PROOF.md`); exact methods of orders 8, 10 to 14 with 11, 16, 19, 22, 26, 29 stages. Priority for the p^{3/2} theorem is M. Moenius's (preprint of 2026-12-06, checked).
 - *Linear problems (FINDINGS 60, 63):* order 12 needs exactly 19 stages, order 13 exactly 22, order 14 needs 24 or 25 (existence certified).
 - *DIRK (FINDINGS 57 to 59):* lower bounds 15, 18, 20, 23, 25, 28, 30, 33, 35 at p = 12..20, written up in `writeup/proof/dirk_bounds.tex` (checked, committed; it reads references from `short_proofs.aux`; the user may edit it, so re-read it before any change). Methods of order 19 with 37 stages (Zhang: 38) and order 20 with 41 (Zhang: 42), numerical (FINDINGS 59, 64). SDIRK: at most p^2/8 + 15p/8 stages; the lower bound p(p+2)/8 is Zhang's.
@@ -26,7 +26,7 @@ Updated 2026-12-08, about 03:50.
 | Task | Directory | Notes |
 |---|---|---|
 | DIRK order 15 with 23 stages (= lower bound; Zhang 24), linear first, then all trees | `dirk/order15/` | Started 06:15, cores 56-59, 62, 63. |
-| Nonlinear order 14 with 25 stages (Zhang 26), type T2 only | `one_more/order14_nonlinear2/` | Started 06:40, cores 52, 53, 60, 61. Continues `one_more/order14_nonlinear/` (finished without a method; unchecked, not committed). |
+| Existence proof and check: classical order 14 with 25 stages | `checks/order14_nonlinear/` | Started 07:30, cores 52, 53. **The methods exist numerically** (`one_more/order14_nonlinear2/`, FINDINGS 74; all 53,272 conditions to 3.4e-103 with the supervisor's program). If it passes: rewrite FINDINGS 74 and the row for order 14 in `stage_bounds.md` (24 or 25), PLAN. |
 | (paused) Linear order 14 with 24 stages: nonexistence proof | `one_more/order14_proof2/` | The agent finished at its context limit; not proved. Open: pairs B-B, part of A-B and A-A, special points (table in its NOTES.md, Section 0). Its jobs still run on cores 54 and 55 (PIDs 2776506, 2784416, then `queue.sh` 2797243, in the workstation folder `rk_o14proof2`); stop them by these PIDs when all work stops. Results have to be entered in Section 0. **A permission check refused a combined command of this agent (copy two data files to the workstation and start the job "type S against each B state"). Not rerun; needs the user's decision before anyone does this computation.** Nothing of `order14/`, `order14_proof/`, `order14_proof2/`, `order14_enum/` is committed (unchecked). |
 
 For each: read the notes, verify the key steps, then an independent check if the result is new or better than known ones, then record and commit, then report to the user. Say it if a command of an agent was refused; never run a refused command for an agent.
@@ -59,3 +59,4 @@ Scratchpad: `agents.txt` (agent ids), `agent_context.py` (context sizes), `cat_o
 - **Practical order-12 methods with 19 stages** (`one_more/order12_opt/methods/`, FINDINGS 72): nodes in [0,1], coefficients up to 43; at equal cost 140 to 13,000 times more accurate than Feagin's 25-stage method on three test problems (constant steps, high precision). Possible next step for the user to decide: an embedded method for step-size control.
 - The supervisor's context passed 500k tokens at about 07:00 on 2026-12-08. Weekly usage 28% at that time: no new agents are started except for checks of results of the three running ones (DIRK order 15, explicit order 14 with 25 stages, check of the nonnegative bound).
 - Suggested later: better coefficients at order 13 (as at order 12), an embedded method for the order-12 method.
+- **Explicit classical order 14 with 25 stages found** (Zhang 26; lower bound 24), coefficients up to 478: numerically certain, committed (FINDINGS 74); existence proof in progress.
