@@ -45,8 +45,10 @@ We prove that the caterpillar conditions (the order conditions of the rooted cat
 have no solution over any field of characteristic zero. Hence no explicit Runge--Kutta method of order 9 has 12
 stages, and since 13-stage methods of order 9 are known, the minimum over real tableaux is 13. The
 same argument, applied to the weighted caterpillar systems introduced by Butcher, gives $s\ge p+4$ for every order
-$p\ge 9$. The caterpillar conditions are exactly the order conditions for linear non-autonomous problems
-$y'=M(t)y$, so the bound $s\ge p+4$ also holds for that class of problems. We reduce the bound to two statements about the last node. Linear combinations of
+$p\ge 9$. 
+The bound uses only the rooted caterpillar conditions of orders two through \(p\). Together with the first-order condition \(b^Te=1\), these characterize order \(p\) on linear non-autonomous systems \(y'=M(t)y\). Thus the same stage bound holds for this class.
+%The caterpillar conditions are exactly the order conditions for linear non-autonomous problems $y'=M(t)y$, so the bound $s\ge p+4$ also holds for that class of problems. 
+We reduce the bound to two statements about the last node. Linear combinations of
 order conditions on the leading and trailing blocks of the tableau constrain the same polynomial
 moments. At order nine a rank bound leaves just two consecutive monomials, whose moments contradict the conditions on the last five stages if the last node differs from one. For order eight
 the remaining cases reduce to orthogonality for beta weights and exact univariate resultants.
@@ -91,12 +93,10 @@ we call its order conditions the \emph{caterpillar conditions}.
 Restricting to these trees is enough to obtain the lower bound, and gives the conclusion
 for linear non-autonomous systems in part (b). Butcher's general bound uses a
 corresponding subset of trees \cite[p.~306]{Butcher1975} and excludes $s=p+3$ for $p\ge17$.
-For comparison, Zhang gives an order-nine lower bound over ordered fields using the full
-rooted-tree conditions \cite{Zhang}. Here the tableau coefficients may lie in any
-field of characteristic zero.
+For methods satisfying the full rooted-tree order conditions, Zhang \cite{Zhang} gives a thirteen-stage lower bound at order nine over ordered fields and stronger stage bounds at higher orders, including \(s\ge\lceil 3p/2\rceil\) for \(p\ge11\). Our bound \(s\ge p+4\) follows from the caterpillar conditions alone over every field of characteristic zero and therefore applies already to linear non-autonomous systems.
 
 A Lean formalization of the main result (the lower bound in part (a)) can be
-found in a verification repository at \url{https://github.com/ketch/rk-stage-bounds}.
+found in a verification repository at \url{https://github.com/ketch/rk-stage-bounds/tree/v1.0.0}.
 
 \paragraph{How the proof works.} Butcher's proofs \emph{peel} stages off the end of a hypothetical method: the
 row $b^TA$ vanishes at the last stage, so the first $s-1$ stages with weights $b^TA$ satisfy a caterpillar system of
@@ -1225,14 +1225,16 @@ the four displayed exceptional polynomials are nonzero at every such integer.
 \bibitem{Khashin2009} S.~I. Khashin, A symbolic-numeric approach to the solution of the Butcher equations,
 \emph{Canad. Appl. Math. Quart.} 17(3) (2009).
 \bibitem{Moenius2026} M. Moenius, An explicit 13-stage Runge--Kutta method of order 9 with exact algebraic
-coefficients, Zenodo preprint (2026). doi:10.5281/zenodo.23874041.
+coefficients, Unpublished manuscript (2026).
 \bibitem{Verner1996} J.~H. Verner, High-order explicit Runge--Kutta pairs with low stage order, \emph{Appl. Numer.
 Math.} 22 (1996) 345--357.
 \bibitem{KennedyCarpenter2016} C.~A. Kennedy, M.~H. Carpenter, Diagonally implicit Runge--Kutta methods for ordinary
 differential equations. A review, NASA/TM-2016-219173, NASA Langley Research Center (2016).
 \bibitem{ZinggChisholm1999} D.~W. Zingg, T.~T. Chisholm, Runge--Kutta methods for linear ordinary differential
 equations, \emph{Appl. Numer. Math.} 31 (1999) 227--238.
-\bibitem{Zhang} D.~K. Zhang, \emph{RKResearch}, \url{https://github.com/dzhang314/RKResearch}.
+\bibitem{Zhang} D.~K. Zhang, Lower bounds on the number of stages,
+\emph{RKResearch},
+\href{https://github.com/dzhang314/RKResearch/blob/d325941d905e530e22816382d7b6d726466a42ed/ai-generated/lower-bounds/README.md}{lower-bounds README at commit \texttt{d325941}}.
 \end{thebibliography}
 
 \end{document}
