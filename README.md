@@ -14,7 +14,7 @@ Lower bounds from this project, and the methods with the fewest stages known to 
 | explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 | 42 | 44 | 47 | 49 | 52 | 54 | 57 | 59 | 62 | 64 |
-| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31\* | 37\* | 40\* | 44\* | 49\* | 53\* | 58\* | 62\* | 67\* | 74\* | 79\* | 88 | 91\* | 97\* | 103\* |
+| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31\* | 37\* | 40\* | 44\* | 49\* | 53\* | 58\* | 62\* | 67\* | 74\* | 79\* | 86\* | 91\* | 97\* | 103\* |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -25,7 +25,7 @@ Lower bounds from this project, and the methods with the fewest stages known to 
 
 ᶻ Methods by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)).  ᵃ S. Khashin (2009, numerical) and M. Moenius (2026, exact coefficients).  ᵇ M. Stepanov (2025).
 
-The method of order 27 was constructed by ChatGPT (`cgpt/order27/`). At orders 21 to 24 there are also explicit methods with exact coefficients, with 56, 60, 68 and 74 stages (constructed by ChatGPT, `cgpt/order21_56/`, `cgpt/order22_60/`, `cgpt/order23/`, `cgpt/order24/`).
+At orders 21 to 24 and 27 there are also explicit methods with exact coefficients, with 56, 60, 68, 74 and 88 stages (constructed by ChatGPT, `cgpt/order21_56/`, `cgpt/order22_60/`, `cgpt/order23/`, `cgpt/order24/`, `cgpt/order27/`).
 
 So the minimum is 19 stages at order 12 and 22 at order 13 for explicit methods, and 20 at order 14 and 23 at order 15 for DIRK methods with real coefficients. The lower bounds use only the order conditions for linear problems y′ = M(t)y, and hold over every field of characteristic 0.
 
@@ -50,7 +50,7 @@ Coefficients of the new methods:
 - Explicit, order 15: `realization/checks/order15_28/cert_s28_p15.txt`
 - Explicit, order 16: `realization/one_more/order16_31/methods/`
 - Explicit, orders 17 and 20: `realization/moderate/explicit2/methods/`; orders 18, 19 and 21: `realization/moderate/explicit17to21/methods/`
-- Explicit, orders 22 to 26: `realization/moderate/explicit3/methods/`; order 27: `cgpt/order27/`; orders 28 to 30: `realization/moderate/explicit4/methods/`
+- Explicit, orders 22 to 26: `realization/moderate/explicit3/methods/`; orders 27 to 30: `realization/moderate/explicit4/methods/`
 - DIRK, orders 14 and 15: `realization/dirk/order14_nonlinear/methods/`, `realization/dirk/order15/methods/`
 - DIRK, order 16: `realization/dirk/order16b/methods/`
 - DIRK, orders 17 and 18: `realization/dirk/order17/methods/`, `realization/dirk/order18b/methods/`
