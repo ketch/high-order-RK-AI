@@ -27,7 +27,7 @@ Updated 2026-12-08, about 03:50.
 |---|---|---|
 | Explicit: order 17 with 37 stages, then 18 to 20 (41, 45, 50), then 15 (30) | `moderate/explicit2/` | Zhang: 38, 42, 46, 51, 31. Approved by the user after a permission check had refused an earlier build command. `moderate/explicit/` has the candidates and the recipe (not committed; commit it together with the first success, or as unverified notes if the user wants). **Found: 37, 41, 45, 50 stages at orders 17 to 20** (`methods/`); all pass the supervisor's series test; all-trees test done through order 19, running for order 20. Now working on order 15. Test every method from its file with `checks/moderate_dirk/series_test.py` before reporting it. |
 | Nonlinear order 12 with 19 stages: exclude or construct | `one_more/order12_nonlinear/` | Started 03:45, cores 50-51. Zhang: 20. Uses the Proposition in Section 5 of `checks/one_more_order12/CHECK.md`. |
-| DIRK order 14 with 20 stages: exclude or construct, linear problems first | `dirk/order14/` | Started 04:05, cores 62-63. Bounds now: 20 or 21 (Zhang has 21). Replaces the agent of `moderate/dirk2/` (finished, committed, FINDINGS 64). |
+| Check: DIRK order 14 with 20 stages, linear problems | `checks/dirk_order14/` | Started 04:30, core 63. Checks `dirk/order14/` (finished, not committed): 20 stages suffice for linear problems (= lower bound); the supervisor's own test of the tableau passes (3e-79). If it passes: FINDINGS 65, `stage_bounds.md` if DIRK is mentioned, PLAN, `dirk_bounds.tex` only if the user wants it, commit. Then an agent for the nonlinear question (20 or 21), starting from Theorem 3 and Section 8 of those notes. |
 | Nonnegative: exclude 8 and 9 stages at order 6 | `nonneg/order6/` | 10 stages are known; conjecture: 10 is the minimum. |
 | Linear order 14 with 24 stages: prove that it is impossible | `one_more/order14_proof/` | Started 04:00, cores 54-55. Follows `one_more/order14/` (finished, not committed, unchecked): overdetermined by 2, not 6 equations for 6 unknowns; generic types of halves excluded, mostly only modulo two primes; forced structure and degenerate nodes open. The new agent also checks these notes. If proved: lower bound 25 at order 14, also for nonlinear methods; needs its own independent check. |
 
@@ -45,4 +45,4 @@ Scratchpad: `agents.txt` (agent ids), `agent_context.py` (context sizes), `cat_o
 - `realization/one_more/lin19.npz` is a stray scratch file of the order-12 agent; do not commit it.
 
 ## For the user's return (since 2026-12-08, 04:25)
-- (nothing yet)
+- 04:30: DIRK, linear problems: a 20-stage method of order 14 (equal to the lower bound) was found and certified by its author; independent check running.
