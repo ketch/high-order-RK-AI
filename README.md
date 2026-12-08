@@ -11,10 +11,10 @@ This repository contains proofs, constructed methods, programs and working notes
 
 Lower bounds from this project, and the methods with the fewest stages known to us. Unless marked otherwise, the methods were constructed in this project.
 
-| explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 | 42 | 44 | 47 | 49 | 52 | 54 | 57 |
-| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31\* | 37\* | 40\* | 45\* | 49\* | 54\* | 58\* | 62\* | 67\* | 74\* | 79\* | 88 |
+| explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 29 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 | 42 | 44 | 47 | 49 | 52 | 54 | 57 | 62 |
+| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31\* | 37\* | 40\* | 45\* | 49\* | 54\* | 58\* | 62\* | 67\* | 74\* | 79\* | 88 | 98\* |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -50,7 +50,7 @@ Coefficients of the new methods:
 - Explicit, order 15: `realization/checks/order15_28/cert_s28_p15.txt`
 - Explicit, order 16: `realization/one_more/order16_31/methods/`
 - Explicit, orders 17, 19 and 20: `realization/moderate/explicit2/methods/`; order 18: `realization/moderate/explicit17to21/methods/`
-- Explicit, orders 21 to 26: `realization/moderate/explicit3/methods/`; order 27: `cgpt/order27/`
+- Explicit, orders 21 to 26: `realization/moderate/explicit3/methods/`; order 27: `cgpt/order27/`; order 29: `realization/moderate/explicit4/methods/`
 - DIRK, orders 14 and 15: `realization/dirk/order14_nonlinear/methods/`, `realization/dirk/order15/methods/`
 - DIRK, order 16: `realization/dirk/order16b/methods/`
 - DIRK, orders 17 and 18: `realization/dirk/order17/methods/`, `realization/dirk/order18b/methods/`

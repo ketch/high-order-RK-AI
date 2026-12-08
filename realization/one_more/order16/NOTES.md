@@ -1,8 +1,10 @@
 # Order 16, explicit, all rooted trees: 32 stages, and what is known about 31
 
-Date: 2026-12-08. Work in progress.
+Date: 2026-12-08. Finished by this agent; no job is running.
 **Result [N].** *`methods/s32_p16_first.txt` (32 stages, 110 digits, max |a_ij| = 4329, max |b_i| = 4707) satisfies all 376,464 order conditions of orders 1 to 16:* `supervisor_alltrees.py FILE 32 16` gives relative errors <= 6.0e-103 (235,381 trees at order 16), and order 17 fails with 4.8e-7 in the first 3000 trees (`logs/alltrees_s32_first.log`).
- Not checked by anyone else, not peer reviewed, not formalized.
+Second test, other tree generator (`check_trees.py FILE 130 16`, `logs/check_trees_s32_first.log`): all 376,464 trees, absolute errors <= 1.2e-106 at orders 12 to 16. Control: a_20,15 changed by 1e-40 gives errors up to 5.8e-34 at order 13 (`logs/control_s32.log`).
+**31 stages:** no method for all trees was found. The conditions for linear problems are solved numerically with 31 stages, and eight equations in eight unknowns remain (Section 7).
+The supervisor tested the 32-stage file separately (power series; all trees, at least through order 15). Nothing else here was checked by anyone else. Not peer reviewed, not formalized.
 The file is not certified: that an exact method exists nearby is not proved (Section 6).
 
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] heuristic count.
@@ -15,7 +17,9 @@ As in `../order15/NOTES.md`, Sections 2 and 9, and `../../checks/order14_nonline
 
 ## 2. Counts [C]
 
-**This table was written before the computations. Corrections (Section 7):** the left part (9,1) has 2, 3... parameters as given only for openings of type I; with the opening of Section 3 it has 4, 4, 5, 7 for al = 1, 2, 3, 4. The rows with 31 stages and right end I alpha are changed by a relation found later.
+**The counts in this section were made before the computations. Two corrections:**
+1. The left part (9,1) has 4, 4, 5, 7 visible parameters for al = 1, 2, 3, 4 with the opening of Section 3 (type I openings have fewer). So the row "32, (9,1)" becomes: visible 7+6, linear surplus +7, total +8. This is the stored method.
+2. For right ends of type I alpha with 31 stages there is one more relation (Section 7): 8 hidden parameters instead of 6, and one visible parameter less for the join. So "31, (8,2)" becomes linear 0, tree equations 8 / 8, **total 0**, and "31, (9,1)" linear -1, tree equations 4 / 8.
 
 **One stage.** A stage of order j with node x has a functional on V_j, modulo the functionals already there, that kills JU_(j-1) and (t-x)U_(j-1). Because tJ - Jt = J^2, there are u_(j-2) relations between these conditions. So it has **u_j - 2u_(j-1) + u_(j-2) parameters** (before it is added; one less if it must also kill K). This formula reproduces all counts in `../order15/NOTES.md` and the count 0 of the linear part at order 14 with 25 stages.
 
@@ -40,7 +44,7 @@ With L = U_7 of the left part and R = Uh_7 of the right part (both of dimension 
 | 32 | (9,1), 4 | (7,9), 4 | 3 | 5+6 | 6 | +5 | 5 / 6 | +6 |
 | 32 | (10,0), 4 | (7,9), 4 | 3 | 3+6 | 6 | +3 | 0 / 6 | linear part +3 |
 
-So 32 stages is the smallest number with a favorable count among these structures.
+So 32 stages is the smallest number with a positive count among these structures; with the corrections, 31 has count 0.
 
 ## 3. The left part of the 32-stage method: type (9,1), a new opening
 
@@ -88,3 +92,64 @@ Not needed, but it worked: type (8,2) with 32 stages also has many solutions of 
 
 Krawczyk's test for the 11 equations above, in ball arithmetic. Numbers that must not be 0: the divisors in Section 3 (6xi^2-15xi+10, la_0 la_2 - la_1^2, e1, Ph(W1), J Psi(xi), E1'(W2), leading coefficient for W2), zeta of Lemma A at every stage, all differences of nodes except the equal pairs (4,5), (6,7), (8,9), (11,12), (28,29), det P0, (j^2)_ik, eta_i, 1-th, the determinant for (th4,th6). Minors: dim F_6 = 7, dim F_7 = 10, dim F_8 = 14 on the left half, and the rank conditions of the right half.
 To write out: the consistency of stages 10 to 14 as identities in (xi,z1,W1), and that sigma = 0 at earlier stages with the same node, for the pairs (8,9) and (11,12). Measured dimensions F_2..F_8 of the method: 1, 2, 3, 5, 7, 10, 14 [N].
+
+## 7. 31 stages: the linear part is solved numerically; the tree equations have count 0
+
+**A relation that the table in Section 2 misses [P].** For the right end I alpha, y = (s-w')(s-w'')v0 is in Uh_7(13'), and partial integration gives Jy = (s-w')(s-w'')om - J((2s-w'-w'')om), which is in <om, s om, s^2 om, J om, Js om, J^2 om>. So a functional of order 8 at 14' with value 1 on om needs the node w' or w''. Otherwise 14' kills om, and then:
+- 14': functional that kills om, s om, s^2 om, J om, Js om, J^2 om, K; node p0 = nu(sy)/nu(y).
+- 15', 16': functionals 1, a, a^2 on om, s om, s^2 om and 0 on J om, Js om, J^2 om, K; **the nodes a, a' are free.** Uh_7(16') = <J om>.
+- w', w'' enter only p0: **they are hidden parameters.** So there are eight hidden parameters (r2, r3, x6, x8, x10, th, w', w''), and c, D, a, a' are visible.
+
+*Join:* J^2 om and (s-X)J om are orthogonal to L = U_7(14) (8 equations), and s^2 om - (a+a')s om + aa' om - th' J om is orthogonal to L for some a, a', th': one more equation, det(B(f,l)) = 0 for f in <om, s om, s^2 om, J om>, l in L. Then a, a' are the roots of a quadratic equation and must be real.
+- **Left (8,2) (`../order15/NOTES.md`, 9b): x, w, al, w3, w4, a4 and c, D, X: nine unknowns, nine equations; then eight tree equations in eight hidden parameters.** Count 0 and 0.
+- Left (9,1): one unknown too few for the join (linear count -1), four tree equations.
+
+**Linear solutions [N].** `s31.py` (adapted from `../order15/s28.py`): three equations in (c, D, X), by the same elimination. Two runs of 60 s: 127 zeros. `lin31b.jl` refines them (300 bits). Most are useless: one weight is 0 for all hidden parameters. The others give right parts that are consistent to 1e-84, and all moments of degrees 0 to 15 hold, with 31 stages.
+**Rank [N]:** at the three usable solutions of these runs the 8 x 8 Jacobian of the tree equations has rank 8 (pivots down to 1e-14 in 300-bit arithmetic; rounding is at 1e-85).
+So 31 stages is a matter of solving eight equations in eight unknowns (`o31.jl`, `nl31.jl`) for one of the linear solutions.
+
+**Word test [N]** (`build31.jl LINFILE words 5 1`, `logs/words31.log`): the 31-stage tableau from linear solution 5 with random hidden parameters satisfies all words of length <= 12 and 4096 random words of each of the lengths 13, 14, 15 to 2e-219. Length 16 fails (12). So 31 stages suffice numerically for order 16 on linear problems; this tableau is not of order 16 for nonlinear problems.
+**Ten usable linear solutions:** `logs/linear31_usable.txt` (case, x, w, al, w3, w4, a4, c, D, X; 300 bits), from 661 zeros (two runs of 60 s, two of 480 s). Useless zeros (one weight identically 0): 45.
+
+**Reduction of the eight tree equations [N, one linear solution, one point, 300 bits; `red8.jl`, `tmp/t11.jl`].** T_p: value of t_p at stage 31; D_pq = sum b (c-y4) t_p t_q, y4 = 1-c the node of 4', 5'; S_pq = sum b t_p t_q = S0_pq + g de_p de_q, with de_p the difference of t_p between the stages 4' and 5'.
+- T, D, S0 do not contain th; de_1/de_2 depends only on w', w''.
+- T_p depends on r2, r3 only through the weight b_1 of the classical opening (first derivatives).
+- The eight equations are equivalent to T = 0 (2), D = 0 (3), S = 0 (3), if K(c)-e_31/b_31 is independent of t_i, ct_i in F_8 on the live stages [P, short, as Lemma D of the order-14 check].
+- **So th decouples: seven equations T_1 = T_2 = 0, D_11 = D_12 = D_22 = 0, de_2 S0_11 = de_1 S0_12, de_2 S0_12 = de_1 S0_22 in r2, r3, x6, x8, x10, w', w''.** Then one equation for th (whether it always has a real solution was not checked here).
+
+**Searches (no zero).** For the ten linear solutions, double precision, random starts ranked by the length of the Newton step, then damped Newton:
+
+| program | equations | starts sampled | Newton runs | zeros |
+|---|---|---|---|---|
+| `nl31.jl`, 3 x 600 s | 8 | 6.2 million | 248,144 | 0 |
+| `nl31r.jl`, 3 x 900 s | 7 (th eliminated) | 6.6 million | 331,680 | 0 |
+| `nl31r.jl`, 3 x 600 s, best 5 of each 1000 starts, only starts that satisfy the sign condition | 7 | 6.2 million | 30,790 | 0 |
+
+Earlier versions of `nl31.jl` reported "zeros"; all had a weight eta near 0 and are false.
+
+*Do not take these runs as evidence against 31 stages:* no planted problem was tried, and at order 14 the same kind of search failed on every planted problem although solutions exist.
+
+**Next steps, in this order.**
+1. As at order 14 (`../order14_nonlinear2/NOTES.md`, Section 5, `grid5.py`): T_1 = T_2 = 0 gives one equation that should not contain r2, r3 (perhaps not x6 either; the test in `tmp/t11.jl` ran into its time limit), and b_1. Solve it for w'' on a grid, then D_11 = 0 for r2 by one-dimensional root finding, then Newton's method for the rest. Five unknowns remain, so the grid has three or four dimensions.
+2. The sign condition of `../LEADS.md` (k = 7, r = 2; function `signs` in `nl31r.jl`, where the stages 4', 5' get one free sign) does not help: it excludes only 0.3% of the random starts.
+3. More linear solutions (`s31.py`, then `lin31b.jl`), and those with moderate weights. Double precision may be too short: pivots of the Jacobian go down to 1e-14.
+4. Other right ends, not tried: type B ends (two stages of order 7 with Uh_5(11') = 0) with the left part (9,1). Count [C]: linear 0, four tree equations against six hidden parameters, if no relation like the one above interferes. The program for this was not finished.
+
+Searches before this was understood, which mean nothing for 31 stages: `lin31.jl`, `rel31.jl`, `cx31.jl` (left (9,1), count -1: no zeros), `red31.jl`, `run31.jl` (the node of 15' was computed as a root of a polynomial that is identically 0). `mod31.cpp` (modulo primes) showed this: 15' exists for every node.
+
+## 8. Mistakes
+
+- The first count for 31 stages (table in Section 2) was -1 for (8,2) with I alpha. The relation for Jy changes it to 0.
+- Zeros with eta close to 0 are false in all searches that scale the equations by the sum of absolute values. In `nl31.jl` a factor that removes the poles made this worse; now the iteration may not change the sign of a weight eta or reduce it by more than a factor 0.15 per step.
+- In `mid31` the nodes a, a' were first in the wrong unit. The consistency test of Lemma A showed this.
+
+## 9. Files
+
+32 stages: `o16.jl` (polynomials, Lemma A, right part), `lm.jl`, `o91.jl`, `half91.jl` (left part), `t91.jl` (join and tree equations), `nl91.jl` (search), `build91.jl` (refinement, tableau), `logs/zeros32_b1.txt` (line 2: the stored method). Type (8,2) with 32 stages: `lin32.jl`, `nl32.jl`, `build32.jl`.
+31 stages: `s31.py`, `lin31b.jl` (linear part), `o31.jl`, `nl31.jl`, `red8.jl`, `nl31r.jl` (tree equations), `build31.jl` (tableau; the mode that refines the tree equations was never run, because no zero is known).
+Tests: `supervisor_alltrees.py`, `check_trees.py`, `structure.py` (copies), `control.py`. Jobs: `jl.sh`, `py.sh`, `sync.sh`. `tmp/`: scratch, not to be committed.
+
+    julia nl91.jl 32 1 160 OUT                                   (search; Julia 1.10 with ForwardDiff)
+    julia build91.jl logs/zeros32_b1.txt 2 OUT 110               (tableau, about 1 minute)
+    python3 supervisor_alltrees.py methods/s32_p16_first.txt 32 16        (about 3 minutes)
+    python3 s31.py SEED SECONDS > Z;  julia lin31b.jl LIN Z;  julia nl31r.jl LIN SEED SECONDS OUT 0
