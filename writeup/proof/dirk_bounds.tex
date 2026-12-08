@@ -1,0 +1,626 @@
+% References to short_proofs.tex are read from short_proofs.aux: compile short_proofs.tex first, in the same folder.
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage{tikz}
+\usepackage{enumitem}
+\usepackage{xr-hyper}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage[nameinlink,capitalise]{cleveref}
+\externaldocument[SP-]{short_proofs}
+\setlist{topsep=2pt,itemsep=2pt}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\K}{\mathbb{K}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\ang}[1]{\langle #1\rangle}
+\newcommand{\hE}{\widehat E}
+\newcommand{\hF}{\widehat F}
+\newcommand{\hd}{\widehat d}
+\newcommand{\hi}{\widehat\iota}
+\DeclareMathOperator{\spn}{span}
+\DeclareMathOperator{\tr}{tr}
+% a numbered result of short_proofs.tex, e.g. \SP{Lemma}{lem:two}
+\newcommand{\SP}[2]{\cite[#1~\ref*{SP-#2}]{SP}}
+
+\title{Lower bounds for the number of stages of diagonally implicit Runge--Kutta methods}
+\author{Working notes}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\section{What is proved}
+
+How many stages does a diagonally implicit Runge--Kutta (DIRK) method of order $p$ need? Here the matrix $A$ is lower triangular, and its diagonal entries are arbitrary. Some or all of them may be zero, so explicit methods are included.
+These notes extend the lower bounds for explicit methods in \cite{SP} to this class. As there, we use only the order conditions of the rooted caterpillars, so the bounds already hold for methods required to have order $p$ on all linear systems $y'=M(t)y$. They hold over every field $\K$ of characteristic $0$.
+
+\begin{theorem}\label{thm:low}
+A DIRK method of order $p$ has at least $1,1,2,3$ stages for $p=1,2,3,4$, at least $3q-2$ stages for $p=2q+1\ge5$, and at least $3q-4$ stages for $p=2q\ge6$.
+\end{theorem}
+
+\begin{theorem}\label{thm:main}
+A DIRK method of order $p$ has at least $5q-15$ stages if $p=2q\ge12$, and at least $5q-12$ stages if $p=2q+1\ge13$.
+\end{theorem}
+
+\begin{center}
+\setlength{\tabcolsep}{4.6pt}
+\begin{tabular}{lcccccccccccccccc}
+\toprule
+$p$ & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 & 15 & 16 & 17 & 18 & 19 & 20\\
+\midrule
+DIRK, \cref{thm:low,thm:main} & 4 & 5 & 7 & 8 & 10 & 11 & 13 & 15 & 18 & 20 & 23 & 25 & 28 & 30 & 33 & 35\\
+DIRK methods stated in \cite{Zhang} & 4 & 5 & 7 & 8 & 10 & 11 & 14 & 15 & 18 & 21 & 24 & 27 & 30 & 34 & 38 & 42\\
+explicit, lower bound \cite{SP} & 6 & 7 & 9 & 11 & 13 & 15 & 17 & 19 & 22 & 24 & 27 & 29 & 32 & 34 & 37 & 39\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For $p\ge12$ the bound is four stages lower than the one for explicit methods. If the methods in the second row are correct, the bounds are attained for $5\le p\le10$ and for $p=12$ and $13$. (The method of order $10$ with $11$ stages has irrational coefficients. The best rational method in \cite{Zhang} has $12$ stages.) The smallest number of stages is then $20$ or $21$ at order $14$, and $23$ or $24$ at order $15$. At order $19$ we found a method with $37$ stages, so far only numerically (\texttt{realization/moderate/dirk/}).
+
+For large $p$ the bound of \cref{thm:main} is not sharp, because the number of stages grows faster than linearly.
+
+\begin{theorem}\label{thm:super}
+Let $q=\lfloor(p-1)/2\rfloor\ge2$. A DIRK method of order $p$ has at least $\frac23(q-2)^{3/2}-\frac q2+1$ stages. For large $p$ this is approximately $\frac1{3\sqrt2}\,p^{3/2}\approx0.236\,p^{3/2}$.
+\end{theorem}
+
+This is the same leading term as for explicit methods \SP{Corollary}{cor:super}, and the rate $p^{3/2}$ is attained by explicit methods \cite{Moenius2026b}. The situation changes completely if no diagonal entry is zero, as for singly diagonally implicit (SDIRK) methods. The following bound is due to D.~K. Zhang \cite{Zhang}.
+
+\begin{theorem}[Zhang]\label{thm:quad}
+Suppose that all diagonal entries of $A$ are different from zero. Then a DIRK method of order $p$ has at least $\frac{q(q+1)}2=\frac{p(p+2)}8$ stages if $p=2q$, and at least $q+1+2\lfloor q^2/4\rfloor$ stages if $p=2q+1$.
+\end{theorem}
+
+So for large $p$, a DIRK method with few stages must have many stages with a zero diagonal entry (\cref{rem:zeros}).
+
+\paragraph{What is different from explicit methods.} The main tool in \cite{SP} is the space $F_k$ of columns with polynomial zero that can be formed with at most $k$ factors $A$ and $C$. If $\dim F_k$ grows by one only when $k$ increases by one, there are rows that end at successive stages and on which $A$ and $C$ act in a simple way. The order conditions determine these rows one after the other, until they require a Jordan block in $C$, which is impossible because $C$ is diagonal.
+For explicit methods four rows suffice. Here each new row brings two unknown parameters instead of one, the node and the diagonal entry of $A$, and we need five rows. The result is that $\dim F_k$ still grows by at least two in each step, but only from degree $6$ or $7$ on (\cref{lem:two}). The last sections deal with the smaller degrees.
+
+\section{Setting}\label{sec:setting}
+
+We use the notation of \SP{Section}{sec:setting}: $(Jf)(t)=\int_0^tf$ and $\ang f=\int_0^1f$, words $w$ in two letters that are evaluated as products $w(A,C)$ of matrices and as operators $w(J,t)$, and $\PP_k$ for the polynomials of degree at most $k$.
+
+\begin{definition}
+A \emph{tableau} of order $p$ with $n$ stages is $(A,C,\eta,b)$, where $A=(a_{ij})$ is a lower triangular $n\times n$ matrix, $C=\operatorname{diag}(c_1,\dots,c_n)$, $\eta$ is a column, $b$ is a row, and $b\,w(A,C)\,\eta=\ang{w(J,t)\,1}$ for all words with $|w|\le p-1$.
+\end{definition}
+
+A DIRK method of order $p$ gives a tableau with $\eta=\one$. In contrast to \cite{SP} we do not assume $A\eta=C\eta$, so the bounds also hold for methods with $c\ne A\one$. This has an advantage: we can always read a tableau backwards. Let $S$ be the permutation matrix that reverses the order of the stages. Transposing $b\,w\,\eta$ and substituting $t\mapsto1-t$ shows that
+\[
+   (SA^TS,\ S(I-C)S,\ Sb^T,\ \eta^TS)
+\]
+is again a tableau of order $p$, the \emph{reflected} tableau. So \emph{every statement about columns that we prove for all tableaux also holds for rows.}
+
+As in \cite{SP}, let $E_k$ be the span of the columns $w\eta$ with $|w|\le k$, and let $F_k\subseteq E_k$ be the space of the columns that have an expression of length at most $k$ with polynomial zero. The corresponding spaces of rows are $\hE_k$ and $\hF_k$. They are the transposes of the spaces $E_k$ and $F_k$ of the reflected tableau, with the stages in reversed order. In contrast to \cite{SP}, the space $F_1$, which is spanned by $A\eta-C\eta$, need not be zero. We write
+\[
+   d_k=\dim F_k,\qquad \hd_k=\dim\hF_k .
+\]
+If $v\in\hE_k$ has the weight $P$ and $x\in E_l$ has the polynomial $Q$, with $k+l\le p-1$, then $vx=\ang{PQ}$. In particular $\hF_k$ is orthogonal to $E_l$, and $\hE_k$ to $F_l$. Furthermore $AF_k+CF_k\subseteq F_{k+1}$, and since $(j+1)J(t^j)=t^{j+1}$,
+\begin{equation}\label{eq:resid}
+   (j+1)\,AC^j\eta-C^{j+1}\eta\in F_{j+1}\qquad(j\ge0).
+\end{equation}
+
+\begin{lemma}\label{lem:min}
+Let a tableau of order $p$ have the smallest number of stages among all tableaux of order $p$ whose diagonal entries $a_{ii}$ are taken from a given finite list, each entry of the list being used at most once. Then the columns $w\eta$ span $\K^n$, and the rows $bw$ span the space of rows.
+\end{lemma}
+\begin{proof}
+This is the proof of \SP{Lemma}{lem:min}. The only change is the following. The proof constructs a new tableau from basis vectors that have their first nonzero entries at different stages. If $x$ has its first nonzero entry at stage $i$, then $Ax$ vanishes before stage $i$ and has the entry $a_{ii}x_i$ there. So the new matrix is lower triangular, and its diagonal entries are some of the old ones, each used at most once. The same holds for the rows. The condition $A\eta=C\eta$ is dropped.
+\end{proof}
+
+So a reduction never creates new diagonal entries. From now on we consider a tableau that is minimal among all tableaux of order $p$. Only for \cref{thm:quad} we take it minimal among those with $a_{ii}\ne0$ for all $i$. In both cases it is also minimal for the list of its own diagonal entries, so the lemma applies. Its reflection is minimal in the same sense.
+
+\paragraph{The first stage.} An explicit method starts with a stage where the first rows of $A$ and $C$ are zero. A DIRK method may or may not have such a stage. We put
+\[
+   \iota=1\ \text{ if there is a row }u\ne0\text{ with }uA=0\text{ and }uC=0,\qquad \iota=0\ \text{ otherwise,}
+\]
+and we write $\hi$ for the same number of the reflected tableau. So $\hi=1$ if and only if there is a column $x\ne0$ with $Ax=0$ and $Cx=x$.
+
+\emph{If $\iota=1$, we can assume that $u$ is the first unit row.} Let $l$ be the last stage where $u$ is not zero. Since $uC=0$, all stages where $u$ is not zero have node $0$. So the matrix $Z$ obtained from the identity by replacing row $l$ with $u$ is lower triangular and commutes with $C$. Replace $A,\eta,b$ by $ZAZ^{-1},Z\eta,bZ^{-1}$. Then row $l$ of $A$ is $uAZ^{-1}=0$, so stage $l$ can be moved to the front, with the other stages kept in order. This changes neither $n$ nor any of the dimensions. (We never normalize both ends at the same time.)
+
+After this normalization the first rows of $A$ and $C$ are zero, and $\eta_1\ne0$, since the columns $w\eta$ span $\K^n$. The columns $w\eta$ with $|w|\ge1$ vanish at stage $1$, hence they span $\{y:y_1=0\}$, and all columns in $F_k$ vanish at stage $1$.
+
+We call the stages $\iota+1,\dots,n$ \emph{relevant}. If $\iota=1$, rows are supported on the relevant stages, are compared at these stages only, and are applied only to columns that vanish at stage $1$.
+
+\begin{lemma}\label{lem:facts}
+\begin{enumerate}[label=(\alph*)]
+\item If $y\in F_k$ with $k\le p-1$ satisfies $Ay=\kappa y$ and $Cy=\lambda y$, then $y=0$.
+\item If a row $u$ on the relevant stages is orthogonal to $F_{\iota+2}$ and satisfies $uA=\kappa u$ and $uC=\lambda u$, then $u=0$.
+\item The zero column does not have the polynomial $t^l$ in $E_k$, for $0\le l\le k\le p-1$.
+\item If $F_k\ne0$ and $k\le p-1$, then $d_{k+1}\ge d_k+1$.
+\item If $p\ge2$, then $d_k\ge k-1-\iota$ for $\iota+1\le k\le p$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) For every word $w$, $bwy$ is a multiple of $by=0$. So $y=0$ by \cref{lem:min}.
+
+(b) Let $h=u\,C^\iota\eta$. By \eqref{eq:resid} with $j=\iota$ and $j=\iota+1$,
+\[
+   (\iota+1)\,\kappa\,h=\lambda\,h,\qquad(\iota+2)\,\kappa\lambda\,h=\lambda^2h .
+\]
+If $h\ne0$, then $\lambda=(\iota+1)\kappa$, and the second equation becomes $(\iota+1)(\iota+2)\kappa^2=(\iota+1)^2\kappa^2$. So $\kappa=\lambda=0$. For $\iota=0$ this contradicts the definition of $\iota$. For $\iota=1$ it gives $uC=0$, also at stage $1$, because $C$ is diagonal and $u_1=0$. So $h=uC\eta=0$, a contradiction.
+
+Hence $h=0$. If $\iota=0$, then $u\eta=0$, so $u$ annihilates all columns $w\eta$, and $u=0$. If $\iota=1$, then $uC\eta=0$, and $uA\eta=uC\eta=0$ by \eqref{eq:resid} with $j=0$. So $u$ annihilates all columns $w\eta$ with $|w|\ge1$. These span $\{y:y_1=0\}$, and $u=0$.
+
+(c) Pairing with $b$ would give $0=\ang{t^l}=\frac1{l+1}$.
+
+(d) Otherwise $U=F_k=F_{k+1}$ is invariant under $A$ and $C$ and orthogonal to $b$. So $bwU=0$ for all words $w$, and $U=0$.
+
+(e) If $p\ge2$ and $\iota=1$, then $n\ge2$, because a single stage with $a_{11}=c_1=0$ has $bC\eta=0$. So there is a relevant stage. The unit row of the first relevant stage is an eigenrow of $A$ and $C$ there. If $F_{\iota+2}=0$, it would be zero by (b). So $F_{\iota+2}\ne0$, and the claim follows from (d).
+\end{proof}
+
+\begin{lemma}\label{lem:sep}
+\begin{enumerate}[label=(\alph*)]
+\item If $2k\le p-1$, or if $\iota=1$ and $2k\le p$, each column in $E_k$ has a unique polynomial, and $\dim E_k=k+1+d_k$.
+\item If $p=2q$, then $\dim E_q\ge q+d_q$.
+\item Let $\iota=1$ and $2q\le p-1$. If $x\ne0$ satisfies $Ax=0$ and $Cx=x$, then $x\notin E_q$, and $\hF_q$ annihilates $x$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Let the zero column have the polynomial $P$ in $E_k$. Pairing it with $bC^a$ gives $\ang{t^aP}=0$ for $0\le a\le p-1-k$. If $2k\le p-1$, this implies $P=0$. If $\iota=1$, then also $P(0)=0$, because the first entry of the zero column is $P(0)\eta_1$. So $P=tQ$ with $Q\in\PP_{k-1}$, and the equations for $a\le k-1$ are enough. This proves (a), since $\PP_k$ is then isomorphic to $E_k/F_k$. In (b), $P\in\PP_q$ is orthogonal to $\PP_{q-1}$. Such polynomials form a space of dimension one, so $\dim E_q/F_q\ge(q+1)-1$. Part (c) is \SP{Lemma}{lem:end}(b). Its proof uses only \cref{lem:min} and that the first rows of $A$ and $C$ are zero.
+\end{proof}
+
+\section{Counting dimensions}
+
+By \cref{lem:sep} and orthogonality we obtain the following bounds for the number $n$ of stages. If $p=2q+1$, then $\hF_q$ is orthogonal to $E_q$, so
+\begin{equation}\label{eq:odd}
+   n\ge(q+1)+d_q+\hd_q+[\iota=\hi=1].
+\end{equation}
+Here the last term is $1$ if $\iota=\hi=1$ and $0$ otherwise. It comes from the column $x$ in \cref{lem:sep}(c). If $p=2q$, then $\hF_{q-1}$ is orthogonal to $E_q$, so
+\begin{equation}\label{eq:even}
+   n\ge q+\iota+d_q+\hd_{q-1} .
+\end{equation}
+If $\iota=0$ and $\hi=1$, we can apply this to the reflected tableau. So we may assume in \eqref{eq:even} that $\iota=1$ or $\iota=\hi=0$.
+
+\begin{proof}[Proof of \cref{thm:low}]
+By \cref{lem:facts}(e), $d_k\ge k-1-\iota$ and $\hd_k\ge k-1-\hi$. Let $p=2q+1$ with $q\ge2$. Then \eqref{eq:odd} gives $n\ge3q-1-\iota-\hi+[\iota=\hi=1]\ge3q-2$. Let $p=2q$ with $q\ge3$. Then \eqref{eq:even} gives $n\ge q+\iota+(q-1-\iota)+(q-2-\hi)=3q-3-\hi\ge3q-4$.
+
+For the remaining orders, $n\ge1$ is trivial, \eqref{eq:odd} gives $n\ge2$ for $p=3$, and \eqref{eq:even} with $q=2$ gives $n\ge2+\iota+d_2$. This is at least $3$, since $d_2\ge1$ if $\iota=0$.
+\end{proof}
+
+To prove \cref{thm:main} we need better bounds for $d_k$. In \cref{sec:two,sec:small} we show the following.
+
+\begin{lemma}\label{lem:dims}
+Let $p\ge12$ and $6\le k\le p/2$. Then $d_k\ge2k-7$ if $\iota=1$, and $d_k\ge2k-6$ if $\iota=0$. Moreover, $d_5\ge3$ if $\iota=1$, and $d_5\ge4$ if $\iota=0$.
+\end{lemma}
+
+\begin{proof}[Proof of \cref{thm:main}]
+The lemma says $d_k\ge2k-6-\iota$, and $\hd_k\ge2k-6-\hi$ by reflection. Let $p=2q+1$, $q\ge6$. Then \eqref{eq:odd} gives
+\[
+   n\ge(q+1)+2(2q-6)-\iota-\hi+[\iota=\hi=1]\ge5q-12 .
+\]
+Let $p=2q$, $q\ge7$. Then \eqref{eq:even} gives $n\ge q+\iota+(2q-6-\iota)+(2q-8-\hi)=5q-14-\hi\ge5q-15$. For $p=12$ we use $\hd_5\ge4-\hi$ and obtain $n\ge6+\iota+(6-\iota)+(4-\hi)\ge15$.
+\end{proof}
+
+\section{If the dimension grows by one}\label{sec:one}
+
+\begin{lemma}\label{lem:onestep}
+Let $\iota+2\le k\le p-2$, $F_k\ne0$ and $d_{k+1}=d_k+1$. Then $F_k$ restricts isomorphically to the first $d_k$ relevant stages, and $F_{k+1}$ to the first $d_k+1$ relevant stages.
+\end{lemma}
+\begin{proof}
+This is the proof of \SP{Lemma}{lem:onestep}, with two changes. If $y\in F_k$ has its first nonzero entry at stage $\tau$, we use the column $(A-a_{\tau\tau})y$ instead of $Ay$. It is also in $F_{k+1}$ and vanishes up to stage $\tau$. If a row $u$ has its last nonzero entry at stage $i$, we use $u(A-a_{ii})$ instead of $uA$. The facts (a) and (b) used there are replaced by \cref{lem:facts}(a) and (b). Part (b) applies because the rows in question are orthogonal to $F_{k+1}$, which contains $F_{\iota+2}$.
+\end{proof}
+
+Throughout this section, let $p\ge9$ and $\iota+2\le k\le p-6$, and suppose that $F_k\neq0$ and $d_{k+1}=d_k+1$. Let $m=\iota+d_k$ be the last of the first $d_k$ relevant stages. A row \emph{ends} at a stage if its last nonzero entry is there. Let
+\begin{itemize}
+\item $r_1\ne0$ be a row that ends at stage $m+1$ and is orthogonal to $F_k$;
+\item $r_2,\dots,r_5$ be rows that end at stages $m+2,\dots,m+5$ and are orthogonal to $F_{k+1}$.
+\end{itemize}
+They exist by \cref{lem:onestep}, if there are enough stages, that is, if the rows on the relevant stages that are orthogonal to $F_{k+1}$ form a space of dimension at least four. This is true: the five rows $b,bC,\dots,bC^4$ are orthogonal to $F_{k+1}$, since $4+(k+1)\le p-1$. They are linearly independent by \cref{lem:sep}(a) for the reflected tableau, since $2\cdot4\le p-1$, and at most one combination of them, up to a factor, vanishes at all relevant stages.
+
+For $1\le i\le5$, $r_1,\dots,r_i$ is a basis of the space of rows that are orthogonal to $F_k$ and vanish after stage $m+i$. Let
+\[
+   \kappa_i=a_{m+i,m+i},\qquad\lambda_i=c_{m+i} .
+\]
+Since $AF_k+CF_k\subseteq F_{k+1}$, we have for $2\le i\le5$
+\begin{equation}\label{eq:ladder}
+   r_iA-\kappa_ir_i\ \text{ and }\ r_iC-\lambda_ir_i\ \text{ are combinations of }r_1,\dots,r_{i-1} .
+\end{equation}
+Two rules will exclude many cases.
+\begin{itemize}
+\item \emph{Eigenrow rule.} A row $r\ne0$ that is orthogonal to $F_{k+1}$ cannot satisfy both $rA=\kappa r$ and $rC=\lambda r$. This is \cref{lem:facts}(b).
+\item \emph{Diagonal rule.} If $\lambda_i=\lambda_{i-1}$, the coefficient of $r_{i-1}$ in $r_iC-\lambda_ir_i$ is zero. Indeed, $C$ is diagonal, so the entry of $r_iC-\lambda_ir_i$ at stage $m+i-1$ is a multiple of $\lambda_{i-1}-\lambda_i=0$, and $r_{i-1}$ is the only one of the rows $r_1,\dots,r_{i-1}$ with a nonzero entry there.
+\end{itemize}
+Both remain true if we add to $r_i$ a combination of $r_2,\dots,r_{i-1}$.
+
+\paragraph{Moments.} For a row $r$ put $\nu_j(r)=r\,C^j\eta/j!$ for $j\ge\iota$. If $r$ is orthogonal to $F_{k+1}$, then \eqref{eq:resid} gives
+\begin{equation}\label{eq:shift}
+   \nu_j(rA)=\nu_{j+1}(r),\qquad\nu_j(rC)=(j+1)\,\nu_{j+1}(r)\qquad(\iota\le j\le k).
+\end{equation}
+So there are
+\[
+   K=k+1-\iota
+\]
+values of $j$ for which we have these equations. Let $a_j=\nu_j(r_1)$ for $\iota\le j\le k$.
+
+\begin{lemma}[Zero rule]\label{lem:zeros}
+No three consecutive numbers among $a_\iota,\dots,a_k$ are zero.
+\end{lemma}
+\begin{proof}
+For $\iota\le l\le k$ let $y_l$ be $C^l\eta$ minus the column in $F_k$ that agrees with it on the relevant stages up to $m$. Then $y_l\in E_k$ has the polynomial $t^l$ and vanishes up to stage $m$. If $a_l=0$, it also vanishes at stage $m+1$, since $r_1y_l=r_1C^l\eta=0$. Suppose $a_l=a_{l+1}=a_{l+2}=0$. The columns
+\[
+   Cy_l-y_{l+1},\qquad Cy_{l+1}-y_{l+2},\qquad(l+2)Ay_{l+1}-y_{l+2},\qquad(l+3)Ay_{l+2}-Cy_{l+2}
+\]
+have polynomial zero, so they are in $F_{k+1}$, and they vanish up to stage $m+1$. So they are zero by \cref{lem:onestep}. By \cref{lem:facts}(c), $y_{l+1}\ne0$. Let $i$ be the stage of its first nonzero entry. Since $y_{l+1}=Cy_l$, we have $c_i\ne0$. The second and third column give $c_i=(l+2)a_{ii}$. Moreover $y_{l+2}=Cy_{l+1}$ also has its first nonzero entry at $i$, so the last column gives $c_i=(l+3)a_{ii}$. Hence $a_{ii}=0=c_i$, a contradiction.
+\end{proof}
+
+For explicit methods $a_{ii}=0$, and two consecutive zeros are already impossible. Here they can occur.
+
+\paragraph{The row $r_2$.} By \eqref{eq:ladder},
+\[
+   r_2A=\kappa\,r_2+\alpha\,r_1,\qquad r_2C=\lambda\,r_2+\theta\,r_1,\qquad\kappa=\kappa_2,\ \lambda=\lambda_2 .
+\]
+Let $x_j=\nu_j(r_2)$ for $\iota\le j\le k+1$. If $\alpha\ne0$, we scale $r_1$ such that $\alpha=1$. Then \eqref{eq:shift} gives $x_{j+1}=\kappa x_j+a_j$ and $(j+1)x_{j+1}=\lambda x_j+\theta a_j$. Eliminating $a_j$, we get for $\iota\le j\le k$
+\begin{equation}\label{eq:rec}
+   (j+1-\theta)\,x_{j+1}=\xi\,x_j,\qquad a_j=x_{j+1}-\kappa\,x_j,\qquad\text{where }\ \xi=\lambda-\theta\kappa .
+\end{equation}
+
+\begin{lemma}\label{lem:rtwo}
+Let $K\ge4$.
+\begin{enumerate}[label=(\alph*)]
+\item If $\alpha=0$, then $\kappa\ne0$ and, after scaling $r_1$ and $r_2$, $x_j=\kappa^j$ and $a_j=(j+1-\frac\lambda\kappa)\,\kappa^j$.
+\item If $\alpha=1$ and $\xi\ne0$, then either all numbers $x_j$ are different from zero, or $\theta\in\{\iota+1,\iota+2,\iota+3\}$ and $x_j=0$ exactly for $j<\theta$.
+\item If $\alpha=1$ and $\xi=0$, then $\theta$ is an integer with $\iota+1\le\theta\le\iota+4$ and $k\le\theta+2$. We have $x_\theta\ne0$, and all other $x_j$ with $j>\iota$ are zero.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) Here $x_{j+1}=\kappa x_j$ and $\theta a_j=\big((j+1)\kappa-\lambda\big)x_j$. By the eigenrow rule $\theta\ne0$. If $\kappa=0$ or $x_\iota=0$, then $x_j=0$ and $a_j=0$ for $\iota<j\le k$. These are $K-1\ge3$ numbers, which contradicts the zero rule.
+
+(b) The $x_j$ are not all zero, since otherwise all $a_j$ are zero. By \eqref{eq:rec}, $x_{j+1}=0$ implies $x_j=0$. So if some $x_j$ is zero, there is an $s$ with $\iota+1\le s\le k+1$ such that $x_j=0$ exactly for $j<s$. Then \eqref{eq:rec} with $j=s-1$ gives $\theta=s$. Moreover $a_\iota,\dots,a_{s-2}$ are zero, so $s-1-\iota\le2$ by the zero rule.
+
+(c) By \eqref{eq:rec}, $x_j=0$ for all $j>\iota$ except possibly for $j=\theta$, if $\theta$ is an integer with $\iota+1\le\theta\le k+1$. If there is no such exception, $a_j=0$ for $\iota<j\le k$, which contradicts the zero rule. So $x_\theta\ne0$. The numbers $a_j$ with $\iota<j<\theta-1$ and those with $\theta<j\le k$ are zero, and by the zero rule there are at most two of each kind.
+\end{proof}
+
+\section{Growth by at least two}\label{sec:two}
+
+We keep the assumptions and the notation of \cref{sec:one}. The goal of this section is the following lemma.
+
+\begin{lemma}\label{lem:two}
+Let $p\ge12$.
+\begin{enumerate}[label=(\alph*)]
+\item If $6+\iota\le k\le p-6$, then $d_{k+1}\ge d_k+2$.
+\item If $k=5+\iota$ and $d_{k+1}=d_k+1$, then $\alpha\ne0$, $\kappa_2\ne0$, and we have one of the following cases, up to scaling:
+\[
+ \begin{aligned}
+  \mathrm{(S1)}&\quad\theta=\iota+3,\qquad \nu_j(r_2)=\frac{\xi^{j-\theta}}{(j-\theta)!}\ (j\ge\theta),\quad\nu_j(r_2)=0\ (j<\theta),\qquad\xi\in\K\text{ arbitrary};\\
+  \mathrm{(S2)}&\quad\theta=-2,\qquad \nu_j(r_2)=\frac{\xi^{j+2}}{(j+2)!},\qquad\xi\ne0 .
+ \end{aligned}
+\]
+\end{enumerate}
+\end{lemma}
+
+Here $\xi^0=1$, also for $\xi=0$. In (a) we have $K\ge7$, and in (b) $K=6$. If $d_{k+1}=d_k$, then $F_k=0$ by \cref{lem:facts}(d), which is impossible by \cref{lem:facts}(e). So for the proof of (a) we suppose $d_{k+1}=d_k+1$ and derive a contradiction.
+
+\paragraph{The case $\alpha=0$.} This case is impossible already for $K\ge5$.
+
+\begin{proof}
+Use \cref{lem:rtwo}(a), and put $u=j+1$ and $l=\lambda/\kappa$. So $x_j=\kappa^j$ and $a_j=(u-l)\kappa^j$. Let
+\[
+   r_3A=\kappa'r_3+\alpha_1r_1+\alpha_2r_2,\qquad r_3C=\lambda'r_3+\beta_1r_1+\beta_2r_2,\qquad\nu_j(r_3)=\kappa^j\,W(u).
+\]
+With $\phi(u)=\alpha_1(u-l)+\alpha_2$ and $\omega(u)=(\beta_1-\alpha_1u)(u-l)+\beta_2-\alpha_2u$, \eqref{eq:shift} gives
+\begin{equation}\label{eq:W}
+   \kappa\,W(u+1)=\kappa'\,W(u)+\phi(u),\qquad(\kappa'u-\lambda')\,W(u)=\omega(u)\qquad(\iota+1\le u\le k+1).
+\end{equation}
+We claim that $\alpha_1=0$ and that there is a constant $c$ with $\kappa c=\kappa'c+\alpha_2$ and $W(u)=c$ for at least one $u$ if $\kappa'\ne0$, and for all $u\ge\iota+2$ if $\kappa'=0$.
+
+Let $\kappa'\ne0$. Eliminating $W$ from \eqref{eq:W}, we get
+\[
+   \kappa\,\omega(u+1)\,(\kappa'u-\lambda')=(\kappa'u+\kappa'-\lambda')\,\big(\kappa'\omega(u)+\phi(u)(\kappa'u-\lambda')\big)\qquad(\iota+1\le u\le k).
+\]
+The last factor is $(\kappa'\beta_1-\lambda'\alpha_1)(u-l)+\kappa'\beta_2-\lambda'\alpha_2$. So the left side has degree at most three and the right side degree at most two. Since the equation holds for $K-1\ge4$ values of $u$, it is an identity. The coefficient of $u^3$ gives $\alpha_1=0$. At $u=\lambda'/\kappa'-1$ we get $\omega(\lambda'/\kappa')=0$. Now $\omega$ has degree at most one, so $\omega(u)=c\,(\kappa'u-\lambda')$ with a constant $c$. Hence $W(u)=c$, except possibly for $u=\lambda'/\kappa'$. Among the $K\ge5$ values of $u$ there are two consecutive ones with $W(u)=W(u+1)=c$, and \eqref{eq:W} gives $\kappa c=\kappa'c+\alpha_2$.
+
+Let $\kappa'=0$. Then $\kappa W(u)=\phi(u-1)$ and $-\lambda'W(u)=\omega(u)$ for $\iota+2\le u\le k+1$, so $-\lambda'\phi(u-1)=\kappa\,\omega(u)$ for $K-1\ge4$ values of $u$. This is an identity, and the coefficient of $u^2$ gives $\alpha_1=0$. So $\phi=\alpha_2$ is constant, and the claim holds with $c=\alpha_2/\kappa$.
+
+Now let $r=r_3-c\,r_2$. Then $rA=\kappa'r$, so $\nu_{j+1}(r)=\kappa'\nu_j(r)$ for $\iota\le j\le k$. By the claim, $\nu_j(r)=0$ for all $j\ge\iota$ if $\kappa'\ne0$, and for all $j\ge\iota+1$ if $\kappa'=0$. Hence $\nu_j(rC)=(j+1)\nu_{j+1}(r)=0$ for $\iota\le j\le k$. The row $rC-\lambda'r$ is a combination of $r_1$ and $r_2$, and its numbers $\nu_j$ with $\iota+1\le j\le k$ are zero. Since the sequences $(j+1-l)\kappa^j$ and $\kappa^j$ are linearly independent for these $j$, $rC=\lambda'r$. This contradicts the eigenrow rule.
+\end{proof}
+
+So $\alpha=1$ from now on, and \eqref{eq:rec} holds.
+
+\paragraph{Adding a row.} If $\xi\ne0$, the rows $r_3,r_4,r_5$ are treated by the same argument. Consider the following situation. Let $\xi\ne0$ and $M\ge1$, let $R_0,\dots,R_M$ be rows with the same span as $r_1,\dots,r_{i-1}$, and let $X_j$, $\iota\le j\le k+M$, be numbers with
+\begin{equation}\label{eq:S}
+   \nu_j(R_t)=X_{j+t}\quad(\iota\le j\le k,\ 0\le t\le M),\qquad(j-\sigma)\,X_{j+1}=\xi\,X_j\quad(\iota\le j<k+M).
+\end{equation}
+Suppose that either all $X_j$ are different from zero, or $\sigma\ge\iota$ is an integer and $X_j=0$ exactly for $j\le\sigma$. Let $r=r_i$ be the next row, and suppose that
+\begin{equation}\label{eq:new}
+   rA=\kappa'r+\mu\,R_0,\qquad rC=\lambda'r+\sum_{t=0}^M\beta_t\,R_t .
+\end{equation}
+
+\begin{lemma}\label{lem:step}
+Suppose that at least $M+3$ integers $j$ satisfy $j_0\le j\le k-1$, where $j_0=\iota$ if no $X_j$ is zero, and $j_0=\max(\iota,\sigma-M)$ otherwise. Then
+\[
+   \kappa'=0,\qquad\mu\ne0,\qquad\lambda'=\xi,\qquad rC=\xi\,r+(\sigma+2)\,\mu\,R_0 .
+\]
+\end{lemma}
+\begin{proof}
+Let $v_j=\nu_j(r)$ for $\iota\le j\le k+1$. By \eqref{eq:shift}, we have for $\iota\le j\le k$
+\begin{equation}\label{eq:v}
+   v_{j+1}=\kappa'v_j+\mu X_j,\qquad\big((j+1)\kappa'-\lambda'\big)v_j=\sum_{t=0}^M\beta_tX_{j+t}-(j+1)\,\mu X_j .
+\end{equation}
+Put $T=j-\sigma$ and $e=(\sigma+1)\kappa'-\lambda'$, so that $(j+1)\kappa'-\lambda'=\kappa'T+e$. Furthermore put
+\[
+   \Pi_t(T)=(T+t)(T+t+1)\cdots(T+M-1),\qquad N(T)=\big(\beta_0-(\sigma+1)\mu-\mu T\big)\Pi_0(T)+\sum_{t=1}^M\beta_t\,\xi^t\,\Pi_t(T),
+\]
+with $\Pi_M=1$. So $N$ is a polynomial of degree at most $M+1$, and $N=0$ only if $\mu=0$ and all $\beta_t$ are zero.
+
+\emph{Step 1.} We show that for all integers $j$ with $j_0\le j\le k-1$
+\begin{equation}\label{eq:N}
+   \xi\,N(T+1)\,(\kappa'T+e)=\big(\kappa'N(T)+\mu\,\Pi_0(T)(\kappa'T+e)\big)\,(T+M)\,(\kappa'T+\kappa'+e).
+\end{equation}
+
+Let $X_j\ne0$. Then $T\ne0$ by \eqref{eq:S}, and $X_{j+t}/X_j=\xi^t/\big(T(T+1)\cdots(T+t-1)\big)$. Put $v_j=g(T)X_j$. Then \eqref{eq:v} becomes
+\[
+   \xi\,g(T+1)=T\,\big(\kappa'g(T)+\mu\big),\qquad(\kappa'T+e)\,\Pi_0(T)\,g(T)=N(T).
+\]
+We multiply the second equation for $T+1$ by $\xi(\kappa'T+e)$, insert the first equation, and use $T\,\Pi_0(T+1)=(T+M)\Pi_0(T)$. This gives \eqref{eq:N}.
+
+Let $X_j=0$. Then $j=\sigma-t$ with $0\le t\le M$, so $T=-t$. We scale such that $X_{\sigma+1}=1$. Then $X_{\sigma+1+i}=\xi^i/i!$ for $i\ge0$. By \eqref{eq:v},
+\[
+   v_{j+1}=\kappa'v_j,\qquad(e-\kappa't)\,v_j=\psi_t,\qquad\psi_t:=\sum_{i>t}\beta_i\,\frac{\xi^{i-t-1}}{(i-t-1)!},
+\]
+where the sum ends at $i=M$, so $\psi_M=0$. If $t\le M-1$, then $\Pi_i(-t)$ is zero for $i\le t$ and $(M-1-t)!/(i-t-1)!$ for $i>t$. Hence $N(-t)=(M-1-t)!\,\xi^{t+1}\psi_t$.
+\begin{itemize}
+\item If $1\le t\le M-1$, then $\psi_{t-1}=(e-\kappa't+\kappa')v_{j+1}=(e-\kappa't+\kappa')\kappa'v_j$. Both sides of \eqref{eq:N} are equal to $(M-t)!\,\xi^{t+1}\kappa'(e-\kappa't)(e-\kappa't+\kappa')v_j$.
+\item If $t=M$, the right side is zero. The left side is a multiple of $\psi_{M-1}(e-\kappa'M)=(e-\kappa'M+\kappa')\kappa'(e-\kappa'M)v_j$, and $(e-\kappa'M)v_j=\psi_M=0$.
+\item If $t=0$, then $g(1)=v_{\sigma+1}=\kappa'v_\sigma$ and $N(1)=(\kappa'+e)\,M!\,\kappa'v_\sigma$. Both sides of \eqref{eq:N} are equal to $M!\,\xi\,\kappa'e(\kappa'+e)v_\sigma$.
+\end{itemize}
+
+\emph{Step 2: $\kappa'=0$.} In the first factor on the right side of \eqref{eq:N} the terms of degree $M+1$ cancel. So both sides have degree at most $M+2$. Since \eqref{eq:N} holds for $M+3$ values of $T$, it is an identity. Suppose $\kappa'\ne0$. At $T=-1-e/\kappa'$ we get $N(-e/\kappa')=0$. So $N(T)=(\kappa'T+e)\,Q(T)$ with a polynomial $Q$ of degree at most $M$, and \eqref{eq:N} becomes
+\[
+   \xi\,Q(T+1)=(T+M)\,\big(\kappa'Q(T)+\mu\,T(T+1)\cdots(T+M-1)\big).
+\]
+If $M\ge1$, then $T=-M$ gives $Q(1-M)=0$. So $Q(T)=(T+M-1)\,\widetilde Q(T)$, and $\widetilde Q$ satisfies the same equation with $M-1$ in place of $M$ and has degree at most $M-1$. After $M$ such steps we have a constant $Q$ with $\xi Q=T(\kappa'Q+\mu)$. So $Q=0$ and $\mu=0$. Hence $N=0$ and all $\beta_t$ are zero. This contradicts the eigenrow rule.
+
+\emph{Step 3.} Now $v_{j+1}=\mu X_j$ for $\iota\le j\le k$, and $e=-\lambda'$. We show that
+\[
+   \xi\,N(T)=e\,\mu\,(T-1)\,\Pi_0(T)\qquad\text{for }j_0+1\le j\le k .
+\]
+If $X_j\ne0$, then $\xi v_j=\xi\mu X_{j-1}=\mu(T-1)X_j$ by \eqref{eq:S}. So $\xi g(T)=\mu(T-1)$, and the claim follows from $e\,\Pi_0\,g=N$. If $X_j=0$, then $j=\sigma-t$ with $0\le t\le M-1$. Here $v_j=\mu X_{j-1}=0$, so $\psi_t=0$ and $N(-t)=0$. The right side is zero, too, since $\Pi_0(-t)=0$.
+
+Both sides have degree at most $M+1$, and there are at least $M+3$ values of $T$. So this is an identity. If $\mu=0$, then $N=0$, again a contradiction to the eigenrow rule. So $\mu\ne0$, and the coefficient of $T^{M+1}$ gives $-\xi\mu=e\mu$. Hence $\lambda'=-e=\xi$, and $N(T)=-\mu(T-1)\,\Pi_0(T)$. Comparing this with the definition of $N$, we get $\beta_t=0$ for $t\ge1$ and $\beta_0-(\sigma+1)\mu=\mu$.
+\end{proof}
+
+After scaling $r$ such that $\mu=1$, the rows $r,R_0,\dots,R_M$ are again in the situation \eqref{eq:S}, with $M+1$ in place of $M$ and $\sigma+1$ in place of $\sigma$. Indeed, $\nu_j(r)=X_{j-1}$ for $j>\iota$, and we define $X_{\iota-1}=\nu_\iota(r)$. Then \eqref{eq:shift} with $j=\iota$ gives $(\iota+1)X_\iota=\xi X_{\iota-1}+(\sigma+2)X_\iota$, which is the recurrence for the shifted sequence at its first index. It can be written as $(\iota-\sigma-1)X_\iota=\xi X_{\iota-1}$. So $X_{\iota-1}=0$ if and only if $X_\iota=0$ or $\sigma=\iota-1$. Hence, in the new numbering, again either no number is zero, or $\sigma+1\ge\iota$ is an integer and exactly the numbers with $j\le\sigma+1$ are zero. (If $\sigma=\iota-1$, the first zero appears in this step.)
+
+\paragraph{The case $\xi\ne0$.} We use \cref{lem:rtwo}(b) and apply \cref{lem:step} up to three times.
+
+\emph{The row $r_3$.} By \eqref{eq:ladder}, $r_3A-\kappa_3r_3$ is a combination of $r_2$ and $r_1=r_2A-\kappa r_2$, hence of $r_2$ and $r_2A$. If the coefficient of $r_2A$ is $\rho$, we replace $r_3$ by $r_3-\rho\,r_2$. Then $r_3A-\kappa_3r_3$ is a multiple of $r_2$. We have \eqref{eq:S} with $R_0=r_2$, $R_1=r_2A=r_1+\kappa r_2$, $X_j=x_j$, $M=1$ and $\sigma=\theta-1$. The number of integers in \cref{lem:step} is $K-1$ if $\theta\neq\iota+3$, and $K-2$ if $\theta=\iota+3$. We need four. So if $K\ge5$ and $\theta\ne\iota+3$, or if $K\ge6$, then after scaling $r_3$
+\begin{equation}\label{eq:rthree}
+   r_3A=r_2,\qquad\kappa_3=0,\qquad\lambda_3=\xi,\qquad r_3C=\xi\,r_3+(\theta+1)\,r_2 .
+\end{equation}
+
+\emph{The row $r_4$.} In the same way we subtract multiples of $r_2$ and $r_3$ from $r_4$, such that $r_4A-\kappa_4r_4$ is a multiple of $r_3$. Now $R_0=r_3$, $R_1=r_2$, $R_2=r_2A$, $M=2$ and $\sigma=\theta$. The number of integers is the same as before, because $\sigma-M=\theta-2$ in both cases, and if $\theta=\iota$, where the first number is now zero, we still have $j_0=\iota$. We need five. So if $K\ge6$ and $\theta\ne\iota+3$, or if $K\ge7$, then $\kappa_4=0$, $\lambda_4=\xi$ and $r_4C=\xi r_4+(\theta+2)\mu\,r_3$ with $\mu\ne0$. Since $\lambda_3=\lambda_4$, the diagonal rule gives $\theta=-2$.
+
+\emph{The row $r_5$.} Let $K\ge7$. We have seen that $\theta=-2$. So no $x_j$ is zero, and no zero appears at the rows $r_3$ and $r_4$, because $\sigma$ is $-3$ and $-2$ there, not $\iota-1$. We scale $r_4$ such that $r_4A=r_3$, and subtract multiples of $r_2,r_3,r_4$ from $r_5$, such that $r_5A-\kappa_5r_5$ is a multiple of $r_4$. Now $M=3$ and $\sigma=-1$. The number of integers is $K-1\ge6$, as needed. So $\lambda_5=\xi=\lambda_4$ and $r_5C=\xi r_5+\mu\,r_4$ with $\mu\ne0$. This contradicts the diagonal rule.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1.0cm,y=0.62cm]
+\foreach \x/\l in {1/{},2/{},3/{$m$},4/{$m{+}1$},5/{$m{+}2$},6/{$m{+}3$},7/{$m{+}4$},8/{$m{+}5$}}
+  {\draw (\x,0) circle (3pt); \node[above=3pt,font=\small] at (\x,0) {\l};}
+\node[left,font=\small] at (0.6,0) {relevant stages};
+\foreach \x in {9,9.3,9.6} \fill (\x,0) circle (0.8pt);
+\foreach \i/\e/\t in {1/4/{$\int\!\!\int\!\!\int f-\kappa\int\!\!\int f$},2/5/{$\int\!\!\int f$},3/6/{$\int_0^\xi f$},4/7/{$f(\xi)$},5/8/{$f'(\xi)$, impossible}}
+  {\draw[very thick] (0.8,-\i)--(\e+0.15,-\i); \node[left,font=\small] at (0.6,-\i) {$r_\i$}; \node[right,font=\small] at (\e+0.3,-\i) {\t};}
+\end{tikzpicture}
+\caption{The five rows in the case $\xi\ne0$, $K\ge7$, with their action on the columns $f(C)\eta$ for polynomials $f$ of degree at most $k$, up to factors. If $\iota=1$, we consider only $f$ with $f(0)=0$. Double and triple integrals are the iterated integrals from $0$ to $\xi$. The stages $m+3$ and $m+4$ are explicit and have the same node $\xi$, and $m+5$ would have this node, too. Stage $m+2$ may be implicit.}
+\label{fig:rows}
+\end{figure}
+
+\Cref{fig:rows} shows the meaning of these rows. Compared with explicit methods (\cite[Figure~\ref*{SP-fig:rows}]{SP}) there is one more integral, which is needed to allow for the diagonal entry $\kappa$ at stage $m+2$.
+
+\paragraph{The case $\xi=0$.} By \cref{lem:rtwo}(c), $\theta\le\iota+4$ and $k\le\theta+2$. So $K=k+1-\iota\le7$. If $K=7$, then $\theta=\iota+4$. If $K=6$, then $\theta$ is $\iota+3$ or $\iota+4$. We scale $x_\theta=1$ and put $g=x_\iota$. The other $x_j$ are zero. As above, we can achieve $r_3A=\kappa'r_3+\mu r_2$. Let $r_3C=\lambda'r_3+\beta r_2+\gamma r_1$, $\beta^*=\beta-\gamma\kappa$ and $w_j=\nu_j(r_3)$. Since $a_j=x_{j+1}-\kappa x_j$, \eqref{eq:shift} gives
+\begin{equation}\label{eq:w}
+   w_{j+1}=\kappa'w_j+\mu x_j,\qquad(j+1)\,w_{j+1}=\lambda'w_j+\beta^*x_j+\gamma\,x_{j+1}\qquad(\iota\le j\le k).
+\end{equation}
+
+\emph{Let $\theta=\iota+4$ and $K\ge6$.} Here $x_{\iota+1}=x_{\iota+2}=x_{\iota+3}=0$. By \eqref{eq:w} for $j=\iota+1$ and $j=\iota+2$,
+\[
+   w_{j+1}=\kappa'w_j\quad\text{and}\quad(j+1)\,w_{j+1}=\lambda'w_j .
+\]
+If $w_{\iota+2}\ne0$, then $w_{\iota+1}\ne0$ and $\kappa'\neq0$, and we get $\lambda'=(\iota+2)\kappa'$ and $\lambda'=(\iota+3)\kappa'$, a contradiction. So $w_{\iota+2}=0$ and $w_{\iota+3}=w_{\iota+4}=0$. Then $j=\iota+3$ gives $\gamma=0$, and $j=\theta$ gives $w_{\theta+1}=\mu$ and $\beta^*=(\theta+1)\mu$. By the eigenrow rule $\mu\ne0$. Since $\theta+1\le k$, we can use $j=\theta+1$ and get $\lambda'=(\theta+2)\kappa'$. Now $j=\iota$ gives
+\[
+   w_{\iota+1}=\kappa'w_\iota+\mu g,\qquad(\iota+1)\,w_{\iota+1}=(\theta+2)\,\kappa'w_\iota+(\theta+1)\,\mu g .
+\]
+If $\kappa'\ne0$, then $w_{\iota+1}=0$, because $\kappa'w_{\iota+1}=w_{\iota+2}=0$, and the two equations give $g=0$. If $\kappa'=0$, they give $(\iota+1)\mu g=(\theta+1)\mu g$, and again $g=0$. So $x_j=0$ for all $j<\theta$, and $a_\iota=a_{\iota+1}=a_{\iota+2}=0$. This contradicts the zero rule.
+
+\emph{Let $\theta=\iota+3$ and $K=6$.} Then $k=\theta+2$. By \eqref{eq:w} for $j=\theta+1$ and $j=\theta+2$ we get, as before, $w_{\theta+2}=0$. So $\kappa'w_{\theta+1}=\lambda'w_{\theta+1}=0$.
+
+Suppose that $\kappa'$ and $\lambda'$ are not both zero. Then $w_{\theta+1}=0$, and $j=\theta$ gives $\mu=-\kappa'w_\theta$ and $\beta^*=-\lambda'w_\theta$. If $w_{\iota+1}=0$, then $w_{\iota+2}=w_\theta=0$ by \eqref{eq:w} for $j=\iota+1,\iota+2$, which also gives $\gamma=0$. So $\mu=\beta=\gamma=0$, which contradicts the eigenrow rule. If $w_{\iota+1}\ne0$, we scale $w_{\iota+1}=1$. Then $j=\iota+1$ gives $w_{\iota+2}=\kappa'$ and $\lambda'=(\iota+2)\kappa'$. Hence $w_\theta=\kappa'^2$, $\mu=-\kappa'^3$ and $\beta^*=-(\iota+2)\kappa'^3$. Now $j=\iota$ gives
+\[
+   1=\kappa'w_\iota-\kappa'^3g,\qquad\iota+1=(\iota+2)\,(\kappa'w_\iota-\kappa'^3g),
+\]
+a contradiction.
+
+So $\kappa'=\lambda'=0$ and $w_{j+1}=\mu x_j$. Then $w_\theta=0$, and $j=\theta-1$ gives $\gamma=0$. For $j=\theta$ we get $\beta=\beta^*=(\theta+1)\mu$, and $\mu\ne0$ by the eigenrow rule. Finally $j=\iota$ gives $(\iota+1)\mu g=(\theta+1)\mu g$, so $g=0$. This is \eqref{eq:rthree} with $\xi=0$ and $\theta=\iota+3$, after scaling.
+
+\begin{proof}[Proof of \cref{lem:two}]
+For $K\ge7$ all cases have led to a contradiction. Let $K=6$. Then $\alpha\neq0$. If $\xi\ne0$ and $\theta\ne\iota+3$, the row $r_4$ gives $\theta=-2$. If $\xi\ne0$ and $\theta=\iota+3$, then some $x_j$ is zero, because \eqref{eq:rec} with $j=\iota+2$ gives $0=\xi x_{\iota+2}$. So we are in the second case of \cref{lem:rtwo}(b). If $\xi=0$, we have just seen that $\theta=\iota+3$ and that $x_j=0$ for $j\ne\theta$. Solving \eqref{eq:rec}, we obtain (S1) and (S2). In all cases \eqref{eq:rthree} holds.
+
+It remains to show $\kappa_2\ne0$. If $\kappa_2=0$, then $\lambda_2=\xi+\theta\kappa_2=\xi=\lambda_3$. The diagonal rule and \eqref{eq:rthree} give $\theta=-1$. This is neither $\iota+3$ nor $-2$.
+\end{proof}
+
+\section{Small degrees}\label{sec:small}
+
+In this section $p\ge12$. To prove \cref{lem:dims}, we first consider the case that the dimension grows by one twice in a row, at $k-1$ and at $k$. Then the first $d_{k-1}+1$ relevant stages are the first $d_k$ ones. So the row $r_2$ for $k-1$ ends at stage $m+1$ and is orthogonal to $F_k$. That is, it is the row $r_1$ for $k$. Let $\widetilde r$ be the row $r_1$ for $k-1$.
+
+\begin{lemma}\label{lem:twice}
+Let $\iota+3\le k\le p-6$, and suppose that $d_k=d_{k-1}+1$, $d_{k+1}=d_k+1$ and $F_{k-1}\ne0$. Then $\alpha\ne0$.
+
+Let $K=k+1-\iota\ge5$, or let $K=4$, $\theta\ne\iota+3$ and $\xi\ne0$. Then $\kappa_2=0$, so $\lambda_2=\xi$ and, after scaling, $r_1=r_2A$. Moreover, after scaling $\widetilde r$,
+\[
+   r_1A=\kappa_1r_1+\widetilde r,\qquad r_1C=\lambda_1r_1+(\theta-1)\,\widetilde r,\qquad\lambda_1-(\theta-1)\,\kappa_1=\xi .
+\]
+If $\xi=0$, then $\nu_j(r_1)$, $\iota\le j\le k$, is different from zero only for $j=\theta-1$.
+\end{lemma}
+\begin{proof}
+Let $r_1A=\kappa_1r_1+\alpha_1\widetilde r$ and $r_1C=\lambda_1r_1+\theta_1\widetilde r$. If $\alpha_1\ne0$, scale $\alpha_1=1$ and put $\xi_1=\lambda_1-\theta_1\kappa_1$. The row $r_1$ is orthogonal to $F_k$, so \eqref{eq:shift} holds for it for $\iota\le j\le k-1$. As in \eqref{eq:rec}, we have for these $K-1$ values of $j$
+\begin{equation}\label{eq:alt}
+   a_{j+1}=\kappa_1a_j\ \text{ if }\alpha_1=0,\qquad(j+1-\theta_1)\,a_{j+1}=\xi_1a_j\ \text{ if }\alpha_1=1 .
+\end{equation}
+
+\emph{The case $\alpha=0$.} By \cref{lem:rtwo}(a), $a_j=(u-l)\kappa^j$ with $u=j+1$, $l=\lambda/\kappa$ and $\kappa\neq0$. If $\alpha_1=1$, then $\kappa(u-\theta_1)(u+1-l)=\xi_1(u-l)$ for at least three values of $u$. This is impossible, because the left side has degree two. If $\alpha_1=0$, then $\kappa(u+1-l)=\kappa_1(u-l)$ for at least three values of $u$, which is also impossible. So $\alpha\ne0$, and we scale $\alpha=1$.
+
+\emph{The case $\xi\ne0$.} Put $T=j+1-\theta$. If $x_j\ne0$, then $x_{j+1}=\xi x_j/T$ and $a_j=x_j(\xi-\kappa T)/T$ by \eqref{eq:rec}. Let $\alpha_1=1$ and $\tau=\theta-\theta_1$. Then \eqref{eq:alt} becomes
+\begin{equation}\label{eq:T}
+   (T+\tau)\,\xi\,(\xi-\kappa-\kappa T)=\xi_1\,(T+1)\,(\xi-\kappa T).
+\end{equation}
+If some $x_j$ are zero, then $\theta\in\{\iota+1,\iota+2,\iota+3\}$, and \eqref{eq:T} also holds for $j=\theta-1$ and, if $\theta\ge\iota+2$, for $j=\theta-2$. For $j=\theta-1$ we have $T=0$, and with $x_\theta=1$ we have $a_{\theta-1}=1$ and $a_\theta=\xi-\kappa$, so \eqref{eq:alt} gives $\tau(\xi-\kappa)=\xi_1$. For $j=\theta-2$ we have $T=-1$, $a_{\theta-2}=0$ and $a_{\theta-1}=1$, so \eqref{eq:alt} gives $\tau=1$. Hence \eqref{eq:T} holds for $K-1$ values of $T$, or for $K-2$ if $\theta=\iota+3$. Under our assumptions these are at least three, so \eqref{eq:T} is an identity. Suppose $\kappa\ne0$. The coefficients of $T^2$ and $T$ give $\xi_1=\xi$ and $\tau=0$, and the constant term gives $\xi^2=0$, a contradiction. So $\kappa=0$, and \eqref{eq:T} gives $\xi_1=\xi$ and $\tau=1$, as claimed.
+
+Let $\alpha_1=0$. By the zero rule $a_\iota\ne0$ and $\kappa_1\ne0$. So if some $x_j$ are zero, then $\theta=\iota+1$. In the same way as above, $\xi(\xi-\kappa-\kappa T)=\kappa_1(T+1)(\xi-\kappa T)$ for $K-1\ge3$ values of $T$. The coefficient of $T^2$ gives $\kappa=0$, and then $\xi=\kappa_1(T+1)$ for all these $T$, a contradiction.
+
+\emph{The case $\xi=0$, $K\ge5$.} By \cref{lem:rtwo}(c), $a_j=0$ for $j\notin\{\iota,\theta-1,\theta\}$. If $\alpha_1=0$, then either all $a_j$ are different from zero, or $a_j=0$ for all $j>\iota$. Both are impossible, the latter by the zero rule. So $\alpha_1=1$. If $\xi_1\ne0$, then $a_{j+1}=0$ implies $a_j=0$ by \eqref{eq:alt}. By the zero rule at most the first two of the $a_j$ are zero, so $a_{\iota+2},a_{\iota+3},a_{\iota+4}$ are different from zero. This is impossible. So $\xi_1=0$, and $a_j\ne0$ for at most one $j>\iota$, namely $j=\theta_1$.
+
+If $\theta=\iota+1$, then $a_{\iota+2}=a_{\iota+3}=a_{\iota+4}=0$, which contradicts the zero rule. So $\theta\ge\iota+2$. Then $x_{\theta-1}=0$, because $\theta-1>\iota$. Suppose $\kappa\ne0$. If $\theta\le k$, then $a_{\theta-1}=x_\theta$ and $a_\theta=-\kappa x_\theta$ are both different from zero, a contradiction. If $\theta=k+1$, then $a_j=0$ for $\iota<j<k$. These are $K-2\ge3$ numbers, again a contradiction. So $\kappa=0$ and $a_j=x_{j+1}$, which is different from zero only for $j=\theta-1$. Since $\theta-1>\iota$, $\theta_1=\theta-1$.
+\end{proof}
+
+\begin{lemma}\label{lem:notthrice}
+\begin{enumerate}[label=(\alph*)]
+\item $d_{\iota+6}\ge d_{\iota+4}+3$.
+\item If $\iota=1$, then $d_6\ge d_3+4$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) By \cref{lem:facts}, the dimension grows by at least one in each step. Suppose that it grows by one both at $k=\iota+4$ and at $k=\iota+5$. Then \cref{lem:twice} for $k=\iota+5$ says $\kappa_2=0$, and \cref{lem:two}(b) says $\kappa_2\ne0$.
+
+(b) Suppose that the dimension grows by one at $k=3$, $4$ and $5$. Let $s_1,s_2,s_3$ be the rows $r_1$ for $k=3,4,5$, and let $s_4,s_5$ be the rows $r_2,r_3$ for $k=5$. So these rows end at successive stages, and each of $s_2,s_3,s_4$ plays the role of $r_2$ with respect to the previous one. We write $\kappa(i),\lambda(i)$ for the diagonal entries of $A$ and $C$ at the last stage of $s_i$, and $\theta(i),\xi(i)$ for the parameters of $s_i$ with respect to $s_{i-1}$. \Cref{lem:twice} for $k=5$, where $K=5$, gives
+\[
+   \kappa(4)=0,\qquad\lambda(4)=\xi,\qquad\theta(3)=\theta(4)-1,\qquad\xi(3)=\xi,\qquad\text{where }\xi=\xi(4).
+\]
+
+Let $\xi\ne0$. Then $\theta(4)\ne5$, since \eqref{eq:rec} with $j=4$ would give $x_4=0$, and then $\theta(4)\le\iota+3=4$ by \cref{lem:rtwo}(b). So $\theta(3)\ne4$, and \cref{lem:twice} for $k=4$, where $K=4$, gives $\kappa(3)=0$ and $\lambda(3)=\xi=\lambda(4)$. By the diagonal rule $\theta(4)=0$. Now \eqref{eq:rthree} applies to $s_5$, since $K=5$ and $\theta(4)\ne4$. It gives $\lambda(5)=\xi=\lambda(4)$ and $s_5C=\xi s_5+s_4$. This contradicts the diagonal rule.
+
+Let $\xi=0$. By \cref{lem:twice}, only one of the five numbers $\nu_1(s_3),\dots,\nu_5(s_3)$ is different from zero, namely the one with $j=\theta(4)-1$. By the zero rule this must be the third one. So $\theta(4)=4$ and $\theta(3)=3$. We scale $\nu_3(s_3)=1$. Since $s_2=s_3A-\kappa(3)s_3$, the numbers $\nu_j(s_2)$, $1\le j\le4$, are $0,1,-\kappa(3),0$. By \eqref{eq:alt}, applied to $s_2$ and $s_1$, they satisfy $(j+1-\theta(2))\,\nu_{j+1}(s_2)=\xi(2)\,\nu_j(s_2)$ for $1\le j\le3$. (The other alternative is impossible, since $\nu_1(s_2)=0$ and $\nu_2(s_2)\ne0$.) For $j=1,2,3$ we get $\theta(2)=2$, then $\xi(2)=-\kappa(3)$, and then $0=\kappa(3)^2$. So $\kappa(3)=0$ and $\lambda(3)=\xi(3)+\theta(3)\kappa(3)=0=\lambda(4)$. By the diagonal rule $\theta(4)=0$, a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of \cref{lem:dims}]
+\emph{Let $\iota=0$.} By \cref{lem:facts}(e), $d_4\ge3$ and $d_5\ge4$. \Cref{lem:notthrice}(a) gives $d_6\ge d_4+3\ge6$. For larger $k$ the claim follows from \cref{lem:two}(a), which we use for degrees up to $p/2-1\le p-6$.
+
+\emph{Let $\iota=1$.} By \cref{lem:facts}(e), $d_3\ge1$ and $d_5\ge3$. \Cref{lem:notthrice}(b) gives $d_6\ge5$. For $k\ge7$ we can again use \cref{lem:two}(a). So it remains to show $d_7\ge7$ if $p\ge14$. This is clear if $d_6\ge6$. \emph{Suppose that $d_6=5$ and $d_7=6$.} Then $d_3=1$ by \cref{lem:notthrice}(b), and $d_7\ge d_5+3$ by \cref{lem:notthrice}(a). So
+\[
+   (d_3,d_4,d_5,d_6,d_7)=(1,2,3,5,6).
+\]
+
+The dimension grows by one at $k=3$, $4$ and $6$. Let $s_1$ and $s_2$ be the rows $r_1$ for $k=3$ and $k=4$, and let $s_3$ and $s_4$ be the rows $r_2$ and $r_3$ for $k=4$. They end at the second, third, fourth and fifth relevant stage, and $s_3$ and $s_4$ are orthogonal to $F_5$. We use the notation $r_1,r_2$, $\kappa$, $\theta$, $\xi$ of \cref{sec:one} for $k=6$. So $r_1$ ends at the sixth relevant stage and is orthogonal to $F_6$. Then
+\begin{equation}\label{eq:GH}
+   G=r_1(A-\kappa_1)\ \text{ and }\ H=r_1(C-\lambda_1)\ \text{ are combinations of }s_3\text{ and }s_4,
+\end{equation}
+because they are orthogonal to $F_5$ and vanish after the fifth relevant stage, and since $d_5=3$, such rows form a space of dimension two.
+
+We compare the numbers $\nu_j$ for $1\le j\le5$. For $G$ and $H$ they are determined by $r_1$ through \eqref{eq:shift}, which holds for $r_1$ if $j\le5$, and for $s_3$ and $s_4$ if $j\le4$. \Cref{lem:twice} for $k=4$, where $K=4$, says that $s_3A-\kappa(s_3)s_3$ is a nonzero multiple of $s_2$, where $\kappa(s_i)$ and $\lambda(s_i)$ are the diagonal entries of $A$ and $C$ at the last stage of $s_i$. We scale $s_2$ such that
+\begin{equation}\label{eq:sthree}
+   s_2=s_3A-\kappa(s_3)\,s_3,\qquad(j+1-\theta_3)\,\nu_{j+1}(s_3)=\xi_3\,\nu_j(s_3)\quad(1\le j\le4),
+\end{equation}
+with numbers $\theta_3,\xi_3$ and $\lambda(s_3)=\xi_3+\theta_3\kappa(s_3)$. By \cref{lem:two}(b) for $k=6$, $\kappa\ne0$, and we have (S1) or (S2).
+
+\smallskip
+\emph{The case (S2).} Here $\theta=-2$ and $\xi\ne0$. Replacing $A,C$ by $A/\xi,C/\xi$ multiplies $\nu_j$ by $\xi^{-j}$ and preserves the relations used below, so we can assume $\xi=1$. Let $U_i$ denote the sequence $1/(j+i)!$. If a row with $\nu_j=U_i$ is multiplied by $A$ or $C$, then by \eqref{eq:shift} its sequence becomes
+\[
+   U_iA=U_{i+1},\qquad U_iC=U_i-i\,U_{i+1} .
+\]
+Up to a common factor, $r_2$ has the sequence $U_2$, and $r_1=r_2A-\kappa r_2$ has $U_3-\kappa U_2$. Hence $G$ and $H$ have the sequences
+\[
+   G=U_4-(\kappa+\kappa_1)U_3+\kappa\kappa_1U_2,\qquad H=-3U_4+(1-\lambda_1+2\kappa)U_3-(1-\lambda_1)\kappa\,U_2 .
+\]
+The sequences $U_2,\dots,U_5$ are linearly independent for $1\le j\le4$, because $(j+5)!\,U_i$ is a polynomial in $j$ of degree $5-i$. If $G$ and $H$ were linearly dependent, then $H=-3G$. This gives $1-\lambda_1=3\kappa_1$ and then $2\kappa=3\kappa$, which contradicts $\kappa\ne0$. So $G$ and $H$ are linearly independent, and by \eqref{eq:GH} the sequences of $s_3$ and $s_4$ are linearly independent combinations of $U_2,U_3,U_4$.
+
+Write $\nu_j(s_3)=Q(j)/(j+4)!$ with $\deg Q\le2$. By \eqref{eq:sthree}, $(j+1-\theta_3)\,Q(j+1)=\xi_3\,(j+5)\,Q(j)$ for $j=1,\dots,4$. Both sides have degree at most three, so this is an identity. The leading coefficients give $\xi_3=1$. Comparing the zeros of both sides, we see that $Q$ is a multiple of $1$, of $j+4$ or of $(j+3)(j+4)$, with $\theta_3=-4,-3,-2$, respectively. So up to a factor, $s_3$ has the sequence $U_4$, $U_3$ or $U_2$. By \cref{lem:twice} for $K=4$, $\kappa(s_3)=0$. So $\lambda(s_3)=1$ and $s_2=s_3A$.
+
+Subtracting a multiple of $s_3$ from $s_4$, we can achieve $s_4A=\kappa's_4+\mu s_3$. Let $s_4$ have the sequence $y_2U_2+y_3U_3+y_4U_4$. Then
+\[
+   y_2U_3+y_3U_4+y_4U_5=\kappa'(y_2U_2+y_3U_3+y_4U_4)+\mu s_3\qquad(1\le j\le4).
+\]
+So $y_4=0$. If $s_3=U_2$, it follows that $y_3=0$ and $y_2=0$, which is impossible. If $s_3=U_3$, it follows that $y_3=0$ and $\kappa'y_2=0$, so $\kappa'=0$, and $s_4$ is a multiple of $U_2$. If $s_3=U_4$, then $\kappa'y_2=0$ and $y_2=\kappa'y_3$. So $\kappa'=0$ and $y_2=0$, since otherwise $y_2=y_3=0$, and $s_4$ is a multiple of $U_3$. In the last two cases $s_4C$ has the sequence $U_2-2U_3$ or $U_3-3U_4$, up to a factor. Since $s_2$, $s_3$ and $s_4$ have linearly independent sequences for $1\le j\le4$, this shows that $\lambda(s_4)=1=\lambda(s_3)$, and that $s_3$ occurs in $s_4C-s_4$ with a nonzero coefficient. This contradicts the diagonal rule.
+
+\smallskip
+\emph{The case (S1).} Here $\theta=4$. Let $V_i$ denote the sequence $\xi^{j-i}/(j-i)!$ for $j\ge i$ and $0$ for $j<i$. Now \eqref{eq:shift} gives
+\[
+   V_iA=V_{i-1},\qquad V_iC=\xi\,V_i+i\,V_{i-1} .
+\]
+The row $r_2$ has the sequence $V_4$, and $r_1$ has $V_3-\kappa V_4$. Hence
+\[
+   G=V_2-(\kappa+\kappa_1)V_3+\kappa\kappa_1V_4,\qquad P:=H-3G=(\varepsilon-\kappa)V_3-\kappa\,\varepsilon\,V_4,\qquad\varepsilon=3\kappa_1+\xi-\lambda_1 .
+\]
+Since $\kappa\ne0$, $P\ne0$. The sequences $V_2,V_3,V_4$ are linearly independent for $1\le j\le5$. So $G$ and $P$ are linearly independent, and the sequences of $s_3$ and $s_4$ span the same space as $G$ and $P$. In particular $\nu_1(s_3)=\nu_1(s_4)=0$.
+
+Suppose $\nu_2(s_3)=0$. Then $\nu_2(s_4)\ne0$, because $\nu_2(G)=1$. But $\nu_2(s_4)=\nu_1(s_4A)$ is a combination of $\nu_1(s_4)$, $\nu_1(s_3)$ and $\nu_1(s_2)$. These are all zero, since $\nu_1(s_2)=\nu_2(s_3)-\kappa(s_3)\,\nu_1(s_3)=0$ by \eqref{eq:sthree}. This is a contradiction.
+
+So we can scale $\nu_2(s_3)=1$. Then \eqref{eq:sthree} gives $\theta_3=2$ and, with $\rho=\xi_3$,
+\[
+   \nu_j(s_3)=\frac{\rho^{j-2}}{(j-2)!}\quad(2\le j\le5),\qquad\nu_1(s_2)=1 .
+\]
+Subtracting a multiple of $s_3$ from $s_4$ and scaling, we can achieve that $s_4$ has the sequence of $P$ up to a factor, that is, $(0,0,y_3,y_4,y_5)$. Let $s_4A=\kappa's_4+\mu s_3+\mu's_2$ and $s_4C=\lambda's_4+\beta s_3+\gamma s_2$. We use \eqref{eq:shift} for $j=1,2,3,4$.
+\begin{itemize}
+\item $j=1$ gives $\mu'=\gamma=0$.
+\item $j=2$ gives $y_3=\mu$ and $3y_3=\beta$. If $\mu=0$, then $y_4=0$ and $y_5=0$ by $j=3,4$, a contradiction. So we can scale $\mu=1$, and $y_3=1$, $\beta=3$.
+\item $j=3$ gives $y_4=\kappa'+\rho$ and $4y_4=\lambda'+3\rho$, so $\lambda'=4\kappa'+\rho$.
+\item $j=4$ gives $y_5=\kappa'y_4+\frac12\rho^2$ and $5y_5=\lambda'y_4+\frac32\rho^2$. Eliminating $y_5$, we get $(\kappa'-\rho)\,y_4+\rho^2=0$, that is, $\kappa'^2=0$.
+\end{itemize}
+So $\kappa'=0$, $\lambda(s_4)=\lambda'=\rho$, and $s_4$ has the sequence $(0,0,1,\rho,\frac12\rho^2)$. This is a combination of $V_3=(0,0,1,\xi,\frac12\xi^2)$ and $V_4=(0,0,0,1,\xi)$, so $\frac12\rho^2=\frac12\xi^2+\xi(\rho-\xi)$. Hence $(\rho-\xi)^2=0$ and $\rho=\xi$. Now $s_4$ has the sequence $V_3$ and $s_3$ has $V_2$. Since $P$ is a multiple of $V_3$, $\varepsilon=0$. Since $G$ is a combination of $V_2$ and $V_3$, $\kappa_1=0$. So $\lambda_1=\xi=\lambda(s_4)$, and $H=3G+P$ has the sequence $3V_2-4\kappa V_3$. Since $H$ is a combination of $s_3$ and $s_4$, whose sequences $V_2$ and $V_3$ are linearly independent,
+\[
+   r_1(C-\xi)=H=3\,s_3-4\kappa\,s_4 .
+\]
+Compare the entries at the fifth relevant stage, where $s_4$ ends. The left side is zero there, because the node is $\lambda(s_4)=\xi$. The row $s_3$ is zero there, too, but $s_4$ is not. So $\kappa=0$, a contradiction.
+\end{proof}
+
+\begin{remark}
+The argument does not exclude the dimensions $1,2,3,5$ in degrees $3$ to $6$, and they do occur if Zhang's methods are correct. The methods of order $12$ with $15$ stages and of order $13$ with $18$ stages have $\iota=\hi=1$ and $(d_3,d_4,d_5,d_6)=(\hd_3,\hd_4,\hd_5,\hd_6)=(1,2,3,5)$. We computed this modulo several primes for order $12$, and numerically for order $13$. In both cases the count in the proof of \cref{thm:main} is an equality. For explicit methods $d_5\ge5$ \SP{Corollary}{cor:surplus}.
+\end{remark}
+
+\section{Large orders}\label{sec:large}
+
+\subsection*{General DIRK methods}
+
+\begin{theorem}\label{thm:delta}
+Let $j\ge0$, $2(j+2)\le p-1$ and $\Delta=d_{j+2}-d_j$. Then $j+1\le\Delta^2+3\Delta+1$. The same holds for $\Delta=\hd_{j+2}-\hd_j$.
+\end{theorem}
+\begin{proof}
+The proof of \SP{Theorem}{thm:super} uses that $A$ is strictly lower triangular only in Step~2, where $A$ acts on a quotient space $T$ with $CA-AC=A^2$ and diagonalizable $C$, and where $A$ has to be nilpotent on $T$ for \SP{Lemma}{lem:square}. This is still true. For $i\ge0$,
+\[
+   \tr A^{i+2}=\tr\big(A^i(CA-AC)\big)=\tr(A^iCA)-\tr(A^{i+1}C)=0 .
+\]
+A linear map whose powers $A^2,A^3,\dots$ all have trace zero is nilpotent in characteristic $0$: if $l_1,\dots,l_s$ are its distinct nonzero eigenvalues, in an extension field, with multiplicities $m_1,\dots,m_s$, then $\sum_rm_rl_r^2\,l_r^i=0$ for all $i\ge0$, which is impossible by the Vandermonde determinant unless $s=0$. The other steps apply without change. They use uniqueness of the polynomials in $E_{j+2}$, which is \cref{lem:sep}(a). The statement for rows follows by reflection.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:super}]
+As in the proof of \SP{Corollary}{cor:super}, adding these inequalities gives $d_k\ge\frac13(k-2)^{3/2}-\frac34k$ for $k\ge2$ and $2k\le p-1$, and the same for $\hd_k$. With $2q+1\le p$, \eqref{eq:odd} for order $2q+1$ gives $n\ge(q+1)+\frac23(q-2)^{3/2}-\frac32q$.
+\end{proof}
+
+If we combine \cref{lem:dims,lem:two} with \cref{thm:delta}, the first improvement of \cref{thm:main} is at order $62$.
+
+\subsection*{Methods without zeros on the diagonal}
+
+\begin{proof}[Proof of \cref{thm:quad}]
+Let $R=CA-AC-A^2$. Since $tJ-Jt=J^2$, $R$ maps $E_j$ into $F_{j+2}$. The matrix $R$ is lower triangular with the diagonal entries $-a_{ii}^2$, because the diagonal of $CA-AC$ is zero. So $R$ is invertible, and
+\[
+   d_{j+2}\ge\dim E_j=d_j+j+1\qquad(2j\le p-1).
+\]
+Hence $d_k\ge\lfloor k^2/4\rfloor$ for $2(k-2)\le p-1$, and the same holds for $\hd_k$. If $p=2q+1$, then \eqref{eq:odd} gives $n\ge q+1+2\lfloor q^2/4\rfloor$. If $p=2q$, then \eqref{eq:even} gives
+\[
+   n\ge q+\lfloor q^2/4\rfloor+\lfloor(q-1)^2/4\rfloor=q+\tfrac12q(q-1)=\tfrac12q(q+1).\qedhere
+\]
+\end{proof}
+
+At every even order $p=2q$ this bound is attained, also for nonlinear problems, as Zhang observed: extrapolation of the implicit midpoint rule with $1,2,\dots,q$ steps has order $2q$ and $1+2+\dots+q$ stages, and its diagonal entries are $\frac1{2i}$, $1\le i\le q$. For SDIRK methods the leading term $p^2/8$ is also the right one. In separate notes we construct SDIRK methods of order $p$ with at most $\frac{p^2}8+\frac{15p}8$ stages for every $p\ge3$ (\path{realization/dirk/upper/NOTES.md}; the constant $\frac{15}8$ is from the shorter proof in \path{realization/checks/dirk_upper/CHECK.md}).
+
+\begin{remark}\label{rem:zeros}
+Suppose that at most $z$ diagonal entries of $A$ are zero, and take the tableau minimal in this class. Then the kernel of $R$ has dimension at most $z$, so $d_{j+2}\ge d_j+j+1-z$. With $m=\max(q-z,0)$ the same computation gives $n\ge q+1+2\lfloor m^2/4\rfloor$ for $p=2q+1$, and $n\ge q+\frac12m(m-1)$ for $p=2q$. (The inequality behind this is also Zhang's.) So a family of DIRK methods with $O(p^{3/2})$ stages has at least $\frac p2-O(p^{3/4})$ stages with a zero diagonal entry.
+\end{remark}
+
+\section{Sources and checks}
+
+D.~K. Zhang's repository \cite{Zhang} (AI-generated, not peer reviewed) states lower bounds for DIRK methods that use the order conditions of all rooted trees. For $p\le13$ they are the numbers in our table. For $p=14,\dots,20$ they are $19,21,22,24,25,27,29$ in characteristic $0$, and $20$ at order $14$ over the reals. It also states the inequality of \cref{lem:notthrice}(b), again for the conditions of all trees. We have not checked these proofs, nor the methods in the table, except for the tests of the methods of orders $12$ and $13$ mentioned above. \Cref{thm:quad} and its proof are Zhang's.
+
+The proofs of \cref{thm:main,thm:super} were found with AI agents in December 2026 and checked by a separate agent, and the present text was checked by another one (\texttt{realization/checks/dirk\_note/}). The exclusions in \cref{lem:two,lem:notthrice,lem:dims} were also confirmed by Gr\"obner basis computations over $\mathbb Q$ (\texttt{realization/checks/dirk\_lower/}). The proofs have not been formalized.
+
+\begin{thebibliography}{9}
+\bibitem{Moenius2026b} M. Moenius, Explicit Runge--Kutta methods of order $p$ need $\Theta(p^{3/2})$ stages, preprint, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.24887326}{doi:10.5281/zenodo.24887326}.
+\bibitem{SP} \emph{Short proofs of the stage bounds for explicit Runge--Kutta methods}, working notes, December 2026 (\texttt{short\_proofs.tex}).
+\bibitem{Zhang} D.~K. Zhang, \emph{RKResearch}, \url{https://github.com/dzhang314/RKResearch}, revision \texttt{c225b7b0}.
+\end{thebibliography}
+
+\end{document}

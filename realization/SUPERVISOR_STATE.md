@@ -26,7 +26,7 @@ Explicit: lower bounds 5q-11, 5q-8; growth p^{3/2}; better bounds from p = 32; l
 5. `moderate/dirk/` finished: a DIRK method of order 19 with 37 stages (Zhang: 38), numerical; the supervisor confirmed it with a separate series test (defects at most 3e-45). Committed as numerical (FINDINGS 59); no certification for now (see the instructions above). A fresh agent continues in `moderate/dirk2/`: order 20 with 41 stages, then other orders and SDIRK.
 6. `one_more/order12/` finished; check running in `checks/one_more_order12/`. Claim: for linear problems 19 stages suffice at order 12 (= lower bound). The supervisor tested the tableau with separate code (relative errors below 1e-55). Nonlinear order 12 with 19 stages: open.
 7. `one_more/pattern/` finished; check running in `checks/one_more_pattern/`. Claims: for linear problems 22 stages suffice at order 13 (= lower bound) and 25 at order 14 (numerical). The supervisor tested both tableaux with separate code (relative errors below 1e-53).
-8. `writeup/proof/dirk_bounds.tex`: LaTeX note on the DIRK lower bounds, written by the supervisor at the user's request; check running in `checks/dirk_note/`. Commit the .tex after the check. It reads references from `short_proofs.aux`.
+8. Done: `writeup/proof/dirk_bounds.tex`, the LaTeX note on the DIRK lower bounds, checked in `checks/dirk_note/`, corrected and committed. It reads references from `short_proofs.aux`. From now on the user may edit it: re-read it before any change.
 For each: read the notes, verify the key steps, then an independent check if the result is new or better than known ones, then record and commit, then report to the user.
 
 ## Small open points

@@ -1,0 +1,8 @@
+Lemma step: conclusion holds in 84 cases (iota, M, sigma); with one j fewer it fails in {1: 32, 2: 30, 3: 28}
+passing on: X_{iota-1} = 0 iff sigma >= iota-1 is an integer in range (sigma = iota-1: first zero appears)
+alpha = 0, K = 5: only r_3 = c r_2 + eigenrow; K = 4: further solutions for 510 parameter values
+xi = 0: theta = iota+4 forces g = 0; theta = iota+3, K = 6 gives only (rthree) with g = 0
+Lemma twice: holds for K = 4, 5, 6; the exclusions at K = 4 are needed: [(0, 'theta=iota+3'), (0, 'xi=0'), (1, 'theta=iota+3'), (1, 'xi=0')]
+dimensions 1,2,3,5,6: no solution; without the rule for r_1 and s_4: 256
+first improvement by Theorem delta at p = 62
+quadratic bounds and the remark on zeros: formulas agree for q < 60
