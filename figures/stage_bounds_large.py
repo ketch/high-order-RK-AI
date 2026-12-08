@@ -2,13 +2,13 @@
 
 Run from any directory: python3 figures/stage_bounds_large.py
 Writes figures/stage_bounds_large.svg. Known methods are read from README.md (see stage_bounds.py),
-lower bounds from lower_bounds_100.txt.
+lower bounds from lower_bounds.txt.
 """
 from stage_bounds import AQUA, BLUE, GRID, ORANGE, best, construction, here, line, lower, numerical, plt, proved
 
 PMAX = 100
 low = {p: s for p, s in lower.items() if p < 12}
-for row in (here / "lower_bounds_100.txt").read_text().splitlines():
+for row in (here / "lower_bounds.txt").read_text().splitlines():
     if not row.startswith("#"):
         p, s = map(int, row.split())
         low[p] = s

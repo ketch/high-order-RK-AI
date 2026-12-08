@@ -1,0 +1,39 @@
+example x=3 c1=0: node 0 y=2 8 4 5 0 0 ; node 4 y=0 8 8 4 0 0 ; node 4 y=0 8 5 1 0 0 ;
+example x=4 c1=1: node 1 y=0 8 7 5 6 0 ; node 10 y=0 3 7 4 8 0 ; node 0 y=3 7 8 4 0 0 ; node 10 y=0 0 10 0 1 0 ;
+P=11 D=6 mode A:  x=0:1 x=1:31045 x=2:844 x=3:306 x=4:9
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) 0aa x=3: 33
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) a00 x=3: 30
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) ab0 x=3: 225
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) ab0b x=4: 9
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) abb x=3: 18
+example x=3 c1=0: node 0 y=1 2 4 5 0 0 ; node 10 y=0 2 8 2 0 0 ; node 10 y=0 11 11 1 0 0 ;
+example x=4 c1=1: node 1 y=0 2 9 5 6 0 ; node 9 y=0 6 9 8 8 0 ; node 0 y=11 5 12 4 11 0 ; node 9 y=0 0 11 10 1 0 ;
+P=13 D=6 mode A:  x=0:1 x=1:60199 x=2:1228 x=3:438 x=4:11
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) 0aa x=3: 39
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) a00 x=3: 36
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) ab0 x=3: 341
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) ab0b x=4: 11
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) abb x=3: 22
+example x=3 c1=0: node 0 y=2 8 4 5 0 0 0 ; node 4 y=0 8 8 4 0 0 0 ; node 4 y=0 8 5 1 0 0 0 ;
+example x=4 c1=1: node 1 y=0 8 7 5 6 0 0 ; node 10 y=0 3 7 4 8 0 0 ; node 0 y=3 7 8 4 0 0 0 ; node 10 y=0 0 10 0 1 0 0 ;
+P=11 D=7 mode A:  x=0:1 x=1:352432 x=2:1270 x=3:576 x=4:27
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) 0aa x=3: 66
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) a00 x=3: 60
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) ab0 x=3: 423
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) ab0b x=4: 27
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) abb x=3: 27
+example x=3 mono: node 0 y=0 1 0 0 0 0 ; node 5 y=0 5 6 1 0 0 ; node 0 y=1 0 1 1 0 0 ;
+P=13 D=6 mode M:  x=0:30890 x=1:153664 x=2:804 x=3:288
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) 0a0 x=3: 288
+example x=3 B: node 0 y=1 0 0 0 0 0 ; node 0 y=0 0 0 1 0 0 ;
+example x=4 B: node 0 y=0 1 0 0 0 0 ; node 2 y=0 12 12 6 2 0 ; node 0 y=1 0 0 1 1 0 ;
+P=13 D=6 mode B:  x=1:2342 x=2:9012 x=3:402 x=4:144
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) 00 x=3: 78
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) 0a x=3: 324
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) 0a0 x=4: 144
+example x=3 B: node 0 y=1 0 0 0 0 0 0 ; node 0 y=0 0 0 1 0 0 0 ;
+example x=4 B: node 0 y=0 1 0 0 0 0 0 ; node 9 y=0 5 9 1 10 0 0 ; node 0 y=1 0 0 1 1 0 0 ;
+P=11 D=7 mode B:  x=1:16062 x=2:79776 x=3:592 x=4:200
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) 00 x=3: 132
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) 0a x=3: 460
+   nodes in the order found (the first one is used last; equal letters = equal nodes != 0) 0a0 x=4: 200

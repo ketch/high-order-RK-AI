@@ -1,0 +1,22 @@
+a=2 n=3 dim Q_1(U) = 3: monomial plane
+a=2 n=4 deg U=3 dim U,Q1,Q2,Q3 = [2, 4, 5, 6], functionals 6 -> none
+a=3 n=4 dim Q_1(U) = 3: monomial plane
+a=2 n=5 deg U=4 dim U,Q1,Q2,Q3 = [2, 4, 6, 7], functionals 5 -> none
+a=3 n=5 deg U=4 dim U,Q1,Q2,Q3 = [2, 4, 5, 6], functionals 6 -> none
+a=4 n=5 dim Q_1(U) = 3: monomial plane
+a=2 n=6 deg U=5 dim U,Q1,Q2,Q3 = [2, 4, 6, 8], functionals 4 -> none
+a=3 n=6 deg U=5 dim U,Q1,Q2,Q3 = [2, 4, 6, 7], functionals 5 -> none
+a=4 n=6 deg U=5 dim U,Q1,Q2,Q3 = [2, 4, 5, 6], functionals 6 -> none
+a=5 n=6 dim Q_1(U) = 3: monomial plane
+a=2 n=7 deg U=6 dim U,Q1,Q2,Q3 = [2, 4, 6, 8], functionals 4 -> none
+a=3 n=7 deg U=6 dim U,Q1,Q2,Q3 = [2, 4, 6, 8], functionals 4 -> none
+a=4 n=7 deg U=6 dim U,Q1,Q2,Q3 = [2, 4, 6, 7], functionals 5 -> none
+a=5 n=7 deg U=6 dim U,Q1,Q2,Q3 = [2, 4, 5, 6], functionals 6 -> none
+a=6 n=7 dim Q_1(U) = 3: monomial plane
+a=2 n=8 deg U=7 dim U,Q1,Q2,Q3 = [2, 4, 6, 8], functionals 4 -> none
+a=3 n=8 deg U=7 dim U,Q1,Q2,Q3 = [2, 4, 6, 8], functionals 4 -> none
+a=4 n=8 deg U=7 dim U,Q1,Q2,Q3 = [2, 4, 6, 8], functionals 4 -> none
+a=5 n=8 deg U=7 dim U,Q1,Q2,Q3 = [2, 4, 6, 7], functionals 5 -> none
+a=6 n=8 deg U=7 dim U,Q1,Q2,Q3 = [2, 4, 5, 6], functionals 6 -> none
+a=7 n=8 dim Q_1(U) = 3: monomial plane
+python3 planes10.py 3 8  2.55s user 0.04s system 99% cpu 2.594 total

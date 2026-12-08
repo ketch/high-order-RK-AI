@@ -1,0 +1,16 @@
+a=2 n=6 deg U=5 dim U,Q1,Q2,Q3 = [2, 4, 6, 8], functionals 4 -> [(0, 'solutions without the condition on the rows'), (1, 'solutions without the condition on the rows'), (2, 'solutions without the condition on the rows'), (3, 'solutions without the condition on the rows')]
+a=3 n=6 deg U=5 dim U,Q1,Q2,Q3 = [2, 4, 6, 7], functionals 5 -> [(0, 'solutions without the condition on the rows'), (1, 'solutions without the condition on the rows'), (2, 'solutions without the condition on the rows'), (3, 'solutions without the condition on the rows'), (4, 'solutions without the condition on the rows')]
+a=4 n=6 deg U=5 dim U,Q1,Q2,Q3 = [2, 4, 5, 6], functionals 6 -> [(0, 'solutions without the condition on the rows'), (2, 'solutions without the condition on the rows'), (3, 'solutions without the condition on the rows'), (4, 'solutions without the condition on the rows'), (5, 'solutions without the condition on the rows')]
+a=5 n=6 dim Q_1(U) = 3: monomial plane
+a=2 n=7 deg U=6 dim U,Q1,Q2,Q3 = [2, 4, 6, 8], functionals 4 -> [(1, 'solutions without the condition on the rows'), (2, 'solutions without the condition on the rows'), (3, 'solutions without the condition on the rows')]
+a=3 n=7 deg U=6 dim U,Q1,Q2,Q3 = [2, 4, 6, 8], functionals 4 -> [(0, 'solutions without the condition on the rows'), (1, 'solutions without the condition on the rows'), (2, 'solutions without the condition on the rows'), (3, 'solutions without the condition on the rows')]
+a=4 n=7 deg U=6 dim U,Q1,Q2,Q3 = [2, 4, 6, 7], functionals 5 -> [(0, 'solutions without the condition on the rows'), (2, 'solutions without the condition on the rows'), (3, 'solutions without the condition on the rows'), (4, 'solutions without the condition on the rows')]
+a=5 n=7 deg U=6 dim U,Q1,Q2,Q3 = [2, 4, 5, 6], functionals 6 -> [(0, 'solutions without the condition on the rows'), (3, 'solutions without the condition on the rows'), (4, 'solutions without the condition on the rows'), (5, 'solutions without the condition on the rows')]
+a=6 n=7 dim Q_1(U) = 3: monomial plane
+a=2 n=8 deg U=7 dim U,Q1,Q2,Q3 = [2, 4, 6, 8], functionals 4 -> [(2, 'solutions without the condition on the rows'), (3, 'solutions without the condition on the rows')]
+a=3 n=8 deg U=7 dim U,Q1,Q2,Q3 = [2, 4, 6, 8], functionals 4 -> [(0, 'solutions without the condition on the rows'), (2, 'solutions without the condition on the rows'), (3, 'solutions without the condition on the rows')]
+a=4 n=8 deg U=7 dim U,Q1,Q2,Q3 = [2, 4, 6, 8], functionals 4 -> [(0, 'solutions without the condition on the rows'), (2, 'solutions without the condition on the rows'), (3, 'solutions without the condition on the rows')]
+a=5 n=8 deg U=7 dim U,Q1,Q2,Q3 = [2, 4, 6, 7], functionals 5 -> [(0, 'solutions without the condition on the rows'), (3, 'solutions without the condition on the rows'), (4, 'solutions without the condition on the rows')]
+a=6 n=8 deg U=7 dim U,Q1,Q2,Q3 = [2, 4, 5, 6], functionals 6 -> [(0, 'solutions without the condition on the rows'), (4, 'solutions without the condition on the rows'), (5, 'solutions without the condition on the rows')]
+a=7 n=8 dim Q_1(U) = 3: monomial plane
+python3 planes10.py 6 8 nodet  1.77s user 0.04s system 98% cpu 1.829 total
