@@ -11,6 +11,10 @@ This repository contains proofs, constructed methods, programs and working notes
 
 Lower bounds from this project, and the methods with the fewest stages known to us. Unless marked otherwise, the methods were constructed in this project.
 
+![Lower and upper bounds on the number of stages of explicit Runge–Kutta methods of orders 1 to 30](figures/stage_bounds.svg)
+
+Explicit methods. The minimum is known up to order 13. Exact methods have exact coefficients or a proof of existence. The exact methods of orders 16 to 20 are stated by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)) and were not checked here. At orders 25 and 26 the exact method is the one of order 27.
+
 | explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 | 42 | 44 | 47 | 49 | 52 | 54 | 57 | 59 | 62 | 64 |
@@ -40,6 +44,7 @@ For large p the smallest number of stages of explicit methods grows like p^(3/2)
 | `lean/` | Lean 4 proof that order p ≥ 9 needs at least p+4 stages, and that 13 is the minimum at order 9 |
 | `search/` | numerical searches; methods found in `search/solutions/` |
 | `analysis/` | earlier analysis and certificates, including an exact 18-stage method of order 11 |
+| `figures/` | the plot above and the script that draws it |
 | `data/` | published methods by other authors, with sources |
 | `cgpt/` | notes and scripts written by ChatGPT, kept for the record; not all of them were checked |
 

@@ -35,7 +35,7 @@ Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
 
 ## Results: where they are
 README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 107 are from 2026-12-08). Best counts now: explicit, orders 12 to 30: 19, 22, 25, 28, 31, 37, 40, 44, 49, 53, 58, 62, 66, 73, 79, 85, 91, 97, 103 (orders 12 to 15 proved, the others numerical); DIRK, orders 14 to 20: 20, 23, 26, 29, 32, 36, 41 (orders 14 to 17 proved).
-**Procedure for a new numerical method:** `python3 realization/checks/tools/forest_random.py FILE STAGES ORDER SEED 110` and `realization/checks/tools/series_test_own.py FILE STAGES ORDER`; both must hold through the order and fail at the next. Then FINDINGS, README (table and list of locations), `stage_bounds.md`, commit, push. Commit notes and programs when the agent has finished (its NOTES.md lists the files).
+**Procedure for a new numerical method:** `python3 realization/checks/tools/forest_random.py FILE STAGES ORDER SEED 110` and `realization/checks/tools/series_test_own.py FILE STAGES ORDER`; both must hold through the order and fail at the next. Then FINDINGS, README (table and list of locations), `stage_bounds.md`, rerun `python3 figures/stage_bounds.py` (reads the README table; exact counts for orders 16 to 27 are typed in the script), commit, push. Commit notes and programs when the agent has finished (its NOTES.md lists the files).
 **Permissions given by the user on 2026-12-08:** `N1.py` (order-14 agent), `typeA.py` (order-14 agent) and the precision test `k1.jl` (order-17 agent), all on the workstation only. Any other refused command: nobody repeats it in another form; ask the user.
 
 ## Not committed

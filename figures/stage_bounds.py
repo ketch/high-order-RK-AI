@@ -1,0 +1,106 @@
+"""Plot of the bounds on the number of stages of explicit Runge-Kutta methods.
+
+Run from any directory: python3 figures/stage_bounds.py
+Writes figures/stage_bounds.svg. The lower bounds and the best known methods are read
+from the table in README.md, so rerun this script whenever that table changes.
+"""
+import re
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+here = Path(__file__).resolve().parent
+
+# Orders 1 to 8: minimum numbers of stages, classical (stage_bounds.md).
+CLASSICAL = {1: 1, 2: 2, 3: 3, 4: 4, 5: 6, 6: 7, 7: 9, 8: 11}
+
+# Fewest stages with exact (real algebraic) coefficients or a proof of existence, where
+# the best known method is only numerical. Orders 16 to 20: stated by D. K. Zhang
+# (RKResearch, ai-generated/upper-bounds/README.md), not checked here. Orders 21 to 24
+# and 27: FINDINGS 85, 87, 89, 96, 92.
+ZHANG = {16: 34, 17: 38, 18: 42, 19: 46, 20: 51}
+EXACT = ZHANG | {21: 56, 22: 60, 23: 68, 24: 74, 27: 88}
+
+
+def read_table():
+    """Return lower bounds, best methods, and the orders whose best method is numerical."""
+    lines = (here.parent / "README.md").read_text().splitlines()
+    start = [i for i, s in enumerate(lines) if s.startswith("| explicit, order |")]
+    assert len(start) == 1
+    cells = [[c.strip() for c in lines[start[0] + k].strip("|").split("|")[1:]] for k in (0, 2, 3)]
+    assert len({len(r) for r in cells}) == 1
+    orders = [int(c) for c in cells[0]]
+    lower = {p: int(c) for p, c in zip(orders, cells[1])}
+    best = {p: int(re.match(r"\d+", c).group()) for p, c in zip(orders, cells[2])}
+    numerical = {p for p, c in zip(orders, cells[2]) if c.endswith("*")}
+    return lower, best, numerical
+
+
+lower, best, numerical = read_table()
+lower.update(CLASSICAL)
+best.update(CLASSICAL)
+orders = sorted(best)
+assert orders == list(range(1, orders[-1] + 1))
+
+proved = {p: s for p, s in best.items() if p not in numerical} | EXACT
+assert all(proved[p] >= best[p] for p in proved)
+assert min(numerical) == max(p for p in orders if p not in numerical) + 1
+# A method of order q also has every lower order.
+exact_orders = range(1, max(proved) + 1)
+exact = {p: min(s for q, s in proved.items() if q >= p) for p in exact_orders}
+assert all(lower[p] <= best[p] <= exact[p] for p in exact_orders)
+
+INK, MUTED, GRID, AXIS = "#191919", "#666666", "#e7e7e7", "#c2c2c2"
+BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"
+plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 11, "svg.hashsalt": "stage_bounds",
+                     "axes.edgecolor": AXIS, "text.color": INK, "axes.labelcolor": INK,
+                     "xtick.color": MUTED, "ytick.color": MUTED})
+fig, ax = plt.subplots(figsize=(8, 5.2), facecolor="white")
+
+lo = [lower[p] for p in orders]
+up = [best[p] for p in orders]
+ax.fill_between(orders, lo, up, color=BLUE, alpha=0.14, linewidth=0)
+ax.fill_between(list(exact), [best[p] for p in exact], list(exact.values()), color=ORANGE, alpha=0.14, linewidth=0)
+
+line = dict(linewidth=2, solid_capstyle="round", solid_joinstyle="round")
+first = min(numerical)
+num = [p for p in orders if p >= first - 1]
+ax.plot(list(exact), list(exact.values()), color=ORANGE, zorder=3, **line)
+ax.plot(num, [best[p] for p in num], color=AQUA, zorder=3, **line)
+ax.plot(orders, lo, color=BLUE, zorder=4, **line)
+
+dot = dict(linestyle="none", markersize=6, markeredgewidth=1, markeredgecolor="white")
+own = sorted(p for p in proved if proved[p] == exact[p] and p not in ZHANG)
+ax.plot(own, [exact[p] for p in own], "s", color=ORANGE, zorder=5, **dot)
+hollow = dict(linestyle="none", markersize=5.5, markerfacecolor="white", markeredgecolor=ORANGE, markeredgewidth=1.6)
+quoted = sorted(p for p in ZHANG if ZHANG[p] == exact[p])
+ax.plot(quoted, [exact[p] for p in quoted], "s", zorder=5, **hollow)
+ax.plot(sorted(numerical), [best[p] for p in sorted(numerical)], "o", color=AQUA, zorder=5, **dot)
+
+last = orders[-1]
+tight = max(p for p in orders if lower[p] == best[p])
+ax.annotate(f"minimum known\nup to order {tight}", (tight, best[tight]), (-14, 34), textcoords="offset points",
+            ha="right", va="bottom", color=MUTED, arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=1, shrinkB=5))
+
+handles = [plt.Line2D([], [], color=ORANGE, marker="s", markeredgecolor="white", linewidth=2, label="upper bound, exact methods"),
+           plt.Line2D([], [], marker="s", label="exact methods stated by D. K. Zhang, not checked here", **hollow),
+           plt.Line2D([], [], color=AQUA, marker="o", markeredgecolor="white", linewidth=2, label="best numerical methods (existence not proved)"),
+           plt.Line2D([], [], color=BLUE, linewidth=2, label="lower bound")]
+ax.legend(handles=handles, loc="upper left", fontsize=10, facecolor="white", edgecolor="none", framealpha=1)
+
+ax.set_xlabel("order p")
+ax.set_ylabel("number of stages")
+ax.set_title("Stages needed by explicit Runge–Kutta methods", loc="left", fontsize=13)
+ax.set_xlim(0.5, last + 0.7)
+ax.set_ylim(0, 1.12 * best[last])
+ax.set_xticks([1] + list(range(5, last + 1, 5)))
+ax.grid(color=GRID, linewidth=1)
+ax.set_axisbelow(True)
+ax.spines[["top", "right"]].set_visible(False)
+ax.tick_params(length=0)
+fig.tight_layout()
+fig.savefig(here / "stage_bounds.svg", metadata={"Date": None, "Creator": None})
+print("exact:", exact)
+print("numerical:", {p: best[p] for p in sorted(numerical)})
