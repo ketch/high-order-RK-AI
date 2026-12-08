@@ -18,7 +18,7 @@ Explicit methods. The minimum is known up to order 13. Exact methods have exact 
 | explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 30 | 32 | 35 | 39 | 41 | 44 | 46 | 49 | 51 | 54 | 56 | 59 | 61 | 64 | 66 | 69 |
-| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31 | 35 | 39 | 43 | 47 | 52 | 56 | 60 | 65 | 71 | 76\* | 83\* | 89\* | 94\* | 100\* | 109\* |
+| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31 | 35 | 39 | 43 | 47 | 52 | 56 | 60 | 65 | 71 | 76\* | 83\* | 88\* | 94\* | 100\* | 109\* |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -65,7 +65,7 @@ Coefficients of the new methods:
 - Explicit, order 15: `realization/checks/order15_28/cert_s28_p15.txt`
 - Explicit, order 16: `realization/one_more/order16_31/methods/` (existence proof: `realization/checks/orders16_21_exact/`)
 - Explicit, order 17: `realization/one_more/order17c/methods/` (existence proof: `realization/checks/order17_exact/`); order 18: `realization/moderate/explicit18two/methods/`; order 19: `realization/moderate/explicit19two/methods/` (existence proofs for both: `realization/checks/orders18_19_exact/`); order 20: `cgpt/certify-17-20-23/s47-p20.txt` (existence proof: `realization/checks/orders20_23_exact/`); order 21: `cgpt/priority-work/s52-p21.txt` (existence proof: `realization/checks/orders16_21_exact/`); order 22: `cgpt/priority-work/s56-p22.txt` (existence proof: `realization/checks/order22_exact/`)
-- Explicit, order 23: `cgpt/certify-17-20-23/s60-p23.txt` (existence proof: `realization/checks/orders20_23_exact/`); orders 24 and 25: `cgpt/certify-24/s65-p24.txt` and `s71-p25.txt` (existence proofs: `realization/checks/orders24_25_exact/`); orders 26 to 28: `realization/moderate/explicit8/methods/`; orders 29 and 30: `realization/moderate/explicit12/methods/`; order 31: `realization/moderate/explicit7/methods/`
+- Explicit, order 23: `cgpt/certify-17-20-23/s60-p23.txt` (existence proof: `realization/checks/orders20_23_exact/`); orders 24 and 25: `cgpt/certify-24/s65-p24.txt` and `s71-p25.txt` (existence proofs: `realization/checks/orders24_25_exact/`); orders 26 and 27: `realization/moderate/explicit8/methods/`; order 28: `realization/moderate/explicit13/methods/`; orders 29 and 30: `realization/moderate/explicit12/methods/`; order 31: `realization/moderate/explicit7/methods/`
 - DIRK, orders 14 and 15: `realization/dirk/order14_nonlinear/methods/`, `realization/dirk/order15/methods/`
 - DIRK, order 16: `realization/dirk/order16b/methods/`
 - DIRK, orders 17 and 18: `realization/dirk/order17/methods/`, `realization/dirk/order18b/methods/`

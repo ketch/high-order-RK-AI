@@ -1,0 +1,3 @@
+include("redup.jl"); include("dd.jl"); K = 12; mk = [parse.(Float64, split(l)[2:end]) for l in eachline("data/marks12_W4a4.txt")][1]; P = RK(Float64, 5, "TEp", K, mk); Q = RK(DD, 5, "TEp", K, DD.(mk)); rng = MersenneTwister(4); let n = 0
+while n < 4; v = start(P, rng); z, r = try lmd(QF(P, 2), ddres(z -> eqs(Q, z; nmax=2)[1:2]), v; it=300) catch; continue end; r < 1e-10 || continue; n += 1
+D = eqs(Q, DD.(z); detail=true); l = [l for l in D.L if l[1] == :eig][end]; c = Q.p.c; N3, R = l[3], l[4]; X = Float64.(R'*N3); f = Float64.(R'*(c.TM[1:14, 1:14]'*N3[:, 3])); println("k, inv ", r, "  full invariance ", norm(f-X*(X\f))/norm(f), " nodes ", eigvals(Float64.(eigK(c, l))), " node of g ", [l for l in D.L if l[1] == :single][3][4] |> Float64); end; end
