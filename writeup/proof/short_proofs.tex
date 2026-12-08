@@ -134,96 +134,52 @@ spaces are developed in Section~\ref{sec:count}.
 %residual space. Lemma \ref{lem:growth} forces the residual spaces to grow. Lemma \ref{lem:end} can supply
 %an extra independent column annihilated by the same rows.
 
+Verner used factorizations of the order conditions into orthogonal row and
+column vectors to construct high-order explicit Runge–Kutta pairs
+\(\cite{Verner1996,Verner2024}\). We use such factorizations to obtain lower
+bounds on the number of stages by showing how many independent rows and columns
+the caterpillar conditions require at a given cut.
+
+
 
 \subsection{Order conditions}
 
-A Runge-Kutta method for
-$$
-    y'(t) = f(t,y) \quad \quad y(0) = y_0
-$$
-takes the form (with the step size equal to one)
-\begin{align*}
-    Y_i & = y_0 + \sum_j a_{ij} f(c_j,Y_j) & 1 \le i \le s \\
-    y_1 & = y_0 + \sum_j b_j f(c_j,Y_j).
-\end{align*}
-Here $Y_j$ approximates $y(c_j)$.
-Introducing the (column) vector $F$ with $F_j = f(c_j,Y_j)$, we can write this as
-\begin{subequations} \label{RK-compact}
-\begin{align}
-    Y & = \one y_0 + A F \\
-    y_1 & = y_0 + b F \label{RK-compact-b}
-\end{align}
-\end{subequations}
-where $\one$ is the column of ones and $b$ is a row vector.
-The exact solution is given by
-\begin{align} \label{exact}
-    y(t) & = y(0) + \int_0^t f(\tau,y(\tau))\,d\tau.
-\end{align}
-Evaluating \eqref{exact} at $t=1$ and comparing with the update formula \eqref{RK-compact-b} shows that multiplication
-by $b$ is the discrete analog of integration from 0 to 1.  Evaluating \eqref{exact}
-at \(t=c_i\) shows that \((AF)_i\) approximates \(\int_0^{c_i} f(\tau,y(\tau))\,d\tau\). Thus \(A\) gives a stage approximation to the function \(t\mapsto\int_0^t f(\tau,y(\tau))\,d\tau\), sampled at the stage times.
-To see where \(C\) enters, consider a right-hand side of
-the form \(f(t,y)=t\,g(t,y)\). If \(G_j=g(c_j,Y_j)\), then \(F_j=c_jG_j\), or,
-in vector form, \(F=CG\) with \(C=\operatorname{diag}(c)\). Thus multiplication
-by \(t\) in the differential equation becomes multiplication by \(C\) at the
-stages.
+Let $A$ be the strictly lower triangular stage matrix of an explicit Runge--Kutta
+method over a field $\K$ of characteristic zero, $b$ its row of weights,
+$\one$ the column of ones, $c=A\one$, and $C=\operatorname{diag}(c)$.
+Let $\mathcal W$ be the set of finite words in the letters $A,C$, including
+the empty word, and let $|w|$ denote the length of $w$.
 
-Applying this correspondence to the elementary weights yields order conditions.
-For example:
-\begin{align*}
- b\,C^m\one  &= \int_0^1 t^m\,dt = \frac{1}{m+1}
-     && (m+1\le p),\\
- (bA)\,C^m\one &= \int_0^1\!\int_0^s t^m\,dt\,ds
-           = \int_0^1 (1-t)t^m\,dt = \frac{1}{(m+1)(m+2)}
-     && (m+2\le p).
-\end{align*}
-The first line corresponds to the quadrature (bushy tree) conditions.
-In the last line, fixing $t$ leaves $s$ ranging from $t$ to $1$, which gives
-the factor $1-t$.
-The factors supplied by the rows $b$ and $bA$ are $1$ and
-$1-t$, respectively. We call these their \emph{row polynomials}.
-%Taking $m=0$ gives $b\one=1$ and $bA\one=\tfrac12$, the familiar
-%conditions for order two since $A\one=c$.
-
-\subsubsection{The caterpillar order conditions}
-Let $\K$ be a field of characteristic zero, let $A$ be strictly lower triangular,
-and take $c=A\one$. Write
-\[
- (Jf)(t)=\int_0^t f(\tau)\,d\tau,\qquad
- (J^*f)(t)=\int_t^1 f(\tau)\,d\tau,\qquad
- \ang f=\int_0^1 f(t)\,dt .
-\]
-Over $\K$ these integrals of polynomials are defined by integrating monomials.
-Let $\mathcal W$ be the set of finite words in the letters $X,Y$. For $w\in\mathcal W$,
-write $|w|$ for its length and $w(A,C)$ for the corresponding matrix product.
-In $w(J,t)$ the second letter acts by multiplication by $t$. The empty word acts
-as the identity in both evaluations. With this notation the caterpillar order
-conditions through order $p$ are
+The column $w\one$ is the stage elementary weight of a rooted caterpillar
+$\tau_w$. The empty word gives the one-vertex tree. Prepending $A$ adds a
+new root above the old one, and prepending $C$ attaches a leaf to the old
+root. Thus $\tau_w$ has $|w|+1$ vertices. Recall that the density
+$\gamma(\tau)$ is the product, over all vertices, of the sizes of the
+subtrees rooted at those vertices. The classical elementary-weight conditions
+for rooted caterpillars are therefore
 \begin{equation}\label{eq:cat}
- b\,w(A,C)\one=\ang{w(J,t)\,1}
+ b\,w\one=\frac{1}{\gamma(\tau_w)}
  \qquad (w\in\mathcal W,\ |w|\le p-1).
 \end{equation}
-For instance, $XY$ gives $bAC\one=\ang{J(t)}=1/6$ and $YX$ gives
-$bCA\one=\ang{t(J1)}=1/3$. We abbreviate $w(A,C)$ to $w$ when the evaluation
-is clear.
+For example, $AC$ gives the three-vertex chain and $bAC\one=1/6$,
+while $CA$ gives the two-leaf bush and $bCA\one=1/3$.
 
-The empty word gives $b\one=1$. The bounds also hold if we assume only the
-conditions of orders $2,\ldots,p$. Indeed, the first rows of both $A$ and $C$
+The empty word gives $b\one=1$, the condition for order one. 
+None of the proofs in this work make use of that condition, so
+all the bounds hold even if it is not assumed.
+Indeed, the first rows of both $A$ and $C$
 are zero, since $c_1=0$. Thus $w\one$ has first entry zero for every nonempty
 word $w$, and adding $1-b\one$ to $b_1$ enforces the order-one condition while
 preserving all the others.
 
 \subsubsection{Column and row residuals}
-The two terms in $bAC\one-\tfrac12 bC^2\one$ have the same exact value because
-$J(t)=t^2/2$. The same cancellation holds with any common prefix $bw$ allowed
-by the order. More generally, following the stage order formulation of
-Albrecht \cite{Albrecht1987}, define
+Following the stage order formulation of \cite{Albrecht1987}, define
 \[
  \mu_j=AC^{j-1}-\frac1j C^j,\qquad j\ge1 .
 \]
 The column $\mu_j\one$ is the residual in the $j$th stage order condition.
-Its column polynomial is zero since $J(t^{j-1})=t^j/j$. The row-sum condition
-gives $\mu_1\one=0$. Thus the first residual that can be nonzero is
+The row-sum condition gives $\mu_1\one=0$.
+Thus the first residual that can be nonzero is
 $\mu_2\one=Ac-\tfrac12c^2$, where powers of $c$ are componentwise.
 
 The caterpillar conditions \eqref{eq:cat} can equivalently be written as
@@ -233,29 +189,37 @@ The caterpillar conditions \eqref{eq:cat} can equivalently be written as
  bw\,\mu_j\one &=0 &&(w\in\mathcal W,\ j\ge2,\ |w|+j\le p-1).
 \end{align}
 \end{subequations}
-The first line consists of the quadrature conditions, and the second comes
-from linear combinations of them with subquadrature conditions.  To see that
-the set above is equivalent to all the caterpillar conditions of order up to $p$, in any word column
-containing $A$, replace the rightmost occurrence of $A$, together with the
-powers of $C$ following it, by
-\[
- AC^{j-1}\one=\tfrac1j C^j\one+\mu_j\one .
-\]
-The residual term contributes zero after multiplication by the remaining
-prefix. The other term has the same column polynomial and one fewer $A$.
-Repeating leaves a power of $C$ with its quadrature condition.
+The first line gives the bushy-tree conditions. For the second, the trees
+for $AC^{j-1}\one$ and $C^j\one$ have the same order $j+1$ and densities
+$j(j+1)$ and $j+1$, respectively. Prepending a letter to a tree of order $r$
+multiplies its density by $r+1$ for $A$ and by $(r+1)/r$ for $C$.
+Thus any common prefix preserves the density ratio $j$, proving the
+cancellation. Conversely, replacing the rightmost $AC^{j-1}\one$ in a word
+by $C^j\one/j+\mu_j\one$ removes one $A$. The residual contributes zero
+after multiplication by the remaining prefix, and the density ratio gives
+the correct factor $1/j$. Repetition reduces the condition to quadrature.
+In Verner’s terminology, the second line comprises the subquadrature and
+extended subquadrature conditions, with \(q_j=\mu_j\mathbf1\) \(\cite[\text{§2,
+Eqs. (8)–(10)}]{Verner1996}\).
 
-There is a corresponding cancellation at the left end of a word. If a row
-has polynomial $P$, appending $C$ gives $tP$, and appending $A$ gives $J^*P$,
-since $\ang{P\,JQ}=\ang{(J^*P)Q}$ for every polynomial $Q$. In particular,
-$bC^{j-1}A$ has row polynomial $J^*(t^{j-1})=(1-t^j)/j$. Hence the matrices
+At the left end of a word, the residual in Butcher's $j$th simplifying
+condition of type $D$ is the row $b\widehat\mu_j$, where
 \[
- \widehat\mu_j=C^{j-1}A-\tfrac1j(I-C^j),\qquad j\ge1,
+ \widehat\mu_j=C^{j-1}A-\tfrac1j(I-C^j),\qquad j\ge1 .
 \]
-give row residuals $b\widehat\mu_j$ with polynomial zero. These are the
-residuals in Butcher's simplifying assumption $D(j)$. The caterpillar conditions
-therefore imply $b\widehat\mu_j w\one=0$ for $j+|w|\le p-1$.
+To see that $b\widehat\mu_j w\one=0$ for $j+|w|\le p-1$, let $\tau_w$
+have order $r$ and density $\gamma$. The trees for $C^{j-1}Aw\one$ and
+$C^jw\one$ have densities $(r+j)\gamma$ and $(r+j)\gamma/r$,
+respectively. Their order conditions give the desired cancellation since
+\[
+ \frac{1}{(r+j)\gamma}
+ =\frac1j\left(\frac1\gamma-\frac{r}{(r+j)\gamma}\right).
+\]
 The first row residual $b\widehat\mu_1=bA-b(I-C)$ vanishes exactly when $D(1)$ holds.
+Verner derives this identity for the pairs constructed under the hypotheses
+of \cite[Lemma~2(b), Eq.~(18)]{Verner1996}. Here the caterpillar conditions
+allow a nonzero row $b\widehat\mu_1$, but require it to annihilate every
+column $w\one$ with $|w|\le p-2$.
 
 \paragraph{Where the stage bound enters.}
 At order five one of the orthogonalized conditions is
@@ -274,14 +238,6 @@ columns that can occur at a cut and count their dimensions.
 Cut a word into a prefix $u$ and a suffix $w$, giving the row $bu$ and
 the column $w\one$. Write $k$ for the maximum prefix length and $\ell$ for
 the maximum suffix length, so that $|u|\le k$ and $|w|\le\ell$.
-The column polynomial $Q=w(J,t)1$ is obtained by reading
-$w$ from right to left, starting with $1$. The row polynomial $P$ is obtained
-by reading $u$ from left to right, starting with $1$ and applying $J^*$ for
-$X$ and multiplication by $t$ for $Y$. We also call $P$ the \emph{weight}
-of the row expression, since it weights $Q$ in the integral $\ang{PQ}$.
-For a linear combination of word expressions take the same linear combination
-of their polynomials. At this point the polynomial is attached to the chosen
-expression for a vector.
 
 For each $\ell\ge0$, take the following spaces of columns:
 \[
@@ -290,11 +246,10 @@ For each $\ell\ge0$, take the following spaces of columns:
  F_{\ell}&=\spn\{w\mu_j\one:w\in\mathcal W,\ j\ge2,\ |w|+j\le \ell\}.
  \end{aligned}
 \]
-Reducing at the rightmost $A$ as above shows that a column $x\in E_{\ell}$
-with polynomial $Q$ satisfies $x-Q(C)\one\in F_{\ell}$. Thus $F_{\ell}$ consists
-precisely of the columns admitting an expression of length at most $\ell$
-with polynomial zero. Also $AF_{\ell}+CF_{\ell}\subseteq F_{\ell+1}$, since multiplication
-adds one letter. The last two columns of \cref{tab:columns} together span $E_{\ell}$.
+Reduction at the rightmost $A$ shows that adjoining the columns $C^i\one$,
+$0\le i\le\ell$, to $F_\ell$ spans $E_\ell$. Also
+$AF_\ell+CF_\ell\subseteq F_{\ell+1}$ since multiplication adds one letter.
+\Cref{tab:columns} lists these spanning sets through length three.
 \begin{table}[htbp]
 \centering
 \caption{Spanning sets for the column spaces $F_\ell$ and $E_\ell$ through length three.}\label{tab:columns}
@@ -318,11 +273,9 @@ For prefixes of length at most $k$, the corresponding row spaces are
  \hF_k&=\spn\{b\widehat\mu_j w:w\in\mathcal W,\ j\ge1,\ j+|w|\le k\}.
  \end{aligned}
 \]
-This time reduce at the leftmost $A$, using
-$bC^{j-1}A=b(I-C^j)/j+b\widehat\mu_j$. Keeping the suffix to its right and
-repeating gives $v-bP(C)\in\hF_k$ for a row $v\in\hE_k$ with polynomial $P$.
-Thus $\hF_k$ consists precisely of the rows admitting an expression of
-length at most $k$ with polynomial zero. The last two columns of \cref{tab:rows} together span $\hE_k$.
+Reducing at the leftmost $A$ by $bC^{j-1}A=b(I-C^j)/j+b\widehat\mu_j$
+shows that adjoining $bC^i$, $0\le i\le k$, to $\hF_k$ spans $\hE_k$.
+\Cref{tab:rows} gives the first few cases.
 \begin{table}[htbp]
 \centering
 \caption{Spanning sets for the row spaces $\hF_k$ and $\hE_k$ through length three.}\label{tab:rows}
@@ -340,23 +293,11 @@ $\begin{array}{c ll}
 \end{array}$
 \end{table}
 
-For a cut with $|u|\le k$, $|w|\le \ell$ and $k+\ell\le p-1$, the order
-condition for the concatenated word $uw$ gives $(bu)(w\one)=\ang{PQ}$.
-Indeed, move the operators in $u(J,t)$ across the integral one at a time
-using $\ang{f\,Jg}=\ang{(J^*f)g}$ and $\ang{f(tg)}=\ang{(tf)g}$.
-By bilinearity the same identity holds for linear combinations:
-\begin{equation}\label{eq:pair}
- vx=\ang{PQ}\qquad
- \left(\begin{gathered}
- v\in\hE_k\text{ with row polynomial }P,\quad
- x\in E_\ell\text{ with column polynomial }Q,\\[-2pt]
- k+\ell\le p-1
- \end{gathered}\right).
-\end{equation}
-Here the expressions for $v$ and $x$ use words of lengths at most $k$ and
-$\ell$, respectively. In particular $\hF_k$ annihilates $E_\ell$, and $\hE_k$
-annihilates $F_\ell$. Throughout, orthogonality means $vx=0$, also over
-$\mathbb C$. Since the rows annihilating a $d$-dimensional subspace of
+If $k+\ell\le p-1$, concatenating a prefix and a suffix stays within the
+order limit. The column residual conditions then give $\hE_k F_\ell=0$,
+and the row residual conditions give $\hF_k E_\ell=0$.
+Throughout, orthogonality means $vx=0$, also over $\mathbb C$.
+Since the rows annihilating a $d$-dimensional subspace of
 $\K^s$ form a space of dimension $s-d$, each cut with $k+\ell\le p-1$ gives
 \begin{subequations}\label{eq:cut-bounds}
 \begin{align}
@@ -370,7 +311,7 @@ $\K^s$ form a space of dimension $s-d$, each cut with $k+\ell\le p-1$ gives
 \begin{definition}
 A \emph{generalized tableau} of order $p$ with $n$ stages is $(A,C,\eta,b)$, where $A$ is a strictly lower triangular
 $n\times n$ matrix, $C=\operatorname{diag}(c_1,\dots,c_n)$, $\eta$ is a column with $A\eta=C\eta$, $b$ is a row, and
-$b\,w(A,C)\,\eta=\ang{w(J,t)\,1}$ for all words with $|w|\le p-1$.
+$b\,w\,\eta=1/\gamma(\tau_w)$ for all words with $|w|\le p-1$.
 \end{definition}
 
 A tableau that satisfies \eqref{eq:cat} is the case $\eta=\one$. 
@@ -386,7 +327,7 @@ Fix $p$, and from now on let $(A,C,\eta,b)$ be a generalized tableau
 \textbf{with the fewest possible stages} $n$ among all generalized tableaux of order $p$ over $\K$. A method of
 order $p$ with $s$ stages then has $s\ge n$.
 
-Use the same spaces and pairing for this tableau, replacing $\one$ by $\eta$
+Use the same spaces for this tableau, replacing $\one$ by $\eta$
 in each word column. The reductions above still apply because $A\eta=C\eta$,
 and the bounds \eqref{eq:cut-bounds} now hold with $n$ in place of $s$.
 The corresponding sets of columns and rows are
@@ -407,8 +348,9 @@ of $U$ and write $P=[u_1\ \cdots\ u_m]$. Let $A_m,C_m$ represent the actions
 of $A,C$ on $U$ in this basis, so that $AP=PA_m$ and $CP=PC_m$.
 Choose $\eta_m$ such that $P\eta_m=\eta$ and set $b_m=bP$.
 
-In these coordinates, $A\eta=C\eta$ gives $A_m\eta_m=C_m\eta_m$, and
-$b_m w(A_m,C_m)\eta_m=bw(A,C)\eta$ for every word $w$.
+For a word $w$, write $w(U_1,U_2)$ for the product obtained by replacing
+$A$ by $U_1$ and $C$ by $U_2$ in $w$. In these coordinates, $A\eta=C\eta$ gives $A_m\eta_m=C_m\eta_m$, and
+$b_m w(A_m,C_m)\eta_m=bw\eta$ for every word $w$.
 Thus, if we can choose the basis so that $A_m$ is strictly lower triangular
 and $C_m$ is diagonal, then $(A_m,C_m,\eta_m,b_m)$ is an $m$-stage
 generalized tableau of order $p$, contradicting the minimality of $n$,
@@ -445,11 +387,51 @@ Since these columns span $\K^n$, we have $\eta_1\ne0$. The first component of $A
 $0=c_1\eta_1$, hence $c_1=0$. Likewise the row spanning assertion gives $b_n\ne0$.
 \end{proof}
 
+\section{Counting dimensions: orders 5, 6 and 7}\label{sec:count}
+
+
+To count dimensions modulo the residual spaces, associate to each word
+column $w\eta$ the polynomial for its tree in Butcher's Picard method
+\cite[Theorem~7.1, eq.~(7.1)]{Butcher1972}:
+\[
+ Q_w(t)=\frac{r}{\gamma(\tau_w)}t^{r-1},\qquad r=|w|+1 .
+\]
+Its integral over $[0,1]$ is the exact elementary weight $1/\gamma(\tau_w)$.
+The density rules for prepending a letter give $Q_{Aw}=JQ_w$ and
+$Q_{Cw}=tQ_w$, where $(JQ)(t)=\int_0^t Q(s)\,ds$. Thus $Q_w=w(J,t)1$,
+with the second letter acting by multiplication by $t$. Over $\K$ we
+integrate polynomials term by term.
+
+Write $\ang f=\int_0^1 f(t)\,dt$. To cut a word $uw$, move the operators
+in $u(J,t)$ across this integral. Multiplication by $t$ is self-adjoint,
+and integration satisfies
+\[
+ \ang{P\,JQ}=\ang{(J^*P)Q},\qquad (J^*P)(t)=\int_t^1 P(s)\,ds .
+\]
+Thus the \emph{row polynomial} or \emph{weight} of $bu$ is obtained by
+reading $u$ from left to right starting with $1$, applying $J^*$ for $A$
+and multiplying by $t$ for $C$. Extend both polynomial assignments by
+linearity to expressions for columns and rows. The order condition for
+$uw$ and bilinearity now give
+\begin{equation}\label{eq:pair}
+ vx=\ang{PQ}\qquad
+ \left(\begin{gathered}
+ v\in\hE_k\text{ with row polynomial }P,\quad
+ x\in E_\ell\text{ with column polynomial }Q,\\[-2pt]
+ k+\ell\le p-1
+ \end{gathered}\right).
+\end{equation}
+Here $P$ and $Q$ belong to the chosen expressions of lengths at most $k$
+and $\ell$. Each column residual has polynomial zero since
+$J(t^{j-1})=t^j/j$, and each row residual has polynomial zero since
+$J^*(t^{j-1})=(1-t^j)/j$. The reductions used in forming the spanning
+sets therefore give $x-Q(C)\eta\in F_\ell$ and $v-bP(C)\in\hF_k$.
+In particular the residual spaces consist precisely of the vectors
+admitting expressions of the indicated lengths with polynomial zero.
+
 Write $\PP_k$ for the polynomials of degree at most $k$. Two simple facts will be used often. Since $c_1=0$ and the first row of $A$ is zero, a column with polynomial $P$ has first entry $P(0)\,\eta_1$; in particular
 all columns in $F_\ell$ vanish at stage 1. And a polynomial $Q\in\PP_k$ with $\ang{t^i(1-t)^jQ\,r}=0$ for all $r\in\PP_k$ is zero, because the
 weight $t^i(1-t)^j$ is positive. (Over a general $\K$: the Gram matrix is rational with nonzero determinant.)
-
-\section{Counting dimensions: orders 5, 6 and 7}\label{sec:count}
 
 \begin{lemma}[Uniqueness of polynomials and weights]\label{lem:sep}
 If $2\ell\le p$, each column in $E_\ell$ has a unique associated polynomial, and
@@ -1189,17 +1171,7 @@ $A=J$ and $C$ multiplication by $t$, satisfy all conditions of order $p$ in dime
 \paragraph{Sources.} The dimension count and the growth of the spaces of columns with polynomial zero and rows with weight zero are adapted from D.~K. Zhang's repository \cite{Zhang}, which also states the bound $\lceil3p/2\rceil$ for $p\ge11$, using all rooted trees. For $p=12,\dots,20$ it states the bounds $19,20,21,23,26,27,29,30,32$ over the reals, again using all rooted trees. We have not checked these proofs. The arguments for orders $8$ and higher in
 the present form were found with AI agents in December 2026. The bound $s\ge p+4$ for $p\ge9$ has also been verified in Lean, by a different and longer proof (\texttt{proof.tex}). The proofs in these notes have not been formalized.
 
-\begin{thebibliography}{99}
-\bibitem{Albrecht1987} P. Albrecht, A new theoretical approach to Runge--Kutta methods, \emph{SIAM J. Numer. Anal.} 24 (1987) 391--406.
-\bibitem{Butcher1964} J.~C. Butcher, On Runge--Kutta processes of high order, \emph{J. Austral. Math. Soc.} 4 (1964) 179--194.
-
-\bibitem{Butcher1965} J.~C. Butcher, On the attainable order of Runge--Kutta methods, \emph{Math. Comp.} 19 (1965) 408--417.
-\bibitem{Butcher1985} J.~C. Butcher, The non-existence of ten stage eighth order explicit Runge--Kutta methods, \emph{BIT} 25 (1985) 521--540.
-\bibitem{Curtis1970} A.~R. Curtis, An eighth order Runge--Kutta process with eleven function evaluations per step, \emph{Numer. Math.} 16 (1970) 268--277.
-\bibitem{Khashin2009} S.~I. Khashin, A symbolic-numeric approach to the solution of the Butcher equations, \emph{Canad. Appl. Math. Quart.} 17(3) (2009).
-\bibitem{Moenius2026} M. Moenius, An explicit 13-stage Runge--Kutta method of order 9 with exact algebraic coefficients, unpublished manuscript (2026).
-\bibitem{Stepanov2025} M. Stepanov, On Runge--Kutta methods of order 10, \emph{Electron. Trans. Numer. Anal.} 63 (2025) 609--626.
-\bibitem{Zhang} D.~K. Zhang, \emph{RKResearch}, \url{https://github.com/dzhang314/RKResearch}, revision \texttt{142293ce}.
-\end{thebibliography}
+\bibliographystyle{plain}
+\bibliography{short_proofs}
 
 \end{document}
