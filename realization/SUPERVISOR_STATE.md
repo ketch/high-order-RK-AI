@@ -6,7 +6,7 @@ Updated 2026-12-08, after the user's return.
 | Task | Directory | Notes |
 |---|---|---|
 | Linear order 14 with 24 stages: complete the nonexistence proof | `one_more/order14_proof3/` | Cores 54-59. **The user approved the computation "type S against each B state" on the workstation ("Yes, run it").** Continues `one_more/order14_proof2/`. If proved: independent check of everything used from `order14_proof/`, `order14_proof2/`, `order14_enum/`; then the minimum at order 14 is 25. |
-| Explicit order 15 with 27 (lower bound), 28 or 29 stages (best known: 30) | `one_more/order15/` | Cores 48-51. If found: test, commit as numerical, then existence proof and check. |
+| Explicit order 15 with 27 (lower bound) or 28 stages | `one_more/order15/` | Cores 48-51. 29 stages found, tested and recorded (FINDINGS 77); the agent finishes its notes. Next: existence proof by a separate agent, using `cgpt/order15-29-stage-construction.md` (unchecked). |
 | DIRK order 16 with 26 stages (Zhang 27; lower bound 25) | `dirk/order16b/` | Cores 60-63. Continues `dirk/order16/`. |
 | Better coefficients at orders 13 (22 stages) and 14 (25 stages) | `one_more/order13_14_opt/` | Cores 52-53. As `one_more/order12_opt/`. |
 

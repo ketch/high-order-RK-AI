@@ -15,7 +15,7 @@ Best known stage counts. Bold: from this project. "Zhang" is the number stated i
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 29 | 32 | 34 | 37 | 39 |
 | Zhang | | | 17 | 20 | 23 | 26 | 31 | 34 | 38 | 42 | 46 | 51 |
-| best known | 13 | 15 | 17 | **19** | **22** | **25** | **30** | 34 | **37**\* | **41**\* | **45**\* | **49**\* |
+| best known | 13 | 15 | 17 | **19** | **22** | **25** | **29**\* | 34 | **37**\* | **41**\* | **45**\* | **49**\* |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Best known stage counts. Bold: from this project. "Zhang" is the number stated i
 | Zhang | 15 | 18 | 21 | 24 | 27 | 30 | 34 | 38 | 42 |
 | best known | 15 | 18 | **20** | **23** | 27 | 30 | 34 | **37**\* | **41**\* |
 
-\* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other bold entries, existence is proved by hand together with interval arithmetic.
+\* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other bold entries, existence is proved by hand together with interval arithmetic. At order 15 this is also done for a method with 30 stages.
 
 The methods of order 9 to 11 are due to Khashin and Moenius (9), Stepanov (10) and Zhang (11). The lower bounds in the first table are proved here from the order conditions for linear problems y′ = M(t)y alone, over every field of characteristic 0. For all order conditions, Zhang had stated the bounds at orders 9 to 12 before, over the reals; see `stage_bounds.md` for details.
 
@@ -45,7 +45,7 @@ Coefficients of the new methods:
 
 - Explicit, order 12: `realization/one_more/order12_opt/methods/` (the most practical ones) and `realization/one_more/order12_nonlinear/methods/`
 - Explicit, orders 13 and 14: `realization/one_more/order13_nonlinear/methods/`, `realization/one_more/order14_nonlinear2/methods/`
-- Explicit, order 15: `realization/moderate/cert15/erk15_30_cert.txt`
+- Explicit, order 15: `realization/one_more/order15/methods/` (29 stages, numerical) and `realization/moderate/cert15/erk15_30_cert.txt` (30 stages)
 - Explicit, orders 17 to 20: `realization/moderate/explicit2/methods/`
 - DIRK, orders 14 and 15: `realization/dirk/order14_nonlinear/methods/`, `realization/dirk/order15/methods/`
 - DIRK, orders 19 and 20: `realization/moderate/dirk2/methods/`
