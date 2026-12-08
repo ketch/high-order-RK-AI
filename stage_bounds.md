@@ -23,6 +23,7 @@ source could not be accessed.
 | 16 | 29¶ | 34 | open | stated by Zhang (§), not checked here |
 | 17, 18, 19, 20 | 32, 34, 37, 39¶ | **37, 41, 45, 49** (numerical) | open | this project, 2026-12-08: coefficients to 80 digits, all order conditions tested numerically, existence of exact methods not proved (FINDINGS 66). Stated by Zhang (§): 38, 42, 46, 51 |
 | 21 | 42¶ | **58** | open | constructed by ChatGPT for this project, 2026-12-08: exact real algebraic coefficients, hypotheses of the construction verified exactly, checked (FINDINGS 83), not peer reviewed |
+| 22 | 44¶ | **62** | open | constructed by ChatGPT for this project, 2026-12-08: as at order 21 (FINDINGS 84), checked, not peer reviewed |
 | general $p$ | $5q-11$ for $p=2q\ge12$, $5q-8$ for $p=2q+1\ge11$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes

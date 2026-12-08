@@ -16,7 +16,7 @@ Converted or modified:
 - `realization/checks/dirk_lower/zhang12_modP.json`: the 15-stage DIRK method of order 12 (`ai-generated/research/dirk12-fifteen-midpoint-real-upper`), reduced modulo a prime.
 - `zseeds.py`, `endblock.py` and `assemble.py` in `realization/moderate/dirk/` and `realization/moderate/dirk2/`, `realization/moderate/dirk/extend.py`, and `realization/moderate/dirk2/endblock20.py`: numbers, formulas and constructions from Zhang's files, programmed again here. Each file names its source.
 - `realization/moderate/explicit2/build20.py`, `build49.py`, `build49w.py`, `first9w.py` and `prefix.py`, and the methods `erk20_*.txt` in `realization/moderate/explicit2/methods/`: the first 20 or 26 stages follow Zhang's 51-stage method of order 20, rebuilt here.
-- `cgpt/order21/`: the method of order 21 uses the same dense block of 26 stages (through `build20.py`).
+- `cgpt/order21/`, `cgpt/order22/`: the methods of orders 21 and 22 use the same dense block of 26 stages (through `build20.py`).
 - `order19_37b.txt` and `order20_41.txt` in `realization/moderate/dirk2/methods/`: new DIRK methods whose last stages are built with Zhang's end blocks.
 
 Other files use or quote Zhang's results and ideas, and say so where they do.
