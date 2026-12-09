@@ -1,6 +1,6 @@
 # History of the bounds on the number of stages, as an animation
 
-`stage_bounds_history.mp4` (H.264, 1280 x 720, 30 frames per second, 109 s, 2.8 MB) shows how the bounds on the
+`stage_bounds_history.mp4` (H.264, 1280 x 720, 30 frames per second, 108 s, 2.6 MB) shows how the bounds on the
 number of stages of explicit Runge–Kutta methods developed, from Kutta (1901) to the repository high-order-RK-AI (2026-12-09).
 Each frame shows only what was known at its date, in the categories of `../stage_bounds.svg`: lower bound
 (blue), best numerical methods whose existence is not proved (green), exact methods (orange; hollow squares:
@@ -12,12 +12,14 @@ highlighted (a ring on each point and a wide pale line along the changed part, o
 strength for 1 s and then fading out over 1 s; while the highlight is on, the authors' names (from `labels.csv`)
 are shown in the plot next to it, placed so that they avoid the legend, the curves and each other. A change that
 is outside the axes when it is found is highlighted when it first comes into view (after a later zoom); one that
-never comes into view is not highlighted. The legend has no background; its text has a thin white outline. By the user's
+never comes into view is not highlighted. The legend has no background; its text has a thin white outline. The 2026 results of Zhang and of Moenius are labeled
+"Zhang (AI)" and "Moenius (AI)" (user's instruction; the column `from` of `labels.csv`); Zhang's earlier results "Zhang". By the user's
 instruction (2026-12-09), results of high-order-RK-AI are labeled by the AI model: "Astra-6.2" for the results of
 ChatGPT (`who` = "ChatGPT, for high-order-RK-AI") and "Opus 5.5" for all others (every commit of high-order-RK-AI is
 co-authored by Claude Opus 5.5). Before 2026, each change stays on screen for at least 2 s before the next change
 appears (the frame before the next change is held longer; not applied in 2026). One caption line is shown at a
-time: that of the newest result. The axes zoom out (or in) smoothly when the range of orders or stages changes;
+time: that of the newest result. The axes zoom out (or in) smoothly when the range of orders or stages changes (the top of the y-axis never moves
+down);
 time stops during these transitions. Results of high-order-RK-AI count from the time they were recorded in
 `FINDINGS.md`, before they were public. The last frame agrees with `README.md` and `../lower_bounds.txt`
 (the script checks this and stops otherwise). After the last frame the axes zoom out to order 150 and 800 stages (same
@@ -55,12 +57,12 @@ temporary folder of PNG files and then encoded.
 
 | period | one frame per | seconds per frame | duration with holds and zooms | starts at |
 |---|---|---|---|---|
-| 1901 to 2025 | year | 0.1 | 40 s | 0 s |
-| January to October 2026 | month | 0.2 | 2 s | 40 s |
-| 2026-11-01 to 2026-12-02 | day | 0.2 | 14 s | 42 s |
-| 2026-12-03 01:00 to 2026-12-07 12:00 | hour | 0.067 | 11 s | 56 s |
-| 2026-12-07 12:20 to 2026-12-09 06:00 | 20 minutes | 0.067 | 35 s | 66 s |
-| closing zoom to order 150 and hold | | | 8.5 s | 101 s |
+| 1901 to 2025 | year | 0.1 | 39 s | 0 s |
+| January to October 2026 | month | 0.2 | 2 s | 39 s |
+| 2026-11-01 to 2026-12-02 | day | 0.2 | 14 s | 41 s |
+| 2026-12-03 01:00 to 2026-12-07 12:00 | hour | 0.067 | 11 s | 55 s |
+| 2026-12-07 12:20 to 2026-12-09 06:00 | 20 minutes | 0.067 | 34 s | 66 s |
+| closing zoom to order 150 and hold | | | 8.5 s | 99.5 s |
 
 The frame of a year shows everything published in that year or earlier. When a result with a caption appears,
 the frame is held for `hold_s` seconds (0.4 to 1.7 s, at most 3 s per frame in all);

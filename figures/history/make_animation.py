@@ -145,9 +145,14 @@ def read_labels(events, formulas):
         for r in csv.DictReader(f):
             if r["type"].startswith("#"):
                 continue
-            if r["type"] not in ("who", "formula") or (r["type"], r["key"]) in out:
+            start = datetime.fromisoformat(r["from"]) if r["from"] else datetime.min.replace(tzinfo=TZ)
+            if start.tzinfo is None:
+                raise ValueError(f"time without time zone in labels.csv: {r}")
+            names = out.setdefault((r["type"], r["key"]), [])
+            if r["type"] not in ("who", "formula") or start in [a for a, _ in names]:
                 raise ValueError(f"bad or repeated row in labels.csv: {r}")
-            out[r["type"], r["key"]] = r["label"]
+            names.append((start, r["label"]))
+            names.sort(key=lambda x: x[0])
             if r["closing"]:
                 if r["type"] != "formula":
                     raise ValueError(f"closing text for a non-formula row in labels.csv: {r}")
@@ -157,6 +162,14 @@ def read_labels(events, formulas):
     if missing:
         raise ValueError(f"no row in labels.csv for {sorted(missing)}")
     return out
+
+
+def name_of(labels, kind, key, time):
+    """The label of labels.csv for this author or formula at this time (the row with the latest 'from' <= time)."""
+    names = [lab for start, lab in labels[kind, key] if start <= time]
+    if not names:
+        raise ValueError(f"no label in labels.csv for {kind} {key!r} at {time}")
+    return names[-1]
 
 
 def read_schedule():
@@ -320,7 +333,7 @@ def change_groups(events, formulas, labels, prev_t, new, prev_state, st, t):
     cur = prev_state
     runs = []
     for e in sorted(new, key=lambda e: e.time):
-        lab = labels["who", e.who]
+        lab = name_of(labels, "who", e.who, e.time)
         if runs and runs[-1][0] == lab:
             runs[-1][1].append(e)
         else:
@@ -336,7 +349,8 @@ def change_groups(events, formulas, labels, prev_t, new, prev_state, st, t):
         cur = nxt
     for i in changes(prev_state, st):
         if i[0] == "formula":
-            groups.setdefault(labels["formula", i[1]], []).append(i)
+            x = {f.id: f for f in st.formulas}[i[1]]
+            groups.setdefault(name_of(labels, "formula", x.id, x.time), []).append(i)
     return list(groups.items())
 
 
@@ -396,6 +410,8 @@ def build_shots(events, formulas, labels, schedule):
         st = known_state(events, formulas, t)
         st.formulas = [x for x in st.formulas if x.id not in closing_only]  # those are drawn only at the end
         lims = limits(st)
+        if prev_lims is not None:  # the top of the plot never moves down
+            lims = (lims[0], max(lims[1], prev_lims[1]))
         groups = change_groups(events, formulas, labels, prev_t, new, prev_st, st, t) if new or prev_st is None else []
         # A highlight starts when its items are first inside the axes (at once, or after a later zoom); items that
         # are never inside the axes get none. A delayed appearance counts as a change for the pause rule.
