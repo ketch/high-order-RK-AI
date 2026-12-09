@@ -130,7 +130,9 @@ the manager has copied them.
   workstation `~/rk_msolve/inst/bin/msolve` (now a link to `inst_master`; the old 0.11.0 is `inst_v0.11.0`),
   laptop Homebrew `msolve HEAD-f5216f9`. Both tested on coefficients 2^31-1, 2^31, 2^32+1, 2^64+3. With any
   other msolve, reduce coefficients modulo the prime before writing the input file. Earlier [M] results from
-  msolve over prime fields with unreduced coefficients >= 2^31 are suspect.
+  msolve over prime fields with unreduced coefficients >= 2^31 are suspect. Audit of all `.ms` inputs in the repository and on the workstation
+  (2026-12-09, `realization/checks/msolve_audit/AUDIT.md`): no committed result is affected; of 85 affected inputs rerun,
+  3 changed, and the only changed statement was in an uncommitted note (`one_more/order14_proof4`, A1 for Ia-F2), now corrected.
 
 ## Literature
 
