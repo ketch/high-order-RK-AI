@@ -1,0 +1,15 @@
+A000081 1..12: [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842, 4766]
+p=10: N_p=1205 (1.205e+03) generic l_p >= 49;  2^(p-1)=512, generic in G_cat >= 32
+p=12: N_p=7813 (7.813e+03) generic l_p >= 125;  2^(p-1)=2048, generic in G_cat >= 64
+p=15: N_p=141083 (1.411e+05) generic l_p >= 531;  2^(p-1)=16384, generic in G_cat >= 181
+p=20: N_p=20247374 (2.025e+07) generic l_p >= 6364;  2^(p-1)=524288, generic in G_cat >= 1024
+p=31: N_p=1547867058882 (1.548e+12) generic l_p >= 1759470;  2^(p-1)=1073741824, generic in G_cat >= 46341
+1 1 1 caterpillars: 1 2^(n-2)= 1
+2 1 1 caterpillars: 1 2^(n-2)= 1
+3 2 2 caterpillars: 2 2^(n-2)= 2
+4 4 4 caterpillars: 4 2^(n-2)= 4
+5 9 9 caterpillars: 8 2^(n-2)= 8
+6 20 20 caterpillars: 16 2^(n-2)= 16
+7 48 48 caterpillars: 32 2^(n-2)= 32
+8 115 115 caterpillars: 64 2^(n-2)= 64
+9 286 286 caterpillars: 128 2^(n-2)= 128
