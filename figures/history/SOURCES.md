@@ -104,7 +104,9 @@ its heading has its first commit on that day, except items 23 ("2026-12-03/04", 
 of items 49, 151, 163 were added in the same commit as the item; the files of item 30 one and a half hours
 earlier. So the dates are when results were recorded, at most a few hours after they were found. The dates in
 `MANAGER_STATE.md`, `realization/SUPERVISOR_STATE.md` and the notes were not needed. Results constructed by
-ChatGPT for high-order-RK-AI (`cgpt/`) are dated by their FINDINGS items like the others.
+ChatGPT for high-order-RK-AI (`cgpt/`) are dated by their FINDINGS items like the others. In the animation, results of high-order-RK-AI
+are labeled by the AI model, by the user's instruction (2026-12-09): "Astra-6.2" for the results of ChatGPT and
+"Opus 5.5" for all others (every commit of high-order-RK-AI is co-authored by Claude Opus 5.5); see `labels.csv`.
 
 **Time zones.** Commit times of high-order-RK-AI are in UTC+3, Zhang's in UTC-8; both are kept as written in
 `events.csv`. The animation shows all times in UTC+3.

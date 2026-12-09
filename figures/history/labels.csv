@@ -1,42 +1,44 @@
-type,key,label
-# Short author labels shown in the plot next to the points that a result changes (presentation only; make_animation.py).,,
-# type who: the column who of events.csv; type formula: the column id of formulas.csv. An empty label means no name is shown (results of high-order-RK-AI).,,
-who,elementary,
-who,W. Kutta,Kutta
-who,E. J. Nystrom,Nyström
-who,A. Huta,Huťa
-who,"F. Ceschino, J. Kuntzmann",Ceschino & Kuntzmann
-who,J. C. Butcher,Butcher
-who,E. B. Shanks,Shanks
-who,E. Fehlberg,Fehlberg
-who,J. H. Verner,Verner
-who,A. R. Curtis,Curtis
-who,"G. J. Cooper, J. H. Verner",Cooper & Verner
-who,E. Hairer,Hairer
-who,H. Ono,Ono
-who,S. Khashin,Khashin
-who,T. Feagin,Feagin
-who,M. Stepanov,Stepanov
-who,D. K. Zhang,Zhang
-who,M. Moenius,Moenius
-who,high-order-RK-AI,
-who,"ChatGPT, for high-order-RK-AI",
-formula,butcher1965,Butcher
-formula,butcher1975,Butcher
-formula,cooper_verner1972,Cooper & Verner
-formula,verner1978,Verner
-formula,butcher1985,Butcher
-formula,zhang_b9d675c,Zhang
-formula,moenius_lower,Moenius
-formula,moenius_upper,Moenius
-formula,findings_29,
-formula,findings_29b,
-formula,findings_42,
-formula,findings_47,
-formula,findings_49,
-formula,findings_50,
-formula,findings_55,
-formula,findings_153,
-formula,findings_160,
-formula,findings_163,
-formula,findings_164,
+type,key,label,closing
+# Short author labels shown in the plot next to the points that a result changes (presentation only; make_animation.py).,,,
+# type who: the column who of events.csv; type formula: the column id of formulas.csv. An empty label means no name is shown. Results of high-order-RK-AI are labeled by the AI model (user's instruction 2026-12-09): Astra-6.2 for the results of ChatGPT and Opus 5.5 (Claude Opus 5.5; all commits of high-order-RK-AI are co-authored by it) for the others.,,,
+# closing: text written next to the dashed curve in the closing picture (author: formula in mathtext; q = floor(p/2) as in formulas.csv). Needed for every formula shown there.,,,
+who,elementary,,
+who,W. Kutta,Kutta,
+who,E. J. Nystrom,Nyström,
+who,A. Huta,Huťa,
+who,"F. Ceschino, J. Kuntzmann",Ceschino & Kuntzmann,
+who,J. C. Butcher,Butcher,
+who,E. B. Shanks,Shanks,
+who,E. Fehlberg,Fehlberg,
+who,J. H. Verner,Verner,
+who,A. R. Curtis,Curtis,
+who,"G. J. Cooper, J. H. Verner",Cooper & Verner,
+who,E. Hairer,Hairer,
+who,H. Ono,Ono,
+who,S. Khashin,Khashin,
+who,T. Feagin,Feagin,
+who,M. Stepanov,Stepanov,
+who,D. K. Zhang,Zhang,
+who,M. Moenius,Moenius,
+who,high-order-RK-AI,Opus 5.5,
+who,"ChatGPT, for high-order-RK-AI",Astra-6.2,
+formula,butcher1965,Butcher,
+formula,butcher1975,Butcher,
+formula,cooper_verner1972,Cooper & Verner,
+formula,verner1978,Verner,
+formula,butcher1985,Butcher,
+formula,zhang_b9d675c,Zhang,
+formula,moenius_lower,Moenius,Moenius: $(2/3)q^{3/2}-(3/2)p$
+formula,moenius_upper,Moenius,"Moenius: $201p^{3/2}$"
+formula,findings_29,Opus 5.5,
+formula,findings_29b,Opus 5.5,
+formula,findings_42,Opus 5.5,
+formula,findings_47,Opus 5.5,
+formula,findings_49,Opus 5.5,
+formula,findings_50,Opus 5.5,Opus 5.5: $(2/3)(q-3)^{3/2}-q/2$
+formula,findings_55,Opus 5.5,Opus 5.5: $(2/3)p^{3/2}+4p$
+formula,findings_153,Opus 5.5,
+formula,findings_160,Opus 5.5,
+formula,findings_163,Opus 5.5,
+formula,findings_164,Opus 5.5,"Opus 5.5: $6q-18$ for $p=2q\geq 18$,
+$6q-14$ or $6q-15$ for $p=2q+1\geq 19$ ($q$ even or odd)"
