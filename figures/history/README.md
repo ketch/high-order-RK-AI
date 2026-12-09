@@ -1,6 +1,6 @@
 # History of the bounds on the number of stages, as an animation
 
-`stage_bounds_history.mp4` (H.264, 1280 x 720, 30 frames per second, 109 s, 2.7 MB) shows how the bounds on the
+`stage_bounds_history.mp4` (H.264, 1280 x 720, 30 frames per second, 109 s, 2.8 MB) shows how the bounds on the
 number of stages of explicit Runge–Kutta methods developed, from Kutta (1901) to the repository high-order-RK-AI (2026-12-09).
 Each frame shows only what was known at its date, in the categories of `../stage_bounds.svg`: lower bound
 (blue), best numerical methods whose existence is not proved (green), exact methods (orange; hollow squares:
@@ -10,7 +10,9 @@ it was found); they are clipped to the axes, which do not zoom out for them; the
 bound" and "global upper bound (construction)". The points and curve segments that a result changes are
 highlighted (a ring on each point and a wide pale line along the changed part, or along a new dashed curve), at full
 strength for 1 s and then fading out over 1 s; while the highlight is on, the authors' names (from `labels.csv`)
-are shown in the plot next to it, placed so that they avoid the legend, the curves and each other. By the user's
+are shown in the plot next to it, placed so that they avoid the legend, the curves and each other. A change that
+is outside the axes when it is found is highlighted when it first comes into view (after a later zoom); one that
+never comes into view is not highlighted. The legend has no background; its text has a thin white outline. By the user's
 instruction (2026-12-09), results of high-order-RK-AI are labeled by the AI model: "Astra-6.2" for the results of
 ChatGPT (`who` = "ChatGPT, for high-order-RK-AI") and "Opus 5.5" for all others (every commit of high-order-RK-AI is
 co-authored by Claude Opus 5.5). Before 2026, each change stays on screen for at least 2 s before the next change

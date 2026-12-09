@@ -34,6 +34,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib import patheffects
 from matplotlib.ticker import MaxNLocator
 
 HERE = Path(__file__).resolve().parent
@@ -389,13 +390,25 @@ def build_shots(events, formulas, labels, schedule):
 
     shots, active, lights, clock, prev_t, prev_lims, prev_st = [], [], [], 0.0, None, None, None
     last_change = None  # clock at which the last visible change appeared
+    pending = []  # [(label, items)]: changes not yet inside the axes
     for t, label, sec in frames:
         new = [e for e in events if (prev_t is None or e.time > prev_t) and e.time <= t]
         st = known_state(events, formulas, t)
         st.formulas = [x for x in st.formulas if x.id not in closing_only]  # those are drawn only at the end
         lims = limits(st)
         groups = change_groups(events, formulas, labels, prev_t, new, prev_st, st, t) if new or prev_st is None else []
-        visible = any(visible_item(i, st, lims) for _, items in groups for i in items)
+        # A highlight starts when its items are first inside the axes (at once, or after a later zoom); items that
+        # are never inside the axes get none. A delayed appearance counts as a change for the pause rule.
+        start, waiting = [], []
+        for lab, items in pending + groups:
+            items = [i for i in items if still_valid(i, st)]
+            vis = [i for i in items if visible_item(i, st, lims)]
+            if vis:
+                start.append((lab, vis))
+            if len(vis) < len(items):
+                waiting.append((lab, [i for i in items if i not in vis]))
+        pending = waiting
+        visible = bool(start)
         if visible and t < pause_until and last_change is not None and clock - last_change < pause_s:
             pad = round(FPS * (pause_s - (clock - last_change)))  # keep the previous change on screen longer
             shots[-1].frames += pad
@@ -410,7 +423,7 @@ def build_shots(events, formulas, labels, schedule):
                 mid = tuple(a + w * (b - a) for a, b in zip(prev_lims, lims))
                 shots.append(Shot(last.time, last.label, last.state, mid, last.captions, 1, clock=clock + (k - 1) / FPS))
             clock += n / FPS
-        for lab, items in groups:
+        for lab, items in start:
             lights.append(Highlight(clock, lab, items))
         if visible:
             last_change = clock
@@ -734,8 +747,9 @@ def draw(shot, path):
         handles.insert(0, plt.Line2D([], [], color=ORANGE, label="global upper bound (construction)", **DASHED))
     if "lower" in dashed:
         handles.append(plt.Line2D([], [], color=BLUE, label="global lower bound", **DASHED))
-    leg = ax.legend(handles=handles, loc="upper left", fontsize=11.5, facecolor="white", edgecolor="none",
-                    framealpha=1, labelspacing=0.35)
+    leg = ax.legend(handles=handles, loc="upper left", fontsize=11.5, frameon=False, labelspacing=0.35)
+    for txt in leg.get_texts():  # transparent legend: a thin white outline keeps the text readable over curves
+        txt.set_path_effects([patheffects.withStroke(linewidth=3, foreground="white")])
     leg.set_zorder(9)
     ax.set_xlabel("order p", fontsize=13)
     ax.set_ylabel("number of stages", fontsize=13)
