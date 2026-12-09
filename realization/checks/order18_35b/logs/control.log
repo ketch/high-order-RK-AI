@@ -1,0 +1,22 @@
+CONTROL X2 5 2,2,1,0 drop=4
+X2 D = 5 (2, 2, 1, 0) target n2^2 w1^1 f^1 w2^1  rows 234 columns 240 nnz 906 largest coefficient 2^16 build 0.0 s
+  rank mod 2147483587 = 186  k = n-R = 54  structural fill 930  0.0 s
+  target in the row space mod p1: False  nonzero entries of K mod p1: 1442
+CONTROL X3 5 2,2,2,2 drop=4
+X3 D = 5 (2, 2, 2, 2) target n2^2 w1^1 f^1 w2^2 w3^2  rows 1800 columns 1800 nnz 13800 largest coefficient 2^18 build 0.0 s
+  rank mod 2147483587 = 1392  k = n-R = 408  structural fill 21870  0.0 s
+  target in the row space mod p1: False  nonzero entries of K mod p1: 57643
+CONTROL X1 7 2,2,2,6 drop=1
+X1 D = 7 (2, 2, 2, 6) target n2^2 w1^1 b^1 w2^2 w3^6  rows 24050 columns 15750 nnz 132250 largest coefficient 2^22 build 0.2 s
+  rank mod 2147483587 = 15023  k = n-R = 727  structural fill 1601636  0.7 s
+  target in the row space mod p1: False  nonzero entries of K mod p1: 6068471
+CONTROL X3 7 2,2,2,10 drop=1
+X3 D = 7 (2, 2, 2, 10) target n2^2 w1^1 f^1 w2^2 w3^10  rows 23000 columns 16500 nnz 181000 largest coefficient 2^29 build 0.2 s
+  rank mod 2147483587 = 15750  k = n-R = 750  structural fill 2857164  1.6 s
+  target in the row space mod p1: False  nonzero entries of K mod p1: 7687618
+CONTROL X2 8 2,2,2,0 drop=2
+X2 D = 8 (2, 2, 2, 0) target n2^2 w1^1 f^1 w2^2  rows 2640 columns 2100 nnz 15840 largest coefficient 2^27 build 0.0 s
+  rank mod 2147483587 = 1910  k = n-R = 190  structural fill 84308  0.0 s
+  target in the row space mod p1: False  nonzero entries of K mod p1: 238808
+X1 D = 8 (2, 2, 3, 8) target n2^2 w1^1 b^1 w2^3 w3^8  rows 92400 columns 56700 nnz 724800 largest coefficient 2^24 build 0.8 s
+  rank mod 2147483587 = 54960  k = n-R = 1740  structural fill 18728096  30.9 s

@@ -1,0 +1,44 @@
+P = 5
+ one end: solutions (up to scaling) 5692600:  X1 48240  X2 542160  X3 1636380  none of the three forms 3465820;  signatures 49728, without X-form 33924
+ stages 16, 17, 18, b != 0: (z = c_16, y = c_17, x = another node)
+     nodes z y x  couplings
+     nodes z y y  couplings 18-17
+     nodes z y z  couplings 18-16
+     nodes z z 0  couplings 17-16 18-16 18-17
+     nodes z z 0  couplings 17-16 18-17
+     nodes z z x  couplings 17-16
+     nodes z z x  couplings 17-16 18-16 18-17
+     nodes z z x  couplings 17-16 18-17
+ stages 16, 17, 18, b = 0: (o: nu = 0, *: nu != 0)
+     nodes 0* 0* xo  couplings 17-16
+     nodes 0* 0* xo  couplings 17-16 18-16 18-17
+     nodes 0* 0* xo  couplings 17-16 18-17
+     nodes 0* 0o xo  couplings 17-16
+     nodes 0* 0o xo  couplings 17-16 18-16 18-17
+     nodes 0* yo 0*  couplings 18-16
+     nodes 0* yo 0o  couplings 18-16
+     nodes 0* yo xo  couplings
+     nodes 0* yo y*  couplings 18-17
+     nodes 0o yo x*  couplings 18-16 18-17
+     nodes 0o yo y*  couplings 18-17
+     nodes zo 0* 0*  couplings 18-17
+     nodes zo 0* 0o  couplings 18-17
+     nodes zo 0* xo  couplings
+     nodes zo 0* z*  couplings 18-16
+     nodes zo 0o x*  couplings 18-16 18-17
+     nodes zo 0o z*  couplings 18-16
+     nodes zo yo 0*  couplings
+     nodes zo yo x*  couplings 18-16 18-17
+     nodes zo yo y*  couplings 18-17
+     nodes zo yo z*  couplings 18-16
+     nodes zo z* 0*  couplings 17-16
+     nodes zo z* 0o  couplings 17-16
+     nodes zo z* xo  couplings 17-16
+ both ends without X-form: signatures 840, after the exchanges 0
+ both ends, X-forms allowed (control): signatures 2244, after the exchanges 192
+     nodes 0 0 2 3 4  couplings 17-16 18-16 18-17 19-16 19-17 20-17
+     nodes 0 0 2 3 4  couplings 17-16 18-16 18-17 19-17 20-16 20-17
+     nodes 0 0 2 3 4  couplings 17-16 18-17 19-16 19-17 20-16 20-17
+     nodes 0 0 2 3 4  couplings 17-16 18-16 18-17 19-16 19-17 20-16 20-17
+     nodes 0 0 2 4 3  couplings 17-16 18-16 18-17 19-16 19-17 20-17
+     nodes 0 0 2 4 3  couplings 17-16 18-16 18-17 19-17 20-16 20-17

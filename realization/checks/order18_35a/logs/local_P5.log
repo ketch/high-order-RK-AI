@@ -1,0 +1,42 @@
+P = 5: leaves 20321900, solutions at one end 2287020
+  configurations (nodes, couplings) at one end: 498100
+  configurations that satisfy both ends: 240 (h of the form X1 in 120, X2 or X3 in 30)
+  without any of the forms X1, X2, X3 at both ends: 0
+  13.2 s
+P = 5 (fast): stages 16..19 at one end: 125840 solutions, 4828 configurations, 0.1 s
+  glued configurations tested: 141476
+  configurations that satisfy both ends: 240 (h of the form X1 in 120, X2 or X3 in 30)
+  without any of the forms X1, X2, X3 at both ends: 0
+  1.4 s
+P = 5 noEx: leaves 23749100, solutions at one end 3604240
+  configurations (nodes, couplings) at one end: 530640
+  configurations that satisfy both ends: 4356 (h of the form X1 in 336, X2 or X3 in 1152)
+  without any of the forms X1, X2, X3 at both ends: 2472
+   example: nodes 2 2 4 4 1  couplings a(17,16)=1 a(18,16)=1 a(18,17)=4 a(19,17)=1 a(19,18)=1 a(20,17)=1
+   example: nodes 2 2 4 4 0  couplings a(17,16)=1 a(18,16)=1 a(18,17)=4 a(19,17)=1 a(19,18)=1 a(20,16)=1 a(20,17)=2
+   example: nodes 2 2 4 4 3  couplings a(17,16)=1 a(18,16)=1 a(18,17)=4 a(19,16)=1 a(19,17)=1 a(19,18)=2 a(20,16)=1 a(20,17)=3
+   example: nodes 2 2 4 4 1  couplings a(17,16)=1 a(18,16)=1 a(18,17)=4 a(19,16)=1 a(19,17)=1 a(19,18)=2 a(20,17)=1
+  11.1 s
+P = 5 noEx (fast): stages 16..19 at one end: 147260 solutions, 5096 configurations, 0.1 s
+  glued configurations tested: 157871
+  configurations that satisfy both ends: 4356 (h of the form X1 in 336, X2 or X3 in 1152)
+  without any of the forms X1, X2, X3 at both ends: 2472
+   example: nodes 2 2 4 4 0  couplings a(17,16)=1 a(18,16)=1 a(18,17)=4 a(19,16)=1 a(19,17)=1 a(19,18)=2 a(20,16)=1 a(20,17)=2
+   example: nodes 2 2 4 4 1  couplings a(17,16)=1 a(18,16)=1 a(18,17)=4 a(19,16)=1 a(19,17)=1 a(19,18)=2 a(20,17)=1
+   example: nodes 2 2 4 4 3  couplings a(17,16)=1 a(18,16)=1 a(18,17)=4 a(19,16)=1 a(19,17)=1 a(19,18)=2 a(20,16)=1 a(20,17)=3
+   example: nodes 2 2 4 4 0  couplings a(17,16)=1 a(18,16)=1 a(18,17)=4 a(19,16)=1 a(19,18)=1 a(20,16)=1 a(20,17)=2
+  1.0 s
+P = 5 no20: leaves 20321900, solutions at one end 11336720
+  configurations (nodes, couplings) at one end: 977804
+  configurations that satisfy both ends: 21162 (h of the form X1 in 492, X2 or X3 in 6705)
+  without any of the forms X1, X2, X3 at both ends: 10335
+   example: nodes 4 2 2 3 3  couplings a(18,17)=1 a(19,17)=1 a(19,18)=3 a(20,17)=1 a(20,18)=4 a(20,19)=1
+   example: nodes 4 2 2 3 3  couplings a(18,17)=1 a(19,17)=1 a(19,18)=3 a(20,18)=1 a(20,19)=1
+   example: nodes 4 2 2 3 3  couplings a(18,17)=1 a(19,17)=1 a(19,18)=3 a(20,17)=1 a(20,18)=2 a(20,19)=4
+   example: nodes 4 2 2 3 3  couplings a(18,17)=1 a(19,17)=1 a(19,18)=3 a(20,17)=1 a(20,19)=2
+  31.4 s
+P = 5 noE: leaves 20321900, solutions at one end 3257740
+  configurations (nodes, couplings) at one end: 506896
+  configurations that satisfy both ends: 840 (h of the form X1 in 120, X2 or X3 in 630)
+  without any of the forms X1, X2, X3 at both ends: 0
+  13.1 s

@@ -22,7 +22,7 @@ source could not be accessed.
 | 15 | 27¶ | **28** | open | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with interval arithmetic, checked (FINDINGS 82), not peer reviewed; stored to 129 digits. Before that: 30 (FINDINGS 68), 31 stated by Zhang (§) |
 | 16 | 30¶ | **31** | open | lower: FINDINGS 151. Upper: this project, 2026-12-08: found numerically (FINDINGS 95); existence of a method with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 137), not peer reviewed. Before that: 34, stated by Zhang (§) |
 | 17 | 32¶ | **35** | open | this project, 2026-12-08: found numerically (FINDINGS 132); existence of methods with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 145), not peer reviewed. Stated by Zhang (§): 38 |
-| 18 | 35¶ | **39** | open | this project, 2026-12-08: found numerically (FINDINGS 142); existence of a method with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 148), not peer reviewed. Before that, exact: 40 (FINDINGS 122). Stated by Zhang (§): 42 |
+| 18 | 36¶ | **39** | open | this project, 2026-12-08: found numerically (FINDINGS 142); existence of a method with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 148), not peer reviewed. Before that, exact: 40 (FINDINGS 122). Stated by Zhang (§): 42 |
 | 19 | 39¶ | **43** | open | this project, 2026-12-08: found numerically (FINDINGS 144); existence of a method with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 149), not peer reviewed. Before that, exact: 44 (FINDINGS 122). Stated by Zhang (§): 46 |
 | 20 | 42¶ | **47** | open | this project, 2026-12-08: found numerically (FINDINGS 127); existence of a method with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 146), not peer reviewed. Stated by Zhang (§): 51 |
 | 21 | 46¶ | **52** | open | this project, 2026-12-08: found numerically (FINDINGS 115); existence of a method with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 138), not peer reviewed. Before that, exact: 56 (FINDINGS 85) |
@@ -34,7 +34,7 @@ source could not be accessed.
 | 27 | 63¶ | **83** | open | this project, 2026-12-08: found numerically (FINDINGS 134); existence of a method with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 159), not peer reviewed. Before that, exact: 88 (FINDINGS 92) |
 | 28, 29, 30 | 66, 70, 72¶ | **88, 94, 100** (numerical) | open | this project, 2026-12-08: coefficients to 80 digits, all order conditions tested numerically, existence of exact methods not proved (FINDINGS 156, 140, 152). With exact real algebraic coefficients: 94, 100, 106, constructed by ChatGPT for this project (FINDINGS 123) |
 | 31 | 75¶ | **107** (numerical) | open | this project, 2026-12-08: as at order 28, 110 digits (FINDINGS 162). Before that: 113, numerical, constructed by ChatGPT for this project (FINDINGS 113). With exact real algebraic coefficients: 116, also by ChatGPT (FINDINGS 112). Not peer reviewed |
-| general $p$ | $6q-18$ for $p=2q\ge20$, $6q-14$ ($q$ even) or $6q-15$ ($q$ odd) for $p=2q+1\ge19$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
+| general $p$ | $6q-18$ for $p=2q\ge18$, $6q-14$ ($q$ even) or $6q-15$ ($q$ odd) for $p=2q+1\ge19$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes
 
@@ -45,13 +45,13 @@ source could not be accessed.
 
   | order $p$ | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
   |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-  | stages | 6 | 7 | 9 | 11 | 13 | 15 | 17 | 19 | 22 | $\ge 24$ | $\ge 27$ | $\ge 30$ | $\ge 32$ | $\ge 35$ | $\ge 39$ | $\ge 42$ |
+  | stages | 6 | 7 | 9 | 11 | 13 | 15 | 17 | 19 | 22 | $\ge 24$ | $\ge 27$ | $\ge 30$ | $\ge 32$ | $\ge 36$ | $\ge 39$ | $\ge 42$ |
 
   In general $5q-11$ for $p=2q\ge12$ and $5q-8$ for $p=2q+1\ge11$ (FINDINGS 49, `realization/growth/PROOF.md`).
   At order 16 this gives 29; a separate proof excludes 29 stages (2026-12-08, FINDINGS 151, `realization/one_more/order16_29b/NOTES.md`, three separate checks).
   From order 18 on the bounds are larger: 35 at order 18, $5q-9$ for $p=2q\ge20$ and $5q-6$ for $p=2q+1\ge19$ (2026-12-08, FINDINGS 153, `realization/growth9b/NOTES.md`, two separate checks of the whole proof).
   From order 22 on they are larger again: $6q-19$ for $p=2q\ge18$ and $6q-16$ for $p=2q+1\ge19$, one more if $q$ is odd (2026-12-08, FINDINGS 160, `realization/growth10/NOTES.md`, two separate checks, which also closed two gaps). From order 32 on a further theorem gives more (2026-12-08, FINDINGS 161, `realization/growth11/NOTES.md`, two separate checks).
-  At orders 20, 21, 22, 24, 25, 26, 28, 29 and 30 the bounds are one or two larger than that (2026-12-09, FINDINGS 163, `realization/growth12/NOTES.md`, two separate checks). In formulas: $6q-18$ for $p=2q\ge20$; $6q-14$ for even $q$ and $6q-15$ for odd $q$, $p=2q+1\ge19$.
+  At orders 20, 21, 22, 24, 25, 26, 28, 29 and 30 the bounds are one or two larger than that (2026-12-09, FINDINGS 163, `realization/growth12/NOTES.md`, two separate checks). At order 18 a separate proof excludes 35 stages (2026-12-09, FINDINGS 164, `realization/one_more/order18_35/NOTES.md`, two separate checks). In formulas: $6q-18$ for $p=2q\ge18$; $6q-14$ for even $q$ and $6q-15$ for odd $q$, $p=2q+1\ge19$.
   The number of stages grows faster than linearly: at least $\frac23(q-3)^{3/2}-\frac q2$ with $q=\lfloor p/2\rfloor$
   (FINDINGS 50, `realization/superlinear/PROOF.md`). This formula is larger than the linear bounds at $p=148$ and from $p=150$ on; the count behind it, combined with that of FINDINGS 49, improves them from $p=62$ on. A longer argument improves them from $p=32$ on (FINDINGS 51,
   `realization/superlinear/step_two/NOTES.md`); together with FINDINGS 153, 160 and 161 it gives 106 at order 40 and 340 at order 100 (all orders up to 100: `figures/lower_bounds.txt`).

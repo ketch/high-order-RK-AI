@@ -1,0 +1,47 @@
+== s47-p20.txt n = 47  defect of bA = b(1-C): 1e-75
+  right d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-10 / 1e-69  statements that fail: none  worst residual 1e-68 (Zu) 
+     order of v0 1  xy = 0.38626  b = 17.337  u_16 rel. 1e-1  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O''  nodes 16..21 0.540366 0.613351 0.540366 0.927612 1.04069 0.45028  couplings that (SC) covers: 18:{16} c = c_16
+    order of stages (17, 16, 18): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-10 / 1e-69  statements that fail: none  worst residual 1e-68 (Zu) 
+     order of v0 1  xy = 0.38626  b = 17.337  u_16 rel. 1e-2  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O''  nodes 16..21 0.613351 0.540366 0.540366 0.927612 1.04069 0.45028  couplings that (SC) covers: 18:{17} c = c_17
+    order of stages (16, 18, 17): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-10 / 1e-69  statements that fail: none  worst residual 1e-68 (Zu) 
+     order of v0 1  xy = 0.38626  b = 17.337  u_16 rel. 1e-1  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE A  nodes 16..21 0.540366 0.540366 0.613351 0.927612 1.04069 0.45028  couplings that (SC) covers: 17:{16} c = c_16
+== s56-p22.txt n = 56  defect of bA = b(1-C): 1e-82
+  right d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-7 / 1e-79  statements that fail: none  worst residual 1e-77 ((4.1)) 
+     order of v0 1  xy = 0.41826  b = 18.041  u_16 rel. 1e-1  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O''  nodes 16..21 0.621129 0.0315734 0.621129 -0.143855 0.965426 0.355666  couplings that (SC) covers: 18:{16} c = c_16
+    order of stages (17, 16, 18): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-7 / 1e-79  statements that fail: none  worst residual 1e-77 (Zu) 
+     order of v0 1  xy = 0.41826  b = 18.041  u_16 rel. 1e-5  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O''  nodes 16..21 0.0315734 0.621129 0.621129 -0.143855 0.965426 0.355666  couplings that (SC) covers: 18:{17} c = c_17
+    order of stages (16, 18, 17): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-7 / 1e-79  statements that fail: none  worst residual 1e-77 ((4.1)) 
+     order of v0 1  xy = 0.41826  b = 18.041  u_16 rel. 1e-1  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE A  nodes 16..21 0.621129 0.621129 0.0315734 -0.143855 0.965426 0.355666  couplings that (SC) covers: 17:{16} c = c_16
+== s65-p24.txt n = 65  defect of bA = b(1-C): 1e-101
+  right d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-13 / 1e-95  statements that fail: none  worst residual 1e-93 (ZB) 
+     order of v0 1  xy = 0.49913  b = 19.708  u_16 rel. 1e-8  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O  nodes 16..21 -0.290879 0.0891765 0.793404 -0.0778669 0.189414 0.852871  couplings that (SC) covers: 19:{16,17,18} c new 20:{16,17,18} c new
+    order of stages (17, 16, 18): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-13 / 1e-94  statements that fail: none  worst residual 1e-93 (ZB) 
+     order of v0 1  xy = 0.49913  b = 19.708  u_16 rel. 1e-6  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O  nodes 16..21 0.0891765 -0.290879 0.793404 -0.0778669 0.189414 0.852871  couplings that (SC) covers: 19:{16,17,18} c new 20:{16,17,18} c new
+    order of stages (16, 18, 17): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-13 / 1e-95  statements that fail: none  worst residual 1e-93 (ZB) 
+     order of v0 1  xy = 0.49913  b = 19.708  u_16 rel. 1e-8  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O  nodes 16..21 -0.290879 0.793404 0.0891765 -0.0778669 0.189414 0.852871  couplings that (SC) covers: 19:{16,17,18} c new 20:{16,17,18} c new
+    order of stages (18, 16, 17): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-13 / 1e-94  statements that fail: none  worst residual 1e-93 (ZB) 
+     order of v0 1  xy = 0.49913  b = 19.708  u_16 rel. 1e-2  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O  nodes 16..21 0.793404 -0.290879 0.0891765 -0.0778669 0.189414 0.852871  couplings that (SC) covers: 19:{16,17,18} c new 20:{16,17,18} c new
+    order of stages (18, 17, 16): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-13 / 1e-94  statements that fail: none  worst residual 1e-93 (ZB) 
+     order of v0 1  xy = 0.49913  b = 19.708  u_16 rel. 1e-2  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O  nodes 16..21 0.793404 0.0891765 -0.290879 -0.0778669 0.189414 0.852871  couplings that (SC) covers: 19:{16,17,18} c new 20:{16,17,18} c new
+    order of stages (17, 18, 16): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-13 / 1e-94  statements that fail: none  worst residual 1e-93 (ZB) 
+     order of v0 1  xy = 0.49913  b = 19.708  u_16 rel. 1e-6  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O  nodes 16..21 0.0891765 0.793404 -0.290879 -0.0778669 0.189414 0.852871  couplings that (SC) covers: 19:{16,17,18} c new 20:{16,17,18} c new
+== s21_52_b.txt n = 52  defect of bA = b(1-C): 1e-71
+  right d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-11 / 1e-64  statements that fail: none  worst residual 1e-61 (ZB) 
+     order of v0 1  xy = 0.02262  b = 4.6021  u_16 rel. 1e-2  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O''  nodes 16..21 0.0679436 0.0720414 0.0679436 0.578401 0.564293 1.44328  couplings that (SC) covers: 18:{16} c = c_16
+    order of stages (17, 16, 18): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-11 / 1e-64  statements that fail: none  worst residual 1e-61 (ZB) 
+     order of v0 1  xy = 0.02262  b = 4.6021  u_16 rel. 1e-2  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O''  nodes 16..21 0.0720414 0.0679436 0.0679436 0.578401 0.564293 1.44328  couplings that (SC) covers: 18:{17} c = c_17
+    order of stages (16, 18, 17): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-11 / 1e-64  statements that fail: none  worst residual 1e-61 (ZB) 
+     order of v0 1  xy = 0.02262  b = 4.6021  u_16 rel. 1e-2  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE A  nodes 16..21 0.0679436 0.0679436 0.0720414 0.578401 0.564293 1.44328  couplings that (SC) covers: 17:{16} c = c_16
+== s76-p26.txt n = 76  defect of bA = b(1-C): 1e-93
+  right d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-11 / 1e-84  statements that fail: none  worst residual 1e-82 (ZB) 
+     order of v0 1  xy = 0.35976  b = 16.732  u_16 rel. 1e-1  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O  nodes 16..21 0.289867 0.312565 0.456849 0.243767 0.347972 0.474589  couplings that (SC) covers: 19:{16,17,18} c new 20:{16,17,18} c new
+    order of stages (17, 16, 18): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-11 / 1e-84  statements that fail: none  worst residual 1e-82 (ZB) 
+     order of v0 1  xy = 0.35976  b = 16.732  u_16 rel. 1e-1  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O  nodes 16..21 0.312565 0.289867 0.456849 0.243767 0.347972 0.474589  couplings that (SC) covers: 19:{16,17,18} c new 20:{16,17,18} c new
+    order of stages (16, 18, 17): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-11 / 1e-84  statements that fail: none  worst residual 1e-82 (ZB) 
+     order of v0 1  xy = 0.35976  b = 16.732  u_16 rel. 1e-1  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O  nodes 16..21 0.289867 0.456849 0.312565 0.243767 0.347972 0.474589  couplings that (SC) covers: 19:{16,17,18} c new 20:{16,17,18} c new
+    order of stages (18, 16, 17): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-11 / 1e-84  statements that fail: none  worst residual 1e-82 (ZB) 
+     order of v0 1  xy = 0.35976  b = 16.732  u_16 rel. 1e-2  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O  nodes 16..21 0.456849 0.289867 0.312565 0.243767 0.347972 0.474589  couplings that (SC) covers: 19:{16,17,18} c new 20:{16,17,18} c new
+    order of stages (18, 17, 16): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-11 / 1e-84  statements that fail: none  worst residual 1e-82 (ZB) 
+     order of v0 1  xy = 0.35976  b = 16.732  u_16 rel. 1e-2  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O  nodes 16..21 0.456849 0.312565 0.289867 0.243767 0.347972 0.474589  couplings that (SC) covers: 19:{16,17,18} c new 20:{16,17,18} c new
+    order of stages (17, 18, 16): d_5..d_9 = [5, 7, 9, 11, 14]  gap 1e-11 / 1e-84  statements that fail: none  worst residual 1e-82 (ZB) 
+     order of v0 1  xy = 0.35976  b = 16.732  u_16 rel. 1e-1  dim T_8(15..21): [5, 4, 3, 2, 1, 0, 0]  TYPE O  nodes 16..21 0.312565 0.456849 0.289867 0.243767 0.347972 0.474589  couplings that (SC) covers: 19:{16,17,18} c new 20:{16,17,18} c new

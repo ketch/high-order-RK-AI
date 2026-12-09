@@ -1,0 +1,14 @@
+P = 7 (fast): stages 16..19 at one end: 1040340 solutions, 20946 configurations, 0.9 s
+  glued configurations tested: 1409002
+  configurations that satisfy both ends: 5040 (h of the form X1 in 2520, X2 or X3 in 420)
+  without any of the forms X1, X2, X3 at both ends: 0
+  27.1 s
+P = 7 noEx (fast): stages 16..19 at one end: 1156218 solutions, 21900 configurations, 0.7 s
+  glued configurations tested: 1536087
+  configurations that satisfy both ends: 36990 (h of the form X1 in 4320, X2 or X3 in 8700)
+  without any of the forms X1, X2, X3 at both ends: 18600
+   example: nodes 2 2 6 6 0  couplings a(17,16)=1 a(18,16)=1 a(18,17)=5 a(19,16)=1 a(19,17)=2 a(19,18)=5 a(20,16)=1 a(20,17)=2
+   example: nodes 2 2 6 6 1  couplings a(17,16)=1 a(18,16)=1 a(18,17)=5 a(19,16)=1 a(19,17)=2 a(19,18)=5 a(20,17)=1
+   example: nodes 2 2 6 6 3  couplings a(17,16)=1 a(18,16)=1 a(18,17)=5 a(19,16)=1 a(19,17)=2 a(19,18)=5 a(20,16)=1 a(20,17)=4
+   example: nodes 2 2 6 6 4  couplings a(17,16)=1 a(18,16)=1 a(18,17)=5 a(19,16)=1 a(19,17)=2 a(19,18)=5 a(20,16)=1 a(20,17)=3
+  19.7 s

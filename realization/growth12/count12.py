@@ -37,10 +37,10 @@ print('least d_k, k = 9..24 (p = 48):', [fwd(48, 5, k, fl(48), 8) for k in range
 print('only Theorem 2 (no growth 2,2 at k = 8):', 'changes' if any(bound(p, fwd, {9: 14}, 8) != old[p] for p in R) else 'no change of the bounds')
 print('order: before, now:', ', '.join('%d: %d %d' % (p, old[p], new[p]) for p in R))
 if sys.argv[1:] == ['write']:
-    f = lambda p: 6*(p//2) - (18 if p % 2 == 0 else 15 if p//2 % 2 else 14)
-    assert all(new[p] >= max(f(p), stored[p]) for p in R if p > 18) and all(new[p] == f(p) for p in range(19, 34))
-    (c.ROOT/'figures/lower_bounds.txt').write_text('''# Lower bounds on the number of stages of explicit methods of order p (FINDINGS 49, 50, 51, 151, 153, 160, 161, 163).
+    f = lambda p: 6*(p//2) - (18 if p % 2 == 0 else 15 if p//2 % 2 else 14); new[18] = 36    # separate proof: realization/one_more/order18_35, FINDINGS 164
+    assert all(new[p] >= max(f(p), stored[p]) for p in R) and all(new[p] == f(p) for p in range(18, 34))
+    (c.ROOT/'figures/lower_bounds.txt').write_text('''# Lower bounds on the number of stages of explicit methods of order p (FINDINGS 49, 50, 51, 151, 153, 160, 161, 163, 164).
 # Written by realization/growth12/count12.py; orders 12 to 17 from realization/growth9b.
-# Order 16: 30 instead of 29 by a separate proof (FINDINGS 151).
+# Order 16: 30 instead of 29, order 18: 36 instead of 35, by separate proofs (FINDINGS 151, 164).
 # p stages
 ''' + ''.join(f'{p} {s}\n' for p, s in sorted((stored | new).items())))
