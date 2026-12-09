@@ -1,0 +1,35 @@
+kind,start,end,step,seconds,label
+# Frame schedule of make_animation.py. Times are in UTC+3 (the time zone of this project's commits).,,,,,
+# segment: one frame at the end of each step from start to end (inclusive); seconds = duration of each frame; label = strftime format of the clock.,,,,,
+# Holds on events (hold_s in events.csv) are added to the frame in which the event first appears.,,,,,
+# zoom: seconds = duration of a zoom transition for a change of the axis limits by the factor in step (longer for larger changes; at most end seconds; time is frozen meanwhile).,,,,,
+# caption: seconds = how long a caption stays after the frame in which it first appears (unless newer captions replace it).,,,,,
+# final: seconds = extra hold on the last frame. still: PNG files written for inspection (label = file name).,,,,,
+# highlight: the points and curves that a result changes are marked (with the authors' names) at full strength for seconds and then fade out over step seconds.,,,,,
+# final_zoom: after the last frame, a zoom out to the orders up to end and the stages up to step (same data; shows the dashed bounds for every order over a larger range) lasting seconds; start = caption of the closing picture; label = its still. final_hold: seconds = hold of the closing picture.,,,,,
+segment,1901-12-31 23:59,2025-12-31 23:59,1 year,0.1,%Y
+segment,2026-01-31 23:59,2026-10-31 23:59,1 month,0.2,%B %Y
+segment,2026-11-01 23:59,2026-12-02 23:59,1 day,0.2,%Y-%m-%d
+segment,2026-12-03 01:00,2026-12-07 12:00,1 hour,0.07,%Y-%m-%d %H:%M (UTC+3)
+segment,2026-12-07 12:20,2026-12-09 06:00,20 minutes,0.06,%Y-%m-%d %H:%M (UTC+3)
+zoom,,0.8,1.5,0.4,
+caption,,,,3.0,
+final,,,,2.0,
+highlight,,,1.0,1.0,
+final_zoom,Dashed: the bounds for every order up to order 150,150,1900,2.5,still_final_zoom
+final_hold,,,,6.0,
+still,1901-12-31 23:59,,,,still_1901
+still,1965-12-31 23:59,,,,still_1965
+still,1970-12-31 23:59,,,,still_1970
+still,1978-12-31 23:59,,,,still_1978
+still,1985-12-31 23:59,,,,still_1985
+still,2009-12-31 23:59,,,,still_2009
+still,2025-12-31 23:59,,,,still_2025
+still,2026-11-24 23:59,,,,still_2026-11-24
+still,2026-11-26 23:59,,,,still_2026-11-26
+still,2026-12-08 00:00,,,,still_2026-12-08_0000
+still,2026-12-08 09:40,,,,still_2026-12-08_0940
+still,2026-12-08 11:40,,,,still_2026-12-08_1140
+still,2026-12-08 12:40,,,,still_2026-12-08_1240
+still,2026-12-08 16:20,,,,still_2026-12-08_1620
+still,2026-12-09 06:00,,,,still_final

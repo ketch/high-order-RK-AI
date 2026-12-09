@@ -1,0 +1,196 @@
+# Sources and dates of `events.csv`
+
+Compiled 2026-12-09 by an AI agent (Claude), for the animation made by `make_animation.py`. Not checked by a
+person. Every row of `events.csv` names its source; this file says how the dates were found and what is uncertain.
+
+## What a row means
+
+- `kind`: `lower_bound` (a proof that order `order` needs at least `stages` stages), `exact_method` (a method of
+  order `order` with `stages` stages and exact coefficients, or a proof that one exists), `numerical_method`
+  (coefficients found numerically, existence not proved), `check` (a method stated by someone else was checked in
+  high-order-RK-AI; it only changes the marker from hollow to filled), `note` (caption only, no data).
+  These are the categories of `figures/stage_bounds.svg`. The minimum ("exact value") is not a row of its own: the
+  script derives it wherever the lower bound meets the best method.
+- A result stated by a formula, such as Butcher's s >= p+2 for p >= 7, has one row per order up to 31 (the
+  largest order in the current tables); the formula is in the column `rule`.
+- `general = yes`: a construction for every order (Cooper and Verner 1972, Verner 1978, FINDINGS item 55). Such
+  rows give upper bounds but do not extend the range of orders shown, which ends at the largest order for which a
+  specific method is known.
+- `primary = yes`: the date and the number were read in the primary source (the paper itself, a git commit, the
+  Zenodo record or the arXiv page); `no`: only from secondary sources.
+- `marker = hollow`: methods stated by D. K. Zhang and not checked in high-order-RK-AI, as in `stage_bounds.py`.
+- The script applies monotonicity in both directions, as `stage_bounds.py` does: a method of order p also has
+  every lower order, so lower bounds are carried to higher orders and methods to lower orders.
+- `confidence`: high = the source was opened and states the result (or the date comes from a git commit or the
+  Zenodo record); medium = only a secondary source was opened (usually Hairer, Nørsett and Wanner or Butcher's
+  book); low = sources disagree or the statement is indirect.
+
+## How the dates were found
+
+**Classical literature: the publication year**, used consistently (precision `year`; the frame of year Y shows
+every result published in year Y or earlier). For two preprints the arXiv submission time is used instead
+(Zhang 2019-10-30, Stepanov 2025-04-24), since that is when the result became known. Two exceptions to
+"publication", both announcements by the authors: Butcher's 9-stage method of order 7 is dated 1965, when he wrote
+in Math. Comp. 19 that "the author has found such a process" (Curtis 1975 lists it as "Butcher (unpublished)";
+Butcher and Wanner 1996, Table 2, say "known since approximately 1968" and cite Butcher's 1987 book); and the
+11-stage method of order 8 is dated 1969, from Verner's thesis, following Butcher and Wanner, Table 2 ("announced
+1969 in J.H. Verner Thesis"); Curtis found one independently (received 1970-02-19).
+Primary sources opened (PDFs in `literature/`, read 2026-12-09): Butcher 1964 (J. Austral. Math. Soc. 4), 1965,
+1975 and 1985; Shanks 1966; Curtis 1970 and 1975; Cooper and Verner 1972; Hairer 1978; Verner 1978 and 1996;
+Khashin 2009 (preprint); Stepanov 2025; the arXiv pages of Zhang 2019 and Stepanov 2025; and the history by
+Butcher and Wanner, Appl. Numer. Math. 22 (1996) 113-151 (Table 2, "Successive derivations of high order
+Runge-Kutta methods"). Secondary sources: Hairer, Nørsett, Wanner, Solving ODEs I, 2nd ed.; Butcher, Numerical
+Methods for ODEs, 3rd ed. (2016); Zhang's thesis; the bibliography of Ketcheson and bin Waheed, arXiv:1305.6165
+(for Ono 2006); the SciML documentation of the Feagin methods.
+
+Earliest known date of each classical result, as used (P = confirmed in the primary source):
+
+| result | year | source | P |
+|---|---|---|---|
+| s >= p for every explicit method | shown from 1901 | elementary (Butcher 2016, Thm 324A); "the well known result" in Butcher 1964; no date, **assumption** | no |
+| orders 1-4 with p stages | 1901 | Kutta, via Butcher and Wanner Table 2 (orders 2-3: Runge 1895, Heun 1900) | no |
+| order 5 with 6 stages | 1901 | Kutta, via Butcher and Wanner Table 2 and Butcher 1964 p. 180; Kutta's printed coefficients were wrong, corrected by Nyström 1925 | no |
+| order 6 with 8 stages | 1956 | Huťa, via Butcher and Wanner Table 2, Butcher 1964 p. 180, HNW p. 179 | no |
+| order 5 needs 6 stages | 1963 | Ceschino and Kuntzmann (HNW p. 178; book not available) | no |
+| order 5 needs 6 stages; order 6 with 7 stages | 1964 | Butcher, J. Austral. Math. Soc. 4 (received 1963-10-28); N(6) = 6 still open there | yes |
+| s >= p+1 for p >= 5, s >= p+2 for p >= 7; order 7 with 9 stages (announced) | 1965 | Butcher, Math. Comp. 19 (received 1964-10-27), Thms 1, 2 | yes |
+| order 8 with 12 stages | 1966 | Shanks, Math. Comp. 20, Formula (8-12); a 12-evaluation formula of order 8 per Curtis 1970 p. 269 and Cooper and Verner 1972 p. 390; coefficients not checked | yes |
+| order 8 with 13 stages | 1968 | Fehlberg, NASA TR R-287 (HNW Table 5.3); no longer an improvement | no |
+| order 8 with 11 stages | 1969 | Verner's thesis, via Butcher and Wanner Table 2 | no |
+| order 8 with 11 stages | 1970 | Curtis, Numer. Math. 16 (received 1970-02-19) | yes |
+| order 8 with 11 stages; order p with (p^2-7p+14)/2 stages for every p >= 8 | 1972 | Cooper and Verner, SIAM J. Numer. Anal. 9 (received 1970-07-02), abstract and p. 390 | yes |
+| order 10 with 18 stages | 1975 | Curtis, J. Inst. Math. Appl. 16 (received 1974-03-15) | yes |
+| s >= p+3 for p >= 11, p+4 for p >= 17, p+5 for p >= 25 | 1975 | Butcher, SIAM J. Numer. Anal. 12, Thm 1.1 | yes |
+| order 10 with 17 stages | 1978 | Hairer, J. Inst. Math. Appl. 21 (received 1976-10-18) | yes |
+| order 9 with 14 stages; (p^2-7p+10)/2 stages for p >= 10 | 1978 | Verner, SIAM J. Numer. Anal. 15 (received 1976-06-29), Table 1 and p. 776 | yes |
+| s >= p+3 for p >= 8 | 1985 | Butcher, BIT 25 (received January 1985) | yes |
+| order 9 with 15 stages | 1996 | Verner, as stated by Khashin 2009; no longer an improvement | no |
+| order 12 with 25 stages | 2006 | Ono, Trans. JSIAM 16(3), from the title only (Feagin 2012 has the same count) | no |
+| order 9 with 13 stages, numerical | 2009 | Khashin, CAMQ 17(3) | yes |
+| order 14 with 35 stages | 2009 | Feagin (**low confidence**, see below) | no |
+| order 10 with 16 stages, numerical | 2019-10-30 | Zhang, arXiv:1911.00318v1 (published 2024) | yes |
+| order 10 with 15 stages | 2025-04-24 | Stepanov, arXiv:2504.17329v1 (ETNA 2025) | yes |
+| order 9 with 13 stages, exact coefficients | 2026-11-02 01:53 UTC | Moenius, Zenodo record 23874041 | yes |
+
+Results that did not change the plot are mostly left out (for example Ono 2003 and Feagin 2007, order 10 with 17
+stages). Kept although they change nothing: Nyström 1925, Fehlberg 1968, Curtis 1970, Cooper and Verner 1972 at
+order 8, Verner 1996, and a few results of high-order-RK-AI.
+
+**D. K. Zhang's repository RKResearch** (https://github.com/dzhang314/RKResearch, cloned 2026-12-09, last commit
+75bf5a6 of 2026-12-07 23:38 UTC-8): author dates of the commits that changed the ERK column of
+`ai-generated/upper-bounds/README.md` (constructions) or `ai-generated/lower-bounds/README.md` (lower bounds; the
+column for ordered fields, which includes the reals, once the table had three columns). The values were read
+from every version of the two tables by a script. The first commit (2026-11-23 15:42 UTC-8) is a snapshot of
+earlier work (its files carry dates 2026-11-22 and 2026-11-23), so results in it may be older; the commit date is
+the earliest date available. Not used: a 37-minute change of the order-12 entry from 21 to 22 and back on
+2026-11-29 (commits 61b94f3, 16d1177); Zhang's general lower bound for all orders from 11 on (commit b9d675c),
+which matters only above order 20, where the bounds of high-order-RK-AI were larger by the time those orders were
+shown; DIRK and SDIRK columns.
+
+**high-order-RK-AI (this repository).** The date of an item of `FINDINGS.md` is the author date of the first commit in which the item
+appears (found by walking the history of `FINDINGS.md`). For items whose heading changed from "numerical" to an
+existence proof (items 67, 71, 74), the existence proof is dated by the commit in which the heading changed. Two
+results are dated by other commits: the check of Zhang's 17-stage method of order 11 (commit 6691a04,
+2026-12-04 18:19 UTC+3) and the extension of item 29 from 9 <= p <= 20 (commit 0e60cd3, 15:53) to every p >= 9 (commit 8cbc119,
+2026-12-04 17:49 UTC+3). The stage counts of the construction of item 55 are those first committed in a23c558
+(2026-12-08 00:57 UTC+3); commit 2efbafe (01:57) later lowered them (896 instead of 932 at p = 100), which is not
+shown. Methods of item 56 that exist only modulo a prime are not shown (they are not methods over the reals).
+(These three points were corrected or added after the checks `realization/checks/history_a/CHECK.md` and
+`realization/checks/history_b/CHECK.md`.)
+The history was cleaned on 2026-12-08 (`realization/SUPERVISOR_STATE.md`). The author dates appear to be
+preserved: they are spread over 2026-12-02 to 2026-12-09 (515 commits), and every item that writes a date in
+its heading has its first commit on that day, except items 23 ("2026-12-03/04", committed 2026-12-04 06:58) and
+162 (2026-12-08, committed 2026-12-09 00:37). Spot checks: the method files of items 95, 132, 156 and the proofs
+of items 49, 151, 163 were added in the same commit as the item; the files of item 30 one and a half hours
+earlier. So the dates are when results were recorded, at most a few hours after they were found. The dates in
+`MANAGER_STATE.md`, `realization/SUPERVISOR_STATE.md` and the notes were not needed. Results constructed by
+ChatGPT for high-order-RK-AI (`cgpt/`) are dated by their FINDINGS items like the others.
+
+**Time zones.** Commit times of high-order-RK-AI are in UTC+3, Zhang's in UTC-8; both are kept as written in
+`events.csv`. The animation shows all times in UTC+3.
+
+## Bounds given by formulas (`formulas.csv`, dashed lines)
+
+Each row is a lower bound or a construction for every order in a range, with its date (dated as above), an
+expression in p and q = ⌊p/2⌋ (evaluated at integer orders), a label (not shown in the animation, whose legend
+says only "global lower bound" or "global upper bound (construction)"), and the ids of the older formulas
+it replaces in the picture (formulas that no later formula replaces stay visible, so in the closing picture three dashed lower bounds and two dashed upper bounds are shown). The
+script checks at every frame that a dashed lower bound is not above the solid lower bound and that a dashed upper
+bound is not below the exact methods, so the two files cannot contradict each other. Curves are drawn only where
+they are nonnegative and are clipped to the axes; a curve with no point inside the axes is left out of the legend.
+
+| id | formula | range | first date | source |
+|---|---|---|---|---|
+| butcher1965 | p+1; p+2 | p ≥ 5; p ≥ 7 | 1965 | Butcher, Math. Comp. 19, Thms 1, 2 |
+| butcher1975 | p+n+1 for p ≥ u_n, u = 5, 7, 11, 17, 25 | p ≥ 5 | 1975 | Butcher, SIAM J. Numer. Anal. 12, Thm 1.1 |
+| cooper_verner1972 | (p²−7p+14)/2 (upper) | p ≥ 8 | 1972 | Cooper and Verner, SIAM J. Numer. Anal. 9, p. 390 |
+| verner1978 | (p²−7p+10)/2 for p ≥ 10, else (p²−7p+14)/2 (upper; replaced by findings_55) | p ≥ 8 | 1978 | Verner, SIAM J. Numer. Anal. 15, p. 776 |
+| butcher1985 | p+3, with the 1975 staircase | p ≥ 8 | 1985 | Butcher, BIT 25 |
+| zhang_b9d675c | ⌈3p/2⌉ | p ≥ 11 | 2026-11-26 08:51 UTC-8 | RKResearch commit b9d675c |
+| findings_29 | p+4 | 9 ≤ p ≤ 20 | 2026-12-04 15:53 UTC+3 | FINDINGS 29 |
+| findings_29b | p+4 | p ≥ 9 | 2026-12-04 17:49 UTC+3 | FINDINGS 29 (commit 8cbc119) |
+| findings_42 | ⌈3p/2⌉ (separate proof) | p ≥ 11 | 2026-12-07 10:51 | FINDINGS 42 |
+| findings_47 | ⌈3p/2⌉, +2 from p = 15 | p ≥ 11 | 2026-12-07 16:15 | FINDINGS 47 |
+| findings_49 | 5q−11 (p = 2q), 5q−8 (p = 2q+1) | p ≥ 11 | 2026-12-07 20:13 | FINDINGS 49 |
+| findings_50 | (2/3)(q−3)^{3/2} − q/2 | p ≥ 6 (drawn from 12, where ≥ 0) | 2026-12-07 21:11 | FINDINGS 50 |
+| moenius_lower | (2/3)q^{3/2} − (3/2)p | all p | 2026-12-06 06:47 UTC | Moenius, Zenodo 24887326, via FINDINGS 54; negative at p ≤ 31, never drawn |
+| moenius_upper | 201 p^{3/2} | all p | 2026-12-06 06:47 UTC | same; above the axes, never drawn |
+| findings_55 | (2/3)p^{3/2} + 4p (replaces verner1978) | p ≥ 3 | 2026-12-08 00:57 | FINDINGS 55 (as in stage_bounds_large.py) |
+| findings_153 | 5q−9, 5q−6 | p ≥ 19 (item 49 below) | 2026-12-08 19:48 | FINDINGS 153 |
+| findings_160 | 6q−19, 6q−16 (+1 if q odd) | p ≥ 18 (item 49 below) | 2026-12-08 21:45 | FINDINGS 160 |
+| findings_163 | 6q−18; 6q−14 (q even), 6q−15 (q odd) | p ≥ 20 even, p ≥ 19 odd | 2026-12-09 01:08 | FINDINGS 163 |
+| findings_164 | 6q−18 from p = 18 | p ≥ 18 (item 49 below) | 2026-12-09 03:24 | FINDINGS 164 |
+
+Not drawn: Moenius's
+(4/3)p^{3/2} + O(p^{5/4}), which has no explicit constant. The bounds for p ≥ 32 (FINDINGS 51, 161), outside the
+plotted orders. The Richardson extrapolation count p(p−1)/2+1 and Butcher's (3p²−10p+24)/8 (2016, Thm 324C),
+for which no first date was found. Moenius's lower bound is quoted as in FINDINGS 54; the TeX file
+`literature/Moenius2026_theta_p32.tex` (possibly a later version) states 2/(3√8) d^{3/2} − (5/4) d with
+d = ⌊(p−1)/2⌋ instead; neither is positive at p ≤ 31.
+
+## Uncertain rows
+
+- **s >= p from 1901**: no date; the bound is elementary.
+- **Kutta 1901, order 5**: Kutta's printed 6-stage scheme does not have order 5; it is dated 1901 as in Butcher and
+  Wanner, Table 2, and Butcher 1964 ("originally due to Kutta but corrected by Nystrom"). With the stricter reading
+  (a correct method first in 1925) the plot would show orders 1-4 only until 1925.
+- **Verner 1978, order 9 with 14 stages**: Verner's Table 1 gives 14 as the attained number of stages at
+  order 9 but does not name the method (possibly his 1976 Auckland report, ref. [15] there, not available).
+  Verner 1996 (15 stages, as stated by Khashin) is now no improvement.
+- **Shanks 1966, order 8 with 12 stages**: Shanks lists Formula (8-12) without derivation, and some of his formulas
+  satisfy the order conditions only approximately (his Sec. 7); Curtis (1970) and Cooper and Verner (1972) treat a
+  12-stage formula of order 8 as known. The coefficients were not checked. His Formula (7-9) (order 7, 9 stages)
+  is not used, since it is not confirmed elsewhere and Butcher's 1965 announcement already gives 9 stages.
+- **Order 8 with 11 stages in 1969**: Verner's thesis was not available; the date is from Butcher and Wanner.
+- **Feagin, order 14 with 35 stages, 2009**: the SciML documentation and the title of a record in the UHCL
+  repository give "An explicit Runge-Kutta method of order fourteen", Numer. Algorithms (2009); Crossref has no
+  such entry, and Zhang (2019) cites Feagin's NPSC paper of 2012 for this method. If 2012 is right, orders 13 and 14
+  appear three years later and orders 11-13 have the bound 29 (Cooper and Verner) until Ono's 2006 method, which
+  does not change.
+- **Ono 2006, order 12 with 25 stages**: from the title of the paper only.
+- **Cooper and Verner 1972**: the range p >= 8 of (p^2-7p+14)/2 is now confirmed (their p. 390). It sets the
+  upper bound at order 9 (16) from 1975 to 1978.
+- **Huťa 1956, Ceschino and Kuntzmann 1963, Fehlberg 1968, Verner 1969, Kutta 1901, Nyström 1925**: from secondary
+  sources only (Butcher and Wanner 1996, Butcher 1964, HNW); the primary papers were not available.
+- **Moenius, 2026-12-06** (growth like p^(3/2)): a caption only; its values at orders <= 31 were not evaluated.
+- Order 7 before 1965 and order 8 before 1966: no methods are shown. Shanks (1966) writes that no formulas of order
+  higher than 6 seem to exist in the literature before his.
+
+## Papers that were not available (full citations from the bibliographies above)
+
+Downloaded by the user on 2026-12-09 and used: Butcher and Wanner 1996, Butcher 1964, Shanks 1966, Curtis 1970 and
+1975, Cooper and Verner 1972, Hairer 1978, Verner 1978. Still not available:
+
+- W. Kutta, Beitrag zur näherungsweisen Integration totaler Differentialgleichungen, Z. Math. Phys. 46 (1901) 435-453.
+- E. J. Nyström, Ueber die numerische Integration von Differentialgleichungen, Acta Soc. Sci. Fenn. 50 (1925), No. 13, 1-54.
+- A. Huťa, Une amélioration de la méthode de Runge-Kutta-Nyström pour la résolution numérique des équations
+  différentielles du premier ordre, Acta Fac. Rerum Natur. Univ. Comenianae (Bratislava) Math. 1 (1956) 201-224.
+- F. Ceschino, J. Kuntzmann, Problèmes différentiels de conditions initiales, Dunod, Paris, 1963.
+- E. Fehlberg, Classical fifth-, sixth-, seventh-, and eighth order Runge-Kutta formulas with step size control,
+  NASA Technical Report R-287 (1968).
+- J. H. Verner, Numerical Solution of Differential Equations, PhD thesis, University of Edinburgh (1969).
+- J. H. Verner, The derivation of high order Runge-Kutta methods, Dept. of Math. Rep. Ser. no. 93, University of
+  Auckland (1976) (probably the source of the 14-stage method of order 9).
+- H. Ono, On the 25 stage 12th order explicit Runge-Kutta method, Trans. Japan Soc. Ind. Appl. Math. 16(3) (2006) 177.
+- T. Feagin, An explicit Runge-Kutta method of order fourteen, Numer. Algorithms (2009), as cited by SciML; and
+  T. Feagin, High-order explicit Runge-Kutta methods using m-symmetry, Neural Parallel Sci. Comput. 20 (2012) 437-458.
