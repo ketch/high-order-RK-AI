@@ -1,0 +1,10 @@
+# Explicit Runge-Kutta-Nystrom methods
+
+Folder created 2026-12-09 (user's request). Nothing is computed here yet.
+
+**Question.** The least number of stages of an explicit Runge-Kutta-Nystrom (RKN) method of order p for y'' = f(t, y).
+
+**Starting point** (`../connections/NOTES.md`, Section 5.3, checked twice): the word and cut framework of our lower
+bounds carries over, with the stage matrix acting on polynomials as a double integral J^2 and the relation
+t J^2 - J^2 t = 2 J^3. The survey found no published nontrivial lower bound on stage counts (one search only, so
+this needs a literature check first).
