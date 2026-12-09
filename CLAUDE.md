@@ -123,6 +123,14 @@ the manager has copied them.
 - msolve runs that "segfault" at 14-26 GB under `ulimit -v` are most likely failed allocations
   against the virtual-memory cap (virtual size runs well above resident). Cap msolve with
   `systemd-run --user --scope -p MemoryMax=32G -p MemorySwapMax=0` (resident memory) instead.
+- **msolve 0.11.0 silently misreads coefficients of absolute value >= 2^31 in input over a prime field**
+  (found 2026-12-09 by the order-14 branch agent; supervisor's test: `2147483647*b-2147483647, b^2-4*b+3` modulo
+  65521 gives b-1, but `2147483648*b-2147483648, ...` gives [1]). Fixed upstream in msolve PR #406 (merged
+  2026-11-24), not in any release yet. **Use the builds from current source** (commit f5216f9, 2026-12-08):
+  workstation `~/rk_msolve/inst/bin/msolve` (now a link to `inst_master`; the old 0.11.0 is `inst_v0.11.0`),
+  laptop Homebrew `msolve HEAD-f5216f9`. Both tested on coefficients 2^31-1, 2^31, 2^32+1, 2^64+3. With any
+  other msolve, reduce coefficients modulo the prime before writing the input file. Earlier [M] results from
+  msolve over prime fields with unreduced coefficients >= 2^31 are suspect.
 
 ## Literature
 
