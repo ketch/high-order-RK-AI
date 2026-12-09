@@ -135,16 +135,23 @@ they are nonnegative and are clipped to the axes; a curve with no point inside t
 | findings_47 | ⌈3p/2⌉, +2 from p = 15 | p ≥ 11 | 2026-12-07 16:15 | FINDINGS 47 |
 | findings_49 | 5q−11 (p = 2q), 5q−8 (p = 2q+1) | p ≥ 11 | 2026-12-07 20:13 | FINDINGS 49 |
 | findings_50 | (2/3)(q−3)^{3/2} − q/2 | p ≥ 6 (drawn from 12, where ≥ 0) | 2026-12-07 21:11 | FINDINGS 50 |
-| moenius_lower | (2/3)q^{3/2} − (3/2)p | all p | 2026-12-06 06:47 UTC | Moenius, Zenodo 24887326, via FINDINGS 54; negative at p ≤ 31, never drawn |
-| moenius_upper | 201 p^{3/2} | all p | 2026-12-06 06:47 UTC | same; above the axes, never drawn |
+| moenius_lower | (2/3)q^{3/2} − (3/2)p | all p | 2026-12-06 06:47 UTC | Moenius, Zenodo 24887326, via FINDINGS 54; negative at p ≤ 31, so drawn only in the closing picture (orders up to 150) |
+| moenius_upper | 201 p^{3/2} | all p | 2026-12-06 06:47 UTC | same; above the axes at p ≤ 31; hidden in the closing picture, where moenius_asym is drawn instead |
+| moenius_asym | (4/3)p^{3/2} + O(p^{5/4}) (asymptotic) | all p | 2026-12-06 06:47 UTC | Moenius, Zenodo 24887326; Theorem thm:fourthirds in `literature/Moenius2026_theta_p32.tex` (line 1390, checked by the supervisor); drawn only in the closing picture |
 | findings_55 | (2/3)p^{3/2} + 4p (replaces verner1978) | p ≥ 3 | 2026-12-08 00:57 | FINDINGS 55 (as in stage_bounds_large.py) |
 | findings_153 | 5q−9, 5q−6 | p ≥ 19 (item 49 below) | 2026-12-08 19:48 | FINDINGS 153 |
 | findings_160 | 6q−19, 6q−16 (+1 if q odd) | p ≥ 18 (item 49 below) | 2026-12-08 21:45 | FINDINGS 160 |
 | findings_163 | 6q−18; 6q−14 (q even), 6q−15 (q odd) | p ≥ 20 even, p ≥ 19 odd | 2026-12-09 01:08 | FINDINGS 163 |
 | findings_164 | 6q−18 from p = 18 | p ≥ 18 (item 49 below) | 2026-12-09 03:24 | FINDINGS 164 |
 
-Not drawn: Moenius's
-(4/3)p^{3/2} + O(p^{5/4}), which has no explicit constant. The bounds for p ≥ 32 (FINDINGS 51, 161), outside the
+Moenius's (4/3)p^{3/2} + O(p^{5/4}) (`moenius_asym`) is an asymptotic statement: the paper says that the
+remainder O(p^{5/4}) is not quantified, so the curve (4/3)p^{3/2} is not an upper bound at each finite p. It is drawn
+only in the closing picture (rows `closing_only` and `closing_hide` of `schedule.csv`), labeled with the remainder,
+in place of 201 p^{3/2}. The per-frame check that a dashed upper bound is not below the exact methods is applied to
+it like to the others (from 2026-12-06 on) and holds at every order ≤ 31, so no exemption was needed. The
+notes in `formulas.csv` that moenius_lower and moenius_upper are "never drawn" refer to the orders ≤ 31.
+
+Not drawn: the bounds for p ≥ 32 (FINDINGS 51, 161), outside the
 plotted orders. The Richardson extrapolation count p(p−1)/2+1 and Butcher's (3p²−10p+24)/8 (2016, Thm 324C),
 for which no first date was found. Moenius's lower bound is quoted as in FINDINGS 54; the TeX file
 `literature/Moenius2026_theta_p32.tex` (possibly a later version) states 2/(3√8) d^{3/2} − (5/4) d with

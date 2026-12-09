@@ -26,7 +26,7 @@ import re
 import shutil
 import subprocess
 import tempfile
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import datetime, timedelta, timezone
 from multiprocessing import Pool
 from pathlib import Path
@@ -366,6 +366,10 @@ def build_shots(events, formulas, labels, schedule):
     zoom = [r for r in schedule if r["kind"] == "zoom"][0]
     hl = [r for r in schedule if r["kind"] == "highlight"][0]
     hl_on, hl_fade = float(hl["seconds"]), float(hl["step"])
+    closing_only = {r["label"] for r in schedule if r["kind"] == "closing_only"}
+    closing_hide = {r["label"] for r in schedule if r["kind"] == "closing_hide"}
+    if (closing_only | closing_hide) - {x.id for x in formulas}:
+        raise ValueError(f"unknown formulas in schedule.csv: {(closing_only | closing_hide) - {x.id for x in formulas}}")
     pause = [r for r in schedule if r["kind"] == "pause"][0]
     pause_until, pause_s = local(pause["start"]), float(pause["seconds"])
     keep = float([r for r in schedule if r["kind"] == "caption"][0]["seconds"])
@@ -388,6 +392,7 @@ def build_shots(events, formulas, labels, schedule):
     for t, label, sec in frames:
         new = [e for e in events if (prev_t is None or e.time > prev_t) and e.time <= t]
         st = known_state(events, formulas, t)
+        st.formulas = [x for x in st.formulas if x.id not in closing_only]  # those are drawn only at the end
         lims = limits(st)
         groups = change_groups(events, formulas, labels, prev_t, new, prev_st, st, t) if new or prev_st is None else []
         visible = any(visible_item(i, st, lims) for _, items in groups for i in items)
@@ -425,20 +430,22 @@ def build_shots(events, formulas, labels, schedule):
     if fz:  # zoom out to a larger range of orders (same data), then hold the closing picture
         fz = fz[0]
         last, lims = shots[-1], (float(fz["end"]), float(fz["step"]))
+        full = known_state(events, formulas, last.time)  # formulas as known at the end, with the closing choices
+        end_state = replace(last.state, formulas=[x for x in full.formulas if x.id not in closing_hide])
         n = round(FPS * float(fz["seconds"]))
         for k in range(1, n + 1):
             w = 0.5 - 0.5 * math.cos(math.pi * k / (n + 1))
             mid = tuple(a + w * (b - a) for a, b in zip(last.lims, lims))
-            shots.append(Shot(last.time, last.label, last.state, mid, (fz["start"],), 1, clock=clock))
+            shots.append(Shot(last.time, last.label, end_state, mid, (fz["start"],), 1, clock=clock))
             clock += 1 / FPS
         hold = [r for r in schedule if r["kind"] == "final_hold"][0]
         texts = {}
-        for x in last.state.formulas:
+        for x in end_state.formulas:
             if formula_points(x, *lims):
                 if ("closing", x.id) not in labels:
                     raise ValueError(f"no closing text in labels.csv for formula {x.id}")
                 texts[x.id] = labels["closing", x.id]
-        shots.append(Shot(last.time, last.label, last.state, lims, (fz["start"],), round(FPS * float(hold["seconds"])),
+        shots.append(Shot(last.time, last.label, end_state, lims, (fz["start"],), round(FPS * float(hold["seconds"])),
                           fz["label"], clock, closing=texts))
     return add_highlights(shots, lights, hl_on, hl_fade)
 
@@ -568,9 +575,10 @@ def place_label(fig, ax, text, anchor, w, taken, renderer, samples=(), style=Non
     p, v, side = anchor
     style = style or dict(fontsize=13, fontweight="bold", color=INK)
     arrow = dict(arrowstyle="-", color=MUTED, alpha=w, linewidth=1, shrinkB=9) if leader else None
+    near = 12 if leader else 9  # without a leader line, the name starts just outside the ring
     tries = []
-    for dy in (18, 44, 70, 100):
-        for dx in (16, 40, 70, 110):
+    for dy in (near, near + 14, near + 30, near + 50):
+        for dx in (near, near + 20, near + 45, near + 75):
             for sx in (-1, 1):
                 for sy in (side, -side):
                     cost = math.hypot(dx, dy) + (60 if sy != side else 0)
@@ -599,6 +607,33 @@ def place_label(fig, ax, text, anchor, w, taken, renderer, samples=(), style=Non
     taken.append(a.get_window_extent(renderer))
 
 
+def two_colors(ax, renderer, text, at, ang, above, style, left=False):
+    """'Name: formula' with the name in black and the formula in the curve's color, as two texts side by side.
+    at: display point (pixels) at the middle of the edge of the text next to the curve (left: at the middle of its
+    left edge); ang: rotation in degrees; above: the text lies above that point (False: below)."""
+    name, formula = text.split(": ", 1)
+    fig = ax.figure
+    size = lambda u: (lambda b: (b.width, b.height))(
+        (lambda t: (t.get_window_extent(renderer), t.remove())[0])(fig.text(0, 0, u, fontsize=style["fontsize"])))
+    Wn, Hn = size(name + ":")
+    gap = 0.3 * style["fontsize"] * fig.dpi / 72
+    Wf, H = size(formula)
+    W = Wn + gap + Wf
+    r = math.radians(ang)
+    u, n = (math.cos(r), math.sin(r)), (-math.sin(r), math.cos(r))
+    if left:  # horizontal, centered vertically on at
+        top = (at[0], at[1] + H / 2)
+    else:
+        start = (at[0] - u[0] * W / 2, at[1] - u[1] * W / 2)
+        top = (start[0] + n[0] * H, start[1] + n[1] * H) if above else start
+    fw, fh = fig.bbox.width, fig.bbox.height
+    kw = dict(rotation=ang, rotation_mode="anchor", ha="left", va="top", fontsize=style["fontsize"], zorder=8,
+              transform=fig.transFigure)
+    fig.text(top[0] / fw, top[1] / fh, name + ":", color=INK, **kw)
+    fig.text((top[0] + u[0] * (Wn + gap)) / fw, (top[1] + u[1] * (Wn + gap)) / fh, formula, color=style["color"],
+             multialignment="left", **kw)
+
+
 def label_on_curve(ax, x, text, above, xmax, ytop, taken, renderer, samples):
     """Text right next to a dashed curve, without a leader line. Where the curve is not steep, the text runs along
     it (rotated to its slope, just above it); where it is steep, the text is horizontal, beside it."""
@@ -616,11 +651,16 @@ def label_on_curve(ax, x, text, above, xmax, ytop, taken, renderer, samples):
         if abs(ang) > 60:  # steep here: see below
             continue
         r = math.radians(ang)  # along the curve, 4 points above it (below it if not above)
-        d = 4
-        t = ax.annotate(text, (p, x(p)), xytext=(-math.sin(r) * d, math.cos(r) * d), ha="center", va="bottom",
+        d = 4 if above else -4
+        t = ax.annotate(text, (p, x(p)), xytext=(-math.sin(r) * d, math.cos(r) * d), ha="center",
+                        va="bottom" if above else "top",
                         rotation=ang, rotation_mode="anchor", **style)
         bb = t.get_window_extent(renderer)
         if fits(bb):  # the box of a rotated text is much larger than the text: not added to taken
+            t.remove()
+            ax0, ay0 = ax.transData.transform((p, x(p)))
+            k = d * ax.figure.dpi / 72
+            two_colors(ax, renderer, text, (ax0 - math.sin(r) * k, ay0 + math.cos(r) * k), ang, above, style)
             return
         t.remove()
     Q = formula_points(x, xmax, ytop)  # steep curve: horizontal text to its right, where the drawn line has height y
@@ -633,6 +673,9 @@ def label_on_curve(ax, x, text, above, xmax, ytop, taken, renderer, samples):
                 bb = t.get_window_extent(renderer)
                 if fits(bb) and not any(bb.contains(u, v) for u, v in samples):
                     taken.append(bb)
+                    t.remove()
+                    (u0, v0) = ax.transData.transform((xc, y))
+                    two_colors(ax, renderer, text, (u0 + 8 * ax.figure.dpi / 72, v0), 0, None, style, left=True)
                     return
                 t.remove()
     raise ValueError(f"no free place next to the dashed curve {x.id} for {text!r}")
@@ -717,13 +760,13 @@ def draw(shot, path):
         if lab and anchor:
             names[lab] = (anchor, w)  # one name per author: the newest place
     for lab, (anchor, w) in names.items():
-        place_label(fig, ax, lab, anchor, w, taken, renderer, samples)
+        place_label(fig, ax, lab, anchor, w, taken, renderer, samples, leader=False)
     fs = {x.id: x for x in st.formulas}
-    top_lower = max((fs[f] for f in shot.closing if fs[f].kind == "lower"), key=lambda x: x(math.floor(xmax)),
-                    default=None)
+    top = {k: max((fs[f] for f in shot.closing if fs[f].kind == k), key=lambda x: x(math.floor(xmax)), default=None)
+           for k in ("lower", "upper")}
     for fid, text in shot.closing.items():  # closing picture: author and formula next to each dashed curve
         x = fs[fid]
-        above = x.kind == "upper" or x is top_lower
+        above = x is top[x.kind]  # the highest curve of each kind: text above it; the others: below
         label_on_curve(ax, x, text, above, xmax, ytop, taken, renderer, samples)
     fig.savefig(path, dpi=120, facecolor="white")
     plt.close(fig)

@@ -21,7 +21,10 @@ time stops during these transitions. Results of high-order-RK-AI count from the 
 (the script checks this and stops otherwise). After the last frame the axes zoom out to order 150 and 800 stages (same
 data), so that the dashed bounds for every order (growing like p^(3/2)) can be compared over a larger range; in this
 closing picture (held for 6 s) each dashed curve is labeled with its author and formula (column `closing` of
-`labels.csv`), written along the curve or, where it is steep, beside it.
+`labels.csv`), written along the curve (the name in black, the formula in the curve's color). In the closing picture Moenius's asymptotic upper bound
+(4/3)p^{3/2} + O(p^{5/4}) is drawn instead of his explicit 201 p^{3/2} (the remainder is not quantified, so the
+curve is not a bound at each finite p; see `SOURCES.md`). The authors' names have no leader lines; the highlight
+rings mark the points.
 
 Files:
 

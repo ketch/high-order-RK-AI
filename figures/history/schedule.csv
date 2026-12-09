@@ -7,6 +7,7 @@ kind,start,end,step,seconds,label
 # final: seconds = extra hold on the last frame. still: PNG files written for inspection (label = file name).,,,,,
 # highlight: the points and curves that a result changes are marked (with the authors' names) at full strength for seconds and then fade out over step seconds.,,,,,
 # final_zoom: after the last frame, a zoom out to the orders up to end and the stages up to step (same data; shows the dashed bounds for every order over a larger range) lasting seconds; start = caption of the closing picture; label = its still. final_hold: seconds = hold of the closing picture.,,,,,
+# closing_only: the formula (label = id in formulas.csv) is drawn only in the closing zoom and picture; closing_hide: the formula is not drawn there.,,,,,
 # pause: before start (the classical part) each visible change stays on screen for at least seconds before the next one appears (the frame before the next change is held longer).,,,,,
 segment,1901-12-31 23:59,2025-12-31 23:59,1 year,0.1,%Y
 segment,2026-01-31 23:59,2026-10-31 23:59,1 month,0.2,%B %Y
@@ -20,6 +21,8 @@ highlight,,,1.0,1.0,
 pause,2026-01-01 00:00,,,2.0,
 final_zoom,Dashed: the bounds for every order (q = ⌊p/2⌋) up to order 150,150,800,2.5,still_final_zoom
 final_hold,,,,6.0,
+closing_only,,,,,moenius_asym
+closing_hide,,,,,moenius_upper
 still,1901-12-31 23:59,,,,still_1901
 still,1965-12-31 23:59,,,,still_1965
 still,1970-12-31 23:59,,,,still_1970
