@@ -1,0 +1,29 @@
+P=5 prefix=aabb impl=1 : 60797 samples, 59847 prefixes, searches cut off 0, largest number of rows 8; states by rows: 4:59847 5:90461 6:121556 7:55968 8:13528
+   example: nodes 1 1 0 2 3 3 4 4; diagonal entries of the rows of Y: 4 1 0 0 0 0
+P=7 prefix=aabb impl=1 : 38848 samples, 38594 prefixes, searches cut off 0, largest number of rows 8; states by rows: 4:38594 5:69054 6:98338 7:54622 8:13927
+   example: nodes 4 5 3 6 2 2 6 6; diagonal entries of the rows of Y: 5 5 0 0 0 0
+P=5 prefix=aabcb impl=1 : 581536 samples, 42607 prefixes, searches cut off 0, largest number of rows 8; states by rows: 5:42607 6:59242 7:51847 8:10713
+   example: nodes 0 4 2 1 1 1 3 3; diagonal entries of the rows of Y: 2 0 1 0 0 0
+P=7 prefix=aabcb impl=1 : 401257 samples, 26896 prefixes, searches cut off 0, largest number of rows 8; states by rows: 5:26896 6:38089 7:38521 8:6900
+   example: nodes 5 4 1 3 3 2 2 3; diagonal entries of the rows of Y: 1 0 3 0 0 0
+P=5 prefix=aabccb impl=1 : 1066530 samples, 16025 prefixes, searches cut off 0, largest number of rows 8; states by rows: 6:16025 7:6248 8:4303
+   example: nodes 3 3 4 1 1 3 0 0; diagonal entries of the rows of Y: 1 0 0 1 0 0
+P=7 prefix=aabccb impl=1 : 725468 samples, 7588 prefixes, searches cut off 0, largest number of rows 8; states by rows: 6:7588 7:3649 8:2474
+   example: nodes 2 3 2 6 6 5 0 0; diagonal entries of the rows of Y: 2 0 0 2 0 0
+P=5 prefix=abab impl=1 : 24594 samples, 23401 prefixes, searches cut off 0, largest number of rows 8; states by rows: 4:23401 5:46371 6:84549 7:32700 8:17180
+   example: nodes 4 3 0 3 0 0 1 1; diagonal entries of the rows of Y: 1 4 0 0 0 0
+P=5 prefix=abcab impl=1 : 152691 samples, 40466 prefixes, searches cut off 0, largest number of rows 8; states by rows: 5:40466 6:59747 7:52921 8:8488
+   example: nodes 4 1 3 3 0 2 2 3; diagonal entries of the rows of Y: 1 0 1 0 0 0
+P=5 prefix=abacb impl=1 : 142988 samples, 38039 prefixes, searches cut off 0, largest number of rows 8; states by rows: 5:38039 6:56024 7:49768 8:9963
+   example: nodes 0 3 1 1 0 1 2 2; diagonal entries of the rows of Y: 4 0 1 0 0 0
+P=5 prefix=abccab impl=1 : 445413 samples, 25242 prefixes, searches cut off 0, largest number of rows 8; states by rows: 6:25242 7:9946 8:7921
+   example: nodes 2 3 0 0 1 2 1 1; diagonal entries of the rows of Y: 1 0 0 4 0 0
+controls: explicit b-stages; A not injective; without yDA = yAD+yA^2
+P=5 prefix=aabb impl=0 : 99996 samples, 92020 prefixes, searches cut off 0, largest number of rows 7; states by rows: 4:92020 5:130358 6:90078 7:32165
+   example: nodes 4 3 2 1 0 0 1; diagonal entries of the rows of Y: 0 0 0 0 0
+P=5 prefix=aabb impl=1 noinj: 94 samples, 93 prefixes, searches cut off 38, largest number of rows 14; states by rows: 4:93 5:38 6:38 7:38 8:38 9:38 10:93 11:888 12:9467 13:103362 14:1141190
+   example: nodes 3 4 2 1 1 1 1 1 1 1 1 1 1 1; diagonal entries of the rows of Y: 2 1 0 0 0 0 0 0 0 0 0 0
+P=5 prefix=aabb impl=1 noz: 6 samples, 6 prefixes, searches cut off 6, largest number of rows 14; states by rows: 4:6 5:6 6:6 7:6 8:6 9:6 10:6 11:6 12:220 13:17738 14:1589064
+   example: nodes 3 2 0 3 0 0 0 0 0 0 0 0 0 0; diagonal entries of the rows of Y: 1 3 0 0 0 0 0 0 0 0 0 0
+P=5 prefix=aabcccb impl=1 : 930599 samples, 0 prefixes, searches cut off 0, largest number of rows 0; states by rows:
+   example: nodes; diagonal entries of the rows of Y:

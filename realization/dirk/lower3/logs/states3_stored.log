@@ -1,0 +1,12 @@
+no violation
+    11  b = 2, no a-stage later, b-stages left 0: x = 1
+     8  b = 2, no a-stage later, b-stages left 1: x = 2
+     4  b = 2, no a-stage later, b-stages left >= 2: x = 3
+    26  one a-stage, 0 b-stages, X = 0, rows 1
+     8  one a-stage, 1 b-stages, X = 0, rows 2
+     4  one a-stage, 1 b-stages, X = 0, rows 3
+     4  one a-stage, 2 b-stages, X = 0, rows 3
+     4  one a-stage, 2 b-stages, X = 0, rows 4
+    11  two a-stages, two b-stages, X = 0, rows 4
+     7  two a-stages, two b-stages, X = 0, rows 5
+     3  two a-stages, two b-stages, X = 0, rows 6

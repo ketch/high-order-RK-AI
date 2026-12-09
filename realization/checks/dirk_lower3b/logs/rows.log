@@ -1,0 +1,177 @@
+(commands: P, order, limit of rows, DROP, fraction as printed)
+P=5 order abba then c..., DROP=0, fraction 1: largest number of rows 6; states by number of rows: 1:1 2:39 3:26214 4:130695 5:1033965 6:11955250
+     a c=0
+     b c=0 a=0 r=0 1 0 0 0 0  rA=1 0 0 0 0 0 
+     b c=1 a=1 r=0 0 1 0 0 0  rA=0 1 1 0 0 0 
+     a c=0
+     c c=2 a=0 r=0 2 0 0 1 0  rA=0 1 2 0 0 0 
+     c c=2 a=0 r=0 0 4 0 0 1  rA=0 1 0 0 3 0 
+P=5 order abbca then c..., DROP=0, fraction 1: largest number of rows 6; states by number of rows: 1:1 2:39 3:26214 4:114885 5:574425 6:3710250
+     a c=0
+     b c=0 a=0 r=0 1 0 0 0 0  rA=1 0 0 0 0 0 
+     b c=1 a=1 r=0 0 1 0 0 0  rA=0 1 1 0 0 0 
+     c c=2 a=0 r=0 2 0 1 0 0  rA=0 1 2 0 0 0 
+     a c=0
+     c c=2 a=0 r=0 0 4 0 0 1  rA=0 1 0 3 0 0 
+[cut by the time limit] P=5 order abcba then c..., DROP=0, fraction 1: largest number of rows 7; states by number of rows: 1:1 2:21 3:8 4:27902 5:139509 6:787482 7:8916435
+     a c=0
+     b c=1 a=0 r=1 1 0 0 0 0 0  rA=1 0 0 0 0 0 0 
+     c c=1 a=0 r=0 0 1 0 0 0 0  rA=1 1 0 0 0 0 0 
+     b c=0 a=1 r=0 0 0 1 0 0 0  rA=0 0 1 1 0 0 0 
+     a c=0
+     c c=2 a=0 r=0 0 0 2 0 1 0  rA=3 3 3 4 0 0 0 
+     c c=2 a=0 r=0 0 0 0 0 0 1  rA=1 1 3 2 0 1 0 
+P=5 order abcbca then c..., DROP=0, fraction 1: largest number of rows 7; states by number of rows: 1:1 2:39 3:22 4:82302 5:314700 6:1573500 7:8775000
+     a c=0
+     b c=1 a=0 r=1 1 0 0 0 0 0  rA=1 0 0 0 0 0 0 
+     c c=1 a=0 r=0 0 1 0 0 0 0  rA=1 1 0 0 0 0 0 
+     b c=0 a=1 r=0 0 0 1 0 0 0  rA=0 0 1 1 0 0 0 
+     c c=2 a=0 r=0 0 0 2 1 0 0  rA=3 3 3 4 0 0 0 
+     a c=0
+     c c=2 a=0 r=0 0 0 0 0 0 1  rA=1 1 3 2 1 0 0 
+[cut by the time limit] P=5 order aabb then c..., DROP=0, fraction 0.01: largest number of rows 8; states by number of rows: 1:1 2:2 3:625 4:114902 5:229667 6:540728 7:1236186 8:257663
+     a c=0
+     a c=0
+     b c=1 a=0 r=1 1 1 0 0 0 0 0  rA=2 0 0 0 0 0 0 0 
+     b c=3 a=1 r=1 3 0 1 0 0 0 0  rA=0 3 2 1 0 0 0 0 
+     c c=2 a=0 r=1 0 3 1 1 0 0 0  rA=2 3 4 3 0 0 0 0 
+     c c=2 a=0 r=2 2 4 0 0 1 0 0  rA=3 3 0 2 3 0 0 0 
+     c c=4 a=0 r=1 1 3 0 0 0 1 0  rA=0 3 1 4 0 0 0 0 
+     c c=4 a=0 r=1 3 0 4 0 0 0 1  rA=1 1 4 0 0 0 4 0 
+P=7 order aabb then c..., DROP=0, fraction 2e-05: largest number of rows 8; states by number of rows: 1:1 2:2 3:4598 4:12470 5:22148 6:153419 7:181797 8:91434
+     a c=0
+     a c=0
+     b c=1 a=4 r=1 0 1 0 0 0 0 0  rA=1 0 4 0 0 0 0 0 
+     b c=5 a=6 r=1 4 0 1 0 0 0 0  rA=1 6 0 6 0 0 0 0 
+     c c=2 a=0 r=3 0 6 0 1 0 0 0  rA=6 0 6 0 0 0 0 0 
+     c c=2 a=0 r=0 0 0 0 0 1 0 0  rA=3 0 6 0 1 0 0 0 
+     c c=3 a=0 r=1 1 2 4 0 0 1 0  rA=5 3 6 6 0 0 0 0 
+     c c=3 a=0 r=2 0 3 0 0 0 0 1  rA=2 3 5 5 0 0 3 0 
+[cut by the time limit] P=5 order abab then c..., DROP=0, fraction 0.01: largest number of rows 8; states by number of rows: 1:1 2:30 3:132 4:24865 5:61030 6:312993 7:681747 8:209440
+     a c=0
+     b c=1 a=1 r=1 1 0 0 0 0 0 0  rA=4 1 0 0 0 0 0 0 
+     a c=0
+     b c=3 a=2 r=1 0 1 1 0 0 0 0  rA=2 4 1 2 0 0 0 0 
+     c c=2 a=0 r=1 3 2 1 1 0 0 0  rA=4 0 4 4 0 0 0 0 
+     c c=2 a=0 r=2 4 0 0 0 1 0 0  rA=2 3 1 3 3 0 0 0 
+     c c=3 a=0 r=3 2 0 0 0 0 1 0  rA=4 4 0 0 0 0 0 0 
+     c c=3 a=0 r=0 0 0 0 0 0 0 1  rA=3 2 0 0 0 0 1 0 
+[cut by the time limit] P=5 order aabcb then c..., DROP=0, fraction 0.01: largest number of rows 8; states by number of rows: 1:1 2:2 3:366 4:133 5:128731 6:184539 7:531645 8:235925
+     a c=0
+     a c=0
+     b c=1 a=1 r=1 0 1 0 0 0 0 0  rA=4 0 1 0 0 0 0 0 
+     c c=3 a=0 r=3 0 2 1 0 0 0 0  rA=4 0 4 0 0 0 0 0 
+     b c=2 a=1 r=1 3 0 0 1 0 0 0  rA=0 1 1 0 1 0 0 0 
+     c c=3 a=0 r=0 0 0 0 0 1 0 0  rA=3 0 2 1 0 0 0 0 
+     c c=4 a=0 r=2 3 3 0 2 0 1 0  rA=0 2 1 0 4 0 0 0 
+     c c=4 a=0 r=1 0 3 0 0 0 0 1  rA=3 1 0 0 4 0 2 0 
+[cut by the time limit] P=5 order abacb then c..., DROP=0, fraction 0.01: largest number of rows 8; states by number of rows: 1:1 2:30 3:132 4:101 5:98103 6:337782 7:672572 8:173325
+     a c=0
+     b c=1 a=1 r=1 1 0 0 0 0 0 0  rA=4 1 0 0 0 0 0 0 
+     a c=0
+     c c=3 a=0 r=3 2 0 1 0 0 0 0  rA=4 4 0 0 0 0 0 0 
+     b c=2 a=1 r=1 0 1 0 1 0 0 0  rA=0 1 2 0 1 0 0 0 
+     c c=3 a=0 r=0 0 0 0 0 1 0 0  rA=3 2 0 1 0 0 0 0 
+     c c=4 a=0 r=2 3 1 0 2 0 1 0  rA=0 1 4 0 4 0 0 0 
+     c c=4 a=0 r=1 3 0 0 0 0 0 1  rA=3 0 2 0 4 0 2 0 
+[cut by the time limit] P=5 order abcab then c..., DROP=0, fraction 0.01: largest number of rows 8; states by number of rows: 1:1 2:30 3:12 4:59 5:56637 6:191692 7:457200 8:310175
+     a c=0
+     b c=1 a=1 r=1 1 0 0 0 0 0 0  rA=4 1 0 0 0 0 0 0 
+     c c=3 a=0 r=3 2 1 0 0 0 0 0  rA=4 4 0 0 0 0 0 0 
+     a c=0
+     b c=2 a=1 r=1 0 0 3 1 0 0 0  rA=3 4 0 1 1 0 0 0 
+     c c=3 a=0 r=0 0 0 0 0 1 0 0  rA=3 2 1 0 0 0 0 0 
+     c c=4 a=0 r=3 1 0 3 2 0 1 0  rA=4 0 0 2 4 0 0 0 
+     c c=4 a=0 r=1 3 0 0 0 0 0 1  rA=0 1 0 1 4 0 2 0 
+[cut by the time limit] P=5 order aabccb then c..., DROP=0, fraction 0.01: largest number of rows 8; states by number of rows: 1:1 2:1 3:307 4:123 5:39 6:185161 7:186421 8:529065
+     a c=0
+     a c=0
+     b c=1 a=1 r=1 0 1 0 0 0 0 0  rA=4 0 1 0 0 0 0 0 
+     c c=3 a=0 r=3 0 2 1 0 0 0 0  rA=4 0 4 0 0 0 0 0 
+     c c=3 a=0 r=0 0 0 0 1 0 0 0  rA=3 0 2 1 0 0 0 0 
+     b c=0 a=1 r=0 1 0 0 0 1 0 0  rA=4 1 0 0 1 1 0 0 
+     c c=2 a=0 r=0 2 0 0 0 2 1 0  rA=3 4 0 3 2 4 0 0 
+     c c=2 a=0 r=2 0 4 0 0 0 0 1  rA=2 3 1 1 2 3 4 0 
+[cut by the time limit] P=5 order abaccb then c..., DROP=0, fraction 0.01: largest number of rows 8; states by number of rows: 1:1 2:21 3:89 4:70 5:93 6:448978 7:355775 8:481115
+     a c=0
+     b c=1 a=1 r=1 1 0 0 0 0 0 0  rA=4 1 0 0 0 0 0 0 
+     a c=0
+     c c=3 a=0 r=3 2 0 1 0 0 0 0  rA=4 4 0 0 0 0 0 0 
+     c c=3 a=0 r=0 0 0 0 1 0 0 0  rA=3 2 0 1 0 0 0 0 
+     b c=0 a=1 r=1 0 0 0 0 1 0 0  rA=3 3 0 0 1 1 0 0 
+     c c=2 a=0 r=0 1 0 0 0 2 1 0  rA=3 1 0 3 2 4 0 0 
+     c c=2 a=0 r=2 4 0 0 0 0 0 1  rA=2 0 0 1 2 3 4 0 
+[cut by the time limit] P=5 order abcacb then c..., DROP=0, fraction 0.01: largest number of rows 8; states by number of rows: 1:1 2:30 3:12 4:58 5:70 6:334371 7:290651 8:542165
+     a c=0
+     b c=1 a=1 r=1 1 0 0 0 0 0 0  rA=4 1 0 0 0 0 0 0 
+     c c=3 a=0 r=3 2 1 0 0 0 0 0  rA=4 4 0 0 0 0 0 0 
+     a c=0
+     c c=3 a=0 r=0 0 0 0 1 0 0 0  rA=3 2 1 0 0 0 0 0 
+     b c=0 a=1 r=1 0 0 0 0 1 0 0  rA=3 3 0 0 1 1 0 0 
+     c c=2 a=0 r=0 1 0 0 0 2 1 0  rA=3 1 3 0 2 4 0 0 
+     c c=2 a=0 r=2 4 0 0 0 0 0 1  rA=2 0 1 0 2 3 4 0 
+[cut by the time limit] P=5 order abccab then c..., DROP=0, fraction 0.01: largest number of rows 8; states by number of rows: 1:1 2:37 3:21 4:12 5:56 6:269133 7:248445 8:645557
+     a c=0
+     b c=1 a=1 r=1 1 0 0 0 0 0 0  rA=4 1 0 0 0 0 0 0 
+     c c=3 a=0 r=3 2 1 0 0 0 0 0  rA=4 4 0 0 0 0 0 0 
+     c c=3 a=0 r=0 0 0 1 0 0 0 0  rA=3 2 1 0 0 0 0 0 
+     a c=0
+     b c=0 a=1 r=1 0 0 0 0 1 0 0  rA=4 2 0 3 0 1 0 0 
+     c c=2 a=0 r=4 4 0 0 0 2 1 0  rA=1 3 4 1 0 4 0 0 
+     c c=2 a=0 r=2 4 0 0 0 0 0 1  rA=4 2 2 4 0 2 1 0 
+[cut by the time limit] P=7 order abcba then c..., DROP=0, fraction 0.005: largest number of rows 7; states by number of rows: 1:1 2:9 3:4 4:74937 5:2656 6:22249 7:555502
+     a c=0
+     b c=1 a=0 r=1 1 0 0 0 0 0  rA=1 0 0 0 0 0 0 
+     c c=1 a=0 r=0 0 1 0 0 0 0  rA=1 1 0 0 0 0 0 
+     b c=0 a=1 r=1 0 0 1 0 0 0  rA=6 2 1 1 0 0 0 
+     a c=1
+     c c=2 a=0 r=6 6 0 3 0 1 0  rA=0 1 5 6 0 0 0 
+     c c=2 a=0 r=0 0 0 0 0 0 1  rA=6 6 5 3 0 1 0 
+P=7 order abbca then c..., DROP=0, fraction 0.005: largest number of rows 6; states by number of rows: 1:1 2:69 3:172794 4:1118635 5:39389 6:425425
+     a c=0
+     b c=0 a=0 r=0 1 0 0 0 0  rA=1 0 0 0 0 0 
+     b c=1 a=1 r=1 0 1 0 0 0  rA=5 1 1 0 0 0 
+     c c=2 a=0 r=0 0 0 1 0 0  rA=1 4 1 0 0 0 
+     a c=4
+     c c=2 a=0 r=3 3 6 0 0 1  rA=0 5 0 1 0 0 
+[cut by the time limit] P=5 order aabb then c..., DROP=4, fraction 1: largest number of rows 7; states by number of rows: 1:1 2:2 3:232 4:768514 5:2203223 6:2378938 7:576000
+     a c=0
+     a c=0
+     b c=1 a=0 r=0 1 1 0 0 0 0  rA=1 0 0 0 0 0 0 
+     b c=2 a=0 r=1 3 0 1 0 0 0  rA=0 3 1 0 0 0 0 
+     c c=2 a=0 r=0 2 4 0 1 0 0  rA=4 1 4 4 0 0 0 
+     c c=4 a=0 r=1 1 4 2 0 1 0  rA=0 3 3 0 0 0 0 
+     c c=4 a=0 r=0 1 3 0 0 0 1  rA=2 4 1 0 0 3 0 
+[cut by the time limit] P=5 order aabb then c..., DROP=1, fraction 0.001: largest number of rows 10 (= limit of the run); states by number of rows: 1:1 2:1 3:3 4:8 5:1 6:4 7:27 8:815 9:45048 10:7621802
+     a c=0
+     a c=0
+     b c=0 a=0 r=0 1 1 0 0 0 0 0 0 0  rA=1 0 0 0 0 0 0 0 0 0 
+     b c=1 a=1 r=1 4 0 1 0 0 0 0 0 0  rA=3 2 1 1 0 0 0 0 0 0 
+     c c=3 a=0 r=3 1 4 2 1 0 0 0 0 0  rA=4 2 1 4 0 0 0 0 0 0 
+     c c=3 a=0 r=0 3 3 0 0 1 0 0 0 0  rA=1 3 4 4 2 0 0 0 0 0 
+     c c=3 a=0 r=0 3 3 0 0 0 1 0 0 0  rA=1 3 4 4 2 0 0 0 0 0 
+     c c=3 a=0 r=0 0 0 0 0 0 0 1 0 0  rA=0 0 0 0 0 4 1 0 0 0 
+     c c=3 a=0 r=0 0 0 0 0 0 0 0 1 0  rA=0 0 0 0 0 4 1 0 0 0 
+     c c=3 a=0 r=0 0 0 0 0 0 0 0 0 1  rA=0 0 0 0 0 4 1 0 0 0 
+[cut by the time limit] P=5 order aabb then c..., DROP=2, fraction 0.001: largest number of rows 10 (= limit of the run); states by number of rows: 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:1 9:3 10:28168179
+     a c=0
+     a c=0
+     b c=0 a=0 r=0 0 1 0 0 0 0 0 0 0  rA=1 0 0 0 0 0 0 0 0 0 
+     b c=0 a=0 r=0 1 0 1 0 0 0 0 0 0  rA=2 1 0 0 0 0 0 0 0 0 
+     c c=0 a=0 r=0 0 0 0 1 0 0 0 0 0  rA=0 0 1 0 0 0 0 0 0 0 
+     c c=0 a=0 r=0 0 0 0 0 1 0 0 0 0  rA=0 1 0 1 0 0 0 0 0 0 
+     c c=0 a=0 r=0 0 0 0 0 0 1 0 0 0  rA=0 0 0 0 1 0 0 0 0 0 
+     c c=0 a=0 r=0 0 0 0 0 0 0 1 0 0  rA=0 0 0 0 0 1 0 0 0 0 
+     c c=0 a=0 r=0 0 0 0 0 0 0 0 1 0  rA=0 0 0 0 0 0 1 0 0 0 
+     c c=0 a=0 r=0 0 0 0 0 0 0 0 0 1  rA=0 0 0 0 0 0 0 1 0 0 
+[cut by the time limit] P=5 order aabb then c..., DROP=3, fraction 0.001: largest number of rows 10 (= limit of the run); states by number of rows: 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:1 9:1231 10:23079719
+     a c=0
+     a c=0
+     b c=0 a=0 r=0 0 1 0 0 0 0 0 0 0  rA=1 0 0 0 0 0 0 0 0 0 
+     b c=0 a=0 r=0 1 0 1 0 0 0 0 0 0  rA=2 1 0 0 0 0 0 0 0 0 
+     c c=0 a=0 r=0 0 0 0 1 0 0 0 0 0  rA=0 0 1 0 0 0 0 0 0 0 
+     c c=0 a=0 r=0 0 0 0 0 1 0 0 0 0  rA=0 1 0 1 0 0 0 0 0 0 
+     c c=0 a=0 r=0 0 0 0 0 0 1 0 0 0  rA=0 0 0 0 1 0 0 0 0 0 
+     c c=0 a=0 r=0 0 0 0 0 0 0 1 0 0  rA=0 0 0 0 0 1 0 0 0 0 
+     c c=0 a=0 r=0 0 0 0 0 0 0 0 1 0  rA=0 0 0 0 0 0 1 0 0 0 
+     c c=0 a=0 r=0 0 0 0 0 0 0 0 0 1  rA=0 0 0 0 0 0 0 1 0 0 

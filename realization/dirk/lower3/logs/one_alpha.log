@@ -1,0 +1,13 @@
+./one_alpha 13 9 2; ./one_alpha 17 12 2
+P = 13, K = 9, at most 2 b-stages; c-stages with a != 0: 0
+ 2 rows: 401 chains, all moments 2..K-4 zero: 141, others: 260; ab:401
+ 3 rows: 1422 chains, all moments 2..K-4 zero: 649, others: 773; abb:1198 abc:224
+ 4 rows: 5721 chains, all moments 2..K-4 zero: 1991, others: 3730; abbc:5159 abcb:550 abcc:12
+ 5 rows: 1320 chains, all moments 2..K-4 zero: 1320, others: 0; abcbc:1320
+ 6 rows: 0 chains, all moments 2..K-4 zero: 0, others: 0;
+P = 17, K = 12, at most 2 b-stages; c-stages with a != 0: 0
+ 2 rows: 695 chains, all moments 2..K-4 zero: 185, others: 510; ab:695
+ 3 rows: 2521 chains, all moments 2..K-4 zero: 1121, others: 1400; abb:2110 abc:411
+ 4 rows: 13261 chains, all moments 2..K-4 zero: 4575, others: 8686; abbc:12255 abcb:990 abcc:16
+ 5 rows: 3360 chains, all moments 2..K-4 zero: 3360, others: 0; abcbc:3360
+ 6 rows: 0 chains, all moments 2..K-4 zero: 0, others: 0;

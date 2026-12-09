@@ -1,0 +1,253 @@
+$ spaces 11 6 0
+P=11 D=6 PART=0 DROP=0: 4428810 spaces E
+  at most 0 b-stage(s) used: largest x = 3   example (last stage first; (a,c)): c(0,5) c(0,0) c(0,4) W=[0 1 0 5 0 0][1 0 0 8 0 0][0 0 1 1 0 0]
+  at most 1 b-stage(s) used: largest x = 5   example (last stage first; (a,c)): c(0,1) b(9,9) c(0,0) c(0,4) c(0,4) W=[0 1 0 0 0 7][0 0 1 0 0 8][1 0 0 0 0 9][0 0 0 1 0 3][0 0 0 0 1 7]
+  at most 2 b-stage(s) used: largest x = 5   example (last stage first; (a,c)): c(0,0) b(10,5) c(0,1) b(3,2) c(0,0) W=[0 1 0 0 0 0][0 0 1 0 0 2][0 0 0 1 0 6][0 0 0 0 1 10][1 0 0 0 0 9]
+    Lemma 3 (iii) for x=3: holds                60
+  exhausted x=2 possible monomial               310
+  exhausted x=2 possible nomonomial             800
+  exhausted x=3 impossible monomial             654
+  exhausted x=3 impossible nomonomial           2793
+  exhausted x=3 possible nomonomial             60
+  exhausted x=4 impossible monomial             18
+  exhausted x=4 impossible nomonomial           189
+  used b=0 x=0                                  4428810
+  used b=0 x=1                                  1422785
+  used b=0 x=2                                  12217
+  used b=0 x=3                                  194
+  used b=1 x=1                                  4470030
+  used b=1 x=2                                  1118336
+  used b=1 x=3                                  206482
+  used b=1 x=4                                  35999
+  used b=1 x=5                                  1338
+  used b=2 x=2                                  296993
+  used b=2 x=3                                  1661829
+  used b=2 x=4                                  769929
+  used b=2 x=5                                  77651
+  ex.   Lemma 3 (iii) for x=3: holds:  c(0,5) c(0,0) c(0,4) W=[0 1 0 5 0 0][1 0 0 8 0 0][0 0 1 1 0 0]
+  ex. exhausted x=2 possible monomial:  c(0,0) c(0,0) W=[1 0 0 0 0 0][0 0 1 0 0 0]
+  ex. exhausted x=2 possible nomonomial:  c(0,8) c(0,0) W=[0 1 5 0 0 0][1 0 7 0 0 0]
+  ex. exhausted x=3 impossible monomial:  c(0,0) c(0,2) c(0,0) W=[0 1 0 0 0 0][0 0 1 4 0 0][1 0 0 8 0 0]
+  ex. exhausted x=3 impossible nomonomial:  c(0,1) c(0,0) c(0,2) W=[0 1 0 8 0 0][1 0 0 4 0 0][0 0 1 5 0 0]
+  ex. exhausted x=3 possible nomonomial:  c(0,5) c(0,0) c(0,4) W=[0 1 0 5 0 0][1 0 0 8 0 0][0 0 1 1 0 0]
+  ex. exhausted x=4 impossible monomial:  c(0,1) c(0,7) c(0,7) c(0,0) W=[0 1 0 0 1 0][0 0 1 0 2 0][0 0 0 1 2 0][1 0 0 0 0 0]
+  ex. exhausted x=4 impossible nomonomial:  c(0,1) c(0,7) c(0,7) c(0,0) W=[0 1 0 0 1 0][0 0 1 0 2 0][0 0 0 1 2 0][1 0 0 0 6 0]
+$ spaces 11 6 1
+P=11 D=6 PART=1 DROP=0: 96630 spaces E
+  at most 0 b-stage(s) used: largest x = 2   example (last stage first; (a,c)):down d=1 c(0,0) W=[1 0 0 0 0 0][0 0 1 0 0 0]
+  at most 1 b-stage(s) used: largest x = 4   example (last stage first; (a,c)):down d=2 c(0,0) b(3,1) c(0,0) W=[0 1 0 0 0 0][0 0 0 0 1 0][0 0 1 1 0 0][1 0 0 0 0 0]
+  at most 2 b-stage(s) used: largest x = 5   example (last stage first; (a,c)):down d=2 b(2,1) c(0,0) c(0,9) b(6,0) W=[0 1 0 0 0 0][0 0 1 0 0 9][1 0 0 0 0 0][0 0 0 1 0 9][0 0 0 0 1 1]
+  exhausted x=2 possible monomial               310
+  exhausted x=3 impossible monomial             300
+  exhausted x=3 impossible pair                 72
+  used b=0 x=1                                  96630
+  used b=0 x=2                                  320
+  used b=1 x=2                                  84040
+  used b=1 x=3                                  14562
+  used b=1 x=4                                  4980
+  used b=2 x=3                                  29955
+  used b=2 x=4                                  78190
+  used b=2 x=5                                  11880
+  ex. exhausted x=2 possible monomial: down d=1 c(0,0) W=[1 0 0 0 0 0][0 0 1 0 0 0]
+  ex. exhausted x=3 impossible monomial: down d=2 c(0,2) c(0,0) W=[0 1 0 0 0 0][0 0 1 4 0 0][1 0 0 8 0 0]
+  ex. exhausted x=3 impossible pair: down d=2 c(0,0) c(0,0) W=[0 1 0 0 0 0][0 0 0 1 0 0][1 0 0 0 0 0]
+$ spaces 11 6 2
+P=11 D=6 PART=2 DROP=0: 7320 spaces E
+  at most 1 b-stage(s) used: largest x = 5   example (last stage first; (a,c)):down d=3 c(0,0) c(0,3) c(0,0) W=[0 0 1 0 0 0][0 0 0 1 0 0][0 1 0 0 0 0][0 0 0 0 1 3][1 0 0 0 0 9]
+  at most 2 b-stage(s) used: largest x = 5   example (last stage first; (a,c)):down d=2 c(0,0) c(0,0) b(9,1) W=[0 1 0 0 0 0][0 0 1 0 0 0][1 0 0 0 0 0][0 0 0 0 0 1][0 0 0 1 1 0]
+  used b=1 x=2                                  7320
+  used b=1 x=3                                  6044
+  used b=1 x=4                                  596
+  used b=1 x=5                                  100
+  used b=2 x=3                                  1920
+  used b=2 x=4                                  17640
+  used b=2 x=5                                  7130
+$ spaces 13 6 0
+P=13 D=6 PART=0 DROP=0: 10860216 spaces E
+  at most 0 b-stage(s) used: largest x = 3   example (last stage first; (a,c)): c(0,10) c(0,0) c(0,4) W=[0 1 0 10 0 0][1 0 0 5 0 0][0 0 1 11 0 0]
+  at most 1 b-stage(s) used: largest x = 5   example (last stage first; (a,c)): c(0,1) b(10,12) c(0,0) c(0,2) c(0,2) W=[0 1 0 0 0 10][0 0 1 0 0 12][1 0 0 0 0 10][0 0 0 1 0 3][0 0 0 0 1 8]
+  at most 2 b-stage(s) used: largest x = 5   example (last stage first; (a,c)): c(0,0) b(4,11) c(0,9) b(11,1) c(0,0) W=[0 1 0 0 0 0][0 0 1 0 0 4][0 0 0 1 0 7][0 0 0 0 1 0][1 0 0 0 0 6]
+    Lemma 3 (iii) for x=3: holds                72
+  exhausted x=2 possible monomial               370
+  exhausted x=2 possible nomonomial             1200
+  exhausted x=3 impossible monomial             924
+  exhausted x=3 impossible nomonomial           4861
+  exhausted x=3 possible nomonomial             72
+  exhausted x=4 impossible monomial             22
+  exhausted x=4 impossible nomonomial           275
+  used b=0 x=0                                  10860216
+  used b=0 x=1                                  3225699
+  used b=0 x=2                                  19902
+  used b=0 x=3                                  240
+  used b=1 x=1                                  10926356
+  used b=1 x=2                                  2434683
+  used b=1 x=3                                  415399
+  used b=1 x=4                                  75124
+  used b=1 x=5                                  2518
+  used b=2 x=2                                  568269
+  used b=2 x=3                                  3792463
+  used b=2 x=4                                  1899536
+  used b=2 x=5                                  194991
+  ex.   Lemma 3 (iii) for x=3: holds:  c(0,10) c(0,0) c(0,4) W=[0 1 0 10 0 0][1 0 0 5 0 0][0 0 1 11 0 0]
+  ex. exhausted x=2 possible monomial:  c(0,0) c(0,0) W=[1 0 0 0 0 0][0 0 1 0 0 0]
+  ex. exhausted x=2 possible nomonomial:  c(0,3) c(0,0) W=[0 1 10 0 0 0][1 0 4 0 0 0]
+  ex. exhausted x=3 impossible monomial:  c(0,0) c(0,5) c(0,0) W=[0 1 0 0 0 0][0 0 1 11 0 0][1 0 0 3 0 0]
+  ex. exhausted x=3 impossible nomonomial:  c(0,12) c(0,0) c(0,8) W=[0 1 0 1 0 0][1 0 0 7 0 0][0 0 1 7 0 0]
+  ex. exhausted x=3 possible nomonomial:  c(0,10) c(0,0) c(0,4) W=[0 1 0 10 0 0][1 0 0 5 0 0][0 0 1 11 0 0]
+  ex. exhausted x=4 impossible monomial:  c(0,1) c(0,6) c(0,6) c(0,0) W=[0 1 0 0 2 0][0 0 1 0 2 0][0 0 0 1 8 0][1 0 0 0 0 0]
+  ex. exhausted x=4 impossible nomonomial:  c(0,1) c(0,6) c(0,6) c(0,0) W=[0 1 0 0 2 0][0 0 1 0 2 0][0 0 0 1 8 0][1 0 0 0 5 0]
+$ spaces 11 7 0
+P=11 D=7 PART=0 DROP=0: 52615254 spaces E
+  at most 0 b-stage(s) used: largest x = 3   example (last stage first; (a,c)): c(0,5) c(0,0) c(0,4) W=[0 1 0 5 0 0 0][1 0 0 8 0 0 0][0 0 1 1 0 0 0]
+  at most 1 b-stage(s) used: largest x = 5   example (last stage first; (a,c)): c(0,1) b(9,9) c(0,0) c(0,4) c(0,4) W=[0 1 0 0 0 7 0][0 0 1 0 0 8 0][1 0 0 0 0 9 0][0 0 0 1 0 3 0][0 0 0 0 1 7 0]
+  at most 2 b-stage(s) used: largest x = 6   example (last stage first; (a,c)): c(0,1) b(8,0) c(0,9) c(0,9) b(4,1) c(0,0) W=[0 1 0 0 0 0 0][0 0 1 0 0 0 9][0 0 0 1 0 0 3][0 0 0 0 1 0 4][0 0 0 0 0 1 10][1 0 0 0 0 0 4]
+    Lemma 3 (iii) for x=3: holds                80
+  exhausted x=2 possible monomial               465
+  exhausted x=2 possible nomonomial             1150
+  exhausted x=3 impossible monomial             910
+  exhausted x=3 impossible nomonomial           3826
+  exhausted x=3 possible nomonomial             80
+  exhausted x=4 impossible monomial             27
+  exhausted x=4 impossible nomonomial           288
+  used b=0 x=0                                  52615254
+  used b=0 x=1                                  17546283
+  used b=0 x=2                                  16132
+  used b=0 x=3                                  258
+  used b=1 x=1                                  52673619
+  used b=1 x=2                                  12010289
+  used b=1 x=3                                  285707
+  used b=1 x=4                                  55031
+  used b=1 x=5                                  2732
+  used b=2 x=2                                  417292
+  used b=2 x=3                                  2324004
+  used b=2 x=4                                  1180331
+  used b=2 x=5                                  155814
+  used b=2 x=6                                  4487
+  ex.   Lemma 3 (iii) for x=3: holds:  c(0,5) c(0,0) c(0,4) W=[0 1 0 5 0 0 0][1 0 0 8 0 0 0][0 0 1 1 0 0 0]
+  ex. exhausted x=2 possible monomial:  c(0,0) c(0,0) W=[1 0 0 0 0 0 0][0 0 1 0 0 0 0]
+  ex. exhausted x=2 possible nomonomial:  c(0,8) c(0,0) W=[0 1 5 0 0 0 0][1 0 7 0 0 0 0]
+  ex. exhausted x=3 impossible monomial:  c(0,0) c(0,2) c(0,0) W=[0 1 0 0 0 0 0][0 0 1 4 0 0 0][1 0 0 8 0 0 0]
+  ex. exhausted x=3 impossible nomonomial:  c(0,1) c(0,0) c(0,2) W=[0 1 0 8 0 0 0][1 0 0 4 0 0 0][0 0 1 5 0 0 0]
+  ex. exhausted x=3 possible nomonomial:  c(0,5) c(0,0) c(0,4) W=[0 1 0 5 0 0 0][1 0 0 8 0 0 0][0 0 1 1 0 0 0]
+  ex. exhausted x=4 impossible monomial:  c(0,1) c(0,7) c(0,7) c(0,0) W=[0 1 0 0 1 0 0][0 0 1 0 2 0 0][0 0 0 1 2 0 0][1 0 0 0 0 0 0]
+  ex. exhausted x=4 impossible nomonomial:  c(0,1) c(0,7) c(0,7) c(0,0) W=[0 1 0 0 1 0 0][0 0 1 0 2 0 0][0 0 0 1 2 0 0][1 0 0 0 6 0 0]
+$ spaces 11 7 1
+P=11 D=7 PART=1 DROP=0: 1240092 spaces E
+  at most 0 b-stage(s) used: largest x = 2   example (last stage first; (a,c)):down d=1 c(0,0) W=[1 0 0 0 0 0 0][0 0 1 0 0 0 0]
+  at most 1 b-stage(s) used: largest x = 4   example (last stage first; (a,c)):down d=2 c(0,0) b(3,1) c(0,0) W=[0 1 0 0 0 0 0][0 0 0 0 1 0 0][0 0 1 1 0 0 0][1 0 0 0 0 0 0]
+  at most 2 b-stage(s) used: largest x = 5   example (last stage first; (a,c)):down d=2 b(2,1) c(0,0) c(0,9) b(6,0) W=[0 1 0 0 0 0 0][0 0 1 0 0 9 0][1 0 0 0 0 0 0][0 0 0 1 0 9 0][0 0 0 0 1 1 0]
+  exhausted x=2 possible monomial               465
+  exhausted x=3 impossible monomial             400
+  exhausted x=3 impossible pair                 120
+  used b=0 x=1                                  1240092
+  used b=0 x=2                                  480
+  used b=1 x=2                                  1068210
+  used b=1 x=3                                  20960
+  used b=1 x=4                                  7950
+  used b=2 x=3                                  46780
+  used b=2 x=4                                  119115
+  used b=2 x=5                                  23760
+  ex. exhausted x=2 possible monomial: down d=1 c(0,0) W=[1 0 0 0 0 0 0][0 0 1 0 0 0 0]
+  ex. exhausted x=3 impossible monomial: down d=2 c(0,2) c(0,0) W=[0 1 0 0 0 0 0][0 0 1 4 0 0 0][1 0 0 8 0 0 0]
+  ex. exhausted x=3 impossible pair: down d=2 c(0,0) c(0,0) W=[0 1 0 0 0 0 0][0 0 0 1 0 0 0][1 0 0 0 0 0 0]
+$ spaces 11 7 2
+P=11 D=7 PART=2 DROP=0: 96630 spaces E
+  at most 1 b-stage(s) used: largest x = 5   example (last stage first; (a,c)):down d=3 c(0,0) c(0,3) c(0,0) W=[0 0 1 0 0 0 0][0 0 0 1 0 0 0][0 1 0 0 0 0 0][0 0 0 0 1 3 0][1 0 0 0 0 9 0]
+  at most 2 b-stage(s) used: largest x = 6   example (last stage first; (a,c)):down d=3 c(0,0) b(8,1) c(0,3) c(0,0) W=[0 0 1 0 0 0 0][0 0 0 1 0 0 0][0 1 0 0 0 0 0][0 0 0 0 1 0 5][0 0 0 0 0 1 2][1 0 0 0 0 0 7]
+  used b=1 x=2                                  96630
+  used b=1 x=3                                  80840
+  used b=1 x=4                                  1092
+  used b=1 x=5                                  200
+  used b=2 x=3                                  3200
+  used b=2 x=4                                  32070
+  used b=2 x=5                                  15480
+  used b=2 x=6                                  1800
+$ spaces 11 6 0 3
+P=11 D=6 PART=0 DROP=3: 4428810 spaces E
+  at most 0 b-stage(s) used: largest x = 3   example (last stage first; (a,c)): c(0,0) c(0,4) c(0,4) W=[1 0 0 1 3 0][0 1 0 10 1 0][0 0 1 6 1 0]
+  at most 1 b-stage(s) used: largest x = 4   example (last stage first; (a,c)): c(0,0) c(0,4) c(0,4) b(2,0) W=[1 0 0 0 7 0][0 1 0 0 8 0][0 0 1 0 3 0][0 0 0 1 7 0]
+  at most 2 b-stage(s) used: largest x = 5   example (last stage first; (a,c)): c(0,0) b(10,5) c(0,1) b(3,2) c(0,0) W=[0 1 0 0 0 0][0 0 1 0 0 2][0 0 0 1 0 6][0 0 0 0 1 10][1 0 0 0 0 9]
+    Lemma 3 (iii) for x=3: holds                30
+  exhausted x=2 possible monomial               186
+  exhausted x=2 possible nomonomial             440
+  exhausted x=3 possible nomonomial             30
+  used b=0 x=0                                  4428810
+  used b=0 x=1                                  1417049
+  used b=0 x=2                                  777
+  used b=0 x=3                                  33
+  used b=1 x=1                                  4470030
+  used b=1 x=2                                  1062890
+  used b=1 x=3                                  42045
+  used b=1 x=4                                  3045
+  used b=2 x=2                                  333343
+  used b=2 x=3                                  1621560
+  used b=2 x=4                                  530714
+  used b=2 x=5                                  55873
+  ex.   Lemma 3 (iii) for x=3: holds:  c(0,0) c(0,4) c(0,4) W=[1 0 0 1 3 0][0 1 0 10 1 0][0 0 1 6 1 0]
+  ex. exhausted x=2 possible monomial:  c(0,0) c(0,0) W=[1 0 0 0 0 0][0 0 0 1 0 0]
+  ex. exhausted x=2 possible nomonomial:  c(0,0) c(0,2) W=[1 0 8 9 0 0][0 1 3 7 0 0]
+  ex. exhausted x=3 possible nomonomial:  c(0,0) c(0,4) c(0,4) W=[1 0 0 1 3 0][0 1 0 10 1 0][0 0 1 6 1 0]
+$ spaces 11 6 0 1
+P=11 D=6 PART=0 DROP=1: 4428810 spaces E
+  at most 0 b-stage(s) used: largest x = 4   example (last stage first; (a,c)): c(0,1) c(0,0) c(0,7) c(0,7) W=[0 1 0 0 1 0][1 0 0 0 5 0][0 0 1 0 2 0][0 0 0 1 2 0]
+  at most 1 b-stage(s) used: largest x = 5   example (last stage first; (a,c)): c(0,1) b(9,9) c(0,0) c(0,4) c(0,4) W=[0 1 0 0 0 7][0 0 1 0 0 8][1 0 0 0 0 9][0 0 0 1 0 3][0 0 0 0 1 7]
+  at most 2 b-stage(s) used: largest x = 5   example (last stage first; (a,c)): c(0,0) b(10,5) c(0,1) b(3,2) c(0,0) W=[0 1 0 0 0 0][0 0 1 0 0 2][0 0 0 1 0 6][0 0 0 0 1 10][1 0 0 0 0 9]
+    Lemma 3 (iii) for x=3: FAILS no X           3030
+    Lemma 3 (iii) for x=3: FAILS no psi         417
+    Lemma 3 (iii) for x=3: holds                60
+  exhausted x=2 possible monomial               310
+  exhausted x=2 possible nomonomial             900
+  exhausted x=3 possible monomial               654
+  exhausted x=3 possible nomonomial             2853
+  exhausted x=4 possible monomial               18
+  exhausted x=4 possible nomonomial             189
+  used b=0 x=0                                  4428810
+  used b=0 x=1                                  1422785
+  used b=0 x=2                                  13144
+  used b=0 x=3                                  5859
+  used b=0 x=4                                  207
+  used b=1 x=1                                  4470030
+  used b=1 x=2                                  1118336
+  used b=1 x=3                                  206482
+  used b=1 x=4                                  35999
+  used b=1 x=5                                  1338
+  used b=2 x=2                                  296993
+  used b=2 x=3                                  1661829
+  used b=2 x=4                                  769929
+  used b=2 x=5                                  77651
+  ex.   Lemma 3 (iii) for x=3: FAILS no X:  c(0,0) c(0,2) c(0,0) W=[0 1 0 0 0 0][0 0 1 4 0 0][1 0 0 8 0 0]
+  ex.   Lemma 3 (iii) for x=3: FAILS no psi:  c(0,1) c(0,0) c(0,2) W=[0 1 0 8 0 0][1 0 0 4 0 0][0 0 1 5 0 0]
+  ex.   Lemma 3 (iii) for x=3: holds:  c(0,5) c(0,0) c(0,4) W=[0 1 0 5 0 0][1 0 0 8 0 0][0 0 1 1 0 0]
+  ex. exhausted x=2 possible monomial:  c(0,0) c(0,0) W=[1 0 0 0 0 0][0 0 1 0 0 0]
+  ex. exhausted x=2 possible nomonomial:  c(0,8) c(0,0) W=[0 1 5 0 0 0][1 0 7 0 0 0]
+  ex. exhausted x=3 possible monomial:  c(0,0) c(0,2) c(0,0) W=[0 1 0 0 0 0][0 0 1 4 0 0][1 0 0 8 0 0]
+  ex. exhausted x=3 possible nomonomial:  c(0,1) c(0,0) c(0,2) W=[0 1 0 8 0 0][1 0 0 4 0 0][0 0 1 5 0 0]
+  ex. exhausted x=4 possible monomial:  c(0,1) c(0,7) c(0,7) c(0,0) W=[0 1 0 0 1 0][0 0 1 0 2 0][0 0 0 1 2 0][1 0 0 0 0 0]
+  ex. exhausted x=4 possible nomonomial:  c(0,1) c(0,0) c(0,7) c(0,7) W=[0 1 0 0 1 0][1 0 0 0 5 0][0 0 1 0 2 0][0 0 0 1 2 0]
+$ spaces 11 7 2 3
+P=11 D=7 PART=2 DROP=3: 96630 spaces E
+  at most 1 b-stage(s) used: largest x = 4   example (last stage first; (a,c)):down d=2 c(0,0) c(0,0) W=[0 1 0 0 0 0 0][0 0 1 0 0 0 0][1 0 0 0 0 0 0][0 0 0 0 0 1 0]
+  at most 2 b-stage(s) used: largest x = 5   example (last stage first; (a,c)):down d=2 c(0,0) c(0,0) b(9,1) W=[0 1 0 0 0 0 0][0 0 1 0 0 0 0][1 0 0 0 0 0 0][0 0 0 0 0 1 0][0 0 0 1 1 0 0]
+  used b=1 x=2                                  96630
+  used b=1 x=3                                  78792
+  used b=1 x=4                                  96
+  used b=2 x=3                                  5248
+  used b=2 x=4                                  23136
+  used b=2 x=5                                  3660
+$ spaces 11 7 1 3
+P=11 D=7 PART=1 DROP=3: 1240092 spaces E
+  at most 0 b-stage(s) used: largest x = 2   example (last stage first; (a,c)):down d=1 c(0,0) W=[1 0 0 0 0 0 0][0 0 0 1 0 0 0]
+  at most 1 b-stage(s) used: largest x = 4   example (last stage first; (a,c)):down d=2 c(0,0) b(3,1) c(0,0) W=[0 1 0 0 0 0 0][0 0 0 0 1 0 0][0 0 1 1 0 0 0][1 0 0 0 0 0 0]
+  at most 2 b-stage(s) used: largest x = 5   example (last stage first; (a,c)):down d=2 b(2,1) c(0,0) c(0,9) b(6,0) W=[0 1 0 0 0 0 0][0 0 1 0 0 9 0][1 0 0 0 0 0 0][0 0 0 1 0 9 0][0 0 0 0 1 1 0]
+  exhausted x=2 possible monomial               415
+  exhausted x=3 impossible pair                 72
+  used b=0 x=1                                  1240092
+  used b=0 x=2                                  425
+  used b=1 x=2                                  1068210
+  used b=1 x=3                                  19280
+  used b=1 x=4                                  3990
+  used b=2 x=3                                  47668
+  used b=2 x=4                                  119415
+  used b=2 x=5                                  21960
+  ex. exhausted x=2 possible monomial: down d=1 c(0,0) W=[1 0 0 0 0 0 0][0 0 0 1 0 0 0]
+  ex. exhausted x=3 impossible pair: down d=2 c(0,0) c(0,0) W=[0 1 0 0 0 0 0][0 0 0 0 1 0 0][1 0 0 0 0 0 0]

@@ -1,0 +1,45 @@
+CLOSX=3 ./tails3 11 5 1 0 0
+full closure x=3 mono=0: [0,1,0,0,1,3,0] [0,0,1,0,10,1,0] [0,0,0,1,6,1,0] in W1: [0,0,1,0,0,0,7] [0,0,0,1,0,0,8] [0,1,0,0,0,0,9] [0,0,0,0,1,0,3] [0,0,0,0,0,1,7]
+full closure x=3 mono=0: [0,1,0,0,7,5,0] [0,0,1,0,8,7,0] [0,0,0,1,3,3,0] in W1: [0,0,1,0,0,0,8] [0,0,0,1,0,0,1] [0,1,0,0,0,0,2] [0,0,0,0,1,0,9] [0,0,0,0,0,1,9]
+full closure x=3 mono=0: [0,1,0,0,9,9,0] [0,0,1,0,6,9,0] [0,0,0,1,2,5,0] in W1: [0,0,1,0,0,0,10] [0,0,0,1,0,0,6] [0,1,0,0,0,0,9] [0,0,0,0,1,0,4] [0,0,0,0,0,1,6]
+P=11 D=5 lowest=1 maxcost=0 mode=0 part 0/1: 110503 states
+ closure (cost 0): x=3, dimension 5 of 5, monomial in W 0: 12 states
+ cost 0 x=1: 110106 (without monomials 31590)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,1,1,0,0,0)
+ cost 0 x=2: 385 (without monomials 256)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,6,1,1,1,0) (0,6,0; 0,0,9,7,5,0)
+ cost 0 x=3: 12 (without monomials 12)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,1,3,6,1,1) (0,4,0; 0,0,8,10,8,7) (0,4,0; 0,0,0,5,8,5)
+CLOSX=3 ./tails3 11 5 1 0 1
+P=11 D=5 lowest=1 maxcost=0 mode=1 part 0/1: 12372 states
+ closure (cost 0): x=3, dimension 3 of 5, monomial in W 1: 64 states
+ cost 0 x=1: 7320 (without monomials 0)  e.g. (a,c,cost) from the last stage back:
+ cost 0 x=2: 4988 (without monomials 0)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,0,0,0,1,0)
+ cost 0 x=3: 64 (without monomials 0)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,1,0,0,0,0) (0,0,0; 0,0,0,0,0,1)
+CLOSX=3 ./tails3 11 5 1 0 2
+P=11 D=5 lowest=1 maxcost=0 mode=2 part 0/1: 640 states
+ closure (cost 0): x=3, dimension 2 of 5, monomial in W 1: 34 states
+ closure (cost 0): x=3, dimension 3 of 5, monomial in W 1: 74 states
+ cost 0 x=2: 532 (without monomials 0)  e.g. (a,c,cost) from the last stage back:
+ cost 0 x=3: 108 (without monomials 0)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,0,0,0,0,1)
+./tails3 11 5 1 1 0
+P=11 D=5 lowest=1 maxcost=1 mode=0 part 0/1: 467122 states
+ cost 0 x=1: 110106 (without monomials 31590)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,1,1,0,0,0)
+ cost 0 x=2: 385 (without monomials 256)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,6,1,1,1,0) (0,6,0; 0,0,9,7,5,0)
+ cost 0 x=3: 12 (without monomials 12)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,1,3,6,1,1) (0,4,0; 0,0,8,10,8,7) (0,4,0; 0,0,0,5,8,5)
+ cost 1 x=1: 260234 (without monomials 177710)  e.g. (a,c,cost) from the last stage back: (1,0,1; 0,1,1,0,0,0)
+ cost 1 x=2: 85793 (without monomials 15721)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,1,0,1,0,0) (4,1,1; 0,0,1,1,0,0)
+ cost 1 x=3: 10372 (without monomials 4996)  e.g. (a,c,cost) from the last stage back: (0,1,0; 0,0,2,1,1,0) (0,0,0; 0,6,0,5,3,0) (5,0,1; 0,0,0,1,6,0)
+ cost 1 x=4: 220 (without monomials 111)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,1,3,6,1,1) (0,4,0; 0,0,8,10,8,7) (0,4,0; 0,0,0,5,8,5) (2,0,1; 0,0,0,0,10,4)
+./tails3 11 4 1 1 1
+P=11 D=4 lowest=1 maxcost=1 mode=1 part 0/1: 6208 states
+ cost 0 x=1: 532 (without monomials 0)  e.g. (a,c,cost) from the last stage back:
+ cost 0 x=2: 108 (without monomials 0)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,0,0,0,1)
+ cost 1 x=2: 1344 (without monomials 0)  e.g. (a,c,cost) from the last stage back: (0,0,1; 0,0,0,1,0)
+ cost 1 x=3: 4224 (without monomials 0)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,0,0,0,1) (4,1,1; 0,0,1,1,0)
+./tails3 11 6 1 1 0 3 7
+P=11 D=6 lowest=1 maxcost=1 mode=0 part 3/7: 336788 states
+ cost 0 x=1: 50478 (without monomials 50478)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,3,1,0,0,0,0)
+ cost 0 x=2: 89 (without monomials 78)  e.g. (a,c,cost) from the last stage back: (0,1,0; 0,0,2,1,1,0,0) (0,0,0; 0,6,0,5,3,0,0)
+ cost 0 x=3: 3 (without monomials 3)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,0,1,1,6,3,1) (0,3,0; 0,0,0,5,5,1,9) (0,3,0; 0,0,0,0,8,1,8)
+ cost 1 x=1: 278526 (without monomials 278526)  e.g. (a,c,cost) from the last stage back: (1,0,1; 0,3,1,0,0,0,0)
+ cost 1 x=2: 4628 (without monomials 3686)  e.g. (a,c,cost) from the last stage back: (0,0,0; 0,3,0,1,0,0,0) (4,1,1; 0,0,1,1,0,0,0)
+ cost 1 x=3: 2853 (without monomials 1976)  e.g. (a,c,cost) from the last stage back: (0,1,0; 0,0,2,1,1,0,0) (0,0,0; 0,6,0,5,3,0,0) (5,0,1; 0,0,0,1,6,0,0)
+ cost 1 x=4: 211 (without monomials 146)  e.g. (a,c,cost) from the last stage back: (0,1,0; 0,0,7,3,4,0,1) (9,10,1; 0,0,0,3,5,8,3) (0,0,0; 0,6,0,0,8,6,6) (0,3,0; 0,0,0,0,9,9,3)

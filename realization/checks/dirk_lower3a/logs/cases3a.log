@@ -1,0 +1,45 @@
+== statements of the notes: largest k = 10
+   e.g. a new, a new, b new, b new, c new, c new, c new, c new, c down*, c new, c new
+   a used 1, b used 1, s_X = down c, rows 3  k <= 10   then: c new, a new, c new, b new impl, c new, c new, c new
+   a used 1, b used 2, s_X = down c, rows 5  k <= 10   then: c new, a new, c new, c new, c new
+   a used 2, b used 1, s_X = down c, rows 5  k <= 10   then: c new, b new impl, c new, c new, c new
+   a used 2, b used 2, s_X = down c, rows 8  k <= 10   then: c new, c new
+   a used 1, b used 1, s_X = old a,  rows 4  k <= 9   then: c new, b new impl, c new, c new, c new
+   a used 1, b used 0, s_X = down b, rows 1  k <= 8   then: c new, a new, c new, b new impl, c new, c new, c new
+   a used 1, b used 1, s_X = down b, rows 3  k <= 8   then: c new, a new, c new, c new, c new
+   a used 1, b used 2, s_X = old a,  rows 5  k <= 8   then: c new, c new, c new
+   a used 2, b used 1, s_X = down b, rows 5  k <= 8   then: c new, c new, c new
+   a used 0, b used 0, s_X = old a,  rows 0  k <= 7   then: a new, b new, c new, b new impl, c new, c new, c new
+   a used 1, b used 0, s_X = old a,  rows 1  k <= 7   then: b new, c new, b new impl, c new, c new, c new
+   a used 2, b used 0, s_X = down b, rows 2  k <= 7   then: c new, b new impl, c new, c new, c new
+== and: last b-stage after last a-stage: largest k = 10
+   e.g. a new, a new, b new, b new, c new, c new, c new, c new, c down*, c new, c new
+   a used 1, b used 1, s_X = down c, rows 3  k <= 10   then: c new, a new, c new, b new impl, c new, c new, c new
+   a used 2, b used 1, s_X = down c, rows 5  k <= 10   then: c new, b new impl, c new, c new, c new
+   a used 2, b used 2, s_X = down c, rows 8  k <= 10   then: c new, c new
+   a used 1, b used 1, s_X = old a,  rows 4  k <= 9   then: c new, b new impl, c new, c new, c new
+   a used 1, b used 0, s_X = down b, rows 1  k <= 8   then: c new, a new, c new, b new impl, c new, c new, c new
+   a used 2, b used 1, s_X = down b, rows 5  k <= 8   then: c new, c new, c new
+   a used 0, b used 0, s_X = old a,  rows 0  k <= 7   then: a new, b new, c new, b new impl, c new, c new, c new
+   a used 1, b used 0, s_X = old a,  rows 1  k <= 7   then: b new, c new, b new impl, c new, c new, c new
+   a used 2, b used 0, s_X = down b, rows 2  k <= 7   then: c new, b new impl, c new, c new, c new
+== the same without (G2): largest k = 10
+   e.g. a new, a new, b new, b new, c new, c new, c new, c new, c down*, c new, c new
+   a used 1, b used 1, s_X = down c, rows 3  k <= 10   then: c new, a new, c new, b new, c new, c new, c new
+   a used 2, b used 1, s_X = down c, rows 5  k <= 10   then: c new, b new, c new, c new, c new
+   a used 2, b used 2, s_X = down c, rows 8  k <= 10   then: c new, c new
+   a used 1, b used 1, s_X = old a,  rows 4  k <= 9   then: c new, b new, c new, c new, c new
+   a used 1, b used 0, s_X = down b, rows 1  k <= 8   then: c new, a new, c new, b new, c new, c new, c new
+   a used 2, b used 1, s_X = down b, rows 5  k <= 8   then: c new, c new, c new
+   a used 0, b used 0, s_X = old a,  rows 0  k <= 7   then: a new, b new, c new, b new, c new, c new, c new
+   a used 1, b used 0, s_X = old a,  rows 1  k <= 7   then: b new, c new, b new, c new, c new, c new
+   a used 2, b used 0, s_X = down b, rows 2  k <= 7   then: c new, b new, c new, c new, c new
+== controls (largest k), with LAST:
+   Lemma 4 with 6                   11
+   Lemma 4 with 4                   10
+   Lemma 3 with 4                   11
+   Lemma 6 with 9 rows              12
+   (8,3) not excluded               11
+   four rows then down allowed      11
+   only the rules of lower2         14
+   the same, LAST=False             14
