@@ -13,5 +13,6 @@ language: the shortest element in the conjugacy class of the exact flow, truncat
 - Open: does S_eff(p) grow like p or like p^{3/2}? A first step: find the conjugation-invariant conditions among the
   linear (caterpillar) conditions that our lower-bound proofs use.
 
-**Papers not yet read:** Butcher, "The effective order of Runge-Kutta methods", LNM 109 (1969), and later work on
-minimal stages for effective order.
+**Papers not yet read:** later work on minimal stages for effective order (e.g. Butcher-Sanz-Serna 1996).
+
+**Literature:** `LITERATURE.md` (Butcher 1969; checked in `../checks/literature_a/CHECK.md`).

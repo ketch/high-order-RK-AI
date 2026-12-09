@@ -1,0 +1,27 @@
+p=4: stages s=5 ((p^2+4)/4=5); (order n, #trees, #satisfied) = [(1, 1, 1), (2, 1, 1), (3, 2, 2), (4, 4, 4), (5, 9, 0)]; classical order 4; depth 4
+   b = ['0', '-1/3', '2/3', '0', '2/3']
+p=6: stages s=10 ((p^2+4)/4=10); (order n, #trees, #satisfied) = [(1, 1, 1), (2, 1, 1), (3, 2, 2), (4, 4, 4), (5, 9, 9), (6, 20, 20), (7, 48, 0)]; classical order 6; depth 6
+   b = ['0', '1/24', '-8/15', '0', '-8/15', '27/40', '0', '27/40', '0', '27/40']
+p=8: stages s=17 ((p^2+4)/4=17); (order n, #trees, #satisfied) = [(1, 1, 1), (2, 1, 1), (3, 2, 2), (4, 4, 4), (5, 9, 9), (6, 20, 20), (7, 48, 48), (8, 115, 115), (9, 286, 0)]; classical order 8; depth 8
+   b = ['0', '-1/360', '8/45', '0', '8/45', '-243/280', '0', '-243/280', '0', '-243/280', '256/315', '0', '256/315', '0', '256/315', '0', '256/315']
+
+p= 2 s=  2 depth= 2 floor(p/4)+1=1 ceil((p+2)/4)=1 ceil((s-1)/(p-1))=1 schedule on 1 procs: True (last time unit 2); on 0 procs: False
+p= 4 s=  5 depth= 4 floor(p/4)+1=2 ceil((p+2)/4)=2 ceil((s-1)/(p-1))=2 schedule on 2 procs: True (last time unit 4); on 1 procs: False
+p= 6 s= 10 depth= 6 floor(p/4)+1=2 ceil((p+2)/4)=2 ceil((s-1)/(p-1))=2 schedule on 2 procs: True (last time unit 6); on 1 procs: False
+p= 8 s= 17 depth= 8 floor(p/4)+1=3 ceil((p+2)/4)=3 ceil((s-1)/(p-1))=3 schedule on 3 procs: True (last time unit 8); on 2 procs: False
+p=10 s= 26 depth=10 floor(p/4)+1=3 ceil((p+2)/4)=3 ceil((s-1)/(p-1))=3 schedule on 3 procs: True (last time unit 10); on 2 procs: False
+p=12 s= 37 depth=12 floor(p/4)+1=4 ceil((p+2)/4)=4 ceil((s-1)/(p-1))=4 schedule on 4 procs: True (last time unit 12); on 3 procs: False
+p=14 s= 50 depth=14 floor(p/4)+1=4 ceil((p+2)/4)=4 ceil((s-1)/(p-1))=4 schedule on 4 procs: True (last time unit 14); on 3 procs: False
+p=16 s= 65 depth=16 floor(p/4)+1=5 ceil((p+2)/4)=5 ceil((s-1)/(p-1))=5 schedule on 5 procs: True (last time unit 16); on 4 procs: False
+p=18 s= 82 depth=18 floor(p/4)+1=5 ceil((p+2)/4)=5 ceil((s-1)/(p-1))=5 schedule on 5 procs: True (last time unit 18); on 4 procs: False
+p=20 s=101 depth=20 floor(p/4)+1=6 ceil((p+2)/4)=6 ceil((s-1)/(p-1))=6 schedule on 6 procs: True (last time unit 20); on 5 procs: False
+p=22 s=122 depth=22 floor(p/4)+1=6 ceil((p+2)/4)=6 ceil((s-1)/(p-1))=6 schedule on 6 procs: True (last time unit 22); on 5 procs: False
+p=24 s=145 depth=24 floor(p/4)+1=7 ceil((p+2)/4)=7 ceil((s-1)/(p-1))=7 schedule on 7 procs: True (last time unit 24); on 6 procs: False
+p=26 s=170 depth=26 floor(p/4)+1=7 ceil((p+2)/4)=7 ceil((s-1)/(p-1))=7 schedule on 7 procs: True (last time unit 26); on 6 procs: False
+p=28 s=197 depth=28 floor(p/4)+1=8 ceil((p+2)/4)=8 ceil((s-1)/(p-1))=8 schedule on 8 procs: True (last time unit 28); on 7 procs: False
+p=30 s=226 depth=30 floor(p/4)+1=8 ceil((p+2)/4)=8 ceil((s-1)/(p-1))=8 schedule on 8 procs: True (last time unit 30); on 7 procs: False
+p=32 s=257 depth=32 floor(p/4)+1=9 ceil((p+2)/4)=9 ceil((s-1)/(p-1))=9 schedule on 9 procs: True (last time unit 32); on 8 procs: False
+p=34 s=290 depth=34 floor(p/4)+1=9 ceil((p+2)/4)=9 ceil((s-1)/(p-1))=9 schedule on 9 procs: True (last time unit 34); on 8 procs: False
+p=36 s=325 depth=36 floor(p/4)+1=10 ceil((p+2)/4)=10 ceil((s-1)/(p-1))=10 schedule on 10 procs: True (last time unit 36); on 9 procs: False
+p=38 s=362 depth=38 floor(p/4)+1=10 ceil((p+2)/4)=10 ceil((s-1)/(p-1))=10 schedule on 10 procs: True (last time unit 38); on 9 procs: False
+p=40 s=401 depth=40 floor(p/4)+1=11 ceil((p+2)/4)=11 ceil((s-1)/(p-1))=11 schedule on 11 procs: True (last time unit 40); on 10 procs: False

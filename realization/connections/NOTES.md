@@ -34,7 +34,7 @@ doi:10.5281/zenodo.24887326, as cited in FINDINGS item 54; I did not open it).
 | # | Connection or problem | Kind | Promise | What it gives |
 |---|---|---|---|---|
 | 1 | Effective order = least length in the conjugacy class of the exact flow (Sections 1.4, 5.2) | open problem, Butcher-group language | high | Least stage count for effective order p lies between p and S(p) [P]; equals 5 at p = 5 [Q]. Whether it grows like p or like p^{3/2} is open |
-| 2 | Parallel RK: least number of processors for order p in p sequential steps (Section 5.1) | open problem stated in 1990 | medium-high | (S(p)-1)/(p-1) <= P(p) <= ceil(p/2) [P; Q], so P(p) is between about 0.236 p^{1/2} and p/2. P(5) = 2 [Q]; P(6) = 2 numerically (a 7-stage method of classical order 6 and depth 6, found by checker b). Whether P(p) grows like p^{1/2} or like p is open |
+| 2 | Parallel RK: least number of processors for order p in p sequential steps (Section 5.1) | open problem stated in 1990 | medium-high | (S(p)-1)/(p-1) <= P(p) <= ceil(p/2) [P; Q], and P(p) <= ceil((p+2)/4) for even p by extrapolation of the explicit midpoint rule (supervisor's correction, see Section 11), so P(p) is between about 0.236 p^{1/2} and about p/4. P(5) = 2 [Q]; P(6) = 2 numerically (a 7-stage method of classical order 6 and depth 6, found by checker b). Whether P(p) grows like p^{1/2} or like p is open |
 | 3 | Explicit Runge-Kutta-Nystrom methods (Section 5.3) | open problem | medium-high | Same word/cut framework with A -> J^2; I found no published lower bound beyond trivial ones |
 | 4 | Rank vs. border rank; tangent points of the moment curve (Section 3.1) | exact dictionary + interpretation | medium (explanatory) | RK length of the exact flow is Theta(p^{3/2}) while its "border" length is p: an unbounded gap like Waring rank d vs. border rank 2 of x^{d-1}y. The impossible fourth row in Lemma `lem:two` is a tangent vector of the moment curve |
 | 5 | Butcher group / Connes-Kreimer: caterpillar Hopf subalgebra, length function, Rota-Baxter operators (Section 1) | reformulation | medium (explanatory) | Linear problems = a quotient of the Butcher group [P]; the Jordan relation tJ - Jt = J^2 is the weight-0 Rota-Baxter identity with one argument 1 [P]; three regimes: full A ~ p/2, triangular A ~ p^{3/2}, SDIRK ~ p^2/8 |
@@ -392,6 +392,8 @@ so a reduced method has one such stage; hence s <= 1 + (p-1)P for any schedule w
 
   (S(p) - 1)/(p - 1) <= P(p) <= ceil(p/2)
 
+(**Better upper bound for even p, added by the supervisor after `../parallel/LITERATURE.md` and its check `../checks/literature_a/CHECK.md`: extrapolation of the explicit midpoint rule without smoothing, step numbers 2, 4, ..., p, has (p^2+4)/4 stages, order exactly p, depth p, and a schedule in p steps on ceil((p+2)/4) processors [Q: Ketcheson-bin Waheed 2014, Table 1; Jackson-Norsett 1995, p. 58; P: schedule proved in the check; N: p = 6 rebuilt by the supervisor, 10 stages, order 6, depth 6]. So P(p) <= ceil((p+2)/4) for even p.** See Section 11.)
+
 (lower bound [P] from our lower bounds on S(p); upper bound [Q] from PIRK with Gauss correctors, as above). With the
 lower bounds of `stage_bounds.md` and `figures/lower_bounds.txt`: P(p) >= 2 for p >= 5, P(p) >= 3 for
 18 <= p <= 100, P(p) >= 4 for 61 <= p <= 100, and P(p) >= about 0.236 p^{1/2} for large p. Both checks recomputed
@@ -487,7 +489,7 @@ methods of order 8-12.
    at p = 6, 7 with the conjugating element as unknowns, caterpillar conditions first, with many starts. *Promise:*
    high if S_eff(p) stays near p (a striking contrast with S(p)); medium otherwise.
 2. **Processors at the least number of sequential steps (Section 5.1).** Determine the growth of P(p), now known to
-   lie between (S(p)-1)/(p-1) (about 0.236 p^{1/2}) and ceil(p/2) (question of van der Houwen-Sommeijer 1990), and
+   lie between (S(p)-1)/(p-1) (about 0.236 p^{1/2}) and ceil((p+2)/4) for even p (Section 11; question of van der Houwen-Sommeijer 1990), and
    whether the least number of stages at depth p exceeds S(p) for some p. *First steps:* read Norsett-Simonsen 1989
    and Jackson-Norsett 1995 for known small cases; search for 9-stage methods of order 7 at depth 7 and 11-stage
    methods of order 8 at depth 8 (many starts, record coefficient sizes, then check all trees as checker b did); for a
@@ -653,3 +655,7 @@ searches, so absence claims are weak.
    `CONNECTIONS.md` vs. stage count s made explicit; "precisely the statement" replaced by "the mechanism of the last
    step"; the collocation example drops nilpotency as well as triangularity; "every lower bound of this project" now
    refers to the explicit bounds that use only caterpillar conditions; the summary now ranks effective order first.
+
+## 11. Correction by the supervisor after the literature check (2026-12-09)
+
+The upper bound P(p) <= ceil(p/2) of Section 5.1 is not the best known: for even p, extrapolation of the explicit midpoint rule gives P(p) <= ceil((p+2)/4) (`../parallel/LITERATURE.md`, checked in `../checks/literature_a/CHECK.md`, item 3). Consequently P(6) = 2 already follows from a known 10-stage method; what the 7-stage example of checker b adds is that the least number of stages, S(6) = 7, is also reached at depth 6 on two processors. None of the papers read (Norsett-Simonsen 1989, Iserles-Norsett 1990, Jackson-Norsett 1995, Kiehl 1995) contains or excludes such a 7-stage method, and none gives a lower bound on processors.

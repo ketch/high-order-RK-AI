@@ -8,12 +8,16 @@ back to Norsett and Simonsen (LNM 1386, 1989) and is restated by van der Houwen 
 29, 1990).
 
 **Starting point** (`../connections/NOTES.md`, Section 5.1, checked twice; FINDINGS item 168):
-- (S(p)-1)/(p-1) <= P(p) <= ceil(p/2), where S(p) is the least number of stages for order p; the upper bound is from
-  van der Houwen and Sommeijer. With our lower bounds: P(p) >= 2 for p >= 5, >= 3 for 18 <= p <= 100, >= 4 for
-  61 <= p <= 100.
-- P(5) = 2 is known; P(6) = 2 numerically: 7-stage tableaux of classical order 6 with depth 6
-  (`../checks/connections_b/classical_p6_s7_depth6_1_1_1_2_1.txt`). Not checked against the literature.
-- Open: does P(p) grow like p^{1/2} or like p?
+- (S(p)-1)/(p-1) <= P(p), where S(p) is the least number of stages for order p; no lower bound on processors was
+  found in the literature read (`LITERATURE.md`). With our lower bounds: P(p) >= 2 for p >= 5, >= 3 for
+  18 <= p <= 100, >= 4 for 61 <= p <= 100.
+- Upper bounds: ceil(p/2) (van der Houwen and Sommeijer, Gauss correctors) and, better, ceil((p+2)/4) for even p by
+  extrapolation of the explicit midpoint rule (Ketcheson-bin Waheed 2014, Table 1; schedule proved in
+  `../checks/literature_a/CHECK.md`).
+- P(5) = 2 is known; P(6) = 2 follows from midpoint extrapolation (10 stages). Found here (numerical): 7-stage tableaux of
+  classical order 6 with depth 6 on two processors, so S(6) = 7 is reached at depth 6
+  (`../checks/connections_b/classical_p6_s7_depth6_1_1_1_2_1.txt`). Not in the four papers read; whether it is known elsewhere is not checked.
+- Open: does P(p) grow like p^{1/2} or linearly (the upper bound is about p/4)?
 
-**Papers not yet read** (needed to know what is known): Norsett-Simonsen 1989, Iserles-Norsett 1990, Jackson-Norsett
-1995, Kiehl 1995 (DOIs in `../connections/NOTES.md`, Section 9).
+**Literature:** `LITERATURE.md` (Norsett-Simonsen 1989, Iserles-Norsett 1990, Jackson-Norsett 1995, Kiehl 1995;
+checked in `../checks/literature_a/CHECK.md`).

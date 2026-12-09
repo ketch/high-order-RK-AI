@@ -1,0 +1,17 @@
+######## supplement: variants of a52 ########
+== variant: a52 = 125(2mu-1)/(75(5mu-2)), all other entries as printed ==
+  a_s1 = 0: 0
+  stage order 2, i != 1 (residuals): [0, 0, 0, 0, (4220*mu**2 - 3788*mu + 839)/(10368*(25*mu**2 - 20*mu + 4))]
+  D-type, j = 0..s-1 (residuals): [(-380*lambda*mu**2 + 240*lambda*mu - 25*lambda + 96*mu**2 - 48*mu)/(8640*lambda*mu*(5*mu - 2)), (1 - 2*mu)/(180*lambda*(5*mu - 2)), (190*mu**2 - 181*mu + 43)/(216*(25*mu**2 - 20*mu + 4)), 5*(1 - 2*mu)/(864*mu*(25*mu**3 - 45*mu**2 + 24*mu - 4)), 5*(16*mu**2 - 22*mu + 7)/(2592*(5*mu**2 - 7*mu + 2))]
+  sum a_si a_ij a_j1 (should be 0): 0
+  theta: ((350*mu - 139)/(72*(5*mu - 2)), (1117*mu - 446)/(900*(5*mu - 2)), (-375*mu**2 + 5009*mu - 1942)/(4500*(5*mu - 2)), (-2*lambda*mu + lambda + 150*mu - 60)/(450*(5*mu - 2)))
+   theta - (1, 1/4, ., 1/15): [-5*(2*mu - 1)/(72*(5*mu - 2)), -(2*mu - 1)/(225*(5*mu - 2)), -lambda*(2*mu - 1)/(450*(5*mu - 2))]
+   theta_3 = -(375*mu**2 - 5009*mu + 1942)/(4500*(5*mu - 2))
+== variant: a52 = 125(2mu-1)/(72(5mu-2)), all other entries as printed ==
+  a_s1 = 0: 0
+  stage order 2, i != 1 (residuals): [0, 0, 0, 0, 0]
+  D-type, j = 0..s-1 (residuals): [0, 0, 0, 0, 0]
+  sum a_si a_ij a_j1 (should be 0): 0
+  theta: (1, 1/4, 13/60 - mu/60, 1/15)
+   theta - (1, 1/4, ., 1/15): [0, 0, 0]
+   theta_3 = -(mu - 13)/60

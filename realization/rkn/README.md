@@ -8,3 +8,5 @@ Folder created 2026-12-09 (user's request). Nothing is computed here yet.
 bounds carries over, with the stage matrix acting on polynomials as a double integral J^2 and the relation
 t J^2 - J^2 t = 2 J^3. The survey found no published nontrivial lower bound on stage counts (one search only, so
 this needs a literature check first).
+
+**Literature:** `LITERATURE.md` (Sommeijer 1993; checked in `../checks/literature_a/CHECK.md`). Known: order <= 2 x (number of sequential stages); methods of order 4 with 3 stages, 5 with 4, 8 with 8, 10 with 11.
