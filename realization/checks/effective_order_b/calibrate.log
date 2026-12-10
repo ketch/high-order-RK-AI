@@ -1,0 +1,43 @@
+T_n: [1, 1, 2, 4, 9, 20, 48, 115, 286, 719]
+caterpillars: [1, 1, 2, 4, 8, 16, 32, 64, 128, 256]
+max |e*e - e^2| order<=8: 2.98704733337334801942915074581445963548332104098616022388854e-59
+max |alpha1*alpha2 - alpha(concatenation)| order<=8: 5.44513836812849899375105604705760871051647064763102124146348e-61
+  (wrong order, for contrast): 0.680960450066884098789637662547232642131544340239685835395293
+full n=3 rows=2 cols=1 rank=1,1
+full n=4 rows=4 cols=2 rank=2,2
+full n=5 rows=9 cols=4 rank=4,4
+full n=6 rows=20 cols=9 rank=9,9
+full n=7 rows=48 cols=20 rank=20,20
+full n=8 rows=115 cols=48 rank=48,48
+full n=9 rows=286 cols=115 rank=115,115
+full n=10 rows=719 cols=286 rank=286,286
+cat  n=3 rows=2 cols=1 rank=1,1
+cat  n=4 rows=4 cols=2 rank=2,2
+cat  n=5 rows=8 cols=4 rank=4,4
+cat  n=6 rows=16 cols=8 rank=8,8
+cat  n=7 rows=32 cols=16 rank=16,16
+cat  n=8 rows=64 cols=32 rank=32,32
+cat  n=9 rows=128 cols=64 rank=64,64
+cat  n=10 rows=256 cols=128 rank=128,128
+RK4
+  order 1: max|F| = 0.0  max|gamma F| = 0.0
+  order 2: max|F| = 0.0  max|gamma F| = 0.0
+  order 3: max|F| = 0.0  max|gamma F| = 0.0
+  order 4: max|F| = 0.0  max|gamma F| = 0.0
+  order 5: max|F| = 0.016667  max|gamma F| = 1.0
+  order 6: max|F| = 0.038542  max|gamma F| = 4.625
+Butcher 1969
+  order 1: max|F| = 0.0  max|gamma F| = 0.0
+  order 2: max|F| = 0.0  max|gamma F| = 0.0
+  order 3: max|F| = 0.0  max|gamma F| = 0.0
+  order 4: max|F| = 9.7235e-63  max|gamma F| = 1.1668e-61
+  order 5: max|F| = 3.4032e-62  max|gamma F| = 6.8064e-61
+  order 6: max|F| = 0.0033333  max|gamma F| = 1.0
+  order 7: max|F| = 0.0099048  max|gamma F| = 2.85
+  beta ((),) 0.0  1/beta = 
+  beta (((),),) 0.0  1/beta = 
+  beta ((), ()) 0.0  1/beta = 
+  beta ((((),),),) 0.00104166666666667  1/beta = 960.0
+  beta (((), ()),) 0.00208333333333333  1/beta = 480.0
+  beta ((), ((),)) -0.00104166666666667  1/beta = -960.0
+  beta ((), (), ()) -0.00208333333333333  1/beta = -480.0

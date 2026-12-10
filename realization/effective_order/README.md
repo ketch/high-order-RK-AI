@@ -1,6 +1,6 @@
 # Explicit Runge-Kutta methods of high effective order
 
-Folder created 2026-12-09 (user's request). Nothing is computed here yet.
+Folder created 2026-12-09 (user's request). Results and proofs: `NOTES.md` (2026-12-09/10, not yet checked by a second agent).
 
 **Question.** S_eff(p) = the least number of stages of an explicit RK method of effective order p (Butcher 1969;
 Butcher 2016, Subsection 388), that is, of a method conjugate in the Butcher group to one of order p. In group
@@ -16,3 +16,13 @@ language: the shortest element in the conjugacy class of the exact flow, truncat
 **Papers not yet read:** later work on minimal stages for effective order (e.g. Butcher-Sanz-Serna 1996).
 
 **Literature:** `LITERATURE.md` (Butcher 1969; checked in `../checks/literature_a/CHECK.md`).
+
+**Files (2026-12-10).**
+- `NOTES.md`: results, proofs (subgroup H of D(1)-type characters, condition counts), search data.
+- `trees.py`, `effcheck.py`, `count_conditions.py`: trees, Butcher product, exact effective-order check, counts.
+- `export_trees.py`: tree tables (JSON) for the Julia programs; `eosearch.jl`, `eosearch2.jl`: random-start
+  searches; `refine.jl`: BigFloat refinement; `removestage.jl`: stage-removal continuation; `dimcheck.jl`,
+  `rankd1.jl`: Jacobian ranks; `check_indep.py`: independent check of a method file; `psi_check.py`: the
+  first-order-perturbation invariant of NOTES Section 3.
+- `methods/`: refined methods `s{s}_p{p}_eff_{run}_{k}.txt` (files with `cat` in the name satisfy the conditions for
+  linear problems only).

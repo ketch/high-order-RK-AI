@@ -1,0 +1,20 @@
+Lemma 1: max |lhs-rhs| over 37 trees |v|<=6 : 1.24e-60
+random chi in H, max |delta|: 7.78e-62
+product in H, max |delta|: 1.24e-60
+inverse in H, max |delta|: 2.18e-60  (check chi*chi^-1=1: 1.74e-59 )
+e in H, max |delta|: 0.0
+beta in H: alpha=beta e beta^-1; alpha(.)=1.0; max|delta_alpha| (|v|<=6): 9.33e-61
+generic beta(.)=0: violated defect relations of alpha, |v|<=5: 16 of 17
+method: p s | max|delta_alpha| (|v|<=p-1) | max|delta_beta| (|v|<=p-2) | |d|_max | rank span Phi(|v|<=p-1) / s
+s6_p6_eff_p6test_1.txt 6 6 | 1.9e-61 | 7.8e-62 | 7.8e-62 | 6/6
+s6_p6_eff_p6test_2.txt 6 6 | 1.6e-61 | 7.8e-62 | 3.9e-62 | 6/6
+s6_p6_eff_p6test_3.txt 6 6 | 0.018 | 0.018 | 0.061 | 6/6
+s6_p6_eff_p6test_4.txt 6 6 | 0.047 | 0.028 | 1.7 | 6/6
+s6_p6_eff_p6test_5.txt 6 6 | 0.019 | 0.019 | 0.028 | 6/6
+s6_p6_eff_p6test_6.txt 6 6 | 4.7e-61 | 3.9e-62 | 3.9e-62 | 6/6
+s6_p6_eff_p6test_7.txt 6 6 | 0.082 | 0.028 | 3.5 | 6/6
+s6_p6_eff_p6test_8.txt 6 6 | 4.7e-61 | 5.8e-61 | 3.9e-61 | 6/6
+s8_p7_eff_p7s8A_1.txt 7 8 | 1.9e-60 | 8.2e-61 | 7.4e-61 | 8/8
+s10_p8_eff_vp_p8s10F_4.txt 8 10 | 6.2e-61 | 3.2e-62 | 3.0e-61 | 10/10
+s11_p8_eff_p8s11C_10.txt 8 11 | 2.3e-61 | 3.9e-62 | 3.9e-62 | 11/11
+s12_p9_eff_p9s12G_4.txt 9 12 | 4.7e-61 | 8.1e-62 | 3.2e-61 | 12/12
