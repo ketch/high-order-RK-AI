@@ -1,0 +1,11 @@
+control: without new rules = count_own.better for g = 2..5, h = 2..6
+control: last, m2, l45, fxi: N(2,2) = (8, 'A+ B+ rd r+ A+ [<=4]')
+control: all checked rules: N(2,2) = (8, 'A+ B+ r+ A+ rd [<=4]')  N(2,3) = (13, 'A+ B+ r+ A+ B+ r+ r+ B+ r+ r+ r+ rd [<=2]')
+[S2] only (count_own.better)   N(2,2)=13 N(2,3)=18 N(2,4)=23 N(2,5)=28 N(3,2)=25 N(3,3)=32 N(3,4)=39 N(4,2)=41 N(4,3)=50 N(5,2)=61
++ last                         N(2,2)=13 N(2,3)=18 N(2,4)=23 N(2,5)=28 N(3,2)=24 N(3,3)=32 N(3,4)=39 N(4,2)=39 N(4,3)=50 N(5,2)=58
++ last, l45                    N(2,2)=11 N(2,3)=16 N(2,4)=21 N(2,5)=26 N(3,2)=22 N(3,3)=30 N(3,4)=37 N(4,2)=37 N(4,3)=48 N(5,2)=56
+all checked rules              N(2,2)=8 N(2,3)=13 N(2,4)=18 N(2,5)=23 N(3,2)=21 N(3,3)=28 N(3,4)=35 N(4,2)=36 N(4,3)=46 N(5,2)=55
+worst sequence (2, 4) (18, 'A+ B+ r+ A+ B+ r+ r+ B+ r+ r+ r+ B+ r+ r+ r+ r+ rd [<=2]')
+worst sequence (3, 3) (28, 'A+ B+ r+ A+ B+ r+ r+ A+ r+ r+ r+ r+ r+ r+ B+ r+ r+ r+ r+ r+ r+ rd r+ r+ r+ r+ r+ rd [<=2]')
+worst sequence (3, 2) (21, 'A+ B+ r+ A+ rd r+ r+ r+ A+ r+ r+ r+ r+ r+ B+ r+ r+ r+ r+ r+ rd [<=2]')
+worst sequence (4, 2) (36, 'A+ B+ r+ A+ rd r+ r+ r+ A+ r+ r+ r+ r+ r+ A+ r+ r+ r+ r+ r+ r+ r+ B+ r+ r+ r+ r+ r+ r+ r+ rd r+ r+ r+ r+ r+ rd [<=2]')

@@ -1,0 +1,29 @@
+all six rules: own13 vs count13(ALL)           DIFFERENT: [((7, 5), 154, 153), ((8, 4), 175, 174), ((9, 3), 196, 195)]
+no new rule: own13 vs count13()                DIFFERENT: [((6, 6), 137, 136), ((7, 5), 158, 157), ((8, 4), 179, 178), ((9, 2), 181, 180), ((9, 3), 200, 198), ((10, 2), 221, 217)]
+no new rule: own13 vs count_own.better         equal at all 45 pairs
+only last: own13 vs count13                    DIFFERENT: [((6, 6), 137, 136), ((7, 5), 158, 157), ((8, 4), 179, 178), ((9, 3), 200, 198)]
+without last: own13 vs count13                 DIFFERENT: [((7, 5), 154, 153), ((8, 4), 175, 174), ((9, 3), 196, 195), ((10, 2), 217, 214)]
+only m2: own13 vs count13                      DIFFERENT: [((7, 5), 156, 155), ((8, 4), 177, 176), ((9, 3), 198, 197), ((10, 2), 219, 216)]
+without m2: own13 vs count13                   DIFFERENT: [((6, 6), 135, 134), ((7, 5), 156, 155), ((8, 4), 177, 176), ((9, 3), 198, 196)]
+only m3: own13 vs count13                      DIFFERENT: [((6, 6), 137, 136), ((7, 5), 158, 157), ((8, 4), 179, 178), ((9, 2), 181, 180), ((9, 3), 200, 198), ((10, 2), 221, 217)]
+without m3: own13 vs count13                   DIFFERENT: [((7, 5), 154, 153), ((8, 4), 175, 174), ((9, 3), 196, 195)]
+only l45: own13 vs count13                     DIFFERENT: [((6, 6), 135, 134), ((7, 5), 156, 155), ((8, 4), 177, 176), ((9, 2), 179, 178), ((9, 3), 198, 196), ((10, 2), 219, 215)]
+without l45: own13 vs count13                  DIFFERENT: [((7, 5), 156, 155), ((8, 4), 177, 176), ((9, 3), 198, 197)]
+only fxi: own13 vs count13                     DIFFERENT: [((6, 6), 137, 136), ((7, 5), 158, 157), ((8, 4), 179, 178), ((9, 2), 181, 180), ((9, 3), 200, 198), ((10, 2), 221, 217)]
+without fxi: own13 vs count13                  DIFFERENT: [((7, 5), 154, 153), ((8, 4), 175, 174), ((9, 3), 196, 195)]
+only abr: own13 vs count13                     DIFFERENT: [((6, 6), 137, 136), ((7, 5), 158, 157), ((8, 4), 179, 178), ((9, 2), 181, 180), ((9, 3), 200, 198), ((10, 2), 221, 217)]
+without abr: own13 vs count13                  DIFFERENT: [((7, 5), 154, 153), ((8, 4), 175, 174), ((9, 3), 196, 195)]
+count13 (ALL) table used by bounds13.py:
+  g =  2:   8  13  18  23  28  33  38  43  48
+  g =  3:  21  28  35  42  49  56  63  70
+  g =  4:  36  46  55  64  73  82  91
+  g =  5:  55  68  79  90 101 112
+  g =  6:  78  94 107 120 133
+  g =  7: 105 124 139 153
+  g =  8: 136 158 174
+  g =  9: 171 195
+  g = 10: 210
+own13 (no 99-row default) without new rules vs count_own.strong (checked, [CS2]):
+  no new rule: own13 vs count_own.strong       equal at all 45 pairs
+  all six rules: own13 vs count13(ALL)         DIFFERENT: [((7, 5), 154, 153), ((8, 4), 175, 174), ((9, 3), 196, 195)]
+  all six rules: own13 vs count13(ALL, 99 removed) equal at all 45 pairs

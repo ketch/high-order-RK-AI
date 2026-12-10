@@ -1,0 +1,8 @@
+1. base model (no new rules, L3 = 2, L4 notes) against count_own.better, g = 2..5, h = 2..6
+ g = 2 [13, 18, 23, 28, 33] count_own.better: [13, 18, 23, 28, 33] equal
+ g = 3 [25, 32, 39, 46, 53] count_own.better: [25, 32, 39, 46, 53] equal
+ g = 4 [41, 50, 59, 68, 77] count_own.better: [41, 50, 59, 68, 77] equal
+ g = 5 [61, 72, 83, 94, 105] count_own.better: [61, 72, 83, 94, 105] equal
+ L4 strong instead of notes, g = 2..5, h = 2..6: [[13, 18, 23, 28, 33], [25, 32, 39, 46, 53], [41, 50, 59, 68, 77], [61, 72, 83, 94, 105]]
+ complete sequences only, base: [[13, 18, 23, 28, 33], [25, 32, 39, 46, 53], [41, 50, 59, 68, 77], [61, 72, 83, 94, 105]]
+time 7.3 s

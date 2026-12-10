@@ -1,0 +1,5 @@
+# 2026-12-10: the author's programs rerun on the laptop (python3 -B, in ../../growth13), output compared with the stored logs by /usr/bin/diff
+count13.py: output identical to growth13/logs/count13.log
+bounds13.py (62 s): output identical to growth13/logs/bounds13.log
+changed orders, bounds13.log vs bounds_b.log: 44 44 identical (order, old, new): True
+count13 docstring control "last, m2, l45: N(2,2) = 8": own model gives 9 with these three rules, and 8 with fxi added (count13.py passes fxi)
