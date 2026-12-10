@@ -1,0 +1,15 @@
+n=1: (T1) D(1..n) tableaux (s=4,5, T=1/2,-2/3): characters in S_n through order 7, B(1..n+1): ok; (T2) composition and inverse satisfy D(1..n), not D(n+1), satisfy B(n+1), characters = product/inverse: ok
+n=2: (T1) D(1..n) tableaux (s=5,6, T=1/2,-2/3): characters in S_n through order 7, B(1..n+1): ok; (T2) composition and inverse satisfy D(1..n), not D(n+1), satisfy B(n+1), characters = product/inverse: ok
+n=3: (T1) D(1..n) tableaux (s=6,7, T=1/2,-2/3): characters in S_n through order 7, B(1..n+1): ok; (T2) composition and inverse satisfy D(1..n), not D(n+1), satisfy B(n+1), characters = product/inverse: ok
+n=1: (T3) s=11, 100 directions in A (+1 for h): Jacobian rank mod p = 43 (slice T=1: 42); dim S_n through order 7 = 48 (notes: 48)
+n=2: (T3) s=11, 90 directions in A (+1 for h): Jacobian rank mod p = 27 (slice T=1: 26); dim S_n through order 7 = 31 (notes: 31)
+n=3: (T3) s=11, 80 directions in A (+1 for h): Jacobian rank mod p = 20 (slice T=1: 19); dim S_n through order 7 = 23 (notes: 23)
+n=4: (T3) s=11, 70 directions in A (+1 for h): Jacobian rank mod p = 17 (slice T=1: 16); dim S_n through order 7 = 19 (notes: 19)
+(T4) D(1),D(2) tableau, C(2) false: 387d with t=[.] violated for 3 of the 4 trees u of order <= 3: ['[.]', '[.,.]', '[[.]]']
+(T4) D(1),D(2) tableau, C(2) false: 387d with t=[.] violated for 7 of the 8 trees u of order <= 4: ['[.]', '[.,.]', '[[.]]', '[.,.,.]', '[.,[.]]', '[[.,.]]', '[[[.]]]']
+time 1.2 s
+n=1: s=11, rank dF = 11 (s n = 11), rank [dF; d alpha] - rank dF = 48; dim S_n through order 7 = 48 (notes: rank 48)
+n=2: s=11, rank dF = 22 (s n = 22), rank [dF; d alpha] - rank dF = 31; dim S_n through order 7 = 31 (notes: rank 31)
+n=3: s=11, rank dF = 33 (s n = 33), rank [dF; d alpha] - rank dF = 23; dim S_n through order 7 = 23 (notes: rank 23)
+n=4: s=11, rank dF = 44 (s n = 44), rank [dF; d alpha] - rank dF = 19; dim S_n through order 7 = 19 (notes: rank 19)
+time 6.1 s

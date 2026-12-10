@@ -1,0 +1,10 @@
+T_M, M=1..7: [1, 1, 2, 4, 9, 20, 48]
+e_1 e_1 = e_2 through order 7 : ok
+RK4 has order exactly 4: ok
+RK4: tableau D(1) holds and D^1_alpha(v) = 0 for all |v| <= 6: ok
+RK4: D^2 relations failing (|v|+2 <= 7): 7
+character(method1 then method2) = alpha1 alpha2 (and != alpha2 alpha1): ok, 3 random pairs
+associativity and two-sided inverse on random characters: ok
+character of (A - 1 b^T, -b) = inverse character: ok
+e_T satisfies all D^k(v), |v|+k <= 7: ok
+ALL CALIBRATIONS PASSED

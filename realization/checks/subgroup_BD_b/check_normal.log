@@ -1,0 +1,21 @@
+[1] beta E beta^-1: values on ., [.], [.,.], [[.]] = ['1', '1/2', '-5/3', '1/6'] ; D^1([.]) = -2 ; B(2) defect = 0
+[1] beta^-1 E beta: values on ., [.], [.,.], [[.]] = ['1', '1/2', '7/3', '1/6'] ; D^1([.]) = 2 ; B(2) defect = 0
+    E: D^1([.]) = 0  (E in S_n for all n and in book D(xi), Theorem 387H)
+    random beta with beta(.)=0: (beta([.]), D^1_gamma([.])) = [('-2', '4'), ('1/3', '-2/3'), ('5/2', '-5')]
+[2] random alpha in S_n (order 6), random beta: number of violated S_n relations of beta alpha beta^-1
+    n=1: 16 of 17
+    n=2: 24 of 25
+    n=3: 28 of 29
+    n=4: 30 of 31
+[3] Book Definition 387F, D(xi): alpha(t o u) + alpha(u o t) = alpha(t) alpha(u), |t| <= xi
+    xi=1: book relation (t=.) equals D^1(u) for every u, random alpha: True
+    xi=2, T=1: product violates 0, inverse violates 0 book-D relations (order <= 6); random element of book D(xi) violates 8 relations of S_2
+    xi=2, T=2/3: product violates 0, inverse violates 0 book-D relations (order <= 6); random element of book D(xi) violates 8 relations of S_2
+    xi=2: random element of S_2 violates 7 book-D(2) relations
+    xi=2: e_T in book D(xi) (Theorem 387H) confirmed to order 6
+    xi=3, T=1: product violates 0, inverse violates 0 book-D relations (order <= 6); random element of book D(xi) violates 12 relations of S_3
+    xi=3, T=2/3: product violates 0, inverse violates 0 book-D relations (order <= 6); random element of book D(xi) violates 12 relations of S_3
+    xi=3: random element of S_3 violates 12 book-D(3) relations
+    xi=3: e_T in book D(xi) (Theorem 387H) confirmed to order 6
+[4] book C(2) for gamma = beta E beta^-1: defects (alpha([.]) - alpha(.)^2/2, alpha([[.]]) - alpha([.,.])/2) = ['0', '1']
+done

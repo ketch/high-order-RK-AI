@@ -1,0 +1,21 @@
+tree counts [1, 1, 2, 4, 9, 20, 48, 115]
+1. composition tableau == cut product, orders <= 6 : True
+2. product formula exact on random characters: True ( 308 relations )
+3. n=1: random chi,psi in S_n True; chi*psi in S_n True; chi^-1 in S_n True; e_T in S_inf True; 1 in S_n True
+3. n=2: random chi,psi in S_n True; chi*psi in S_n True; chi^-1 in S_n True; e_T in S_inf True; 1 in S_n True
+3. n=3: random chi,psi in S_n True; chi*psi in S_n True; chi^-1 in S_n True; e_T in S_inf True; 1 in S_n True
+3. n=4: random chi,psi in S_n True; chi*psi in S_n True; chi^-1 in S_n True; e_T in S_inf True; 1 in S_n True
+3. n=5: random chi,psi in S_n True; chi*psi in S_n True; chi^-1 in S_n True; e_T in S_inf True; 1 in S_n True
+4. s_M = T_M - #relations(order M) (rank of top-order part checked exactly for M <= 8)
+   n=1: s_2..s_10 = [0, 1, 2, 5, 11, 28, 67, 171, 433]
+   n=2: s_2..s_10 = [0, 0, 1, 3, 7, 19, 47, 123, 318]
+   n=3: s_2..s_10 = [0, 0, 0, 2, 5, 15, 38, 103, 270]
+   n=4: s_2..s_10 = [0, 0, 0, 1, 4, 13, 34, 94, 250]
+   n=5: s_2..s_10 = [0, 0, 0, 1, 3, 12, 32, 90, 241]
+   n=6: s_2..s_10 = [0, 0, 0, 1, 3, 11, 31, 88, 237]
+5. psi: psi(.)=0, psi([.])=1, psi([[.]])=psi([.,.])=0. D^1_psi([.]) = 0 ; D^1_psi(.) (=B(2) defect) = 2
+   e*psi: D^1([.]) = 2 ; psi^-1: D^1([.]) = 0 ; values e*psi: {'()': '1', '((),)': '3/2', '((), ())': '7/3', '(((),),)': '7/6'}
+   phi: phi(.)=1, phi([.])=0, order 3: 0.  D^1_phi([.]) = 0 ; B(2) defect -1 ; phi^-1 values {'()': '-1', '((),)': '1', '((), ())': '-1', '(((),),)': '-1'} ; D^1_{phi^-1}([.]) = -1
+6. n=1: g e g^-1 violates 84 of 85 relations through order 8
+6. n=2: g e g^-1 violates 121 of 122 relations through order 8
+   explicit: g(.)=0, g([.])=1, g(order 3)=0: alpha = g e g^-1 has alpha([.]) = 1/2 , D^1_alpha([.]) = -2

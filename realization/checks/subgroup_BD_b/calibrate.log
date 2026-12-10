@@ -1,0 +1,8 @@
+tree counts [1, 1, 2, 4, 9, 20, 48, 115]
+product agrees with Butcher (2016) Table 383(I) for t3, t4, t6, t7, t8
+inverse agrees with Table 383(II) for t5..t8; left and right inverse checked to order 8
+associativity checked to order 8
+weights of (method 1 then method 2) = alpha1 alpha2 (not alpha2 alpha1), order 8
+RK4: order 4 exactly; D^1 defects all 0 to order 8 ; number of nonzero D^2 defects: 13
+e_T satisfies all relations of order <= 8 for T = 1, 2/3, -5/2
+CALIBRATION OK

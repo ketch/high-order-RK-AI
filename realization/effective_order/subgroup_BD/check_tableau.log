@@ -1,0 +1,12 @@
+n=1, s=4: characters in S_n (orders <= 8): True; B(n+1), B(n+2) defects 0, -4.09; D(n+1) holds: False
+   composition: D(1..n) True, char = product True;  inverse tableau: D(1..n) True, char = inverse True
+n=2, s=5: characters in S_n (orders <= 8): True; B(n+1), B(n+2) defects 0, -0.115; D(n+1) holds: False
+   composition: D(1..n) True, char = product True;  inverse tableau: D(1..n) True, char = inverse True
+n=3, s=6: characters in S_n (orders <= 8): True; B(n+1), B(n+2) defects 0, 0.00703; D(n+1) holds: False
+   composition: D(1..n) True, char = product True;  inverse tableau: D(1..n) True, char = inverse True
+Tableau with C(1), D(1), D(2) (in S_2): Butcher-387F relations with t=[.] violated for 3 of 4 trees u of order <= 3; C(2) residual nonzero: True
+Density check (orders <= 7): rank of d(character)/d(tableau) on the tangent space of the D(1..n) set
+   n=1, s=11: constraint rank 11, tangent dim 121, image rank 48 (gap 1.20e-03 / 1.34e-13), dim S_n through order 7: 48
+   n=2, s=11: constraint rank 22, tangent dim 110, image rank 31 (gap 1.49e-03 / 2.78e-13), dim S_n through order 7: 31
+   n=3, s=11: constraint rank 33, tangent dim 99, image rank 23 (gap 3.16e-03 / 3.54e-13), dim S_n through order 7: 23
+   n=4, s=11: constraint rank 44, tangent dim 88, image rank 19 (gap 7.08e-03 / 4.63e-13), dim S_n through order 7: 19
