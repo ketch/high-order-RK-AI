@@ -34,6 +34,7 @@ source could not be accessed.
 | 27 | 63¶ | **83** | open | this project, 2026-12-08: found numerically (FINDINGS 134); existence of a method with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 159), not peer reviewed. Before that, exact: 88 (FINDINGS 92) |
 | 28, 29, 30 | 66, 70, 72¶ | **88, 94, 100** (numerical) | open | this project, 2026-12-08: coefficients to 80 digits, all order conditions tested numerically, existence of exact methods not proved (FINDINGS 156, 140, 152). With exact real algebraic coefficients: 94, 100, 106, constructed by ChatGPT for this project (FINDINGS 123) |
 | 31 | 75¶ | **107** (numerical) | open | this project, 2026-12-08: as at order 28, 110 digits (FINDINGS 162). Before that: 113, numerical, constructed by ChatGPT for this project (FINDINGS 113). With exact real algebraic coefficients: 116, also by ChatGPT (FINDINGS 112). Not peer reviewed |
+| 32 | 78¶ | **118** (numerical) | open | this project, 2026-12-10: 110 digits, all order conditions tested numerically, existence of an exact method not proved (FINDINGS 170). First explicit method of order 32 known to us. Not peer reviewed |
 | general $p$ | $6q-18$ for $p=2q\ge18$, $6q-14$ ($q$ even) or $6q-15$ ($q$ odd) for $p=2q+1\ge19$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes
