@@ -40,6 +40,12 @@ changes." This replaces the earlier rule that every session could commit its own
   CPUs 0-63 and leave n+64 idle, unless the manager assigns both threads of a core. **Ask the manager which cores to
   use before launching** (checking current CPU use misses idle or unpinned jobs), and tell the manager
   when your jobs finish so the cores can be reassigned.
+- **Keep the total number of running processes at or below about 64** (user's instruction, 2026-12-10: "the
+  most that can productively be run at once is about 128 (2 per core) but it might really be 64. A higher
+  load than that just makes everything slower"). Run at most one busy process per assigned core, and
+  check `/proc/loadavg` before launching a batch. After a tool crashes, look for orphaned children
+  (`ps -eo pid,ppid,args` with ppid 1 in your directory). On 2026-12-10 a segfaulted Singular
+  `verifyGB` left 189 orphaned processes, which pushed the load to 230 until they were stopped.
 
 ## Shell on the laptop: zsh with `noclobber` (user's instruction, 2026-12-08)
 
