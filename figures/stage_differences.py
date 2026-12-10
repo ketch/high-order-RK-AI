@@ -8,7 +8,7 @@ from stage_bounds import AQUA, BLUE, GRID, MUTED, ORANGE, best, dot, exact, here
 
 
 def diff(s):
-    return {p: s[p] - s[p - 1] for p in orders[1:]}
+    return {p: s[p] - s[p - 1] for p in orders[1:] if p in s}  # the exact curve may end before the others
 
 
 d_lower, d_best, d_exact = diff(lower), diff(best), diff(exact)
@@ -18,10 +18,11 @@ num = [p for p in P if p >= first - 1]
 assert all(d_exact[p] == d_best[p] for p in P if p < first)
 
 fig, ax = plt.subplots(figsize=(8, 4.6), facecolor="white")
-ax.plot(P, [d_exact[p] for p in P], color=ORANGE, zorder=3, **line)
+PE = sorted(d_exact)
+ax.plot(PE, [d_exact[p] for p in PE], color=ORANGE, zorder=3, **line)
 ax.plot(num, [d_best[p] for p in num], color=AQUA, zorder=3, **line)
 ax.plot(P, [d_lower[p] for p in P], color=BLUE, zorder=4, **line)
-ax.plot(P, [d_exact[p] for p in P], "s", color=ORANGE, zorder=5, **(dot | {"markersize": 9}))  # larger: visible where curves coincide
+ax.plot(PE, [d_exact[p] for p in PE], "s", color=ORANGE, zorder=5, **(dot | {"markersize": 9}))  # larger: visible where curves coincide
 ax.plot(num[1:], [d_best[p] for p in num[1:]], "o", color=AQUA, zorder=6, **dot)
 ax.plot([p for p in P if p > tight], [d_lower[p] for p in P if p > tight], "D", color=BLUE, zorder=6, **(dot | {"markersize": 5}))
 

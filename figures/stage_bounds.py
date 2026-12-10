@@ -77,13 +77,15 @@ orders = sorted(best)
 assert orders == list(range(1, orders[-1] + 1))
 
 EXACT = ZHANG | {int(p): int(s) for p, s in zip(*read_rows("| exact, order |", (0, 2)))}
-assert set(EXACT) == numerical
+# Numerical orders above the last exact method in README use the count of the general construction (loop below).
+assert set(EXACT) <= numerical and all(p > max(EXACT) for p in numerical - set(EXACT))
 proved = {p: s for p, s in best.items() if p not in numerical} | EXACT
 for p in range(max(proved) + 1, orders[-1] + 1):
     proved[p] = construction(p)
 assert all(proved[p] >= best[p] for p in proved)
 # A method of order q also has every lower order.
-exact_orders = range(1, max(proved) + 1)
+# Plotted up to the last order with an exact method in README (beyond it only the general construction, far off scale).
+exact_orders = range(1, max(EXACT) + 1)
 exact = {p: min(s for q, s in proved.items() if q >= p) for p in exact_orders}
 assert all(lower[p] <= best[p] <= exact[p] for p in exact_orders)
 
@@ -107,7 +109,7 @@ ax.plot(num, [best[p] for p in num], color=AQUA, zorder=3, **line)
 ax.plot(orders, lo, color=BLUE, zorder=4, **line)
 
 dot = dict(linestyle="none", markersize=6, markeredgewidth=1, markeredgecolor="white")
-own = sorted(p for p in proved if proved[p] == exact[p] and p not in ZHANG)
+own = sorted(p for p in exact if proved[p] == exact[p] and p not in ZHANG)
 ax.plot(own, [exact[p] for p in own], "s", color=ORANGE, zorder=5, **dot)
 hollow = dict(linestyle="none", markersize=5.5, markerfacecolor="white", markeredgecolor=ORANGE, markeredgewidth=1.6)
 quoted = sorted(p for p in ZHANG if ZHANG[p] == exact[p])
@@ -130,7 +132,7 @@ ax.set_xlabel("order p")
 ax.set_ylabel("number of stages")
 ax.set_title("Stages needed by explicit Runge–Kutta methods", loc="left", fontsize=13)
 ax.set_xlim(0.5, last + 0.7)
-ax.set_ylim(0, 1.1 * exact[last])
+ax.set_ylim(0, 1.1 * max(max(exact.values()), best[last]))
 ax.set_xticks([1] + list(range(5, last + 1, 5)))
 ax.grid(color=GRID, linewidth=1)
 ax.set_axisbelow(True)
