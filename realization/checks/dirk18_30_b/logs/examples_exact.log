@@ -1,0 +1,18 @@
+--- (Mo) negative control, Section 4 item 3: A = [[0,0],[1,1]], C = diag(0,2), x = (1,1)
+Z = [[0, 0], [-1, 1]]  Ax = [[0, 2]]  Cx = [[0, 2]]  Zx = [[0, 0]]  ZCx = [[0, 2]]
+c_2 = 2 a_22: True
+Z_ii = a_ii^2: True
+--- the same inside the setting of Section 2 (stage 1 an origin stage, x_1 = 0), symbolic first column
+Ax = [[0, 0, 2]]  Cx = [[0, 0, 2]]  Zx = [[0, 0, 0]]  ZCx = [[0, 0, 2]]
+--- DIRK (Mo): the two first-entry equations c = (la+1)a, c = (la+2)a force a = c = 0
+[{a: 0, c: 0}]
+--- (Z) row identity: rZ = ka^2 r + L(C-y+ka) + (L-M)A + ka M, L = r(A-ka), M = r(C-y); generic 4x4 lower-triangular A
+identity holds: True
+entry of rZ at the last stage (r ends there): a33**2*r3  (Z diagonal: [a00**2, a11**2, a22**2, a33**2] )
+--- Section A, low orders: 1-stage methods
+explicit Euler     a11 = c1 = 0: order (linear) 1, type O
+backward Euler     a11 = c1 = 1: order (linear) 1, type N
+implicit midpoint  a11 = c1 = 1/2: order (linear) 2, type N
+--- Section 3 example: left nodes {1,1,0} on stages 15,16,17 and right nodes {0,0,1} on 16,15,14, as multisets
+compatible assignments: 2 [({15: 1, 16: 0, 17: 1}, {16: 0, 15: 1, 14: 0}), ({15: 0, 16: 1, 17: 1}, {16: 1, 15: 0, 14: 0})]
+literal order (15,16,17)=(1,1,0), (16,15,14)=(0,0,1) compatible: False

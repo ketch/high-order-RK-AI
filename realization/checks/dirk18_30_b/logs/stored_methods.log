@@ -1,0 +1,828 @@
+=== dirk/order14_nonlinear/methods/s20_p14_first.txt  (n = 20, p = 14)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [20]; explicit stages (a_ii = 0): 8
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [20]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 2.31e-90
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.765  1.33e-102
+   2      3     0       0.627    2.5e-86
+   3      5     1    0.000324        0.0
+   4      7     2     0.00112    1.0e-85
+   5      9     3     0.00181   4.53e-85
+   6     12     5     0.00028    2.8e-87
+   7     15     7    0.000132   1.86e-86
+   8     19    10    0.000875   1.09e-87
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 2.31e-90
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.645   5.55e-91
+   2      3     0       0.241    3.3e-90
+   3      5     1      0.0374        0.0
+   4      7     2      0.0347    1.5e-88
+   5      9     3      0.0239   3.28e-88
+   6     12     5    0.000524   3.48e-87
+   7     15     7    0.000349   2.44e-86
+   8     19    10     6.65e-5   2.34e-87
+SUMMARY s20_p14_first.txt p=14 n=20 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 10, None] right=[5, 7, 10, None]
+=== dirk/order14_nonlinear/methods/s20_p14_second.txt  (n = 20, p = 14)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [20]; explicit stages (a_ii = 0): 8
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [20]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 1.48e-90
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.761  3.12e-102
+   2      3     0       0.631   4.06e-86
+   3      5     1    0.000337        0.0
+   4      7     2     0.00113   1.98e-85
+   5      9     3     0.00182   2.81e-85
+   6     12     5     0.00026   1.61e-87
+   7     15     7     8.79e-5   7.69e-87
+   8     19    10    0.000187   4.12e-88
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 1.48e-90
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.393    4.8e-91
+   2      3     0       0.367   2.03e-90
+   3      5     1     0.00338        0.0
+   4      7     2     0.00548   1.14e-88
+   5      9     3     0.00164   2.34e-88
+   6     12     5    0.000304   2.59e-87
+   7     15     7    0.000149   7.11e-86
+   8     19    10     2.33e-5   2.22e-86
+SUMMARY s20_p14_second.txt p=14 n=20 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 10, None] right=[5, 7, 10, None]
+=== dirk/order14_nonlinear/methods/s20_p14_smaller.txt  (n = 20, p = 14)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [20]; explicit stages (a_ii = 0): 8
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [20]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 4.22e-90
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.717  3.02e-102
+   2      3     0       0.594    2.4e-88
+   3      5     1    0.000286        0.0
+   4      7     2     0.00109   3.47e-87
+   5      9     3     0.00175   6.17e-87
+   6     12     5    0.000378   6.59e-88
+   7     15     7     0.00134   5.21e-87
+   8     19    10     0.00179    6.5e-87
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 7.2e-90
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.115    6.2e-91
+   2      3     0        0.11   7.94e-91
+   3      5     1     0.00602        0.0
+   4      7     2      0.0133   4.31e-90
+   5      9     3     0.00516   3.02e-89
+   6     12     5    0.000451   2.52e-88
+   7     15     7    0.000227   1.66e-87
+   8     19    10    0.000265   2.16e-87
+SUMMARY s20_p14_smaller.txt p=14 n=20 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 10, None] right=[5, 7, 10, None]
+=== dirk/order14/methods/lin14_s20.txt  (n = 20, p = 14)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [20]; explicit stages (a_ii = 0): 8
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [20]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 1.57e-90
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.762  2.75e-102
+   2      3     0        0.58   1.67e-86
+   3      5     1       0.452        0.0
+   4      7     2       0.395   1.87e-87
+   5      9     3       0.113   1.65e-87
+   6     12     5    0.000213   7.66e-87
+   7     15     7    0.000153   1.57e-86
+   8     19    10    0.000192   8.95e-88
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 1.64e-90
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.199   2.35e-91
+   2      3     0       0.224   2.77e-91
+   3      5     1      0.0264        0.0
+   4      7     2      0.0169   1.73e-87
+   5      9     3     0.00254   2.02e-87
+   6     12     5     7.19e-5    1.1e-86
+   7     15     7     1.29e-6   1.28e-86
+   8     19    10      3.7e-5   7.47e-89
+SUMMARY lin14_s20.txt p=14 n=20 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 10, None] right=[5, 7, 10, None]
+=== dirk/order15/methods/lin15_s23.txt  (n = 23, p = 15)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [23]; explicit stages (a_ii = 0): 9
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [23]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 7.22e-100
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.798  1.76e-102
+   2      3     0       0.759   6.12e-96
+   3      5     1    0.000422        0.0
+   4      7     2     0.00183   1.99e-94
+   5      9     3     0.00232   7.35e-94
+   6     12     5     2.05e-6   1.85e-96
+   7     15     7     3.38e-7   5.22e-96
+   8     19    10     1.84e-8  4.92e-101
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 1.31e-99
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.102   3.8e-101
+   2      3     0      0.0761  3.82e-101
+   3      5     1      0.0534        0.0
+   4      7     2      0.0213   5.45e-99
+   5      9     3       0.025   2.28e-99
+   6     12     5    0.000347   1.13e-98
+   7     15     7    0.000601   1.68e-98
+   8     19    10    0.000247   1.01e-97
+SUMMARY lin15_s23.txt p=15 n=23 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 10, None] right=[5, 7, 10, None]
+=== dirk/order15/methods/s23_p15_first.txt  (n = 23, p = 15)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [23]; explicit stages (a_ii = 0): 9
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [23]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 2.86e-101
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.664  1.86e-102
+   2      3     0       0.516   3.09e-96
+   3      5     1    0.000697        0.0
+   4      7     2    0.000979   1.99e-96
+   5      9     3     0.00112   2.89e-96
+   6     12     5    0.000139   7.61e-97
+   7     15     7     3.74e-5   1.97e-95
+   8     19    10     2.43e-5   3.44e-98
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 5.0e-101
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0      0.0843  3.56e-102
+   2      3     0       0.176  1.99e-101
+   3      5     1      0.0369        0.0
+   4      7     2      0.0234   6.82e-99
+   5      9     3     0.00935   3.55e-98
+   6     12     5     0.00094   6.87e-98
+   7     15     7       0.001   4.62e-97
+   8     19    10     0.00051   6.53e-97
+SUMMARY s23_p15_first.txt p=15 n=23 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 10, None] right=[5, 7, 10, None]
+=== dirk/order15/methods/s23_p15_second.txt  (n = 23, p = 15)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [23]; explicit stages (a_ii = 0): 9
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [23]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 4.46e-101
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.669  2.35e-102
+   2      3     0       0.545   9.54e-99
+   3      5     1     0.00109        0.0
+   4      7     2     0.00179   9.42e-98
+   5      9     3     0.00275   2.72e-97
+   6     12     5      0.0007   5.59e-97
+   7     15     7    0.000749   7.53e-96
+   8     19    10    0.000551   3.73e-97
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 8.22e-101
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.358  1.88e-101
+   2      3     0       0.628  1.03e-100
+   3      5     1       0.165        0.0
+   4      7     2      0.0849   5.87e-99
+   5      9     3      0.0316   1.48e-98
+   6     12     5     0.00195   4.08e-98
+   7     15     7     0.00121   1.03e-96
+   8     19    10    0.000546   1.06e-96
+SUMMARY s23_p15_second.txt p=15 n=23 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 10, None] right=[5, 7, 10, None]
+=== dirk/order16/methods/lin16_s25_2.txt  (n = 25, p = 16)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [25]; explicit stages (a_ii = 0): 12
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [25]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 7.22e-100
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.829  3.17e-102
+   2      3     0       0.614   5.52e-96
+   3      5     1    0.000237        0.0
+   4      7     2       0.394   2.93e-96
+   5      9     3       0.203   2.67e-96
+   6     12     5    0.000161   4.55e-97
+   7     15     7     8.81e-6   4.52e-95
+   8     18     9     3.81e-5   2.12e-96
+   9     22    12     2.49e-6   1.13e-97
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 7.18e-100
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.261   2.09e-99
+   2      3     0        0.24   1.96e-99
+   3      5     1      0.0321        0.0
+   4      7     2     0.00185   1.12e-98
+   5      9     3     0.00119   2.39e-98
+   6     12     5    0.000152   2.97e-98
+   7     15     7     8.33e-6   1.02e-97
+   8     18     9     2.08e-6   6.62e-97
+   9     22    12      5.2e-7    8.2e-98
+SUMMARY lin16_s25_2.txt p=16 n=25 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 12] right=[5, 7, 9, 12]
+=== dirk/order16/methods/lin16_s25_4.txt  (n = 25, p = 16)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [25]; explicit stages (a_ii = 0): 12
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [25]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 1.46e-98
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.625  1.43e-102
+   2      3     0       0.431    1.7e-95
+   3      5     1       0.331        0.0
+   4      7     2      0.0325   1.23e-95
+   5      9     3      0.0342   7.09e-96
+   6     12     5     0.00666   4.95e-96
+   7     15     7     8.36e-5   1.91e-95
+   8     18     9     8.39e-6   9.59e-96
+   9     22    12     1.01e-6   3.06e-96
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 1.47e-98
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.235   2.54e-99
+   2      3     0       0.143   1.77e-99
+   3      5     1     8.08e-5        0.0
+   4      7     2     0.00391   8.27e-98
+   5      9     3      0.0028   1.61e-98
+   6     12     5    0.000171   4.82e-99
+   7     15     7     5.83e-7    3.5e-96
+   8     18     9      1.5e-6   2.34e-97
+   9     22    12     7.04e-7   1.91e-97
+SUMMARY lin16_s25_4.txt p=16 n=25 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 12] right=[5, 7, 9, 12]
+=== dirk/order16b/methods/s26_p16_first.txt  (n = 26, p = 16)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [26]; explicit stages (a_ii = 0): 10
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [26]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 3.75e-100
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.591  1.16e-102
+   2      3     0       0.484   6.77e-99
+   3      5     1       0.199        0.0
+   4      7     2      0.0602   4.14e-98
+   5      9     3       0.145   1.54e-98
+   6     12     5      0.0231    3.4e-98
+   7     16     8    0.000177   8.98e-97
+   8     19    10      0.0904   1.97e-97
+   9     23    13      0.0309    6.3e-97
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 2.57e-100
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.914  2.11e-100
+   2      3     0       0.967  1.07e-100
+   3      5     1         0.5        0.0
+   4      7     2        0.36   2.88e-99
+   5      9     3       0.228   6.13e-98
+   6     12     5     0.00546   7.81e-98
+   7     15     7     7.92e-6   5.83e-96
+   8     18     9     1.01e-6   2.73e-96
+   9     23    13     1.04e-8   3.61e-97
+SUMMARY s26_p16_first.txt p=16 n=26 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 8, 10, 13] right=[5, 7, 9, 13]
+=== dirk/order16b/methods/s26_p16_small.txt  (n = 26, p = 16)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [26]; explicit stages (a_ii = 0): 10
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [26]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 2.14e-100
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.715  1.72e-102
+   2      3     0       0.618   5.19e-99
+   3      5     1       0.315        0.0
+   4      7     2       0.294   1.82e-98
+   5      9     3      0.0632   3.01e-98
+   6     12     5     0.00049   7.68e-98
+   7     16     8     4.92e-6   3.75e-97
+   8     19    10     0.00025   7.27e-97
+   9     23    13     5.53e-5   2.78e-97
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 2.09e-100
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.508  7.62e-101
+   2      3     0       0.475  7.68e-100
+   3      5     1       0.152        0.0
+   4      7     2       0.207  8.26e-100
+   5      9     3      0.0419   1.03e-99
+   6     12     5     0.00616   5.44e-99
+   7     15     7     0.00203   1.11e-98
+   8     18     9     0.00106    4.7e-98
+   9     23    13     4.17e-5   1.42e-98
+SUMMARY s26_p16_small.txt p=16 n=26 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 8, 10, 13] right=[5, 7, 9, 13]
+=== dirk/order17_28/methods/lin17_s28_a.txt  (n = 28, p = 17)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [28]; explicit stages (a_ii = 0): 14
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [28]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 6.57e-98
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.757  3.29e-102
+   2      3     0       0.539    1.2e-94
+   3      5     1      0.0346        0.0
+   4      7     2      0.0417   1.58e-94
+   5      9     3       0.305    4.1e-95
+   6     12     5       0.133   5.95e-95
+   7     15     7    0.000219   6.25e-94
+   8     18     9     0.00315   8.35e-96
+   9     22    12    0.000822   8.76e-97
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 3.12e-98
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.027  1.07e-100
+   2      3     0     0.00576  1.28e-100
+   3      5     1     0.00515        0.0
+   4      7     2    0.000217    7.5e-98
+   5      9     3    0.000177   3.42e-98
+   6     12     5      2.2e-5   1.61e-99
+   7     15     7     9.32e-6   1.26e-98
+   8     18     9     1.24e-7    3.2e-97
+   9     22    12    6.37e-10   8.97e-97
+SUMMARY lin17_s28_a.txt p=17 n=28 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 12] right=[5, 7, 9, 12]
+=== dirk/order17_28/methods/lin17_s28_b.txt  (n = 28, p = 17)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [28]; explicit stages (a_ii = 0): 14
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [28]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 7.98e-97
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.696  2.72e-102
+   2      3     0       0.461   6.68e-96
+   3      5     1    0.000108        0.0
+   4      7     2     0.00365   2.06e-96
+   5      9     3      0.0793   7.15e-97
+   6     12     5    0.000917    5.2e-97
+   7     15     7     2.86e-6   7.48e-97
+   8     18     9     1.65e-6   1.16e-97
+   9     22    12     1.34e-6   3.57e-99
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 3.79e-97
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0        0.07  2.75e-100
+   2      3     0     0.00114  3.63e-100
+   3      5     1     3.73e-6        0.0
+   4      7     2    0.000156   1.01e-99
+   5      9     3     2.75e-5  2.77e-100
+   6     12     5     2.73e-6  4.27e-100
+   7     15     7     9.24e-8   8.17e-99
+   8     18     9     3.93e-7   1.31e-98
+   9     22    12     2.15e-7   2.07e-98
+SUMMARY lin17_s28_b.txt p=17 n=28 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 12] right=[5, 7, 9, 12]
+=== dirk/order17/methods/s29_p17_first.txt  (n = 29, p = 17)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [29]; explicit stages (a_ii = 0): 13
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [29]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 1.19e-98
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.615   1.4e-102
+   2      3     0       0.464    3.3e-97
+   3      5     1       0.297        0.0
+   4      7     2      0.0843   3.14e-97
+   5      9     3      0.0132   4.04e-97
+   6     12     5    0.000999   3.33e-98
+   7     16     8    0.000319    4.6e-97
+   8     19    10      8.9e-5   3.66e-96
+   9     23    13      1.0e-5   1.46e-97
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 6.11e-99
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0      0.0676   1.3e-100
+   2      3     0       0.102   1.32e-99
+   3      5     1     0.00416        0.0
+   4      7     2      0.0246   1.42e-99
+   5      9     3     0.00646   6.88e-99
+   6     12     5     8.45e-5   4.14e-98
+   7     15     7     1.11e-6   1.64e-97
+   8     18     9     8.87e-7    5.2e-98
+   9     22    12     4.94e-6   1.72e-98
+SUMMARY s29_p17_first.txt p=17 n=29 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 8, 10, 13] right=[5, 7, 9, 12]
+=== dirk/order18/methods/lin18_s32_a.txt  (n = 32, p = 18)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [32]; explicit stages (a_ii = 0): 13
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [32]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 2.73e-98
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.776   2.7e-102
+   2      3     0       0.727   3.04e-93
+   3      5     1     0.00028        0.0
+   4      7     2      0.0021   2.95e-91
+   5      9     3     0.00867   3.63e-90
+   6     12     5    0.000121   2.38e-89
+   7     15     7     2.28e-5   1.94e-87
+   8     19    10     1.12e-5   4.46e-93
+   9     23    13     1.38e-5   7.45e-93
+  10     27    16     2.29e-7   4.35e-93
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 2.82e-98
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0      0.0154  1.08e-100
+   2      3     0     0.00489  2.97e-100
+   3      5     1     0.00598        0.0
+   4      7     2     0.00476   2.24e-98
+   5      9     3     0.00165   2.96e-97
+   6     12     5    0.000848   4.01e-96
+   7     15     7    0.000108   9.14e-95
+   8     18     9    0.000565   5.45e-95
+   9     22    12    0.000185   2.32e-94
+  10     27    16     8.67e-6   2.29e-93
+SUMMARY lin18_s32_a.txt p=18 n=32 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 10, 13] right=[5, 7, 9, 12]
+=== dirk/order18b/methods/s32_p18_first.txt  (n = 32, p = 18)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [32]; explicit stages (a_ii = 0): 13
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [32]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 1.95e-96
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.933  3.06e-102
+   2      3     0       0.656   4.47e-94
+   3      5     1    0.000923        0.0
+   4      7     2     0.00212   1.03e-94
+   5      9     3      0.0003    1.5e-94
+   6     12     5     5.37e-6   4.75e-94
+   7     15     7     3.81e-8   3.56e-94
+   8     19    10    5.77e-10   2.48e-97
+   9     23    13     2.74e-8   1.93e-98
+  10     27    16    4.22e-10   2.18e-98
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 2.31e-95
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.102   2.07e-99
+   2      3     0      0.0627   2.37e-98
+   3      5     1      0.0296        0.0
+   4      7     2      0.0071   2.87e-97
+   5      9     3     0.00035   3.33e-95
+   6     12     5     3.03e-5   1.36e-94
+   7     15     7     1.91e-6   4.93e-93
+   8     18     9      2.3e-7   4.72e-92
+   9     22    12     6.29e-8   2.89e-92
+  10     27    16     2.51e-7   8.58e-90
+SUMMARY s32_p18_first.txt p=18 n=32 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 10, 13] right=[5, 7, 9, 12]
+=== dirk/order18b/methods/s32_p18_second.txt  (n = 32, p = 18)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [32]; explicit stages (a_ii = 0): 13
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [32]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 2.51e-96
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.934   2.0e-102
+   2      3     0       0.656   5.24e-94
+   3      5     1    0.000929        0.0
+   4      7     2     0.00212   1.29e-94
+   5      9     3    0.000301   1.82e-94
+   6     12     5     5.37e-6   5.48e-94
+   7     15     7     3.81e-8   4.36e-94
+   8     19    10    5.77e-10   3.56e-97
+   9     23    13     2.75e-8   2.25e-97
+  10     27    16    4.23e-10   2.34e-97
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 5.45e-95
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.101   2.94e-99
+   2      3     0      0.0621   5.45e-98
+   3      5     1      0.0294        0.0
+   4      7     2     0.00703   6.48e-97
+   5      9     3    0.000347   7.52e-95
+   6     12     5     2.99e-5   3.08e-94
+   7     15     7      1.9e-6   1.11e-92
+   8     18     9      2.4e-7   1.04e-91
+   9     22    12     6.26e-8   6.79e-92
+  10     27    16      2.5e-7   1.93e-89
+SUMMARY s32_p18_second.txt p=18 n=32 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 10, 13] right=[5, 7, 9, 12]
+=== dirk/order18b/methods/s32_p18_small.txt  (n = 32, p = 18)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [32]; explicit stages (a_ii = 0): 13
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [32]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 2.11e-97
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.923  1.61e-102
+   2      3     0       0.649   2.57e-97
+   3      5     1    0.000807        0.0
+   4      7     2     0.00213   6.51e-98
+   5      9     3    0.000295   1.16e-98
+   6     12     5     5.36e-6   6.01e-98
+   7     15     7     3.82e-8   7.46e-98
+   8     19    10    5.77e-10   2.36e-98
+   9     23    13     1.82e-8   1.99e-98
+  10     27    16    2.89e-10   2.05e-98
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 2.31e-96
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.157  5.17e-100
+   2      3     0       0.127   5.31e-99
+   3      5     1      0.0657        0.0
+   4      7     2      0.0286   1.39e-97
+   5      9     3    0.000375   1.14e-95
+   6     12     5     4.37e-6   2.07e-94
+   7     15     7      2.3e-6   1.18e-93
+   8     18     9     4.93e-8   3.62e-91
+   9     22    12     1.76e-7   2.18e-92
+  10     27    16     2.97e-6   6.34e-90
+SUMMARY s32_p18_small.txt p=18 n=32 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 10, 13] right=[5, 7, 9, 12]
+=== dirk/order20/methods/s36_p19_first.txt  (n = 36, p = 19)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [36]; explicit stages (a_ii = 0): 15
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [36]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 2.42e-96
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.825  1.32e-102
+   2      3     0       0.695   1.48e-88
+   3      5     1      4.3e-8        0.0
+   4      7     2     4.24e-5   3.52e-90
+   5      9     3     6.43e-6   1.23e-90
+   6     12     5     3.55e-7   7.73e-91
+   7     15     7     2.68e-7   2.26e-90
+   8     18     9     5.14e-8   4.15e-91
+   9     23    13    1.71e-15   9.96e-92
+  10     28    17    1.36e-11   6.19e-90
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 1.6e-96
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.456   2.45e-99
+   2      3     0      0.0399   3.13e-98
+   3      5     1     0.00148        0.0
+   4      7     2     0.00251   2.81e-94
+   5      9     3     0.00108   8.17e-95
+   6     12     5     5.57e-5   4.87e-94
+   7     15     7     1.81e-6   1.95e-93
+   8     18     9     5.02e-6   1.69e-92
+   9     22    12     3.97e-7    2.5e-92
+  10     28    17     3.38e-9   9.89e-94
+SUMMARY s36_p19_first.txt p=19 n=36 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 13] right=[5, 7, 9, 12]
+=== dirk/order20/methods/s36_p19_second.txt  (n = 36, p = 19)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [36]; explicit stages (a_ii = 0): 15
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [36]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 5.16e-99
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.763  2.59e-102
+   2      3     0       0.635   2.25e-93
+   3      5     1     1.08e-7        0.0
+   4      7     2     0.00159   8.43e-93
+   5      9     3     0.00069    1.5e-92
+   6     12     5     6.83e-5   1.28e-92
+   7     15     7    0.000206   2.35e-92
+   8     18     9    0.000156   1.11e-92
+   9     23    13    2.91e-15   7.21e-93
+  10     28    17     1.61e-8   5.14e-87
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 6.91e-99
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0      0.0737  1.82e-101
+   2      3     0      0.0133  6.86e-101
+   3      5     1     5.78e-6        0.0
+   4      7     2     4.85e-5   6.91e-98
+   5      9     3    0.000457   2.62e-97
+   6     12     5    0.000146   3.31e-97
+   7     15     7     1.42e-6   4.56e-94
+   8     18     9     1.85e-6   3.12e-94
+   9     22    12     7.19e-8   6.83e-94
+  10     28    17      2.2e-8   5.77e-95
+SUMMARY s36_p19_second.txt p=19 n=36 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 13] right=[5, 7, 9, 12]
+=== dirk/order20/methods/s40_p20_first.txt  (n = 40, p = 20)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [40]; explicit stages (a_ii = 0): 16
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [40]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 3.3e-94
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.646  2.94e-102
+   2      3     0        0.47   3.67e-93
+   3      5     1     0.00701        0.0
+   4      7     2    0.000378   3.78e-93
+   5      9     3    0.000176   2.61e-93
+   6     12     5     3.48e-7   3.04e-93
+   7     15     7     9.61e-8   3.99e-93
+   8     18     9     3.27e-9   9.55e-93
+   9     23    13    4.05e-12   3.12e-93
+  10     28    17     6.71e-8   4.25e-91
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 2.15e-94
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0        0.35    8.6e-98
+   2      3     0     0.00648   7.77e-97
+   3      5     1     0.00119        0.0
+   4      7     2    0.000447   5.63e-94
+   5      9     3    0.000759   4.19e-94
+   6     12     5     4.73e-5   6.87e-94
+   7     15     7     2.57e-6   1.43e-92
+   8     18     9     5.58e-6   7.32e-92
+   9     22    12     1.25e-5    2.6e-92
+  10     27    16      8.8e-9   9.35e-90
+SUMMARY s40_p20_first.txt p=20 n=40 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 13] right=[5, 7, 9, 12]
+=== dirk/order20c/methods/s39_p20_first.txt  (n = 39, p = 20)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [39]; explicit stages (a_ii = 0): 17
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [39]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 3.01e-97
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0        0.83  1.48e-102
+   2      3     0       0.775   2.63e-90
+   3      5     1      1.9e-5        0.0
+   4      7     2    0.000205   3.21e-90
+   5      9     3    0.000207   2.44e-90
+   6     12     5     2.27e-5   2.06e-90
+   7     15     7    0.000237   1.96e-90
+   8     18     9     8.79e-6   1.66e-90
+   9     23    13     5.15e-9   1.05e-90
+  10     27    16     1.76e-6   9.62e-93
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 1.47e-97
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.488  1.13e-100
+   2      3     0     0.00534  7.73e-101
+   3      5     1     0.00112        0.0
+   4      7     2     0.00195   3.97e-95
+   5      9     3     0.00159   8.03e-94
+   6     12     5     9.41e-5   7.26e-95
+   7     15     7     8.98e-7    2.4e-94
+   8     18     9     1.24e-6   1.33e-93
+   9     22    12     6.65e-7   5.34e-95
+  10     26    15      6.6e-8   8.46e-94
+SUMMARY s39_p20_first.txt p=20 n=39 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 13] right=[5, 7, 9, 12]
+=== dirk/order20c/methods/s39_p20_second.txt  (n = 39, p = 20)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [39]; explicit stages (a_ii = 0): 17
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [39]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 9.71e-98
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.864  1.87e-102
+   2      3     0       0.842   1.78e-93
+   3      5     1     1.42e-5        0.0
+   4      7     2    0.000116   2.28e-93
+   5      9     3     8.98e-5   8.64e-94
+   6     12     5     7.61e-6   4.68e-94
+   7     15     7     5.86e-5   1.01e-93
+   8     18     9     1.84e-6   1.62e-93
+   9     23    13     7.2e-10   3.52e-93
+  10     27    16     1.54e-7   7.42e-97
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 8.82e-98
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0      0.0915  1.54e-100
+   2      3     0     0.00328  4.74e-101
+   3      5     1     6.69e-5        0.0
+   4      7     2    0.000185  4.06e-100
+   5      9     3    0.000142   4.7e-100
+   6     12     5     1.83e-6  9.39e-101
+   7     15     7     1.16e-8   1.26e-99
+   8     18     9     5.85e-8   1.56e-99
+   9     22    12     1.36e-8  1.69e-100
+  10     26    15     6.81e-9   1.99e-99
+SUMMARY s39_p20_second.txt p=20 n=39 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 13] right=[5, 7, 9, 12]
+=== dirk/order21/methods/s45_p21_first.txt  (n = 45, p = 21)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [45]; explicit stages (a_ii = 0): 16
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [45]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 4.62e-96
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.639  2.92e-102
+   2      3     0       0.413   3.94e-96
+   3      5     1      5.6e-6        0.0
+   4      7     2    0.000923   1.84e-95
+   5      9     3     0.00338    4.9e-95
+   6     12     5    0.000102   1.63e-95
+   7     15     7     3.73e-5   2.29e-94
+   8     18     9     2.65e-6   2.07e-93
+   9     23    13      8.2e-8   4.99e-94
+  10     28    17     3.53e-5    2.0e-90
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 4.64e-96
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0      0.0381   8.8e-100
+   2      3     0     0.00638   1.63e-98
+   3      5     1    0.000437        0.0
+   4      7     2     0.00174   3.43e-97
+   5      9     3     0.00157   7.96e-97
+   6     12     5     8.34e-5    8.5e-97
+   7     15     7     2.97e-5   1.94e-96
+   8     18     9     5.09e-6    1.9e-96
+   9     22    12     2.42e-6   8.68e-97
+  10     27    16    8.78e-10    2.7e-95
+SUMMARY s45_p21_first.txt p=21 n=45 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 13] right=[5, 7, 9, 12]
+=== dirk/order21b/methods/s43_linear_p21.txt  (n = 43, p = 21)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [43]; explicit stages (a_ii = 0): 19
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [43]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 6.21e-100
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.785  1.45e-102
+   2      3     0        0.67   5.24e-93
+   3      5     1    0.000321        0.0
+   4      7     2     9.96e-5   4.19e-93
+   5      9     3     2.89e-5   7.43e-93
+   6     12     5     1.19e-7   2.94e-93
+   7     15     7    0.000129   2.24e-93
+   8     18     9     6.48e-8   1.06e-90
+   9     22    12     6.56e-7   1.79e-90
+  10     27    16     9.95e-9    6.3e-93
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 5.64e-100
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.227  1.46e-100
+   2      3     0        0.15   8.08e-99
+   3      5     1       0.053        0.0
+   4      7     2       0.025   2.34e-96
+   5      9     3      0.0203   9.04e-96
+   6     12     5     0.00188   3.43e-95
+   7     15     7     3.64e-6   8.27e-93
+   8     18     9     3.86e-5   1.89e-93
+   9     22    12     9.88e-7   8.54e-93
+  10     26    15     3.09e-7   3.05e-92
+SUMMARY s43_linear_p21.txt p=21 n=43 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 12] right=[5, 7, 9, 12]
+=== dirk/order21b/methods/s43_p21_first.txt  (n = 43, p = 21)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [43]; explicit stages (a_ii = 0): 19
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [43]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 1.43e-100
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.784   3.3e-102
+   2      3     0       0.667   5.22e-93
+   3      5     1    0.000321        0.0
+   4      7     2     9.96e-5   4.19e-93
+   5      9     3     2.89e-5   7.43e-93
+   6     12     5     1.19e-7   2.95e-93
+   7     15     7    0.000129   2.24e-93
+   8     18     9     6.49e-8   1.06e-90
+   9     22    12     6.56e-7   1.79e-90
+  10     27    16     9.95e-9    6.3e-93
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 2.0e-100
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.239  7.11e-101
+   2      3     0       0.726   1.36e-98
+   3      5     1       0.472        0.0
+   4      7     2       0.315   4.51e-96
+   5      9     3        0.42   2.18e-95
+   6     12     5      0.0498   2.17e-94
+   7     15     7     5.83e-5   1.73e-91
+   8     18     9     0.00026   2.27e-92
+   9     22    12     1.59e-6    6.2e-91
+  10     26    15     2.88e-7   7.34e-91
+SUMMARY s43_p21_first.txt p=21 n=43 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 12] right=[5, 7, 9, 12]
+=== dirk/order21b/methods/s43_p21_second.txt  (n = 43, p = 21)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [43]; explicit stages (a_ii = 0): 19
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [43]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 3.47e-99
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.796  2.83e-102
+   2      3     0       0.725   8.76e-92
+   3      5     1     4.24e-5        0.0
+   4      7     2     9.71e-5   1.07e-91
+   5      9     3     2.84e-5   6.73e-92
+   6     12     5     1.67e-7   2.53e-92
+   7     15     7     0.00056   8.33e-93
+   8     18     9     1.13e-5   1.23e-92
+   9     22    12     3.78e-7   1.66e-92
+  10     27    16    3.57e-10   4.77e-92
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 3.47e-99
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.188  5.26e-100
+   2      3     0       0.307   2.73e-98
+   3      5     1      0.0411        0.0
+   4      7     2      0.0133   9.86e-96
+   5      9     3      0.0159   2.59e-95
+   6     12     5      0.0022   1.44e-94
+   7     15     7     9.67e-6   1.89e-91
+   8     18     9     2.67e-5   1.62e-92
+   9     22    12     1.44e-7   1.71e-90
+  10     26    15     6.66e-7   4.53e-90
+SUMMARY s43_p21_second.txt p=21 n=43 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 12] right=[5, 7, 9, 12]
+=== dirk/order22/methods/s47_linear_p22.txt  (n = 47, p = 22)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [47]; explicit stages (a_ii = 0): 21
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [47]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 7.95e-91
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.819  2.87e-102
+   2      3     0       0.642   3.49e-86
+   3      5     1      0.0173        0.0
+   4      7     2    0.000103   3.47e-86
+   5      9     3     6.53e-5   2.56e-86
+   6     12     5     1.98e-8   9.04e-87
+   7     15     7     1.52e-6   3.27e-87
+   8     18     9     2.16e-8   5.22e-88
+   9     22    12    8.27e-10   3.07e-89
+  10     27    16     1.9e-17   4.72e-89
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 2.11e-90
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0     0.00721  5.19e-101
+   2      3     0    0.000371   1.69e-99
+   3      5     1      2.1e-5        0.0
+   4      7     2     7.99e-6   5.29e-94
+   5      9     3     1.03e-5   2.58e-94
+   6     12     5     2.09e-6   3.83e-92
+   7     15     7     1.14e-7   9.04e-93
+   8     18     9     1.39e-6   7.87e-92
+   9     22    12     7.66e-8   4.13e-91
+  10     26    15     2.56e-8   1.14e-88
+SUMMARY s47_linear_p22.txt p=22 n=47 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 12] right=[5, 7, 9, 12]
+=== dirk/order22b/methods/s47_p22_first.txt  (n = 47, p = 22)
+a_11 = 0.0, c_1 = 0.0, first row literally zero: True; stages with c_i = 0: [1]; with c_i = 1: [47]; explicit stages (a_ii = 0): 21
+origin rows (uA = 0, uC = 0): dimension 1; singular values of the system: ['0.0']
+origin columns (Ax = 0, Cx = x): dimension 1; supported on stages [47]; singular values: ['0.0']
+origin row space = <e_1> (the literal zero first row): True
+left  end: max caterpillar residual over generated pairs (|w| <= p-1): 2.76e-96
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.735  3.31e-102
+   2      3     0       0.575   4.51e-89
+   3      5     1       0.003        0.0
+   4      7     2    0.000154   3.95e-89
+   5      9     3      3.4e-5    2.6e-89
+   6     12     5     4.98e-6    2.0e-89
+   7     15     7    0.000765   2.33e-88
+   8     18     9     8.27e-5   1.26e-87
+   9     22    12     1.85e-8   4.78e-85
+  10     27    16     3.48e-9    4.8e-86
+right end: max caterpillar residual over generated pairs (|w| <= p-1): 2.31e-96
+   k  dim S_k  d_k   min kept   max discarded
+   1      2     0       0.015  3.52e-100
+   2      3     0      0.0071   6.24e-98
+   3      5     1     0.00132        0.0
+   4      7     2    0.000867   1.27e-95
+   5      9     3     0.00146   3.54e-94
+   6     12     5      6.7e-5   1.25e-92
+   7     15     7     5.54e-7   1.21e-91
+   8     18     9     2.04e-8    5.5e-91
+   9     22    12     1.15e-9   3.42e-90
+  10     26    15     1.42e-9    1.2e-89
+SUMMARY s47_p22_first.txt p=22 n=47 a11=0.0 c1=0.0 row1zero=True originrows=1 origincols=1  d6..d9 left=[5, 7, 9, 12] right=[5, 7, 9, 12]
