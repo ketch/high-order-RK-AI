@@ -1,0 +1,4 @@
+  backend mod 2147483629; n=8, dim U=8, dim rows=8, reduced n=8, START=True, END=True, order-8 linear conditions hold, order 9: fails
+  d  = [0, 0, 0, 1, 1, 3, 5, 6, 7]   (unreduced [0, 0, 0, 1, 1, 3, 5, 6, 7])
+  dh = [0, 0, 0, 1, 2, 4, 5, 6, 7]   (unreduced [0, 0, 0, 1, 2, 4, 5, 6, 7])
+  Lemma 1 ok, Lemma 2 ok; Lemma G: 2 cases, min margin 1, violations []; increments at k = j0+1, j0+2: [('d', 1, 1), ('d', 2, 2), ('dh', 1, 2), ('dh', 2, 3)]
