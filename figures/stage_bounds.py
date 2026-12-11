@@ -3,6 +3,7 @@
 Run from any directory: python3 figures/stage_bounds.py
 Writes figures/stage_bounds.svg. The lower bounds, the best known methods and the exact
 methods are read from two tables in README.md, so rerun this script whenever they change.
+The top axis gives the number of order conditions (rooted trees with at most p vertices, order_conditions.py).
 """
 import re
 from pathlib import Path
@@ -10,6 +11,8 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+
+from order_conditions import count
 
 here = Path(__file__).resolve().parent
 
@@ -89,6 +92,23 @@ exact_orders = range(1, max(EXACT) + 1)
 exact = {p: min(s for q, s in proved.items() if q >= p) for p in exact_orders}
 assert all(lower[p] <= best[p] <= exact[p] for p in exact_orders)
 
+def sci(n):
+    """n as an integer below 10^4, else as 'm.m×10^k' in mathtext."""
+    if n < 10**4:
+        return f"{n}"
+    m, k = f"{n:.1e}".split("e")
+    return rf"${m}\!\times\!10^{{{int(k)}}}$"
+
+
+def conditions_axis(ax, ticks, f=count, label="number of order conditions (rooted trees with at most p vertices)"):
+    """A row of tick labels along the top edge: f(p) at the orders ticks (same p scale as the bottom axis)."""
+    top = ax.secondary_xaxis("top")
+    top.set_xticks(ticks, [sci(f(p)) for p in ticks])
+    top.tick_params(length=0, labelsize=9, colors=MUTED, pad=2)
+    top.spines["top"].set_visible(False)
+    top.set_xlabel(label, fontsize=9, color=MUTED, labelpad=4)
+
+
 INK, MUTED, GRID, AXIS = "#191919", "#666666", "#e7e7e7", "#c2c2c2"
 BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 11, "svg.hashsalt": "stage_bounds",
@@ -130,10 +150,11 @@ ax.legend(handles=handles, loc="upper left", fontsize=10, facecolor="white", edg
 
 ax.set_xlabel("order p")
 ax.set_ylabel("number of stages")
-ax.set_title("Stages needed by explicit Runge–Kutta methods", loc="left", fontsize=13)
+ax.set_title("Stages needed by explicit Runge–Kutta methods", loc="left", fontsize=13, pad=10)
 ax.set_xlim(0.5, last + 0.7)
 ax.set_ylim(0, 1.1 * max(max(exact.values()), best[last]))
 ax.set_xticks([1] + list(range(5, last + 1, 5)))
+conditions_axis(ax, [1] + list(range(5, last + 1, 5)))
 ax.grid(color=GRID, linewidth=1)
 ax.set_axisbelow(True)
 ax.spines[["top", "right"]].set_visible(False)

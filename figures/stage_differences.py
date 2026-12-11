@@ -3,8 +3,11 @@
 Run from any directory: python3 figures/stage_differences.py
 Writes figures/stage_differences.svg. For each curve s(p) of stage_bounds.svg it shows s(p) - s(p-1).
 The data are read by stage_bounds.py (from README.md), so rerun this script whenever they change.
+The top axis gives the number of new order conditions at order p (rooted trees with p vertices).
 """
-from stage_bounds import AQUA, BLUE, GRID, MUTED, ORANGE, best, dot, exact, here, line, lower, numerical, orders, plt, tight
+from order_conditions import trees
+from stage_bounds import (AQUA, BLUE, GRID, MUTED, ORANGE, best, conditions_axis, dot, exact, here, line, lower, numerical,
+                          orders, plt, tight)
 
 
 def diff(s):
@@ -36,10 +39,12 @@ ax.legend(handles=[plt.Line2D([], [], color=ORANGE, marker="s", label="upper bou
 top = max(max(d.values()) for d in (d_lower, d_best, d_exact))
 ax.set_xlabel("order p")
 ax.set_ylabel("increase in stages from order p−1 to p")
-ax.set_title("Additional stages for each order, explicit Runge–Kutta methods", loc="left", fontsize=13)
+ax.set_title("Additional stages for each order, explicit Runge–Kutta methods", loc="left", fontsize=13, pad=10)
 ax.set_xlim(1.5, orders[-1] + 0.7)
 ax.set_ylim(0, top + 1)
 ax.set_xticks([2] + list(range(5, orders[-1] + 1, 5)))
+conditions_axis(ax, [2] + list(range(5, orders[-1] + 1, 5)), trees,
+                "new order conditions at order p (rooted trees with p vertices)")
 ax.set_yticks(range(0, top + 1, 2))
 ax.grid(color=GRID, linewidth=1)
 ax.set_axisbelow(True)

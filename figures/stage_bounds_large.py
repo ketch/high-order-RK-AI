@@ -2,9 +2,10 @@
 
 Run from any directory: python3 figures/stage_bounds_large.py
 Writes figures/stage_bounds_large.svg. Known methods are read from README.md (see stage_bounds.py),
-lower bounds from lower_bounds.txt.
+lower bounds from lower_bounds.txt. The top axis gives the number of order conditions
+(rooted trees with at most p vertices, order_conditions.py).
 """
-from stage_bounds import AQUA, BLUE, GRID, ORANGE, best, construction, here, line, lower, numerical, plt, proved
+from stage_bounds import AQUA, BLUE, GRID, ORANGE, best, conditions_axis, construction, here, line, lower, numerical, plt, proved
 
 PMAX = 100
 low = {p: s for p, s in lower.items() if p < 12}
@@ -44,9 +45,11 @@ ax.plot(list(lower_formula), list(lower_formula.values()), color=BLUE,
 ax.legend(loc="upper left", fontsize=10, facecolor="white", edgecolor="none", framealpha=1)
 ax.set_xlabel("order p")
 ax.set_ylabel("number of stages")
-ax.set_title("Explicit Runge–Kutta methods up to order 100", loc="left", fontsize=13)
+ax.set_title("Explicit Runge–Kutta methods up to order 100", loc="left", fontsize=13, pad=10)
 ax.set_xlim(0, PMAX + 1)
 ax.set_ylim(0, 1150)
+ax.set_xticks(range(0, PMAX + 1, 20))
+conditions_axis(ax, list(range(20, PMAX + 1, 20)))
 ax.grid(color=GRID, linewidth=1)
 ax.set_axisbelow(True)
 ax.spines[["top", "right"]].set_visible(False)
