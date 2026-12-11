@@ -1,0 +1,41 @@
+p = 13: step numbers [1, 3, 5, 7, 9, 11, 13]; stages s = 43; (p^2+3)/4 = 43; s matches: True
+  extrapolation weights w_n: ['1/14863564800', '-59049/734003200', '244140625/7134511104', '-13841287201/12740198400', '31381059609/4037017600', '-3138428376721/178362777600', '23298085122481/1961990553600']  sum = 1
+  b(stage 1) = 1588223323/54499737600 ; sum b = 1
+  comparison with s43_p13_d13_oddgbs3_5_7_9_11_13_exact.txt : identical (all 946 entries of strict lower A and b)
+  depth = 13; level sizes [1, 6, 6, 5, 5, 4, 4, 3, 3, 2, 2, 1, 1]
+  pairing schedule: 4 processors (ceil(p/4) = 4); widths per step [1, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3]; verified valid
+  step of each stage: 0 1 2 1 2 3 4 1 2 3 4 5 6 5 6 7 8 9 10 11 12 3 4 5 6 7 8 9 10 11 12 1 2 3 4 5 6 7 8 9 10 11 12
+  tall tree of order 14: b A^13 1 = 0, needed 1/87178291200: fails = True
+  order  1:       1 trees,       0 fail
+  order  2:       1 trees,       0 fail
+  order  3:       2 trees,       0 fail
+  order  4:       4 trees,       0 fail
+  order  5:       9 trees,       0 fail
+  order  6:      20 trees,       0 fail
+  order  7:      48 trees,       0 fail
+  order  8:     115 trees,       0 fail
+  order  9:     286 trees,       0 fail
+  order 10:     719 trees,       0 fail
+  order 11:    1842 trees,       0 fail
+  order 12:    4766 trees,       0 fail
+  order 13:   12486 trees,       0 fail
+  order 14:   32973 trees,   32973 fail
+  RESULT p = 13: trees of order <= p: 20299, failures 0; order p+1: 32973 of 32973 fail; time 0.5 s
+        0.54 real         0.51 user         0.01 sys
+            58769408  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                4859  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   1  signals received
+                   1  voluntary context switches
+                  18  involuntary context switches
+            17294908  instructions retired
+             7609728  cycles elapsed
+             1032768  peak memory footprint

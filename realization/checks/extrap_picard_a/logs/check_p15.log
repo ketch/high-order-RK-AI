@@ -1,0 +1,25 @@
+file: methods/s57_p15_d15_oddgbs3_5_7_9_11_13_15_exact.txt
+R = 8, p = 15, stages in file: 57, (p^2+3)/4 = 57
+extrapolation weights w_n: {1: '-1/3329438515200', 3: '19683/5872025600', 5: '-244140625/57076088832', 7: '678223072849/2242274918400', 9: '-282429536481/64592281600', 11: '379749833583241/18549728870400', 13: '-3937376385699289/109871471001600', 15: '4805419921875/235115905024'}
+file tableau identical to own construction (same stage order): True
+depth: 15  level sizes: [1, 7, 7, 6, 6, 5, 5, 4, 4, 3, 3, 2, 2, 1, 1]
+  order  1: trees      1, failing      0  (integer arithmetic)
+  order  2: trees      1, failing      0  (integer arithmetic)
+  order  3: trees      2, failing      0  (integer arithmetic)
+  order  4: trees      4, failing      0  (integer arithmetic)
+  order  5: trees      9, failing      0  (integer arithmetic)
+  order  6: trees     20, failing      0  (integer arithmetic)
+  order  7: trees     48, failing      0  (integer arithmetic)
+  order  8: trees    115, failing      0  (integer arithmetic)
+  order  9: trees    286, failing      0  (integer arithmetic)
+  order 10: trees    719, failing      0  (integer arithmetic)
+  order 11: trees   1842, failing      0  (integer arithmetic)
+  order 12: trees   4766, failing      0  (integer arithmetic)
+  order 13: trees  12486, failing      0  (integer arithmetic)
+  order 14: trees  32973, failing      0  (integer arithmetic)
+  order 15: trees  87811, failing      0  (integer arithmetic)
+  order 16: trees 235381, failing 235381  (integer arithmetic)
+b A^p 1 = 0
+header schedule valid in 15 steps on 4 processors, widths [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+own McNaughton schedule valid in 15 steps on 4 = ceil(R/2) processors, widths [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+ALL CHECKS PASSED

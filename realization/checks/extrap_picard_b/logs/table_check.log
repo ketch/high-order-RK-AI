@@ -1,0 +1,10 @@
+p =  7: odd-step GBS(1, 3, 5, 7): s = 13, depth 7, trees <= p: 85 (0 fail), tall tree p+1 fails: True; HLF schedule on 2 processors (verified; counting bound ceil((s-1)/(p-1)) = 2); ceil(p/4) = 2; 0.0 s
+p =  8: GBS(2, 4, 6, 8): s = 17, depth 8, trees <= p: 200 (0 fail), tall tree p+1 fails: True; HLF schedule on 3 processors (verified; counting bound ceil((s-1)/(p-1)) = 3); ceil(p/4) = 2; 0.0 s
+p =  9: odd-step GBS(1, 3, 5, 7, 9): s = 21, depth 9, trees <= p: 486 (0 fail), tall tree p+1 fails: True; HLF schedule on 3 processors (verified; counting bound ceil((s-1)/(p-1)) = 3); ceil(p/4) = 3; 0.0 s
+p = 10: GBS(2, 4, 6, 8, 10): s = 26, depth 10, trees <= p: 1205 (0 fail), tall tree p+1 fails: True; HLF schedule on 3 processors (verified; counting bound ceil((s-1)/(p-1)) = 3); ceil(p/4) = 3; 0.0 s
+p = 11: odd-step GBS(1, 3, 5, 7, 9, 11): s = 31, depth 11, trees <= p: 3047 (0 fail), tall tree p+1 fails: True; HLF schedule on 3 processors (verified; counting bound ceil((s-1)/(p-1)) = 3); ceil(p/4) = 3; 0.0 s
+p = 12: GBS(2, 4, 6, 8, 10, 12): s = 37, depth 12, trees <= p: 7813 (0 fail), tall tree p+1 fails: True; HLF schedule on 4 processors (verified; counting bound ceil((s-1)/(p-1)) = 4); ceil(p/4) = 3; 0.1 s
+p = 13: odd-step GBS(1, 3, 5, 7, 9, 11, 13): s = 43, depth 13, trees <= p: 20299 (0 fail), tall tree p+1 fails: True; HLF schedule on 4 processors (verified; counting bound ceil((s-1)/(p-1)) = 4); ceil(p/4) = 4; 0.2 s
+p = 14: GBS(2, 4, 6, 8, 10, 12, 14): s = 50, depth 14, trees <= p: 53272 (0 fail), tall tree p+1 fails: True; HLF schedule on 4 processors (verified; counting bound ceil((s-1)/(p-1)) = 4); ceil(p/4) = 4; 0.5 s
+p = 15: odd-step GBS(1, 3, 5, 7, 9, 11, 13, 15): s = 57, depth 15, trees <= p: 141083 (0 fail), tall tree p+1 fails: True; HLF schedule on 4 processors (verified; counting bound ceil((s-1)/(p-1)) = 4); ceil(p/4) = 4; 1.7 s
+p = 16: GBS(2, 4, 6, 8, 10, 12, 14, 16): s = 65, depth 16, trees <= p: 376464 (0 fail), tall tree p+1 fails: True; HLF schedule on 5 processors (verified; counting bound ceil((s-1)/(p-1)) = 5); ceil(p/4) = 4; 5.1 s

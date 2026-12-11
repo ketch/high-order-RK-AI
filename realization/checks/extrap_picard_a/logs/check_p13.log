@@ -1,0 +1,23 @@
+file: ../../parallel/extrap_picard/methods/s43_p13_d13_oddgbs3_5_7_9_11_13_exact.txt
+R = 7, p = 13, stages in file: 43, (p^2+3)/4 = 43
+extrapolation weights w_n: {1: '1/14863564800', 3: '-59049/734003200', 5: '244140625/7134511104', 7: '-13841287201/12740198400', 9: '31381059609/4037017600', 11: '-3138428376721/178362777600', 13: '23298085122481/1961990553600'}
+file tableau identical to own construction (same stage order): True
+depth: 13  level sizes: [1, 6, 6, 5, 5, 4, 4, 3, 3, 2, 2, 1, 1]
+  order  1: trees      1, failing      0  (integer arithmetic)
+  order  2: trees      1, failing      0  (integer arithmetic)
+  order  3: trees      2, failing      0  (integer arithmetic)
+  order  4: trees      4, failing      0  (integer arithmetic)
+  order  5: trees      9, failing      0  (integer arithmetic)
+  order  6: trees     20, failing      0  (integer arithmetic)
+  order  7: trees     48, failing      0  (integer arithmetic)
+  order  8: trees    115, failing      0  (integer arithmetic)
+  order  9: trees    286, failing      0  (integer arithmetic)
+  order 10: trees    719, failing      0  (integer arithmetic)
+  order 11: trees   1842, failing      0  (integer arithmetic)
+  order 12: trees   4766, failing      0  (integer arithmetic)
+  order 13: trees  12486, failing      0  (integer arithmetic)
+  order 14: trees  32973, failing  32973  (integer arithmetic)
+b A^p 1 = 0
+header schedule valid in 13 steps on 4 processors, widths [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3]
+own McNaughton schedule valid in 13 steps on 4 = ceil(R/2) processors, widths [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3]
+ALL CHECKS PASSED

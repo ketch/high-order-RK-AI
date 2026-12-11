@@ -1,0 +1,18 @@
+# 7 stages, classical order 5, depth 5: odd-step GBS (explicit midpoint, Euler start, no smoothing, step numbers [1, 3, 5], h^2 extrapolation weights solved exactly)
+# source: realization/checks/extrap_picard_b/build_check.py (check B, own construction); identical entry by entry to realization/parallel/extrap_picard/methods/
+# residual: 0 (exact; all trees of order <= 5 verified over Q by build_check.py; every tree of order 6 fails)
+a 2 1 1/3
+a 3 2 2/3
+a 4 1 1/5
+a 5 4 2/5
+a 6 1 1/5
+a 6 5 2/5
+a 7 4 2/5
+a 7 6 2/5
+b 1 23/192
+b 2 0
+b 3 -27/64
+b 4 0
+b 5 125/192
+b 6 0
+b 7 125/192

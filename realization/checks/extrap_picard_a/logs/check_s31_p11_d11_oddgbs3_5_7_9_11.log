@@ -1,0 +1,22 @@
+file: ../../parallel/extrap_picard/methods/s31_p11_d11_oddgbs3_5_7_9_11_exact.txt
+R = 6, p = 11, stages in file: 31, (p^2+3)/4 = 31
+extrapolation weights w_n: {1: '-1/88473600', 3: '6561/4587520', 5: '-9765625/49545216', 7: '282475249/106168320', 9: '-387420489/45875200', 11: '25937424601/3715891200'}
+file tableau identical to own construction (same stage order): True
+depth: 11  level sizes: [1, 5, 5, 4, 4, 3, 3, 2, 2, 1, 1]
+  order  1: trees      1, failing      0  (integer arithmetic)
+  order  2: trees      1, failing      0  (integer arithmetic)
+  order  3: trees      2, failing      0  (integer arithmetic)
+  order  4: trees      4, failing      0  (integer arithmetic)
+  order  5: trees      9, failing      0  (integer arithmetic)
+  order  6: trees     20, failing      0  (integer arithmetic)
+  order  7: trees     48, failing      0  (integer arithmetic)
+  order  8: trees    115, failing      0  (integer arithmetic)
+  order  9: trees    286, failing      0  (integer arithmetic)
+  order 10: trees    719, failing      0  (integer arithmetic)
+  order 11: trees   1842, failing      0  (integer arithmetic)
+  order 12: trees   4766, failing   4766  (integer arithmetic)
+b A^p 1 = 0
+Fraction arithmetic: {1: (1, 0), 2: (1, 0), 3: (2, 0), 4: (4, 0), 5: (9, 0), 6: (20, 0), 7: (48, 0), 8: (115, 0), 9: (286, 0), 10: (719, 0), 11: (1842, 0)}
+header schedule valid in 11 steps on 3 processors, widths [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+own McNaughton schedule valid in 11 steps on 3 = ceil(R/2) processors, widths [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+ALL CHECKS PASSED

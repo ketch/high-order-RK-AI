@@ -1,0 +1,20 @@
+file: ../../parallel/extrap_picard/methods/s21_p9_d9_oddgbs3_5_7_9_exact.txt
+R = 5, p = 9, stages in file: 21, (p^2+3)/4 = 21
+extrapolation weights w_n: {1: '1/737280', 3: '-729/40960', 5: '390625/516096', 7: '-5764801/1474560', 9: '4782969/1146880'}
+file tableau identical to own construction (same stage order): True
+depth: 9  level sizes: [1, 4, 4, 3, 3, 2, 2, 1, 1]
+  order  1: trees      1, failing      0  (integer arithmetic)
+  order  2: trees      1, failing      0  (integer arithmetic)
+  order  3: trees      2, failing      0  (integer arithmetic)
+  order  4: trees      4, failing      0  (integer arithmetic)
+  order  5: trees      9, failing      0  (integer arithmetic)
+  order  6: trees     20, failing      0  (integer arithmetic)
+  order  7: trees     48, failing      0  (integer arithmetic)
+  order  8: trees    115, failing      0  (integer arithmetic)
+  order  9: trees    286, failing      0  (integer arithmetic)
+  order 10: trees    719, failing    719  (integer arithmetic)
+b A^p 1 = 0
+Fraction arithmetic: {1: (1, 0), 2: (1, 0), 3: (2, 0), 4: (4, 0), 5: (9, 0), 6: (20, 0), 7: (48, 0), 8: (115, 0), 9: (286, 0)}
+header schedule valid in 9 steps on 3 processors, widths [3, 3, 3, 3, 2, 2, 2, 2]
+own McNaughton schedule valid in 9 steps on 3 = ceil(R/2) processors, widths [3, 3, 3, 3, 2, 2, 2, 2]
+ALL CHECKS PASSED

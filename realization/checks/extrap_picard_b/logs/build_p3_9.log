@@ -1,0 +1,64 @@
+p = 3: step numbers [1, 3]; stages s = 3; (p^2+3)/4 = 3; s matches: True
+  extrapolation weights w_n: ['-1/8', '9/8']  sum = 1
+  b(stage 1) = 1/4 ; sum b = 1
+  comparison with s3_p3_d3_oddgbs3_exact.txt : identical (all 6 entries of strict lower A and b)
+  depth = 3; level sizes [1, 1, 1]
+  pairing schedule: 1 processors (ceil(p/4) = 1); widths per step [1, 1, 1]; verified valid
+  step of each stage: 0 1 2
+  tall tree of order 4: b A^3 1 = 0, needed 1/24: fails = True
+  order  1:       1 trees,       0 fail
+  order  2:       1 trees,       0 fail
+  order  3:       2 trees,       0 fail
+  order  4:       4 trees,       4 fail
+  RESULT p = 3: trees of order <= p: 4, failures 0; order p+1: 4 of 4 fail; time 0.0 s
+p = 5: step numbers [1, 3, 5]; stages s = 7; (p^2+3)/4 = 7; s matches: True
+  extrapolation weights w_n: ['1/192', '-81/128', '625/384']  sum = 1
+  b(stage 1) = 23/192 ; sum b = 1
+  comparison with s7_p5_d5_oddgbs3_5_exact.txt : identical (all 28 entries of strict lower A and b)
+  depth = 5; level sizes [1, 2, 2, 1, 1]
+  pairing schedule: 2 processors (ceil(p/4) = 2); widths per step [1, 2, 2, 1, 1]; verified valid
+  step of each stage: 0 1 2 1 2 3 4
+  tall tree of order 6: b A^5 1 = 0, needed 1/720: fails = True
+  order  1:       1 trees,       0 fail
+  order  2:       1 trees,       0 fail
+  order  3:       2 trees,       0 fail
+  order  4:       4 trees,       0 fail
+  order  5:       9 trees,       0 fail
+  order  6:      20 trees,      20 fail
+  RESULT p = 5: trees of order <= p: 17, failures 0; order p+1: 20 of 20 fail; time 0.0 s
+p = 7: step numbers [1, 3, 5, 7]; stages s = 13; (p^2+3)/4 = 13; s matches: True
+  extrapolation weights w_n: ['-1/9216', '729/5120', '-15625/9216', '117649/46080']  sum = 1
+  b(stage 1) = 841/11520 ; sum b = 1
+  comparison with s13_p7_d7_oddgbs3_5_7_exact.txt : identical (all 91 entries of strict lower A and b)
+  depth = 7; level sizes [1, 3, 3, 2, 2, 1, 1]
+  pairing schedule: 2 processors (ceil(p/4) = 2); widths per step [1, 2, 2, 2, 2, 2, 2]; verified valid
+  step of each stage: 0 1 2 3 4 5 6 1 2 3 4 5 6
+  tall tree of order 8: b A^7 1 = 0, needed 1/40320: fails = True
+  order  1:       1 trees,       0 fail
+  order  2:       1 trees,       0 fail
+  order  3:       2 trees,       0 fail
+  order  4:       4 trees,       0 fail
+  order  5:       9 trees,       0 fail
+  order  6:      20 trees,       0 fail
+  order  7:      48 trees,       0 fail
+  order  8:     115 trees,     115 fail
+  RESULT p = 7: trees of order <= p: 85, failures 0; order p+1: 115 of 115 fail; time 0.0 s
+p = 9: step numbers [1, 3, 5, 7, 9]; stages s = 21; (p^2+3)/4 = 21; s matches: True
+  extrapolation weights w_n: ['1/737280', '-729/40960', '390625/516096', '-5764801/1474560', '4782969/1146880']  sum = 1
+  b(stage 1) = 259723/5160960 ; sum b = 1
+  comparison with s21_p9_d9_oddgbs3_5_7_9_exact.txt : identical (all 231 entries of strict lower A and b)
+  depth = 9; level sizes [1, 4, 4, 3, 3, 2, 2, 1, 1]
+  pairing schedule: 3 processors (ceil(p/4) = 3); widths per step [1, 3, 3, 3, 3, 2, 2, 2, 2]; verified valid
+  step of each stage: 0 1 2 1 2 3 4 3 4 5 6 7 8 1 2 3 4 5 6 7 8
+  tall tree of order 10: b A^9 1 = 0, needed 1/3628800: fails = True
+  order  1:       1 trees,       0 fail
+  order  2:       1 trees,       0 fail
+  order  3:       2 trees,       0 fail
+  order  4:       4 trees,       0 fail
+  order  5:       9 trees,       0 fail
+  order  6:      20 trees,       0 fail
+  order  7:      48 trees,       0 fail
+  order  8:     115 trees,       0 fail
+  order  9:     286 trees,       0 fail
+  order 10:     719 trees,     719 fail
+  RESULT p = 9: trees of order <= p: 486, failures 0; order p+1: 719 of 719 fail; time 0.0 s

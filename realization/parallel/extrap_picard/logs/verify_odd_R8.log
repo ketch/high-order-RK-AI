@@ -1,0 +1,7 @@
+Running as unit: run-r1508c641462742d9a3f59b70918db9fd.scope; invocation ID: e2d9e1873c6f494882490e0555c701a2
+R=8 p=15: 57 stages, L=45045, D=714164561510400
+141083 trees of order <= 15 (0.1 s)
+order: (trees, violated): {1: (1, 0), 2: (1, 0), 3: (2, 0), 4: (4, 0), 5: (9, 0), 6: (20, 0), 7: (48, 0), 8: (115, 0), 9: (286, 0), 10: (719, 0), 11: (1842, 0), 12: (4766, 0), 13: (12486, 0), 14: (32973, 0), 15: (87811, 0)}
+all 141083 trees of order <= 15 hold exactly: True (2.9 s)
+depth 15, level sizes [1, 7, 7, 6, 6, 5, 5, 4, 4, 3, 3, 2, 2, 1, 1]; schedule widths [1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]: 4 processors; b A^15 1 = 0 (the order-16 tall-tree condition needs 1/16!, so the order is exactly 15)
+wrote methods/s57_p15_d15_oddgbs3_5_7_9_11_13_15_exact.txt

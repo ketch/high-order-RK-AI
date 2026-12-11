@@ -48,7 +48,7 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
 - **RKN orders 9 and 10: certify the numerical methods** (FINDINGS 199). S_RKN(9) <= 9 and S_RKN(10) <= 10 rest on
   numerical methods only (`realization/rkn/order10/`). A Krawczyk certificate must fix START and END (c_1 = 0, c_s = 1,
   b_s = 0) exactly and slice the 2-dimensional family through method 1250 (check B, `realization/checks/rkn_order10_b/`).
-- **Parallel methods:** P(9) and the depth S_dep(8) were open (2026-12-11: S_dep(8) = 11 numerically, FINDINGS 179; P(9) <= 3 and P(11) <= 4 exactly by truncated GBS, FINDINGS 201); no structural lower bound on the number of processors
+- **Parallel methods:** P(9) and the depth S_dep(8) were open (2026-12-11: S_dep(8) = 11 numerically, FINDINGS 179; P(9) <= 3 exactly by truncated GBS, FINDINGS 201; P(p) <= ceil(p/4) for odd p by odd-step GBS, FINDINGS 204; open: p = 0 mod 4, e.g. P(8) = 2 and P(12) = 3, and lower bounds); no structural lower bound on the number of processors
   (`realization/parallel/NOTES.md`; FINDINGS 168, 169).
 
 ## Low

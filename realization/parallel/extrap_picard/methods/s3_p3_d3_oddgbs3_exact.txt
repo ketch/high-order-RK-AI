@@ -1,0 +1,10 @@
+# 3 stages, classical order 3 (exact rational; all 4 trees of order <= 3 hold exactly, verified in integer arithmetic; b A^3 1 = 0 so order 4 fails)
+# source: realization/parallel/extrap_picard/verify_odd.py 2: odd-step midpoint extrapolation, explicit midpoint chains with n = 1, 3 steps of size 1/n (Euler start, no smoothing), Aitken-Neville h^2 weights on y_n
+# residual: 0 (exact)
+# depth 3, level sizes [1, 1, 1]
+# schedule in 3 steps on 1 processors (McNaughton wrap-around), step of each stage 1..3: 0 1 2
+a 2 1 1/3
+a 3 2 2/3
+b 1 1/4
+b 2 0
+b 3 3/4

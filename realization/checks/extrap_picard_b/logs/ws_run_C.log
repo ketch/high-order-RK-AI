@@ -1,0 +1,33 @@
+Running as unit: run-r89046f204a6c42438779e9b866e5a1e0.scope; invocation ID: 4a1050044990439686b648c30f644f49
+base trunc: 16 stages, depth 7; adding K = 1 free stages; order 8
+  exact row of the deleted stage: max residual 3.109e-15
+  start 0: max |gamma b.Phi - 1| = 1.124e-03 (2 s)
+  start 1: max |gamma b.Phi - 1| = 7.429e-03 (2 s)
+  start 2: max |gamma b.Phi - 1| = 4.273e-03 (11 s)
+  start 3: max |gamma b.Phi - 1| = 1.130e-03 (12 s)
+  start 4: max |gamma b.Phi - 1| = 3.466e-03 (13 s)
+  start 5: max |gamma b.Phi - 1| = 1.142e-03 (14 s)
+RESULT p=8 K=1 base=trunc: min over 6 starts = 1.124e-03; sorted: 0.00112 0.00113 0.00114 0.00347 0.00427 0.00743
+base odd: 13 stages, depth 7; adding K = 2 free stages; order 8
+  start 0: max |gamma b.Phi - 1| = 8.914e-02 (0 s)
+  start 1: max |gamma b.Phi - 1| = 8.897e-02 (30 s)
+  start 2: max |gamma b.Phi - 1| = 8.896e-02 (31 s)
+  start 3: max |gamma b.Phi - 1| = 8.897e-02 (32 s)
+  start 4: max |gamma b.Phi - 1| = 8.896e-02 (33 s)
+  start 5: max |gamma b.Phi - 1| = 8.896e-02 (36 s)
+  start 6: max |gamma b.Phi - 1| = 8.897e-02 (59 s)
+  start 7: max |gamma b.Phi - 1| = 8.897e-02 (64 s)
+  start 8: max |gamma b.Phi - 1| = 8.896e-02 (66 s)
+  start 9: max |gamma b.Phi - 1| = 8.896e-02 (67 s)
+  start 10: max |gamma b.Phi - 1| = 8.896e-02 (68 s)
+  start 11: max |gamma b.Phi - 1| = 8.897e-02 (69 s)
+  start 12: max |gamma b.Phi - 1| = 8.897e-02 (70 s)
+  start 13: max |gamma b.Phi - 1| = 8.914e-02 (70 s)
+  start 14: max |gamma b.Phi - 1| = 8.896e-02 (71 s)
+  start 15: max |gamma b.Phi - 1| = 8.896e-02 (72 s)
+  start 16: max |gamma b.Phi - 1| = 8.897e-02 (74 s)
+  start 17: max |gamma b.Phi - 1| = 8.897e-02 (103 s)
+  start 18: max |gamma b.Phi - 1| = 8.896e-02 (105 s)
+  start 19: max |gamma b.Phi - 1| = 8.897e-02 (107 s)
+RESULT p=8 K=2 base=odd: min over 20 starts = 8.896e-02; sorted: 0.089 0.089 0.089 0.089 0.089 0.089 0.089 0.089 0.089 0.089 0.089 0.089 0.089 0.089 0.089 0.089 0.089 0.089 0.0891 0.0891
+DONE

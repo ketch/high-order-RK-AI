@@ -1,0 +1,30 @@
+R=2 p=3 stages 3: rank mod Q of order-3 conditions 3, augmented 3
+exact solve: rank 3, nullity 0 (0.0 s)
+order report (order: trees, violated): {1: (1, 0), 2: (1, 0), 3: (2, 0), 4: (4, 4)}
+all trees of order <= 3 hold exactly: True; order 4: 4 of 4 violated
+depth 3, level sizes [1, 1, 1]; McNaughton schedule widths [1, 1, 1], processors 1 (ceil(R/2) = 1); time 0.0 s
+nonzero weights: 2 of 3; b = ['1/4', '0', '3/4']
+R=3 p=5 stages 7: rank mod Q of order-5 conditions 7, augmented 7
+exact solve: rank 7, nullity 0 (0.0 s)
+order report (order: trees, violated): {1: (1, 0), 2: (1, 0), 3: (2, 0), 4: (4, 0), 5: (9, 0), 6: (20, 20)}
+all trees of order <= 5 hold exactly: True; order 6: 20 of 20 violated
+depth 5, level sizes [1, 2, 2, 1, 1]; McNaughton schedule widths [1, 2, 2, 1, 1], processors 2 (ceil(R/2) = 2); time 0.0 s
+nonzero weights: 4 of 7; b = ['23/192', '0', '-27/64', '0', '125/192', '0', '125/192']
+R=4 p=7 stages 13: rank mod Q of order-7 conditions 13, augmented 13
+exact solve: rank 13, nullity 0 (0.0 s)
+order report (order: trees, violated): {1: (1, 0), 2: (1, 0), 3: (2, 0), 4: (4, 0), 5: (9, 0), 6: (20, 0), 7: (48, 0), 8: (115, 115)}
+all trees of order <= 7 hold exactly: True; order 8: 115 of 115 violated
+depth 7, level sizes [1, 3, 3, 2, 2, 1, 1]; McNaughton schedule widths [1, 2, 2, 2, 2, 2, 2], processors 2 (ceil(R/2) = 2); time 0.0 s
+nonzero weights: 7 of 13; b = ['841/11520', '0', '243/2560', '0', '-3125/4608', '0', '-3125/4608', '0', '16807/23040', '0', '16807/23040', '0', '16807/23040']
+R=5 p=9 stages 21: rank mod Q of order-9 conditions 21, augmented 21
+exact solve: rank 21, nullity 0 (0.1 s)
+order report (order: trees, violated): {1: (1, 0), 2: (1, 0), 3: (2, 0), 4: (4, 0), 5: (9, 0), 6: (20, 0), 7: (48, 0), 8: (115, 0), 9: (286, 0), 10: (719, 719)}
+all trees of order <= 9 hold exactly: True; order 10: 719 of 719 violated
+depth 9, level sizes [1, 4, 4, 3, 3, 2, 2, 1, 1]; McNaughton schedule widths [1, 3, 3, 3, 3, 2, 2, 2, 2], processors 3 (ceil(R/2) = 3); time 0.2 s
+nonzero weights: 11 of 21; b = ['259723/5160960', '0', '-243/20480', '0', '78125/258048', '0', '78125/258048', '0', '-823543/737280', '0', '-823543/737280', '0', '-823543/737280', '0', '531441/573440', '0', '531441/573440', '0', '531441/573440', '0', '531441/573440']
+R=6 p=11 stages 31: rank mod Q of order-11 conditions 31, augmented 31
+exact solve: rank 31, nullity 0 (0.9 s)
+order report (order: trees, violated): {1: (1, 0), 2: (1, 0), 3: (2, 0), 4: (4, 0), 5: (9, 0), 6: (20, 0), 7: (48, 0), 8: (115, 0), 9: (286, 0), 10: (719, 0), 11: (1842, 0), 12: (4766, 4766)}
+all trees of order <= 11 hold exactly: True; order 12: 4766 of 4766 violated
+depth 11, level sizes [1, 5, 5, 4, 4, 3, 3, 2, 2, 1, 1]; McNaughton schedule widths [1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], processors 3 (ceil(R/2) = 3); time 2.0 s
+nonzero weights: 16 of 31; b = ['34706647/928972800', '0', '2187/2293760', '0', '-1953125/24772608', '0', '-1953125/24772608', '0', '40353607/53084160', '0', '40353607/53084160', '0', '40353607/53084160', '0', '-43046721/22937600', '0', '-43046721/22937600', '0', '-43046721/22937600', '0', '-43046721/22937600', '0', '2357947691/1857945600', '0', '2357947691/1857945600', '0', '2357947691/1857945600', '0', '2357947691/1857945600', '0', '2357947691/1857945600']

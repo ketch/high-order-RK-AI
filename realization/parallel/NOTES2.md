@@ -1,6 +1,7 @@
 # Parallel explicit RK methods, round 2: P(9), S_dep(8), structural lower bounds
 
 **[2026-12-11, supervisor]** P(9) <= 3 is now exact, and P(11) <= 4: truncated GBS extrapolation methods with rational coefficients (FINDINGS 201; `../checks/parallel_conj_a/CHECK.md` Section 4, `truncgbs_check/`).
+**[2026-12-11, supervisor]** Odd-step GBS extrapolation gives P(p) <= ceil(p/4) for every odd p, so P(11) <= 3, P(15) <= 4, P(7) = 2, and S_dep(9) <= 21 (FINDINGS 204; `extrap_picard/NOTES.md`).
 
 Date: 2026-12-11. Research agent for the realization supervisor. Continues `NOTES.md` (not modified). Scripts and
 logs: `round2/` here; runs on the workstation in `~/rk_parallel2/` (logs stay there).

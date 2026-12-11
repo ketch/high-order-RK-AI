@@ -1,0 +1,16 @@
+file: ../../parallel/extrap_picard/methods/s7_p5_d5_oddgbs3_5_exact.txt
+R = 3, p = 5, stages in file: 7, (p^2+3)/4 = 7
+extrapolation weights w_n: {1: '1/192', 3: '-81/128', 5: '625/384'}
+file tableau identical to own construction (same stage order): True
+depth: 5  level sizes: [1, 2, 2, 1, 1]
+  order  1: trees      1, failing      0  (integer arithmetic)
+  order  2: trees      1, failing      0  (integer arithmetic)
+  order  3: trees      2, failing      0  (integer arithmetic)
+  order  4: trees      4, failing      0  (integer arithmetic)
+  order  5: trees      9, failing      0  (integer arithmetic)
+  order  6: trees     20, failing     20  (integer arithmetic)
+b A^p 1 = 0
+Fraction arithmetic: {1: (1, 0), 2: (1, 0), 3: (2, 0), 4: (4, 0), 5: (9, 0)}
+header schedule valid in 5 steps on 2 processors, widths [2, 2, 1, 1]
+own McNaughton schedule valid in 5 steps on 2 = ceil(R/2) processors, widths [2, 2, 1, 1]
+ALL CHECKS PASSED

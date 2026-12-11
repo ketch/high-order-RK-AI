@@ -1,0 +1,36 @@
+nodes 1 (m = 1 processors):
+  depth 2: 2 stages; free b: order 2; plain Picard output: order 2
+  depth 3: 3 stages; free b: order 2; plain Picard output: order 2
+  depth 4: 4 stages; free b: order 2; plain Picard output: order 2
+  depth 5: 5 stages; free b: order 2; plain Picard output: order 2
+  depth 6: 6 stages; free b: order 2; plain Picard output: order 2
+  depth 7: 7 stages; free b: order 2; plain Picard output: order 2
+  depth 8: 8 stages; free b: order 2; plain Picard output: order 2
+  depth 9: 9 stages; free b: order 2; plain Picard output: order 2
+nodes 1/2,1 (m = 2 processors):
+  depth 2: 3 stages; free b: order 2; plain Picard output: order 2
+  depth 3: 5 stages; free b: order 3; plain Picard output: order 3
+  depth 4: 7 stages; free b: order 4; plain Picard output: order 4
+  depth 5: 9 stages; free b: order 4; plain Picard output: order 4
+  depth 6: 11 stages; free b: order 4; plain Picard output: order 4
+  depth 7: 13 stages; free b: order 4; plain Picard output: order 4
+  depth 8: 15 stages; free b: order 4; plain Picard output: order 4
+  depth 9: 17 stages; free b: order 4; plain Picard output: order 4
+nodes 1/3,2/3,1 (m = 3 processors):
+  depth 2: 4 stages; free b: order 2; plain Picard output: order 2
+  depth 3: 7 stages; free b: order 3; plain Picard output: order 3
+  depth 4: 10 stages; free b: order 4; plain Picard output: order 4
+  depth 5: 13 stages; free b: order 4; plain Picard output: order 4
+  depth 6: 16 stages; free b: order 4; plain Picard output: order 4
+  depth 7: 19 stages; free b: order 4; plain Picard output: order 4
+  depth 8: 22 stages; free b: order 4; plain Picard output: order 4
+  depth 9: 25 stages; free b: order 4; plain Picard output: order 4
+nodes 1/4,1/2,3/4,1 (m = 4 processors):
+  depth 2: 5 stages; free b: order 2; plain Picard output: order 2
+  depth 3: 9 stages; free b: order 3; plain Picard output: order 3
+  depth 4: 13 stages; free b: order 4; plain Picard output: order 4
+  depth 5: 17 stages; free b: order 5; plain Picard output: order 5
+  depth 6: 21 stages; free b: order 6; plain Picard output: order 6
+  depth 7: 25 stages; free b: order 6; plain Picard output: order 6
+  depth 8: 29 stages; free b: order 6; plain Picard output: order 6
+  depth 9: 33 stages; free b: order 6; plain Picard output: order 6

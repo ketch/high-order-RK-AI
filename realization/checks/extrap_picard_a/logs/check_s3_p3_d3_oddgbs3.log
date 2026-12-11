@@ -1,0 +1,14 @@
+file: ../../parallel/extrap_picard/methods/s3_p3_d3_oddgbs3_exact.txt
+R = 2, p = 3, stages in file: 3, (p^2+3)/4 = 3
+extrapolation weights w_n: {1: '-1/8', 3: '9/8'}
+file tableau identical to own construction (same stage order): True
+depth: 3  level sizes: [1, 1, 1]
+  order  1: trees      1, failing      0  (integer arithmetic)
+  order  2: trees      1, failing      0  (integer arithmetic)
+  order  3: trees      2, failing      0  (integer arithmetic)
+  order  4: trees      4, failing      4  (integer arithmetic)
+b A^p 1 = 0
+Fraction arithmetic: {1: (1, 0), 2: (1, 0), 3: (2, 0)}
+header schedule valid in 3 steps on 1 processors, widths [1, 1]
+own McNaughton schedule valid in 3 steps on 1 = ceil(R/2) processors, widths [1, 1]
+ALL CHECKS PASSED
