@@ -1,0 +1,15 @@
+# lin16_s25_4.txt  n=25  P=16  k=3  m=9
+d_k = 1  support of F_k: 24 stages; stage 1 in support: False ; c_1 = 0.0 row 1 of A zero: True
+signs of b (stage order): -+++---+-+++++-+++-+---++
+signs of b (node order):   +-++-+-+-++-+--++-++++-+-
+#b>0 = 15, #b<0 = 10, #b=0 = 0; on stages 2..n: #b>0 = 15, #b<0 = 9
+nodes outside [0,1]: [(4, '-0.1176'), (6, '1.179'), (7, '1.349'), (10, '1.247'), (24, '1.068'), (25, '1.0')]
+smallest node gap: 0.00225
+  Q=1            n+=15 n-=10 r= 1  slack (n+ - (k+1+r), n- - r) = (10, 9)
+  Q=t            n+=14 n-=10 r= 1  slack (n+ - (k+1+r), n- - r) = (9, 9)
+  Q=1-t          n+=14 n-=11 r= 1  slack (n+ - (k+1+r), n- - r) = (9, 10)
+  Q=(1.068)-t    n+=15 n-= 9 r= 1  slack (n+ - (k+1+r), n- - r) = (10, 8)
+Corollary 4, worst Q: ('(1.068)-t', (10, 8)) holds
+Corollary 3: |live supp| = 24, sign changes on it = 15, r_k = 1, g_m = 3 -> holds
+row space R_m: 1023 generators, dimension 20
+Gordan: rows generated 20, LP margin 0.000718; mpmath row: min on T = 0.0007178, max |rho| on T = 4.58, max |rho| overall = 4.58 -> row positive on T (no method of order P)

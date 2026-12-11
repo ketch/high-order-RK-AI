@@ -1,0 +1,44 @@
+# fam16_L8_k0.1_0.15.txt stages 25 test order 16 dps 120 tol 1.0e-50
+1. nodes in increasing order (stage:node:sign b):
+   4:-0.5722:+ 3:-0.2267:- 1:0.0:+ 2:0.09094:+ 10:0.2583:- 15:0.2604:+ 17:0.262:- 19:0.2625:+ 12:0.3157:+ 5:0.3194:- 21:0.4932:+ 13:0.6104:- 23:0.6523:+ 6:0.7836:+ 18:0.8096:+ 16:0.8165:- 14:0.819:+ 22:0.8591:- 11:0.8825:+ 24:0.9245:+ 20:0.9633:+ 25:1.0:+ 8:1.025:- 7:1.408:- 9:2.414:+
+   signs of b by node: +-++-+-++-+-+++-+-++++--+  sign changes V = 16  #b>0 = 16  #b<0 = 9
+   smallest node gaps: 0.000493 (17,19), 0.00164 (15,17), 0.00208 (10,15), 0.00247 (16,14), 0.00376 (12,5)
+   |b_i| < 1e-3 * max|b|: [(1, '0.0271'), (2, '0.142'), (3, '-1.82e-5'), (4, '2.66e-8'), (6, '0.164'), (7, '-2.01e-7'), (8, '-0.000809'), (9, '2.11e-12'), (11, '0.163'), (13, '-0.0327'), (14, '6.57'), (18, '2.47'), (20, '0.0333'), (21, '0.223'), (22, '-0.0889'), (23, '0.137'), (24, '0.0177'), (25, '0.0191')]
+   range of c: [-0.5722, 2.414]; max|b| 6929.0
+2. word pairs: smallest accepted / largest rejected norm 6.76e-5 / 3.1e-97
+   forest pairs: smallest accepted / largest rejected norm 1.72e-6 / 9.99e-100
+   k=0: dim E_k 1, d_k 0; forests: dim E^f_k 1, dim H_k 0; supp F_k: -
+   k=1: dim E_k 2, d_k 0; forests: dim E^f_k 2, dim H_k 0; supp F_k: -
+   k=2: dim E_k 3, d_k 0; forests: dim E^f_k 3, dim H_k 0; supp F_k: -
+   k=3: dim E_k 5, d_k 1; forests: dim E^f_k 5, dim H_k 1; supp F_k: 24 stages, first 2
+   k=4: dim E_k 7, d_k 2; forests: dim E^f_k 7, dim H_k 2; supp F_k: 24 stages, first 2
+   k=5: dim E_k 9, d_k 3; forests: dim E^f_k 9, dim H_k 3; supp F_k: 24 stages, first 2
+   k=6: dim E_k 12, d_k 5; forests: dim E^f_k 13, dim H_k 6; supp F_k: 24 stages, first 2
+   k=7: dim E_k 15, d_k 7; forests: dim E^f_k 18, dim H_k 10; supp F_k: 24 stages, first 2
+   k=8: dim E_k 18, d_k 9; forests: dim E^f_k 25, dim H_k 16; supp F_k: 24 stages, first 2
+3. real tests (Lemma R and Corollaries 1-3 of NOTES), order P = 16
+   k=1 m=13 d_k=0: (a) max|x diag(b c^j) y| = 0.0; (b) inertia on E_k 1:(+2,-0,min 0.23) t:(+2,-0,min 0.17) 1-t:(+2,-0,min 0.1) t(1-t):(+2,-0,min 0.14); (c) r_k=0, |live supp|=0, V(b on live supp)=0, g_m=0 OK (rank gap 0.0/0.0)
+       (e) Cor. 4 sign counts: worst Q = 1-t: n+ - (k+1+r) = 14, n- - r = 8 (n+ 16, n- 8, r 0) OK
+   k=2 m=11 d_k=0: (a) max|x diag(b c^j) y| = 0.0; (b) inertia on E_k 1:(+3,-0,min 0.0082) t:(+3,-0,min 0.0051) 1-t:(+3,-0,min 0.0035) t(1-t):(+3,-0,min 0.004); (c) r_k=0, |live supp|=0, V(b on live supp)=0, g_m=0 OK (rank gap 0.0/0.0)
+       (e) Cor. 4 sign counts: worst Q = 1-t: n+ - (k+1+r) = 13, n- - r = 8 (n+ 16, n- 8, r 0) OK
+   k=3 m=9 d_k=1: (a) max|x diag(b c^j) y| = 0.00849; (b) inertia on E_k 1:(+5,-0,min 7.8e-5) t:(+5,-0,min 3.5e-5) 1-t:(+5,-0,min 4.5e-5) t(1-t):(+5,-0,min 3.4e-5); (c) r_k=1, |live supp|=24, V(b on live supp)=16, g_m=4 OK (rank gap 1.0/0.0)
+       (d) single defect: sign changes of b x^2 by node = 16 (need >= 10), nonzero nodes 24
+       (e) Cor. 4 sign counts: worst Q = 1-t: n+ - (k+1+r) = 11, n- - r = 7 (n+ 16, n- 8, r 1) OK
+       (f) Gordan LP, rows b Q(C) (dim 10), |T| = 24: margin -0 (mp recheck: min rho on T = -6.1e-8, max|rho| on T = 6.1e-8)
+       (f) Gordan LP, rows all bw (dim 20), |T| = 24: margin 0.000123 (mp recheck: min rho on T = 0.000123, max|rho| on T = 2.95)
+   k=4 m=7 d_k=2: (a) max|x diag(b c^j) y| = 0.0777; (b) inertia on E_k 1:(+6,-1,min -0.029) t:(+6,-1,min -0.034) 1-t:(+6,-1,min -0.013) t(1-t):(+6,-1,min -0.019); (c) r_k=2, |live supp|=24, V(b on live supp)=16, g_m=5 OK (rank gap 1.0/0.0)
+       (e) Cor. 4 sign counts: worst Q = 1-t: n+ - (k+1+r) = 9, n- - r = 6 (n+ 16, n- 8, r 2) OK
+       (f) Gordan LP, rows b Q(C) (dim 8), |T| = 24: margin -0 (mp recheck: min rho on T = 0.0, max|rho| on T = 0.0)
+       (f) Gordan LP, rows all bw (dim 15), |T| = 24: margin 1.51e-07 (mp recheck: min rho on T = 1.51e-7, max|rho| on T = 1.86)
+   k=5 m=5 d_k=3: (a) max|x diag(b c^j) y| = 0.0777; (b) inertia on E_k 1:(+7,-2,min -0.078) t:(+7,-2,min -0.098) 1-t:(+7,-2,min -0.03) t(1-t):(+7,-2,min -0.045); (c) r_k=3, |live supp|=24, V(b on live supp)=16, g_m=6 OK (rank gap 1.0/0.0)
+       (e) Cor. 4 sign counts: worst Q = 1-t: n+ - (k+1+r) = 7, n- - r = 5 (n+ 16, n- 8, r 3) OK
+       (f) Gordan LP, rows b Q(C) (dim 6), |T| = 24: margin -0 (mp recheck: min rho on T = 0.0, max|rho| on T = 0.0)
+       (f) Gordan LP, rows all bw (dim 9), |T| = 24: margin -0 (mp recheck: min rho on T = 0.0, max|rho| on T = 0.0)
+   k=6 m=3 d_k=5: (a) max|x diag(b c^j) y| = 0.0777; (b) inertia on E_k 1:(+9,-3,min -0.21) t:(+9,-3,min -0.21) 1-t:(+10,-2,min -0.66) t(1-t):(+10,-2,min -0.3); (c) r_k=5, |live supp|=24, V(b on live supp)=16, g_m=7 OK (rank gap 1.0/0.0)
+       (e) Cor. 4 sign counts: worst Q = t: n+ - (k+1+r) = 3, n- - r = 4 (n+ 15, n- 9, r 5) OK
+       (f) Gordan LP, rows b Q(C) (dim 4), |T| = 24: margin -0 (mp recheck: min rho on T = 0.0, max|rho| on T = 0.0)
+       (f) Gordan LP, rows all bw (dim 5), |T| = 24: margin -0 (mp recheck: min rho on T = 0.0, max|rho| on T = 0.0)
+   k=7 m=1 d_k=7: (a) max|x diag(b c^j) y| = 0.0898; (b) inertia on E_k 1:(+11,-4,min -1.0) t:(+11,-4,min -0.5) 1-t:(+12,-3,min -1.0); (c) r_k=7, |live supp|=24, V(b on live supp)=16, g_m=8 OK (rank gap 1.0/0.0)
+       (e) Cor. 4 sign counts: worst Q = t: n+ - (k+1+r) = 0, n- - r = 2 (n+ 15, n- 9, r 7) OK
+       (f) Gordan LP, rows b Q(C) (dim 2), |T| = 24: margin -0 (mp recheck: min rho on T = 0.0, max|rho| on T = 0.0)
+       (f) Gordan LP, rows all bw (dim 2), |T| = 24: margin -0 (mp recheck: min rho on T = 0.0, max|rho| on T = 0.0)

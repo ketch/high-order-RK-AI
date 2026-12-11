@@ -1,0 +1,30 @@
+# file exact/order13.txt  stages 26  p 13  (exact over Q)
+# signs of b by node: +--0+-+-+00-+-0+0-+0+-0+00; zero weights at stages [2, 3, 4, 5, 6, 7, 8, 9, 10]; nodes outside [0,1]: ['-11/15', '18/11']
+LemmaR exact: 5467 triples, 0 with lhs != rhs
+
+== k = 2, m = 8: dim E^f_k = 4, dim H_k = 1 (difference 3, expected 3); supp H_k = [2]; live part 0 stages, rank there r = 0, Cor3 bound g_m = 0: holds
+   Cor2: 6 vectors; violations 0; fewest sign changes of a nonzero measure None (need 9)
+   Cor4: 259 Q; failures 0; smallest slack 4 at Q = -(t--0.7333)(t-1) (n+ 7, n- 7, r 0); inertia on E^f_k [('1', (3, 0, 1)), ('-(t--0.7333)(t-1)', (3, 0, 1))]
+   LemmaR' exact: 5110 triples (|w| <= 8), 0 wrong; Cor5 dual certificate: x o x >= 0 with supp = T: True; R_m (x o x) = 0 exactly: True
+
+== k = 3, m = 6: dim E^f_k = 6, dim H_k = 2 (difference 4, expected 4); supp H_k = [2, 3, 4, 6, 7, 8, 9, 10]; live part 0 stages, rank there r = 0, Cor3 bound g_m = 0: holds
+   Cor2: 7 vectors; violations 0; fewest sign changes of a nonzero measure None (need 7)
+   Cor4: 259 Q; failures 0; smallest slack 3 at Q = -(t--0.7333)(t-1) (n+ 7, n- 7, r 0); inertia on E^f_k [('1', (4, 0, 2)), ('-(t--0.7333)(t-1)', (4, 0, 2))]
+   LemmaR' exact: 4572 triples (|w| <= 6), 0 wrong; Cor5 dual certificate: x o x >= 0 with supp = T: True; R_m (x o x) = 0 exactly: True
+
+== k = 4, m = 4: dim E^f_k = 8, dim H_k = 3 (difference 5, expected 5); supp H_k = [2, 3, 4, 6, 7, 8, 9, 10]; live part 0 stages, rank there r = 0, Cor3 bound g_m = 0: holds
+   Cor2: 8 vectors; violations 0; fewest sign changes of a nonzero measure None (need 5)
+   Cor4: 259 Q; failures 0; smallest slack 2 at Q = -(t--0.7333)(t-1) (n+ 7, n- 7, r 0); inertia on E^f_k [('1', (5, 0, 3)), ('-(t--0.7333)(t-1)', (5, 0, 3))]
+   LemmaR' exact: 4743 triples (|w| <= 4), 0 wrong; Cor5 dual certificate: x o x >= 0 with supp = T: True; R_m (x o x) = 0 exactly: True
+
+== k = 5, m = 2: dim E^f_k = 11, dim H_k = 5 (difference 6, expected 6); supp H_k = [2, 3, 4, 5, 6, 7, 8, 9, 10]; live part 0 stages, rank there r = 0, Cor3 bound g_m = 0: holds
+   Cor2: 10 vectors; violations 0; fewest sign changes of a nonzero measure None (need 3)
+   Cor4: 42 Q; failures 0; smallest slack 1 at Q = -(t--0.7333)(t-1) (n+ 7, n- 7, r 0); inertia on E^f_k [('1', (6, 0, 5)), ('-(t--0.7333)(t-1)', (6, 0, 5))]
+   LemmaR' exact: 4921 triples (|w| <= 2), 0 wrong; Cor5 dual certificate: x o x >= 0 with supp = T: True; R_m (x o x) = 0 exactly: True
+
+== k = 6, m = 0: dim E^f_k = 16, dim H_k = 9 (difference 7, expected 7); supp H_k = [2, 3, 4, 5, 6, 7, 8, 9, 10]; live part 0 stages, rank there r = 0, Cor3 bound g_m = 0: holds
+   Cor2: 14 vectors; violations 0; fewest sign changes of a nonzero measure None (need 1)
+   Cor4: 1 Q; failures 0; smallest slack 2 at Q = 1 (n+ 9, n- 8, r 0); inertia on E^f_k [('1', (7, 0, 9)), ('1', (7, 0, 9))]
+   LemmaR' exact: 3655 triples (|w| <= 0), 0 wrong; Cor5 dual certificate: x o x >= 0 with supp = T: True; R_m (x o x) = 0 exactly: True
+
+# done in 2.4 s

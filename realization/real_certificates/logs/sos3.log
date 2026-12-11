@@ -1,0 +1,177 @@
+Running as unit: run-ra820b8272477417480d8194e668b9d81.scope; invocation ID: 494916cd97b5480ebc79797e7abc6fad
+=== WEIGHTS=2,-1,-1,1 CENTER=0 DEN=1000000 d=2
+~/rk_realcert/sos_test.py:85: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob = cp.Problem(cp.Maximize(lam), cons); prob.solve(solver=os.environ.get('SOLVER', 'CLARABEL'))
+# case signedN variables 4 equations 4 half degree d = 2
+#    2*c1 - c2 - c3 + c4 - 1/2 = 0
+#    2*c1**2 - c2**2 - c3**2 + c4**2 - 1/3 = 0
+#    2*c1**3 - c2**3 - c3**3 + c4**3 - 1/4 = 0
+#    2*c1**4 - c2**4 - c3**4 + c4**4 - 1/5 = 0
+# Gram matrix 15 x 15, multiplier unknowns 56, coefficient equations 70
+# SDP status optimal_inaccurate, lambda_min 3.42e-06, 0.17 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 8848198395768660654426709321034931474720
+RESULT: rounding failed at DEN = 1000000
+=== WEIGHTS=2,-1,-1,1 CENTER=0 DEN=1000000 d=3
+~/rk_realcert/sos_test.py:85: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob = cp.Problem(cp.Maximize(lam), cons); prob.solve(solver=os.environ.get('SOLVER', 'CLARABEL'))
+# case signedN variables 4 equations 4 half degree d = 3
+#    2*c1 - c2 - c3 + c4 - 1/2 = 0
+#    2*c1**2 - c2**2 - c3**2 + c4**2 - 1/3 = 0
+#    2*c1**3 - c2**3 - c3**3 + c4**3 - 1/4 = 0
+#    2*c1**4 - c2**4 - c3**4 + c4**4 - 1/5 = 0
+# Gram matrix 35 x 35, multiplier unknowns 246, coefficient equations 210
+# SDP status optimal_inaccurate, lambda_min -2.6e-06, 0.70 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 59851611824521635762354121609463883578359480893717236253045118450684320
+RESULT: rounding failed at DEN = 1000000
+=== WEIGHTS=2,-1,-1,1 CENTER=0 DEN=1000000000 d=2
+~/rk_realcert/sos_test.py:85: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob = cp.Problem(cp.Maximize(lam), cons); prob.solve(solver=os.environ.get('SOLVER', 'CLARABEL'))
+# case signedN variables 4 equations 4 half degree d = 2
+#    2*c1 - c2 - c3 + c4 - 1/2 = 0
+#    2*c1**2 - c2**2 - c3**2 + c4**2 - 1/3 = 0
+#    2*c1**3 - c2**3 - c3**3 + c4**3 - 1/4 = 0
+#    2*c1**4 - c2**4 - c3**4 + c4**4 - 1/5 = 0
+# Gram matrix 15 x 15, multiplier unknowns 56, coefficient equations 70
+# SDP status optimal_inaccurate, lambda_min 3.42e-06, 0.17 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 4472983664922831192873247043411854500229707732398704526047020
+RESULT: rounding failed at DEN = 1000000000
+=== WEIGHTS=2,-1,-1,1 CENTER=0 DEN=1000000000 d=3
+~/rk_realcert/sos_test.py:85: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob = cp.Problem(cp.Maximize(lam), cons); prob.solve(solver=os.environ.get('SOLVER', 'CLARABEL'))
+# case signedN variables 4 equations 4 half degree d = 3
+#    2*c1 - c2 - c3 + c4 - 1/2 = 0
+#    2*c1**2 - c2**2 - c3**2 + c4**2 - 1/3 = 0
+#    2*c1**3 - c2**3 - c3**3 + c4**3 - 1/4 = 0
+#    2*c1**4 - c2**4 - c3**4 + c4**4 - 1/5 = 0
+# Gram matrix 35 x 35, multiplier unknowns 246, coefficient equations 210
+# SDP status optimal_inaccurate, lambda_min -2.6e-06, 0.70 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 3763175352576217311209536929203122074575356207161565254231265765968696488017042100639048643322892101531515618
+RESULT: rounding failed at DEN = 1000000000
+=== WEIGHTS=2,-1,-1,1 CENTER=1 DEN=1000000 d=2
+~/rk_realcert/sos_test.py:85: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob = cp.Problem(cp.Maximize(lam), cons); prob.solve(solver=os.environ.get('SOLVER', 'CLARABEL'))
+# case signedN variables 4 equations 4 half degree d = 2
+#    2*c1 - c2 - c3 + c4 = 0
+#    2*c1**2 + 2*c1 - c2**2 - c2 - c3**2 - c3 + c4**2 + c4 - 1/12 = 0
+#    2*c1**3 + 3*c1**2 + 3*c1/2 - c2**3 - 3*c2**2/2 - 3*c2/4 - c3**3 - 3*c3**2/2 - 3*c3/4 + c4**3 + 3*c4**2/2 + 3*c4/4 - 1/8 = 0
+#    2*c1**4 + 4*c1**3 + 3*c1**2 + c1 - c2**4 - 2*c2**3 - 3*c2**2/2 - c2/2 - c3**4 - 2*c3**3 - 3*c3**2/2 - c3/2 + c4**4 + 2*c4**3 + 3*c4**2/2 + c4/2 - 11/80 = 0
+# Gram matrix 15 x 15, multiplier unknowns 56, coefficient equations 70
+# SDP status optimal_inaccurate, lambda_min 4.41e-08, 0.19 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 7330238388559896843765957463700037841061979207544896
+RESULT: rounding failed at DEN = 1000000
+=== WEIGHTS=2,-1,-1,1 CENTER=1 DEN=1000000 d=3
+~/rk_realcert/sos_test.py:85: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob = cp.Problem(cp.Maximize(lam), cons); prob.solve(solver=os.environ.get('SOLVER', 'CLARABEL'))
+# case signedN variables 4 equations 4 half degree d = 3
+#    2*c1 - c2 - c3 + c4 = 0
+#    2*c1**2 + 2*c1 - c2**2 - c2 - c3**2 - c3 + c4**2 + c4 - 1/12 = 0
+#    2*c1**3 + 3*c1**2 + 3*c1/2 - c2**3 - 3*c2**2/2 - 3*c2/4 - c3**3 - 3*c3**2/2 - 3*c3/4 + c4**3 + 3*c4**2/2 + 3*c4/4 - 1/8 = 0
+#    2*c1**4 + 4*c1**3 + 3*c1**2 + c1 - c2**4 - 2*c2**3 - 3*c2**2/2 - c2/2 - c3**4 - 2*c3**3 - 3*c3**2/2 - c3/2 + c4**4 + 2*c4**3 + 3*c4**2/2 + c4/2 - 11/80 = 0
+# Gram matrix 35 x 35, multiplier unknowns 246, coefficient equations 210
+# SDP status optimal_inaccurate, lambda_min -1.59e-06, 0.90 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 25230855746527782312340449456922591132890771729731146905736861574854550519634668047556733949295738051857560
+RESULT: rounding failed at DEN = 1000000
+=== WEIGHTS=2,-1,-1,1 CENTER=1 DEN=1000000000 d=2
+~/rk_realcert/sos_test.py:85: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob = cp.Problem(cp.Maximize(lam), cons); prob.solve(solver=os.environ.get('SOLVER', 'CLARABEL'))
+# case signedN variables 4 equations 4 half degree d = 2
+#    2*c1 - c2 - c3 + c4 = 0
+#    2*c1**2 + 2*c1 - c2**2 - c2 - c3**2 - c3 + c4**2 + c4 - 1/12 = 0
+#    2*c1**3 + 3*c1**2 + 3*c1/2 - c2**3 - 3*c2**2/2 - 3*c2/4 - c3**3 - 3*c3**2/2 - 3*c3/4 + c4**3 + 3*c4**2/2 + 3*c4/4 - 1/8 = 0
+#    2*c1**4 + 4*c1**3 + 3*c1**2 + c1 - c2**4 - 2*c2**3 - 3*c2**2/2 - c2/2 - c3**4 - 2*c3**3 - 3*c3**2/2 - c3/2 + c4**4 + 2*c4**3 + 3*c4**2/2 + c4/2 - 11/80 = 0
+# Gram matrix 15 x 15, multiplier unknowns 56, coefficient equations 70
+# SDP status optimal_inaccurate, lambda_min 4.41e-08, 0.19 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 475853906083338381275458000438996468099196375076328858160058062361461009894920
+RESULT: rounding failed at DEN = 1000000000
+=== WEIGHTS=2,-1,-1,1 CENTER=1 DEN=1000000000 d=3
+~/rk_realcert/sos_test.py:85: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob = cp.Problem(cp.Maximize(lam), cons); prob.solve(solver=os.environ.get('SOLVER', 'CLARABEL'))
+# case signedN variables 4 equations 4 half degree d = 3
+#    2*c1 - c2 - c3 + c4 = 0
+#    2*c1**2 + 2*c1 - c2**2 - c2 - c3**2 - c3 + c4**2 + c4 - 1/12 = 0
+#    2*c1**3 + 3*c1**2 + 3*c1/2 - c2**3 - 3*c2**2/2 - 3*c2/4 - c3**3 - 3*c3**2/2 - 3*c3/4 + c4**3 + 3*c4**2/2 + 3*c4/4 - 1/8 = 0
+#    2*c1**4 + 4*c1**3 + 3*c1**2 + c1 - c2**4 - 2*c2**3 - 3*c2**2/2 - c2/2 - c3**4 - 2*c3**3 - 3*c3**2/2 - c3/2 + c4**4 + 2*c4**3 + 3*c4**2/2 + c4/2 - 11/80 = 0
+# Gram matrix 35 x 35, multiplier unknowns 246, coefficient equations 210
+# SDP status optimal_inaccurate, lambda_min -1.59e-06, 0.90 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 41985830955775792390042618404336130333585857156105865351123843957545528260748442038343506645676963883771138697460339312880821561895176745178395121667146771839409600
+RESULT: rounding failed at DEN = 1000000000
+=== WEIGHTS=3,-3,2,-1 CENTER=0 DEN=1000000 d=2
+# case signedN variables 4 equations 4 half degree d = 2
+#    3*c1 - 3*c2 + 2*c3 - c4 - 1/2 = 0
+#    3*c1**2 - 3*c2**2 + 2*c3**2 - c4**2 - 1/3 = 0
+#    3*c1**3 - 3*c2**3 + 2*c3**3 - c4**3 - 1/4 = 0
+#    3*c1**4 - 3*c2**4 + 2*c3**4 - c4**4 - 1/5 = 0
+# Gram matrix 15 x 15, multiplier unknowns 56, coefficient equations 70
+# SDP status optimal, lambda_min 5.05e-10, 0.17 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 104025110037990441924664072215180319487760
+RESULT: rounding failed at DEN = 1000000
+=== WEIGHTS=3,-3,2,-1 CENTER=0 DEN=1000000 d=3
+# case signedN variables 4 equations 4 half degree d = 3
+#    3*c1 - 3*c2 + 2*c3 - c4 - 1/2 = 0
+#    3*c1**2 - 3*c2**2 + 2*c3**2 - c4**2 - 1/3 = 0
+#    3*c1**3 - 3*c2**3 + 2*c3**3 - c4**3 - 1/4 = 0
+#    3*c1**4 - 3*c2**4 + 2*c3**4 - c4**4 - 1/5 = 0
+# Gram matrix 35 x 35, multiplier unknowns 246, coefficient equations 210
+# SDP status optimal, lambda_min 2.29e-10, 0.76 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 33949555162080331707314722673199567558700574528943698750675409275754720
+RESULT: rounding failed at DEN = 1000000
+=== WEIGHTS=3,-3,2,-1 CENTER=0 DEN=1000000000 d=2
+# case signedN variables 4 equations 4 half degree d = 2
+#    3*c1 - 3*c2 + 2*c3 - c4 - 1/2 = 0
+#    3*c1**2 - 3*c2**2 + 2*c3**2 - c4**2 - 1/3 = 0
+#    3*c1**3 - 3*c2**3 + 2*c3**3 - c4**3 - 1/4 = 0
+#    3*c1**4 - 3*c2**4 + 2*c3**4 - c4**4 - 1/5 = 0
+# Gram matrix 15 x 15, multiplier unknowns 56, coefficient equations 70
+# SDP status optimal, lambda_min 5.05e-10, 0.17 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 27326898515915733047636504591527554162991889376452308102974480
+RESULT: rounding failed at DEN = 1000000000
+=== WEIGHTS=3,-3,2,-1 CENTER=0 DEN=1000000000 d=3
+# case signedN variables 4 equations 4 half degree d = 3
+#    3*c1 - 3*c2 + 2*c3 - c4 - 1/2 = 0
+#    3*c1**2 - 3*c2**2 + 2*c3**2 - c4**2 - 1/3 = 0
+#    3*c1**3 - 3*c2**3 + 2*c3**3 - c4**3 - 1/4 = 0
+#    3*c1**4 - 3*c2**4 + 2*c3**4 - c4**4 - 1/5 = 0
+# Gram matrix 35 x 35, multiplier unknowns 246, coefficient equations 210
+# SDP status optimal, lambda_min 2.29e-10, 0.76 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 21614374704316888725681162696895883716911997947286078940579319052077551789981470366323508419024595121647488
+RESULT: rounding failed at DEN = 1000000000
+=== WEIGHTS=3,-3,2,-1 CENTER=1 DEN=1000000 d=2
+# case signedN variables 4 equations 4 half degree d = 2
+#    3*c1 - 3*c2 + 2*c3 - c4 = 0
+#    3*c1**2 + 3*c1 - 3*c2**2 - 3*c2 + 2*c3**2 + 2*c3 - c4**2 - c4 - 1/12 = 0
+#    3*c1**3 + 9*c1**2/2 + 9*c1/4 - 3*c2**3 - 9*c2**2/2 - 9*c2/4 + 2*c3**3 + 3*c3**2 + 3*c3/2 - c4**3 - 3*c4**2/2 - 3*c4/4 - 1/8 = 0
+#    3*c1**4 + 6*c1**3 + 9*c1**2/2 + 3*c1/2 - 3*c2**4 - 6*c2**3 - 9*c2**2/2 - 3*c2/2 + 2*c3**4 + 4*c3**3 + 3*c3**2 + c3 - c4**4 - 2*c4**3 - 3*c4**2/2 - c4/2 - 11/80 = 0
+# Gram matrix 15 x 15, multiplier unknowns 56, coefficient equations 70
+# SDP status optimal, lambda_min 5.52e-10, 0.18 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 7603089477538074091902423065510930296912976808840
+RESULT: rounding failed at DEN = 1000000
+=== WEIGHTS=3,-3,2,-1 CENTER=1 DEN=1000000 d=3
+# case signedN variables 4 equations 4 half degree d = 3
+#    3*c1 - 3*c2 + 2*c3 - c4 = 0
+#    3*c1**2 + 3*c1 - 3*c2**2 - 3*c2 + 2*c3**2 + 2*c3 - c4**2 - c4 - 1/12 = 0
+#    3*c1**3 + 9*c1**2/2 + 9*c1/4 - 3*c2**3 - 9*c2**2/2 - 9*c2/4 + 2*c3**3 + 3*c3**2 + 3*c3/2 - c4**3 - 3*c4**2/2 - 3*c4/4 - 1/8 = 0
+#    3*c1**4 + 6*c1**3 + 9*c1**2/2 + 3*c1/2 - 3*c2**4 - 6*c2**3 - 9*c2**2/2 - 3*c2/2 + 2*c3**4 + 4*c3**3 + 3*c3**2 + c3 - c4**4 - 2*c4**3 - 3*c4**2/2 - c4/2 - 11/80 = 0
+# Gram matrix 35 x 35, multiplier unknowns 246, coefficient equations 210
+# SDP status optimal, lambda_min -4.64e-12, 0.86 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 31341988628197010203037014671366811696898334746020995078274191743167552365364687942096344081586717718880
+RESULT: rounding failed at DEN = 1000000
+=== WEIGHTS=3,-3,2,-1 CENTER=1 DEN=1000000000 d=2
+# case signedN variables 4 equations 4 half degree d = 2
+#    3*c1 - 3*c2 + 2*c3 - c4 = 0
+#    3*c1**2 + 3*c1 - 3*c2**2 - 3*c2 + 2*c3**2 + 2*c3 - c4**2 - c4 - 1/12 = 0
+#    3*c1**3 + 9*c1**2/2 + 9*c1/4 - 3*c2**3 - 9*c2**2/2 - 9*c2/4 + 2*c3**3 + 3*c3**2 + 3*c3/2 - c4**3 - 3*c4**2/2 - 3*c4/4 - 1/8 = 0
+#    3*c1**4 + 6*c1**3 + 9*c1**2/2 + 3*c1/2 - 3*c2**4 - 6*c2**3 - 9*c2**2/2 - 3*c2/2 + 2*c3**4 + 4*c3**3 + 3*c3**2 + c3 - c4**4 - 2*c4**3 - 3*c4**2/2 - c4/2 - 11/80 = 0
+# Gram matrix 15 x 15, multiplier unknowns 56, coefficient equations 70
+# SDP status optimal, lambda_min 5.52e-10, 0.18 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 626077655303766428496480210177094790622177562826903600091385429576604331169440
+RESULT: rounding failed at DEN = 1000000000
+=== WEIGHTS=3,-3,2,-1 CENTER=1 DEN=1000000000 d=3
+# case signedN variables 4 equations 4 half degree d = 3
+#    3*c1 - 3*c2 + 2*c3 - c4 = 0
+#    3*c1**2 + 3*c1 - 3*c2**2 - 3*c2 + 2*c3**2 + 2*c3 - c4**2 - c4 - 1/12 = 0
+#    3*c1**3 + 9*c1**2/2 + 9*c1/4 - 3*c2**3 - 9*c2**2/2 - 9*c2/4 + 2*c3**3 + 3*c3**2 + 3*c3/2 - c4**3 - 3*c4**2/2 - 3*c4/4 - 1/8 = 0
+#    3*c1**4 + 6*c1**3 + 9*c1**2/2 + 3*c1/2 - 3*c2**4 - 6*c2**3 - 9*c2**2/2 - 3*c2/2 + 2*c3**4 + 4*c3**3 + 3*c3**2 + c3 - c4**4 - 2*c4**3 - 3*c4**2/2 - c4/2 - 11/80 = 0
+# Gram matrix 35 x 35, multiplier unknowns 246, coefficient equations 210
+# SDP status optimal, lambda_min -4.64e-12, 0.83 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 869673415092324865923168636943920252689961779773576464077840631977194340876395906790495716531629144661775451248010623004953769337473226385096445134103308575589520
+RESULT: rounding failed at DEN = 1000000000

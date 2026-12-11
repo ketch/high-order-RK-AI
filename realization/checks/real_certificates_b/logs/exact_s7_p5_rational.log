@@ -1,0 +1,10 @@
+# file exact/s7_p5_rational.txt  stages 7  p 5  (exact over Q)
+# signs of b by node: +0+0+0+; zero weights at stages [2, 4, 6]; nodes outside [0,1]: []
+LemmaR exact: 18 triples, 0 with lhs != rhs
+
+== k = 2, m = 0: dim E^f_k = 4, dim H_k = 1 (difference 3, expected 3); supp H_k = [2, 4, 6]; live part 0 stages, rank there r = 0, Cor3 bound g_m = 0: holds
+   Cor2: 6 vectors; violations 0; fewest sign changes of a nonzero measure None (need 1)
+   Cor4: 1 Q; failures 0; smallest slack 0 at Q = 1 (n+ 4, n- 0, r 0); inertia on E^f_k [('1', (3, 0, 1)), ('1', (3, 0, 1))]
+   LemmaR' exact: 10 triples (|w| <= 0), 0 wrong; Cor5 dual certificate: x o x >= 0 with supp = T: True; R_m (x o x) = 0 exactly: True
+
+# done in 0.0 s

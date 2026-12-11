@@ -1,0 +1,74 @@
+# file methods/s19_p12_small.txt  stages 19  p 12  dps 130  mode full
+# live stages 15, zero-weight stages [2, 3, 4, 6]; min |b| on live 0.000338; max |b| on Z0 0.0
+# signs of b by node (clusters of equal nodes adjacent): ++00-+0+-+--0+++-++
+# clusters with >1 stage: [[7, 6], [15, 16], [5, 4]]
+# nodes outside [0,1]: ['1.069']
+# sign changes of b by node V = 8, #b>0 = 10, #b<0 = 5
+# linear (word) conditions, all words of length <= 11: max error 8.33e-100
+LemmaR: 1812 triples (j, phi, psi) with j + 2 max(|phi|,|psi|) <= p-1: max |lhs - rhs| = 8.33e-100 (largest sum of |terms| 3.99)
+
+== k = 2, m = 7: dim E^f_k = 4, dim H_k = 1, d_k = dim F_k = 1 (E^f - H = 3, expected k+1 = 3)
+   rank gaps (largest zero eigenvalue, smallest nonzero): E 7.24e-131 0.00012; H 1.8e-232 6.7e-5; F 3.61e-232 0.000134
+   Cor1 isotropy: max |x^T diag(b c^j) y|, x in H_k (orthonormal), y in E^f_k, j <= m: 4.71e-99
+   H_k: support 1 stages (not in support: [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; gap 1.82e-193 1.0); live support 0; rank on live support r = 0 (gap 0.0 0.0); Cor3 bound g_m = 0: holds
+   F_k: support 1 stages (not in support: [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; gap 1.82e-193 1.0); live support 0; rank on live support r = 0 (gap 0.0 0.0); Cor3 bound g_m = 0: holds
+   Cor2: 6 vectors of H_k tested; violations 0; fewest sign changes among nonzero measures: ('basis0', None, 0) (need >= m+1 = 8)
+   Cor4: 158 polynomials Q (sample); failures 0; smallest slack 3 at Q = (t-0.2234)^2(t-0.4729)^2 (n+ = 10, n- = 3, r = 0; need n+ >= 3, n- >= 0)
+   Cor4 inertia on E^f_k, Q = 1: (+3, -0, 0x1); smallest positive 0.0237, largest |zero| 5.48e-133
+   Cor4 inertia on E^f_k, Q = t-(0.0): (+3, -0, 0x1); smallest positive 0.00554, largest |zero| 1.06e-133
+   Cor4 inertia on E^f_k, Q = (1.0)-t: (+3, -0, 0x1); smallest positive 0.00313, largest |zero| 1.52e-134
+   Cor4 inertia on E^f_k, Q = (t-0.9072)^2(t-0.9493)^2: (+3, -0, 0x1); smallest positive 4.46e-5, largest |zero| 2.03e-134
+   Cor4 inertia on E^f_k, Q = (t-0.92)^2(t-0.9493)^2: (+3, -0, 0x1); smallest positive 4.81e-5, largest |zero| 4.55e-134
+   LemmaR': 2550 triples (w, phi, psi), |w| <= 7: max error 8.33e-100
+   Cor5: dim R_m = 16 (gap 4.7e-132 3.15e-7), |T| = |supp| = 1, rank of R_m on T = 0; max |R_m (x o x)| over basis x: 4.27e-96
+   Cor5 Gordan LP: float margin -0.000e+00, mp margin 0.0, dual residual (L1 of B_T^T y, y>=0, sum y = 1) 0.000e+00
+
+== k = 3, m = 5: dim E^f_k = 6, dim H_k = 2, d_k = dim F_k = 2 (E^f - H = 4, expected k+1 = 4)
+   rank gaps (largest zero eigenvalue, smallest nonzero): E 6.36e-131 0.000101; H 5.26e-135 7.22e-5; F 4.47e-135 0.000144
+   Cor1 isotropy: max |x^T diag(b c^j) y|, x in H_k (orthonormal), y in E^f_k, j <= m: 7.23e-99
+   H_k: support 4 stages (not in support: [1, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; gap 3.96e-193 0.00152); live support 0; rank on live support r = 0 (gap 0.0 0.0); Cor3 bound g_m = 0: holds
+   F_k: support 4 stages (not in support: [1, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; gap 3.96e-193 0.00152); live support 0; rank on live support r = 0 (gap 0.0 0.0); Cor3 bound g_m = 0: holds
+   Cor2: 7 vectors of H_k tested; violations 0; fewest sign changes among nonzero measures: ('basis0', None, 0) (need >= m+1 = 6)
+   Cor4: 158 polynomials Q (sample); failures 0; smallest slack 3 at Q = -(t-0.0)(t-1.0) (n+ = 7, n- = 6, r = 0; need n+ >= 4, n- >= 0)
+   Cor4 inertia on E^f_k, Q = 1: (+4, -0, 0x2); smallest positive 0.0134, largest |zero| 1.76e-133
+   Cor4 inertia on E^f_k, Q = t-(0.0): (+4, -0, 0x2); smallest positive 0.00292, largest |zero| 4.49e-133
+   Cor4 inertia on E^f_k, Q = (1.0)-t: (+4, -0, 0x2); smallest positive 0.00115, largest |zero| 5.45e-133
+   Cor4 inertia on E^f_k, Q = (t-0.9072)^2(t-0.9493)^2: (+4, -0, 0x2); smallest positive 5.23e-6, largest |zero| 4.58e-134
+   Cor4 inertia on E^f_k, Q = (t-0.92)^2(t-0.9493)^2: (+4, -0, 0x2); smallest positive 5.77e-6, largest |zero| 4.75e-134
+   LemmaR': 2268 triples (w, phi, psi), |w| <= 5: max error 8.33e-100
+   Cor5: dim R_m = 11 (gap 3.27e-130 0.00039), |T| = |supp| = 4, rank of R_m on T = 0; max |R_m (x o x)| over basis x: 5.23e-98
+   Cor5 Gordan LP: float margin -0.000e+00, mp margin 0.0, dual residual (L1 of B_T^T y, y>=0, sum y = 1) 0.000e+00
+
+== k = 4, m = 3: dim E^f_k = 8, dim H_k = 3, d_k = dim F_k = 3 (E^f - H = 5, expected k+1 = 5)
+   rank gaps (largest zero eigenvalue, smallest nonzero): E 5.18e-130 3.96e-5; H 2.53e-134 3.62e-5; F 1.24e-133 7.25e-5
+   Cor1 isotropy: max |x^T diag(b c^j) y|, x in H_k (orthonormal), y in E^f_k, j <= m: 1.64e-98
+   H_k: support 4 stages (not in support: [1, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; gap 2.8e-192 0.0695); live support 0; rank on live support r = 0 (gap 0.0 0.0); Cor3 bound g_m = 0: holds
+   F_k: support 4 stages (not in support: [1, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; gap 2.78e-192 0.0695); live support 0; rank on live support r = 0 (gap 0.0 0.0); Cor3 bound g_m = 0: holds
+   Cor2: 8 vectors of H_k tested; violations 0; fewest sign changes among nonzero measures: ('basis0', None, 0) (need >= m+1 = 4)
+   Cor4: 80 polynomials Q (sample); failures 0; smallest slack 2 at Q = -(t-0.0)(t-1.0) (n+ = 7, n- = 6, r = 0; need n+ >= 5, n- >= 0)
+   Cor4 inertia on E^f_k, Q = 1: (+5, -0, 0x3); smallest positive 0.00668, largest |zero| 1.93e-132
+   Cor4 inertia on E^f_k, Q = t-(0.0): (+5, -0, 0x3); smallest positive 0.00162, largest |zero| 1.08e-132
+   Cor4 inertia on E^f_k, Q = (1.0)-t: (+5, -0, 0x3); smallest positive 0.000453, largest |zero| 4.22e-133
+   Cor4 inertia on E^f_k, Q = (t-0.9493)^2(1.035-t): (+5, -0, 0x3); smallest positive 7.11e-6, largest |zero| 2.38e-133
+   Cor4 inertia on E^f_k, Q = t(1-t): (+5, -0, 0x3); smallest positive 0.00029, largest |zero| 7.93e-134
+   LemmaR': 2295 triples (w, phi, psi), |w| <= 3: max error 8.33e-100
+   Cor5: dim R_m = 6 (gap 1.13e-130 0.00147), |T| = |supp| = 4, rank of R_m on T = 0; max |R_m (x o x)| over basis x: 3.48e-98
+   Cor5 Gordan LP: float margin -0.000e+00, mp margin 0.0, dual residual (L1 of B_T^T y, y>=0, sum y = 1) 0.000e+00
+
+== k = 5, m = 1: dim E^f_k = 11, dim H_k = 5, d_k = dim F_k = 5 (E^f - H = 6, expected k+1 = 6)
+   rank gaps (largest zero eigenvalue, smallest nonzero): E 4.96e-130 3.8e-7; H 1.54e-131 1.98e-7; F 3.02e-131 3.86e-7
+   Cor1 isotropy: max |x^T diag(b c^j) y|, x in H_k (orthonormal), y in E^f_k, j <= m: 1.26e-97
+   H_k: support 17 stages (not in support: [1, 19]; gap 1.25e-190 6.68e-8); live support 13; rank on live support r = 1 (gap 4.3e-137 1.0); Cor3 bound g_m = 5: holds
+   F_k: support 17 stages (not in support: [1, 19]; gap 1.63e-190 6.68e-8); live support 13; rank on live support r = 1 (gap 1.09e-137 1.0); Cor3 bound g_m = 5: holds
+   Cor2: 10 vectors of H_k tested; violations 0; fewest sign changes among nonzero measures: ('basis0', 8, 12) (need >= m+1 = 2)
+   Cor4: 5 polynomials Q (complete up to sign pattern); failures 0; smallest slack 1 at Q = (1.0)-t (n+ = 8, n- = 6, r = 1; need n+ >= 7, n- >= 1)
+   Cor4 inertia on E^f_k, Q = 1: (+6, -0, 0x5); smallest positive 0.0133, largest |zero| 3.19e-100
+   Cor4 inertia on E^f_k, Q = t-(0.0): (+6, -0, 0x5); smallest positive 0.00106, largest |zero| 3.25e-100
+   Cor4 inertia on E^f_k, Q = (1.0)-t: (+6, -0, 0x5); smallest positive 0.00094, largest |zero| 1.87e-100
+   Cor4 inertia on E^f_k, Q = (1.069)-t: (+6, -0, 0x5); smallest positive 0.00252, largest |zero| 1.93e-100
+   Cor4 inertia on E^f_k, Q = (1.035)-t: (+6, -0, 0x5); smallest positive 0.00178, largest |zero| 1.9e-100
+   LemmaR': 2109 triples (w, phi, psi), |w| <= 1: max error 8.33e-100
+   Cor5: dim R_m = 2 (gap 7.19e-131 0.0346), |T| = |supp| = 17, rank of R_m on T = 2; max |R_m (x o x)| over basis x: 1.08e-99
+   Cor5 Gordan LP: float margin -0.000e+00, mp margin 0.0, dual residual (L1 of B_T^T y, y>=0, sum y = 1) 0.000e+00
+
+# done in 3.3 s

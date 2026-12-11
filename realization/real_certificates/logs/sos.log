@@ -1,0 +1,241 @@
+Running as unit: run-rd19914fe7518494d99d5b9ddcbe9a16c.scope; invocation ID: c8d0266cccbf467caec199a1622a322f
+# case quad1 variables 1 equations 1 half degree d = 1
+#    6*k**2 - 15*k + 10 = 0
+# Gram matrix 2 x 2, multiplier unknowns 1, coefficient equations 3
+# SDP status optimal, lambda_min -0.0705, 0.05 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 32
+RESULT: rounding failed at DEN = 1000
+# case quad2 variables 1 equations 1 half degree d = 1
+#    2*k**2 - 6*k + 5 = 0
+# Gram matrix 2 x 2, multiplier unknowns 1, coefficient equations 3
+# SDP status optimal, lambda_min 0.151, 0.05 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: True ; largest denominator 1
+RESULT: CERTIFIED (exact rational Positivstellensatz identity): no real solution
+h = [['-3']]
+D = ['14', '3/14']
+# case quad3 variables 1 equations 1 half degree d = 1
+#    2*k**2 - 7*k + 7 = 0
+# Gram matrix 2 x 2, multiplier unknowns 1, coefficient equations 3
+# SDP status optimal, lambda_min 0.246, 0.05 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: True ; largest denominator 6
+RESULT: CERTIFIED (exact rational Positivstellensatz identity): no real solution
+h = [['-7/3']]
+D = ['46/3', '175/552']
+# case quad4 variables 1 equations 1 half degree d = 1
+#    6*k**2 - 13*k + 8 = 0
+# Gram matrix 2 x 2, multiplier unknowns 1, coefficient equations 3
+# SDP status optimal, lambda_min 0.199, 0.01 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: True ; largest denominator 4
+RESULT: CERTIFIED (exact rational Positivstellensatz identity): no real solution
+h = [['-3/2']]
+D = ['11', '63/176']
+# lex Groebner basis: 2 polynomials; last one has degree 2
+   ['0.5-0.204124i', '0.5-0.408248i'] 
+   ['0.5+0.204124i', '0.5+0.408248i'] 
+# solutions 2, real 0
+# case signed2 variables 2 equations 2 half degree d = 1
+#    2*c1 - c2 - 1/2 = 0
+#    2*c1**2 - c2**2 - 1/3 = 0
+# Gram matrix 3 x 3, multiplier unknowns 4, coefficient equations 6
+# SDP status optimal, lambda_min 1.77, 0.01 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: True ; largest denominator 1143120
+RESULT: CERTIFIED (exact rational Positivstellensatz identity): no real solution
+h = [['-3516/433', '-18487/660', '-33422/719'], ['28836/643']]
+D = ['2753183/278419', '23823495759016619591/5342466434625619200', '14837994834023781302269276792/7919071096862505007486237493']
+# case signed2 variables 2 equations 2 half degree d = 2
+#    2*c1 - c2 - 1/2 = 0
+#    2*c1**2 - c2**2 - 1/3 = 0
+# Gram matrix 6 x 6, multiplier unknowns 16, coefficient equations 15
+# SDP status optimal, lambda_min 5.86, 0.02 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: True ; largest denominator 23246214808232808
+RESULT: CERTIFIED (exact rational Positivstellensatz identity): no real solution
+h = [['-9131/970', '-24853/490', '-49928/769', '-48765/943', '-36209/343', '-8921/210', '-14165/636', '-50141/961', '-3294/103', '-10719/506'], ['20057/351', '59735/808', '28697/777', '33411/901', '17281/893', '1665/94']]
+D = ['27252817/2042820', '1206278974896766405717287075585157/163734842177828546261709630317760', '74112556799819335682536198748623674132817141780171967525257867/12601949630037956118050122619399155935265324653785840174227140', '38614372766511148320845449426386200750166095817839536816396911698613633124350250738040861404029115501190453/4301443367885986836184370519747300270502504414465371286338287784314193571094969836055330225437237191119440', '492040892837055284595215771928516038794831202321493323852271077861645825914413395476257023823712914723651332007555040434740556329172541056633465690702698564479/73081114630683949863735852342485783469971720939997399151038235043536006288113370930358508417667852035502786243456843783675981429312745054170933362953592252270', '12131358444448824080710792497537835871142874024383628376123766849855296855780051092933352391849211687477555082851627753534017173021344749379348023228124947768677775107711698015510028452529/1997075838644152517056475482892654330326390592041580481014493958132960094725086909719047092180890071956722519048233403946619848267139518554394687861523506548799683929542808447286385538260']
+=== WEIGHTS=2,-2,1
+# lex Groebner basis: 3 polynomials; last one has degree 4
+   ['0.5-0.25965i', '0.5-0.679772i', '0.5-0.840245i'] 
+   ['0.5+0.25965i', '0.5+0.679772i', '0.5+0.840245i'] 
+   ['0.339528+0i', '0.438705+0i', '0.698355+0i'] real
+   ['0.660472+0i', '0.561295+0i', '0.301645+0i'] real
+# solutions 4, real 2
+# case signedN variables 3 equations 3 half degree d = 1
+#    2*c1 - 2*c2 + c3 - 1/2 = 0
+#    2*c1**2 - 2*c2**2 + c3**2 - 1/3 = 0
+#    2*c1**3 - 2*c2**3 + c3**3 - 1/4 = 0
+# Gram matrix 4 x 4, multiplier unknowns 5, coefficient equations 10
+# SDP status optimal, lambda_min -0.842, 0.02 s
+Traceback (most recent call last):
+  File "~/rk_realcert/sos_test.py", line 125, in <module>
+    main()
+  File "~/rk_realcert/sos_test.py", line 84, in main
+    hr = [[Fr(float(v)).limit_denominator(DEN) for v in h.value] for h in hv]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not iterable
+# case signedN variables 3 equations 3 half degree d = 2
+#    2*c1 - 2*c2 + c3 - 1/2 = 0
+#    2*c1**2 - 2*c2**2 + c3**2 - 1/3 = 0
+#    2*c1**3 - 2*c2**3 + c3**3 - 1/4 = 0
+# Gram matrix 10 x 10, multiplier unknowns 34, coefficient equations 35
+# SDP status optimal, lambda_min -0.443, 0.05 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 103411983872060240
+RESULT: rounding failed at DEN = 1000
+# case signedN variables 3 equations 3 half degree d = 3
+#    2*c1 - 2*c2 + c3 - 1/2 = 0
+#    2*c1**2 - 2*c2**2 + c3**2 - 1/3 = 0
+#    2*c1**3 - 2*c2**3 + c3**3 - 1/4 = 0
+# Gram matrix 20 x 20, multiplier unknowns 111, coefficient equations 84
+# SDP status optimal, lambda_min -0.401, 0.24 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 375499541274955610861464200
+RESULT: rounding failed at DEN = 1000
+=== WEIGHTS=3,-3,1
+# lex Groebner basis: 3 polynomials; last one has degree 4
+   ['0.5-0.31224i', '0.5-0.570755i', '0.5-0.775543i'] 
+   ['0.5+0.31224i', '0.5+0.570755i', '0.5+0.775543i'] 
+   ['0.354724+0i', '0.420525+0i', '0.697401+0i'] real
+   ['0.645276+0i', '0.579475+0i', '0.302599+0i'] real
+# solutions 4, real 2
+# case signedN variables 3 equations 3 half degree d = 1
+#    3*c1 - 3*c2 + c3 - 1/2 = 0
+#    3*c1**2 - 3*c2**2 + c3**2 - 1/3 = 0
+#    3*c1**3 - 3*c2**3 + c3**3 - 1/4 = 0
+# Gram matrix 4 x 4, multiplier unknowns 5, coefficient equations 10
+# SDP status optimal, lambda_min -0.866, 0.02 s
+Traceback (most recent call last):
+  File "~/rk_realcert/sos_test.py", line 125, in <module>
+    main()
+  File "~/rk_realcert/sos_test.py", line 84, in main
+    hr = [[Fr(float(v)).limit_denominator(DEN) for v in h.value] for h in hv]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not iterable
+# case signedN variables 3 equations 3 half degree d = 2
+#    3*c1 - 3*c2 + c3 - 1/2 = 0
+#    3*c1**2 - 3*c2**2 + c3**2 - 1/3 = 0
+#    3*c1**3 - 3*c2**3 + c3**3 - 1/4 = 0
+# Gram matrix 10 x 10, multiplier unknowns 34, coefficient equations 35
+# SDP status optimal, lambda_min -0.446, 0.05 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 251867570362189198560
+RESULT: rounding failed at DEN = 1000
+# case signedN variables 3 equations 3 half degree d = 3
+#    3*c1 - 3*c2 + c3 - 1/2 = 0
+#    3*c1**2 - 3*c2**2 + c3**2 - 1/3 = 0
+#    3*c1**3 - 3*c2**3 + c3**3 - 1/4 = 0
+# Gram matrix 20 x 20, multiplier unknowns 111, coefficient equations 84
+# SDP status optimal, lambda_min -0.404, 0.24 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 8557907118830537504352699600
+RESULT: rounding failed at DEN = 1000
+=== WEIGHTS=1,-1,1
+# lex Groebner basis: 3 polynomials; last one has degree 2
+   ['0.295876+0i', '0.5+0i', '0.704124+0i'] real
+   ['0.704124+0i', '0.5+0i', '0.295876+0i'] real
+# solutions 2, real 2
+# case signedN variables 3 equations 3 half degree d = 1
+#    c1 - c2 + c3 - 1/2 = 0
+#    c1**2 - c2**2 + c3**2 - 1/3 = 0
+#    c1**3 - c2**3 + c3**3 - 1/4 = 0
+# Gram matrix 4 x 4, multiplier unknowns 5, coefficient equations 10
+# SDP status optimal, lambda_min -0.75, 0.02 s
+Traceback (most recent call last):
+  File "~/rk_realcert/sos_test.py", line 125, in <module>
+    main()
+  File "~/rk_realcert/sos_test.py", line 84, in main
+    hr = [[Fr(float(v)).limit_denominator(DEN) for v in h.value] for h in hv]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not iterable
+# case signedN variables 3 equations 3 half degree d = 2
+#    c1 - c2 + c3 - 1/2 = 0
+#    c1**2 - c2**2 + c3**2 - 1/3 = 0
+#    c1**3 - c2**3 + c3**3 - 1/4 = 0
+# Gram matrix 10 x 10, multiplier unknowns 34, coefficient equations 35
+# SDP status optimal, lambda_min -0.428, 0.05 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 467933000682618360
+RESULT: rounding failed at DEN = 1000
+# case signedN variables 3 equations 3 half degree d = 3
+#    c1 - c2 + c3 - 1/2 = 0
+#    c1**2 - c2**2 + c3**2 - 1/3 = 0
+#    c1**3 - c2**3 + c3**3 - 1/4 = 0
+# Gram matrix 20 x 20, multiplier unknowns 111, coefficient equations 84
+# SDP status optimal, lambda_min -0.383, 0.24 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 68747707152383395895043506100
+RESULT: rounding failed at DEN = 1000
+=== WEIGHTS=2,-1,-1,1
+# lex Groebner basis: 4 polynomials; last one has degree 4
+   ['0.302802-0.155896i', '0.60984-0.105672i', '0.243896-0.246386i', '0.748132-0.0402661i'] 
+   ['0.302802-0.155896i', '0.243896-0.246386i', '0.60984-0.105672i', '0.748132-0.0402661i'] 
+   ['0.697198-0.155896i', '0.39016-0.105672i', '0.756104-0.246386i', '0.251868-0.0402661i'] 
+   ['0.697198-0.155896i', '0.756104-0.246386i', '0.39016-0.105672i', '0.251868-0.0402661i'] 
+   ['0.697198+0.155896i', '0.756104+0.246386i', '0.39016+0.105672i', '0.251868+0.0402661i'] 
+   ['0.697198+0.155896i', '0.39016+0.105672i', '0.756104+0.246386i', '0.251868+0.0402661i'] 
+   ['0.302802+0.155896i', '0.243896+0.246386i', '0.60984+0.105672i', '0.748132+0.0402661i'] 
+   ['0.302802+0.155896i', '0.60984+0.105672i', '0.243896+0.246386i', '0.748132+0.0402661i'] 
+# solutions 8, real 0
+# case signedN variables 4 equations 4 half degree d = 1
+#    2*c1 - c2 - c3 + c4 - 1/2 = 0
+#    2*c1**2 - c2**2 - c3**2 + c4**2 - 1/3 = 0
+#    2*c1**3 - c2**3 - c3**3 + c4**3 - 1/4 = 0
+#    2*c1**4 - c2**4 - c3**4 + c4**4 - 1/5 = 0
+# Gram matrix 5 x 5, multiplier unknowns 6, coefficient equations 15
+# SDP status optimal, lambda_min -0.84, 0.02 s
+Traceback (most recent call last):
+  File "~/rk_realcert/sos_test.py", line 125, in <module>
+    main()
+  File "~/rk_realcert/sos_test.py", line 84, in main
+    hr = [[Fr(float(v)).limit_denominator(DEN) for v in h.value] for h in hv]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not iterable
+~/rk_realcert/sos_test.py:80: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob = cp.Problem(cp.Maximize(lam), cons); prob.solve(solver=os.environ.get('SOLVER', 'CLARABEL'))
+# case signedN variables 4 equations 4 half degree d = 2
+#    2*c1 - c2 - c3 + c4 - 1/2 = 0
+#    2*c1**2 - c2**2 - c3**2 + c4**2 - 1/3 = 0
+#    2*c1**3 - c2**3 - c3**3 + c4**3 - 1/4 = 0
+#    2*c1**4 - c2**4 - c3**4 + c4**4 - 1/5 = 0
+# Gram matrix 15 x 15, multiplier unknowns 56, coefficient equations 70
+# SDP status optimal_inaccurate, lambda_min -1.42e-07, 0.18 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 259939319864049000
+RESULT: rounding failed at DEN = 1000
+~/rk_realcert/sos_test.py:80: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob = cp.Problem(cp.Maximize(lam), cons); prob.solve(solver=os.environ.get('SOLVER', 'CLARABEL'))
+# case signedN variables 4 equations 4 half degree d = 3
+#    2*c1 - c2 - c3 + c4 - 1/2 = 0
+#    2*c1**2 - c2**2 - c3**2 + c4**2 - 1/3 = 0
+#    2*c1**3 - c2**3 - c3**3 + c4**3 - 1/4 = 0
+#    2*c1**4 - c2**4 - c3**4 + c4**4 - 1/5 = 0
+# Gram matrix 35 x 35, multiplier unknowns 246, coefficient equations 210
+# SDP status optimal_inaccurate, lambda_min -5.2e-08, 0.77 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 132968309781485072554121208084800
+RESULT: rounding failed at DEN = 1000
+=== WEIGHTS=3,-3,2,-1
+# lex Groebner basis: 4 polynomials; last one has degree 18
+# solutions 0, real 0
+# case signedN variables 4 equations 4 half degree d = 1
+#    3*c1 - 3*c2 + 2*c3 - c4 - 1/2 = 0
+#    3*c1**2 - 3*c2**2 + 2*c3**2 - c4**2 - 1/3 = 0
+#    3*c1**3 - 3*c2**3 + 2*c3**3 - c4**3 - 1/4 = 0
+#    3*c1**4 - 3*c2**4 + 2*c3**4 - c4**4 - 1/5 = 0
+# Gram matrix 5 x 5, multiplier unknowns 6, coefficient equations 15
+# SDP status optimal, lambda_min -0.892, 0.02 s
+Traceback (most recent call last):
+  File "~/rk_realcert/sos_test.py", line 125, in <module>
+    main()
+  File "~/rk_realcert/sos_test.py", line 84, in main
+    hr = [[Fr(float(v)).limit_denominator(DEN) for v in h.value] for h in hv]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not iterable
+# case signedN variables 4 equations 4 half degree d = 2
+#    3*c1 - 3*c2 + 2*c3 - c4 - 1/2 = 0
+#    3*c1**2 - 3*c2**2 + 2*c3**2 - c4**2 - 1/3 = 0
+#    3*c1**3 - 3*c2**3 + 2*c3**3 - c4**3 - 1/4 = 0
+#    3*c1**4 - 3*c2**4 + 2*c3**4 - c4**4 - 1/5 = 0
+# Gram matrix 15 x 15, multiplier unknowns 56, coefficient equations 70
+# SDP status optimal, lambda_min 3.23e-10, 0.18 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 249238940382643640
+RESULT: rounding failed at DEN = 1000
+# case signedN variables 4 equations 4 half degree d = 3
+#    3*c1 - 3*c2 + 2*c3 - c4 - 1/2 = 0
+#    3*c1**2 - 3*c2**2 + 2*c3**2 - c4**2 - 1/3 = 0
+#    3*c1**3 - 3*c2**3 + 2*c3**3 - c4**3 - 1/4 = 0
+#    3*c1**4 - 3*c2**4 + 2*c3**4 - c4**4 - 1/5 = 0
+# Gram matrix 35 x 35, multiplier unknowns 246, coefficient equations 210
+# SDP status optimal, lambda_min -3.91e-12, 0.82 s
+# exact identity 1 + sigma + sum h_i g_i = 0 ; LDL^T pivots >= 0: False ; largest denominator 2336572934361760607220406981382100
+RESULT: rounding failed at DEN = 1000

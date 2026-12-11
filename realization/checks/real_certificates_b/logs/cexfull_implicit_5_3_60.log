@@ -1,0 +1,22 @@
+# file cex/implicit_5_3_60.txt  stages 3  p 5  dps 100  mode full
+# live stages 3, zero-weight stages []; min |b| on live 0.265; max |b| on Z0 0.0
+# signs of b by node (clusters of equal nodes adjacent): +++
+# clusters with >1 stage: []
+# nodes outside [0,1]: []
+# sign changes of b by node V = 0, #b>0 = 3, #b<0 = 0
+# linear (word) conditions, all words of length <= 4: max error 7.14e-102
+LemmaR: 18 triples (j, phi, psi) with j + 2 max(|phi|,|psi|) <= p-1: max |lhs - rhs| = 3.57e-102 (largest sum of |terms| 1.0)
+
+== k = 2, m = 0: dim E^f_k = 3, dim H_k = 0, d_k = dim F_k = 0 (E^f - H = 3, expected k+1 = 3)
+   rank gaps (largest zero eigenvalue, smallest nonzero): E 0.0 0.0095; H 1.1e-201 0.0; F 2.21e-201 0.0
+   Cor1 isotropy: max |x^T diag(b c^j) y|, x in H_k (orthonormal), y in E^f_k, j <= m: 0.0
+   H_k: support 0 stages (not in support: [1, 2, 3]; gap 0.0 0.0); live support 0; rank on live support r = 0 (gap 0.0 0.0); Cor3 bound g_m = 0: holds
+   F_k: support 0 stages (not in support: [1, 2, 3]; gap 0.0 0.0); live support 0; rank on live support r = 0 (gap 0.0 0.0); Cor3 bound g_m = 0: holds
+   Cor2: 0 vectors of H_k tested; violations 0; fewest sign changes among nonzero measures: None (need >= m+1 = 1)
+   Cor4: 1 polynomials Q (complete up to sign pattern); failures 0; smallest slack 0 at Q = 1 (n+ = 3, n- = 0, r = 0; need n+ >= 3, n- >= 0)
+   Cor4 inertia on E^f_k, Q = 1: (+3, -0, 0x0); smallest positive 0.265, largest |zero| -
+   Cor4 inertia on E^f_k, Q = 1: (+3, -0, 0x0); smallest positive 0.265, largest |zero| -
+   LemmaR': 10 triples (w, phi, psi), |w| <= 0: max error 3.57e-102
+   Cor5: dim R_m = 1 (gap 7.14e-102 1.0), |T| = |supp| = 0, rank of R_m on T = 0; max |R_m (x o x)| over basis x: 0.0
+
+# done in 0.0 s

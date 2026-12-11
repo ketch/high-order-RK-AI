@@ -1,0 +1,62 @@
+# file methods/fam16_L1_k0.6_-0.2.txt  stages 25  p 16  dps 130  mode linear
+# live stages 25, zero-weight stages []; min |b| on live 6.12e-13; max |b| on Z0 0.0
+# signs of b by node (clusters of equal nodes adjacent): +-+-+-+-+++---+-+-++-++-+
+# clusters with >1 stage: []
+# nodes outside [0,1]: ['-2.427', '-0.02497', '1.016', '1.072', '1.996', '2.306']
+# sign changes of b by node V = 18, #b>0 = 14, #b<0 = 11
+# linear (word) conditions, all words of length <= 15: max error 4.47e-98
+
+== k = 2, m = 11: dim E^f_k = 3, dim H_k = 0, d_k = dim F_k = 0 (E^f - H = 3, expected k+1 = 3)
+   rank gaps (largest zero eigenvalue, smallest nonzero): E 3.88e-131 0.384; H 4.76e-193 0.0; F 9.52e-193 0.0
+   Cor1 isotropy: max |x^T diag(b c^j) y|, x in F_k (orthonormal), y in E_k, j <= m: 0.0
+   F_k: support 0 stages (not in support: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]; gap 0.0 0.0); live support 0; rank on live support r = 0 (gap 0.0 0.0); Cor3 bound g_m = 0: holds
+   Cor2: 0 vectors of F_k tested; violations 0; fewest sign changes among nonzero measures: None (need >= m+1 = 12)
+   Cor4: 506 polynomials Q (sample); failures 0; smallest slack 8 at Q = -(t--2.427)(t-1) (n+ = 11, n- = 12, r = 0; need n+ >= 3, n- >= 0)
+   Cor5: dim R_m = 23 (gap 4.23e-128 4.64e-28), |T| = |supp| = 0, rank of R_m on T = 0; max |R_m (x o x)| over basis x: 0.0
+
+== k = 3, m = 9: dim E^f_k = 5, dim H_k = 1, d_k = dim F_k = 1 (E^f - H = 4, expected k+1 = 4)
+   rank gaps (largest zero eigenvalue, smallest nonzero): E 1.47e-130 0.0038; H 4.93e-132 1.99; F 5.54e-131 3.97
+   Cor1 isotropy: max |x^T diag(b c^j) y|, x in F_k (orthonormal), y in E_k, j <= m: 0.00717
+   F_k: support 24 stages (not in support: [1]; gap 0.0 2.78e-11); live support 24; rank on live support r = 1 (gap 0.0 1.0); Cor3 bound g_m = 4: holds
+   Cor2: 6 vectors of F_k tested; violations 0; fewest sign changes among nonzero measures: ('basis0', 16, 24) (need >= m+1 = 10)
+   Cor4: 506 polynomials Q (sample); failures 0; smallest slack 6 at Q = -(t--2.427)(t-1) (n+ = 11, n- = 12, r = 1; need n+ >= 5, n- >= 1)
+   Cor5: dim R_m = 20 (gap 7.96e-129 1.9e-26), |T| = |supp| = 24, rank of R_m on T = 19; max |R_m (x o x)| over basis x: 0.000282
+   Cor5 Gordan LP: float margin -2.560e-14, mp margin -1.31e-12, dual residual (L1 of B_T^T y, y>=0, sum y = 1) 0.000e+00
+
+== k = 4, m = 7: dim E^f_k = 7, dim H_k = 2, d_k = dim F_k = 2 (E^f - H = 5, expected k+1 = 5)
+   rank gaps (largest zero eigenvalue, smallest nonzero): E 1.95e-130 2.49e-6; H 1.36e-130 1.96; F 2.76e-130 3.93
+   Cor1 isotropy: max |x^T diag(b c^j) y|, x in F_k (orthonormal), y in E_k, j <= m: 0.127
+   F_k: support 24 stages (not in support: [1]; gap 0.0 2.82e-11); live support 24; rank on live support r = 2 (gap 0.0 1.0); Cor3 bound g_m = 5: holds
+   Cor2: 7 vectors of F_k tested; violations 0; fewest sign changes among nonzero measures: ('basis0', 16, 24) (need >= m+1 = 8)
+   Cor4: 506 polynomials Q (sample); failures 0; smallest slack 4 at Q = -(t--2.427)(t-1) (n+ = 11, n- = 12, r = 2; need n+ >= 7, n- >= 2)
+   Cor5: dim R_m = 15 (gap 1.83e-129 7.95e-21), |T| = |supp| = 24, rank of R_m on T = 15; max |R_m (x o x)| over basis x: 0.000128
+   Cor5 Gordan LP: float margin -0.000e+00, mp margin 0.0, dual residual (L1 of B_T^T y, y>=0, sum y = 1) 0.000e+00
+
+== k = 5, m = 5: dim E^f_k = 9, dim H_k = 3, d_k = dim F_k = 3 (E^f - H = 6, expected k+1 = 6)
+   rank gaps (largest zero eigenvalue, smallest nonzero): E 6.35e-130 8.19e-9; H 2.44e-130 0.0245; F 4.42e-130 0.0463
+   Cor1 isotropy: max |x^T diag(b c^j) y|, x in F_k (orthonormal), y in E_k, j <= m: 2.01
+   F_k: support 24 stages (not in support: [1]; gap 0.0 1.91e-9); live support 24; rank on live support r = 3 (gap 0.0 1.0); Cor3 bound g_m = 6: holds
+   Cor2: 8 vectors of F_k tested; violations 0; fewest sign changes among nonzero measures: ('basis0', 16, 24) (need >= m+1 = 6)
+   Cor4: 506 polynomials Q (sample); failures 0; smallest slack 2 at Q = -(t--2.427)(t-1) (n+ = 11, n- = 12, r = 3; need n+ >= 9, n- >= 3)
+   Cor5: dim R_m = 9 (gap 1.48e-129 8.86e-18), |T| = |supp| = 24, rank of R_m on T = 9; max |R_m (x o x)| over basis x: 0.000123
+   Cor5 Gordan LP: float margin -0.000e+00, mp margin 0.0, dual residual (L1 of B_T^T y, y>=0, sum y = 1) 0.000e+00
+
+== k = 6, m = 3: dim E^f_k = 13, dim H_k = 6, d_k = dim F_k = 5 (E^f - H = 7, expected k+1 = 7)
+   rank gaps (largest zero eigenvalue, smallest nonzero): E 6.03e-130 2.71e-11; H 7.97e-130 6.32e-7; F 1.63e-129 4.03e-6
+   Cor1 isotropy: max |x^T diag(b c^j) y|, x in F_k (orthonormal), y in E_k, j <= m: 42.3
+   F_k: support 24 stages (not in support: [1]; gap 0.0 2.0e-7); live support 24; rank on live support r = 5 (gap 0.0 1.0); Cor3 bound g_m = 7: holds
+   Cor2: 10 vectors of F_k tested; violations 0; fewest sign changes among nonzero measures: ('basis0', 16, 24) (need >= m+1 = 4)
+   Cor4: 370 polynomials Q (sample); failures 40; smallest slack -1 at Q = -(t--2.427)(t-1) (n+ = 11, n- = 12, r = 5; need n+ >= 12, n- >= 5)
+   Cor5: dim R_m = 5 (gap 2.18e-130 2.26e-17), |T| = |supp| = 24, rank of R_m on T = 5; max |R_m (x o x)| over basis x: 0.00625
+   Cor5 Gordan LP: float margin -0.000e+00, mp margin 0.0, dual residual (L1 of B_T^T y, y>=0, sum y = 1) 0.000e+00
+
+== k = 7, m = 1: dim E^f_k = 18, dim H_k = 10, d_k = dim F_k = 7 (E^f - H = 8, expected k+1 = 8)
+   rank gaps (largest zero eigenvalue, smallest nonzero): E 1.33e-129 2.56e-14; H 1.36e-129 8.42e-10; F 2.53e-129 1.39e-8
+   Cor1 isotropy: max |x^T diag(b c^j) y|, x in F_k (orthonormal), y in E_k, j <= m: 223.0
+   F_k: support 24 stages (not in support: [1]; gap 0.0 4.27e-6); live support 24; rank on live support r = 7 (gap 0.0 1.0); Cor3 bound g_m = 10: holds
+   Cor2: 12 vectors of F_k tested; violations 0; fewest sign changes among nonzero measures: ('basis0', 16, 24) (need >= m+1 = 2)
+   Cor4: 15 polynomials Q (complete up to sign pattern); failures 15; smallest slack -3 at Q = (1)-t (n+ = 12, n- = 12, r = 7; need n+ >= 15, n- >= 7)
+   Cor5: dim R_m = 2 (gap 1.83e-131 7.61e-9), |T| = |supp| = 24, rank of R_m on T = 2; max |R_m (x o x)| over basis x: 5.56e-5
+   Cor5 Gordan LP: float margin -0.000e+00, mp margin 0.0, dual residual (L1 of B_T^T y, y>=0, sum y = 1) 0.000e+00
+
+# done in 27.4 s

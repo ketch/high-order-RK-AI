@@ -1,0 +1,15 @@
+# lin17_s28_a.txt  n=28  P=17  k=3  m=10
+d_k = 1  support of F_k: 27 stages; stage 1 in support: False ; c_1 = 0.0 row 1 of A zero: True
+signs of b (stage order): ++-++--+++-+--+++++-++-+--+-
+signs of b (node order):   +-+++-+-+-++-+-++-++-+-+-++-
+#b>0 = 17, #b<0 = 11, #b=0 = 0; on stages 2..n: #b>0 = 16, #b<0 = 11
+nodes outside [0,1]: [(2, '-0.6795'), (8, '-0.05583'), (13, '-0.555'), (19, '1.036'), (21, '1.125'), (23, '1.194'), (28, '1.0')]
+smallest node gap: 0.00115
+  Q=1            n+=17 n-=11 r= 1  slack (n+ - (k+1+r), n- - r) = (12, 10)
+  Q=t            n+=15 n-=12 r= 1  slack (n+ - (k+1+r), n- - r) = (10, 11)
+  Q=1-t          n+=17 n-=11 r= 1  slack (n+ - (k+1+r), n- - r) = (12, 10)
+  Q=(1.125)-t    n+=17 n-=10 r= 1  slack (n+ - (k+1+r), n- - r) = (12, 9)
+Corollary 4, worst Q: ('(1.125)-t', (12, 9)) holds
+Corollary 3: |live supp| = 27, sign changes on it = 21, r_k = 1, g_m = 6 -> holds
+row space R_m: 2047 generators, dimension 23
+Gordan: rows generated 23, LP margin 2.49e-05; mpmath row: min on T = 2.494e-5, max |rho| on T = 3.861, max |rho| overall = 3.861 -> row positive on T (no method of order P)

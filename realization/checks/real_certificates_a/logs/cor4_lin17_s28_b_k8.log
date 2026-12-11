@@ -1,0 +1,12 @@
+# lin17_s28_b.txt  n=28  P=17  k=8  m=0
+d_k = 9  support of F_k: 27 stages; stage 1 in support: False ; c_1 = 0.0 row 1 of A zero: True
+signs of b (stage order): ++++-+++-+---++----+--+-+++-
+signs of b (node order):   ++-+-+-++-+--+-+-+-++-+--+-+
+#b>0 = 15, #b<0 = 13, #b=0 = 0; on stages 2..n: #b>0 = 14, #b<0 = 13
+nodes outside [0,1]: [(2, '-0.04625'), (10, '1.586'), (13, '1.265'), (25, '1.028')]
+smallest node gap: 0.000301
+  Q=1            n+=15 n-=13 r= 9  slack (n+ - (k+1+r), n- - r) = (-3, 4)
+Corollary 4, worst Q: ('1', (-3, 4)) VIOLATED
+Corollary 3: |live supp| = 27, sign changes on it = 22, r_k = 9, g_m = 13 -> holds
+row space R_m: 1 generators, dimension 1
+Gordan: rows generated 1, LP margin -0; mpmath row: min on T = 0.0, max |rho| on T = 0.0, max |rho| overall = 0.0 -> no positive row found

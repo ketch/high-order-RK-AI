@@ -1,0 +1,14 @@
+# lin16_s25_4.txt  n=25  P=16  k=3  m=9
+d_k = 4  support of F_k: 24 stages; stage 1 in support: False ; c_1 = 0.0 row 1 of A zero: True
+signs of b (stage order): -+++---+-+++++-+++-+---++
+signs of b (node order):   +-++-+-+-++-+--++-++++-+-
+#b>0 = 15, #b<0 = 10, #b=0 = 0; on stages 2..n: #b>0 = 15, #b<0 = 9
+nodes outside [0,1]: [(4, '-0.1176'), (6, '1.179'), (7, '1.349'), (10, '1.247'), (24, '1.068'), (25, '1.0')]
+smallest node gap: 0.00225
+  Q=1            n+=15 n-=10 r= 4  slack (n+ - (k+1+r), n- - r) = (7, 6)
+  Q=t            n+=14 n-=10 r= 4  slack (n+ - (k+1+r), n- - r) = (6, 6)
+  Q=1-t          n+=14 n-=11 r= 4  slack (n+ - (k+1+r), n- - r) = (6, 7)
+  Q=(1.068)-t    n+=15 n-= 9 r= 4  slack (n+ - (k+1+r), n- - r) = (7, 5)
+Corollary 4, worst Q: ('(1.068)-t', (7, 5)) holds
+Corollary 3: |live supp| = 24, sign changes on it = 15, r_k = 4, g_m = 3 -> VIOLATED
+Gordan: rows generated 1023, LP margin 5.56e-05; mpmath row: min on T = 5.564e-5, max |rho| on T = 7.456, max |rho| overall = 7.456 -> row positive on T (no method of order P)

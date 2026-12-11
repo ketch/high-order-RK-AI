@@ -1,0 +1,20 @@
+# file exact/order10.txt  stages 17  p 10  (exact over Q)
+# signs of b by node: +0-++-+-+0++0-0++; zero weights at stages [2, 3, 4, 5]; nodes outside [0,1]: []
+LemmaR exact: 406 triples, 0 with lhs != rhs
+
+== k = 2, m = 5: dim E^f_k = 4, dim H_k = 1 (difference 3, expected 3); supp H_k = [2]; live part 0 stages, rank there r = 0, Cor3 bound g_m = 0: holds
+   Cor2: 6 vectors; violations 0; fewest sign changes of a nonzero measure None (need 6)
+   Cor4: 82 Q; failures 0; smallest slack 2 at Q = (t-0.1429)^2(t-0.2)^2 (n+ 8, n- 2, r 0); inertia on E^f_k [('1', (3, 0, 1)), ('(t-0.1429)^2(t-0.2)^2', (3, 0, 1))]
+   LemmaR' exact: 630 triples (|w| <= 5), 0 wrong; Cor5 dual certificate: x o x >= 0 with supp = T: True; R_m (x o x) = 0 exactly: True
+
+== k = 3, m = 3: dim E^f_k = 6, dim H_k = 2 (difference 4, expected 4); supp H_k = [2, 3, 4, 5]; live part 0 stages, rank there r = 0, Cor3 bound g_m = 0: holds
+   Cor2: 7 vectors; violations 0; fewest sign changes of a nonzero measure None (need 4)
+   Cor4: 37 Q; failures 0; smallest slack 3 at Q = (t-0.1429)^2 (n+ 8, n- 3, r 0); inertia on E^f_k [('1', (4, 0, 2)), ('(t-0.1429)^2', (4, 0, 2))]
+   LemmaR' exact: 540 triples (|w| <= 3), 0 wrong; Cor5 dual certificate: x o x >= 0 with supp = T: True; R_m (x o x) = 0 exactly: True
+
+== k = 4, m = 1: dim E^f_k = 9, dim H_k = 4 (difference 5, expected 5); supp H_k = [2, 3, 4, 5]; live part 0 stages, rank there r = 0, Cor3 bound g_m = 0: holds
+   Cor2: 9 vectors; violations 0; fewest sign changes of a nonzero measure None (need 2)
+   Cor4: 3 Q; failures 0; smallest slack 3 at Q = t-(0) (n+ 8, n- 4, r 0); inertia on E^f_k [('1', (5, 0, 4)), ('t-(0)', (5, 0, 4))]
+   LemmaR' exact: 459 triples (|w| <= 1), 0 wrong; Cor5 dual certificate: x o x >= 0 with supp = T: True; R_m (x o x) = 0 exactly: True
+
+# done in 0.1 s

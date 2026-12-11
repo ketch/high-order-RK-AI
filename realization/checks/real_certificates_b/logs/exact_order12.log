@@ -1,0 +1,25 @@
+# file exact/order12.txt  stages 22  p 12  (exact over Q)
+# signs of b by node: +0-+0++-+00--+-0+0-+-+; zero weights at stages [2, 3, 4, 5, 6, 7]; nodes outside [0,1]: []
+LemmaR exact: 1812 triples, 0 with lhs != rhs
+
+== k = 2, m = 7: dim E^f_k = 4, dim H_k = 1 (difference 3, expected 3); supp H_k = [2]; live part 0 stages, rank there r = 0, Cor3 bound g_m = 0: holds
+   Cor2: 6 vectors; violations 0; fewest sign changes of a nonzero measure None (need 8)
+   Cor4: 109 Q; failures 0; smallest slack 3 at Q = (t-0.2)^2(t-0) (n+ 6, n- 7, r 0); inertia on E^f_k [('1', (3, 0, 1)), ('(t-0.2)^2(t-0)', (3, 0, 1))]
+   LemmaR' exact: 2550 triples (|w| <= 7), 0 wrong; Cor5 dual certificate: x o x >= 0 with supp = T: True; R_m (x o x) = 0 exactly: True
+
+== k = 3, m = 5: dim E^f_k = 6, dim H_k = 2 (difference 4, expected 4); supp H_k = [2, 3, 4, 6, 7]; live part 0 stages, rank there r = 0, Cor3 bound g_m = 0: holds
+   Cor2: 7 vectors; violations 0; fewest sign changes of a nonzero measure None (need 6)
+   Cor4: 109 Q; failures 0; smallest slack 2 at Q = (t-0.2)^2(t-0) (n+ 6, n- 7, r 0); inertia on E^f_k [('1', (4, 0, 2)), ('(t-0.2)^2(t-0)', (4, 0, 2))]
+   LemmaR' exact: 2268 triples (|w| <= 5), 0 wrong; Cor5 dual certificate: x o x >= 0 with supp = T: True; R_m (x o x) = 0 exactly: True
+
+== k = 4, m = 3: dim E^f_k = 8, dim H_k = 3 (difference 5, expected 5); supp H_k = [2, 3, 4, 6, 7]; live part 0 stages, rank there r = 0, Cor3 bound g_m = 0: holds
+   Cor2: 8 vectors; violations 0; fewest sign changes of a nonzero measure None (need 4)
+   Cor4: 43 Q; failures 0; smallest slack 1 at Q = (t-0.2)^2(t-0) (n+ 6, n- 7, r 0); inertia on E^f_k [('1', (5, 0, 3)), ('(t-0.2)^2(t-0)', (5, 0, 3))]
+   LemmaR' exact: 2295 triples (|w| <= 3), 0 wrong; Cor5 dual certificate: x o x >= 0 with supp = T: True; R_m (x o x) = 0 exactly: True
+
+== k = 5, m = 1: dim E^f_k = 12, dim H_k = 6 (difference 6, expected 6); supp H_k = [2, 3, 4, 5, 6, 7]; live part 0 stages, rank there r = 0, Cor3 bound g_m = 0: holds
+   Cor2: 11 vectors; violations 0; fewest sign changes of a nonzero measure None (need 2)
+   Cor4: 3 Q; failures 0; smallest slack 2 at Q = t-(0) (n+ 8, n- 7, r 0); inertia on E^f_k [('1', (6, 0, 6)), ('t-(0)', (6, 0, 6))]
+   LemmaR' exact: 2109 triples (|w| <= 1), 0 wrong; Cor5 dual certificate: x o x >= 0 with supp = T: True; R_m (x o x) = 0 exactly: True
+
+# done in 0.6 s

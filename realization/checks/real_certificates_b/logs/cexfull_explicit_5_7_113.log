@@ -1,0 +1,23 @@
+# file cex/explicit_5_7_113.txt  stages 7  p 5  dps 100  mode full
+# live stages 7, zero-weight stages []; min |b| on live 4.22e-8; max |b| on Z0 0.0
+# signs of b by node (clusters of equal nodes adjacent): +-++--+
+# clusters with >1 stage: []
+# nodes outside [0,1]: ['-0.06006']
+# sign changes of b by node V = 4, #b>0 = 4, #b<0 = 3
+# linear (word) conditions, all words of length <= 4: max error 7.14e-101
+LemmaR: 18 triples (j, phi, psi) with j + 2 max(|phi|,|psi|) <= p-1: max |lhs - rhs| = 7.14e-101 (largest sum of |terms| 1.0)
+
+== k = 2, m = 0: dim E^f_k = 4, dim H_k = 1, d_k = dim F_k = 1 (E^f - H = 3, expected k+1 = 3)
+   rank gaps (largest zero eigenvalue, smallest nonzero): E 5.65e-102 0.00917; H 2.34e-102 0.14; F 4.68e-102 0.281
+   Cor1 isotropy: max |x^T diag(b c^j) y|, x in H_k (orthonormal), y in E^f_k, j <= m: 2.32e-101
+   H_k: support 6 stages (not in support: [1]; gap 0.0 8.12e-7); live support 6; rank on live support r = 1 (gap 0.0 1.0); Cor3 bound g_m = 2: holds
+   F_k: support 6 stages (not in support: [1]; gap 0.0 8.12e-7); live support 6; rank on live support r = 1 (gap 0.0 1.0); Cor3 bound g_m = 2: holds
+   Cor2: 6 vectors of H_k tested; violations 0; fewest sign changes among nonzero measures: ('basis0', 2, 6) (need >= m+1 = 1)
+   Cor4: 1 polynomials Q (complete up to sign pattern); failures 0; smallest slack 0 at Q = 1 (n+ = 4, n- = 3, r = 1; need n+ >= 4, n- >= 1)
+   Cor4 inertia on E^f_k, Q = 1: (+3, -0, 0x1); smallest positive 0.0396, largest |zero| 2.28e-102
+   Cor4 inertia on E^f_k, Q = 1: (+3, -0, 0x1); smallest positive 0.0396, largest |zero| 2.28e-102
+   LemmaR': 10 triples (w, phi, psi), |w| <= 0: max error 7.14e-101
+   Cor5: dim R_m = 1 (gap 7.17e-102 1.0), |T| = |supp| = 6, rank of R_m on T = 1; max |R_m (x o x)| over basis x: 2.17e-103
+   Cor5 Gordan LP: float margin -0.000e+00, mp margin 0.0, dual residual (L1 of B_T^T y, y>=0, sum y = 1) 0.000e+00
+
+# done in 0.0 s

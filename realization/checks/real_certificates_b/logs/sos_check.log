@@ -1,0 +1,67 @@
+quad1: discriminant -15
+quad1: sigma = 6003*k**2/8 - 30015*k/16 + 9997/8
+   1 + sigma + sum h g == 0: True;  z^T G z == sigma: True;  LDL^T pivots ['9997/8', '59291631/1279616'];  all >= 0: True
+   pivots in the author's log: ['9997/8', '59291631/1279616']; equal: True
+quad2: discriminant -4
+quad2: sigma = 6*k**2 - 18*k + 14
+   1 + sigma + sum h g == 0: True;  z^T G z == sigma: True;  LDL^T pivots ['14', '3/14'];  all >= 0: True
+   pivots in the author's log: ['14', '3/14']; equal: True
+quad3: discriminant -7
+quad3: sigma = 14*k**2/3 - 49*k/3 + 46/3
+   1 + sigma + sum h g == 0: True;  z^T G z == sigma: True;  LDL^T pivots ['46/3', '175/552'];  all >= 0: True
+   pivots in the author's log: ['46/3', '175/552']; equal: True
+quad4: discriminant -23
+quad4: sigma = 9*k**2 - 39*k/2 + 11
+   1 + sigma + sum h g == 0: True;  z^T G z == sigma: True;  LDL^T pivots ['11', '63/176'];  all >= 0: True
+   pivots in the author's log: ['11', '63/176']; equal: True
+signed2: real solutions of g1 = g2 = 0: [(1/2 - sqrt(6)*I/12, 1/2 - sqrt(6)*I/6), (1/2 + sqrt(6)*I/12, 1/2 + sqrt(6)*I/6)]
+signed2 d=1, multiplier monomials [1, c1, c2] (graded, c1 first):
+   signed2 d=1 z=(1,c1,c2): sigma = -7144619*c1**2/212190 + 30824887*c1*c2/474540 + 1277369*c1/571560 - 757262*c2**2/462317 - 9763867*c2/311327 + 2753183/278419
+   1 + sigma + sum h g == 0: True;  z^T G z == sigma: True;  LDL^T pivots ['2753183/278419', '-180560032626434177209/5342466434625619200', '492513549763641431333791768328/60019224302099966873903208907'];  all >= 0: False
+   pivots in the author's log: ['2753183/278419', '23823495759016619591/5342466434625619200', '14837994834023781302269276792/7919071096862505007486237493']; equal: False
+   signed2 d=1 z=(1,c2,c1): sigma = -7144619*c1**2/212190 + 30824887*c1*c2/474540 + 1277369*c1/571560 - 757262*c2**2/462317 - 9763867*c2/311327 + 2753183/278419
+   1 + sigma + sum h g == 0: True;  z^T G z == sigma: True;  LDL^T pivots ['2753183/278419', '-42011693183316096729/1585081950476638388', '61564193720455178916723971041/5883544376534776092851496600'];  all >= 0: False
+   pivots in the author's log: ['2753183/278419', '23823495759016619591/5342466434625619200', '14837994834023781302269276792/7919071096862505007486237493']; equal: False
+signed2 d=1, multiplier monomials [1, c2, c1] (graded, c2 first):
+   signed2 d=1 z=(1,c1,c2): sigma = 1514524*c1**2/462317 + 2262893*c1*c2/237270 - 2179855*c1/311327 + 7144619*c2**2/424380 - 12645991*c2/571560 + 2753183/278419
+   1 + sigma + sum h g == 0: True;  z^T G z == sigma: True;  LDL^T pivots ['2753183/278419', '3228023986493381511/1585081950476638388', '1854749354252972662783659599/452069910398060211060599400'];  all >= 0: True
+   pivots in the author's log: ['2753183/278419', '23823495759016619591/5342466434625619200', '14837994834023781302269276792/7919071096862505007486237493']; equal: False
+   signed2 d=1 z=(1,c2,c1): sigma = 1514524*c1**2/462317 + 2262893*c1*c2/237270 - 2179855*c1/311327 + 7144619*c2**2/424380 - 12645991*c2/571560 + 2753183/278419
+   1 + sigma + sum h g == 0: True;  z^T G z == sigma: True;  LDL^T pivots ['2753183/278419', '23823495759016619591/5342466434625619200', '14837994834023781302269276792/7919071096862505007486237493'];  all >= 0: True
+   pivots in the author's log: ['2753183/278419', '23823495759016619591/5342466434625619200', '14837994834023781302269276792/7919071096862505007486237493']; equal: True
+signed2 d=1, multiplier monomials [1, c2, c1] (lex c1 outer):
+   signed2 d=1 z=(1,c1,c2): sigma = 1514524*c1**2/462317 + 2262893*c1*c2/237270 - 2179855*c1/311327 + 7144619*c2**2/424380 - 12645991*c2/571560 + 2753183/278419
+   1 + sigma + sum h g == 0: True;  z^T G z == sigma: True;  LDL^T pivots ['2753183/278419', '3228023986493381511/1585081950476638388', '1854749354252972662783659599/452069910398060211060599400'];  all >= 0: True
+   pivots in the author's log: ['2753183/278419', '23823495759016619591/5342466434625619200', '14837994834023781302269276792/7919071096862505007486237493']; equal: False
+   signed2 d=1 z=(1,c2,c1): sigma = 1514524*c1**2/462317 + 2262893*c1*c2/237270 - 2179855*c1/311327 + 7144619*c2**2/424380 - 12645991*c2/571560 + 2753183/278419
+   1 + sigma + sum h g == 0: True;  z^T G z == sigma: True;  LDL^T pivots ['2753183/278419', '23823495759016619591/5342466434625619200', '14837994834023781302269276792/7919071096862505007486237493'];  all >= 0: True
+   pivots in the author's log: ['2753183/278419', '23823495759016619591/5342466434625619200', '14837994834023781302269276792/7919071096862505007486237493']; equal: True
+signed2 d=1, multiplier monomials [1, c1, c2] (lex c2 outer):
+   signed2 d=1 z=(1,c1,c2): sigma = -7144619*c1**2/212190 + 30824887*c1*c2/474540 + 1277369*c1/571560 - 757262*c2**2/462317 - 9763867*c2/311327 + 2753183/278419
+   1 + sigma + sum h g == 0: True;  z^T G z == sigma: True;  LDL^T pivots ['2753183/278419', '-180560032626434177209/5342466434625619200', '492513549763641431333791768328/60019224302099966873903208907'];  all >= 0: False
+   pivots in the author's log: ['2753183/278419', '23823495759016619591/5342466434625619200', '14837994834023781302269276792/7919071096862505007486237493']; equal: False
+   signed2 d=1 z=(1,c2,c1): sigma = -7144619*c1**2/212190 + 30824887*c1*c2/474540 + 1277369*c1/571560 - 757262*c2**2/462317 - 9763867*c2/311327 + 2753183/278419
+   1 + sigma + sum h g == 0: True;  z^T G z == sigma: True;  LDL^T pivots ['2753183/278419', '-42011693183316096729/1585081950476638388', '61564193720455178916723971041/5883544376534776092851496600'];  all >= 0: False
+   pivots in the author's log: ['2753183/278419', '23823495759016619591/5342466434625619200', '14837994834023781302269276792/7919071096862505007486237493']; equal: False
+signed2 d=2, multiplier order graded, c1 first: min of sigma on [-20,20]^2 grid = -1.537e+07
+signed2 d=2, multiplier order graded, c2 first: min of sigma on [-20,20]^2 grid = 8.59
+   free Gram parameters 6; numerical max of the smallest eigenvalue 5.514; rounded parameters ['4967/881', '137/302', '8519/956', '1511/990', '2335/648', '5303/450']
+   signed2 d=2 (graded, c2 first): sigma = 82548*c1**4/11891 + 189615287*c1**3*c2/46541374 + 660323*c1**3/1310540 + 133458567079*c1**2*c2**2/8383266202 + 1027872781*c1**2*c2/214093740 + 409622099*c1**2/1776067020 + 3198319249*c1*c2**3/272899014 + 600676103365*c1*c2**2/69005256558 - 69372297443*c1*c2/7066317930 - 1152025526*c1/869381415 + 160...
+   1 + sigma + sum h g == 0: True;  z^T G z == sigma: True;  LDL^T pivots ['27252817/2042820', '2589150948538568324163287/461935410079989134269645', '3150815801839225669664028102828954076667/451365091550911987313812505865987523648', '181457052441902503631950533585645399912756687628613076881872151/28546707411619006833669918017016099396897427059050382467774400', '15598938405280541635791976887479365357842151325242411326809176540852523050918199638862327/1711698257217767973020717919143616566404943524578824111461471442082961645307957377499550', '1752428350329990376015716898908761288419404995839337392633485968257131211509116990114876660994898797198845094717668674450999/202605464716043951906811983560091961966451790867696884774904097206002293933124977629737343553757864554755038644212141814300'];  all >= 0: True
+signed2 d=2, multiplier order lex c1 outer: min of sigma on [-20,20]^2 grid = -2.717e+07
+signed2 d=2, multiplier order lex c2 outer: min of sigma on [-20,20]^2 grid = -1.709e+06
+
+SUMMARY
+  quad1                                              exact identity with PSD Gram matrix
+  quad2                                              exact identity with PSD Gram matrix
+  quad3                                              exact identity with PSD Gram matrix
+  quad4                                              exact identity with PSD Gram matrix
+  signed2 d=1 graded, c1 first z=(1,c1,c2)           not certified
+  signed2 d=1 graded, c1 first z=(1,c2,c1)           not certified
+  signed2 d=1 graded, c2 first z=(1,c1,c2)           exact identity with PSD Gram matrix
+  signed2 d=1 graded, c2 first z=(1,c2,c1)           exact identity with PSD Gram matrix
+  signed2 d=1 lex c1 outer z=(1,c1,c2)               exact identity with PSD Gram matrix
+  signed2 d=1 lex c1 outer z=(1,c2,c1)               exact identity with PSD Gram matrix
+  signed2 d=1 lex c2 outer z=(1,c1,c2)               not certified
+  signed2 d=1 lex c2 outer z=(1,c2,c1)               not certified
+  signed2 d=2 graded, c2 first                       exact identity with PSD Gram matrix

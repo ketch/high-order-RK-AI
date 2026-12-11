@@ -1,0 +1,26 @@
+# file cex/explicit_6_8_54.txt  stages 8  p 6  dps 100  mode full
+# live stages 8, zero-weight stages []; min |b| on live 9.79e-10; max |b| on Z0 0.0
+# signs of b by node (clusters of equal nodes adjacent): ++++++-+
+# clusters with >1 stage: []
+# nodes outside [0,1]: ['-0.1617', '1.149']
+# sign changes of b by node V = 2, #b>0 = 7, #b<0 = 1
+# linear (word) conditions, all words of length <= 5: max error 1.52e-100
+LemmaR: 28 triples (j, phi, psi) with j + 2 max(|phi|,|psi|) <= p-1: max |lhs - rhs| = 1.5e-100 (largest sum of |terms| 1.55)
+
+== k = 2, m = 1: dim E^f_k = 4, dim H_k = 1, d_k = dim F_k = 1 (E^f - H = 3, expected k+1 = 3)
+   rank gaps (largest zero eigenvalue, smallest nonzero): E 1.43e-101 0.00404; H 2.79e-104 0.0108; F 5.58e-104 0.0215
+   Cor1 isotropy: max |x^T diag(b c^j) y|, x in H_k (orthonormal), y in E^f_k, j <= m: 6.21e-100
+   H_k: support 7 stages (not in support: [1]; gap 0.0 0.000745); live support 7; rank on live support r = 1 (gap 0.0 1.0); Cor3 bound g_m = 1: holds
+   F_k: support 7 stages (not in support: [1]; gap 0.0 0.000745); live support 7; rank on live support r = 1 (gap 0.0 1.0); Cor3 bound g_m = 1: holds
+   Cor2: 6 vectors of H_k tested; violations 0; fewest sign changes among nonzero measures: ('basis0', 2, 7) (need >= m+1 = 2)
+   Cor4: 7 polynomials Q (complete up to sign pattern); failures 0; smallest slack 0 at Q = 1 (n+ = 7, n- = 1, r = 1; need n+ >= 4, n- >= 1)
+   Cor4 inertia on E^f_k, Q = 1: (+3, -0, 0x1); smallest positive 0.023, largest |zero| 3.95e-100
+   Cor4 inertia on E^f_k, Q = t-(-0.1617): (+3, -0, 0x1); smallest positive 0.0075, largest |zero| 3.44e-100
+   Cor4 inertia on E^f_k, Q = t-(0): (+3, -0, 0x1); smallest positive 0.00325, largest |zero| 2.72e-100
+   Cor4 inertia on E^f_k, Q = (1.149)-t: (+3, -0, 0x1); smallest positive 0.0181, largest |zero| 1.81e-100
+   Cor4 inertia on E^f_k, Q = (1.075)-t: (+3, -0, 0x1); smallest positive 0.0155, largest |zero| 1.55e-100
+   LemmaR': 30 triples (w, phi, psi), |w| <= 1: max error 1.48e-100
+   Cor5: dim R_m = 2 (gap 2.22e-101 0.59), |T| = |supp| = 7, rank of R_m on T = 2; max |R_m (x o x)| over basis x: 5.3e-100
+   Cor5 Gordan LP: float margin -0.000e+00, mp margin 0.0, dual residual (L1 of B_T^T y, y>=0, sum y = 1) 0.000e+00
+
+# done in 0.1 s

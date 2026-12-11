@@ -1,0 +1,46 @@
+(16,25) fully alternating 12/12: p=16, 24 stages (2..n), 12 positive, 12 negative, 23 sign changes
+  k=3 m=9 d_k=1: Cor3 g_m=7 ok; Cor2 min changes after removing 0 = 23 (need 10) ok; Cor4 (Q without zeros) ok, (Q with 4 zeros, worst case) ok
+  k=4 m=7 d_k=2: Cor3 g_m=8 ok; Cor2 min changes after removing 1 = 21 (need 8) ok; Cor4 (Q without zeros) ok, (Q with 3 zeros, worst case) ok
+  k=5 m=5 d_k=3: Cor3 g_m=9 ok; Cor2 min changes after removing 2 = 19 (need 6) ok; Cor4 (Q without zeros) ok, (Q with 2 zeros, worst case) ok
+  k=6 m=3 d_k=5: Cor3 g_m=10 ok; Cor2 min changes after removing 4 = 15 (need 4) ok; Cor4 (Q without zeros) ok, (Q with 1 zeros, worst case) FAILS
+  k=7 m=1 d_k=7: Cor3 g_m=11 ok; Cor2 min changes after removing 6 = 11 (need 2) ok; Cor4 (Q without zeros) FAILS, (Q with 0 zeros, worst case) FAILS
+  all hold: False
+(16,25) 15/9, 18 changes: p=16, 24 stages (2..n), 15 positive, 9 negative, 18 sign changes
+  k=3 m=9 d_k=1: Cor3 g_m=5 ok; Cor2 min changes after removing 0 = 18 (need 10) ok; Cor4 (Q without zeros) ok, (Q with 4 zeros, worst case) ok
+  k=4 m=7 d_k=2: Cor3 g_m=6 ok; Cor2 min changes after removing 1 = 16 (need 8) ok; Cor4 (Q without zeros) ok, (Q with 3 zeros, worst case) ok
+  k=5 m=5 d_k=3: Cor3 g_m=7 ok; Cor2 min changes after removing 2 = 14 (need 6) ok; Cor4 (Q without zeros) ok, (Q with 2 zeros, worst case) ok
+  k=6 m=3 d_k=5: Cor3 g_m=8 ok; Cor2 min changes after removing 4 = 10 (need 4) ok; Cor4 (Q without zeros) ok, (Q with 1 zeros, worst case) ok
+  k=7 m=1 d_k=7: Cor3 g_m=9 ok; Cor2 min changes after removing 6 = 6 (need 2) ok; Cor4 (Q without zeros) ok, (Q with 0 zeros, worst case) ok
+  all hold: True
+(16,25) 15/9, 18 changes, d_6 = 6: p=16, 24 stages (2..n), 15 positive, 9 negative, 18 sign changes
+  k=3 m=9 d_k=1: Cor3 g_m=5 ok; Cor2 min changes after removing 0 = 18 (need 10) ok; Cor4 (Q without zeros) ok, (Q with 4 zeros, worst case) ok
+  k=4 m=7 d_k=2: Cor3 g_m=6 ok; Cor2 min changes after removing 1 = 16 (need 8) ok; Cor4 (Q without zeros) ok, (Q with 3 zeros, worst case) ok
+  k=5 m=5 d_k=3: Cor3 g_m=7 ok; Cor2 min changes after removing 2 = 14 (need 6) ok; Cor4 (Q without zeros) ok, (Q with 2 zeros, worst case) ok
+  k=6 m=3 d_k=6: Cor3 g_m=8 ok; Cor2 min changes after removing 5 = 8 (need 4) ok; Cor4 (Q without zeros) ok, (Q with 1 zeros, worst case) ok
+  k=7 m=1 d_k=7: Cor3 g_m=9 ok; Cor2 min changes after removing 6 = 6 (need 2) ok; Cor4 (Q without zeros) ok, (Q with 0 zeros, worst case) ok
+  all hold: True
+(17,28) fully alternating 14/13: p=17, 27 stages (2..n), 14 positive, 13 negative, 26 sign changes
+  k=3 m=10 d_k=1: Cor3 g_m=8 ok; Cor2 min changes after removing 0 = 26 (need 11) ok; Cor4 (Q without zeros) ok, (Q with 5 zeros, worst case) ok
+  k=4 m=8 d_k=2: Cor3 g_m=9 ok; Cor2 min changes after removing 1 = 24 (need 9) ok; Cor4 (Q without zeros) ok, (Q with 4 zeros, worst case) ok
+  k=5 m=6 d_k=3: Cor3 g_m=10 ok; Cor2 min changes after removing 2 = 22 (need 7) ok; Cor4 (Q without zeros) ok, (Q with 3 zeros, worst case) ok
+  k=6 m=4 d_k=5: Cor3 g_m=11 ok; Cor2 min changes after removing 4 = 18 (need 5) ok; Cor4 (Q without zeros) ok, (Q with 2 zeros, worst case) ok
+  k=7 m=2 d_k=7: Cor3 g_m=12 ok; Cor2 min changes after removing 6 = 14 (need 3) ok; Cor4 (Q without zeros) FAILS, (Q with 1 zeros, worst case) FAILS
+  k=8 m=0 d_k=9: Cor3 g_m=13 ok; Cor2 min changes after removing 8 = 10 (need 1) ok; Cor4 (Q without zeros) FAILS, (Q with 0 zeros, worst case) FAILS
+  all hold: False
+(17,28) 18/9, 18 changes: p=17, 27 stages (2..n), 18 positive, 9 negative, 18 sign changes
+  k=3 m=10 d_k=1: Cor3 g_m=4 ok; Cor2 min changes after removing 0 = 18 (need 11) ok; Cor4 (Q without zeros) ok, (Q with 5 zeros, worst case) ok
+  k=4 m=8 d_k=2: Cor3 g_m=5 ok; Cor2 min changes after removing 1 = 16 (need 9) ok; Cor4 (Q without zeros) ok, (Q with 4 zeros, worst case) ok
+  k=5 m=6 d_k=3: Cor3 g_m=6 ok; Cor2 min changes after removing 2 = 14 (need 7) ok; Cor4 (Q without zeros) ok, (Q with 3 zeros, worst case) ok
+  k=6 m=4 d_k=5: Cor3 g_m=7 ok; Cor2 min changes after removing 4 = 10 (need 5) ok; Cor4 (Q without zeros) ok, (Q with 2 zeros, worst case) ok
+  k=7 m=2 d_k=7: Cor3 g_m=8 ok; Cor2 min changes after removing 6 = 6 (need 3) ok; Cor4 (Q without zeros) ok, (Q with 1 zeros, worst case) ok
+  k=8 m=0 d_k=9: Cor3 g_m=9 ok; Cor2 min changes after removing 8 = 2 (need 1) ok; Cor4 (Q without zeros) ok, (Q with 0 zeros, worst case) ok
+  all hold: True
+(17,28) 18/9, 18 changes, d_6 = 6: p=17, 27 stages (2..n), 18 positive, 9 negative, 18 sign changes
+  k=3 m=10 d_k=1: Cor3 g_m=4 ok; Cor2 min changes after removing 0 = 18 (need 11) ok; Cor4 (Q without zeros) ok, (Q with 5 zeros, worst case) ok
+  k=4 m=8 d_k=2: Cor3 g_m=5 ok; Cor2 min changes after removing 1 = 16 (need 9) ok; Cor4 (Q without zeros) ok, (Q with 4 zeros, worst case) ok
+  k=5 m=6 d_k=3: Cor3 g_m=6 ok; Cor2 min changes after removing 2 = 14 (need 7) ok; Cor4 (Q without zeros) ok, (Q with 3 zeros, worst case) ok
+  k=6 m=4 d_k=6: Cor3 g_m=7 ok; Cor2 min changes after removing 5 = 8 (need 5) ok; Cor4 (Q without zeros) ok, (Q with 2 zeros, worst case) ok
+  k=7 m=2 d_k=7: Cor3 g_m=8 ok; Cor2 min changes after removing 6 = 6 (need 3) ok; Cor4 (Q without zeros) ok, (Q with 1 zeros, worst case) ok
+  k=8 m=0 d_k=9: Cor3 g_m=9 ok; Cor2 min changes after removing 8 = 2 (need 1) ok; Cor4 (Q without zeros) ok, (Q with 0 zeros, worst case) ok
+  all hold: True
+DP checks against brute force: 300 random cases agree
