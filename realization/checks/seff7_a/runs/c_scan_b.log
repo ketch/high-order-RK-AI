@@ -1,0 +1,18 @@
+entry 27 (t seed 1002 start 56 res 1.67457): stored res 1.26e-13 -> refined 2.14e-48 in 3 it (21s); c_2 = -4.91e-48; closest pair (2, 1) 4.91e-48; next (3, 1) 0.000668; c = ['0.0', '-4.913e-48', '0.0006681', '0.6014', '0.5509', '0.8255', '1.0']
+entry 28 (t seed 1002 start 57 res 7.86705): stored res 6.16e-14 -> refined 9.12e-44 in 2 it (14s); c_2 = -1.76e-43; closest pair (2, 1) 1.76e-43; next (6, 5) 0.00407; c = ['0.0', '-1.76e-43', '0.2039', '0.3072', '0.8902', '0.8943', '1.0']
+Traceback (most recent call last):
+  File "~/rk_chk_seff7_a/checks/seff7_a/check_c.py", line 218, in <module>
+    if mode == "scan": scan([int(a) for a in sys.argv[2:]])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/rk_chk_seff7_a/checks/seff7_a/check_c.py", line 92, in scan
+    x, r, hist = lm(pr, x, mp.mpf(10) ** -40, maxit=25, log=lambda *a: None)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/rk_chk_seff7_a/checks/seff7_a/refine.py", line 92, in lm
+    dx = mp.lu_solve(Mm, -g)
+         ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/mpmath/matrices/linalg.py", line 226, in lu_solve
+    A, p = ctx.LU_decomp(A)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/mpmath/matrices/linalg.py", line 144, in LU_decomp
+    raise ZeroDivisionError('matrix is numerically singular')
+ZeroDivisionError: matrix is numerically singular

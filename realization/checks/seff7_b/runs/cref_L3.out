@@ -1,0 +1,23 @@
+ERROR: LoadError: ArgumentError: cannot parse "--" as BigFloat
+Stacktrace:
+ [1] _parse_failure(T::Type, s::SubString{String}, startpos::Int64, endpos::Int64)
+   @ Base ./parse.jl:387
+ [2] #tryparse_internal#530
+   @ ./parse.jl:383 [inlined]
+ [3] tryparse_internal
+   @ ./parse.jl:380 [inlined]
+ [4] parse
+   @ ./parse.jl:393 [inlined]
+ [5] #34
+   @ ./none:0 [inlined]
+ [6] iterate
+   @ ./generator.jl:47 [inlined]
+ [7] collect(itr::Base.Generator{Vector{SubString{String}}, var"#34#37"})
+   @ Base ./array.jl:834
+ [8] cref_main()
+   @ Main ~/rk_chk_seff7_b/ceref.jl:44
+ [9] top-level scope
+   @ ~/rk_chk_seff7_b/ceref.jl:65
+in expression starting at ~/rk_chk_seff7_b/ceref.jl:65
+line 2: residual history 6.8e-12 3.9e-07 7.0e-12 9.3e-08 7.0e-12 2.6e-08 7.0e-12 1.6e-08 7.0e-12 1.4e-08 7.0e-12 1.3e-08 | max|Im A,b| 110.026 max|A,b| 152.544 c = 0.000+0.000i 0.000+0.000i 0.182-0.047i 0.374-0.050i 0.469-0.082i 0.636-0.120i 1.000+0.000i
+line 4: residual history 1.1e-12 7.9e-17 6.3e-24 2.2e-46 4.0e-75 | max|Im A,b| 80.504 max|A,b| 462.180 c = 0.000+0.000i 0.003-0.004i 0.306-0.144i 0.390-0.153i 0.838+0.101i 0.898+0.089i 0.948+0.065i

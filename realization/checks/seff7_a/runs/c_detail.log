@@ -1,0 +1,81 @@
+=== entry 2: # Newton chart seed 1002 start 2 res 7.922135170090883e-14 p 7 s 7 gap 1.7686558663869025e-13
+(0) stored point, d fitted: max|gamma E| = 7.52e-14; stored c_2 = 1.77e-13
+(1) refine, c_2 free
+   it 0: max|r| = 7.52e-14
+   it 1: max|r| = 3.01e-24
+   it 2: max|r| = 4.34e-47
+   it 3: max|r| = 3.62e-90
+    c_2 after refinement: -1.27e-90; nodes ['0.0', '-1.26608e-90', '-0.855837', '0.81149', '-0.534561', '0.434627', '0.667144']
+(2) refine, c_2 = 0 fixed (start: stored point with c_2 dropped)
+   it 0: max|r| = 6.01e-13
+   it 1: max|r| = 2.85e-24
+   it 2: max|r| = 5.55e-47
+   it 3: max|r| = 7.73e-90
+    max|gamma E| = 7.73e-90; max|z| = 3.706; max|d| = 0.01478; node gaps (c_3..c_7 vs 0 and each other): 0.144
+    nodes c = 0.0 0.0 -0.855836969008 0.811490479928 -0.534561173211 0.434626522318 0.667143738403
+(3) full chart Jacobian (84, 63): smallest singular values ['6.5e-13', '6.5e-13', '6.5e-13', '6.2e-03', '1.2e-02', '2.1e-02', '4.2e-02', '1.3e-01']; rank 60, nullity 3; |c_2 component of null space| = 0.00e+00
+(4) derivative form: max |alpha_Newton - alpha_derivative-method| over 85 trees = 1.46e-91; consistency (explicitness) defect 0.0
+    beta1 = 0.108198, beta2 (weight of h f'f in y1) = -0.0066004209, b_3..b_7 = ['-0.00465905', '0.00566284', '0.0365853', '0.224964', '0.629249']
+    at_i (weight of h f'f in stage i), i = 3..7: 0.366228 0.672006 0.140119 0.18544 -0.0361847
+    row sums alpha_i + sum a_ij - c_i (should be 0): 0.0 0.0 0.0 0.0 0.0
+    tall tree of order 7: alpha = 0.0001984126984, 1/7! = 0.0001984126984
+(5) RK methods with c_2 = eps: a_21 = eps, a_i2 = at_i/eps, a_i1 = alpha_i - at_i/eps, b_2 = beta2/eps, b_1 = beta1 - beta2/eps (other entries fixed); d refitted (order-by-order LS, then 8 LM steps on d only)
+    eps 1e-2: max|alpha_RK - alpha_confluent| = 0.000766; min over d of max|gamma E| ~ 0.0108; max|A,b| = 67.2
+    eps 1e-3: max|alpha_RK - alpha_confluent| = 7.66e-5; min over d of max|gamma E| ~ 0.00108; max|A,b| = 672.0
+    eps 1e-4: max|alpha_RK - alpha_confluent| = 7.66e-6; min over d of max|gamma E| ~ 0.000108; max|A,b| = 6.72e+3
+    eps 1e-6: max|alpha_RK - alpha_confluent| = 7.66e-8; min over d of max|gamma E| ~ 1.08e-6; max|A,b| = 6.72e+5
+    eps 1e-8: max|alpha_RK - alpha_confluent| = 7.66e-10; min over d of max|gamma E| ~ 1.08e-8; max|A,b| = 6.72e+7
+=== entry 5: # Newton chart seed 1002 start 5 res 1.2395987014635068e-13 p 7 s 7 gap 8.949622193587963e-15
+(0) stored point, d fitted: max|gamma E| = 9.02e-14; stored c_2 = -8.95e-15
+(1) refine, c_2 free
+   it 0: max|r| = 9.02e-14
+   it 1: max|r| = 3.7e-23
+   it 2: max|r| = 1.64e-45
+   it 3: max|r| = 1.35e-88
+    c_2 after refinement: -1.07e-89; nodes ['0.0', '-1.07395e-89', '0.143682', '1.45059', '0.442131', '-0.281704', '1.41067']
+(2) refine, c_2 = 0 fixed (start: stored point with c_2 dropped)
+   it 0: max|r| = 1.35e-13
+   it 1: max|r| = 3.75e-23
+   it 2: max|r| = 9.46e-46
+   it 3: max|r| = 2.21e-88
+    max|gamma E| = 2.21e-88; max|z| = 3.427; max|d| = 0.02298; node gaps (c_3..c_7 vs 0 and each other): 0.0399
+    nodes c = 0.0 0.0 0.143681780116 1.45058521919 0.442130808344 -0.281703679371 1.41067280323
+(3) full chart Jacobian (84, 63): smallest singular values ['6.4e-13', '6.4e-13', '6.4e-13', '6.2e-03', '3.6e-02', '5.9e-02', '1.1e-01', '1.4e-01']; rank 60, nullity 3; |c_2 component of null space| = 0.00e+00
+(4) derivative form: max |alpha_Newton - alpha_derivative-method| over 85 trees = 6.63e-90; consistency (explicitness) defect 0.0
+    beta1 = -2.7407723, beta2 (weight of h f'f in y1) = -0.32961861, b_3..b_7 = ['3.35178', '-0.0319409', '0.401036', '-0.111665', '0.131565']
+    at_i (weight of h f'f in stage i), i = 3..7: 0.0103222 -2.58097 0.0779341 0.175078 -1.33729
+    row sums alpha_i + sum a_ij - c_i (should be 0): 0.0 0.0 0.0 0.0 0.0
+    tall tree of order 7: alpha = 0.0001984126984, 1/7! = 0.0001984126984
+(5) RK methods with c_2 = eps: a_21 = eps, a_i2 = at_i/eps, a_i1 = alpha_i - at_i/eps, b_2 = beta2/eps, b_1 = beta1 - beta2/eps (other entries fixed); d refitted (order-by-order LS, then 8 LM steps on d only)
+    eps 1e-2: max|alpha_RK - alpha_confluent| = 0.0033; min over d of max|gamma E| ~ 0.0346; max|A,b| = 258.0
+    eps 1e-3: max|alpha_RK - alpha_confluent| = 0.00033; min over d of max|gamma E| ~ 0.00347; max|A,b| = 2.58e+3
+    eps 1e-4: max|alpha_RK - alpha_confluent| = 3.3e-5; min over d of max|gamma E| ~ 0.000348; max|A,b| = 2.58e+4
+    eps 1e-6: max|alpha_RK - alpha_confluent| = 3.3e-7; min over d of max|gamma E| ~ 3.48e-6; max|A,b| = 2.58e+6
+    eps 1e-8: max|alpha_RK - alpha_confluent| = 3.3e-9; min over d of max|gamma E| ~ 3.48e-8; max|A,b| = 2.58e+8
+=== entry 8: # Newton chart seed 1002 start 15 res 8.155889158478757e-14 p 7 s 7 gap 3.800170510518416e-14
+(0) stored point, d fitted: max|gamma E| = 9.17e-14; stored c_2 = -3.8e-14
+(1) refine, c_2 free
+   it 0: max|r| = 9.17e-14
+   it 1: max|r| = 2.03e-22
+   it 2: max|r| = 1.51e-44
+   it 3: max|r| = 1.92e-87
+    c_2 after refinement: 1.29e-87; nodes ['0.0', '1.28666e-87', '0.497392', '0.867778', '1.1872', '1.03269', '0.411259']
+(2) refine, c_2 = 0 fixed (start: stored point with c_2 dropped)
+   it 0: max|r| = 1.49e-13
+   it 1: max|r| = 2.03e-22
+   it 2: max|r| = 1.55e-44
+   it 3: max|r| = 5.16e-87
+    max|gamma E| = 5.16e-87; max|z| = 4.375; max|d| = 0.002947; node gaps (c_3..c_7 vs 0 and each other): 0.0861
+    nodes c = 0.0 0.0 0.497391661527 0.867778358342 1.18720384694 1.03269443992 0.411259073004
+(3) full chart Jacobian (84, 63): smallest singular values ['6.4e-13', '6.4e-13', '6.4e-13', '2.5e-03', '4.7e-03', '6.9e-03', '7.0e-03', '1.1e-02']; rank 60, nullity 3; |c_2 component of null space| = 0.00e+00
+(4) derivative form: max |alpha_Newton - alpha_derivative-method| over 85 trees = 2.91e-90; consistency (explicitness) defect 0.0
+    beta1 = 0.4331567, beta2 (weight of h f'f in y1) = 0.058017594, b_3..b_7 = ['0.627023', '0.515527', '0.0299883', '-0.166971', '-0.438725']
+    at_i (weight of h f'f in stage i), i = 3..7: 0.123699 -0.223042 -2.12605 -1.00819 0.0651568
+    row sums alpha_i + sum a_ij - c_i (should be 0): 0.0 0.0 0.0 0.0 0.0
+    tall tree of order 7: alpha = 0.0001984126984, 1/7! = 0.0001984126984
+(5) RK methods with c_2 = eps: a_21 = eps, a_i2 = at_i/eps, a_i1 = alpha_i - at_i/eps, b_2 = beta2/eps, b_1 = beta1 - beta2/eps (other entries fixed); d refitted (order-by-order LS, then 8 LM steps on d only)
+    eps 1e-2: max|alpha_RK - alpha_confluent| = 0.00058; min over d of max|gamma E| ~ 0.00182; max|A,b| = 213.0
+    eps 1e-3: max|alpha_RK - alpha_confluent| = 5.8e-5; min over d of max|gamma E| ~ 0.000186; max|A,b| = 2.13e+3
+    eps 1e-4: max|alpha_RK - alpha_confluent| = 5.8e-6; min over d of max|gamma E| ~ 1.86e-5; max|A,b| = 2.13e+4
+    eps 1e-6: max|alpha_RK - alpha_confluent| = 5.8e-8; min over d of max|gamma E| ~ 1.86e-7; max|A,b| = 2.13e+6
+    eps 1e-8: max|alpha_RK - alpha_confluent| = 5.8e-10; min over d of max|gamma E| ~ 1.86e-9; max|A,b| = 2.13e+8
