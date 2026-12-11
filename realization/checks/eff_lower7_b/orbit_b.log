@@ -1,0 +1,19 @@
+degree n, T_n, dim orbit span_n, #functionals constant on orbit, #abelian:
+   (1, 1, 0, 1, 1)
+   (2, 1, 0, 1, 1)
+   (3, 2, 1, 1, 1)
+   (4, 4, 2, 2, 2)
+   (5, 9, 5, 4, 3)
+   (6, 20, 10, 10, 8)
+   (7, 48, 26, 22, 16)
+totals: constant on orbit 41  abelian 32
+conditions per order: [1, 1, 1, 2, 5, 11, 28]  linear in log alpha: [1, 1, 1, 2, 4, 10, 22]  nonlinear: [0, 0, 0, 0, 1, 1, 6]
+abelian functionals vanish on the orbit samples: True
+Butcher 1969 (5,5): all orbit-constant functionals, max defect per degree 1..7: ['7.8e-62', '7.8e-62', '3.9e-62', '1.6e-61', '2.3e-61', '0.017', '0.11']; perturbed: ['7.8e-62', '0.00017', '0.00013', '0.00011', '5.7e-5', '0.017', '0.11']
+s6_p6_eff_p6test_1.txt: all orbit-constant functionals, max defect per degree 1..7: ['0.0', '0.0', '3.9e-62', '7.8e-62', '3.2e-60', '1.1e-59', '1.3']; perturbed: ['0.0', '0.00067', '0.0012', '0.0022', '0.0042', '0.019', '1.4']
+s6_p6_eff_p6test_2.txt: all orbit-constant functionals, max defect per degree 1..7: ['0.0', '7.8e-62', '3.9e-62', '1.6e-61', '2.0e-60', '3.0e-59', '0.29']; perturbed: ['0.0', '0.00011', '5.2e-5', '4.8e-5', '7.2e-5', '6.7e-5', '0.29']
+s6_p6_eff_p6test_3.txt: all orbit-constant functionals, max defect per degree 1..7: ['0.0', '0.0', '3.9e-62', '3.1e-61', '5.4e-61', '3.6e-59', '4.4']; perturbed: ['0.0', '0.00032', '0.00017', '6.4e-5', '2.3e-5', '0.00021', '4.4']
+s6_p6_eff_p6test_4.txt: all orbit-constant functionals, max defect per degree 1..7: ['1.6e-61', '4.7e-61', '4.3e-61', '2.1e-61', '3.4e-60', '2.4e-59', '0.0062']; perturbed: ['1.6e-61', '0.0019', '0.0019', '0.00094', '0.00041', '0.0022', '0.006']
+s8_p7_eff_p7s8A_1.txt: all orbit-constant functionals, max defect per degree 1..7: ['3.1e-61', '9.3e-61', '8.2e-61', '5.1e-61', '3.3e-60', '4.6e-59', '9.2e-57']; perturbed: ['3.1e-61', '0.0018', '0.00073', '0.0003', '0.00024', '0.0032', '0.0047']
+s8_p7_eff_p7s8A_3.txt: all orbit-constant functionals, max defect per degree 1..7: ['0.0', '6.2e-60', '7.9e-60', '1.0e-59', '1.3e-59', '1.6e-58', '8.8e-57']; perturbed: ['0.0', '0.0099', '0.0092', '0.0086', '0.0049', '0.014', '0.053']
+s8_p7_eff_p7s8A_9.txt: all orbit-constant functionals, max defect per degree 1..7: ['0.0', '0.0', '3.9e-62', '7.8e-62', '1.2e-60', '1.5e-59', '9.2e-57']; perturbed: ['0.0', '1.8e-5', '1.2e-5', '6.5e-6', '5.6e-6', '4.6e-6', '5.8e-6']

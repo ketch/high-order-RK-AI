@@ -1,0 +1,95 @@
+ hidden parameters [0.6638, 0.2819, 0.7464, -0.1118, 0.2479] quality 0.0124 max|a| 2.7
+file ../moderate/explicit13/data/b28w_1.json dps 100 unknowns 303 equations 219 max|residual| 1.4e-92
+1. kernel calls with excluded rows (key, j, rows of order >= j, kept, dim U(j), largest |excluded row on U(j)|):
+    ('s', 0) 7 7 6 2 2.24e-98 NOT forced by count (j+1 = 8)
+    ('t', 0) 6 9 7 0 0.0 forced by count
+    ('s', 1) 8 6 5 4 3.61e-98 NOT forced by count (j+1 = 9)
+    ('t', 1) 7 8 7 1 1.47e-99 NOT forced by count (j+1 = 8)
+    ('s', 2) 8 7 6 3 1.44e-98 NOT forced by count (j+1 = 9)
+    ('t', 2) 7 9 8 0 0.0 forced by count
+    ('s', 3) 8 8 7 2 7.47e-99 NOT forced by count (j+1 = 9)
+    ('t', 3) 7 10 8 0 0.0 forced by count
+    ('t', 4) 8 9 8 1 6.37e-100 NOT forced by count (j+1 = 9)
+    ('t', 5) 8 10 9 0 0.0 forced by count
+    ('t', 6) 8 11 9 0 0.0 forced by count
+    ('t', 7) 8 12 9 0 0.0 forced by count
+    ('t', 10) 9 11 10 0 0.0 forced by count
+    ('t', 11) 9 12 10 0 0.0 forced by count
+    ('t', 15) 10 12 11 0 0.0 forced by count
+    ('t', 16) 10 13 11 0 0.0 forced by count
+    ('t', 20) 11 13 12 0 0.0 forced by count
+    ('t', 21) 11 14 12 0 0.0 forced by count
+    ('t', 22) 11 15 12 0 0.0 forced by count
+    ('t', 23) 11 16 12 0 0.0 forced by count
+    ('c', 1) 13 9 8 6 1.35e-91 NOT forced by count (j+1 = 14)
+    ('c', 2) 13 10 9 5 2.12e-90 NOT forced by count (j+1 = 14)
+    ('c', 3) 13 11 10 4 2.06e-91 NOT forced by count (j+1 = 14)
+    ('c', 4) 13 12 11 3 2.22e-90 NOT forced by count (j+1 = 14)
+    ('c', 5) 13 13 12 2 3.68e-91 NOT forced by count (j+1 = 14)
+    ('c', 6) 13 14 13 1 1.06e-91 NOT forced by count (j+1 = 14)
+    ('c', 7) 13 15 14 0 0.0 forced by count
+    ('c', 8) 13 16 14 0 0.0 forced by count
+    ('end', 0) 13 17 14 0 0.0 forced by count
+   kernel calls: 58 with excluded rows: 29
+2. Lemma D inclusions s U(o-2), J U(o-2) in U(o-1) at the zero: largest |row/max|row| on s g, J g| = 1.69e-99
+   column 0 of 303 0 s
+   column 50 of 303 22 s
+   column 100 of 303 44 s
+   column 150 of 303 66 s
+   column 200 of 303 87 s
+   column 250 of 303 109 s
+   column 300 of 303 131 s
+3a. block Gram-Schmidt, threshold 1e-22: per block (equations, new, dim U(o-2), smallest kept, largest dropped)
+   stage 1    4  4 0 0.00194 0.0
+   stage 2    8  7 1 0.00217 8.58e-67
+   stage 3    6  6 0 0.00152 0.0
+   stage 4    4  4 0 0.00147 0.0
+   stage 5   10  9 1 0.000339 6.17e-66
+   stage 6    8  8 0 6.83e-6 0.0
+   stage 7    6  6 0 0.00394 0.0
+   stage 8    4  4 0 0.00505 0.0
+   stage 9   12 11 1 0.000454 2.67e-65
+   stage 10  10 10 0 6.06e-6 0.0
+   stage 11   8  8 0 4.78e-6 0.0
+   stage 12   6  6 0 9.99e-7 0.0
+   stage 13  14 12 2 1.15e-6 9.92e-59
+   stage 14  12 11 1 5.74e-7 5.45e-61
+   stage 15  10 10 0 2.85e-7 0.0
+   stage 16   8  8 0 1.46e-6 0.0
+   stage 17   6  6 0 6.38e-6 0.0
+   stage 18  14 12 2 2.18e-5 3.98e-60
+   stage 19  12 11 1 8.75e-6 3.21e-61
+   stage 20  10 10 0 2.24e-5 0.0
+   stage 21   8  8 0 3.91e-7 0.0
+   stage 22   6  6 0 1.94e-5 0.0
+   stage 23   4  4 0 1.69e-5 0.0
+   stage 24   2  2 0 0.331 0.0
+   chain 0    6  6 0 5.4e-6 0.0
+       chain norms: ['5.4e-6', '0.000597', '0.00631', '0.108', '0.394', '0.959']
+   chain 1    6  6 0 4.83e-8 0.0
+       chain norms: ['4.83e-8', '1.27e-6', '3.98e-5', '0.0032', '0.339', '0.381']
+   chain 2    5  5 0 2.26e-10 0.0
+       chain norms: ['2.26e-10', '3.5e-10', '5.4e-9', '2.72e-8', '6.71e-5']
+   chain 3    4  4 0 2.99e-9 0.0
+       chain norms: ['2.99e-9', '1.73e-8', '1.59e-7', '2.46e-5']
+   chain 4    3  3 0 4.96e-13 0.0
+       chain norms: ['4.96e-13', '8.2e-12', '7.73e-9']
+   chain 5    2  2 0 8.49e-12 0.0
+       chain norms: ['8.49e-12', '4.3e-10']
+   chain 6    1  1 0 6.05e-11 0.0
+       chain norms: ['6.05e-11']
+   rank 210 of 219
+3c. Lemma D combinations: |sum alpha_k b_k - projection on (earlier rows + a-rows of the block)| / |sum alpha_k b_k|
+   stage 2   J g in span U(o-1): residual 2.74e-99; |comb| 2.17; relative residual after projection 1.18e-66
+   stage 5   J g in span U(o-1): residual 1.49e-99; |comb| 3.01; relative residual after projection 2.64e-65
+   stage 9   J g in span U(o-1): residual 8.47e-100; |comb| 1.74; relative residual after projection 5.06e-65
+   stage 13  J g in span U(o-1): residual 1.61e-99; |comb| 4.38; relative residual after projection 1.09e-59
+   stage 13  J g in span U(o-1): residual 9.9e-99; |comb| 28.7; relative residual after projection 1.02e-59
+   stage 14  J g in span U(o-1): residual 1.92e-97; |comb| 93.4; relative residual after projection 6.12e-60
+   stage 18  J g in span U(o-1): residual 1.13e-98; |comb| 4.55; relative residual after projection 5.73e-61
+   stage 18  J g in span U(o-1): residual 5.7e-98; |comb| 25.9; relative residual after projection 6.86e-61
+   stage 19  J g in span U(o-1): residual 3.35e-97; |comb| 9.2; relative residual after projection 4.39e-60
+   largest relative residual 1.09e-59
+3b. singular values of the unit-row Jacobian (219), smallest 30: ['6.14e-68', '1.19e-67', '2.05e-67', '8.42e-67', '2.48e-66', '4.42e-66', '2.34e-64', '2.24e-62', '1.06e-60', '3.25e-15', '2.65e-13', '8.86e-13', '9.66e-12', '1.26e-11', '2.65e-11', '1.39e-10', '1.71e-10', '4.52e-10', '1.1e-9', '1.99e-9', '2.72e-9', '6.87e-9', '7.18e-9', '2.13e-8', '4.8e-8', '5.88e-8', '6.26e-8', '9.48e-8', '2.41e-7', '2.57e-7']
+   largest ratio among the 40 smallest: sigma_10 / sigma_9 = 3.08e+45; below the gap: 9, numerical rank 210 (67 s)
+total time 254 s

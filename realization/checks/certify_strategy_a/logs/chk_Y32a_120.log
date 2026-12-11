@@ -1,0 +1,108 @@
+ hidden parameters [-0.1782, 0.9334, 0.1743, -0.0358, 0.7372] quality 0.0112 max|a| 4.0
+file ../moderate/explicit32/data/Y32a_1.json dps 120 unknowns 395 equations 281 max|residual| 2.09e-108
+1. kernel calls with excluded rows (key, j, rows of order >= j, kept, dim U(j), largest |excluded row on U(j)|):
+    ('s', 0) 7 7 6 2 1.21e-118 NOT forced by count (j+1 = 8)
+    ('t', 0) 6 9 7 0 0.0 forced by count
+    ('s', 1) 8 6 5 4 1.18e-118 NOT forced by count (j+1 = 9)
+    ('t', 1) 7 8 7 1 1.46e-119 NOT forced by count (j+1 = 8)
+    ('s', 2) 8 7 6 3 1.69e-119 NOT forced by count (j+1 = 9)
+    ('t', 2) 7 9 8 0 0.0 forced by count
+    ('s', 3) 8 8 7 2 1.18e-118 NOT forced by count (j+1 = 9)
+    ('t', 3) 7 10 8 0 0.0 forced by count
+    ('t', 4) 8 9 8 1 4.47e-119 NOT forced by count (j+1 = 9)
+    ('t', 5) 8 10 9 0 0.0 forced by count
+    ('t', 6) 8 11 9 0 0.0 forced by count
+    ('t', 7) 8 12 9 0 0.0 forced by count
+    ('t', 10) 9 11 10 0 0.0 forced by count
+    ('t', 11) 9 12 10 0 0.0 forced by count
+    ('t', 15) 10 12 11 0 0.0 forced by count
+    ('t', 16) 10 13 11 0 0.0 forced by count
+    ('t', 20) 11 13 12 0 0.0 forced by count
+    ('t', 21) 11 14 12 0 0.0 forced by count
+    ('t', 22) 11 15 12 0 0.0 forced by count
+    ('t', 25) 12 14 13 0 0.0 forced by count
+    ('t', 26) 12 15 13 0 0.0 forced by count
+    ('t', 27) 12 16 13 0 0.0 forced by count
+    ('t', 28) 12 17 13 0 0.0 forced by count
+    ('t', 29) 12 18 13 0 0.0 forced by count
+    ('c', 1) 14 9 8 7 3.72e-109 NOT forced by count (j+1 = 15)
+    ('c', 2) 14 10 9 6 2.62e-109 NOT forced by count (j+1 = 15)
+    ('c', 3) 14 11 10 5 3.02e-108 NOT forced by count (j+1 = 15)
+    ('c', 4) 14 12 11 4 1.37e-108 NOT forced by count (j+1 = 15)
+    ('c', 5) 14 13 12 3 1.93e-109 NOT forced by count (j+1 = 15)
+    ('c', 6) 14 14 13 2 4.29e-109 NOT forced by count (j+1 = 15)
+    ('c', 7) 14 15 14 1 2.65e-110 NOT forced by count (j+1 = 15)
+    ('c', 8) 14 16 15 0 0.0 forced by count
+    ('c', 9) 14 17 15 0 0.0 forced by count
+    ('end', 0) 14 18 15 0 0.0 forced by count
+   kernel calls: 71 with excluded rows: 34
+2. Lemma D inclusions s U(o-2), J U(o-2) in U(o-1) at the zero: largest |row/max|row| on s g, J g| = 8.13e-118
+   column 0 of 395 1 s
+   column 50 of 395 33 s
+   column 100 of 395 65 s
+   column 150 of 395 97 s
+   column 200 of 395 129 s
+   column 250 of 395 162 s
+   column 300 of 395 194 s
+   column 350 of 395 226 s
+3a. block Gram-Schmidt, threshold 1e-28: per block (equations, new, dim U(o-2), smallest kept, largest dropped)
+   stage 1    4  4 0 0.00301 0.0
+   stage 2    8  7 1 0.00174 1.76e-78
+   stage 3    6  6 0 0.00159 0.0
+   stage 4    4  4 0 0.00172 0.0
+   stage 5   10  9 1 4.41e-5 1.41e-73
+   stage 6    8  8 0 1.13e-5 0.0
+   stage 7    6  6 0 1.09e-5 0.0
+   stage 8    4  4 0 0.00034 0.0
+   stage 9   12 11 1 0.000344 2.67e-73
+   stage 10  10 10 0 4.52e-7 0.0
+   stage 11   8  8 0 1.45e-5 0.0
+   stage 12   6  6 0 2.93e-6 0.0
+   stage 13  14 12 2 2.65e-8 4.78e-70
+   stage 14  12 11 1 2.3e-7 1.15e-71
+   stage 15  10 10 0 3.3e-7 0.0
+   stage 16   8  8 0 1.85e-6 0.0
+   stage 17   6  6 0 2.12e-6 0.0
+   stage 18  14 12 2 8.54e-7 1.7e-71
+   stage 19  12 11 1 2.97e-6 8.77e-73
+   stage 20  10 10 0 5.53e-7 0.0
+   stage 21   8  8 0 4.87e-10 0.0
+   stage 22   6  6 0 1.26e-8 0.0
+   stage 23   4  4 0 9.98e-5 0.0
+   stage 24  14 13 1 2.42e-5 3.42e-61
+   stage 25  12 12 0 2.14e-10 0.0
+   stage 26  10 10 0 2.64e-9 0.0
+   stage 27   8  8 0 6.59e-8 0.0
+   stage 28   6  6 0 2.31e-5 0.0
+   stage 29   4  4 0 1.31e-6 0.0
+   stage 30   2  2 0 2.76e-5 0.0
+   chain 0    7  7 0 0.0014 0.0
+       chain norms: ['0.0014', '0.00265', '0.00407', '0.00802', '0.0238', '0.138', '0.985']
+   chain 1    7  7 0 5.52e-6 0.0
+       chain norms: ['5.52e-6', '1.07e-5', '4.57e-5', '0.000874', '0.0225', '0.035', '0.836']
+   chain 2    6  6 0 7.79e-8 0.0
+       chain norms: ['7.79e-8', '4.6e-7', '7.62e-7', '6.38e-6', '1.2e-5', '0.0312']
+   chain 3    5  5 0 3.63e-10 0.0
+       chain norms: ['3.63e-10', '2.95e-9', '2.08e-8', '2.92e-7', '0.000459']
+   chain 4    4  4 0 9.29e-10 0.0
+       chain norms: ['9.29e-10', '9.36e-10', '2.47e-8', '0.000683']
+   chain 5    3  3 0 9.19e-14 0.0
+       chain norms: ['9.19e-14', '6.21e-13', '1.24e-10']
+   chain 6    2  2 0 1.28e-16 0.0
+       chain norms: ['1.28e-16', '1.28e-14']
+   chain 7    1  1 0 1.84e-19 0.0
+       chain norms: ['1.84e-19']
+   rank 271 of 281
+3c. Lemma D combinations: |sum alpha_k b_k - projection on (earlier rows + a-rows of the block)| / |sum alpha_k b_k|
+   stage 2   J g in span U(o-1): residual 2.31e-118; |comb| 1.98; relative residual after projection 3.34e-78
+   stage 5   J g in span U(o-1): residual 4.99e-118; |comb| 4.45; relative residual after projection 8.72e-73
+   stage 9   J g in span U(o-1): residual 7.76e-119; |comb| 2.03; relative residual after projection 1.28e-72
+   stage 13  J g in span U(o-1): residual 6.68e-118; |comb| 118.0; relative residual after projection 5.59e-72
+   stage 13  J g in span U(o-1): residual 4.02e-117; |comb| 717.0; relative residual after projection 5.62e-72
+   stage 14  J g in span U(o-1): residual 2.03e-118; |comb| 46.3; relative residual after projection 7.86e-72
+   stage 18  J g in span U(o-1): residual 1.38e-116; |comb| 30.2; relative residual after projection 5.07e-72
+   stage 18  J g in span U(o-1): residual 9.06e-116; |comb| 208.0; relative residual after projection 5.16e-72
+   stage 19  J g in span U(o-1): residual 1.14e-116; |comb| 23.2; relative residual after projection 4.91e-72
+   stage 24  J g in span U(o-1): residual 4.7e-117; |comb| 5.65; relative residual after projection 2.34e-60
+   largest relative residual 2.34e-60
+total time 373 s

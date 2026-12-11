@@ -1,0 +1,78 @@
+file ../repo/moderate/explicit32/data/Y32a_1.json order 32 e 14 I 9 new stages 30 prec 640 eps 1e-90
+opening: dim S_j (span of word pairs) [1, 2, 4, 6, 8, 11, 14, 17, 20, 23, 25, 26, 27, 28, 29, 30]
+opening: dim U(j) from the tableau (words)      [0, 0, 0, 0, 0, 0, 0, 2, 5, 8, 10, 11, 12, 13, 14, 15]
+opening: dim U(j) from the rows of openings.py  [0, 0, 0, 0, 0, 0, 0, 2, 5, 8, 10, 11, 12, 13, 14, 15]
+opening: every bookkeeping row lies in the word span: max relative residual 1.12e-151
+U(e) after the chain: dim 0
+own equations (row-space form): 860; eliminated by certified pivot blocks: 579; projected equations: 281; Lemma D predicts 10 dependent
+  stage 1   order  8  dim U(o-1)  2  dim U(o-2)  0  projected eq  2  pivots  6
+  stage 2   order  9  dim U(o-1)  4  dim U(o-2)  1  projected eq  4  pivots  5
+  stage 3   order  9  dim U(o-1)  3  dim U(o-2)  0  projected eq  3  pivots  6
+  stage 4   order  9  dim U(o-1)  2  dim U(o-2)  0  projected eq  2  pivots  7
+  stage 5   order 10  dim U(o-1)  5  dim U(o-2)  1  projected eq  5  pivots  5
+  stage 6   order 10  dim U(o-1)  4  dim U(o-2)  0  projected eq  4  pivots  6
+  stage 7   order 10  dim U(o-1)  3  dim U(o-2)  0  projected eq  3  pivots  7
+  stage 8   order 10  dim U(o-1)  2  dim U(o-2)  0  projected eq  2  pivots  8
+  stage 9   order 11  dim U(o-1)  6  dim U(o-2)  1  projected eq  6  pivots  5
+  stage 10  order 11  dim U(o-1)  5  dim U(o-2)  0  projected eq  5  pivots  6
+  stage 11  order 11  dim U(o-1)  4  dim U(o-2)  0  projected eq  4  pivots  7
+  stage 12  order 11  dim U(o-1)  3  dim U(o-2)  0  projected eq  3  pivots  8
+  stage 13  order 12  dim U(o-1)  7  dim U(o-2)  2  projected eq  7  pivots  5
+  stage 14  order 12  dim U(o-1)  6  dim U(o-2)  1  projected eq  6  pivots  6
+  stage 15  order 12  dim U(o-1)  5  dim U(o-2)  0  projected eq  5  pivots  7
+  stage 16  order 12  dim U(o-1)  4  dim U(o-2)  0  projected eq  4  pivots  8
+  stage 17  order 12  dim U(o-1)  3  dim U(o-2)  0  projected eq  3  pivots  9
+  stage 18  order 13  dim U(o-1)  7  dim U(o-2)  2  projected eq  7  pivots  6
+  stage 19  order 13  dim U(o-1)  6  dim U(o-2)  1  projected eq  6  pivots  7
+  stage 20  order 13  dim U(o-1)  5  dim U(o-2)  0  projected eq  5  pivots  8
+  stage 21  order 13  dim U(o-1)  4  dim U(o-2)  0  projected eq  4  pivots  9
+  stage 22  order 13  dim U(o-1)  3  dim U(o-2)  0  projected eq  3  pivots 10
+  stage 23  order 13  dim U(o-1)  2  dim U(o-2)  0  projected eq  2  pivots 11
+  stage 24  order 14  dim U(o-1)  7  dim U(o-2)  1  projected eq  7  pivots  7
+  stage 25  order 14  dim U(o-1)  6  dim U(o-2)  0  projected eq  6  pivots  8
+  stage 26  order 14  dim U(o-1)  5  dim U(o-2)  0  projected eq  5  pivots  9
+  stage 27  order 14  dim U(o-1)  4  dim U(o-2)  0  projected eq  4  pivots 10
+  stage 28  order 14  dim U(o-1)  3  dim U(o-2)  0  projected eq  3  pivots 11
+  stage 29  order 14  dim U(o-1)  2  dim U(o-2)  0  projected eq  2  pivots 12
+  stage 30  order 14  dim U(o-1)  1  dim U(o-2)  0  projected eq  1  pivots 13
+  chain 0   order 14  dim U(o-1)  7  dim U(o-2)  0  projected eq  7  pivots  8
+  chain 1   order 15  dim U(o-1)  7  dim U(o-2)  0  projected eq  7  pivots  8
+  chain 2   order 15  dim U(o-1)  6  dim U(o-2)  0  projected eq  6  pivots  9
+  chain 3   order 15  dim U(o-1)  5  dim U(o-2)  0  projected eq  5  pivots 10
+  chain 4   order 15  dim U(o-1)  4  dim U(o-2)  0  projected eq  4  pivots 11
+  chain 5   order 15  dim U(o-1)  3  dim U(o-2)  0  projected eq  3  pivots 12
+  chain 6   order 15  dim U(o-1)  2  dim U(o-2)  0  projected eq  2  pivots 13
+  chain 7   order 15  dim U(o-1)  1  dim U(o-2)  0  projected eq  1  pivots 14
+  chain 8   order 15  dim U(o-1)  0  dim U(o-2)  0  projected eq  0  pivots 15
+  chain 9   order 15  dim U(o-1)  0  dim U(o-2)  0  projected eq  0  pivots 15
+max |projected equation| at the stored point (upper bound): 3.30e-51
+columns of Jred: 425  time 4 s
+columns zero up to 1e-100 (not used as pivots): 30 (the f_k(1) columns: E_0 kills U(o-1)) True
+selecting columns (complete pivoting, 50 digits) ...
+numerical rank of the kept rows: 271 of 271  time 74 s
+certificate: m = 271, ||I - X M||_inf <= 9.28e-23, ||X||_inf <= 1.07e+22  ->  M NONSINGULAR on the whole ball (rank Jred >= 271)
+rank Jred = 271 (certified >= on the ball; <= at exact zeros by Lemma D); rank of the own system = 579 + 271 = 850 of 860 equations
+done, 77 s
+	Command being timed: "taskset -c 34 ~/rk_gamesearch/venv/bin/python -B own.py ../repo/moderate/explicit32/data/Y32a_1.json open_Y32a_1.json 90"
+	User time (seconds): 76.59
+	System time (seconds): 0.10
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:16.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 168868
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 41272
+	Voluntary context switches: 1
+	Involuntary context switches: 74
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

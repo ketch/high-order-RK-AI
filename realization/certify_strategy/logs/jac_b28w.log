@@ -1,0 +1,89 @@
+Running as unit: run-r15a0918dca96402fac51835a33b59e2a.scope; invocation ID: 349e96cbf48242b3bf14a9a557630f56
+ hidden parameters [0.6638, 0.2819, 0.7464, -0.1118, 0.2479] quality 0.0124 max|a| 2.7
+file ../moderate/explicit13/data/b28w_1.json order 28 e 13 I 8 new stages 24 orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 13]
+unknowns 303 (d, 8 chain nodes, nodes and moments of the new stages) equations 219 max |residual| at the stored zero 2.92e-62 time of one evaluation 0.4 s
+  stage 1                order  8 dim U(o-1)  2 dim U(o-2)  0 equations  4 node 0.099135986
+  stage 2                order  9 dim U(o-1)  4 dim U(o-2)  1 equations  8 node 0.68394718
+  stage 3                order  9 dim U(o-1)  3 dim U(o-2)  0 equations  6 node 1.0420283
+  stage 4                order  9 dim U(o-1)  2 dim U(o-2)  0 equations  4 node 0.13424498
+  stage 5                order 10 dim U(o-1)  5 dim U(o-2)  1 equations 10 node 0.74033591
+  stage 6                order 10 dim U(o-1)  4 dim U(o-2)  0 equations  8 node 0.8715991
+  stage 7                order 10 dim U(o-1)  3 dim U(o-2)  0 equations  6 node -0.15941266
+  stage 8                order 10 dim U(o-1)  2 dim U(o-2)  0 equations  4 node -0.052500507
+  stage 9                order 11 dim U(o-1)  6 dim U(o-2)  1 equations 12 node 0.31016289
+  stage 10               order 11 dim U(o-1)  5 dim U(o-2)  0 equations 10 node 1.1258125
+  stage 11               order 11 dim U(o-1)  4 dim U(o-2)  0 equations  8 node 1.0872909
+  stage 12               order 11 dim U(o-1)  3 dim U(o-2)  0 equations  6 node 0.60042981
+  stage 13               order 12 dim U(o-1)  7 dim U(o-2)  2 equations 14 node -0.014843471
+  stage 14               order 12 dim U(o-1)  6 dim U(o-2)  1 equations 12 node 0.95834324
+  stage 15               order 12 dim U(o-1)  5 dim U(o-2)  0 equations 10 node 2.3021077
+  stage 16               order 12 dim U(o-1)  4 dim U(o-2)  0 equations  8 node 0.58404287
+  stage 17               order 12 dim U(o-1)  3 dim U(o-2)  0 equations  6 node 0.065538721
+  stage 18               order 13 dim U(o-1)  7 dim U(o-2)  2 equations 14 node 0.012155531
+  stage 19               order 13 dim U(o-1)  6 dim U(o-2)  1 equations 12 node 0.71807027
+  stage 20               order 13 dim U(o-1)  5 dim U(o-2)  0 equations 10 node 1.4284947
+  stage 21               order 13 dim U(o-1)  4 dim U(o-2)  0 equations  8 node 0.0099089425
+  stage 22               order 13 dim U(o-1)  3 dim U(o-2)  0 equations  6 node -0.33581081
+  stage 23               order 13 dim U(o-1)  2 dim U(o-2)  0 equations  4 node 1.7211015
+  stage 24               order 13 dim U(o-1)  1 dim U(o-2)  0 equations  2 node 1.7379358
+  chain 0                order 13 dim U(o-1)  6 dim U(o-2)  0 equations  6 node 0.0
+  chain 1                order 14 dim U(o-1)  6 dim U(o-2)  0 equations  6 node 0.37
+  chain 2                order 14 dim U(o-1)  5 dim U(o-2)  0 equations  5 node 0.83905849
+  chain 3                order 14 dim U(o-1)  4 dim U(o-2)  0 equations  4 node 1.3455267
+  chain 4                order 14 dim U(o-1)  3 dim U(o-2)  0 equations  3 node 0.61159825
+  chain 5                order 14 dim U(o-1)  2 dim U(o-2)  0 equations  2 node 0.98641572
+  chain 6                order 14 dim U(o-1)  1 dim U(o-2)  0 equations  1 node 0.96920719
+  chain 7                order 14 dim U(o-1)  0 dim U(o-2)  0 equations  0 node 0.54111939
+  chain 8                order 14 dim U(o-1)  0 dim U(o-2)  0 equations  0 node 1.3792643
+  U(e) after the chain   order 13 dim U(o-1)  0 dim U(o-2)  0 equations  0 node 0.0
+generic dependencies predicted by (s-y)Jf = J(sf) + J(Jf) - yJf, f in U(o-2) (sum of dim U(o-2)): 9
+gauge directions (scale, older rows): 76 ; unknowns minus gauge: 227
+   column 0 of 303 0 s
+   column 20 of 303 10 s
+   column 40 of 303 20 s
+   column 60 of 303 29 s
+   column 80 of 303 39 s
+   column 100 of 303 48 s
+   column 120 of 303 57 s
+   column 140 of 303 67 s
+   column 160 of 303 77 s
+   column 180 of 303 86 s
+   column 200 of 303 96 s
+   column 220 of 303 105 s
+   column 240 of 303 114 s
+   column 260 of 303 124 s
+   column 280 of 303 134 s
+   column 300 of 303 143 s
+rank profile (new directions per block; threshold 1e-15):
+  stage 1      equations  4 new  4 dependent  0 (dim U(o-2) 0) smallest new 0.00194 largest dropped 0.0
+  stage 2      equations  8 new  7 dependent  1 (dim U(o-2) 1) smallest new 0.00217 largest dropped 3.74e-43
+  stage 3      equations  6 new  6 dependent  0 (dim U(o-2) 0) smallest new 0.00152 largest dropped 0.0
+  stage 4      equations  4 new  4 dependent  0 (dim U(o-2) 0) smallest new 0.00147 largest dropped 0.0
+  stage 5      equations 10 new  9 dependent  1 (dim U(o-2) 1) smallest new 0.000339 largest dropped 6.06e-40
+  stage 6      equations  8 new  8 dependent  0 (dim U(o-2) 0) smallest new 6.83e-6 largest dropped 0.0
+  stage 7      equations  6 new  6 dependent  0 (dim U(o-2) 0) smallest new 0.00394 largest dropped 0.0
+  stage 8      equations  4 new  4 dependent  0 (dim U(o-2) 0) smallest new 0.00505 largest dropped 0.0
+  stage 9      equations 12 new 11 dependent  1 (dim U(o-2) 1) smallest new 0.000454 largest dropped 2.67e-39
+  stage 10     equations 10 new 10 dependent  0 (dim U(o-2) 0) smallest new 6.06e-6 largest dropped 0.0
+  stage 11     equations  8 new  8 dependent  0 (dim U(o-2) 0) smallest new 4.78e-6 largest dropped 0.0
+  stage 12     equations  6 new  6 dependent  0 (dim U(o-2) 0) smallest new 9.99e-7 largest dropped 0.0
+  stage 13     equations 14 new 12 dependent  2 (dim U(o-2) 2) smallest new 1.15e-6 largest dropped 9.92e-33
+  stage 14     equations 12 new 11 dependent  1 (dim U(o-2) 1) smallest new 5.74e-7 largest dropped 5.45e-35
+  stage 15     equations 10 new 10 dependent  0 (dim U(o-2) 0) smallest new 2.85e-7 largest dropped 0.0
+  stage 16     equations  8 new  8 dependent  0 (dim U(o-2) 0) smallest new 1.46e-6 largest dropped 0.0
+  stage 17     equations  6 new  6 dependent  0 (dim U(o-2) 0) smallest new 6.38e-6 largest dropped 0.0
+  stage 18     equations 14 new 12 dependent  2 (dim U(o-2) 2) smallest new 2.18e-5 largest dropped 3.98e-34
+  stage 19     equations 12 new 11 dependent  1 (dim U(o-2) 1) smallest new 8.75e-6 largest dropped 3.21e-35
+  stage 20     equations 10 new 10 dependent  0 (dim U(o-2) 0) smallest new 2.24e-5 largest dropped 0.0
+  stage 21     equations  8 new  8 dependent  0 (dim U(o-2) 0) smallest new 3.91e-7 largest dropped 0.0
+  stage 22     equations  6 new  6 dependent  0 (dim U(o-2) 0) smallest new 1.94e-5 largest dropped 0.0
+  stage 23     equations  4 new  4 dependent  0 (dim U(o-2) 0) smallest new 1.69e-5 largest dropped 0.0
+  stage 24     equations  2 new  2 dependent  0 (dim U(o-2) 0) smallest new 0.331 largest dropped 0.0
+  chain 0      equations  6 new  6 dependent  0 (dim U(o-2) 0) smallest new 5.4e-6 largest dropped 0.0
+  chain 1      equations  6 new  6 dependent  0 (dim U(o-2) 0) smallest new 4.83e-8 largest dropped 0.0
+  chain 2      equations  5 new  5 dependent  0 (dim U(o-2) 0) smallest new 2.26e-10 largest dropped 0.0
+  chain 3      equations  4 new  4 dependent  0 (dim U(o-2) 0) smallest new 2.99e-9 largest dropped 0.0
+  chain 4      equations  3 new  3 dependent  0 (dim U(o-2) 0) smallest new 4.96e-13 largest dropped 0.0
+  chain 5      equations  2 new  2 dependent  0 (dim U(o-2) 0) smallest new 8.49e-12 largest dropped 0.0
+  chain 6      equations  1 new  1 dependent  0 (dim U(o-2) 0) smallest new 6.05e-11 largest dropped 0.0
+equations 219 rank 210 dependent 9 unknowns 303 gauge 76 family dimension n - rank - gauge 17 time 178 s

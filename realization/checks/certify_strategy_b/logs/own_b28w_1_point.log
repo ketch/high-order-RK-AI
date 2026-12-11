@@ -1,0 +1,72 @@
+file ../repo/moderate/explicit13/data/b28w_1.json order 28 e 13 I 8 new stages 24 prec 640 eps point
+opening: dim S_j (span of word pairs) [1, 2, 4, 6, 8, 11, 14, 17, 20, 23, 25, 26, 27, 28, 29]
+opening: dim U(j) from the tableau (words)      [0, 0, 0, 0, 0, 0, 0, 2, 5, 8, 10, 11, 12, 13, 14]
+opening: dim U(j) from the rows of openings.py  [0, 0, 0, 0, 0, 0, 0, 2, 5, 8, 10, 11, 12, 13, 14]
+opening: every bookkeeping row lies in the word span: max relative residual 1.16e-152
+U(e) after the chain: dim 0
+own equations (row-space form): 666; eliminated by certified pivot blocks: 447; projected equations: 219; Lemma D predicts 9 dependent
+  stage 1   order  8  dim U(o-1)  2  dim U(o-2)  0  projected eq  2  pivots  6
+  stage 2   order  9  dim U(o-1)  4  dim U(o-2)  1  projected eq  4  pivots  5
+  stage 3   order  9  dim U(o-1)  3  dim U(o-2)  0  projected eq  3  pivots  6
+  stage 4   order  9  dim U(o-1)  2  dim U(o-2)  0  projected eq  2  pivots  7
+  stage 5   order 10  dim U(o-1)  5  dim U(o-2)  1  projected eq  5  pivots  5
+  stage 6   order 10  dim U(o-1)  4  dim U(o-2)  0  projected eq  4  pivots  6
+  stage 7   order 10  dim U(o-1)  3  dim U(o-2)  0  projected eq  3  pivots  7
+  stage 8   order 10  dim U(o-1)  2  dim U(o-2)  0  projected eq  2  pivots  8
+  stage 9   order 11  dim U(o-1)  6  dim U(o-2)  1  projected eq  6  pivots  5
+  stage 10  order 11  dim U(o-1)  5  dim U(o-2)  0  projected eq  5  pivots  6
+  stage 11  order 11  dim U(o-1)  4  dim U(o-2)  0  projected eq  4  pivots  7
+  stage 12  order 11  dim U(o-1)  3  dim U(o-2)  0  projected eq  3  pivots  8
+  stage 13  order 12  dim U(o-1)  7  dim U(o-2)  2  projected eq  7  pivots  5
+  stage 14  order 12  dim U(o-1)  6  dim U(o-2)  1  projected eq  6  pivots  6
+  stage 15  order 12  dim U(o-1)  5  dim U(o-2)  0  projected eq  5  pivots  7
+  stage 16  order 12  dim U(o-1)  4  dim U(o-2)  0  projected eq  4  pivots  8
+  stage 17  order 12  dim U(o-1)  3  dim U(o-2)  0  projected eq  3  pivots  9
+  stage 18  order 13  dim U(o-1)  7  dim U(o-2)  2  projected eq  7  pivots  6
+  stage 19  order 13  dim U(o-1)  6  dim U(o-2)  1  projected eq  6  pivots  7
+  stage 20  order 13  dim U(o-1)  5  dim U(o-2)  0  projected eq  5  pivots  8
+  stage 21  order 13  dim U(o-1)  4  dim U(o-2)  0  projected eq  4  pivots  9
+  stage 22  order 13  dim U(o-1)  3  dim U(o-2)  0  projected eq  3  pivots 10
+  stage 23  order 13  dim U(o-1)  2  dim U(o-2)  0  projected eq  2  pivots 11
+  stage 24  order 13  dim U(o-1)  1  dim U(o-2)  0  projected eq  1  pivots 12
+  chain 0   order 13  dim U(o-1)  6  dim U(o-2)  0  projected eq  6  pivots  8
+  chain 1   order 14  dim U(o-1)  6  dim U(o-2)  0  projected eq  6  pivots  8
+  chain 2   order 14  dim U(o-1)  5  dim U(o-2)  0  projected eq  5  pivots  9
+  chain 3   order 14  dim U(o-1)  4  dim U(o-2)  0  projected eq  4  pivots 10
+  chain 4   order 14  dim U(o-1)  3  dim U(o-2)  0  projected eq  3  pivots 11
+  chain 5   order 14  dim U(o-1)  2  dim U(o-2)  0  projected eq  2  pivots 12
+  chain 6   order 14  dim U(o-1)  1  dim U(o-2)  0  projected eq  1  pivots 13
+  chain 7   order 14  dim U(o-1)  0  dim U(o-2)  0  projected eq  0  pivots 14
+  chain 8   order 14  dim U(o-1)  0  dim U(o-2)  0  projected eq  0  pivots 14
+max |projected equation| at the stored point (upper bound): 1.74e-126
+columns of Jred: 327  time 3 s
+columns zero up to 1e-100 (not used as pivots): 24 (the f_k(1) columns: E_0 kills U(o-1)) True
+selecting columns (complete pivoting, 50 digits) ...
+numerical rank of the kept rows: 210 of 210  time 29 s
+certificate: m = 210, ||I - X M||_inf <= 3.37e-113, ||X||_inf <= 7.59e+16  ->  M NONSINGULAR on the whole ball (rank Jred >= 210)
+Lemma D rows: max over the 9 rows of max|row - c * kept rows| / max|row| <= 6.72e-124
+rank Jred = 210 (certified >= on the ball; <= at exact zeros by Lemma D); rank of the own system = 447 + 210 = 657 of 666 equations
+done, 30 s
+	Command being timed: "taskset -c 34 ~/rk_gamesearch/venv/bin/python -B own.py ../repo/moderate/explicit13/data/b28w_1.json open_b28w_1.json point"
+	User time (seconds): 30.13
+	System time (seconds): 0.05
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.19
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 86028
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 19593
+	Voluntary context switches: 1
+	Involuntary context switches: 59
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

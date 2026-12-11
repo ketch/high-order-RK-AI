@@ -1,0 +1,95 @@
+## indep_eval.py self-test
+[1, 1, 2, 4, 9, 20, 48, 115]
+e*e = e^2 through order 7: ok
+## test_methods.py
+Butcher (5,5), p = 5: nonzero eliminated residuals per order {1: 0, 2: 0, 3: 0, 4: 0, 5: 0}
+Butcher (5,5), p = 6: nonzero eliminated residuals per order {1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 9}
+s6_p6_eff_p6test_1.txt [full] 21 eliminated equations; max |res| per order: 1:2.3e-143, 2:8.7e-98, 3:1.6e-97, 4:4.6e-98, 5:2.8e-97, 6:3.3e-97; beta vs file: 16 trees, max diff 2.0e-97
+s6_p6_eff_p6test_2.txt [full] 21 eliminated equations; max |res| per order: 1:4.9e-146, 2:4.5e-128, 3:1.8e-127, 4:6.2e-127, 5:7.0e-127, 6:9.4e-127; beta vs file: 16 trees, max diff 6.3e-127
+s6_p6_eff_p6test_3.txt [full] 21 eliminated equations; max |res| per order: 1:7.7e-146, 2:3.8e-146, 3:1.0e-145, 4:2.0e-145, 5:2.2e-145, 6:4.8e-145; beta vs file: 16 trees, max diff 2.1e-145
+s6_p6_eff_p6test_4.txt [full] 21 eliminated equations; max |res| per order: 1:8.8e-145, 2:6.7e-141, 3:5.3e-140, 4:2.4e-140, 5:4.8e-140, 6:6.1e-140; beta vs file: 16 trees, max diff 2.9e-140
+s6_p6_eff_p6test_5.txt [full] 21 eliminated equations; max |res| per order: 1:4.3e-145, 2:2.7e-147, 3:2.5e-145, 4:1.1e-145, 5:3.4e-145, 6:7.9e-145; beta vs file: 16 trees, max diff 2.8e-145
+s6_p6_eff_p6test_6.txt [full] 21 eliminated equations; max |res| per order: 1:1.8e-138, 2:1.8e-95, 3:1.8e-94, 4:1.6e-94, 5:2.4e-94, 6:5.1e-94; beta vs file: 16 trees, max diff 1.5e-94
+s6_p6_eff_p6test_7.txt [full] 21 eliminated equations; max |res| per order: 1:1.1e-134, 2:2.5e-93, 3:2.3e-93, 4:5.6e-93, 5:7.3e-93, 6:2.1e-92; beta vs file: 16 trees, max diff 7.7e-93
+s6_p6_eff_p6test_8.txt [full] 21 eliminated equations; max |res| per order: 1:2.8e-145, 2:5.7e-134, 3:4.2e-131, 4:3.6e-131, 5:5.6e-131, 6:9.7e-131; beta vs file: 16 trees, max diff 4.2e-131
+s8_p7_eff_p7s8A_1.txt [full] 49 eliminated equations; max |res| per order: 1:4.6e-145, 2:4.9e-144, 3:5.6e-145, 4:4.5e-145, 5:3.5e-145, 6:4.6e-144, 7:1.8e-143; beta vs file: 36 trees, max diff 5.7e-144
+s8_p7_eff_p7s8A_3.txt [full] 49 eliminated equations; max |res| per order: 1:5.6e-137, 2:1.1e-93, 3:9.9e-94, 4:6.0e-93, 5:6.8e-93, 6:1.6e-92, 7:2.3e-92; beta vs file: 36 trees, max diff 1.3e-92
+s8_p7_eff_p7s8A_9.txt [full] 49 eliminated equations; max |res| per order: 1:8.2e-146, 2:2.3e-132, 3:3.1e-131, 4:2.2e-131, 5:4.1e-131, 6:5.3e-131, 7:1.3e-130; beta vs file: 36 trees, max diff 4.8e-131
+s7_p7_eff_cat_p7s7C_1.txt [cat] 33 eliminated equations; max |res| per order: 1:5.5e-145, 2:3.1e-113, 3:1.3e-113, 4:4.2e-114, 5:1.3e-113, 6:2.4e-113, 7:4.0e-113; beta vs file: 31 trees, max diff 3.3e-113
+s7_p7_eff_cat_p7s7C_1.txt [full] 49 eliminated equations; max |res| per order: 1:5.5e-145, 2:3.1e-113, 3:1.3e-113, 4:4.2e-114, 5:1.1e-02, 6:1.1e-02, 7:2.0e-02
+s7_p7_eff_cat_p7s7C_2.txt [cat] 33 eliminated equations; max |res| per order: 1:2.5e-145, 2:2.6e-129, 3:3.3e-128, 4:4.6e-128, 5:6.2e-128, 6:1.4e-127, 7:2.6e-127; beta vs file: 31 trees, max diff 1.1e-127
+s7_p7_eff_cat_p7s7C_2.txt [full] 49 eliminated equations; max |res| per order: 1:2.5e-145, 2:2.6e-129, 3:3.3e-128, 4:4.6e-128, 5:4.2e-02, 6:6.7e-02, 7:1.1e-01
+s7_p7_eff_cat_p7s7C_3.txt [cat] 33 eliminated equations; max |res| per order: 1:4.9e-145, 2:1.2e-123, 3:3.4e-123, 4:5.6e-123, 5:5.7e-123, 6:1.0e-122, 7:2.4e-122; beta vs file: 31 trees, max diff 6.0e-123
+s7_p7_eff_cat_p7s7C_3.txt [full] 49 eliminated equations; max |res| per order: 1:4.9e-145, 2:1.2e-123, 3:3.4e-123, 4:5.6e-123, 5:5.8e-02, 6:5.8e-02, 7:1.1e-01
+## compare_ms.py
+elim_s5_p6.ms: 14 unknowns, 20 polynomials, P = 2147483629, beta eliminated
+  point 0: all 20 polynomials match distinct residuals; independent residuals not in the file: 0
+  polynomials per order: {2: 1, 3: 1, 4: 2, 5: 5, 6: 11}
+  point 1: same tree mapping reproduces all values: True
+  point 2: same tree mapping reproduces all values: True
+elim_s6_p6.ms: 20 unknowns, 20 polynomials, P = 2147483629, beta eliminated
+  point 0: all 20 polynomials match distinct residuals; independent residuals not in the file: 0
+  polynomials per order: {2: 1, 3: 1, 4: 2, 5: 5, 6: 11}
+  point 1: same tree mapping reproduces all values: True
+  point 2: same tree mapping reproduces all values: True
+sys_s4_p5.ms: 17 unknowns, 17 polynomials, P = 2147483629, beta kept
+  point 0: 7 polynomials vanish (pivot rows / zero residuals)
+  point 0: all 10 polynomials match distinct residuals; independent residuals not in the file: 0
+  polynomials per order: {1: 1, 2: 1, 3: 1, 4: 2, 5: 5}
+  point 1: 7 polynomials vanish (pivot rows / zero residuals)
+  point 1: same tree mapping reproduces all values: True
+  point 2: 7 polynomials vanish (pivot rows / zero residuals)
+  point 2: same tree mapping reproduces all values: True
+sys_s5_p6.ms: 31 unknowns, 37 polynomials, P = 2147483629, beta kept
+  point 0: 16 polynomials vanish (pivot rows / zero residuals)
+  point 0: all 21 polynomials match distinct residuals; independent residuals not in the file: 0
+  polynomials per order: {1: 1, 2: 1, 3: 1, 4: 2, 5: 5, 6: 11}
+  point 1: 16 polynomials vanish (pivot rows / zero residuals)
+  point 1: same tree mapping reproduces all values: True
+  point 2: 16 polynomials vanish (pivot rows / zero residuals)
+  point 2: same tree mapping reproduces all values: True
+elim_s7_p7.ms: 27 unknowns, 48 polynomials, P = 2147483629, beta eliminated
+  point 0: all 48 polynomials match distinct residuals; independent residuals not in the file: 0
+  polynomials per order: {2: 1, 3: 1, 4: 2, 5: 5, 6: 11, 7: 28}
+  point 1: same tree mapping reproduces all values: True
+  point 2: same tree mapping reproduces all values: True
+  point 3: same tree mapping reproduces all values: True
+elim_s7_p7_d1.ms: 27 unknowns, 55 polynomials, P = 2147483629, beta eliminated
+  point 0: all 55 polynomials match distinct residuals; independent residuals not in the file: 0
+  polynomials per order: {2: 1, 3: 1, 4: 2, 5: 5, 6: 11, 7: 28, 'd1': 7}
+  point 1: same tree mapping reproduces all values: True
+  point 2: same tree mapping reproduces all values: True
+elim_s7_p7_d1_P65521.ms: 27 unknowns, 55 polynomials, P = 65521, beta eliminated
+  point 0: all 55 polynomials match distinct residuals; independent residuals not in the file: 0
+  polynomials per order: {2: 1, 3: 1, 4: 2, 5: 5, 6: 11, 7: 28, 'd1': 7}
+  point 1: same tree mapping reproduces all values: True
+  point 2: same tree mapping reproduces all values: True
+elim_s7_p7_lin.ms: 27 unknowns, 32 polynomials, P = 2147483629, beta eliminated
+  point 0: all 32 polynomials match distinct residuals; independent residuals not in the file: 0
+  polynomials per order: {2: 1, 3: 1, 4: 2, 5: 4, 6: 8, 7: 16}
+  point 1: same tree mapping reproduces all values: True
+  point 2: same tree mapping reproduces all values: True
+sys_s7_p7_d1.ms: 64 unknowns, 92 polynomials, P = 2147483629, beta kept
+  point 0: 36 polynomials vanish (pivot rows / zero residuals)
+  point 0: all 56 polynomials match distinct residuals; independent residuals not in the file: 0
+  polynomials per order: {1: 1, 2: 1, 3: 1, 4: 2, 5: 5, 6: 11, 7: 28, 'd1': 7}
+  point 1: 36 polynomials vanish (pivot rows / zero residuals)
+  point 1: same tree mapping reproduces all values: True
+## qq_subst.py
+elim_s5_p6.ms: the QQ system (20 polynomials) reduces mod P to the file, term by term
+elim_s6_p6.ms: the QQ system (20 polynomials) reduces mod P to the file, term by term
+  at s6_p6_eff_p6test_1.txt: max |value| over 20 polynomials = 3.3e-97
+  at s6_p6_eff_p6test_2.txt: max |value| over 20 polynomials = 9.4e-127
+  at s6_p6_eff_p6test_3.txt: max |value| over 20 polynomials = 4.8e-145
+  at s6_p6_eff_p6test_4.txt: max |value| over 20 polynomials = 6.1e-140
+  at s6_p6_eff_p6test_5.txt: max |value| over 20 polynomials = 7.9e-145
+  at s6_p6_eff_p6test_6.txt: max |value| over 20 polynomials = 5.1e-94
+  at s6_p6_eff_p6test_7.txt: max |value| over 20 polynomials = 2.1e-92
+  at s6_p6_eff_p6test_8.txt: max |value| over 20 polynomials = 9.7e-131
+elim_s7_p7_lin.ms: the QQ system (32 polynomials) reduces mod P to the file, term by term
+  at s7_p7_eff_cat_p7s7C_1.txt: max |value| over 32 polynomials = 4.0e-113
+  at s7_p7_eff_cat_p7s7C_2.txt: max |value| over 32 polynomials = 2.6e-127
+  at s7_p7_eff_cat_p7s7C_3.txt: max |value| over 32 polynomials = 2.4e-122
+elim_s7_p7.ms: the QQ system (48 polynomials) reduces mod P to the file, term by term
+elim_s7_p7_d1.ms: the QQ system (55 polynomials) reduces mod P to the file, term by term
+elim_s7_p7_d1_P65521.ms: the QQ system (55 polynomials) reduces mod P to the file, term by term

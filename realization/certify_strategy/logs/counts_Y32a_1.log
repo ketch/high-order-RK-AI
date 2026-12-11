@@ -1,0 +1,46 @@
+ hidden parameters [-0.1782, 0.9334, 0.1743, -0.0358, 0.7372] quality 0.0112 max|a| 4.0
+file ../moderate/explicit32/data/Y32a_1.json order 32 e 14 I 9 new stages 30 orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14]
+unknowns 395 (d, 9 chain nodes, nodes and moments of the new stages) equations 281 max |residual| at the stored zero 3.51e-48 time of one evaluation 0.3 s
+  stage 1                order  8 dim U(o-1)  2 dim U(o-2)  0 equations  4 node 0.05981218
+  stage 2                order  9 dim U(o-1)  4 dim U(o-2)  1 equations  8 node 0.64172178
+  stage 3                order  9 dim U(o-1)  3 dim U(o-2)  0 equations  6 node 1.6050548
+  stage 4                order  9 dim U(o-1)  2 dim U(o-2)  0 equations  4 node -0.73810007
+  stage 5                order 10 dim U(o-1)  5 dim U(o-2)  1 equations 10 node 0.62592927
+  stage 6                order 10 dim U(o-1)  4 dim U(o-2)  0 equations  8 node 1.1476934
+  stage 7                order 10 dim U(o-1)  3 dim U(o-2)  0 equations  6 node -0.049569853
+  stage 8                order 10 dim U(o-1)  2 dim U(o-2)  0 equations  4 node 0.087071226
+  stage 9                order 11 dim U(o-1)  6 dim U(o-2)  1 equations 12 node 0.25337202
+  stage 10               order 11 dim U(o-1)  5 dim U(o-2)  0 equations 10 node 0.42833517
+  stage 11               order 11 dim U(o-1)  4 dim U(o-2)  0 equations  8 node 0.51886471
+  stage 12               order 11 dim U(o-1)  3 dim U(o-2)  0 equations  6 node 0.45471858
+  stage 13               order 12 dim U(o-1)  7 dim U(o-2)  2 equations 14 node 0.0077009285
+  stage 14               order 12 dim U(o-1)  6 dim U(o-2)  1 equations 12 node 0.52698647
+  stage 15               order 12 dim U(o-1)  5 dim U(o-2)  0 equations 10 node 1.3822935
+  stage 16               order 12 dim U(o-1)  4 dim U(o-2)  0 equations  8 node 0.80740411
+  stage 17               order 12 dim U(o-1)  3 dim U(o-2)  0 equations  6 node 0.021323271
+  stage 18               order 13 dim U(o-1)  7 dim U(o-2)  2 equations 14 node -0.14039939
+  stage 19               order 13 dim U(o-1)  6 dim U(o-2)  1 equations 12 node 0.17241578
+  stage 20               order 13 dim U(o-1)  5 dim U(o-2)  0 equations 10 node 0.11253345
+  stage 21               order 13 dim U(o-1)  4 dim U(o-2)  0 equations  8 node 0.028036421
+  stage 22               order 13 dim U(o-1)  3 dim U(o-2)  0 equations  6 node 0.27986056
+  stage 23               order 13 dim U(o-1)  2 dim U(o-2)  0 equations  4 node -1.0452115
+  stage 24               order 14 dim U(o-1)  7 dim U(o-2)  1 equations 14 node -0.29174347
+  stage 25               order 14 dim U(o-1)  6 dim U(o-2)  0 equations 12 node 0.043937732
+  stage 26               order 14 dim U(o-1)  5 dim U(o-2)  0 equations 10 node -0.0074042461
+  stage 27               order 14 dim U(o-1)  4 dim U(o-2)  0 equations  8 node -0.052020597
+  stage 28               order 14 dim U(o-1)  3 dim U(o-2)  0 equations  6 node -0.053776369
+  stage 29               order 14 dim U(o-1)  2 dim U(o-2)  0 equations  4 node 1.5193136
+  stage 30               order 14 dim U(o-1)  1 dim U(o-2)  0 equations  2 node 1.5443406
+  chain 0                order 14 dim U(o-1)  7 dim U(o-2)  0 equations  7 node 0.0
+  chain 1                order 15 dim U(o-1)  7 dim U(o-2)  0 equations  7 node 0.37
+  chain 2                order 15 dim U(o-1)  6 dim U(o-2)  0 equations  6 node 0.61013898
+  chain 3                order 15 dim U(o-1)  5 dim U(o-2)  0 equations  5 node -0.14341655
+  chain 4                order 15 dim U(o-1)  4 dim U(o-2)  0 equations  4 node 0.21546054
+  chain 5                order 15 dim U(o-1)  3 dim U(o-2)  0 equations  3 node 0.57802348
+  chain 6                order 15 dim U(o-1)  2 dim U(o-2)  0 equations  2 node 0.38611336
+  chain 7                order 15 dim U(o-1)  1 dim U(o-2)  0 equations  1 node 0.57418447
+  chain 8                order 15 dim U(o-1)  0 dim U(o-2)  0 equations  0 node 1.2028811
+  chain 9                order 15 dim U(o-1)  0 dim U(o-2)  0 equations  0 node 0.83974939
+  U(e) after the chain   order 14 dim U(o-1)  0 dim U(o-2)  0 equations  0 node 0.0
+generic dependencies predicted by (s-y)Jf = J(sf) + J(Jf) - yJf, f in U(o-2) (sum of dim U(o-2)): 10
+gauge directions (scale, older rows): 97 ; unknowns minus gauge: 298
