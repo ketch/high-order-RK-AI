@@ -1,0 +1,9 @@
+Lemma 3.1: 300 random tableaux, violations 0
+Lemma 3.2 (eta = 1): 60 tableaux, r in F_{l+1} failures 0, stages checked 237, r_i != -c_i^(l+1)/(l+1)! or 0: 0
+  generalized example A=[[0,0,0],[1,0,0],[1,-1,0]], C=diag(0,1,1), eta=(1,1,0): A eta = C eta, levels [0, 1, 2] ; stage 3: level 2, c_3 = 1, r = A^3 eta - C^3 eta/6 = [0, -1/6, 0] (r_3 = 0 because eta_3 = 0); r in F_3: True ; F_3 basis: [[0, -1/2, -1], [0, 0, 1/2]]
+Lemma 3.3: 40 random tableaux (32 with dim U < s): column construction OK in 40, row construction OK in 40; chain levels of the new A violate n'_j <= n_j in 1
+  hand-made 4-stage example: a random adapted eigenbasis gives longest-chain level sizes that exceed n_j: True
+  explicit choice P = [e1, e2, e3 + e4/2, e3] (grading 0,1,2,2): A' = [[0, 0, 0, 0], [1/2, 0, 0, 0], [1, 1, 0, 0], [-1, 0, 0, 0]] longest-chain levels [0, 1, 2, 1]
+Lemma 3.6: p = 4..11, all (a, j): every fully known block (rows: a letters A, <= Du letters C; columns: j letters A, <= Dw letters C; Du + Dw = e) has rank <= min(Du, Dw) + 1 <= floor(e/2) + 1; cases 276, bound attained in 276
+  e = 2 example: b u w 1 = r(s+1)/((m+1)(m+2)) / m! for all a, j <= 3 (rank-1 product form): True
+lemmas exit 0

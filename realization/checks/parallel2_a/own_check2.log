@@ -1,0 +1,171 @@
+== s11_p8_d8_w1112131_k104.txt: s=11 depth=8 level sizes=[1, 1, 1, 1, 2, 1, 3, 1] levels same for thresholds 1e-60..1e-20: True; listed entries = full level mask: True
+   least processors for a schedule in 8 steps: 3 (one schedule's widths [1, 1, 1, 1, 2, 1, 3, 1])
+   max|a_ij| 6.186  max|b_i| 0.2535  c = ['0.0', '0.25', '0.25', '1.0', '0.558', '0.192', '1.0', '0.8378', '0.05734', '0.4368', '1.0']
+   smallest same-level row distance 0.524 (stages 5,6, level 4, node gap 0.366)
+   |b_i| < 1e-40 at stages [2, 3, 4, 7]; stages with b = 0 and zero column (unused): []
+   order  1:    1 trees, max residual   3.0e-78;   1 caterpillar trees, max residual 3.0e-78
+   order  2:    1 trees, max residual  5.19e-78;   1 caterpillar trees, max residual 5.19e-78
+   order  3:    2 trees, max residual   1.9e-77;   2 caterpillar trees, max residual 1.9e-77
+   order  4:    4 trees, max residual  3.35e-77;   4 caterpillar trees, max residual 3.35e-77
+   order  5:    9 trees, max residual  6.35e-77;   8 caterpillar trees, max residual 5.43e-77
+   order  6:   20 trees, max residual  1.04e-76;  16 caterpillar trees, max residual 1.04e-76
+   order  7:   48 trees, max residual  2.38e-76;  32 caterpillar trees, max residual 2.38e-76
+   order  8:  115 trees, max residual  4.77e-76;  64 caterpillar trees, max residual 4.77e-76
+   order  9:  286 trees, max residual      1.54; 128 caterpillar trees, max residual 1.25
+== s11_p8_d8_w1112131_k42.txt: s=11 depth=8 level sizes=[1, 1, 1, 1, 2, 1, 3, 1] levels same for thresholds 1e-60..1e-20: True; listed entries = full level mask: True
+   least processors for a schedule in 8 steps: 3 (one schedule's widths [1, 1, 1, 1, 2, 1, 3, 1])
+   max|a_ij| 42.8  max|b_i| 0.5461  c = ['0.0', '0.3059', '0.25', '1.0', '0.5714', '0.1429', '1.0', '0.7951', '0.6867', '-0.07924', '1.0']
+   smallest same-level row distance 0.358 (stages 8,9, level 6, node gap 0.108)
+   |b_i| < 1e-40 at stages [2]; stages with b = 0 and zero column (unused): []
+   order  1:    1 trees, max residual  5.24e-78;   1 caterpillar trees, max residual 5.24e-78
+   order  2:    1 trees, max residual  6.56e-77;   1 caterpillar trees, max residual 6.56e-77
+   order  3:    2 trees, max residual   1.4e-76;   2 caterpillar trees, max residual 1.4e-76
+   order  4:    4 trees, max residual  2.02e-76;   4 caterpillar trees, max residual 2.02e-76
+   order  5:    9 trees, max residual  2.44e-76;   8 caterpillar trees, max residual 2.44e-76
+   order  6:   20 trees, max residual  3.41e-76;  16 caterpillar trees, max residual 3.41e-76
+   order  7:   48 trees, max residual  5.74e-76;  32 caterpillar trees, max residual 5.74e-76
+   order  8:  115 trees, max residual   1.5e-75;  64 caterpillar trees, max residual 1.5e-75
+   order  9:  286 trees, max residual      1.36; 128 caterpillar trees, max residual 1.25
+== s11_p8_d8_w2111131_k8.txt: s=11 depth=8 level sizes=[1, 2, 1, 1, 1, 1, 3, 1] levels same for thresholds 1e-60..1e-20: True; listed entries = full level mask: True
+   least processors for a schedule in 8 steps: 3 (one schedule's widths [1, 2, 1, 1, 1, 1, 3, 1])
+   max|a_ij| 275.8  max|b_i| 0.781  c = ['0.0', '-0.2848', '0.09513', '-1.0e-79', '0.192', '0.558', '1.0', '0.5133', '0.816', '0.3377', '1.0']
+   smallest same-level row distance 0.38 (stages 2,3, level 1, node gap 0.38)
+   |b_i| < 1e-40 at stages [2, 3, 4]; stages with b = 0 and zero column (unused): []
+   order  1:    1 trees, max residual   4.6e-78;   1 caterpillar trees, max residual 4.6e-78
+   order  2:    1 trees, max residual  1.06e-76;   1 caterpillar trees, max residual 1.06e-76
+   order  3:    2 trees, max residual  2.14e-76;   2 caterpillar trees, max residual 2.14e-76
+   order  4:    4 trees, max residual  2.95e-76;   4 caterpillar trees, max residual 2.95e-76
+   order  5:    9 trees, max residual  5.02e-76;   8 caterpillar trees, max residual 3.36e-76
+   order  6:   20 trees, max residual  6.97e-76;  16 caterpillar trees, max residual 6.97e-76
+   order  7:   48 trees, max residual  1.72e-75;  32 caterpillar trees, max residual 1.72e-75
+   order  8:  115 trees, max residual  3.58e-75;  64 caterpillar trees, max residual 3.58e-75
+   order  9:  286 trees, max residual      1.24; 128 caterpillar trees, max residual 1.24
+== s11_p8lin_d8_w2112121_k42.txt: s=11 depth=8 level sizes=[1, 2, 1, 1, 2, 1, 2, 1] levels same for thresholds 1e-60..1e-20: True; listed entries = full level mask: True
+   least processors for a schedule in 8 steps: 2 (one schedule's widths [1, 2, 1, 1, 2, 1, 2, 1])
+   max|a_ij| 11.81  max|b_i| 0.3054  c = ['0.0', '0.6852', '0.1621', '-4.2e-76', '0.4591', '0.8483', '0.5698', '1.0', '0.9026', '0.5673', '1.0']
+   smallest same-level row distance 0.523 (stages 2,3, level 1, node gap 0.523)
+   |b_i| < 1e-40 at stages []; stages with b = 0 and zero column (unused): []
+   order  1:    1 trees, max residual   5.5e-79;   1 caterpillar trees, max residual 5.5e-79
+   order  2:    1 trees, max residual  4.96e-78;   1 caterpillar trees, max residual 4.96e-78
+   order  3:    2 trees, max residual  3.38e-77;   2 caterpillar trees, max residual 3.38e-77
+   order  4:    4 trees, max residual  4.68e-77;   4 caterpillar trees, max residual 4.68e-77
+   order  5:    9 trees, max residual      11.0;   8 caterpillar trees, max residual 4.91e-77
+   order  6:   20 trees, max residual      12.2;  16 caterpillar trees, max residual 1.75e-76
+   order  7:   48 trees, max residual      20.1;  32 caterpillar trees, max residual 4.52e-76
+   order  8:  115 trees, max residual      78.3;  64 caterpillar trees, max residual 8.0e-76
+   order  9:  286 trees, max residual     447.0; 128 caterpillar trees, max residual 1.0
+== s11_p8lin_d8_w2122111_k51.txt: s=11 depth=8 level sizes=[1, 2, 1, 2, 2, 1, 1, 1] levels same for thresholds 1e-60..1e-20: True; listed entries = full level mask: True
+   least processors for a schedule in 8 steps: 2 (one schedule's widths [1, 2, 1, 2, 2, 1, 1, 1])
+   max|a_ij| 18.97  max|b_i| 2.859  c = ['0.0', '0.1746', '0.7861', '-5.9e-77', '0.3519', '0.4357', '0.6471', '0.8674', '0.6051', '0.9992', '1.0']
+   smallest same-level row distance 0.612 (stages 2,3, level 1, node gap 0.612)
+   |b_i| < 1e-40 at stages []; stages with b = 0 and zero column (unused): []
+   order  1:    1 trees, max residual   2.9e-78;   1 caterpillar trees, max residual 2.9e-78
+   order  2:    1 trees, max residual  6.02e-77;   1 caterpillar trees, max residual 6.02e-77
+   order  3:    2 trees, max residual   2.3e-76;   2 caterpillar trees, max residual 2.3e-76
+   order  4:    4 trees, max residual  4.08e-76;   4 caterpillar trees, max residual 4.08e-76
+   order  5:    9 trees, max residual      6.05;   8 caterpillar trees, max residual 6.86e-76
+   order  6:   20 trees, max residual      10.2;  16 caterpillar trees, max residual 1.06e-75
+   order  7:   48 trees, max residual      66.3;  32 caterpillar trees, max residual 1.75e-75
+   order  8:  115 trees, max residual     241.0;  64 caterpillar trees, max residual 4.78e-75
+   order  9:  286 trees, max residual     887.0; 128 caterpillar trees, max residual 1.0
+== s12_p8_d8_w1122221_k27.txt: s=12 depth=8 level sizes=[1, 1, 1, 2, 2, 2, 2, 1] levels same for thresholds 1e-60..1e-20: True; listed entries = full level mask: True
+   least processors for a schedule in 8 steps: 2 (one schedule's widths [1, 1, 1, 2, 2, 2, 2, 1])
+   max|a_ij| 6.445  max|b_i| 2.292  c = ['0.0', '0.01089', '0.25', '-0.06366', '-0.1781', '0.5202', '0.02145', '0.5822', '0.696', '0.07919', '0.8459', '1.0']
+   smallest same-level row distance 3.7 (stages 6,7, level 4, node gap 0.499)
+   |b_i| < 1e-40 at stages [2]; stages with b = 0 and zero column (unused): []
+   order  1:    1 trees, max residual  1.75e-77;   1 caterpillar trees, max residual 1.75e-77
+   order  2:    1 trees, max residual  2.73e-76;   1 caterpillar trees, max residual 2.73e-76
+   order  3:    2 trees, max residual  3.89e-76;   2 caterpillar trees, max residual 3.89e-76
+   order  4:    4 trees, max residual  7.13e-76;   4 caterpillar trees, max residual 7.13e-76
+   order  5:    9 trees, max residual  1.17e-75;   8 caterpillar trees, max residual 1.17e-75
+   order  6:   20 trees, max residual  1.88e-75;  16 caterpillar trees, max residual 1.88e-75
+   order  7:   48 trees, max residual  2.27e-75;  32 caterpillar trees, max residual 2.27e-75
+   order  8:  115 trees, max residual  2.79e-75;  64 caterpillar trees, max residual 2.45e-75
+   order  9:  286 trees, max residual      1.57; 128 caterpillar trees, max residual 1.57
+== s12_p8_d8_w2112221_k47.txt: s=12 depth=8 level sizes=[1, 2, 1, 1, 2, 2, 2, 1] levels same for thresholds 1e-60..1e-20: True; listed entries = full level mask: True
+   least processors for a schedule in 8 steps: 2 (one schedule's widths [1, 2, 1, 1, 2, 2, 2, 1])
+   max|a_ij| 4.856  max|b_i| 0.2704  c = ['0.0', '0.3253', '0.1195', '7.0e-77', '0.1519', '0.5523', '0.1718', '0.4996', '0.8216', '0.8388', '0.4757', '1.0']
+   smallest same-level row distance 0.206 (stages 2,3, level 1, node gap 0.206)
+   |b_i| < 1e-40 at stages [2, 3, 4, 5]; stages with b = 0 and zero column (unused): []
+   order  1:    1 trees, max residual   2.0e-78;   1 caterpillar trees, max residual 2.0e-78
+   order  2:    1 trees, max residual  1.49e-77;   1 caterpillar trees, max residual 1.49e-77
+   order  3:    2 trees, max residual  2.04e-77;   2 caterpillar trees, max residual 2.04e-77
+   order  4:    4 trees, max residual   3.6e-77;   4 caterpillar trees, max residual 3.6e-77
+   order  5:    9 trees, max residual  4.94e-77;   8 caterpillar trees, max residual 4.94e-77
+   order  6:   20 trees, max residual  1.35e-76;  16 caterpillar trees, max residual 1.35e-76
+   order  7:   48 trees, max residual   2.6e-76;  32 caterpillar trees, max residual 2.6e-76
+   order  8:  115 trees, max residual  3.92e-76;  64 caterpillar trees, max residual 3.92e-76
+   order  9:  286 trees, max residual      3.41; 128 caterpillar trees, max residual 1.0
+== s12_p8_d8_w2122121_k85.txt: s=12 depth=8 level sizes=[1, 2, 1, 2, 2, 1, 2, 1] levels same for thresholds 1e-60..1e-20: True; listed entries = full level mask: True
+   least processors for a schedule in 8 steps: 2 (one schedule's widths [1, 2, 1, 2, 2, 1, 2, 1])
+   max|a_ij| 3.488  max|b_i| 0.8741  c = ['0.0', '0.4037', '0.1135', '-4.0e-78', '0.5886', '0.1717', '0.1098', '0.8487', '0.6343', '0.5399', '0.8747', '1.0']
+   smallest same-level row distance 0.29 (stages 2,3, level 1, node gap 0.29)
+   |b_i| < 1e-40 at stages [2, 3, 4]; stages with b = 0 and zero column (unused): []
+   order  1:    1 trees, max residual   9.0e-78;   1 caterpillar trees, max residual 9.0e-78
+   order  2:    1 trees, max residual  8.07e-78;   1 caterpillar trees, max residual 8.07e-78
+   order  3:    2 trees, max residual  2.09e-77;   2 caterpillar trees, max residual 2.09e-77
+   order  4:    4 trees, max residual   7.6e-77;   4 caterpillar trees, max residual 7.6e-77
+   order  5:    9 trees, max residual  1.83e-76;   8 caterpillar trees, max residual 1.83e-76
+   order  6:   20 trees, max residual  3.27e-76;  16 caterpillar trees, max residual 3.27e-76
+   order  7:   48 trees, max residual   4.3e-76;  32 caterpillar trees, max residual 4.3e-76
+   order  8:  115 trees, max residual  5.07e-76;  64 caterpillar trees, max residual 4.82e-76
+   order  9:  286 trees, max residual      1.06; 128 caterpillar trees, max residual 1.06
+== s12_p8_d8_w2122211_k7.txt: s=12 depth=8 level sizes=[1, 2, 1, 2, 2, 2, 1, 1] levels same for thresholds 1e-60..1e-20: True; listed entries = full level mask: True
+   least processors for a schedule in 8 steps: 2 (one schedule's widths [1, 2, 1, 2, 2, 2, 1, 1])
+   max|a_ij| 8.201  max|b_i| 0.3809  c = ['0.0', '0.1225', '0.3304', '-4.0e-78', '0.1716', '0.6127', '0.8307', '0.4985', '0.5832', '0.8314', '0.8318', '1.0']
+   smallest same-level row distance 0.208 (stages 2,3, level 1, node gap 0.208)
+   |b_i| < 1e-40 at stages [2, 3, 4]; stages with b = 0 and zero column (unused): []
+   order  1:    1 trees, max residual   1.1e-77;   1 caterpillar trees, max residual 1.1e-77
+   order  2:    1 trees, max residual   6.1e-78;   1 caterpillar trees, max residual 6.1e-78
+   order  3:    2 trees, max residual  2.49e-77;   2 caterpillar trees, max residual 2.49e-77
+   order  4:    4 trees, max residual  5.24e-77;   4 caterpillar trees, max residual 5.24e-77
+   order  5:    9 trees, max residual  7.77e-77;   8 caterpillar trees, max residual 7.77e-77
+   order  6:   20 trees, max residual  1.13e-76;  16 caterpillar trees, max residual 1.13e-76
+   order  7:   48 trees, max residual  1.57e-76;  32 caterpillar trees, max residual 1.57e-76
+   order  8:  115 trees, max residual   2.1e-76;  64 caterpillar trees, max residual 2.1e-76
+   order  9:  286 trees, max residual       1.0; 128 caterpillar trees, max residual 1.0
+== s25_p9_d9_w33333333_k120.txt: s=25 depth=9 level sizes=[1, 3, 3, 3, 3, 3, 3, 3, 3] levels same for thresholds 1e-60..1e-20: True; listed entries = full level mask: True
+   least processors for a schedule in 9 steps: 3 (one schedule's widths [1, 3, 3, 3, 3, 3, 3, 3, 3])
+   max|a_ij| 4.567  max|b_i| 1.37  c = ['0.0', '0.6409', '0.6418', '0.4707', '-5.0e-62', '0.1969', '0.07101', '0.4701', '0.1768', '0.1525', '0.1289', '0.5052', '0.6061', '0.4958', '0.537', '0.1438', '0.8438', '0.8633', '0.9864', '0.8762', '-0.547', '0.955', '1.0', '1.0', '1.0']
+   close pair: stages 2,3 (level 1) node gap 0.000917, row distance 0.000917, b = 1.3311, -1.303
+   close pair: stages 9,10 (level 3) node gap 0.0243, row distance 0.503, b = -1.2564, 0.13497
+   close pair: stages 14,15 (level 5) node gap 0.0412, row distance 1.74, b = -0.011046, 0.055929
+   close pair: stages 17,18 (level 6) node gap 0.0196, row distance 2.67, b = -0.42946, 0.30467
+   close pair: stages 23,24 (level 8) node gap 4.0e-62, row distance 3.11, b = 0.26429, -0.24263
+   close pair: stages 23,25 (level 8) node gap 3.2e-62, row distance 2.3, b = 0.26429, 0.38425
+   close pair: stages 24,25 (level 8) node gap 8.0e-63, row distance 2.29, b = -0.24263, 0.38425
+   smallest same-level row distance 0.000917 (stages 2,3, level 1, node gap 0.000917)
+   |b_i| < 1e-40 at stages []; stages with b = 0 and zero column (unused): []
+   order  1:    1 trees, max residual  8.81e-61;   1 caterpillar trees, max residual 8.81e-61
+   order  2:    1 trees, max residual  7.71e-61;   1 caterpillar trees, max residual 7.71e-61
+   order  3:    2 trees, max residual  3.06e-60;   2 caterpillar trees, max residual 3.06e-60
+   order  4:    4 trees, max residual  5.99e-60;   4 caterpillar trees, max residual 5.99e-60
+   order  5:    9 trees, max residual  9.36e-60;   8 caterpillar trees, max residual 9.36e-60
+   order  6:   20 trees, max residual   1.3e-59;  16 caterpillar trees, max residual 1.3e-59
+   order  7:   48 trees, max residual  1.69e-59;  32 caterpillar trees, max residual 1.69e-59
+   order  8:  115 trees, max residual   2.1e-59;  64 caterpillar trees, max residual 2.1e-59
+   order  9:  286 trees, max residual  3.79e-59; 128 caterpillar trees, max residual 3.79e-59
+   order 10:  719 trees, max residual      1.42; 256 caterpillar trees, max residual 1.39
+== s25_p9_d9_w33333333_k135.txt: s=25 depth=9 level sizes=[1, 3, 3, 3, 3, 3, 3, 3, 3] levels same for thresholds 1e-60..1e-20: True; listed entries = full level mask: True
+   least processors for a schedule in 9 steps: 3 (one schedule's widths [1, 3, 3, 3, 3, 3, 3, 3, 3])
+   max|a_ij| 1.536  max|b_i| 24.05  c = ['0.0', '0.3653', '0.3653', '0.05645', '0.461', '0.2868', '0.1485', '0.2745', '0.4619', '0.1987', '0.6065', '0.4738', '0.6162', '0.6543', '0.9322', '0.5971', '0.6721', '0.4655', '0.8412', '0.8616', '0.9097', '0.8707', '1.0', '1.0', '1.0']
+   close pair: stages 2,3 (level 1) node gap 0.0, row distance 0.0, b = 24.053, -24.053
+   close pair: stages 11,13 (level 4) node gap 0.00967, row distance 0.608, b = 0.22862, -0.29489
+   close pair: stages 20,21 (level 7) node gap 0.048, row distance 0.942, b = -0.28628, -0.26944
+   close pair: stages 20,22 (level 7) node gap 0.00902, row distance 0.764, b = -0.28628, 0.41645
+   close pair: stages 21,22 (level 7) node gap 0.039, row distance 0.777, b = -0.26944, 0.41645
+   close pair: stages 23,24 (level 8) node gap 1.5e-62, row distance 0.521, b = -0.15205, 0.10798
+   close pair: stages 23,25 (level 8) node gap 5.84e-62, row distance 0.866, b = -0.15205, 0.057843
+   close pair: stages 24,25 (level 8) node gap 4.34e-62, row distance 0.881, b = 0.10798, 0.057843
+   smallest same-level row distance 0.0 (stages 2,3, level 1, node gap 0.0)
+   |b_i| < 1e-40 at stages [4, 5]; stages with b = 0 and zero column (unused): []
+   order  1:    1 trees, max residual   4.0e-62;   1 caterpillar trees, max residual 4.0e-62
+   order  2:    1 trees, max residual  5.62e-61;   1 caterpillar trees, max residual 5.62e-61
+   order  3:    2 trees, max residual  9.43e-61;   2 caterpillar trees, max residual 9.43e-61
+   order  4:    4 trees, max residual   1.2e-60;   4 caterpillar trees, max residual 1.2e-60
+   order  5:    9 trees, max residual  1.52e-60;   8 caterpillar trees, max residual 1.39e-60
+   order  6:   20 trees, max residual  1.67e-60;  16 caterpillar trees, max residual 1.57e-60
+   order  7:   48 trees, max residual  2.11e-60;  32 caterpillar trees, max residual 2.04e-60
+   order  8:  115 trees, max residual  3.78e-60;  64 caterpillar trees, max residual 2.52e-60
+   order  9:  286 trees, max residual  8.13e-60; 128 caterpillar trees, max residual 3.23e-60
+   order 10:  719 trees, max residual       1.0; 256 caterpillar trees, max residual 1.0

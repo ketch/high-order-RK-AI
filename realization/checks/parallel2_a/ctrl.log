@@ -1,0 +1,217 @@
+### (b) depth 9, 2 processors
+== ~/rk_parallel2/lin9/sol_p9_lin_w22222222_geo_nodes_b0_seed1_k131.txt
+iter  1  max|res| 5.75e-11  2-norm 1.842e-10 -> 1.725e-10  |dz| 1.47e-07  lam 1  rank 106 of 145  sv[rk] 2.46e-06  max|x| 3.6
+iter  2  max|res| 5.45e-11  2-norm 1.725e-10 -> 1.725e-10  |dz| 4.27e-09  lam 1  rank 106 of 145  sv[rk] 2.46e-06  max|x| 3.6
+iter  3  max|res| 5.45e-11  2-norm 1.725e-10 -> 1.725e-10  |dz| 2.04e-09  lam 1  rank 106 of 145  sv[rk] 2.46e-06  max|x| 3.6
+iter  4  max|res| 5.45e-11  2-norm 1.725e-10 -> 1.725e-10  |dz| 2.06e-09  lam 1  rank 106 of 145  sv[rk] 2.46e-06  max|x| 3.6
+== ~/rk_parallel2/lin9/sol_p9_lin_w22222222_geo_nodes_b0_seed1_k62.txt
+iter  1  max|res| 1.09e-11  2-norm 3.286e-11 -> 8.867e-12  |dz| 8.46e-08  lam 1  rank 104 of 145  sv[rk] 7.73e-06  max|x| 7.81
+iter  2  max|res| 2.92e-12  2-norm 8.867e-12 -> 8.858e-12  |dz| 1.05e-09  lam 1  rank 104 of 145  sv[rk] 7.73e-06  max|x| 7.81
+iter  3  max|res| 2.92e-12  2-norm 8.858e-12 -> 8.853e-12  |dz| 4.49e-10  lam 0.0625  rank 104 of 145  sv[rk] 7.73e-06  max|x| 7.81
+iter  4  max|res| 2.93e-12  2-norm 8.853e-12 -> 8.846e-12  |dz| 7.36e-10  lam 0.125  rank 104 of 145  sv[rk] 7.73e-06  max|x| 7.81
+== ~/rk_parallel2/lin9/sol_p9_lin_w22222222_geo_nodes_b0_seed1_k97.txt
+iter  1  max|res| 2.47e-11  2-norm 3.796e-11 -> 3.749e-11  |dz| 2.70e-07  lam 1  rank 109 of 145  sv[rk] 2.97e-07  max|x| 12.1
+iter  2  max|res| 2.42e-11  2-norm 3.749e-11 -> 3.749e-11  |dz| 6.10e-09  lam 0.5  rank 109 of 145  sv[rk] 2.97e-07  max|x| 12.1
+iter  3  max|res| 2.42e-11  2-norm 3.749e-11 -> 3.749e-11  |dz| 1.92e-08  lam 0.125  rank 109 of 145  sv[rk] 2.97e-07  max|x| 12.1
+iter  4  max|res| 2.42e-11  2-norm 3.749e-11 -> 3.749e-11  |dz| 1.07e-08  lam 0.000122  rank 109 of 145  sv[rk] 2.97e-07  max|x| 12.1
+== ~/rk_parallel/p9/sol_p9_w22222222_geo_nodes_b0_seed1_k1016.txt
+iter  1  max|res| 4.95e-11  2-norm 1.255e-10 -> 1.244e-10  |dz| 7.43e-08  lam 1  rank 122 of 145  sv[rk] 1.20e-06  max|x| 16.7
+iter  2  max|res| 4.96e-11  2-norm 1.244e-10 -> 1.244e-10  |dz| 1.45e-09  lam 0.000122  rank 122 of 145  sv[rk] 1.20e-06  max|x| 16.7
+== ~/rk_parallel/p9/sol_p9_w22222222_geo_nodes_b20_seed1_k2303.txt
+iter  1  max|res| 9.98e-11  2-norm 2.356e-10 -> 2.197e-10  |dz| 1.13e-07  lam 1  rank 107 of 145  sv[rk] 2.29e-06  max|x| 18.1
+iter  2  max|res| 1.07e-10  2-norm 2.197e-10 -> 2.197e-10  |dz| 3.50e-09  lam 1  rank 107 of 145  sv[rk] 2.29e-06  max|x| 18.1
+iter  3  max|res| 1.07e-10  2-norm 2.197e-10 -> 2.197e-10  |dz| 3.66e-09  lam 1  rank 107 of 145  sv[rk] 2.29e-06  max|x| 18.1
+iter  4  max|res| 1.07e-10  2-norm 2.197e-10 -> 2.197e-10  |dz| 1.15e-09  lam 0.25  rank 107 of 145  sv[rk] 2.29e-06  max|x| 18.1
+### (a) control: depth 10, 2 processors, linear order 9
+== ~/rk_parallel2/lin9d10/sol_p9_lin_w222222222_geo_nodes_b0_seed1_k0.txt 06:23:09
+iter  1  max|res| 5.38e-12  2-norm 1.896e-11 -> 4.148e-12  |dz| 3.82e-07  lam 1  rank 128 of 181  sv[rk] 4.77e-07  max|x| 7.31
+iter  2  max|res| 1.09e-12  2-norm 4.148e-12 -> 4.138e-12  |dz| 6.50e-09  lam 1  rank 128 of 181  sv[rk] 4.77e-07  max|x| 7.31
+iter  3  max|res| 1.10e-12  2-norm 4.138e-12 -> 4.127e-12  |dz| 9.15e-09  lam 1  rank 128 of 181  sv[rk] 4.77e-07  max|x| 7.31
+iter  4  max|res| 1.11e-12  2-norm 4.127e-12 -> 4.127e-12  |dz| 8.75e-09  lam 0.000122  rank 128 of 181  sv[rk] 4.77e-07  max|x| 7.31
+iter 1 max|res| 5.338e-12
+iter 2 max|res| 1.075e-12
+no decrease; stop
+ERROR: LoadError: AssertionError: polishing failed: max residual 1.074885543065385e-12
+== ~/rk_parallel2/lin9d10/sol_p9_lin_w222222222_geo_nodes_b0_seed1_k10.txt 06:23:51
+iter  1  max|res| 2.48e-12  2-norm 9.310e-12 -> 8.053e-12  |dz| 4.47e-07  lam 1  rank 112 of 181  sv[rk] 6.99e-07  max|x| 2.96
+iter  2  max|res| 1.12e-12  2-norm 8.053e-12 -> 2.974e-12  |dz| 2.20e-09  lam 1  rank 112 of 181  sv[rk] 6.99e-07  max|x| 2.96
+iter  3  max|res| 8.87e-13  2-norm 2.974e-12 -> 2.964e-12  |dz| 3.41e-09  lam 1  rank 112 of 181  sv[rk] 6.99e-07  max|x| 2.96
+iter  4  max|res| 8.82e-13  2-norm 2.964e-12 -> 2.964e-12  |dz| 8.94e-09  lam 0.000122  rank 112 of 181  sv[rk] 6.99e-07  max|x| 2.96
+iter 1 max|res| 2.480e-12
+iter 2 max|res| 1.362e-12
+iter 3 max|res| 1.004e-12
+iter 4 max|res| 8.605e-13
+iter 5 max|res| 8.171e-13
+no decrease; stop
+ERROR: LoadError: AssertionError: polishing failed: max residual 8.170722199829387e-13
+== ~/rk_parallel2/lin9d10/sol_p9_lin_w222222222_geo_nodes_b0_seed1_k12.txt 06:25:40
+iter  1  max|res| 5.28e-12  2-norm 1.665e-11 -> 1.197e-11  |dz| 1.79e-06  lam 0.5  rank 127 of 181  sv[rk] 1.54e-06  max|x| 3.38
+iter  2  max|res| 4.23e-12  2-norm 1.197e-11 -> 9.524e-12  |dz| 9.05e-07  lam 1  rank 127 of 181  sv[rk] 1.54e-06  max|x| 3.38
+iter  3  max|res| 1.82e-12  2-norm 9.524e-12 -> 8.007e-13  |dz| 1.49e-08  lam 1  rank 127 of 181  sv[rk] 1.54e-06  max|x| 3.38
+iter  4  max|res| 3.79e-13  2-norm 8.007e-13 -> 7.845e-13  |dz| 3.70e-09  lam 1  rank 127 of 181  sv[rk] 1.54e-06  max|x| 3.38
+iter 1 max|res| 5.285e-12
+iter 2 max|res| 1.918e-12
+iter 3 max|res| 1.650e-12
+iter 4 max|res| 1.457e-12
+iter 5 max|res| 1.395e-12
+iter 6 max|res| 1.367e-12
+iter 7 max|res| 1.351e-12
+iter 8 max|res| 1.324e-12
+iter 9 max|res| 1.316e-12
+iter 10 max|res| 1.307e-12
+iter 11 max|res| 1.292e-12
+iter 12 max|res| 1.280e-12
+iter 13 max|res| 1.271e-12
+iter 14 max|res| 1.263e-12
+iter 15 max|res| 1.248e-12
+ERROR: LoadError: AssertionError: polishing failed: max residual 1.2363386636692192e-12
+== ~/rk_parallel2/lin9d10/sol_p9_lin_w222222222_geo_nodes_b0_seed1_k17.txt 06:30:43
+iter  1  max|res| 3.22e-11  2-norm 8.183e-11 -> 1.404e-12  |dz| 8.32e-08  lam 1  rank 111 of 181  sv[rk] 4.66e-06  max|x| 2.76
+iter  2  max|res| 5.04e-13  2-norm 1.404e-12 -> 9.969e-13  |dz| 6.27e-09  lam 1  rank 111 of 181  sv[rk] 4.66e-06  max|x| 2.76
+iter  3  max|res| 2.68e-13  2-norm 9.969e-13 -> 9.750e-13  |dz| 1.23e-08  lam 1  rank 111 of 181  sv[rk] 4.66e-06  max|x| 2.76
+iter  4  max|res| 3.62e-13  2-norm 9.750e-13 -> 9.726e-13  |dz| 4.48e-09  lam 1  rank 111 of 181  sv[rk] 4.66e-06  max|x| 2.76
+iter 1 max|res| 3.223e-11
+iter 2 max|res| 5.608e-12
+iter 3 max|res| 5.151e-12
+iter 4 max|res| 4.611e-12
+iter 5 max|res| 3.680e-12
+iter 6 max|res| 3.180e-12
+iter 7 max|res| 2.622e-12
+iter 8 max|res| 1.924e-12
+iter 9 max|res| 8.002e-13
+iter 10 max|res| 2.088e-13
+iter 11 max|res| 2.017e-13
+iter 12 max|res| 1.947e-13
+iter 13 max|res| 1.926e-13
+iter 14 max|res| 1.919e-13
+iter 15 max|res| 1.916e-13
+ERROR: LoadError: AssertionError: polishing failed: max residual 1.9148627685539403e-13
+== ~/rk_parallel2/lin9d10/sol_p9_lin_w222222222_geo_nodes_b0_seed1_k23.txt 06:35:34
+iter  1  max|res| 1.04e-12  2-norm 5.093e-12 -> 8.346e-14  |dz| 2.34e-09  lam 1  rank 121 of 181  sv[rk] 1.88e-05  max|x| 6.81
+iter  2  max|res| 1.42e-14  2-norm 8.346e-14 -> 8.131e-14  |dz| 1.61e-11  lam 0.5  rank 121 of 181  sv[rk] 1.88e-05  max|x| 6.81
+iter  3  max|res| 1.55e-14  2-norm 8.131e-14 -> 7.273e-14  |dz| 8.56e-12  lam 0.0312  rank 121 of 181  sv[rk] 1.88e-05  max|x| 6.81
+iter  4  max|res| 1.67e-14  2-norm 7.273e-14 -> 6.781e-14  |dz| 1.09e-11  lam 0.000488  rank 121 of 181  sv[rk] 1.88e-05  max|x| 6.81
+iter 1 max|res| 1.043e-12
+iter 2 max|res| 1.618e-14
+iter 3 max|res| 1.521e-14
+iter 4 max|res| 1.509e-14
+iter 5 max|res| 1.503e-14
+iter 6 max|res| 1.500e-14
+iter 7 max|res| 1.498e-14
+iter 8 max|res| 1.496e-14
+iter 9 max|res| 1.495e-14
+iter 10 max|res| 1.492e-14
+iter 11 max|res| 1.490e-14
+iter 12 max|res| 1.488e-14
+iter 13 max|res| 1.486e-14
+iter 14 max|res| 1.484e-14
+iter 15 max|res| 1.482e-14
+ERROR: LoadError: AssertionError: polishing failed: max residual 1.480085784031121e-14
+== ~/rk_parallel2/lin9d10/sol_p9_lin_w222222222_geo_nodes_b0_seed1_k33.txt 06:40:33
+iter  1  max|res| 3.24e-12  2-norm 1.378e-11 -> 9.842e-12  |dz| 9.29e-07  lam 1  rank 129 of 181  sv[rk] 1.03e-06  max|x| 7.49
+iter  2  max|res| 5.69e-12  2-norm 9.842e-12 -> 7.114e-13  |dz| 1.35e-08  lam 1  rank 129 of 181  sv[rk] 1.03e-06  max|x| 7.49
+iter  3  max|res| 2.37e-13  2-norm 7.114e-13 -> 7.073e-13  |dz| 7.99e-09  lam 0.25  rank 129 of 181  sv[rk] 1.03e-06  max|x| 7.49
+iter  4  max|res| 2.67e-13  2-norm 7.073e-13 -> 7.050e-13  |dz| 9.56e-09  lam 1  rank 129 of 181  sv[rk] 1.03e-06  max|x| 7.49
+iter 1 max|res| 3.215e-12
+iter 2 max|res| 3.746e-13
+iter 3 max|res| 3.545e-13
+iter 4 max|res| 3.354e-13
+iter 5 max|res| 3.305e-13
+iter 6 max|res| 3.285e-13
+iter 7 max|res| 3.274e-13
+iter 8 max|res| 3.268e-13
+iter 9 max|res| 3.262e-13
+iter 10 max|res| 3.257e-13
+iter 11 max|res| 3.252e-13
+iter 12 max|res| 3.246e-13
+iter 13 max|res| 3.241e-13
+iter 14 max|res| 3.236e-13
+iter 15 max|res| 3.230e-13
+ERROR: LoadError: AssertionError: polishing failed: max residual 3.2251864670005347e-13
+== ~/rk_parallel2/lin9d10/sol_p9_lin_w222222222_geo_nodes_b0_seed1_k34.txt 06:45:32
+iter  1  max|res| 9.46e-11  2-norm 3.036e-10 -> 2.913e-10  |dz| 6.88e-07  lam 1  rank 123 of 181  sv[rk] 3.53e-07  max|x| 4.62
+iter  2  max|res| 8.89e-11  2-norm 2.913e-10 -> 2.905e-10  |dz| 9.53e-09  lam 1  rank 123 of 181  sv[rk] 3.53e-07  max|x| 4.62
+iter  3  max|res| 8.96e-11  2-norm 2.905e-10 -> 2.905e-10  |dz| 8.64e-09  lam 0.000122  rank 123 of 181  sv[rk] 3.53e-07  max|x| 4.62
+iter 1 max|res| 9.462e-11
+iter 2 max|res| 8.968e-11
+iter 3 max|res| 8.968e-11
+iter 4 max|res| 8.968e-11
+iter 5 max|res| 8.968e-11
+iter 6 max|res| 8.968e-11
+iter 7 max|res| 8.968e-11
+iter 8 max|res| 8.968e-11
+iter 9 max|res| 8.968e-11
+iter 10 max|res| 8.968e-11
+iter 11 max|res| 8.968e-11
+iter 12 max|res| 8.968e-11
+iter 13 max|res| 8.968e-11
+iter 14 max|res| 8.968e-11
+iter 15 max|res| 8.968e-11
+ERROR: LoadError: AssertionError: polishing failed: max residual 8.968395634026226e-11
+== ~/rk_parallel2/lin9d10/sol_p9_lin_w222222222_geo_nodes_b0_seed1_k38.txt 06:50:36
+iter  1  max|res| 2.02e-12  2-norm 9.000e-12 -> 1.165e-13  |dz| 1.37e-07  lam 1  rank 128 of 181  sv[rk] 6.88e-07  max|x| 2.3
+iter  2  max|res| 2.60e-14  2-norm 1.165e-13 -> 5.185e-14  |dz| 2.60e-09  lam 1  rank 128 of 181  sv[rk] 6.88e-07  max|x| 2.3
+iter  3  max|res| 2.26e-14  2-norm 5.185e-14 -> 5.142e-14  |dz| 7.31e-10  lam 0.125  rank 128 of 181  sv[rk] 6.88e-07  max|x| 2.3
+iter  4  max|res| 1.27e-14  2-norm 5.142e-14 -> 5.142e-14  |dz| 1.22e-09  lam 0.000122  rank 128 of 181  sv[rk] 6.88e-07  max|x| 2.3
+iter 1 max|res| 2.012e-12
+iter 2 max|res| 5.625e-13
+iter 3 max|res| 2.319e-14
+iter 4 max|res| 4.251e-28
+iter 5 max|res| 2.399e-56
+iter 6 max|res| 1.071e-75
+final max|res| 1.0708849008317111e-75; Jacobian (free columns, float64) numerical rank 128 of 181; smallest singular values [5.49e-15, 5.25e-15, 4.71e-15, 4.33e-15, 3.39e-15]
+levels [0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9] sizes [1, 2, 2, 2, 2, 2, 2, 2, 2, 2] -> ctrl/s19_p9lin_d10_k38.txt
+== ~/rk_parallel2/lin9d10/sol_p9_lin_w222222222_geo_nodes_b0_seed1_k48.txt 06:51:04
+iter  1  max|res| 6.29e-12  2-norm 2.414e-11 -> 4.813e-12  |dz| 7.20e-07  lam 1  rank 123 of 181  sv[rk] 2.98e-06  max|x| 6.42
+iter  2  max|res| 1.40e-12  2-norm 4.813e-12 -> 3.732e-12  |dz| 3.09e-09  lam 1  rank 123 of 181  sv[rk] 2.98e-06  max|x| 6.42
+iter  3  max|res| 1.25e-12  2-norm 3.732e-12 -> 3.716e-12  |dz| 3.94e-09  lam 1  rank 123 of 181  sv[rk] 2.98e-06  max|x| 6.42
+iter  4  max|res| 1.24e-12  2-norm 3.716e-12 -> 3.712e-12  |dz| 4.39e-09  lam 1  rank 123 of 181  sv[rk] 2.98e-06  max|x| 6.42
+iter 1 max|res| 6.263e-12
+iter 2 max|res| 1.248e-12
+iter 3 max|res| 1.226e-12
+iter 4 max|res| 1.226e-12
+iter 5 max|res| 1.226e-12
+iter 6 max|res| 1.226e-12
+iter 7 max|res| 1.226e-12
+iter 8 max|res| 1.226e-12
+iter 9 max|res| 1.226e-12
+iter 10 max|res| 1.226e-12
+iter 11 max|res| 1.226e-12
+iter 12 max|res| 1.226e-12
+no decrease; stop
+ERROR: LoadError: AssertionError: polishing failed: max residual 1.226161308262566e-12
+== ~/rk_parallel2/lin9d10/sol_p9_lin_w222222222_geo_nodes_b0_seed1_k51.txt 06:55:03
+iter  1  max|res| 1.91e-12  2-norm 8.875e-12 -> 2.745e-13  |dz| 4.57e-08  lam 1  rank 112 of 181  sv[rk] 1.08e-06  max|x| 2.8
+iter  2  max|res| 7.68e-14  2-norm 2.745e-13 -> 2.237e-13  |dz| 7.84e-10  lam 1  rank 112 of 181  sv[rk] 1.08e-06  max|x| 2.8
+iter  3  max|res| 7.68e-14  2-norm 2.237e-13 -> 2.216e-13  |dz| 3.71e-09  lam 1  rank 112 of 181  sv[rk] 1.08e-06  max|x| 2.8
+iter  4  max|res| 8.39e-14  2-norm 2.216e-13 -> 2.063e-13  |dz| 5.77e-09  lam 0.25  rank 112 of 181  sv[rk] 1.08e-06  max|x| 2.8
+iter 1 max|res| 1.910e-12
+iter 2 max|res| 1.168e-13
+iter 3 max|res| 7.592e-14
+iter 4 max|res| 7.445e-14
+iter 5 max|res| 7.390e-14
+iter 6 max|res| 7.380e-14
+iter 7 max|res| 7.372e-14
+iter 8 max|res| 7.365e-14
+iter 9 max|res| 7.353e-14
+iter 10 max|res| 7.347e-14
+iter 11 max|res| 7.337e-14
+iter 12 max|res| 7.328e-14
+iter 13 max|res| 7.322e-14
+iter 14 max|res| 7.310e-14
+iter 15 max|res| 7.304e-14
+ERROR: LoadError: AssertionError: polishing failed: max residual 7.293732304179342e-14
+== ~/rk_parallel2/lin9d10/sol_p9_lin_w222222222_geo_nodes_b0_seed1_k53.txt 06:59:53
+iter  1  max|res| 2.19e-12  2-norm 6.028e-12 -> 1.035e-13  |dz| 6.80e-08  lam 1  rank 114 of 181  sv[rk] 1.53e-06  max|x| 2.94
+iter  2  max|res| 2.49e-14  2-norm 1.035e-13 -> 7.298e-14  |dz| 2.79e-09  lam 0.25  rank 114 of 181  sv[rk] 1.53e-06  max|x| 2.94
+iter  3  max|res| 2.51e-14  2-norm 7.298e-14 -> 7.084e-14  |dz| 3.18e-09  lam 0.00781  rank 114 of 181  sv[rk] 1.53e-06  max|x| 2.94
+iter  4  max|res| 1.82e-14  2-norm 7.084e-14 -> 7.084e-14  |dz| 1.21e-09  lam 0.000122  rank 114 of 181  sv[rk] 1.53e-06  max|x| 2.94
+iter 1 max|res| 2.195e-12
+iter 2 max|res| 1.209e-13
+iter 3 max|res| 5.106e-16
+iter 4 max|res| 2.668e-29
+iter 5 max|res| 2.608e-59
+iter 6 max|res| 2.418e-75
+final max|res| 2.4181271954264445e-75; Jacobian (free columns, float64) numerical rank 114 of 181; smallest singular values [5.58e-15, 5.51e-15, 5.18e-15, 4.61e-15, 3.8e-15]
+levels [0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9] sizes [1, 2, 2, 2, 2, 2, 2, 2, 2, 2] -> ctrl/s19_p9lin_d10_k53.txt
+ALLDONE
