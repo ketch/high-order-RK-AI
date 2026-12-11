@@ -1,0 +1,15 @@
+GBS(2, 4, 6): 10 stages, extrapolation weights ['1/24', '-16/15', '81/40']; classical order exactly 6 (order 7: 0 of 48 hold); depth 6
+  truncated (9 stages): conditions of order <= 1: 1 equations, rank 1 of 9 unknowns, consistent True
+  truncated (9 stages): conditions of order <= 2: 2 equations, rank 2 of 9 unknowns, consistent True
+  truncated (9 stages): conditions of order <= 3: 4 equations, rank 4 of 9 unknowns, consistent True
+  truncated (9 stages): conditions of order <= 4: 8 equations, rank 7 of 9 unknowns, consistent True
+  truncated (9 stages): conditions of order <= 5: 17 equations, rank 9 of 9 unknowns, consistent True
+  b unique from order 5
+  verification by substitution: all trees of order <= 5 hold: True; order 6: 20 of 20 fail
+  depth 5, level sizes [1, 3, 2, 2, 1]; own EDF schedule widths [1, 2, 2, 2, 2] (<= 2 processors); counting bound 2
+  chain n=2: b = ['-1/12'] ; GBS b = ['1/24']
+  chain n=4: b = ['28/15', '-8/5', '4/15'] ; GBS b = ['-8/15', '0', '-8/15']
+  chain n=6: b = ['-27/10', '27/10', '-27/20', '27/20'] ; GBS b = ['27/40', '0', '27/40', '0', '27/40']
+  b_1 = 11/20 (GBS: 0 )
+  wrote methods/s9_p5_d5_truncgbs246_own.txt
+time 0.0 s

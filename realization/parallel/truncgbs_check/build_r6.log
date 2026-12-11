@@ -1,0 +1,25 @@
+GBS(2, 4, 6, 8, 10, 12): 37 stages, extrapolation weights ['-1/302400', '8/945', '-2187/4480', '65536/14175', '-9765625/798336', '17496/1925']; classical order exactly 12 (order 13: 0 of 12486 hold); depth 12
+  truncated (36 stages): conditions of order <= 1: 1 equations, rank 1 of 36 unknowns, consistent True
+  truncated (36 stages): conditions of order <= 2: 2 equations, rank 2 of 36 unknowns, consistent True
+  truncated (36 stages): conditions of order <= 3: 4 equations, rank 4 of 36 unknowns, consistent True
+  truncated (36 stages): conditions of order <= 4: 8 equations, rank 7 of 36 unknowns, consistent True
+  truncated (36 stages): conditions of order <= 5: 17 equations, rank 11 of 36 unknowns, consistent True
+  truncated (36 stages): conditions of order <= 6: 37 equations, rank 16 of 36 unknowns, consistent True
+  truncated (36 stages): conditions of order <= 7: 85 equations, rank 22 of 36 unknowns, consistent True
+  truncated (36 stages): conditions of order <= 8: 200 equations, rank 27 of 36 unknowns, consistent True
+  truncated (36 stages): conditions of order <= 9: 486 equations, rank 31 of 36 unknowns, consistent True
+  truncated (36 stages): conditions of order <= 10: 1205 equations, rank 34 of 36 unknowns, consistent True
+  truncated (36 stages): conditions of order <= 11: 3047 equations, rank 36 of 36 unknowns, consistent True
+  b unique from order 11
+  verification by substitution: all trees of order <= 11 hold: True; order 12: 4766 of 4766 fail
+  depth 11, level sizes [1, 6, 5, 5, 4, 4, 3, 3, 2, 2, 1]; own EDF schedule widths [1, 4, 4, 4, 4, 4, 4, 4, 4, 2, 1] (<= 4 processors); counting bound 4
+  chain n=2: b = ['1/60480'] ; GBS b = ['-1/302400']
+  chain n=4: b = ['-32/945', '8/315', '-8/945'] ; GBS b = ['4/945', '0', '4/945']
+  chain n=6: b = ['6561/4480', '-729/560', '729/896', '-729/1120', '729/4480'] ; GBS b = ['-729/4480', '0', '-729/4480', '0', '-729/4480']
+  chain n=8: b = ['-155648/14175', '16384/1575', '-106496/14175', '32768/4725', '-8192/2025', '16384/4725', '-8192/14175'] ; GBS b = ['16384/14175', '0', '16384/14175', '0', '16384/14175', '0', '16384/14175']
+  chain n=10: b = ['2734375/114048', '-390625/16632', '14453125/798336', '-390625/22176', '9765625/798336', '-390625/33264', '5078125/798336', '-390625/66528', '390625/798336'] ; GBS b = ['-1953125/798336', '0', '-1953125/798336', '0', '-1953125/798336', '0', '-1953125/798336', '0', '-1953125/798336']
+  chain n=12: b = ['-5832/385', '5832/385', '-23328/1925', '23328/1925', '-17496/1925', '17496/1925', '-11664/1925', '11664/1925', '-5832/1925', '5832/1925'] ; GBS b = ['2916/1925', '0', '2916/1925', '0', '2916/1925', '0', '2916/1925', '0', '2916/1925', '0', '2916/1925']
+  b_1 = 655177/1663200 (GBS: 0 )
+  identical (entry by entry, same stage order) to ../../checks/parallel_conj_a/methods/s36_p11_d11_truncgbs24681012_exact.txt : True
+  wrote methods/s36_p11_d11_truncgbs24681012_own.txt
+time 4.8 s

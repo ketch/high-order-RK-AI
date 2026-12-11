@@ -1,0 +1,17 @@
+stages 28, levels [1, 3, 3, 3, 3, 3, 3, 3, 3, 3], unknowns 379 (a: 351, b: 28)
+Jacobian vs central differences (6 columns): max relative error 1.50e-59
+seed 2, relative perturbation 1.0e-20
+iter 0: max |gamma b w 1 - 1| = 3.998e-19
+   pivoted QR: rank chosen 377 (gap 14.6 decades, |R_kk|/|R_11| = 6.90e-53 then 1.87e-67)
+   step norm 5.445e+08
+iter 1: max |gamma b w 1 - 1| = 3.319e+09
+   pivoted QR: rank chosen 1 (gap 7.2 decades, |R_kk|/|R_11| = 1.00e+00 then 6.74e-08)
+   step norm 1.216e-09
+iter 2: max |gamma b w 1 - 1| = 3.039e+09
+   pivoted QR: rank chosen 377 (gap 8.8 decades, |R_kk|/|R_11| = 3.24e-41 then 5.44e-50)
+   step norm 8.738e+18
+iter 3: max |gamma b w 1 - 1| = 5.509e+36
+   pivoted QR: rank chosen 376 (gap 3.9 decades, |R_kk|/|R_11| = 6.22e-47 then 8.25e-51)
+   step norm 6.720e+13
+iter 4: max |gamma b w 1 - 1| = 4.092e+23
+distance from the stored point: 3.736e+18

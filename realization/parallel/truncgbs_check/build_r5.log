@@ -1,0 +1,22 @@
+GBS(2, 4, 6, 8, 10): 26 stages, extrapolation weights ['1/8640', '-64/945', '6561/4480', '-16384/2835', '390625/72576']; classical order exactly 10 (order 11: 0 of 1842 hold); depth 10
+  truncated (25 stages): conditions of order <= 1: 1 equations, rank 1 of 25 unknowns, consistent True
+  truncated (25 stages): conditions of order <= 2: 2 equations, rank 2 of 25 unknowns, consistent True
+  truncated (25 stages): conditions of order <= 3: 4 equations, rank 4 of 25 unknowns, consistent True
+  truncated (25 stages): conditions of order <= 4: 8 equations, rank 7 of 25 unknowns, consistent True
+  truncated (25 stages): conditions of order <= 5: 17 equations, rank 11 of 25 unknowns, consistent True
+  truncated (25 stages): conditions of order <= 6: 37 equations, rank 16 of 25 unknowns, consistent True
+  truncated (25 stages): conditions of order <= 7: 85 equations, rank 20 of 25 unknowns, consistent True
+  truncated (25 stages): conditions of order <= 8: 200 equations, rank 23 of 25 unknowns, consistent True
+  truncated (25 stages): conditions of order <= 9: 486 equations, rank 25 of 25 unknowns, consistent True
+  b unique from order 9
+  verification by substitution: all trees of order <= 9 hold: True; order 10: 719 of 719 fail
+  depth 9, level sizes [1, 5, 4, 4, 3, 3, 2, 2, 1]; own EDF schedule widths [1, 3, 3, 3, 3, 3, 3, 3, 3] (<= 3 processors); counting bound 3
+  chain n=2: b = ['-1/2160'] ; GBS b = ['1/8640']
+  chain n=4: b = ['208/945', '-32/189', '16/315'] ; GBS b = ['-32/945', '0', '-32/945']
+  chain n=6: b = ['-8019/2240', '729/224', '-2187/1120', '729/448', '-729/2240'] ; GBS b = ['2187/4480', '0', '2187/4480', '0', '2187/4480']
+  chain n=8: b = ['31744/2835', '-2048/189', '1024/135', '-4096/567', '11264/2835', '-2048/567', '1024/2835'] ; GBS b = ['-4096/2835', '0', '-4096/2835', '0', '-4096/2835', '0', '-4096/2835']
+  chain n=10: b = ['-78125/9072', '78125/9072', '-78125/12096', '78125/12096', '-78125/18144', '78125/18144', '-78125/36288', '78125/36288'] ; GBS b = ['78125/72576', '0', '78125/72576', '0', '78125/72576', '0', '78125/72576', '0', '78125/72576']
+  b_1 = 15619/36288 (GBS: 0 )
+  identical (entry by entry, same stage order) to ../../checks/parallel_conj_a/methods/s25_p9_d9_truncgbs246810_exact.txt : True
+  wrote methods/s25_p9_d9_truncgbs246810_own.txt
+time 0.4 s

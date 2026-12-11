@@ -1,0 +1,32 @@
+Running as unit: run-rebcec1cd8c234aac89ea17733cf2c129.scope; invocation ID: f59a00f6867944129c9a590c8e1198e4
+LIGHT mode: GBS(2, 4, 6, 8, 10, 12, 14, 16) built (65 stages); GBS order not re-checked
+  truncated (64 stages): conditions of order <= 1: 1 equations, rank 1 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 2: 2 equations, rank 2 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 3: 4 equations, rank 4 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 4: 8 equations, rank 7 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 5: 17 equations, rank 11 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 6: 37 equations, rank 16 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 7: 85 equations, rank 22 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 8: 200 equations, rank 29 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 9: 486 equations, rank 37 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 10: 1205 equations, rank 44 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 11: 3047 equations, rank 50 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 12: 7813 equations, rank 55 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 13: 20299 equations, rank 59 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 14: 53272 equations, rank 62 of 64 unknowns, consistent True
+  truncated (64 stages): conditions of order <= 15: 141083 equations, rank 64 of 64 unknowns, consistent True
+  b unique from order 15
+  LIGHT: at order 16 only the tall tree is tested (b A^14 c = 0)
+  verification by substitution: all trees of order <= 15 hold: True; order 16: 1 of 1 fail
+  depth 15, level sizes [1, 8, 7, 7, 6, 6, 5, 5, 4, 4, 3, 3, 2, 2, 1]; own EDF schedule widths [1, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 2, 1] (<= 5 processors); counting bound 5
+  chain n=2: b = ['1/130636800'] ; GBS b = ['-1/914457600']
+  chain n=4: b = ['-176/637875', '128/637875', '-16/212625'] ; GBS b = ['16/637875', '0', '16/637875']
+  chain n=6: b = ['728271/9856000', '-19683/308000', '59049/1408000', '-19683/616000', '19683/1971200'] ; GBS b = ['-59049/9856000', '0', '-59049/9856000', '0', '-59049/9856000']
+  chain n=8: b = ['-3407872/1403325', '1048576/467775', '-262144/155925', '2097152/1403325', '-262144/280665', '1048576/1403325', '-262144/1403325'] ; GBS b = ['262144/1403325', '0', '262144/1403325', '0', '262144/1403325', '0', '262144/1403325']
+  chain n=10: b = ['16357421875/747242496', '-244140625/11675664', '4150390625/249080832', '-244140625/15567552', '1220703125/106748928', '-244140625/23351328', '4638671875/747242496', '-244140625/46702656', '244140625/249080832'] ; GBS b = ['-1220703125/747242496', '0', '-1220703125/747242496', '0', '-1220703125/747242496', '0', '-1220703125/747242496', '0', '-1220703125/747242496']
+  chain n=12: b = ['-12912048/175175', '2519424/35035', '-944784/15925', '10077696/175175', '-314928/7007', '7558272/175175', '-5353776/175175', '5038848/175175', '-2834352/175175', '2519424/175175', '-314928/175175'] ; GBS b = ['944784/175175', '0', '944784/175175', '0', '944784/175175', '0', '944784/175175', '0', '944784/175175', '0', '944784/175175']
+  chain n=14: b = ['1342604858497/13343616000', '-13841287201/138996000', '13841287201/164736000', '-13841287201/166795200', '13841287201/205286400', '-13841287201/208494000', '678223072849/13343616000', '-13841287201/277992000', '13841287201/404352000', '-13841287201/416988000', '235301882417/13343616000', '-13841287201/833976000', '13841287201/13343616000'] ; GBS b = ['-96889010407/13343616000', '0', '-96889010407/13343616000', '0', '-96889010407/13343616000', '0', '-96889010407/13343616000', '0', '-96889010407/13343616000', '0', '-96889010407/13343616000', '0', '-96889010407/13343616000']
+  chain n=16: b = ['-4294967296/91216125', '4294967296/91216125', '-8589934592/212837625', '8589934592/212837625', '-4294967296/127702575', '4294967296/127702575', '-17179869184/638512875', '17179869184/638512875', '-4294967296/212837625', '4294967296/212837625', '-8589934592/638512875', '8589934592/638512875', '-4294967296/638512875', '4294967296/638512875'] ; GBS b = ['2147483648/638512875', '0', '2147483648/638512875', '0', '2147483648/638512875', '0', '2147483648/638512875', '0', '2147483648/638512875', '0', '2147483648/638512875', '0', '2147483648/638512875', '0', '2147483648/638512875']
+  b_1 = 2330931341/6810804000 (GBS: 0 )
+  wrote methods/s64_p15_d15_truncgbs246810121416_own.txt
+time 390.0 s

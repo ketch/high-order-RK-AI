@@ -1,0 +1,11 @@
+# explicit RK, 4 stages, classical order exactly 3 (all trees of order <= 3 hold exactly; 4 of 4 of order 4 fail), depth 3
+# GBS(2, 4) (explicit midpoint, Euler start, no smoothing) with the last stage of the n=4 chain removed; b = unique exact solution of the order <= 3 conditions
+# own EDF schedule, steps by stage [0, 1, 1, 2], widths [1, 2, 1], 2 processors
+# source: realization/parallel/truncgbs_check/build_truncgbs.py; residual 0 (exact rationals)
+a 2 1 1/2
+a 3 1 1/4
+a 4 3 1/2
+b 1 2/3
+b 2 1/3
+b 3 -4/3
+b 4 4/3

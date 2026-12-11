@@ -1,0 +1,33 @@
+tree counts [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842, 4766] = A000081; trees of order <= 11 : 3047
+control RK4: {1: (1, 1), 2: (1, 1), 3: (2, 2), 4: (4, 4), 5: (9, 0)}
+../../checks/parallel_conj_a/methods/s36_p11_d11_truncgbs24681012_exact.txt : s = 36
+  order 1: 1 trees, 1 hold exactly
+  order 2: 1 trees, 1 hold exactly
+  order 3: 2 trees, 2 hold exactly
+  order 4: 4 trees, 4 hold exactly
+  order 5: 9 trees, 9 hold exactly
+  order 6: 20 trees, 20 hold exactly
+  order 7: 48 trees, 48 hold exactly
+  order 8: 115 trees, 115 hold exactly
+  order 9: 286 trees, 286 hold exactly
+  order 10: 719 trees, 719 hold exactly
+  order 11: 1842 trees, 1842 hold exactly
+  order 12: 4766 trees, 0 hold exactly
+classical order >= 11 : True ; order 12 trees failing: 4766
+depth 11 level sizes [1, 6, 5, 5, 4, 4, 3, 3, 2, 2, 1]
+stages with b_i = 0 that no stage uses: [] ; pairs of identical stages: []
+nonzero b: 36 of 36 ; sum b = 1 ; max |a_ij| = 1/2 ; max |b_i| = 2734375/114048
+own schedule (EDF), steps by stage: [0, 7, 3, 5, 7, 1, 2, 4, 6, 8, 1, 2, 3, 4, 5, 6, 8, 1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+widths [1, 4, 4, 4, 4, 4, 4, 4, 4, 2, 1] -> processors 4 ; counting lower bound ceil((s-1)/(p-1)) = 4
+  step 0: stages [1]
+  step 1: stages [6, 11, 18, 27]
+  step 2: stages [7, 12, 19, 28]
+  step 3: stages [3, 13, 20, 29]
+  step 4: stages [8, 14, 21, 30]
+  step 5: stages [4, 15, 22, 31]
+  step 6: stages [9, 16, 23, 32]
+  step 7: stages [2, 5, 24, 33]
+  step 8: stages [10, 17, 25, 34]
+  step 9: stages [26, 35]
+  step 10: stages [36]
+time 0.8 s

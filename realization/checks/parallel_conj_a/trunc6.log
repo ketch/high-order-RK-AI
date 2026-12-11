@@ -1,0 +1,62 @@
+r = 2: GBS(2, 4) without stage 5: 4 stages, 4 conditions of order <= 3: unique
+   order  1: 1 trees, violated 0 (caterpillar 0)
+   order  2: 1 trees, violated 0 (caterpillar 0)
+   order  3: 2 trees, violated 0 (caterpillar 0)
+   order  4: 4 trees, violated 4 (caterpillar 4)
+   level sizes [1, 2, 1] depth 3
+   McNaughton schedule in 3 steps: widths [1, 2, 1], processors 2 (counting bound ceil(3/2) = 2)
+   weights d: ['2/3', '1/3', '-4/3', '4/3']
+r = 3: GBS(2, 4, 6) without stage 10: 9 stages, 17 conditions of order <= 5: unique
+   order  1: 1 trees, violated 0 (caterpillar 0)
+   order  2: 1 trees, violated 0 (caterpillar 0)
+   order  3: 2 trees, violated 0 (caterpillar 0)
+   order  4: 4 trees, violated 0 (caterpillar 0)
+   order  5: 9 trees, violated 0 (caterpillar 0)
+   order  6: 20 trees, violated 20 (caterpillar 16)
+   level sizes [1, 3, 2, 2, 1] depth 5
+   McNaughton schedule in 5 steps: widths [1, 2, 2, 2, 2], processors 2 (counting bound ceil(8/4) = 2)
+   weights d: ['11/20', '-1/12', '28/15', '-8/5', '4/15', '-27/10', '27/10', '-27/20', '27/20']
+r = 4: GBS(2, 4, 6, 8) without stage 17: 16 stages, 85 conditions of order <= 7: unique
+   order  1: 1 trees, violated 0 (caterpillar 0)
+   order  2: 1 trees, violated 0 (caterpillar 0)
+   order  3: 2 trees, violated 0 (caterpillar 0)
+   order  4: 4 trees, violated 0 (caterpillar 0)
+   order  5: 9 trees, violated 0 (caterpillar 0)
+   order  6: 20 trees, violated 0 (caterpillar 0)
+   order  7: 48 trees, violated 0 (caterpillar 0)
+   order  8: 115 trees, violated 115 (caterpillar 64)
+   level sizes [1, 4, 3, 3, 2, 2, 1] depth 7
+   McNaughton schedule in 7 steps: widths [1, 3, 3, 3, 2, 2, 2], processors 3 (counting bound ceil(15/6) = 3)
+   weights d: ['151/315', '1/120', '-8/9', '32/45', '-8/45', '1377/280', '-162/35', '729/280', '-81/35', '81/280', '-512/105', '512/105', '-1024/315', '1024/315', '-512/315', '512/315']
+r = 5: GBS(2, 4, 6, 8, 10) without stage 26: 25 stages, 486 conditions of order <= 9: unique
+   order  1: 1 trees, violated 0 (caterpillar 0)
+   order  2: 1 trees, violated 0 (caterpillar 0)
+   order  3: 2 trees, violated 0 (caterpillar 0)
+   order  4: 4 trees, violated 0 (caterpillar 0)
+   order  5: 9 trees, violated 0 (caterpillar 0)
+   order  6: 20 trees, violated 0 (caterpillar 0)
+   order  7: 48 trees, violated 0 (caterpillar 0)
+   order  8: 115 trees, violated 0 (caterpillar 0)
+   order  9: 286 trees, violated 0 (caterpillar 0)
+   order 10: 719 trees, violated 719 (caterpillar 256)
+   level sizes [1, 5, 4, 4, 3, 3, 2, 2, 1] depth 9
+   McNaughton schedule in 9 steps: widths [1, 3, 3, 3, 3, 3, 3, 3, 3], processors 3 (counting bound ceil(24/8) = 3)
+   weights d: ['15619/36288', '-1/2160', '208/945', '-32/189', '16/315', '-8019/2240', '729/224', '-2187/1120', '729/448', '-729/2240', '31744/2835', '-2048/189', '1024/135', '-4096/567', '11264/2835', '-2048/567', '1024/2835', '-78125/9072', '78125/9072', '-78125/12096', '78125/12096', '-78125/18144', '78125/18144', '-78125/36288', '78125/36288']
+   wrote methods6/s25_p9_d9_truncgbs246810_exact.txt
+r = 6: GBS(2, 4, 6, 8, 10, 12) without stage 37: 36 stages, 3047 conditions of order <= 11: unique
+   order  1: 1 trees, violated 0 (caterpillar 0)
+   order  2: 1 trees, violated 0 (caterpillar 0)
+   order  3: 2 trees, violated 0 (caterpillar 0)
+   order  4: 4 trees, violated 0 (caterpillar 0)
+   order  5: 9 trees, violated 0 (caterpillar 0)
+   order  6: 20 trees, violated 0 (caterpillar 0)
+   order  7: 48 trees, violated 0 (caterpillar 0)
+   order  8: 115 trees, violated 0 (caterpillar 0)
+   order  9: 286 trees, violated 0 (caterpillar 0)
+   order 10: 719 trees, violated 0 (caterpillar 0)
+   order 11: 1842 trees, violated 0 (caterpillar 0)
+   order 12: 4766 trees, violated 4766 (caterpillar 1024)
+   level sizes [1, 6, 5, 5, 4, 4, 3, 3, 2, 2, 1] depth 11
+   McNaughton schedule in 11 steps: widths [1, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3], processors 4 (counting bound ceil(35/10) = 4)
+   weights d: ['655177/1663200', '1/60480', '-32/945', '8/315', '-8/945', '6561/4480', '-729/560', '729/896', '-729/1120', '729/4480', '-155648/14175', '16384/1575', '-106496/14175', '32768/4725', '-8192/2025', '16384/4725', '-8192/14175', '2734375/114048', '-390625/16632', '14453125/798336', '-390625/22176', '9765625/798336', '-390625/33264', '5078125/798336', '-390625/66528', '390625/798336', '-5832/385', '5832/385', '-23328/1925', '23328/1925', '-17496/1925', '17496/1925', '-11664/1925', '11664/1925', '-5832/1925', '5832/1925']
+   wrote methods6/s36_p11_d11_truncgbs24681012_exact.txt

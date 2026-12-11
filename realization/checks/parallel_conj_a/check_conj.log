@@ -1,0 +1,66 @@
+rooted trees per order 1..11: [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842]
+cumulative through order 10: 1205 ; through order 11: 3047
+caterpillar trees per order: [1, 1, 2, 4, 8, 16, 32, 64, 128, 256, 512]
+
+=== (1) s26_p10_d10_gbs246810_exact.txt ===
+stages 26 ; nonzero a_ij 55 ; nonzero b_i 15
+identical (entry by entry, same stage order) to my own GBS(2,4,6,8,10) construction: True
+order  1:     1 trees, conditions violated (exactly):     0, max |gamma b.Phi - 1| = 0.000e+00, min 0.000e+00
+order  2:     1 trees, conditions violated (exactly):     0, max |gamma b.Phi - 1| = 0.000e+00, min 0.000e+00
+order  3:     2 trees, conditions violated (exactly):     0, max |gamma b.Phi - 1| = 0.000e+00, min 0.000e+00
+order  4:     4 trees, conditions violated (exactly):     0, max |gamma b.Phi - 1| = 0.000e+00, min 0.000e+00
+order  5:     9 trees, conditions violated (exactly):     0, max |gamma b.Phi - 1| = 0.000e+00, min 0.000e+00
+order  6:    20 trees, conditions violated (exactly):     0, max |gamma b.Phi - 1| = 0.000e+00, min 0.000e+00
+order  7:    48 trees, conditions violated (exactly):     0, max |gamma b.Phi - 1| = 0.000e+00, min 0.000e+00
+order  8:   115 trees, conditions violated (exactly):     0, max |gamma b.Phi - 1| = 0.000e+00, min 0.000e+00
+order  9:   286 trees, conditions violated (exactly):     0, max |gamma b.Phi - 1| = 0.000e+00, min 0.000e+00
+order 10:   719 trees, conditions violated (exactly):     0, max |gamma b.Phi - 1| = 0.000e+00, min 0.000e+00
+order 11:  1842 trees, conditions violated (exactly):  1842, max |gamma b.Phi - 1| = 1.000e+00, min 5.776e-05
+levels by stage: [0, 1, 1, 2, 3, 1, 2, 3, 4, 5, 1, 2, 3, 4, 5, 6, 7, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+level sizes: [1, 5, 4, 4, 3, 3, 2, 2, 1, 1] ; depth 10
+header schedule valid (every a_ij != 0 has step(j) < step(i)); widths per step 0..9: [1, 3, 3, 3, 3, 3, 3, 3, 2, 2] ; processors 3
+my McNaughton schedule: steps by stage [0, 7, 4, 5, 6, 1, 2, 3, 8, 9, 1, 2, 3, 4, 5, 6, 7, 1, 2, 3, 4, 5, 6, 7, 8, 9] ; widths [1, 3, 3, 3, 3, 3, 3, 3, 2, 2] ; processors 3 ; equals header schedule: True
+
+Truncation tests: weights d on a prefix of the stages (exact linear algebra)
+  stages with level <= 7 (24 stages), classical order 8: 200 conditions, rank 23, augmented rank 23 -> solvable
+  stages with level <= 8 (25 stages), classical order 9: 486 conditions, rank 25, augmented rank 25 -> solvable
+  stages with level <= 8 (25 stages), linear order 9: 256 conditions, rank 25, augmented rank 25 -> solvable
+  stages with level <= 8 (25 stages), classical order 8: 200 conditions, rank 23, augmented rank 23 -> solvable
+  stages at schedule steps <= 8 (24 stages), classical order 9: 486 conditions, rank 24, augmented rank 25 -> NOT solvable
+  stages at schedule steps <= 8 (24 stages), linear order 9: 256 conditions, rank 24, augmented rank 25 -> NOT solvable
+
+=== (2) s28_p10lin_d10_w333333333_gbs46810_k28.txt ===
+stages 28 ; stored a_ij 351 ; zero among them 0 ; b_i stored 28
+five smallest |a_ij|: [((2, 1), '2.863e-74'), ((18, 15), '8.878e-06'), ((7, 3), '3.778e-05'), ((14, 13), '4.303e-05'), ((9, 3), '5.942e-05')]
+max |a_ij| = 1.6158, max |b_i| = 1.4951
+c (first 4): ['0.000e+00', '2.863e-74', '1.141e-01', '9.026e-02']
+entries handled exactly as integers over 10^134
+linear (word) conditions of order  1 (1 words): max |b w 1 / <Q_w> - 1| = 8.740e-61
+linear (word) conditions of order  2 (2 words): max |b w 1 / <Q_w> - 1| = 8.574e-61
+linear (word) conditions of order  3 (4 words): max |b w 1 / <Q_w> - 1| = 1.199e-60
+linear (word) conditions of order  4 (8 words): max |b w 1 / <Q_w> - 1| = 2.330e-60
+linear (word) conditions of order  5 (16 words): max |b w 1 / <Q_w> - 1| = 3.442e-60
+linear (word) conditions of order  6 (32 words): max |b w 1 / <Q_w> - 1| = 4.518e-60
+linear (word) conditions of order  7 (64 words): max |b w 1 / <Q_w> - 1| = 5.446e-60
+linear (word) conditions of order  8 (128 words): max |b w 1 / <Q_w> - 1| = 6.191e-60
+linear (word) conditions of order  9 (256 words): max |b w 1 / <Q_w> - 1| = 6.744e-60
+linear (word) conditions of order 10 (512 words): max |b w 1 / <Q_w> - 1| = 7.109e-60
+linear (word) conditions of order 11 (1024 words): max |b w 1 / <Q_w> - 1| = 1.000e+00
+order  1: max rel. defect caterpillar trees 8.740e-61; other trees 0.000e+00 (0 of 0 non-caterpillar trees above 1e-30)
+order  2: max rel. defect caterpillar trees 8.574e-61; other trees 0.000e+00 (0 of 0 non-caterpillar trees above 1e-30)
+order  3: max rel. defect caterpillar trees 1.199e-60; other trees 0.000e+00 (0 of 0 non-caterpillar trees above 1e-30)
+order  4: max rel. defect caterpillar trees 2.330e-60; other trees 0.000e+00 (0 of 0 non-caterpillar trees above 1e-30)
+order  5: max rel. defect caterpillar trees 3.442e-60; other trees 6.581e-04 (1 of 1 non-caterpillar trees above 1e-30)
+order  6: max rel. defect caterpillar trees 4.518e-60; other trees 4.099e-04 (4 of 4 non-caterpillar trees above 1e-30)
+order  7: max rel. defect caterpillar trees 5.446e-60; other trees 2.976e-03 (16 of 16 non-caterpillar trees above 1e-30)
+order  8: max rel. defect caterpillar trees 6.191e-60; other trees 1.704e-02 (51 of 51 non-caterpillar trees above 1e-30)
+order  9: max rel. defect caterpillar trees 6.744e-60; other trees 1.396e-02 (158 of 158 non-caterpillar trees above 1e-30)
+order 10: max rel. defect caterpillar trees 7.109e-60; other trees 1.290e-02 (463 of 463 non-caterpillar trees above 1e-30)
+order 11: max rel. defect caterpillar trees 1.000e+00; other trees 2.357e-01 (1330 of 1330 non-caterpillar trees above 1e-30)
+levels by stage (a_ij counted as nonzero if stored nonzero): [0, 1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 7, 8, 8, 8, 9, 9, 9]
+level sizes: [1, 3, 3, 3, 3, 3, 3, 3, 3, 3] ; depth 10
+equal to header levels: True
+levels as schedule: widths [1, 3, 3, 3, 3, 3, 3, 3, 3, 3] ; processors 3
+levels with entries below 1e-50 dropped: [2, 2, 3, 3, 3, 3, 3, 3, 3, 3]
+  linear order 9 with weights on levels <= 8 (25 stages, 256 conditions): numerical rank 24 (sigma_k/sigma_1 = 8.86e-7, next 1.31e-78), least-squares residual (2-norm of gamma d.Phi - 1) 0.079, rows 256
+  linear order 8 with weights on levels <= 7 (22 stages, 128 conditions): numerical rank 21 (sigma_k/sigma_1 = 1.96e-6, next 3.07e-78), least-squares residual (2-norm of gamma d.Phi - 1) 0.131, rows 128
