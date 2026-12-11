@@ -1,0 +1,46 @@
+// sat_warning.sing (checker B): the degree of I : m^infinity computed modulo p is not a bound in
+// characteristic 0.  Own examples (not the one of the notes).
+//
+// Example S1:  f1 = y - x^2,  f2 = x*(y - p)*(y - 1),  m = x,  p = 7.
+//   Over Q the admissible zeros (m != 0) are y = 7, x = +-sqrt 7 and y = 1, x = +-1: 4 points.
+//   Modulo 7, f2 = x*y*(y-1); the branch y = 7 collapses onto y = 0, where y = x^2 forces x = 0 (m = 0),
+//   so the saturation keeps only y = 1: degree 2 < 4.  Nothing signals the loss (not the unit ideal).
+// Example S2:  the same with f2 = x*(y - p):  over Q 2 admissible zeros; modulo p the saturation is <1>.
+// Example S3:  S1 with the Rabinowitsch variable T (T*x - 1 added): the affine degree modulo p is 2 < 4 too.
+// Control:     the homogenized UNSATURATED system (Corollary 2): deg X_p >= deg X_0 >= 4 + (points with m = 0).
+// Also: the same computations at a "good" prime (p' = 11 with the coefficient 7 kept) agree with Q.
+proc mysat(ideal J, ideal f) { ideal I=std(J); ideal K; while(1){K=std(quotient(I,f)); if(size(reduce(K,I,1))==0){return(I);} I=K;} }
+proc report(string name, ideal J, poly m)
+{
+  ideal G = std(J); ideal S = mysat(G, ideal(m));
+  int vG = vdim(G); int vS = vdim(S); if (dim(G) < 0) { vG = 0; } if (dim(S) < 0) { vS = 0; }
+  name, ": affine dim", dim(G), "vdim", vG, "| saturated by m: dim", dim(S), "vdim", vS;
+}
+ring rQ = 0,(x,y,T),dp;
+ideal S1 = y - x^2, x*(y-7)*(y-1), T;   // T = 0: T is only used by S3
+ideal S2 = y - x^2, x*(y-7), T;
+ideal S3 = y - x^2, x*(y-7)*(y-1), T*x - 1;
+"=== over Q";
+report("S1", S1, x); report("S2", S2, x); report("S3 (Rabinowitsch)", S3, 1);
+ring r7 = 7,(x,y,T),dp;
+ideal S1 = fetch(rQ, S1); ideal S2 = fetch(rQ, S2); ideal S3 = fetch(rQ, S3);
+"=== modulo 7";
+report("S1", S1, x); report("S2", S2, x); report("S3 (Rabinowitsch)", S3, 1);
+ring r11 = 11,(x,y,T),dp;
+ideal S1 = fetch(rQ, S1); ideal S2 = fetch(rQ, S2); ideal S3 = fetch(rQ, S3);
+"=== modulo 11 (a good prime for these examples)";
+report("S1", S1, x); report("S2", S2, x); report("S3 (Rabinowitsch)", S3, 1);
+// Control: homogenize S1 (unsaturated) with h, degrees over Q; projective degree over Q and mod 7.
+ring hQ = 0,(x,y,h),dp;
+ideal H1 = y*h - x^2, x*(y-7*h)*(y-h);
+ideal GH = std(H1); "=== homogenized S1 over Q: cone dim", dim(GH), "deg X_0 =", mult(GH);
+ring h7 = 7,(x,y,h),dp;
+ideal H1 = fetch(hQ, H1); ideal GH = std(H1); "=== homogenized S1 mod 7: cone dim", dim(GH), "deg X_7 =", mult(GH);
+// The same with the Rabinowitsch variable, homogenized: X_p is not finite (the notes' third warning).
+ring tQ = 0,(x,y,T,h),dp;
+ideal H3 = y*h - x^2, x*(y-7*h)*(y-h), T*x - h^2;
+ideal G3 = std(H3); "=== homogenized S3 over Q: cone dim", dim(G3), "(>1 means X_0 infinite, at h = 0)";
+ring t7 = 7,(x,y,T,h),dp;
+ideal H3 = fetch(tQ, H3); ideal G3 = std(H3); "=== homogenized S3 mod 7: cone dim", dim(G3);
+"DONE";
+quit;

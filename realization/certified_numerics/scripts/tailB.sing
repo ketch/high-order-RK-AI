@@ -1,0 +1,13 @@
+// radical of I_sat by Seidenberg's lemma: rad(I) = I + <squarefree parts of the univariate eliminants>
+int t0=timer;
+ideal S=sat(I,m); S=std(S); "I_sat: dim, vdim", dim(S), vdim(S);
+ideal U=finduni(S); int i; ideal R=S;
+for (i=1;i<=size(U);i++) { poly g=U[i]; poly sq=g/gcd(g,diff(g,var(i))); "variable", var(i), "eliminant degree", deg(g), "squarefree degree", deg(sq); R=R,sq; kill g,sq; }
+R=std(R); "radical of I_sat: vdim", vdim(R);
+// projection to (Y,c,b)
+ideal SY=eliminate(S,X);
+ring r2=char(basering),(Y,c,b),dp; ideal SY=imap(r,SY); SY=std(SY); "eliminated X: vdim", vdim(SY);
+ideal U2=finduni(SY); ideal R2=SY; for (i=1;i<=size(U2);i++) { poly g=U2[i]; poly sq=g/gcd(g,diff(g,var(i))); R2=R2,sq; kill g,sq; }
+R2=std(R2); "radical of the projection: vdim", vdim(R2);
+"time", timer-t0;
+quit;

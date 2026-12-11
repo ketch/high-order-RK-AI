@@ -1,0 +1,5 @@
+// saturation modulo p is not a bound: x(x-7), m = x
+LIB "elim.lib";
+ring r0=0,(x),dp; ideal I=x*(x-7); ideal S=sat(I,x); S=std(S); "char 0: vdim of I:x^inf", vdim(S);
+ring r7=7,(x),dp; ideal I=x*(x-7); ideal S=sat(I,x); S=std(S); "char 7: vdim of I:x^inf", vdim(S);
+quit;

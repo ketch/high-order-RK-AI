@@ -1,0 +1,27 @@
+648093 core=10 name=install start=2026-12-11 cmd=install.sh
+651422 core=11 name=A_p1 start=2026-12-11T04:40:14 cmd=~/rk_proofcheck/sing/bin/Singular -q A_p1.sing
+662196 core=12 name=tests start=2026-12-11T04:46:29 cmd=bash -c cd tests && ./run_tests.sh
+664990 core=13 name=tests2 start=2026-12-11T04:48:12 cmd=bash -c cd tests && ./run_tests.sh
+667886 core=15 name=tests3 start=2026-12-11T04:50:14 cmd=bash -c cd tests && ./run_tests.sh
+678558 core=16 name=B_p1 start=2026-12-11T04:54:22 cmd=~/rk_proofcheck/sing/bin/Singular -q B_p1.sing
+680110 core=14 name=calibA start=2026-12-11T04:55:16 cmd=scripts/runA.sh
+689290 core=17 name=C_p1 start=2026-12-11T05:00:28 cmd=~/rk_proofcheck/sing/bin/Singular -q C_p1.sing
+689603 core=15 name=D_p1 start=2026-12-11T05:00:38 cmd=~/rk_proofcheck/sing/bin/Singular -q D_p1.sing
+690504 core=14 name=calibB start=2026-12-11T05:01:12 cmd=scripts/runB.sh
+696070 core=17 name=E_p1 start=2026-12-11T05:05:02 cmd=~/rk_proofcheck/sing/bin/Singular -q E_p1.sing
+696306 core=16 name=F_p1 start=2026-12-11T05:05:12 cmd=~/rk_proofcheck/sing/bin/Singular -q F_p1.sing
+707648 core=15 name=F3_p1 start=2026-12-11T05:11:44 cmd=~/rk_proofcheck/sing/bin/Singular -q F3_p1.sing
+707652 core=14 name=F5_p1 start=2026-12-11T05:11:44 cmd=~/rk_proofcheck/sing/bin/Singular -q F5_p1.sing
+708951 core=13 name=b1_WDXV_hc start=2026-12-11T05:12:10 cmd=bash -c cd b1 && /usr/bin/time -v ~/.juliaup/bin/julia --project=~/rk_certnum/env ../scripts/solve_cert.jl b1_WDXV.sys b1_WDXV polyhedral
+710120 core=11 name=G_p1 start=2026-12-11T05:12:54 cmd=~/rk_proofcheck/sing/bin/Singular -q G_p1.sing
+2026-12-11T05:16:49 stopped 696306 (F_p1): superseded, every subsystem contains the X-lines over (b,c,Y)=(5,1,1),(6,1,1)
+723561 core=12 name=H_drop3 start=2026-12-11T05:20:14 cmd=~/rk_proofcheck/sing/bin/Singular -q H_drop3.sing
+723563 core=10 name=H_drop1 start=2026-12-11T05:20:14 cmd=~/rk_proofcheck/sing/bin/Singular -q H_drop1.sing
+727348 core=11 name=I_drop3 start=2026-12-11T05:22:33 cmd=~/rk_proofcheck/sing/bin/Singular -q I_drop3.sing
+2026-12-11T05:25:44 stopped 723563 (H_drop1): blown-up (Ds,Es,Xr,V) affine chart has dim 1, not closed
+731550 core=13 name=b1_WDXV_hc2 start=2026-12-11T05:26:09 cmd=bash -c cd b1 && CERT_PREC=1024 /usr/bin/time -v ~/.juliaup/bin/julia --project=~/rk_certnum/env ../scripts/solve_cert.jl b1_WDXV.sys b1_WDXV polyhedral
+745993 core=14 name=b1_post start=2026-12-11T05:37:28 cmd=bash -c cd b1 && CERT_PREC=1024 ~/.juliaup/bin/julia --project=~/rk_certnum/env ../scripts/b1_post.jl b1_WDXV.sys b1_WDXV_points.txt ../data/b1_e.txt
+2026-12-11T05:37:37 stopped 745993 (b1_post): restarted with the right precision
+746232 core=14 name=b1_post2 start=2026-12-11T05:37:38 cmd=bash -c cd b1 && CERT_PREC=1024 ~/.juliaup/bin/julia --project=~/rk_certnum/env ../scripts/b1_post.jl b1_WDXV.sys b1_WDXV_points.txt ../data/b1_e.txt
+2026-12-11T05:38:01 stopped 723561 (H_drop3): affine chart of the blown-up (W,Ds,Xr,V) has dim 1, not closed
+2026-12-11T05:38:25 correction: 723561 (H_drop3) had NOT finished its affine chart when stopped; the lines about dim 1 were from H_drop1 (drop W). I_drop3 (727348) computes the same affine chart.

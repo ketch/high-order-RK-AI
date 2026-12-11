@@ -1,0 +1,292 @@
+Running as unit: run-rc73b660ab4cf4969b973ab5254682c0b.scope; invocation ID: 8e48c27eb7054efaad298bc449f8950a
+#### regenerate kind A systems
+Ia 
+  gcd of the moments: 120*u
+  E1 divided by u^0; factors: [('9*a*u - b + 168*u**3 - 126*u**2', 1)]
+  E2 divided by u^1; factors: [('-a + 168*u**3 - 168*u**2 + 42*u', 1)]
+  E3 divided by u^2; factors: [('30*u**3 - 36*u**2 + 12*u - 1', 1)] 
+  degrees [3, 3, 3]
+IIa 
+  gcd of the moments: 120*u
+  E1 divided by a - 1^1 a^0 u^0; factors: [('be', 1)]
+  E2 divided by a - 1^1 a^0 u^1; factors: [('deg 6', 1)]
+  E3 divided by a - 1^1 a^1 u^2; factors: [('deg 5', 1)] 
+  degrees [1, 6, 5]
+Ib 
+  gcd of the moments: 120*a*u
+  E1 divided by a^7 v^0; factors: [('deg 5', 1)]
+  E2 divided by a^6 v^1; factors: [('deg 4', 1)]
+  E3 divided by a^5 v^2; factors: [('deg 4', 1)] 
+  degrees [5, 4, 4]
+IIb 
+  gcd of the moments: 120*b*u*(a - 1)*(a - b)*(b - 1)
+  E1 divided by a - 1^0 a^0 b^0 u^0; factors: [('deg 10', 1)]
+  E2 divided by a - 1^0 a^1 b^1 u^1; factors: [('deg 8', 1)]
+  E3 divided by a - 1^0 a^2 b^2 u^2; factors: [('deg 6', 1)] 
+  degrees [10, 8, 6]
+kindA2_Ia.sys identical to author's
+kindA2_IIa.sys identical to author's
+kindA2_Ib.sys identical to author's
+kindA2_IIb.sys identical to author's
+#### degrees in (P^1)^n: two primes and characteristic 0
+== kindA2_Ia p=536870909
+affine chart: vdim 3
+chart [b]: vdim 3  exactly these at infinity: 0
+chart [a]: vdim 3  exactly these at infinity: 0
+chart [u]: vdim 3  exactly these at infinity: 0
+chart [b,a]: vdim 3  exactly these at infinity: 0
+chart [b,u]: vdim 3  exactly these at infinity: 0
+chart [a,u]: vdim 3  exactly these at infinity: 0
+chart [b,a,u]: vdim 3  exactly these at infinity: 0
+p=536870909: X_p finite in (P^1)^3, deg X_p = 3
+== kindA2_Ia p=2147483647
+affine chart: vdim 3
+chart [b]: vdim 3  exactly these at infinity: 0
+chart [a]: vdim 3  exactly these at infinity: 0
+chart [u]: vdim 3  exactly these at infinity: 0
+chart [b,a]: vdim 3  exactly these at infinity: 0
+chart [b,u]: vdim 3  exactly these at infinity: 0
+chart [a,u]: vdim 3  exactly these at infinity: 0
+chart [b,a,u]: vdim 3  exactly these at infinity: 0
+p=2147483647: X_p finite in (P^1)^3, deg X_p = 3
+== kindA2_Ia p=0
+affine chart: vdim 3
+chart [b]: vdim 3  exactly these at infinity: 0
+chart [a]: vdim 3  exactly these at infinity: 0
+chart [u]: vdim 3  exactly these at infinity: 0
+chart [b,a]: vdim 3  exactly these at infinity: 0
+chart [b,u]: vdim 3  exactly these at infinity: 0
+chart [a,u]: vdim 3  exactly these at infinity: 0
+chart [b,a,u]: vdim 3  exactly these at infinity: 0
+p=0: X_p finite in (P^1)^3, deg X_p = 3
+== kindA2_IIa p=536870909
+affine chart: vdim 12
+chart [be]: vdim 0  exactly these at infinity: 0
+chart [a]: vdim 12  exactly these at infinity: 0
+chart [u]: vdim 15  exactly these at infinity: 3
+chart [be,a]: vdim 0  exactly these at infinity: 0
+chart [be,u]: vdim 0  exactly these at infinity: 0
+chart [a,u]: vdim 12  exactly these at infinity: 0
+chart [be,a,u]: vdim 0  exactly these at infinity: 0
+p=536870909: X_p finite in (P^1)^3, deg X_p = 15
+== kindA2_IIa p=2147483647
+affine chart: vdim 12
+chart [be]: vdim 0  exactly these at infinity: 0
+chart [a]: vdim 12  exactly these at infinity: 0
+chart [u]: vdim 15  exactly these at infinity: 3
+chart [be,a]: vdim 0  exactly these at infinity: 0
+chart [be,u]: vdim 0  exactly these at infinity: 0
+chart [a,u]: vdim 12  exactly these at infinity: 0
+chart [be,a,u]: vdim 0  exactly these at infinity: 0
+p=2147483647: X_p finite in (P^1)^3, deg X_p = 15
+== kindA2_IIa p=0
+affine chart: vdim 12
+chart [be]: vdim 0  exactly these at infinity: 0
+chart [a]: vdim 12  exactly these at infinity: 0
+chart [u]: vdim 15  exactly these at infinity: 3
+chart [be,a]: vdim 0  exactly these at infinity: 0
+chart [be,u]: vdim 0  exactly these at infinity: 0
+chart [a,u]: vdim 12  exactly these at infinity: 0
+chart [be,a,u]: vdim 0  exactly these at infinity: 0
+p=0: X_p finite in (P^1)^3, deg X_p = 15
+== kindB_br1 p=536870909
+affine chart: vdim 4
+chart [k]: vdim 4  exactly these at infinity: 0
+chart [s]: vdim 4  exactly these at infinity: 0
+chart [k,s]: vdim 5  exactly these at infinity: 1
+p=536870909: X_p finite in (P^1)^2, deg X_p = 5
+== kindB_br1 p=2147483647
+affine chart: vdim 4
+chart [k]: vdim 4  exactly these at infinity: 0
+chart [s]: vdim 4  exactly these at infinity: 0
+chart [k,s]: vdim 5  exactly these at infinity: 1
+p=2147483647: X_p finite in (P^1)^2, deg X_p = 5
+== kindB_br1 p=0
+affine chart: vdim 4
+chart [k]: vdim 4  exactly these at infinity: 0
+chart [s]: vdim 4  exactly these at infinity: 0
+chart [k,s]: vdim 5  exactly these at infinity: 1
+p=0: X_p finite in (P^1)^2, deg X_p = 5
+== kindB_br2 p=536870909
+affine chart: vdim 9
+chart [k]: vdim 8  exactly these at infinity: 0
+chart [s]: vdim 8  exactly these at infinity: 0
+chart [k,s]: vdim 8  exactly these at infinity: 0
+p=536870909: X_p finite in (P^1)^2, deg X_p = 9
+== kindB_br2 p=2147483647
+affine chart: vdim 9
+chart [k]: vdim 8  exactly these at infinity: 0
+chart [s]: vdim 8  exactly these at infinity: 0
+chart [k,s]: vdim 8  exactly these at infinity: 0
+p=2147483647: X_p finite in (P^1)^2, deg X_p = 9
+== kindB_br2 p=0
+affine chart: vdim 9
+chart [k]: vdim 8  exactly these at infinity: 0
+chart [s]: vdim 8  exactly these at infinity: 0
+chart [k,s]: vdim 8  exactly these at infinity: 0
+p=0: X_p finite in (P^1)^2, deg X_p = 9
+#### exact local multiplicities over Q
+local multiplicity at the origin over Q: 3
+zeros with u=0: dim 0 vdim 1
+G[1]=u
+G[2]=a
+G[3]=be
+[1]:
+   _[1]=u
+   _[2]=a
+   _[3]=be
+zeros at (0,0) of the chart: vdim 1
+local multiplicity at the origin over Q: 1
+#### certification reruns
+== kindA2_Ia.sys cA_Ia polyhedral
+system: 3 unknowns; total degrees [3, 3, 3]; Bezout number 27
+certification precision: 256 bits
+Result with 3 solutions
+=======================
+• 3 paths tracked
+• 3 non-singular solutions (3 real)
+• random_seed: 0x7474bca0
+• start_system: :polyhedral
+
+HC time 48.7 s; paths 3
+finite solutions (nonsingular + singular): 3; singular: 0; at infinity: 0
+Krawczyk: 3 certified, 0 failed; overlapping pairs 0; time 3.7 s
+distinct certified zeros: 3 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 3 solution candidates given
+• 3 certified solution intervals (3 real, 0 complex)
+• 3 distinct certified solution intervals (3 real, 0 complex)
+extra extra_q3q3m3q2q4: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_q2: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_q4: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_nonzero: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_Q1: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_Q2: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_Q3: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_Q4: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_Q5: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_Q6: nonzero on 3 boxes; zero not excluded on 0 boxes
+done
+wall 79.33 s, peak 1292388 kB
+== kindA2_IIa.sys cA_IIa polyhedral u
+chart: reciprocal unknowns ["u'"]
+system: 3 unknowns; total degrees [1, 6, 5]; Bezout number 30
+certification precision: 256 bits
+Result with 13 solutions
+========================
+• 15 paths tracked
+• 12 non-singular solutions (2 real)
+• 1 singular solution (1 real)
+• random_seed: 0x3f66e541
+• start_system: :polyhedral
+• multiplicity table of singular solutions:
+╭───────┬───────┬────────┬────────────╮
+│ mult. │ total │ # real │ # non-real │
+├───────┼───────┼────────┼────────────┤
+│   3   │   1   │   1    │     0      │
+╰───────┴───────┴────────┴────────────╯
+
+HC time 50.0 s; paths 15
+finite solutions (nonsingular + singular): 13; singular: 1; at infinity: 0
+Krawczyk: 12 certified, 1 failed; overlapping pairs 0; time 3.6 s
+distinct certified zeros: 12 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 13 solution candidates given
+• 12 certified solution intervals (2 real, 10 complex)
+• 12 distinct certified solution intervals (2 real, 10 complex)
+extra extra_q3q3m3q2q4: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_q2: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_q4: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_nonzero: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q1: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q2: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q3: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q4: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q5: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q6: nonzero on 12 boxes; zero not excluded on 0 boxes
+done
+wall 81.98 s, peak 1304500 kB
+== kindA2_IIa.sys cA_IIa_aff polyhedral
+system: 3 unknowns; total degrees [1, 6, 5]; Bezout number 30
+certification precision: 256 bits
+Result with 12 solutions
+========================
+• 12 paths tracked
+• 12 non-singular solutions (2 real)
+• random_seed: 0xa2f69255
+• start_system: :polyhedral
+
+HC time 50.0 s; paths 12
+finite solutions (nonsingular + singular): 12; singular: 0; at infinity: 0
+Krawczyk: 12 certified, 0 failed; overlapping pairs 0; time 3.7 s
+distinct certified zeros: 12 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 12 solution candidates given
+• 12 certified solution intervals (2 real, 10 complex)
+• 12 distinct certified solution intervals (2 real, 10 complex)
+extra extra_q3q3m3q2q4: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_q2: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_q4: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_nonzero: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q1: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q2: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q3: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q4: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q5: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q6: nonzero on 12 boxes; zero not excluded on 0 boxes
+done
+wall 80.78 s, peak 1476280 kB
+== kindB_br1.sys cB_br1 polyhedral
+system: 2 unknowns; total degrees [3, 2]; Bezout number 6
+certification precision: 256 bits
+Result with 4 solutions
+=======================
+• 4 paths tracked
+• 4 non-singular solutions (2 real)
+• random_seed: 0x6ea42f7d
+• start_system: :polyhedral
+
+HC time 49.3 s; paths 4
+finite solutions (nonsingular + singular): 4; singular: 0; at infinity: 0
+Krawczyk: 4 certified, 0 failed; overlapping pairs 0; time 3.9 s
+distinct certified zeros: 4 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 4 solution candidates given
+• 4 certified solution intervals (2 real, 2 complex)
+• 4 distinct certified solution intervals (2 real, 2 complex)
+extra extra_w9main: nonzero on 4 boxes; zero not excluded on 0 boxes
+extra extra_k: nonzero on 4 boxes; zero not excluded on 0 boxes
+extra extra_km1: nonzero on 4 boxes; zero not excluded on 0 boxes
+extra extra_s: nonzero on 4 boxes; zero not excluded on 0 boxes
+done
+wall 80.73 s, peak 1369532 kB
+== kindB_br2.sys cB_br2 polyhedral
+system: 2 unknowns; total degrees [3, 5]; Bezout number 15
+certification precision: 256 bits
+Result with 9 solutions
+=======================
+• 9 paths tracked
+• 9 non-singular solutions (1 real)
+• random_seed: 0x264e51a6
+• start_system: :polyhedral
+
+HC time 50.3 s; paths 9
+finite solutions (nonsingular + singular): 9; singular: 0; at infinity: 0
+Krawczyk: 9 certified, 0 failed; overlapping pairs 0; time 3.8 s
+distinct certified zeros: 9 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 9 solution candidates given
+• 9 certified solution intervals (1 real, 8 complex)
+• 9 distinct certified solution intervals (1 real, 8 complex)
+extra extra_w8main: nonzero on 8 boxes; zero not excluded on 1 boxes
+extra extra_k: nonzero on 8 boxes; zero not excluded on 1 boxes
+extra extra_km1: nonzero on 9 boxes; zero not excluded on 0 boxes
+extra extra_s: nonzero on 8 boxes; zero not excluded on 1 boxes
+done
+wall 81.74 s, peak 1446792 kB
+job1 done

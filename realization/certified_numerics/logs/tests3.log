@@ -1,0 +1,198 @@
+Running as unit: run-ra560535590ca4036b2206ec99a30c791.scope; invocation ID: 2368ffc7f4644cc587e8559060cd679e
+=================== t1
+vars: x y
+f1: x^2+y^2-5
+f2: x*y-2
+extra_x: x
+p=3 cone dim 1 deg X_p 4
+cone dim at infinity 0  (0: no zeros at infinity)
+affine: dim 0 vdim 4
+time 0
+p=7 cone dim 1 deg X_p 4
+cone dim at infinity 0  (0: no zeros at infinity)
+affine: dim 0 vdim 4
+time 0
+p=1073741789 cone dim 1 deg X_p 4
+cone dim at infinity 0  (0: no zeros at infinity)
+affine: dim 0 vdim 4
+time 0
+system: 2 unknowns; total degrees [2, 2]; Bezout number 4
+Result with 4 solutions
+=======================
+• 4 paths tracked
+• 4 non-singular solutions (4 real)
+• random_seed: 0xb4c605cb
+• start_system: :total_degree
+
+HC time 26.8 s; paths 4
+finite solutions (nonsingular + singular): 4; singular: 0; at infinity: 0
+Krawczyk: 4 certified, 0 failed; overlapping pairs 0; time 3.2 s
+distinct certified zeros: 4 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 4 solution candidates given
+• 4 certified solution intervals (4 real, 0 complex)
+• 4 distinct certified solution intervals (4 real, 0 complex)
+extra extra_x: nonzero on 4 boxes; zero not excluded on 0 boxes
+done
+=================== t2
+vars: x y
+f1: 7*x*y-1
+f2: x-y
+p=3 cone dim 1 deg X_p 2
+cone dim at infinity 0  (0: no zeros at infinity)
+affine: dim 0 vdim 2
+time 0
+p=7 cone dim 1 deg X_p 2
+cone dim at infinity 1  (0: no zeros at infinity)
+affine: dim -1 vdim 0
+time 0
+p=1073741789 cone dim 1 deg X_p 2
+cone dim at infinity 0  (0: no zeros at infinity)
+affine: dim 0 vdim 2
+time 0
+system: 2 unknowns; total degrees [2, 1]; Bezout number 2
+Result with 2 solutions
+=======================
+• 2 paths tracked
+• 2 non-singular solutions (2 real)
+• random_seed: 0x3bb7fab3
+• start_system: :total_degree
+
+HC time 26.3 s; paths 2
+finite solutions (nonsingular + singular): 2; singular: 0; at infinity: 0
+Krawczyk: 2 certified, 0 failed; overlapping pairs 0; time 3.3 s
+distinct certified zeros: 2 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 2 solution candidates given
+• 2 certified solution intervals (2 real, 0 complex)
+• 2 distinct certified solution intervals (2 real, 0 complex)
+done
+=================== t4
+vars: x y
+f1: x^2+y^2-5
+f2: 3*x*y-6
+p=3 cone dim 2 deg X_p 2
+cone dim at infinity 1  (0: no zeros at infinity)
+affine: dim 1 vdim -1
+time 0
+p=7 cone dim 1 deg X_p 4
+cone dim at infinity 0  (0: no zeros at infinity)
+affine: dim 0 vdim 4
+time 0
+p=1073741789 cone dim 1 deg X_p 4
+cone dim at infinity 0  (0: no zeros at infinity)
+affine: dim 0 vdim 4
+time 0
+system: 2 unknowns; total degrees [2, 2]; Bezout number 4
+Result with 4 solutions
+=======================
+• 4 paths tracked
+• 4 non-singular solutions (4 real)
+• random_seed: 0x02c325d6
+• start_system: :total_degree
+
+HC time 26.1 s; paths 4
+finite solutions (nonsingular + singular): 4; singular: 0; at infinity: 0
+Krawczyk: 4 certified, 0 failed; overlapping pairs 0; time 3.1 s
+distinct certified zeros: 4 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 4 solution candidates given
+• 4 certified solution intervals (4 real, 0 complex)
+• 4 distinct certified solution intervals (4 real, 0 complex)
+done
+=================== t5
+vars: x y
+f1: x^2-2*x+1
+f2: y-x
+p=3 cone dim 1 deg X_p 2
+cone dim at infinity 0  (0: no zeros at infinity)
+affine: dim 0 vdim 2
+time 0
+p=7 cone dim 1 deg X_p 2
+cone dim at infinity 0  (0: no zeros at infinity)
+affine: dim 0 vdim 2
+time 0
+p=1073741789 cone dim 1 deg X_p 2
+cone dim at infinity 0  (0: no zeros at infinity)
+affine: dim 0 vdim 2
+time 0
+ERROR: LoadError: SingularException(1)
+Stacktrace:
+  [1] generic_trimatdiv!(C::Vector{Complex{BigFloat}}, uploc::Char, isunitc::Char, tfun::typeof(identity), A::Matrix{Complex{BigFloat}}, B::Vector{Complex{BigFloat}})
+    @ LinearAlgebra ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/triangular.jl:1262
+  [2] _ldiv!
+    @ ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/triangular.jl:792 [inlined]
+  [3] ldiv!
+    @ ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/triangular.jl:785 [inlined]
+  [4] \
+    @ ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/triangular.jl:1546 [inlined]
+  [5] \(A::Matrix{Complex{BigFloat}}, B::Vector{Complex{BigFloat}})
+    @ LinearAlgebra ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/generic.jl:1119
+  [6] (::var"#20#21"{Int64, Int64, Sys, Vector{ComplexF64}})()
+    @ Main ~/rk_certnum/scripts/certlib.jl:160
+  [7] setprecision(f::var"#20#21"{Int64, Int64, Sys, Vector{ComplexF64}}, ::Type{BigFloat}, prec::Int64; kws::@Kwargs{})
+    @ Base.MPFR ./mpfr.jl:1041
+  [8] setprecision
+    @ ./mpfr.jl:1037 [inlined]
+  [9] #newton_refine#19
+    @ ~/rk_certnum/scripts/certlib.jl:154 [inlined]
+ [10] top-level scope
+    @ ~/rk_certnum/scripts/solve_cert.jl:65
+in expression starting at ~/rk_certnum/scripts/solve_cert.jl:64
+system: 2 unknowns; total degrees [2, 1]; Bezout number 2
+Result with 2 solutions
+=======================
+• 2 paths tracked
+• 1 non-singular solution (1 real)
+• 1 singular solution (1 real)
+• random_seed: 0x10a10837
+• start_system: :total_degree
+• multiplicity table of singular solutions:
+╭───────┬───────┬────────┬────────────╮
+│ mult. │ total │ # real │ # non-real │
+├───────┼───────┼────────┼────────────┤
+│   1   │   1   │   1    │     0      │
+╰───────┴───────┴────────┴────────────╯
+
+HC time 26.2 s; paths 2
+finite solutions (nonsingular + singular): 2; singular: 1; at infinity: 0
+=================== t6
+vars: x y
+f1: x*y-1
+f2: x*y+x-2
+p=3 cone dim 1 deg X_p 4
+cone dim at infinity 1  (0: no zeros at infinity)
+affine: dim 0 vdim 1
+time 0
+p=7 cone dim 1 deg X_p 4
+cone dim at infinity 1  (0: no zeros at infinity)
+affine: dim 0 vdim 1
+time 0
+p=1073741789 cone dim 1 deg X_p 4
+cone dim at infinity 1  (0: no zeros at infinity)
+affine: dim 0 vdim 1
+time 0
+system: 2 unknowns; total degrees [2, 2]; Bezout number 4
+Result with 1 solution
+======================
+• 4 paths tracked
+• 1 non-singular solution (1 real)
+• random_seed: 0x091c7ba9
+• start_system: :total_degree
+
+HC time 25.8 s; paths 4
+finite solutions (nonsingular + singular): 1; singular: 0; at infinity: 3
+Krawczyk: 1 certified, 0 failed; overlapping pairs 0; time 3.1 s
+distinct certified zeros: 1 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 1 solution candidates given
+• 1 certified solution intervals (1 real, 0 complex)
+• 1 distinct certified solution intervals (1 real, 0 complex)
+done
+=================== t3
+char 0: vdim of I:x^inf 1
+char 7: vdim of I:x^inf 0

@@ -1,0 +1,164 @@
+Running as unit: run-rb8962fc60aea492787d1930ac2d28b5d.scope; invocation ID: fb938c7c4bf441709dfed3aca79df1a9
+#### counterexamples
+(a) f = 7x - 1
+  mod 7: cone dim 1 deg X_7 1 G[1]=h
+  mod 7 affine:  _[1]=1
+(b) f = x(x-7), m = x
+  over Q: sat _[1]=x-7 vdim 1
+  mod 7: sat _[1]=1 vdim 0
+(c1) Rabinowitsch, f = x-2, m = x, P^2 with h: x-2h, T*x-h^2
+  cone dim 1 deg 2
+  at infinity: cone dim 1 vdim(G+h, dehomog in T)
+  local length at (0:0:1): 1
+(c2) Rabinowitsch, f = (x^2+y^2-5, xy-2), m = x - y
+  cone dim 1 deg 8
+  affine vdim 4
+(c3) Rabinowitsch, f = (xy-1, x-2), m = x  (f has a zero at infinity where m_top vanishes)
+  cone dim 2 (2 = a curve of zeros at infinity)
+(c4) same with m = y
+  cone dim 1 deg 4
+#### certlib unit tests
+== 1. integer -> Acb conversion at low precision keeps a rigorous enclosure
+N bits 101: radius 0.0; contains exact: true
+N bits 133: radius 0.0; contains exact: true
+N bits 143: radius 0.0; contains exact: true
+== 2. x - (2^80+1): certified box must contain 2^80+1 and not 2^80
+converged true certified true r 9.495567745759799e-66 |x-(2^80+1)| 0.0 |x-2^80| > r: true
+== 3. negative test: x^2-1 at xt = 0.5 (box would contain both zeros)
+certified (must be false): false last r 8.44424930131968e14
+== 4. negative test: double zero (x-1)^2 at xt = 1
+result (must not be true): SingularException
+== 5. close zeros: (x-1)(x-1-10^-30) at both zeros, disjoint boxes
+conv true certified true r 2.5349755979094026e-46 x-1 -7.539853019840804e-48
+conv true certified true r 2.8804223453112786e-46 x-1 1.0e-30
+overlapping pairs (must be none): Tuple{Int64, Int64}[]
+== 6. Krawczyk with a center far from the zero but box covering it: x^2+1 at xt = 0.9i
+certified false r 1.1884499016672142e14
+== 7. parser: exact evaluation of every polynomial of the calibration files at integer points
+wrote calib/kindA2_Ia.jlvals
+wrote calib/kindA2_IIa.jlvals
+wrote calib/kindB_br1.jlvals
+wrote calib/kindB_br2.jlvals
+calib/kindA2_Ia : compared 39 values, mismatches 0
+calib/kindA2_IIa : compared 39 values, mismatches 0
+calib/kindB_br1 : compared 18 values, mismatches 0
+calib/kindB_br2 : compared 18 values, mismatches 0
+#### branch 1
+== C_2147483647
+I_sat: dim, vdim 0 252
+   ? characteristic is too large(max is 2^29)
+   ? error occurred in or before primdec.lib::factor line 307: `  @l=factorize(p);`
+   ? leaving primdec.lib::factor (0)
+   skipping text from `;` error at token `)`
+   ? leaving primdec.lib::zero_decomp (940)
+   ? leaving primdec.lib::decomp_i (3195)
+   ? leaving primdec.lib::primdecGTZ_i (5745)
+   ? leaving primdec.lib::primdecGTZ (5667)
+total 0 distinct points 0
+time 48
+wall 47.75 s, peak 66864 kB
+== B_2147483647
+I_sat: dim, vdim 0 252
+variable X eliminant degree 161 squarefree degree 149
+variable Y eliminant degree 158 squarefree degree 140
+variable c eliminant degree 117 squarefree degree 97
+variable b eliminant degree 97 squarefree degree 97
+radical of I_sat: vdim 221
+eliminated X: vdim 165
+radical of the projection: vdim 143
+time 1790
+wall 1791.30 s, peak 151676 kB
+== G_2147483647
+I: dim 1
+I + < c >: dim -1 time 21
+I + < Y >: dim -1 time 21
+I + < Y-c >: dim 1 time 21
+   ? characteristic is too large(max is 2^29)
+Singular : signal 11 (v: 44105):
+current line:>>    q=q+facstd(qq[ll]);<<
+Segment fault/Bus error occurred at 787fd4926378 because of 10202 (r:1796961212)
+please inform the authors
+trying to restart...
+   ? error occurred in or before primdec.lib::minAssPrimes_i line 2246: `    q=q+facstd(qq[ll]);`
+   ? leaving primdec.lib::minAssPrimes_i (2244)
+wall 21.18 s, peak 66696 kB
+== E_2147483647
+   ? characteristic is too large(max is 2^29)
+   ? error occurred in or before primdec.lib::factor line 307: `  @l=factorize(p);`
+   ? leaving primdec.lib::factor (0)
+   skipping text from `;` error at token `)`
+   ? leaving primdec.lib::zero_decomp (940)
+   ? leaving primdec.lib::decomp_i (3195)
+   ? leaving primdec.lib::primdecGTZ_i (5745)
+   ? leaving primdec.lib::primdecGTZ (5667)
+wall 48.01 s, peak 66808 kB
+== C_536870909
+I_sat: dim, vdim 0 252
+component 1 vdim primary 1 vdim prime 1 multiplicity 1
+component 2 vdim primary 1 vdim prime 1 multiplicity 1
+component 3 vdim primary 1 vdim prime 1 multiplicity 1
+component 4 vdim primary 12 vdim prime 2 multiplicity 6
+   prime:
+Pi[1]=b-6
+Pi[2]=Y-1
+Pi[3]=X-1
+Pi[4]=c2+268435453c-214748363
+component 5 vdim primary 4 vdim prime 2 multiplicity 2
+   prime:
+Pi[1]=b-5
+Pi[2]=Y-1
+Pi[3]=X-1
+Pi[4]=c2+268435453c-214748363
+component 6 vdim primary 3 vdim prime 3 multiplicity 1
+component 7 vdim primary 12 vdim prime 3 multiplicity 4
+   prime:
+Pi[1]=Y+218725186c+117095301b-72908396
+Pi[2]=X-1
+Pi[3]=b2-157903225c-87724008b+73688149
+Pi[4]=cb+119304638c-185585006b-218725181
+Pi[5]=c2-155285415c-69015739b+23355937
+component 8 vdim primary 8 vdim prime 8 multiplicity 1
+component 9 vdim primary 8 vdim prime 8 multiplicity 1
+component 10 vdim primary 20 vdim prime 20 multiplicity 1
+component 11 vdim primary 20 vdim prime 10 multiplicity 2
+   prime:
+Pi[1]=Xb+268435454cb-5X-268435451c-2
+Pi[2]=Xc+180479029Yc+2564730c2-209027906Yb-180483599cb-73038042b2+1282389X+137507505Y+207299081c+248168391b+53841042
+Pi[3]=Y2+3402152Yc+26478575c2+46710151Yb-121305736cb+12479566b2+196056148X-75487481Y-130637077c+47548860b+206310969
+Pi[4]=XY-248438294Yc-105304109c2-217780918Yb-108678167cb-155497927b2-40177513X-250846639Y-255336460c+37279717b+216197274
+Pi[5]=X2+14115740Yc+264663872c2+125961479Yb+196760654cb+254647476b2-247337016X+204844566Y+198987778c-138171321b-36953870
+Pi[6]=b3-62850510Yc+45225369c2-206159924Yb+57068801cb-202647555b2+245930558X-241971502Y+16437603c+30680869b-178961463
+Pi[7]=cb2+228019026Yc-217738612c2-26668555Yb-154107408cb+25836454b2+219024482X-35537625Y+241669085c+134346900b+92494303
+Pi[8]=Yb2+120713730Yc-78333206c2-88939969Yb-163755282cb+267985933b2+8601942X-80485455Y+185181040c+144985263b+250215964
+Pi[9]=c2b+92722764Yc+207563154c2+224116382Yb-200128770cb+46854913b2-134962140X+196714553Y-176241389c-259189830b-99994492
+Pi[10]=Ycb-131480037Yc+126156075c2-140453909Yb-190325776cb+206972159b2+156582911X-47756551Y-139607762c-254640729b+246957655
+Pi[11]=c3+91944023Yc-174783096c2-68555014Yb-238756271cb+92221323b2-20242265X+188014265Y-74477800c+174086926b-171128814
+Pi[12]=Yc2-15371437Yc+116650955c2+219483861Yb-168944449cb+230329567b2-72211128X+59957427Y+55020407c-242446025b+142373281
+component 12 vdim primary 11 vdim prime 11 multiplicity 1
+component 13 vdim primary 16 vdim prime 16 multiplicity 1
+component 14 vdim primary 1 vdim prime 1 multiplicity 1
+component 15 vdim primary 1 vdim prime 1 multiplicity 1
+component 16 vdim primary 1 vdim prime 1 multiplicity 1
+component 17 vdim primary 1 vdim prime 1 multiplicity 1
+component 18 vdim primary 1 vdim prime 1 multiplicity 1
+component 19 vdim primary 2 vdim prime 2 multiplicity 1
+component 20 vdim primary 2 vdim prime 2 multiplicity 1
+component 21 vdim primary 2 vdim prime 2 multiplicity 1
+component 22 vdim primary 2 vdim prime 2 multiplicity 1
+component 23 vdim primary 2 vdim prime 2 multiplicity 1
+component 24 vdim primary 2 vdim prime 2 multiplicity 1
+component 25 vdim primary 2 vdim prime 2 multiplicity 1
+component 26 vdim primary 2 vdim prime 2 multiplicity 1
+component 27 vdim primary 5 vdim prime 5 multiplicity 1
+component 28 vdim primary 5 vdim prime 5 multiplicity 1
+component 29 vdim primary 5 vdim prime 5 multiplicity 1
+component 30 vdim primary 5 vdim prime 5 multiplicity 1
+component 31 vdim primary 5 vdim prime 5 multiplicity 1
+component 32 vdim primary 5 vdim prime 5 multiplicity 1
+component 33 vdim primary 28 vdim prime 28 multiplicity 1
+component 34 vdim primary 28 vdim prime 28 multiplicity 1
+component 35 vdim primary 28 vdim prime 28 multiplicity 1
+total 252 distinct points 221
+time 136
+wall 135.96 s, peak 137136 kB
+job2 done

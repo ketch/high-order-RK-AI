@@ -1,0 +1,19 @@
+// checker A: counterexamples of NOTES Section 1
+"(a) f = 7x - 1";
+ring a0=0,(x,h),dp; ideal F=homog(ideal(7*x-1),h);
+ring a7=7,(x,h),dp; ideal F=imap(a0,F); ideal G=std(F); "  mod 7: cone dim", dim(G), "deg X_7", mult(G), G;
+ring a7aff=7,(x),dp; ideal Fa=7*x-1; "  mod 7 affine: ", std(Fa);
+"(b) f = x(x-7), m = x";
+ring b0=0,x,dp; LIB "elim.lib"; ideal S=sat(ideal(x*(x-7)),ideal(x)); "  over Q: sat", std(S), "vdim", vdim(std(S));
+ring b7=7,x,dp; ideal S=sat(ideal(x*(x-7)),ideal(x)); "  mod 7: sat", std(S), "vdim", vdim(std(S));
+"(c1) Rabinowitsch, f = x-2, m = x, P^2 with h: x-2h, T*x-h^2";
+ring c1=536870909,(x,T,h),dp; ideal F=x-2*h,T*x-h^2; ideal G=std(F); "  cone dim", dim(G), "deg", mult(G);
+ideal Gi=std(F+ideal(h)); "  at infinity: cone dim", dim(Gi), "vdim(G+h, dehomog in T)"; ring c1a=536870909,(x,h),ds; ideal F=x-2*h,x-h^2; "  local length at (0:0:1):", vdim(std(F));
+"(c2) Rabinowitsch, f = (x^2+y^2-5, xy-2), m = x - y";
+ring c2=536870909,(x,y,T,h),dp; ideal F=x^2+y^2-5*h^2,x*y-2*h^2,T*(x-y)-h^2; ideal G=std(F); "  cone dim", dim(G), "deg", mult(G);
+ring c2a=536870909,(x,y,T),dp; ideal Fa=x^2+y^2-5,x*y-2,T*(x-y)-1; "  affine vdim", vdim(std(Fa));
+"(c3) Rabinowitsch, f = (xy-1, x-2), m = x  (f has a zero at infinity where m_top vanishes)";
+ring c3=536870909,(x,y,T,h),dp; ideal F=x*y-h^2,x-2*h,T*x-h^2; ideal G=std(F); "  cone dim", dim(G), "(2 = a curve of zeros at infinity)";
+"(c4) same with m = y";
+ring c4=536870909,(x,y,T,h),dp; ideal F=x*y-h^2,x-2*h,T*y-h^2; ideal G=std(F); "  cone dim", dim(G), "deg", mult(G);
+quit;

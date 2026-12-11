@@ -1,0 +1,56 @@
+Running as unit: run-rde3f9ba3e33048b888d8ede4527268b6.scope; invocation ID: 4d4c2ede0fb9470a8a31893e57a5c7df
+system: 4 unknowns; total degrees [42, 18, 17, 18]; Bezout number 231336
+certification precision: 1024 bits
+Result with 523 solutions
+=========================
+• 6678 paths tracked
+• 28 non-singular solutions (1 real)
+• 495 singular solutions (14 real)
+• random_seed: 0x55ca5144
+• start_system: :polyhedral
+• multiplicity table of singular solutions:
+╭───────┬───────┬────────┬────────────╮
+│ mult. │ total │ # real │ # non-real │
+├───────┼───────┼────────┼────────────┤
+│   1   │  492  │   14   │    478     │
+│   2   │   3   │   0    │     3      │
+╰───────┴───────┴────────┴────────────╯
+
+HC time 404.1 s; paths 6678
+finite solutions (nonsingular + singular): 523; singular: 495; at infinity: 1234
+Krawczyk: 222 certified, 301 failed; overlapping pairs 326; time 231.2 s
+distinct certified zeros: 130 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 523 solution candidates given
+• 122 certified solution intervals (37 real, 85 complex)
+• 97 distinct certified solution intervals (26 real, 71 complex)
+extra extra_Es: nonzero on 105 boxes; zero not excluded on 25 boxes
+extra extra_c: nonzero on 130 boxes; zero not excluded on 0 boxes
+extra extra_Y: nonzero on 121 boxes; zero not excluded on 9 boxes
+extra extra_Ymc: nonzero on 103 boxes; zero not excluded on 27 boxes
+extra extra_lcD: nonzero on 129 boxes; zero not excluded on 1 boxes
+done
+	Command being timed: "~/.juliaup/bin/julia --project=~/rk_certnum/env ../scripts/solve_cert.jl b1_WDXV.sys b1_WDXV polyhedral"
+	User time (seconds): 590.44
+	System time (seconds): 76.34
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:06.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1452420
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 26163201
+	Voluntary context switches: 8
+	Involuntary context switches: 949
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 944
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,18 @@
+# gcd of the moments: 120*u
+# E1 divided by u^0; factors: [('9*a*u - b + 168*u**3 - 126*u**2', 1)]
+# E2 divided by u^1; factors: [('-a + 168*u**3 - 168*u**2 + 42*u', 1)]
+# E3 divided by u^2; factors: [('30*u**3 - 36*u**2 + 12*u - 1', 1)]
+vars: b a u
+E1: 9*a*u - b + 168*u^3 - 126*u^2
+E2: -a + 168*u^3 - 168*u^2 + 42*u
+E3: 30*u^3 - 36*u^2 + 12*u - 1
+extra_q3q3m3q2q4: 288*a^2*u^2 - 99*a*b*u - 3150*a*u^3 + 9*b^2 + 504*b*u^2 + 8820*u^4
+extra_q2: -6*a*u + b + 42*u^2
+extra_q4: -105*a*u + 21*b + 630*u^2
+extra_nonzero: u
+extra_Q1: b
+extra_Q2: 3*a*u
+extra_Q3: 42*u^2
+extra_Q4: 168*u^3
+extra_Q5: 504*u^4
+extra_Q6: 1260*u^5

@@ -1,0 +1,37 @@
+system kindB_br1.sys unknowns ['k', 's'] equations ['cubic', 'cubic_s'] extras ['extra_w9main', 'extra_k', 'extra_km1', 'extra_s']
+  cubic: degrees in each unknown (1, 3)
+  cubic_s: degrees in each unknown (1, 2)
+(a) diagonal Hilbert function mod 32003, t = 1..12: [4, 7, 7, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+(a) diagonal Hilbert function over Q,    t = 1..12: [4, 7, 7, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+    Lemma 1 (multigraded) h_Q(t) <= h_p(t) for all t: True
+affine chart: vdim 4
+chart [k] (these unknowns at infinity): multiplicity 0
+chart [s] (these unknowns at infinity): multiplicity 0
+chart [k,s] (these unknowns at infinity): multiplicity 1
+char 0: finite in (P^1)^2, degree 5
+// ** redefining r (ring r=32003,(k,s),dp;) kindB_br1.sys.check.sing:19
+// ** redefining mysat ( while(1){K=std(quotient(I,f)); if(size(reduce(K,I,1))==0){return(I);} I=K;} }) kindB_br1.sys.check.sing:20
+// ** redefining tot (int tot=0; int fin=1; int va, vb; ideal I, G, Sa;) kindB_br1.sys.check.sing:21
+// ** redefining fin (int tot=0; int fin=1; int va, vb; ideal I, G, Sa;) kindB_br1.sys.check.sing:21
+// ** redefining va (int tot=0; int fin=1; int va, vb; ideal I, G, Sa;) kindB_br1.sys.check.sing:21
+// ** redefining vb (int tot=0; int fin=1; int va, vb; ideal I, G, Sa;) kindB_br1.sys.check.sing:21
+affine chart: vdim 4
+chart [k] (these unknowns at infinity): multiplicity 0
+chart [s] (these unknowns at infinity): multiplicity 0
+chart [k,s] (these unknowns at infinity): multiplicity 1
+char 32003: finite in (P^1)^2, degree 5
+// ** redefining r (ring r=0,(k,s),dp;) kindB_br1.sys.check.sing:37
+over Q: affine dim 0 vdim 4 radical vdim 4
+univariate eliminant in s:
+8s4-48s3+109s2-105s+35
+lex basis size 2
+extra_w9main: ideal + it over Q = _[1]=1
+extra_k: ideal + it over Q = _[1]=1
+extra_km1: ideal + it over Q = _[1]=1
+extra_s: ideal + it over Q = _[1]=1
+local multiplicity over Q at the origin of chart [k]: 0
+local multiplicity over Q at the origin of chart [s]: 0
+local multiplicity over Q at the origin of chart [k,s]: 1
+DONE
+
+

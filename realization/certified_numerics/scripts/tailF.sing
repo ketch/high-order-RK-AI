@@ -1,0 +1,5 @@
+// square subsystems: 4 of the 5 generators, affine, modulo p: dimension, and after saturation by m
+int t0=timer; list nm="W","Ds","Es","Xr","V"; int i,j;
+for (i=1;i<=5;i++) { ideal J; for (j=1;j<=5;j++) { if (j!=i) { J=J,I[j]; } }
+  ideal G=std(J); ideal S=std(sat(G,m)); "drop", nm[i], ": dim", dim(G), " after sat by m: dim", dim(S), "vdim", vdim(S), " time", timer-t0; kill J,G,S; }
+quit;

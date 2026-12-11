@@ -1,0 +1,4 @@
+// kind B branch 1, chart (1/k, 1/s): zeros with both at infinity, and the local length at the origin over Q
+ideal G=std(I+ideal(k,s)); "zeros at (0,0) of the chart: vdim", vdim(G);
+ring rl=0,(k,s),ds; ideal I=imap(r,I); ideal G=std(I); "local multiplicity at the origin over Q:", vdim(G);
+quit;

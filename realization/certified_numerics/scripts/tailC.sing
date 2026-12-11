@@ -1,0 +1,9 @@
+// primary decomposition of I_sat modulo p: for each primary component, vdim of the component and of its prime
+int t0=timer;
+ideal S=sat(I,m); S=std(S); "I_sat: dim, vdim", dim(S), vdim(S);
+list L=primdecGTZ(S); int i; int tot=0; int totp=0;
+for (i=1;i<=size(L);i++) { ideal Qi=std(L[i][1]); ideal Pi=std(L[i][2]); "component", i, "vdim primary", vdim(Qi), "vdim prime", vdim(Pi), "multiplicity", vdim(Qi) div vdim(Pi); tot=tot+vdim(Qi); totp=totp+vdim(Pi); 
+  if (vdim(Qi)>vdim(Pi)) { "   prime:"; Pi; } kill Qi,Pi; }
+"total", tot, "distinct points", totp;
+"time", timer-t0;
+quit;

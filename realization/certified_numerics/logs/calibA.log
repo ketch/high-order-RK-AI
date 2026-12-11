@@ -1,0 +1,108 @@
+Running as unit: run-r408f343e102e4ba582539ca118bfbf1b.scope; invocation ID: 091445ad1d4f4bf686e46cb7d9890959
+system: 3 unknowns; total degrees [3, 3, 3]; Bezout number 27
+Result with 3 solutions
+=======================
+• 3 paths tracked
+• 3 non-singular solutions (3 real)
+• random_seed: 0xb36ae7a2
+• start_system: :polyhedral
+
+HC time 42.3 s; paths 3
+finite solutions (nonsingular + singular): 3; singular: 0; at infinity: 0
+Krawczyk: 3 certified, 0 failed; overlapping pairs 0; time 3.1 s
+distinct certified zeros: 3 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 3 solution candidates given
+• 3 certified solution intervals (3 real, 0 complex)
+• 3 distinct certified solution intervals (3 real, 0 complex)
+extra extra_q3q3m3q2q4: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_q2: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_q4: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_nonzero: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_Q1: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_Q2: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_Q3: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_Q4: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_Q5: nonzero on 3 boxes; zero not excluded on 0 boxes
+extra extra_Q6: nonzero on 3 boxes; zero not excluded on 0 boxes
+done
+	Command being timed: "~/.juliaup/bin/julia --project=~/rk_certnum/env ../scripts/solve_cert.jl kindA2_Ia.sys cA_Ia polyhedral"
+	User time (seconds): 66.98
+	System time (seconds): 1.27
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08.26
+	Maximum resident set size (kbytes): 1355240
+chart: reciprocal unknowns ["u'"]
+system: 3 unknowns; total degrees [1, 6, 5]; Bezout number 30
+Result with 13 solutions
+========================
+• 15 paths tracked
+• 12 non-singular solutions (2 real)
+• 1 singular solution (1 real)
+• random_seed: 0x24ec3924
+• start_system: :polyhedral
+• multiplicity table of singular solutions:
+╭───────┬───────┬────────┬────────────╮
+│ mult. │ total │ # real │ # non-real │
+├───────┼───────┼────────┼────────────┤
+│   3   │   1   │   1    │     0      │
+╰───────┴───────┴────────┴────────────╯
+
+HC time 42.8 s; paths 15
+finite solutions (nonsingular + singular): 13; singular: 1; at infinity: 0
+Krawczyk: 12 certified, 1 failed; overlapping pairs 0; time 3.0 s
+distinct certified zeros: 12 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 13 solution candidates given
+• 12 certified solution intervals (2 real, 10 complex)
+• 12 distinct certified solution intervals (2 real, 10 complex)
+extra extra_q3q3m3q2q4: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_q2: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_q4: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_nonzero: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q1: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q2: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q3: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q4: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q5: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q6: nonzero on 12 boxes; zero not excluded on 0 boxes
+done
+	Command being timed: "~/.juliaup/bin/julia --project=~/rk_certnum/env ../scripts/solve_cert.jl kindA2_IIa.sys cA_IIa polyhedral u"
+	User time (seconds): 68.87
+	System time (seconds): 1.31
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:10.19
+	Maximum resident set size (kbytes): 1308088
+system: 3 unknowns; total degrees [1, 6, 5]; Bezout number 30
+Result with 12 solutions
+========================
+• 12 paths tracked
+• 12 non-singular solutions (2 real)
+• random_seed: 0xa156912a
+• start_system: :polyhedral
+
+HC time 43.0 s; paths 12
+finite solutions (nonsingular + singular): 12; singular: 0; at infinity: 0
+Krawczyk: 12 certified, 0 failed; overlapping pairs 0; time 3.2 s
+distinct certified zeros: 12 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 12 solution candidates given
+• 12 certified solution intervals (2 real, 10 complex)
+• 12 distinct certified solution intervals (2 real, 10 complex)
+extra extra_q3q3m3q2q4: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_q2: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_q4: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_nonzero: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q1: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q2: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q3: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q4: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q5: nonzero on 12 boxes; zero not excluded on 0 boxes
+extra extra_Q6: nonzero on 12 boxes; zero not excluded on 0 boxes
+done
+	Command being timed: "~/.juliaup/bin/julia --project=~/rk_certnum/env ../scripts/solve_cert.jl kindA2_IIa.sys cA_IIa_aff polyhedral"
+	User time (seconds): 68.18
+	System time (seconds): 1.25
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:09.44
+	Maximum resident set size (kbytes): 1423472

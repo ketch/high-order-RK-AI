@@ -1,0 +1,56 @@
+system kindA2_IIa.sys unknowns ['be', 'a', 'u'] equations ['E1', 'E2', 'E3'] extras ['extra_q3q3m3q2q4', 'extra_q2', 'extra_q4', 'extra_nonzero', 'extra_Q1', 'extra_Q2', 'extra_Q3', 'extra_Q4', 'extra_Q5', 'extra_Q6']
+  E1: degrees in each unknown (1, 0, 0)
+  E2: degrees in each unknown (0, 3, 3)
+  E3: degrees in each unknown (0, 2, 3)
+(a) diagonal Hilbert function mod 536870909, t = 1..12: [4, 9, 13, 15, 15, 15, 15, 15, 15, 15, 15, 15]
+(a) diagonal Hilbert function over Q,    t = 1..12: [4, 9, 13, 15, 15, 15, 15, 15, 15, 15, 15, 15]
+    Lemma 1 (multigraded) h_Q(t) <= h_p(t) for all t: True
+affine chart: vdim 12
+chart [be] (these unknowns at infinity): multiplicity 0
+chart [a] (these unknowns at infinity): multiplicity 0
+chart [u] (these unknowns at infinity): multiplicity 3
+chart [be,a] (these unknowns at infinity): multiplicity 0
+chart [be,u] (these unknowns at infinity): multiplicity 0
+chart [a,u] (these unknowns at infinity): multiplicity 0
+chart [be,a,u] (these unknowns at infinity): multiplicity 0
+char 0: finite in (P^1)^3, degree 15
+// ** redefining r (ring r=536870909,(be,a,u),dp;) kindA2_IIa.sys.check.sing:31
+// ** redefining mysat ( while(1){K=std(quotient(I,f)); if(size(reduce(K,I,1))==0){return(I);} I=K;} }) kindA2_IIa.sys.check.sing:32
+// ** redefining tot (int tot=0; int fin=1; int va, vb; ideal I, G, Sa;) kindA2_IIa.sys.check.sing:33
+// ** redefining fin (int tot=0; int fin=1; int va, vb; ideal I, G, Sa;) kindA2_IIa.sys.check.sing:33
+// ** redefining va (int tot=0; int fin=1; int va, vb; ideal I, G, Sa;) kindA2_IIa.sys.check.sing:33
+// ** redefining vb (int tot=0; int fin=1; int va, vb; ideal I, G, Sa;) kindA2_IIa.sys.check.sing:33
+affine chart: vdim 12
+chart [be] (these unknowns at infinity): multiplicity 0
+chart [a] (these unknowns at infinity): multiplicity 0
+chart [u] (these unknowns at infinity): multiplicity 3
+chart [be,a] (these unknowns at infinity): multiplicity 0
+chart [be,u] (these unknowns at infinity): multiplicity 0
+chart [a,u] (these unknowns at infinity): multiplicity 0
+chart [be,a,u] (these unknowns at infinity): multiplicity 0
+char 536870909: finite in (P^1)^3, degree 15
+// ** redefining r (ring r=0,(be,a,u),dp;) kindA2_IIa.sys.check.sing:61
+over Q: affine dim 0 vdim 12 radical vdim 12
+univariate eliminant in u:
+2016000*u^12-10080000*u^11+22604400*u^10-30025200*u^9+26276670*u^8-15942660*u^7+6869972*u^6-2117912*u^5+463975*u^4-70630*u^3+7130*u^2-432*u+12
+lex basis size 3
+extra_q3q3m3q2q4: ideal + it over Q = _[1]=1
+extra_q2: ideal + it over Q = _[1]=1
+extra_q4: ideal + it over Q = _[1]=1
+extra_nonzero: ideal + it over Q = _[1]=1
+extra_Q1: ideal + it over Q = _[1]=1
+extra_Q2: ideal + it over Q = _[1]=1
+extra_Q3: ideal + it over Q = _[1]=1
+extra_Q4: ideal + it over Q = _[1]=1
+extra_Q5: ideal + it over Q = _[1]=1
+extra_Q6: ideal + it over Q = _[1]=1
+local multiplicity over Q at the origin of chart [be]: 0
+local multiplicity over Q at the origin of chart [a]: 0
+local multiplicity over Q at the origin of chart [u]: 3
+local multiplicity over Q at the origin of chart [be,a]: 0
+local multiplicity over Q at the origin of chart [be,u]: 0
+local multiplicity over Q at the origin of chart [a,u]: 0
+local multiplicity over Q at the origin of chart [be,a,u]: 0
+DONE
+
+

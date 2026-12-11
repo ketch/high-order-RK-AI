@@ -1,0 +1,10 @@
+int t0=timer;
+ideal S=sat(I,m); S=std(S); "I_sat: dim, vdim", dim(S), vdim(S);
+ideal R=radical(S); R=std(R); "radical: dim, vdim", dim(R), vdim(R);
+// projection to (Y,c,b): elimination of X
+ideal SY=eliminate(S,X); SY=std(SY);
+ring r2=char(basering),(Y,c,b),dp; ideal SY=imap(r,SY); SY=std(SY);
+"I_sat eliminated X: vdim", vdim(SY), " radical vdim", vdim(std(radical(SY)));
+setring r;
+"time", timer-t0;
+quit;

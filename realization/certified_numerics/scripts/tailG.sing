@@ -1,0 +1,7 @@
+// where is the curve of I = <W,Ds,Es,Xr,V> (unsaturated)?  components of I + <factor> for the factors of m
+int t0=timer; ideal G=std(I); "I: dim", dim(G);
+list fs=c,Y,Y-c,lcD; list nm="c","Y","Y-c","lcD"; int i;
+for (i=1;i<=4;i++) { ideal H=std(G+ideal(fs[i])); "I + <", nm[i], ">: dim", dim(H), "time", timer-t0;
+  if (dim(H)>0) { list L=minAssGTZ(H); int j; for (j=1;j<=size(L);j++) { ideal P=std(L[j]); if (dim(P)>0) { "  component of dim", dim(P), ":"; P; } kill P; } kill L,j; }
+  kill H; }
+quit;

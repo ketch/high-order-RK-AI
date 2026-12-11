@@ -1,0 +1,54 @@
+Running as unit: run-r3f84655775f7418687e092f0f2fc76d9.scope; invocation ID: 83baeb63181040c2aec7097fda4b046a
+system: 4 unknowns; total degrees [42, 18, 17, 18]; Bezout number 231336
+Result with 682 solutions
+=========================
+• 6678 paths tracked
+• 30 non-singular solutions (2 real)
+• 652 singular solutions (15 real)
+• random_seed: 0x785f6159
+• start_system: :polyhedral
+• multiplicity table of singular solutions:
+╭───────┬───────┬────────┬────────────╮
+│ mult. │ total │ # real │ # non-real │
+├───────┼───────┼────────┼────────────┤
+│   1   │  652  │   15   │    637     │
+╰───────┴───────┴────────┴────────────╯
+
+HC time 397.6 s; paths 6678
+finite solutions (nonsingular + singular): 682; singular: 652; at infinity: 1385
+Krawczyk: 0 certified, 682 failed; overlapping pairs 0; time 194.0 s
+distinct certified zeros: 0 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 682 solution candidates given
+• 132 certified solution intervals (39 real, 93 complex)
+• 96 distinct certified solution intervals (27 real, 69 complex)
+extra extra_Es: nonzero on 0 boxes; zero not excluded on 0 boxes
+extra extra_c: nonzero on 0 boxes; zero not excluded on 0 boxes
+extra extra_Y: nonzero on 0 boxes; zero not excluded on 0 boxes
+extra extra_Ymc: nonzero on 0 boxes; zero not excluded on 0 boxes
+extra extra_lcD: nonzero on 0 boxes; zero not excluded on 0 boxes
+done
+	Command being timed: "~/.juliaup/bin/julia --project=~/rk_certnum/env ../scripts/solve_cert.jl b1_WDXV.sys b1_WDXV polyhedral"
+	User time (seconds): 557.52
+	System time (seconds): 66.24
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 10:23.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1578668
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 23695971
+	Voluntary context switches: 7
+	Involuntary context switches: 1433
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,10 @@
+// the square subsystem J = <Ds, Es, Xr, V> (W dropped) modulo p
+int t0=timer;
+ideal J=Ds,Es,Xr,V; ideal GJ=std(J); "J: dim", dim(GJ), "time", timer-t0;
+ideal SJ=sat(GJ,m); SJ=std(SJ); "J : m^inf: dim", dim(SJ), "vdim", vdim(SJ), "time", timer-t0;
+ideal SJW=std(SJ+ideal(W)); "J : m^inf + W: dim", dim(SJW), "vdim", vdim(SJW);
+// which factors of m carry the positive-dimensional part of J
+ideal Sc=sat(GJ,c*Y*(Y-c)); Sc=std(Sc); "J : (cY(Y-c))^inf: dim", dim(Sc), "vdim", vdim(Sc);
+ideal Sl=sat(GJ,lcD); Sl=std(Sl); "J : lcD^inf: dim", dim(Sl), "vdim", vdim(Sl);
+"time", timer-t0;
+quit;

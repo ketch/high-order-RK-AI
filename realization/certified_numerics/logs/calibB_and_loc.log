@@ -1,0 +1,63 @@
+zeros at (0,0) of the chart: vdim 1
+local multiplicity at the origin over Q: 1
+Running as unit: run-rdcf6c5ace3cd499586d5f7b1a01e0159.scope; invocation ID: 117ac8be984247fc8fe2f5598961870a
+######## kind B br1
+affine chart: vdim 4
+chart [k]: vdim 4  exactly these at infinity: 0
+chart [s]: vdim 4  exactly these at infinity: 0
+chart [k,s]: vdim 5  exactly these at infinity: 1
+p=536870909: X_p finite in (P^1)^2, deg X_p = 5
+p=1073741789: X_p finite in (P^1)^2, deg X_p = 5
+system: 2 unknowns; total degrees [3, 2]; Bezout number 6
+Result with 4 solutions
+=======================
+• 4 paths tracked
+• 4 non-singular solutions (2 real)
+• random_seed: 0x58690ae2
+• start_system: :polyhedral
+
+HC time 41.3 s; paths 4
+finite solutions (nonsingular + singular): 4; singular: 0; at infinity: 0
+Krawczyk: 4 certified, 0 failed; overlapping pairs 0; time 3.1 s
+distinct certified zeros: 4 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 4 solution candidates given
+• 4 certified solution intervals (2 real, 2 complex)
+• 4 distinct certified solution intervals (2 real, 2 complex)
+extra extra_w9main: nonzero on 4 boxes; zero not excluded on 0 boxes
+extra extra_k: nonzero on 4 boxes; zero not excluded on 0 boxes
+extra extra_km1: nonzero on 4 boxes; zero not excluded on 0 boxes
+extra extra_s: nonzero on 4 boxes; zero not excluded on 0 boxes
+done
+wall 66.15 s, peak 1498476 kB
+######## kind B br2
+affine chart: vdim 9
+chart [k]: vdim 8  exactly these at infinity: 0
+chart [s]: vdim 8  exactly these at infinity: 0
+chart [k,s]: vdim 8  exactly these at infinity: 0
+p=536870909: X_p finite in (P^1)^2, deg X_p = 9
+p=1073741789: X_p finite in (P^1)^2, deg X_p = 9
+system: 2 unknowns; total degrees [3, 5]; Bezout number 15
+Result with 9 solutions
+=======================
+• 9 paths tracked
+• 9 non-singular solutions (1 real)
+• random_seed: 0xcdd4e6e3
+• start_system: :polyhedral
+
+HC time 40.8 s; paths 9
+finite solutions (nonsingular + singular): 9; singular: 0; at infinity: 0
+Krawczyk: 9 certified, 0 failed; overlapping pairs 0; time 3.0 s
+distinct certified zeros: 9 (pairwise disjoint boxes: true)
+HC.certify (Float64-rounded coefficients, cross-check only): CertificationResult
+===================
+• 9 solution candidates given
+• 9 certified solution intervals (1 real, 8 complex)
+• 9 distinct certified solution intervals (1 real, 8 complex)
+extra extra_w8main: nonzero on 8 boxes; zero not excluded on 1 boxes
+extra extra_k: nonzero on 8 boxes; zero not excluded on 1 boxes
+extra extra_km1: nonzero on 9 boxes; zero not excluded on 0 boxes
+extra extra_s: nonzero on 8 boxes; zero not excluded on 1 boxes
+done
+wall 65.54 s, peak 1354796 kB

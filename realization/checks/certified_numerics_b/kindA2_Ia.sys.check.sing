@@ -1,0 +1,85 @@
+option(redSB);
+ring r=0,(b,a,u),dp;
+proc mysat(ideal J, ideal f) { ideal I=std(J); ideal K; while(1){K=std(quotient(I,f)); if(size(reduce(K,I,1))==0){return(I);} I=K;} }
+int tot=0; int fin=1; int va, vb; ideal I, G, Sa;
+I=-1*b^1+9*a^1*u^1+168*u^3-126*u^2,-1*a^1+168*u^3-168*u^2+42*u^1,30*u^3-36*u^2+12*u^1-1; G=std(I);
+if (dim(G)>0) { "chart []: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} "affine chart: vdim", va; tot=tot+va; }
+I=-1+9*b^1*a^1*u^1+168*b^1*u^3-126*b^1*u^2,-1*a^1+168*u^3-168*u^2+42*u^1,30*u^3-36*u^2+12*u^1-1; G=std(I);
+if (dim(G)>0) { "chart [b]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(b)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [b] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+I=-1*b^1*a^1+9*u^1+168*a^1*u^3-126*a^1*u^2,-1+168*a^1*u^3-168*a^1*u^2+42*a^1*u^1,30*u^3-36*u^2+12*u^1-1; G=std(I);
+if (dim(G)>0) { "chart [a]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(a)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [a] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+I=-1*b^1*u^3+9*a^1*u^2+168-126*u^1,-1*a^1*u^3+168-168*u^1+42*u^2,30-36*u^1+12*u^2-1*u^3; G=std(I);
+if (dim(G)>0) { "chart [u]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(u)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [u] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+I=-1*a^1+9*b^1*u^1+168*b^1*a^1*u^3-126*b^1*a^1*u^2,-1+168*a^1*u^3-168*a^1*u^2+42*a^1*u^1,30*u^3-36*u^2+12*u^1-1; G=std(I);
+if (dim(G)>0) { "chart [b,a]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(b,a)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [b,a] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+I=-1*u^3+9*b^1*a^1*u^2+168*b^1-126*b^1*u^1,-1*a^1*u^3+168-168*u^1+42*u^2,30-36*u^1+12*u^2-1*u^3; G=std(I);
+if (dim(G)>0) { "chart [b,u]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(b,u)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [b,u] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+I=-1*b^1*a^1*u^3+9*u^2+168*a^1-126*a^1*u^1,-1*u^3+168*a^1-168*a^1*u^1+42*a^1*u^2,30-36*u^1+12*u^2-1*u^3; G=std(I);
+if (dim(G)>0) { "chart [a,u]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(a,u)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [a,u] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+I=-1*a^1*u^3+9*b^1*u^2+168*b^1*a^1-126*b^1*a^1*u^1,-1*u^3+168*a^1-168*a^1*u^1+42*a^1*u^2,30-36*u^1+12*u^2-1*u^3; G=std(I);
+if (dim(G)>0) { "chart [b,a,u]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(b,a,u)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [b,a,u] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+if (fin) { "char 0: finite in (P^1)^3, degree", tot; } else { "char 0: NOT finite"; }
+option(redSB);
+ring r=536870909,(b,a,u),dp;
+proc mysat(ideal J, ideal f) { ideal I=std(J); ideal K; while(1){K=std(quotient(I,f)); if(size(reduce(K,I,1))==0){return(I);} I=K;} }
+int tot=0; int fin=1; int va, vb; ideal I, G, Sa;
+I=-1*b^1+9*a^1*u^1+168*u^3-126*u^2,-1*a^1+168*u^3-168*u^2+42*u^1,30*u^3-36*u^2+12*u^1-1; G=std(I);
+if (dim(G)>0) { "chart []: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} "affine chart: vdim", va; tot=tot+va; }
+I=-1+9*b^1*a^1*u^1+168*b^1*u^3-126*b^1*u^2,-1*a^1+168*u^3-168*u^2+42*u^1,30*u^3-36*u^2+12*u^1-1; G=std(I);
+if (dim(G)>0) { "chart [b]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(b)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [b] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+I=-1*b^1*a^1+9*u^1+168*a^1*u^3-126*a^1*u^2,-1+168*a^1*u^3-168*a^1*u^2+42*a^1*u^1,30*u^3-36*u^2+12*u^1-1; G=std(I);
+if (dim(G)>0) { "chart [a]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(a)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [a] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+I=-1*b^1*u^3+9*a^1*u^2+168-126*u^1,-1*a^1*u^3+168-168*u^1+42*u^2,30-36*u^1+12*u^2-1*u^3; G=std(I);
+if (dim(G)>0) { "chart [u]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(u)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [u] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+I=-1*a^1+9*b^1*u^1+168*b^1*a^1*u^3-126*b^1*a^1*u^2,-1+168*a^1*u^3-168*a^1*u^2+42*a^1*u^1,30*u^3-36*u^2+12*u^1-1; G=std(I);
+if (dim(G)>0) { "chart [b,a]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(b,a)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [b,a] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+I=-1*u^3+9*b^1*a^1*u^2+168*b^1-126*b^1*u^1,-1*a^1*u^3+168-168*u^1+42*u^2,30-36*u^1+12*u^2-1*u^3; G=std(I);
+if (dim(G)>0) { "chart [b,u]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(b,u)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [b,u] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+I=-1*b^1*a^1*u^3+9*u^2+168*a^1-126*a^1*u^1,-1*u^3+168*a^1-168*a^1*u^1+42*a^1*u^2,30-36*u^1+12*u^2-1*u^3; G=std(I);
+if (dim(G)>0) { "chart [a,u]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(a,u)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [a,u] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+I=-1*a^1*u^3+9*b^1*u^2+168*b^1*a^1-126*b^1*a^1*u^1,-1*u^3+168*a^1-168*a^1*u^1+42*a^1*u^2,30-36*u^1+12*u^2-1*u^3; G=std(I);
+if (dim(G)>0) { "chart [b,a,u]: positive dimension"; fin=0; }
+else { va=vdim(G); if (dim(G)<0) {va=0;} Sa=mysat(G, ideal(b,a,u)); vb=vdim(Sa); if (dim(Sa)<0) {vb=0;} "chart [b,a,u] (these unknowns at infinity): multiplicity", va-vb; tot=tot+va-vb; }
+if (fin) { "char 536870909: finite in (P^1)^3, degree", tot; } else { "char 536870909: NOT finite"; }
+option(redSB);
+LIB "primdec.lib";
+ring r=0,(b,a,u),dp;
+ideal I=-1*b^1+9*a^1*u^1+168*u^3-126*u^2,-1*a^1+168*u^3-168*u^2+42*u^1,30*u^3-36*u^2+12*u^1-1; ideal G=std(I);
+"over Q: affine dim", dim(G), "vdim", vdim(G), "radical vdim", vdim(std(radical(G)));
+ring rl=0,(b,a,u),lp; ideal G=std(imap(r,G)); "univariate eliminant in u:"; G[1]; "lex basis size", size(G); setring r;
+"extra_q3q3m3q2q4: ideal + it over Q =", std(G+ideal(9*b^2-99*b^1*a^1*u^1+504*b^1*u^2+288*a^2*u^2-3150*a^1*u^3+8820*u^4));
+"extra_q2: ideal + it over Q =", std(G+ideal(1*b^1-6*a^1*u^1+42*u^2));
+"extra_q4: ideal + it over Q =", std(G+ideal(21*b^1-105*a^1*u^1+630*u^2));
+"extra_nonzero: ideal + it over Q =", std(G+ideal(1*u^1));
+"extra_Q1: ideal + it over Q =", std(G+ideal(1*b^1));
+"extra_Q2: ideal + it over Q =", std(G+ideal(3*a^1*u^1));
+"extra_Q3: ideal + it over Q =", std(G+ideal(42*u^2));
+"extra_Q4: ideal + it over Q =", std(G+ideal(168*u^3));
+"extra_Q5: ideal + it over Q =", std(G+ideal(504*u^4));
+"extra_Q6: ideal + it over Q =", std(G+ideal(1260*u^5));
+ring rloc=0,(b,a,u),ds;
+ideal IL; int vl;
+IL=std(ideal(-1+9*b^1*a^1*u^1+168*b^1*u^3-126*b^1*u^2,-1*a^1+168*u^3-168*u^2+42*u^1,30*u^3-36*u^2+12*u^1-1)); vl=vdim(IL); if (dim(IL)<0) {vl=0;} "local multiplicity over Q at the origin of chart [b]:", vl;
+IL=std(ideal(-1*b^1*a^1+9*u^1+168*a^1*u^3-126*a^1*u^2,-1+168*a^1*u^3-168*a^1*u^2+42*a^1*u^1,30*u^3-36*u^2+12*u^1-1)); vl=vdim(IL); if (dim(IL)<0) {vl=0;} "local multiplicity over Q at the origin of chart [a]:", vl;
+IL=std(ideal(-1*b^1*u^3+9*a^1*u^2+168-126*u^1,-1*a^1*u^3+168-168*u^1+42*u^2,30-36*u^1+12*u^2-1*u^3)); vl=vdim(IL); if (dim(IL)<0) {vl=0;} "local multiplicity over Q at the origin of chart [u]:", vl;
+IL=std(ideal(-1*a^1+9*b^1*u^1+168*b^1*a^1*u^3-126*b^1*a^1*u^2,-1+168*a^1*u^3-168*a^1*u^2+42*a^1*u^1,30*u^3-36*u^2+12*u^1-1)); vl=vdim(IL); if (dim(IL)<0) {vl=0;} "local multiplicity over Q at the origin of chart [b,a]:", vl;
+IL=std(ideal(-1*u^3+9*b^1*a^1*u^2+168*b^1-126*b^1*u^1,-1*a^1*u^3+168-168*u^1+42*u^2,30-36*u^1+12*u^2-1*u^3)); vl=vdim(IL); if (dim(IL)<0) {vl=0;} "local multiplicity over Q at the origin of chart [b,u]:", vl;
+IL=std(ideal(-1*b^1*a^1*u^3+9*u^2+168*a^1-126*a^1*u^1,-1*u^3+168*a^1-168*a^1*u^1+42*a^1*u^2,30-36*u^1+12*u^2-1*u^3)); vl=vdim(IL); if (dim(IL)<0) {vl=0;} "local multiplicity over Q at the origin of chart [a,u]:", vl;
+IL=std(ideal(-1*a^1*u^3+9*b^1*u^2+168*b^1*a^1-126*b^1*a^1*u^1,-1*u^3+168*a^1-168*a^1*u^1+42*a^1*u^2,30-36*u^1+12*u^2-1*u^3)); vl=vdim(IL); if (dim(IL)<0) {vl=0;} "local multiplicity over Q at the origin of chart [b,a,u]:", vl;
+"DONE";
+quit;

@@ -1,0 +1,23 @@
+// Blow-up of the degenerate lines {(b,c,Y) = (5,1,1)} x X and {(6,1,1)} x X of branch 1, exactly over Q.
+// New unknowns (X, w, g, be):  c = 1 + w g,  Y = c + w,  b = 5 + w be   (a bijection where w = Y - c != 0,
+// which holds at every admissible point).  Each generator is divided by the largest power of w.
+// Then, modulo p: dimension in every chart of (P^1)^4 and the degree of the closure.
+ring q0=0,(X,w,g,be),dp;
+map phi=r, X, 1+w*g+w, 1+w*g, 5+w*be;     // r has variables (X,Y,c,b)
+ideal F=phi(I);
+int i,k; list kk;
+proc wdiv(poly f) { int k=0; while (subst(f,w,0)==0) { f=f/w; k++; } return(list(f,k)); }
+for (i=1;i<=size(F);i++) { list L=wdiv(F[i]); F[i]=L[1]; kk[i]=L[2]; kill L; }
+"powers of w divided out of W, Ds, Es, Xr, V:", kk[1],kk[2],kk[3],kk[4],kk[5];
+"degrees in (X,w,g,be):"; for (i=1;i<=size(F);i++) { string(deg(F[i],intvec(1,0,0,0)))+" "+string(deg(F[i],intvec(0,1,0,0)))+" "+string(deg(F[i],intvec(0,0,1,0)))+" "+string(deg(F[i],intvec(0,0,0,1)))+"  total "+string(deg(F[i])); }
+write(":w b1_blowup_Q.txt", F);
+ring qp=536870909,(X,w,g,be),dp; option(redSB);
+ideal F=imap(q0,F); int DROP=DROPVAL;
+ideal G0; for (i=1;i<=5;i++) { if (i!=DROP) { G0=G0,F[i]; } } G0=simplify(G0,2);
+int t0=timer; ideal G=std(G0); "affine chart: dim", dim(G), "time", timer-t0;
+ideal Gw=std(G+ideal(w)); "with w=0: dim", dim(Gw);
+ideal S=std(sat(G,w)); "saturated by w: dim", dim(S), "vdim", vdim(S), "time", timer-t0;
+if (dim(S)>0) { LIB "primdec.lib"; list L=minAssGTZ(S); for (i=1;i<=size(L);i++) { ideal P=std(L[i]); if (dim(P)>0) { "component with w != 0 of dim", dim(P); P; } kill P; } }
+if (dim(Gw)>0) { LIB "primdec.lib"; list L2=minAssGTZ(Gw); for (i=1;i<=size(L2);i++) { ideal P=std(L2[i]); if (dim(P)>0) { "component in w = 0 of dim", dim(P); P; } kill P; } }
+"time", timer-t0;
+quit;

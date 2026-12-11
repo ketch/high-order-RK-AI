@@ -1,0 +1,3 @@
+// local length at the origin (be, a, u) = (0, 0, 0) of the chart u -> 1/u, over Q, local ordering ds
+ring rl=0,(be,a,u),ds; ideal I=imap(r,I); ideal G=std(I); "local multiplicity at the origin over Q:", vdim(G);
+quit;

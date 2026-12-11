@@ -1,0 +1,16 @@
+// which special conditions hold on the multiple components of I_sat (modulo p)
+ideal S=sat(I,m); S=std(S);
+list L=primdecGTZ(S); int i,j;
+poly dDY=diff(Ds,Y); poly dXrX=diff(Xr,X); poly dVX=diff(V,X); poly dEY=diff(Es,Y);
+list tests="X-Y","X","X-c","2*X-c","2*Y-c","X-b","dD/dY","dXr/dX","dV/dX","dE/dY";
+list tp=X-Y,X,X-c,2*X-c,2*Y-c,X-b,dDY,dXrX,dVX,dEY;
+for (i=1;i<=size(L);i++) { ideal Qi=std(L[i][1]); ideal Pi=std(L[i][2]);
+  if (vdim(Qi)>vdim(Pi)) { string s="component "+string(i)+" (degree "+string(vdim(Pi))+", multiplicity "+string(vdim(Qi) div vdim(Pi))+") vanishing:";
+    for (j=1;j<=size(tp);j++) { if (reduce(tp[j],Pi)==0) { s=s+" "+tests[j]; } }
+    s; "  b-eliminant:", eliminate(Pi,X*Y*c)[1];
+    // local Jacobian rank of the 5 generators at the points of the prime (rank of Jacobian modulo Pi)
+    matrix Jm=jacob(I); "  rank of the Jacobian of (W,Ds,Es,Xr,V) on the component, by the 4x4 minors:";
+    ideal mi=minor(Jm,4); mi=reduce(mi,Pi); "   all 4x4 minors vanish:", size(mi)==0;
+    ideal m3=minor(Jm,3); m3=reduce(m3,Pi); "   all 3x3 minors vanish:", size(m3)==0;
+  } kill Qi,Pi; }
+quit;

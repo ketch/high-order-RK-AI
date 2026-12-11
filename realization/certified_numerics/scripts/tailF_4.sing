@@ -1,0 +1,5 @@
+// square subsystem: drop generator number 4 of (W,Ds,Es,Xr,V); affine, modulo p
+int t0=timer; ideal J; int j; for (j=1;j<=5;j++) { if (j!=4) { J=J,I[j]; } }
+ideal G=std(J); "drop 4: dim", dim(G), "time", timer-t0;
+ideal S=std(sat(G,m)); "after sat by m: dim", dim(S), "vdim", vdim(S), "time", timer-t0;
+quit;

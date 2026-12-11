@@ -1,0 +1,4 @@
+// zeros with u = 0 in the chart u -> 1/u, exactly over Q
+ideal G=std(I+ideal(u)); "zeros with u=0: dim", dim(G), "vdim", vdim(G); G;
+list L=minAssGTZ(G); L;
+quit;

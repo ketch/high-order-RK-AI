@@ -1,0 +1,60 @@
+// lemma1_random.sing (checker B): empirical test of Lemma 1 and Corollary 2 of
+// realization/certified_numerics/NOTES.md on random homogeneous systems with small integer
+// coefficients in Z[x,y,z,w], so that the primes 2, 3, 5, 7 are often "unlucky".
+// For each system I over Z and each p:
+//   (L1) H_Q(d) <= H_p(d) for d = 0..DMAX           (Hilbert function = number of standard monomials)
+//   (C2) if the projective scheme X_p is finite (Krull dim of the cone <= 1), then X_0 is finite
+//        and deg X_0 <= deg X_p  (deg = mult of the cone if dim 1, 0 if dim <= 0)
+// Counts: violations (expected 0), and cases with strict inequality (unlucky primes, to show that
+// the test is not vacuous).
+int NTRIAL = 400; int DMAX = 9;
+system("random", 20261211);
+ring rQ = 0,(x,y,z,w),dp;
+ideal I, GQ; int t, i, j, k, d, r, dg, hq, hp, nviolL1, nviolC2, nstrictH, nstrictdeg, nfinp, ninfQfinp;
+int dimQ, dimP, degQ, degP; poly f; ideal M;
+list primes = 2,3,5,7;
+nviolL1 = 0; nviolC2 = 0; nstrictH = 0; nstrictdeg = 0; nfinp = 0;
+for (t = 1; t <= NTRIAL; t++) {
+  r = random(3,5);                 // number of generators (4 variables: often finite in P^3)
+  I = 0;
+  for (i = 1; i <= r; i++) {
+    dg = random(1,3); M = maxideal(dg); f = 0;
+    for (j = 1; j <= ncols(M); j++) {
+      k = random(-12,12);
+      if (random(1,3) == 1) { k = 0; }        // sparse
+      f = f + k*M[j];
+    }
+    if (f == 0) { f = M[1]; }
+    I[i] = f;
+  }
+  GQ = std(I); dimQ = dim(GQ);
+  if (dimQ == 1) { degQ = mult(GQ); } else { if (dimQ <= 0) { degQ = 0; } else { degQ = -1; } }
+  intvec hQ; for (d = 0; d <= DMAX; d++) { hQ[d+1] = size(kbase(GQ, d)); }
+  for (j = 1; j <= size(primes); j++) {
+    int pp = primes[j];
+    ring rp = pp,(x,y,z,w),dp;
+    ideal Ip = fetch(rQ, I); ideal Gp = std(Ip); dimP = dim(Gp);
+    if (dimP == 1) { degP = mult(Gp); } else { if (dimP <= 0) { degP = 0; } else { degP = -1; } }
+    intvec hP; for (d = 0; d <= DMAX; d++) { hP[d+1] = size(kbase(Gp, d)); }
+    setring rQ; intvec hPq = hP; int dimPq = dimP; int degPq = degP;
+    int strict = 0;
+    for (d = 0; d <= DMAX; d++) {
+      if (hQ[d+1] > hPq[d+1]) { nviolL1++; "VIOLATION L1 trial", t, "p", primes[j], "d", d; I; }
+      if (hQ[d+1] < hPq[d+1]) { strict = 1; }
+    }
+    nstrictH = nstrictH + strict;
+    if (dimPq <= 1) {
+      nfinp++;
+      if (dimQ > 1) { nviolC2++; "VIOLATION C2 (X_p finite, X_0 not) trial", t, "p", primes[j]; I; }
+      else { if (degQ > degPq) { nviolC2++; "VIOLATION C2 (degree) trial", t, "p", primes[j], degQ, degPq; I; }
+             if (degQ < degPq) { nstrictdeg++; } }
+    }
+    kill rp; kill hP; kill hPq; kill dimPq; kill degPq; kill strict; kill pp;
+  }
+  kill hQ;
+}
+"trials", NTRIAL, "x 4 primes; DMAX", DMAX;
+"L1 violations:", nviolL1, "  (system,prime) pairs with H_Q < H_p in some degree:", nstrictH;
+"pairs with X_p finite:", nfinp, "  C2 violations:", nviolC2, "  of these with deg X_0 < deg X_p:", nstrictdeg;
+"DONE";
+quit;
