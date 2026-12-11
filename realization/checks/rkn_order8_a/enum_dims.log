@@ -1,0 +1,74 @@
+p=8 n=7 N (neither)    :   289 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_7  : 0 0 1 1 2 {2,3} {3,4,5} {3,4,5,6}
+    dh_0..dh_7: 0 0 1 1 2 {2,3} {3,4,5} {3,4,5,6}
+p=8 n=7 E (END only)   :   168 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_7  : 0 0 1 1 2 {2,3,4} {3,4,5} {3,4,5,6}
+    dh_0..dh_7: 0 0 0 1 1 2 {2,3,4} {3,4,5}
+p=8 n=7 S (START only) :   168 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_7  : 0 0 0 1 1 2 {2,3,4} {3,4,5}
+    dh_0..dh_7: 0 0 1 1 2 {2,3,4} {3,4,5} {3,4,5,6}
+p=8 n=7 SE (both)      :   144 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_7  : 0 0 0 1 1 {2,3} {2,3,4} {3,4,5}
+    dh_0..dh_7: 0 0 0 1 1 {2,3} {2,3,4} {3,4,5}
+p=7 n=6 N (neither)    :    64 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_6  : 0 0 1 1 2 {2,3,4} {3,4,5}
+    dh_0..dh_6: 0 0 1 1 2 {2,3,4} {3,4,5}
+p=7 n=6 E (END only)   :    60 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_6  : 0 0 1 1 {2,3} {2,3,4} {3,4,5}
+    dh_0..dh_6: 0 0 0 1 1 {2,3} {2,3,4}
+p=7 n=6 S (START only) :    60 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_6  : 0 0 0 1 1 {2,3} {2,3,4}
+    dh_0..dh_6: 0 0 1 1 {2,3} {2,3,4} {3,4,5}
+p=7 n=6 SE (both)      :     0 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+p=6 n=5 N (neither)    :    25 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_5  : 0 0 1 1 {2,3} {2,3,4}
+    dh_0..dh_5: 0 0 1 1 {2,3} {2,3,4}
+p=6 n=5 E (END only)   :     0 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+p=6 n=5 S (START only) :     0 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+p=6 n=5 SE (both)      :    16 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_5  : 0 0 0 1 {1,2} {2,3}
+    dh_0..dh_5: 0 0 0 1 {1,2} {2,3}
+p=5 n=4 N (neither)    :     0 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+p=5 n=4 E (END only)   :     8 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_4  : 0 0 1 {1,2} {2,3}
+    dh_0..dh_4: 0 0 0 1 {1,2}
+p=5 n=4 S (START only) :     8 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_4  : 0 0 0 1 {1,2}
+    dh_0..dh_4: 0 0 1 {1,2} {2,3}
+p=5 n=4 SE (both)      :     4 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_4  : 0 0 0 1 {1,2}
+    dh_0..dh_4: 0 0 0 1 {1,2}
+p=4 n=3 N (neither)    :     4 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_3  : 0 0 1 {1,2}
+    dh_0..dh_3: 0 0 1 {1,2}
+p=4 n=3 E (END only)   :     2 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_3  : 0 0 1 {1,2}
+    dh_0..dh_3: 0 0 0 1
+p=4 n=3 S (START only) :     2 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_3  : 0 0 0 1
+    dh_0..dh_3: 0 0 1 {1,2}
+p=4 n=3 SE (both)      :     1 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_3  : 0 0 0 1
+    dh_0..dh_3: 0 0 0 1
+p=9 n=8 N (neither)    :     0 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+p=9 n=8 E (END only)   :   782 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_8  : 0 0 1 1 2 {2,3} {3,4,5} {3,4,5,6} {4,5,6,7}
+    dh_0..dh_8: 0 0 0 1 1 2 {2,3} {3,4,5} {3,4,5,6}
+p=9 n=8 S (START only) :   782 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_8  : 0 0 0 1 1 2 {2,3} {3,4,5} {3,4,5,6}
+    dh_0..dh_8: 0 0 1 1 2 {2,3} {3,4,5} {3,4,5,6} {4,5,6,7}
+p=9 n=8 SE (both)      :   441 vectors, 0 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_8  : 0 0 0 1 1 2 {2,3,4} {3,4,5} {3,4,5,6}
+    dh_0..dh_8: 0 0 0 1 1 2 {2,3,4} {3,4,5} {3,4,5,6}
+p=8 n=8 N (neither)    :  7655 vectors, 1850 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_7  : 0 0 1 {1,2} {2,3} {2,3,4} {3,4,5,6} {3,4,5,6,7}
+    dh_0..dh_7: 0 {0,1} {1,2} {1,2} {2,3} {2,3,4} {3,4,5,6} {3,4,5,6,7}
+p=8 n=8 E (END only)   :  4954 vectors, 232 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_7  : 0 0 1 {1,2} {2,3} {2,3,4,5} {3,4,5,6} {3,4,5,6,7}
+    dh_0..dh_7: 0 {0,1} {0,1} {1,2} {1,2} {2,3} {2,3,4,5} {3,4,5,6}
+p=8 n=8 S (START only) :  5735 vectors, 1013 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_7  : 0 0 {0,1} {1,2} {1,2} {2,3} {2,3,4,5} {3,4,5,6}
+    dh_0..dh_7: 0 {0,1} {1,2} {1,2} {2,3} {2,3,4,5} {3,4,5,6} {3,4,5,6,7}
+p=8 n=8 SE (both)      :  5309 vectors, 204 of them with dh_1 = 1 (bhat != 0)
+    d_0..d_7  : 0 0 {0,1} {1,2} {1,2} {2,3,4} {2,3,4,5} {3,4,5,6}
+    dh_0..dh_7: 0 {0,1} {0,1} {1,2} {1,2} {2,3,4} {2,3,4,5} {3,4,5,6}

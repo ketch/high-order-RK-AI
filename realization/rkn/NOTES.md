@@ -10,6 +10,8 @@ later the same day: S_RKN(9) <= 9 and S_RKN(10) <= 10 [N], see `order10/NOTES.md
 **[2026-12-11, supervisor]** (7, 6): the branches END only and START only of Section 3.9 are empty over C by hand proofs;
 the branch "neither" is empty modulo four primes only. See `order7/NOTES.md` (checked twice; FINDINGS 202). The "iff" for G_i6 in
 Section 3.9 should read "if F_i6, T_i6 and all E_kl are empty" (it misses END-only points with c_i = c_6 = 1).
+**[2026-12-11, supervisor]** (8, 7): all 41 reduced systems are empty modulo three primes [M], with the structure of
+`order8/NOTES.md` Section 2 proved by hand; see `order8/NOTES.md` (checked twice; FINDINGS 209). Not certified over Q.
 
 **Labels.** [P] proved by hand here; [X] exact computation over Q; [M] computation modulo a prime; [N] numerical;
 [Q] quoted from a source I opened (location given) or whose bibliographic record I checked; [H] interpretation or

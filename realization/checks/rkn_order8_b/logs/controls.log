@@ -1,0 +1,33 @@
+p=8, n=7: d-conditions 54 b-conditions 33
+p_j closed form (j = 0..4): ok
+hairer1977_o8_s8_table7.txt : bbar = b(1-c) exactly; c_1 = 0 , c_8 = 1 , b_8 = 0
+  flags                                         : 87 polynomials, nonzero at the method: 0
+  flags bhat0                                   : 87 polynomials, nonzero at the method: 0
+  flags bhat0,START,END,c1=0,c8=1               : 101 polynomials, nonzero at the method: 0
+  flags bhat0,START,END,c1=0,c8=1,TF,R4a        : 119 polynomials, nonzero at the method: 0
+  flags bhat0,START,END,c1=0,c8=1,TF            : 113 polynomials, nonzero at the method: 0
+  flags bhat0,START,END,c1=0,c8=1,R4a           : 107 polynomials, nonzero at the method: 0
+  flags bhat0,FF                                : 101 polynomials, nonzero at the method: 1
+  flags bhat0,ROWS                              : 101 polynomials, nonzero at the method: 0
+  flags bhat0,C4a                               : 94 polynomials, nonzero at the method: 0
+  flags bhat0,ROWSE2,R2_3                       : skipped (c2 != c3)
+  perturbed ('a', (5, 3)): 72 of 87 conditions nonzero
+  perturbed ('d', 4): 53 of 87 conditions nonzero
+  perturbed ('c', 6): 76 of 87 conditions nonzero
+dep1987b_rkn86_9fm_o8_s8_corrected.txt : bbar = b(1-c) exactly; c_1 = 0 , c_8 = 1 , b_8 = 0
+  flags                                         : 87 polynomials, nonzero at the method: 0
+  flags bhat0                                   : 87 polynomials, nonzero at the method: 0
+  flags bhat0,START,END,c1=0,c8=1               : 101 polynomials, nonzero at the method: 0
+  flags bhat0,START,END,c1=0,c8=1,TF,R4a        : 119 polynomials, nonzero at the method: 0
+  flags bhat0,START,END,c1=0,c8=1,TF            : 113 polynomials, nonzero at the method: 0
+  flags bhat0,START,END,c1=0,c8=1,R4a           : 107 polynomials, nonzero at the method: 0
+  flags bhat0,FF                                : 101 polynomials, nonzero at the method: 1
+  flags bhat0,ROWS                              : 101 polynomials, nonzero at the method: 0
+  flags bhat0,C4a                               : 94 polynomials, nonzero at the method: 0
+  flags bhat0,ROWSE2,R2_3                       : skipped (c2 != c3)
+  perturbed ('a', (5, 3)): 72 of 87 conditions nonzero
+  perturbed ('d', 4): 53 of 87 conditions nonzero
+  perturbed ('c', 6): 76 of 87 conditions nonzero
+hairer1977 (7,7) at p=7: max |residual| = 6.00e-21
+hairer1977 (7,7) at p=8: max |residual| = 8.69e-06
+ALL CONTROLS PASSED

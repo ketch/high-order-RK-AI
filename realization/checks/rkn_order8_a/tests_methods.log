@@ -1,0 +1,349 @@
+=== methods_known/nystrom_o4_s3.txt: n = 3, p = 4, exact
+  linear order conditions: order 4: 0 violated; order 5: 8 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_5    = [0, 0, 0, 1, 2, 2]
+  dh_0..dh_5   = [0, 0, 0, 1, 2, 2]
+  dimE_0..      = [1, 2, 3, 3, 3, 3]
+  dimEhat_0..   = [1, 2, 3, 3, 3, 3]
+  F_l = formal kernel of E_l and Fhat_k = formal kernel of Ehat_k for all l, k <= 5: True
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, -2, -4, -5]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, -2, -4, -5]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1] (claimed for 2l <= p-2)
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_3, dh_0..dh_3) in enum_dims.allowed(4, 3, True, True): True
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses: START True, d_2..d_4 = [0, 1, 2]
+  conclusions regardless of hypotheses: FF False, TF False, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 0, dh_3 = 1
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [0, 1, 2]
+=== methods_known/nystrom_o5_s4.txt: n = 4, p = 5, exact
+  linear order conditions: order 5: 0 violated; order 6: 10 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_6    = [0, 0, 0, 1, 2, 3, 3]
+  dh_0..dh_6   = [0, 0, 0, 1, 2, 3, 3]
+  dimE_0..      = [1, 2, 3, 4, 4, 4, 4]
+  dimEhat_0..   = [1, 2, 3, 4, 4, 4, 4]
+  F_l = formal kernel of E_l and Fhat_k = formal kernel of Ehat_k for all l, k <= 6: True
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, -1, -3, -5, -6]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, -1, -3, -5, -6]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1, 2] (claimed for 2l <= p-2)
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1, 2] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_4, dh_0..dh_4) in enum_dims.allowed(5, 4, True, True): True
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses: START True, d_2..d_4 = [0, 1, 2]
+  conclusions regardless of hypotheses: FF False, TF False, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 0, dh_3 = 1
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [0, 1, 2]
+=== methods/s4_p5_fulllm_11_38.txt: n = 4, p = 5, 60 digits
+  linear order conditions: order 5: 0 violated; order 6: 13 violated (must be > 0)
+  START (c_1 = 0): False; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: False; d_n != 0: True
+  d_0..d_6    = [0, 0, 1, 2, 3, 4, 4]
+  dh_0..dh_6   = [0, 0, 0, 1, 2, 3, 3]
+  dimE_0..      = [1, 2, 4, 4, 4, 4, 4]
+  dimEhat_0..   = [1, 2, 3, 4, 4, 4, 4]
+  (numerical ranks: smallest kept normalized singular value 0.0629, largest dropped 3.19e-30)
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, -2, -4, -6, -7]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, -1, -3, -5, -6]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1] (claimed for 2l <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_4, dh_0..dh_4) in enum_dims.allowed(5, 4, False, True): True
+  FF hypotheses: not START True, d_2 = 1, d_3 = 2
+  TF hypotheses: START False, d_2..d_4 = [1, 2, 3]
+  conclusions regardless of hypotheses: FF False, TF False, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 0, dh_3 = 1
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [0, 1, 2]
+=== methods/s5_p6_exact_q12.txt: n = 5, p = 6, exact
+  linear order conditions: order 6: 0 violated; order 7: 21 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_7    = [0, 0, 0, 1, 2, 3, 4, 4]
+  dh_0..dh_7   = [0, 0, 0, 1, 2, 3, 4, 4]
+  dimE_0..      = [1, 2, 3, 5, 5, 5, 5, 5]
+  dimEhat_0..   = [1, 2, 3, 5, 5, 5, 5, 5]
+  F_l = formal kernel of E_l and Fhat_k = formal kernel of Ehat_k for all l, k <= 7: True
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, 0, -2, -4, -6, -7]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, 0, -2, -4, -6, -7]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1, 2] (claimed for 2l <= p-2)
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1, 2] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_5, dh_0..dh_5) in enum_dims.allowed(6, 5, True, True): True
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses: START True, d_2..d_4 = [0, 1, 2]
+  conclusions regardless of hypotheses: FF False, TF False, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 0, dh_3 = 1
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [0, 1, 2]
+=== methods/s5_p6_exact_q13.txt: n = 5, p = 6, exact
+  linear order conditions: order 6: 0 violated; order 7: 21 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_7    = [0, 0, 0, 1, 2, 3, 4, 4]
+  dh_0..dh_7   = [0, 0, 0, 1, 2, 3, 4, 4]
+  dimE_0..      = [1, 2, 3, 5, 5, 5, 5, 5]
+  dimEhat_0..   = [1, 2, 3, 5, 5, 5, 5, 5]
+  F_l = formal kernel of E_l and Fhat_k = formal kernel of Ehat_k for all l, k <= 7: True
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, 0, -2, -4, -6, -7]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, 0, -2, -4, -6, -7]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1, 2] (claimed for 2l <= p-2)
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1, 2] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_5, dh_0..dh_5) in enum_dims.allowed(6, 5, True, True): True
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses: START True, d_2..d_4 = [0, 1, 2]
+  conclusions regardless of hypotheses: FF False, TF False, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 0, dh_3 = 1
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [0, 1, 2]
+=== methods/s5_p6_exact_q14.txt: n = 5, p = 6, exact
+  linear order conditions: order 6: 0 violated; order 7: 21 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_7    = [0, 0, 0, 1, 2, 3, 4, 4]
+  dh_0..dh_7   = [0, 0, 0, 1, 2, 3, 4, 4]
+  dimE_0..      = [1, 2, 3, 5, 5, 5, 5, 5]
+  dimEhat_0..   = [1, 2, 3, 5, 5, 5, 5, 5]
+  F_l = formal kernel of E_l and Fhat_k = formal kernel of Ehat_k for all l, k <= 7: True
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, 0, -2, -4, -6, -7]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, 0, -2, -4, -6, -7]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1, 2] (claimed for 2l <= p-2)
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1, 2] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_5, dh_0..dh_5) in enum_dims.allowed(6, 5, True, True): True
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses: START True, d_2..d_4 = [0, 1, 2]
+  conclusions regardless of hypotheses: FF False, TF False, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 0, dh_3 = 1
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [0, 1, 2]
+=== methods/s5_p6_exact_q15.txt: n = 5, p = 6, exact
+  linear order conditions: order 6: 0 violated; order 7: 21 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_7    = [0, 0, 0, 1, 2, 3, 4, 4]
+  dh_0..dh_7   = [0, 0, 0, 1, 2, 3, 4, 4]
+  dimE_0..      = [1, 2, 3, 5, 5, 5, 5, 5]
+  dimEhat_0..   = [1, 2, 3, 5, 5, 5, 5, 5]
+  F_l = formal kernel of E_l and Fhat_k = formal kernel of Ehat_k for all l, k <= 7: True
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, 0, -2, -4, -6, -7]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, 0, -2, -4, -6, -7]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1, 2] (claimed for 2l <= p-2)
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1, 2] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_5, dh_0..dh_5) in enum_dims.allowed(6, 5, True, True): True
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses: START True, d_2..d_4 = [0, 1, 2]
+  conclusions regardless of hypotheses: FF False, TF False, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 0, dh_3 = 1
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [0, 1, 2]
+=== methods_known/hairer_wanner1976_o6_s5.txt: n = 5, p = 6, exact
+  linear order conditions: order 6: 0 violated; order 7: 21 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_7    = [0, 0, 0, 1, 2, 3, 4, 4]
+  dh_0..dh_7   = [0, 0, 0, 1, 2, 3, 4, 4]
+  dimE_0..      = [1, 2, 3, 5, 5, 5, 5, 5]
+  dimEhat_0..   = [1, 2, 3, 5, 5, 5, 5, 5]
+  F_l = formal kernel of E_l and Fhat_k = formal kernel of Ehat_k for all l, k <= 7: True
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, 0, -2, -4, -6, -7]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, 0, -2, -4, -6, -7]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1, 2] (claimed for 2l <= p-2)
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1, 2] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_5, dh_0..dh_5) in enum_dims.allowed(6, 5, True, True): True
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses: START True, d_2..d_4 = [0, 1, 2]
+  conclusions regardless of hypotheses: FF False, TF False, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 0, dh_3 = 1
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [0, 1, 2]
+=== methods/s5_p6_fulllm_23_0.txt: n = 5, p = 6, 60 digits
+  linear order conditions: order 6: 0 violated; order 7: 21 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_7    = [0, 0, 0, 1, 2, 3, 4, 4]
+  dh_0..dh_7   = [0, 0, 0, 1, 2, 3, 4, 4]
+  dimE_0..      = [1, 2, 3, 5, 5, 5, 5, 5]
+  dimEhat_0..   = [1, 2, 3, 5, 5, 5, 5, 5]
+  (numerical ranks: smallest kept normalized singular value 0.00799, largest dropped 4.22e-29)
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, 0, -2, -4, -6, -7]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, 0, -2, -4, -6, -7]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1, 2] (claimed for 2l <= p-2)
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1, 2] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_5, dh_0..dh_5) in enum_dims.allowed(6, 5, True, True): True
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses: START True, d_2..d_4 = [0, 1, 2]
+  conclusions regardless of hypotheses: FF False, TF False, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 0, dh_3 = 1
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [0, 1, 2]
+=== methods_known/dep1987a_rkn64_6fm_o6_s6.txt: n = 6, p = 6, exact
+  linear order conditions: order 6: 0 violated; order 7: 21 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_7    = [0, 0, 0, 1, 2, 3, 4, 5]
+  dh_0..dh_7   = [0, 0, 1, 2, 3, 4, 5, 5]
+  dimE_0..      = [1, 2, 3, 5, 6, 6, 6, 6]
+  dimEhat_0..   = [1, 2, 4, 6, 6, 6, 6, 6]
+  F_l = formal kernel of E_l and Fhat_k = formal kernel of Ehat_k for all l, k <= 7: True
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, 0, -1, -3, -5, -7]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, 0, -2, -4, -6, -7]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1, 2] (claimed for 2l <= p-2)
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1, 2] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses: START True, d_2..d_4 = [0, 1, 2]
+  conclusions regardless of hypotheses: FF False, TF False, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 1, dh_3 = 2
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [1, 2, 3]
+=== methods_known/hairer1977_o7_s7_table6.txt: n = 7, p = 7, 60 digits
+  linear order conditions: order 7: 0 violated; order 8: 13 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_8    = [0, 0, 0, 1, 2, 4, 5, 6, 6]
+  dh_0..dh_8   = [0, 0, 0, 1, 3, 4, 5, 6, 6]
+  dimE_0..      = [1, 2, 3, 5, 7, 7, 7, 7, 7]
+  dimEhat_0..   = [1, 2, 3, 5, 7, 7, 7, 7, 7]
+  (numerical ranks: smallest kept normalized singular value 0.00472, largest dropped 3.87e-18)
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, 0, 0, -3, -5, -7, -8]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, 0, -1, -3, -5, -7, -8]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1, 2, 3] (claimed for 2l <= p-2)
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1, 2, 3] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_6, dh_0..dh_6) in enum_dims.allowed(7, 7, True, True): True  [n minimal only if no (7,6) method exists]
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses: START True, d_2..d_4 = [0, 1, 2]
+  conclusions regardless of hypotheses: FF False, TF False, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 0, dh_3 = 1
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [0, 1, 3]
+=== methods/s7_p7_fulllm_81_5171.txt: n = 7, p = 7, 60 digits
+  linear order conditions: order 7: 0 violated; order 8: 34 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): False; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_8    = [0, 0, 0, 1, 2, 4, 5, 6, 6]
+  dh_0..dh_8   = [0, 0, 1, 2, 4, 5, 6, 7, 7]
+  dimE_0..      = [1, 2, 3, 5, 6, 7, 7, 7, 7]
+  dimEhat_0..   = [1, 2, 4, 6, 7, 7, 7, 7, 7]
+  (numerical ranks: smallest kept normalized singular value 0.00556, largest dropped 9.91e-32)
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, 0, -1, -3, -5, -7, -8]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, 0, -2, -4, -6, -8, -9]
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1, 2] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_6, dh_0..dh_6) in enum_dims.allowed(7, 7, True, False): True  [n minimal only if no (7,6) method exists]
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses: START True, d_2..d_4 = [0, 1, 2]
+  conclusions regardless of hypotheses: FF False, TF False, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END True, dh_2 = 1, dh_3 = 2
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [1, 2, 4]
+=== methods_known/hairer1977_o8_s8_table7.txt: n = 8, p = 8, exact
+  linear order conditions: order 8: 0 violated; order 9: 49 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_9    = [0, 0, 0, 1, 1, 3, 5, 6, 7, 7]
+  dh_0..dh_9   = [0, 0, 0, 1, 2, 4, 5, 6, 7, 7]
+  dimE_0..      = [1, 2, 3, 5, 6, 8, 8, 8, 8, 8]
+  dimEhat_0..   = [1, 2, 3, 5, 7, 8, 8, 8, 8, 8]
+  F_l = formal kernel of E_l and Fhat_k = formal kernel of Ehat_k for all l, k <= 9: True
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, 0, 0, -1, -4, -6, -8, -9]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, 0, 0, -2, -4, -6, -8, -9]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1, 2, 3, 4] (claimed for 2l <= p-2)
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1, 2, 3] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_7, dh_0..dh_7) in enum_dims.allowed(8, 8, True, True): True  [n minimal only if no (8,7) method exists]
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses hold (START, d_2 = 0, d_3 = d_4 = 1); c_2 != 0: True; TF holds: True
+  conclusions regardless of hypotheses: FF False, TF True, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 0, dh_3 = 1
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [0, 1, 2]
+=== methods_known/dep1987b_rkn86_9fm_o8_s8_corrected.txt: n = 8, p = 8, exact
+  linear order conditions: order 8: 0 violated; order 9: 55 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_9    = [0, 0, 0, 1, 1, 3, 5, 6, 7, 7]
+  dh_0..dh_9   = [0, 0, 0, 1, 2, 4, 5, 6, 7, 7]
+  dimE_0..      = [1, 2, 3, 5, 6, 8, 8, 8, 8, 8]
+  dimEhat_0..   = [1, 2, 3, 5, 7, 8, 8, 8, 8, 8]
+  F_l = formal kernel of E_l and Fhat_k = formal kernel of Ehat_k for all l, k <= 9: True
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, 0, 0, -1, -4, -6, -8, -9]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, 0, 0, -2, -4, -6, -8, -9]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1, 2, 3, 4] (claimed for 2l <= p-2)
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1, 2, 3] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_7, dh_0..dh_7) in enum_dims.allowed(8, 8, True, True): True  [n minimal only if no (8,7) method exists]
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses hold (START, d_2 = 0, d_3 = d_4 = 1); c_2 != 0: True; TF holds: True
+  conclusions regardless of hypotheses: FF False, TF True, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 0, dh_3 = 1
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [0, 1, 2]
+=== methods/s8_p8_fulllm_23_72.txt: n = 8, p = 8, 60 digits
+  linear order conditions: order 8: 0 violated; order 9: 55 violated (must be > 0)
+  START (c_1 = 0): True; END (c_n = 1, b_n = 0): True; bhat = 0: True; A1 = c^2/2: True; d_n != 0: True
+  d_0..d_9    = [0, 0, 0, 1, 2, 4, 5, 6, 7, 7]
+  dh_0..dh_9   = [0, 0, 0, 1, 2, 4, 5, 6, 7, 7]
+  dimE_0..      = [1, 2, 3, 5, 7, 8, 8, 8, 8, 8]
+  dimEhat_0..   = [1, 2, 3, 5, 7, 8, 8, 8, 8, 8]
+  (numerical ranks: smallest kept normalized singular value 0.00438, largest dropped 3.0e-23)
+  Fhat_k _|_ E_l and Ehat_k _|_ F_l for k+l <= p-1: True; Fhat_k _|_ E_l fails for some k+l = p: True
+  Lemma 1 (x_(j+2) > x_j, 1 <= j <= p-1, both): True
+  Lemma 2: True
+  uniqueness (dim E_l = l+1+d_l, dim Ehat_k = k+1+dh_k where claimed): True, True
+     dim E_l - (l+1+d_l) = [0, 0, 0, 0, 0, -2, -4, -6, -8, -9]
+     dim Ehat_k - (k+1+dh_k) = [0, 0, 0, 0, 0, -2, -4, -6, -8, -9]
+  Lemma 3(c): e_n _|_ Fhat_k (k <= p-1): True; e_n not in E_l for l = [0, 1, 2, 3] (claimed for 2l <= p-2)
+  Lemma 3(d): e_1^T _|_ F_l (all l): True; e_1^T not in Ehat_k for k = [0, 1, 2, 3] (claimed for 2k <= p-2)
+  cuts (I), (II) with Lemma 3 improvements: min slack 0 (must be >= 0)
+  (d_0..d_7, dh_0..dh_7) in enum_dims.allowed(8, 8, True, True): True  [n minimal only if no (8,7) method exists]
+  FF hypotheses: not START False, d_2 = 0, d_3 = 1
+  TF hypotheses: START True, d_2..d_4 = [0, 1, 2]
+  conclusions regardless of hypotheses: FF False, TF False, ROWS False, ROWSE (rho_1 C = mu rho_1, rho_2 || rho_1) False
+  ROWS hypotheses: bhat0 True, not END False, dh_2 = 0, dh_3 = 1
+  ROWSE hypotheses: bhat0 True, dh_2..dh_4 = [0, 1, 2]
+=== negative controls
+  Hairer 8-stage with d_8 += 1/1000: 54 violated linear conditions; Fhat_k _|_ E_l fails at 21 pairs (k, l), first [(2, 0), (3, 0), (4, 0), (5, 0)]
+  Hairer 8-stage with abar_52 += 1/1000: 72 violated conditions; d_0..d_8 = [0, 0, 1, 2, 3, 6, 7, 7, 7] (START structure A1 = c^2/2 is broken, so d_2 = 1)
+  split method (9 stages, c_1 = c_2 = 0, abar_21 = 0): violated linear conditions of order 8: 0; A1 = c^2/2: True; (nu_1 1)_2 = 0 (so TF cannot be read off stage 2); d_9 != 0: True
+  merging stages 1, 2 of the split method gives Hairer's method back: True
+  DEP 6(4)6FM: d = (0, 0, 0, 1, 2, 3), dh = (0, 0, 1, 2, 3, 4), START True, END True; in allowed(6, 5): False; in allowed(6, 6): True
+ALL ASSERTIONS PASSED
