@@ -1,0 +1,95 @@
+Running as unit: run-rd82d1ebdfbfe45748989969fde2c34e9.scope; invocation ID: 57c11806ab4640c6a82702b85df28c1c
+== verify scaled parts
+PASS {"file": "w10_s3_B20_s.json", "k": 10, "n": 28, "strict": true, "Aeta": true, "admissible_all_j": true, "dimEk": 28, "dimEk_eq_n": true, "d": [0, 0, 1, 2, 3, 5, 7, 9, 11, 14, 17], "d_from_orders": true, "per_order_1_to_km1": [1, 1, 1, 2, 2, 2, 2, 3, 3], "
+PASS {"file": "wm12_B60_s.json", "k": 12, "n": 38, "strict": true, "Aeta": true, "admissible_all_j": true, "dimEk": 38, "dimEk_eq_n": true, "d": [0, 0, 1, 2, 3, 5, 7, 9, 11, 14, 18, 21, 25], "d_from_orders": true, "per_order_1_to_km1": [1, 1, 1, 2, 2, 2, 2, 3,
+PASS {"file": "wm13_t.json", "k": 13, "n": 43, "strict": true, "Aeta": true, "admissible_all_j": true, "dimEk": 43, "dimEk_eq_n": true, "d": [0, 0, 1, 2, 3, 5, 7, 9, 11, 14, 17, 21, 25, 29], "d_from_orders": true, "per_order_1_to_km1": [1, 1, 1, 2, 2, 2, 2, 3,
+PASS {"file": "wm14_B120_a3.json", "k": 14, "n": 48, "strict": true, "Aeta": true, "admissible_all_j": true, "dimEk": 48, "dimEk_eq_n": true, "d": [0, 0, 1, 2, 3, 5, 7, 9, 11, 14, 17, 21, 25, 29, 33], "d_from_orders": true, "per_order_1_to_km1": [1, 1, 1, 2, 2
+PASS {"file": "wm14_B120_s.json", "k": 14, "n": 48, "strict": true, "Aeta": true, "admissible_all_j": true, "dimEk": 48, "dimEk_eq_n": true, "d": [0, 0, 1, 2, 3, 5, 7, 9, 11, 14, 17, 21, 25, 29, 33], "d_from_orders": true, "per_order_1_to_km1": [1, 1, 1, 2, 2,
+PASS {"file": "wm16_B60_a5.json", "k": 16, "n": 59, "strict": true, "Aeta": true, "admissible_all_j": true, "dimEk": 59, "dimEk_eq_n": true, "d": [0, 0, 1, 2, 3, 5, 7, 9, 11, 14, 18, 22, 26, 30, 34, 38, 42], "d_from_orders": true, "per_order_1_to_km1": [1, 1, 
+PASS {"file": "wm16_B60_t.json", "k": 16, "n": 59, "strict": true, "Aeta": true, "admissible_all_j": true, "dimEk": 59, "dimEk_eq_n": true, "d": [0, 0, 1, 2, 3, 5, 7, 9, 11, 14, 18, 22, 26, 30, 34, 38, 42], "d_from_orders": true, "per_order_1_to_km1": [1, 1, 1
+PASS {"file": "wm20_s.json", "k": 20, "n": 85, "strict": true, "Aeta": true, "admissible_all_j": true, "dimEk": 85, "dimEk_eq_n": true, "d": [0, 0, 1, 2, 3, 5, 7, 9, 11, 14, 17, 20, 25, 30, 34, 38, 43, 48, 53, 58, 64], "d_from_orders": true, "per_order_1_to_km
+PASS {"file": "wm20_t.json", "k": 20, "n": 85, "strict": true, "Aeta": true, "admissible_all_j": true, "dimEk": 85, "dimEk_eq_n": true, "d": [0, 0, 1, 2, 3, 5, 7, 9, 11, 14, 17, 20, 25, 30, 34, 38, 43, 48, 53, 58, 64], "d_from_orders": true, "per_order_1_to_km
+== RK4 control
+rk4.json: n = 4, claimed order p = 4, distinct nodes 3
+ordinary tableau: z has no zero entry, A' strictly lower triangular, A' 1 = c
+words of length <= p-1 = 3 (split 1 + 2): dims 2 x 4, nonzero entries 0 of 8 -> ALL HOLD
+words of length <= p = 4 (split 2 + 2): nonzero entries 16 of 16 -> some condition of length p fails (order exactly p)
+random words of length 3: 50 tested, 0 fail
+random words of length 4: 50 tested, 50 fail
+random words of length 0..3: 50 tested, 0 fail
+RESULT PASS ordinary tableau with 4 stages, linear order 4 [mod P]
+== join J25: w10_s3_B20_s + wm13_t
+common nodes of the two parts: 0
+zero entries of z: []  distinct nodes: 45 of 71
+repair: zero z before: 0  extra stages inserted: 0  now n = 71  A z = C z: True  zeros left: 0
+RESULT order 25 stages 71 holds up to |w| <= p-1: True | first failing length: 25
+joined/J25.json: n = 71, claimed order p = 25, distinct nodes 45
+ordinary tableau: z has no zero entry, A' strictly lower triangular, A' 1 = c
+words of length <= p-1 = 24 (split 12 + 12): dims 38 x 45, nonzero entries 0 of 1710 -> ALL HOLD
+words of length <= p = 25 (split 12 + 13): nonzero entries 1938 of 1938 -> some condition of length p fails (order exactly p)
+random words of length 24: 100 tested, 0 fail
+random words of length 25: 100 tested, 100 fail
+random words of length 0..24: 100 tested, 0 fail
+RESULT PASS ordinary tableau with 71 stages, linear order 25 [mod P]
+== join J27: wm12_B60_s + wm13_t
+common nodes of the two parts: 0
+zero entries of z: []  distinct nodes: 59 of 81
+repair: zero z before: 0  extra stages inserted: 0  now n = 81  A z = C z: True  zeros left: 0
+RESULT order 27 stages 81 holds up to |w| <= p-1: True | first failing length: 27
+joined/J27.json: n = 81, claimed order p = 27, distinct nodes 59
+ordinary tableau: z has no zero entry, A' strictly lower triangular, A' 1 = c
+words of length <= p-1 = 26 (split 13 + 13): dims 43 x 48, nonzero entries 0 of 2064 -> ALL HOLD
+words of length <= p = 27 (split 13 + 14): nonzero entries 2451 of 2451 -> some condition of length p fails (order exactly p)
+random words of length 26: 100 tested, 0 fail
+random words of length 27: 100 tested, 100 fail
+random words of length 0..26: 100 tested, 0 fail
+RESULT PASS ordinary tableau with 81 stages, linear order 27 [mod P]
+== join J32: wm14_B120_s + wm16_B60_t
+common nodes of the two parts: 0
+zero entries of z: []  distinct nodes: 89 of 107
+repair: zero z before: 0  extra stages inserted: 0  now n = 107  A z = C z: True  zeros left: 0
+RESULT order 32 stages 107 holds up to |w| <= p-1: True | first failing length: 32
+joined/J32.json: n = 107, claimed order p = 32, distinct nodes 89
+ordinary tableau: z has no zero entry, A' strictly lower triangular, A' 1 = c
+words of length <= p-1 = 31 (split 15 + 16): dims 54 x 69, nonzero entries 0 of 3726 -> ALL HOLD
+words of length <= p = 32 (split 16 + 16): nonzero entries 4071 of 4071 -> some condition of length p fails (order exactly p)
+random words of length 31: 100 tested, 0 fail
+random words of length 32: 100 tested, 100 fail
+random words of length 0..31: 100 tested, 0 fail
+RESULT PASS ordinary tableau with 107 stages, linear order 32 [mod P]
+== join J32alt: wm14_B120_a3 + wm16_B60_a5
+common nodes of the two parts: 0
+zero entries of z: []  distinct nodes: 89 of 107
+repair: zero z before: 0  extra stages inserted: 0  now n = 107  A z = C z: True  zeros left: 0
+RESULT order 32 stages 107 holds up to |w| <= p-1: True | first failing length: 32
+joined/J32alt.json: n = 107, claimed order p = 32, distinct nodes 89
+ordinary tableau: z has no zero entry, A' strictly lower triangular, A' 1 = c
+words of length <= p-1 = 31 (split 15 + 16): dims 54 x 69, nonzero entries 0 of 3726 -> ALL HOLD
+words of length <= p = 32 (split 16 + 16): nonzero entries 4071 of 4071 -> some condition of length p fails (order exactly p)
+random words of length 31: 100 tested, 0 fail
+random words of length 32: 100 tested, 100 fail
+random words of length 0..31: 100 tested, 0 fail
+RESULT PASS ordinary tableau with 107 stages, linear order 32 [mod P]
+== join J42: wm20_s + wm20_t
+common nodes of the two parts: 0
+zero entries of z: []  distinct nodes: 152 of 170
+repair: zero z before: 0  extra stages inserted: 0  now n = 170  A z = C z: True  zeros left: 0
+RESULT order 42 stages 170 holds up to |w| <= p-1: True | first failing length: 42
+joined/J42.json: n = 170, claimed order p = 42, distinct nodes 152
+ordinary tableau: z has no zero entry, A' strictly lower triangular, A' 1 = c
+words of length <= p-1 = 41 (split 20 + 21): dims 85 x 99, nonzero entries 0 of 8415 -> ALL HOLD
+words of length <= p = 42 (split 21 + 21): nonzero entries 9801 of 9801 -> some condition of length p fails (order exactly p)
+random words of length 41: 100 tested, 0 fail
+random words of length 42: 100 tested, 100 fail
+random words of length 0..41: 100 tested, 0 fail
+RESULT PASS ordinary tableau with 170 stages, linear order 42 [mod P]
+== negative control: J27 with one entry of b changed
+joined/J27_bad.json: n = 81, claimed order p = 27, distinct nodes 59
+ordinary tableau: z has no zero entry, A' strictly lower triangular, A' 1 = c
+words of length <= p-1 = 26 (split 13 + 13): dims 82 x 48, nonzero entries 1716 of 3936 -> FAIL
+words of length <= p = 27 (split 13 + 14): nonzero entries 2490 of 4674 -> some condition of length p fails (order exactly p)
+random words of length 26: 50 tested, 50 fail
+random words of length 27: 50 tested, 50 fail
+random words of length 0..26: 50 tested, 50 fail
+RESULT FAIL ordinary tableau with 81 stages, linear order 27 [mod P]
+DONE

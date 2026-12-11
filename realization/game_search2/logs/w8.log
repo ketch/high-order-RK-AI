@@ -1,0 +1,7 @@
+Running as unit: run-r1e7ddfa005ca463fb3dbd5579a3c4ad2.scope; invocation ID: 37e243306b464c928bc2e3cc9d5ab6c9
+warm start: 15 stages, orders [8, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8], dims (0, 0, 0, 0, 0, 0, 0, 2, 5)
+  found 20 stages at depth 19 (0.4s)
+k 8 stages 20 d_k 11 repeated 7 verify dimE 20 admissible True Aeta=Ceta True time 0.5s args ['opening/op20.json', '8', '20', '1', '1.0', '1,2,3', '-1', '2', '1', '1', 'res2/w8.json']
+d [0, 0, 1, 2, 3, 5, 7, 9, 11]
+orders [8, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8]
+moves [('transfer', 15), (2041105180, 1, 8, 0, 'fresh'), (1283054867, 1, 8, 0, 'rep'), (2041105180, 1, 8, 8, 'rep'), (2041105180, 1, 8, 8, 'rep'), (1931319408, 1, 8, 0, 'fresh')]

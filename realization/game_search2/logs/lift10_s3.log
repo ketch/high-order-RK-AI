@@ -1,0 +1,20 @@
+Running as unit: run-r75536208bb414255b5aca68cf38b466a.scope; invocation ID: b14f09b5955648019b55473e4c08bf84
+K = Q[T]/(g), g = x^10 + (-286665064465/38894150656)*x^8 + (-10760235057/77788301312)*x^6 + (-78283548333/9723537664)*x^4 + 9384034232475/77788301312*x^2 + (-107765791875/1215442208)
+real roots of g (real embeddings of K): [-2.6942094, -1.5227827, -0.89484196, 0.89484196, 1.5227827, 2.6942094]
+opening over K: 15 stages, orders [10, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9] (4.3s)
+opening loaded (4.4s)
+  move [1, 8, 0, 'fresh'] done, 16 stages (4.4s)
+  move [1, 9, 0, 'fresh'] done, 17 stages (4.5s)
+  move [1, 10, 0, 'spec'] done, 18 stages (5.6s)
+  move [2, 9, 0, 'fresh'] done, 20 stages (5.7s)
+  move [1, 10, 0, 'spec']: no special node in the field (locus degree 2)
+  quadratic extension K(s), s^2 = D; D at the real embeddings of K: ['1.75', '0.61', '0.24', '0.24', '0.61', '1.75']
+  move [1, 10, 0, 'spec'] done, 21 stages (6.6s)
+  move [1, 10, 0, 'fresh'] done, 22 stages (6.8s)
+  move [1, 10, 0, 'rep'] done, 23 stages (7.4s)
+  move [1, 10, 10, 'rep'] done, 24 stages (9.0s)
+  move [1, 10, 10, 'rep'] done, 25 stages (12.4s)
+  move [1, 10, 0, 'rep'] done, 26 stages (18.0s)
+  move [1, 10, 10, 'rep'] done, 27 stages (24.3s)
+  move [1, 10, 0, 'fresh'] done, 28 stages (28.8s)
+k 10 stages 28 (mod P: 28) over K: dimE 28 admissible True Aeta=Ceta True orders [10, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 8, 9, 10, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10] time 190.5s

@@ -1,0 +1,35 @@
+file ~/rk_gamesearch2/res2/lift10_s3.json: k = 10, stages = 28, extension: True
+g = x^10 + (-286665064465/38894150656)*x^8 + (-10760235057/77788301312)*x^6 + (-78283548333/9723537664)*x^4 + 9384034232475/77788301312*x^2 + (-107765791875/1215442208)
+factorization of g over Q: [(10, 1)]
+real roots of g (exact count): 6; isolating intervals: [(-3.0, -2.0), (-2.0, -1.0), (-1.0, 0.0), (0.0, 1.0), (1.0, 2.0), (2.0, 3.0)]
+quintic(k(T)) = 0 in K: True
+norm of D: sign 1, a square in Q: True
+D in Q(k) = Q(T^2), minimal polynomial m of degree 5; factors of m(y^2): [(10, 1)] -> D is not a square in Q(k)
+D*T^2 in Q(k) = Q(T^2), minimal polynomial m of degree 5; factors of m(y^2): [(10, 1)] -> D*T^2 is not a square in Q(k)
+so D is not a square in K (neither D nor D*T^2 is a square in Q(k))
+L = K(s) is a field of degree 20
+D at the real roots of g: [(-2.694209, 1, (1.7505782479656138, 1.7505782479656138)), (-1.522783, 1, (0.6101153558217538, 0.6101153558217538)), (-0.894842, 1, (0.23950215336022154, 0.23950215336022154)), (0.894842, 1, (0.23950215336022154, 0.23950215336022154)), (1.522783, 1, (0.6101153558217538, 0.6101153558217538)), (2.694209, 1, (1.7505782479656138, 1.7505782479656138))]
+prime ideal: p = 2439536940829035727, T -> 2310822508827038958, s -> 1924705228225163486
+parsed (1.5s)
+stage 1 node 0: True ; pairs of equal nodes: [(5, 4), (7, 6), (14, 12), (15, 13), (20, 19), (23, 17), (24, 22), (25, 10), (26, 17), (26, 23), (27, 17), (27, 23), (27, 26)]
+  strictly lower triangular: True; A eta = C eta: True
+  level 1: basis words so far 2, new 1 (1.0s)
+  level 2: basis words so far 4, new 2 (1.3s)
+  level 3: basis words so far 6, new 2 (1.9s)
+  level 4: basis words so far 8, new 2 (2.5s)
+  level 5: basis words so far 11, new 3 (3.1s)
+  level 6: basis words so far 14, new 3 (3.9s)
+  level 7: basis words so far 17, new 3 (4.7s)
+  level 8: basis words so far 20, new 3 (5.5s)
+  level 9: basis words so far 24, new 4 (6.2s)
+  level 10: basis words so far 28, new 4 (7.1s)
+  basis words (independent mod p, hence over the field): 28; stages 28; dependent candidates: 21
+    elimination column 0 (7.1s)
+    elimination column 5 (7.3s)
+    elimination column 10 (8.1s)
+    elimination column 15 (9.1s)
+    elimination column 20 (9.8s)
+    elimination column 25 (13.1s)
+  exact: dependencies within their level: True; polynomial parts follow: True; B alpha = x re-multiplied: True; time 14.9s
+  RESULT: dim E_10 = 28 = stages, admissible at 10: True, A eta = C eta: True
+SUMMARY {"file": "~/rk_gamesearch2/res2/lift10_s3.json", "k": 10, "stages": 28, "real_roots_g": 6, "ext": true, "result": {"n": 28, "dimE": 28, "slt": true, "aeq": true, "admissible": true, "ok": true, "levels": [0, 1, 2, 2, 3, 3, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 7, 8, 8, 8, 9, 9, 9, 9, 10, 10, 10, 10]}, "time": 16.4}

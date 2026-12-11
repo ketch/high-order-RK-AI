@@ -1,0 +1,12 @@
+P2 = 2147482873 ; play: ../regen/res/wm11_B60.json k = 11 stages = 33
+field point modulo P2 (k0, T0): (1980958338, 1722239360)
+opening modulo P2: orders [11, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9] dims (0, 0, 0, 0, 0, 0, 0, 2, 5, 8, 10, 11)
+  chain [1, 8, 0, 'fresh'] -> 16 stages
+  chain [1, 9, 0, 'rep'] -> 17 stages
+  chain [1, 9, 0, 'fresh'] -> 18 stages
+  chain [1, 10, 0, 'spec'] -> 19 stages
+  chain [1, 9, 9, 'rep'] -> 20 stages
+  chain [1, 9, 9, 'fresh'] -> 21 stages
+  chain [1, 10, 10, 'rep'] -> 22 stages
+  chain [1, 11, 0, 'spec'] -> 23 stages
+move failed modulo P2: ['chain', 2125475833, 1, 11, 0, 'spec']

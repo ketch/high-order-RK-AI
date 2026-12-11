@@ -1,0 +1,16 @@
+quintic factorization over Q: [(5, 1)]
+norm of disc(k): sign 1 ; a square in Q: False (not a square => disc(k) not a square in Q(k), Q(k)(T) a field)
+stages 15; strictly lower triangular True; A z = C z True; equal-node pairs [(4, 5), (6, 7), (12, 14), (13, 15)]; c_1 = 0: True
+[exact] closure done (0.1s)
+[exact] dim E_j, j = 0..10: [1, 2, 4, 6, 8, 11, 14, 15, 15, 15, 15]
+[exact] u_j = dim U_j,  j = 0..10: [0, 0, 0, 0, 0, 0, 0, 2, 5, 8, 10]
+[exact] orders h_m (cap 10): [10, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9]  (0.2s)
+P prime: True
+quintic(k0) mod P: 0 ; disc(k0) - T0^2 mod P: 0
+reduction mod P: all denominators prime to P (asserted in rat_mod)
+mod P: A z = C z True ; c mod P: [0, 1283054867, 1042521674, 1, 1, 516618248, 516618248, 430465231, 1441302481, 1558113153, 51730093, 1006101607, 399995736, 1006101607, 399995736]
+[mod P] closure done (0.0s)
+[mod P] dim E_j, j = 0..10: [1, 2, 4, 6, 8, 11, 14, 15, 15, 15, 15]
+[mod P] u_j = dim U_j,  j = 0..10: [0, 0, 0, 0, 0, 0, 0, 2, 5, 8, 10]
+[mod P] orders h_m (cap 10): [10, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9]  (0.0s)
+exact and mod P agree (orders, dim E_j, u_j): True

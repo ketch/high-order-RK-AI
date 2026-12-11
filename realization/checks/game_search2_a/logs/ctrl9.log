@@ -1,0 +1,77 @@
+== control 0: unmodified, other prime 2512524659818610849
+  strictly lower triangular: True; A eta = C eta: True
+  level 1: basis words so far 2, new 1 (0.1s)
+  level 2: basis words so far 4, new 2 (0.1s)
+  level 3: basis words so far 6, new 2 (0.2s)
+  level 4: basis words so far 8, new 2 (0.3s)
+  level 5: basis words so far 11, new 3 (0.3s)
+  level 6: basis words so far 14, new 3 (0.4s)
+  level 7: basis words so far 17, new 3 (0.4s)
+  level 8: basis words so far 20, new 3 (0.5s)
+  level 9: basis words so far 24, new 4 (0.6s)
+  basis words (independent mod p, hence over the field): 24; stages 24; dependent candidates: 17
+    elimination column 0 (0.6s)
+    elimination column 5 (0.6s)
+    elimination column 10 (0.7s)
+    elimination column 15 (0.9s)
+    elimination column 20 (1.0s)
+  exact: dependencies within their level: True; polynomial parts follow: True; B alpha = x re-multiplied: True; time 1.3s
+  RESULT: dim E_9 = 24 = stages, admissible at 9: True, A eta = C eta: True
+== control 1: level k+1 = 10
+  strictly lower triangular: True; A eta = C eta: True
+  level 1: basis words so far 2, new 1 (0.1s)
+  level 2: basis words so far 4, new 2 (0.1s)
+  level 3: basis words so far 6, new 2 (0.2s)
+  level 4: basis words so far 8, new 2 (0.3s)
+  level 5: basis words so far 11, new 3 (0.3s)
+  level 6: basis words so far 14, new 3 (0.4s)
+  level 7: basis words so far 17, new 3 (0.5s)
+  level 8: basis words so far 20, new 3 (0.5s)
+  level 9: basis words so far 24, new 4 (0.6s)
+  level 10: basis words so far 24, new 0 (0.7s)
+  basis words (independent mod p, hence over the field): 24; stages 24; dependent candidates: 25
+    elimination column 0 (0.7s)
+    elimination column 5 (0.7s)
+    elimination column 10 (0.8s)
+    elimination column 15 (1.0s)
+    elimination column 20 (1.3s)
+  exact: dependencies within their level: True; polynomial parts follow: False; B alpha = x re-multiplied: True; time 2.7s
+  RESULT: dim E_10 = 24 = stages, admissible at 10: False, A eta = C eta: True
+== control 2: row 24 perturbed (A eta = C eta kept)
+  strictly lower triangular: True; A eta = C eta: True
+  level 1: basis words so far 2, new 1 (0.1s)
+  level 2: basis words so far 4, new 2 (0.1s)
+  level 3: basis words so far 7, new 3 (0.2s)
+  level 4: basis words so far 9, new 2 (0.3s)
+  level 5: basis words so far 12, new 3 (0.3s)
+  level 6: basis words so far 15, new 3 (0.4s)
+  level 7: basis words so far 18, new 3 (0.5s)
+  level 8: basis words so far 21, new 3 (0.5s)
+  level 9: basis words so far 24, new 3 (0.6s)
+  basis words (independent mod p, hence over the field): 24; stages 24; dependent candidates: 19
+    elimination column 0 (0.6s)
+    elimination column 5 (0.6s)
+    elimination column 10 (0.8s)
+    elimination column 15 (1.1s)
+    elimination column 20 (1.4s)
+  exact: dependencies within their level: True; polynomial parts follow: False; B alpha = x re-multiplied: True; time 2.2s
+  RESULT: dim E_9 = 24 = stages, admissible at 9: False, A eta = C eta: True
+== control 2: row 13 perturbed (A eta = C eta kept)
+  strictly lower triangular: True; A eta = C eta: True
+  level 1: basis words so far 2, new 1 (0.1s)
+  level 2: basis words so far 4, new 2 (0.1s)
+  level 3: basis words so far 8, new 4 (0.2s)
+  level 4: basis words so far 12, new 4 (0.3s)
+  level 5: basis words so far 19, new 7 (0.5s)
+  level 6: basis words so far 24, new 5 (0.7s)
+  level 7: basis words so far 24, new 0 (0.8s)
+  level 8: basis words so far 24, new 0 (0.8s)
+  level 9: basis words so far 24, new 0 (0.8s)
+  basis words (independent mod p, hence over the field): 24; stages 24; dependent candidates: 25
+    elimination column 0 (0.8s)
+    elimination column 5 (0.9s)
+    elimination column 10 (1.3s)
+    elimination column 15 (1.7s)
+    elimination column 20 (4.1s)
+  exact: dependencies within their level: True; polynomial parts follow: False; B alpha = x re-multiplied: True; time 51.3s
+  RESULT: dim E_9 = 24 = stages, admissible at 9: False, A eta = C eta: True

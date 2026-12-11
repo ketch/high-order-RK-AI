@@ -1,0 +1,83 @@
+== control 0: unmodified, other prime 2512524659818610849
+  strictly lower triangular: True; A eta = C eta: True
+  level 1: basis words so far 2, new 1 (1.0s)
+  level 2: basis words so far 4, new 2 (1.3s)
+  level 3: basis words so far 6, new 2 (1.9s)
+  level 4: basis words so far 8, new 2 (2.5s)
+  level 5: basis words so far 11, new 3 (3.1s)
+  level 6: basis words so far 14, new 3 (3.9s)
+  level 7: basis words so far 17, new 3 (4.7s)
+  level 8: basis words so far 20, new 3 (5.5s)
+  level 9: basis words so far 24, new 4 (6.3s)
+  level 10: basis words so far 28, new 4 (7.2s)
+  basis words (independent mod p, hence over the field): 28; stages 28; dependent candidates: 21
+    elimination column 0 (7.2s)
+    elimination column 5 (7.3s)
+    elimination column 10 (8.2s)
+    elimination column 15 (9.1s)
+    elimination column 20 (9.9s)
+    elimination column 25 (13.2s)
+  exact: dependencies within their level: True; polynomial parts follow: True; B alpha = x re-multiplied: True; time 15.0s
+  RESULT: dim E_10 = 28 = stages, admissible at 10: True, A eta = C eta: True
+== control 1: level k+1 = 11
+  strictly lower triangular: True; A eta = C eta: True
+  level 1: basis words so far 2, new 1 (1.0s)
+  level 2: basis words so far 4, new 2 (1.3s)
+  level 3: basis words so far 6, new 2 (1.9s)
+  level 4: basis words so far 8, new 2 (2.5s)
+  level 5: basis words so far 11, new 3 (3.1s)
+  level 6: basis words so far 14, new 3 (3.9s)
+  level 7: basis words so far 17, new 3 (4.7s)
+  level 8: basis words so far 20, new 3 (5.5s)
+  level 9: basis words so far 24, new 4 (6.3s)
+  level 10: basis words so far 28, new 4 (7.2s)
+  level 11: basis words so far 28, new 0 (8.0s)
+  basis words (independent mod p, hence over the field): 28; stages 28; dependent candidates: 29
+    elimination column 0 (8.0s)
+    elimination column 5 (8.2s)
+    elimination column 10 (9.0s)
+    elimination column 15 (10.2s)
+    elimination column 20 (11.3s)
+    elimination column 25 (17.7s)
+  exact: dependencies within their level: True; polynomial parts follow: False; B alpha = x re-multiplied: True; time 39.3s
+  RESULT: dim E_11 = 28 = stages, admissible at 11: False, A eta = C eta: True
+== control 2: row 28 perturbed (A eta = C eta kept)
+  strictly lower triangular: True; A eta = C eta: True
+  level 1: basis words so far 2, new 1 (1.0s)
+  level 2: basis words so far 4, new 2 (1.3s)
+  level 3: basis words so far 7, new 3 (1.9s)
+  level 4: basis words so far 9, new 2 (2.8s)
+  level 5: basis words so far 12, new 3 (3.4s)
+  level 6: basis words so far 15, new 3 (4.2s)
+  level 7: basis words so far 18, new 3 (5.0s)
+  level 8: basis words so far 21, new 3 (5.9s)
+  level 9: basis words so far 25, new 4 (6.6s)
+  level 10: basis words so far 28, new 3 (7.5s)
+  basis words (independent mod p, hence over the field): 28; stages 28; dependent candidates: 23
+    elimination column 0 (7.5s)
+    elimination column 5 (7.7s)
+    elimination column 10 (8.9s)
+    elimination column 15 (11.0s)
+    elimination column 20 (12.7s)
+    elimination column 25 (19.1s)
+  exact: dependencies within their level: True; polynomial parts follow: False; B alpha = x re-multiplied: True; time 27.0s
+  RESULT: dim E_10 = 28 = stages, admissible at 10: False, A eta = C eta: True
+== control 2: row 15 perturbed (A eta = C eta kept)
+  strictly lower triangular: True; A eta = C eta: True
+  level 1: basis words so far 2, new 1 (1.0s)
+  level 2: basis words so far 4, new 2 (1.3s)
+  level 3: basis words so far 8, new 4 (2.0s)
+  level 4: basis words so far 12, new 4 (3.3s)
+  level 5: basis words so far 19, new 7 (4.6s)
+  level 6: basis words so far 28, new 9 (6.9s)
+  level 7: basis words so far 28, new 0 (9.9s)
+  level 8: basis words so far 28, new 0 (9.9s)
+  level 9: basis words so far 28, new 0 (9.9s)
+  level 10: basis words so far 28, new 0 (9.9s)
+  basis words (independent mod p, hence over the field): 28; stages 28; dependent candidates: 29
+    elimination column 0 (9.9s)
+    elimination column 5 (10.4s)
+    elimination column 10 (12.9s)
+    elimination column 15 (16.3s)
+    elimination column 20 (22.1s)
+    elimination column 25 (100.8s)

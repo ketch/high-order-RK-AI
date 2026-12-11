@@ -1,0 +1,27 @@
+file regen/lift9.json: k = 9, stages = 24, extension: False
+g = x^10 + (-286665064465/38894150656)*x^8 + (-10760235057/77788301312)*x^6 + (-78283548333/9723537664)*x^4 + 9384034232475/77788301312*x^2 + (-107765791875/1215442208)
+factorization of g over Q: [(10, 1)]
+real roots of g (exact count): 6; isolating intervals: [(-3.0, -2.0), (-2.0, -1.0), (-1.0, 0.0), (0.0, 1.0), (1.0, 2.0), (2.0, 3.0)]
+quintic(k(T)) = 0 in K: True
+prime ideal: p = 2527921808777938997, T -> 1404812250395716220
+parsed (0.1s)
+stage 1 node 0: True ; pairs of equal nodes: [(5, 4), (7, 6), (14, 12), (15, 13), (17, 16), (19, 3), (20, 10), (21, 18), (22, 2), (23, 16), (23, 17)]
+  strictly lower triangular: True; A eta = C eta: True
+  level 1: basis words so far 2, new 1 (0.1s)
+  level 2: basis words so far 4, new 2 (0.1s)
+  level 3: basis words so far 6, new 2 (0.2s)
+  level 4: basis words so far 8, new 2 (0.3s)
+  level 5: basis words so far 11, new 3 (0.3s)
+  level 6: basis words so far 14, new 3 (0.4s)
+  level 7: basis words so far 17, new 3 (0.4s)
+  level 8: basis words so far 20, new 3 (0.5s)
+  level 9: basis words so far 24, new 4 (0.6s)
+  basis words (independent mod p, hence over the field): 24; stages 24; dependent candidates: 17
+    elimination column 0 (0.6s)
+    elimination column 5 (0.6s)
+    elimination column 10 (0.7s)
+    elimination column 15 (0.9s)
+    elimination column 20 (1.0s)
+  exact: dependencies within their level: True; polynomial parts follow: True; B alpha = x re-multiplied: True; time 1.3s
+  RESULT: dim E_9 = 24 = stages, admissible at 9: True, A eta = C eta: True
+SUMMARY {"file": "regen/lift9.json", "k": 9, "stages": 24, "real_roots_g": 6, "ext": false, "result": {"n": 24, "dimE": 24, "slt": true, "aeq": true, "admissible": true, "ok": true, "levels": [0, 1, 2, 2, 3, 3, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 7, 8, 8, 8, 9, 9, 9, 9]}, "time": 1.5}

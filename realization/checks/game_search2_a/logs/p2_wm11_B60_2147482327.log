@@ -1,0 +1,24 @@
+P2 = 2147482327 ; play: ../regen/res/wm11_B60.json k = 11 stages = 33
+field point modulo P2 (k0, T0): (549193473, 1674370458)
+opening modulo P2: orders [11, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9] dims (0, 0, 0, 0, 0, 0, 0, 2, 5, 8, 10, 11)
+  chain [1, 8, 0, 'fresh'] -> 16 stages
+  chain [1, 9, 0, 'rep'] -> 17 stages
+  chain [1, 9, 0, 'fresh'] -> 18 stages
+  chain [1, 10, 0, 'spec'] -> 19 stages
+  chain [1, 9, 9, 'rep'] -> 20 stages
+  chain [1, 9, 9, 'fresh'] -> 21 stages
+  chain [1, 10, 10, 'rep'] -> 22 stages
+  chain [1, 11, 0, 'spec'] -> 23 stages
+  chain [1, 11, 0, 'spec'] -> 24 stages
+  chain [1, 11, 0, 'spec'] -> 25 stages
+  chain [1, 11, 0, 'fresh'] -> 26 stages
+  chain [1, 11, 0, 'fresh'] -> 27 stages
+  chain [1, 11, 0, 'fresh'] -> 28 stages
+  chain [1, 11, 11, 'fresh'] -> 29 stages
+  chain [1, 11, 11, 'rep'] -> 30 stages
+  chain [1, 11, 0, 'rep'] -> 31 stages
+  chain [1, 11, 11, 'fresh'] -> 32 stages
+  chain [1, 11, 0, 'fresh'] -> 33 stages
+replayed: 33 stages (stored play: 33 ); orders [11, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 8, 9, 9, 10, 9, 10, 10, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11]
+  mod 2147482327: strictly lower triangular True; A eta = C eta True; dim E_j = [1, 2, 4, 6, 8, 11, 14, 17, 20, 24, 29, 33]; u_j = rank(comb) - dim E_j = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+RESULT P2: 2147482327 stages 33 dim E_k 33 admissible True A eta = C eta True lower triangular True

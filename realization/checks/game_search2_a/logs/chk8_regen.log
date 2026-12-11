@@ -1,0 +1,25 @@
+file regen/lift8.json: k = 8, stages = 20, extension: False
+g = x^10 + (-286665064465/38894150656)*x^8 + (-10760235057/77788301312)*x^6 + (-78283548333/9723537664)*x^4 + 9384034232475/77788301312*x^2 + (-107765791875/1215442208)
+factorization of g over Q: [(10, 1)]
+real roots of g (exact count): 6; isolating intervals: [(-3.0, -2.0), (-2.0, -1.0), (-1.0, 0.0), (0.0, 1.0), (1.0, 2.0), (2.0, 3.0)]
+quintic(k(T)) = 0 in K: True
+prime ideal: p = 2527921808777938997, T -> 1404812250395716220
+parsed (0.0s)
+stage 1 node 0: True ; pairs of equal nodes: [(5, 4), (7, 6), (14, 12), (15, 13), (17, 2), (18, 16), (19, 16), (19, 18)]
+  strictly lower triangular: True; A eta = C eta: True
+  level 1: basis words so far 2, new 1 (0.0s)
+  level 2: basis words so far 4, new 2 (0.0s)
+  level 3: basis words so far 6, new 2 (0.1s)
+  level 4: basis words so far 8, new 2 (0.1s)
+  level 5: basis words so far 11, new 3 (0.1s)
+  level 6: basis words so far 14, new 3 (0.1s)
+  level 7: basis words so far 17, new 3 (0.1s)
+  level 8: basis words so far 20, new 3 (0.2s)
+  basis words (independent mod p, hence over the field): 20; stages 20; dependent candidates: 15
+    elimination column 0 (0.2s)
+    elimination column 5 (0.2s)
+    elimination column 10 (0.2s)
+    elimination column 15 (0.3s)
+  exact: dependencies within their level: True; polynomial parts follow: True; B alpha = x re-multiplied: True; time 0.4s
+  RESULT: dim E_8 = 20 = stages, admissible at 8: True, A eta = C eta: True
+SUMMARY {"file": "regen/lift8.json", "k": 8, "stages": 20, "real_roots_g": 6, "ext": false, "result": {"n": 20, "dimE": 20, "slt": true, "aeq": true, "admissible": true, "ok": true, "levels": [0, 1, 2, 2, 3, 3, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 7, 8, 8, 8]}, "time": 0.4}

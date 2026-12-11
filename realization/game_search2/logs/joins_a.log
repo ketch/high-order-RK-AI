@@ -1,0 +1,23 @@
+Running as unit: run-r928dada61e994d849d9c746fc60ff7ba.scope; invocation ID: 578ad3d59b58416da5ad90b0f31abc4d
+== wm14 + wm16_B60
+Traceback (most recent call last):
+  File "join_b.py", line 277, in <module>
+    main()
+  File "join_b.py", line 190, in main
+    assert YC[i][j] == 0, 'common node with nonzero coupling: no diagonalization'
+           ^^^^^^^^^^^^^
+AssertionError: common node with nonzero coupling: no diagonalization
+first res2/wm14.json e = 14 n1 = 49 | second res2/wm16_B60.json e' = 16 n2 = 59 | order 32 stages 108
+common nodes of the two parts: 2
+second system, reflected rows consistent up to level 16 : True dim = 59
+== wm16_B60 + wm14
+Traceback (most recent call last):
+  File "join_b.py", line 277, in <module>
+    main()
+  File "join_b.py", line 190, in main
+    assert YC[i][j] == 0, 'common node with nonzero coupling: no diagonalization'
+           ^^^^^^^^^^^^^
+AssertionError: common node with nonzero coupling: no diagonalization
+first res2/wm16_B60.json e = 16 n1 = 59 | second res2/wm14.json e' = 14 n2 = 49 | order 32 stages 108
+common nodes of the two parts: 2
+second system, reflected rows consistent up to level 14 : True dim = 49
