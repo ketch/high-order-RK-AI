@@ -1,0 +1,7 @@
+RK4: |w|<=3 True  |w|<=4 False  (expect True False)
+RK4 longest chain 4 (expect 4)
+RK4 perturbed b: |w|<=3 False (expect False)
+R=3 joined: |w|<=13 True (expect True)
+R=3 joined, a_{31,6} perturbed: |w|<=13 False (expect False)
+bad schedule detected: True (expect True)
+width count R=1..200: max width R and f_h = k (and stages = N1(k) for R <= 30): failures []

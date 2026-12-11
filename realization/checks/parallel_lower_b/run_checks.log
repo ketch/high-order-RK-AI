@@ -1,0 +1,100 @@
+midpoint extrapolation p=8: 17 stages; caterpillar conditions |w|<=p-1 hold: True; |w|=p violated: 256 of 256
+  depth (longest chain) = 8
+midpoint p=8 wrap: s=17, p=8, D=8, widths=[1, 3, 3, 3, 2, 2, 2, 1], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 32/0, L1poly0 37/0, L2 192/0, L3incl 31/0, L3strict 0/0, C3a_orig 3/0, C3a_corr 3/0
+    g_1(j), j=1..8: [1, 0, 0, 0, 0, 0, 0, 0]
+      last step with a pivot of E_1: 1
+    g_2(j), j=1..8: [2, 1, 0, 0, 0, 0, 0, 0]
+      last step with a pivot of E_2: 2
+    g_3(j), j=1..8: [3, 2, 1, 0, 0, 0, 0, 0]
+      last step with a pivot of E_3: 3
+    g_4(j), j=1..8: [4, 4, 3, 1, 0, 0, 0, 0]
+      last step with a pivot of E_4: 4
+midpoint p=8 levels: s=17, p=8, D=8, widths=[1, 4, 3, 3, 2, 2, 1, 1], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 32/0, L1poly0 35/0, L2 192/0, L3incl 31/0, L3strict 0/0, C3a_orig 3/0, C3a_corr 3/0
+midpoint p=8 random schedule 0: s=17, p=8, D=8, widths=[1, 1, 3, 2, 3, 2, 3, 2], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 32/0, L1poly0 49/0, L2 192/0, L3incl 29/0, L3strict 1/0, C3a_orig 3/0, C3a_corr 3/0
+midpoint p=8 random schedule 1: s=17, p=8, D=8, widths=[1, 1, 3, 3, 2, 2, 3, 2], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 32/0, L1poly0 48/0, L2 192/0, L3incl 29/0, L3strict 1/0, C3a_orig 3/0, C3a_corr 3/0
+midpoint p=8 random schedule 2: s=17, p=8, D=8, widths=[1, 1, 2, 1, 4, 2, 3, 3], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 32/0, L1poly0 57/0, L2 192/0, L3incl 23/0, L3strict 1/0, C3a_orig 3/0, C3a_corr 3/0
+midpoint p=8 random schedule in D=9: s=17, p=8, D=9, widths=[1, 1, 2, 2, 3, 2, 1, 3, 2], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 36/0, L1poly0 55/0, L2 216/0, L3incl 32/0, L3strict 1/0, C3a_orig 0/0, C3a_corr 0/0
+midpoint p=8 random schedule in D=11: s=17, p=8, D=11, widths=[1, 0, 1, 0, 1, 1, 2, 4, 3, 2, 2], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 44/0, L1poly0 102/0, L2 264/0, L3incl 34/0, L3strict 7/0, C3a_orig 0/0, C3a_corr 0/0
+midpoint extrapolation p=12: 37 stages; caterpillar conditions |w|<=p-1 hold: True; |w|=p violated: 4096 of 4096
+  depth (longest chain) = 12
+midpoint p=12 wrap: s=37, p=12, D=12, widths=[1, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 1], d_k(k=1..6)=[0, 1, 3, 6, 10, 15]
+  tests/violations: L1 72/0, L1poly0 138/0, L2 576/0, L3incl 145/0, L3strict 0/0, C3a_orig 10/0, C3a_corr 10/0
+    g_1(j), j=1..12: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      last step with a pivot of E_1: 1
+    g_2(j), j=1..12: [2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      last step with a pivot of E_2: 2
+    g_3(j), j=1..12: [3, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      last step with a pivot of E_3: 3
+    g_4(j), j=1..12: [4, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+      last step with a pivot of E_4: 4
+    g_5(j), j=1..12: [5, 5, 4, 2, 1, 0, 0, 0, 0, 0, 0, 0]
+      last step with a pivot of E_5: 5
+    g_6(j), j=1..12: [6, 6, 6, 6, 4, 1, 0, 0, 0, 0, 0, 0]
+      last step with a pivot of E_6: 6
+midpoint p=12 levels: s=37, p=12, D=12, widths=[1, 6, 5, 5, 4, 4, 3, 3, 2, 2, 1, 1], d_k(k=1..6)=[0, 1, 3, 6, 10, 15]
+  tests/violations: L1 72/0, L1poly0 126/0, L2 576/0, L3incl 145/0, L3strict 0/0, C3a_orig 10/0, C3a_corr 10/0
+midpoint p=12 random schedule 0: s=37, p=12, D=12, widths=[1, 2, 2, 2, 2, 3, 3, 4, 4, 4, 5, 5], d_k(k=1..6)=[0, 1, 3, 6, 10, 15]
+  tests/violations: L1 72/0, L1poly0 217/0, L2 576/0, L3incl 120/0, L3strict 7/0, C3a_orig 11/0, C3a_corr 11/0
+midpoint p=12 random schedule 1: s=37, p=12, D=12, widths=[1, 3, 2, 4, 4, 3, 2, 3, 3, 4, 4, 4], d_k(k=1..6)=[0, 1, 3, 6, 10, 15]
+  tests/violations: L1 72/0, L1poly0 170/0, L2 576/0, L3incl 131/0, L3strict 1/0, C3a_orig 10/0, C3a_corr 10/0
+midpoint p=12 random schedule 2: s=37, p=12, D=12, widths=[1, 2, 1, 2, 2, 3, 3, 4, 5, 4, 5, 5], d_k(k=1..6)=[0, 1, 3, 6, 10, 15]
+  tests/violations: L1 72/0, L1poly0 235/0, L2 576/0, L3incl 104/0, L3strict 9/0, C3a_orig 13/0, C3a_corr 13/0
+midpoint p=12 random schedule in D=13: s=37, p=12, D=13, widths=[1, 1, 3, 1, 1, 2, 3, 4, 3, 4, 6, 4, 4], d_k(k=1..6)=[0, 1, 3, 6, 10, 15]
+  tests/violations: L1 78/0, L1poly0 253/0, L2 624/0, L3incl 120/0, L3strict 8/0, C3a_orig 0/0, C3a_corr 0/0
+midpoint p=12 random schedule in D=15: s=37, p=12, D=15, widths=[1, 1, 2, 1, 2, 0, 3, 2, 2, 2, 4, 3, 5, 4, 5], d_k(k=1..6)=[0, 1, 3, 6, 10, 15]
+  tests/violations: L1 90/0, L1poly0 305/0, L2 720/0, L3incl 138/0, L3strict 9/0, C3a_orig 0/0, C3a_corr 0/0
+Euler extrap p=4 levels: s=7, p=4, D=4, widths=[1, 3, 2, 1], d_k(k=1..2)=[0, 1]
+  tests/violations: L1 8/0, L1poly0 5/0, L2 32/0, L3incl 1/0, L3strict 0/0, C3a_orig 0/0, C3a_corr 0/0
+Euler extrap p=4 random D=4: s=7, p=4, D=4, widths=[1, 1, 2, 3], d_k(k=1..2)=[0, 1]
+  tests/violations: L1 8/0, L1poly0 6/0, L2 32/0, L3incl 1/0, L3strict 0/0, C3a_orig 0/0, C3a_corr 0/0
+Euler extrap p=4 random D=5: s=7, p=4, D=5, widths=[1, 2, 1, 1, 2], d_k(k=1..2)=[0, 1]
+  tests/violations: L1 10/0, L1poly0 5/0, L2 40/0, L3incl 3/0, L3strict 0/0, C3a_orig 0/0, C3a_corr 0/0
+Euler extrap p=5 levels: s=11, p=5, D=5, widths=[1, 4, 3, 2, 1], d_k(k=1..2)=[0, 1]
+  tests/violations: L1 10/0, L1poly0 5/0, L2 45/0, L3incl 3/0, L3strict 0/0, C3a_orig 0/0, C3a_corr 0/0
+Euler extrap p=5 random D=5: s=11, p=5, D=5, widths=[1, 3, 2, 2, 3], d_k(k=1..2)=[0, 1]
+  tests/violations: L1 10/0, L1poly0 5/0, L2 45/0, L3incl 3/0, L3strict 0/0, C3a_orig 0/0, C3a_corr 0/0
+Euler extrap p=5 random D=6: s=11, p=5, D=6, widths=[1, 0, 2, 1, 3, 4], d_k(k=1..2)=[0, 1]
+  tests/violations: L1 12/0, L1poly0 9/0, L2 54/0, L3incl 4/0, L3strict 0/0, C3a_orig 0/0, C3a_corr 0/0
+Euler extrap p=6 levels: s=16, p=6, D=6, widths=[1, 5, 4, 3, 2, 1], d_k(k=1..3)=[0, 1, 3]
+  tests/violations: L1 18/0, L1poly0 15/0, L2 90/0, L3incl 9/0, L3strict 0/0, C3a_orig 1/0, C3a_corr 1/0
+Euler extrap p=6 random D=6: s=16, p=6, D=6, widths=[1, 3, 3, 2, 4, 3], d_k(k=1..3)=[0, 1, 3]
+  tests/violations: L1 18/0, L1poly0 15/0, L2 90/0, L3incl 9/0, L3strict 0/0, C3a_orig 1/0, C3a_corr 1/0
+Euler extrap p=6 random D=7: s=16, p=6, D=7, widths=[1, 1, 3, 2, 2, 3, 4], d_k(k=1..3)=[0, 1, 3]
+  tests/violations: L1 21/0, L1poly0 20/0, L2 105/0, L3incl 13/0, L3strict 0/0, C3a_orig 0/0, C3a_corr 0/0
+Euler extrap p=7 levels: s=22, p=7, D=7, widths=[1, 6, 5, 4, 3, 2, 1], d_k(k=1..3)=[0, 1, 3]
+  tests/violations: L1 21/0, L1poly0 15/0, L2 112/0, L3incl 16/0, L3strict 0/0, C3a_orig 1/0, C3a_corr 1/0
+Euler extrap p=7 random D=7: s=22, p=7, D=7, widths=[1, 4, 2, 4, 4, 3, 4], d_k(k=1..3)=[0, 1, 3]
+  tests/violations: L1 21/0, L1poly0 15/0, L2 112/0, L3incl 16/0, L3strict 0/0, C3a_orig 1/0, C3a_corr 1/0
+Euler extrap p=7 random D=8: s=22, p=7, D=8, widths=[1, 2, 2, 3, 2, 3, 4, 5], d_k(k=1..3)=[0, 1, 3]
+  tests/violations: L1 24/0, L1poly0 20/0, L2 128/0, L3incl 17/0, L3strict 0/0, C3a_orig 0/0, C3a_corr 0/0
+Euler extrap p=8 levels: s=29, p=8, D=8, widths=[1, 7, 6, 5, 4, 3, 2, 1], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 32/0, L1poly0 35/0, L2 192/0, L3incl 31/0, L3strict 0/0, C3a_orig 3/0, C3a_corr 3/0
+Euler extrap p=8 random D=8: s=29, p=8, D=8, widths=[1, 3, 3, 4, 5, 5, 5, 3], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 32/0, L1poly0 38/0, L2 192/0, L3incl 31/0, L3strict 0/0, C3a_orig 3/0, C3a_corr 3/0
+Euler extrap p=8 random D=9: s=29, p=8, D=9, widths=[1, 4, 1, 1, 5, 3, 6, 3, 5], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 36/0, L1poly0 44/0, L2 216/0, L3incl 37/0, L3strict 0/0, C3a_orig 0/0, C3a_corr 0/0
+midpoint seq=[2, 4, 6, 10] levels: s=19, p=8, D=10, widths=[1, 4, 3, 3, 2, 2, 1, 1, 1, 1], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 40/0, L1poly0 35/0, L2 240/0, L3incl 64/0, L3strict 0/0, C3a_orig 0/0, C3a_corr 0/0
+midpoint seq=[2, 4, 6, 10] random D=11: s=19, p=8, D=11, widths=[1, 1, 3, 1, 1, 2, 1, 1, 3, 2, 3], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 44/0, L1poly0 58/0, L2 264/0, L3incl 62/0, L3strict 1/0, C3a_orig 0/0, C3a_corr 0/0
+midpoint seq=[2, 6, 8, 10] levels: s=23, p=8, D=10, widths=[1, 4, 3, 3, 3, 3, 2, 2, 1, 1], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 40/0, L1poly0 35/0, L2 240/0, L3incl 64/0, L3strict 0/0, C3a_orig 0/0, C3a_corr 0/0
+midpoint seq=[2, 6, 8, 10] random D=11: s=23, p=8, D=11, widths=[1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 44/0, L1poly0 65/0, L2 264/0, L3incl 50/0, L3strict 1/0, C3a_orig 0/0, C3a_corr 0/0
+midpoint seq=[4, 6, 8, 10] levels: s=25, p=8, D=10, widths=[1, 4, 4, 4, 3, 3, 2, 2, 1, 1], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 40/0, L1poly0 35/0, L2 240/0, L3incl 64/0, L3strict 0/0, C3a_orig 0/0, C3a_corr 0/0
+midpoint seq=[4, 6, 8, 10] random D=11: s=25, p=8, D=11, widths=[1, 1, 2, 2, 3, 1, 2, 3, 2, 4, 4], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 44/0, L1poly0 57/0, L2 264/0, L3incl 60/0, L3strict 1/0, C3a_orig 0/0, C3a_corr 0/0
+midpoint seq=[2, 4, 8, 12] levels: s=23, p=8, D=12, widths=[1, 4, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 48/0, L1poly0 35/0, L2 288/0, L3incl 109/0, L3strict 0/0, C3a_orig 0/0, C3a_corr 0/0
+midpoint seq=[2, 4, 8, 12] random D=13: s=23, p=8, D=13, widths=[1, 1, 1, 0, 2, 2, 2, 2, 3, 3, 1, 2, 3], d_k(k=1..4)=[0, 1, 3, 6]
+  tests/violations: L1 52/0, L1poly0 77/0, L2 312/0, L3incl 76/0, L3strict 2/0, C3a_orig 0/0, C3a_corr 0/0
+positive control (Lemma 1 bound for a wrongly assumed order 10 at depth 8): 3 violations reported
+TOTAL violations: {'L1': 0, 'L1poly0': 0, 'L2': 0, 'L3incl': 0, 'L3strict': 0, 'C3a_orig': 0, 'C3a_corr': 0}
