@@ -1,0 +1,56 @@
+# Hairer 1977 (Numer. Math. 27, 283-300), Table 7 (p. 299): order 8 with 8 evaluations (s = 9), nodes 0, 5/14, 5/7, 1/7, 1/2, 6/7, 2/7, 1 (p. 300)
+# values transcribed from the printed table and converted to fractions (limit_denominator 10^7)
+# [corrected, check rkn_lit_a] Hairer prints 21 significant digits; the fractions agree with 20 of them; A(6,1), A(7,1), A(8,6) differ from the print by one unit in the 21st digit
+# lines: "a i j value" (abar), "c i value", "d i value" (y' weights = Abar(9,j)), "b i value" (y weights = A(9,j))
+c 1 0
+c 2 5/14
+c 3 5/7
+c 4 1/7
+c 5 1/2
+c 6 6/7
+c 7 2/7
+c 8 1
+a 2 1 25/392
+a 3 1 25/294
+a 3 2 25/147
+a 4 1 61/7350
+a 4 2 3/1225
+a 4 3 -2/3675
+a 5 1 6143/292800
+a 5 2 973/36600
+a 5 3 189/390400
+a 5 4 3605/46848
+a 6 1 -363/8575
+a 6 2 -2078/11025
+a 6 3 361/44100
+a 6 4 635/1764
+a 6 5 710/3087
+a 7 1 83/25725
+a 7 2 -66/1225
+a 7 3 -153/4900
+a 7 4 823/14700
+a 7 5 474/8575
+a 7 6 2/175
+a 8 1 3514/11925
+a 8 2 4487/11925
+a 8 3 1141/7950
+a 8 4 -14581/23850
+a 8 5 -4324/11925
+a 8 6 833/47700
+a 8 7 1225/1908
+b 1 53/1200
+b 2 0
+b 3 343/10800
+b 4 343/2000
+b 5 488/3375
+b 6 343/12000
+b 7 343/4320
+b 8 0
+d 1 53/1200
+d 2 0
+d 3 2401/21600
+d 4 2401/12000
+d 5 976/3375
+d 6 2401/12000
+d 7 2401/21600
+d 8 53/1200

@@ -1,0 +1,56 @@
+# Dormand, El-Mikkawy, Prince, IMA J. Numer. Anal. 7 (1987) 423-430, Table 1 (p. 425): RKN8(6)9FM, eighth-order formula (bhat, bhat') on stages 1-8 (stage 9 is the FSAL stage, unused by this formula)
+# CORRECTED: a 7 3 printed as -6663147/3320675; replaced by -6663147/3220675 (row sum c_7^2/2 then holds; with the printed value the order is 2)
+# exact rationals transcribed from the printed table (checked at 600 dpi: the scan shows 3320675)
+# lines: "a i j value" (abar), "c i value", "d i value" (weights of y'), "b i value" (weights of y)
+a 2 1 1/800
+a 3 1 1/600
+a 3 2 1/300
+a 4 1 9/200
+a 4 2 -9/100
+a 4 3 9/100
+a 5 1 -66701/197352
+a 5 2 28325/32892
+a 5 3 -2665/5482
+a 5 4 2170/24669
+a 6 1 227015747/304251000
+a 6 2 -54897451/30425100
+a 6 3 12942349/10141700
+a 6 4 -9499/304251
+a 6 5 539/9250
+a 7 1 -1131891597/901789000
+a 7 2 41964921/12882700
+a 7 3 -6663147/3320675
+a 7 4 270954/644135
+a 7 5 -108/5875
+a 7 6 114/1645
+a 8 1 13836959/3667458
+a 8 2 -17731450/1833729
+a 8 3 1063919505/156478208
+a 8 4 -33213845/39119552
+a 8 5 13335/28544
+a 8 6 -705/14272
+a 8 7 1645/57088
+c 1 0
+c 2 1/20
+c 3 1/10
+c 4 3/10
+c 5 1/2
+c 6 7/10
+c 7 9/10
+c 8 1
+d 1 223/7938
+d 2 0
+d 3 5875/36288
+d 4 4625/21168
+d 5 41/224
+d 6 4625/21168
+d 7 5875/36288
+d 8 223/7938
+b 1 223/7938
+b 2 0
+b 3 1175/8064
+b 4 925/6048
+b 5 41/448
+b 6 925/14112
+b 7 1175/72576
+b 8 0

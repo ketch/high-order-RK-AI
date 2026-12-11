@@ -22,40 +22,92 @@ S_RKN(p) = least s for which an explicit RKN method of order p exists.
 ## 1. Literature (step 1)
 
 Sources opened: HNW I (`literature/hairer vol1.pdf`, Section II.14, pp. 283-301 of the book), Sommeijer 1993 (through
-`LITERATURE.md`, checked). Bibliographic records checked on the web: Hairer 1977 and Hairer-Wanner 1976 (University of
-Geneva archive, abstracts), Hairer 1982 (publisher page, abstract), Dormand-El-Mikkawy-Prince 1987 (scilit record), Fehlberg
-1972 (NASA NTRS record). Searches (web, alphaXiv; 2026-12-11) for lower bounds on the number of stages of explicit RKN
+`LITERATURE.md`, checked). **[literature 2026-12-11]** Opened since (details and page numbers in `LITERATURE2.md`):
+Hairer-Wanner 1976 (`literature/BF01396335.pdf`), Hairer 1977 (`literature/BF01396178.pdf`), Hairer 1982
+(`literature/2-1-83.pdf`), Dormand-El-Mikkawy-Prince 1987a (`literature/7-2-235.pdf`) and 1987b (`literature/7-4-423.pdf`),
+Filippi-Graf 1986 (`literature/1-s2.0-0377042786900737-main.pdf`). Fehlberg 1972 (NASA NTRS record) is still known only
+from its record. Searches (web, alphaXiv; 2026-12-11) for lower bounds on the number of stages of explicit RKN
 methods found **none** beyond the depth bound order <= 2 x (number of stages) (stated without proof by Sommeijer, p. 226;
-proved in `LITERATURE.md` Section 2). Absence claims rest on a few searches and on the papers that I could open; the
-papers listed at the end of this section may contain more.
+proved in `LITERATURE.md` Section 2). **[literature 2026-12-11]** The papers opened since add: Hairer 1977 proves that
+order s+1 is impossible with s-1 = 1, 2, 3 evaluations (pp. 293-296; i.e. orders 3, 4, 5 need 2, 3, 4 stages), and
+Hairer 1982 (p. 84) states that Battin (1976) showed that order 7 needs at least 7 function evaluations (see below).
+[literature 2026-12-11] Battin 1976 and Albrecht 1955 were read later the same day: Battin argues (in outline) the (7,6) case only
+for distinct nodes p_1..p_5 under simplifying assumptions; the only repeated node he treats, p_1 = p_0 = 0, duplicates
+stage k_0 (below) [corrected, check rkn_lit_a, round 2]; Albrecht has no lower bound.
+Absence claims rest on a few searches and on the papers that I could open.
 
 **y'' = f(t, y) (the class studied here).** Order conditions: HNW Theorem 14.12 [Q]: sum_i bbar_i Phi_i(t) =
 1/((rho(t)+1) gamma(t)) for SN-trees with rho(t) <= p-1 and sum_i b_i Phi_i(t) = 1/gamma(t) for rho(t) <= p. SN-trees
 (Definition 14.11 [Q]): N-trees whose fat vertices have only meagre sons.
 
+**[literature 2026-12-11]** Table rewritten after reading the papers. Stage counts are in the sense of these notes (a
+stage is a row of abar with its own f evaluation; the last one counts if its weight is nonzero). Hairer's papers write
+the method with "s", where s-1 is the number of evaluations per step (Hairer 1977, p. 283 and abstract; Hairer 1982,
+p. 83), so his "s" is our number of stages plus one; in every Hairer method below the last stage has a nonzero y' weight.
+FSAL pairs (Dormand-El-Mikkawy-Prince, Filippi-Graf) have one stage more than evaluations per step; the counts below are
+those of the higher-order formula alone. [corrected, check rkn_lit_a] This does not apply to RKN12(10)17M, which is not FSAL. DEP 1987a
+(p. 240) say the second number in names like RKN4(3)4FM gives "the number of function evaluations"; it is in fact s,
+the number of stages including the FSAL stage, while Filippi-Graf's k in "RKN i(j)-k" counts evaluations per step. Files of the checked methods: `methods_known/`.
+
 | order p | stages | source | status |
 |---|---|---|---|
 | 4 | 3 | Nystrom 1925, HNW Table 14.2 (left) | [Q]; order checked here exactly [X] |
-| 5 | 4 | Nystrom 1925, HNW Table 14.2 (right); HNW p. 285 contrasts this with the six evaluations RK needs | [Q]; order checked here exactly [X] |
-| 7 | 7 | Hairer 1977 (abstract: "special methods of order s-1 for s = 8, 9", where s-1 is the number of evaluations per step) | [Q, abstract only] |
-| 8 | 8 | Hairer 1977 (as above; Sommeijer p. 230 calls it H8, 8 stages) | [Q] |
-| 8 | 9 | Beentjes-Gerritsen 1976 (8 stages + 1 for an embedded order-7 solution; Sommeijer p. 230) | [Q] |
-| 10 | 11 | Hairer 1982 (Sommeijer pp. 222, 230: H10, 11 evaluations); the abstract says 440 nonlinear equations were solved | [Q] |
-| 12 | 17 | Dormand, El-Mikkawy, Prince 1987, pair 12(10) (HNW p. 294 and its code RKN12); the count 17 is from a secondary source (a MATLAB File Exchange page for RKN1210), **not checked in the paper** | [Q, secondary] |
-| 11, 12 | 17-20 | Filippi-Graf 1986 pairs 8(7) ... 11(10) (HNW p. 294); Sommeijer p. 222: p+1(p) pairs for p = 7..10 with 9 to 17 stages, 11(12) with 20 | [Q] |
+| 5 | 4 | Nystrom 1925, HNW Table 14.2 (right); Hairer 1977 Theorem 11 (p. 289) and p. 296-297 (one-parameter family); Battin 1976, Table 5 (p. 1016) [[literature 2026-12-11]]; HNW p. 285 contrasts this with the six evaluations RK needs | [Q]; order checked here exactly [X] |
+| 6 | 5 | Hairer-Wanner 1976, p. 400 (one method, nodes 0, 1/5, 1/2, 4/5, 1, "order 6 with only 5 function evaluations"); Hairer 1977, Theorem 14 (p. 291: M(alpha_1..alpha_5) with distinct nodes, alpha_1 = 0, alpha_5 = 1 and one condition on alpha_2, alpha_3, alpha_4 has order 6) and p. 297 (explicit one-parameter family, nodes 0, alpha, 1/2, 1-alpha, 1); Hairer 1977 p. 298 attributes the member alpha = 1/4 to Albrecht 1955. **[literature 2026-12-11] Earliest: Albrecht 1955, eq. (2.1), p. 103** (nodes 0, 1/4, 1/2, 3/4, 1); **Battin 1976**, Table 7 (p. 1017): general two-parameter solution (with p_0 = 0, abar 1 = c^2/2, bbar = b(1-c), distinct nodes) | [Q]; HW 1976, Albrecht 1955 and Hairer 1977 checked exactly here [X]. [corrected, check rkn_lit_a] `q13`, `q14`, `q15` are the members alpha = 1/3, 1/4, 1/5 of Hairer's family (p. 297); Hairer lists 1/4, 1/5 and 1/2 - sqrt(3)/6 (p. 298) [corrected, check rkn_lit_a, round 2]. `q14` = Albrecht (2.1), `q15` = HW 1976, entry by entry. Battin's Table 7 formulas give `q12`, `q14`, `q15` exactly at their nodes [X] |
+| 7 | 7 | Hairer 1977, Theorem 20 (p. 293), Table 6 (p. 299): 7 evaluations, alpha_2 = 1/2 and the 6-point Lobatto nodes; Battin 1976, Table 8 (p. 1019), formulas with five free parameters (not constructed here) [[literature 2026-12-11]] | [Q]; order 7 checked here from the printed 21-digit values rounded to 20 digits [corrected, check rkn_lit_a] [N] (residual 6e-21; order-8 residual 9e-6) |
+| 8 | 8 | Hairer 1977, Theorem 21 (p. 293), Table 7 (p. 299): 8 evaluations, rational nodes 0, 5/14, 5/7, 1/7, 1/2, 6/7, 2/7, 1; Dormand-El-Mikkawy-Prince 1987b, RKN8(6)9FM (p. 425): 9-stage FSAL pair whose order-8 formula uses stages 1-8 only | [Q]; both checked **exactly** here [X] (Hairer's printed values (21 significant digits) were converted to fractions with denominators < 4 x 10^5; [corrected, check rkn_lit_a] these agree with 20 of the 21 printed digits, and 3 of the 44 nonzero entries differ by one unit in the 21st digit; the DEP table has misprints, see `LITERATURE2.md`); Battin 1976 (p. 1020) has 8-stage formulas whose last two residues he verified only "by numerical experiment" [[literature 2026-12-11]] |
+| 8 | 8 | Beentjes-Gerritsen 1976 (Sommeijer p. 230: 8 stages + 1 for an embedded order-7 solution, so 8 for the order-8 formula in the convention above) | [Q, secondary] [corrected, check rkn_lit_a] |
+| 9 | 11 | Filippi-Graf 1986, RKN 9(8)-11 (Table 2, pp. 368-369): FSAL, 12 stages, the order-9 formula uses the first 11 (heading of Table 2: the y and y' weights of f_11 are 0) | [Q]; order 9 checked here from the printed 28 digits [N] (residual 6e-29) |
+| 10 | 11 | Hairer 1982, Table 2 (p. 91) and Table 3 (p. 92): s = 12, i.e. 11 evaluations (pp. 83-84) | [Q]; Table 2 checked here from the printed 21-digit values rounded to 20 digits [corrected, check rkn_lit_a] [N] (order 10, residual 6e-21; order-11 residual 2e-6) |
+| 10, 11 | <= 15, <= 18 (14, 17 [H]) | Filippi-Graf 1986, pairs 10(9)-14 and 11(10)-17 (k = evaluations per step, p. 364; with FSAL k + 1 stages; DEP 1987b p. 427: the RKN11(10) uses 18 stages with FSAL; coefficients not printed) | [corrected, check rkn_lit_a] [Q] for the upper bounds 15 and 18; the counts 14 and 17 assume that the higher-order formula leaves out the FSAL stage, as in the printed 9(8)-11 pair [H] |
+| 12 | <= 17 [corrected, check rkn_lit_a, round 2] | Dormand-El-Mikkawy-Prince 1987b, RKN12(10)17M, p. 426: begun as an 18-stage FSAL process, but c_16 = c_17 = 1 and the 18th stage was dropped, leaving a 17-stage process without FSAL; coefficients not printed ("may be obtained from the authors") | [corrected, check rkn_lit_a] [Q] order 12 with **at most** 17 stages in our sense (whether the y' weight of stage 17 is nonzero cannot be seen); order not checked here |
+
+Sommeijer p. 222 also lists p(p+1) pairs (Fehlberg; Filippi-Graf) up to 11(12) with 20 stages; they do not improve the
+counts above.
 
 **Upper bound from RK methods.** By HNW (14.3)-(14.5) [Q, p. 283], an s-stage RK method (A, b) of order p gives an
 s-stage RKN method with abar = A^2, bbar = bA, of order p (HNW p. 290 and Exercise 3; also Sommeijer (2.6), quoted in
 `LITERATURE.md`). Hence S_RKN(p) <= S_RK(p) for all p; with the project's explicit-RK results this gives, e.g.,
 S_RKN(p) <= 0.667 p^{3/2} + 4p asymptotically (FINDINGS 55) and S_RKN(11) <= 17, S_RKN(12) <= 19 (FINDINGS 31, 67).
 
-Not found anywhere: a method of order 6 with 5 stages, of order 7 with 6, or of order 8 with 7, and any statement that
-these do not exist. **[corrected]** The published FSAL 6(4) pairs, Dormand-El-Mikkawy-Prince 1987 (DEP6(4)) and
-Papakostas-Tsitouras 1999, use 5 evaluations per step but are 6-stage methods: the y' weight of f(x_1, y_1) is
-nonzero (checker B, on the DPRKN6FM tableau). So they are not 5-stage methods of order 6. **[corrected]** Hairer 1977
-(doi:10.1007/BF01396178) is still not available; until it is read, the novelty of S_RKN(6) = 5 (Section 5) and of the
-(7,6) question is unconfirmed. Hairer 1977 (abstract) gives "methods of all orders" for 1, 2, 3 evaluations and one-parameter
-families for 4 and 5 evaluations; the orders of the latter are not stated in the abstract.
+**[literature 2026-12-11] Order 6 with 5 stages is classical; the earlier statement here ("not found anywhere") was
+wrong.** Hairer-Wanner 1976 (p. 400) give an explicit order-6 method with 5 evaluations, and Hairer 1977 gives a family
+(Theorem 14, p. 291; explicit one-parameter subfamily p. 297; Table 5, p. 298), the member alpha = 1/4 being attributed
+there to Albrecht 1955. [literature 2026-12-11] Seen since: Albrecht 1955, eq. (2.1), p. 103, gives exactly this method (= `q14`), and
+Battin 1976 (Table 7, p. 1017) gives the general two-parameter solution under p_0 = 0, abar 1 = c^2/2, bbar = b(1-c) and
+distinct nodes; his formulas reproduce `q12`, `q14`, `q15` exactly [X] (`LITERATURE2.md`). The abstract of Hairer 1977 says "methods with one parameter of order s for s = 5, 6" (s-1
+evaluations); the earlier reading of it ("orders not stated") was a misreading. Our exact methods `s5_p6_exact_q13`,
+`q14`, `q15` coincide entry by entry with Hairer's family at alpha = 1/3, 1/4, 1/5 (q15 is also the HW 1976 method) [X].
+Our "two-parameter family for generic (c_2, c_4)" is Battin's 1976 family [Q + X: Battin's claim that Table 7 is the
+general solution under his assumptions, and four members (q12-q15) checked] [corrected, check rkn_lit_a, round 2] and matches Theorem 14, whose condition on (alpha_2, alpha_3, alpha_4) is
+linear in alpha_3: `q12` (nodes 0, 1/2, 1/4, 3/4, 1) satisfies it, and for the three pairs (c_2, c_4) = (1/3, 3/5),
+(1/3, 5/7), (1/3, 4/5) where we found no solution, the condition gives alpha_3 = 3/5 = c_4, alpha_3 = 1/3 = c_2, and no
+alpha_3 at all, respectively, while Theorem 14 needs distinct nodes [X, small computation; that the two families
+coincide everywhere is H]. What these papers do **not** contain is the lower bound: no statement that order 6 is
+impossible with 4 stages (Hairer 1977 proves impossibility only up to order 5 with 3 evaluations, Lemma 23, p. 296;
+[literature 2026-12-11] Battin 1976 and Albrecht 1955 contain no such statement either).
+[corrected, check rkn_lit_a] So in S_RKN(6) = 5 the upper bound is from 1955 (Albrecht, eq. (2.1)), with the general family in Battin 1976 and
+Hairer 1977 and a further member in Hairer-Wanner 1976; for the lower bound we found no earlier proof than Theorem 2 here
+(not read: Fehlberg 1972, Bettis 1973, Horn 1977, El-Mikkawy 1986). **[corrected]** (unchanged) The FSAL 6(4) pairs DEP 1987a (RKN6(4)6FM) and Papakostas-Tsitouras
+1999 use 5 evaluations per step but are 6-stage methods (y' weight of the FSAL stage 1/12 in DEP 1987a, Table 5, p. 244).
+
+**[literature 2026-12-11] Order 7 with 6 stages.** Hairer 1977, p. 291: with 6 evaluations (s = 7) he could not find a
+method of order 7; the N-tree 20 of his Table 2 caused the difficulty. His constructions assume distinct nodes
+(Definitions 8 and 17) [H: the restriction is inferred from these definitions; p. 291 does not state it], which by
+Lemma 5 here cannot give (7,6) anyway. Hairer 1982, p. 84: "Battin (1976) has shown
+that for a seventh-order method one needs at least 7 function evaluations"; Hairer adds that order 10 with 9 evaluations
+can very likely be excluded by the same technique, and that order 10 with 10 evaluations is open. **[literature 2026-12-11] Battin 1976 read** (`literature/3.7183.pdf`, doi:10.2514/3.7183, [corrected, check rkn_lit_a] confirmed by Crossref and by the download stamp
+on the scan; details in `LITERATURE2.md`): [corrected, check rkn_lit_a, round 2] the nonexistence argument (pp. 1018-1019, Appendix pp. 1020-1021) is an
+outline (residues given without proof, one case settled by "easy to see") made within his Table 6 equations, which
+assume c_1 = 0, abar 1 = c^2/2 and bbar = b(1-c) (p. 1017), and it assumes distinct nodes p_1..p_5: its last case ends
+with a cubic vanishing at four nodes, "which is possible only if two of the p_j's are equal" (p. 1019), and this is
+taken as the contradiction. The only repeated node it treats is p_1 = p_0 = 0 (Case 2), which under his assumptions
+makes k_1 a copy of k_0, i.e. effectively 5 stages, excluded anyway by Theorem 2. So Battin argues (in outline) that
+(7,6) is impossible for distinct nodes p_1..p_5 under these simplifying assumptions. Lemma 5 here already excludes distinct nodes with no simplifying assumption, and the case left
+open in Section 3.9 (a repeated node) is exactly the one Battin does not treat. **S_RKN(7) is therefore not settled by
+the literature**; Battin's result is a special case of Lemma 5. Our stage count agrees with Battin's (n = number of
+evaluations of f, p. 1012).
+Order 8 with 7 stages: no statement found in any paper read.
 
 **y'' = f(t, y, y') (general Nystrom methods (14.4)).** HNW p. 290 [Q]: the RK conditions are a subset of the Nystrom
 conditions (Exercise 3), so the extra freedom cannot raise the order; an s-stage general Nystrom method of order p gives
@@ -64,21 +116,29 @@ conditions are those of the N-trees with only fat vertices], and S_general(p) <=
 y'' = f(t, y, y') the least number of stages equals that of explicit RK methods** [H; to be checked by a second agent].
 Everything below concerns y'' = f(t, y).
 
-**Papers the user could download** (they may contain stage counts or impossibility statements at low order):
+**Papers** **[literature 2026-12-11]** (items 1-5 were downloaded by the user and read; summaries in `LITERATURE2.md`):
 1. E. Hairer, *Methodes de Nystrom pour l'equation differentielle y'' = f(x, y)*, Numer. Math. 27 (1977) 283-300,
-   doi:10.1007/BF01396178. Most important: it treats all methods with 1-5 evaluations and gives order-7 and order-8
-   methods with 7 and 8 evaluations; it may say whether order 6 is possible with 5 evaluations, or order 8 with 7.
+   doi:10.1007/BF01396178 (`literature/BF01396178.pdf`). Read.
 2. E. Hairer, *A one-step method of order 10 for y'' = f(x, y)*, IMA J. Numer. Anal. 2 (1982) 83-94,
-   doi:10.1093/imanum/2.1.83 (whether fewer than 11 stages were tried).
-3. E. Hairer, G. Wanner, *A theory for Nystrom methods*, Numer. Math. 25 (1976) 383-400, doi:10.1007/BF01396335.
-4. J. R. Dormand, M. E. A. El-Mikkawy, P. J. Prince, *High-order embedded Runge-Kutta-Nystrom formulae*, IMA J. Numer.
-   Anal. 7 (1987) 423-430, doi:10.1093/imanum/7.4.423 (to confirm 17 stages for order 12). **[corrected]** Checker B gives
-   doi:10.1093/imanum/7.2.235 for the 1987 paper of these authors; which DOI belongs to which paper is unconfirmed.
+   doi:10.1093/imanum/2.1.83 (`literature/2-1-83.pdf`). Read.
+3. E. Hairer, G. Wanner, *A theory for Nystrom methods*, Numer. Math. 25 (1976) 383-400, doi:10.1007/BF01396335
+   (`literature/BF01396335.pdf`). Read (Section 10 and the summary; the tree theory only skimmed).
+4. J. R. Dormand, M. E. A. El-Mikkawy, P. J. Prince, two papers in IMA J. Numer. Anal. 7 (1987), both read:
+   (a) *Families of Runge-Kutta-Nystrom formulae*, 235-250 (`literature/7-2-235.pdf`, download URL
+   academic.oup.com/imajna/article/7/2/235), hence doi:10.1093/imanum/7.2.235: RKN4(3)4FM and RKN6(4)6FM (= DEP6(4));
+   (b) *High-order embedded Runge-Kutta-Nystrom formulae*, 423-430 (`literature/7-4-423.pdf`, URL .../7/4/423), hence
+   doi:10.1093/imanum/7.4.423: RKN8(6)9FM and RKN12(10)17M. (The DOIs are not printed on the scans; they follow the
+   journal's volume.issue.page pattern of the download URLs; [corrected, check rkn_lit_a] both confirmed by Crossref.)
 5. S. Filippi, J. Graf, *New Runge-Kutta-Nystrom formula-pairs of order 8(7), 9(8), 10(9) and 11(10) for differential
-   equations of the form y'' = f(x, y)*, J. Comput. Appl. Math. 14 (1986) 361-370.
-6. E. Fehlberg, *Classical eighth- and lower-order Runge-Kutta-Nystrom formulas with stepsize control for special
-   second-order differential equations*, NASA TR R-381 (1972) (free on NTRS, record 19720012011; I did not read the
-   formula tables).
+   equations of the form y'' = f(x, y)*, J. Comput. Appl. Math. 14 (1986) 361-370. Read.
+6. E. Fehlberg, NASA TR R-381 (1972) (free on NTRS, record 19720012011). Not read.
+7. R. H. Battin, *Resolution of Runge-Kutta-Nystrom condition equations through eighth order*, AIAA J. 14 (1976)
+   1012-1021, doi:10.2514/3.7183 (`literature/3.7183.pdf`). [literature 2026-12-11] Read; see above and `LITERATURE2.md`.
+8. J. Albrecht, *Beitrage zum Runge-Kutta-Verfahren*, Z. Angew. Math. Mech. 35 (1955) 100-110 (`literature/Z Angew Math
+   Mech - 1955 - Albrecht - Beitr ge zum Runge‐Kutta‐Verfahren.pdf`). [literature 2026-12-11] Read: eq. (2.1), p. 103, is the 5-stage
+   order-6 method `q14`; no lower bounds (`LITERATURE2.md`).
+9. Not read: D. G. Bettis 1973 (Celest. Mech. 8), M. K. Horn 1977 (dissertation, UT Austin), M. E. A. El-Mikkawy 1986
+   (PhD thesis, CNAA).
 
 ## 2. Order conditions and the exact checker (step 3, first part)
 
@@ -404,16 +464,16 @@ S_RKN(p) = least number of stages of an explicit RKN method of order p for y'' =
 |---|---|---|---|---|
 | 1 | 1 | - | - | 1 |
 | 2 | 1 | - | 1 stage, exact (c = 1/2) [X] | 1 |
-| 3 | 2 (Thm 2) | Hairer 1977 treats 2 evaluations (abstract) | 2 stages, exact rationals [X] | 2 |
-| 4 | 3 (Thm 2) | 3, Nystrom 1925 (HNW Table 14.2) [Q, X] | - | 3 |
-| 5 | 4 (Thm 2) | 4, Nystrom 1925 (HNW Table 14.2) [Q, X] | 4 stages, many [N] | 4 |
-| 6 | 5 (Thm 2) | not found; novelty unconfirmed until Hairer 1977 is read (Hairer 1977 has one-parameter families with 5 evaluations; their order is not in the abstract) | **5 stages, exact rationals** (two-parameter family for generic (c_2, c_4), e.g. nodes 0, 1/4, 1/2, 3/4, 1; no solution over C for (c_2, c_4) = (1/3, 3/5), (1/3, 5/7), (1/3, 4/5); four rational members confirmed exactly by both checkers) [X] | **5** |
-| 7 | 6 (Thm 2); 6 stages need two equal nodes and bbar = b(1-c) (Lemmas 5, 6); 7 if the 20 reduced systems of 3.9 are empty over Q ([M]: 17 of 20 empty mod 65521, 3 running) | 7, Hairer 1977 (abstract) [Q] | 7 stages, 624 numerical successes, one refined (residual 7e-32) and checked two ways [N]; 6 stages: none in about 10,000 starts | 6 or 7 (7 likely) |
-| 8 | 7 (Thm 2); 7 stages need two equal nodes (Lemma 5) | 8, Hairer 1977 [Q] | 8 stages, two refined (residuals 2e-27, 4e-28) and checked two ways [N]; 7 stages: none in about 1,600 starts | 7 or 8 |
-| 9 | 8 (Thm 2); 8 stages need two equal nodes (Lemma 5) | <= 11 (via order 10) | 8 stages: none in 1,600 starts (best residual 4e-7); 9 stages: run started | 8 to 11 |
-| 10 | 9 (Thm 2) | 11, Hairer 1982 [Q] | 10 stages: run started | 9 to 11 |
-| 11 | 10 (Thm 2) | <= 17 (= S_RK(11), via HNW (14.5)) | - | 10 to 17 |
-| 12 | 11 (Thm 2) | 17, Dormand-El-Mikkawy-Prince 1987 (count from a secondary source) | - | 11 to 17 |
+| 3 | 2 (Thm 2; also Hairer 1977, p. 293: no order 3 with 1 evaluation [literature 2026-12-11]) | 2, Hairer 1977 Theorem 9 (p. 289) [Q] | 2 stages, exact rationals [X] | 2 |
+| 4 | 3 (Thm 2; also Hairer 1977, p. 294: no order 4 with 2 evaluations [literature 2026-12-11]) | 3, Nystrom 1925 (HNW Table 14.2) [Q, X] | - | 3 |
+| 5 | 4 (Thm 2; also Hairer 1977, Lemma 23, p. 296: no order 5 with 3 evaluations [literature 2026-12-11]) | 4, Nystrom 1925 (HNW Table 14.2) [Q, X] | 4 stages, many [N] | 4 |
+| 6 | 5 (Thm 2; not found in the literature read) | **5, Albrecht 1955 (eq. (2.1), p. 103); Battin 1976 (Table 7, general solution); Hairer-Wanner 1976 (p. 400); Hairer 1977 (Theorem 14, p. 291; family p. 297) [Q, X]** [literature 2026-12-11] | 5 stages, exact rationals (two-parameter family for generic (c_2, c_4); no solution over C for (c_2, c_4) = (1/3, 3/5), (1/3, 5/7), (1/3, 4/5); four rational members confirmed exactly by both checkers) [X]. **Not new** [literature 2026-12-11] [corrected, check rkn_lit_a]: q13, q14, q15 are the members alpha = 1/3, 1/4, 1/5 of Hairer's family (p. 297; Hairer lists 1/4, 1/5 and 1/2 - sqrt(3)/6, p. 298 [corrected, check rkn_lit_a, round 2]); q14 = Albrecht 1955, q15 = HW 1976; the family is Battin's (Table 7) [Q + X: his claim of generality plus four members checked] [corrected, check rkn_lit_a, round 2] and Hairer's Theorem 14 (Section 1) | **5** [corrected, check rkn_lit_a] (upper bound 1955, Albrecht; lower bound Theorem 2, no earlier proof found) |
+| 7 | 6 (Thm 2); 6 stages need two equal nodes and bbar = b(1-c) (Lemmas 5, 6); 7 if the 20 reduced systems of 3.9 are empty over Q ([M]: 17 of 20 empty mod 65521, 3 running) | 7, Hairer 1977 Table 6 [Q; order checked from the 21-digit values rounded to 20 digits, N] [corrected, check rkn_lit_a]; Battin 1976 Table 8 [Q] | 7 stages, 624 numerical successes, one refined (residual 7e-32) and checked two ways [N]; 6 stages: none in about 10,000 starts | 6 or 7 (7 likely). [literature 2026-12-11] [corrected, check rkn_lit_a] Hairer 1977 (p. 291) found no order-7 method with 6 evaluations; his search was within methods with distinct nodes (Definitions 8, 17) [H]. Battin 1976 (pp. 1018-1019) argues (in outline) that (7,6) is impossible for distinct nodes p_1..p_5 with c_1 = 0, abar 1 = c^2/2, bbar = b(1-c), plus the degenerate repeated node p_1 = p_0 = 0 (a copied stage) [corrected, check rkn_lit_a, round 2] (read; covered by Lemma 5 with Theorem 2), so the case left in 3.9 is not covered |
+| 8 | 7 (Thm 2); 7 stages need two equal nodes (Lemma 5) | 8, Hairer 1977 Table 7 (exact rationals) and DEP 1987b RKN8(6)9FM [Q, X]; Battin 1976 (p. 1020, partly numerical) [literature 2026-12-11] | 8 stages, two refined (residuals 2e-27, 4e-28) and checked two ways [N] (exact 8-stage methods exist in the literature, see Section 1); 7 stages: none in about 1,600 starts | 7 or 8 |
+| 9 | 8 (Thm 2); 8 stages need two equal nodes (Lemma 5) | 11, Filippi-Graf 1986 RKN 9(8)-11 [Q, N] (and <= 11 via order 10) [literature 2026-12-11] | 8 stages: none in 1,600 starts (best residual 4e-7); 9 stages: run started | 8 to 11 |
+| 10 | 9 (Thm 2) | 11, Hairer 1982 [Q; Table 2 checked from the 21-digit values rounded to 20 digits, N] [corrected, check rkn_lit_a]; Hairer 1982 (p. 84) calls 10 evaluations open [literature 2026-12-11] | 10 stages: run started | 9 to 11 |
+| 11 | 10 (Thm 2) | <= 17 (= S_RK(11), via HNW (14.5)); Filippi-Graf 1986 RKN 11(10)-17: <= 18 [Q], 17 [H] (Section 1) [literature 2026-12-11] [corrected, check rkn_lit_a] | - | 10 to 17 |
+| 12 | 11 (Thm 2) | <= 17, Dormand-El-Mikkawy-Prince 1987b, p. 426 [Q; literature 2026-12-11; coefficients not printed, so whether the last stage has nonzero y' weight is unknown] [corrected, check rkn_lit_a] | - | 11 to 17 |
 | p >= 57 | Theorem 3, ~0.118 p^{3/2} (57 at p = 57, 116 at p = 100) | <= S_RK(p) <= (2/3) p^{3/2} + 4p | - | Theta(p^{3/2}) |
 
 ## 6. Files
@@ -426,6 +486,17 @@ non-autonomous problem), `cutspaces.py` (dimensions of E_l, F_l, Ehat_k, Fhat_k)
 modes S0, S1, E0, E1, Rij), `refine_rkn.py`, `exact65.py` (exact order-6 methods), `gen_ms.py` (msolve inputs),
 `launch.sh`, `batch1.sh`, `batchj.sh`, `batchr.sh`, `batchms.sh` (workstation launchers). Methods: `methods/`
 (exact: s1_p2, s2_p3, s5_p6 x 4), `methods_known/` (Nystrom's order-4 and order-5 methods from HNW Table 14.2).
+**[literature 2026-12-11]** Added to `methods_known/`, each transcribed from the paper and checked with `check_method.py`
+(exact order in Fractions, or 60 digits with zero test 1e-20, plus the local-error test): `hairer_wanner1976_o6_s5.txt`,
+`hairer1977_o6_s5_alpha1_4.txt` (exact, order 6), `hairer1977_o7_s7_table6.txt` (printed 21 digits rounded to 20,
+order 7), `hairer1977_o8_s8_table7.txt` (exact, order 8), `hairer1982_o10_s11_table2.txt` (printed 21 digits rounded to
+20, order 10) [corrected, check rkn_lit_a],
+`filippi_graf1986_rkn98_o9_s11.txt` (28 digits, order 9), `dep1987a_rkn64_6fm_o6_s6.txt` (exact, order 6, 6 stages),
+`dep1987b_rkn86_9fm_o8_s8_corrected.txt` (exact, order 8, 8 stages) and `dep1987b_rkn86_9fm_o6_s9_corrected.txt` (exact,
+order 6): the last two with the misprints of DEP 1987b's Table 1 corrected as stated in their headers.
+[literature 2026-12-11] Also `albrecht1955_o6_s5_eq2_1.txt` (Albrecht's (2.1), exact, order 6; = q14) and
+`battin1976_o6_s5_table7_albrecht_nodes.txt` (Battin's Table 7 formulas evaluated at nodes 0, 1/4, 1/2, 3/4, 1; exact,
+order 6; = q14).
 Workstation: `~/rk_rkn/` (logs in `logs/`, raw solutions in `sols/`, refined methods in `methods_ws/`, msolve in `ms/`,
 PIDs of launched batches in `pids.txt`; a batch's Julia child must be stopped by its own PID).
 Added later: `equality_cases.py`, `count_superlinear.py`, `batchmsR.sh`, `batchmsR2.sh`, `batchmsRp.sh`, `batchmsFT.sh`,
@@ -457,8 +528,10 @@ not finish (time limit and memory).
    hand argument that excludes c_i = c_6). Then S_RKN(7) = 7.
 3. S_RKN(8): the same reduction (Lemma 5 holds; a Lemma 6 analog is not proved; 21 pairs x branches).
 4. Orders 9 and 10: numerical searches at (9, 9), (10, 10), (10, 9) with structure; lower bounds 8 and 9.
-5. Read Hairer 1977 (doi:10.1007/BF01396178) and Hairer 1982 (doi:10.1093/imanum/2.1.83) to see whether order 6 with 5
-   stages, order 7 with 6, or order 8 with 7 were considered (Section 1 list).
+5. **[literature 2026-12-11]** Done: Hairer 1977 and 1982, Battin 1976 and Albrecht 1955 read (Section 1). Order 6 with 5
+   stages is classical (Albrecht 1955; Battin 1976; HW 1976; Hairer 1977). Battin's (7,6) nonexistence argument (an outline)
+   assumes distinct nodes p_1..p_5 and simplifying assumptions (its one repeated node, p_1 = p_0 = 0, is a copied stage),
+   so it does not settle S_RKN(7); item 2 remains open [corrected, check rkn_lit_a, round 2].
 6. Better general bounds: an RKN analog of the growth-by-two lemma (`lem:two`) and of the START/END refinements in
    Theorem 3; the constant 0.118 in Theorem 3 is half of the RK constant 0.236 because the relation has degree 4.
 
