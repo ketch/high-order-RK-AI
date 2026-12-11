@@ -1,0 +1,64 @@
+[    0 s] BITS 1100; second part: 30 new stages, orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14]; e = 14, I = 8, n = K+1 = 14, g = 7 marks; p = n+e+2 = 30
+[    0 s] k: root of the quintic in [0.149, 0.150] (sign change on an interval of width 2^-1069; p' != 0 on [0.149, 0.150], so unique): [0.1493090176191356050449069 +/- 5.73e-27]
+[    0 s] own opening lists (orders of the rows kept): {7: [99, 9, 8, 8, 7, 7], 8: [99, 9, 8, 8], 9: [99, 9], 10: [99]}
+[    0 s] chain: equations for chain 0..7 (list sizes [8, 8, 9, 10, 11, 12, 13, 14]); the lists reach e+1 = 15 functionals with psi_1..psi_7, so chain stages 8..8 have no equation
+[    0 s] mark ratios (pred28_exact.json): radius <= 3.35e-332 at 1100 bits; stored marks of u30P_1 / a minus the ratios: 1.11e-123
+[    0 s] Lemma D drop sets (own; new stage: monomials s^i whose multiplication equations are left out): {2: [7], 5: [7], 9: [8], 13: [7, 8], 14: [8], 18: [8, 10], 19: [8], 24: [9]}; cert2: {'2': [6], '5': [7], '9': [7], '13': [7, 9], '14': [7], '18': [8, 10], '19': [8], '24': [8]}
+[    0 s] equations 820; unknowns 974 (425 coordinates of cert2 + 549 fit coefficients); max|F| at the stored zero with least-squares fit coefficients: 9.71e-125
+[    0 s] slice theirs: 154 fixed coordinates (those of cert2's box.json); largest |fixed value - normalized stored value| 4.70e-120
+[    0 s] Jacobian vs central differences (step 1e-120, 3 random directions): largest difference 3.31e-198
+[   62 s] Y = inverse of the midpoint Jacobian at the start (62 s)
+[   62 s]    chord Newton: max|F| 6.06e-117, max|step| 1.49e-101
+[   62 s]    chord Newton: max|F| 3.28e-226, max|step| 4.27e-207
+[   62 s]    chord Newton: max|F| 2.87e-318, max|step| 2.14e-299
+[   62 s]    chord Newton: max|F| 2.58e-318, max|step| 2.98e-299
+[   62 s]    chord Newton: max|F| 2.36e-318, max|step| 1.03e-299
+[   62 s]    chord Newton: max|F| 2.88e-318, max|step| 3.29e-300
+[   62 s]    chord Newton: max|F| 2.51e-318, max|step| 1.98e-299
+[   62 s]    chord Newton: max|F| 2.75e-318, max|step| 3.32e-300
+[   62 s] distance of the zero from the stored zero (425 coordinates, relative to max(1,|x|)): 1.06e-120
+[   71 s]    Krawczyk n = 820, radius r = 1.00e-150 * max(1,|x|): max_i |K_i - x0_i| / r_i <= 4.96e-84, max_i (|1 - Y J(X)| r)_i / r_i <= 4.96e-84 : PASSED
+[   80 s]    Krawczyk n = 820, radius r = 1.00e-200 * max(1,|x|): max_i |K_i - x0_i| / r_i <= 4.96e-84, max_i (|1 - Y J(X)| r)_i / r_i <= 4.96e-84 : PASSED
+[   80 s] certified: a unique zero in the box, for every value of the marks and of the fixed coordinates in their balls; enclosure radius <= 3.20e-280
+[   80 s] cert2 box.json: all 425 coordinates overlap with this enclosure: True; largest midpoint distance 8.24e-309; largest radius here 6.21e-290, there 2.16e-331
+[   80 s]    Lemma D, new stage 2 (order 9, dim U(7) = 1): [L(7) ; unit rows] regular for S = [7] (det [0.016274 +/- 1.79e-7]) and for cert2's S = [6] (det [0.023591 +/- 3.60e-7])
+[   80 s]    Lemma D, new stage 5 (order 10, dim U(8) = 1): [L(8) ; unit rows] regular for S = [7] (det [3.5063e-7 +/- 3.44e-12]) and for cert2's S = [7] (det [3.5063e-7 +/- 3.44e-12])
+[   80 s]    Lemma D, new stage 9 (order 11, dim U(9) = 1): [L(9) ; unit rows] regular for S = [8] (det [-2.3336e-14 +/- 4.61e-19]) and for cert2's S = [7] (det [-3.0226e-14 +/- 4.04e-20])
+[   80 s]    Lemma D, new stage 13 (order 12, dim U(10) = 2): [L(10) ; unit rows] regular for S = [7, 8] (det [5.2141e-17 +/- 5.09e-23]) and for cert2's S = [7, 9] (det [9.3345e-17 +/- 2.34e-22])
+[   80 s]    Lemma D, new stage 14 (order 12, dim U(10) = 1): [L(10) ; unit rows] regular for S = [8] (det [1.1354e-23 +/- 4.44e-28]) and for cert2's S = [7] (det [8.9408e-24 +/- 4.08e-29])
+[   80 s]    Lemma D, new stage 18 (order 13, dim U(11) = 2): [L(11) ; unit rows] regular for S = [8, 10] (det [-7.9310e-29 +/- 1.99e-34]) and for cert2's S = [8, 10] (det [-7.9310e-29 +/- 1.99e-34])
+[   80 s]    Lemma D, new stage 19 (order 13, dim U(11) = 1): [L(11) ; unit rows] regular for S = [8] (det [-3.7546e-37 +/- 6.95e-43]) and for cert2's S = [8] (det [-3.7546e-37 +/- 6.95e-43])
+[   80 s]    Lemma D, new stage 24 (order 14, dim U(12) = 1): [L(12) ; unit rows] regular for S = [9] (det [-8.4093e-52 +/- 3.63e-57]) and for cert2's S = [8] (det [-7.0718e-52 +/- 4.93e-57])
+[   80 s]    own opening lists of orders 7, 8, 9: regular minors (sizes 6, 4, 2 = exact ranks), so their spans are those of all opening rows of these orders
+[   80 s]    every list L_k is independent on P_(o-1) (certified regular minor)
+[   80 s]    chain closure / front e: the 15 functionals (8 of L(14), psi_1..psi_7) form a regular 15x15 matrix on P_14 (det [8.2864e-119 +/- 8.05e-126]): they span P_14^*, so psi_i J (i = 8..8) needs no equation
+[   80 s] linear system of the second part: 53 stages (15 + 30 + 8); every division by (node - earlier node) certified; A z - C z contains 0 at every stage (<= 2.78e-242)
+[   80 s]    pairs of nodes not certified distinct: [(5, 4), (7, 6), (14, 13), (15, 12)] (all inside the opening); smallest distance of a new or chain node to an earlier node (unit s): 4.49e-5; times d: 3.55e-5
+[   80 s] (H3): every entry of rho nonzero (smallest |rho_s| 5.17e-14); no physical node 1 - d c_s is a mark (smallest distance 0.00155); marks distinct (smallest distance 0.0565)
+[   80 s]    smallest |z| of the new stages (not divided by): 1.14e-15
+[  113 s] all 65535 words w with |w| <= 15: every new row (|w| <= its order), chain row (|w| <= e+1), rho C^i (|w| <= e+1, i < I; |w| <= e, i = I): r w(A,C) z - functional(w(J,t)1) contains 0 (largest 2.78e-242)
+[  113 s]    control, rho C^8 on words of length e+1 = 15 (not required by (H1)): largest certified lower bound of the defect 3.88e-11
+[  113 s] done
+	Command being timed: "python3 -B own30.py repo/realization/moderate/explicit12/data/u30P_1.json repo/realization/certify30/data/opening30.json repo/realization/certify28/data/pred28_exact.json repo/realization/certify30/data/out30/box.json theirs own 1e-150,1e-200"
+	User time (seconds): 112.17
+	System time (seconds): 0.48
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:52.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 728996
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 203874
+	Voluntary context switches: 1
+	Involuntary context switches: 137
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

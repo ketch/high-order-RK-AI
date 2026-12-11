@@ -1,0 +1,11 @@
+quintic irreducible over Q: True
+norm of disc (resultant / 216^4): positive ; a rational square: False
+E_0 is evaluation at 0 (moments 1, 0, 0, ...): True; orders [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]
+j = 7: 7 opening functionals of order >= j, rank 6 on P_7, dim U0(7) = 2; kernel killed by all: True
+j = 8: 5 opening functionals of order >= j, rank 4 on P_8, dim U0(8) = 5; kernel killed by all: True
+j = 9: 2 opening functionals of order >= j, rank 2 on P_9, dim U0(9) = 8; kernel killed by all: True
+J U0(7) and s U0(7) in U0(8): True
+J U0(8) and s U0(8) in U0(9): True
+j = 10: only E_0 has order >= 10, U0(10) = {p in P_10: p(0) = 0}, which contains J U0(9) and s U0(9): True (no constant term)
+control: J U0(8), s U0(8) killed by the changed order-9 functional: False
+consequence of the two inclusions, J^2 U0(7) in U0(9): True

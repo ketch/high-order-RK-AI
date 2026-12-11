@@ -1,0 +1,58 @@
+[    0 s] BITS 1100; second part: 30 new stages, orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14]; e = 14, I = 8, n = K+1 = 14, g = 7 marks; p = n+e+2 = 30
+[    0 s] k: root of the quintic in [0.149, 0.150] (sign change on an interval of width 2^-1069; p' != 0 on [0.149, 0.150], so unique): [0.1493090176191356050449069 +/- 5.73e-27]
+[    0 s] own opening lists (orders of the rows kept): {7: [99, 9, 8, 8, 7, 7], 8: [99, 9, 8, 8], 9: [99, 9], 10: [99]}
+[    0 s] chain: equations for chain 0..7 (list sizes [8, 8, 9, 10, 11, 12, 13, 14]); the lists reach e+1 = 15 functionals with psi_1..psi_7, so chain stages 8..8 have no equation
+[    0 s] mark ratios (pred28_exact.json): radius <= 3.35e-332 at 1100 bits; stored marks of u30P_1 / a minus the ratios: 1.11e-123
+[    0 s] Lemma D drop sets (own; new stage: monomials s^i whose multiplication equations are left out): {2: [7], 5: [7], 9: [8], 13: [7, 8], 14: [8], 18: [8, 10], 19: [8], 24: [9]}; cert2: {'2': [6], '5': [7], '9': [7], '13': [7, 9], '14': [7], '18': [8, 10], '19': [8], '24': [8]}
+[    0 s] equations 820; unknowns 974 (425 coordinates of cert2 + 549 fit coefficients); max|F| at the stored zero with least-squares fit coefficients: 9.71e-125
+[    0 s] slice theirs: 154 fixed coordinates (those of cert2's box.json); largest |fixed value - normalized stored value| 4.70e-120
+[    0 s] Jacobian vs central differences (step 1e-120, 3 random directions): largest difference 3.31e-198
+[   62 s] Y = inverse of the midpoint Jacobian at the start (62 s)
+[   62 s]    chord Newton: max|F| 6.06e-117, max|step| 1.49e-101
+[   62 s]    chord Newton: max|F| 3.28e-226, max|step| 4.27e-207
+[   62 s]    chord Newton: max|F| 2.87e-318, max|step| 2.14e-299
+[   62 s]    chord Newton: max|F| 2.58e-318, max|step| 2.98e-299
+[   62 s]    chord Newton: max|F| 2.36e-318, max|step| 1.03e-299
+[   62 s]    chord Newton: max|F| 2.88e-318, max|step| 3.29e-300
+[   62 s]    chord Newton: max|F| 2.51e-318, max|step| 1.98e-299
+[   63 s]    chord Newton: max|F| 2.75e-318, max|step| 3.32e-300
+[   63 s] distance of the zero from the stored zero (425 coordinates, relative to max(1,|x|)): 1.06e-120
+[   71 s]    Krawczyk n = 820, radius r = 1.00e-150 * max(1,|x|): max_i |K_i - x0_i| / r_i <= 4.96e-84, max_i (|1 - Y J(X)| r)_i / r_i <= 4.96e-84 : PASSED
+[   71 s] CONTROL unchanged: passed (4.96e-84)
+[   80 s] CONTROL 1e-40 added to equation 262 of 820: rejected (max |K-x0|/r = 1.19e+124)
+[   89 s] CONTROL 1e-40 added to equation 368 of 820: rejected (max |K-x0|/r = 1.22e+125)
+[   97 s] CONTROL 1e-40 added to equation 638 of 820: rejected (max |K-x0|/r = 1.16e+124)
+[  106 s] CONTROL 1e-40 added to equation 760 of 820: rejected (max |K-x0|/r = 2.3e+134)
+[  115 s] CONTROL 1e-40 added to equation 815 of 820: rejected (max |K-x0|/r = 1.77e+131)
+[  123 s] CONTROL 1e-40 added to equation 820 of 820: rejected (max |K-x0|/r = 3.11e+129)
+[  132 s] CONTROL mark ratio 1 + 1e-40: rejected (6.46e+116)
+[  141 s] CONTROL mark ratio 2 + 1e-40: rejected (8.34e+115)
+[  150 s] CONTROL mark ratio 3 + 1e-40: rejected (2.93e+116)
+[  158 s] CONTROL mark ratio 4 + 1e-40: rejected (3.31e+115)
+[  167 s] CONTROL mark ratio 5 + 1e-40: rejected (6.15e+116)
+[  176 s] CONTROL center wJ28_4 + 1e-40: rejected (1e+110)
+[  185 s] CONTROL center wS29_10 + 1e-40: rejected (1.95e+109)
+[  193 s] CONTROL center c2_6 + 1e-40: rejected (1e+110)
+	Command being timed: "python3 -B own30.py repo/realization/moderate/explicit12/data/u30P_1.json repo/realization/certify30/data/opening30.json repo/realization/certify28/data/pred28_exact.json repo/realization/certify30/data/out30/box.json theirs own 1e-150 controls"
+	User time (seconds): 192.93
+	System time (seconds): 0.51
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:13.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 729400
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 203788
+	Voluntary context switches: 1
+	Involuntary context switches: 180
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

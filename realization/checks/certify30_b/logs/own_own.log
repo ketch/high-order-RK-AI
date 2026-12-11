@@ -1,0 +1,97 @@
+[     0 s] order 30: 30 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14]; e = 14, I = 8, n = 14, 7 marks; mark ratios known to radius 1.02e-587; 2000 bits
+[     1 s] opening: 15 stages, 17 rows; independent subsets of the rows of order >= j (Gram matrices certified regular): sizes {7: 6, 8: 4, 9: 2, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1}
+[     1 s]    [I, consistency] J U_0(j-1) and s U_0(j-1) are killed by the opening subset of order >= j, j = 8, 9, 10 (all balls contain 0, largest 1.49e-588)
+[     2 s] equations 271 (Lemma D: 10 multiplication equations replaced by the basis vectors J g), coordinates 425; max|F| at the midpoints of cert2.py's box 6.00e-522
+      stage 1    order  8  dim U  2  (J g: 0)  equations  4
+      stage 2    order  9  dim U  4  (J g: 1)  equations  7
+      stage 3    order  9  dim U  3  (J g: 0)  equations  6
+      stage 4    order  9  dim U  2  (J g: 0)  equations  4
+      stage 5    order 10  dim U  5  (J g: 1)  equations  9
+      stage 6    order 10  dim U  4  (J g: 0)  equations  8
+      stage 7    order 10  dim U  3  (J g: 0)  equations  6
+      stage 8    order 10  dim U  2  (J g: 0)  equations  4
+      stage 9    order 11  dim U  6  (J g: 1)  equations 11
+      stage 10   order 11  dim U  5  (J g: 0)  equations 10
+      stage 11   order 11  dim U  4  (J g: 0)  equations  8
+      stage 12   order 11  dim U  3  (J g: 0)  equations  6
+      stage 13   order 12  dim U  7  (J g: 2)  equations 12
+      stage 14   order 12  dim U  6  (J g: 1)  equations 11
+      stage 15   order 12  dim U  5  (J g: 0)  equations 10
+      stage 16   order 12  dim U  4  (J g: 0)  equations  8
+      stage 17   order 12  dim U  3  (J g: 0)  equations  6
+      stage 18   order 13  dim U  7  (J g: 2)  equations 12
+      stage 19   order 13  dim U  6  (J g: 1)  equations 11
+      stage 20   order 13  dim U  5  (J g: 0)  equations 10
+      stage 21   order 13  dim U  4  (J g: 0)  equations  8
+      stage 22   order 13  dim U  3  (J g: 0)  equations  6
+      stage 23   order 13  dim U  2  (J g: 0)  equations  4
+      stage 24   order 14  dim U  7  (J g: 1)  equations 13
+      stage 25   order 14  dim U  6  (J g: 0)  equations 12
+      stage 26   order 14  dim U  5  (J g: 0)  equations 10
+      stage 27   order 14  dim U  4  (J g: 0)  equations  8
+      stage 28   order 14  dim U  3  (J g: 0)  equations  6
+      stage 29   order 14  dim U  2  (J g: 0)  equations  4
+      stage 30   order 14  dim U  1  (J g: 0)  equations  2
+      chain 0,1  order 14  dim U  7  (J g: 0)  equations 14
+      chain 2    order 15  dim U  6  (J g: 0)  equations  6
+      chain 3    order 15  dim U  5  (J g: 0)  equations  5
+      chain 4    order 15  dim U  4  (J g: 0)  equations  4
+      chain 5    order 15  dim U  3  (J g: 0)  equations  3
+      chain 6    order 15  dim U  2  (J g: 0)  equations  2
+      chain 7    order 15  dim U  1  (J g: 0)  equations  1
+[    76 s] own slice (complete pivoting of the row-normalized Jacobian, 60 digits): pivots 0.994 .. 1.21e-20; 258 of 271 active coordinates also active in cert2.py
+[    76 s]    fixed here (154): x1 x3 x5 y1 f1[0] f1[1] f1[2] f1[3] f1[8] y2 f2[0] f2[1] f2[9] y3 f3[0] f3[1] f3[4] f3[9] f4[0] f4[1] f4[2] f4[4] f4[9] f5[0] f5[2] y6 f6[0] f6[1] f6[2] f6[10] f7[0] f7[1] f7[2] f7[7] f7[10] y8 f8[0] f8[1] f8[3] f8[9] f8[10] y9 f9[0] f9[4] y10 f10[0] f10[1] f10[3] y11 f11[0] f11[1] f11[2] f11[11] y12 f12[0] f12[1] f12[3] f12[8] f12[11] f13[0] f13[1] y14 f14[0] f14[1] f14[12] y15 f15[0] f15[1] f15[7] f15[12] y16 f16[0] f16[1] f16[7] f16[11] f16[12] y17 f17[0] f17[1] f17[3] f17[5] f17[9] f17[12] y18 f18[0] f18[1] y19 f19[0] f19[1] f19[13] y20 f20[0] f20[1] f20[2] f20[13] y21 f21[0] f21[1] f21[2] f21[5] f21[13] y22 f22[0] f22[1] f22[2] f22[5] f22[11] f22[13] y23 f23[0] f23[1] f23[2] f23[7] f23[10] f23[12] f23[13] y24 f24[0] f24[1] y25 f25[0] f25[1] f25[2] f26[0] f26[1] f26[2] f26[14] f27[0] f27[1] f27[2] f27[3] f27[14] y28 f28[0] f28[1] f28[2] f28[3] f28[12] f28[14] f29[0] f29[1] f29[2] f29[3] f29[8] f29[12] f29[14] f30[0] f30[1] f30[2] f30[3] f30[4] f30[8] f30[12] f30[14]
+[    95 s] Newton 0: max|F| 1.65e-59, max|step| 5.04e-60
+[   114 s] Newton 1: max|F| 8.40e-107, max|step| 6.14e-91
+[   133 s] Newton 2: max|F| 4.55e-180, max|step| 2.84e-179
+[   151 s] Newton 3: max|F| 1.96e-354, max|step| 2.15e-339
+[   169 s] Newton 4: max|F| 1.10e-576, max|step| 8.06e-561
+[   187 s] Newton 5: max|F| 2.35e-576, max|step| 1.72e-560
+[   205 s] Newton 6: max|F| 5.67e-576, max|step| 4.14e-560
+[   223 s] Newton 7: max|F| 6.52e-576, max|step| 4.76e-560
+[   223 s] distance of the Newton zero from the midpoints of cert2.py's box (active coordinates): 1.72e-60
+[   253 s] Krawczyk n = 271, radius 1e-150: max|K(X) - x0| <= 8.41e-198, row norm of 1 - Y F'(X) <= 8.41e-48: PASSED
+[   284 s] Krawczyk n = 271, radius 1e-200: max|K(X) - x0| <= 8.41e-298, row norm of 1 - Y F'(X) <= 8.41e-98: PASSED
+[   284 s] certified box: largest radius 8.41e-298
+[   284 s] distance of this zero from cert2.py's zero (another point of the family): 4.32e-60
+[   284 s] Lemma D at new stage 2 (order 9): dim U(7) = 1; basis of U(8) = J U(7) + 3 projected monomials, certified independent
+[   284 s] Lemma D at new stage 5 (order 10): dim U(8) = 1; basis of U(9) = J U(8) + 4 projected monomials, certified independent
+[   284 s] Lemma D at new stage 9 (order 11): dim U(9) = 1; basis of U(10) = J U(9) + 5 projected monomials, certified independent
+[   284 s] Lemma D at new stage 13 (order 12): dim U(10) = 2; basis of U(11) = J U(10) + 5 projected monomials, certified independent
+[   284 s] Lemma D at new stage 14 (order 12): dim U(10) = 1; basis of U(11) = J U(10) + 5 projected monomials, certified independent
+[   284 s] Lemma D at new stage 18 (order 13): dim U(11) = 2; basis of U(12) = J U(11) + 5 projected monomials, certified independent
+[   284 s] Lemma D at new stage 19 (order 13): dim U(11) = 1; basis of U(12) = J U(11) + 5 projected monomials, certified independent
+[   284 s] Lemma D at new stage 24 (order 14): dim U(12) = 1; basis of U(13) = J U(12) + 6 projected monomials, certified independent
+[   284 s] every list L(j) and every basis used is certified independent on the box; every functional of L(o-1) kills every basis vector of U(o-1), J g included (all balls contain 0; largest 6.83e-261)
+[   284 s] chain: L(14) + psi_1..psi_7 = 15 functionals, certified independent on P_14 (so the last chain stage needs no equation)
+[   284 s] linear system of the second part: 53 stages (15 opening + 30 new + 8 chain); front e = 14: 15 rows of order >= 14 independent on P_14 (certified solves); overdetermined combinations consistent (all contain 0, <= 1.73e-242)
+[   284 s]    every new node differs from every earlier node (all divisions certified); smallest |c_s - y| 4.49e-5 (unit of the second part); smallest |zt| of a new stage 1.14e-15 (never divided by)
+[   284 s]    (H3): all 53 entries of rho nonzero (smallest 5.17e-14); no physical node 1 - d c_s is a mark (smallest distance 0.00155); marks distinct (0.0565); equal nodes only inside the opening [(5, 4), (7, 6), (14, 13), (15, 12)]; other nodes (physical) >= 3.55e-5 apart
+[   334 s] [I, consistency] all 65535 words of length <= 15: every new row, chain row, rho C^i (i = 0..8; (H1), (H2)) and coefficient row H_q gives its functional on every word up to its order; all balls contain 0 (largest 4.94e-231)
+[   334 s]    control: rho C^8 on words of length 15 (not required): largest lower bound of a defect 3.88e-11 (> 0: some word certainly fails)
+[   334 s] join: 100 stages (47 + 53), strictly lower triangular; largest radius 1.40e-232; max|a| 1.46e+28, max|b| 1.82e+10
+[   334 s]    (j+1) b c^j - 1, j = 0..29: every ball contains 0: True (largest 2.65e-233);  31 b c^30 - 1 = [5.18606580102e-12 +/- 1.49e-24]: certified nonzero
+[   334 s] written own_own.json
+	Command being timed: "env PYTHONPATH=<home>/rk_certify28/pylib python3 -B own30.py own ../repo/realization/certify30/data/out30/box.json ../repo/realization/moderate/explicit12/data/u30P_1.json opening30.json pred28_exact.json 2000 1e-150,1e-200 own_own.json"
+	User time (seconds): 333.76
+	System time (seconds): 0.50
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:34.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 344360
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 223585
+	Voluntary context switches: 1
+	Involuntary context switches: 550
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 4832
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

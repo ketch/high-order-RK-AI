@@ -1,0 +1,127 @@
+== Fri Dec 11 01:55:31 PM +03 2026 python3 -B ~/rk_certify30/repo/realization/certify30/cert2.py ~/rk_certify30/repo/realization/moderate/explicit12/data/u30P_1.json opening30.json pred28_exact.json 2000 out30 1e-150,1e-200
+order 30: second part with 30 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14], e = 14, I = 8, 7 marks (0, a, a*ratios); predictor marks known to radius 1.02e-587
+[0 s] equations 271 (Lemma D left out 10: {2: [6], 5: [7], 9: [7], 13: [7, 9], 14: [7], 18: [8, 10], 19: [8], 24: [8]}), coordinates 425; max|F| at the stored zero 1.92e-124
+   stage 1    order  8  dim U  2  equations  4
+   stage 2    order  9  dim U  4  equations  7
+   stage 3    order  9  dim U  3  equations  6
+   stage 4    order  9  dim U  2  equations  4
+   stage 5    order 10  dim U  5  equations  9
+   stage 6    order 10  dim U  4  equations  8
+   stage 7    order 10  dim U  3  equations  6
+   stage 8    order 10  dim U  2  equations  4
+   stage 9    order 11  dim U  6  equations 11
+   stage 10   order 11  dim U  5  equations 10
+   stage 11   order 11  dim U  4  equations  8
+   stage 12   order 11  dim U  3  equations  6
+   stage 13   order 12  dim U  7  equations 12
+   stage 14   order 12  dim U  6  equations 11
+   stage 15   order 12  dim U  5  equations 10
+   stage 16   order 12  dim U  4  equations  8
+   stage 17   order 12  dim U  3  equations  6
+   stage 18   order 13  dim U  7  equations 12
+   stage 19   order 13  dim U  6  equations 11
+   stage 20   order 13  dim U  5  equations 10
+   stage 21   order 13  dim U  4  equations  8
+   stage 22   order 13  dim U  3  equations  6
+   stage 23   order 13  dim U  2  equations  4
+   stage 24   order 14  dim U  7  equations 13
+   stage 25   order 14  dim U  6  equations 12
+   stage 26   order 14  dim U  5  equations 10
+   stage 27   order 14  dim U  4  equations  8
+   stage 28   order 14  dim U  3  equations  6
+   stage 29   order 14  dim U  2  equations  4
+   stage 30   order 14  dim U  1  equations  2
+   chain 0, 1 order 14  dim U  7  equations 14
+   chain 2    order 15  dim U  6  equations  6
+   chain 3    order 15  dim U  5  equations  5
+   chain 4    order 15  dim U  4  equations  4
+   chain 5    order 15  dim U  3  equations  3
+   chain 6    order 15  dim U  2  equations  2
+   chain 7    order 15  dim U  1  equations  1
+[133 s] slice by pivoted QR: 271 unknowns kept; pivots from 2.78 down to 8.8e-21; largest remaining column norm 7.48e-61 (the null space: gauge and family)
+   fixed coordinates (154): x1 x3 x5 y1 f1[0] f1[1] f1[2] f1[3] f1[8] y2 f2[0] f2[1] f2[9] y3 f3[0] f3[1] f3[3] f3[9] f4[0] f4[1] f4[2] f4[4] f4[9] f5[0] f5[2] y6 f6[0] f6[1] f6[2] f6[10] f7[0] f7[1] f7[2] f7[7] f7[10] y8 f8[0] f8[1] f8[3] f8[9] f8[10] y9 f9[0] f9[4] y10 f10[0] f10[1] f10[3] y11 f11[0] f11[1] f11[2] f11[11] y12 f12[0] f12[1] f12[3] f12[8] f12[11] f13[0] f13[1] y14 f14[0] f14[1] f14[12] y15 f15[0] f15[1] f15[11] f15[12] y16 f16[0] f16[1] f16[5] f16[8] f16[12] y17 f17[0] f17[1] f17[5] f17[8] f17[11] f17[12] y18 f18[0] f18[1] y19 f19[0] f19[1] f19[13] y20 f20[0] f20[1] f20[2] f20[13] y21 f21[0] f21[1] f21[2] f21[5] f21[13] y22 f22[0] f22[1] f22[2] f22[5] f22[11] f22[13] y23 f23[0] f23[1] f23[2] f23[5] f23[8] f23[12] f23[13] y24 f24[0] f24[1] y25 f25[0] f25[1] f25[2] f26[0] f26[1] f26[2] f26[14] f27[0] f27[1] f27[2] f27[3] f27[14] y28 f28[0] f28[1] f28[2] f28[3] f28[13] f28[14] f29[0] f29[1] f29[2] f29[3] f29[9] f29[13] f29[14] f30[0] f30[1] f30[2] f30[3] f30[4] f30[9] f30[13] f30[14]
+   Newton: max|F| 7.61e-120  max|step| 1.06e-120
+   Newton: max|F| 3.79e-229  max|step| 8.41e-214
+   Newton: max|F| 2.19e-425  max|step| 5.34e-425
+   Newton: max|F| 3.42e-573  max|step| 2.53e-580
+   Newton: max|F| 3.28e-573  max|step| 3.01e-580
+   Newton: max|F| 3.60e-573  max|step| 1.01e-579
+[149 s] distance of the Newton zero (marks at midpoints) from the stored zero: 1.06e-120
+   Krawczyk n=271: radius 1.00e-150, max|K-x0| <= 1.99e-236, norm(1-YF') <= 1.99e-86 : PASSED
+    [169 s]
+   Krawczyk n=271: radius 1.00e-200, max|K-x0| <= 1.99e-336, norm(1-YF') <= 1.99e-136 : PASSED
+    [188 s]
+certified box written to out30/box.json; largest radius 1.99e-336
+   Lemma D at new stage 2 (order 9): 1 multiplication equation(s) left out (monomials [6]); the minor of the coefficients of J g, g in U(7), is regular (value [-0.241608 +/- 4.77e-7])
+   Lemma D at new stage 5 (order 10): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(8), is regular (value [0.142857 +/- 1.43e-7])
+   Lemma D at new stage 9 (order 11): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(9), is regular (value [0.142857 +/- 1.43e-7])
+   Lemma D at new stage 13 (order 12): 2 multiplication equation(s) left out (monomials [7, 9]); the minor of the coefficients of J g, g in U(10), is regular
+   Lemma D at new stage 14 (order 12): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(10), is regular (value [-0.112489 +/- 1.14e-7])
+   Lemma D at new stage 18 (order 13): 2 multiplication equation(s) left out (monomials [8, 10]); the minor of the coefficients of J g, g in U(11), is regular
+   Lemma D at new stage 19 (order 13): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(11), is regular (value 0.125000)
+   Lemma D at new stage 24 (order 14): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(12), is regular (value [-0.105118 +/- 4.59e-7])
+second part: 53 stages; 15 independent rows of order >= 14 on P_14; overdetermined combinations consistent (all balls contain 0, <= 8.53e-286)
+   pairs of equal nodes (all in the opening): [(5, 4), (7, 6), (14, 13), (15, 12)]; smallest distance of other nodes (physical) 3.55e-5; smallest |z| of the new stages 1.14e-15
+   [N] 200 random words: (H1), (H2) 2.80e-314; coefficient rows 2.43e-274; control, one letter more: 1.06e-13
+   (H3): smallest |rho| 5.17e-14, smallest distance node - mark 0.00155, smallest distance of two marks 0.0565
+[191 s] tableau: 100 stages (47 + 53), strictly lower triangular; largest radius 4.37e-264; max|a| 1.46e+28, max|b| 1.82e+10
+   (j+1) b c^j - 1, j = 0..29: every ball contains 0 (tested; largest 7.13e-268)
+   31 b c^30 - 1 = [5.18606580102e-12 +/- 1.49e-24]: nonzero
+   written out30/tableau.txt
+   largest distance to ~/rk_certify30/repo/realization/moderate/explicit12/methods/erk30_100_a.txt relative to max(1,|a|): 4.95e-80
+   [N] all rooted trees by spans (midpoints):
+     order  1: dim S_0 = 1, largest defect 1.07e-346, gap of the rank decisions 2^0 / 2^-999999
+     order  2: dim S_1 = 1, largest defect 2.57e-347, gap of the rank decisions 2^0 / 2^-999999
+     order  3: dim S_2 = 2, largest defect 6.18e-348, gap of the rank decisions 2^-11 / 2^-999999
+     order  4: dim S_3 = 3, largest defect 1.49e-348, gap of the rank decisions 2^0 / 2^-929
+     order  5: dim S_4 = 4, largest defect 3.58e-349, gap of the rank decisions 2^-3 / 2^-910
+     order  6: dim S_5 = 6, largest defect 8.62e-350, gap of the rank decisions 2^-24 / 2^-906
+     order  7: dim S_6 = 8, largest defect 2.07e-350, gap of the rank decisions 2^-38 / 2^-897
+     order  8: dim S_7 = 11, largest defect 4.99e-351, gap of the rank decisions 2^-33 / 2^-881
+     order  9: dim S_8 = 14, largest defect 1.20e-351, gap of the rank decisions 2^-37 / 2^-873
+     order 10: dim S_9 = 17, largest defect 2.89e-352, gap of the rank decisions 2^-32 / 2^-862
+     order 11: dim S_10 = 20, largest defect 6.96e-353, gap of the rank decisions 2^-34 / 2^-854
+     order 12: dim S_11 = 24, largest defect 1.67e-353, gap of the rank decisions 2^-34 / 2^-851
+     order 13: dim S_12 = 28, largest defect 4.03e-354, gap of the rank decisions 2^-39 / 2^-844
+     order 14: dim S_13 = 33, largest defect 9.70e-355, gap of the rank decisions 2^-41 / 2^-837
+     order 15: dim S_14 = 39, largest defect 3.82e-310, gap of the rank decisions 2^-48 / 2^-830
+     order 16: dim S_15 = 46, largest defect 3.51e-310, gap of the rank decisions 2^-103 / 2^-851
+     order 17: dim S_16 = 54, largest defect 2.08e-272, gap of the rank decisions 2^-99 / 2^-835
+     order 18: dim S_17 = 61, largest defect 4.91e-255, gap of the rank decisions 2^-105 / 2^-828
+     order 19: dim S_18 = 66, largest defect 9.34e-252, gap of the rank decisions 2^-109 / 2^-821
+     order 20: dim S_19 = 71, largest defect 3.48e-248, gap of the rank decisions 2^-108 / 2^-813
+     order 21: dim S_20 = 76, largest defect 1.97e-244, gap of the rank decisions 2^-109 / 2^-805
+     order 22: dim S_21 = 80, largest defect 5.21e-242, gap of the rank decisions 2^-113 / 2^-800
+     order 23: dim S_22 = 83, largest defect 1.49e-237, gap of the rank decisions 2^-109 / 2^-790
+     order 24: dim S_23 = 86, largest defect 2.18e-235, gap of the rank decisions 2^-105 / 2^-783
+     order 25: dim S_24 = 89, largest defect 3.37e-229, gap of the rank decisions 2^-105 / 2^-769
+     order 26: dim S_25 = 92, largest defect 3.64e-222, gap of the rank decisions 2^-110 / 2^-754
+     order 27: dim S_26 = 94, largest defect 3.80e-213, gap of the rank decisions 2^-118 / 2^-729
+     order 28: dim S_27 = 96, largest defect 1.83e-203, gap of the rank decisions 2^-124 / 2^-705
+     order 29: dim S_28 = 98, largest defect 6.54e-192, gap of the rank decisions 2^-134 / 2^-665
+     order 30: dim S_29 = 99, largest defect 8.99e-174, gap of the rank decisions 2^-148 / 2^-608
+     order 31: dim S_30 = 100, largest defect 1.82e+10, gap of the rank decisions 2^-112 / 2^-1939
+[221 s]
+	Command being timed: "python3 -B ~/rk_certify30/repo/realization/certify30/cert2.py ~/rk_certify30/repo/realization/moderate/explicit12/data/u30P_1.json opening30.json pred28_exact.json 2000 out30 1e-150,1e-200"
+	User time (seconds): 220.74
+	System time (seconds): 0.18
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:40.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 181020
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 56987
+	Voluntary context switches: 1
+	Involuntary context switches: 387
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2280
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,16 @@
+tableau ../repo/realization/certify30/data/out30/tableau.txt: 100 stages, explicit; 150 digits; max|a| 1.46e+28, max|b| 1.82e+10
+system 1: relative defects of the coefficients of h^1..h^31: 3.2e-140 8.9e-126 8.9e-126 6.1e-125 3.7e-125 1.4e-124 1.4e-124 1.6e-124 1.9e-124 2.3e-124 2.8e-124 3.3e-124 3.8e-124 4.4e-124 4.9e-124 5.5e-124 7.1e-121 2.7e-121 3.2e-120 6.4e-120 7.8e-120 1.0e-119 1.2e-119 1.4e-119 1.7e-119 1.7e-119 2.4e-119 9.8e-120 9.0e-119 2.1e-118 2.1e+8
+   orders 1..30: largest 2.12e-118;  first order with a defect above 1e-50: 31  [2 s]
+system 2: relative defects of the coefficients of h^1..h^31: 3.2e-140 9.3e-126 7.9e-126 2.6e-125 6.3e-125 8.5e-125 1.0e-124 1.7e-124 2.6e-124 2.8e-124 2.9e-124 3.2e-124 3.7e-124 4.2e-124 4.6e-124 5.1e-124 2.3e-118 8.1e-118 8.9e-118 3.8e-118 1.5e-118 2.8e-118 2.5e-118 1.6e-118 6.4e-118 2.2e-117 2.3e-116 1.8e-115 9.6e-115 4.7e-114 3.8e+12
+   orders 1..30: largest 4.75e-114;  first order with a defect above 1e-50: 31  [5 s]
+system 3: relative defects of the coefficients of h^1..h^31: 3.3e-140 9.0e-126 2.4e-125 6.0e-125 9.5e-125 1.5e-124 2.5e-124 4.4e-124 9.9e-124 8.7e-123 7.1e-124 2.5e-124 2.6e-125 1.6e-124 3.7e-124 6.6e-124 2.7e-119 3.7e-118 9.4e-117 3.7e-117 5.5e-117 9.4e-117 1.7e-116 3.1e-116 6.0e-116 1.3e-115 3.8e-115 5.9e-114 6.0e-115 3.0e-115 3.6e+10
+   orders 1..30: largest 5.88e-114;  first order with a defect above 1e-50: 31  [7 s]
+=== perturb 100,99,1e-120
+NEGATIVE CONTROL: a_100,99 + 1e-120
+   orders 1..30: largest 1.32e-106;  first order with a defect above 1e-50: 31  [2 s]
+=== perturb 47,20,1e-120
+NEGATIVE CONTROL: a_47,20 + 1e-120
+   orders 1..30: largest 2.51e-103;  first order with a defect above 1e-50: 31  [2 s]
+=== perturb 0,100,1e-120
+NEGATIVE CONTROL: a_0,100 + 1e-120
+   orders 1..30: largest 2.12e-118;  first order with a defect above 1e-50: 31  [2 s]

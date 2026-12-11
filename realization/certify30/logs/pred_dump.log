@@ -1,0 +1,48 @@
+== Fri Dec 11 01:55:08 PM +03 2026 python3 -B ~/rk_certify30/repo/realization/certify30/cgpt_pred_dump.py ~/rk_certify30/repo pred_dump.json
+input realization/moderate/explicit5/data/k13_A1.json has the git blob hash of the index: e4b4f189ba75e8a5e36cf89d3268d1635681941d
+input realization/moderate/explicit4/data/pr_s31_p16_first.txt has the git blob hash of the index: b7e6f03da17cb47a1eac9b5c36debf17a5059f77
+input realization/one_more/order16_31/methods/s31_p16_first.txt has the git blob hash of the index: 4ba850366a512caba1f50ff5874038044cc43fb2
+order-16 seed comparison covers all live nodes and weights
+starting residual 4.30e-114
+active columns (zero based) [8, 9, 6, 10, 13, 11, 14]
+   Newton: max|F| 4.30e-114  max|step| 4.26e-110
+   Newton: max|F| 7.68e-218  max|step| 3.20e-210
+   Newton: max|F| 1.88e-424  max|step| 1.63e-417
+   Newton: max|F| 1.01e-838  max|step| 9.66e-832
+   Krawczyk n=137: radius 1.00e-85, max|K-x0| <= 7.59e-135, norm(1-YF') <= 7.59e-50 : PASSED
+   Krawczyk n=137: radius 1.00e-400, max|K-x0| <= 7.59e-765, norm(1-YF') <= 7.59e-365 : PASSED
+written pred_dump.json ; largest radius of the dumped balls 7.59e-765
+  stage 1: order 10 node [0.59261196684642198270 +/- 4.11e-21], max distance of the functional to k13_A1.json 1.12e-103
+  stage 2: order 11 node [0.40485228041403842061 +/- 3.40e-21], max distance of the functional to k13_A1.json 1.83e-104
+  stage 3: order 11 node [1.0108243991228129166 +/- 9.59e-22], max distance of the functional to k13_A1.json 1.69e-102
+  stage 4: order 12 node [0.60062655291822671337 +/- 1.15e-21], max distance of the functional to k13_A1.json 2.45e-105
+  stage 5: order 12 node [0.82120142863060256481 +/- 3.94e-21], max distance of the functional to k13_A1.json 1.17e-103
+  stage 6: order 12 node [0.22013297102956939019 +/- 1.86e-21], max distance of the functional to k13_A1.json 1.19e-104
+  stage 7: order 13 node [1.0006585562531409474 +/- 2.63e-20], max distance of the functional to k13_A1.json 1.47e-104
+  stage 8: order 13 node [0.095770923604726535995 +/- 3.92e-22], max distance of the functional to k13_A1.json 4.11e-104
+  stage 9: order 13 node [0.19012563666509004030 +/- 2.68e-21], max distance of the functional to k13_A1.json 3.34e-104
+  stage 10: order 13 node [0.44040287201012991518 +/- 2.71e-21], max distance of the functional to k13_A1.json 8.03e-103
+  marks: ['[0.4404028720101299151772908 +/- 2.11e-26]', '[0.7894345765038916580430842 +/- 4.20e-26]', '[0.2086254447127759638657001 +/- 4.79e-27]', '[0.6302311220533422105976207 +/- 6.96e-27]']
+	Command being timed: "python3 -B ~/rk_certify30/repo/realization/certify30/cgpt_pred_dump.py ~/rk_certify30/repo pred_dump.json"
+	User time (seconds): 12.29
+	System time (seconds): 0.05
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 83680
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 15612
+	Voluntary context switches: 1
+	Involuntary context switches: 23
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 360
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
