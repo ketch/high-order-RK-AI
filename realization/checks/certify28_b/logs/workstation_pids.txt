@@ -1,0 +1,13 @@
+Fri Dec 11 05:31:39 AM +03 2026 pid 738981 core 9 log c28_fixed: python3 -B rerun_cert2.py ~/rk_check28b/repo/realization/certify28/cert2.py fixed28.json -- ~/rk_check28b/repo/realization/moderate/explicit8/data/t28b_1.json opening28.json pred28_fixed.json 2000 out28_fixed 1e-200,1e-250
+Fri Dec 11 05:31:39 AM +03 2026 pid 738984 core 34 log c28_orig: python3 -B rerun_cert2.py ~/rk_check28b/repo/realization/certify28/cert2.py orig28.json -- ~/rk_check28b/repo/realization/moderate/explicit8/data/t28b_1.json opening28.json pred28_exact.json 2000 out28_orig 1e-200,1e-250
+Fri Dec 11 05:34:13 AM +03 2026 pid 742393 core 9 log c28_fixed: python3 -B rerun_cert2.py ~/rk_check28b/repo/realization/certify28/cert2.py fixed28.json -- ~/rk_check28b/repo/realization/moderate/explicit8/data/t28b_1.json opening28.json pred28_fixed.json 2000 out28_fixed 1e-200,1e-250
+Fri Dec 11 05:36:48 AM +03 2026 pid 745338 core 9 log own_theirs: python3 -B own2.py theirs fixed28.json ~/rk_check28b/repo/realization/moderate/explicit8/data/t28b_1.json opening28.json pred28_fixed.json 2000 1e-200,1e-250 own_theirs.json
+Fri Dec 11 05:37:40 AM +03 2026 pid 746362 core 9 log own_theirs: python3 -B own2.py theirs fixed28.json ~/rk_check28b/repo/realization/moderate/explicit8/data/t28b_1.json opening28.json pred28_fixed.json 2000 1e-200,1e-250 own_theirs.json
+Fri Dec 11 05:39:27 AM +03 2026 pid 748556 core 9 log own_theirs: python3 -B own2.py theirs fixed28.json ~/rk_check28b/repo/realization/moderate/explicit8/data/t28b_1.json opening28.json pred28_fixed.json 2000 1e-200,1e-250 own_theirs.json
+Fri Dec 11 05:41:17 AM +03 2026 pid 751013 core 9 log own_own: python3 -B own2.py own fixed28.json ~/rk_check28b/repo/realization/moderate/explicit8/data/t28b_1.json opening28.json pred28_fixed.json 2000 1e-200,1e-250 own_own.json
+Fri Dec 11 05:41:17 AM +03 2026 pid 751016 core 34 log own_controls: sh controls.sh
+Fri Dec 11 05:43:30 AM +03 2026 pid 753565 core 9 log trees28: python3 -B own_trees.py tableau28_fixed.json 1500 13 28
+Fri Dec 11 05:44:54 AM +03 2026 pid 755485 core 34 log own_controls2: sh controls2.sh
+Fri Dec 11 05:45:50 AM +03 2026 pid 756732 core 9 log tree_controls: sh tree_controls.sh
+Fri Dec 11 05:47:12 AM +03 2026 pid 758568 core 34 log pipeline2: sh pipeline2.sh
+Fri Dec 11 05:47:12 AM +03 2026 pid 758571 core 9 log tree_controls2: sh tree_controls2.sh

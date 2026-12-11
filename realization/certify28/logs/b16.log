@@ -1,0 +1,73 @@
+== Fri Dec 11 05:48:54 AM +03 2026 python3 -B ~/rk_certify28/repo/realization/checks/orders16_21_exact/b16.py a16.pkl ~/rk_certify28/repo/realization/one_more/order16_31/methods/s31_p16_first.txt 4000 s31_320.txt
+   n_5 before mixing (exact 0 expected): 0
+   nonzero: 1-thL     [-1.078 +/- 2.33e-4]
+   nonzero: a_32      [0.2088 +/- 1.72e-5]
+   nonzero: lam_0     [-0.009839 +/- 1.71e-7]
+   nonzero: F5(w)     [0.0007341 +/- 5.56e-9]
+   nonzero: (Ju4)(x)  [-0.0008734 +/- 2.82e-8]
+   nonzero: f6(w4)    [8.618e-8 +/- 2.83e-13]
+   r_11 n^2 after mixing [N]: [+/- 2.31e-765]
+   all zeta (9+12) and eta (17) nonzero; smallest abs eta [2.2746e-6 +/- 1.84e-11]
+   left and right nodes are disjoint; smallest distance [0.0038108 +/- 4.71e-8]
+   17 right nodes different except 4',5'; smallest distance (unit c) [0.0018685 +/- 4.78e-8]
+   certified minors: F_6(L) >= 7: [-2.57e-5 +/- 4.49e-9]  F_7(L) >= 10: [7.17e-11 +/- 2.06e-14]  F_7(R) >= 9: [4.50e-8 +/- 4.30e-12]
+   functionals: left order >= 6 on P_6: [1.04e-26 +/- 4.76e-29]  right order >= 7 on P_7: [1.20e-8 +/- 4.65e-13] 8
+   int K != 0; t1, t2, ct1, ct2, K(c) on the five live left stages, determinant: [-1.01e-8 +/- 2.58e-11]
+   same with the last unit vector (README): [2.69e-10 +/- 3.74e-13]
+   [N] rho = 0 and b = 0 on Z: [+/- 4.39e-626] [+/- 1.53e-621] ; eta from moments - eta from R^P0: [+/- 7.21e-621]
+   strictly lower triangular; [N] row sums - nodes: 0
+   largest radius of a_ij, b_i: [7.4e-607 +/- 4.57e-609]
+   stored decimals: largest abs difference [4.41e-109 +/- 4.00e-112] in A, [4.99e-113 +/- 4.13e-116] in b;  max|a| [1.80079e+7 +/- 2.03]
+   order 17, bush: 17 b c^16 - 1 = [-4.249297055e-7 +/- 3.22e-17] (nonzero, so the order is exactly 16)
+   dim F_2 = 1, gap 0.024 / 0, stages where F_2 is not 0: [2]
+   dim F_3 = 2, gap 1.0 / 2.6e-610, stages where F_3 is not 0: [2, 3, 4, 5, 6, 8, 11]
+   dim F_4 = 3, gap 0.13 / 2.0e-609, stages where F_4 is not 0: [2, 3, 4, 5, 6, 8, 11]
+   dim F_5 = 5, gap 0.022 / 1.3e-608, stages where F_5 is not 0: [2, 3, 4, 5, 6, 7, 8, 11]
+   dim F_6 = 7, gap 0.00086 / 8.5e-608, stages where F_6 is not 0: [2, 3, 4, 5, 6, 7, 8, 11]
+   dim F_7 = 10, gap 6.4e-5 / 8.5e-605, stages where F_7 is not 0: 29
+   dim F_8 = 13, gap 7.3e-7 / 2.2e-603, stages where F_8 is not 0: 30
+   dim F_9 = 16, gap 2.1e-7 / 4.1e-602, stages where F_9 is not 0: 30
+   [N] b(A-1+C): 4.2e-616
+   [N] max |sum b u v|, u in F_7, v in F_8 (normalized bases): 1.9e-608 ; u in F_7, v in F_9: 0.035
+   all rooted trees by spans:
+   order 1: defect 3.6e-626
+   order 2: dim S_1 = 1, max defect on the basis 4.6e-617, rank gap - / -
+   order 3: dim S_2 = 2, max defect on the basis 1.1e-615, rank gap 0.024 / 0
+   order 4: dim S_3 = 3, max defect on the basis 4.2e-615, rank gap 1.0 / 8.6e-613
+   order 5: dim S_4 = 4, max defect on the basis 1.7e-614, rank gap 0.13 / 1.9e-609
+   order 6: dim S_5 = 6, max defect on the basis 6.6e-614, rank gap 0.13 / 1.2e-608
+   order 7: dim S_6 = 8, max defect on the basis 2.7e-611, rank gap 0.0014 / 7.9e-608
+   order 8: dim S_7 = 11, max defect on the basis 1.3e-608, rank gap 7.7e-7 / 2.4e-607
+   order 9: dim S_8 = 14, max defect on the basis 7.4e-607, rank gap 1.5e-7 / 5.8e-607
+   order 10: dim S_9 = 17, max defect on the basis 3.8e-605, rank gap 3.4e-11 / 4.0e-603
+   order 11: dim S_10 = 20, max defect on the basis 1.8e-603, rank gap 2.6e-9 / 7.8e-602
+   order 12: dim S_11 = 23, max defect on the basis 5.9e-602, rank gap 3.8e-10 / 4.6e-600
+   order 13: dim S_12 = 25, max defect on the basis 1.3e-600, rank gap 1.8e-9 / 5.0e-599
+   order 14: dim S_13 = 27, max defect on the basis 4.8e-598, rank gap 9.4e-12 / 1.6e-598
+   order 15: dim S_14 = 29, max defect on the basis 6.7e-596, rank gap 4.0e-12 / 1.8e-597
+   order 16: dim S_15 = 30, max defect on the basis 7.5e-594, rank gap 1.4e-11 / 1.1e-597
+   order 17: dim S_16 = 31, max defect on the basis 7.0e+3, rank gap 2.5e-12 / 1.1e-697
+   order 18: dim S_17 = 31, max defect on the basis 7.0e+3, rank gap 2.3e-12 / 2.5e-697
+	Command being timed: "python3 -B ~/rk_certify28/repo/realization/checks/orders16_21_exact/b16.py a16.pkl ~/rk_certify28/repo/realization/one_more/order16_31/methods/s31_p16_first.txt 4000 s31_320.txt"
+	User time (seconds): 1.97
+	System time (seconds): 0.02
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 46192
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10712
+	Voluntary context switches: 1
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 312
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

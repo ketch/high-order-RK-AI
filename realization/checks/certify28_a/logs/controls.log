@@ -1,0 +1,98 @@
+== Fri Dec 11 05:42:56 AM +03 2026 core 2: sh ctl.sh
+=== own_pred.py control x3+
+unknowns 400 (coordinates y, f, x: 145; fit coefficients: 255), equations 310; |L_k| = [9, 9, 10, 9, 10, 11, 9, 10, 11, 12], |L_E| = [9, 10, 11, 12, 13]
+start: max |G| = 3.23e-432 [0 s]
+   Newton 0: max|G| 3.23e-432, max|step| 4.16e-421 [4 s]
+   Newton 1: max|G| 7.62e-846, max|step| 3.83e-842 [5 s]
+   Newton 2: max|G| 1.84e-1200, max|step| 6.16e-1188 [6 s]
+CONTROL: parameter x_3 + 1e-40
+   midpoint inverse done [15 s]
+Krawczyk: 310 unknowns, 90 parameters (balls, largest radius 7.59e-765); box radius 1e-650 max(1,|x|); max |K - x0|/r = inf; row-sum norm of (1 - Y F') <= 0; max |Y F(x0)| = 2.42e-34 : FAILED [18 s]
+Krawczyk test failed
+=== own_pred.py control eq
+unknowns 400 (coordinates y, f, x: 145; fit coefficients: 255), equations 310; |L_k| = [9, 9, 10, 9, 10, 11, 9, 10, 11, 12], |L_E| = [9, 10, 11, 12, 13]
+start: max |G| = 3.23e-432 [0 s]
+   Newton 0: max|G| 3.23e-432, max|step| 4.16e-421 [4 s]
+   Newton 1: max|G| 7.62e-846, max|step| 3.83e-842 [5 s]
+   Newton 2: max|G| 1.84e-1200, max|step| 6.16e-1188 [6 s]
+   midpoint inverse done [15 s]
+CONTROL: 1e-40 added to equation 18
+Krawczyk: 310 unknowns, 90 parameters (balls, largest radius 7.59e-765); box radius 1e-650 max(1,|x|); max |K - x0|/r = inf; row-sum norm of (1 - Y F') <= 0; max |Y F(x0)| = 2.69e-25 : FAILED [18 s]
+Krawczyk test failed
+=== trees_check.py control: 1e-30 added to a_(41,4)
+CONTROL: 1e-30 added to a_(41,4)
+trees by order: [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842] (A000081: 1 1 2 4 9 20 48 115 286 719 1842 4766 12486 32973 87811)
+order  1:     1 trees; dense rows: largest defect 1.17e-579, failing 0; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 1.5e-602 2.0e-589 4.3e-589 1.7e-589 5.8e-589 3.6e-590, failing [0, 0, 0, 0, 0, 0, 0]  [0 s]
+order  2:     1 trees; dense rows: largest defect 2.27e-22, failing 13; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 5.7e-599 2.1e-32 5.8e-32 3.1e-32 5.5e-32 2.9e-33, failing [0, 0, 1, 1, 1, 1, 1]  [0 s]
+order  3:     2 trees; dense rows: largest defect 1.54e-22, failing 26; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 5.9e-598 1.7e-32 3.1e-32 2.0e-32 2.9e-32 1.1e-33, failing [0, 0, 2, 2, 2, 2, 2]  [0 s]
+order  4:     4 trees; dense rows: largest defect 8.07e-23, failing 52; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 1.8e-597 8.5e-33 1.7e-32 1.1e-32 1.6e-32 5.9e-34, failing [0, 0, 4, 4, 4, 4, 4]  [0 s]
+order  5:     9 trees; dense rows: largest defect 4.21e-23, failing 117; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 1.7e-597 4.2e-33 9.8e-33 5.7e-33 9.3e-33 4.1e-34, failing [0, 0, 9, 9, 9, 9, 9]  [0 s]
+order  6:    20 trees; dense rows: largest defect 2.26e-23, failing 260; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 1.8e-597 2.2e-33 5.5e-33 3.1e-33 5.2e-33 2.6e-34, failing [0, 0, 20, 20, 20, 20, 20]  [0 s]
+order  7:    48 trees; dense rows: largest defect 1.23e-23, failing 624; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 2.1e-597 1.2e-33 3.1e-33 1.7e-33 2.9e-33 1.8e-34, failing [0, 0, 47, 48, 48, 48, 48]  [0 s]
+order  8:   115 trees; dense rows: largest defect 6.81e-24, failing 1495; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 2.4e-597 6.3e-34 1.7e-33 9.4e-34 1.6e-33 1.7e-34, failing [0, 0, 110, 114, 115, 115, 115]  [0 s]
+order  9:   286 trees; dense rows: largest defect 3.78e-24, failing 3718; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 2.7e-597 3.5e-34 9.6e-34 5.2e-34 9.1e-34 1.5e-34, failing [0, 0, 267, 281, 285, 286, 286]  [1 s]
+order 10:   719 trees; dense rows: largest defect 2.10e-24, failing 9347; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 3.2e-597 1.9e-34 5.4e-34 2.9e-34 5.1e-34 1.3e-34, failing [0, 0, 657, 700, 714, 718, 719]  [1 s]
+ALL 1205 trees with at most 10 vertices: every ball contains 0: False
+time 1 s
+=== own_pred.py control: seed = the stored 115-digit decimals, claimed radius 1e-606 (false)
+unknowns 400 (coordinates y, f, x: 145; fit coefficients: 255), equations 310; |L_k| = [9, 9, 10, 9, 10, 11, 9, 10, 11, 12], |L_E| = [9, 10, 11, 12, 13]
+start: max |G| = 3.23e-432 [0 s]
+   Newton 0: max|G| 3.23e-432, max|step| 4.16e-421 [4 s]
+   Newton 1: max|G| 7.62e-846, max|step| 3.83e-842 [5 s]
+   Newton 2: max|G| 1.84e-1200, max|step| 6.16e-1188 [6 s]
+   midpoint inverse done [15 s]
+Krawczyk: 310 unknowns, 90 parameters (balls, largest radius 7.59e-765); box radius 1e-650 max(1,|x|); max |K - x0|/r = 1.3e-104; row-sum norm of (1 - Y F') <= 0; max |Y F(x0)| = 1.77e-751 : PASSED [18 s]
+enclosure of the zero: largest radius 1.77e-751 (coordinates y, f, x: 1.58e-756)
+   all equations on the enclosure contain 0: True, largest 1.14e-751
+active coordinates against the dumped balls: 54 compared, 54 overlap, 2 inside the dumped ball, largest distance of midpoints 3.74e-1189
+x_5 = [0.0956675289995196358588408598305 +/- 3.33e-32], radius 4.90e-759; inside the ball of pred28_exact.json (radius 4.11e-588): False; distance of midpoints 3.90e-423
+seed: b on Z in the file: ['0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00']
+seed: sum b - 1 = [5.7881e-113 +/- 2.93e-118]; largest radius of the seed balls 1.80e-599
+ten new stages: smallest |z| 0.0262, largest |z| 2.76e+4; m is exactly 0 on the dead stages Z; smallest |y_k - c_i| over the support of m' 0.000659
+row sums - nodes of the 15 new stages all contain 0 (Lemma A: g 1 + m c = x z): False, largest 2.24e-107
+det of the 14 functionals of order >= 13 on P_13: [3.0051e-47 +/- 2.43e-52] (nonzero: front 13, dense order 14 by Lemma B)
+marks 0, 1, x_1..x_5 distinct; smallest distance 0.0957; marks: [0.44040287201012991518 +/- 2.71e-21] [0.78943457650389165804 +/- 3.09e-21] [0.20862544471277596387 +/- 4.31e-21] [0.63023112205334221060 +/- 2.38e-21] [0.095667528999519635859 +/- 1.60e-22]
+pairs of stages whose nodes are not certified distinct (1-based): [(43, 42)]
+tableau: largest radius 5.78e-581, dense rows: largest radius 4.74e-580, max|a| 1.80e+7 [18 s]
+comparison with realization/certify28/data/pred28_exact.json (as read by cert2.py, loadx):
+   tableau A (47 rows): 1081 entries; mine inside theirs: 64; overlapping: 64; largest distance of midpoints 6.95e-100; my largest radius 5.78e-581, theirs 5.78e-293
+   dense rows B_0..B_13: 658 entries; mine inside theirs: 164; overlapping: 164; largest distance of midpoints 2.10e-98; my largest radius 4.74e-580, theirs 4.74e-292
+   marks x_1..x_5: 5 entries; mine inside theirs: 0; overlapping: 1; largest distance of midpoints 3.70e-421; my largest radius 4.90e-759, theirs 4.11e-588
+ALL my enclosures inside the balls that the join used: False
+written own_pred_dec.json [18 s]
+trees by order: [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842] (A000081: 1 1 2 4 9 20 48 115 286 719 1842 4766 12486 32973 87811)
+order  1:     1 trees; dense rows: largest defect 2.06e-100, failing 13; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 5.8e-113 2.3e-234 8.9e-215 2.6e-213 5.9e-214 7.2e-110, failing [0, 1, 1, 1, 1, 1, 1]  [0 s]
+order  2:     1 trees; dense rows: largest defect 7.03e-101, failing 13; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 4.1e-110 4.5e-110 2.6e-110 2.1e-110 3.9e-110 3.7e-110, failing [0, 1, 1, 1, 1, 1, 1]  [0 s]
+order  3:     2 trees; dense rows: largest defect 4.85e-100, failing 26; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 6.0e-110 3.9e-110 1.9e-109 4.2e-110 4.8e-110 1.2e-110, failing [0, 2, 2, 2, 2, 2, 2]  [0 s]
+order  4:     4 trees; dense rows: largest defect 7.73e-100, failing 52; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 6.5e-110 4.1e-110 3.9e-109 4.4e-110 1.5e-109 7.2e-111, failing [0, 4, 4, 4, 4, 4, 4]  [0 s]
+order  5:     9 trees; dense rows: largest defect 1.11e-99, failing 117; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 6.3e-110 4.9e-110 6.1e-109 5.0e-110 2.5e-109 1.1e-110, failing [0, 9, 9, 9, 9, 9, 9]  [0 s]
+order  6:    20 trees; dense rows: largest defect 1.52e-99, failing 260; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 5.6e-110 6.2e-110 8.5e-109 6.2e-110 3.5e-109 1.6e-110, failing [0, 20, 20, 20, 20, 20, 20]  [0 s]
+order  7:    48 trees; dense rows: largest defect 1.97e-99, failing 624; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 4.9e-110 7.8e-110 1.1e-108 7.8e-110 4.6e-109 2.3e-110, failing [0, 48, 48, 48, 48, 48, 48]  [0 s]
+order  8:   115 trees; dense rows: largest defect 2.43e-99, failing 1495; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 4.1e-110 9.5e-110 1.4e-108 9.5e-110 5.7e-109 2.9e-110, failing [0, 115, 115, 115, 115, 115, 115]  [0 s]
+order  9:   286 trees; dense rows: largest defect 2.90e-99, failing 3718; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 3.3e-110 1.1e-109 1.6e-108 1.1e-109 6.7e-109 3.6e-110, failing [0, 286, 286, 286, 286, 286, 286]  [1 s]
+order 10:   719 trees; dense rows: largest defect 3.37e-99, failing 9347; mark stages [0, 31, 42, 43, 44, 45, 46]: largest defects 0 2.6e-110 1.3e-109 1.9e-108 1.3e-109 7.8e-109 4.2e-110, failing [0, 719, 719, 719, 719, 719, 719]  [1 s]
+ALL 1205 trees with at most 10 vertices: every ball contains 0: False
+time 1 s
+	Command being timed: "sh ctl.sh"
+	User time (seconds): 54.85
+	System time (seconds): 0.57
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:55.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 239984
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 206341
+	Voluntary context switches: 58
+	Involuntary context switches: 290
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3968
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

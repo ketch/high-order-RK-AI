@@ -1,0 +1,65 @@
+== Fri Dec 11 05:48:54 AM +03 2026 python3 -B ~/rk_certify28/repo/realization/checks/orders16_21_exact/a16.py ~/rk_certify28/repo/realization/one_more/order16_31/methods/s31_p16_first.txt a16.pkl 4000
+visible system, max abs at the start: 1.42e-110
+   Newton: max|F| 1.42e-110  max|step| 3.44e-109
+   Newton: max|F| 1.42e-224  max|step| 3.03e-221
+   Newton: max|F| 4.20e-448  max|step| 1.17e-446
+   Newton: max|F| 3.36e-899  max|step| 1.14e-895
+   Krawczyk n=19: radius 1.00e-60, max|K-x0| <= 2.00e-105, norm(1-YF') <= 2.00e-45 : PASSED
+   Krawczyk n=19: radius 1.00e-390, max|K-x0| <= 2.00e-765, norm(1-YF') <= 2.00e-375 : PASSED
+     d   [0.5568457688554285738781741295239521156272 +/- 1.39e-41]
+     x   [0.5709791954577172403721993495440654830230 +/- 1.51e-41]
+     k   [-0.01403528460294103334497555815815865370312 +/- 4.92e-42]
+     y   [-0.02080616768025767449268781841766646973007 +/- 7.32e-43]
+     w   [0.3152829159412720249769390868346343195372 +/- 2.74e-41]
+     al  [0.3356994196932744708200399021188659346849 +/- 4.15e-41]
+     be  [-1145.977741983827718328448424379768159190 +/- 4.39e-37]
+     w3  [0.8311066826126038312677090461383762024532 +/- 1.01e-41]
+     a3  [-70.75251691422551865442527131315769289713 +/- 3.13e-39]
+     b3  [135181.2030492927298878143895770605061238 +/- 4.22e-35]
+     w4  [0.1129655547300889742840710047273180001951 +/- 4.01e-41]
+     a4  [-0.1295037134420790142250551825269656244736 +/- 7.92e-42]
+     b4  [326.0137577216409367196683287682427590775 +/- 2.96e-39]
+     c   [0.2817686156652667933234399867854229932426 +/- 1.56e-41]
+     D   [-0.02851320343097783959648288463912672100553 +/- 1.99e-42]
+     X   [-0.1891370716812569021404735497860777427694 +/- 2.80e-41]
+     e1  [0.9205375162023395761435029793923839841695 +/- 4.37e-41]
+     e2  [-0.02124893190243472842242242148808219356153 +/- 3.51e-42]
+     tp  [-9.804637435586072607058378880421740455414 +/- 3.31e-40]
+   discriminant e1^2-4e2 = [0.93238504634571151135 +/- 3.90e-21]
+   Newton: max|F| 3.87e-99  max|step| 3.48e-116
+   Newton: max|F| 1.02e-211  max|step| 1.22e-225
+   Newton: max|F| 2.52e-434  max|step| 2.22e-448
+   Newton: max|F| 3.11e-880  max|step| 7.59e-894
+   Krawczyk n=8: radius 1.00e-70, max|K-x0| <= 1.06e-119, norm(1-YF') <= 1.06e-49 : PASSED
+   Krawczyk n=8: radius 1.00e-330, max|K-x0| <= 1.06e-639, norm(1-YF') <= 1.06e-309 : PASSED
+     r2  [1.536124087017391120981967009102436471668 +/- 4.29e-40]   minus stored: 3.48e-116
+     r3  [-0.7269105007536633487505248657017245637638 +/- 2.75e-41]   minus stored: 4.19e-117
+     x6  [0.9228427685953615013222918222909850870529 +/- 3.63e-41]   minus stored: 1.76e-117
+     x8  [0.4486350686046922179926752001621577208318 +/- 2.60e-41]   minus stored: 4.26e-117
+     x10 [0.06160738664776878029714528886596079812725 +/- 3.30e-42]   minus stored: 3.82e-118
+     th  [-0.3982722904025684741686251616746887303783 +/- 4.10e-41]   minus stored: 1.39e-117
+     w'  [0.3558230686217340362144027731266405335095 +/- 4.69e-42]   minus stored: 4.89e-117
+     w'' [2.094083358018145819799706031393876785411 +/- 4.23e-40]   minus stored: 2.38e-116
+	Command being timed: "python3 -B ~/rk_certify28/repo/realization/checks/orders16_21_exact/a16.py ~/rk_certify28/repo/realization/one_more/order16_31/methods/s31_p16_first.txt a16.pkl 4000"
+	User time (seconds): 0.62
+	System time (seconds): 0.01
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 31116
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3628
+	Voluntary context switches: 1
+	Involuntary context switches: 0
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

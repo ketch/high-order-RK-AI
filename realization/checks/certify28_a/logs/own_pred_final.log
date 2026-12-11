@@ -1,0 +1,53 @@
+== Fri Dec 11 05:46:48 AM +03 2026 core 8: python3 -B own_pred.py s31_700.txt 1e-606 repo/realization/certify28/data/pred_dump.json repo/realization/certify28/data/pred28_exact.json own_pred.json 4000
+unknowns 400 (coordinates y, f, x: 145; fit coefficients: 255), equations 310; |L_k| = [9, 9, 10, 9, 10, 11, 9, 10, 11, 12], |L_E| = [9, 10, 11, 12, 13]
+start: max |G| = 3.23e-432 [0 s]
+active coordinates: x_5 and 54 chosen by Gram-Schmidt with column pivoting on the 55 x 141 reduced Jacobian (fit coefficients eliminated, rows normalized, 80 digits); pivots: x_5 3.59e-8, then from 2.16 down to 7.33e-12
+parameters (90): x_1..x_4 and y1 f1[0] f1[1] f1[2] f1[3] f1[4] f1[6] f1[8] f1[9] f1[10] y2 f2[0] f2[1] f2[2] f2[3] f2[4] f2[6] f2[10] f2[11] f3[0] f3[1] f3[2] f3[3] f3[4] f3[5] f3[7] f3[9] f3[10] f3[11] y4 f4[0] f4[1] f4[2] f4[3] f4[7] f4[9] f4[12] y5 f5[0] f5[1] f5[2] f5[3] f5[6] f5[8] f5[11] f5[12] y6 f6[0] f6[1] f6[2] f6[3] f6[4] f6[6] f6[8] f6[11] f6[12] f7[0] f7[1] f7[2] f7[4] f7[7] f7[13] f8[0] f8[1] f8[2] f8[3] f8[4] f8[8] f8[13] f9[0] f9[1] f9[2] f9[3] f9[4] f9[7] f9[11] f9[13] f10[0] f10[1] f10[2] f10[3] f10[4] f10[5] f10[7] f10[10] f10[13]
+active coordinates: f1[5] f1[7] f2[5] f2[7] f2[8] f2[9] y3 f3[6] f3[8] f4[4] f4[5] f4[6] f4[8] f4[10] f4[11] f5[4] f5[5] f5[7] f5[9] f5[10] f6[5] f6[7] f6[9] f6[10] y7 f7[3] f7[5] f7[6] f7[8] f7[9] f7[10] f7[11] f7[12] y8 f8[5] f8[6] f8[7] f8[9] f8[10] f8[11] f8[12] y9 f9[5] f9[6] f9[8] f9[9] f9[10] f9[12] y10 f10[6] f10[8] f10[9] f10[11] f10[12] x5
+   Newton 0: max|G| 3.23e-432, max|step| 4.16e-421 [4 s]
+   Newton 1: max|G| 7.62e-846, max|step| 3.83e-842 [5 s]
+   Newton 2: max|G| 1.84e-1200, max|step| 6.16e-1188 [6 s]
+Jacobian test (central differences, step 1e-200, 3 directions in all 400 variables): largest difference 3.83e-400
+   midpoint inverse done [15 s]
+Krawczyk: 310 unknowns, 90 parameters (balls, largest radius 7.59e-765); box radius 1e-650 max(1,|x|); max |K - x0|/r = 1.3e-104; row-sum norm of (1 - Y F') <= 6.50e-633; max |Y F(x0)| = 1.77e-751 : PASSED [18 s]
+enclosure of the zero: largest radius 1.77e-751 (coordinates y, f, x: 1.58e-756)
+   all equations on the enclosure contain 0: True, largest 1.14e-751
+active coordinates against the dumped balls: 54 compared, 54 overlap, 2 inside the dumped ball, largest distance of midpoints 3.74e-1189
+x_5 = [0.0956675289995196358588408598305 +/- 3.33e-32], radius 4.90e-759; inside the ball of pred28_exact.json (radius 4.11e-588): False; distance of midpoints 3.90e-423
+seed: b on Z in the file: ['0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00', '0.0e+00']
+seed: sum b - 1 = [+/- 1.48e-602]; largest radius of the seed balls 1.80e-599
+ten new stages: smallest |z| 0.0262, largest |z| 2.76e+4; m is exactly 0 on the dead stages Z; smallest |y_k - c_i| over the support of m' 0.000659
+row sums - nodes of the 15 new stages all contain 0 (Lemma A: g 1 + m c = x z): True, largest 1.36e-580
+det of the 14 functionals of order >= 13 on P_13: [3.0051e-47 +/- 2.43e-52] (nonzero: front 13, dense order 14 by Lemma B)
+marks 0, 1, x_1..x_5 distinct; smallest distance 0.0957; marks: [0.44040287201012991518 +/- 2.71e-21] [0.78943457650389165804 +/- 3.09e-21] [0.20862544471277596387 +/- 4.31e-21] [0.63023112205334221060 +/- 2.38e-21] [0.095667528999519635859 +/- 1.60e-22]
+pairs of stages whose nodes are not certified distinct (1-based): [(5, 4), (7, 6), (9, 8), (12, 11), (28, 27), (32, 31), (43, 42)]
+tableau: largest radius 5.78e-581, dense rows: largest radius 4.74e-580, max|a| 1.80e+7 [18 s]
+comparison with realization/certify28/data/pred28_exact.json (as read by cert2.py, loadx):
+   tableau A (47 rows): 1081 entries; mine inside theirs: 1071; overlapping: 1071; largest distance of midpoints 7.54e-302; my largest radius 5.78e-581, theirs 5.78e-293
+   dense rows B_0..B_13: 658 entries; mine inside theirs: 593; overlapping: 593; largest distance of midpoints 1.40e-300; my largest radius 4.74e-580, theirs 4.74e-292
+   marks x_1..x_5: 5 entries; mine inside theirs: 0; overlapping: 1; largest distance of midpoints 3.70e-421; my largest radius 4.90e-759, theirs 4.11e-588
+ALL my enclosures inside the balls that the join used: False
+written own_pred.json [18 s]
+	Command being timed: "python3 -B own_pred.py s31_700.txt 1e-606 repo/realization/certify28/data/pred_dump.json repo/realization/certify28/data/pred28_exact.json own_pred.json 4000"
+	User time (seconds): 17.92
+	System time (seconds): 0.17
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 246352
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 62698
+	Voluntary context switches: 1
+	Involuntary context switches: 26
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3872
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,4 @@
+for c in x3+ eq; do echo "=== own_pred.py control $c"; python3 -B own_pred.py s31_700.txt 1e-606 repo/realization/certify28/data/pred_dump.json repo/realization/certify28/data/pred28_exact.json own_pred_ctl.json 4000 $c 2>&1 | grep -v "^parameters\|^active coordinates:"; done
+echo "=== trees_check.py control: 1e-30 added to a_(41,4)"; python3 -B trees_check.py own_pred.json 2200 10 0 perturb
+echo "=== own_pred.py control: seed = the stored 115-digit decimals, claimed radius 1e-606 (false)"; python3 -B own_pred.py repo/realization/one_more/order16_31/methods/s31_p16_first.txt 1e-606 repo/realization/certify28/data/pred_dump.json repo/realization/certify28/data/pred28_exact.json own_pred_dec.json 4000 2>&1 | grep -v "^parameters\|^active coordinates:"
+python3 -B trees_check.py own_pred_dec.json 2200 10 0

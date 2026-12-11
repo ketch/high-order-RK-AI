@@ -1,0 +1,41 @@
+== Fri Dec 11 05:35:13 AM +03 2026 core 2: env RK_TAIL=P29E_fit python3 -B run_predict.py repo plain
+predict.py sha1 d71b19aeac5bb8c45048057ec8a60997cf14eae9
+input realization/moderate/explicit5/data/k13_A1.json git blob hash of the index: ok
+input realization/moderate/explicit4/data/pr_s31_p16_first.txt git blob hash of the index: ok
+input realization/one_more/order16_31/methods/s31_p16_first.txt git blob hash of the index: ok
+order-16 seed comparison covers all live nodes and weights
+starting residual 4.30e-114
+active columns (zero based) [8, 9, 6, 10, 13, 11, 14]
+   Newton: max|F| 4.30e-114  max|step| 4.26e-110
+   Newton: max|F| 7.68e-218  max|step| 3.20e-210
+   Newton: max|F| 1.88e-424  max|step| 1.63e-417
+   Newton: max|F| 1.01e-838  max|step| 9.66e-832
+   Krawczyk n=137: radius 1.00e-85, max|K-x0| <= 7.59e-135, norm(1-YF') <= 7.59e-50 : PASSED
+simple last mark [0.0956675289995196358588408598305 +/- 3.33e-32] radius 8.08e-127
+simple last mark [0.902548409387641288916227776403 +/- 1.27e-31] radius 1.18e-120
+input realization/moderate/explicit12/data/P29E_fit_1.json git blob hash of the index: ok
+scaled marks enclosed at radius 1e-100 for P29E_fit
+residual equations 7 parameters 18
+	Command being timed: "env RK_TAIL=P29E_fit python3 -B run_predict.py repo plain"
+	User time (seconds): 7.22
+	System time (seconds): 0.04
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.26
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 84388
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 14998
+	Voluntary context switches: 1
+	Involuntary context switches: 20
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

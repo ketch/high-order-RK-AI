@@ -1,0 +1,38 @@
+=== perturb 20,10,1e-200
+[    4 s] order 14:   404 generators, dim S_13 = 33; all defects contain 0: True; largest |defect| <= 8.42e-277; largest lower bound 0; log2 of smallest accepted / largest rejected residual: -60 / -558
+[    6 s] order 15:   574 generators, dim S_14 = 39; all defects contain 0: True; largest |defect| <= 1.86e-274; largest lower bound 0; log2 of smallest accepted / largest rejected residual: -64 / -547
+    if k <= P-1 and not contain: raise ArithmeticError('order %d: a generator defect does not contain 0 (largest lower bound %s)' % (k+1, lowb.str(3, radius=False)))
+ArithmeticError: order 16: a generator defect does not contain 0 (largest lower bound 2.15e-194)
+=== perturb 47,30,1e-200
+NEGATIVE CONTROL: 1e-200 added to a_47,30
+[    1 s] order  1:      1 trees, every defect contains 0; largest |defect| <= 5.10e-282
+    if 0 not in dfx: raise ArithmeticError('tree %s of order %d: defect %s does not contain 0' % (ch, o, dfx.str(5)))
+ArithmeticError: tree ((1, 0),) of order 2: defect [-3.3447e-199 +/- 1.05e-204] does not contain 0
+=== perturb 60,59,1e-200
+NEGATIVE CONTROL: 1e-200 added to a_60,59
+[    1 s] order  1:      1 trees, every defect contains 0; largest |defect| <= 5.10e-282
+    if 0 not in dfx: raise ArithmeticError('tree %s of order %d: defect %s does not contain 0' % (ch, o, dfx.str(5)))
+ArithmeticError: tree ((1, 0),) of order 2: defect [-6.3803e-195 +/- 4.79e-200] does not contain 0
+	Command being timed: "sh tree_controls2.sh"
+	User time (seconds): 7.22
+	System time (seconds): 0.12
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 72404
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 31187
+	Voluntary context switches: 67
+	Involuntary context switches: 63
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

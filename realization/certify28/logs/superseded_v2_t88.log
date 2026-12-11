@@ -1,0 +1,82 @@
+== Fri Dec 11 05:50:30 AM +03 2026 python3 -B ~/rk_certify28/repo/realization/certify28/cert2.py ~/rk_certify28/repo/realization/moderate/explicit13/data/b28w_1.json opening88.json marks88_trial.json 2000 out88_trial 1e-90,1e-100
+order 28: second part with 24 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 13], e = 13, I = 8, 6 marks (0, a, a*ratios); predictor marks known to radius 8.71e-603
+[0 s] equations 210 (Lemma D left out 9: {2: [6], 5: [7], 9: [8], 13: [5, 8], 14: [8], 18: [7, 9], 19: [9]}), coordinates 328; max|F| at the stored zero 2.08e-125
+   stage 1    order  8  dim U  2  equations  4
+   stage 2    order  9  dim U  4  equations  7
+   stage 3    order  9  dim U  3  equations  6
+   stage 4    order  9  dim U  2  equations  4
+   stage 5    order 10  dim U  5  equations  9
+   stage 6    order 10  dim U  4  equations  8
+   stage 7    order 10  dim U  3  equations  6
+   stage 8    order 10  dim U  2  equations  4
+   stage 9    order 11  dim U  6  equations 11
+   stage 10   order 11  dim U  5  equations 10
+   stage 11   order 11  dim U  4  equations  8
+   stage 12   order 11  dim U  3  equations  6
+   stage 13   order 12  dim U  7  equations 12
+   stage 14   order 12  dim U  6  equations 11
+   stage 15   order 12  dim U  5  equations 10
+   stage 16   order 12  dim U  4  equations  8
+   stage 17   order 12  dim U  3  equations  6
+   stage 18   order 13  dim U  7  equations 12
+   stage 19   order 13  dim U  6  equations 11
+   stage 20   order 13  dim U  5  equations 10
+   stage 21   order 13  dim U  4  equations  8
+   stage 22   order 13  dim U  3  equations  6
+   stage 23   order 13  dim U  2  equations  4
+   stage 24   order 13  dim U  1  equations  2
+   chain 0, 1 order 13  dim U  6  equations 12
+   chain 2    order 14  dim U  5  equations  5
+   chain 3    order 14  dim U  4  equations  4
+   chain 4    order 14  dim U  3  equations  3
+   chain 5    order 14  dim U  2  equations  2
+   chain 6    order 14  dim U  1  equations  1
+[60 s] slice by pivoted QR: 210 unknowns kept; pivots from 2.53 down to 8.23e-13; largest remaining column norm 3.43e-61 (the null space: gauge and family)
+   fixed coordinates (118): x1 x2 x5 x7 f1[0] f1[1] f1[2] f1[3] f1[8] f2[0] f2[1] f2[9] y3 f3[0] f3[1] f3[4] f3[9] f4[0] f4[1] f4[2] f4[4] f4[9] f5[0] f5[2] f5[10] y6 f6[0] f6[2] f6[10] f7[0] f7[2] f7[5] f7[10] y8 f8[0] f8[1] f8[2] f8[5] f8[10] y9 f9[0] f9[1] y10 f10[0] f10[1] f10[11] y11 f11[0] f11[1] f11[4] f11[11] y12 f12[0] f12[1] f12[3] f12[7] f12[11] f13[0] f13[1] y14 f14[0] f14[1] f14[12] y15 f15[0] f15[1] f15[8] f15[12] y16 f16[0] f16[1] f16[7] f16[11] f16[12] y17 f17[0] f17[1] f17[3] f17[5] f17[11] f17[12] f18[0] f18[1] y19 f19[0] f19[1] f19[13] y20 f20[0] f20[1] f20[11] f20[13] f21[0] f21[1] f21[2] f21[12] f21[13] f22[0] f22[1] f22[2] f22[3] f22[12] f22[13] f23[0] f23[1] f23[2] f23[3] f23[10] f23[12] f23[13] f24[0] f24[1] f24[2] f24[3] f24[6] f24[10] f24[12] f24[13]
+   Newton: max|F| 2.08e-125  max|step| 3.14e-122
+   Newton: max|F| 1.16e-245  max|step| 4.40e-238
+   Newton: max|F| 4.66e-476  max|step| 1.31e-473
+   Newton: max|F| 5.48e-584  max|step| 1.44e-583
+   Newton: max|F| 5.17e-584  max|step| 1.64e-583
+   Newton: max|F| 5.43e-584  max|step| 1.98e-583
+[69 s] distance of the Newton zero (marks at midpoints) from the stored zero: 3.14e-122
+   Krawczyk n=210: radius 1.00e-90, max|K-x0| <= 4.90e-141, norm(1-YF') <= 4.90e-51 : PASSED
+    [78 s]
+   Krawczyk n=210: radius 1.00e-100, max|K-x0| <= 4.90e-161, norm(1-YF') <= 4.90e-61 : PASSED
+    [87 s]
+certified box written to out88_trial/box.json; largest radius 4.90e-161
+   Lemma D at new stage 2 (order 9): 1 multiplication equation(s) left out (monomials [6]); the minor of the coefficients of J g, g in U(7), is regular (value [-0.237053 +/- 4.05e-7])
+   Lemma D at new stage 5 (order 10): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(8), is regular (value [0.142857 +/- 1.43e-7])
+   Lemma D at new stage 9 (order 11): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(9), is regular (value 0.125000)
+   Lemma D at new stage 13 (order 12): 2 multiplication equation(s) left out (monomials [5, 8]); the minor of the coefficients of J g, g in U(10), is regular
+   Lemma D at new stage 14 (order 12): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(10), is regular (value [-0.164055 +/- 4.44e-7])
+   Lemma D at new stage 18 (order 13): 2 multiplication equation(s) left out (monomials [7, 9]); the minor of the coefficients of J g, g in U(11), is regular
+   Lemma D at new stage 19 (order 13): 1 multiplication equation(s) left out (monomials [9]); the minor of the coefficients of J g, g in U(11), is regular (value [0.111111 +/- 1.12e-7])
+second part: 47 stages; 14 independent rows of order >= 13 on P_13; overdetermined combinations consistent (all balls contain 0, <= 9.55e-127)
+   pairs of equal nodes (all in the opening): [(5, 4), (7, 6), (14, 13), (15, 12)]; smallest distance of other nodes (physical) 0.00126; smallest |z| of the new stages 2.35e-6
+   [N] 200 random words: (H1), (H2) 2.69e-143; coefficient rows 1.10e-121; control, one letter more: 7.72e-11
+   (H3): smallest |rho| 6.19e-9, smallest distance node - mark 0.000530, smallest distance of two marks 0.0416
+no first part given: no join. [89 s]
+	Command being timed: "python3 -B ~/rk_certify28/repo/realization/certify28/cert2.py ~/rk_certify28/repo/realization/moderate/explicit13/data/b28w_1.json opening88.json marks88_trial.json 2000 out88_trial 1e-90,1e-100"
+	User time (seconds): 88.89
+	System time (seconds): 0.08
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:28.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 117988
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 30275
+	Voluntary context switches: 1
+	Involuntary context switches: 416
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

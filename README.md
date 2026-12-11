@@ -29,13 +29,13 @@ Explicit methods. The minimum is known up to order 13. Exact methods have exact 
 
 ᶻ Methods by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)).  ᵃ S. Khashin (2009, numerical) and M. Moenius (2026, exact coefficients).  ᵇ M. Stepanov (2025).
 
-Where the best explicit method is numerical, exact methods (real algebraic coefficients) need a few more stages. Those in the table, and the existence proofs at orders 16 to 27, were constructed by ChatGPT for this project:
+Where the best explicit method is numerical, exact methods (real algebraic coefficients) need a few more stages:
 
 | exact, order | 28 | 29 | 30 | 31 |
 |---|---|---|---|---|
-| method with | 94 | 100 | 106 | 116 |
+| method with | 89 | 100 | 106 | 116 |
 
-The method of order 31 is in `cgpt/order31/`, the others are in `cgpt/exact-stage-gaps/`.
+The existence proofs at orders 16 to 27 and the methods of orders 29 to 31 were constructed by ChatGPT for this project; the method of order 31 is in `cgpt/order31/`, those of orders 29 and 30 in `cgpt/exact-stage-gaps/`. The existence of the 89-stage method of order 28 was proved in `realization/certify28/` with ChatGPT's certificate of its first part (FINDINGS 174).
 
 The next figure shows the first differences of the curves above: the increase in the number of stages from order p−1 to order p.
 

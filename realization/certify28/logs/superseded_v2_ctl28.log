@@ -1,0 +1,94 @@
+== Fri Dec 11 05:51:18 AM +03 2026 python3 -B ~/rk_certify28/repo/realization/certify28/cert2.py ~/rk_certify28/repo/realization/moderate/explicit8/data/t28b_1.json opening28.json pred28_exact.json 2000 out28_ctl 1e-200 controls
+order 28: second part with 19 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12], e = 12, I = 8, 7 marks (0, a, a*ratios); predictor marks known to radius 1.02e-587
+[0 s] equations 155 (Lemma D left out 4: {2: [4], 5: [5], 9: [7], 14: [8]}), coordinates 250; max|F| at the stored zero 4.07e-126
+   stage 1    order  8  dim U  2  equations  4
+   stage 2    order  9  dim U  4  equations  7
+   stage 3    order  9  dim U  3  equations  6
+   stage 4    order  9  dim U  2  equations  4
+   stage 5    order 10  dim U  5  equations  9
+   stage 6    order 10  dim U  4  equations  8
+   stage 7    order 10  dim U  3  equations  6
+   stage 8    order 10  dim U  2  equations  4
+   stage 9    order 11  dim U  6  equations 11
+   stage 10   order 11  dim U  5  equations 10
+   stage 11   order 11  dim U  4  equations  8
+   stage 12   order 11  dim U  3  equations  6
+   stage 13   order 11  dim U  2  equations  4
+   stage 14   order 12  dim U  6  equations 11
+   stage 15   order 12  dim U  5  equations 10
+   stage 16   order 12  dim U  4  equations  8
+   stage 17   order 12  dim U  3  equations  6
+   stage 18   order 12  dim U  2  equations  4
+   stage 19   order 12  dim U  1  equations  2
+   chain 0, 1 order 12  dim U  6  equations 12
+   chain 2    order 13  dim U  5  equations  5
+   chain 3    order 13  dim U  4  equations  4
+   chain 4    order 13  dim U  3  equations  3
+   chain 5    order 13  dim U  2  equations  2
+   chain 6    order 13  dim U  1  equations  1
+[25 s] slice by pivoted QR: 155 unknowns kept; pivots from 2.71 down to 1.89e-17; largest remaining column norm 2.62e-61 (the null space: gauge and family)
+   fixed coordinates (95): x1 x2 x6 y1 f1[0] f1[1] f1[2] f1[6] f1[8] f2[0] f2[1] f2[2] f2[9] y3 f3[0] f3[1] f3[2] f3[9] y4 f4[0] f4[1] f4[2] f4[5] f4[9] f5[0] f5[1] f6[0] f6[1] f6[2] y7 f7[0] f7[1] f7[2] f7[10] f8[0] f8[1] f8[2] f8[7] f8[10] y9 f9[0] f9[1] f9[11] y10 f10[0] f10[1] f10[3] f10[11] y11 f11[0] f11[1] f11[8] f11[11] y12 f12[0] f12[1] f12[2] f12[3] f12[7] f12[11] f13[0] f13[1] f13[2] f13[3] f13[7] f13[11] y14 f14[0] f14[1] f15[0] f15[1] f15[2] f16[0] f16[1] f16[2] f16[11] y17 f17[0] f17[1] f17[2] f17[9] f17[12] f18[0] f18[1] f18[2] f18[3] f18[9] f18[12] f19[0] f19[1] f19[2] f19[3] f19[6] f19[9] f19[12]
+   Newton: max|F| 4.07e-126  max|step| 2.50e-121
+   Newton: max|F| 4.46e-241  max|step| 4.27e-227
+   Newton: max|F| 5.49e-455  max|step| 2.80e-452
+   Newton: max|F| 5.89e-578  max|step| 1.40e-581
+   Newton: max|F| 6.36e-578  max|step| 2.70e-582
+   Newton: max|F| 6.79e-578  max|step| 1.02e-582
+[29 s] distance of the Newton zero (marks at midpoints) from the stored zero: 2.50e-121
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 9.91e-347, norm(1-YF') <= 9.91e-147 : PASSED
+   CONTROL unchanged : PASSED
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 1.00e-40, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL center, unknown f5[5] + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 1.00e-40, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL center, unknown f8[8] + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 1.00e-40, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL center, unknown f17[11] + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 1.00e-40, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL center, unknown f19[7] + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 8.92e-38, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL 1e-40 added to equation 4 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 5.32e-35, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL 1e-40 added to equation 17 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 1.93e-32, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL 1e-40 added to equation 95 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 1.95e-34, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL 1e-40 added to equation 122 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 1.62e-23, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL 1e-40 added to equation 149 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 9.57e-27, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL 1e-40 added to equation 155 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 9.57e-27, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL 1e-40 added to equation 155 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 8.01e-40, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL mark ratio 1 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 1.04e-39, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL mark ratio 2 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 1.59e-40, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL mark ratio 3 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 1.67e-39, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL mark ratio 4 + 1e-40 : rejected, Krawczyk test failed
+   Krawczyk n=155: radius 1.00e-200, max|K-x0| <= 1.52e-40, norm(1-YF') <= 9.91e-147 : FAILED
+   CONTROL mark ratio 5 + 1e-40 : rejected, Krawczyk test failed
+	Command being timed: "python3 -B ~/rk_certify28/repo/realization/certify28/cert2.py ~/rk_certify28/repo/realization/moderate/explicit8/data/t28b_1.json opening28.json pred28_exact.json 2000 out28_ctl 1e-200 controls"
+	User time (seconds): 95.19
+	System time (seconds): 0.07
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:35.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 78980
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24451
+	Voluntary context switches: 1
+	Involuntary context switches: 256
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

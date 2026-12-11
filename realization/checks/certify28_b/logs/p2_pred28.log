@@ -1,0 +1,10 @@
+seed: 31 stages (mode exact); endpoint stage 32; largest |c - 1| at the endpoint 0e-313
+ten stages added: smallest |z| 0.0262, largest |z| 2.76e+4; smallest distance of a new node to all earlier nodes 0.000659
+   Krawczyk n=1: radius 1.00e-300, max|K-x0| <= 5.02e-586, norm(1-YF') <= 4.25e-297 : PASSED
+fifth mark (simple root of J u, Krawczyk in one variable): [0.095667528999519635858840859830466724 +/- 3.78e-37], radius 5.02e-586; u(x5) = [2.6646116e-9 +/- 4.88e-17] (nonzero)
+largest row-sum defect of the new stages (0 in exact mode; in decimal mode it measures the error of the decimal seed): 1.36e-292
+47 stages; all combinations consistent: largest residual 1.95e-564 (0 by the certificate); dense rows B_0..B_13 from 14 independent rows of order >= 13
+largest radius: tableau 5.78e-293, dense rows 4.74e-292, marks 5.02e-586; max|a| 1.80e+7
+nodes of the 15 new stages: ['0.59261197', '0.40485228', '1.0108244', '0.60062655', '0.82120143', '0.22013297', '1.0006586', '0.095770924', '0.19012564', '0.44040287', '0.44040287', '0.78943458', '0.20862544', '0.63023112', '0.095667529']
+pairs of stages whose nodes are not certified distinct: [(5, 4), (7, 6), (9, 8), (12, 11), (28, 27), (32, 31), (43, 42)]
+written pred28_exact2.json 0 s

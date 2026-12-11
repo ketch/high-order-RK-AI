@@ -1,0 +1,51 @@
+=== control eq:1
+[   15 s] Krawczyk n=155, radius 1.00e-200: max|K - x0| <= 2.59e-34, row norm of 1 - Y F'(X) <= 7.59e-151: FAILED
+    if not ok: raise ArithmeticError('Krawczyk test failed')
+ArithmeticError: Krawczyk test failed
+=== control eq:40
+[   15 s] Krawczyk n=155, radius 1.00e-200: max|K - x0| <= 3.61e-34, row norm of 1 - Y F'(X) <= 7.59e-151: FAILED
+    if not ok: raise ArithmeticError('Krawczyk test failed')
+ArithmeticError: Krawczyk test failed
+=== control eq:77
+[   15 s] Krawczyk n=155, radius 1.00e-200: max|K - x0| <= 1.10e-33, row norm of 1 - Y F'(X) <= 7.59e-151: FAILED
+    if not ok: raise ArithmeticError('Krawczyk test failed')
+ArithmeticError: Krawczyk test failed
+=== control eq:128
+[   15 s] Krawczyk n=155, radius 1.00e-200: max|K - x0| <= 6.75e-35, row norm of 1 - Y F'(X) <= 7.59e-151: FAILED
+    if not ok: raise ArithmeticError('Krawczyk test failed')
+ArithmeticError: Krawczyk test failed
+=== control eq:140
+[   15 s] Krawczyk n=155, radius 1.00e-200: max|K - x0| <= 6.94e-24, row norm of 1 - Y F'(X) <= 7.59e-151: FAILED
+    if not ok: raise ArithmeticError('Krawczyk test failed')
+ArithmeticError: Krawczyk test failed
+=== control eq:155
+[   15 s] Krawczyk n=155, radius 1.00e-200: max|K - x0| <= 1.01e-26, row norm of 1 - Y F'(X) <= 7.59e-151: FAILED
+    if not ok: raise ArithmeticError('Krawczyk test failed')
+ArithmeticError: Krawczyk test failed
+=== control x0
+[   15 s] Krawczyk n=155, radius 1.00e-200: max|K - x0| <= 1.00e-40, row norm of 1 - Y F'(X) <= 7.59e-151: FAILED
+    if not ok: raise ArithmeticError('Krawczyk test failed')
+ArithmeticError: Krawczyk test failed
+	Command being timed: "sh controls2.sh"
+	User time (seconds): 105.99
+	System time (seconds): 0.42
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:46.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 94016
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 136893
+	Voluntary context switches: 188
+	Involuntary context switches: 309
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

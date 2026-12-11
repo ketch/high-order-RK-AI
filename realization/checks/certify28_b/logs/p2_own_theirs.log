@@ -1,0 +1,49 @@
+[    0 s] order 28: 19 new stages, orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12]; e = 12, I = 8, 7 marks; mark ratios known to radius 7.90e-419
+[    0 s] opening: 17 rows; independent subsets of the rows of order >= j: sizes {7: 6, 8: 4, 9: 2, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1} (dim U(7), U(8), U(9) = 2, 5, 8 as in exact_opening.py)
+[    0 s] equations 155; Lemma D left out (new stage: monomials) {2: [4], 5: [5], 9: [7], 14: [7]}; max|F| at the start point of cert2.py 6.280030145235065e-126
+     stage 1          order  8  dim U  2  equations  4
+     stage 2          order  9  dim U  4  equations  7
+     stage 3          order  9  dim U  3  equations  6
+     stage 4          order  9  dim U  2  equations  4
+     stage 5          order 10  dim U  5  equations  9
+     stage 6          order 10  dim U  4  equations  8
+     stage 7          order 10  dim U  3  equations  6
+     stage 8          order 10  dim U  2  equations  4
+     stage 9          order 11  dim U  6  equations 11
+     stage 10         order 11  dim U  5  equations 10
+     stage 11         order 11  dim U  4  equations  8
+     stage 12         order 11  dim U  3  equations  6
+     stage 13         order 11  dim U  2  equations  4
+     stage 14         order 12  dim U  6  equations 11
+     stage 15         order 12  dim U  5  equations 10
+     stage 16         order 12  dim U  4  equations  8
+     stage 17         order 12  dim U  3  equations  6
+     stage 18         order 12  dim U  2  equations  4
+     stage 19         order 12  dim U  1  equations  2
+     stage chain 0,1  order 12  dim U  6  equations 12
+     stage chain 2    order 13  dim U  5  equations  5
+     stage chain 3    order 13  dim U  4  equations  4
+     stage chain 4    order 13  dim U  3  equations  3
+     stage chain 5    order 13  dim U  2  equations  2
+     stage chain 6    order 13  dim U  1  equations  1
+[    2 s] Newton 0: max|F| 2.33e-416  max|step| 6.82e-402
+[    3 s] Newton 1: max|F| 1.77e-592  max|step| 1.20e-581
+[    5 s] Newton 2: max|F| 1.43e-592  max|step| 8.60e-582
+[    6 s] Newton 3: max|F| 2.57e-592  max|step| 1.54e-581
+[    8 s] Newton 4: max|F| 4.83e-593  max|step| 5.38e-582
+[    9 s] Newton 5: max|F| 1.98e-592  max|step| 1.29e-581
+[   11 s] Newton 6: max|F| 1.79e-592  max|step| 9.76e-582
+[   15 s] Krawczyk n=155, radius 1.00e-200: max|K - x0| <= 7.59e-351, row norm of 1 - Y F'(X) <= 7.59e-151: PASSED
+[   19 s] Krawczyk n=155, radius 1.00e-250: max|K - x0| <= 3.38e-385, row norm of 1 - Y F'(X) <= 7.59e-201: PASSED
+[   19 s] certified box: largest radius 3.38e-385
+[   19 s] comparison with the certified box of cert2.py: 250 of 250 coordinates overlap; largest distance of the midpoints 2.49e-400
+[   19 s] Lemma D, new stage 2 (order 9): 1 equation(s) left out at monomials [4]; minor regular (value [-0.164169 +/- 4.05e-7]); max |nu(J g)|, nu in L(8): 4.51e-577 (all contain 0: True)
+[   19 s] Lemma D, new stage 5 (order 10): 1 equation(s) left out at monomials [5]; minor regular (value [-0.205466 +/- 2.13e-7]); max |nu(J g)|, nu in L(9): 1.41e-381 (all contain 0: True)
+[   19 s] Lemma D, new stage 9 (order 11): 1 equation(s) left out at monomials [7]; minor regular (value [0.142857 +/- 1.43e-7]); max |nu(J g)|, nu in L(10): 7.55e-379 (all contain 0: True)
+[   19 s] Lemma D, new stage 14 (order 12): 1 equation(s) left out at monomials [7]; minor regular (value [-0.121639 +/- 2.87e-7]); max |nu(J g)|, nu in L(11): 3.51e-377 (all contain 0: True)
+[   20 s] second part: 42 stages; the e+1 = 13 rows of order >= 12 are independent on P_12 (certified solves); all overdetermined combinations consistent (all contain 0, |.| <= 1.45e-339)
+[   20 s]    every new node differs from every earlier node (all divisions certified); smallest |c_s - y|: 0.000448; smallest |z| of a new stage 9.02e-7
+[   20 s]    (H3): all 42 entries of rho nonzero (smallest 1.17e-11); no physical node 1 - d c_s equals a mark (smallest distance 0.000829); marks distinct (0.0414)
+[   27 s] [I, consistency] all 16383 words of length <= 13 (<= order): every new row, chain row and rho C^i ((H1), (H2)) gives its functional; all balls contain 0; largest |defect| 9.46e-349
+[   27 s]    control: rho C^8 on words of length 13 (order 13 is needed only for i <= 7): largest lower bound of |defect| 1.38e-9 (> 0: some word certainly fails, as it should)
+[   27 s] written own_theirs2.json
