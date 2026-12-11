@@ -1,0 +1,27 @@
+
+=== controls
+RK4 -> RKN (abar=A^2, bbar=bA): s=4 claimed p=4: max|res| orders<=p 0.0; next order (b: rho=5, bbar: rho=4) 0.0125 
+    per order 1..4: 0.0 0.0 0.0 0.0
+    series check (2 random f, dim 3, non-autonomous): max coeff of h^0..h^4 in local errors 7.64e-152; coeff of h^5 (y, y'): (0.000797, 0.00066), (0.000656, 0.00139)
+Nystrom o5 s4 (HNW Tab. 14.2): s=4 claimed p=5: max|res| orders<=p 9.55e-153; next order (b: rho=6, bbar: rho=5) 0.00111 
+    per order 1..5: 0.0 0.0 9.55e-153 4.77e-153 2.39e-153
+    series check (2 random f, dim 3, non-autonomous): max coeff of h^0..h^5 in local errors 7.64e-152; coeff of h^6 (y, y'): (6.83e-5, 3.6e-5), (8.69e-5, 6.71e-5)
+Hairer 1977 o8 s8: s=8 claimed p=8: max|res| orders<=p 1.91e-152; next order (b: rho=9, bbar: rho=8) 1.79e-5 
+    per order 1..8: 0.0 1.91e-152 1.91e-152 4.77e-153 1.91e-152 4.77e-153 1.91e-152 1.91e-152
+Stepanov 15-stage RK o10 -> RKN: s=15 claimed p=10: max|res| orders<=p 9.93e-150; next order (b: rho=11, bbar: rho=10) 2.27e-6 
+    per order 1..10: 9.93e-150 9.93e-150 8.53e-150 4.7e-150 5.16e-150 6.7e-150 7.39e-150 7.62e-150 7.58e-150 7.44e-150
+    series check (2 random f, dim 3, non-autonomous): max coeff of h^0..h^10 in local errors 9.51e-150; coeff of h^11 (y, y'): (1.02e-8, 3.24e-9), (1.54e-8, 3.08e-9)
+Hairer 1982 Table 2 (20 digits, transcription): s=11 claimed p=10: max|res| orders<=p 6.0e-21; next order (b: rho=11, bbar: rho=10) 1.72e-6 
+    per order 1..10: 6.0e-21 3.0e-21 3.66e-21 3.99e-21 4.05e-21 3.97e-21 3.83e-21 3.65e-21 3.47e-21 3.28e-21
+Hairer 1982 Table 2 refined (author file): s=11 claimed p=10: max|res| orders<=p 3.17e-77; next order (b: rho=11, bbar: rho=10) 1.72e-6 
+    per order 1..10: 7.13e-81 3.17e-77 7.05e-78 1.08e-77 6.59e-78 4.52e-78 3.31e-78 2.54e-78 2.02e-78 2.04e-78
+    series check (2 random f, dim 3, non-autonomous): max coeff of h^0..h^10 in local errors 4.69e-78; coeff of h^11 (y, y'): (1.5e-9, 6.04e-10), (1.72e-9, 2.13e-9)
+NEGATIVE: s10_p10_H_1_2883 with abar_53 += 1e-30: s=10 claimed p=10: max|res| orders<=p 1.9e-31; next order (b: rho=11, bbar: rho=10) 2.6e-5 
+    per order 1..10: 4.11e-78 2.45e-78 1.9e-31 1.25e-31 1.15e-31 5.75e-32 4.05e-32 3.24e-32 2.72e-32 2.34e-32
+NEGATIVE: s10_p10_H_1_2883 with abar_109 += 1e-50: s=10 claimed p=10: max|res| orders<=p 3.42e-52; next order (b: rho=11, bbar: rho=10) 2.6e-5 
+    per order 1..10: 4.11e-78 2.45e-78 3.42e-52 3.42e-52 3.42e-52 3.42e-52 3.42e-52 3.42e-52 3.42e-52 3.42e-52
+NEGATIVE: s10_p10_H_1_2883 with c_4 += 1e-40: s=10 claimed p=10: max|res| orders<=p 6.8e-41; next order (b: rho=11, bbar: rho=10) 2.6e-5 
+    per order 1..10: 4.11e-78 2.15e-41 3.77e-41 4.95e-41 5.78e-41 6.32e-41 6.65e-41 6.79e-41 6.8e-41 6.7e-41
+NEGATIVE: s10_p10_H_1_2883 with d_7 += 1e-60: s=10 claimed p=10: max|res| orders<=p 1.0e-60; next order (b: rho=11, bbar: rho=10) 2.6e-5 
+    per order 1..10: 1.0e-60 7.82e-61 6.12e-61 4.79e-61 3.74e-61 2.93e-61 2.29e-61 1.79e-61 1.4e-61 1.1e-61
+    series check (2 random f, dim 3, non-autonomous): max coeff of h^0..h^10 in local errors 2.36e-32; coeff of h^11 (y, y'): (3.08e-8, 2.9e-8)

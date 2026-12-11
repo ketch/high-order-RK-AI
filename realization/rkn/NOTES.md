@@ -5,6 +5,8 @@ Started 2026-12-11 by one research agent (reports to the realization supervisor)
 **Checked 2026-12-11** by two independent checkers, `../checks/rkn_a/CHECK.md` and `../checks/rkn_b/CHECK.md`. Both: holds
 with corrections. The corrections are applied below and marked **[corrected]**.
 Work in progress; sections are filled in as the work proceeds.
+**[2026-12-11, supervisor]** Numerical 9-stage methods of order 9 and 10-stage methods of order 10 were found
+later the same day: S_RKN(9) <= 9 and S_RKN(10) <= 10 [N], see `order10/NOTES.md` (checked twice; FINDINGS 199).
 
 **Labels.** [P] proved by hand here; [X] exact computation over Q; [M] computation modulo a prime; [N] numerical;
 [Q] quoted from a source I opened (location given) or whose bibliographic record I checked; [H] interpretation or

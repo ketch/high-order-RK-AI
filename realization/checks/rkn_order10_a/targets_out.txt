@@ -1,0 +1,92 @@
+
+=== targets
+s10_p10_HR69_1_1376.txt: s=10 claimed p=10: max|res| orders<=p 3.24e-78; next order (b: rho=11, bbar: rho=10) 0.000121 
+    per order 1..10: 1.7e-78 2.45e-78 3.24e-78 2.66e-78 1.96e-78 1.49e-78 1.02e-78 8.76e-79 1.3e-78 5.42e-79
+    nodes: 0.0, 0.15246874, 0.30493747, 0.7793758, 0.93315392, 0.54992753, 0.57909142, 0.099855054, 0.54992753, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=0.0, d2=0.0, b_s=0.0, equal-node pairs [(6, 9)], unused stages [], classes 10/10
+    min nonzero |d_i| 0.0143; max |entry| 5.88; FSAL defect 1.04; max|bbar-d(1-c)| 1.02e-78; max|abar1-c^2/2| 4.47e-77
+    smallest gap between distinct nodes 0.0292; min |d_i|,|b_i| over all i: 0.0, 0.0
+s10_p10_HR69_1_1628.txt: s=10 claimed p=10: max|res| orders<=p 5.2e-69; next order (b: rho=11, bbar: rho=10) 0.000158 
+    per order 1..10: 5.89e-70 5.89e-70 1.18e-69 1.76e-69 2.34e-69 2.92e-69 3.49e-69 4.06e-69 4.63e-69 5.2e-69
+    nodes: 0.0, 0.41331411, 0.82662823, 0.31762033, 0.99452557, 0.55161011, 0.58167875, 0.10322023, 0.55161011, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=0.0, d2=0.0, b_s=0.0, equal-node pairs [(6, 9)], unused stages [], classes 10/10
+    min nonzero |d_i| 0.00345; max |entry| 13.0; FSAL defect 2.39; max|bbar-d(1-c)| 1.49e-78; max|abar1-c^2/2| 1.15e-76
+    smallest gap between distinct nodes 0.00547; min |d_i|,|b_i| over all i: 0.0, 0.0
+s10_p10_HR69_1_209.txt: s=10 claimed p=10: max|res| orders<=p 1.89e-76; next order (b: rho=11, bbar: rho=10) 2.01e-6 
+    per order 1..10: 1.89e-76 1.65e-76 1.29e-76 9.3e-77 5.9e-77 3.96e-77 2.2e-77 8.77e-78 1.48e-77 3.0e-77
+    series check (2 random f, dim 3, non-autonomous): max coeff of h^0..h^10 in local errors 1.81e-76; coeff of h^11 (y, y'): (1.17e-9, 1.02e-9), (1.99e-9, 1.72e-9)
+    nodes: 0.0, 0.38197298, 0.76394596, 0.11833996, 0.35502185, 0.77166734, 0.83218158, 0.54333469, 0.77166734, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=1.0e-79, d2=0.0, b_s=0.0, equal-node pairs [(6, 9)], unused stages [], classes 10/10
+    min nonzero |d_i| 0.00981; max |entry| 7.02; FSAL defect 0.929; max|bbar-d(1-c)| 3.79e-77; max|abar1-c^2/2| 8.89e-78
+    smallest gap between distinct nodes 0.00772; min |d_i|,|b_i| over all i: 0.0, 0.0
+s10_p10_HR69_1_2352.txt: s=10 claimed p=10: max|res| orders<=p 1.42e-71; next order (b: rho=11, bbar: rho=10) 0.00012 
+    per order 1..10: 1.63e-72 1.63e-72 3.25e-72 4.84e-72 6.43e-72 8.0e-72 9.56e-72 1.11e-71 1.26e-71 1.42e-71
+    nodes: 0.0, 0.49535338, 0.99070675, 0.47088448, 0.17862467, 0.41728511, 0.77432407, -0.16542978, 0.41728511, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=0.0, d2=0.0, b_s=0.0, equal-node pairs [(6, 9)], unused stages [], classes 10/10
+    min nonzero |d_i| 0.00116; max |entry| 3.8; FSAL defect 0.431; max|bbar-d(1-c)| 3.12e-78; max|abar1-c^2/2| 4.02e-77
+    smallest gap between distinct nodes 0.00929; min |d_i|,|b_i| over all i: 0.0, 0.0
+s10_p10_HR69_1_2672.txt: s=10 claimed p=10: max|res| orders<=p 1.81e-77; next order (b: rho=11, bbar: rho=10) 2.17e-5 
+    per order 1..10: 1.1e-77 7.46e-78 1.49e-77 1.3e-77 1.29e-77 1.73e-77 1.81e-77 1.7e-77 1.07e-77 1.18e-77
+    nodes: 0.0, 0.4762308, 0.9524616, 0.81985433, 0.20821213, 0.49741742, 0.83685772, -0.0051651602, 0.49741742, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=0.0, d2=0.0, b_s=0.0, equal-node pairs [(6, 9)], unused stages [], classes 10/10
+    min nonzero |d_i| 0.0132; max |entry| 5.31; FSAL defect 5.72; max|bbar-d(1-c)| 6.02e-78; max|abar1-c^2/2| 1.51e-77
+    smallest gap between distinct nodes 0.00517; min |d_i|,|b_i| over all i: 0.0, 0.0
+s10_p10_HR69_2_193.txt: s=10 claimed p=10: max|res| orders<=p 4.77e-64; next order (b: rho=11, bbar: rho=10) 1.81e-5 
+    per order 1..10: 9.31e-65 9.31e-65 1.71e-64 2.38e-64 2.94e-64 3.43e-64 3.85e-64 4.21e-64 4.52e-64 4.77e-64
+    nodes: 0.0, 0.51508688, 1.0301738, 0.9108961, 0.13212058, 0.88590782, 0.404651, 0.77181565, 0.88590782, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=2.0e-79, d2=0.0, b_s=0.0, equal-node pairs [(6, 9)], unused stages [], classes 10/10
+    min nonzero |d_i| 0.0264; max |entry| 32.8; FSAL defect 0.948; max|bbar-d(1-c)| 1.47e-78; max|abar1-c^2/2| 5.08e-77
+    smallest gap between distinct nodes 0.025; min |d_i|,|b_i| over all i: 0.0, 0.0
+s10_p10_H_1_1250.txt: s=10 claimed p=10: max|res| orders<=p 2.93e-81; next order (b: rho=11, bbar: rho=10) 0.000302 
+    per order 1..10: 2.93e-81 2.12e-81 2.26e-81 2.23e-81 2.08e-81 1.92e-81 1.77e-81 1.63e-81 1.51e-81 1.57e-81
+    series check (2 random f, dim 3, non-autonomous): max coeff of h^0..h^10 in local errors 2.8e-81; coeff of h^11 (y, y'): (4.75e-8, 1.2e-7), (2.16e-7, 2.8e-7)
+    nodes: 0.0, 0.7641368, 1.5282736, 0.37706102, 0.88435147, 0.56103048, 0.62070726, 0.12206096, 0.56103048, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=2.0e-80, d2=0.0, b_s=0.0, equal-node pairs [(6, 9)], unused stages [], classes 10/10
+    min nonzero |d_i| 8.48e-7; max |entry| 12.2; FSAL defect 0.672; max|bbar-d(1-c)| 5.35e-81; max|abar1-c^2/2| 9.1e-80
+    smallest gap between distinct nodes 0.0597; min |d_i|,|b_i| over all i: 0.0, 0.0
+s10_p10_H_1_1639.txt: s=10 claimed p=10: max|res| orders<=p 9.33e-78; next order (b: rho=11, bbar: rho=10) 3.7e-6 
+    per order 1..10: 9.33e-78 9.01e-79 1.42e-78 1.66e-78 1.78e-78 2.81e-78 3.36e-78 3.32e-78 2.73e-78 1.84e-78
+    nodes: 0.0, 0.32843055, 0.65686109, 0.87581479, 0.35042135, 0.11836776, 0.37137016, 0.76063543, 0.77328498, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=0.0, d2=0.0, b_s=0.0, equal-node pairs [], unused stages [], classes 10/10
+    min nonzero |d_i| 0.0276; max |entry| 5.01; FSAL defect 0.287; max|bbar-d(1-c)| 2.32e-78; max|abar1-c^2/2| 2.21e-77
+    smallest gap between distinct nodes 0.0126; min |d_i|,|b_i| over all i: 0.0, 0.0
+s10_p10_H_1_1659.txt: s=10 claimed p=10: max|res| orders<=p 9.02e-78; next order (b: rho=11, bbar: rho=10) 6.53e-6 
+    per order 1..10: 7.68e-78 7.78e-79 3.0e-78 4.95e-78 9.02e-78 7.26e-78 6.83e-78 8.52e-78 7.46e-78 8.82e-78
+    series check (2 random f, dim 3, non-autonomous): max coeff of h^0..h^10 in local errors 7.36e-78; coeff of h^11 (y, y'): (4.81e-9, 2.71e-9), (7.94e-9, 1.24e-8)
+    nodes: 0.0, 0.48989161, 0.97978322, 0.18962279, 0.54926153, 0.27813512, 0.80432432, 0.098523056, 0.54926153, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=0.0, d2=0.0, b_s=0.0, equal-node pairs [(5, 9)], unused stages [], classes 10/10
+    min nonzero |d_i| 0.0265; max |entry| 1.5; FSAL defect 0.746; max|bbar-d(1-c)| 2.15e-78; max|abar1-c^2/2| 1.2e-77
+    smallest gap between distinct nodes 0.0202; min |d_i|,|b_i| over all i: 0.0, 0.0
+s10_p10_H_1_2033.txt: s=10 claimed p=10: max|res| orders<=p 1.08e-62; next order (b: rho=11, bbar: rho=10) 7.23e-5 
+    per order 1..10: 3.88e-63 3.88e-63 3.51e-63 2.05e-63 1.21e-63 9.31e-63 1.08e-62 9.24e-63 7.01e-63 5.25e-63
+    nodes: 0.0, 0.36943092, 0.73886184, 0.44951096, 0.15424723, 0.50408828, 0.94961698, -0.69150554, 0.15424723, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=0.0, d2=0.0, b_s=0.0, equal-node pairs [(5, 9)], unused stages [], classes 10/10
+    min nonzero |d_i| 2.0e-6; max |entry| 62.6; FSAL defect 14.4; max|bbar-d(1-c)| 1.36e-78; max|abar1-c^2/2| 3.78e-76
+    smallest gap between distinct nodes 0.0504; min |d_i|,|b_i| over all i: 0.0, 0.0
+s10_p10_H_1_2624.txt: s=10 claimed p=10: max|res| orders<=p 1.47e-66; next order (b: rho=11, bbar: rho=10) 5.03e-5 
+    per order 1..10: 9.27e-68 1.04e-67 1.96e-67 3.0e-67 3.97e-67 8.8e-67 1.35e-66 1.47e-66 1.39e-66 1.33e-66
+    nodes: 0.0, 0.48446964, 0.96893928, 0.779499, 0.29417592, 0.88182515, 0.54721473, 0.094429466, 0.54721473, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=1.0e-79, d2=0.0, b_s=0.0, equal-node pairs [(7, 9)], unused stages [], classes 10/10
+    min nonzero |d_i| 0.00269; max |entry| 24.1; FSAL defect 3.48; max|bbar-d(1-c)| 3.4e-78; max|abar1-c^2/2| 5.48e-77
+    smallest gap between distinct nodes 0.0311; min |d_i|,|b_i| over all i: 0.0, 0.0
+s10_p10_H_1_2883.txt: s=10 claimed p=10: max|res| orders<=p 4.11e-78; next order (b: rho=11, bbar: rho=10) 2.6e-5 
+    per order 1..10: 4.11e-78 2.45e-78 2.62e-78 1.59e-78 1.42e-78 1.57e-78 1.29e-78 1.46e-78 2.24e-78 1.08e-78
+    series check (2 random f, dim 3, non-autonomous): max coeff of h^0..h^10 in local errors 3.94e-78; coeff of h^11 (y, y'): (3.08e-8, 2.9e-8), (1.68e-7, 5.8e-8)
+    nodes: 0.0, 0.32843055, 0.65686109, 0.87581479, 0.11789524, 0.35693448, 0.78220958, 0.35396274, 0.47825223, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=0.0, d2=0.0, b_s=0.0, equal-node pairs [], unused stages [], classes 10/10
+    min nonzero |d_i| 0.00447; max |entry| 1.63; FSAL defect 0.618; max|bbar-d(1-c)| 1.54e-78; max|abar1-c^2/2| 2.17e-77
+    smallest gap between distinct nodes 0.00297; min |d_i|,|b_i| over all i: 0.0, 0.0
+s9_p9_full_91_2315.txt: s=9 claimed p=9: max|res| orders<=p 1.2e-70; next order (b: rho=10, bbar: rho=9) 1.51e-5 
+    per order 1..9: 1.2e-70 1.2e-70 9.0e-71 4.68e-71 2.15e-71 9.14e-72 3.69e-72 1.42e-72 8.09e-73
+    series check (2 random f, dim 3, non-autonomous): max coeff of h^0..h^9 in local errors 1.15e-70; coeff of h^10 (y, y'): (4.2e-8, 2.37e-8), (4.54e-8, 1.87e-8)
+    nodes: 0.0, 0.22258754, 0.44517508, 0.3368349, -0.0065419055, 0.42130216, 0.84050631, 0.58910213, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=1.0e-79, d2=0.0, b_s=0.0, equal-node pairs [], unused stages [], classes 9/9
+    min nonzero |d_i| 0.0383; max |entry| 5.4; FSAL defect 5.74; max|bbar-d(1-c)| 2.19e-77; max|abar1-c^2/2| 5.7e-77
+    smallest gap between distinct nodes 0.00654; min |d_i|,|b_i| over all i: 0.0, 0.0
+s9_p9_full_91_483.txt: s=9 claimed p=9: max|res| orders<=p 4.05e-66; next order (b: rho=10, bbar: rho=9) 3.82e-6 
+    per order 1..9: 4.05e-66 4.05e-66 2.57e-66 1.31e-66 6.69e-67 4.11e-67 3.45e-67 3.69e-67 4.37e-67
+    series check (2 random f, dim 3, non-autonomous): max coeff of h^0..h^9 in local errors 3.88e-66; coeff of h^10 (y, y'): (1.73e-8, 8.44e-9), (2.31e-8, 9.18e-9)
+    nodes: 0.0, 0.16963353, 0.33926707, 0.69932199, 0.12898361, 0.44797843, 0.24803853, 0.91253553, 1.0
+    c1=0.0, |c_s-1|=0.0, |c3-2c2|=0.0, d2=0.0, b_s=0.0, equal-node pairs [], unused stages [], classes 9/9
+    min nonzero |d_i| 0.0149; max |entry| 1.83; FSAL defect 1.93; max|bbar-d(1-c)| 1.03e-78; max|abar1-c^2/2| 8.37e-78
+    smallest gap between distinct nodes 0.0406; min |d_i|,|b_i| over all i: 0.0, 0.0

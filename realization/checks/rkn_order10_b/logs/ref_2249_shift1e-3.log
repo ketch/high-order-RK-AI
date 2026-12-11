@@ -1,0 +1,28 @@
+# m/s9_p9_full_91_2249_refined.txt: s = 9, order p = 9, 230 conditions, 63 variables, 1200 bits, start file, shift 0.001
+# variables fixed by --fix: ['c1', 'c9', 'b9'] -> 60 variables left
+start: max|r| = 1.08e-80, max|x - x_file| = 0
+pivoted-QR |R_kk| (in pivot order):
+  3.37e+00 2.03e+00 9.80e-01 8.70e-01 5.58e-01 5.56e-01 4.08e-01 3.73e-01 3.04e-01 2.24e-01 1.78e-01 1.26e-01 8.62e-02 7.73e-02 7.40e-02 6.95e-02 6.05e-02 5.41e-02 4.59e-02 3.66e-02 2.94e-02 2.74e-02 2.10e-02 1.74e-02 1.66e-02 1.25e-02 1.11e-02 8.06e-03 6.60e-03 6.04e-03 5.70e-03 4.88e-03 3.76e-03 2.19e-03 1.71e-03 1.53e-03 1.23e-03 1.15e-03 1.09e-03 8.01e-04 6.07e-04 4.80e-04 3.87e-04 3.69e-04 1.75e-04 1.72e-04 1.48e-04 1.23e-04 6.63e-05 5.77e-05 4.69e-05 3.96e-05 1.89e-05 1.47e-05 9.24e-06 3.02e-06 1.51e-07 9.25e-85 6.71e-85 4.22e-86
+numerical rank r = 57 (gap of 77.2 decades between |R_kk| 1.51e-07 and 9.25e-85); dimension estimate (variables left) - r = 3
+variables kept fixed (pivot order beyond r): a7,4 a7,6 a9,2
+fixed variables shifted by 0.001 x U(0.5, 1) (seed 1)
+iter 0: max|r| = 3.20e-05, max|dx| = 1.25e-03, min|R_kk| of J_r = 1.92e-05
+iter 1: max|r| = 2.22e-08, max|dx| = 3.91e-04, min|R_kk| of J_r = 1.57e-05
+iter 2: max|r| = 2.67e-10, max|dx| = 4.81e-06, min|R_kk| of J_r = 1.57e-05
+iter 3: max|r| = 6.59e-15, max|dx| = 4.50e-11, min|R_kk| of J_r = 1.57e-05
+iter 4: max|r| = 1.56e-23, max|dx| = 3.70e-20, min|R_kk| of J_r = 1.57e-05
+iter 5: max|r| = 2.13e-42, max|dx| = 1.77e-38, min|R_kk| of J_r = 1.57e-05
+iter 6: max|r| = 1.12e-78, max|dx| = 7.81e-75, min|R_kk| of J_r = 1.57e-05
+iter 7: max|r| = 1.02e-151, max|dx| = 1.09e-147, min|R_kk| of J_r = 1.57e-05
+iter 8: max|r| = 3.08e-297, max|dx| = 2.49e-293, min|R_kk| of J_r = 1.57e-05
+iter 9: max|r| = 1.16e-361, max|dx| = 1.41e-357, min|R_kk| of J_r = 1.57e-05
+final: max|r| = 1.16e-361; max|x_final - x_start| = 1.16e-03; max|x_final - x_file| = 1.16e-03
+pivoted-QR |R_kk| at the final point (variables left after --fix):
+  3.37e+00 2.03e+00 9.80e-01 8.70e-01 5.58e-01 5.56e-01 4.08e-01 3.73e-01 3.04e-01 2.24e-01 1.78e-01 1.26e-01 8.62e-02 7.73e-02 7.39e-02 6.95e-02 6.05e-02 5.41e-02 4.59e-02 3.66e-02 2.94e-02 2.75e-02 2.10e-02 1.74e-02 1.66e-02 1.25e-02 1.11e-02 8.06e-03 6.59e-03 6.04e-03 5.70e-03 4.88e-03 3.76e-03 2.19e-03 1.71e-03 1.53e-03 1.23e-03 1.15e-03 1.09e-03 8.01e-04 6.06e-04 4.80e-04 3.88e-04 3.69e-04 1.75e-04 1.72e-04 1.48e-04 1.23e-04 6.63e-05 5.77e-05 4.69e-05 3.96e-05 1.89e-05 1.47e-05 9.24e-06 3.02e-06 1.52e-07 2.14e-362 9.16e-363 1.79e-363
+final numerical rank 57 (gap 354.9 decades), kernel dimension 3
+  kernel vector for a9,2: a9,2 +1.000, a9,8 -0.805, a9,6 -0.195, d2 +0.159, d8 -0.128, b2 +0.111, b8 -0.089, a8,1 -0.031
+  kernel vector for a7,6: a7,2 -1.000, a7,6 +1.000, a9,6 +0.215, a9,8 -0.215, d2 +0.056, a6,4 +0.056, a6,1 -0.051, b2 +0.039
+  kernel vector for a7,4: a7,4 +1.000, a7,1 -0.648, a7,2 -0.416, a9,8 -0.228, a9,6 +0.219, d2 +0.059, a6,4 +0.057, a6,1 -0.052
+distance from the start point to the solution set (component orthogonal to the tangent space): 2-norm 1.06e-03, max 5.62e-04  (max|x_start - x_final| = 1.16e-03)
+c = 0.0000000000 0.3001910115 0.6003820229 0.0815546390 0.8638877456 0.3001910115 0.6998400077 0.3001910115 1.0000000000
+d_2 = 1.26e-01  c_1 = 0  c_s - 1 = 0  b_s = 0

@@ -45,6 +45,9 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   where H1 is growth10 Lemma 5 (proved, checked twice), so they say nothing about kappa >= 2; the free-reuse game lacks valid
   relations (the reuses violate Lemma M of `realization/h1/`, unchecked). Checker B's stronger closure model ("model+") is
   the natural setting for a proof; in it x = 2 kappa is reached (b = 3, 4) and no violation was found in about 154,000 spaces [M].
+- **RKN orders 9 and 10: certify the numerical methods** (FINDINGS 199). S_RKN(9) <= 9 and S_RKN(10) <= 10 rest on
+  numerical methods only (`realization/rkn/order10/`). A Krawczyk certificate must fix START and END (c_1 = 0, c_s = 1,
+  b_s = 0) exactly and slice the 2-dimensional family through method 1250 (check B, `realization/checks/rkn_order10_b/`).
 - **Parallel methods:** P(9) and the depth S_dep(8) were open (2026-12-11: P(9) <= 3 and S_dep(8) = 11 numerically, FINDINGS 179); no structural lower bound on the number of processors
   (`realization/parallel/NOTES.md`; FINDINGS 168, 169).
 
