@@ -1,0 +1,52 @@
+control RK4: s = 4, order = 4, depth = 4, levels = [0, 1, 2, 3], widths = [1, 1, 1, 1]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (2, 2), 4: (4, 4), 5: (0, 9)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0125}
+control RKF45 (5th-order weights): s = 6, order = 5, depth = 6, levels = [0, 1, 2, 3, 4, 5], widths = [1, 1, 1, 1, 1, 1]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (2, 2), 4: (4, 4), 5: (9, 9), 6: (0, 20)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.00248}
+Cash 1983 (2.9) EDE: s = 3, order = 2, depth = 3, levels = [0, 1, 2], widths = [1, 1, 1]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (0, 2), 4: (1, 4)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.0417, 4: 0.0625}
+Cash 1983 (2.9) max real stab.: s = 3, order = 2, depth = 3, levels = [0, 1, 2], widths = [1, 1, 1]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (0, 2), 4: (1, 4)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.167, 4: 0.25}
+Cash 1983 (2.9) max imag. stab.: s = 3, order = 2, depth = 3, levels = [0, 1, 2], widths = [1, 1, 1]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (0, 2), 4: (0, 4)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.167, 4: 0.25}
+Cash 1983 (2.10), printed decimals: s = 6, order = 3, depth = 5, levels = [0, 1, 2, 2, 3, 4], widths = [1, 1, 2, 1, 1]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (0, 1), 3: (0, 2), 4: (0, 4), 5: (0, 9)}
+    max |defect| per order: {1: 0.0, 2: 4.13e-11, 3: 8.25e-11, 4: 0.00309, 5: 0.00679}
+Cash 1985 p. 406 order 5 at n+2: s = 6, order = 5, depth = 6, levels = [0, 1, 2, 3, 4, 5], widths = [1, 1, 1, 1, 1, 1]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (2, 2), 4: (4, 4), 5: (9, 9), 6: (0, 20)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.00167}
+Milne IV, output Y_(4,1): s = 5, order = 2, depth = 2, levels = [0, 1, 1, 1, 1], widths = [1, 4]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (1, 2), 4: (1, 4), 5: (1, 9), 6: (1, 20), 7: (0, 48), 8: (0, 115)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.167, 4: 0.125, 5: 0.1, 6: 0.0833, 7: 0.0714, 8: 0.0625}
+Milne IV, output Y_(4,2): s = 9, order = 3, depth = 3, levels = [0, 1, 1, 1, 1, 2, 2, 2, 2], widths = [1, 4, 4]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (2, 2), 4: (3, 4), 5: (5, 9), 6: (7, 20), 7: (0, 48), 8: (1, 115)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0417, 5: 0.0333, 6: 0.0278, 7: 0.0238, 8: 0.0208}
+Milne IV, output Y_(4,3): s = 13, order = 4, depth = 4, levels = [0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3], widths = [1, 4, 4, 4]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (2, 2), 4: (4, 4), 5: (8, 9), 6: (15, 20), 7: (0, 48), 8: (7, 115)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.00833, 6: 0.00694, 7: 0.00595, 8: 0.00521}
+Milne IV, output Y_(4,4): s = 17, order = 5, depth = 5, levels = [0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4], widths = [1, 4, 4, 4, 4]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (2, 2), 4: (4, 4), 5: (9, 9), 6: (19, 20), 7: (0, 48), 8: (15, 115)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.00139, 7: 0.00119, 8: 0.0013}
+Milne IV, output Y_(4,5): s = 21, order = 6, depth = 6, levels = [0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5], widths = [1, 4, 4, 4, 4, 4]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (2, 2), 4: (4, 4), 5: (9, 9), 6: (20, 20), 7: (0, 48), 8: (19, 115)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.0, 7: 0.000372, 8: 0.0013}
+Milne IV, output Y_(4,6): s = 25, order = 6, depth = 7, levels = [0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6], widths = [1, 4, 4, 4, 4, 4, 4]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (2, 2), 4: (4, 4), 5: (9, 9), 6: (20, 20), 7: (0, 48), 8: (20, 115)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.0, 7: 0.000372, 8: 0.0013}
+Milne IV, output Y_(4,7): s = 29, order = 6, depth = 8, levels = [0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7], widths = [1, 4, 4, 4, 4, 4, 4, 4]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (2, 2), 4: (4, 4), 5: (9, 9), 6: (20, 20), 7: (0, 48), 8: (20, 115)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.0, 7: 0.000372, 8: 0.0013}
+Rosser N = 2: s = 6, order = 4, depth = 5, levels = [0, 1, 2, 3, 4, 4], widths = [1, 1, 1, 1, 2]
+    conditions satisfied exactly per order: {1: (1, 1), 2: (1, 1), 3: (2, 2), 4: (4, 4), 5: (0, 9), 6: (2, 20)}
+    max |defect| per order: {1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.00833, 6: 0.0208}
+row sums (2h units) of stages 7-9: [0.66666666666667, 0.7999999999999998, 1.000000000100057] (expect 4/3, 8/5, 2 over 2)
+Cash 1985 (2.8) order-6 weights at n+2, printed decimals: s = 9, order = 6, depth = 9, levels = [0, 1, 2, 3, 4, 5, 6, 7, 8], widths = [1, 1, 1, 1, 1, 1, 1, 1, 1]
+    conditions satisfied exactly per order: {1: (0, 1), 2: (0, 1), 3: (0, 2), 4: (0, 4), 5: (0, 9), 6: (0, 20), 7: (0, 48)}
+    max |defect| per order: {1: 6e-15, 2: 6.58e-12, 3: 1.32e-11, 4: 1.97e-11, 5: 2.63e-11, 6: 3.29e-11, 7: 0.000175}
+Cash 1985 (2.8) order-4 weights at n+2, printed decimals: s = 9, order = 4, depth = 9, levels = [0, 1, 2, 3, 4, 5, 6, 7, 8], widths = [1, 1, 1, 1, 1, 1, 1, 1, 1]
+    conditions satisfied exactly per order: {1: (0, 1), 2: (0, 1), 3: (0, 2), 4: (0, 4), 5: (0, 9)}
+    max |defect| per order: {1: 2e-15, 2: 6.59e-12, 3: 1.32e-11, 4: 1.98e-11, 5: 0.000161}
