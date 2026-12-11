@@ -27,8 +27,8 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
 - **Exact methods (existence proofs) where the best method is only numerical** (user, 2026-12-11: raised from low; this
   replaces the 2026-12-08 decision not to pursue exact values above 30 stages). Explicit: orders 28-32 with 88, 94, 100,
   107, 118 stages (FINDINGS 162, 170 and earlier items; exact methods known: 94, 100, 106, 116 at orders 28-31, none at 32).
-  DIRK: order 19 with 37 stages (FINDINGS 59; `realization/moderate/dirk/methods/order19_37.txt`, coefficients up to 9e4,
-  so look for one with smaller coefficients first) and the other numerical DIRK entries. **Route:** every existence proof
+  DIRK: order 19 with 36 stages (FINDINGS 104; `realization/dirk/order20/methods/s36_p19_*.txt`; the earlier 37-stage
+  method of FINDINGS 59 had coefficients up to 9e4, so check the coefficient size first) and the other numerical DIRK entries. **Route:** every existence proof
   at orders 16-31 so far was made by ChatGPT (FINDINGS 83-89, 96, 112, 122, 123, 137-159), from our numerical methods,
   and checked twice by our team; partial ChatGPT work on orders 28-30 is in `cgpt/certify-28-30/`.
 - **Effective order: lower bounds.** Only S_eff(p) >= p is proved (FINDINGS 171). The exact 7-stage systems of
