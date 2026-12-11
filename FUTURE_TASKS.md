@@ -38,7 +38,10 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
 - **Hypothesis H1 of `realization/growth14/NOTES.md`** (unchecked): if F_(k+2) is exhausted at s, then x(s) <= 2 kappa(s).
   For kappa = 2, 3 it would give d_(k+2) >= d_k + 7 from k = 32 and 357 stages at order 100. Part of the second High item;
   listed separately because it is the best-paying next lemma found so far.
-- **Parallel methods:** P(9) and the depth S_dep(8) are open; no structural lower bound on the number of processors
+  Caution (2026-12-11, `realization/checks/relaxed_games_b/CHECK.md`): in the one-end game with reusable nonzero nodes,
+  x <= 2 kappa fails for some states ((x, kappa) = (3,1), (4,1) can be killed, always by reusing a node); with distinct nodes
+  no violation was found. A proof of H1 must therefore use more than the one-end game with repeated nodes.
+- **Parallel methods:** P(9) and the depth S_dep(8) were open (2026-12-11: P(9) <= 3 and S_dep(8) = 11 numerically, FINDINGS 179); no structural lower bound on the number of processors
   (`realization/parallel/NOTES.md`; FINDINGS 168, 169).
 
 ## Low

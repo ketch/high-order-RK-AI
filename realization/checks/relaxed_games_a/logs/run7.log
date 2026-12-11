@@ -1,0 +1,32 @@
+Running as unit: run-r1e48a4e0d84f43acb4a52f573e7e81f6.scope; invocation ID: 3061377ce7a74027a89f0522782fd272
+== s7r2b play 0
+after stage 11: u [0, 0, 0, 0, 0, 1, 4, 7]
+stage 12 at z = 22: cut [6,7], u [0, 0, 0, 0, 0, 1, 3, 6], generic slack at 7 = 1, finishable with order-7 stages: True (3 states)
+exit 0
+== s7r2b play 1
+after stage 11: u [0, 0, 0, 0, 0, 1, 4, 7]
+stage 12 at z = 24: cut [6,7], u [0, 0, 0, 0, 0, 1, 3, 6], generic slack at 7 = 1, finishable with order-7 stages: True (3 states)
+exit 0
+== s7r2b play 2
+after stage 11: u [0, 0, 0, 0, 0, 1, 4, 7]
+stage 12 at z = 8: cut [6,7], u [0, 0, 0, 0, 0, 1, 3, 6], generic slack at 7 = 1, finishable with order-7 stages: True (3 states)
+exit 0
+== h1p_search 5 11 60 50000 15
+prefix 59 stages 13 {'searches': 148, 'exhausted': 146, 'capped': 0, 'counterexamples': 2}
+k 5 q 11 final {'searches': 148, 'exhausted': 146, 'capped': 0, 'counterexamples': 2}
+(x, kappa) of the completed searches: {(1, 0): 9, (1, 1): 19, (1, 2): 47, (2, 0): 7, (2, 1): 51, (3, 0): 15}
+(x, kappa) where U_j could be killed by stages of order >= j+2: {(1, 1): 2}
+exit 0
+== h1p_search 6 11 25 50000 16
+prefix 24 stages 18 {'searches': 232, 'exhausted': 231, 'capped': 0, 'counterexamples': 1}
+k 6 q 11 final {'searches': 232, 'exhausted': 231, 'capped': 0, 'counterexamples': 1}
+(x, kappa) of the completed searches: {(1, 0): 4, (1, 1): 17, (1, 2): 27, (1, 3): 22, (2, 0): 5, (2, 1): 24, (2, 2): 24, (3, 0): 19, (3, 1): 28, (4, 0): 62}
+(x, kappa) where U_j could be killed by stages of order >= j+2: {(1, 1): 1}
+exit 0
+k 5 T 6 q 13 nodes visited 153200 distinct states 71540
+FOUND: nodes [0, 1, 2, 3, 4, 11, 5, 6, 7, 8] orders [5, 1, 2, 2, 3, 4, 4, 5, 5, 5] cuts [(0, 5), (1, 1), (2, 2), (2, 2), (3, 3), (3, 4), (3, 4), (4, 5), (5, 5), (4, 5)] u [0, 0, 0, 0, 0, 2] d so far [0, 0, 1, 3, 4, 6]
+exit 0
+k 5 T 5 q 13 nodes visited 7061726 distinct states 959659
+k 5: no distinct-node play with d_k <= 5 over F_13
+exit 0
+done

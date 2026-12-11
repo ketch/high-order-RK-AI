@@ -1,0 +1,41 @@
+Running as unit: run-r38dd0260bd484253a2d3fed79fb21817.scope; invocation ID: b235d836e3654fe8ade25c36ba275b88
+pattern [(7, 0, False), (1, 1, False), (2, 2, False), (3, 2, False), (3, 3, False), (4, 3, False), (4, 4, False), (5, 4, False), (5, 4, False), (6, 5, True), (6, 5, False), (7, 6, True), (7, 5, False), (7, 6, False), (7, 6, False), (7, 7, False), (7, 7, False), (7, 7, False)]  target d [0, 0, 1, 2, 4, 6, 8, 10]
+gcd of the four minors: total degree 9  factors: [('X', 1), ('Z', 1), ('X - Z', 1), ('9714968411345894402841588306158517571183640598233537520145602*X*Z + 3142994092750120594853695599956273003723996233128611128704671*X + 3142994092750120594853695599956273003723996233128611128704671*Z - 513842220965819650798632466481135512114505324380806584643720', 1), ('54107196971901978327917122987309270520182148325623562119343352462072910311648917207930184362751936986550756585603782019232946467451188070723199909*X**2 + 51906559442420638620939436954611374080735905523236536734468628041610231953770140231354418116702555989277338925356881496191710407227743749952054459*X + 44543072783523060483667862399747292249940564436075017680301367079076214698657929721179365878301389663059209466152649082222656800205819723381566760', 2)]
+  L-condition on the curve: gcd of determinants has degree 11  factor degrees [(1, 1), (1, 2), (2, 4)]
+  factor of degree 1: failed: stage s1+1 with node alpha failed
+  factor of degree 2: failed: cannot finish with stages of order k; after stage s2: L = 5, u = [0, 0, 0, 0, 0, 0, 3, 6], slack at a generic node by level = [None, None, None, None, None, None, 3, 0]; now u = [0, 0, 0, 0, 0, 0, 3, 6]
+  curve factor of bidegree (1,1), x = 116/9, z = -12412508095528331453304861979193015476653552245637642471308564/39835285605202580554596810479792913630717871568732684568801099: failed: cannot finish with stages of order k; after stage s2: L = 5, u = [0, 0, 0, 0, 0, 0, 3, 6], slack at a generic node by level = [None, None, None, None, None, None, 3, 0]; now u = [0, 0, 0, 0, 0, 0, 3, 6]
+  curve factor of bidegree (1,1), x = 58, z = -6268269488225557753472955597620093058754388834382022030352662/19538315929338344688264338529556906625254315549333578872315503: failed: cannot finish with stages of order k; after stage s2: L = 5, u = [0, 0, 0, 0, 0, 0, 3, 6], slack at a generic node by level = [None, None, None, None, None, None, 3, 0]; now u = [0, 0, 0, 0, 0, 0, 3, 6]
+resultant degree 0  factor degrees []
+Traceback (most recent call last):
+  File "~/rk_chk_rg_a/orig/exact.py", line 479, in <module>
+    T, fp = run(pattern, k, seed)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "~/rk_chk_rg_a/orig/exact.py", line 397, in run
+    raise AssertionError('no factor works')
+AssertionError: no factor works
+Command exited with non-zero status 1
+	Command being timed: "~/rk_relaxed/venv/bin/python3 exact.py logs/s7r2b_best.json 0 1 ../ex7_rerun.json"
+	User time (seconds): 45.79
+	System time (seconds): 0.19
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 269584
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 45217
+	Voluntary context switches: 1
+	Involuntary context switches: 63
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1

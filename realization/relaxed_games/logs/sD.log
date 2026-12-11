@@ -1,0 +1,35 @@
+beam run 0 best d [0, 0, 1, 2, 4, 6] stages 12
+beam run 1 best d [0, 0, 1, 2, 4, 6] stages 12
+beam run 2 best d [0, 0, 1, 2, 4, 6] stages 12
+beam run 3 best d [0, 0, 1, 2, 4, 6] stages 12
+k 5 q 37 beam transitions (1498, 101) time 1.1 s
+min d_k over plays 6  best d-sequence [0, 0, 1, 2, 4, 6]
+k 5 q 37 rand transitions (23510, 101) time 17.1 s
+min d_k over plays 6  best d-sequence [0, 0, 1, 2, 4, 6]
+beam run 0 best d [0, 0, 1, 2, 4, 6, 8] stages 15
+beam run 1 best d [0, 0, 1, 2, 4, 6, 8] stages 15
+beam run 2 best d [0, 0, 1, 2, 4, 6, 8] stages 15
+beam run 3 best d [0, 0, 1, 2, 4, 6, 8] stages 15
+k 6 q 37 beam transitions (2236, 117) time 2.0 s
+min d_k over plays 8  best d-sequence [0, 0, 1, 2, 4, 6, 8]
+k 6 q 37 rand transitions (31541, 117) time 28.3 s
+saved 50 plays with d_k = 8 to rD6_best.json
+min d_k over plays 8  best d-sequence [0, 0, 1, 2, 4, 6, 8]
+beam run 0 best d [0, 0, 1, 2, 4, 6, 8, 11] stages 19
+beam run 1 best d [0, 0, 1, 2, 4, 6, 8, 11] stages 19
+beam run 2 best d [0, 0, 1, 2, 4, 6, 8, 11] stages 19
+beam run 3 best d [0, 0, 1, 2, 4, 6, 8, 11] stages 19
+k 7 q 37 beam transitions (3096, 133) time 3.2 s
+min d_k over plays 11  best d-sequence [0, 0, 1, 2, 4, 6, 8, 11]
+k 7 q 37 rand transitions (40888, 133) time 45.3 s
+saved 1 plays with d_k = 10 to rD7_best.json
+min d_k over plays 10  best d-sequence [0, 0, 1, 2, 4, 6, 8, 10]
+beam run 0 best d [0, 0, 1, 2, 4, 6, 8, 11, 14] stages 23
+beam run 1 best d [0, 0, 1, 2, 4, 6, 8, 11, 14] stages 23
+beam run 2 best d [0, 0, 1, 2, 4, 6, 8, 11, 14] stages 23
+beam run 3 best d [0, 0, 1, 2, 4, 6, 8, 11, 14] stages 23
+k 8 q 37 beam transitions (4082, 149) time 5.1 s
+min d_k over plays 14  best d-sequence [0, 0, 1, 2, 4, 6, 8, 11, 14]
+k 8 q 37 rand transitions (51901, 149) time 69.0 s
+saved 23 plays with d_k = 14 to rD8_best.json
+min d_k over plays 14  best d-sequence [0, 0, 1, 2, 4, 6, 8, 11, 14]

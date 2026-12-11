@@ -1,0 +1,45 @@
+Running as unit: run-r44031d359f30415480134cd9155d6293.scope; invocation ID: 1b43b220b61d401f83b76be6a20142dd
+u after stage 10: [0, 0, 0, 0, 0, 2, 5, 7]
+functional of stage 11 on U_6 (polynomial in X): degrees [2, 2, 2, 2, 2]  common factor of its entries: 1
+det of the 4x4 matrix [J u; (t-X) u] on U_6 coords: not square (4, 5)
+G: total degree 9
+  factor: deg_X 1, deg_Z 0, multiplicity 1, total degree 1
+  factor: deg_X 0, deg_Z 1, multiplicity 1, total degree 1
+  factor: deg_X 1, deg_Z 1, multiplicity 1, total degree 1
+  factor: deg_X 1, deg_Z 1, multiplicity 1, total degree 2
+  factor: deg_X 2, deg_Z 0, multiplicity 2, total degree 2
+
+factor in X only: X  discriminant sign/roots: [0]
+  at x = alpha: alpha in used nodes: True ; slack at level 6: 1 ; slack at level 5: 2 ; generic slack at level 6 (x = 7919/13): 1
+  functional n(alpha) == 0: False
+  functionals killing W_alpha(6) + U_4: dimension 3
+  n[pidx](alpha) == 0 (the basis Bp of U_6 after stage 11 degenerates there): False
+
+factor in X only: 54107196971901978327917122987309270520182148325623562119343352462072910311648917207930184362751936986550756585603782019232946467451188070723199909*X**2 + 51906559442420638620939436954611374080735905523236536734468628041610231953770140231354418116702555989277338925356881496191710407227743749952054459*X + 44543072783523060483667862399747292249940564436075017680301367079076214698657929721179365878301389663059209466152649082222656800205819723381566760  discriminant sign/roots: [-0.479664095974 - 0.770168709148*I, -0.479664095974 + 0.770168709148*I]
+  at x = alpha: alpha in used nodes: False ; slack at level 6: 1 ; slack at level 5: 2 ; generic slack at level 6 (x = 7919/13): 1
+  functional n(alpha) == 0: False
+  functionals killing W_alpha(6) + U_4: dimension 3
+  n[pidx](alpha) == 0 (the basis Bp of U_6 after stage 11 degenerates there): True
+exit 0
+k 4 T 3 q 7 nodes visited 422 distinct states 212
+k 4: no distinct-node play with d_k <= 3 over F_7
+exit 0
+k 4 T 3 q 11 nodes visited 2342 distinct states 1106
+k 4: no distinct-node play with d_k <= 3 over F_11
+exit 0
+k 4 T 3 q 13 nodes visited 4226 distinct states 1971
+k 4: no distinct-node play with d_k <= 3 over F_13
+exit 0
+k 4 T 4 q 7 nodes visited 18 distinct states 17
+FOUND: nodes [0, 1, 2, 3, 4, 5, 6] orders [4, 1, 2, 2, 3, 4, 4] cuts [(0, 4), (1, 1), (2, 2), (2, 2), (3, 3), (3, 4), (3, 4)] u [0, 0, 0, 0, 2] d so far [0, 0, 1, 3, 4]
+exit 0
+k 5 T 6 q 7 nodes visited 131765 distinct states 7090
+k 5: no distinct-node play with d_k <= 6 over F_7
+exit 0
+k 5 T 5 q 7 nodes visited 23906 distinct states 3763
+k 5: no distinct-node play with d_k <= 5 over F_7
+exit 0
+k 5 T 5 q 11 nodes visited 1726367 distinct states 237653
+k 5: no distinct-node play with d_k <= 5 over F_11
+exit 0
+done

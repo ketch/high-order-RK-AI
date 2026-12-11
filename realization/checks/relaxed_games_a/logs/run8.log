@@ -1,0 +1,24 @@
+Running as unit: run-r4c22621437a146358bc0421cccb1e0b0.scope; invocation ID: 242fbae69ff24fc48ea98b9075086d31
+u after stage 10: [0, 0, 0, 0, 0, 2, 5, 7]
+functional of stage 11 on U_6 (polynomial in X): degrees [2, 2, 2, 2, 2]  common factor of its entries: 1
+det of the 4x4 matrix [J u; (t-X) u] on U_6 coords: not square (4, 5)
+curve factor: bidegree (1, 1)
+L-condition gcd degree 11
+ factor of degree 1, multiplicity 1, roots [0]
+   x11 = alpha: used node True; c1(alpha) = 0: False; slack at level 6: 1; dim of functionals killing W_alpha(6): 3; some of them cut U_5: True; n[pidx](alpha) = 0: False; n(alpha) = 0: False
+ factor of degree 1, multiplicity 2, roots [-0.32352077]
+   x11 = alpha: used node False; c1(alpha) = 0: True; slack at level 6: 1; dim of functionals killing W_alpha(6): 3; some of them cut U_5: True; n[pidx](alpha) = 0: False; n(alpha) = 0: False
+ factor of degree 2, multiplicity 4, roots [-0.4796641 - 0.77016871*I, -0.4796641 + 0.77016871*I]
+   x11 = alpha: used node False; c1(alpha) = 0: False; slack at level 6: 1; dim of functionals killing W_alpha(6): 3; some of them cut U_5: True; n[pidx](alpha) = 0: True; n(alpha) = 0: False
+exit 0
+20 {'prefix failed': 9, 'prefixes': 11, 'stage 12 cuts [5,7], u [0, 0, 0, 0, 0, 0, 3, 6]: finishable False': 6}
+40 {'prefix failed': 11, 'prefixes': 29, 'stage 12 cuts [5,7], u [0, 0, 0, 0, 0, 0, 3, 6]: finishable False': 20}
+60 {'prefix failed': 15, 'prefixes': 45, 'stage 12 cuts [5,7], u [0, 0, 0, 0, 0, 0, 3, 6]: finishable False': 29, 'stage 12 cuts [6,7], u [0, 0, 0, 0, 0, 1, 3, 6]: finishable True': 1}
+80 {'prefix failed': 22, 'prefixes': 58, 'stage 12 cuts [5,7], u [0, 0, 0, 0, 0, 0, 3, 6]: finishable False': 36, 'stage 12 cuts [6,7], u [0, 0, 0, 0, 0, 1, 3, 6]: finishable True': 1}
+100 {'prefix failed': 32, 'prefixes': 68, 'stage 12 cuts [5,7], u [0, 0, 0, 0, 0, 0, 3, 6]: finishable False': 40, 'stage 12 cuts [6,7], u [0, 0, 0, 0, 0, 1, 3, 6]: finishable True': 2}
+140 {'prefix failed': 45, 'prefixes': 95, 'stage 12 cuts [5,7], u [0, 0, 0, 0, 0, 0, 3, 6]: finishable False': 55, 'stage 12 cuts [6,7], u [0, 0, 0, 0, 0, 1, 3, 6]: finishable True': 3}
+180 {'prefix failed': 62, 'prefixes': 118, 'stage 12 cuts [5,7], u [0, 0, 0, 0, 0, 0, 3, 6]: finishable False': 68, 'stage 12 cuts [6,7], u [0, 0, 0, 0, 0, 1, 3, 6]: finishable True': 4}
+200 {'prefix failed': 67, 'prefixes': 133, 'stage 12 cuts [5,7], u [0, 0, 0, 0, 0, 0, 3, 6]: finishable False': 77, 'stage 12 cuts [6,7], u [0, 0, 0, 0, 0, 1, 3, 6]: finishable True': 4}
+final {'prefix failed': 67, 'prefixes': 133, 'stage 12 cuts [5,7], u [0, 0, 0, 0, 0, 0, 3, 6]: finishable False': 77, 'stage 12 cuts [6,7], u [0, 0, 0, 0, 0, 1, 3, 6]: finishable True': 4}
+exit 0
+done

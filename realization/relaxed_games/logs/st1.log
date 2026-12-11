@@ -1,0 +1,21 @@
+patterns 72 ; patterns with max slack above a0: 20
+  (u_{j-2},u_{j-1},u_j) = (np.int64(0), np.int64(2), np.int64(4)) count 1972 max generic slack 1 max special slack 1 a0 0
+  (u_{j-2},u_{j-1},u_j) = (np.int64(0), np.int64(2), np.int64(5)) count 4296 max generic slack 1 max special slack 2 a0 1
+  (u_{j-2},u_{j-1},u_j) = (np.int64(0), np.int64(2), np.int64(6)) count 3438 max generic slack 3 max special slack 3 a0 2
+  (u_{j-2},u_{j-1},u_j) = (np.int64(0), np.int64(3), np.int64(5)) count 2360 max generic slack 1 max special slack 1 a0 0
+  (u_{j-2},u_{j-1},u_j) = (np.int64(0), np.int64(3), np.int64(6)) count 3380 max generic slack 1 max special slack 2 a0 0
+  (u_{j-2},u_{j-1},u_j) = (np.int64(0), np.int64(3), np.int64(7)) count 2056 max generic slack 2 max special slack 2 a0 1
+  (u_{j-2},u_{j-1},u_j) = (np.int64(0), np.int64(4), np.int64(6)) count 542 max generic slack 0 max special slack 1 a0 0
+  (u_{j-2},u_{j-1},u_j) = (np.int64(0), np.int64(4), np.int64(7)) count 934 max generic slack 1 max special slack 1 a0 0
+  (u_{j-2},u_{j-1},u_j) = (np.int64(0), np.int64(4), np.int64(8)) count 651 max generic slack 0 max special slack 2 a0 0
+  (u_{j-2},u_{j-1},u_j) = (np.int64(1), np.int64(3), np.int64(5)) count 332 max generic slack 1 max special slack 1 a0 0
+  (u_{j-2},u_{j-1},u_j) = (np.int64(1), np.int64(3), np.int64(6)) count 173 max generic slack 1 max special slack 2 a0 1
+  (u_{j-2},u_{j-1},u_j) = (np.int64(1), np.int64(4), np.int64(6)) count 2196 max generic slack 1 max special slack 1 a0 0
+  (u_{j-2},u_{j-1},u_j) = (np.int64(1), np.int64(4), np.int64(7)) count 1312 max generic slack 2 max special slack 2 a0 0
+  (u_{j-2},u_{j-1},u_j) = (np.int64(1), np.int64(4), np.int64(8)) count 23 max generic slack 1 max special slack 2 a0 1
+  (u_{j-2},u_{j-1},u_j) = (np.int64(1), np.int64(5), np.int64(7)) count 1162 max generic slack 1 max special slack 1 a0 0
+  (u_{j-2},u_{j-1},u_j) = (np.int64(1), np.int64(5), np.int64(8)) count 758 max generic slack 0 max special slack 1 a0 0
+  (u_{j-2},u_{j-1},u_j) = (np.int64(2), np.int64(4), np.int64(6)) count 54 max generic slack 1 max special slack 1 a0 0
+  (u_{j-2},u_{j-1},u_j) = (np.int64(2), np.int64(4), np.int64(7)) count 4 max generic slack 2 max special slack 2 a0 1
+  (u_{j-2},u_{j-1},u_j) = (np.int64(2), np.int64(5), np.int64(7)) count 1154 max generic slack 1 max special slack 1 a0 0
+  (u_{j-2},u_{j-1},u_j) = (np.int64(3), np.int64(5), np.int64(7)) count 16 max generic slack 1 max special slack 1 a0 0

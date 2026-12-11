@@ -1,0 +1,37 @@
+Running as unit: run-r3bfa4456bcc242369eca6c1eb0197d5a.scope; invocation ID: afb50516f1d049a6bddfe44b0cb53c03
+nodes of stages 1..10: ['0', '-37/7', '-32/7', '51/2', '-58/7', '3', '2', '-17', '-3125275395475437158619259997663820055030392601253410901647991/9823347517992450285422750223398389054070674951100041352169901', '29']
+u after stage 10: [0, 0, 0, 0, 0, 2, 5, 7]
+functional of stage 11 on U_6 (polynomial in X): degrees [2, 2, 2, 2, 2]  common factor of its entries: 1
+det of the 4x4 matrix [J u; (t-X) u] on U_6 coords: not square (4, 5)
+G: total degree 9
+  factor: deg_X 1, deg_Z 0, multiplicity 1, total degree 1
+  factor: deg_X 0, deg_Z 1, multiplicity 1, total degree 1
+  factor: deg_X 1, deg_Z 1, multiplicity 1, total degree 1
+  factor: deg_X 1, deg_Z 1, multiplicity 1, total degree 2
+  factor: deg_X 2, deg_Z 0, multiplicity 2, total degree 2
+
+factor in X only: X  discriminant sign/roots: [0]
+  at x = alpha: alpha in used nodes: True ; slack at level 6: 1 ; slack at level 5: 2 ; generic slack at level 6 (x = 7919/13): 1
+Traceback (most recent call last):
+  File "~/rk_chk_rg_a/orig/analyze_G.py", line 126, in <module>
+    nv = [sum((K.convert(QQ(c)) * al ** i for i, c in enumerate(reversed(e.all_coeffs()))), K.zero) for e in n]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/rk_chk_rg_a/orig/analyze_G.py", line 126, in <genexpr>
+    nv = [sum((K.convert(QQ(c)) * al ** i for i, c in enumerate(reversed(e.all_coeffs()))), K.zero) for e in n]
+                         ^^^^^
+  File "~/rk_relaxed/venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 381, in __call__
+    return self.new(*args)
+           ^^^^^^^^^^^^^^^
+  File "~/rk_relaxed/venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 372, in new
+    return self.dtype(*args)
+           ^^^^^^^^^^^^^^^^^
+  File "flint/types/fmpq.pyx", line 90, in flint.types.fmpq.fmpq.__init__
+TypeError: cannot create fmpq from object of type <class 'sympy.core.numbers.Integer'>
+exit 1
+q 7 nodes visited 262 distinct states 202
+no distinct-node play with d_4 <= 3 over F_7
+exit 0
+q 11 nodes visited 1478 distinct states 1070
+no distinct-node play with d_4 <= 3 over F_11
+exit 0
+done

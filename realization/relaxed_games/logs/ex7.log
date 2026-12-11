@@ -1,0 +1,15 @@
+pattern [(7, 0, False), (1, 1, False), (2, 2, False), (3, 2, False), (3, 3, False), (4, 3, False), (4, 4, False), (5, 4, False), (5, 4, False), (6, 5, True), (6, 5, False), (7, 6, True), (7, 5, False), (7, 6, False), (7, 6, False), (7, 7, False), (7, 7, False), (7, 7, False)]  target d [0, 0, 1, 2, 4, 6, 8, 10]
+gcd of the four minors: total degree 9  factors: [('X', 1), ('Z', 1), ('X - Z', 1), ('9714968411345894402841588306158517571183640598233537520145602*X*Z + 3142994092750120594853695599956273003723996233128611128704671*X + 3142994092750120594853695599956273003723996233128611128704671*Z - 513842220965819650798632466481135512114505324380806584643720', 1), ('54107196971901978327917122987309270520182148325623562119343352462072910311648917207930184362751936986550756585603782019232946467451188070723199909*X**2 + 5190655944242063862093943695461137408073590552323653673446862804161023195377014023135441811
+  L-condition on the curve: gcd of determinants has degree 11  factor degrees [(1, 1), (1, 2), (2, 4)]
+  factor of degree 1: failed: stage s1+1 with node alpha failed
+  factor of degree 2: failed: cannot finish with stages of order k; after stage s2: L = 5, u = [0, 0, 0, 0, 0, 0, 3, 6], slack at a generic node by level = [None, None, None, None, None, None, 3, 0]; now u = [0, 0, 0, 0, 0, 0, 3, 6]
+  curve factor of bidegree (1,1), x = 116/9, z = -12412508095528331453304861979193015476653552245637642471308564/39835285605202580554596810479792913630717871568732684568801099: failed: cannot finish with stages of order k; after stage s2: L = 5, u = [0, 0, 0, 0, 0, 0, 3, 6], slack at a generic node by level = [None, None, None, None, None, None, 3, 0]; now u = [0, 0, 0, 0, 0, 0, 3, 6]
+  curve factor of bidegree (1,1), x = 58, z = -6268269488225557753472955597620093058754388834382022030352662/19538315929338344688264338529556906625254315549333578872315503: failed: cannot finish with stages of order k; after stage s2: L = 5, u = [0, 0, 0, 0, 0, 0, 3, 6], slack at a generic node by level = [None, None, None, None, None, None, 3, 0]; now u = [0, 0, 0, 0, 0, 0, 3, 6]
+resultant degree 0  factor degrees []
+Traceback (most recent call last):
+  File "~/rk_relaxed/exact.py", line 479, in <module>
+    T, fp = run(pattern, k, seed)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "~/rk_relaxed/exact.py", line 397, in run
+    raise AssertionError('no factor works')
+AssertionError: no factor works

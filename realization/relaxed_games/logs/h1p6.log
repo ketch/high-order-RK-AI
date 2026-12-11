@@ -1,0 +1,108 @@
+none (checked rules only)                N(2, 2)=8 N(2, 3)=13 N(2, 4)=18 N(3, 2)=21 N(3, 3)=28 N(4, 2)=36  max over g+h<=6: 36
+H1: x <= 2 kappa for kappa = 2, 3        N(2, 2)=8 N(2, 3)=12 N(2, 4)=16 N(3, 2)=18 N(3, 3)=24 N(4, 2)=31  max over g+h<=6: 31
+x <= kappa for kappa = 1, 2, 3           N(2, 2)=8 N(2, 3)=10 N(2, 4)=15 N(3, 2)=17 N(3, 3)=23 N(4, 2)=30  max over g+h<=6: 30
+x <= kappa for kappa = 2, 3              N(2, 2)=8 N(2, 3)=10 N(2, 4)=15 N(3, 2)=17 N(3, 3)=23 N(4, 2)=30  max over g+h<=6: 30
+prefix 0 stages 13 {'searches': 10, 'exhausted': 10, 'capped': 0, 'counterexamples': 0}
+prefix 1 stages 13 {'searches': 14, 'exhausted': 14, 'capped': 0, 'counterexamples': 0}
+prefix 2 stages 13 {'searches': 18, 'exhausted': 18, 'capped': 0, 'counterexamples': 0}
+COUNTEREXAMPLE candidate: prefix [(1, 1), (10, 2), (2, 3), (10, 3), (3, 4)] j 3 u [0, 0, 0, 1, 3, 5] continuation (x, H): [(4, 5)]
+prefix 3 stages 13 {'searches': 23, 'exhausted': 22, 'capped': 0, 'counterexamples': 1}
+prefix 4 stages 12 {'searches': 25, 'exhausted': 24, 'capped': 0, 'counterexamples': 1}
+prefix 5 stages 13 {'searches': 27, 'exhausted': 26, 'capped': 0, 'counterexamples': 1}
+prefix 6 stages 12 {'searches': 31, 'exhausted': 30, 'capped': 0, 'counterexamples': 1}
+prefix 7 stages 13 {'searches': 37, 'exhausted': 36, 'capped': 0, 'counterexamples': 1}
+prefix 8 stages 13 {'searches': 41, 'exhausted': 40, 'capped': 0, 'counterexamples': 1}
+prefix 9 stages 12 {'searches': 45, 'exhausted': 44, 'capped': 0, 'counterexamples': 1}
+prefix 10 stages 12 {'searches': 49, 'exhausted': 48, 'capped': 0, 'counterexamples': 1}
+prefix 11 stages 13 {'searches': 52, 'exhausted': 51, 'capped': 0, 'counterexamples': 1}
+prefix 12 stages 14 {'searches': 58, 'exhausted': 57, 'capped': 0, 'counterexamples': 1}
+prefix 13 stages 12 {'searches': 60, 'exhausted': 59, 'capped': 0, 'counterexamples': 1}
+prefix 14 stages 12 {'searches': 62, 'exhausted': 61, 'capped': 0, 'counterexamples': 1}
+prefix 15 stages 13 {'searches': 66, 'exhausted': 65, 'capped': 0, 'counterexamples': 1}
+prefix 16 stages 13 {'searches': 68, 'exhausted': 67, 'capped': 0, 'counterexamples': 1}
+prefix 17 stages 12 {'searches': 70, 'exhausted': 69, 'capped': 0, 'counterexamples': 1}
+prefix 18 stages 13 {'searches': 72, 'exhausted': 71, 'capped': 0, 'counterexamples': 1}
+prefix 19 stages 14 {'searches': 74, 'exhausted': 73, 'capped': 0, 'counterexamples': 1}
+prefix 20 stages 13 {'searches': 76, 'exhausted': 75, 'capped': 0, 'counterexamples': 1}
+prefix 21 stages 12 {'searches': 78, 'exhausted': 77, 'capped': 0, 'counterexamples': 1}
+prefix 22 stages 12 {'searches': 80, 'exhausted': 79, 'capped': 0, 'counterexamples': 1}
+prefix 23 stages 14 {'searches': 84, 'exhausted': 83, 'capped': 0, 'counterexamples': 1}
+prefix 24 stages 12 {'searches': 86, 'exhausted': 85, 'capped': 0, 'counterexamples': 1}
+prefix 25 stages 12 {'searches': 88, 'exhausted': 87, 'capped': 0, 'counterexamples': 1}
+prefix 26 stages 12 {'searches': 90, 'exhausted': 89, 'capped': 0, 'counterexamples': 1}
+prefix 27 stages 13 {'searches': 91, 'exhausted': 90, 'capped': 0, 'counterexamples': 1}
+prefix 28 stages 13 {'searches': 93, 'exhausted': 92, 'capped': 0, 'counterexamples': 1}
+prefix 29 stages 14 {'searches': 95, 'exhausted': 94, 'capped': 0, 'counterexamples': 1}
+prefix 30 stages 13 {'searches': 97, 'exhausted': 96, 'capped': 0, 'counterexamples': 1}
+prefix 31 stages 13 {'searches': 99, 'exhausted': 98, 'capped': 0, 'counterexamples': 1}
+prefix 32 stages 13 {'searches': 103, 'exhausted': 102, 'capped': 0, 'counterexamples': 1}
+prefix 33 stages 13 {'searches': 105, 'exhausted': 104, 'capped': 0, 'counterexamples': 1}
+prefix 34 stages 13 {'searches': 106, 'exhausted': 105, 'capped': 0, 'counterexamples': 1}
+prefix 35 stages 13 {'searches': 106, 'exhausted': 105, 'capped': 0, 'counterexamples': 1}
+prefix 36 stages 13 {'searches': 107, 'exhausted': 106, 'capped': 0, 'counterexamples': 1}
+prefix 37 stages 13 {'searches': 108, 'exhausted': 107, 'capped': 0, 'counterexamples': 1}
+prefix 38 stages 12 {'searches': 109, 'exhausted': 108, 'capped': 0, 'counterexamples': 1}
+prefix 39 stages 12 {'searches': 109, 'exhausted': 108, 'capped': 0, 'counterexamples': 1}
+prefix 40 stages 13 {'searches': 111, 'exhausted': 110, 'capped': 0, 'counterexamples': 1}
+prefix 41 stages 14 {'searches': 113, 'exhausted': 112, 'capped': 0, 'counterexamples': 1}
+COUNTEREXAMPLE candidate: prefix [(4, 1), (6, 2), (9, 2), (3, 3), (1, 3), (7, 4)] j 3 u [0, 0, 0, 1, 3, 5] continuation (x, H): [(2, 5)]
+prefix 42 stages 13 {'searches': 116, 'exhausted': 114, 'capped': 0, 'counterexamples': 2}
+prefix 43 stages 13 {'searches': 117, 'exhausted': 115, 'capped': 0, 'counterexamples': 2}
+prefix 44 stages 12 {'searches': 118, 'exhausted': 116, 'capped': 0, 'counterexamples': 2}
+prefix 45 stages 13 {'searches': 119, 'exhausted': 117, 'capped': 0, 'counterexamples': 2}
+prefix 46 stages 13 {'searches': 122, 'exhausted': 120, 'capped': 0, 'counterexamples': 2}
+prefix 47 stages 14 {'searches': 124, 'exhausted': 122, 'capped': 0, 'counterexamples': 2}
+prefix 48 stages 13 {'searches': 126, 'exhausted': 124, 'capped': 0, 'counterexamples': 2}
+prefix 49 stages 13 {'searches': 128, 'exhausted': 126, 'capped': 0, 'counterexamples': 2}
+prefix 50 stages 12 {'searches': 130, 'exhausted': 128, 'capped': 0, 'counterexamples': 2}
+prefix 51 stages 12 {'searches': 131, 'exhausted': 129, 'capped': 0, 'counterexamples': 2}
+prefix 52 stages 12 {'searches': 132, 'exhausted': 130, 'capped': 0, 'counterexamples': 2}
+prefix 53 stages 13 {'searches': 133, 'exhausted': 131, 'capped': 0, 'counterexamples': 2}
+COUNTEREXAMPLE candidate: prefix [(8, 1), (10, 2), (8, 2), (9, 3), (10, 3), (8, 4)] j 3 u [0, 0, 0, 1, 3, 5] continuation (x, H): [(9, 5)]
+prefix 54 stages 13 {'searches': 135, 'exhausted': 132, 'capped': 0, 'counterexamples': 3}
+prefix 55 stages 12 {'searches': 136, 'exhausted': 133, 'capped': 0, 'counterexamples': 3}
+prefix 56 stages 13 {'searches': 138, 'exhausted': 135, 'capped': 0, 'counterexamples': 3}
+prefix 57 stages 12 {'searches': 140, 'exhausted': 137, 'capped': 0, 'counterexamples': 3}
+prefix 58 stages 14 {'searches': 142, 'exhausted': 139, 'capped': 0, 'counterexamples': 3}
+prefix 59 stages 13 {'searches': 144, 'exhausted': 141, 'capped': 0, 'counterexamples': 3}
+k 5 q 11 final {'searches': 144, 'exhausted': 141, 'capped': 0, 'counterexamples': 3}
+prefix 0 stages 17 {'searches': 17, 'exhausted': 17, 'capped': 0, 'counterexamples': 0}
+COUNTEREXAMPLE candidate: prefix [(7, 1), (5, 2), (3, 2), (7, 3), (1, 3), (9, 4)] j 3 u [0, 0, 0, 1, 3, 5, 6] continuation (x, H): [(8, 5)]
+prefix 1 stages 17 {'searches': 30, 'exhausted': 29, 'capped': 0, 'counterexamples': 1}
+COUNTEREXAMPLE candidate: prefix [(3, 1), (3, 2), (1, 3), (7, 4), (5, 5), (9, 2), (6, 3), (9, 4), (9, 4), (1, 5)] j 4 u [0, 0, 0, 0, 1, 3, 6] continuation (x, H): [(7, 6)]
+prefix 2 stages 17 {'searches': 49, 'exhausted': 47, 'capped': 0, 'counterexamples': 2}
+prefix 3 stages 16 {'searches': 59, 'exhausted': 57, 'capped': 0, 'counterexamples': 2}
+prefix 4 stages 18 {'searches': 69, 'exhausted': 67, 'capped': 0, 'counterexamples': 2}
+COUNTEREXAMPLE candidate: prefix [(1, 1), (6, 2), (8, 3), (9, 3), (9, 4)] j 3 u [0, 0, 0, 1, 3, 5, 6] continuation (x, H): [(1, 5)]
+prefix 5 stages 15 {'searches': 80, 'exhausted': 77, 'capped': 0, 'counterexamples': 3}
+prefix 6 stages 19 {'searches': 91, 'exhausted': 88, 'capped': 0, 'counterexamples': 3}
+prefix 7 stages 18 {'searches': 98, 'exhausted': 95, 'capped': 0, 'counterexamples': 3}
+prefix 8 stages 16 {'searches': 108, 'exhausted': 105, 'capped': 0, 'counterexamples': 3}
+prefix 9 stages 16 {'searches': 115, 'exhausted': 112, 'capped': 0, 'counterexamples': 3}
+prefix 10 stages 16 {'searches': 122, 'exhausted': 119, 'capped': 0, 'counterexamples': 3}
+prefix 11 stages 17 {'searches': 132, 'exhausted': 129, 'capped': 0, 'counterexamples': 3}
+prefix 12 stages 18 {'searches': 145, 'exhausted': 142, 'capped': 0, 'counterexamples': 3}
+prefix 13 stages 17 {'searches': 155, 'exhausted': 152, 'capped': 0, 'counterexamples': 3}
+prefix 14 stages 16 {'searches': 165, 'exhausted': 162, 'capped': 0, 'counterexamples': 3}
+prefix 15 stages 17 {'searches': 172, 'exhausted': 169, 'capped': 0, 'counterexamples': 3}
+prefix 16 stages 19 {'searches': 181, 'exhausted': 178, 'capped': 0, 'counterexamples': 3}
+prefix 17 stages 16 {'searches': 188, 'exhausted': 185, 'capped': 0, 'counterexamples': 3}
+prefix 18 stages 18 {'searches': 196, 'exhausted': 193, 'capped': 0, 'counterexamples': 3}
+prefix 19 stages 16 {'searches': 206, 'exhausted': 203, 'capped': 0, 'counterexamples': 3}
+prefix 20 stages 16 {'searches': 213, 'exhausted': 210, 'capped': 0, 'counterexamples': 3}
+prefix 21 stages 17 {'searches': 220, 'exhausted': 217, 'capped': 0, 'counterexamples': 3}
+prefix 22 stages 17 {'searches': 226, 'exhausted': 223, 'capped': 0, 'counterexamples': 3}
+prefix 23 stages 17 {'searches': 233, 'exhausted': 230, 'capped': 0, 'counterexamples': 3}
+prefix 24 stages 17 {'searches': 240, 'exhausted': 237, 'capped': 0, 'counterexamples': 3}
+k 6 q 11 final {'searches': 240, 'exhausted': 237, 'capped': 0, 'counterexamples': 3}
+prefix 0 stages 22 {'searches': 29, 'exhausted': 29, 'capped': 0, 'counterexamples': 0}
+prefix 1 stages 21 {'searches': 49, 'exhausted': 49, 'capped': 0, 'counterexamples': 0}
+prefix 2 stages 22 {'searches': 71, 'exhausted': 71, 'capped': 0, 'counterexamples': 0}
+prefix 3 stages 22 {'searches': 94, 'exhausted': 94, 'capped': 0, 'counterexamples': 0}
+prefix 4 stages 23 {'searches': 121, 'exhausted': 121, 'capped': 0, 'counterexamples': 0}
+prefix 5 stages 22 {'searches': 133, 'exhausted': 133, 'capped': 0, 'counterexamples': 0}
+prefix 6 stages 23 {'searches': 146, 'exhausted': 146, 'capped': 0, 'counterexamples': 0}
+prefix 7 stages 21 {'searches': 166, 'exhausted': 166, 'capped': 0, 'counterexamples': 0}
+prefix 8 stages 25 {'searches': 187, 'exhausted': 187, 'capped': 0, 'counterexamples': 0}
+prefix 9 stages 22 {'searches': 203, 'exhausted': 203, 'capped': 0, 'counterexamples': 0}
+k 7 q 11 final {'searches': 203, 'exhausted': 203, 'capped': 0, 'counterexamples': 0}
