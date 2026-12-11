@@ -1,6 +1,9 @@
 # DIRK methods of order 21 with 43 stages, all rooted trees (found, numerical); order 22 with 47 stages: first steps
 
 Date: 2026-12-08. Continues `../order21/NOTES.md` (N21). No existence certificate, not peer reviewed, not formalized.
+
+**Update 2026-12-11:** a DIRK method of order 22 with 47 stages was found later (`../order22b/`, FINDINGS 139; numerical). The jobs described below as "in work" and "running" are the state of 2026-12-08.
+
 Labels: [P] proved by hand; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] count or conjecture. Notation: `../order18/NOTES.md`, Section 0, `../order20/NOTES.md` (N20), `../order20c/NOTES.md` (N20c) and N21. Primes: stages counted from the end.
 
 ## 1. Result [N]

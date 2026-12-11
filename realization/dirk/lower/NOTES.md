@@ -3,6 +3,8 @@
 2026-12-08. Proofs by hand by one agent. **Checked independently (`../../checks/dirk_lower/CHECK.md`: no error found); not peer reviewed, not formalized.** Labels: [P] proved here; [C] computed exactly; [Q] quoted, not checked here; [O] open.
 Only the caterpillar conditions (order conditions for y' = M(t)y) are used, over any field K of characteristic 0. *DIRK*: A lower triangular, any diagonal.
 
+**Update 2026-12-11:** the open question "[O] p = 14: 20 or 21; p = 15: 23 or 24" (end of the note) is answered: 20 (FINDINGS 70) and 23 (FINDINGS 75). Theorem 11 is improved from order 26 on (FINDINGS 157, 165; `../lower3/`): 51, 55, 57, 60, 63, 66, 69, 72 at orders 26-33 and 75, 78, 81, 84, 87, 90, 93 at orders 34-40; all values in `../lower3/dirk_bounds.txt`.
+
 ## 0. Results
 
 | | statement | status |

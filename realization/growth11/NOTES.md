@@ -2,6 +2,8 @@
 
 Date: 2026-12-08. One AI agent. Not peer reviewed, not formalized.
 
+**Update 2026-12-11:** the bounds 141 at order 50 and 340 at order 100 were raised to 143 and 349 (FINDINGS 173, `../growth13/`). The open question (b), d_10 >= 17, is proved in `../growth12/NOTES.md`, Theorem 1 (FINDINGS 163).
+
 **Checked twice, separately:** `../checks/growth11a/CHECK.md` (line by line) and `../checks/growth11b/CHECK.md` (from the statements, with own proofs of Lemmas 1 to 3 and searches for counterexamples). The theorem and the bounds are correct. Both checkers found that 5.3 (D = k-2, N = 8) uses (5.2) outside the range for which it is stated; both closed this in the same way, and the first one also by a shorter proof of 5.1 and 5.3 (its Section 3: the functionals that kill the plane are the iterated integrals up to X, so xi = X and be = -2). Smaller omissions are closed there too. The places are marked **[corrected]** below. Section 8 was not checked.
 
 **Status.** d_k = dim F_k.

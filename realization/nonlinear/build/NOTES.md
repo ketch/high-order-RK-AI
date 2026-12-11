@@ -1,6 +1,9 @@
 # Explicit Runge-Kutta methods of classical order p with about (2/3) p^{3/2} stages
 
 Date: 2026-12-08. Status: **Sections 1 to 3 checked independently in `../../checks/nonlinear/CHECK.md` (no error found); a shorter version of the proof is `../PROOF.md`.** Section 4 (Lemmas C, D) and the search were not checked. Stage counts: the supervisor verified the files in `methods/` (orders 10 to 14, all rooted trees, own program, modulo two primes) and, with the checker's independent series test, the methods of the table at p = 8, 10, 12, 14 to 20, 24, 30. Not peer reviewed, not formalized.
+
+(Note 2026-12-11: the stage counts in this file are those of this construction; the best known methods at moderate orders have far fewer stages, for example 47 at order 20: `../../../README.md`.)
+
 Labels: [P] proved here; [X] computed exactly modulo P = 2147483579 (see "What [X] means" in Section 6); [Q-exact] computed over the rational numbers; [N] numerical; [Q] quoted; [C] conjecture or open.
 
 **Sources.** The idea of linearizing about a dense predictor, the lift and the adjoint endpoint correction are from M. Moenius, doi:10.5281/zenodo.24887326 ([M], Section 4 and Lemma "endpoint correction"). Applying the linear tableau directly to the nonlinear correction, so that no interpolant of h f(Y) is needed, is from the note in `cgpt/` (`nonlinear-asymptotic-exponent.md`, below [G]). The pipeline, its ordinary form and the joining are from `../../quadratic/` (LOWER = `lower/NOTES.md`, CONSTRUCT = `construct/NOTES.md`, ORDINARY = `construct/ORDINARY.md`).

@@ -4,6 +4,8 @@
 **Together they are contradictory (NOTES.md, Theorem 1), so a converged solution would refute the proof; please report it at once.**
 Conditions 1-4 are the ones to impose in a search meant as an independent test. Notation as in `realization/PLAN.md`; J = integration from 0.
 
+**Update 2026-12-11:** the numerical search for which this list was written was stopped at the user's request and is not used (`../PLAN.md`, Phase 1); kept as a record. Theorem 1 of `NOTES.md` was checked independently (FINDINGS 41).
+
 1. **Lead (a), confirmed.** b_14 != 0, c_14 = 1, bA = b(I-C) (D(1)) at all stages; dim F_5 = 5, dim V_3 = 3, E_5 = annihilator of V_3.
 2. **Sharper than the leads.** dim F_1..F_5 = 0,1,2,3,5 exactly (dim F_4 = 4 is impossible), and the same for the reflected tableau
    (A^T, I-C, b^T, stages reversed): the zero-weight combinations of the rows b w, |w| <= k, have dimensions 0,1,2,3,5 for k = 1..5.

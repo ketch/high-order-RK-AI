@@ -4,7 +4,7 @@ Date: 2026-12-09. One AI agent. Not peer reviewed, not formalized.
 
 **Checked twice, separately (added by the supervisor):** `../../checks/order17_32a/CHECK.md` (line by line, the equations) and `../../checks/order17_32b/CHECK.md` (own exact computation over Q for all 12 cases, the stages 16 and 17 by enumeration, 25 stored ends). Both found the proof correct; a few small omissions are closed there. **The exact computation to use is `exact17.py` in the second check.** The programs and logs of this folder are stored with the user's permission (2026-12-09); the supervisor reran `run_all.sh` on 2026-12-09 and got the same log except for timings (12 of 12 cases PROVED over Q). The result does not depend on them.
 
-**Claim: no explicit Runge-Kutta method of order 17 has 32 stages, already for linear problems y' = M(t)y, over every field of characteristic 0. So order 17 needs at least 33 stages** (bound before: 32; best known method: 35, numerical, `../order17c/`).
+**Claim: no explicit Runge-Kutta method of order 17 has 32 stages, already for linear problems y' = M(t)y, over every field of characteristic 0. So order 17 needs at least 33 stages** (bound before: 32; best known method: 35, numerical, `../order17c/`; corrected 2026-12-11: the existence of exact 35-stage methods had been proved on 2026-12-08, FINDINGS 145).
 
 **Status**
 1. [P], given the quoted results in Section 8: a tableau with 32 stages gives a zero of one of two small polynomial systems Y1, Y2 (Sections 2 to 5).

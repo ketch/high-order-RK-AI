@@ -1,6 +1,9 @@
 # Orders 28 to 32: lifted equations and searches with pools
 
 Date: 2026-12-08. Continues `../explicit9/NOTES.md` (E9), `../explicit8/NOTES.md` (E8), `../explicit7/NOTES.md` (E7), `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified. The derivations were not checked by anyone else.
+
+**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08; the last note of this series is `../explicit32/NOTES.md` (2026-12-10).
+
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 
 ## 1. State of the programs of E9 [N]

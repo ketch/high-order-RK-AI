@@ -99,7 +99,7 @@ J. C. Butcher, *Numerical Methods for Ordinary Differential Equations*, 3rd ed.,
    For a search at effective order 6 with 6 or 7 stages, the analogous approach is: impose C(2)-type assumptions,
    reduce the order-6 conditions to a few invariants under conjugation by restricted d, then solve. [H]
 3. Quick test worth doing [H]: does S_eff(6) = 6? The stability function forces b A^{k-1} 1 = 1/k! for k <= 6, so at
-   least 6 stages; whether 6 suffice is open (the 1969 paper shows the analogous statement at order 5).
+   least 6 stages; whether 6 suffice is open (the 1969 paper shows the analogous statement at order 5). (Update 2026-12-11: yes, numerically, S_eff(6) = 6; FINDINGS 171.)
 
 ## Further papers worth getting
 

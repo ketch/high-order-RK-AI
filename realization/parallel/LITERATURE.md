@@ -200,7 +200,7 @@ Appl. Numer. Math. 17 (1995) 397-409, doi:10.1016/0168-9274(95)00071-2.
    rational method. Keep the 7-stage example as "least stages at least depth", not as evidence for P(6) = 2.
 2. Natural next questions [H]: (a) is P(7) = 2 (a depth-7 method of order 7 on two processors; at most 13 stages
    with 2 processors and 7 steps, versus S(7) = 9)? (b) is P(8) = 2? (c) does the least number of stages at depth p
-   exceed S(p) for some p (still open; nothing in these papers)?
+   exceed S(p) for some p (still open; nothing in these papers)? (Update 2026-12-11: (a) and (b) answered numerically, P(7) = P(8) = 2; FINDINGS 169, `NOTES.md`.)
 3. If we cite the Butcher order-5 two-processor method, cite the corrected row 5 (a51 = 15/16, a52 = -3/2), or the
    Kutta-family method of Jackson-Norsett Fig. 3, which is correct as printed.
 4. The question "how many processors for depth p" is attributed in Jackson-Norsett (p. 58) to van der Houwen and

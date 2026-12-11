@@ -1,6 +1,6 @@
 # General lemmas from the order-11 task (2026-12-07)
 
-Complete proofs: `order11/PROOF.md`. Status: proved there by hand, not yet checked by anyone else.
+Complete proofs: `order11/PROOF.md`. Status: proved there by hand; not yet checked by anyone else when this was written (corrected 2026-12-11: `PROOF.md` was checked in `../checks/order11/CHECK_ORDER11.md`, FINDINGS 42).
 Notation of `cat10_theory/NOTES.md`; Y = I - C, h_1 = bA - bY, T_k = span{b w : |w| <= k}, F'_k = rows of T_k whose exact weight is 0
 (defined without assuming D(1)). F'_1 = <h_1>. F'_k kills E_l when k + l <= p - 1.
 

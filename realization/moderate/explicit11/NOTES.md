@@ -2,6 +2,9 @@
 
 **No new method.** Read Section 5 first: the subsystem for W_2 used in E7 to E10 is singular at every solution. Section 8 lists the jobs and the next steps.
 Date: 2026-12-08. Continues `../explicit10/NOTES.md` (E10), `../explicit9/NOTES.md` (E9), `../explicit8/NOTES.md` (E8), `../explicit7/NOTES.md` (E7), `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified. The derivations were not checked by anyone else.
+
+**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08; the last note of this series is `../explicit32/NOTES.md` (2026-12-10).
+
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 
 ## 1. The step refused in E10, carried out with the user's permission

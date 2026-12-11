@@ -2,6 +2,8 @@
 
 Date: 2026-12-09. Research agent for the realization supervisor. **Checked once in full (`../checks/parallel_a/CHECK.md`); the corrections of that check are applied (marked). The numerical methods were also tested by the supervisor (both project testers, depth recomputed), so they are checked twice. `PREFIX_LEMMA.md` and `DEPTH_OF_CONSTRUCTION.md` have one check only and are not committed yet.**
 
+**Update 2026-12-11:** the searches described below as still running ended: no PID recorded in `pids.txt` of the workstation folder `rk_parallel` was alive on 2026-12-11, and its newest output files were written on 2026-12-09 at about 13:00 (read-only check by a documentation agent). Their outcome is not recorded here (outcome not recorded). S_dep(8) and P(9) are still open (`../../FUTURE_TASKS.md`, Medium).
+
 **Labels.** [P] proved by hand here (complete proof in this folder); [X] exact computation (over Q or modulo a
 prime, said which); [N] numerical (floating point or high-precision Newton, not a proof of existence);
 [Q] quoted, with file or paper and location; [H] heuristic, interpretation or conjecture.

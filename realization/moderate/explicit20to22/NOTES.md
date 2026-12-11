@@ -1,6 +1,9 @@
 # Orders 20, 21, 22 with 47, 52, 56 stages: second parts with 20 stages before the chain
 
 Date: 2026-12-08. Work in progress. Continues `../explicit17to21/NOTES.md` (below E17), whose notation is used. Numerical methods, no existence proofs. Nobody else has checked the derivations.
+
+**Update 2026-12-11:** the 47-stage method of order 20 was built in `../explicit20b/` (FINDINGS 127), and an exact method within 5e-80 of it exists (FINDINGS 146). Methods with real algebraic coefficients also exist with 52 stages at order 21 (FINDINGS 138) and 56 stages at order 22 (FINDINGS 141). "Work in progress", "no existence proofs" and the "State, 2026-12-08, 12:58" in Section 7 are the state of 2026-12-08.
+
 Labels: [P] proved here (short, not checked); [X] exact; [N] numerical; [Q] quoted; [H] heuristic count.
 BUILD = `../../nonlinear/build/NOTES.md`, N1, N2, N3 = `../../one_more/order14_proof/NOTES.md`, `order14_proof2`, `order14_proof3`.
 

@@ -2,6 +2,8 @@
 
 2026-12-08. **Checked independently (`../../checks/nonneg_structure/CHECK.md`): all theorems are correct.** The corrections found there are included below. Not peer reviewed, not formalized. Labels: **[P]** proved here, **[X]** computed exactly, **[N]** numerical, **[Q]** quoted, **[C]** conjecture.
 
+**Update 2026-12-11:** Theorem 7 (s_+(6) >= 8) was improved to s_+(6) >= 9 (FINDINGS 69, `../order6/`) and then to s_+(6) = 10 (FINDINGS 73, `../order6b/`); so the "open splittings" with s = 8 and 9 at the end of Section 3 cannot occur.
+
 ## Summary
 
 | | Statement | Label |

@@ -2,6 +2,8 @@
 
 Date: 2026-12-08. Third agent; continues `../order20/NOTES.md` (N20), Sections 6d and 6e. No existence certificate, not peer reviewed, not formalized. Labels: [P] proved by hand; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] count or conjecture. Notation: `../order18/NOTES.md`, Section 0, and N20.
 
+**Update 2026-12-11:** order 21 was reached later with 45 stages (`../order21/`, FINDINGS 130) and then 43 stages (`../order21b/`, FINDINGS 135), both numerical. The title and the statements below on order 21 ("no method yet", next steps) are the state of 2026-12-08.
+
 **Result [N].** *`methods/s39_p20_first.txt` is a real DIRK tableau (A lower triangular, c = A1, 39 stages) of classical order 20.* Known before: 40 stages (N20); lower bound 35 [Q, `../lower/NOTES.md`].
 
 | test of `s39_p20_first` (`logs/tests_39_a.log`, `structure_s39.log`, `perturbed_s39.log`) | result |

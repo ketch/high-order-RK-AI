@@ -101,3 +101,5 @@ Smaller coefficients with the two free parameters and other zeros; other positio
 Indices 0, 1, 3 of `logs/zeros.txt` are the first, the second and the "smaller" method. `logs/linear_zeros.txt`: zeros of the linear system.
 
 **To commit:** `NOTES.md`, all `*.py`, `zero_second.txt`, `methods/`, `logs/`. Not `tmp/` (scratch). All workstation jobs were stopped by PID.
+
+(Note 2026-12-11: this folder was committed on 2026-12-08, commit 3258451.)

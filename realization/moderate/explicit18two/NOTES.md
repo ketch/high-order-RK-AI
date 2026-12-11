@@ -4,7 +4,7 @@ Date: 2026-12-08. One agent; the supervisor repeated the tests of the method. Ex
 Labels: [P] proved here by hand (short, not checked by anyone else); [X] exact; [N] numerical; [Q] quoted; [C] count or conjecture.
 
 ## 1. Result [N]
-***`methods/s39_p18_first.txt` is an explicit tableau with 39 stages and classical order 18*** (110 digits). Known before: 40 (`../explicit17to21/`); lower bound 34 [Q].
+***`methods/s39_p18_first.txt` is an explicit tableau with 39 stages and classical order 18*** (110 digits). Known before: 40 (`../explicit17to21/`); lower bound 34 [Q]. (Update 2026-12-11: lower bound now 36, FINDINGS 164.)
 
 | test | result |
 |---|---|

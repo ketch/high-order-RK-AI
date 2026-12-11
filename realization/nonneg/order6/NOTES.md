@@ -2,6 +2,8 @@
 
 2026-12-08. Checked independently: `../../checks/nonneg_order6/CHECK.md` confirms s_+(6) >= 9 and Proposition 11, and argues further that four of the six remaining patterns (I, IIa, IIb, IIc) are impossible (that part has not been checked by anyone else). Labels: **[P]** proved here by hand, **[I]** proved here with inequalities verified by computer in interval arithmetic with outward rounding, **[X]** computed exactly, **[N]** numerical, **[Q]** quoted, **[C]** conjecture.
 
+**Update 2026-12-11:** superseded: s_+(6) = 10 is proved; all six patterns of Proposition 11 are excluded in `../order6b/`, checked in `../../checks/nonneg_order6b/CHECK.md` (FINDINGS 73). The statements below that s_+(6) is 9 or 10, that s_+(6) = 10 is not proved and that (C) is open are the state before that.
+
 | | Statement | Label |
 |---|---|---|
 | Thm 8 | The stages at distance 0 and 1 from the output, without stage 1, are at least six: abs(W) >= 6 | I |

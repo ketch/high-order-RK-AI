@@ -78,6 +78,8 @@ Attributions: second parts after M. Moenius (doi:10.5281/zenodo.24887326), as in
 
 ## 8. Jobs left running (workstation folder `rk_explicit32`, state 04:00 on 2026-12-10)
 
+**Update 2026-12-11:** read-only check of the workstation folder `rk_explicit32`: all jobs ended; no PID recorded in `pids.txt` was alive, and the newest log was written on 2026-12-10 at 07:09. The logs of `V32e1_1` to `V32e4_1` and `X33e1_1` contain no line "ZERO"; `h16a` ended with 4 accepted first-part points (as in Section 6), and the log of the delayed `auto32` is empty. No result beyond the 118-stage methods of order 32 (FINDINGS 170) is recorded. `../../../FUTURE_TASKS.md` (2026-12-11) lists no search for order 32 with fewer stages or for order 33; "Order 33 (in progress)" and the next steps below are the state of 2026-12-10.
+
 PIDs are process groups, recorded in `pids.txt` there. All end by themselves.
 
 | jobs | PIDs | cores | what | end (about) |

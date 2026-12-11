@@ -1,6 +1,6 @@
 # DIRK methods of order 16 with 26 stages, all rooted trees
 
-Date: 2026-12-08. One agent. **Methods were found (numerically certain). There is no existence certificate, and nothing here was checked independently.** Not peer reviewed, not formalized.
+Date: 2026-12-08. One agent. **Methods were found (numerically certain). When this was written there was no existence certificate, and nothing here was checked independently.** (Corrected 2026-12-11: the existence of exact methods is proved, and this note was checked, by an independent checker in `../../checks/dirk_order16/CHECK.md`; FINDINGS 81.) Not peer reviewed, not formalized.
 
 **Result [N].** *`methods/s26_p16_first.txt` is a real DIRK tableau (A lower triangular, c = A1, 26 stages, 109 digits) that satisfies all 376,464 order conditions of orders 1 to 16:* max |a_ij| = 312, max |b_i| = 0.81, nodes in [0,1]. D. K. Zhang states 27 stages [Q]. The lower bound is 25 (`../lower/NOTES.md`, Theorem 11 [Q]), so the minimum for all trees is 25 or 26, once existence is certified.
 
@@ -153,3 +153,5 @@ All 19 + 11 parameter values with 40 digits are in `logs/square_first.log` and `
     julia tmp/l5.jl 2 90 OUT1;  julia tmp/pool.jl 1 240 POOL;  julia tmp/rr.jl 1 1500 OUT2 OUT1 POOL;  julia tmp/nl.jl 1 800 OUT3 OUT2;  julia tmp/zz.jl 1 80 OUT4 OUT3 1
 
 **To commit:** `NOTES.md`, `*.jl`, `structure.py`, `solutions.txt`, `start14.txt`, `pool_gen.txt`, `methods/`, `logs/`, and from `tmp/`: `t1.jl`, `l2.jl`, `l4.jl`, `l5.jl`, `j1.jl`, `pool.jl`, `rr.jl`, `nl.jl`, `zz.jl`, `z1.jl`, `k25.jl`, `k25c.jl`, `launch.sh`. Not the rest of `tmp/`. `l2.jl` and `l4.jl` were run with an earlier `left5` (now `left5gen`) and do not reproduce their old output with the present files. Jobs: none running.
+
+(Note 2026-12-11: this folder was committed on 2026-12-08, commit 6cbb9b2.)

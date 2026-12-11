@@ -1,6 +1,6 @@
 # DIRK method of order 17 with 29 stages, all rooted trees
 
-Date: 2026-12-08. One agent. **A method was found (numerical). There is no existence certificate, and nothing here was checked independently.** Not peer reviewed, not formalized.
+Date: 2026-12-08. One agent. **A method was found (numerical). When this was written there was no existence certificate, and nothing here was checked independently.** (Corrected 2026-12-11: the existence of an exact method is proved, and this note was checked, by an independent checker in `../../checks/dirk_order17/CHECK.md`; FINDINGS 93.) Not peer reviewed, not formalized.
 
 **Result [N].** *`methods/s29_p17_first.txt` is a real DIRK tableau (A lower triangular, c = A1, 29 stages, 109 digits) that satisfies all 1,011,311 order conditions of orders 1 to 17:* largest relative error 1.6e-98; max |a_ij| = 3.46e4, max |b_i| = 129. D. K. Zhang states 30 stages [Q]. The lower bound is 28 (`../lower/NOTES.md`, Theorem 11 [Q]), so the minimum is 28 or 29 once existence is certified.
 
@@ -90,3 +90,5 @@ Zhang: 34, lower bound 30. n >= 10+d_9+dh_8 and n >= 10+dh_9+d_8. The ends found
     python3 ../../checks/dirk_order15/supervisor_alltrees_dirk.py methods/s29_p17_first.txt 29 17      (about 15 minutes, 3 GB)
 
 **To commit:** `NOTES.md`, `*.jl`, `structure.py`, `start14.txt`, `pool_gen.txt`, `methods/`, `logs/`, and from `tmp/`: `*.jl`, `launch.sh`, `pipe1.sh`. Not the rest of `tmp/`, `check_cat.py`, `supervisor_alltrees_dirk.py` (copies).
+
+(Note 2026-12-11: this folder was committed on 2026-12-08, commit 486b764.)

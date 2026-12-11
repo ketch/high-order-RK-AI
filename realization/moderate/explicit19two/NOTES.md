@@ -4,7 +4,7 @@ Date: 2026-12-08. One agent. Continues `../explicit18two/NOTES.md` (N18). Existe
 Labels: [P] proved here by hand (short, not checked by anyone else); [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] count or conjecture.
 
 ## 1. Result [N]
-***`methods/s43_p19_first.txt` is an explicit tableau with 43 stages and classical order 19*** (110 digits). Known before: 44 stages; lower bound 37 [Q].
+***`methods/s43_p19_first.txt` is an explicit tableau with 43 stages and classical order 19*** (110 digits). Known before: 44 stages; lower bound 37 [Q]. (Update 2026-12-11: lower bound now 39, FINDINGS 153.)
 
 | test | result |
 |---|---|

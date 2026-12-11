@@ -1,6 +1,6 @@
 # Lemmas from order 8 that may help at orders 9 and 11
 
-Status: proved by hand (2026-12-07); full proofs in `PROOF.md` (same directory). Not yet checked by anyone else.
+Status: proved by hand (2026-12-07); full proofs in `PROOF.md` (same directory). Not yet checked by anyone else when this was written (corrected 2026-12-11: `PROOF.md` was checked in `../checks/order8/CHECK_ORDER8.md`, FINDINGS 39).
 Notation as in `cat10_theory/NOTES.md`: datum (A, C, eta, b), S_k, E_k, F_k; T_k, F'_k for the rows; J* f = int_t^1 f.
 
 1. **Minimality replaces irreducibility arguments.** Work with data (A, C, eta, b) (A strictly lower triangular, C diagonal, eta arbitrary) instead of tableaux.

@@ -36,6 +36,8 @@ The last two rows are the statements of `ai-generated/lower-bounds/README.md` in
 
 ## Open
 
+(Update 2026-12-11: all three are answered. Order 14 needs at least 24 stages (FINDINGS 49), so 24 or 25 (FINDINGS 74). 19 stages suffice at order 12, for linear problems (FINDINGS 63) and for all rooted trees (FINDINGS 67). dim F_k - k is unbounded, since dim F_k >= (k-2)^{3/2}/3 - 3k/4 (FINDINGS 50, `../superlinear/PROOF.md`, Corollary 2).)
+
 - Order 14 with 22 stages: the count again forces h = 0 and dim F_6 = dim Fh_6 = 6, but the argument of order 13 gives only one equation there instead of three (`../checks/order13/CHECK.md`).
 - Whether 19 stages suffice for the caterpillar conditions at order 12. Zhang states a 20-stage method of order 12.
 - Whether dim F_k - k is unbounded. If it is, the method gives more than 3p/2 + constant.

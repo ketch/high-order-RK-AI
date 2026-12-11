@@ -1,6 +1,6 @@
 # General lemmas from the (9,12) work, for use at other orders
 
-2026-12-07. Labels: [P] proved here (by hand, not yet checked by anyone else). Notation of `cat10_theory/NOTES.md`,
+2026-12-07. Labels: [P] proved here (by hand; not yet checked by anyone else when this was written; corrected 2026-12-11: this file and `PROOF.md` were checked in `../checks/order9/CHECK_ORDER9.md`, FINDINGS 40). Notation of `cat10_theory/NOTES.md`,
 Sections 0 and 3: datum (A, C, eta), S_k, E_k, F_k, separated, irreducible; C^+ inverts the nonzero entries of C.
 Rows "on stages 2..r" ignore column 1. "Functional of u": f -> u f(C) eta on polynomials with f(0) = 0.
 tP_k = polynomials of degree <= k+1 that vanish at 0.

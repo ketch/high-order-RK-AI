@@ -10,8 +10,9 @@ instructions, 2026-12-07):
   workstation). Do not edit, move or delete anyone else's files. Scratch work goes in the scratchpad.
 - **Laptop:** the whole team together may use at most 25% of the laptop (3 cores, 9 GB). Each agent: one core,
   under 1 GB, under about one minute per run. Anything larger goes to the workstation.
-- **Workstation:** login details are in the CLAUDE.md files. The team has physical cores 48-63 only, divided as
-  stated in your task. Pin with `taskset`, run single-threaded, cap memory with `ulimit -v`, launch with
+- **Workstation:** login details are in the CLAUDE.md files. The team's cores are assigned by the supervisor in each task (corrected
+  2026-12-11: the text of 2026-12-07 said "physical cores 48-63 only"; since 2026-12-09 the user allows all 64 physical
+  cores, and the machine's total load must stay at or below about 64 processes, project CLAUDE.md 2026-12-10). Pin with `taskset`, run single-threaded, cap memory with `ulimit -v`, launch with
   `nohup setsid ... > log 2>&1 < /dev/null &`, record PIDs, and stop jobs only by PIDs you recorded. Other people
   and sessions are using the machine.
 - **No private information in files:** no IP addresses, host names, account names, email addresses or

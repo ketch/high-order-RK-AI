@@ -1,6 +1,6 @@
 # Parallel explicit Runge-Kutta methods
 
-Folder created 2026-12-09 (user's request). Nothing is computed here yet.
+Folder created 2026-12-09 (user's request). Nothing was computed here when this README was written (corrected 2026-12-11: results in `NOTES.md` and FINDINGS 169, 2026-12-09).
 
 **Question.** P(p) = the least number of processors with which an explicit RK method of classical order p can be
 evaluated in p sequential steps (depth p, the least possible). The question whether p stages per step suffice goes

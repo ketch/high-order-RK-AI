@@ -3,6 +3,8 @@
 Date: 2026-12-08. One AI agent. Not peer reviewed, not formalized. Checked by two separate agents: `../../checks/dirk_lower2/CHECK.md` (Theorems 1 and 2, the stage bounds, Propositions 7 and 8, Section 6) and `../../checks/dirk_lower2b/CHECK.md` (Theorems 1 and 2, the stage bounds). Both found them correct; the short arguments missing here are given there. Corrections from these checks are marked.
 **From order 48 on the second check has better bounds** (its Theorem 3: the same count for all pairs of growth numbers, not only 2, 2).
 
+**Update 2026-12-11:** superseded by `../lower3/` (FINDINGS 165): better DIRK bounds from order 26 on, 51, 55, 57, 60, 63, 66, 69, 72 at orders 26-33 and 75, 78, 81, 84, 87, 90, 93 at orders 34-40. So the bounds at orders 34-40 in the status table are superseded, and the sentence "The bounds for orders 12 to 33 do not change" no longer holds for orders 26-33. Order 16 is still 25 or 26 (FINDINGS 81).
+
 **Status.**
 
 | question | answer |

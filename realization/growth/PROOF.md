@@ -4,6 +4,8 @@ Date: 2026-12-07. Status: **proof by hand by the supervisor; checked independent
 Not peer reviewed, not formalized in Lean. Only the caterpillar conditions are used, over any field K of characteristic 0.
 Labels: [P] proved here; [Q] quoted from `writeup/proof/short_proofs.tex`.
 
+**Update 2026-12-11:** the bounds of the table are superseded from order 16 on: 30, 33, 36, 39, 42 at orders 16 to 20 (FINDINGS 151, 166, 164, 153, 163), with further improvements in FINDINGS 160, 161 and 173. Current values: `../../stage_bounds.md` and `../../figures/lower_bounds.txt`.
+
 **Theorem [P].** Order p needs at least
  5q - 11 stages if p = 2q >= 12,  5q - 8 stages if p = 2q+1 >= 11.
 

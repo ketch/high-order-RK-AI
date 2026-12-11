@@ -2,6 +2,8 @@
 
 Date: 2026-12-08. Status: numerical (80 digits), tested from the files by programs that do not use the construction. The supervisor tested every stored method with a separate power-series program (relative defects at most 2e-68 through order p; order p+1 fails). The arguments marked [P] were not checked by anyone else.
 
+**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`.
+
 Labels: [P] proved here; [X] computed exactly; [N] numerical; [Q] quoted; [H] heuristic count; [C] conjecture or open. Order means classical order (nonlinear problems).
 Continues `../explicit/NOTES.md` (below OLD). Notation from there and from `../../nonlinear/build/NOTES.md` (below BUILD).
 

@@ -1,7 +1,7 @@
 # Order 17, explicit, all rooted trees, 35 stages: left part of type (9,1) with one stage of order 7 of weight zero
 
 Date: 2026-12-08. Labels: [P] proved here (short, not checked by anyone else); [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] heuristic count.
-Numerical methods; that exact methods exist nearby was not proved.
+Numerical methods; that exact methods exist nearby was not proved when this was written (corrected 2026-12-11: proved, `../../checks/order17_exact/`, FINDINGS 145). The lower bounds quoted below are now 33 at order 17 (FINDINGS 166) and 30 at order 16 (FINDINGS 151).
 
 **Result [N].** *Explicit methods with 35 stages satisfy all order conditions of orders 1 to 17 numerically* (known before: 36, `../order17b/`; lower bound 32 [Q, `../../growth/PROOF.md`]). 110 digits are stored.
 

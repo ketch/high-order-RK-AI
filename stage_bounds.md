@@ -3,7 +3,7 @@
 Notation: $s_{\min}(p)$ is the smallest number of stages $s$ for which an explicit
 Runge–Kutta method of order $p$ exists. (This is OEIS A187102.)
 
-Compiled 2026-12-02, last updated 2026-12-08. Item (†) is supported only by a secondary source; the primary
+Compiled 2026-12-02, last updated 2026-12-10 (the latest item cited is FINDINGS 173; date corrected 2026-12-11). Item (†) is supported only by a secondary source; the primary
 source could not be accessed.
 
 | order $p$ | lower bound | best known upper bound | status | source of upper bound |

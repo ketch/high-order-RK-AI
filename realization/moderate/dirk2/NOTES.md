@@ -7,7 +7,7 @@ By the user's instruction, methods with more than 30 stages are given with about
 
 ## 1. Results
 
-1. **[N] Order 20 with 41 stages** (Zhang [Q]: 42; lower bound 35). `methods/order20_41.txt`, 65 digits, max |a_ij| = 89, max |b_i| = 0.068.
+1. **[N] Order 20 with 41 stages** (Zhang [Q]: 42; lower bound 35). `methods/order20_41.txt`, 65 digits, max |a_ij| = 89, max |b_i| = 0.068. (Update 2026-12-11: later 40 and 39 stages, FINDINGS 111, 125; `../../dirk/order20/`, `../../dirk/order20c/`.)
 2. **[N] Order 19 with 37 stages, small coefficients:** `methods/order19_37b.txt`, max |a_ij| = 35 (the method of NOTES1: 88,000). The count is that of NOTES1.
 3. [N] The first block with front 9 is completely solved by elimination (Section 2): three scalar equations in one unknown each, instead of 20 coupled ones. About 25 solutions per second instead of one in many thousand starts.
 4. No count was lowered at p = 14 to 18. Section 4 gives a necessary condition and says what is missing.

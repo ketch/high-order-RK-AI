@@ -183,6 +183,8 @@ For linear problems our counts agree with Zhang's counts for nonlinear problems 
 
 **Added after the check.** Explicit methods are DIRK methods, and Zhang states explicit methods with 17, 20, 23, 26, 31, 34, 38, 42, 46, 51 stages for p = 11..20. Our nonlinear DIRK counts (19, 21, 25, 28, 32, 35, 39, 43, 47, 51) are not below these. In Section 1, item 5, the nodes must be distinct, and the explicit system obtained may have some z_s = 0.
 
+(Update 2026-12-11: these are the counts of the construction of this note. The best DIRK methods now have 20, 23, 26, 29, 32, 36, 39 stages at orders 14-20, below Zhang's explicit counts there; FINDINGS 70, 75, 79, 88, 94, 104, 125; `../../README.md`.)
+
 ## 10. Files and commands
 
 One core, each command under a minute and under 300 MB. Run in this directory.

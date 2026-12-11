@@ -1,6 +1,6 @@
 # DIRK methods of order 15 for all rooted trees with 23 stages
 
-Date: 2026-12-08. One agent. **Not checked independently; there is no existence certificate yet.** Not peer reviewed, not formalized.
+Date: 2026-12-08. One agent. **Not checked independently; there was no existence certificate when this was written** (corrected 2026-12-11: checked, and existence proved, in `../../checks/dirk_order15/CHECK.md`, see the next line; FINDINGS 75). Not peer reviewed, not formalized.
 **Added by the supervisor:** Lemma 1 is confirmed and the existence of exact methods near both stored ones is proved in `../../checks/dirk_order15/CHECK.md`, which lists five small corrections (none changes a result).
 Labels: [P] proved here by hand; [X] exact; [I] interval arithmetic; [N] numerical; [Q] quoted; [C] conjecture or count.
 O14 = `../order14_nonlinear/NOTES.md`, CHECK14 = `../../checks/dirk_order14_nonlinear/CHECK.md`, LIN14 = `../order14/NOTES.md`, LOWER = `../lower/NOTES.md`, UPPER = `../upper/NOTES.md`, E13 = `../../one_more/order13_nonlinear/NOTES.md`.
@@ -81,3 +81,5 @@ Certificate and independent check of `second`; smaller coefficients along the 2-
     julia pool.jl logs/linear_zero.txt SEED SECONDS OUT;  julia explore.jl POOL SEED SECONDS OUT 0.4
 
 **To commit:** `NOTES.md`, `*.jl`, `*.py`, `start14.txt`, `methods/`, `logs/`. Not `tmp/` (scratch).
+
+(Note 2026-12-11: this folder was committed on 2026-12-08, commit 3dce18e.)

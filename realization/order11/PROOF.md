@@ -129,7 +129,7 @@ If both types are 0, dim E_5 >= 11 as in Section 4 (f_5 >= 6 or lambda exists), 
 If one of lambda, u is missing, n >= 5+5+3. If both exist, n >= 5 + (4-eps) + (4-eps') + 1, which is 13 unless eps = eps' = 1. QED
 
 So with the two other proofs, **s >= ceil(3p/2) for all p >= 10** for tableaux with c = A1 and m = 0. At p = 9 the formula would be 14, and 13 is attained; so 10 is the first order from which it holds.
-It is attained at p = 10 (Stepanov) and p = 11 (Zhang). I know of nothing on sharpness at p = 12 and above for the caterpillar conditions; Zhang states 19 at order 12 for real methods, with all trees.
+It is attained at p = 10 (Stepanov) and p = 11 (Zhang). I know of nothing on sharpness at p = 12 and above for the caterpillar conditions; Zhang states 19 at order 12 for real methods, with all trees. (Update 2026-12-11: the minimum for the caterpillar conditions is now known at p = 12 and 13: 19 and 22 stages (FINDINGS 46, 63; 49, 60), so the bound ceil(3p/2) = 18, 20 is not attained there.)
 
 **Comparison with Zhang** (revision 142293ce; `ai-generated/lower-bounds/paid-beta/` 06, 07, 08 read, 01 read in part; proofs not checked). He states the same bound ceil(3r/2) for effective order r >= 11 and every weight (1-x)^m/m!, over fields with (m+r)! != 0 and, for m = 0, over nonzero commutative rings.
 His hypothesis is exactness on *all* rooted trees, and his spaces E_g, F_g are closed under the componentwise product; the proof uses his grade-five surplus (with the square of the quadratic defect) and his dense-width theorem. Here only words in A and C are used, so the bound

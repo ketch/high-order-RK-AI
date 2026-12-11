@@ -4,7 +4,7 @@
 Date: 2026-12-08. Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] heuristic count.
 Nothing in this folder was checked by anyone else. Numerical methods; that exact methods exist nearby was not proved.
 
-**Result [N].** *Explicit methods with 36 stages satisfy all order conditions of orders 1 to 17 numerically* (known before: 37; lower bound 32 [Q, `../../growth/PROOF.md`]). 110 digits are stored.
+**Result [N].** *Explicit methods with 36 stages satisfy all order conditions of orders 1 to 17 numerically* (known before: 37; lower bound 32 [Q, `../../growth/PROOF.md`]). 110 digits are stored. (Update 2026-12-11: later 35 stages, `../order17c/`, FINDINGS 132, 145; lower bound now 33, FINDINGS 166.)
 
 | file in `methods/` | max abs a, max abs b | smallest nonzero weight | `forest_random.py`, seed 5: orders 1..17; 18 | `series_test_own.py`, three systems: orders 1..17; 18 |
 |---|---|---|---|---|

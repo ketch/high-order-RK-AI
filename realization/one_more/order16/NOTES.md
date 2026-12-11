@@ -1,6 +1,9 @@
 # Order 16, explicit, all rooted trees: 32 stages, and what is known about 31
 
 Date: 2026-12-08. Finished by this agent; no job is running.
+
+**Update 2026-12-11:** a 31-stage method was found later (`../order16_31/`, FINDINGS 95), and its existence is proved (FINDINGS 137). The lower bound is now 30 (FINDINGS 151).
+
 **Result [N].** *`methods/s32_p16_first.txt` (32 stages, 110 digits, max |a_ij| = 4329, max |b_i| = 4707) satisfies all 376,464 order conditions of orders 1 to 16:* `supervisor_alltrees.py FILE 32 16` gives relative errors <= 6.0e-103 (235,381 trees at order 16), and order 17 fails with 4.8e-7 in the first 3000 trees (`logs/alltrees_s32_first.log`).
 Second test, other tree generator (`check_trees.py FILE 130 16`, `logs/check_trees_s32_first.log`): all 376,464 trees, absolute errors <= 1.2e-106 at orders 12 to 16. Control: a_20,15 changed by 1e-40 gives errors up to 5.8e-34 at order 13 (`logs/control_s32.log`).
 **31 stages:** no method for all trees was found. The conditions for linear problems are solved numerically with 31 stages, and eight equations in eight unknowns remain (Section 7).

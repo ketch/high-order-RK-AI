@@ -1,6 +1,6 @@
 # Explicit Runge-Kutta methods of high effective order
 
-Folder created 2026-12-09 (user's request). Results and proofs: `NOTES.md` (2026-12-09/10, not yet checked by a second agent).
+Folder created 2026-12-09 (user's request). Results and proofs: `NOTES.md` (2026-12-09/10; not yet checked by a second agent when this was written; corrected 2026-12-11: checked twice, `../checks/effective_order_a/CHECK.md` and `../checks/effective_order_b/CHECK.md`, FINDINGS 171).
 
 **Question.** S_eff(p) = the least number of stages of an explicit RK method of effective order p (Butcher 1969;
 Butcher 2016, Subsection 388), that is, of a method conjugate in the Butcher group to one of order p. In group
@@ -26,3 +26,5 @@ language: the shortest element in the conjugacy class of the exact flow, truncat
   first-order-perturbation invariant of NOTES Section 3.
 - `methods/`: refined methods `s{s}_p{p}_eff_{run}_{k}.txt` (files with `cat` in the name satisfy the conditions for
   linear problems only).
+
+- (Added 2026-12-11.) `subgroup_BD/`: the D(1..n) subgroups S_n (FINDINGS 172; checked twice, `../checks/subgroup_BD_a/`, `../checks/subgroup_BD_b/`). `lower7/`: attempt at S_eff(7) >= 8 with Groebner bases modulo a prime (2026-12-11, unchecked).

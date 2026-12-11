@@ -4,7 +4,7 @@ Date: 2026-12-08. One AI agent. Not peer reviewed, not formalized.
 
 **Added by the supervisor after the checks: yes. The two open cases O1 and O2 are closed in `../growth9b/NOTES.md`, which uses Lemmas 1 to 3 and Propositions 4 and 5 below.** Sections 1 to 4.2 were checked in `../checks/growth9/CHECK.md` (correct; Section 2 there closes five omissions). The parts used by `../growth9b/` were checked again in `../checks/growth9b/CHECK.md` and by ChatGPT in `../../cgpt/growth9-proof-check/README.md`; both add a detail to Lemma 3 (b) and to Proposition 4. The text below is unchanged and describes the state before `../growth9b/`.
 
-**Status: d_9 >= 14 is OPEN in general. It is proved [P]+[X] for all ends with dim F_4 = 3, except one subcase of opening I, state gamma (case O1). The case dim F_4 = 4 (O2) was not treated.**
+**Status at the time of writing, superseded by the supervisor's line above (note added 2026-12-11; FINDINGS 153): d_9 >= 14 is OPEN in general. It is proved [P]+[X] for all ends with dim F_4 = 3, except one subcase of opening I, state gamma (case O1). The case dim F_4 = 4 (O2) was not treated.**
 **So the general lower bounds do not change yet.** No end with d_9 = 13 was found.
 
 | case | status |

@@ -3,8 +3,8 @@
 Date: 2026-12-08. The method file passed the supervisor's own tests (`forest_random.py` and the power-series test; communicated to me). Nothing else here was checked by anyone else; not peer reviewed, not formalized. No job of this folder is needed any more (Section 3: the last search ends by itself).
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] heuristic count.
 
-**Result [N].** *`methods/s31_p16_first.txt` (31 stages, explicit, 115 digits, max |a_ij| = 1.80e7, max |b_i| = 7007, nodes in [-0.021, 1.205]) satisfies the order conditions of orders 1 to 16 numerically* (Section 1). Known before: 32 stages (`../order16/`); lower bound 29 [Q, `../../growth/PROOF.md`].
-It is not certified: that an exact method exists nearby is not proved (Section 5).
+**Result [N].** *`methods/s31_p16_first.txt` (31 stages, explicit, 115 digits, max |a_ij| = 1.80e7, max |b_i| = 7007, nodes in [-0.021, 1.205]) satisfies the order conditions of orders 1 to 16 numerically* (Section 1). Known before: 32 stages (`../order16/`); lower bound 29 [Q, `../../growth/PROOF.md`]. (Update 2026-12-11: lower bound now 30, FINDINGS 151.)
+It was not certified when this was written (corrected 2026-12-11: an exact method within 5e-109 exists, `../../checks/orders16_21_exact/`, FINDINGS 137).
 
 ## 1. Tests
 

@@ -17,4 +17,6 @@ the caterpillar trees. New work on linear problems goes here; earlier results st
 | 168 | Connections: linear problems as a quotient of the Butcher group, realization theory |
 
 **Open:** order 14 with 24 stages (ChatGPT, `../../cgpt/order14-24/`, partial); order 15 with 27 stages (agent
-running, `../one_more/order15_27c/`).
+finished 2026-12-09, `../one_more/order15_27c/`; corrected 2026-12-11, the line said "agent running": a 27-stage tableau exists modulo 31 but none of 32 lifts modulo 31^2, unchecked; next a decision between an exclusion proof and a search, `../../FUTURE_TASKS.md`, High).
+
+**Update 2026-12-11:** order 14 with 24 stages is also worked on in `../one_more/order14_24_branches/` and `../one_more/order14_24_finish/`; next a fourth ChatGPT round (`../prompts/chatgpt_2026-12-11_order14_24_round4.md`; `../../FUTURE_TASKS.md`, High). Later items on lower bounds: FINDINGS 150 (order 16 with 29 stages: one of two main types excluded, already for linear problems) and 173 (bounds raised at 44 orders from order 48 on).

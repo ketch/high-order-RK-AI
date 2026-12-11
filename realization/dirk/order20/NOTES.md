@@ -2,6 +2,8 @@
 
 Date: 2026-12-08. Two agents, one after the other (Sections 1 to 6a: the first; 6b to 6d: the second, with the left end and the programs of the first). **Methods were found for (order, stages) = (19,36) and (20,40), numerical. 39 stages at order 20: no method yet.** No existence certificate, not peer reviewed, not formalized. The supervisor repeated both all-trees tests for `s36_p19_first` and `s40_p20_first`.
 
+**Update 2026-12-11:** a DIRK method of order 20 with 39 stages was found later (`../order20c/`, FINDINGS 125; numerical). "39 stages at order 20: no method yet" and the list of jobs "Running at the time of writing" (near the end) are the state of 2026-12-08.
+
 **Result, order 20 [N].** *`methods/s40_p20_first.txt` is a real DIRK tableau (A lower triangular, c = A1, 40 stages, 109 digits) of classical order 20.*
 
 | test of `s40_p20_first` (`logs/tests_20.log`, `structure_s40.log`, `perturbed_s40.log`) | result |

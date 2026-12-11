@@ -1,6 +1,9 @@
 # Explicit methods of orders 23 and 25 to 30 with 61, 72, 77, 84, 90, 96, 102 stages; work on orders 24, 31, 32
 
 Date: 2026-12-08. Continues `../explicit5/NOTES.md` (E5), `../explicit4/NOTES.md` (E4), `../explicit3/NOTES.md` (E3). Work in progress. Numerical; nothing is certified. The supervisor repeated both tests for orders 23 and 27; the derivations were not checked by anyone else.
+
+**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08; the last note of this series is `../explicit32/NOTES.md` (2026-12-10).
+
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 
 **Notation** (as in E5). P_j: polynomials of degree <= j. J: integral from 0. E_x: evaluation at x. I_x = E_x J. Order p = K+e+3. K: front of the first part (it has dense order K+1); e: front of the second part, which runs in reversed time s, t = 1-ds.

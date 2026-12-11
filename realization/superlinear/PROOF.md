@@ -2,6 +2,8 @@
 
 Date: 2026-12-07. Proof by hand. Not peer reviewed, not formalized in Lean. Only the caterpillar conditions (the order conditions for y' = M(t)y) are used, over any field K of characteristic 0.
 
+**Update 2026-12-11:** the table below compares with 5q-11; the current lower bounds are larger (`../../figures/lower_bounds.txt`; FINDINGS 153, 160, 161, 163, 173). The constant 1.886 of the construction mentioned in the remarks was lowered to 2/3 (FINDINGS 53, 55).
+
 | Part | Found by | Checked by |
 |---|---|---|
 | Theorem 1 with delta^2 + 5 delta + 3 | agent, `general/NOTES.md` | supervisor; independent checker, `../checks/superlinear/CHECK.md` |

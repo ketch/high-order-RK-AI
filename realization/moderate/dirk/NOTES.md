@@ -1,6 +1,9 @@
 # Diagonally implicit methods with fewer stages than the best known ones, orders 10 to 20
 
 Date: 2026-12-08. Status: one improved count (order 19), numerical in high precision. The coefficients passed a separate series test (`../../checks/moderate_dirk/series_test.py`); the construction was not checked independently, not peer reviewed. Work was stopped in the middle; Section 6 says how to continue.
+
+**Update 2026-12-11:** superseded: DIRK methods of order 19 with 36 stages (FINDINGS 104, `../../dirk/order20/`) and of order 20 with 41 (FINDINGS 64, `../dirk2/`), 40 (FINDINGS 111) and 39 stages (FINDINGS 125, `../../dirk/order20c/`) were found later, all numerical. Of the next steps in Section 6, the order-20 method with 41 stages was built in `../dirk2/`; order 19 was not certified (an existence proof for the 36-stage method is a Medium item of `../../../FUTURE_TASKS.md`).
+
 Labels: [P] argument given here, not checked by anyone else; [N] numerical, multiple precision; [X] computed exactly modulo a prime; [F] floating point; [Q] quoted from D. K. Zhang, `dzhang314/RKResearch` (AI-generated, not peer reviewed; read 2026-12-08 at revision d78e242d); [C] conjecture or count of parameters.
 Credit: the seeds, the end blocks, the cross block and the replacement of copied stages are Zhang's. His programs were read and re-implemented, not run. Linearization about a dense predictor: M. Moenius, doi:10.5281/zenodo.24887326. Useful orders and adding a stage: `../../dirk/upper/NOTES.md` (below UPPER).
 

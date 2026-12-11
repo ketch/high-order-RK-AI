@@ -1,6 +1,9 @@
 # Explicit methods of orders 21 to 26 with 54, 58, 62, 67, 74, 79 stages
 
 Date: 2026-12-08. The supervisor tested the methods of orders 21 to 24 with two separate programs (FINDINGS 90). Orders 25 and 26 were tested only by me. Nothing is certified; not peer reviewed.
+
+**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`.
+
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 BUILD = `../../nonlinear/build/NOTES.md`, EXPLICIT = `../explicit/NOTES.md`, EXPLICIT2 = `../explicit2/NOTES.md`, CERT15 = `../cert15/NOTES.md`.
 

@@ -1,6 +1,9 @@
 # Explicit methods of orders 24 to 27 with 66, 73, 78, 85 stages; work on orders 23 and 28 to 32
 
 Date: 2026-12-08. Continues `../explicit4/NOTES.md` (E4) and `../explicit3/NOTES.md` (E3). Work in progress. Numerical; nothing is certified; not checked by anyone else.
+
+**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08; the last note of this series is `../explicit32/NOTES.md` (2026-12-10).
+
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 BUILD = `../../nonlinear/build/NOTES.md`.
 

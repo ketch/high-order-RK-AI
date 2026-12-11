@@ -1,6 +1,6 @@
 # Order 29 with 95 and 94 stages, order 30 with 101 and 100; first parts for order 28 with 88
 
-**Result: four methods (Section 1) and two first parts K = 12 with four marks (Section 5).** Orders 28 with 88 and 31 with 107 are open. Jobs, commands and next steps: Section 7.
+**Result: four methods (Section 1) and two first parts K = 12 with four marks (Section 5).** Orders 28 with 88 and 31 with 107 are open (update 2026-12-11: both were found later in `../explicit13/`, FINDINGS 156, 162). Jobs, commands and next steps: Section 7.
 
 Date: 2026-12-08. Continues `../explicit11/NOTES.md` (E11), `../explicit10/NOTES.md` (E10), `../explicit9/NOTES.md` (E9), `../explicit8/NOTES.md` (E8), `../explicit7/NOTES.md` (E7), `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified. The derivations were not checked by anyone else.
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.

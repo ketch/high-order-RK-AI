@@ -1,6 +1,9 @@
 # The exponent 3/2 is optimal for the caterpillar conditions
 
 Date: 2026-12-07. Status: proof by hand and exact computations; **checked by the supervisor and independently in `../../checks/quadratic/CHECK.md` (no error found).** That file also has a shorter version of the proof. Not peer reviewed, not formalized.
+
+**Update 2026-12-11:** for nonlinear problems the growth is also p^{3/2} (FINDINGS 54, 55), so the remark on a quadratic lower bound for nonlinear problems below is moot. The constant 1.886 of Section 7 was lowered to 2/3 (FINDINGS 53, `../construct/NOTES.md`).
+
 Labels: [P] proved here; [X] computed exactly; [Q] quoted; [C] conjecture or open.
 
 **The answer to the question is no: dim E_k need not grow like k^2.** The lower bound k^{3/2} of `../../superlinear/PROOF.md` has the right exponent.

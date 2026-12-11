@@ -3,6 +3,9 @@
 Zenodo, doi:10.5281/zenodo.24887326, version 1, published 2026-12-06. Read in full from the TeX source on 2026-12-07 (supervisor). Its author states that AI agents wrote the proofs and that no human specialist has checked them, and that Theorem 1.1 and the classical-order part of Theorem 1.2 are proved in Lean 4, in files that are not yet public. We have not seen the Lean files. (The Lean claim covers the lower bound with the constant 1/12 and the upper bound 201 p^{3/2}, not the sharper constants.)
 
 **Checked here:** an independent agent rederived all main theorems, implemented both constructions from the text and found no error (`../checks/moenius/CHECK.md`); the supervisor read the finite upper bound.
+
+**Update 2026-12-11:** the lower bounds in the column "here" of the table under "Priority" (39, 89, 267 at p = 20, 40, 100) are those of 2026-12-07; current values are 42, 106 and 349 (FINDINGS 163, 161, 173; `../../figures/lower_bounds.txt`). The better constructions mentioned at the end of "Upper bounds" were worked out in `build/` (FINDINGS 55, 56).
+
 a(p): least number of stages for classical order p (nonlinear problems). S(p): the same for the caterpillar conditions only (linear problems y' = M(t)y). S(p) <= a(p).
 
 ## Priority

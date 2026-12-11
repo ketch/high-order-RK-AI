@@ -1,6 +1,9 @@
 # Explicit methods of orders 27, 28, 29, 30 with 86, 91, 97, 103 stages
 
 Date: 2026-12-08. Continues `../explicit3/NOTES.md` (below E3). Numerical; nothing is certified; not peer reviewed. The supervisor repeated both tests for order 29.
+
+**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`.
+
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 BUILD = `../../nonlinear/build/NOTES.md`.
 

@@ -1,6 +1,6 @@
 # Notes on Cat(11,16)
 
-Date: 2026-12-07. **Answer: Cat(11,16) is empty over every field of characteristic 0.** The proof is in `PROOF.md` (by hand, complete, not yet checked by anyone else); it gives s >= ceil(3p/2) for all p >= 11.
+Date: 2026-12-07. **Answer: Cat(11,16) is empty over every field of characteristic 0.** The proof is in `PROOF.md` (by hand, complete; not yet checked by anyone else when this was written; corrected 2026-12-11: checked in `../checks/order11/CHECK_ORDER11.md`, FINDINGS 42); it gives s >= ceil(3p/2) for all p >= 11.
 With Zhang's 17-stage method of order 11 (`search/solutions/s17_p11_zhang_rkresearch.txt`) the real minimum is 17 for both problem classes: no gap at order 11.
 (The 1024 caterpillar conditions of that method were checked here with residuals below 1e-21, the tolerance of the test; the file has about 35 digits [N]; that it is an exact method of order 11 is quoted from Zhang's repository.)
 Labels: [P] proved, [F] exhaustive over a finite field, [X'] exact method reduced modulo a 61-bit prime, [N] numerical, [Q] quoted.

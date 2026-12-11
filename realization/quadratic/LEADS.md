@@ -2,6 +2,8 @@
 
 **Answered (2026-12-07): p^{3/2}, for the caterpillar conditions.** `lower/NOTES.md`, checked in `../checks/quadratic/CHECK.md`. The constant is open, and so is the rate for nonlinear problems.
 
+**Update 2026-12-11:** the rate for nonlinear problems is also p^{3/2} (FINDINGS 54, 55). The upper bounds are now (2/3) p^{3/2} + O(p) for linear problems (FINDINGS 53) and (2/3) p^{3/2} + 4p for nonlinear problems (FINDINGS 55). The constant is still open: 0.236 against 0.667 (`../../FUTURE_TASKS.md`, High).
+
 Notation: `realization/superlinear/PROOF.md`. S(p): least number of stages for the caterpillar conditions of order p. e_k = dim E_k = k+1+d_k, where polynomials are unique.
 
 ## Known

@@ -3,6 +3,8 @@
 Date: 2026-12-08. One agent. Not checked independently, not peer reviewed, not formalized.
 Best count known before: 34 (stated by D. K. Zhang [Q]); lower bound 30 [Q, `../lower/NOTES.md`].
 
+**Update 2026-12-11:** superseded: the jobs listed below as running finished and gave DIRK methods of order 18 with 32 stages for all rooted trees (`../order18b/`, FINDINGS 94; numerical). The title, "No method of order 18 has been built yet" and "Running" are the state of 2026-12-08 (`../order18b/NOTES.md`, Credit).
+
 ## 0. Status
 **No method of order 18 has been built yet.** What is known for 32 stages:
 1. A structure (type S, Section 1) with a favorable count: 9 stages of weight 0, one live defect (degree 8), only four tree equations (T), and one condition (M) on the stages of weight 0.
@@ -110,3 +112,5 @@ Tests of a tableau: `check_words.py FILE 32 18` (linear problems), `structure.py
 One: creating and running a helper script on the laptop that polled the workstation in a loop with `sleep` until my own jobs had ended. It was not run and not repeated in another form.
 
 **To commit:** `NOTES.md`, `*.jl`, `*.py`, `start14.txt`, `alltrees.cpp`, `methods/`, `logs/`, and from `tmp/`: `*.jl`, `launch.sh`, `ws.sh`, `pipe*.sh`. Not `tmp/series_test_own.py` (copy).
+
+(Note 2026-12-11: this folder was committed on 2026-12-08, commit 9b33aae.)

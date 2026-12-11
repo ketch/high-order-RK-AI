@@ -1,6 +1,9 @@
 # DIRK methods of order 22, all rooted trees: 47 stages
 
 Date: 2026-12-08. Continues `../order21b/NOTES.md` (N21b). No existence certificate, not peer reviewed, not formalized.
+
+**Update 2026-12-11:** the five tree equations were solved later: a DIRK method of order 22 with 47 stages is in `../order22b/` (FINDINGS 139; numerical). "No method of order 22 for all trees yet" is the state of 2026-12-08.
+
 Labels: [P] proved by hand; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] count or conjecture. Notation: `../order18/NOTES.md`, Section 0, `../order20/NOTES.md`, and N21b, Section 3. Primes: stages counted from the end; s = 1-t; J = integral from 0; i' has the diagonal entry k_i and the node x_i (variable s).
 
 ## 1. State

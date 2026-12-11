@@ -4,6 +4,8 @@ Date: 2026-12-08. One agent; checked independently in `../../checks/dirk_order14
 Labels: [P] proved here by hand; [I] proved with interval arithmetic (`certify.py`); [X] exact computation; [N] numerical; [Q] quoted; [C] conjecture or count.
 LOWER = `../lower/NOTES.md`, UPPER = `../upper/NOTES.md`. *Linear problems*: y' = M(t)y, that is, the caterpillar conditions b w(A,C)1 = <w(J,t)1>, |w| <= p-1.
 
+**Update 2026-12-11:** the open question of Result 2 is answered: classical order 14 is attained with 20 stages, so 20 is the minimum over the reals (FINDINGS 70; `../order14_nonlinear/`).
+
 ## 1. Results
 
 1. **[P]+[I] There is a DIRK method with 20 stages, real coefficients and c = A1 that has order 14 for linear problems.** With the lower bound 20 (LOWER, Theorem 11 [Q]), **the minimum for linear problems over the reals is exactly 20.**
@@ -116,3 +118,5 @@ Take one evaluation row for each of the three distinct nonzero nodes that appear
 Workstation: folder `rk_dirk_order14` in the home directory, cores 62 and 63; all jobs were stopped by PID.
 
 **To commit:** `NOTES.md`, all `*.py`, `certify.log`, `zero_lin.txt`, `methods/lin14_s20.txt`, `tmp/ch.py`, `tmp/e2.py`. Not the rest of `tmp/`.
+
+(Note 2026-12-11: this folder was committed on 2026-12-08, commit 3c5ddf5.)

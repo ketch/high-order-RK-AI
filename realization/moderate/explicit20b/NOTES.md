@@ -1,6 +1,6 @@
 # Order 20 with 47 stages
 
-Date: 2026-12-08. Continues `../explicit20to22/NOTES.md` (below E20), Section 7, whose notation is used. Numerical, no existence proofs. Nobody else has checked the derivations.
+Date: 2026-12-08. Continues `../explicit20to22/NOTES.md` (below E20), Section 7, whose notation is used. Numerical, no existence proofs (update 2026-12-11: an exact method within 5e-80 of `methods/s20_47_a.txt` exists, `../../checks/orders20_23_exact/`, FINDINGS 146). Nobody else has checked the derivations.
 Labels: [P] proved here (short, not checked); [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 
 **Result [N].** `methods/s20_47_a.txt`: explicit, 47 stages, classical order 20 (before: 48), 22 + 5 + 20 stages (first part, chain, rest of the second part), 80 digits, max abs a, b = 4.7e11, 1.2e3.

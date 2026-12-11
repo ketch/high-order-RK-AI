@@ -1,6 +1,6 @@
 # The simplifying assumptions D(1..n) define subgroups S_n of the Butcher group (2026-12-10)
 
-Research agent, 2026-12-10. Not yet checked by a second agent.
+Research agent, 2026-12-10. Not yet checked by a second agent when written (corrected 2026-12-11: checked twice, `../../checks/subgroup_BD_a/` and `../../checks/subgroup_BD_b/`; FINDINGS 172, commit 9cbd084).
 Labels: [P] hand proof given here; [X] exact rational computation; [N] floating-point computation;
 [Q] quoted; [H] heuristic. Scripts in this folder (independent code; nothing imported from `../` or
 `../../checks/`): `bdlib.py` (trees, product, relations), `check_group.py`, `check_tableau.py`,

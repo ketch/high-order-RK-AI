@@ -1,6 +1,9 @@
 # Order 14 with 24 stages: inequalities for the stages where u vanishes
 
 Date: 2026-12-08. **Nonexistence is not proved, and no method was found. The branch X3 is not closed.**
+
+**Update 2026-12-11:** this approach was followed by `../order14_proof/` to `../order14_proof12/` and then by `../../../cgpt/order14-24/`, `../order14_24_branches/` and `../order14_24_finish/`; the question is still open (`../../../FUTURE_TASKS.md`, High).
+
 Checked by a separate agent in `../order16_29/CHECK.md`: Lemmas 1 to 4, Theorem 1 and Corollaries 2 and 3 are
 correct under their hypotheses. Sections 6 and 7 are not checked, and some notes quoted here are not in the repository. New here: a family of inequalities (Theorem 1) that uses forests with 8 to 10
 vertices, the unit vector of the last stage, and multiplication by u. They hold in all of case X with d

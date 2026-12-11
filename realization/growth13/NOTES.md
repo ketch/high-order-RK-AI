@@ -1,6 +1,8 @@
 # Toward d_(k+2) >= d_k + 7: the increment pairs (3,3) and (2,4)
 
-Date: 2026-12-10. One AI agent. Not checked, not peer reviewed, not formalized. Work in progress: this file is written as the work goes on.
+Date: 2026-12-10. One AI agent. Not checked, not peer reviewed, not formalized. Work in progress: this file is written as the work goes on. (Corrected 2026-12-11: the work is finished, and the file was checked twice, `../checks/growth13_a/` and `../checks/growth13_b/`, and committed in 856a901; FINDINGS 173.)
+
+**Update 2026-12-11:** FUTURE_TASKS.md now notes the count quoted in Section 1 ("Already known before this file, and not noted in FUTURE_TASKS"; High item on stages per order). Section 3 was taken up in `../growth14/` (hypothesis H1, unchecked; FUTURE_TASKS.md, Medium).
 
 Labels: [P] proved here (by hand, or by an exact count from proved statements); [Q] quoted from a checked file, not proved again;
 [X] exact computation over Q or the integers; [M] modulo a prime; [N] numerical; [H] hypothesis.

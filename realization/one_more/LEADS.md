@@ -15,6 +15,8 @@ Proved lower bounds on dimensions: d_k >= 0,0,1,2,3,5,7,9,11 for k = 0..8 (two p
 | 13 | 21 | 22 | 23 (Zhang, stated) | h = 0: (7+7)+1+7 = 22, **no spare**; h != 0 with an end column: 14+1+8 = 23; without: 14+8 = 22, no spare |
 | 14 | 23 | 24 | 26 (Zhang, stated) | h = 0: (8+9)+7 = 24, **no spare**; h != 0: 17+8 = 25 |
 
+**Update 2026-12-11:** the smallest known methods are now 19, 22 and 25 stages at orders 12, 13 and 14 (FINDINGS 67, 71, 74; `../../README.md`); 19 and 22 are the minimum. Order 14 with 24 stages ("Work in `order14/`" below): later work in `order14_proof/` to `order14_proof12/`, `../../cgpt/order14-24/`, `order14_24_branches/` and `order14_24_finish/`; still open (`../../FUTURE_TASKS.md`, High).
+
 So at orders 12 and 14 one more stage means: h = 0, the method can be reflected, and all dimensions are determined at both ends: order 12 with 19 stages: d_6 = dh_6 = 7, d_5 = dh_5 = 5, E_6 = Ann(hat-F_5) and hat-E_6 = Ann(F_5); order 14 with 24 stages: d_7 = dh_7 = 9, d_6 = dh_6 = 7, E_7 = Ann(hat-F_6).
 Either these structures can be completed to a method (a new record), or they lead to a contradiction (a better lower bound). Both outcomes are valuable. Two versions: caterpillar conditions only (linear problems) and all rooted trees.
 
