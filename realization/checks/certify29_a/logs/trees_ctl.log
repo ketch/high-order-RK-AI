@@ -1,0 +1,41 @@
+[   0 s] CONTROL: a_70,50 changed by 1e-200
+[   0 s] tab29s_balls.json: 94 stages, balls; precision 1200 bits
+[   0 s] trees generated: counts [1, 1, 2, 4, 9, 20, 48, 115, 286, 719] (equal to A000081)
+[   0 s] all trees with  1 vertices: 1 trees; every defect ball contains 0: True (failures certified: 0); largest |defect| 8.86e-282; largest certified lower bound -8.86e-282
+[   0 s] all trees with  2 vertices: 1 trees; every defect ball contains 0: False (failures certified: 1); largest |defect| 5.29e-196; largest certified lower bound 5.29e-196
+[   0 s] all trees with  3 vertices: 2 trees; every defect ball contains 0: False (failures certified: 2); largest |defect| 1.85e-195; largest certified lower bound 1.85e-195
+[   0 s] all trees with  4 vertices: 4 trees; every defect ball contains 0: False (failures certified: 4); largest |defect| 4.34e-195; largest certified lower bound 4.34e-195
+[   0 s] all trees with  5 vertices: 9 trees; every defect ball contains 0: False (failures certified: 9); largest |defect| 8.44e-195; largest certified lower bound 8.44e-195
+[   0 s] all trees with  6 vertices: 20 trees; every defect ball contains 0: False (failures certified: 20); largest |defect| 1.47e-194; largest certified lower bound 1.47e-194
+[   0 s] all trees with  7 vertices: 48 trees; every defect ball contains 0: False (failures certified: 48); largest |defect| 2.02e-194; largest certified lower bound 2.02e-194
+[   0 s] all trees with  8 vertices: 115 trees; every defect ball contains 0: False (failures certified: 115); largest |defect| 3.16e-194; largest certified lower bound 3.16e-194
+[   1 s] all trees with  9 vertices: 286 trees; every defect ball contains 0: False (failures certified: 286); largest |defect| 5.46e-194; largest certified lower bound 5.46e-194
+[   1 s] all trees with 10 vertices: 719 trees; every defect ball contains 0: False (failures certified: 719); largest |defect| 8.70e-194; largest certified lower bound 8.70e-194
+[   1 s] all 1205 rooted trees with at most 10 vertices done
+[   1 s] random trees with 11 vertices: 20 trees; every defect ball contains 0: False (failures certified: 20); largest |defect| 2.00e-194; largest certified lower bound 2.00e-194
+[   1 s] random trees with 12 vertices: 20 trees; every defect ball contains 0: False (failures certified: 20); largest |defect| 1.41e-194; largest certified lower bound 1.41e-194
+[   1 s] bushy tree (b c^11), 12 vertices: relative defect [4.05340317529e-203 +/- 1.32e-215]
+[   1 s] tall tree (b A^11 1), 12 vertices: relative defect [2.57974884937e-194 +/- 3.16e-206]
+	Command being timed: "python3 -B trees29.py exp/tab29s_balls.json 10 11 20 1200 70,50,1e-200"
+	User time (seconds): 1.39
+	System time (seconds): 0.02
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 42816
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 8432
+	Voluntary context switches: 1
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

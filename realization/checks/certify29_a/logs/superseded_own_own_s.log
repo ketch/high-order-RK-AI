@@ -1,0 +1,62 @@
+[   0 s] second part: e = 13, I = 8, K = 13, 24 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13]; 7 marks
+[   0 s] mark ratios: ['0.44040287', '0.78943458', '0.20862544', '0.63023112', '0.095667529']; radii up to 2.25e-482
+[   0 s] k = [0.149309017619135605044906894274 +/- 4.39e-31] (interval Newton: unique root in a ball of radius 1e-300, image radius 1.81e-482)
+[   0 s] opening: 15 stages, rows of orders [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9], swap True
+[   0 s] BASE[7]: orders [99, 9, 8, 8, 7, 7] (left out: orders [8]); minor det [0.23926 +/- 3.16e-6]; left-out rows in the span, residuals contain 0: True (<= 1.75e-472)
+[   0 s] BASE[8]: orders [99, 9, 8, 8] (left out: orders [8]); minor det [-8.4668 +/- 5.57e-6]; left-out rows in the span, residuals contain 0: True (<= 4.14e-474)
+[   0 s] BASE[9]: orders [99, 9] (left out: orders []); minor det [-2.9025 +/- 1.72e-6]; left-out rows in the span, residuals contain 0: True (<= 0)
+[   0 s] BASE[13]: orders [99] (left out: orders []); minor det 1.0000; left-out rows in the span, residuals contain 0: True (<= 0)
+[   0 s] coordinates: 760 (327 original + 433 fit coefficients)
+[   0 s] Lemma D, own left-out monomials S_k (stage: monomials): {2: [6], 5: [5], 9: [6], 13: [6, 8], 14: [7], 19: [8]}; cert2 left out {'2': [6], '5': [5], '9': [5], '13': [6, 8], '14': [7], '19': [8]}
+[  11 s] own slice: greedy column pivoting (columns normalized, fit coefficients projected out); last pivot 1.14e-10, largest remaining column 5.81e-11
+[  11 s] own fixed coordinates: 117; 77 of them not fixed by cert2: ['f10[10]', 'f10[4]', 'f10[6]', 'f11[10]', 'f11[2]', 'f12[5]', 'f12[7]', 'f12[9]', 'f13[10]', 'f13[2]', 'f13[7]', 'f14[2]', 'f14[7]', 'f15[11]', 'f15[2]', 'f15[7]', 'f16[11]', 'f16[2]', 'f16[6]', 'f16[9]', 'f17[10]', 'f17[5]', 'f17[6]', 'f17[8]', 'f18[11]', 'f18[5]', 'f18[7]', 'f18[8]', 'f19[11]', 'f19[2]', 'f19[7]', 'f19[9]', 'f1[5]', 'f1[7]', 'f20[11]', 'f20[2]', 'f20[6]', 'f20[8]', 'f21[11]', 'f21[4]', 'f21[7]', 'f22[11]', 'f22[12]', 'f22[6]', 'f22[8]', 'f23[11]', 'f23[12]', 'f23[4]', 'f23[5]', 'f23[8]', 'f24[10]', 'f24[12]', 'f24[5]', 'f24[6]', 'f2[2]', 'f2[4]', 'f2[8]', 'f3[3]', 'f3[6]', 'f3[8]', 'f4[3]', 'f4[8]', 'f5[4]', 'f5[9]', 'f6[3]', 'f6[9]', 'f7[3]', 'f7[5]', 'f7[7]', 'f7[9]', 'f8[4]', 'f8[9]', 'f9[10]', 'f9[11]', 'f9[2]', 'f9[5]', 'f9[7]']
+[  11 s] equations 643 = unknowns 643 (117 coordinates fixed); left out by Lemma D: 7
+[  11 s] max|F| at the start 2.30e-60
+[  16 s]   chord step 0: max|step| 2.19e+31
+[  16 s]   chord step 1: max|step| 2.19e+31
+[  16 s]   chord step 2: max|step| 2.19e+31
+[  16 s]   chord step 3: max|step| 2.19e+31
+[  16 s]   chord step 4: max|step| 2.19e+31
+[  16 s]   chord step 5: max|step| 2.19e+31
+[  16 s]   chord step 6: max|step| 2.19e+31
+[  16 s]   chord step 7: max|step| 2.19e+31
+[  16 s]   chord step 8: max|step| 2.19e+31
+[  16 s]   chord step 9: max|step| 2.19e+31
+[  16 s]   chord step 10: max|step| 2.19e+31
+[  16 s]   chord step 11: max|step| 2.19e+31
+[  16 s]   chord step 12: max|step| 2.19e+31
+[  16 s]   chord step 13: max|step| 2.19e+31
+[  16 s] distance of the zero from the start (active coordinates): 3.07e+32
+[  32 s] Krawczyk n = 643, radius 1e-200 max(1,|x|): max |K - x0|/r 1.04e+201, row-sum norm of 1 - Y J(X) 5.82e+43: FAILED
+Traceback (most recent call last):
+  File "WORK/own29.py", line 318, in <module>
+    for rr in RBOX.split(','): ZB = krawczyk(x, rr)
+                                    ^^^^^^^^^^^^^^^
+  File "WORK/own29.py", line 301, in krawczyk
+    if not ok: raise ArithmeticError('Krawczyk test failed')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: Krawczyk test failed
+Command exited with non-zero status 1
+	Command being timed: "python3 -B own29.py repo/realization/moderate/explicit12/data/P29E_fit_1.json repo/realization/certify29/data/opening29s.json repo/realization/certify28/data/pred28_exact.json repo/realization/certify29/data/out29s/box.json own:own_theirs_s.json own_own_s.json 1e-200,1e-250"
+	User time (seconds): 31.14
+	System time (seconds): 0.66
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 904456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 281766
+	Voluntary context switches: 1
+	Involuntary context switches: 45
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

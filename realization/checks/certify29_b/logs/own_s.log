@@ -1,0 +1,51 @@
+[     0 s] order 29 = K + e + 3 (K = 13, e = 13); 24 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13]; I = 8 chain stages; 7 marks; mark ratios: radius <= 1.02e-587
+[     0 s] opening: 15 stages, 17 rows of orders [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]; swap = True
+[     0 s] independent subsets of the opening rows of order >= j: sizes {7: 6, 8: 4, 9: 2, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1} (dim U(7), U(8), U(9) = 2, 5, 8; U(j) = s P_(j-1) for j >= 10)
+[     0 s] unknowns: 210 active coordinates (the slice of cert2.py: 117 fixed at the exact decimals of the author box) + 433 fit weights = 643
+[     0 s] equations 643 (square: True); Lemma D left out (new stage: monomials) {2: [6], 5: [5], 9: [6], 13: [6, 8], 14: [7], 19: [8]}; max|F| at the start 3.60e-574
+[     9 s] Newton 0: max|F| 3.60e-574, max|step| 5.16e-564
+[    17 s] Newton 1: max|F| 3.68e-593, max|step| 4.77e-575
+[    25 s] Newton 2: max|F| 4.69e-593, max|step| 2.53e-574
+[    33 s] Newton 3: max|F| 4.09e-593, max|step| 1.29e-574
+[    33 s] distance of the Newton zero from the author midpoints (active coordinates): 1.00e-571
+[    85 s] Krawczyk, n = 643, box radius 1.00e-200: max|K(X) - x0| <= 1.10e-367, row norm of 1 - Y F'(X) <= 1.10e-167: PASSED
+[   136 s] Krawczyk, n = 643, box radius 1.00e-250: max|K(X) - x0| <= 1.10e-467, row norm of 1 - Y F'(X) <= 1.10e-217: PASSED
+[   136 s] certified: a unique zero of the 643 x 643 system in the box, for every value of the mark ratios in their balls
+[   136 s] overlap with the author box (out29s/box.json): 210 of 210 active coordinates overlap; largest distance of the midpoints 1.00e-571; largest radius here 1.12e-473
+[   136 s]    Lemma D, new stage  2 (order  9): left out (A_s) at monomials [6]; minor of the J g coefficients regular (value 0.166667)
+[   136 s]    Lemma D, new stage  5 (order 10): left out (A_s) at monomials [5]; minor of the J g coefficients regular (value -0.186655)
+[   136 s]    Lemma D, new stage  9 (order 11): left out (A_s) at monomials [6]; minor of the J g coefficients regular (value -0.199577)
+[   136 s]    Lemma D, new stage 13 (order 12): left out (A_s) at monomials [6, 8]; minor of the J g coefficients regular (2 x 2)
+[   136 s]    Lemma D, new stage 14 (order 12): left out (A_s) at monomials [7]; minor of the J g coefficients regular (value 0.142857)
+[   136 s]    Lemma D, new stage 19 (order 13): left out (A_s) at monomials [8]; minor of the J g coefficients regular (value -0.160284)
+[   136 s]    on the box: the left-out equations and nu(J g), nu in L(o-1), g in U(o-2), all contain 0 (largest 1.03e-464)
+[   136 s] second part: 47 stages (opening 15 + new 24 + chain 8); A zt = C zt at every new stage (balls contain 0, <= 8.37e-441); smallest |c_s - y| at the divisions 0.00315
+[   136 s]    front e = 13: the 14 functionals of L(13) and psi_1..psi_7 are independent on P_13 (certified 14 x 14 solve)
+[   136 s]    (H3): all 47 entries of rho nonzero (smallest 5.49e-6); no node 1 - d c_s is a mark (smallest distance 0.000272); marks distinct (smallest distance 0.0512)
+[   159 s] [I, consistency] 32767 words of length <= 14: every row gives its functional on every word of length <= its order (all balls contain 0); largest |defect| 4.50e-439
+[   159 s]    rows tested: 17 opening rows (orders capped at 14), 24 new stages, 8 chain rows, rho_0, rho C^i for i = 0..8 ((H1), (H2))
+[   159 s]    control: rho C^8 on words of length 14: largest lower bound of |defect| 2.90e-8 (> 0: not of order 14, as expected)
+[   159 s] written own29s.json
+	Command being timed: "sh pipeline.sh REPO PY own_s"
+	User time (seconds): 158.88
+	System time (seconds): 0.30
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:39.19
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 409180
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 119495
+	Voluntary context switches: 4
+	Involuntary context switches: 171
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 512
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

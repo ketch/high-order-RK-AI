@@ -1,0 +1,71 @@
+== control eq:1
+[    85 s] Krawczyk, n = 643, box radius 1.00e-200: max|K(X) - x0| <= 1.00e-40, row norm of 1 - Y F'(X) <= 1.10e-167: FAILED
+[    85 s] REJECTED: Krawczyk test failed
+   exit status 3 (3 = rejected, as it should be)
+== control eq:150
+[    85 s] Krawczyk, n = 643, box radius 1.00e-200: max|K(X) - x0| <= 8.34e-31, row norm of 1 - Y F'(X) <= 1.10e-167: FAILED
+[    85 s] REJECTED: Krawczyk test failed
+   exit status 3 (3 = rejected, as it should be)
+== control eq:400
+[    85 s] Krawczyk, n = 643, box radius 1.00e-200: max|K(X) - x0| <= 1.39e-28, row norm of 1 - Y F'(X) <= 1.10e-167: FAILED
+[    85 s] REJECTED: Krawczyk test failed
+   exit status 3 (3 = rejected, as it should be)
+== control eq:531
+[    85 s] Krawczyk, n = 643, box radius 1.00e-200: max|K(X) - x0| <= 9.95e-29, row norm of 1 - Y F'(X) <= 1.10e-167: FAILED
+[    85 s] REJECTED: Krawczyk test failed
+   exit status 3 (3 = rejected, as it should be)
+== control eq:540
+[    87 s] Krawczyk, n = 643, box radius 1.00e-200: max|K(X) - x0| <= 3.42e-18, row norm of 1 - Y F'(X) <= 1.10e-167: FAILED
+[    87 s] REJECTED: Krawczyk test failed
+   exit status 3 (3 = rejected, as it should be)
+== control eq:643
+[    85 s] Krawczyk, n = 643, box radius 1.00e-200: max|K(X) - x0| <= 3.33e-23, row norm of 1 - Y F'(X) <= 1.10e-167: FAILED
+[    85 s] REJECTED: Krawczyk test failed
+   exit status 3 (3 = rejected, as it should be)
+== control mark:1
+[    85 s] Krawczyk, n = 643, box radius 1.00e-200: max|K(X) - x0| <= 2.74e-36, row norm of 1 - Y F'(X) <= 1.10e-167: FAILED
+[    85 s] REJECTED: Krawczyk test failed
+   exit status 3 (3 = rejected, as it should be)
+== control mark:2
+[    85 s] Krawczyk, n = 643, box radius 1.00e-200: max|K(X) - x0| <= 1.43e-35, row norm of 1 - Y F'(X) <= 1.10e-167: FAILED
+[    85 s] REJECTED: Krawczyk test failed
+   exit status 3 (3 = rejected, as it should be)
+== control mark:3
+[    85 s] Krawczyk, n = 643, box radius 1.00e-200: max|K(X) - x0| <= 2.90e-34, row norm of 1 - Y F'(X) <= 1.10e-167: FAILED
+[    85 s] REJECTED: Krawczyk test failed
+   exit status 3 (3 = rejected, as it should be)
+== control mark:4
+[    87 s] Krawczyk, n = 643, box radius 1.00e-200: max|K(X) - x0| <= 2.71e-35, row norm of 1 - Y F'(X) <= 1.10e-167: FAILED
+[    87 s] REJECTED: Krawczyk test failed
+   exit status 3 (3 = rejected, as it should be)
+== control mark:5
+[    85 s] Krawczyk, n = 643, box radius 1.00e-200: max|K(X) - x0| <= 1.89e-34, row norm of 1 - Y F'(X) <= 1.10e-167: FAILED
+[    85 s] REJECTED: Krawczyk test failed
+   exit status 3 (3 = rejected, as it should be)
+== control x0
+[    86 s] Krawczyk, n = 643, box radius 1.00e-200: max|K(X) - x0| <= 1.00e-40, row norm of 1 - Y F'(X) <= 1.10e-167: FAILED
+[    86 s] REJECTED: Krawczyk test failed
+   exit status 3 (3 = rejected, as it should be)
+	Command being timed: "sh pipeline.sh REPO PY ctl"
+	User time (seconds): 1020.65
+	System time (seconds): 3.38
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 17:04.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 381572
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1340508
+	Voluntary context switches: 73
+	Involuntary context switches: 2408
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 392
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

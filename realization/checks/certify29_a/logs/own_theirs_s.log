@@ -1,0 +1,68 @@
+[   0 s] second part: e = 13, I = 8, K = 13, 24 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13]; 7 marks
+[   0 s] mark ratios: ['0.44040287', '0.78943458', '0.20862544', '0.63023112', '0.095667529']; radii up to 2.25e-482
+[   0 s] k = [0.149309017619135605044906894274 +/- 4.39e-31] (interval Newton: unique root in a ball of radius 1e-300, image radius 1.81e-482)
+[   0 s] opening: 15 stages, rows of orders [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9], swap True
+[   0 s] BASE[7]: orders [99, 9, 8, 8, 7, 7] (left out: orders [8]); minor det [0.23926 +/- 3.16e-6]; left-out rows in the span, residuals contain 0: True (<= 1.75e-472)
+[   0 s] BASE[8]: orders [99, 9, 8, 8] (left out: orders [8]); minor det [-8.4668 +/- 5.57e-6]; left-out rows in the span, residuals contain 0: True (<= 4.14e-474)
+[   0 s] BASE[9]: orders [99, 9] (left out: orders []); minor det [-2.9025 +/- 1.72e-6]; left-out rows in the span, residuals contain 0: True (<= 0)
+[   0 s] BASE[13]: orders [99] (left out: orders []); minor det 1.0000; left-out rows in the span, residuals contain 0: True (<= 0)
+[   0 s] coordinates: 760 (327 original + 433 fit coefficients)
+[   0 s] Lemma D, own left-out monomials S_k (stage: monomials): {2: [6], 5: [5], 9: [6], 13: [6, 8], 14: [7], 19: [8]}; cert2 left out {'2': [6], '5': [5], '9': [5], '13': [6, 8], '14': [7], '19': [8]}
+[   0 s] equations 643 = unknowns 643 (117 coordinates fixed); left out by Lemma D: 7
+[   0 s] max|F| at the start 1.36e-118
+[   5 s]   chord step 0: max|step| 1.67e-108
+[   5 s]   chord step 1: max|step| 2.10e-180
+[   5 s]   chord step 2: max|step| 2.19e-252
+[   5 s]   chord step 3: max|step| 2.16e-324
+[   5 s]   chord step 4: max|step| 2.08e-396
+[   5 s]   chord step 5: max|step| 5.27e-454
+[   5 s]   chord step 6: max|step| 2.82e-454
+[   5 s]   chord step 7: max|step| 4.82e-455
+[   5 s]   chord step 8: max|step| 1.39e-456
+[   5 s]   chord step 9: max|step| 1.90e-454
+[   5 s]   chord step 10: max|step| 1.26e-454
+[   5 s]   chord step 11: max|step| 5.28e-454
+[   5 s]   chord step 12: max|step| 5.52e-454
+[   5 s]   chord step 13: max|step| 2.58e-454
+[   5 s] distance of the zero from the start (active coordinates): 1.67e-108
+[  16 s] Krawczyk n = 643, radius 1e-200 max(1,|x|): max |K - x0|/r 2.67e-69, row-sum norm of 1 - Y J(X) 3.93e-67: PASSED
+[  27 s] Krawczyk n = 643, radius 1e-250 max(1,|x|): max |K - x0|/r 2.67e-69, row-sum norm of 1 - Y J(X) 3.93e-67: PASSED
+[  27 s] enclosure of the zero: largest radius 1.45e-316 (active), fixed coordinates exact decimals as balls
+[  27 s] comparison with cert2's box (box.json): all 327 coordinates overlap: True; largest distance of the midpoints 7.84e-461
+[  27 s] Lemma D at new stage 2 (order 9): monomials [6], minor det [0.166667 +/- 3.34e-7] (regular); left-out residuals contain 0: True (<= 1.73e-325); L(o-1) on J U(o-2) contains 0: True (<= 4.78e-321)
+[  27 s] Lemma D at new stage 5 (order 10): monomials [5], minor det [-0.186655 +/- 9.65e-8] (regular); left-out residuals contain 0: True (<= 4.52e-322); L(o-1) on J U(o-2) contains 0: True (<= 1.76e-319)
+[  27 s] Lemma D at new stage 9 (order 11): monomials [6], minor det [-0.199577 +/- 3.06e-7] (regular); left-out residuals contain 0: True (<= 2.29e-321); L(o-1) on J U(o-2) contains 0: True (<= 1.93e-315)
+[  27 s] Lemma D at new stage 13 (order 12): monomials [6, 8], minor det [0.0247446 +/- 4.25e-8] (regular); left-out residuals contain 0: True (<= 3.12e-322); L(o-1) on J U(o-2) contains 0: True (<= 2.46e-315)
+[  27 s] Lemma D at new stage 14 (order 12): monomials [7], minor det [0.142857 +/- 1.43e-7] (regular); left-out residuals contain 0: True (<= 1.60e-321); L(o-1) on J U(o-2) contains 0: True (<= 4.16e-314)
+[  27 s] Lemma D at new stage 19 (order 13): monomials [8], minor det [-0.160284 +/- 2.34e-7] (regular); left-out residuals contain 0: True (<= 6.28e-324); L(o-1) on J U(o-2) contains 0: True (<= 1.40e-313)
+[  27 s] chain stage 8: integration predecessor from a certified 14 x 14 solve (front)
+[  27 s] linear system: 47 stages; smallest |new node - earlier node| (unit s) 0.00315
+[  27 s] front: 14 rows of order >= 13 (the 7 of L(13) and rho_1..rho_7), functionals independent on P_13: det [1.0478e-98 +/- 3.88e-103]
+[  27 s] (H3): all 47 entries of rho nonzero (smallest 5.49e-6); 1 - d c_s differs from every mark (smallest 0.000272); marks distinct (smallest 0.0512)
+[  56 s] words: all 32767 words of length <= 14 applied to z; rows tested: 59 (opening rows, 24 new stages, rho_0..rho_8, rho C^i for i = 0..8)
+[  56 s]    every defect r w(A,C) z - nu(w(J,s)1) with |w| <= order contains 0: True (failures 0: []); largest 2.79e-287
+[  56 s]    control: rho C^8 on words of length 14 (one more than (H1) needs): smallest certified |defect| lower bound [2.904023943072196847378798343484120984774143748936354649545252732779502654586170492154758811036287899675002050113185409763214011406356501962577642807474942986828676106133757833363791108563376697307942903120998070634099250322613139585110450406730547000540285093820951933163325060822052250739142567773343483614361155683338210592260857578737849671164269999073953056714245224048196909680321571949057089705468370433900721427736987642963241331153574372786088965741439001308117557649877501e-8 +/- 3.71e-489]
+[  56 s] written own_theirs_s.json
+	Command being timed: "python3 -B own29.py repo/realization/moderate/explicit12/data/P29E_fit_1.json repo/realization/certify29/data/opening29s.json repo/realization/certify28/data/pred28_exact.json repo/realization/certify29/data/out29s/box.json theirs own_theirs_s.json 1e-200,1e-250"
+	User time (seconds): 55.90
+	System time (seconds): 0.61
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:56.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 759588
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 236388
+	Voluntary context switches: 1
+	Involuntary context switches: 79
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

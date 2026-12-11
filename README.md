@@ -33,9 +33,9 @@ Where the best explicit method is numerical, exact methods (real algebraic coeff
 
 | exact, order | 28 | 29 | 30 | 31 |
 |---|---|---|---|---|
-| method with | 89 | 100 | 100 | 116 |
+| method with | 89 | 94 | 100 | 116 |
 
-The existence proofs at orders 16 to 27 and the methods of orders 29 to 31 were constructed by ChatGPT for this project; the method of order 31 is in `cgpt/order31/`, those of orders 29 and 30 (100 and 106 stages) in `cgpt/exact-stage-gaps/`. The existence of the 89-stage method of order 28 was proved in `realization/certify28/` with ChatGPT's certificate of its first part (FINDINGS 174), and that of the 100-stage method of order 30 in `realization/certify30/` with the same first part (FINDINGS 190).
+The existence proofs at orders 16 to 27 and the method of order 31 were constructed by ChatGPT for this project; the method of order 31 is in `cgpt/order31/`, and ChatGPT's earlier exact methods of orders 29 and 30 (100 and 106 stages) are in `cgpt/exact-stage-gaps/`. The existence of the 89-stage method of order 28 was proved in `realization/certify28/` with ChatGPT's certificate of its first part (FINDINGS 174), and those of the 94-stage method of order 29 and the 100-stage method of order 30 in `realization/certify29/` and `realization/certify30/` with the same first part (FINDINGS 191, 190).
 
 The next figure shows the first differences of the curves above: the increase in the number of stages from order p−1 to order p.
 

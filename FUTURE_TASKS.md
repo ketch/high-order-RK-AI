@@ -26,7 +26,7 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
 ## Medium
 - **Exact methods (existence proofs) where the best method is only numerical** (user, 2026-12-11: raised from low; this
   replaces the 2026-12-08 decision not to pursue exact values above 30 stages). Explicit: orders 28-32 with 88, 94, 100,
-  107, 118 stages (FINDINGS 162, 170 and earlier items; exact methods known: 89 (FINDINGS 174), 100, 100 (FINDINGS 190), 116 at orders 28-31, none at 32).
+  107, 118 stages (FINDINGS 162, 170 and earlier items; exact methods known: 89 (FINDINGS 174), 94 (FINDINGS 191), 100 (FINDINGS 190), 116 at orders 28-31, none at 32).
   DIRK: order 19 with 36 stages (FINDINGS 104; `realization/dirk/order20/methods/s36_p19_*.txt`; the earlier 37-stage
   method of FINDINGS 59 had coefficients up to 9e4, so check the coefficient size first) and the other numerical DIRK entries. **Route:** every existence proof
   at orders 16-31 so far was made by ChatGPT (FINDINGS 83-89, 96, 112, 122, 123, 137-159), from our numerical methods,
@@ -49,6 +49,8 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   (`realization/parallel/NOTES.md`; FINDINGS 168, 169).
 
 ## Low
+
+- **Reproducibility of the opening files of `realization/certify28/`, `certify29/` (2026-12-11, check `realization/checks/certify29_b/`):** `make_opening.py` and `numbuild.py` import `realization/moderate/explicit9/build12.py`, which, with its imports and `explicit9/data/openings.json`, is not in the repository. Commit the whole import chain (check what else it pulls in) or document it. The opening files are committed and checked exactly, so no proof depends on this.
 - **Exact values for the positivity question at order 5** (user, 2026-12-08: not now). Maximize the step-size coefficient
   gamma for explicit methods with A, b >= 0 and 7 or more stages; the best so far has 7 stages and 0.385 < gamma < 0.495,
   not optimized (`realization/checks/nonneg_construct/nonconfluent.txt`; FINDINGS 61, 62; rational parametrization in

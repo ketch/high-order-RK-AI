@@ -1,0 +1,65 @@
+ hidden parameters [0.4332, -0.1564, 0.1325, 0.4568, 0.5437] quality 0.0158 max|a| 2.7
+hidden parameters (6 decimals): ['0.433175', '-0.156439', '0.132537', '0.456831', '0.543718']
+swap False
+Exact opening kernel in degree 7 has dimension 2
+Exact opening kernel in degree 8 has dimension 5
+Exact opening kernel in degree 9 has dimension 8
+All 1023 words through length nine covered; all declared rows and the additional degree-nine row verified.
+written my_opening29_0.json ; stages 15 ; row orders [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]
+ hidden parameters [0.4332, -0.1564, 0.1325, 0.4568, 0.5437] quality 0.0158 max|a| 2.7
+hidden parameters (6 decimals): ['0.433175', '-0.156439', '0.132537', '0.456831', '0.543718']
+swap True
+Exact opening kernel in degree 7 has dimension 2
+Exact opening kernel in degree 8 has dimension 5
+Exact opening kernel in degree 9 has dimension 8
+All 1023 words through length nine covered; all declared rows and the additional degree-nine row verified.
+written my_opening29_1.json ; stages 15 ; row orders [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]
+opening29.json regenerated: identical
+opening29s.json regenerated: identical
+== exact_opening.py opening29.json
+arguments ['0.433175', '-0.156439', '0.132537', '0.456831', '0.543718']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+stages 15 ; strictly lower triangular: True ; A z = C z: True ; pairs of equal nodes: [(5, 4), (7, 6), (14, 13), (15, 12)]
+rows (order): [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]
+words tested: 1023; all rows of order >= length exact: True
+control: on the 1024 words of length 10 the row of order 9 has no common functional value (it is not of order 10): True
+s^2 a in <s a, a, u, s u, J u>: rank 5 consistent in all coefficients: True ; s b - 2 J b = L0 u + L1 s u + L2 J u: True ; discriminant of g equals disc: True
+U(7): kernel dimension 2; the listed polynomials are killed: True, their rank: 2
+U(8): kernel dimension 5; the listed polynomials are killed: True, their rank: 5
+U(9): kernel dimension 8; the listed polynomials are killed: True, their rank: 8
+order 23: G = <J^2u, J^2b, Ju, Jb, sJu> has dimension 5; sJb in G: True; J(U(8)) in G: True
+== exact_opening.py opening29s.json
+arguments ['0.433175', '-0.156439', '0.132537', '0.456831', '0.543718']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+stages 15 ; strictly lower triangular: True ; A z = C z: True ; pairs of equal nodes: [(5, 4), (7, 6), (14, 13), (15, 12)]
+rows (order): [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]
+words tested: 1023; all rows of order >= length exact: True
+control: on the 1024 words of length 10 the row of order 9 has no common functional value (it is not of order 10): True
+s^2 a in <s a, a, u, s u, J u>: rank 5 consistent in all coefficients: True ; s b - 2 J b = L0 u + L1 s u + L2 J u: True ; discriminant of g equals disc: True
+U(7): kernel dimension 2; the listed polynomials are killed: True, their rank: 2
+U(8): kernel dimension 5; the listed polynomials are killed: True, their rank: 5
+U(9): kernel dimension 8; the listed polynomials are killed: True, their rank: 8
+order 23: G = <J^2u, J^2b, Ju, Jb, sJu> has dimension 5; sJb in G: True; J(U(8)) in G: True
+	Command being timed: "sh pipeline.sh REPO python3 opening"
+	User time (seconds): 34.19
+	System time (seconds): 0.25
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:34.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 80112
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 71996
+	Voluntary context switches: 38
+	Involuntary context switches: 69
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

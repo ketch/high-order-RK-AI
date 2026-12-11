@@ -1,0 +1,9 @@
+2026-12-11 14:21:10 pid 1144214 core 59 log trial_s: PY -B own29.py REPO/realization/moderate/explicit12/data/P29E_fit_1.json REPO/realization/certify29/data/opening29s.json REPO/realization/certify28/data/pred28_exact.json REPO/realization/certify29/data/out29s/box.json 1000 1e-100 trial_s.json
+2026-12-11 14:22:02 pid 1146490 core 59 log trial_s: PY -B own29.py REPO/realization/moderate/explicit12/data/P29E_fit_1.json REPO/realization/certify29/data/opening29s.json REPO/realization/certify28/data/pred28_exact.json REPO/realization/certify29/data/out29s/box.json 1000 1e-100 trial_s.json
+2026-12-11 14:23:39 pid 1149267 core 59 log trial_s: PY -B own29.py REPO/realization/moderate/explicit12/data/P29E_fit_1.json REPO/realization/certify29/data/opening29s.json REPO/realization/certify28/data/pred28_exact.json REPO/realization/certify29/data/out29s/box.json 1000 1e-100 trial_s.json
+2026-12-11 14:24:47 pid 1151666 core 59 log own_s: sh pipeline.sh REPO PY own_s
+2026-12-11 14:24:47 pid 1151669 core 61 log own_0: sh pipeline.sh REPO PY own_0
+2026-12-11 14:27:57 pid 1158506 core 59 log ctl: sh pipeline.sh REPO PY ctl
+2026-12-11 14:28:19 pid 1159434 core 61 log opening: sh pipeline.sh REPO python3 opening
+2026-12-11 14:28:55 pid 1161190 core 61 log series: sh -c sh pipeline.sh REPO PY series; sh pipeline.sh REPO PY series_ctl
+2026-12-11 14:29:48 pid 1162672 core 61 log series: sh -c sh pipeline.sh REPO PY series; sh pipeline.sh REPO PY series_ctl
