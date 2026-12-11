@@ -1,0 +1,15 @@
+// erk p=3 s=3 endO=False: 6 unknowns, 4 equations
+ring r = 0, (a2_1,a3_1,a3_2,b1,b2,b3), dp;
+option(redSB);
+ideal I = b1 + b2 + b3 - 1,
+a2_1*b2 + a3_1*b3 + a3_2*b3 - 1/2,
+a2_1*a3_2*b3 - 1/6,
+a2_1^2*b2 + a3_1^2*b3 + 2*a3_1*a3_2*b3 + a3_2^2*b3 - 1/3;
+ideal G = std(I);
+"dim:"; dim(G);
+"is one:"; G[1] == 1;
+LIB "primdec.lib";
+list L = minAssGTZ(G);
+"number of minimal primes:"; size(L);
+int i; for (i = 1; i <= size(L); i++) { "prime", i, "dim", dim(std(L[i])); L[i]; }
+quit;

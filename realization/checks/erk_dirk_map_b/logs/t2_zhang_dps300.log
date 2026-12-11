@@ -1,0 +1,33 @@
+rooted trees per order 1..11: [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842] total through 10: 1205
+dps = 300 ; roots k, r8, r9 = ['-2.0474742902679102806', '0.63781584785266845011', '0.86660061582734534619']
+max |A1 - exported nodes| = 1.5e-297
+stored file erk_dirk_map/methods/zhang_dirk_s11_p10.txt vs exact: max |dA| = 4.5e-74, max |db| = 4.5e-76
+diagonal: ['0.0', '1.0', '0.050877193', '0.06', '0.0', '0.19273874', '0.0', '0.070357241', '0.046808422', '-0.0078442077', '0.0']
+c: ['0.0', '2.0', '0.1', '0.3', '0.6', '1.1873663', '0.47383193', '0.63781585', '0.86660062', '1.0156884', '1.0']
+b: ['0.028347284', '0.0', '0.1610448', '0.21955258', '-0.0050360247', '-0.00028129707', '0.12209424', '0.23150267', '0.20246071', '0.0069817045', '0.033333333']
+implicit stages (a_ii != 0): [2, 3, 4, 6, 8, 9, 10] ; explicit stages: [1, 5, 7, 11]
+type O at start: a_11 = 0.0, c_1 = 0.0, row 1 of A zero: True
+type O at end: a_nn = 0.0, column n of A zero: True, c_n - 1 = 3.8e-298
+order  1:    1 trees, max |defect| = 8.4e-301, trees with |defect| > 1e-50: 0
+order  2:    1 trees, max |defect| = 2.52e-298, trees with |defect| > 1e-50: 0
+order  3:    2 trees, max |defect| = 4.37e-298, trees with |defect| > 1e-50: 0
+order  4:    4 trees, max |defect| = 5.68e-298, trees with |defect| > 1e-50: 0
+order  5:    9 trees, max |defect| = 6.57e-298, trees with |defect| > 1e-50: 0
+order  6:   20 trees, max |defect| = 7.11e-298, trees with |defect| > 1e-50: 0
+order  7:   48 trees, max |defect| = 7.4e-298, trees with |defect| > 1e-50: 0
+order  8:  115 trees, max |defect| = 7.48e-298, trees with |defect| > 1e-50: 0
+order  9:  286 trees, max |defect| = 7.4e-298, trees with |defect| > 1e-50: 0
+order 10:  719 trees, max |defect| = 7.21e-298, trees with |defect| > 1e-50: 0
+order 11: 1842 trees, max |defect| = 2.16e-6, trees with |defect| > 1e-50: 1842
+11 sum b c^10 - 1 = -1.025523056992670758e-6 ; exported exact value (evaluated) = -1.025523056992670758e-6
+L: d_0..d_10 = [0, 0, 0, 1, 2, 3, 5, 7, 8, 9, 10] ; gaps G ('0.022', '7.7e-297') F ('0.82', '5.7e-297') pivots ('0.00083', '4.9e-602')
+   pivots of F_k: [[], [], [], [2], [2, 3], [2, 3, 4], [2, 3, 4, 5, 6], [2, 3, 4, 5, 6, 7, 8], [2, 3, 4, 5, 6, 7, 8, 9], [2, 3, 4, 5, 6, 7, 8, 9, 10], [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]] 
+   combined orders: [99, 2, 3, 4, 5, 5, 6, 6, 7, 8, 9]
+R: d_0..d_10 = [0, 0, 0, 1, 2, 3, 5, 7, 8, 9, 10] ; gaps G ('3.2e-8', '2.4e-289') F ('1.0', '2.0e-292') pivots ('0.012', '4.7e-293')
+   pivots of F_k: [[], [], [], [2], [2, 3], [2, 3, 4], [2, 3, 4, 5, 6], [2, 3, 4, 5, 6, 7, 8], [2, 3, 4, 5, 6, 7, 8, 9], [2, 3, 4, 5, 6, 7, 8, 9, 10], [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]] 
+   combined orders: [99, 2, 3, 4, 5, 5, 6, 6, 7, 8, 9]
+negative control a_63 += 1.0e-30: max |defect| per order 1..10: ['8.4e-301', '2.8e-34', '6.7e-34', '1.2e-33', '1.9e-33', '2.8e-33', '4.0e-33', '5.5e-33', '7.5e-33', '1.0e-32']
+negative control a_99 += 1.0e-30: max |defect| per order 1..10: ['8.4e-301', '2.0e-31', '3.5e-31', '4.6e-31', '5.3e-31', '5.7e-31', '5.9e-31', '6.0e-31', '5.9e-31', '5.8e-31']
+negative control a_41 += 1.0e-12: max |defect| per order 1..10: ['8.4e-301', '2.2e-13', '1.5e-13', '1.1e-13', '7.7e-14', '5.7e-14', '4.5e-14', '4.5e-14', '7.4e-14', '1.6e-13']
+negative control b_5 += 1e-30: max |defect| per order 1..10: ['1.0e-30', '6.0e-31', '3.6e-31', '2.2e-31', '1.3e-31', '1.4e-31', '3.0e-31', '6.1e-31', '1.2e-30', '2.4e-30']
+time 2.8 s

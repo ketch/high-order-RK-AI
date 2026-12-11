@@ -1,0 +1,61 @@
+s = 11
+max |c - nodes from file| = 1.37e-117
+strictly upper part zero: True
+c    ['0.0', '2.0', '0.1', '0.3', '0.6', '1.1873663', '0.47383193', '0.63781585', '0.86660062', '1.0156884', '1.0']
+diag ['0.0', '1.0', '0.050877193', '0.06', '0.0', '0.19273874', '0.0', '0.070357241', '0.046808422', '-0.0078442077', '0.0']
+implicit stages (a_ii != 0): [2, 3, 4, 6, 8, 9, 10]
+type O start: a_11 = 0.0  c_1 = 0.0  row 1 zero: True
+type O end: column s zero: True  c_s - 1 = -1.11e-118
+b: ['0.0283473', '0.0', '0.161045', '0.219553', '-0.00503602', '-0.000281297', '0.122094', '0.231503', '0.202461', '0.0069817', '0.0333333']
+order  1:    1 trees, largest defect 5.81e-121
+order  2:    1 trees, largest defect 2.91e-118
+order  3:    2 trees, largest defect 5.09e-118
+order  4:    4 trees, largest defect 6.68e-118
+order  5:    9 trees, largest defect 7.8e-118
+order  6:   20 trees, largest defect 8.55e-118
+order  7:   48 trees, largest defect 9.01e-118
+order  8:  115 trees, largest defect 9.25e-118
+order  9:  286 trees, largest defect 9.33e-118
+order 10:  719 trees, largest defect 9.28e-118
+order 11: 1842 trees, largest defect 2.16e-6
+trees through order 10: 1205
+caterpillar conditions, 1023 words of length <= 9: largest defect 9.33e-118
+(4) profiles
+  left  k=0 d_k=0  smallest accepted / largest rejected eigenvalue of Gram (absolute): - / 0.0
+  left  k=1 d_k=0  smallest accepted / largest rejected eigenvalue of Gram (absolute): - / 0.0
+  left  k=2 d_k=0  smallest accepted / largest rejected eigenvalue of Gram (absolute): - / 1.17e-232
+  left  k=3 d_k=1  smallest accepted / largest rejected eigenvalue of Gram (absolute): 4.44 / 1.84e-232
+  left  k=4 d_k=2  smallest accepted / largest rejected eigenvalue of Gram (absolute): 0.0712 / 2.11e-119
+  left  k=5 d_k=3  smallest accepted / largest rejected eigenvalue of Gram (absolute): 0.00403 / 3.48e-119
+  left  k=6 d_k=5  smallest accepted / largest rejected eigenvalue of Gram (absolute): 1.91e-6 / 4.5e-119
+  left  k=7 d_k=7  smallest accepted / largest rejected eigenvalue of Gram (absolute): 1.07e-7 / 1.22e-117
+  left  k=8 d_k=8  smallest accepted / largest rejected eigenvalue of Gram (absolute): 6.2e-9 / 5.05e-118
+  left  k=9 d_k=9  smallest accepted / largest rejected eigenvalue of Gram (absolute): 3.43e-10 / 1.85e-117
+D(1) check max|bA - b(I-C)| = 5.64e-118
+  right k=0 dh_k=0  accepted/rejected: - / -
+  right k=1 dh_k=0  accepted/rejected: - / 6.18e-235
+  right k=2 dh_k=0  accepted/rejected: - / 2.72e-234
+  right k=3 dh_k=1  accepted/rejected: 2.58e-15 / 5.83e-136
+  right k=4 dh_k=2  accepted/rejected: 7.59e-16 / 1.97e-129
+  right k=5 dh_k=3  accepted/rejected: 6.19e-16 / 1.18e-127
+  right k=6 dh_k=5  accepted/rejected: 6.49e-16 / 4.52e-127
+  right k=7 dh_k=7  accepted/rejected: 7.96e-16 / 9.15e-127
+  right k=8 dh_k=8  accepted/rejected: 1.13e-15 / 6.7e-126
+  right k=9 dh_k=9  accepted/rejected: 1.86e-15 / 2.53e-125
+d  = [0, 0, 0, 1, 2, 3, 5, 7, 8, 9]
+dh = [0, 0, 0, 1, 2, 3, 5, 7, 8, 9]
+(5) opening rows, left end
+  stage 3, rows on stages 2..3 orthogonal to F_3: dimension 1 (smallest sv 2.99e-124)
+    be = 8.172294034e-121, xi = 0.1, ratio checks ['0.0', '3.8e-121']; c_m + be a_mm - xi = -9.22e-124
+  stage 4, rows on stages 2..4 orthogonal to F_4: dimension 1 (smallest sv 1.62e-123)
+    be = 5.0, xi = 0.6, ratio checks ['0.0', '1.0e-120', '1.9e-120']; c_m + be a_mm - xi = 2.25e-121
+  stage 5, rows on stages 2..5 orthogonal to F_5: dimension 1 (smallest sv 5.69e-123)
+    be = 4.0, xi = 0.6, ratio checks ['6.5e-121', '0.0', '7.4e-120', '3.2e-119']; c_m + be a_mm - xi = 5.22e-120
+    r5 A - a55 r5 = -0.12147068 * r4 on stages 2..s, deviation 4.33e-120
+    r5 (C - c5) = 0.4858827 * r4 on stages 2..s, deviation 1.98e-119
+reflected: At c-check (At eta = Ct eta with eta = Pi b): 5.64e-118
+(5') right end: moments with the start vector eta~ = Pi b^T
+  reflected stage 4 (original stage 8): null dimension 1
+    be = 2.330732708, xi = 0.5261680738, ratio checks ['8.0e-121', '6.8e-121', '2.4e-112']; ct_m + be at_mm - xi = -3.47e-113
+  reflected stage 5 (original stage 7): null dimension 1
+    be = 1.330732708, xi = 0.5261680738, ratio checks ['0.0', '0.0', '1.2e-112', '2.3e-112']; ct_m + be at_mm - xi = -6.15e-113

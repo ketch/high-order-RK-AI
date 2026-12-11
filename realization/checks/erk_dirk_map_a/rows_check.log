@@ -1,0 +1,27 @@
+realization/dirk/order14_nonlinear/methods/s20_p14_first.txt: left end
+  stage 3 (k=3): c_m = 0.34387138, a_mm = 0.1, be = -1.1845856, xi = 0.2254128182, ratio checks ['0.0', '4.3e-91'], c_m + be a_mm - xi = -2.47e-92
+  stage 4 (k=4): c_m = 0.22349245, a_mm = 0.15, be = 1.0, xi = 0.3734924524, ratio checks ['0.0', '0.0', '0.0'], c_m + be a_mm - xi = 1.06e-90
+  stage 5 (k=5): c_m = 0.37349245, a_mm = 0.0, be = 9.5291094e-89, xi = 0.3734924524, ratio checks ['0.0', '5.9e-91', '1.8e-89', '4.2e-89'], c_m + be a_mm - xi = -1.0e-89
+  reflected: max |At eta - Ct eta| = 3.19e-90
+realization/dirk/order14_nonlinear/methods/s20_p14_first.txt: right end (reflected stage m = stage 20+1-m)
+  stage 3 (k=3): c_m = 0.16641382, a_mm = 0.370405, be = 2.1170921, xi = 0.9505958431, ratio checks ['8.4e-91', '0.0'], c_m + be a_mm - xi = -3.92e-88
+  stage 4 (k=4): c_m = 1.040843, a_mm = -0.108838, be = 1.2550422, xi = 0.9042471743, ratio checks ['5.0e-91', '7.8e-91', '1.0e-88'], c_m + be a_mm - xi = 1.34e-88
+  stage 5 (k=5): c_m = 0.90424717, a_mm = 0.0, be = 0.25504219, xi = 0.9042471743, ratio checks ['0.0', '0.0', '1.7e-89', '5.0e-89'], c_m + be a_mm - xi = 3.09e-89
+realization/one_more/order12_opt/methods/s19_p12_smallcoef.txt: left end
+  stage 3: k = 2, too few moments
+  stage 4 (k=3): c_m = 1.0358071, a_mm = 0.0, be = 1.0, xi = 1.035807055, ratio checks ['0.0', '0.0'], c_m + be a_mm - xi = -1.77e-92
+  stage 5 (k=4): c_m = 1.0358071, a_mm = 0.0, be = 8.869155e-90, xi = 1.035807055, ratio checks ['0.0', '4.4e-91', '0.0'], c_m + be a_mm - xi = -1.55e-90
+  reflected: max |At eta - Ct eta| = 6.14e-92
+realization/one_more/order12_opt/methods/s19_p12_smallcoef.txt: right end (reflected stage m = stage 19+1-m)
+  stage 3: k = 2, too few moments
+  stage 4 (k=3): c_m = 0.65503007, a_mm = 0.0, be = 1.0, xi = 0.655030066, ratio checks ['0.0', '0.0'], c_m + be a_mm - xi = 7.51e-91
+  stage 5 (k=4): c_m = 0.65503007, a_mm = 0.0, be = -5.3989812e-91, xi = 0.655030066, ratio checks ['0.0', '4.4e-91', '0.0'], c_m + be a_mm - xi = -6.59e-93
+realization/dirk/order16b/methods/s26_p16_first.txt: left end
+  stage 3 (k=3): c_m = 0.94144257, a_mm = -0.122848, be = 0.99489891, xi = 0.8192207545, ratio checks ['0.0', '6.5e-91'], c_m + be a_mm - xi = 3.9e-91
+  stage 4 (k=4): c_m = 0.81412332, a_mm = -0.197784, be = 0.25139163, xi = 0.7644021521, ratio checks ['0.0', '0.0', '0.0'], c_m + be a_mm - xi = -1.01e-91
+  stage 5 (k=5): c_m = 0.76440215, a_mm = 0.0, be = -0.74860837, xi = 0.7644021521, ratio checks ['1.7e-91', '0.0', '6.9e-90', '2.3e-90'], c_m + be a_mm - xi = -2.78e-90
+  reflected: max |At eta - Ct eta| = 4.73e-90
+realization/dirk/order16b/methods/s26_p16_first.txt: right end (reflected stage m = stage 26+1-m)
+  stage 3 (k=3): c_m = 0.62807943, a_mm = -0.370237, be = -0.44013201, xi = 0.7910327764, ratio checks ['0.0', '0.0'], c_m + be a_mm - xi = -5.3e-89
+  stage 4 (k=4): c_m = 0.30021466, a_mm = -0.368565, be = -1.1071255, xi = 0.708262286, ratio checks ['0.0', '3.6e-91', '3.6e-89'], c_m + be a_mm - xi = -1.65e-88
+  stage 5 (k=5): c_m = 0.70826229, a_mm = 0.0, be = -2.1071255, xi = 0.708262286, ratio checks ['0.0', '0.0', '1.8e-86', '4.0e-86'], c_m + be a_mm - xi = 1.67e-86

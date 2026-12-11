@@ -1,0 +1,20 @@
+bracket [-2.04748, -2.04747]: values -8.6539e-5, 6.5025e-5
+bracket [0.6377, 0.6380]: values -1.0023e-5, 1.59e-5
+bracket [0.8664, 0.8668]: values 2.995e-5, -2.9686e-5
+unknowns 76, equations 1023 (+1 if keepO); explicit stages (1-based) [1, 5, 7, 11]; keepO=False fixzeros=False
+max |F(x0)| = 7.24e-108 (0 s)
+J built (30 s)
+eigenvalues of J^T J near the gap: ['7.64e-113', '1.71e-112', '4.01e-112', '7.45e-112', '1.73e-111', '3.28e-111', '7.08e-111', '3.72e-108', '5.37e-20', '3.57e-18', '5.73e-17', '8.37e-15']
+kernel dimension 8 rank 68
+second-order terms done (121 s)
+eigenvalues of the Gram matrix of the second-order terms (largest first): ['4.08e-11', '1.74e-23', '3.66e-25', '6.75e-125', '5.63e-125', '1.95e-125', '1.18e-125', '6.55e-126']
+dimension of the image of the second-order map in the cokernel: 3
+explicit stages whose a_ii is free: [5, 7, 11]
+form 0: norm 6.39e-6; relative residual after fitting by products delta_i delta_j: 7.14e-96; coefficients [((5, 5), '0.0002654'), ((5, 7), '-3.86e-93'), ((5, 11), '2.854e-92'), ((7, 7), '-0.0001892'), ((7, 11), '-1.289e-93'), ((11, 11), '230.7')]
+form 1: norm 4.17e-12; relative residual after fitting by products delta_i delta_j: 9.78e-89; coefficients [((5, 5), '-6631.0'), ((5, 7), '-4.941e-86'), ((5, 11), '3.733e-85'), ((7, 7), '-1.855e+4'), ((7, 11), '-2.404e-86'), ((11, 11), '92.49')]
+form 2: norm 6.05e-13; relative residual after fitting by products delta_i delta_j: 1.23e-88; coefficients [((5, 5), '6.781e+4'), ((5, 7), '-5.697e-86'), ((5, 11), '4.117e-85'), ((7, 7), '-1.377e+4'), ((7, 11), '-4.452e-86'), ((11, 11), '-59.25')]
+delta forms: rank 3; subspace delta = 0 has dimension 5
+  form 0 on delta = 0: largest entry 3.19e-103
+  form 1 on delta = 0: largest entry 2.86e-102
+  form 2 on delta = 0: largest entry 5.12e-103
+done (124 s)

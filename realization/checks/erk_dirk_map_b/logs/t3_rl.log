@@ -1,0 +1,84 @@
+== Zhang DIRK (10,11), exact export at 150 digits (n = 11)
+  left stage 4: k = 4, a_mm = 0.06, c_m = 0.3 | I^al_xi with al = 5.0, xi = 0.6; checks 1, max rel. misfit 1.7e-150; xi - (c_m + al a_mm) = 3.1e-151
+  left stage 5: k = 5, a_mm = 0.0, c_m = 0.6 | I^al_xi with al = 4.0, xi = 0.6; checks 2, max rel. misfit 9.8e-150; xi - (c_m + al a_mm) = 4.7e-150
+  left: al(4) - al(5) - 1 = -2.6e-148; xi(4) - xi(5) = -2.2e-149; c_4 + (al5+1) a_44 - c_5 = -2.4e-150; a_55 = 0.0; xi5 - c_5 = 4.7e-150
+  right stage 4: k = 4, a_mm = 0.0703572, c_m = 0.3621841521 | I^al_xi with al = 2.3307327, xi = 0.5261680738; checks 1, max rel. misfit 2.0e-146; xi - (c_m + al a_mm) = -4.8e-145
+  right stage 5: k = 5, a_mm = 0.0, c_m = 0.5261680738 | I^al_xi with al = 1.3307327, xi = 0.5261680738; checks 2, max rel. misfit 2.2e-143; xi - (c_m + al a_mm) = 1.2e-142
+  right: al(4) - al(5) - 1 = -2.2e-141; xi(4) - xi(5) = -1.0e-142; c_4 + (al5+1) a_44 - c_5 = 1.7e-142; a_55 = 0.0; xi5 - c_5 = 1.2e-142
+== d14f realization/dirk/order14_nonlinear/methods/s20_p14_first.txt (n = 20)
+  left stage 4: k = 4, a_mm = 0.15, c_m = 0.2234924524 | I^al_xi with al = 1.0, xi = 0.3734924524; checks 1, max rel. misfit 2.9e-92; xi - (c_m + al a_mm) = 6.3e-91
+  left stage 5: k = 5, a_mm = 0.0, c_m = 0.3734924524 | I^al_xi with al = 1.1169829e-89, xi = 0.3734924524; checks 2, max rel. misfit 1.9e-91; xi - (c_m + al a_mm) = 7.6e-91
+  left: al(4) - al(5) - 1 = -1.5e-89; xi(4) - xi(5) = -6.7e-91; c_4 + (al5+1) a_44 - c_5 = 1.7e-90; a_55 = 0.0; xi5 - c_5 = 7.6e-91
+  right stage 4: k = 4, a_mm = -0.108838, c_m = 1.040842962 | I^al_xi with al = 1.2550422, xi = 0.9042471743; checks 1, max rel. misfit 5.8e-90; xi - (c_m + al a_mm) = -6.4e-89
+  right stage 5: k = 5, a_mm = 0.0, c_m = 0.9042471743 | I^al_xi with al = 0.25504219, xi = 0.9042471743; checks 2, max rel. misfit 1.2e-90; xi - (c_m + al a_mm) = 6.2e-90
+  right: al(4) - al(5) - 1 = -4.8e-88; xi(4) - xi(5) = -1.3e-88; c_4 + (al5+1) a_44 - c_5 = -1.1e-88; a_55 = 0.0; xi5 - c_5 = 6.2e-90
+== d14s realization/dirk/order14_nonlinear/methods/s20_p14_second.txt (n = 20)
+  left stage 4: k = 4, a_mm = 0.15, c_m = 0.2241185589 | I^al_xi with al = 1.0, xi = 0.3741185589; checks 1, max rel. misfit 3.8e-92; xi - (c_m + al a_mm) = -9.3e-91
+  left stage 5: k = 5, a_mm = 0.0, c_m = 0.3741185589 | I^al_xi with al = -2.2694628e-90, xi = 0.3741185589; checks 2, max rel. misfit 5.4e-92; xi - (c_m + al a_mm) = -2.2e-91
+  left: al(4) - al(5) - 1 = 8.1e-90; xi(4) - xi(5) = 2.0e-91; c_4 + (al5+1) a_44 - c_5 = -3.1e-91; a_55 = 0.0; xi5 - c_5 = -2.2e-91
+  right stage 4: k = 4, a_mm = -0.0500541, c_m = 0.9702980637 | I^al_xi with al = 1.2833766, xi = 0.9060597413; checks 1, max rel. misfit 1.3e-90; xi - (c_m + al a_mm) = -2.6e-88
+  right stage 5: k = 5, a_mm = 0.0, c_m = 0.9060597413 | I^al_xi with al = 0.28337664, xi = 0.9060597413; checks 2, max rel. misfit 3.2e-90; xi - (c_m + al a_mm) = 2.9e-90
+  right: al(4) - al(5) - 1 = -9.5e-88; xi(4) - xi(5) = -2.3e-88; c_4 + (al5+1) a_44 - c_5 = -1.6e-89; a_55 = 0.0; xi5 - c_5 = 2.9e-90
+== d15f realization/dirk/order15/methods/s23_p15_first.txt (n = 23)
+  left stage 4: k = 4, a_mm = 0.15, c_m = 0.2504253335 | I^al_xi with al = 1.0, xi = 0.4004253335; checks 1, max rel. misfit 1.6e-113; xi - (c_m + al a_mm) = -2.1e-112
+  left stage 5: k = 5, a_mm = 0.0, c_m = 0.4004253335 | I^al_xi with al = 3.6966965e-111, xi = 0.4004253335; checks 2, max rel. misfit 1.8e-151; xi - (c_m + al a_mm) = 1.5e-151
+  left: al(4) - al(5) - 1 = -1.3e-111; xi(4) - xi(5) = 2.4e-112; c_4 + (al5+1) a_44 - c_5 = 6.4e-112; a_55 = 0.0; xi5 - c_5 = 1.5e-151
+  right stage 4: k = 4, a_mm = 0.0984344, c_m = 0.8320569841 | I^al_xi with al = 1.2788792, xi = 0.9579427421; checks 1, max rel. misfit 8.6e-109; xi - (c_m + al a_mm) = -2.1e-108
+  right stage 5: k = 5, a_mm = 0.0, c_m = 0.9579427421 | I^al_xi with al = 0.27887918, xi = 0.9579427421; checks 2, max rel. misfit 3.5e-110; xi - (c_m + al a_mm) = 9.7e-109
+  right: al(4) - al(5) - 1 = 3.3e-108; xi(4) - xi(5) = -3.0e-108; c_4 + (al5+1) a_44 - c_5 = -2.1e-109; a_55 = 0.0; xi5 - c_5 = 9.7e-109
+== d16f realization/dirk/order16b/methods/s26_p16_first.txt (n = 26)
+  left stage 4: k = 4, a_mm = -0.197784, c_m = 0.8141233193 | I^al_xi with al = 0.25139163, xi = 0.7644021521; checks 1, max rel. misfit 4.9e-111; xi - (c_m + al a_mm) = 1.5e-110
+  left stage 5: k = 5, a_mm = 0.0, c_m = 0.7644021521 | I^al_xi with al = -0.74860837, xi = 0.7644021521; checks 2, max rel. misfit 1.3e-109; xi - (c_m + al a_mm) = -5.4e-109
+  left: al(4) - al(5) - 1 = 4.1e-108; xi(4) - xi(5) = 6.2e-109; c_4 + (al5+1) a_44 - c_5 = 8.7e-109; a_55 = 0.0; xi5 - c_5 = -5.4e-109
+  right stage 4: k = 4, a_mm = -0.368565, c_m = 0.3002146564 | I^al_xi with al = -1.1071255, xi = 0.708262286; checks 1, max rel. misfit 3.9e-109; xi - (c_m + al a_mm) = -1.4e-107
+  right stage 5: k = 5, a_mm = 0.0, c_m = 0.708262286 | I^al_xi with al = -2.1071255, xi = 0.708262286; checks 2, max rel. misfit 1.9e-104; xi - (c_m + al a_mm) = 7.0e-105
+  right: al(4) - al(5) - 1 = -2.4e-104; xi(4) - xi(5) = -7.0e-105; c_4 + (al5+1) a_44 - c_5 = -8.7e-105; a_55 = 0.0; xi5 - c_5 = 7.0e-105
+== d16s realization/dirk/order16b/methods/s26_p16_small.txt (n = 26)
+  left stage 4: k = 4, a_mm = 0.408491, c_m = -0.7021012823 | I^al_xi with al = 2.59374, xi = 0.3574170112; checks 1, max rel. misfit 1.3e-110; xi - (c_m + al a_mm) = -9.6e-110
+  left stage 5: k = 5, a_mm = 0.0, c_m = 0.3574170112 | I^al_xi with al = 1.59374, xi = 0.3574170112; checks 2, max rel. misfit 1.5e-110; xi - (c_m + al a_mm) = 9.7e-110
+  left: al(4) - al(5) - 1 = -1.6e-108; xi(4) - xi(5) = -1.7e-109; c_4 + (al5+1) a_44 - c_5 = 6.6e-109; a_55 = 0.0; xi5 - c_5 = 9.7e-110
+  right stage 4: k = 4, a_mm = 0.434982, c_m = 0.0946555198 | I^al_xi with al = 1.9586416, xi = 0.9466289487; checks 1, max rel. misfit 1.9e-108; xi - (c_m + al a_mm) = 7.0e-107
+  right stage 5: k = 5, a_mm = 0.0, c_m = 0.9466289487 | I^al_xi with al = 0.95864156, xi = 0.9466289487; checks 2, max rel. misfit 2.8e-108; xi - (c_m + al a_mm) = -8.0e-108
+  right: al(4) - al(5) - 1 = -3.6e-106; xi(4) - xi(5) = -5.9e-107; c_4 + (al5+1) a_44 - c_5 = 2.1e-107; a_55 = 0.0; xi5 - c_5 = -8.0e-108
+== d17 realization/dirk/order17/methods/s29_p17_first.txt (n = 29)
+  left stage 4: k = 4, a_mm = -0.374966, c_m = 0.930334543 | I^al_xi with al = 1.2693432, xi = 0.4543737268; checks 1, max rel. misfit 2.0e-108; xi - (c_m + al a_mm) = 3.9e-107
+  left stage 5: k = 5, a_mm = 0.0, c_m = 0.4543737268 | I^al_xi with al = 0.26934317, xi = 0.4543737268; checks 2, max rel. misfit 2.4e-109; xi - (c_m + al a_mm) = -5.7e-109
+  left: al(4) - al(5) - 1 = 7.8e-107; xi(4) - xi(5) = 1.1e-107; c_4 + (al5+1) a_44 - c_5 = 1.3e-108; a_55 = 0.0; xi5 - c_5 = -5.7e-109
+  right stage 4: k = 4, a_mm = 0.261379, c_m = 0.3965656146 | I^al_xi with al = 1.9799925, xi = 0.9140946917; checks 1, max rel. misfit 1.1e-103; xi - (c_m + al a_mm) = -6.9e-103
+  right stage 5: k = 5, a_mm = 0.0, c_m = 0.9140946917 | I^al_xi with al = 0.97999248, xi = 0.9140946917; checks 2, max rel. misfit 8.6e-104; xi - (c_m + al a_mm) = 2.5e-103
+  right: al(4) - al(5) - 1 = 6.2e-102; xi(4) - xi(5) = 8.9e-103; c_4 + (al5+1) a_44 - c_5 = 2.0e-103; a_55 = 0.0; xi5 - c_5 = 2.5e-103
+== d18f realization/dirk/order18b/methods/s32_p18_first.txt (n = 32)
+  left stage 4: k = 4, a_mm = 0.15, c_m = 0.7181168855 | I^al_xi with al = 1.0, xi = 0.8681168855; checks 1, max rel. misfit 1.5e-107; xi - (c_m + al a_mm) = -2.2e-107
+  left stage 5: k = 5, a_mm = 0.0, c_m = 0.8681168855 | I^al_xi with al = -1.7163308e-106, xi = 0.8681168855; checks 2, max rel. misfit 3.2e-108; xi - (c_m + al a_mm) = 2.6e-107
+  left: al(4) - al(5) - 1 = 2.5e-105; xi(4) - xi(5) = 3.0e-106; c_4 + (al5+1) a_44 - c_5 = -2.6e-107; a_55 = 0.0; xi5 - c_5 = 2.6e-107
+  right stage 4: k = 4, a_mm = 0.0957328, c_m = 0.2131563407 | I^al_xi with al = 5.5036843, xi = 0.7400395837; checks 1, max rel. misfit 7.9e-104; xi - (c_m + al a_mm) = 2.0e-103
+  right stage 5: k = 5, a_mm = 0.0, c_m = 0.7400395837 | I^al_xi with al = 4.5036843, xi = 0.7400395837; checks 2, max rel. misfit 2.6e-103; xi - (c_m + al a_mm) = 5.3e-104
+  right: al(4) - al(5) - 1 = 4.3e-101; xi(4) - xi(5) = 2.1e-102; c_4 + (al5+1) a_44 - c_5 = -2.2e-102; a_55 = 0.0; xi5 - c_5 = 5.3e-104
+== d19 realization/dirk/order20/methods/s36_p19_first.txt (n = 36)
+  left stage 4: k = 4, a_mm = 0.15, c_m = 0.1709414907 | I^al_xi with al = 1.0, xi = 0.3209414907; checks 1, max rel. misfit 7.0e-105; xi - (c_m + al a_mm) = -1.3e-104
+  left stage 5: k = 5, a_mm = 0.0, c_m = 0.3209414907 | I^al_xi with al = -8.5087509e-104, xi = 0.3209414907; checks 2, max rel. misfit 1.2e-104; xi - (c_m + al a_mm) = -1.0e-104
+  left: al(4) - al(5) - 1 = 2.8e-103; xi(4) - xi(5) = 2.7e-104; c_4 + (al5+1) a_44 - c_5 = -1.3e-104; a_55 = 0.0; xi5 - c_5 = -1.0e-104
+  right stage 4: k = 4, a_mm = 0.167479, c_m = 0.2605871153 | I^al_xi with al = 3.9111451, xi = 0.9156227639; checks 1, max rel. misfit 3.8e-104; xi - (c_m + al a_mm) = 3.9e-103
+  right stage 5: k = 5, a_mm = 0.0, c_m = 0.9156227639 | I^al_xi with al = 2.9111451, xi = 0.9156227639; checks 2, max rel. misfit 2.0e-104; xi - (c_m + al a_mm) = -1.7e-103
+  right: al(4) - al(5) - 1 = -4.2e-102; xi(4) - xi(5) = -2.6e-103; c_4 + (al5+1) a_44 - c_5 = -1.3e-103; a_55 = 0.0; xi5 - c_5 = -1.7e-103
+== e12s (ERK control) realization/one_more/order12_opt/methods/s19_p12_smallcoef.txt (n = 19)
+  left stage 4: k = 3, a_mm = 0.0, c_m = 1.035807055 | I^al_xi with al = 1.0, xi = 1.035807055; checks 0, max rel. misfit 3.3e-151; xi - (c_m + al a_mm) = -4.0e-111
+  left stage 5: k = 4, a_mm = 0.0, c_m = 1.035807055 | I^al_xi with al = 2.9335156e-110, xi = 1.035807055; checks 1, max rel. misfit 1.7e-151; xi - (c_m + al a_mm) = 5.1e-111
+  left: al(4) - al(5) - 1 = -1.5e-110; xi(4) - xi(5) = -9.1e-111; c_4 + (al5+1) a_44 - c_5 = 0.0; a_55 = 0.0; xi5 - c_5 = 5.1e-111
+  right stage 4: k = 3, a_mm = 0.0, c_m = 0.655030066 | I^al_xi with al = 1.0, xi = 0.655030066; checks 0, max rel. misfit 3.4e-151; xi - (c_m + al a_mm) = 3.5e-110
+  right stage 5: k = 4, a_mm = 0.0, c_m = 0.655030066 | I^al_xi with al = -6.0058955e-111, xi = 0.655030066; checks 1, max rel. misfit 6.7e-113; xi - (c_m + al a_mm) = -2.4e-112
+  right: al(4) - al(5) - 1 = 1.2e-109; xi(4) - xi(5) = 3.5e-110; c_4 + (al5+1) a_44 - c_5 = -1.5e-151; a_55 = 0.0; xi5 - c_5 = -2.4e-112
+== e14s (ERK control) realization/one_more/order14_nonlinear2/methods/s25_p14_small.txt (n = 25)
+  left stage 4: k = 3, a_mm = 0.0, c_m = 0.7071927683 | I^al_xi with al = 1.0, xi = 0.7071927683; checks 0, max rel. misfit 4.5e-151; xi - (c_m + al a_mm) = 4.4e-110
+  left stage 5: k = 4, a_mm = 0.0, c_m = 0.7071927683 | I^al_xi with al = 1.808807e-109, xi = 0.7071927683; checks 1, max rel. misfit 2.3e-111; xi - (c_m + al a_mm) = 2.9e-110
+  left: al(4) - al(5) - 1 = -5.1e-110; xi(4) - xi(5) = 9.5e-110; c_4 + (al5+1) a_44 - c_5 = 8.0e-110; a_55 = 0.0; xi5 - c_5 = 2.9e-110
+  right stage 4: k = 3, a_mm = 0.0, c_m = 0.3702670171 | I^al_xi with al = 1.0, xi = 0.3702670171; checks 0, max rel. misfit 7.5e-152; xi - (c_m + al a_mm) = 3.4e-108
+  right stage 5: k = 4, a_mm = 0.0, c_m = 0.3702670171 | I^al_xi with al = 1.1744398e-107, xi = 0.3702670171; checks 1, max rel. misfit 8.3e-111; xi - (c_m + al a_mm) = 2.5e-109
+  right: al(4) - al(5) - 1 = -6.5e-107; xi(4) - xi(5) = -6.5e-108; c_4 + (al5+1) a_44 - c_5 = -9.6e-108; a_55 = 0.0; xi5 - c_5 = 2.5e-109
+== e16 (ERK control) realization/one_more/order16_31/methods/s31_p16_first.txt (n = 31)
+  left stage 4: k = 3, a_mm = 0.0, c_m = 0.5568457689 | I^al_xi with al = 1.0, xi = 0.5568457689; checks 0, max rel. misfit 2.3e-151; xi - (c_m + al a_mm) = -1.8e-116
+  left stage 5: k = 4, a_mm = 0.0, c_m = 0.5568457689 | I^al_xi with al = 2.0997588e-114, xi = 0.5568457689; checks 1, max rel. misfit 1.0e-116; xi - (c_m + al a_mm) = 1.6e-115
+  left: al(4) - al(5) - 1 = -2.2e-114; xi(4) - xi(5) = -2.1e-115; c_4 + (al5+1) a_44 - c_5 = -3.0e-116; a_55 = 0.0; xi5 - c_5 = 1.6e-115
+  right stage 4: k = 3, a_mm = 0.0, c_m = 0.2817686157 | I^al_xi with al = 1.0, xi = 0.2817686157; checks 0, max rel. misfit 1.9e-151; xi - (c_m + al a_mm) = 1.8e-108
+  right stage 5: k = 4, a_mm = 0.0, c_m = 0.2817686157 | I^al_xi with al = -2.4670931e-112, xi = 0.2817686157; checks 1, max rel. misfit 8.5e-114; xi - (c_m + al a_mm) = -7.5e-114
+  right: al(4) - al(5) - 1 = 2.1e-107; xi(4) - xi(5) = 1.8e-108; c_4 + (al5+1) a_44 - c_5 = 1.4e-112; a_55 = 0.0; xi5 - c_5 = -7.5e-114

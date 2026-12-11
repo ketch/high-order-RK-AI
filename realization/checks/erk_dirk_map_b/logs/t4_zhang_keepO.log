@@ -1,0 +1,18 @@
+zhang: n=11 p=10 DIRK keepO=True fixzeros=False; unknowns N=75; free diagonal unknowns that are 0 at the point: stages [5, 7]
+words: 1023 (expected 1023); max caterpillar defect at the stored point: 3.13e-240; time 2 s
+rank J = 68, tangent dimension = N - rank = 7; smallest accepted pivot 1.0e-12, largest rejected 1.9e-242; time 8 s
+kernel dim 7 = dim K0 (zero-diagonal entries kept 0) 5 + 2 directions moving them; components of the X directions on the zero-diagonal unknowns:
+    ['1.0', '-5.08e-262']
+    ['7.94e-263', '1.0']
+second pass done; time 20 s
+finite-difference check of second derivatives (9 words x 3 pairs, h = 1e-40): largest relative error 6.6e-78
+column rank of J (same compression) = 68 (row rank 68); smallest accepted 1.2e-12, largest rejected 2.5e-242
+largest unprojected second-derivative column 35.0; largest projected 5.8e-10
+number of independent second-order conditions on the kernel: 2 (tolerance 1e-40 x 35.0; smallest accepted 3.0e-10, largest rejected 1.2e-238)
+  block K0K0    :  15 pairs, largest projected norm 1.9e-241
+  block K0X     :  10 pairs, largest projected norm 1.2e-239
+  block XX_diag :   2 pairs, largest projected norm 5.8e-10
+  block XX_off  :   1 pairs, largest projected norm 1.3e-238
+  rank of the projected (X,X) diagonal terms f''(x_i, x_i): 2 of 2; smallest accepted 3.0e-10, largest rejected 0.0
+  all other pairs add 0 to that span (largest residual 1.2e-238)
+total time 31 s

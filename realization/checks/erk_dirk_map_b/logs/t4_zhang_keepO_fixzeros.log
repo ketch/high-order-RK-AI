@@ -1,0 +1,9 @@
+zhang: n=11 p=10 DIRK keepO=True fixzeros=True; unknowns N=73; free diagonal unknowns that are 0 at the point: stages []
+words: 1023 (expected 1023); max caterpillar defect at the stored point: 3.13e-240; time 2 s
+rank J = 68, tangent dimension = N - rank = 5; smallest accepted pivot 8.0e-13, largest rejected 1.1e-242; time 8 s
+second pass done; time 18 s
+finite-difference check of second derivatives (9 words x 3 pairs, h = 1e-40): largest relative error 9.8e-83
+column rank of J (same compression) = 68 (row rank 68); smallest accepted 7.2e-13, largest rejected 1.9e-242
+largest unprojected second-derivative column 0.00027; largest projected 2.2e-241
+number of independent second-order conditions on the kernel: 0 (tolerance 1e-40 x 0.00027; smallest accepted None, largest rejected 2.2e-241)
+total time 26 s

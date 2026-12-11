@@ -1,0 +1,22 @@
+d14f: n=20 p=14 DIRK keepO=True fixzeros=False; unknowns N=228; free diagonal unknowns that are 0 at the point: stages [5, 7, 9, 12, 14, 16]
+words: 16383 (expected 16383); max caterpillar defect at the stored point: 2.31e-90; time 254 s
+rank J = 212, tangent dimension = N - rank = 16; smallest accepted pivot 9.3e-15, largest rejected 1.4e-96; time 488 s
+kernel dim 16 = dim K0 (zero-diagonal entries kept 0) 10 + 6 directions moving them; components of the X directions on the zero-diagonal unknowns:
+    ['1.0', '-5.08e-262', '-2.03e-261', '1.02e-261', '1.27e-262', '8.13e-261']
+    ['5.08e-261', '1.0', '5.08e-262', '0.0', '1.27e-262', '0.0']
+    ['0.0', '2.03e-261', '1.0', '-1.02e-261', '0.0', '8.13e-261']
+    ['-2.24e-260', '-2.03e-261', '-3.05e-261', '1.0', '2.54e-262', '0.0']
+    ['1.63e-260', '8.13e-261', '1.63e-260', '-8.13e-261', '1.0', '-6.5e-260']
+    ['-2.54e-262', '-2.54e-262', '0.0', '2.54e-262', '3.18e-263', '1.0']
+second pass done; time 1689 s
+finite-difference check of second derivatives (9 words x 3 pairs, h = 1e-40): largest relative error 4.8e-79
+column rank of J (same compression) = 212 (row rank 212); smallest accepted 6.9e-15, largest rejected 9.7e-97
+largest unprojected second-derivative column 2.3e+2; largest projected 2.0e-8
+number of independent second-order conditions on the kernel: 6 (tolerance 1e-40 x 2.3e+2; smallest accepted 3.3e-10, largest rejected 2.5e-90)
+  block K0K0    :  55 pairs, largest projected norm 3.7e-99
+  block K0X     :  60 pairs, largest projected norm 1.6e-95
+  block XX_diag :   6 pairs, largest projected norm 2.0e-8
+  block XX_off  :  15 pairs, largest projected norm 2.8e-90
+  rank of the projected (X,X) diagonal terms f''(x_i, x_i): 6 of 6; smallest accepted 3.3e-10, largest rejected 0.0
+  all other pairs add 0 to that span (largest residual 2.5e-90)
+total time 2178 s

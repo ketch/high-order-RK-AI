@@ -1,0 +1,33 @@
+   tol 1e-20: rank 351, smallest pivot 1.4e-14, largest rejected 1.5e-103
+   tol 1e-30: rank 351, smallest pivot 1.4e-14, largest rejected 1.5e-103
+   tol 1e-40: rank 351, smallest pivot 1.4e-14, largest rejected 1.5e-103
+dirk16_first (DIRK, order 16, 26 stages, keepO=True): unknowns 367, rank 351, tangent dimension 16; smallest pivot 1.4e-14, largest rejected 1.5e-103 (gap 9.2e+88, tol 1e-20)
+   tol 1e-20: rank 434, smallest pivot 5.1e-20, largest rejected 2.1e-21
+   tol 1e-30: rank 434, smallest pivot 2.1e-21, largest rejected 1.3e-102
+   tol 1e-40: rank 434, smallest pivot 2.1e-21, largest rejected 1.3e-102
+dirk17_first (DIRK, order 17, 29 stages, keepO=True): unknowns 451, rank 434, tangent dimension 17; smallest pivot 2.1e-21, largest rejected 1.3e-102 (gap 1.7e+81, tol 1e-30)
+   tol 1e-20: rank 515, smallest pivot 1.0e-20, largest rejected 9.2e-21
+   tol 1e-30: rank 529, smallest pivot 4.5e-25, largest rejected 2.5e-95
+   tol 1e-40: rank 529, smallest pivot 4.5e-25, largest rejected 2.5e-95
+dirk18_first (DIRK, order 18, 32 stages, keepO=True): unknowns 547, rank 529, tangent dimension 18; smallest pivot 4.5e-25, largest rejected 2.5e-95 (gap 1.8e+70, tol 1e-30)
+dirk16_first keepO=True: unknowns 367, rank 351, tangent dimension 16; pivots 1.4e-14 / rejected 1.5e-103
+   v0: max |J v| (rows of norm 1, |v| = 1) = 1.2e-110
+   v1: max |J v| (rows of norm 1, |v| = 1) = 1.2e-110
+   v2: max |J v| (rows of norm 1, |v| = 1) = 1.2e-110
+   tol 1e-20: rank J = 351 (pivots 4.8e-15 / rejected 7.7e-106); rank [J | q(v1..v3)] = 351 (pivots 7.4e-15 / rejected 2.7e-105)
+   tol 1e-30: rank J = 351 (pivots 4.8e-15 / rejected 7.7e-106); rank [J | q(v1..v3)] = 351 (pivots 7.4e-15 / rejected 2.7e-105)
+   tol 1e-40: rank J = 351 (pivots 4.8e-15 / rejected 7.7e-106); rank [J | q(v1..v3)] = 351 (pivots 7.4e-15 / rejected 2.7e-105)
+erk15_cert keepO=False: unknowns 406, rank 389, tangent dimension 17; pivots 1.2e-23 / rejected 6.5e-130
+   v0: max |J v| (rows of norm 1, |v| = 1) = 4.1e-134
+   v1: max |J v| (rows of norm 1, |v| = 1) = 8.0e-134
+   v2: max |J v| (rows of norm 1, |v| = 1) = 2.2e-134
+   tol 1e-20: rank J = 389 (pivots 1.7e-20 / rejected 5.4e-21); rank [J | q(v1..v3)] = 389 (pivots 1.8e-20 / rejected 8.3e-21)
+   tol 1e-30: rank J = 389 (pivots 1.6e-21 / rejected 1.0e-120); rank [J | q(v1..v3)] = 389 (pivots 1.9e-21 / rejected 1.0e-120)
+   tol 1e-40: rank J = 389 (pivots 1.6e-21 / rejected 1.0e-120); rank [J | q(v1..v3)] = 389 (pivots 1.9e-21 / rejected 1.0e-120)
+dirk17_first keepO=True: unknowns 451, rank 434, tangent dimension 17; pivots 2.1e-21 / rejected 1.3e-102
+   v0: max |J v| (rows of norm 1, |v| = 1) = 1.0e-114
+   v1: max |J v| (rows of norm 1, |v| = 1) = 1.0e-114
+   v2: max |J v| (rows of norm 1, |v| = 1) = 1.0e-114
+   tol 1e-20: rank J = 434 (pivots 6.9e-19 / rejected 1.3e-103); rank [J | q(v1..v3)] = 434 (pivots 6.1e-19 / rejected 6.5e-102)
+   tol 1e-30: rank J = 434 (pivots 6.9e-19 / rejected 1.3e-103); rank [J | q(v1..v3)] = 434 (pivots 6.1e-19 / rejected 6.5e-102)
+   tol 1e-40: rank J = 434 (pivots 6.9e-19 / rejected 1.3e-103); rank [J | q(v1..v3)] = 434 (pivots 6.1e-19 / rejected 6.5e-102)

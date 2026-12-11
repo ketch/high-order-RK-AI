@@ -1,0 +1,24 @@
+   tol 1e-20: rank 386, smallest pivot 2.0e-20, largest rejected 6.0e-21
+   tol 1e-30: rank 389, smallest pivot 1.2e-23, largest rejected 6.5e-130
+   tol 1e-48: rank 389, smallest pivot 1.2e-23, largest rejected 6.5e-130
+erk15_cert (explicit, order 15, 28 stages, keepO=False): unknowns 406, rank 389, tangent dimension 17; smallest pivot 1.2e-23, largest rejected 6.5e-130 (gap 1.8e+106, tol 1e-30)
+   tol 1e-20: rank 435, smallest pivot 2.3e-20, largest rejected 2.0e-99
+   tol 1e-30: rank 435, smallest pivot 2.3e-20, largest rejected 2.0e-99
+   tol 1e-40: rank 435, smallest pivot 2.3e-20, largest rejected 2.0e-99
+dirk17_first (DIRK, order 17, 29 stages, keepO=False): unknowns 463, rank 435, tangent dimension 28; smallest pivot 2.3e-20, largest rejected 2.0e-99 (gap 1.2e+79, tol 1e-20)
+   tol 1e-20: rank 435, smallest pivot 2.8e-20, largest rejected 4.5e-99
+   tol 1e-30: rank 435, smallest pivot 2.8e-20, largest rejected 4.5e-99
+   tol 1e-40: rank 435, smallest pivot 2.8e-20, largest rejected 4.5e-99
+dirk17_first (DIRK, order 17, 29 stages, keepO=True): unknowns 462, rank 435, tangent dimension 27; smallest pivot 2.8e-20, largest rejected 4.5e-99 (gap 6.3e+78, tol 1e-20)
+   tol 1e-20: rank 180, smallest pivot 1.4e-10, largest rejected 5.2e-106
+   tol 1e-30: rank 180, smallest pivot 1.4e-10, largest rejected 5.2e-106
+   tol 1e-40: rank 180, smallest pivot 1.4e-10, largest rejected 5.2e-106
+erk12_balanced (explicit, order 12, 19 stages, keepO=False): unknowns 190, rank 180, tangent dimension 10; smallest pivot 1.4e-10, largest rejected 5.2e-106 (gap 2.6e+95, tol 1e-20)
+   tol 1e-20: rank 212, smallest pivot 1.0e-13, largest rejected 6.8e-86
+   tol 1e-30: rank 212, smallest pivot 1.0e-13, largest rejected 6.8e-86
+   tol 1e-36: rank 212, smallest pivot 1.0e-13, largest rejected 6.8e-86
+dirk14_second (DIRK, order 14, 20 stages, keepO=False): unknowns 229, rank 212, tangent dimension 17; smallest pivot 1.0e-13, largest rejected 6.8e-86 (gap 1.5e+72, tol 1e-20)
+   tol 1e-20: rank 522, smallest pivot 1.1e-20, largest rejected 7.0e-21
+   tol 1e-30: rank 529, smallest pivot 1.8e-25, largest rejected 7.9e-95
+   tol 1e-40: rank 529, smallest pivot 1.8e-25, largest rejected 7.9e-95
+dirk18_first (DIRK, order 18, 32 stages, keepO=False): unknowns 559, rank 529, tangent dimension 30; smallest pivot 1.8e-25, largest rejected 7.9e-95 (gap 2.3e+69, tol 1e-30)

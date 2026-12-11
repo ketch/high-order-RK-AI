@@ -1,0 +1,9 @@
+e12s: n=19 p=12 ERK keepO=False fixzeros=False; unknowns N=190; free diagonal unknowns that are 0 at the point: stages []
+words: 4095 (expected 4095); max caterpillar defect at the stored point: 5.6e-111; time 41 s
+rank J = 180, tangent dimension = N - rank = 10; smallest accepted pivot 8.5e-10, largest rejected 6.8e-112; time 181 s
+second pass done; time 448 s
+finite-difference check of second derivatives (9 words x 3 pairs, h = 1e-40): largest relative error 9.4e-86
+column rank of J (same compression) = 180 (row rank 180); smallest accepted 5.4e-10, largest rejected 5.2e-112
+largest unprojected second-derivative column 0.013; largest projected 1.4e-111
+number of independent second-order conditions on the kernel: 0 (tolerance 1e-40 x 0.013; smallest accepted None, largest rejected 1.4e-111)
+total time 659 s

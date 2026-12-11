@@ -1,0 +1,28 @@
+stages 11 ; strictly upper part zero: True
+c = A1 equals stored nodes: True
+row 1 of A zero: True ; column 11 of A zero: True ; c_1 = 0: True ; c_s = 1: True
+stages with a_ii = 0 exactly: [1, 5, 7, 11]
+columns built: 63 (2 s)
+rows built: 31 (6 s)
+words of length 0 done; checked 1, failed 0 (6 s)
+words of length 1 done; checked 3, failed 0 (6 s)
+words of length 2 done; checked 7, failed 0 (6 s)
+words of length 3 done; checked 15, failed 0 (6 s)
+words of length 4 done; checked 31, failed 0 (6 s)
+words of length 5 done; checked 63, failed 0 (7 s)
+words of length 6 done; checked 127, failed 0 (8 s)
+words of length 7 done; checked 255, failed 0 (10 s)
+words of length 8 done; checked 511, failed 0 (15 s)
+words of length 9 done; checked 1023, failed 0 (25 s)
+caterpillar conditions through order 10: 1023 words, 0 fail
+trees of order 1: 1, failures so far 0 (25 s)
+trees of order 2: 1, failures so far 0 (25 s)
+trees of order 3: 2, failures so far 0 (25 s)
+trees of order 4: 4, failures so far 0 (26 s)
+trees of order 5: 9, failures so far 0 (26 s)
+trees of order 6: 20, failures so far 0 (28 s)
+trees of order 7: 48, failures so far 0 (32 s)
+trees of order 8: 115, failures so far 0 (45 s)
+trees of order 9: 286, failures so far 0 (79 s)
+trees of order 10: 719, failures so far 0 (176 s)
+all rooted trees through order 10: 1205 trees, 0 fail

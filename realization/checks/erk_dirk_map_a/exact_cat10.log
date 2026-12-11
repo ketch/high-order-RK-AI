@@ -1,0 +1,17 @@
+stages 11 ; strictly upper part zero: True
+c = A1 equals stored nodes: True
+row 1 of A zero: True ; column 11 of A zero: True ; c_1 = 0: True ; c_s = 1: True
+stages with a_ii = 0 exactly: [1, 5, 7, 11]
+columns built: 63 (2 s)
+rows built: 31 (6 s)
+words of length 0 done; checked 1, failed 0 (6 s)
+words of length 1 done; checked 3, failed 0 (6 s)
+words of length 2 done; checked 7, failed 0 (6 s)
+words of length 3 done; checked 15, failed 0 (6 s)
+words of length 4 done; checked 31, failed 0 (6 s)
+words of length 5 done; checked 63, failed 0 (7 s)
+words of length 6 done; checked 127, failed 0 (8 s)
+words of length 7 done; checked 255, failed 0 (10 s)
+words of length 8 done; checked 511, failed 0 (15 s)
+words of length 9 done; checked 1023, failed 0 (25 s)
+caterpillar conditions through order 10: 1023 words, 0 fail

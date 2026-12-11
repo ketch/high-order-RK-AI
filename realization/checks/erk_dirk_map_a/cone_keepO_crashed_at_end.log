@@ -1,0 +1,23 @@
+bracket [-2.04748, -2.04747]: values -8.6539e-5, 6.5025e-5
+bracket [0.6377, 0.6380]: values -1.0023e-5, 1.59e-5
+bracket [0.8664, 0.8668]: values 2.995e-5, -2.9686e-5
+unknowns 75, equations 1023 (+1 if keepO); explicit stages (1-based) [1, 5, 7, 11]; keepO=True fixzeros=False
+max |F(x0)| = 7.24e-108 (0 s)
+J built (30 s)
+eigenvalues of J^T J near the gap: ['4.2e-113', '9.99e-113', '3.13e-112', '4.83e-112', '1.72e-111', '1.74e-111', '8.97e-111', '4.87e-20', '3.56e-18', '5.62e-17', '5.4e-15', '1.43e-14']
+kernel dimension 7 rank 68
+second-order terms done (107 s)
+eigenvalues of the Gram matrix of the second-order terms (largest first): ['1.16e-23', '2.19e-25', '2.39e-134', '1.38e-134', '8.74e-135', '7.76e-135', '7.43e-135', '3.12e-135']
+dimension of the image of the second-order map in the cokernel: 2
+explicit stages whose a_ii is free: [5, 7]
+form 0: norm 3.4e-12; relative residual after fitting by products delta_i delta_j: 5.92e-91; coefficients [((5, 5), '7882.0'), ((5, 7), '2.945e-87'), ((7, 7), '2.285e+4')]
+form 1: norm 4.68e-13; relative residual after fitting by products delta_i delta_j: 5.7e-91; coefficients [((5, 5), '8.927e+4'), ((5, 7), '1.801e-86'), ((7, 7), '-1.366e+4')]
+Traceback (most recent call last):
+  File "WORKSTATION_DIR/cone_check.py", line 261, in <module>
+    main()
+  File "WORKSTATION_DIR/cone_check.py", line 248, in main
+    Nb = [[V2[t, a] for a in range(kdim)] for t in range(rk, kdim)]
+           ~~^^^^^^
+  File "/usr/lib/python3/dist-packages/mpmath/matrices/matrices.py", line 491, in __getitem__
+    raise IndexError('matrix index out of range')
+IndexError: matrix index out of range

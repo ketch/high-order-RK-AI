@@ -1,0 +1,21 @@
+rk4 keepO=False: unknowns 10, rank 8, tangent dimension 2; pivots 3.9e-02 / rejected 3.1e-240
+   v0: max |J v| (rows of norm 1, |v| = 1) = 1.0e-240
+   v1: max |J v| (rows of norm 1, |v| = 1) = 9.0e-241
+   v2: max |J v| (rows of norm 1, |v| = 1) = 1.0e-240
+   tol 1e-20: rank J = 8 (pivots 5.3e-03 / rejected 7.2e-240); rank [J | q(v1..v3)] = 8 (pivots 1.8e-02 / rejected 1.3e-239)
+   tol 1e-30: rank J = 8 (pivots 5.3e-03 / rejected 7.2e-240); rank [J | q(v1..v3)] = 8 (pivots 1.8e-02 / rejected 1.3e-239)
+   tol 1e-40: rank J = 8 (pivots 5.3e-03 / rejected 7.2e-240); rank [J | q(v1..v3)] = 8 (pivots 1.8e-02 / rejected 1.3e-239)
+erk12_smallcoef keepO=False: unknowns 190, rank 180, tangent dimension 10; pivots 1.9e-09 / rejected 9.5e-109
+   v0: max |J v| (rows of norm 1, |v| = 1) = 4.4e-112
+   v1: max |J v| (rows of norm 1, |v| = 1) = 4.3e-112
+   v2: max |J v| (rows of norm 1, |v| = 1) = 4.3e-112
+   tol 1e-20: rank J = 180 (pivots 1.7e-10 / rejected 7.3e-106); rank [J | q(v1..v3)] = 180 (pivots 2.1e-10 / rejected 7.3e-106)
+   tol 1e-30: rank J = 180 (pivots 1.7e-10 / rejected 7.3e-106); rank [J | q(v1..v3)] = 180 (pivots 2.1e-10 / rejected 7.3e-106)
+   tol 1e-40: rank J = 180 (pivots 1.7e-10 / rejected 7.3e-106); rank [J | q(v1..v3)] = 180 (pivots 2.1e-10 / rejected 7.3e-106)
+erk13_first keepO=False: unknowns 253, rank 240, tangent dimension 13; pivots 6.2e-13 / rejected 2.1e-106
+   v0: max |J v| (rows of norm 1, |v| = 1) = 8.7e-117
+   v1: max |J v| (rows of norm 1, |v| = 1) = 8.8e-117
+   v2: max |J v| (rows of norm 1, |v| = 1) = 6.3e-117
+   tol 1e-20: rank J = 240 (pivots 7.9e-14 / rejected 3.0e-105); rank [J | q(v1..v3)] = 240 (pivots 9.4e-14 / rejected 3.0e-105)
+   tol 1e-30: rank J = 240 (pivots 7.9e-14 / rejected 3.0e-105); rank [J | q(v1..v3)] = 240 (pivots 9.4e-14 / rejected 3.0e-105)
+   tol 1e-40: rank J = 240 (pivots 7.9e-14 / rejected 3.0e-105); rank [J | q(v1..v3)] = 240 (pivots 9.4e-14 / rejected 3.0e-105)

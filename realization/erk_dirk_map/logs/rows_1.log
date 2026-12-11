@@ -1,0 +1,636 @@
+zhang10: 11 stages, order 10, DIRK; left end (stages numbered from the start)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node 0.1, a_mm 0.0508772: al = -2.706435122e-60, xi = 0.1, residual 6.1e-62; xi - c_m - al a_mm = 1.32e-63
+  stage 4: order 4 (1 checks), node 0.3, a_mm 0.06: al = 5.0, xi = 0.6, residual 3.4e-60; xi - c_m - al a_mm = -5.6e-60
+  stage 5: order 5 (2 checks), node 0.6, a_mm 0.0: al = 4.0, xi = 0.6, residual 3.6e-60; xi - c_m - al a_mm = -1.74e-59
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 0.47383193, a_mm 0.0: al = 3.175306688, xi = 0.6442489753, residual 0.013; xi - c_m - al a_mm = 0.17
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 7 (4 checks), node 0.86660062, a_mm 0.0468084: al = 2.99773509, xi = 1.007153343, residual 2.3e-5; xi - c_m - al a_mm = 0.000233
+  stage 10: order 8 (5 checks), node 1.0156884, a_mm -0.00784421: al = 2.0, xi = 1.0, residual 1.2e-56; xi - c_m - al a_mm = -8.28e-56
+zhang10: right end (reflected: stage m is stage 11+1-m of the method, node 1-c)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node 0.13339938, a_mm 0.0468084: al = -0.06311032399, xi = 0.1304452895, residual 2.0e-61; xi - c_m - al a_mm = -1.23e-61
+  stage 4: order 4 (1 checks), node 0.36218415, a_mm 0.0703572: al = 2.330732708, xi = 0.5261680738, residual 2.3e-60; xi - c_m - al a_mm = -3.95e-60
+  stage 5: order 5 (2 checks), node 0.52616807, a_mm 0.0: al = 1.330732708, xi = 0.5261680738, residual 6.8e-61; xi - c_m - al a_mm = -2.36e-60
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 0.4, a_mm 0.0: al = 3.079100693, xi = 0.6839575741, residual 0.0038; xi - c_m - al a_mm = 0.284
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 7 (4 checks), node 0.9, a_mm 0.0508772: al = 1.632489133, xi = 0.9674418182, residual 0.0035; xi - c_m - al a_mm = -0.0156
+  stage 10: order 8 (5 checks), node -1.0, a_mm 1.0: al = 2.0, xi = 1.0, residual 4.1e-60; xi - c_m - al a_mm = 1.79e-58
+erk12_smallcoef: 19 stages, order 12, explicit; left end (stages numbered from the start)
+  stage 3: order 2: too few moments
+  stage 4: order 3 (0 checks), node 1.0358071, a_mm 0.0: al = 1.0, xi = 1.035807055, residual 1.2e-60; xi - c_m - al a_mm = 5.88e-60
+  stage 5: order 4 (1 checks), node 1.0358071, a_mm 0.0: al = -3.823312074e-60, xi = 1.035807055, residual 3.4e-61; xi - c_m - al a_mm = -1.29e-60
+  stage 6: order 4, 2 rows ending here or earlier; skipped
+  stage 7: order 5 (2 checks), node 0.18083354, a_mm 0.0: al = -3.750221409, xi = 0.1265910038, residual 0.14; xi - c_m - al a_mm = -0.0542
+  stage 8: order 5, 2 rows ending here or earlier; skipped
+  stage 9: order 6 (3 checks), node 0.85942828, a_mm 0.0: al = 1.69721576, xi = 0.8510147878, residual 0.00089; xi - c_m - al a_mm = -0.00841
+  stage 10: order 6, 2 rows ending here or earlier; skipped
+  stage 11: order 6, 3 rows ending here or earlier; skipped
+  stage 12: order 7 (4 checks), node 1.0266968, a_mm 0.0: al = 1.390069871, xi = 0.9639920349, residual 0.057; xi - c_m - al a_mm = -0.0627
+  stage 13: order 7, 2 rows ending here or earlier; skipped
+  stage 14: order 8 (5 checks), node 0.12230889, a_mm 0.0: al = 1.57264214, xi = 1.098824489, residual 0.29; xi - c_m - al a_mm = 0.977
+  stage 15: order 8, 2 rows ending here or earlier; skipped
+  stage 16: order 9 (6 checks), node 0.34496993, a_mm 0.0: al = -5.002966107, xi = -0.1890987872, residual 0.65; xi - c_m - al a_mm = -0.534
+  stage 17: order 9, 2 rows ending here or earlier; skipped
+  stage 18: order 10 (7 checks), node 0.72030216, a_mm 0.0: al = 2.0, xi = 1.0, residual 2.1e-60; xi - c_m - al a_mm = 0.28
+erk12_smallcoef: right end (reflected: stage m is stage 19+1-m of the method, node 1-c)
+  stage 3: order 2: too few moments
+  stage 4: order 3 (0 checks), node 0.65503007, a_mm 0.0: al = 1.0, xi = 0.655030066, residual 3.5e-61; xi - c_m - al a_mm = 8.12e-61
+  stage 5: order 4 (1 checks), node 0.65503007, a_mm 0.0: al = -1.873689277e-59, xi = 0.655030066, residual 5.5e-61; xi - c_m - al a_mm = -2.64e-60
+  stage 6: order 4, 2 rows ending here or earlier; skipped
+  stage 7: order 5 (2 checks), node 0.1228379, a_mm 0.0: al = 0.1360907025, xi = 0.8568899996, residual 0.17; xi - c_m - al a_mm = 0.734
+  stage 8: order 5, 2 rows ending here or earlier; skipped
+  stage 9: order 6 (3 checks), node 0.628, a_mm 0.0: al = -5.354179153, xi = -0.170123565, residual 0.28; xi - c_m - al a_mm = -0.798
+  stage 10: order 6, 2 rows ending here or earlier; skipped
+  stage 11: order 7 (4 checks), node 0.14057172, a_mm 0.0: al = -7.998717037, xi = -0.4404625794, residual 0.24; xi - c_m - al a_mm = -0.581
+  stage 12: order 6, 4 rows ending here or earlier; skipped
+  stage 13: order 7, 2 rows ending here or earlier; skipped
+  stage 14: order 8 (5 checks), node 0.81916646, a_mm 0.0: al = -0.2407354323, xi = 0.8009849085, residual 0.034; xi - c_m - al a_mm = -0.0182
+  stage 15: order 8, 2 rows ending here or earlier; skipped
+  stage 16: order 9 (6 checks), node -0.035807055, a_mm 0.0: al = -1.243401474, xi = 0.6532387755, residual 0.11; xi - c_m - al a_mm = 0.689
+  stage 17: order 9, 2 rows ending here or earlier; skipped
+  stage 18: order 10 (7 checks), node 0.6043217, a_mm 0.0: al = 2.0, xi = 1.0, residual 4.5e-60; xi - c_m - al a_mm = 0.396
+dirk14_first: 20 stages, order 14, DIRK; left end (stages numbered from the start)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node 0.34387138, a_mm 0.1: al = -1.184585606, xi = 0.2254128182, residual 1.5e-61; xi - c_m - al a_mm = 1.46e-61
+  stage 4: order 4 (1 checks), node 0.22349245, a_mm 0.15: al = 1.0, xi = 0.3734924524, residual 8.9e-61; xi - c_m - al a_mm = 8.36e-61
+  stage 5: order 5 (2 checks), node 0.37349245, a_mm 0.0: al = -3.163887232e-60, xi = 0.3734924524, residual 2.8e-61; xi - c_m - al a_mm = -5.24e-61
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 0.75450146, a_mm 0.0: al = -4.375701024, xi = -0.08489246077, residual 0.37; xi - c_m - al a_mm = -0.839
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 7 (4 checks), node 0.83202576, a_mm 0.0: al = -0.7409703681, xi = 0.7042175516, residual 0.017; xi - c_m - al a_mm = -0.128
+  stage 10: order 7, 2 rows ending here or earlier; skipped
+  stage 11: order 7, 3 rows ending here or earlier; skipped
+  stage 12: order 8 (5 checks), node 0.11091835, a_mm 0.0: al = 0.1952978188, xi = 0.8903230628, residual 0.032; xi - c_m - al a_mm = 0.779
+  stage 13: order 8, 2 rows ending here or earlier; skipped
+  stage 14: order 9 (6 checks), node 0.74640922, a_mm 0.0: al = -1.453303246, xi = 0.7627421665, residual 0.031; xi - c_m - al a_mm = 0.0163
+  stage 15: order 9, 2 rows ending here or earlier; skipped
+  stage 16: order 10 (7 checks), node 0.095752826, a_mm 0.0: al = -1.248403801, xi = 0.7748678552, residual 0.059; xi - c_m - al a_mm = 0.679
+  stage 17: order 10, 2 rows ending here or earlier; skipped
+  stage 18: order 11 (8 checks), node 0.83358618, a_mm 0.370405: al = -0.1359508842, xi = 0.8005368656, residual 0.072; xi - c_m - al a_mm = 0.0173
+  stage 19: order 12 (9 checks), node 0.38887293, a_mm 0.305564: al = 2.0, xi = 1.0, residual 7.2e-51; xi - c_m - al a_mm = -4.81e-50
+dirk14_first: right end (reflected: stage m is stage 20+1-m of the method, node 1-c)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node 0.16641382, a_mm 0.370405: al = 2.117092097, xi = 0.9505958431, residual 6.7e-61; xi - c_m - al a_mm = -3.19e-60
+  stage 4: order 4 (1 checks), node 1.040843, a_mm -0.108838: al = 1.255042192, xi = 0.9042471743, residual 1.9e-59; xi - c_m - al a_mm = 2.99e-57
+  stage 5: order 5 (2 checks), node 0.90424717, a_mm 0.0: al = 0.2550421922, xi = 0.9042471743, residual 4.3e-59; xi - c_m - al a_mm = 7.85e-59
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 0.25359078, a_mm 0.0: al = -0.07608603408, xi = 0.870022443, residual 0.0013; xi - c_m - al a_mm = 0.616
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 7 (4 checks), node 0.88908165, a_mm 0.0: al = -0.9616552616, xi = 0.8884893212, residual 0.00016; xi - c_m - al a_mm = -0.000592
+  stage 10: order 7, 2 rows ending here or earlier; skipped
+  stage 11: order 7, 3 rows ending here or earlier; skipped
+  stage 12: order 8 (5 checks), node 0.16797424, a_mm 0.0: al = -7.008360734, xi = -0.3115759322, residual 0.44; xi - c_m - al a_mm = -0.48
+  stage 13: order 8, 2 rows ending here or earlier; skipped
+  stage 14: order 9 (6 checks), node 0.24549854, a_mm 0.0: al = -5.606387021, xi = -0.03500233328, residual 0.41; xi - c_m - al a_mm = -0.281
+  stage 15: order 9, 2 rows ending here or earlier; skipped
+  stage 16: order 10 (7 checks), node 0.62650755, a_mm 0.0: al = 3.983847398, xi = 0.7943310788, residual 0.021; xi - c_m - al a_mm = 0.168
+  stage 17: order 10, 2 rows ending here or earlier; skipped
+  stage 18: order 11 (8 checks), node 0.65612862, a_mm 0.1: al = 2.889610605, xi = 0.9346489442, residual 0.002; xi - c_m - al a_mm = -0.0104
+  stage 19: order 12 (9 checks), node 0.92427493, a_mm 0.0378625: al = 2.0, xi = 1.0, residual 5.4e-59; xi - c_m - al a_mm = 1.43e-58
+erk13_first: 22 stages, order 13, explicit; left end (stages numbered from the start)
+  stage 3: order 2: too few moments
+  stage 4: order 3 (0 checks), node 0.48441789, a_mm 0.0: al = 1.0, xi = 0.4844178906, residual 1.3e-60; xi - c_m - al a_mm = -3.94e-60
+  stage 5: order 4 (1 checks), node 0.48441789, a_mm 0.0: al = 3.407566587e-60, xi = 0.4844178906, residual 3.3e-61; xi - c_m - al a_mm = 6.61e-61
+  stage 6: order 4, 2 rows ending here or earlier; skipped
+  stage 7: order 5 (2 checks), node 0.10792907, a_mm 0.0: al = -3.144856813, xi = 0.05530411461, residual 0.12; xi - c_m - al a_mm = -0.0526
+  stage 8: order 5, 2 rows ending here or earlier; skipped
+  stage 9: order 6 (3 checks), node 0.26601999, a_mm 0.0: al = -3.260227568, xi = -0.06748619599, residual 0.16; xi - c_m - al a_mm = -0.334
+  stage 10: order 6, 2 rows ending here or earlier; skipped
+  stage 11: order 6, 3 rows ending here or earlier; skipped
+  stage 12: order 7 (4 checks), node 0.56363394, a_mm 0.0: al = -1.731916481, xi = 0.04404485873, residual 0.1; xi - c_m - al a_mm = -0.52
+  stage 13: order 7, 2 rows ending here or earlier; skipped
+  stage 14: order 7, 3 rows ending here or earlier; skipped
+  stage 15: order 8 (5 checks), node 0.97012923, a_mm 0.0: al = 1.768580573, xi = 1.015348255, residual 0.091; xi - c_m - al a_mm = 0.0452
+  stage 16: order 8, 2 rows ending here or earlier; skipped
+  stage 17: order 9 (6 checks), node -0.14832055, a_mm 0.0: al = 1.950578808, xi = 1.107838328, residual 0.42; xi - c_m - al a_mm = 1.26
+  stage 18: order 9, 2 rows ending here or earlier; skipped
+  stage 19: order 10 (7 checks), node 0.3679677, a_mm 0.0: al = -3.958220393, xi = -0.09801845773, residual 0.63; xi - c_m - al a_mm = -0.466
+  stage 20: order 10, 2 rows ending here or earlier; skipped
+  stage 21: order 11 (8 checks), node 0.76493834, a_mm 0.0: al = 2.0, xi = 1.0, residual 4.4e-52; xi - c_m - al a_mm = 0.235
+erk13_first: right end (reflected: stage m is stage 22+1-m of the method, node 1-c)
+  stage 3: order 2: too few moments
+  stage 4: order 3 (0 checks), node 0.6320323, a_mm 0.0: al = 1.0, xi = 0.632032298, residual 4.8e-61; xi - c_m - al a_mm = -1.68e-60
+  stage 5: order 4 (1 checks), node 0.6320323, a_mm 0.0: al = -2.237898578e-60, xi = 0.632032298, residual 2.3e-61; xi - c_m - al a_mm = -5.85e-61
+  stage 6: order 4, 2 rows ending here or earlier; skipped
+  stage 7: order 5 (2 checks), node 0.048206007, a_mm 0.0: al = -4.357453199, xi = -0.1909183491, residual 0.37; xi - c_m - al a_mm = -0.239
+  stage 8: order 5, 2 rows ending here or earlier; skipped
+  stage 9: order 6 (3 checks), node 0.86593135, a_mm 0.0: al = -5.185587723, xi = -0.09111929952, residual 0.23; xi - c_m - al a_mm = -0.957
+  stage 10: order 6, 2 rows ending here or earlier; skipped
+  stage 11: order 6, 3 rows ending here or earlier; skipped
+  stage 12: order 7 (4 checks), node 1.1241917, a_mm 0.0: al = -1.763467202, xi = 0.02406073185, residual 0.098; xi - c_m - al a_mm = -1.1
+  stage 13: order 7, 2 rows ending here or earlier; skipped
+  stage 14: order 7, 3 rows ending here or earlier; skipped
+  stage 15: order 8 (5 checks), node 0.185606, a_mm 0.0: al = 0.8694060011, xi = 0.2689905388, residual 0.035; xi - c_m - al a_mm = 0.0834
+  stage 16: order 8, 2 rows ending here or earlier; skipped
+  stage 17: order 9 (6 checks), node 0.89207093, a_mm 0.0: al = -7.416881285, xi = -0.5986207645, residual 0.53; xi - c_m - al a_mm = -1.49
+  stage 18: order 9, 2 rows ending here or earlier; skipped
+  stage 19: order 10 (7 checks), node 0.51558211, a_mm 0.0: al = 0.2384471536, xi = 0.3549295783, residual 0.17; xi - c_m - al a_mm = -0.161
+  stage 20: order 10, 2 rows ending here or earlier; skipped
+  stage 21: order 11 (8 checks), node 0.83852737, a_mm 0.0: al = 2.0, xi = 1.0, residual 2.6e-57; xi - c_m - al a_mm = 0.161
+dirk15_first: 23 stages, order 15, DIRK; left end (stages numbered from the start)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node 0.36178192, a_mm 0.1: al = -1.466069747, xi = 0.2151749418, residual 1.6e-61; xi - c_m - al a_mm = -9.72e-62
+  stage 4: order 4 (1 checks), node 0.25042533, a_mm 0.15: al = 1.0, xi = 0.4004253335, residual 1.5e-61; xi - c_m - al a_mm = 3.89e-62
+  stage 5: order 5 (2 checks), node 0.40042533, a_mm 0.0: al = 7.743378566e-60, xi = 0.4004253335, residual 5.5e-61; xi - c_m - al a_mm = 1.39e-60
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 0.96633243, a_mm 0.0: al = -3.681719039, xi = -0.1729843391, residual 0.54; xi - c_m - al a_mm = -1.14
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 7 (4 checks), node 0.83866966, a_mm 0.0: al = -1.458520094, xi = 0.3346928477, residual 0.22; xi - c_m - al a_mm = -0.504
+  stage 10: order 7, 2 rows ending here or earlier; skipped
+  stage 11: order 7, 3 rows ending here or earlier; skipped
+  stage 12: order 8 (5 checks), node 0.83294539, a_mm 0.0: al = -1.041088065, xi = 0.2055745558, residual 0.16; xi - c_m - al a_mm = -0.627
+  stage 13: order 8, 2 rows ending here or earlier; skipped
+  stage 14: order 8, 3 rows ending here or earlier; skipped
+  stage 15: order 9 (6 checks), node 0.55426242, a_mm 0.0: al = -0.5635135146, xi = 0.6246042976, residual 0.032; xi - c_m - al a_mm = 0.0703
+  stage 16: order 9, 2 rows ending here or earlier; skipped
+  stage 17: order 10 (7 checks), node 0.64426287, a_mm 0.0: al = -1.099097738, xi = 0.7951431143, residual 0.028; xi - c_m - al a_mm = 0.151
+  stage 18: order 10, 2 rows ending here or earlier; skipped
+  stage 19: order 11 (8 checks), node 0.042057258, a_mm 0.0: al = -1.484693836, xi = 0.7418309394, residual 0.062; xi - c_m - al a_mm = 0.7
+  stage 20: order 11, 2 rows ending here or earlier; skipped
+  stage 21: order 12 (9 checks), node 1.3577423, a_mm 0.645037: al = -3.667370457, xi = 0.3776191883, residual 0.45; xi - c_m - al a_mm = 1.39
+  stage 22: order 13 (10 checks), node 0.58760747, a_mm 0.206196: al = 2.0, xi = 1.0, residual 1.3e-47; xi - c_m - al a_mm = 5.29e-49
+dirk15_first: right end (reflected: stage m is stage 23+1-m of the method, node 1-c)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node -0.35774227, a_mm 0.645037: al = 1.614790407, xi = 0.6838570188, residual 1.1e-61; xi - c_m - al a_mm = 9.33e-61
+  stage 4: order 4 (1 checks), node 0.83205698, a_mm 0.0984344: al = 1.278879181, xi = 0.9579427421, residual 3.7e-57; xi - c_m - al a_mm = -1.24e-56
+  stage 5: order 5 (2 checks), node 0.95794274, a_mm 0.0: al = 0.2788791815, xi = 0.9579427421, residual 7.1e-59; xi - c_m - al a_mm = -2.59e-57
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 0.35573713, a_mm 0.0: al = -0.305171879, xi = 0.8984832318, residual 0.0019; xi - c_m - al a_mm = 0.543
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 7 (4 checks), node 0.44573758, a_mm 0.0: al = -1.04512923, xi = 0.8524389055, residual 0.0062; xi - c_m - al a_mm = 0.407
+  stage 10: order 7, 2 rows ending here or earlier; skipped
+  stage 11: order 7, 3 rows ending here or earlier; skipped
+  stage 12: order 8 (5 checks), node 0.16705461, a_mm 0.0: al = -2.878385828, xi = 0.675624873, residual 0.18; xi - c_m - al a_mm = 0.509
+  stage 13: order 8, 2 rows ending here or earlier; skipped
+  stage 14: order 8, 3 rows ending here or earlier; skipped
+  stage 15: order 9 (6 checks), node 0.16133034, a_mm 0.0: al = -3.287081005, xi = -0.1065277486, residual 0.56; xi - c_m - al a_mm = -0.268
+  stage 16: order 9, 2 rows ending here or earlier; skipped
+  stage 17: order 10 (7 checks), node 0.033667565, a_mm 0.0: al = 2.567329622, xi = 1.172163123, residual 0.24; xi - c_m - al a_mm = 1.14
+  stage 18: order 10, 2 rows ending here or earlier; skipped
+  stage 19: order 11 (8 checks), node 0.59957467, a_mm 0.0: al = 4.293265777, xi = 0.814583857, residual 0.032; xi - c_m - al a_mm = 0.215
+  stage 20: order 11, 2 rows ending here or earlier; skipped
+  stage 21: order 12 (9 checks), node 0.63821808, a_mm 0.1: al = 2.716600386, xi = 0.8799592735, residual 0.0061; xi - c_m - al a_mm = -0.0299
+  stage 22: order 13 (10 checks), node 0.89286103, a_mm 0.0535695: al = 2.0, xi = 1.0, residual 9.5e-57; xi - c_m - al a_mm = 3.48e-57
+erk14_small: 25 stages, order 14, explicit; left end (stages numbered from the start)
+  stage 3: order 2: too few moments
+  stage 4: order 3 (0 checks), node 0.70719277, a_mm 0.0: al = 1.0, xi = 0.7071927683, residual 8.0e-61; xi - c_m - al a_mm = 2.47e-60
+  stage 5: order 4 (1 checks), node 0.70719277, a_mm 0.0: al = 2.046897215e-60, xi = 0.7071927683, residual 4.4e-61; xi - c_m - al a_mm = 5.36e-61
+  stage 6: order 4, 2 rows ending here or earlier; skipped
+  stage 7: order 5 (2 checks), node 0.14571796, a_mm 0.0: al = -3.39840439, xi = 0.08719813459, residual 0.18; xi - c_m - al a_mm = -0.0585
+  stage 8: order 5, 2 rows ending here or earlier; skipped
+  stage 9: order 5, 3 rows ending here or earlier; skipped
+  stage 10: order 6 (3 checks), node 0.16490165, a_mm 0.0: al = 2.373693576, xi = 0.8510758278, residual 0.012; xi - c_m - al a_mm = 0.686
+  stage 11: order 6, 2 rows ending here or earlier; skipped
+  stage 12: order 7 (4 checks), node 0.98811279, a_mm 0.0: al = 0.6274883915, xi = 0.7384145144, residual 0.047; xi - c_m - al a_mm = -0.25
+  stage 13: order 7, 2 rows ending here or earlier; skipped
+  stage 14: order 8 (5 checks), node 1.0064235, a_mm 0.0: al = -1.650530734, xi = 0.5324024028, residual 0.16; xi - c_m - al a_mm = -0.474
+  stage 15: order 7, 4 rows ending here or earlier; skipped
+  stage 16: order 8, 2 rows ending here or earlier; skipped
+  stage 17: order 8, 3 rows ending here or earlier; skipped
+  stage 18: order 9 (6 checks), node 0.58066061, a_mm 0.0: al = 23.7890577, xi = 2.924474526, residual 0.12; xi - c_m - al a_mm = 2.34
+  stage 19: order 9, 2 rows ending here or earlier; skipped
+  stage 20: order 10 (7 checks), node 0.93512793, a_mm 0.0: al = 9.421136559, xi = 1.455885814, residual 0.077; xi - c_m - al a_mm = 0.521
+  stage 21: order 10, 2 rows ending here or earlier; skipped
+  stage 22: order 11 (8 checks), node 0.62973298, a_mm 0.0: al = 1.672997984, xi = 0.6302930689, residual 0.05; xi - c_m - al a_mm = 0.00056
+  stage 23: order 11, 2 rows ending here or earlier; skipped
+  stage 24: order 12 (9 checks), node 0.76366121, a_mm 0.0: al = 2.0, xi = 1.0, residual 8.9e-56; xi - c_m - al a_mm = 0.236
+erk14_small: right end (reflected: stage m is stage 25+1-m of the method, node 1-c)
+  stage 3: order 2: too few moments
+  stage 4: order 3 (0 checks), node 0.37026702, a_mm 0.0: al = 1.0, xi = 0.3702670171, residual 6.7e-61; xi - c_m - al a_mm = 2.64e-60
+  stage 5: order 4 (1 checks), node 0.37026702, a_mm 0.0: al = -4.604583634e-60, xi = 0.3702670171, residual 3.4e-61; xi - c_m - al a_mm = -6.45e-61
+  stage 6: order 4, 2 rows ending here or earlier; skipped
+  stage 7: order 5 (2 checks), node 0.36551641, a_mm 0.0: al = -1.093468453, xi = 0.3562950623, residual 0.005; xi - c_m - al a_mm = -0.00922
+  stage 8: order 5, 2 rows ending here or earlier; skipped
+  stage 9: order 6 (3 checks), node 0.77599229, a_mm 0.0: al = -2.029834197, xi = 0.368431624, residual 0.012; xi - c_m - al a_mm = -0.408
+  stage 10: order 6, 2 rows ending here or earlier; skipped
+  stage 11: order 7 (4 checks), node 0.56956211, a_mm 0.0: al = -3.116065406, xi = 0.349018651, residual 0.085; xi - c_m - al a_mm = -0.221
+  stage 12: order 7, 2 rows ending here or earlier; skipped
+  stage 13: order 7, 3 rows ending here or earlier; skipped
+  stage 14: order 7, 4 rows ending here or earlier; skipped
+  stage 15: order 8 (5 checks), node 0.96578387, a_mm 0.0: al = -4.85177002, xi = -0.09017045533, residual 0.13; xi - c_m - al a_mm = -1.06
+  stage 16: order 8, 2 rows ending here or earlier; skipped
+  stage 17: order 8, 3 rows ending here or earlier; skipped
+  stage 18: order 9 (6 checks), node 0.57682743, a_mm 0.0: al = -3.557393951, xi = 0.1917756225, residual 0.39; xi - c_m - al a_mm = -0.385
+  stage 19: order 9, 2 rows ending here or earlier; skipped
+  stage 20: order 10 (7 checks), node 0.85428204, a_mm 0.0: al = 0.3951766709, xi = 0.9423041626, residual 0.11; xi - c_m - al a_mm = 0.088
+  stage 21: order 10, 2 rows ending here or earlier; skipped
+  stage 22: order 11 (8 checks), node 0.29280723, a_mm 0.0: al = -5.389925202, xi = -0.02849428383, residual 0.77; xi - c_m - al a_mm = -0.321
+  stage 23: order 11, 2 rows ending here or earlier; skipped
+  stage 24: order 12 (9 checks), node 0.76426908, a_mm 0.0: al = 2.0, xi = 1.0, residual 1.2e-55; xi - c_m - al a_mm = 0.236
+dirk16_first: 26 stages, order 16, DIRK; left end (stages numbered from the start)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node 0.94144257, a_mm -0.122848: al = 0.9948989122, xi = 0.8192207545, residual 5.1e-61; xi - c_m - al a_mm = -2.88e-60
+  stage 4: order 4 (1 checks), node 0.81412332, a_mm -0.197784: al = 0.2513916345, xi = 0.7644021521, residual 8.5e-61; xi - c_m - al a_mm = 6.7e-60
+  stage 5: order 5 (2 checks), node 0.76440215, a_mm 0.0: al = -0.7486083655, xi = 0.7644021521, residual 2.9e-61; xi - c_m - al a_mm = 1.83e-60
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 0.70399978, a_mm 0.0: al = -5.746444323, xi = -0.2264300647, residual 0.25; xi - c_m - al a_mm = -0.93
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 6, 3 rows ending here or earlier; skipped
+  stage 10: order 7 (4 checks), node 0.24105232, a_mm 0.217681: al = 0.8099685295, xi = 0.4886134084, residual 0.0055; xi - c_m - al a_mm = 0.0712
+  stage 11: order 7, 2 rows ending here or earlier; skipped
+  stage 12: order 8 (5 checks), node 0.86435373, a_mm 0.046792: al = -0.4087764716, xi = 0.7254270262, residual 0.035; xi - c_m - al a_mm = -0.12
+  stage 13: order 8, 2 rows ending here or earlier; skipped
+  stage 14: order 8, 3 rows ending here or earlier; skipped
+  stage 15: order 9 (6 checks), node 0.66364561, a_mm 0.0: al = -1.718989115, xi = 0.6551347511, residual 0.12; xi - c_m - al a_mm = -0.00851
+  stage 16: order 9, 2 rows ending here or earlier; skipped
+  stage 17: order 9, 3 rows ending here or earlier; skipped
+  stage 18: order 10 (7 checks), node 0.71179902, a_mm 0.0: al = -1.00753168, xi = 0.2121035521, residual 0.41; xi - c_m - al a_mm = -0.5
+  stage 19: order 10, 2 rows ending here or earlier; skipped
+  stage 20: order 11 (8 checks), node 0.11330718, a_mm 0.0: al = 0.9849703317, xi = 0.5951760055, residual 0.26; xi - c_m - al a_mm = 0.482
+  stage 21: order 11, 2 rows ending here or earlier; skipped
+  stage 22: order 12 (9 checks), node 0.29173771, a_mm 0.0: al = 0.6264056211, xi = 0.911404889, residual 0.015; xi - c_m - al a_mm = 0.62
+  stage 23: order 12, 2 rows ending here or earlier; skipped
+  stage 24: order 13 (10 checks), node 0.37192057, a_mm -0.370237: al = 0.7259265332, xi = 0.8941791973, residual 0.037; xi - c_m - al a_mm = 0.791
+  stage 25: order 14 (11 checks), node 0.21477804, a_mm 0.392611: al = 2.0, xi = 1.0, residual 8.4e-58; xi - c_m - al a_mm = 6.48e-57
+dirk16_first: right end (reflected: stage m is stage 26+1-m of the method, node 1-c)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node 0.62807943, a_mm -0.370237: al = -0.4401320095, xi = 0.7910327764, residual 2.1e-61; xi - c_m - al a_mm = -1.77e-60
+  stage 4: order 4 (1 checks), node 0.30021466, a_mm -0.368565: al = -1.107125516, xi = 0.708262286, residual 1.2e-61; xi - c_m - al a_mm = 1.63e-60
+  stage 5: order 5 (2 checks), node 0.70826229, a_mm 0.0: al = -2.107125516, xi = 0.708262286, residual 2.4e-59; xi - c_m - al a_mm = 1.3e-58
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 0.88669282, a_mm 0.0: al = -5.464695194, xi = -0.02927293119, residual 0.18; xi - c_m - al a_mm = -0.916
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 7 (4 checks), node 0.28820098, a_mm 0.0: al = -2.271097839, xi = 0.9177845, residual 0.1; xi - c_m - al a_mm = 0.63
+  stage 10: order 7, 2 rows ending here or earlier; skipped
+  stage 11: order 8 (5 checks), node 0.96687957, a_mm 0.0: al = -2.291730964, xi = 1.146890933, residual 0.059; xi - c_m - al a_mm = 0.18
+  stage 12: order 8, 2 rows ending here or earlier; skipped
+  stage 13: order 8, 3 rows ending here or earlier; skipped
+  stage 14: order 9 (6 checks), node 0.92313002, a_mm 0.0: al = -9.101415268, xi = -0.09786976418, residual 0.054; xi - c_m - al a_mm = -1.02
+  stage 15: order 8, 5 rows ending here or earlier; skipped
+  stage 16: order 9, 2 rows ending here or earlier; skipped
+  stage 17: order 9, 3 rows ending here or earlier; skipped
+  stage 18: order 10 (7 checks), node 0.5421449, a_mm 0.410239: al = 0.2998104124, xi = 0.7718843649, residual 0.017; xi - c_m - al a_mm = 0.107
+  stage 19: order 10, 2 rows ending here or earlier; skipped
+  stage 20: order 11 (8 checks), node 0.29600022, a_mm 0.0: al = 0.4926253295, xi = 0.7872447829, residual 0.0067; xi - c_m - al a_mm = 0.491
+  stage 21: order 11, 2 rows ending here or earlier; skipped
+  stage 22: order 12 (9 checks), node 0.23559785, a_mm 0.0: al = -0.07079069435, xi = 0.8916044994, residual 0.073; xi - c_m - al a_mm = 0.656
+  stage 23: order 12, 2 rows ending here or earlier; skipped
+  stage 24: order 13 (10 checks), node 0.058557425, a_mm -0.122848: al = -2.334538158, xi = 0.5686790451, residual 0.3; xi - c_m - al a_mm = 0.223
+  stage 25: order 14 (11 checks), node 0.54742485, a_mm 0.226288: al = 2.0, xi = 1.0, residual 2.1e-59; xi - c_m - al a_mm = -5.94e-59
+erk15_cert: 28 stages, order 15, explicit; left end (stages numbered from the start)
+  stage 3: order 2: too few moments
+  stage 4: order 3 (0 checks), node 0.71101021, a_mm 0.0: al = 1.0, xi = 0.7110102083, residual 6.3e-61; xi - c_m - al a_mm = -2.07e-60
+  stage 5: order 4 (1 checks), node 0.71101021, a_mm 0.0: al = 3.097229365e-60, xi = 0.7110102083, residual 4.1e-61; xi - c_m - al a_mm = 7.82e-61
+  stage 6: order 4, 2 rows ending here or earlier; skipped
+  stage 7: order 5 (2 checks), node 0.10732147, a_mm 0.0: al = -3.595767051, xi = 0.02707580823, residual 0.22; xi - c_m - al a_mm = -0.0802
+  stage 8: order 5, 2 rows ending here or earlier; skipped
+  stage 9: order 6 (3 checks), node 0.93147385, a_mm 0.0: al = -1.967548209e-61, xi = 0.9314738546, residual 7.9e-62; xi - c_m - al a_mm = -4.95e-62
+  stage 10: order 6, 2 rows ending here or earlier; skipped
+  stage 11: order 6, 3 rows ending here or earlier; skipped
+  stage 12: order 7 (4 checks), node 0.64984858, a_mm 0.0: al = -6.167033771, xi = -0.362870677, residual 0.2; xi - c_m - al a_mm = -1.01
+  stage 13: order 7, 2 rows ending here or earlier; skipped
+  stage 14: order 7, 3 rows ending here or earlier; skipped
+  stage 15: order 8 (5 checks), node 1.32656, a_mm 0.0: al = -2.561646415, xi = -0.03785378002, residual 0.095; xi - c_m - al a_mm = -1.36
+  stage 16: order 8, 2 rows ending here or earlier; skipped
+  stage 17: order 9 (6 checks), node 0.79197875, a_mm 0.0: al = -0.340460952, xi = 0.1608862556, residual 0.076; xi - c_m - al a_mm = -0.631
+  stage 18: order 8, 4 rows ending here or earlier; skipped
+  stage 19: order 9, 2 rows ending here or earlier; skipped
+  stage 20: order 9, 3 rows ending here or earlier; skipped
+  stage 21: order 10 (7 checks), node 0.82478965, a_mm 0.0: al = 5.219048213, xi = 0.885104909, residual 0.005; xi - c_m - al a_mm = 0.0603
+  stage 22: order 10, 2 rows ending here or earlier; skipped
+  stage 23: order 11 (8 checks), node 0.95610706, a_mm 0.0: al = 4.035527788, xi = 0.8654051052, residual 0.0067; xi - c_m - al a_mm = -0.0907
+  stage 24: order 11, 2 rows ending here or earlier; skipped
+  stage 25: order 12 (9 checks), node 0.76838061, a_mm 0.0: al = 2.648193746, xi = 0.8607477048, residual 0.008; xi - c_m - al a_mm = 0.0924
+  stage 26: order 12, 2 rows ending here or earlier; skipped
+  stage 27: order 13 (10 checks), node 1.0053041, a_mm 0.0: al = 2.0, xi = 1.0, residual 3.1e-50; xi - c_m - al a_mm = -0.0053
+erk15_cert: right end (reflected: stage m is stage 28+1-m of the method, node 1-c)
+  stage 3: order 2: too few moments
+  stage 4: order 3 (0 checks), node 0.23161939, a_mm 0.0: al = 1.0, xi = 0.2316193921, residual 9.9e-61; xi - c_m - al a_mm = 1.36e-60
+  stage 5: order 4 (1 checks), node 0.23161939, a_mm 0.0: al = 1.396237379e-59, xi = 0.2316193921, residual 6.1e-61; xi - c_m - al a_mm = 1.48e-60
+  stage 6: order 4, 2 rows ending here or earlier; skipped
+  stage 7: order 5 (2 checks), node 0.23115417, a_mm 0.0: al = -1.015530222, xi = 0.2299812001, residual 0.00031; xi - c_m - al a_mm = -0.00117
+  stage 8: order 5, 2 rows ending here or earlier; skipped
+  stage 9: order 6 (3 checks), node 0.22558807, a_mm 0.0: al = -2.001192156, xi = 0.2323285124, residual 0.0015; xi - c_m - al a_mm = 0.00674
+  stage 10: order 6, 2 rows ending here or earlier; skipped
+  stage 11: order 7 (4 checks), node 0.22421531, a_mm 0.0: al = -3.013377294, xi = 0.2285281432, residual 0.039; xi - c_m - al a_mm = 0.00431
+  stage 12: order 7, 2 rows ending here or earlier; skipped
+  stage 13: order 7, 3 rows ending here or earlier; skipped
+  stage 14: order 7, 4 rows ending here or earlier; skipped
+  stage 15: order 8 (5 checks), node 0.61479272, a_mm 0.0: al = -2.330890728, xi = -0.01966750631, residual 0.093; xi - c_m - al a_mm = -0.634
+  stage 16: order 8, 2 rows ending here or earlier; skipped
+  stage 17: order 8, 3 rows ending here or earlier; skipped
+  stage 18: order 9 (6 checks), node 0.35015142, a_mm 0.0: al = -0.3795962668, xi = 0.5793193971, residual 0.038; xi - c_m - al a_mm = 0.229
+  stage 19: order 9, 2 rows ending here or earlier; skipped
+  stage 20: order 9, 3 rows ending here or earlier; skipped
+  stage 21: order 10 (7 checks), node 0.068526145, a_mm 0.0: al = -3.079918458, xi = 0.04483818046, residual 0.19; xi - c_m - al a_mm = -0.0237
+  stage 22: order 10, 2 rows ending here or earlier; skipped
+  stage 23: order 11 (8 checks), node 0.89267853, a_mm 0.0: al = 0.3297443105, xi = 0.9322898916, residual 0.11; xi - c_m - al a_mm = 0.0396
+  stage 24: order 11, 2 rows ending here or earlier; skipped
+  stage 25: order 12 (9 checks), node 0.28898979, a_mm 0.0: al = -5.224802896, xi = 0.02680555039, residual 0.86; xi - c_m - al a_mm = -0.262
+  stage 26: order 12, 2 rows ending here or earlier; skipped
+  stage 27: order 13 (10 checks), node 0.7629966, a_mm 0.0: al = 2.0, xi = 1.0, residual 1.1e-51; xi - c_m - al a_mm = 0.237
+dirk17_first: 29 stages, order 17, DIRK; left end (stages numbered from the start)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node 0.88039489, a_mm -0.25406: al = 1.613693447, xi = 0.4704205328, residual 1.1e-60; xi - c_m - al a_mm = -1.07e-59
+  stage 4: order 4 (1 checks), node 0.93033454, a_mm -0.374966: al = 1.269343167, xi = 0.4543737268, residual 7.3e-60; xi - c_m - al a_mm = -9.26e-60
+  stage 5: order 5 (2 checks), node 0.45437373, a_mm 0.0: al = 0.2693431666, xi = 0.4543737268, residual 5.8e-59; xi - c_m - al a_mm = 3.23e-58
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 0.61483742, a_mm 0.0: al = -0.9268892891, xi = 0.3374532005, residual 0.08; xi - c_m - al a_mm = -0.277
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 6, 3 rows ending here or earlier; skipped
+  stage 10: order 7 (4 checks), node 0.63789637, a_mm 0.0708936: al = 0.2523348542, xi = 0.5930660438, residual 0.0087; xi - c_m - al a_mm = -0.0627
+  stage 11: order 7, 2 rows ending here or earlier; skipped
+  stage 12: order 8 (5 checks), node 0.89950012, a_mm 0.056607: al = -0.6484908112, xi = 0.6107691014, residual 0.034; xi - c_m - al a_mm = -0.252
+  stage 13: order 8, 2 rows ending here or earlier; skipped
+  stage 14: order 8, 3 rows ending here or earlier; skipped
+  stage 15: order 9 (6 checks), node 1.3651558, a_mm 0.0: al = 0.1526456262, xi = 0.6780231804, residual 0.025; xi - c_m - al a_mm = -0.687
+  stage 16: order 9, 2 rows ending here or earlier; skipped
+  stage 17: order 9, 3 rows ending here or earlier; skipped
+  stage 18: order 10 (7 checks), node 0.84562723, a_mm 0.0: al = -0.2702205877, xi = 0.7900172121, residual 0.0062; xi - c_m - al a_mm = -0.0556
+  stage 19: order 10, 2 rows ending here or earlier; skipped
+  stage 20: order 10, 3 rows ending here or earlier; skipped
+  stage 21: order 11 (8 checks), node 0.74654219, a_mm 0.0: al = -1.205826337, xi = 0.6532067323, residual 0.059; xi - c_m - al a_mm = -0.0933
+  stage 22: order 11, 2 rows ending here or earlier; skipped
+  stage 23: order 12 (9 checks), node 0.70756756, a_mm 0.0: al = -1.602489654, xi = 0.7841102386, residual 0.063; xi - c_m - al a_mm = 0.0765
+  stage 24: order 12, 2 rows ending here or earlier; skipped
+  stage 25: order 13 (10 checks), node 0.085905308, a_mm 0.0: al = -2.893674194, xi = 0.6094924209, residual 0.45; xi - c_m - al a_mm = 0.524
+  stage 26: order 13, 2 rows ending here or earlier; skipped
+  stage 27: order 14 (11 checks), node 0.24742936, a_mm 0.242878: al = 2.964924062, xi = 0.9680137439, residual 0.00056; xi - c_m - al a_mm = 0.00047
+  stage 28: order 15 (12 checks), node 0.95407664, a_mm 0.0229617: al = 2.0, xi = 1.0, residual 7.3e-53; xi - c_m - al a_mm = -1.13e-52
+dirk17_first: right end (reflected: stage m is stage 29+1-m of the method, node 1-c)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node 0.75257064, a_mm 0.242878: al = -1.168447941, xi = 0.4687803406, residual 2.3e-61; xi - c_m - al a_mm = 1.17e-61
+  stage 4: order 4 (1 checks), node 0.39656561, a_mm 0.261379: al = 1.979992477, xi = 0.9140946917, residual 4.7e-61; xi - c_m - al a_mm = -7.0e-61
+  stage 5: order 5 (2 checks), node 0.91409469, a_mm 0.0: al = 0.9799924774, xi = 0.9140946917, residual 1.5e-60; xi - c_m - al a_mm = 7.73e-60
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 0.29243244, a_mm 0.0: al = 0.2152020411, xi = 0.8611452915, residual 0.0016; xi - c_m - al a_mm = 0.569
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 7 (4 checks), node 0.25345781, a_mm 0.0: al = -1.807375646, xi = 0.604009446, residual 0.084; xi - c_m - al a_mm = 0.351
+  stage 10: order 7, 2 rows ending here or earlier; skipped
+  stage 11: order 8 (5 checks), node 0.91473222, a_mm 0.0: al = -1.860647945, xi = 0.7350454205, residual 0.062; xi - c_m - al a_mm = -0.18
+  stage 12: order 8, 2 rows ending here or earlier; skipped
+  stage 13: order 9 (6 checks), node 0.15437277, a_mm 0.0: al = -9.553251431, xi = -0.506023413, residual 0.45; xi - c_m - al a_mm = -0.66
+  stage 14: order 8, 4 rows ending here or earlier; skipped
+  stage 15: order 9, 2 rows ending here or earlier; skipped
+  stage 16: order 10 (7 checks), node 0.93277981, a_mm 0.0: al = -3.34710557, xi = -0.0146097126, residual 0.68; xi - c_m - al a_mm = -0.947
+  stage 17: order 9, 4 rows ending here or earlier; skipped
+  stage 18: order 9, 5 rows ending here or earlier; skipped
+  stage 19: order 10, 2 rows ending here or earlier; skipped
+  stage 20: order 10, 3 rows ending here or earlier; skipped
+  stage 21: order 11 (8 checks), node 0.53595143, a_mm -0.168694: al = -3.672195613, xi = 0.1264120374, residual 0.72; xi - c_m - al a_mm = -1.03
+  stage 22: order 11, 2 rows ending here or earlier; skipped
+  stage 23: order 12 (9 checks), node 0.38516258, a_mm 0.0: al = 4.941337296, xi = 1.440183149, residual 0.17; xi - c_m - al a_mm = 1.06
+  stage 24: order 12, 2 rows ending here or earlier; skipped
+  stage 25: order 13 (10 checks), node 0.54562627, a_mm 0.0: al = 4.812569074, xi = 0.8488984096, residual 0.049; xi - c_m - al a_mm = 0.303
+  stage 26: order 13, 2 rows ending here or earlier; skipped
+  stage 27: order 14 (11 checks), node 0.11960511, a_mm -0.25406: al = 1.925445156, xi = 0.6090852662, residual 0.14; xi - c_m - al a_mm = 0.979
+  stage 28: order 15 (12 checks), node 0.75876401, a_mm 0.120618: al = 2.0, xi = 1.0, residual 3.8e-53; xi - c_m - al a_mm = -1.57e-54
+erk16_first: 31 stages, order 16, explicit; left end (stages numbered from the start)
+  stage 3: order 2: too few moments
+  stage 4: order 3 (0 checks), node 0.55684577, a_mm 0.0: al = 1.0, xi = 0.5568457689, residual 1.9e-60; xi - c_m - al a_mm = -5.46e-60
+  stage 5: order 4 (1 checks), node 0.55684577, a_mm 0.0: al = -6.818055771e-60, xi = 0.5568457689, residual 4.0e-61; xi - c_m - al a_mm = -1.24e-60
+  stage 6: order 4, 2 rows ending here or earlier; skipped
+  stage 7: order 5 (2 checks), node -0.014035285, a_mm 0.0: al = -3.141381391, xi = 0.01016540051, residual 0.032; xi - c_m - al a_mm = 0.0242
+  stage 8: order 5, 2 rows ending here or earlier; skipped
+  stage 9: order 6 (3 checks), node 0.5709792, a_mm 0.0: al = -8.311069483e-61, xi = 0.5709791955, residual 1.2e-61; xi - c_m - al a_mm = -1.79e-61
+  stage 10: order 6, 2 rows ending here or earlier; skipped
+  stage 11: order 6, 3 rows ending here or earlier; skipped
+  stage 12: order 7 (4 checks), node 0.31528292, a_mm 0.0: al = -4.111314042, xi = 0.02164280821, residual 0.018; xi - c_m - al a_mm = -0.294
+  stage 13: order 7, 2 rows ending here or earlier; skipped
+  stage 14: order 7, 3 rows ending here or earlier; skipped
+  stage 15: order 8 (5 checks), node 1.1891371, a_mm 0.0: al = -1.660182786, xi = 0.3553436543, residual 0.11; xi - c_m - al a_mm = -0.834
+  stage 16: order 8, 2 rows ending here or earlier; skipped
+  stage 17: order 9 (6 checks), node 0.7342727, a_mm 0.0: al = -4.069413066, xi = 0.05465966588, residual 0.33; xi - c_m - al a_mm = -0.68
+  stage 18: order 8, 4 rows ending here or earlier; skipped
+  stage 19: order 9, 2 rows ending here or earlier; skipped
+  stage 20: order 10 (7 checks), node 0.89974023, a_mm 0.0: al = -5.239650993, xi = -0.1857034116, residual 0.38; xi - c_m - al a_mm = -1.09
+  stage 21: order 9, 4 rows ending here or earlier; skipped
+  stage 22: order 10, 2 rows ending here or earlier; skipped
+  stage 23: order 10, 3 rows ending here or earlier; skipped
+  stage 24: order 11 (8 checks), node 0.87358872, a_mm 0.0: al = 6.372210484, xi = 0.9871122605, residual 0.015; xi - c_m - al a_mm = 0.114
+  stage 25: order 11, 2 rows ending here or earlier; skipped
+  stage 26: order 12 (9 checks), node 0.73997187, a_mm 0.0: al = 4.556576078, xi = 0.9008400232, residual 0.018; xi - c_m - al a_mm = 0.161
+  stage 27: order 12, 2 rows ending here or earlier; skipped
+  stage 28: order 13 (10 checks), node 0.71823138, a_mm 0.0: al = 2.387981612, xi = 0.7934402528, residual 0.017; xi - c_m - al a_mm = 0.0752
+  stage 29: order 13, 2 rows ending here or earlier; skipped
+  stage 30: order 14 (11 checks), node 0.56716844, a_mm 0.0: al = 2.0, xi = 1.0, residual 7.5e-45; xi - c_m - al a_mm = 0.433
+erk16_first: right end (reflected: stage m is stage 31+1-m of the method, node 1-c)
+  stage 3: order 2: too few moments
+  stage 4: order 3 (0 checks), node 0.28176862, a_mm 0.0: al = 1.0, xi = 0.2817686157, residual 4.5e-61; xi - c_m - al a_mm = -1.47e-56
+  stage 5: order 4 (1 checks), node 0.28176862, a_mm 0.0: al = -3.079485321e-55, xi = 0.2817686157, residual 6.2e-57; xi - c_m - al a_mm = -4.05e-56
+  stage 6: order 4, 2 rows ending here or earlier; skipped
+  stage 7: order 5 (2 checks), node 0.21011303, a_mm 0.0: al = -1.048542494, xi = 0.2757875677, residual 0.0013; xi - c_m - al a_mm = 0.0657
+  stage 8: order 5, 2 rows ending here or earlier; skipped
+  stage 9: order 6 (3 checks), node 0.27537963, a_mm 0.0: al = -2.007313734, xi = 0.2830686246, residual 0.0056; xi - c_m - al a_mm = 0.00769
+  stage 10: order 6, 2 rows ending here or earlier; skipped
+  stage 11: order 7 (4 checks), node 0.28124214, a_mm 0.0: al = -3.068546822, xi = 0.2667110993, residual 0.083; xi - c_m - al a_mm = -0.0145
+  stage 12: order 7, 2 rows ending here or earlier; skipped
+  stage 13: order 7, 3 rows ending here or earlier; skipped
+  stage 14: order 8 (5 checks), node -0.11691371, a_mm 0.0: al = -5.459294167, xi = -0.004149390861, residual 0.2; xi - c_m - al a_mm = 0.113
+  stage 15: order 8, 2 rows ending here or earlier; skipped
+  stage 16: order 8, 3 rows ending here or earlier; skipped
+  stage 17: order 8, 4 rows ending here or earlier; skipped
+  stage 18: order 9 (6 checks), node 0.88703445, a_mm 0.0: al = -3.220193657, xi = 0.06814254895, residual 0.16; xi - c_m - al a_mm = -0.819
+  stage 19: order 9, 2 rows ending here or earlier; skipped
+  stage 20: order 9, 3 rows ending here or earlier; skipped
+  stage 21: order 10 (7 checks), node 0.68471708, a_mm 0.0: al = -14.20625405, xi = -1.062690524, residual 0.11; xi - c_m - al a_mm = -1.75
+  stage 22: order 10, 2 rows ending here or earlier; skipped
+  stage 23: order 10, 3 rows ending here or earlier; skipped
+  stage 24: order 11 (8 checks), node 0.4290208, a_mm 0.0: al = -12.30530273, xi = -0.8827519244, residual 0.24; xi - c_m - al a_mm = -1.31
+  stage 25: order 11, 2 rows ending here or earlier; skipped
+  stage 26: order 12 (9 checks), node 1.0140353, a_mm 0.0: al = 3.383755014, xi = 1.065303767, residual 0.86; xi - c_m - al a_mm = 0.0513
+  stage 27: order 12, 2 rows ending here or earlier; skipped
+  stage 28: order 13 (10 checks), node 0.44315423, a_mm 0.0: al = 0.9113272328, xi = 0.4477342126, residual 0.28; xi - c_m - al a_mm = 0.00458
+  stage 29: order 13, 2 rows ending here or earlier; skipped
+  stage 30: order 14 (11 checks), node 0.81438474, a_mm 0.0: al = 2.0, xi = 1.0, residual 1.7e-51; xi - c_m - al a_mm = 0.186
+dirk18_first: 32 stages, order 18, DIRK; left end (stages numbered from the start)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node 0.2477979, a_mm 0.1: al = -0.7797224805, xi = 0.1698256486, residual 8.7e-61; xi - c_m - al a_mm = 3.21e-61
+  stage 4: order 4 (1 checks), node 0.71811689, a_mm 0.15: al = 1.0, xi = 0.8681168855, residual 4.5e-60; xi - c_m - al a_mm = -5.62e-60
+  stage 5: order 5 (2 checks), node 0.86811689, a_mm 0.0: al = 2.365646469e-60, xi = 0.8681168855, residual 2.5e-61; xi - c_m - al a_mm = 6.51e-61
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 0.42527451, a_mm 0.0: al = 0.09596863422, xi = 0.8809649922, residual 0.00082; xi - c_m - al a_mm = 0.456
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 7 (4 checks), node 0.048804293, a_mm 0.0: al = -0.9276457766, xi = 0.9120788765, residual 0.0047; xi - c_m - al a_mm = 0.863
+  stage 10: order 7, 2 rows ending here or earlier; skipped
+  stage 11: order 7, 3 rows ending here or earlier; skipped
+  stage 12: order 8 (5 checks), node 0.69968127, a_mm 0.0: al = -0.9013835051, xi = 0.8429285365, residual 0.0028; xi - c_m - al a_mm = 0.143
+  stage 13: order 8, 2 rows ending here or earlier; skipped
+  stage 14: order 8, 3 rows ending here or earlier; skipped
+  stage 15: order 9 (6 checks), node 0.038505289, a_mm 0.0243: al = -2.016482706, xi = 0.8197001741, residual 0.048; xi - c_m - al a_mm = 0.83
+  stage 16: order 9, 2 rows ending here or earlier; skipped
+  stage 17: order 10 (7 checks), node 0.59981932, a_mm 0.0: al = -2.717170772, xi = 0.7911637949, residual 0.025; xi - c_m - al a_mm = 0.191
+  stage 18: order 9, 4 rows ending here or earlier; skipped
+  stage 19: order 10, 2 rows ending here or earlier; skipped
+  stage 20: order 10, 3 rows ending here or earlier; skipped
+  stage 21: order 11 (8 checks), node 0.32715376, a_mm 0.0: al = -7.658595005, xi = 0.2081144004, residual 0.14; xi - c_m - al a_mm = -0.119
+  stage 22: order 11, 2 rows ending here or earlier; skipped
+  stage 23: order 11, 3 rows ending here or earlier; skipped
+  stage 24: order 12 (9 checks), node 0.084705441, a_mm 0.0: al = -11.97965934, xi = -0.2144389123, residual 0.2; xi - c_m - al a_mm = -0.299
+  stage 25: order 12, 2 rows ending here or earlier; skipped
+  stage 26: order 13 (10 checks), node 0.084079681, a_mm 0.0: al = -1.644682883, xi = 0.0275975843, residual 0.15; xi - c_m - al a_mm = -0.0565
+  stage 27: order 13, 2 rows ending here or earlier; skipped
+  stage 28: order 14 (11 checks), node 0.25996042, a_mm 0.0: al = 2.481311163, xi = 0.5630435102, residual 0.023; xi - c_m - al a_mm = 0.303
+  stage 29: order 14, 2 rows ending here or earlier; skipped
+  stage 30: order 15 (12 checks), node 0.55966531, a_mm 0.138424: al = 2.946236767, xi = 0.9590559744, residual 0.00089; xi - c_m - al a_mm = -0.00844
+  stage 31: order 16 (13 checks), node 0.94525847, a_mm 0.0273708: al = 2.0, xi = 1.0, residual 2.3e-44; xi - c_m - al a_mm = 2.49e-44
+dirk18_first: right end (reflected: stage m is stage 32+1-m of the method, node 1-c)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node 0.44033469, a_mm 0.138424: al = -2.375406485, xi = 0.111520608, residual 1.0e-61; xi - c_m - al a_mm = 3.89e-62
+  stage 4: order 4 (1 checks), node 0.21315634, a_mm 0.0957328: al = 5.50368428, xi = 0.7400395837, residual 3.2e-60; xi - c_m - al a_mm = -2.96e-60
+  stage 5: order 5 (2 checks), node 0.74003958, a_mm 0.0: al = 4.50368428, xi = 0.7400395837, residual 4.5e-60; xi - c_m - al a_mm = -1.97e-59
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 0.91592032, a_mm 0.0: al = -3.955962664, xi = -0.01897528902, residual 0.28; xi - c_m - al a_mm = -0.935
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 7 (4 checks), node 0.91529456, a_mm 0.0: al = -2.793095216, xi = 0.2842245429, residual 0.18; xi - c_m - al a_mm = -0.631
+  stage 10: order 7, 2 rows ending here or earlier; skipped
+  stage 11: order 8 (5 checks), node 0.88401518, a_mm 0.0: al = -0.380175347, xi = 0.7737171461, residual 0.04; xi - c_m - al a_mm = -0.11
+  stage 12: order 8, 2 rows ending here or earlier; skipped
+  stage 13: order 8, 3 rows ending here or earlier; skipped
+  stage 14: order 9 (6 checks), node 0.97587747, a_mm 0.0: al = -0.4392393009, xi = 0.3403434672, residual 0.26; xi - c_m - al a_mm = -0.636
+  stage 15: order 9, 2 rows ending here or earlier; skipped
+  stage 16: order 10 (7 checks), node 0.40018068, a_mm 0.0: al = 0.1689913308, xi = 0.8349398388, residual 0.011; xi - c_m - al a_mm = 0.435
+  stage 17: order 9, 4 rows ending here or earlier; skipped
+  stage 18: order 9, 5 rows ending here or earlier; skipped
+  stage 19: order 10, 2 rows ending here or earlier; skipped
+  stage 20: order 10, 3 rows ending here or earlier; skipped
+  stage 21: order 11 (8 checks), node 0.30031873, a_mm 0.0: al = -0.680642964, xi = 0.7485769705, residual 0.03; xi - c_m - al a_mm = 0.448
+  stage 22: order 11, 2 rows ending here or earlier; skipped
+  stage 23: order 11, 3 rows ending here or earlier; skipped
+  stage 24: order 12 (9 checks), node 0.95119571, a_mm 0.0: al = -0.5089624016, xi = 0.7939493605, residual 0.059; xi - c_m - al a_mm = -0.157
+  stage 25: order 12, 2 rows ending here or earlier; skipped
+  stage 26: order 13 (10 checks), node 0.57472549, a_mm 0.0: al = -1.496947008, xi = 0.7915540256, residual 0.078; xi - c_m - al a_mm = 0.217
+  stage 27: order 13, 2 rows ending here or earlier; skipped
+  stage 28: order 14 (11 checks), node 0.13188311, a_mm 0.0: al = -0.7591776012, xi = 0.8402531348, residual 0.066; xi - c_m - al a_mm = 0.708
+  stage 29: order 14, 2 rows ending here or earlier; skipped
+  stage 30: order 15 (12 checks), node 0.7522021, a_mm 0.1: al = 2.856627187, xi = 1.032661493, residual 0.0014; xi - c_m - al a_mm = -0.0052
+  stage 31: order 16 (13 checks), node 1.1670726, a_mm -0.0835363: al = 2.0, xi = 1.0, residual 2.7e-51; xi - c_m - al a_mm = 6.77e-51
+erk17_first: 35 stages, order 17, explicit; left end (stages numbered from the start)
+  stage 3: order 2: too few moments
+  stage 4: order 3 (0 checks), node 0.44296078, a_mm 0.0: al = 1.0, xi = 0.4429607763, residual 3.6e-61; xi - c_m - al a_mm = 1.15e-60
+  stage 5: order 4 (1 checks), node 0.44296078, a_mm 0.0: al = 5.737912288e-60, xi = 0.4429607763, residual 4.4e-61; xi - c_m - al a_mm = 1.12e-60
+  stage 6: order 4, 2 rows ending here or earlier; skipped
+  stage 7: order 5 (2 checks), node 0.14407153, a_mm 0.0: al = -2.725065974, xi = 0.1231251715, residual 0.073; xi - c_m - al a_mm = -0.0209
+  stage 8: order 5, 2 rows ending here or earlier; skipped
+  stage 9: order 6 (3 checks), node 0.60462329, a_mm 0.0: al = 4.384977575e-61, xi = 0.6046232863, residual 1.1e-61; xi - c_m - al a_mm = 7.7e-62
+  stage 10: order 6, 2 rows ending here or earlier; skipped
+  stage 11: order 6, 3 rows ending here or earlier; skipped
+  stage 12: order 7 (4 checks), node -0.040596346, a_mm 0.0: al = -1.772783141, xi = 0.3111712611, residual 0.12; xi - c_m - al a_mm = 0.352
+  stage 13: order 7, 2 rows ending here or earlier; skipped
+  stage 14: order 7, 3 rows ending here or earlier; skipped
+  stage 15: order 8 (5 checks), node 0.22905226, a_mm 0.0: al = -0.9372076099, xi = 0.5419254371, residual 0.52; xi - c_m - al a_mm = 0.313
+  stage 16: order 8, 2 rows ending here or earlier; skipped
+  stage 17: order 8, 3 rows ending here or earlier; skipped
+  stage 18: order 8, 4 rows ending here or earlier; skipped
+  stage 19: order 9 (6 checks), node 1.0798172, a_mm 0.0: al = -3.464545571, xi = 0.1049223169, residual 0.24; xi - c_m - al a_mm = -0.975
+  stage 20: order 9, 2 rows ending here or earlier; skipped
+  stage 21: order 10 (7 checks), node 0.72052153, a_mm 0.0: al = -4.657929083, xi = -0.1175936214, residual 0.32; xi - c_m - al a_mm = -0.838
+  stage 22: order 9, 4 rows ending here or earlier; skipped
+  stage 23: order 10, 2 rows ending here or earlier; skipped
+  stage 24: order 11 (8 checks), node 1.0942728, a_mm 0.0: al = -3.673207946, xi = -0.1261204018, residual 0.2; xi - c_m - al a_mm = -1.22
+  stage 25: order 10, 4 rows ending here or earlier; skipped
+  stage 26: order 11, 2 rows ending here or earlier; skipped
+  stage 27: order 11, 3 rows ending here or earlier; skipped
+  stage 28: order 12 (9 checks), node 1.0306345, a_mm 0.0: al = 6.265971767, xi = 0.9769015545, residual 0.014; xi - c_m - al a_mm = -0.0537
+  stage 29: order 12, 2 rows ending here or earlier; skipped
+  stage 30: order 13 (10 checks), node 0.73997882, a_mm 0.0: al = 4.532365877, xi = 0.8999673436, residual 0.017; xi - c_m - al a_mm = 0.16
+  stage 31: order 13, 2 rows ending here or earlier; skipped
+  stage 32: order 14 (11 checks), node 0.72145559, a_mm 0.0: al = 2.411172197, xi = 0.7989214272, residual 0.017; xi - c_m - al a_mm = 0.0775
+  stage 33: order 14, 2 rows ending here or earlier; skipped
+  stage 34: order 15 (12 checks), node 0.7352922, a_mm 0.0: al = 2.0, xi = 1.0, residual 5.1e-40; xi - c_m - al a_mm = 0.265
+erk17_first: right end (reflected: stage m is stage 35+1-m of the method, node 1-c)
+  stage 3: order 2: too few moments
+  stage 4: order 3 (0 checks), node 0.27854441, a_mm 0.0: al = 1.0, xi = 0.2785444145, residual 4.2e-61; xi - c_m - al a_mm = 3.28e-51
+  stage 5: order 4 (1 checks), node 0.27854441, a_mm 0.0: al = -2.044867103e-56, xi = 0.2785444145, residual 7.3e-58; xi - c_m - al a_mm = -2.51e-57
+  stage 6: order 4, 2 rows ending here or earlier; skipped
+  stage 7: order 5 (2 checks), node -0.11738776, a_mm 0.0: al = -0.4995845407, xi = 0.3386386103, residual 0.014; xi - c_m - al a_mm = 0.456
+  stage 8: order 5, 2 rows ending here or earlier; skipped
+  stage 9: order 6 (3 checks), node 0.27206728, a_mm 0.0: al = -1.972634378, xi = 0.259786558, residual 0.043; xi - c_m - al a_mm = -0.0123
+  stage 10: order 6, 2 rows ending here or earlier; skipped
+  stage 11: order 7 (4 checks), node 0.60259668, a_mm 0.0: al = -3.73562269, xi = 0.04205540557, residual 0.2; xi - c_m - al a_mm = -0.561
+  stage 12: order 7, 2 rows ending here or earlier; skipped
+  stage 13: order 7, 3 rows ending here or earlier; skipped
+  stage 14: order 8 (5 checks), node -0.020416825, a_mm 0.0: al = -5.298308702, xi = -0.008781903208, residual 0.21; xi - c_m - al a_mm = 0.0116
+  stage 15: order 8, 2 rows ending here or earlier; skipped
+  stage 16: order 8, 3 rows ending here or earlier; skipped
+  stage 17: order 8, 4 rows ending here or earlier; skipped
+  stage 18: order 9 (6 checks), node 0.81000439, a_mm 0.0: al = -1.186038647, xi = 0.03706308085, residual 0.038; xi - c_m - al a_mm = -0.773
+  stage 19: order 9, 2 rows ending here or earlier; skipped
+  stage 20: order 9, 3 rows ending here or earlier; skipped
+  stage 21: order 10 (7 checks), node 0.77094774, a_mm 0.0: al = -10.86870631, xi = -0.5147538415, residual 0.15; xi - c_m - al a_mm = -1.29
+  stage 22: order 9, 5 rows ending here or earlier; skipped
+  stage 23: order 10, 2 rows ending here or earlier; skipped
+  stage 24: order 10, 3 rows ending here or earlier; skipped
+  stage 25: order 11 (8 checks), node 1.0405963, a_mm 0.0: al = -10.27075722, xi = -0.5327172637, residual 0.61; xi - c_m - al a_mm = -1.57
+  stage 26: order 11, 2 rows ending here or earlier; skipped
+  stage 27: order 11, 3 rows ending here or earlier; skipped
+  stage 28: order 12 (9 checks), node 0.39537671, a_mm 0.0: al = 1.112708976, xi = 0.3111597851, residual 0.049; xi - c_m - al a_mm = -0.0842
+  stage 29: order 12, 2 rows ending here or earlier; skipped
+  stage 30: order 13 (10 checks), node 0.85592847, a_mm 0.0: al = 11.41659133, xi = 1.700942943, residual 0.3; xi - c_m - al a_mm = 0.845
+  stage 31: order 13, 2 rows ending here or earlier; skipped
+  stage 32: order 14 (11 checks), node 0.55703922, a_mm 0.0: al = 1.828446735, xi = 0.6161408737, residual 0.1; xi - c_m - al a_mm = 0.0591
+  stage 33: order 14, 2 rows ending here or earlier; skipped
+  stage 34: order 15 (12 checks), node 0.85234641, a_mm 0.0: al = 2.0, xi = 1.0, residual 3.2e-46; xi - c_m - al a_mm = 0.148
+dirk19_first: 36 stages, order 19, DIRK; left end (stages numbered from the start)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node 0.29696366, a_mm 0.1: al = -0.6805874278, xi = 0.2289049149, residual 4.3e-61; xi - c_m - al a_mm = 2.53e-61
+  stage 4: order 4 (1 checks), node 0.17094149, a_mm 0.15: al = 1.0, xi = 0.3209414907, residual 1.3e-60; xi - c_m - al a_mm = 3.6e-60
+  stage 5: order 5 (2 checks), node 0.32094149, a_mm 0.0: al = 9.273402834e-62, xi = 0.3209414907, residual 9.4e-62; xi - c_m - al a_mm = 4.71e-63
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 1.058738, a_mm 0.0: al = -1.65575361, xi = 0.06522926677, residual 0.18; xi - c_m - al a_mm = -0.994
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 7 (4 checks), node 0.97879895, a_mm 0.0: al = -1.277778946, xi = 0.2796072901, residual 0.17; xi - c_m - al a_mm = -0.699
+  stage 10: order 7, 2 rows ending here or earlier; skipped
+  stage 11: order 8 (5 checks), node 1.011615, a_mm 0.0: al = -0.2617672118, xi = 0.4793984361, residual 0.25; xi - c_m - al a_mm = -0.532
+  stage 12: order 8, 2 rows ending here or earlier; skipped
+  stage 13: order 8, 3 rows ending here or earlier; skipped
+  stage 14: order 8, 4 rows ending here or earlier; skipped
+  stage 15: order 9 (6 checks), node 0.5409156, a_mm 0.0: al = -1.369439407e-60, xi = 0.5409156021, residual 1.3e-61; xi - c_m - al a_mm = -3.21e-61
+  stage 16: order 9, 2 rows ending here or earlier; skipped
+  stage 17: order 9, 3 rows ending here or earlier; skipped
+  stage 18: order 9, 4 rows ending here or earlier; skipped
+  stage 19: order 10 (7 checks), node 0.66382017, a_mm 0.26573: al = -0.8488694268, xi = 0.6812658206, residual 0.015; xi - c_m - al a_mm = 0.243
+  stage 20: order 10, 2 rows ending here or earlier; skipped
+  stage 21: order 11 (8 checks), node 0.26746995, a_mm 2.40839e-129: al = -1.732810059, xi = 0.5967266703, residual 0.041; xi - c_m - al a_mm = 0.329
+  stage 22: order 10, 4 rows ending here or earlier; skipped
+  stage 23: order 11, 2 rows ending here or earlier; skipped
+  stage 24: order 11, 3 rows ending here or earlier; skipped
+  stage 25: order 12 (9 checks), node 0.75694901, a_mm 0.0: al = -4.683042448, xi = 0.2199369348, residual 0.47; xi - c_m - al a_mm = -0.537
+  stage 26: order 12, 2 rows ending here or earlier; skipped
+  stage 27: order 12, 3 rows ending here or earlier; skipped
+  stage 28: order 13 (10 checks), node 0.069225604, a_mm 0.0: al = -6.716499008, xi = -0.2049250432, residual 0.15; xi - c_m - al a_mm = -0.274
+  stage 29: order 13, 2 rows ending here or earlier; skipped
+  stage 30: order 14 (11 checks), node 0.75913247, a_mm 0.0: al = -9.145376141, xi = -0.3219290619, residual 0.36; xi - c_m - al a_mm = -1.08
+  stage 31: order 14, 2 rows ending here or earlier; skipped
+  stage 32: order 15 (12 checks), node 0.084377236, a_mm 0.0: al = -5.767516167, xi = -0.2306527192, residual 0.65; xi - c_m - al a_mm = -0.315
+  stage 33: order 15, 2 rows ending here or earlier; skipped
+  stage 34: order 16 (13 checks), node 0.52736111, a_mm 0.097263: al = 2.711395755, xi = 0.7095169705, residual 0.19; xi - c_m - al a_mm = -0.0816
+  stage 35: order 17 (14 checks), node 0.74524036, a_mm 0.12738: al = 2.0, xi = 1.0, residual 1.4e-30; xi - c_m - al a_mm = 1.96e-31
+dirk19_first: right end (reflected: stage m is stage 36+1-m of the method, node 1-c)
+  stage 2: order 2: too few moments
+  stage 3: order 3 (0 checks), node 0.47263889, a_mm 0.097263: al = -1.166250697, xi = 0.3592058613, residual 1.4e-61; xi - c_m - al a_mm = -7.78e-62
+  stage 4: order 4 (1 checks), node 0.26058712, a_mm 0.167479: al = 3.911145089, xi = 0.9156227639, residual 4.3e-59; xi - c_m - al a_mm = -4.44e-58
+  stage 5: order 5 (2 checks), node 0.91562276, a_mm 0.0: al = 2.911145089, xi = 0.9156227639, residual 4.2e-60; xi - c_m - al a_mm = -9.08e-59
+  stage 6: order 5, 2 rows ending here or earlier; skipped
+  stage 7: order 6 (3 checks), node 0.24086753, a_mm 0.0: al = -6.376092516, xi = -0.2020628281, residual 0.017; xi - c_m - al a_mm = -0.443
+  stage 8: order 6, 2 rows ending here or earlier; skipped
+  stage 9: order 7 (4 checks), node 0.9307744, a_mm 0.0: al = 6.100962251, xi = 1.416619584, residual 0.21; xi - c_m - al a_mm = 0.486
+  stage 10: order 7, 2 rows ending here or earlier; skipped
+  stage 11: order 8 (5 checks), node 0.93014617, a_mm 0.0: al = 0.1791299701, xi = 0.7930338506, residual 0.069; xi - c_m - al a_mm = -0.137
+  stage 12: order 8, 2 rows ending here or earlier; skipped
+  stage 13: order 8, 3 rows ending here or earlier; skipped
+  stage 14: order 9 (6 checks), node 0.68040613, a_mm -1.27138e-158: al = -1.240096221, xi = 0.7543554699, residual 0.1; xi - c_m - al a_mm = 0.0739
+  stage 15: order 9, 2 rows ending here or earlier; skipped
+  stage 16: order 9, 3 rows ending here or earlier; skipped
+  stage 17: order 9, 4 rows ending here or earlier; skipped
+  stage 18: order 9, 5 rows ending here or earlier; skipped
+  stage 19: order 10 (7 checks), node 0.23339742, a_mm 0.0726721: al = -10.88416507, xi = -0.9294120666, residual 0.44; xi - c_m - al a_mm = -0.372
+  stage 20: order 10, 2 rows ending here or earlier; skipped
+  stage 21: order 10, 3 rows ending here or earlier; skipped
+  stage 22: order 11 (8 checks), node 0.4590844, a_mm 0.0: al = -11.6067661, xi = -0.9182300508, residual 0.34; xi - c_m - al a_mm = -1.38
+  stage 23: order 11, 2 rows ending here or earlier; skipped
+  stage 24: order 11, 3 rows ending here or earlier; skipped
+  stage 25: order 12 (9 checks), node 0.64267768, a_mm 0.0: al = 0.6325350994, xi = 0.3552648003, residual 0.3; xi - c_m - al a_mm = -0.287
+  stage 26: order 12, 2 rows ending here or earlier; skipped
+  stage 27: order 12, 3 rows ending here or earlier; skipped
+  stage 28: order 13 (10 checks), node 0.021201049, a_mm 0.0: al = 5.472271838, xi = 1.020752031, residual 0.043; xi - c_m - al a_mm = 1.0
+  stage 29: order 13, 2 rows ending here or earlier; skipped
+  stage 30: order 14 (11 checks), node -0.058737991, a_mm 0.0: al = 2.826498392, xi = 0.9464768645, residual 0.13; xi - c_m - al a_mm = 1.01
+  stage 31: order 14, 2 rows ending here or earlier; skipped
+  stage 32: order 15 (12 checks), node 0.67905851, a_mm 0.0: al = 3.835774723, xi = 0.8100836896, residual 0.01; xi - c_m - al a_mm = 0.131
+  stage 33: order 15, 2 rows ending here or earlier; skipped
+  stage 34: order 16 (13 checks), node 0.70303634, a_mm 0.1: al = 2.999535624, xi = 1.002961472, residual 6.4e-6; xi - c_m - al a_mm = -2.84e-5
+  stage 35: order 17 (14 checks), node 1.0061809, a_mm -0.00309043: al = 2.0, xi = 1.0, residual 9.5e-50; xi - c_m - al a_mm = 3.27e-49

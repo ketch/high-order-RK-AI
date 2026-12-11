@@ -1,0 +1,19 @@
+dirk14_first keepO=True: unknowns 228, rank 212, kernel dimension 16
+   rank of J by SVD: 212 (smallest kept 2.12e-16, largest dropped 1.66e-52)
+   max |Y^T J| = 3.18e-50
+   image of the second-order map in the cokernel: dimension 6; relative singular values ['3.35e-12', '3.0e-16', '8.47e-18', '4.06e-19', '1.62e-20', '1.82e-22', '7.68e-51', '7.26e-52']
+   cone {Phi = 0} in C^16: local dimensions found (with the slice counts) {10: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 11: [11]}
+erk16_first keepO=False: unknowns 496, rank 477, tangent dimension 19; pivots 2.1e-22 / rejected 5.4e-109
+   v0: max |J v| (rows of norm 1, |v| = 1) = 3.5e-122
+   v1: max |J v| (rows of norm 1, |v| = 1) = 1.8e-121
+   v2: max |J v| (rows of norm 1, |v| = 1) = 3.5e-123
+   tol 1e-20: rank J = 477 (pivots 1.1e-20 / rejected 7.6e-21); rank [J | q(v1..v3)] = 477 (pivots 1.3e-20 / rejected 9.6e-21)
+   tol 1e-30: rank J = 477 (pivots 1.1e-21 / rejected 3.7e-106); rank [J | q(v1..v3)] = 477 (pivots 1.1e-21 / rejected 3.7e-106)
+   tol 1e-40: rank J = 477 (pivots 1.1e-21 / rejected 3.7e-106); rank [J | q(v1..v3)] = 477 (pivots 1.1e-21 / rejected 3.7e-106)
+dirk18_first keepO=True: unknowns 547, rank 529, tangent dimension 18; pivots 4.5e-25 / rejected 2.5e-95
+   v0: max |J v| (rows of norm 1, |v| = 1) = 7.0e-119
+   v1: max |J v| (rows of norm 1, |v| = 1) = 7.0e-119
+   v2: max |J v| (rows of norm 1, |v| = 1) = 7.0e-119
+   tol 1e-20: rank J = 528 (pivots 1.1e-20 / rejected 7.1e-21); rank [J | q(v1..v3)] = 528 (pivots 1.1e-20 / rejected 9.7e-21)
+   tol 1e-30: rank J = 529 (pivots 2.9e-23 / rejected 1.8e-91); rank [J | q(v1..v3)] = 529 (pivots 2.3e-23 / rejected 1.8e-91)
+   tol 1e-40: rank J = 529 (pivots 2.9e-23 / rejected 1.8e-91); rank [J | q(v1..v3)] = 529 (pivots 2.3e-23 / rejected 1.8e-91)
