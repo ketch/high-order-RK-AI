@@ -1,0 +1,14 @@
+controls/rk4.txt                         brute: first fail 5, joint dims [1, 2, 4, 6, 8, 9] | closure: first fail 5, dims [1, 2, 4, 6, 8, 9]  AGREE
+controls/rk4_perturbed.txt               brute: first fail 3, joint dims [1, 2, 4, 7, 8, 9] | closure: first fail 3, dims [1, 2, 4, 7, 8, 9]  AGREE
+methods/midpoint_extrap/s3_p3_midpoint_extrap.txt brute: first fail 4, joint dims [1, 2, 4, 6, 7, 8] | closure: first fail 4, dims [1, 2, 4, 6, 7, 8]  AGREE
+methods/midpoint_extrap/s5_p4_midpoint_extrap.txt brute: first fail 5, joint dims [1, 2, 4, 7, 9, 10, 11] | closure: first fail 5, dims [1, 2, 4, 7, 9, 10, 11]  AGREE
+methods/midpoint_extrap/s7_p5_midpoint_extrap.txt brute: first fail 6, joint dims [1, 2, 4, 7, 10, 12, 13, 14] | closure: first fail 6, dims [1, 2, 4, 7, 10, 12, 13, 14]  AGREE
+methods/midpoint_extrap/s10_p6_midpoint_extrap.txt brute: first fail 7, joint dims [1, 2, 4, 7, 11, 14, 16, 17] | closure: first fail 7, dims [1, 2, 4, 7, 11, 14, 16, 17]  AGREE
+random ERK s=3                           brute: first fail 1, joint dims [1, 2, 4, 6, 7, 8, 9] | closure: first fail 1, dims [1, 2, 4, 6, 7, 8, 9]  AGREE
+random DIRK s=4                          brute: first fail 1, joint dims [1, 2, 4, 8, 9, 10, 11] | closure: first fail 1, dims [1, 2, 4, 8, 9, 10, 11]  AGREE
+random ERK s=3                           brute: first fail 1, joint dims [1, 2, 4, 6, 7, 8, 9] | closure: first fail 1, dims [1, 2, 4, 6, 7, 8, 9]  AGREE
+random DIRK s=5                          brute: first fail 1, joint dims [1, 2, 4, 8, 10, 11, 12] | closure: first fail 1, dims [1, 2, 4, 8, 10, 11, 12]  AGREE
+random ERK s=5                           brute: first fail 1, joint dims [1, 2, 4, 8, 9, 10, 11] | closure: first fail 1, dims [1, 2, 4, 8, 9, 10, 11]  AGREE
+random DIRK s=3                          brute: first fail 1, joint dims [1, 2, 4, 7, 8, 9, 10] | closure: first fail 1, dims [1, 2, 4, 7, 8, 9, 10]  AGREE
+mpx_p7 with b_4 += 1/7, b_5 -= 1/7       brute: first fail 2, joint dims [1, 2, 4, 7, 11, 15, 18, 20] | closure: first fail 2, dims [1, 2, 4, 7, 11, 15, 18, 20]  AGREE
+all agree: True

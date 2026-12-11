@@ -1,0 +1,4 @@
+solutions over Q: [0, 7] -> x = 7 satisfies the guard x != 0
+mod 7: f = x**2 -> only root x = 0 (guard fails): (a) holds
+top-degree part of f: ((2,), 1) -> only zero x = 0: (b) holds
+with guard z*x - 1: top parts [x**2, x*z] at (x,z) = (0,1): [0, 0] -> (b) fails

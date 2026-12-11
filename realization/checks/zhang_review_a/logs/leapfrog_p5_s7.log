@@ -1,0 +1,6 @@
+p=5, s=7:
+   paths (6,)  best residual 4.51e-03
+   paths (1, 5)  best residual 4.99e-03
+   paths (2, 4)  best residual 8.16e-17
+   paths (1, 1, 4)  best residual 1.06e-02
+timeout 58 python3 leapfrog_small.py 5 7 10  24.22s user 0.15s system 99% cpu 24.460 total

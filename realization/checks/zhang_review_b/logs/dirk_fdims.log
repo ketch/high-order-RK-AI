@@ -1,0 +1,9 @@
+file ../../dirk/order14_nonlinear/methods/s20_p14_first.txt stages 20
+dim E_g, g=0..11: [1, 2, 3, 5, 7, 9, 12, 15, 17, 18, 19, 20]  gap (min accepted, max rejected rel. residual): ('1.16e-9', '4.17e-86')
+f_g = dim F_g, g=0..11: [0, 0, 0, 1, 2, 3, 5, 7, 10, 12, 14, 16]  gap: ('1.24e-9', '3.95e-86')
+file ../../dirk/order14_nonlinear/methods/s20_p14_second.txt stages 20
+dim E_g, g=0..11: [1, 2, 3, 5, 7, 9, 12, 15, 17, 18, 19, 20]  gap (min accepted, max rejected rel. residual): ('1.05e-9', '1.14e-85')
+f_g = dim F_g, g=0..11: [0, 0, 0, 1, 2, 3, 5, 7, 10, 12, 14, 16]  gap: ('1.08e-9', '5.14e-86')
+file ../../dirk/order14_nonlinear/methods/s20_p14_smaller.txt stages 20
+dim E_g, g=0..11: [1, 2, 3, 5, 7, 9, 12, 15, 17, 18, 19, 20]  gap (min accepted, max rejected rel. residual): ('3.00e-8', '7.84e-87')
+f_g = dim F_g, g=0..11: [0, 0, 0, 1, 2, 3, 5, 7, 10, 12, 14, 16]  gap: ('1.35e-9', '3.83e-87')

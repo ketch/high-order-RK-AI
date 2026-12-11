@@ -1,0 +1,8 @@
+# midpoint extrapolation, order 3 target, levels [1, 3], lambda = ['-1/8', '9/8']; 3 stages (1 + floor(p^2/4) = 3)
+# built by realization/checks/zhang_review_b/code/midpoint_extrap.py (exact rationals)
+# residual: 0 (exact over Q: all trees through order 3 hold, first failure at order 4; code/spancheck.py, logs/spancheck.log)
+a 2 1 1/3
+a 3 2 2/3
+b 1 1/4
+b 2 0
+b 3 3/4

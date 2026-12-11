@@ -1,0 +1,30 @@
+F_2: dim 1, support stages [2]
+F_3: dim 2, support stages [2, 3, 4, 6]
+F_4: dim 3, support stages [2, 3, 4, 6]
+F_5: dim 5, support stages [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+F_6: dim 7, support stages [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+F_7: dim 10, support stages [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+dim(F5 + C F5) = 6  equals F6: False
+dim V6 (max C-invariant subspace of F6) = 0
+dim U = F5 cap V6 = 0  r = 5 - dim U = 5
+F5 at last stage max: 2.22e-76  F6 at last stage: 0.175
+e_19 in E6?  (dist of e_S to E6 is computed below)
+  dist(e_19, E6) = 1.21e-79
+clock groups (stage numbers): [[1], [2], [3], [4, 5], [6, 7], [8], [9], [10], [11], [12], [13], [14], [15, 16], [17], [18], [19]]
+clock 0.0 stages [1]: dim(F6 on it) = 0, of which in F5+CF5: 0
+clock 0.193761 stages [2]: dim(F6 on it) = 1, of which in F5+CF5: 1
+clock 0.290642 stages [3]: dim(F6 on it) = 1, of which in F5+CF5: 1
+clock 0.581283 stages [4, 5]: dim(F6 on it) = 1, of which in F5+CF5: 1
+clock 0.0895712 stages [6, 7]: dim(F6 on it) = 1, of which in F5+CF5: 1
+clock 1.06925 stages [8]: dim(F6 on it) = 0, of which in F5+CF5: 0
+clock 0.274165 stages [9]: dim(F6 on it) = 0, of which in F5+CF5: 0
+clock 0.90721 stages [10]: dim(F6 on it) = 0, of which in F5+CF5: 0
+clock 0.402927 stages [11]: dim(F6 on it) = 0, of which in F5+CF5: 0
+clock 0.94928 stages [12]: dim(F6 on it) = 0, of which in F5+CF5: 0
+clock 0.920023 stages [13]: dim(F6 on it) = 0, of which in F5+CF5: 0
+clock 0.22345 stages [14]: dim(F6 on it) = 0, of which in F5+CF5: 0
+clock 0.550845 stages [15, 16]: dim(F6 on it) = 0, of which in F5+CF5: 0
+clock 0.701633 stages [17]: dim(F6 on it) = 0, of which in F5+CF5: 0
+clock 0.472925 stages [18]: dim(F6 on it) = 0, of which in F5+CF5: 0
+clock 1.0 stages [19]: dim(F6 on it) = 0, of which in F5+CF5: 0
+timeout 60 python3 singleclock.py  19  7.15s user 0.03s system 99% cpu 7.213 total

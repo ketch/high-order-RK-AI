@@ -94,7 +94,7 @@ Proof. Let the types at (beginning, end) be given, and use Lemma 3, Lemma 4 and 
 The "+1" is Lemma 3(c): Fh_q is orthogonal to E_q and to e. For one O in even order use the side with type O for the space of dimension q+1+(...): E_q is orthogonal to Fh_{q-1}, Eh_q to F_{q-1}. With d_k >= max(0,k-2) in type O and d_k >= k-1 (k >= 1) in type N:
 p = 2q+1: for q >= 2 the rows give 3q-2, 3q-2, 3q-1; for q = 1: 3, 2, 2. p = 2q: for q >= 3: 3q-4, 3q-3, 3q-3; for q = 2: 3, 3, 3; for q = 1: 2, 2, 1. (n >= 2 in type O if p >= 2, since a single explicit stage has bC eta = 0.) QED
 
-All these values for p <= 9 are the minimal numbers according to Zhang's tables of methods [Q]; at p = 10 he states that 11 is attained over the reals and that rational methods need 12; at p = 11 the best method has 14.
+All these values for p <= 9 are the minimal numbers according to Zhang's tables of methods [Q]; at p = 10 he states that 11 is attained over the reals and that rational methods need 12; at p = 11 Zhang's table says 14, but his archive has a real 13-stage method (`research/dirk11-thirteen-k3-short-flag/REAL-ORDER11.md`, 2026-11-29), so 13 is attained over the reals [Q] (corrected 2026-12-11, `realization/zhang_review/DIRK.md`, checked twice).
 
 ## 4. Moderate orders
 

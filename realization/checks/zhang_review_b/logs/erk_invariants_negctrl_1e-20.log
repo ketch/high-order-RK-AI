@@ -1,0 +1,8 @@
+file logs/negctrl_s19_small_a10_3_plus1e-20.txt stages 19
+Traceback (most recent call last):
+  File "./code/erk_invariants.py", line 49, in <module>
+    check_gap(E, 'E')
+    ~~~~~~~~~^^^^^^^^
+  File "./code/rkcore.py", line 196, in check_gap
+    raise RuntimeError('%s: largest rejected residual %s too large' % (label, fp.tostr(span.max_rej)))
+RuntimeError: E: largest rejected residual 9.57e-43 too large

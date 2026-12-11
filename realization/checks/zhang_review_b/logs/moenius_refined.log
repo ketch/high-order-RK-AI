@@ -1,0 +1,16 @@
+closed form S(p) = sum_j G(N_j) for p = 2..3000: holds
+3 + S(p) >= p^(3/2)/5 for p = 141..2000: holds
+smallest p >= 5 from which 3 + S(p) >= p^(3/2)/5 holds through 2000: 141
+p  basic  further  closed(3+S+G)  explicit
+20 15 18 18 19
+50 65 69 69 71
+71 108 113 113 116
+100 195 200 200 203
+128 281 287 287 291
+200 571 578 578 583
+256 851 858 858 863
+500 2395 2404 2404 2411
+1000 6975 6988 6988 6999
+10000 230791 230828 230828 230863
+orders in figures/lower_bounds.txt: 12..100; orders where ours < Zhang explicit refinement: []
+ratio ours / Zhang explicit at p = 12, 20, 50, 100: [(12, 19, 11), (20, 42, 19), (50, 143, 71), (100, 351, 203)]

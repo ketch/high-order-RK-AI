@@ -1,0 +1,30 @@
+file ../../dirk/order14_nonlinear/methods/s20_p14_first.txt stages 20
+e_j, j=0..11: [1, 2, 3, 5, 7, 9, 12, 15, 17, 18, 19, 20]  gap (min accepted, max rejected): ('1.16e-9', '4.17e-86')
+C(2): max |Ac - c^2/2| = 3.173e-86
+a_11 = 0.000e+00, c_1 = 0.000e+00, max |first row| = 0.000e+00
+c_20 = 1, |c_20 - 1| = 5.052e-90, a_20,20 = 0.000e+00, b_20 = 0.01820479611
+max |D_1| = 3.110e-90, max |D_2| = 9.975e-89
+relative residual of e_20 against E_7: 2.17e-83, against E_6: 1.45e-1
+zero weights (|b_i| < 1e-50): [2, 3, 4, 6]
+support of Ac - c^2/2 ... (C(2) holds if empty): []
+time 2.5 s
+file ../../dirk/order14_nonlinear/methods/s20_p14_second.txt stages 20
+e_j, j=0..11: [1, 2, 3, 5, 7, 9, 12, 15, 17, 18, 19, 20]  gap (min accepted, max rejected): ('1.05e-9', '1.14e-85')
+C(2): max |Ac - c^2/2| = 5.138e-86
+a_11 = 0.000e+00, c_1 = 0.000e+00, max |first row| = 0.000e+00
+c_20 = 1, |c_20 - 1| = 6.215e-92, a_20,20 = 0.000e+00, b_20 = 0.01819748078
+max |D_1| = 1.558e-90, max |D_2| = 3.700e-89
+relative residual of e_20 against E_7: 2.92e-84, against E_6: 1.50e-1
+zero weights (|b_i| < 1e-50): [2, 3, 4, 6]
+support of Ac - c^2/2 ... (C(2) holds if empty): []
+time 2.5 s
+file ../../dirk/order14_nonlinear/methods/s20_p14_smaller.txt stages 20
+e_j, j=0..11: [1, 2, 3, 5, 7, 9, 12, 15, 17, 18, 19, 20]  gap (min accepted, max rejected): ('3.00e-8', '7.84e-87')
+C(2): max |Ac - c^2/2| = 2.459e-88
+a_11 = 0.000e+00, c_1 = 0.000e+00, max |first row| = 0.000e+00
+c_20 = 1, |c_20 - 1| = 2.763e-90, a_20,20 = 0.000e+00, b_20 = 0.01822363341
+max |D_1| = 3.841e-90, max |D_2| = 8.953e-89
+relative residual of e_20 against E_7: 1.04e-84, against E_6: 9.25e-2
+zero weights (|b_i| < 1e-50): [2, 3, 4, 6]
+support of Ac - c^2/2 ... (C(2) holds if empty): []
+time 2.4 s

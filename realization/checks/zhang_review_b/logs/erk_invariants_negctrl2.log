@@ -1,0 +1,19 @@
+file logs/negctrl_s19_small_a10_3_plus1e-3.txt stages 19
+dim E_g, g=0..10: [1, 2, 4, 8, 17, 19, 19, 19, 19, 19, 19]  gap (min accepted, max rejected rel. residual): ('9.51e-9', '2.70e-103')
+f_g = dim F_g, g=0..10: [0, 0, 1, 4, 12, 15, 17, 18, 18, 18, 18]  gap: ('8.02e-9', '3.06e-101')
+check dim E_g - f_g - (13-g) for g=6..10: [-5, -5, -4, -3, -2]
+dim(F_5 + C F_5) = 16  gap: ('4.50e-3', '4.69e-95')  f_6 = 17
+max residual of C F_5 against F_6: 2.74e-96
+full spread F_6 = F_5 + C F_5: False
+max |bA - b(I-C)| = 3.298e-05
+(bA)_18 = -0.0964351,  b_18(1-c_18) = -0.0964351,  b_19 a_19,18 = -0.0964351
+c_19 = 1   |c_19 - 1| = 2.060e-99
+b_19 = 0.02255000068   b_19 - 1/42 = -0.00125952
+last column of A zero: max |a_i,19| = 0.000e+00
+relative residual of e_19 against E_6: 5.00e-130
+relative residual of 42 b_s F(c) - e_s against F_6: 1.20e-101  (|v| ~ 3.11e0)
+zero weights (|b_i| < 1e-50): stages [2, 3, 4, 6]
+repeated nodes: [(4, 5), (6, 7), (15, 16)]
+c_4 - 2c_3 = 1.800e-100, c_5 - 2c_3 = -1.000e-100
+support of Ac - c^2/2 (|.| > 1e-50): [2, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+time 1.7 s

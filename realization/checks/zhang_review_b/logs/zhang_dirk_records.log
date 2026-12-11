@@ -1,0 +1,12 @@
+order 10, causal-profile-reduction/dirk-order10-eleven-real-decimal.csv: s = 11, first row zero: True, a_11 = 0.0, c_1 = 0.0, c_s = 1.0, a_ss = 0.0, b_s = 0.0333333333333333
+   c_2 = 2, b_2 = 0, max |c - A1| = 7.11e-14
+   max |b Phi - 1/gamma| by order (double precision, decimals stored to about 15 digits): 1:1.1e-16 2:2.6e-15 3:4.8e-15 4:7.1e-15 5:9.4e-15 6:1.2e-14 7:1.4e-14 8:1.7e-14 9:1.9e-14 10:2.1e-14 11:2.2e-06
+order 11 mod 331, dirk11-thirteen-f331-k3/tableau.json: s = 13, first row zero: True, a_11 = 0, c_1 = 0, c_s = 1, a_ss = 0, b_s = 255
+   c = A1 mod P: True
+   trees of size <= 11 (3047 trees) failing mod 331: 0;  failing at size 12: 4766 of 4766
+order 12 mod 131, dirk12-fifteen-midpoint-prime-fields/witness-131-111-57-69.json: s = 15, first row zero: True, a_11 = 0, c_1 = 0, c_s = 1, a_ss = 0, b_s = 76
+   c = A1 mod P: True
+   trees of size <= 12 (7813 trees) failing mod 131: 0;  failing at size 13: 12430 of 12486
+order 10, dirk10-twelve-rational-three-ports/tableau.json: s = 12, first row zero: True, a_11 = 0, c_1 = 0, c_s = 1, a_ss = 0, b_s = 653/27720
+order 12, dirk12-seventeen-rational-boole/tableau17.json: s = 17, first row zero: True, a_11 = 0, c_1 = 0, c_s = 1, a_ss = 0, b_s = -2567/138600
+order 13 old bank, dirk13-two-free-copy-eight-bank/generic-eight.json: rows 8, first row zero: True, a_21 = 1/8, a_22 = 1/8, c_2 = 1/4
