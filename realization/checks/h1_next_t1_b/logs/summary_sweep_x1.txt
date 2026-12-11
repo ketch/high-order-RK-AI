@@ -1,0 +1,8 @@
+("degenerate (b != 3, monomial, or x != x' + 4)", 'x', 4, 'b', 2, 'mono', False) 45
+("degenerate (b != 3, monomial, or x != x' + 4)", 'x', 5, 'b', 1, 'mono', True) 60
+("degenerate (b != 3, monomial, or x != x' + 4)", 'x', 5, 'b', 2, 'mono', False) 59
+("degenerate (b != 3, monomial, or x != x' + 4)", 'x', 5, 'b', 2, 'mono', True) 1
+('b=3', 'x', 5, "x'", 1, 'W cap Q = U', True, 'block', True, 'R1', True, 'R2', True, 'levels', (3, 5), 'killable', False, 'degU=degW', True, 'ordU-ordW', 1) 330
+distinct parameter triples with a verified block: 330
+per lam: {'-3': 33, '7/3': 33, '-2/5': 33, '0': 33, '5': 33, '3': 33, '2': 33, '4': 33, '-1': 33, '1/2': 33}
+b=3 spaces without block or with (R1)/(R2) false or killable: 0 []

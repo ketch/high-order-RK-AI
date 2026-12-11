@@ -1,0 +1,11 @@
+sharp6 x=4 b=3
+    ('n=4', 'lam=2') 1
+    ('n=4', 'lam=3', 'f_(n+1) history in L_c: True', "c' != c: True", "f_(n+2) has a history in L_c': False") 11
+k6 (-2,2),(1/2,2) x=4 b=3
+    ('n=4', 'lam=2') 3
+    ('n=4', 'lam=3', 'f_(n+1) history in L_c: True', "c' != c: True", "f_(n+2) has a history in L_c': False") 9
+k8 chains (2,2..3),(5,2..3) x=4 b=3
+    ('n=4', 'lam=3', 'f_(n+1) history in L_c: True', "c' != c: True", "f_(n+2) has a history in L_c': False") 12
+b4 k9 (1,2),(2,2),(5,2) x=6 b=4
+    ('n=6', 'lam=3') 1
+    ('n=6', 'lam=4', 'f_(n+1) history in L_c: True', "c' != c: True", "f_(n+2) has a history in L_c': False") 11

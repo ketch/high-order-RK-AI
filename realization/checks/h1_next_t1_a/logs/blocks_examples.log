@@ -1,0 +1,55 @@
+../../h1_t1/ex/cc_2_8.json x 6 b 3 m 9 monomial in W: None
+  stage 1 node 0: dim Cand 1, rank R(M_1) = 1
+  stage 2 node 1: dim Cand 1, rank R(M_2) = 2
+  stage 3 node 1: dim Cand 2, rank R(M_3) = 3
+  stage 4 node 3: dim Cand 1, rank R(M_4) = 4
+  stage 5 node 3: dim Cand 2, dim(Cand cap (M_n+K)) 2, dim(Cand cap M_n) 1 -> down stage EXISTS
+  dim W(n) = 2, equals span(U): True
+  RESULT {'x': 6, 'b': 3, 'monomial': None, 'down': (2, 1), 'ok': True, 'Wn_eq_U': True}
+../../h1_t1/ex/cc_2_8.json x 6 b 3 m 9 monomial in W: None
+  stage 1 node 0: dim Cand 1, rank R(M_1) = 1
+  stage 2 node 1: dim Cand 1, rank R(M_2) = 2
+  stage 3 node 1: dim Cand 2, rank R(M_3) = 3
+  stage 4 node 3: dim Cand 1, rank R(M_4) = 4
+  stage 5 node 3: dim Cand 2, dim(Cand cap (M_n+K)) 2, dim(Cand cap M_n) 1 -> down stage EXISTS
+  dim W(n) = 2, equals span(U): True
+  RESULT {'x': 6, 'b': 3, 'monomial': None, 'down': (2, 1), 'ok': True, 'Wn_eq_U': True}
+../../h1_t1/ex/x1_2_7_3.json x 5 b 3 m 8 monomial in W: None
+  stage 1 node 0: dim Cand 1, rank R(M_1) = 1
+  stage 2 node 1: dim Cand 1, rank R(M_2) = 2
+  stage 3 node 1: dim Cand 2, rank R(M_3) = 3
+  stage 4 node 3: dim Cand 1, rank R(M_4) = 4
+  stage 5 node 3: dim Cand 2, dim(Cand cap (M_n+K)) 2, dim(Cand cap M_n) 1 -> down stage EXISTS
+  dim W(n) = 1, equals span(U): True
+  RESULT {'x': 5, 'b': 3, 'monomial': None, 'down': (2, 1), 'ok': True, 'Wn_eq_U': True}
+../../h1_t1/ex/cc0_2_9.json x 6 b 3 m 9 monomial in W: None
+  stage 1 node 0: dim Cand 2, rank R(M_1) = 1
+  stage 2 node 0: dim Cand 2, rank R(M_2) = 2
+  stage 3 node 1: dim Cand 1, rank R(M_3) = 3
+  stage 4 node 1: dim Cand 2, rank R(M_4) = 4
+  stage 5 node 0: dim Cand 3, dim(Cand cap (M_n+K)) 3, dim(Cand cap M_n) 2 -> down stage EXISTS
+  dim W(n) = 2, equals span(U): True
+  RESULT {'x': 6, 'b': 3, 'monomial': None, 'down': (3, 2), 'ok': True, 'Wn_eq_U': True}
+../../h1_t1/ex/x1_3_8_-1.json x 5 b 3 m 8 monomial in W: None
+  stage 1 node 0: dim Cand 1, rank R(M_1) = 1
+  stage 2 node 1: dim Cand 1, rank R(M_2) = 2
+  stage 3 node 1: dim Cand 2, rank R(M_3) = 3
+  stage 4 node -1: dim Cand 1, rank R(M_4) = 4
+  stage 5 node -1: dim Cand 2, dim(Cand cap (M_n+K)) 2, dim(Cand cap M_n) 1 -> down stage EXISTS
+  dim W(n) = 1, equals span(U): True
+  RESULT {'x': 5, 'b': 3, 'monomial': None, 'down': (2, 1), 'ok': True, 'Wn_eq_U': True}
+../../h1_t1/ex/x1_2_8_3.json x 5 b 3 m 8 monomial in W: None
+  stage 1 node 0: dim Cand 1, rank R(M_1) = 1
+  stage 2 node 1: dim Cand 1, rank R(M_2) = 2
+  stage 3 node 1: dim Cand 2, rank R(M_3) = 3
+  stage 4 node 3: dim Cand 1, rank R(M_4) = 4
+  stage 5 node 3: dim Cand 2, dim(Cand cap (M_n+K)) 2, dim(Cand cap M_n) 1 -> down stage EXISTS
+  dim W(n) = 1, equals span(U): True
+  RESULT {'x': 5, 'b': 3, 'monomial': None, 'down': (2, 1), 'ok': True, 'Wn_eq_U': True}
+../../h1_t1/ex/neg_cc.json x 6 b 3 m 9 monomial in W: None
+  stage 1 node 0: dim Cand 1, rank R(M_1) = 1
+  stage 2 node 1: dim Cand 1, rank R(M_2) = 2
+  stage 3 node 1: dim Cand 2, rank R(M_3) = 3
+  stage 4 node 3: dim Cand 0, rank R(M_4) = 3
+  FAIL: stage 4 is not new
+  RESULT {'x': 6, 'b': 3, 'monomial': None, 'ok': False}

@@ -1,0 +1,9 @@
+== cc_2_8 x=6 b=3 mono=False degW=8 ordW=1 | dimU=2 b''=2 degU=8 ordU=2 dim(W cap Q)=2
+   block found: nodes ['3', '1', '0', '1', '3'] stage check True R inj on M4 True f5 down True W(4) = U True
+    {'dimP': 5, 'dimPK': 1, 'R1': True, 'dimS1': 3, 'dimS2': 5, 'R2': True, 'P_in_S2': True, 'levels': [3, 5], 'killable': False} 1.1s
+== x1_2_7_3 x=5 b=3 mono=False degW=7 ordW=1 | dimU=1 b''=2 degU=7 ordU=2 dim(W cap Q)=1
+   block found: nodes ['3', '1', '0', '1', '3'] stage check True R inj on M4 True f5 down True W(4) = U True
+    {'dimP': 5, 'dimPK': 1, 'R1': True, 'dimS1': 3, 'dimS2': 5, 'R2': True, 'P_in_S2': True, 'levels': [3, 5], 'killable': False} 0.7s
+== neg_cc x=6 b=3 mono=False degW=8 ordW=1 | dimU=2 b''=2 degU=8 ordU=2 dim(W cap Q)=2
+   no block of 4 + down stage inside P found
+    {'dimP': 5, 'dimPK': 1, 'R1': False, 'dimS1': 3, 'dimS2': 4, 'R2': False, 'P_in_S2': False, 'levels': [3, 4], 'killable': False} 4.5s

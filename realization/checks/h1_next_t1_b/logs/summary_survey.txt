@@ -1,0 +1,93 @@
+('b', 2, 'x', 1, 'killable', True) 153
+('b', 2, 'x', 2, 'killable', False) 15
+('b', 2, 'x', 2, 'killable', True) 2
+('b', 2, 'x', 3, 'killable', False) 22
+('b', 2, 'x', 4, 'killable', False) 17
+('b', 2, 'x', 5, 'killable', False) 15
+('b', 2, 'x', 6, 'killable', False) 22
+('b', 2, 'x', 7, 'killable', False) 1
+('b', 2, 'x', 9, 'killable', False) 1
+('b', 3, 'x', 2, 'killable', True) 156
+('b', 3, 'x', 3, 'killable', False) 104
+('b', 3, 'x', 3, 'killable', True) 29
+('b', 3, 'x', 4, 'killable', False) 178
+('b', 3, 'x', 4, 'killable', True) 99
+('b', 3, 'x', 5, 'killable', False) 98
+('b', 3, 'x', 6, 'killable', False) 100
+('b', 3, 'x', 7, 'killable', False) 102
+('b', 3, 'x', 8, 'killable', False) 52
+('b', 3, 'x', 9, 'killable', False) 17
+('b', 4, 'x', 2, 'killable', True) 40
+('b', 4, 'x', 3, 'killable', True) 52
+('b', 4, 'x', 4, 'killable', False) 33
+('b', 4, 'x', 4, 'killable', True) 14
+('b', 4, 'x', 5, 'killable', False) 23
+('b', 4, 'x', 5, 'killable', True) 7
+('b', 4, 'x', 6, 'killable', False) 10
+('b', 4, 'x', 6, 'killable', True) 4
+('b', 4, 'x', 7, 'killable', False) 22
+('b', 5, 'x', 3, 'killable', True) 13
+('b', 5, 'x', 4, 'killable', False) 1
+('b', 5, 'x', 4, 'killable', True) 11
+('b', 6, 'x', 3, 'killable', True) 2
+('b', 6, 'x', 4, 'killable', True) 5
+-- kills
+complete seqs 4688
+("b''<b-1", 'degU=degW', False) 5
+("b''<b-1", 'degU=degW', True) 195
+("b''=b-1", 'degU=degW', True, 'M_(n+1) on Q = 0', True, 'dimP=n+1', True) 116
+("dim(P' cap K) = b - b''", True) 316
+("lam <= b - b''", False) 2
+("lam <= b - b''", True) 314
+('b=3: ordU - ordW', 0) 26
+('b=3: ordU - ordW', 1) 68
+('early down', 'b', 3, 'n', 1, "x'", 1, "b''", 2, 'ClaimD', True) 94
+('early down', 'b', 4, 'n', 1, "x'", 1, "b''", 2, 'ClaimD', True) 120
+('early down', 'b', 4, 'n', 1, "x'", 2, "b''", 3, 'ClaimD', True) 2
+('early down', 'b', 4, 'n', 2, "x'", 1, "b''", 2, 'ClaimD', True) 21
+('early down', 'b', 4, 'n', 3, "x'", 1, "b''", 2, 'ClaimD', True) 2
+('early down', 'b', 5, 'n', 1, "x'", 2, "b''", 4, 'ClaimD', True) 14
+('early down', 'b', 5, 'n', 2, "x'", 1, "b''", 2, 'ClaimD', True) 27
+('early down', 'b', 5, 'n', 2, "x'", 2, "b''", 3, 'ClaimD', True) 1
+('early down', 'b', 5, 'n', 2, "x'", 2, "b''", 4, 'ClaimD', True) 6
+('early down', 'b', 5, 'n', 3, "x'", 1, "b''", 2, 'ClaimD', True) 6
+('early down', 'b', 6, 'n', 1, "x'", 2, "b''", 4, 'ClaimD', True) 7
+('early down', 'b', 6, 'n', 2, "x'", 1, "b''", 2, 'ClaimD', True) 1
+('early down', 'b', 6, 'n', 2, "x'", 2, "b''", 4, 'ClaimD', True) 4
+('early down', 'b', 6, 'n', 3, "x'", 1, "b''", 2, 'ClaimD', True) 11
+('incomplete', 'alg') 8
+('pair in a killable space (a kill prefix)', 'b', 3, 'x', 2, 'n', 1, "x'", 1, "b''", 2, 'ClaimD', True, 'U killable', True) 100
+('pair in a killable space (a kill prefix)', 'b', 4, 'x', 2, 'n', 1, "x'", 1, "b''", 2, 'ClaimD', True, 'U killable', True) 160
+('pair in a killable space (a kill prefix)', 'b', 4, 'x', 3, 'n', 1, "x'", 2, "b''", 3, 'ClaimD', True, 'U killable', True) 2
+('pair in a killable space (a kill prefix)', 'b', 4, 'x', 3, 'n', 2, "x'", 1, "b''", 2, 'ClaimD', True, 'U killable', True) 26
+('pair in a killable space (a kill prefix)', 'b', 4, 'x', 4, 'n', 2, "x'", 2, "b''", 3, 'ClaimD', True, 'U killable', True) 1
+('pair in a killable space (a kill prefix)', 'b', 4, 'x', 4, 'n', 3, "x'", 1, "b''", 2, 'ClaimD', True, 'U killable', True) 2
+('pair in a killable space (a kill prefix)', 'b', 5, 'x', 3, 'n', 1, "x'", 2, "b''", 4, 'ClaimD', True, 'U killable', True) 13
+('pair in a killable space (a kill prefix)', 'b', 5, 'x', 3, 'n', 2, "x'", 1, "b''", 2, 'ClaimD', True, 'U killable', True) 52
+('pair in a killable space (a kill prefix)', 'b', 5, 'x', 4, 'n', 2, "x'", 2, "b''", 3, 'ClaimD', True, 'U killable', True) 1
+('pair in a killable space (a kill prefix)', 'b', 5, 'x', 4, 'n', 2, "x'", 2, "b''", 4, 'ClaimD', True, 'U killable', True) 11
+('pair in a killable space (a kill prefix)', 'b', 5, 'x', 4, 'n', 3, "x'", 1, "b''", 2, 'ClaimD', True, 'U killable', True) 19
+('pair in a killable space (a kill prefix)', 'b', 6, 'x', 3, 'n', 1, "x'", 2, "b''", 4, 'ClaimD', True, 'U killable', True) 8
+('pair in a killable space (a kill prefix)', 'b', 6, 'x', 3, 'n', 2, "x'", 1, "b''", 2, 'ClaimD', True, 'U killable', True) 8
+('pair in a killable space (a kill prefix)', 'b', 6, 'x', 4, 'n', 2, "x'", 2, "b''", 4, 'ClaimD', True, 'U killable', True) 5
+('pair in a killable space (a kill prefix)', 'b', 6, 'x', 4, 'n', 3, "x'", 1, "b''", 2, 'ClaimD', True, 'U killable', True) 20
+-- partial blocks (non-killable, b = 3)
+('block end', 1, 'alg', False) 156
+('block end', 1, 'alg', True) 56
+('block end', 2, 'alg', False) 236
+('block end', 3, 'alg', False) 1484
+('block end', 4, 'alg', False) 240
+('block end', 5, 'alg', False) 156
+('local pair', 'b', 3, 'x', 3, 'n', 1, "x'", 2, "b''", 2, 'U killable', False, 'local D', True) 1
+('local pair', 'b', 3, 'x', 3, 'n', 2, "x'", 1, "b''", 2, 'U killable', True, 'local D', True) 22
+('local pair', 'b', 3, 'x', 4, 'n', 1, "x'", 3, "b''", 2, 'U killable', False, 'local D', True) 1
+('local pair', 'b', 3, 'x', 4, 'n', 2, "x'", 2, "b''", 2, 'U killable', False, 'local D', True) 13
+('local pair', 'b', 3, 'x', 4, 'n', 3, "x'", 1, "b''", 2, 'U killable', True, 'local D', False) 64
+('local pair', 'b', 3, 'x', 5, 'n', 1, "x'", 4, "b''", 2, 'U killable', False, 'local D', True) 1
+('local pair', 'b', 3, 'x', 5, 'n', 2, "x'", 3, "b''", 2, 'U killable', False, 'local D', True) 13
+('local pair', 'b', 3, 'x', 5, 'n', 3, "x'", 2, "b''", 2, 'U killable', False, 'local D', False) 36
+('local pair', 'b', 3, 'x', 6, 'n', 2, "x'", 4, "b''", 2, 'U killable', False, 'local D', True) 8
+('local pair', 'b', 3, 'x', 6, 'n', 3, "x'", 3, "b''", 2, 'U killable', False, 'local D', False) 28
+('local pair', 'b', 3, 'x', 7, 'n', 2, "x'", 5, "b''", 2, 'U killable', False, 'local D', True) 12
+('local pair', 'b', 3, 'x', 7, 'n', 3, "x'", 4, "b''", 2, 'U killable', False, 'local D', False) 52
+errors: 0 []

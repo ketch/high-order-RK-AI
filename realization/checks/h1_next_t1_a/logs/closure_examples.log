@@ -1,0 +1,40 @@
+../../h1_next/ex/ex_b3x3_sparse.json x 3 m 6 b 3 monomial None
+  level 1 dim 2 rank on W 2 special poly c**3 - 3*c**2/61
+  level 2 dim 3 rank on W 2 special poly c**5 - 6*c**4/61 + 9*c**3/3721
+  level 3 dim 5 rank on W 3 special poly c
+  level 4 dim 6 rank on W 3 special poly 1
+  levels [2, 3, 5, 6] closure 6 of 6 killable True
+../../h1_next/ex/ex_b3x4_pm.json x 4 m 7 b 3 monomial None
+  level 1 dim 3 rank on W 3 special poly c**3 - 2*c**2 + c
+  level 2 dim 4 rank on W 3 special poly c**6 - 4*c**5 + 6*c**4 - 4*c**3 + c**2
+  levels [3, 4] closure 4 of 7 killable False
+../../h1_t1/ex/cc_2_8.json x 6 m 9 b 3 monomial None
+  level 1 dim 3 rank on W 3 special poly 30705579520*c**3 - 122822318080*c**2 + 92116738560*c
+  level 2 dim 5 rank on W 4 special poly c**6 - 8*c**5 + 22*c**4 - 24*c**3 + 9*c**2
+  levels [3, 5] closure 5 of 9 killable False
+../../h1_t1/ex/x1_2_7_3.json x 5 m 8 b 3 monomial None
+  level 1 dim 3 rank on W 3 special poly 8981280*c**3 - 35925120*c**2 + 26943840*c
+  level 2 dim 5 rank on W 4 special poly c**6 - 8*c**5 + 22*c**4 - 24*c**3 + 9*c**2
+  levels [3, 5] closure 5 of 8 killable False
+../../h1_t1/ex/cc0_2_9.json x 6 m 9 b 3 monomial None
+  level 1 dim 3 rank on W 3 special poly 1554030878400*c**3 - 1554030878400*c**2
+  level 2 dim 5 rank on W 4 special poly 36630727848000*c**6 - 73261455696000*c**5 + 36630727848000*c**4
+  levels [3, 5] closure 5 of 9 killable False
+../../h1_t1/ex/x1_2_8_3.json x 5 m 8 b 3 monomial None
+  level 1 dim 3 rank on W 3 special poly 1385415348387840*c**3 - 5541661393551360*c**2 + 4156246045163520*c
+  level 2 dim 5 rank on W 4 special poly 310333038038876160*c**6 - 2482664304311009280*c**5 + 6827326836855275520*c**4 - 7447992912933027840*c**3 + 2792997342349885440*c**2
+  levels [3, 5] closure 5 of 8 killable False
+../../h1_t1/ex/x1_3_8_-1.json x 5 m 8 b 3 monomial None
+  level 1 dim 3 rank on W 3 special poly 2928451680*c**3 - 2928451680*c
+  level 2 dim 5 rank on W 4 special poly c**6 - 2*c**4 + c**2
+  levels [3, 5] closure 5 of 8 killable False
+../h1_b/ex/sharp12.txt x 6 m 10 b 4 monomial None
+  level 1 dim 4 rank on W 4 special poly 9534717519585630589438664988948480000*c**4 - 200229067911298242378211964767918080000*c**3 + 1249047995065717607216465113552250880000*c**2 - 2202519747024280666160331612447098880000*c
+  level 2 dim 7 rank on W 6 special poly c**8 - 42*c**7 + 703*c**6 - 5964*c**5 + 26863*c**4 - 60522*c**3 + 53361*c**2
+  level 3 dim 10 rank on W 6 special poly c**3 - 21*c**2 + 131*c - 231
+  levels [4, 7, 10] closure 10 of 10 killable True
+../h1_b/ex/exB_k10_x7_b4_noHJ.txt x 7 m 11 b 4 monomial None
+  level 1 dim 3 rank on W 2 special poly c
+  level 2 dim 4 rank on W 2 special poly c**2
+  levels [3, 4] closure 4 of 11 killable False
+timeout 200 python3 -B mycl.py ../../h1_next/ex/ex_b3x3_sparse.json          12.05s user 0.06s system 99% cpu 12.120 total

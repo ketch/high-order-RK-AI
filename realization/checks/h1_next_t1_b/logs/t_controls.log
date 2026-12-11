@@ -1,0 +1,19 @@
+sharp6-type k=6 (3,2),(7,2)              x=4 b=3 mono=False levels=[3, 5, 7] closure=7/7 rkW(levels)=?  (0.3s)
+     level 1 nodes: [('7', 1), ('3', 1), ('0', 1)]
+     level 2 nodes: [('7', 1), ('3', 1), ('0', 0)]
+     level 3 nodes: [('generic', 2), ('7', 0), ('3', 0)]
+k=4 w(1)=0,(J^2w)(1)=0 (check A, x=2)    x=2 b=3 mono=False levels=[3, 5] closure=5/5 rkW(levels)=?  (0.0s)
+     level 1 nodes: [('generic', 2), ('1', 1)]
+     level 2 nodes: [('generic', 1), ('1', 1)]
+h1_next ex_b3x4_pm                       x=4 b=3 mono=False levels=[3, 4] closure=4/7 rkW(levels)=?  (0.1s)
+     level 1 nodes: [('0', 1), ('1', 2)]
+     level 2 nodes: [('0', 0), ('1', 1)]
+h1_next ex_b3x3_sparse                   x=3 b=3 mono=False levels=[2, 3, 5, 6] closure=6/6 rkW(levels)=?  (0.2s)
+     level 1 nodes: [('3/61', 1), ('0', 1)]
+     level 2 nodes: [('3/61', 0), ('0', 1)]
+     level 3 nodes: [('generic', 2), ('0', 0)]
+     level 4 nodes: [('generic', 1)]
+alg control k=6, J^2 at roots of c^2-2   x=4 b=3 mono=False levels=[3, 5, 7] closure=7/7 rkW(levels)=?  (0.3s)
+     level 1 nodes: [('0', 1), ('c**2 - 2', 2)]
+     level 2 nodes: [('0', 0), ('c**2 - 2', 2)]
+     level 3 nodes: [('generic', 2), ('c**2 - 2', 0)]

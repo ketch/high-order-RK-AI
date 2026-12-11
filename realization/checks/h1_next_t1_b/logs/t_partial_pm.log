@@ -1,0 +1,24 @@
+ex_b3x4_pm x=4 b=3
+   {'n': 3, 'node': '1', 'xp': 1, 'bpp': 2, 'D_local': False, 'alg': False, 'U_killable': True, 'U_levels': [2, 3]}
+   {'block_end': 3, 'alg': False}
+   {'n': 2, 'node': '1', 'xp': 2, 'bpp': 2, 'D_local': True, 'alg': False, 'U_killable': False, 'U_levels': [2]}
+   {'n': 3, 'node': '1', 'xp': 1, 'bpp': 2, 'D_local': False, 'alg': False, 'U_killable': True, 'U_levels': [2, 3]}
+   {'block_end': 3, 'alg': False}
+   {'n': 2, 'node': '1', 'xp': 2, 'bpp': 2, 'D_local': True, 'alg': False, 'U_killable': False, 'U_levels': [2]}
+   {'n': 3, 'node': '1', 'xp': 1, 'bpp': 2, 'D_local': False, 'alg': False, 'U_killable': True, 'U_levels': [2, 3]}
+   {'block_end': 3, 'alg': False}
+   {'n': 3, 'node': '1', 'xp': 1, 'bpp': 2, 'D_local': False, 'alg': False, 'U_killable': True, 'U_levels': [2, 3]}
+   {'block_end': 3, 'alg': False}
+   {'n': 3, 'node': '1', 'xp': 1, 'bpp': 2, 'D_local': False, 'alg': False, 'U_killable': True, 'U_levels': [2, 3]}
+   {'block_end': 3, 'alg': False}
+   {'n': 3, 'node': '1', 'xp': 1, 'bpp': 2, 'D_local': False, 'alg': False, 'U_killable': True, 'U_levels': [2, 3]}
+   {'block_end': 3, 'alg': False}
+   {'n': 3, 'node': '1', 'xp': 1, 'bpp': 2, 'D_local': False, 'alg': False, 'U_killable': True, 'U_levels': [2, 3]}
+   {'block_end': 3, 'alg': False}
+   {'n': 3, 'node': '1', 'xp': 1, 'bpp': 2, 'D_local': False, 'alg': False, 'U_killable': True, 'U_levels': [2, 3]}
+   {'block_end': 3, 'alg': False}
+control sharp6 x=4 b=3 (down stage after the block of 4 expected only with W(4) = 0, n = x, not reported)
+   {'block_end': 4, 'alg': False}
+   {'block_end': 4, 'alg': False}
+   {'block_end': 4, 'alg': False}
+   {'block_end': 4, 'alg': False}
