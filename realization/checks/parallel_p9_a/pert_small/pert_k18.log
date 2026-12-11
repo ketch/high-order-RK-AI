@@ -1,0 +1,53 @@
+[    0.0s] stages 17 unknowns: 16 nodes, 16 weights, 112 entries of A (pattern level(j) < level(i)); listed nonzero: 112
+[    0.0s] equations 255
+[    0.3s] file point: max |F| over all 255 equations = 8.3373e-83
+[    1.8s] Jacobian vs central difference: max rel diff 2.44e-212
+[    1.9s] float64 singular values of J (255x144), sigma_k/sigma_1:
+1:1.00e+00 2:4.81e-01 3:2.90e-01 4:2.40e-01 5:1.28e-01 6:9.72e-02 7:7.96e-02 8:5.82e-02 9:5.58e-02 10:4.44e-02 11:3.46e-02 12:2.65e-02 13:2.22e-02 14:1.86e-02 15:1.52e-02 16:1.34e-02 17:1.06e-02 18:9.38e-03 19:8.08e-03 20:6.26e-03 21:5.66e-03 22:4.63e-03 23:3.92e-03 24:3.33e-03 25:3.02e-03 26:2.57e-03 27:2.24e-03 28:1.96e-03 29:1.87e-03 30:1.62e-03 31:1.47e-03 32:1.24e-03 33:1.10e-03 34:9.50e-04 35:8.50e-04 36:7.63e-04 37:7.12e-04 38:6.20e-04 39:5.68e-04 40:4.44e-04 41:4.33e-04 42:3.57e-04 43:3.28e-04 44:3.17e-04 45:2.72e-04 46:2.56e-04 47:2.25e-04 48:2.08e-04 49:1.56e-04 50:1.47e-04 51:1.36e-04 52:1.18e-04 53:1.12e-04 54:9.82e-05 55:8.48e-05 56:7.55e-05 57:7.18e-05 58:7.02e-05 59:5.71e-05 60:5.05e-05 61:4.50e-05 62:3.96e-05 63:3.82e-05 64:3.39e-05 65:2.85e-05 66:2.48e-05 67:2.21e-05 68:2.04e-05 69:1.84e-05 70:1.64e-05 71:1.35e-05 72:1.24e-05 73:1.17e-05 74:9.37e-06 75:8.66e-06 76:8.01e-06 77:7.02e-06 78:6.50e-06 79:5.62e-06 80:5.32e-06 81:4.54e-06 82:4.20e-06 83:3.70e-06 84:3.12e-06 85:2.71e-06 86:2.31e-06 87:2.19e-06 88:1.71e-06 89:1.60e-06 90:1.38e-06 91:1.07e-06 92:8.35e-07 93:6.70e-07 94:5.78e-07 95:4.22e-07 96:3.78e-07 97:2.69e-07 98:1.63e-07 99:1.37e-07 100:1.10e-07 101:9.69e-08 102:7.97e-08 103:4.83e-08 104:3.37e-08 105:2.76e-08 106:2.03e-08 107:1.36e-08 108:6.53e-09 109:4.07e-09 110:1.92e-09 111:1.30e-09 112:7.79e-10 113:3.44e-10 114:2.45e-11 115:3.25e-17 116:2.37e-17 117:1.57e-17 118:1.34e-17 119:1.13e-17 120:9.57e-18 121:7.44e-18 122:6.43e-18 123:5.41e-18 124:4.72e-18 125:4.38e-18 126:3.23e-18 127:3.10e-18 128:2.35e-18 129:1.99e-18 130:1.71e-18 131:1.31e-18 132:1.02e-18 133:8.99e-19 134:6.84e-19 135:5.52e-19 136:5.28e-19 137:4.57e-19 138:4.01e-19 139:3.54e-19 140:3.09e-19 141:2.96e-19 142:2.51e-19 143:1.98e-19 144:1.75e-19
+[    1.9s] largest gap after k = 114: sigma_114/sigma_1 = 2.45e-11, sigma_115/sigma_1 = 3.25e-17 (ratio 7.54e+05)
+[    1.9s] free unknowns 114, fixed 30 (fixed: [40, 42, 44, 50, 51, 52, 56, 64, 66, 72, 74, 82, 83, 84, 85, 92, 94, 104, 106, 108, 109, 113, 116, 117, 130, 131, 132, 133, 135, 136]); square system rows 114; cond(J_free) 8.47e+10, cond(J_square) 2.06e+11
+[   19.9s] refine dps 320 step 1: before step max|F_square| 8.337e-83, |dz| 4.534e-83; after step max|F_all| 3.263e-165
+[   38.1s] refine dps 320 step 2: before step max|F_square| 3.263e-165, |dz| 2.431e-157; after step max|F_all| 3.465e-317
+[   56.1s] refine dps 320 step 1: before step max|F_square| 3.465e-317, |dz| 4.244e-313; after step max|F_all| 2.579e-321
+[   56.2s] distance of the refined point from the file point (max abs, c-free coords): 4.534e-83; max |z| 81.1267
+[   56.2s] refined nodes: (0.0017657266 - 0.030676293j) (0.042568326 + 0.045429608j) (-0.040638542 - 0.014717982j) (-0.0061785416 - 0.0042679558j) (0.15112292 - 0.24950954j) (0.5787476 + 0.13171317j) (0.54730511 - 0.1838143j) (0.42419192 - 0.072669963j) (0.6628187 + 0.1383762j) (0.53469913 - 0.083850779j) (0.84346412 + 0.037510411j) (0.55193877 - 0.068277619j) (0.84008515 - 0.013847378j) (0.88204322 - 0.024871992j) (0.9592684 + 0.0081669206j) (1.0 - 8.1731326e-318j)
+[   56.2s] min same-level node gap 0.03601, min |c| 0.007509, max |Im c| 0.2495, max |Im b| 0.982, max |Im a| 74.2
+[   74.2s] perturb trial 0 eps 1e-30 dps 320 step 1: before step max|F_square| 1.104e-31, |dz| 2.295e-30; after step max|F_all| 1.35e-61
+[   92.5s] perturb trial 0 eps 1e-30 dps 320 step 2: before step max|F_square| 1.35e-61, |dz| 2.466e-54; after step max|F_all| 3.455e-111
+[  110.6s] perturb trial 0 eps 1e-30 dps 320 step 3: before step max|F_square| 3.455e-111, |dz| 4.588e-109; after step max|F_all| 1.07e-219
+[  128.9s] perturb trial 0 eps 1e-30 dps 320 step 4: before step max|F_square| 1.07e-219, |dz| 1.545e-212; after step max|F_all| 3.263e-321
+[  128.9s] perturb trial 0 eps 1e-30: final max|F_all| 3.263e-321, |z - z_refined| 2.295e-30
+[  146.9s] perturb trial 0 eps 1e-15 dps 320 step 1: before step max|F_square| 1.104e-16, |dz| 2.295e-15; after step max|F_all| 1.35e-31
+[  165.1s] perturb trial 0 eps 1e-15 dps 320 step 2: before step max|F_square| 1.35e-31, |dz| 2.466e-24; after step max|F_all| 3.455e-51
+[  183.2s] perturb trial 0 eps 1e-15 dps 320 step 3: before step max|F_square| 3.455e-51, |dz| 4.588e-49; after step max|F_all| 1.07e-99
+[  201.6s] perturb trial 0 eps 1e-15 dps 320 step 4: before step max|F_square| 1.07e-99, |dz| 1.545e-92; after step max|F_all| 1.619e-187
+[  219.9s] perturb trial 0 eps 1e-15 dps 320 step 5: before step max|F_square| 1.619e-187, |dz| 2.434e-184; after step max|F_all| 5.038e-321
+[  219.9s] perturb trial 0 eps 1e-15: final max|F_all| 5.038e-321, |z - z_refined| 2.295e-15
+[  237.9s] perturb trial 0 eps 1e-8 dps 320 step 1: before step max|F_square| 1.104e-9, |dz| 2.292e-8; after step max|F_all| 1.353e-17
+[  256.2s] perturb trial 0 eps 1e-8 dps 320 step 2: before step max|F_square| 1.353e-17, |dz| 2.487e-10; after step max|F_all| 3.517e-23
+[  274.4s] perturb trial 0 eps 1e-8 dps 320 step 3: before step max|F_square| 3.517e-23, |dz| 4.725e-21; after step max|F_all| 1.116e-43
+[  292.7s] perturb trial 0 eps 1e-8 dps 320 step 4: before step max|F_square| 1.116e-43, |dz| 1.598e-36; after step max|F_all| 1.741e-75
+[  311.0s] perturb trial 0 eps 1e-8 dps 320 step 5: before step max|F_square| 1.741e-75, |dz| 2.635e-72; after step max|F_all| 4.946e-147
+[  329.4s] perturb trial 0 eps 1e-8 dps 320 step 6: before step max|F_square| 4.946e-147, |dz| 5.838e-140; after step max|F_all| 2.068e-282
+[  347.7s] perturb trial 0 eps 1e-8 dps 320 step 7: before step max|F_square| 2.068e-282, |dz| 3.377e-279; after step max|F_all| 5.358e-321
+[  347.7s] perturb trial 0 eps 1e-8: final max|F_all| 5.358e-321, |z - z_refined| 2.295e-8
+[  365.7s] perturb trial 1 eps 1e-30 dps 320 step 1: before step max|F_square| 1.515e-31, |dz| 2.623e-30; after step max|F_all| 1.404e-61
+[  383.9s] perturb trial 1 eps 1e-30 dps 320 step 2: before step max|F_square| 1.404e-61, |dz| 6.166e-54; after step max|F_all| 2.193e-110
+[  402.1s] perturb trial 1 eps 1e-30 dps 320 step 3: before step max|F_square| 2.193e-110, |dz| 1.495e-107; after step max|F_all| 2.043e-217
+[  420.5s] perturb trial 1 eps 1e-30 dps 320 step 4: before step max|F_square| 2.043e-217, |dz| 4.404e-210; after step max|F_all| 3.169e-321
+[  420.5s] perturb trial 1 eps 1e-30: final max|F_all| 3.169e-321, |z - z_refined| 2.623e-30
+[  438.5s] perturb trial 1 eps 1e-15 dps 320 step 1: before step max|F_square| 1.515e-16, |dz| 2.623e-15; after step max|F_all| 1.404e-31
+[  456.8s] perturb trial 1 eps 1e-15 dps 320 step 2: before step max|F_square| 1.404e-31, |dz| 6.166e-24; after step max|F_all| 2.193e-50
+[  475.0s] perturb trial 1 eps 1e-15 dps 320 step 3: before step max|F_square| 2.193e-50, |dz| 1.495e-47; after step max|F_all| 2.043e-97
+[  493.3s] perturb trial 1 eps 1e-15 dps 320 step 4: before step max|F_square| 2.043e-97, |dz| 4.404e-90; after step max|F_all| 1.19e-182
+[  511.7s] perturb trial 1 eps 1e-15 dps 320 step 5: before step max|F_square| 1.19e-182, |dz| 1.39e-179; after step max|F_all| 2.906e-321
+[  511.7s] perturb trial 1 eps 1e-15: final max|F_all| 2.906e-321, |z - z_refined| 2.623e-15
+[  529.7s] perturb trial 1 eps 1e-8 dps 320 step 1: before step max|F_square| 1.515e-9, |dz| 2.627e-8; after step max|F_all| 1.406e-17
+[  547.9s] perturb trial 1 eps 1e-8 dps 320 step 2: before step max|F_square| 1.406e-17, |dz| 6.113e-10; after step max|F_all| 2.156e-22
+[  566.0s] perturb trial 1 eps 1e-8 dps 320 step 3: before step max|F_square| 2.156e-22, |dz| 1.472e-19; after step max|F_all| 1.978e-41
+[  584.2s] perturb trial 1 eps 1e-8 dps 320 step 4: before step max|F_square| 1.978e-41, |dz| 4.265e-34; after step max|F_all| 1.116e-70
+[  602.5s] perturb trial 1 eps 1e-8 dps 320 step 5: before step max|F_square| 1.116e-70, |dz| 1.303e-67; after step max|F_all| 1.323e-137
+[  620.8s] perturb trial 1 eps 1e-8 dps 320 step 6: before step max|F_square| 1.323e-137, |dz| 1.794e-130; after step max|F_all| 1.969e-263
+[  639.0s] perturb trial 1 eps 1e-8 dps 320 step 7: before step max|F_square| 1.969e-263, |dz| 3.569e-260; after step max|F_all| 2.67e-321
+[  639.0s] perturb trial 1 eps 1e-8: final max|F_all| 2.67e-321, |z - z_refined| 2.623e-8
+[  639.0s] done

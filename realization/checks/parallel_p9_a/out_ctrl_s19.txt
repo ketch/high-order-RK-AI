@@ -1,0 +1,40 @@
+stages 19 nonzero a entries 162 b entries 19
+entries with j >= i: []
+listed entries equal to zero: []
+levels [0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9]
+depth 10 widths [1, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+nodes c = A 1:
+  stage  1 level 0  c = 0.0
+  stage  2 level 1  c = (0.123599742266 + 0.0j)
+  stage  3 level 1  c = (0.843808974587 + 0.0j)
+  stage  4 level 2  c = (0.399257946284 + 0.0j)
+  stage  5 level 2  c = (0.137953389788 + 0.0j)
+  stage  6 level 3  c = (0.23820151503 + 0.0j)
+  stage  7 level 3  c = (0.230295879682 + 0.0j)
+  stage  8 level 4  c = (0.713626379154 + 0.0j)
+  stage  9 level 4  c = (0.772779168027 + 0.0j)
+  stage 10 level 5  c = (0.974819715621 + 0.0j)
+  stage 11 level 5  c = (0.621241084926 + 0.0j)
+  stage 12 level 6  c = (0.84600412134 + 0.0j)
+  stage 13 level 6  c = (0.842485485079 + 0.0j)
+  stage 14 level 7  c = (0.582715360569 + 0.0j)
+  stage 15 level 7  c = (0.845835928471 + 0.0j)
+  stage 16 level 8  c = (0.836974690265 + 0.0j)
+  stage 17 level 8  c = (0.845103786477 + 0.0j)
+  stage 18 level 9  c = (1.0 + 0.0j)
+  stage 19 level 9  c = (0.839317978352 + 0.0j)
+max |Re a|, |Im a|: 2.29966 0.0
+max |Im b|, |Im c|: 0.0 0.0
+sum b - 1 = 4.2e-61
+|w| = 0 (order 1 condition):    1 words, max abs defect 4.2e-61, max rel defect 4.2e-61 (word )
+|w| = 1 (order 2 condition):    2 words, max abs defect 3.1386e-61, max rel defect 6.2773e-61 (word A)
+|w| = 2 (order 3 condition):    4 words, max abs defect 1.2027e-61, max rel defect 4.9609e-61 (word AA)
+|w| = 3 (order 4 condition):    8 words, max abs defect 7.8464e-62, max rel defect 7.6702e-61 (word ACA)
+|w| = 4 (order 5 condition):   16 words, max abs defect 2.4647e-61, max rel defect 1.2323e-60 (word CCCA)
+|w| = 5 (order 6 condition):   32 words, max abs defect 3.7297e-61, max rel defect 2.7867e-60 (word AAAAA)
+|w| = 6 (order 7 condition):   64 words, max abs defect 4.5931e-61, max rel defect 4.6285e-60 (word CAAAAA)
+|w| = 7 (order 8 condition):  128 words, max abs defect 5.116e-61, max rel defect 9.6236e-60 (word AACAAAA)
+|w| = 8 (order 9 condition):  256 words, max abs defect 5.3717e-61, max rel defect 1.5042e-59 (word AACCAAAA)
+|w| = 9 (order 10 condition):  512 words, max abs defect 5.0011e-6, max rel defect 0.75444 (word AAAAAAAAA)
+total words checked 1023
+max rel defect over |w| <= 8: 1.5042e-59

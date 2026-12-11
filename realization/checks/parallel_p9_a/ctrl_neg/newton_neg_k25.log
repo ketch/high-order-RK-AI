@@ -1,0 +1,28 @@
+[    0.0s] stages 17 unknowns: 16 nodes, 16 weights, 112 entries of A (pattern level(j) < level(i)); listed nonzero: 112
+[    0.0s] equations 255
+[    0.1s] file point: max |F| over all 255 equations = 1.4586e-12
+[    0.9s] Jacobian vs central difference: max rel diff 1.72e-77
+[    1.0s] float64 singular values of J (255x144), sigma_k/sigma_1:
+1:1.00e+00 2:6.66e-01 3:1.70e-01 4:1.43e-01 5:1.21e-01 6:5.13e-02 7:3.74e-02 8:2.51e-02 9:1.41e-02 10:1.13e-02 11:9.20e-03 12:6.64e-03 13:5.90e-03 14:5.52e-03 15:4.81e-03 16:3.51e-03 17:2.40e-03 18:1.86e-03 19:1.65e-03 20:1.33e-03 21:1.24e-03 22:1.04e-03 23:1.00e-03 24:7.60e-04 25:5.81e-04 26:5.67e-04 27:5.40e-04 28:5.02e-04 29:4.76e-04 30:3.86e-04 31:2.79e-04 32:2.66e-04 33:2.27e-04 34:1.85e-04 35:1.57e-04 36:1.48e-04 37:1.39e-04 38:1.23e-04 39:9.99e-05 40:7.53e-05 41:6.98e-05 42:6.60e-05 43:5.50e-05 44:4.34e-05 45:3.56e-05 46:3.34e-05 47:2.80e-05 48:2.52e-05 49:2.19e-05 50:2.00e-05 51:1.67e-05 52:1.54e-05 53:1.24e-05 54:1.03e-05 55:7.27e-06 56:7.03e-06 57:6.50e-06 58:5.94e-06 59:5.47e-06 60:4.97e-06 61:4.07e-06 62:3.34e-06 63:2.85e-06 64:2.64e-06 65:2.27e-06 66:2.05e-06 67:1.91e-06 68:1.75e-06 69:1.43e-06 70:1.31e-06 71:1.00e-06 72:8.56e-07 73:7.17e-07 74:7.08e-07 75:5.24e-07 76:4.69e-07 77:4.20e-07 78:3.26e-07 79:3.22e-07 80:2.64e-07 81:2.27e-07 82:2.13e-07 83:1.42e-07 84:1.29e-07 85:1.00e-07 86:9.24e-08 87:8.77e-08 88:8.12e-08 89:5.34e-08 90:3.59e-08 91:3.03e-08 92:2.58e-08 93:1.95e-08 94:1.59e-08 95:1.33e-08 96:1.21e-08 97:8.86e-09 98:7.30e-09 99:5.49e-09 100:4.30e-09 101:4.01e-09 102:2.03e-09 103:1.58e-09 104:1.20e-09 105:6.42e-10 106:4.09e-10 107:9.67e-11 108:2.07e-13 109:1.67e-13 110:1.05e-13 111:8.22e-14 112:4.83e-14 113:3.63e-14 114:2.86e-14 115:1.99e-14 116:1.11e-15 117:2.93e-16 118:1.11e-16 119:6.16e-17 120:3.22e-17 121:1.96e-17 122:1.24e-17 123:6.39e-18 124:5.10e-18 125:4.27e-18 126:2.82e-18 127:2.19e-18 128:1.92e-18 129:1.59e-18 130:1.34e-18 131:7.28e-19 132:5.50e-19 133:4.90e-19 134:4.02e-19 135:2.60e-19 136:1.76e-19 137:1.24e-19 138:5.31e-20 139:4.01e-20 140:2.75e-20 141:1.87e-20 142:1.34e-20 143:3.90e-21 144:3.41e-22
+[    1.0s] largest gap after k = 107: sigma_107/sigma_1 = 9.67e-11, sigma_108/sigma_1 = 2.07e-13 (ratio 4.67e+02)
+[    1.0s] free unknowns 107, fixed 37 (fixed: [17, 32, 33, 35, 37, 41, 44, 45, 51, 56, 57, 65, 66, 72, 73, 74, 75, 82, 83, 85, 92, 93, 104, 105, 106, 116, 117, 118, 119, 120, 121, 122, 123, 126, 130, 131, 132]); square system rows 107; cond(J_free) 2.61e+10, cond(J_square) 5.24e+10
+[    4.8s] refine dps 120 step 1: before step max|F_square| 1.459e-12, |dz| 0.0006633; after step max|F_all| 6.536e-9
+[    8.7s] refine dps 120 step 2: before step max|F_square| 6.536e-9, |dz| 6.768e-7; after step max|F_all| 1.287e-12
+[   12.6s] refine dps 120 step 3: before step max|F_square| 8.707e-16, |dz| 3.453e-9; after step max|F_all| 1.287e-12
+[   16.5s] refine dps 120 step 4: before step max|F_square| 1.887e-19, |dz| 2.167e-17; after step max|F_all| 1.287e-12
+[   20.4s] refine dps 120 step 5: before step max|F_square| 1.295e-36, |dz| 4.521e-31; after step max|F_all| 1.287e-12
+[   24.4s] refine dps 120 step 6: before step max|F_square| 1.105e-63, |dz| 1.694e-61; after step max|F_all| 1.287e-12
+[   28.4s] refine dps 120 step 7: before step max|F_square| 4.841e-122, |dz| 8.543e-114; after step max|F_all| 1.287e-12
+[   32.4s] refine dps 120 step 8: before step max|F_square| 4.841e-122, |dz| 1.033e-113; after step max|F_all| 1.287e-12
+[   36.5s] refine dps 240 step 1: before step max|F_square| 3.887e-122, |dz| 6.197e-114; after step max|F_all| 1.287e-12
+[   40.8s] refine dps 240 step 2: before step max|F_square| 6.065e-229, |dz| 7.231e-227; after step max|F_all| 1.287e-12
+[   45.0s] refine dps 240 step 3: before step max|F_square| 3.749e-242, |dz| 7.664e-234; after step max|F_all| 1.287e-12
+[   49.3s] refine dps 240 step 4: before step max|F_square| 3.749e-242, |dz| 3.949e-234; after step max|F_all| 1.287e-12
+[   53.6s] refine dps 240 step 5: before step max|F_square| 3.749e-242, |dz| 3.398e-234; after step max|F_all| 1.287e-12
+[   58.0s] refine dps 240 step 6: before step max|F_square| 3.749e-242, |dz| 6.534e-234; after step max|F_all| 1.287e-12
+[   58.0s] distance of the refined point from the file point (max abs, c-free coords): 0.0006631; max |z| 230.521
+[   58.0s] refined nodes: (0.0073668396 + 0.0j) (0.00015055991 + 0.0j) (0.3279319 + 0.0j) (0.064991617 + 0.0j) (0.14536272 + 0.0j) (0.4249973 + 0.0j) (0.32440286 + 0.0j) (0.69112597 + 0.0j) (0.50026727 + 0.0j) (0.7426501 + 0.0j) (0.67919454 + 0.0j) (0.92701187 + 0.0j) (0.89638373 + 0.0j) (0.93011581 + 0.0j) (0.93335747 + 0.0j) (1.0 + 0.0j)
+[   58.0s] min same-level node gap 0.007216, min |c| 0.0001506, max |Im c| 0.0, max |Im b| 0.0, max |Im a| 0.0
+[   72.0s] complete-pivoting elimination of J (255x144) at dps 240: |pivot_k| for k = 103..110: 1.24e-8 7.62e-9 2.73e-9 2.49e-9 1.15e-9 1.72e-12 1.1e-12 8.99e-13
+[   72.0s] smallest of the first 107 pivots 1.147e-9; pivot 108 is 1.716e-12
+[   72.0s] done

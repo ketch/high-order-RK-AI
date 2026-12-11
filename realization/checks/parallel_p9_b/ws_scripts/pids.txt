@@ -1,0 +1,15 @@
+1421783
+1424812 runblk k17 core 57
+1424813 runblk k23 core 45
+1480986 runblk2 k17 core 57
+1480987 runblk2 k23 core 45
+1480988 1480989 killed (orphaned julia of runblk2)
+1486064 runblk3 k17 core 57 (julia child = next pids)
+1486065 runblk3 k23 core 45 (julia child = next pids)
+1536024 runsearch d9 core 57
+1536025 runsearch d10 core 45
+1536027 1536028 1536030 1536031 killed (search v1)
+1541685 1541681 python3 -u search.py 9 8 36 1 out_d9
+1541686 1541683 python3 -u search.py 9 9 36 2 out_d10
+1658227 1658225 python3 -u followup.py 9 8 1 12 out_d9_long 22 14 34 24
+1658612       1 /bin/bash ./runq45.sh

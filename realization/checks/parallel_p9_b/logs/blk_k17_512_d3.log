@@ -1,0 +1,77 @@
+pts/k17.txt.polished: 176 unknowns, 255 conditions, read at 512 bits
+residual as read 1.519e-75, max|z| 4.07
+  L1 |B| 2.602e-02  trace +3.109e-73  det -4.408e-75  disc +1.763e-74  rel.disc +2.795e-69  |B^2| 1.021e-74  |xi_L| 4.438e-02
+  L2 |B| 3.613e-01  trace +5.043e-01  det +6.294e-02  disc +2.584e-03  rel.disc +1.016e-02  |B^2| 9.539e-02  |xi_L| 2.675e-01
+  L3 |B| 4.218e-01  trace +5.016e-01  det +4.165e-02  disc +8.494e-02  rel.disc +3.377e-01  |B^2| 1.651e-01  |xi_L| 4.321e-01
+  L4 |B| 6.293e-01  trace +8.481e-01  det +1.772e-01  disc +1.026e-02  rel.disc +1.427e-02  |B^2| 3.045e-01  |xi_L| 5.196e-01
+  L5 |B| 9.826e-01  trace +1.357e+00  det +4.449e-01  disc +6.175e-02  rel.disc +3.353e-02  |B^2| 7.316e-01  |xi_L| 7.152e-01
+  L6 |B| 1.095e+00  trace +1.523e+00  det +5.678e-01  disc +4.722e-02  rel.disc +2.037e-02  |B^2| 8.898e-01  |xi_L| 8.238e-01
+  L7 |B| 1.235e+00  trace +1.736e+00  det +7.490e-01  disc +1.663e-02  rel.disc +5.519e-03  |B^2| 1.097e+00  |xi_L| 8.103e-01
+  L8 |B| 1.368e+00  trace +1.932e+00  det +9.319e-01  disc +4.632e-03  rel.disc +1.241e-03  |B^2| 1.328e+00  |xi_L| 1.216e+00
+refining at 512 bits:
+    it  1  res 1.519e-75 -> 3.455e-96  |dz| 7.03e-73  mu 1.0e-30
+    it  2  res 3.455e-96 -> 9.593e-115  |dz| 5.41e-92  mu 1.0e-30
+    it  3  res 9.593e-115 -> 4.501e-133  |dz| 2.44e-110  mu 1.0e-30
+    it  4  res 4.501e-133 -> 2.311e-151  |dz| 1.27e-128  mu 1.0e-30
+refined: residual 2.311e-151, distance moved 7.031e-73
+  L1 |B| 2.602e-02  trace +1.474e-149  det -2.095e-151  disc +8.379e-151  rel.disc +1.328e-145  |B^2| 4.846e-151  |xi_L| 4.438e-02
+  L2 |B| 3.613e-01  trace +5.043e-01  det +6.294e-02  disc +2.584e-03  rel.disc +1.016e-02  |B^2| 9.539e-02  |xi_L| 2.675e-01
+  L3 |B| 4.218e-01  trace +5.016e-01  det +4.165e-02  disc +8.494e-02  rel.disc +3.377e-01  |B^2| 1.651e-01  |xi_L| 4.321e-01
+  L4 |B| 6.293e-01  trace +8.481e-01  det +1.772e-01  disc +1.026e-02  rel.disc +1.427e-02  |B^2| 3.045e-01  |xi_L| 5.196e-01
+  L5 |B| 9.826e-01  trace +1.357e+00  det +4.449e-01  disc +6.175e-02  rel.disc +3.353e-02  |B^2| 7.316e-01  |xi_L| 7.152e-01
+  L6 |B| 1.095e+00  trace +1.523e+00  det +5.678e-01  disc +4.722e-02  rel.disc +2.037e-02  |B^2| 8.898e-01  |xi_L| 8.238e-01
+  L7 |B| 1.235e+00  trace +1.736e+00  det +7.490e-01  disc +1.663e-02  rel.disc +5.519e-03  |B^2| 1.097e+00  |xi_L| 8.103e-01
+  L8 |B| 1.368e+00  trace +1.932e+00  det +9.319e-01  disc +4.632e-03  rel.disc +1.241e-03  |B^2| 1.328e+00  |xi_L| 1.216e+00
+Jacobian (float64 copy): rank 96 (tol 1e-10*s1) of 176; s1 2.258e+02; s at rank: [0.000428, 0.000255, 0.000125, 2.16e-14, 1.33e-14]
+perturbation 1 (relative size 1.0e-03): start residual 1.320e-02
+    it  1  res 1.320e-02 -> 7.597e-05  |dz| 3.45e-03  mu 1.0e-06
+    it  2  res 7.597e-05 -> 2.605e-06  |dz| 1.55e-03  mu 1.0e-08
+    it  3  res 2.605e-06 -> 5.011e-07  |dz| 1.28e-03  mu 1.0e-10
+    it  4  res 5.011e-07 -> 1.753e-07  |dz| 8.00e-04  mu 1.0e-12
+    it  5  res 1.753e-07 -> 1.338e-09  |dz| 5.87e-05  mu 1.0e-14
+    it  6  res 1.338e-09 -> 2.673e-15  |dz| 1.04e-07  mu 1.0e-16
+    it  7  res 2.673e-15 -> 7.545e-23  |dz| 4.14e-12  mu 1.0e-18
+    it  8  res 7.545e-23 -> 3.875e-31  |dz| 2.12e-18  mu 1.0e-20
+    it  9  res 3.875e-31 -> 2.016e-41  |dz| 1.11e-26  mu 1.0e-22
+    it 10  res 2.016e-41 -> 1.053e-53  |dz| 5.80e-37  mu 1.0e-24
+    it 11  res 1.053e-53 -> 5.510e-68  |dz| 3.03e-49  mu 1.0e-26
+    it 12  res 5.510e-68 -> 2.883e-84  |dz| 1.59e-63  mu 1.0e-28
+    it 13  res 2.883e-84 -> 1.509e-102  |dz| 8.31e-80  mu 1.0e-30
+    it 14  res 1.509e-102 -> 7.897e-121  |dz| 4.35e-98  mu 1.0e-30
+    it 15  res 7.897e-121 -> 4.133e-139  |dz| 2.28e-116  mu 1.0e-30
+    it 16  res 4.133e-139 -> 7.458e-154  |dz| 1.19e-134  mu 1.0e-30
+  converged residual 7.458e-154, distance from refined point 1.173e-02
+  L1 |B| 2.605e-02  trace +2.277e-151  det -3.243e-153  disc +1.297e-152  rel.disc +2.111e-147  |B^2| 7.499e-153  |xi_L| 4.441e-02
+  L2 |B| 3.612e-01  trace +5.043e-01  det +6.295e-02  disc +2.529e-03  rel.disc +9.945e-03  |B^2| 9.535e-02  |xi_L| 2.676e-01
+  L3 |B| 4.217e-01  trace +5.014e-01  det +4.159e-02  disc +8.501e-02  rel.disc +3.382e-01  |B^2| 1.651e-01  |xi_L| 4.325e-01
+  L4 |B| 6.293e-01  trace +8.480e-01  det +1.772e-01  disc +1.027e-02  rel.disc +1.428e-02  |B^2| 3.045e-01  |xi_L| 5.200e-01
+  L5 |B| 9.827e-01  trace +1.357e+00  det +4.450e-01  disc +6.169e-02  rel.disc +3.349e-02  |B^2| 7.316e-01  |xi_L| 7.151e-01
+  L6 |B| 1.095e+00  trace +1.523e+00  det +5.679e-01  disc +4.723e-02  rel.disc +2.037e-02  |B^2| 8.901e-01  |xi_L| 8.246e-01
+  L7 |B| 1.235e+00  trace +1.736e+00  det +7.491e-01  disc +1.661e-02  rel.disc +5.513e-03  |B^2| 1.098e+00  |xi_L| 8.110e-01
+  L8 |B| 1.368e+00  trace +1.932e+00  det +9.320e-01  disc +4.627e-03  rel.disc +1.240e-03  |B^2| 1.328e+00  |xi_L| 1.216e+00
+perturbation 2 (relative size 1.0e-03): start residual 8.852e-03
+    it  1  res 8.852e-03 -> 5.283e-05  |dz| 3.26e-03  mu 1.0e-06
+    it  2  res 5.283e-05 -> 2.709e-06  |dz| 1.66e-03  mu 1.0e-08
+    it  3  res 2.709e-06 -> 1.672e-06  |dz| 1.45e-03  mu 1.0e-10
+    it  4  res 1.672e-06 -> 7.244e-07  |dz| 1.08e-03  mu 1.0e-12
+    it  5  res 7.244e-07 -> 2.807e-09  |dz| 8.03e-05  mu 1.0e-14
+    it  6  res 2.807e-09 -> 4.366e-14  |dz| 3.79e-07  mu 1.0e-16
+    it  7  res 4.366e-14 -> 3.714e-22  |dz| 1.98e-11  mu 1.0e-18
+    it  8  res 3.714e-22 -> 1.886e-30  |dz| 1.04e-17  mu 1.0e-20
+    it  9  res 1.886e-30 -> 9.866e-41  |dz| 5.42e-26  mu 1.0e-22
+    it 10  res 9.866e-41 -> 5.163e-53  |dz| 2.84e-36  mu 1.0e-24
+    it 11  res 5.163e-53 -> 2.702e-67  |dz| 1.49e-48  mu 1.0e-26
+    it 12  res 2.702e-67 -> 1.414e-83  |dz| 7.77e-63  mu 1.0e-28
+    it 13  res 1.414e-83 -> 7.399e-102  |dz| 4.07e-79  mu 1.0e-30
+    it 14  res 7.399e-102 -> 3.872e-120  |dz| 2.13e-97  mu 1.0e-30
+    it 15  res 3.872e-120 -> 2.026e-138  |dz| 1.11e-115  mu 1.0e-30
+    it 16  res 2.026e-138 -> 6.713e-154  |dz| 5.83e-134  mu 1.0e-30
+  converged residual 6.713e-154, distance from refined point 7.963e-03
+  L1 |B| 2.602e-02  trace +2.438e-151  det -3.463e-153  disc +1.385e-152  rel.disc +2.257e-147  |B^2| 8.015e-153  |xi_L| 4.442e-02
+  L2 |B| 3.613e-01  trace +5.044e-01  det +6.296e-02  disc +2.582e-03  rel.disc +1.015e-02  |B^2| 9.540e-02  |xi_L| 2.678e-01
+  L3 |B| 4.218e-01  trace +5.015e-01  det +4.162e-02  disc +8.499e-02  rel.disc +3.380e-01  |B^2| 1.651e-01  |xi_L| 4.319e-01
+  L4 |B| 6.293e-01  trace +8.481e-01  det +1.773e-01  disc +1.026e-02  rel.disc +1.427e-02  |B^2| 3.045e-01  |xi_L| 5.198e-01
+  L5 |B| 9.826e-01  trace +1.357e+00  det +4.449e-01  disc +6.175e-02  rel.disc +3.354e-02  |B^2| 7.317e-01  |xi_L| 7.154e-01
+  L6 |B| 1.095e+00  trace +1.523e+00  det +5.679e-01  disc +4.723e-02  rel.disc +2.037e-02  |B^2| 8.899e-01  |xi_L| 8.242e-01
+  L7 |B| 1.235e+00  trace +1.736e+00  det +7.491e-01  disc +1.662e-02  rel.disc +5.514e-03  |B^2| 1.098e+00  |xi_L| 8.095e-01
+  L8 |B| 1.368e+00  trace +1.932e+00  det +9.320e-01  disc +4.626e-03  rel.disc +1.239e-03  |B^2| 1.328e+00  |xi_L| 1.216e+00

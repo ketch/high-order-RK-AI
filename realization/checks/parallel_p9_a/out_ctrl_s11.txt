@@ -1,0 +1,31 @@
+stages 11 nonzero a entries 52 b entries 11
+entries with j >= i: []
+listed entries equal to zero: []
+levels [0, 1, 1, 2, 3, 4, 4, 5, 6, 6, 7]
+depth 8 widths [1, 2, 1, 1, 2, 1, 2, 1]
+nodes c = A 1:
+  stage  1 level 0  c = 0.0
+  stage  2 level 1  c = (0.685231266745 + 0.0j)
+  stage  3 level 1  c = (0.162121728178 + 0.0j)
+  stage  4 level 2  c = (-4.2e-76 + 0.0j)
+  stage  5 level 3  c = (0.459108795913 + 0.0j)
+  stage  6 level 4  c = (0.848307787219 + 0.0j)
+  stage  7 level 4  c = (0.569789539536 + 0.0j)
+  stage  8 level 5  c = (1.0 + 0.0j)
+  stage  9 level 6  c = (0.902591264242 + 0.0j)
+  stage 10 level 6  c = (0.567302459656 + 0.0j)
+  stage 11 level 7  c = (1.0 + 0.0j)
+max |Re a|, |Im a|: 11.8144 0.0
+max |Im b|, |Im c|: 0.0 0.0
+sum b - 1 = 5.5e-79
+|w| = 0 (order 1 condition):    1 words, max abs defect 5.5e-79, max rel defect 5.5e-79 (word )
+|w| = 1 (order 2 condition):    2 words, max abs defect 2.4817e-78, max rel defect 4.9634e-78 (word A)
+|w| = 2 (order 3 condition):    4 words, max abs defect 5.6391e-78, max rel defect 3.3834e-77 (word AA)
+|w| = 3 (order 4 condition):    8 words, max abs defect 3.9016e-78, max rel defect 4.682e-77 (word ACA)
+|w| = 4 (order 5 condition):   16 words, max abs defect 6.7501e-78, max rel defect 4.9091e-77 (word ACCA)
+|w| = 5 (order 6 condition):   32 words, max abs defect 9.3193e-78, max rel defect 1.7477e-76 (word AACAA)
+|w| = 6 (order 7 condition):   64 words, max abs defect 1.1338e-77, max rel defect 4.5232e-76 (word ACACAA)
+|w| = 7 (order 8 condition):  128 words, max abs defect 1.2909e-77, max rel defect 7.9951e-76 (word ACAACCA)
+|w| = 8 (order 9 condition):  256 words, max abs defect 4.4079e-5, max rel defect 1.0 (word AAAAACAA)
+total words checked 511
+max rel defect over |w| <= 7: 7.9951e-76
