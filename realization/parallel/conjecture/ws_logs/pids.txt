@@ -1,0 +1,47 @@
+calA 1202384 26 2026-12-11T14:47:22+03:00 bash calA.sh
+calB_2468 1202388 27 2026-12-11T14:47:22+03:00 bash calB.sh 2,4,6,8 0.01 30
+calB_46810 1202392 28 2026-12-11T14:47:22+03:00 bash calB.sh 4,6,8,10 0.01 30
+t12_246810 1202396 29 2026-12-11T14:47:22+03:00 bash t12.sh 2,4,6,8,10 0.01 0 30
+t12_2681012 1202400 30 2026-12-11T14:47:22+03:00 bash t12.sh 2,6,8,10,12 0.01 0 30
+t12_2461012 1202404 31 2026-12-11T14:47:22+03:00 bash t12.sh 2,4,6,10,12 0.01 0 30
+pol12a 1226796 26 2026-12-11T14:56:47+03:00 bash pol.sh 12 3,3,3,3,3,3,3,3,3,3,3 pol t12/near_p12lin_w33333333333_gbs2-4-6-10-12_e0.1_q0.01_seed1_k0.txt t12/near_p12lin_w33333333333_gbs2-6-8-10-12_e0.1_q0.01_seed1_k0.txt
+pol12b 1229251 26 2026-12-11T14:57:42+03:00 bash pol.sh 12 3,3,3,3,3,3,3,3,3,3,3 pol t12/near_p12lin_w33333333333_gbs2-4-6-10-12_e0.1_q0.01_seed1_k0.txt t12/near_p12lin_w33333333333_gbs2-6-8-10-12_e0.1_q0.01_seed1_k0.txt
+pol12b stopped 2026-12-11T14:59:15+03:00 (stationary points, see NOTES)
+polB 1234291 26 2026-12-11T14:59:19+03:00 bash pol.sh 10 3,3,3,3,3,3,3,3,3 pol calB/sol_p10lin_w333333333_gbs4-6-8-10_e0.1_q0.01_seed1_k28.txt calB/sol_p10lin_w333333333_gbs2-4-6-8_e0.1_q0.01_seed1_k23.txt
+polB stopped 2026-12-11T15:00:09+03:00
+polB2 1239089 26 2026-12-11T15:00:49+03:00 bash pol.sh 10 3,3,3,3,3,3,3,3,3 pol calB/sol_p10lin_w333333333_gbs4-6-8-10_e0.1_q0.01_seed1_k28.txt calB/sol_p10lin_w333333333_gbs2-4-6-8_e0.1_q0.01_seed1_k23.txt
+polB2 stopped 2026-12-11T15:01:24+03:00 (old polisher)
+polB3 1240943 26 2026-12-11T15:01:24+03:00 bash pol.sh 10 3,3,3,3,3,3,3,3,3 pol calB/sol_p10lin_w333333333_gbs4-6-8-10_e0.1_q0.01_seed1_k28.txt calB/sol_p10lin_w333333333_gbs2-4-6-8_e0.1_q0.01_seed1_k23.txt
+ctl13_246810 1242253 28 2026-12-11T15:01:39+03:00 bash ctl13.sh 2,4,6,8,10 0.01 0 20
+hom8 1245006 27 2026-12-11T15:02:29+03:00 bash homA.sh 8 2,2,2,2,2,2,2 2,4,6,8 0 40 hom8
+hom12a 1251711 26 2026-12-11T15:04:51+03:00 bash homA.sh 12 3,3,3,3,3,3,3,3,3,3,3 2,4,6,8,10,12 0 30 hom12 1
+hom12b 1251715 27 2026-12-11T15:04:51+03:00 bash homA.sh 12 3,3,3,3,3,3,3,3,3,3,3 2,4,6,8,10,12 0 30 hom12 2
+t12_246810 stopped 2026-12-11T15:23:28+03:00 to free core 29 for polishing
+pol12h 1308863 29 2026-12-11T15:23:28+03:00 bash pol.sh 12 3,3,3,3,3,3,3,3,3,3,3 pol hom12/sol_p12lin_w33333333333_hom2-4-6-8-10-12_q0.0_seed1_k0.txt
+pol12h stopped 2026-12-11T15:26:38+03:00: stationary at 7.2e-11
+ctl4_246810 1320867 29 2026-12-11T15:26:38+03:00 bash ctl4.sh 2,4,6,8,10 0.01 0 20
+t12_2461012 stopped 2026-12-11T15:26:54+03:00 to free core 31 for calibration polishing
+calpol 1322140 31 2026-12-11T15:26:54+03:00 bash calpol.sh
+t12_2681012 stopped 2026-12-11T15:34:43+03:00 (switching to own LM)
+ctl13_246810, ctl4_246810 stopped 2026-12-11T15:36:31+03:00: NonlinearSolve LM made no progress from the start (ctl13); rerun with ALG=hybrid
+ctl13h 1358127 28 2026-12-11T15:36:31+03:00 bash ctl13.sh 2,4,6,8,10 0.01 0 20
+ctl4h 1358131 29 2026-12-11T15:36:31+03:00 bash ctl4.sh 2,4,6,8,10 0.01 0 20
+t12h_2681012 1358135 30 2026-12-11T15:36:31+03:00 bash t12.sh 2,6,8,10,12 0.01 0 30
+calpol stopped 2026-12-11T15:42:10+03:00 after the p=8 batches (nodes, gbs2-4-6, gbs2-6-8); hom8 and calB not polished
+mpolA 1380923 31 2026-12-11T15:42:10+03:00 bash mpol.sh 12 4,4,4,3,3,3,3,3,3,3,3 mpol ctl4/near_p12lin_w44433333333_hybrid_gbs2-4-6-8-10_e0.1_q0.01_seed1_k0.txt
+ctl4h stopped 2026-12-11T15:52:05+03:00 after 3 starts (all stalled ~1e-10); replaced by perturbed-GBS12 control
+ctlp 1417145 29 2026-12-11T15:52:05+03:00 bash -c bash ctlp.sh 0.001 0 4; bash ctlp.sh 0.01 0 6; bash ctlp.sh 0.03 0 6
+mpolA stopped 2026-12-11T15:54:15+03:00: ctl4 near k0 stationary at 4.04e-10 in Float64x4 down to lam 1e-16
+mpolC 1424464 31 2026-12-11T15:54:15+03:00 bash mpol.sh 12 4,4,4,3,3,3,3,3,3,3,3 mpol ctlp/sol_p12lin_w44433333333_hybrid_gbs2-4-6-8-10-12_e0.1_q0.001_seed1_k0.txt
+mpolC stopped 2026-12-11T16:00:40+03:00 (restart with smaller damping)
+mpolC2 1442838 31 2026-12-11T16:00:40+03:00 bash mpol.sh 12 4,4,4,3,3,3,3,3,3,3,3 mpol ctlp/sol_p12lin_w44433333333_hybrid_gbs2-4-6-8-10-12_e0.1_q0.001_seed1_k0.txt
+mpolC2 stopped 2026-12-11T16:07:10+03:00: no decrease at lam 1e-19
+mpolG 1462328 31 2026-12-11T16:07:15+03:00 bash mpol.sh 12 4,4,4,3,3,3,3,3,3,3,3 mpol gbs12starts/start_k0.txt
+xspec 1519984 31 2026-12-11T16:26:59+03:00 bash -c ~/.juliaup/bin/julia -t1 --project=jlenv_mf xspectrum.jl 12 4,4,4,3,3,3,3,3,3,3,3 gbs12exact/start_k0.txt; ~/.juliaup/bin/julia -t1 --project=jlenv_mf xspectrum.jl 10 3,3,3,3,3,3,3,3,3 calB/sol_p10lin_w333333333_gbs4-6-8-10_e0.1_q0.01_seed1_k28.txt
+hom12a (1251711) stopped 2026-12-11T16:27:16+03:00: float64 order-12 searches shown uninformative (controls)
+hom12b (1251715) stopped 2026-12-11T16:27:16+03:00: float64 order-12 searches shown uninformative (controls)
+ctl13h (1358127) stopped 2026-12-11T16:27:17+03:00: float64 order-12 searches shown uninformative (controls)
+ctlp (1417145) stopped 2026-12-11T16:27:17+03:00: float64 order-12 searches shown uninformative (controls)
+t12h_2681012 (1358135) stopped 2026-12-11T16:27:17+03:00: float64 order-12 searches shown uninformative (controls)
+mpolG (1462328) stopped 2026-12-11T16:27:30+03:00: converged 2.5e-5 -> 6.8e-28 (floor of Float64x4 normal equations)
+orphaned lpolish processes 1234306 1239103 (from polB/polB2) stopped 2026-12-11T16:27:41+03:00

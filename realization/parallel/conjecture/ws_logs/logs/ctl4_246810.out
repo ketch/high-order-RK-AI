@@ -1,0 +1,86 @@
+Running as unit: run-rcafe8bfadfbd468487c0c203088c37e5.scope; invocation ID: 0226bbd0a3764203a895630b05dde2a2
+
+[1320877] signal 15: Terminated
+in expression starting at ~/rk_par_conj/lsearch.jl:118
+dgemv_kernel_4x4 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libopenblas64_.so (unknown line)
+dgemv_t_COOPERLAKE at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libopenblas64_.so (unknown line)
+dgemv_64_ at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libopenblas64_.so (unknown line)
+dlaqps_64_ at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libopenblas64_.so (unknown line)
+dgeqp3_64_ at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libopenblas64_.so (unknown line)
+geqp3! at /cache/build/linux-amdci7-3/julialang/julia-ci/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/lapack.jl:426
+geqp3! at /cache/build/linux-amdci7-3/julialang/julia-ci/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/lapack.jl:630
+qr! at /cache/build/linux-amdci7-3/julialang/julia-ci/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/qr.jl:293 [inlined]
+do_factorization at ~/.julia/packages/LinearSolve/tUDGR/src/factorization.jl:1045
+macro expansion at ~/.julia/packages/LinearSolve/tUDGR/src/factorization.jl:2723 [inlined]
+#solve!#141 at ~/.julia/packages/LinearSolve/tUDGR/src/factorization.jl:2708
+solve! at ~/.julia/packages/LinearSolve/tUDGR/src/factorization.jl:2708 [inlined]
+_do_qr_fallback at ~/.julia/packages/LinearSolve/tUDGR/src/default.jl:812 [inlined]
+_default_qr_solve_with_fallback at ~/.julia/packages/LinearSolve/tUDGR/src/default.jl:1015
+macro expansion at ~/.julia/packages/LinearSolve/tUDGR/src/default.jl:1140 [inlined]
+#solve!#224 at ~/.julia/packages/LinearSolve/tUDGR/src/default.jl:1071
+solve! at ~/.julia/packages/LinearSolve/tUDGR/src/default.jl:1071 [inlined]
+#solve!#36 at ~/.julia/packages/LinearSolve/tUDGR/src/common.jl:1015 [inlined]
+solve! at ~/.julia/packages/LinearSolve/tUDGR/src/common.jl:1011 [inlined]
+#_#1 at ~/.julia/packages/NonlinearSolveBase/KPMGm/ext/NonlinearSolveBaseLinearSolveExt.jl:26 [inlined]
+LinearSolveJLCache at ~/.julia/packages/NonlinearSolveBase/KPMGm/ext/NonlinearSolveBaseLinearSolveExt.jl:16 [inlined]
+#solve!#169 at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/descent/damped_newton.jl:331
+solve! at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/descent/damped_newton.jl:240 [inlined]
+#solve!#197 at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/descent/geodesic_acceleration.jl:107
+solve! at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/descent/geodesic_acceleration.jl:98 [inlined]
+solve! at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/descent/geodesic_acceleration.jl:98 [inlined]
+#step!#6 at ~/.julia/packages/NonlinearSolveFirstOrder/mqtiW/src/solve.jl:433
+step! at ~/.julia/packages/NonlinearSolveFirstOrder/mqtiW/src/solve.jl:385 [inlined]
+#step!#241 at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/solve.jl:854 [inlined]
+step! at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/solve.jl:848 [inlined]
+_run_cache_to_completion! at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/solve.jl:369
+_run_cache_to_completion! at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/solve.jl:367 [inlined]
+solve! at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/solve.jl:446
+unknown function (ip: 0x724933d3f3fb)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+#__solve#214 at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/solve.jl:354
+__solve at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/solve.jl:340 [inlined]
+#solve_call#209 at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/solve.jl:213
+solve_call at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/solve.jl:166 [inlined]
+#solve_up#208 at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/solve.jl:161 [inlined]
+solve_up at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/solve.jl:146 [inlined]
+#solve#207 at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/solve.jl:118
+solve at ~/.julia/packages/NonlinearSolveBase/KPMGm/src/solve.jl:76
+unknown function (ip: 0x724933d373f7)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+#run#40 at ~/rk_par_conj/lsearch.jl:93
+unknown function (ip: 0x724933d1781b)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+run at ~/rk_par_conj/lsearch.jl:88
+unknown function (ip: 0x724933d43fd8)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+top-level scope at ~/rk_par_conj/lsearch.jl:119
+jl_toplevel_eval_flex at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:925
+jl_toplevel_eval_flex at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:877
+ijl_toplevel_eval_in at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:985
+eval at ./boot.jl:385 [inlined]
+include_string at ./loading.jl:2162
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+_include at ./loading.jl:2222
+include at ./Base.jl:495
+jfptr_include_46667.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+exec_options at ./client.jl:316
+_start at ./client.jl:550
+jfptr__start_83280.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+jl_apply at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia.h:1979 [inlined]
+true_main at /cache/build/linux-amdci7-3/julialang/julia-ci/src/jlapi.c:596
+jl_repl_entrypoint at /cache/build/linux-amdci7-3/julialang/julia-ci/src/jlapi.c:745
+main at /cache/build/linux-amdci7-3/julialang/julia-ci/cli/loader_exe.c:58
+unknown function (ip: 0x72493b22a1c9)
+__libc_start_main at /lib/x86_64-linux-gnu/libc.so.6 (unknown line)
+unknown function (ip: 0x4010b8)
+unknown function (ip: (nil))
+Allocations: 33851771 (Pool: 33811170; Big: 40601); GC: 409

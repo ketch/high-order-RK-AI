@@ -1,0 +1,21 @@
+Running as unit: run-r9f91ec15be0a4335810d674253a8ad67.scope; invocation ID: 18798001243543d7bbd2f36ed2758ee3
+== t12/near_p12lin_w33333333333_gbs2-4-6-10-12_e0.1_q0.01_seed1_k0.txt
+iter  1  max|res| 1.389e-10  rank 389 of 562  sv[rk] 9.76e-08 sv[rk+1] 8.16e-08  max|z| 1.94
+ERROR: LoadError: AssertionError: polishing failed: max residual 1.3889132661618496e-10
+Stacktrace:
+ [1] top-level scope
+   @ ~/rk_par_conj/lpolish.jl:53
+in expression starting at ~/rk_par_conj/lpolish.jl:53
+no decrease; stop
+final max|res| 1.3889132661618496e-10  history 1.4e-10
+== t12/near_p12lin_w33333333333_gbs2-6-8-10-12_e0.1_q0.01_seed1_k0.txt
+iter  1  max|res| 2.202e-10  rank 355 of 562  sv[rk] 2.76e-07 sv[rk+1] 2.07e-07  max|z| 9.23
+iter  2  max|res| 2.188e-10  rank 355 of 562  sv[rk] 2.76e-07 sv[rk+1] 2.07e-07  max|z| 9.23
+ERROR: LoadError: AssertionError: polishing failed: max residual 2.1876772612331076e-10
+Stacktrace:
+ [1] top-level scope
+   @ ~/rk_par_conj/lpolish.jl:53
+in expression starting at ~/rk_par_conj/lpolish.jl:53
+no decrease; stop
+final max|res| 2.1876772612331076e-10  history 2.2e-10 2.2e-10
+ALLDONE

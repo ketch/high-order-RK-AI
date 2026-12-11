@@ -1,0 +1,72 @@
+Running as unit: run-rf9c0788396be4efc81369188625491d0.scope; invocation ID: 83a046c592784fedb228c6bea71c9ff8
+┌ Warning: Assignment to `t0` in soft scope is ambiguous because a global variable by the same name exists: `t0` will be treated as a new local. Disambiguate by using `local t0` to suppress this warning or `global t0` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/spec.jl:29
+┌ Warning: Assignment to `t0` in soft scope is ambiguous because a global variable by the same name exists: `t0` will be treated as a new local. Disambiguate by using `local t0` to suppress this warning or `global t0` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/spec.jl:50
+case gbs10: s = 26, widths [3, 3, 3, 3, 3, 3, 3, 2, 2], steps [0, 1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 7, 8, 8, 9, 9], extras Int64[], placement tie = early
+exact defects max|b w 1 - target| by word length 0..10: 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 5.260942760942761e-6  (2.3 s)
+=> linear order exactly 10 [X]
+unknowns 328 (free a_ij 302 + b 26), conditions 512
+rank of J modulo 2305843009213693951: 234  (1.1 s)  [X: lower bound for the rank over Q]
+rank of J modulo 2147483647: 234  (0.3 s)  [X: lower bound for the rank over Q]
+mode rel: max|r| = 1.2172358522199716e-95  J built in 1.0 s; row-norm range 5.10e+00 .. 2.86e+02
+  svd (320 bits) 46.1 s
+  n = 328, log10 S1 = 3.47; log10(S_k/S1) every 10th: 0.0 -1.4 -2.1 -2.4 -2.8 -3.1 -3.3 -3.6 -3.8 -4.1 -4.3 -4.6 -4.8 -5.0 -5.3 -5.6 -5.9 -6.2 -6.6 -7.0 -7.5 -8.2 -8.7 -10.2 -97.6 -97.7 -97.9 -98.0 -98.2 -98.5 -99.3 -99.7 -101.3
+  largest gaps (decades@index, log10(S_index/S1)): 85.4@234(-11.3) 0.9@233(-10.4) 0.6@323(-101.8) 0.4@321(-101.3) 0.4@1(0.0) 0.3@317(-100.4) 0.3@230(-9.9) 0.2@227(-9.5)
+  #S > 1e-8 S1: 209
+  #S > 1e-12 S1: 234
+  #S > 1e-14 S1: 234
+  #S > 1e-16 S1: 234
+  #S > 1e-20 S1: 234
+  #S > 1e-30 S1: 234
+  #S > 1e-40 S1: 234
+  #S > 1e-60 S1: 234
+  float64 J at the rounded point: log10(S_k/S1) every 10th: 0.0 -1.4 -2.1 -2.4 -2.8 -3.1 -3.3 -3.6 -3.8 -4.1 -4.3 -4.6 -4.8 -5.0 -5.3 -5.6 -5.9 -6.2 -6.6 -7.0 -7.5 -8.2 -8.7 -10.2 -16.5 -16.9 -17.0 -17.2 -17.4 -17.7 -18.6 -19.2 -20.6
+  float64 largest gaps: 4.9@234(-11.3) 0.9@233(-10.4) 0.8@323(-21.1) 0.4@1(0.0) 0.3@321(-20.6)
+mode abs: max|r| = 1.8726705418768793e-96  J built in 0.6 s; row-norm range 2.50e-05 .. 2.87e+01
+  svd (320 bits) 43.4 s
+  n = 328, log10 S1 = 1.91; log10(S_k/S1) every 10th: 0.0 -2.1 -3.0 -3.6 -4.1 -4.5 -4.9 -5.3 -5.6 -5.9 -6.2 -6.4 -6.7 -7.0 -7.2 -7.4 -7.7 -8.0 -8.2 -8.5 -8.8 -9.2 -9.7 -10.6 -98.3 -98.5 -98.8 -99.0 -99.2 -99.6 -100.2 -100.7 -102.4
+  largest gaps (decades@index, log10(S_index/S1)): 85.9@234(-11.6) 0.7@233(-11.0) 0.7@1(0.0) 0.4@3(-0.7) 0.4@315(-101.2) 0.3@10(-1.8) 0.2@6(-1.3) 0.2@321(-102.4)
+  #S > 1e-8 S1: 172
+  #S > 1e-12 S1: 234
+  #S > 1e-14 S1: 234
+  #S > 1e-16 S1: 234
+  #S > 1e-20 S1: 234
+  #S > 1e-30 S1: 234
+  #S > 1e-40 S1: 234
+  #S > 1e-60 S1: 234
+  float64 J at the rounded point: log10(S_k/S1) every 10th: 0.0 -2.1 -3.0 -3.6 -4.1 -4.5 -4.9 -5.3 -5.6 -5.9 -6.2 -6.4 -6.7 -7.0 -7.2 -7.4 -7.7 -8.0 -8.2 -8.5 -8.8 -9.2 -9.7 -10.6 -17.1 -17.7 -18.0 -18.2 -18.5 -18.9 -19.6 -20.2 -21.7
+  float64 largest gaps: 4.7@234(-11.6) 0.7@233(-11.0) 0.7@1(0.0) 0.4@3(-0.7) 0.4@236(-16.4)
+done
+┌ Warning: Assignment to `t0` in soft scope is ambiguous because a global variable by the same name exists: `t0` will be treated as a new local. Disambiguate by using `local t0` to suppress this warning or `global t0` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/spec.jl:29
+case k28: s = 28, unknowns 379, conditions 512; stored values (61 digits)
+mode rel: max|r| = 7.108969345175787e-60  J built in 1.4 s; row-norm range 5.29e+00 .. 2.76e+02
+  svd (320 bits) 57.6 s
+  n = 379, log10 S1 = 3.31; log10(S_k/S1) every 10th: 0.0 -1.4 -1.9 -2.4 -2.7 -3.0 -3.2 -3.5 -3.8 -4.0 -4.2 -4.4 -4.6 -4.9 -5.2 -5.5 -5.7 -6.0 -6.3 -6.7 -7.0 -7.4 -8.0 -8.9 -63.9 -64.9 -65.6 -66.0 -66.5 -67.0 -67.5 -68.1 -68.9 -70.1 -72.9 -97.8 -98.3 -99.6
+  largest gaps (decades@index, log10(S_index/S1)): 53.2@238(-10.4) 17.6@342(-79.0) 6.1@341(-72.9) 0.6@344(-96.7) 0.5@340(-72.4) 0.5@337(-71.2) 0.5@339(-71.9) 0.5@364(-98.7)
+  #S > 1e-8 S1: 221
+  #S > 1e-12 S1: 238
+  #S > 1e-14 S1: 238
+  #S > 1e-16 S1: 238
+  #S > 1e-20 S1: 238
+  #S > 1e-30 S1: 238
+  #S > 1e-40 S1: 238
+  #S > 1e-60 S1: 238
+  float64 J at the rounded point: log10(S_k/S1) every 10th: 0.0 -1.4 -1.9 -2.4 -2.7 -3.0 -3.2 -3.5 -3.8 -4.0 -4.2 -4.4 -4.6 -4.9 -5.2 -5.5 -5.7 -6.0 -6.3 -6.7 -7.0 -7.4 -8.0 -8.9 -16.3 -16.6 -16.8 -16.9 -17.1 -17.2 -17.4 -17.6 -17.9 -18.3 -18.6 -19.0 -19.2 -21.5
+  float64 largest gaps: 8.4@375(-24.3) 5.6@238(-10.4) 1.5@373(-22.5) 0.9@378(-33.7) 0.8@372(-21.8)
+mode abs: max|r| = 8.74e-61  J built in 0.8 s; row-norm range 7.95e-06 .. 2.79e+01
+  svd (320 bits) 55.8 s
+  n = 379, log10 S1 = 1.9; log10(S_k/S1) every 10th: 0.0 -2.2 -3.0 -3.7 -4.2 -4.7 -5.0 -5.3 -5.7 -5.9 -6.2 -6.4 -6.7 -7.0 -7.2 -7.4 -7.7 -7.9 -8.1 -8.4 -8.6 -9.0 -9.3 -9.9 -65.7 -66.9 -67.7 -68.1 -68.7 -69.1 -69.6 -70.1 -70.7 -71.5 -74.3 -99.0 -99.5 -100.9
+  largest gaps (decades@index, log10(S_index/S1)): 53.7@238(-11.2) 16.5@342(-80.8) 6.5@341(-74.3) 0.8@239(-64.9) 0.7@1(0.0) 0.6@340(-73.7) 0.6@344(-97.8) 0.6@235(-10.3)
+  #S > 1e-8 S1: 173
+  #S > 1e-12 S1: 238
+  #S > 1e-14 S1: 238
+  #S > 1e-16 S1: 238
+  #S > 1e-20 S1: 238
+  #S > 1e-30 S1: 238
+  #S > 1e-40 S1: 238
+  #S > 1e-60 S1: 238
+  float64 J at the rounded point: log10(S_k/S1) every 10th: 0.0 -2.2 -3.0 -3.7 -4.2 -4.7 -5.0 -5.3 -5.7 -5.9 -6.2 -6.4 -6.7 -7.0 -7.2 -7.4 -7.7 -7.9 -8.1 -8.4 -8.6 -9.0 -9.3 -9.9 -16.5 -17.4 -17.8 -18.1 -18.3 -18.5 -18.7 -18.9 -19.3 -19.8 -20.2 -20.5 -20.9 -23.3
+  float64 largest gaps: 8.4@375(-25.6) 5.0@238(-11.2) 1.4@373(-23.9) 1.0@378(-35.3) 0.7@377(-34.6)
+done

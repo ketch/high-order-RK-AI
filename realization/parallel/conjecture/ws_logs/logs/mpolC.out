@@ -1,0 +1,61 @@
+Running as unit: run-r26ae4174bc3d40c8abca0b3c16188f3f.scope; invocation ID: e3a275ec954942608d3270160f2db04e
+== ctlp/sol_p12lin_w44433333333_hybrid_gbs2-4-6-8-10-12_e0.1_q0.001_seed1_k0.txt
+  MultiFloat{Float64, 4} iter  1  max|res| 1.783e-11  2-norm 6.093e-11  lam 1.0e-07
+  MultiFloat{Float64, 4} iter  2  max|res| 1.785e-11  2-norm 6.091e-11  lam 1.0e-08
+  MultiFloat{Float64, 4} iter  3  max|res| 1.787e-11  2-norm 6.089e-11  lam 1.0e-09
+  MultiFloat{Float64, 4} iter  4  max|res| 1.788e-11  2-norm 6.087e-11  lam 1.0e-10
+  MultiFloat{Float64, 4} iter  5  max|res| 1.789e-11  2-norm 6.086e-11  lam 1.0e-11
+  MultiFloat{Float64, 4} iter  6  max|res| 1.789e-11  2-norm 6.085e-11  lam 1.0e-12
+
+[1424469] signal 15: Terminated
+in expression starting at ~/rk_par_conj/mpolish.jl:41
++ at ./float.jl:409 [inlined]
+two_sum at ~/.julia/packages/MultiFloats/tqOFj/src/MultiFloats.jl:320 [inlined]
+mfadd at ~/.julia/packages/MultiFloats/tqOFj/src/mfadd.jl:57 [inlined]
++ at ~/.julia/packages/MultiFloats/tqOFj/src/MultiFloats.jl:1201 [inlined]
+_generic_matmatmul! at /cache/build/linux-amdci7-3/julialang/julia-ci/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:905
+unknown function (ip: 0x79d5c2f815b0)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+generic_matmatmul! at /cache/build/linux-amdci7-3/julialang/julia-ci/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:786
+mul! at /cache/build/linux-amdci7-3/julialang/julia-ci/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:265 [inlined]
+mul! at /cache/build/linux-amdci7-3/julialang/julia-ci/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:239 [inlined]
+mul at /cache/build/linux-amdci7-3/julialang/julia-ci/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:108 [inlined]
+* at /cache/build/linux-amdci7-3/julialang/julia-ci/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:104 [inlined]
+#lmrun#7 at ~/rk_par_conj/mpolish.jl:20
+lmrun at ~/rk_par_conj/mpolish.jl:16
+unknown function (ip: 0x79d5c2f1e1db)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+jl_apply at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia.h:1979 [inlined]
+do_call at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:126
+eval_value at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:223
+eval_stmt_value at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:174 [inlined]
+eval_body at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:617
+jl_interpret_toplevel_thunk at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:775
+jl_toplevel_eval_flex at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:934
+jl_toplevel_eval_flex at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:877
+ijl_toplevel_eval_in at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:985
+eval at ./boot.jl:385 [inlined]
+include_string at ./loading.jl:2162
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+_include at ./loading.jl:2222
+include at ./Base.jl:495
+jfptr_include_46667.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+exec_options at ./client.jl:316
+_start at ./client.jl:550
+jfptr__start_83280.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+jl_apply at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia.h:1979 [inlined]
+true_main at /cache/build/linux-amdci7-3/julialang/julia-ci/src/jlapi.c:596
+jl_repl_entrypoint at /cache/build/linux-amdci7-3/julialang/julia-ci/src/jlapi.c:745
+main at /cache/build/linux-amdci7-3/julialang/julia-ci/cli/loader_exe.c:58
+unknown function (ip: 0x79d5ca42a1c9)
+__libc_start_main at /lib/x86_64-linux-gnu/libc.so.6 (unknown line)
+unknown function (ip: 0x4010b8)
+unknown function (ip: (nil))
+Allocations: 17305797 (Pool: 17291321; Big: 14476); GC: 22

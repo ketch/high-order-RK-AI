@@ -1,0 +1,23 @@
+spec_gbs12 1542174 core 28 2026-12-11T16:38:51+03:00 ~/.juliaup/bin/julia -t1 --project=jlenv spec.jl gbs12 320 out/gbs12
+spec_gbs10 1542177 core 29 2026-12-11T16:38:51+03:00 bash -c ~/.juliaup/bin/julia -t1 --project=jlenv spec.jl gbs10 320 out/gbs10 && K28FILE=k28.txt ~/.juliaup/bin/julia -t1 --project=jlenv spec.jl k28 320 out/k28
+chain29 1554548 core 29 2026-12-11T16:44:27+03:00 ./chain29.sh
+chain28 1555638 core 28 2026-12-11T16:45:07+03:00 ./chain28.sh
+chain29 (1554548, child 1554551) stopped 2026-12-11T16:48:57+03:00: LM without geodesic acceleration too slow; replaced
+chain29 1569499 core 29 2026-12-11T16:52:02+03:00 ./chain29.sh
+chain28 (1555638) stopped 2026-12-11T17:04:48+03:00 while still waiting (no julia started); relaunched with MU0
+chain28 1597159 core 28 2026-12-11T17:04:48+03:00 ./chain28.sh
+chain28 (1597159, child 1598935) stopped 2026-12-11T17:11:59+03:00: damping too conservative for polishing; relaunched with MU0=1e-30 MUDEC=10
+chain28 1606926 core 28 2026-12-11T17:11:59+03:00 ./chain28.sh
+xspec_a 1617915 core 28 2026-12-11T17:18:53+03:00 ~/.juliaup/bin/julia -t1 --project=jlenv xspec.jl 4 out/x2_1e-8_k0.txt.z out/st_1e-8/start_ctl_k0.txt
+chain29 bash (1569499) and chain28 bash (1606926, idle wait) stopped 2026-12-11T17:23:09+03:00 to reorder; cal julia 1569504 left running
+chain28b 1627007 core 28 2026-12-11T17:23:09+03:00 ./chain28b.sh
+chain29b 1627010 core 29 2026-12-11T17:23:09+03:00 ./chain29b.sh
+chain29b bash (1627010) stopped 2026-12-11T18:16:12+03:00 to reorder; calpol julia 1724888 left running
+chain29c 1732056 core 29 2026-12-11T18:16:12+03:00 ./chain29c.sh
+chain29d 1773938 core 29 2026-12-11T18:35:02+03:00 ./chain29d.sh
+chain28b (1627007, child 1627013: Float64x2 LM from the 1e-3 start) stopped 2026-12-11T18:41:28+03:00 after 185+ iterations: trajectory identical to float64 to 4 digits; core reused for the distance scan
+chain28c 1787856 core 28 2026-12-11T18:41:28+03:00 ./chain28c.sh
+chain28c bash (1787856) stopped 2026-12-11T19:07:58+03:00: remaining scan steps (Float64x2 at 1e-4, default-setting float64 at 1e-5/1e-4) dropped; julia 1796623 (Float64x2 at 1e-5) left to finish
+chain29d (1773938, still waiting) stopped 2026-12-11T19:10:49+03:00; its job moved to core 28
+x2note 1845387 core 28 2026-12-11T19:10:49+03:00 ~/.juliaup/bin/julia -t1 --project=jlenv lm.jl xlm ctl 2 out/note_ctlp_q0.001_k0_x.txt 40 out/x2_from_note_ctlp_k0.txt 2400
+chain29e 1849013 core 29 2026-12-11T19:12:38+03:00 ./chain29e.sh

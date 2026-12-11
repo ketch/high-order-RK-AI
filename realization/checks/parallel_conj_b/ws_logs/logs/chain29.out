@@ -1,0 +1,61 @@
+Running as unit: run-rf995d2b9afef4e009e288a7de61dba7f.scope; invocation ID: eb171f195c2c4815bd4ba61aa6883116
+k=0 succ=1 nodecrease it=1223 max|r|=9.34e-12 max|z|=1.35e+00 73 s | Float64x2 LM: maxit after 15 it, max|r| = 9.16e-12
+k=1 succ=1 nodecrease it=2625 max|r|=5.37e-11 max|z|=1.65e+00 148 s | Float64x2 LM: maxit after 15 it, max|r| = 5.28e-11
+k=2 succ=1 nodecrease it=1116 max|r|=2.03e-11 max|z|=1.34e+00 64 s | Float64x2 LM: maxit after 15 it, max|r| = 2.04e-11
+k=3 succ=0 maxit it=3000 max|r|=1.21e-10 max|z|=1.36e+00 170 s
+k=4 succ=1 nodecrease it=377 max|r|=1.43e-12 max|z|=2.02e+00 21 s | Float64x2 LM: maxit after 15 it, max|r| = 2.93e-13
+k=5 succ=0 maxit it=3000 max|r|=4.18e-10 max|z|=5.81e+00 170 s
+k=6 succ=0 nodecrease it=1198 max|r|=1.46e-10 max|z|=1.55e+00 67 s
+k=7 succ=1 nodecrease it=1075 max|r|=1.47e-11 max|z|=1.50e+00 61 s | Float64x2 LM: maxit after 15 it, max|r| = 1.44e-11
+k=8 succ=1 nodecrease it=423 max|r|=9.78e-12 max|z|=1.39e+00 24 s | Float64x2 LM: maxit after 15 it, max|r| = 9.61e-12
+k=9 succ=1 nodecrease it=711 max|r|=1.94e-11 max|z|=2.42e+00 40 s | Float64x2 LM: maxit after 15 it, max|r| = 1.93e-11
+k=10 succ=1 nodecrease it=1426 max|r|=4.36e-11 max|z|=1.36e+00 79 s | Float64x2 LM: maxit after 15 it, max|r| = 4.22e-11
+k=11 succ=1 nodecrease it=746 max|r|=1.32e-11 max|z|=1.44e+00 42 s | Float64x2 LM: maxit after 15 it, max|r| = 1.30e-11
+k=12 succ=0 maxit it=3000 max|r|=1.62e-09 max|z|=1.69e+00 168 s
+k=13 succ=1 nodecrease it=1488 max|r|=8.39e-12 max|z|=1.78e+00 84 s | Float64x2 LM: maxit after 15 it, max|r| = 8.42e-12
+k=14 succ=1 nodecrease it=1910 max|r|=4.42e-11 max|z|=2.53e+00 110 s | Float64x2 LM: maxit after 15 it, max|r| = 4.38e-11
+k=15 succ=0 maxit it=3000 max|r|=2.38e-10 max|z|=1.45e+00 168 s
+k=16 succ=0 maxit it=3000 max|r|=3.82e-10 max|z|=1.28e+00 170 s
+k=17 succ=1 nodecrease it=957 max|r|=7.72e-12 max|z|=1.56e+00 55 s | Float64x2 LM: maxit after 15 it, max|r| = 6.84e-12
+k=18 succ=1 maxit it=3000 max|r|=8.12e-11 max|z|=2.82e+00 175 s | Float64x2 LM: maxit after 15 it, max|r| = 7.89e-11
+k=19 succ=1 nodecrease it=2324 max|r|=4.14e-11 max|z|=1.97e+00 134 s | Float64x2 LM: maxit after 15 it, max|r| = 4.13e-11
+k=20 succ=1 nodecrease it=1109 max|r|=2.76e-11 max|z|=1.38e+00 64 s | Float64x2 LM: maxit after 15 it, max|r| = 2.74e-11
+k=21 succ=0 maxit it=3000 max|r|=4.87e-10 max|z|=1.40e+00 167 s
+k=22 succ=1 nodecrease it=1092 max|r|=6.37e-11 max|z|=1.65e+00 61 s | Float64x2 LM: maxit after 15 it, max|r| = 6.17e-11
+k=23 succ=0 nodecrease it=2149 max|r|=2.76e-10 max|z|=1.55e+00 121 s
+k=24 succ=0 maxit it=3000 max|r|=1.68e-10 max|z|=2.11e+00 168 s
+k=25 succ=1 nodecrease it=1200 max|r|=7.23e-11 max|z|=3.54e+00 68 s | Float64x2 LM: maxit after 15 it, max|r| = 7.18e-11
+k=26 succ=1 nodecrease it=707 max|r|=1.50e-11 max|z|=1.37e+00 39 s | Float64x2 LM: maxit after 15 it, max|r| = 1.25e-11
+k=27 succ=1 nodecrease it=1258 max|r|=2.11e-11 max|z|=1.73e+00 70 s | Float64x2 LM: maxit after 15 it, max|r| = 2.08e-11
+k=28 succ=0 maxit it=3000 max|r|=2.78e-10 max|z|=1.41e+00 170 s
+k=29 succ=0 nodecrease it=2835 max|r|=1.52e-10 max|z|=1.11e+01 160 s
+┌ Warning: Assignment to `z` in soft scope is ambiguous because a global variable by the same name exists: `z` will be treated as a new local. Disambiguate by using `local z` to suppress this warning or `global z` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:84
+┌ Warning: Assignment to `io` in soft scope is ambiguous because a global variable by the same name exists: `io` will be treated as a new local. Disambiguate by using `local io` to suppress this warning or `global io` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:85
+┌ Warning: Assignment to `t0` in soft scope is ambiguous because a global variable by the same name exists: `t0` will be treated as a new local. Disambiguate by using `local t0` to suppress this warning or `global t0` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:87
+┌ Warning: Assignment to `zf` in soft scope is ambiguous because a global variable by the same name exists: `zf` will be treated as a new local. Disambiguate by using `local zf` to suppress this warning or `global zf` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:87
+┌ Warning: Assignment to `it` in soft scope is ambiguous because a global variable by the same name exists: `it` will be treated as a new local. Disambiguate by using `local it` to suppress this warning or `global it` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:87
+┌ Warning: Assignment to `why` in soft scope is ambiguous because a global variable by the same name exists: `why` will be treated as a new local. Disambiguate by using `local why` to suppress this warning or `global why` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:87
+┌ Warning: Assignment to `rmax` in soft scope is ambiguous because a global variable by the same name exists: `rmax` will be treated as a new local. Disambiguate by using `local rmax` to suppress this warning or `global rmax` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:87
+┌ Warning: Assignment to `P` in soft scope is ambiguous because a global variable by the same name exists: `P` will be treated as a new local. Disambiguate by using `local P` to suppress this warning or `global P` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:99
+┌ Warning: Assignment to `z` in soft scope is ambiguous because a global variable by the same name exists: `z` will be treated as a new local. Disambiguate by using `local z` to suppress this warning or `global z` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:104
+┌ Warning: Assignment to `io` in soft scope is ambiguous because a global variable by the same name exists: `io` will be treated as a new local. Disambiguate by using `local io` to suppress this warning or `global io` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:105
+┌ Warning: Assignment to `t0` in soft scope is ambiguous because a global variable by the same name exists: `t0` will be treated as a new local. Disambiguate by using `local t0` to suppress this warning or `global t0` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:106
+┌ Warning: Assignment to `zf` in soft scope is ambiguous because a global variable by the same name exists: `zf` will be treated as a new local. Disambiguate by using `local zf` to suppress this warning or `global zf` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:106
+┌ Warning: Assignment to `it` in soft scope is ambiguous because a global variable by the same name exists: `it` will be treated as a new local. Disambiguate by using `local it` to suppress this warning or `global it` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:106
+┌ Warning: Assignment to `why` in soft scope is ambiguous because a global variable by the same name exists: `why` will be treated as a new local. Disambiguate by using `local why` to suppress this warning or `global why` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:106
+┌ Warning: Assignment to `rmax` in soft scope is ambiguous because a global variable by the same name exists: `rmax` will be treated as a new local. Disambiguate by using `local rmax` to suppress this warning or `global rmax` to assign to the existing global variable.
+└ @ ~/rk_chk_pconj_b/lm.jl:106
