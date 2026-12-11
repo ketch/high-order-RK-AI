@@ -29,6 +29,12 @@ All computation runs on the workstation (user's instruction 2026-12-11: laptop o
    "d_7 = 10 attains the proved bound" and "the first open small case of `../growth_measure/NOTES.md` is answered" hold only for
    tableau ends; in the game the plays give d_7 <= 10 and d_8 <= 13. A valid relaxed game for distinct nodes cannot exceed 10 at
    k = 7 (this uses only the upper bound).
+   [corrected 2026-12-11, checks growth_measure_a/b: the bounds 10 and 12 are not proved for tableau ends either. They were derived from d_5 >= 6, d_6 >= 8, but
+   d_5 >= d_4 + 2 is unproved at k = 4 (`../growth/PROOF.md`, Lemma 2, needs k >= 5; its Section 7 and
+   `../checks/growth/CHECK.md`, Remarks item 3). For tableau ends with distinct nodes the proved bounds are d_4 >= 4, d_5 >= 5,
+   d_6 >= 7, d_7 >= 9, d_8 >= 11 (the general bounds from k = 5 on); for game plays d_4 >= 4 is proved
+   (`../checks/growth_measure_b/CHECK.md`, Section 4a). So d_7 = 10 attains no proved bound, the first open small case is
+   d_5 = 5 or 6, and the gaps at k = 7, 8 between the proved bounds and the plays are 1 and 2 (9 against 10, 11 against 13).]
 5. H1 of growth14 [M]: no violation in 17339 checks and 2642 targeted trials (largest x seen 1, resp. 0); weak evidence.
    The stronger H1' (U_j = 0 once F_(j+2) is exhausted) would give N(4,2) = 30, d_(k+2) >= d_k + 7 for k >= 31 [X, conditional].
    H1' is false [M] (correction at the end, and `NOTES2.md` B).
@@ -44,6 +50,9 @@ form an interval [L, H]. u_j = dim U_j. d_j = number of stages of order < j. The
 Plan: invariants of a state -> sampled transitions -> facets (conjectures) -> relaxed game by dynamic programming
 -> compare with the proved bounds d_k >= 0, 0, 1, 2, 3, 5, 7, 9, 11 (k = 0..8; `../one_more/LEADS.md` [Q]) and, for
 distinct nodes, d_k >= 4, 6, 8 at k = 4, 5, 6 (`../growth_measure/NOTES.md`, Status item 5 [Q]).
+[corrected 2026-12-11, checks growth_measure_a/b: of these only d_4 >= 4 is proved (for tableau ends by lem:opening, for game plays by
+`../checks/growth_measure_b/CHECK.md`, Section 4a); d_5 >= 6 and d_6 >= 8 are not proved (growth by two is proved only from
+k = 5 on). For distinct nodes the proved bounds are therefore d_k >= 0, 0, 1, 2, 4, 5, 7, 9, 11 (k = 0..8), for tableau ends.]
 
 ## 1. Facts used by the engine [P]
 
@@ -100,7 +109,9 @@ excess (largest dim T_x minus the generic one, x in F_q^*) was 0 in 9693, 1 in 1
 
 **Distinct nodes, k = 7: d_7 = 10 is reached over F_31 and over F_211 [M]** (this answers the "first open small case" of
 `../growth_measure/NOTES.md`, Status item 5, modulo the step to characteristic 0, **for ends of tableaux only**: the lower
-bound 10 is proved for tableau ends, not for game plays; in the game this shows d_7 <= 10 [corrected, check A]. An exact play
+bound 10 is proved for tableau ends, not for game plays; in the game this shows d_7 <= 10 [corrected, check A].
+[corrected 2026-12-11, checks growth_measure_a/b: the lower bound 10 is not proved for tableau ends either (the proved bound is 9), and that "first open small case"
+was misplaced: the first open case for distinct nodes is k = 5 (d_5 = 5 or 6). An exact play
 over Q was later built: `../lift_play7/NOTES.md`, FINDINGS 176 [X]). Random play (`sample.py 7 31 rand 3000 25
 s7r2b.npz`, 61434 transitions; workstation, 65 s) found 3 plays with 18 stages and d = (0, 0, 1, 2, 4, 6, 8, 10), all with
 the same pattern (`replay.py s7r2b_best.json 0..2`, every move checked exactly: distinct nodes, nu kills W_x(H), U_7 = 0):
@@ -122,7 +133,9 @@ A1 and `../lift_play7/NOTES.md`). Checker A reproduced the F_211 success and sto
 independently and stored successes over F_31 (7/200), F_211 (1/200) and F_401 (1/200) (0/200 over F_101). So the pattern is
 not an artifact of one prime. A construction over Q was done later (`../lift_play7/NOTES.md` [X]).
 Consequence: for ends of tableaux with distinct nodes the proved bound d_7 >= 10 (from d_6 >= 8 and growth by two) is
-attained by the rules of the game; for game plays only d_7 <= 10 is shown [corrected, check A]. The relaxed game for distinct
+attained by the rules of the game; for game plays only d_7 <= 10 is shown [corrected, check A]. [corrected 2026-12-11, checks growth_measure_a/b: d_7 >= 10
+is not proved for tableau ends either, because d_6 >= 8 rests on d_5 >= 6, which is unproved; the proved bound is d_7 >= 9, so
+the play attains no proved bound. Only the upper bound d_7 <= 10 is shown.] The relaxed game for distinct
 nodes cannot exceed 10 at k = 7 unless it is wrong. Game evidence for the lower bounds [M] (checker A, exhaustive search):
 no distinct-node play has d_4 <= 3 (F_11, F_13) or d_5 <= 5 (F_13); growth by two per degree from k = 6 on is untested in
 the game. Checker B's random search (about 245,000 plays over F_31 and F_101) found no play with d_7 <= 9 [M].
@@ -221,7 +234,8 @@ have the pattern of the d_7 = 10 play (special nodes at stages 10 and 12, levels
 `pattern_play.py` with fresh random choices: 1 of 300 attempts over F_211 and 4 of 300 over F_101 succeed (reproduced and
 stored by checker A; checker B's own redraws: 1/200 over F_101, 2/200 over F_211, all stored and replayed). The beam and
 the generic game give 14; the proved distinct-node bound is 12 (d_6 >= 8 plus two per degree), **for ends of tableaux only**;
-in the game the play gives d_8 <= 13 [corrected, check A]. Other seeds of the batch: 14 (`logs/big8.log`). A play with
+in the game the play gives d_8 <= 13 [corrected, check A]. [corrected 2026-12-11, checks growth_measure_a/b: 12 is not proved (d_6 >= 8 is not); the proved bound for
+tableau ends is d_8 >= 11.] Other seeds of the batch: 14 (`logs/big8.log`). A play with
 d_8 = 13 over Q: `../lift_play7/NOTES.md` [X].
 
 ## 6. Assessment and next steps
@@ -230,6 +244,8 @@ d_8 = 13 over Q: `../lift_play7/NOTES.md` [X].
   d_7 = 10 (Section 2; [M], later [X] in `../lift_play7/NOTES.md`), so no valid relaxed game for distinct nodes can exceed 10
   at k = 7; at k = 8 the gap between the proved 12 and the found 13 remains open. [corrected, check A] The bounds 10 and 12
   are proved for ends of tableaux, not for game plays, so "the proved bound d_7 >= 10 is attained" holds only for tableau ends.
+  [corrected 2026-12-11, checks growth_measure_a/b: the bounds 10 and 12 are not proved for tableau ends either; the proved bounds are 9 and 11, so the gaps
+  to the plays are 1 at k = 7 and 2 at k = 8, and "attained" does not hold.]
 - The local invariants (u, v = dim Delta(U), eps, vv) explain the generic game exactly (C1 and the generic defect rule
   reproduce the beam values 4, 6, 8, 11, 14 at k = 4..8), but the moves that beat the generic game (special nodes;
   functionals that keep defect) occur rarely and are not rationed by any local inequality found; admitting them in a
@@ -267,3 +283,4 @@ d = (..., 10, 13, 16, 20) over F_41 [M].
 **Update (2026-12-11).** A later construction succeeded: `../lift_play7/NOTES.md` (FINDINGS 176) gives exact distinct-node
 plays with d_7 <= 10 and d_8 <= 13 over Q and with d_9 <= 16, d_10 <= 20 over a real quadratic field [X]. So Sections 2 and 5
 are now [X] as upper bounds for the game; the lower bounds remain proved only for tableau ends (see the corrections above).
+[corrected 2026-12-11, checks growth_measure_a/b: and for distinct nodes only d_4 >= 4 improves on the general bounds d_k >= 5, 7, 9, 11 at k = 5..8.]

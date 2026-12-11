@@ -218,7 +218,8 @@ d. **Section 4 / Summary item 3.** "checked independently for seeds 1, 3, 4": co
 ## 7. Scope statement: correct, one small error
 
 Summary item 1 says that d_4, d_5, d_6 >= 4, 6, 8, and hence d_7 >= 10 and d_8 >= 12, are proved for ends of tableaux and not
-for game plays. It says that the play shows only d_7 <= 10 in the game. This matches `checks/relaxed_games_a/CHECK.md` item 5.
+for game plays. [corrected 2026-12-11, checks growth_measure_a/b: only d_4 >= 4 of these is proved, even for tableau ends (d_5 >= d_4 + 2 is unproved at k = 4);
+the proved tableau-end bounds are d_5, d_6, d_7, d_8 >= 5, 7, 9, 11. Summary item 1 of `../../lift_play7/NOTES.md` is corrected.] It says that the play shows only d_7 <= 10 in the game. This matches `checks/relaxed_games_a/CHECK.md` item 5.
 Items 2 and 3 and Section 7 say the same.
 
 I found no statement that claims d_7 = 10, or any lower bound, for game plays.

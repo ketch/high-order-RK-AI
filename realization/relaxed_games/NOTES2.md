@@ -154,7 +154,8 @@ Three tools were tried (distinct nodes, over F_q).
 - `relaxed_budget.py` (the generic game of NOTES.md, Section 3, plus s moves with one extra unit of slack at their top level;
   a planning tool, not a bound): s = 0..4 gives 11, 10, 9, 9, 8 at k = 7; 14, 12, 11, 11, 10 at k = 8; 17, 15, 14, 13, 13 at k = 9;
   20, 18, 16, 15, 15 at k = 10; 23, 21, 19, 18, 17 at k = 11 (`logs/rb.log`). These values are too optimistic: d_7 = 9 is
-  below the proved distinct-node bound 10, and **none of its patterns with s >= 1 could be realized** over F_q (`pattern_play.py`,
+  below the proved distinct-node bound 10 [corrected 2026-12-11, checks growth_measure_a/b: 10 is not proved; the proved
+  bound for tableau ends is 9, so d_7 = 9 is not excluded by a proof], and **none of its patterns with s >= 1 could be realized** over F_q (`pattern_play.py`,
   300 attempts each, k = 7..11; every attempt fails at stage 4 or 5, `logs/pp.log`, `logs/pp11.log`): the generic game's moves
   (exact cut intervals) are not all realizable, so its patterns are not useful templates.
 - Random play with a strong preference for special nodes (`sample.py`, `logs/r9.log`, `r9b.log`, `r10.log`, `r11.log`).
@@ -162,7 +163,7 @@ Three tools were tried (distinct nodes, over F_q).
 Results of the random play with special nodes [M] (each run checked move by move while sampling; the best play of each run in
 `r*_best.json` on the workstation; the k = 10 play replayed exactly, `logs/replay_r10.log`):
 
-| k | runs (plays) | q | best d_k found | generic value (NOTES.md, nosp,gen) | proved distinct-node bound |
+| k | runs (plays) | q | best d_k found | generic value (NOTES.md, nosp,gen) | proved distinct-node bound (see the correction below: 14, 16, 18 are the general tableau-end bounds) |
 |---|---|---|---|---|---|
 | 9 | 9 x 4000 | 37, 31 | 17 | 17 | 14 |
 | 10 | 4 x 2500 | 41 | **20** (one run; the others 22) | 20 | 16 |
@@ -183,6 +184,14 @@ tableaux, not for game plays; in the game only d_k >= k - 1 is shown. So the gap
 plays give upper bounds d_7 <= 10, d_8 <= 13, d_9 <= 16, d_10 <= 20 in the game. Game evidence for the lower bounds [M]
 (checker A, exhaustive search): no distinct-node play has d_4 <= 3 (F_11, F_13) or d_5 <= 5 (F_13). Checker B's random search
 (about 245,000 plays, F_31 and F_101) found no play with d_7 <= 9 [M].
+[corrected 2026-12-11, checks growth_measure_a/b: the bounds 10 and 12 at k = 7, 8 are not proved for tableau ends either. They were derived from d_5 >= 6 and
+d_6 >= 8, and d_5 >= d_4 + 2 is unproved at k = 4 (`../growth/PROOF.md`, Lemma 2, needs k >= 5; its Section 7 and
+`../checks/growth/CHECK.md`, Remarks item 3). For tableau ends with distinct nodes the proved bounds at k = 7, 8 are the
+general d_7 >= 9, d_8 >= 11. At k = 9, 10, 11 the column values 14, 16, 18 still hold for tableau ends (of large enough order),
+but from the general results, independent of distinct nodes: d_9 >= 14 (`../growth9b/NOTES.md`, FINDINGS 153) and growth by two
+from k = 5 on. So the gaps between the proved tableau-end bounds and the plays at k = 7..10 are 1, 2, 2, 4 (9, 11, 14, 16 against
+10, 13, 16, 20), not 0, 1, 2, 4. For game plays only d_4 >= 4 improves on d_k >= k - 1 (`../checks/growth_measure_b/CHECK.md`,
+Section 4a).]
 
 ## Status of earlier statements, and files
 

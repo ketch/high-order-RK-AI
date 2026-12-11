@@ -206,7 +206,8 @@ play is abandoned at its 10th stage of order < 7.
 | target 9 | 101 | 10,764 | 900 s | none |
 
 No play has d_7 <= 9. In every play, the final values satisfy d_4 >= 4, d_5 >= 6 and d_6 >= 8, and every completed
-play has d_7 >= 10, in agreement with the proved distinct-node bounds. The search finds d_7 = 10 about once per 1,000
+play has d_7 >= 10, in agreement with the proved distinct-node bounds [corrected 2026-12-11, checks growth_measure_a/b: d_5 >= 6, d_6 >= 8, d_7 >= 10 are not
+proved for distinct nodes; only d_4 >= 4 is. The search results are consistent with those values but do not rest on a proof]. The search finds d_7 = 10 about once per 1,000
 plays, so it is not blind to near-optimal plays. But it is random and far from exhaustive, so it is only a sanity check.
 
 ## 6. Files

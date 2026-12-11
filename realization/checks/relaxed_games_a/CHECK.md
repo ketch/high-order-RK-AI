@@ -12,7 +12,7 @@ gives d_9 <= 16 [M]. The H1' counterexample is confirmed [M], and the h1p_search
 reproduces its log. Several statements in NOTES2 A1 are stated more strongly than the stored files support (items 4b-4d
 below). The quoted bounds are quoted correctly. But the distinct-node bounds 4, 6, 8 (and 10, 12, ... derived from them)
 come from theorems about tableaux. Neither note shows that they hold in the one-end game, and "d_7 = 10 attains the proved
-bound" depends on that (item 5).
+bound" depends on that (item 5). [corrected 2026-12-11, checks growth_measure_a/b: of the bounds 4, 6, 8 only d_4 >= 4 is proved, even for tableau ends; see item 5.]
 
 ## 1. Facts (F1)-(F8) of NOTES.md Section 1 [P]: hold, with two imprecisions (1e)
 
@@ -193,6 +193,10 @@ e. Steps 3-5 cover only one choice of stages 1-10 (seed 1). The text says so.
   repeated node for d_4 = 3, and d grows by at least 2 per degree").
 - The derived bounds are correct arithmetic from these: 10, 12 (k = 7, 8) in NOTES, and 14, 16, 18 (k = 9, 10, 11) in NOTES2.
   The same holds for the gaps 0, 1, 2, 4 to the found values 10, 13, 16, 20.
+  [corrected 2026-12-11, checks growth_measure_a/b: the source statement is wrong. d_5 >= d_4 + 2 is not proved at k = 4 (`../../growth/PROOF.md`, Lemma 2, needs
+  k >= 5; its Section 7 and `../growth/CHECK.md`, Remarks item 3), so for tableau ends with distinct nodes only d_4 >= 4, d_5 >= 5,
+  d_6 >= 7, d_7 >= 9, d_8 >= 11 are proved; 14, 16, 18 at k = 9..11 hold as general tableau-end bounds (d_9 >= 14, FINDINGS 153,
+  and growth by two). Gaps to the plays at k = 7..10: 1, 2, 2, 4.]
 - The generic and beam values quoted (4, 6, 8, 11, 14, 18 at k = 4..9 from `growth_measure`; 0 0 1 2 4 6 8 11 14 17 20 from
   `logs/reps1.log`) match their sources.
 
@@ -219,7 +223,9 @@ hyperplanes, first nonzero node fixed to 1 by the scaling t -> ct; `logs/run6.lo
 - k = 5, q = 13: no distinct-node play has d_5 <= 5; control: d_5 <= 6 is found. (Over F_7 both runs fail because F_7 has too
   few nonzero nodes, so they say nothing.)
 
-So the game agrees with the quoted bounds d_4 >= 4 and d_5 >= 6 over these fields [M]. That is evidence, not proof. Growth
+So the game agrees with the quoted bounds d_4 >= 4 and d_5 >= 6 over these fields [M]. That is evidence, not proof.
+[corrected 2026-12-11, checks growth_measure_a/b: d_4 >= 4 for game plays is now proved (`../growth_measure_b/CHECK.md`, Section 4a); d_5 >= 6 is not proved for
+game plays or for tableau ends.] Growth
 by 2 per degree at k >= 6, and hence d_7 >= 10, is untested in the game.
 
 A smaller point: NOTES Summary item 3 and Section 3 say that the relaxed value k - 1 is "below the proved bounds from k = 4 on".

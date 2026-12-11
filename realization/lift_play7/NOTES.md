@@ -18,13 +18,21 @@ All computation ran on the workstation (folder `rk_lift7/`, cores 46-49, one sin
    arithmetic by three separate programs (Section 4). The earlier statement was [M] (F_31, F_211).
    **Scope of the matching lower bound** (supervisor's checker, `../checks/relaxed_games_a/CHECK.md`, caveat after its
    item list [Q]): the distinct-node bounds d_4, d_5, d_6 >= 4, 6, 8 and hence d_7 >= 10, d_8 >= 12 are proved for ends of
-   tableaux of order p (they use lem:opening with p >= 8, the weights b and minimality), not for all plays of the game. So
+   tableaux of order p (they use lem:opening with p >= 8, the weights b and minimality), not for all plays of the game.
+   [corrected 2026-12-11, checks growth_measure_a/b: only d_4 >= 4 is proved for distinct nodes. d_5 >= d_4 + 2 is not proved
+   at k = 4 (lem:growth gives one per degree; `../growth/PROOF.md`, Lemma 2, needs k >= 5, and its Section 7 and
+   `../checks/growth/CHECK.md`, Remarks item 3, say the proof does not apply at k = 4). For ends of tableaux with distinct nodes
+   the proved bounds are d_4 >= 4, d_5 >= 5, d_6 >= 7, d_7 >= 9, d_8 >= 11, the general bounds from k = 5 on. For game plays,
+   d_4 >= 4 is proved by checker B of growth_measure (`../checks/growth_measure_b/CHECK.md`, Section 4a).] So
    this play shows d_7 <= 10 in the game; "d_7 = 10 in the game" would need the lower bound for game plays, which is not
    shown (the earlier checker's exhaustive F_q search supports it at k = 4 and k = 5 only, [M]: no distinct-node play with
    d_4 <= 3 over F_11, F_13, none with d_5 <= 5 over F_13). For ends of minimal tableaux with distinct
    nodes the bound 10 is proved [Q]; whether this play is the end of such a tableau is not addressed here.
+   [corrected 2026-12-11, checks growth_measure_a/b: the bound 10 is not proved for tableau ends either; the proved bound is 9,
+   so this play does not attain a proved bound. Its upper bound d_7 <= 10 is unaffected.]
 2. **[X] d_8 <= 13 in the distinct-node game**: a play with 22 stages over Q (`play_best.json`, key `k8`), same checks. The
-   distinct-node bound 12 is proved only for ends of tableaux [Q], as in item 1.
+   distinct-node bound 12 is proved only for ends of tableaux [Q], as in item 1. [corrected 2026-12-11, checks
+   growth_measure_a/b: 12 is not proved; the proved bound for tableau ends is the general d_8 >= 11 (item 1).]
 3. **[X] The k = 10 play of `../relaxed_games/NOTES2.md`, A2, exists over a real quadratic field**: d = (0, 0, 1, 2, 4, 6, 8,
    10, 13, 16, 20), 31 stages, special nodes at stages 10, 12, 14, 17 (rational) and 19, 21 (in K = Q(a), a root of an
    irreducible quadratic with positive discriminant). Dropping its stages that cut only level 10 gives a k = 9 play with
@@ -196,6 +204,9 @@ All in this folder; the programs ran on the workstation in `rk_lift7/` with the 
 
 - An intrinsic description of the codimension-1 condition on the state after stage 10 (C1-type invariants do not see it).
 - Lower bounds in the game itself: d_7 >= 10, d_8 >= 12 are proved for ends of tableaux, not for game plays (Summary item 1).
-- Whether d_8 = 12 is possible for distinct nodes remains open; this work gives only the upper bound 13.
+  [corrected 2026-12-11, checks growth_measure_a/b: they are not proved for ends of tableaux either; proved there are d_7 >= 9,
+  d_8 >= 11 (and d_4 >= 4 for distinct nodes, also for game plays). The first open small case for distinct nodes is d_5 = 5 or 6.]
+- Whether d_8 = 12 is possible for distinct nodes remains open; this work gives only the upper bound 13. [corrected 2026-12-11,
+  checks growth_measure_a/b: so is d_8 = 11, the proved lower bound.]
 - At k = 9, 10 the plays are those found by random search over F_q; whether they are optimal is open (the tableau-end bounds
   are 14, 16 [Q]).
