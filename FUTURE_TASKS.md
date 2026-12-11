@@ -41,6 +41,10 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   Caution (2026-12-11, `realization/checks/relaxed_games_b/CHECK.md`): in the one-end game with reusable nonzero nodes,
   x <= 2 kappa fails for some states ((x, kappa) = (3,1), (4,1) can be killed, always by reusing a node); with distinct nodes
   no violation was found. A proof of H1 must therefore use more than the one-end game with repeated nodes.
+  [Corrected 2026-12-11 after checks `realization/checks/growth14_a/`, `growth14_b/`:] all these violations have kappa = 1,
+  where H1 is growth10 Lemma 5 (proved, checked twice), so they say nothing about kappa >= 2; the free-reuse game lacks valid
+  relations (the reuses violate Lemma M of `realization/h1/`, unchecked). Checker B's stronger closure model ("model+") is
+  the natural setting for a proof; in it x = 2 kappa is reached (b = 3, 4) and no violation was found in about 154,000 spaces [M].
 - **Parallel methods:** P(9) and the depth S_dep(8) were open (2026-12-11: P(9) <= 3 and S_dep(8) = 11 numerically, FINDINGS 179); no structural lower bound on the number of processors
   (`realization/parallel/NOTES.md`; FINDINGS 168, 169).
 
@@ -68,5 +72,7 @@ removed on 2026-12-11.
 | job | where | what happened | why useful |
 |---|---|---|---|
 | msolve `-g 1` on `elim_s7_p7_d1.ms` (7 stages, effective order 7, D(1)) and the control `elim_s6_p6.ms` | `realization/effective_order/lower7/`, workstation `~/rk_eff7/` | OOM-killed at 32 GB after 9 min and at 16 GB after 14 min (2026-12-11) | S_eff(7) >= 8 modulo a prime; the control must not be empty. Reformulate first (Medium item above); a direct rerun would need far more memory |
+| msolve `-g 1` on `elim_s7_p7.ms` (no D(1)) and the linear control `elim_s7_p7_lin.ms` | `realization/effective_order/lower7/`, workstation `~/rk_eff7/` | OOM-killed at 32 GB after 39 min CPU and at 16 GB (exit 143; found by check `realization/checks/eff_lower7_a/`, 2026-12-11) | S_eff(7) >= 8 |
+| msolve `-g 1` on the (5,5) beta-eliminated effective-order system with 5 random slices (positive control) | `realization/checks/eff_lower7_b/`, workstation `~/rk_chk_lower7_b/` | OOM-killed at 8 GB after 88 min (2026-12-11) | shows whether the formulation is feasible at all; reformulate first |
 | msolve `-g 1` on `s7p7d1.ms` (g-form, 7 stages, effective order 7, D(1), 19 g-unknowns) | `realization/effective_order/eff2/`, workstation `~/rk_effective/eff2/gen/eff2/ms/` | OOM-killed at 32 GB after 35 min CPU (2026-12-11 05:48, found by checker `effective_order2_b`); the (6,6) 3-slice control reached 27.9 GB | S_eff(7) >= 8 modulo a prime; needs both controls to finish non-empty first |
 | msolve, unreduced (7,6) RKN system | `realization/rkn/`, workstation `~/rk_rkn/` | killed at 16 GB (2026-12-11) | S_RKN(7) = 7; the 20 reduced systems may make it unnecessary |

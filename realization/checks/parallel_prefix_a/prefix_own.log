@@ -1,0 +1,52 @@
+Part 1: symbolic identities
+  a=0: True (22 identities)
+  a=1: True (21 identities)
+  a=2: True (21 identities)
+  a=3: True (21 identities)
+  a=4: True (21 identities)
+  a=5: True (21 identities)
+  a=6: True (21 identities)
+  a=7: True (21 identities)
+  a=8: True (21 identities)
+  a=9: True (21 identities)
+  a=10: True (21 identities)
+  all identities hold: True
+Part 2: ratios and profiles
+  max over q=4..400 of (L(q)-1)/(q-1): 298/199 < 3/2: True
+  values q=4..12: ['1', '5/4', '6/5', '4/3', '9/7', '11/8', '4/3', '7/5', '15/11']
+  p=7, s=9, max width None: 21 profiles, 3 excluded: [(1, 1, 1, 1, 1, 3), (1, 1, 1, 1, 2, 2), (1, 1, 1, 1, 3, 1)]
+  p=7, s=10, max width 2: 20 profiles, 0 excluded: []
+  p=8, s=11, max width None: 84 profiles, 14 excluded: [(1, 1, 1, 1, 1, 1, 4), (1, 1, 1, 1, 1, 2, 3), (1, 1, 1, 1, 1, 3, 2), (1, 1, 1, 1, 1, 4, 1), (1, 1, 1, 1, 2, 1, 3), (1, 1, 1, 1, 2, 2, 2), (1, 1, 1, 1, 2, 3, 1), (1, 1, 1, 1, 3, 1, 2), (1, 1, 1, 1, 3, 2, 1), (1, 1, 1, 1, 4, 1, 1), (1, 1, 1, 2, 1, 1, 3), (1, 1, 2, 1, 1, 1, 3), (1, 2, 1, 1, 1, 1, 3), (2, 1, 1, 1, 1, 1, 3)]
+  p=8, s=11, max width 2: 35 profiles, 1 excluded: [(1, 1, 1, 1, 2, 2, 2)]
+  p=8, s=11: 'Corollary 3' <=> 'n5+n6+n7<=5, n6+n7<=4, n7<=2' on all profiles: True []
+Part 3: Lemma 1 and Corollary 3 on the stored tableaux
+  s10_p7_d7_w112122_k292.txt: depth 7, s_m=[1, 2, 3, 5, 6, 8, 10], max|bA^a| outside I_m 0.0, max rel. defect of 247 weighted conditions 7.83e-74, s_m >= L(m+1): True
+  s10_p7_d7_w112212_k180.txt: depth 7, s_m=[1, 2, 3, 5, 7, 8, 10], max|bA^a| outside I_m 0.0, max rel. defect of 247 weighted conditions 5.08e-76, s_m >= L(m+1): True
+  s10_p7_d7_w112221_k269.txt: depth 7, s_m=[1, 2, 3, 5, 7, 9, 10], max|bA^a| outside I_m 0.0, max rel. defect of 247 weighted conditions 3.13e-76, s_m >= L(m+1): True
+  s10_p7_d7_w121221_k239.txt: depth 7, s_m=[1, 2, 4, 5, 7, 9, 10], max|bA^a| outside I_m 0.0, max rel. defect of 247 weighted conditions 4.78e-75, s_m >= L(m+1): True
+  s10_p7_d7_w122121_k117.txt: depth 7, s_m=[1, 2, 4, 6, 7, 9, 10], max|bA^a| outside I_m 0.0, max rel. defect of 247 weighted conditions 1.88e-75, s_m >= L(m+1): True
+  s11_p8_d8_w1112131_k104.txt: depth 8, s_m=[1, 2, 3, 4, 6, 7, 10, 11], max|bA^a| outside I_m 0.0, max rel. defect of 502 weighted conditions 4.77e-76, s_m >= L(m+1): True
+  s11_p8_d8_w1112131_k42.txt: depth 8, s_m=[1, 2, 3, 4, 6, 7, 10, 11], max|bA^a| outside I_m 0.0, max rel. defect of 502 weighted conditions 1.5e-75, s_m >= L(m+1): True
+  s11_p8_d8_w2111131_k8.txt: depth 8, s_m=[1, 3, 4, 5, 6, 7, 10, 11], max|bA^a| outside I_m 0.0, max rel. defect of 502 weighted conditions 3.58e-75, s_m >= L(m+1): True
+  s11_p8lin_d8_w2112121_k42.txt: depth 8, s_m=[1, 3, 4, 5, 7, 8, 10, 11], max|bA^a| outside I_m 0.0, max rel. defect of 502 weighted conditions 8.0e-76, s_m >= L(m+1): True
+  s11_p8lin_d8_w2122111_k51.txt: depth 8, s_m=[1, 3, 4, 6, 8, 9, 10, 11], max|bA^a| outside I_m 0.0, max rel. defect of 502 weighted conditions 4.78e-75, s_m >= L(m+1): True
+  s12_p8_d8_w1122221_k27.txt: depth 8, s_m=[1, 2, 3, 5, 7, 9, 11, 12], max|bA^a| outside I_m 0.0, max rel. defect of 502 weighted conditions 2.45e-75, s_m >= L(m+1): True
+  s12_p8_d8_w2112221_k47.txt: depth 8, s_m=[1, 3, 4, 5, 7, 9, 11, 12], max|bA^a| outside I_m 0.0, max rel. defect of 502 weighted conditions 3.92e-76, s_m >= L(m+1): True
+  s12_p8_d8_w2122121_k85.txt: depth 8, s_m=[1, 3, 4, 6, 8, 9, 11, 12], max|bA^a| outside I_m 0.0, max rel. defect of 502 weighted conditions 4.82e-76, s_m >= L(m+1): True
+  s12_p8_d8_w2122211_k7.txt: depth 8, s_m=[1, 3, 4, 6, 8, 10, 11, 12], max|bA^a| outside I_m 0.0, max rel. defect of 502 weighted conditions 2.1e-76, s_m >= L(m+1): True
+  s13_p7_d7_w222222_k110.txt: depth 7, s_m=[1, 3, 5, 7, 9, 11, 13], max|bA^a| outside I_m 0.0, max rel. defect of 247 weighted conditions 1.09e-76, s_m >= L(m+1): True
+  s13_p8_d8_w1222221_k7.txt: depth 8, s_m=[1, 2, 4, 6, 8, 10, 12, 13], max|bA^a| outside I_m 0.0, max rel. defect of 502 weighted conditions 4.18e-75, s_m >= L(m+1): True
+  s15_p8_d8_w2222222_k29.txt: depth 8, s_m=[1, 3, 5, 7, 9, 11, 13, 15], max|bA^a| outside I_m 0.0, max rel. defect of 502 weighted conditions 2.1e-76, s_m >= L(m+1): True
+  s19_p9lin_d10_w222222222_k38.txt: depth 10 != order 9; Lemma 1 not applicable (skipped)
+  s19_p9lin_d10_w222222222_k53.txt: depth 10 != order 9; Lemma 1 not applicable (skipped)
+  s24_p9_d9_merged_k135.txt: depth 9, s_m=[1, 3, 6, 9, 12, 15, 18, 21, 24], max|bA^a| outside I_m 0.0, max rel. defect of 1013 weighted conditions 3.23e-60, s_m >= L(m+1): True
+  s25_p9_d9_w33333333_k120.txt: depth 9, s_m=[1, 4, 7, 10, 13, 16, 19, 22, 25], max|bA^a| outside I_m 0.0, max rel. defect of 1013 weighted conditions 3.79e-59, s_m >= L(m+1): True
+  s25_p9_d9_w33333333_k135.txt: depth 9, s_m=[1, 4, 7, 10, 13, 16, 19, 22, 25], max|bA^a| outside I_m 0.0, max rel. defect of 1013 weighted conditions 3.23e-60, s_m >= L(m+1): True
+  s6_p5_d5_w1112_k37.txt: depth 5, s_m=[1, 2, 3, 4, 6], max|bA^a| outside I_m 0.0, max rel. defect of 57 weighted conditions 1.95e-77, s_m >= L(m+1): True
+  s6_p5_d5_w1211_k56.txt: depth 5, s_m=[1, 2, 4, 5, 6], max|bA^a| outside I_m 0.0, max rel. defect of 57 weighted conditions 1.99e-77, s_m >= L(m+1): True
+  s7_p6_d6_w11121_k31.txt: depth 6, s_m=[1, 2, 3, 4, 6, 7], max|bA^a| outside I_m 0.0, max rel. defect of 120 weighted conditions 1.0e-76, s_m >= L(m+1): True
+  s7_p6_d6_w21111_k5.txt: depth 6, s_m=[1, 3, 4, 5, 6, 7], max|bA^a| outside I_m 0.0, max rel. defect of 120 weighted conditions 1.85e-76, s_m >= L(m+1): True
+  s9_p7_d7_w112121_k291.txt: depth 7, s_m=[1, 2, 3, 5, 6, 8, 9], max|bA^a| outside I_m 0.0, max rel. defect of 247 weighted conditions 2.56e-75, s_m >= L(m+1): True
+  s9_p7_d7_w112121_k359.txt: depth 7, s_m=[1, 2, 3, 5, 6, 8, 9], max|bA^a| outside I_m 0.0, max rel. defect of 247 weighted conditions 4.77e-75, s_m >= L(m+1): True
+  s9_p7_d7_w112121_k457.txt: depth 7, s_m=[1, 2, 3, 5, 6, 8, 9], max|bA^a| outside I_m 0.0, max rel. defect of 247 weighted conditions 3.46e-75, s_m >= L(m+1): True
+  s9_p7_d7_w211121_k68.txt: depth 7, s_m=[1, 3, 4, 5, 6, 8, 9], max|bA^a| outside I_m 0.0, max rel. defect of 247 weighted conditions 7.49e-76, s_m >= L(m+1): True
