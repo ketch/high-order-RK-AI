@@ -1,0 +1,20 @@
+Running as unit: run-r31aefcec69d24a879550b16e2558b009.scope; invocation ID: fe970b34154c486e8688f931b7163ee6
+== replay k=7
+  special node -2/23 for m=2 H=3
+  special node 558/583 for m=1 H=6
+  extension: K = Q[x]/(256483885003*x^3 + 33271160180*x^2 + (-382165844)*x + (-55246464)), special node x, for m=2 H=6
+k 7 stages 17 (mod P: 17) over Q: dimE 17 admissible True Aeta=Ceta True orders [7, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 7, 7, 7, 7, 7] max bits in A -1 time 0.4s
+== replay k=8
+  special node -2/23 for m=2 H=3
+  special node 558/583 for m=1 H=6
+  extension: K = Q[x]/(83189987195*x^3 + 10823601004*x^2 + (-117365068)*x + (-17762256)), special node x, for m=2 H=6
+k 8 stages 21 (mod P: 21) over Q: dimE 21 admissible True Aeta=Ceta True orders [8, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8] max bits in A -1 time 1.3s
+== replay k=9
+  special node -2/23 for m=2 H=3
+  special node 558/583 for m=1 H=6
+  extension: K = Q[x]/(83189987195*x^3 + 10823601004*x^2 + (-117365068)*x + (-17762256)), special node x, for m=2 H=6
+move ['chain', 2029675760, 1, 9, 0, 'spec']: no special node found; gcd polynomial None
+== replay k=10
+  special node 18/5 for m=2 H=3
+  extension: K = Q[x]/(2919316909444126*x^3 + (-17439394846369129)*x^2 + 26421046098651660*x + (-13459569781721184)), special node x, for m=2 H=6
+move ['chain', 616112150, 1, 9, 0, 'spec']: no special node found; gcd polynomial None

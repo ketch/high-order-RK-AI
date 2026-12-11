@@ -1,0 +1,40 @@
+658306 core=18 log=logs/b4.log cmd=search.py 4 20 1 1.0 1,2,3 -1 2 1 1 started=2026-12-11T04:43:51
+658309 core=19 log=logs/b5.log cmd=search.py 5 20 1 1.0 1,2,3 -1 2 1 1 started=2026-12-11T04:43:51
+658312 core=20 log=logs/b6.log cmd=search.py 6 20 1 1.0 1,2,3 -1 2 1 1 started=2026-12-11T04:43:51
+659116 core=18 log=logs/s7_B20.log cmd=search.py 7 20 1 1.0 1,2,3 -1 2 1 1 res/s7_B20.json started=2026-12-11T04:44:12
+659119 core=19 log=logs/s8_B20.log cmd=search.py 8 20 1 1.0 1,2,3 -1 2 1 1 res/s8_B20.json started=2026-12-11T04:44:12
+659122 core=20 log=logs/s9_B20.log cmd=search.py 9 20 1 1.0 1,2,3 -1 2 1 1 res/s9_B20.json started=2026-12-11T04:44:12
+659125 core=31 log=logs/s10_B20.log cmd=search.py 10 20 1 1.0 1,2,3 -1 2 1 1 res/s10_B20.json started=2026-12-11T04:44:12
+659128 core=32 log=logs/s11_B20.log cmd=search.py 11 20 1 1.0 1,2,3 -1 2 1 1 res/s11_B20.json started=2026-12-11T04:44:12
+659131 core=33 log=logs/s12_B20.log cmd=search.py 12 20 1 1.0 1,2,3 -1 2 1 1 res/s12_B20.json started=2026-12-11T04:44:12
+661747 core=18 log=logs/s14_B20.log cmd=search.py 14 20 1 1.0 1,2,3 -1 2 1 1 res/s14_B20.json started=2026-12-11T04:46:05
+661750 core=19 log=logs/s16_B20.log cmd=search.py 16 20 1 1.0 1,2,3 -1 2 1 1 res/s16_B20.json started=2026-12-11T04:46:05
+661753 core=20 log=logs/s18_B20.log cmd=search.py 18 20 1 1.0 1,2,3 -1 2 1 1 res/s18_B20.json started=2026-12-11T04:46:05
+661756 core=31 log=logs/s20_B20.log cmd=search.py 20 20 1 1.0 1,2,3 -1 2 1 1 res/s20_B20.json started=2026-12-11T04:46:05
+661759 core=32 log=logs/s24_B20.log cmd=search.py 24 20 1 1.0 1,2,3 -1 2 1 1 res/s24_B20.json started=2026-12-11T04:46:05
+664209 core=33 log=logs/lift_small.log cmd=/bin/bash lift_small.sh started=2026-12-11T04:47:50
+664369 core=33 log=logs/lift_small.log cmd=/bin/bash lift_small.sh started=2026-12-11T04:47:58
+664718 core=33 log=logs/lift_small.log cmd=/bin/bash lift_small.sh started=2026-12-11T04:48:05
+665896 core=33 log=logs/lift_rat.log cmd=/bin/bash lift_rat.sh 4 5 6 7 8 9 10 11 12 started=2026-12-11T04:49:05
+669733 core=18 log=logs/seed12.log cmd=~/rk_gamesearch/venv/bin/python seeded.py 12 20 1 15,25,35,42 1 res/seed12.json started=2026-12-11T04:51:12
+669736 core=19 log=logs/seed20.log cmd=~/rk_gamesearch/venv/bin/python seeded.py 20 20 1 40,60,75,88 1 res/seed20.json started=2026-12-11T04:51:12
+673422 core=33 log=logs/q33.log cmd=/bin/bash -c while kill -0 665896 2>/dev/null; do sleep 20; done; bash rat_wide.sh started=2026-12-11T04:52:26
+674719 core=18 log=logs/policy1.log cmd=~/rk_gamesearch/venv/bin/python policy.py 8,10,12 16,20,24 30 4 1 res/policy1.json started=2026-12-11T04:52:49
+674722 core=20 log=logs/wide.log cmd=/bin/bash -c for k in 11 12 13 14; do venv/bin/python search.py $k 60 2 1.0 1,2,3 -1 2 1 1 res/w${k}_B60.json | grep -v found; done started=2026-12-11T04:52:49
+678326 core=33 log=logs/lift_nf.log cmd=/bin/bash -c while kill -0 673422 2>/dev/null; do sleep 20; done; bash lift_nf.sh started=2026-12-11T04:54:19
+685667 core=31 log=logs/mac20.log cmd=~/rk_gamesearch/venv/bin/python search.py 20 20 1 1.0 1,2,3 -1 2 1 1 res/mac20.json started=2026-12-11T04:58:15
+686902 core=18 log=logs/t16.log cmd=~/rk_gamesearch/venv/bin/python search.py 16 60 3 1.0 1,2,3 -1 2 1 1 res/t16.json started=2026-12-11T04:58:54
+700650 core=19 log=logs/t13.log cmd=~/rk_gamesearch/venv/bin/python search.py 13 60 4 1.0 1,2,3 -1 2 1 1 res/t13.json started=2026-12-11T05:07:53
+700653 core=20 log=logs/s29_B20.log cmd=~/rk_gamesearch/venv/bin/python search.py 29 20 1 1.0 1,2,3 -1 2 1 1 res/s29_B20.json started=2026-12-11T05:07:53
+678326 stopped (queued lift_nf waiter) 2026-12-11T05:09:27
+703205 core=18 log=logs/lift_nf.log cmd=/bin/bash lift_nf.sh started=2026-12-11T05:09:27
+707772 core=18 log=logs/mac24.log cmd=~/rk_gamesearch/venv/bin/python search.py 24 20 1 1.0 1,2,3 -1 2 1 1 res/mac24.json started=2026-12-11T05:11:45
+707776 core=19 log=logs/mac29.log cmd=~/rk_gamesearch/venv/bin/python search.py 29 20 1 1.0 1,2,3 -1 2 1 1 res/mac29.json started=2026-12-11T05:11:45
+707779 core=31 log=logs/mac16.log cmd=~/rk_gamesearch/venv/bin/python search.py 16 20 1 1.0 1,2,3 -1 2 1 1 res/mac16.json started=2026-12-11T05:11:45
+716306 core=31 log=logs/mac_seq.log cmd=/bin/bash -c for k in 12 14 18; do venv/bin/python search.py $k 20 1 1.0 1,2,3 -1 2 1 1 res/mac$k.json | grep -v found; done started=2026-12-11T05:16:12
+717535 core=31 log=logs/mac_seq.log cmd=/bin/bash -c for k in 12 14 18; do venv/bin/python search.py $k 20 1 1.0 1,2,3 -1 2 1 1 res/mac$k.json | grep -v found; done started=2026-12-11T05:16:53
+717830 core=31 log=logs/mac_seq.log cmd=/bin/bash -c for k in 12 14 18; do venv/bin/python search.py $k 20 1 1.0 1,2,3 -1 2 1 1 res/mac$k.json | grep -v found; done started=2026-12-11T05:17:03
+717535 stopped (duplicate launch) 2026-12-11T05:17:57
+717830 stopped (duplicate launch) 2026-12-11T05:17:57
+673422 (group) stopped by agent: no longer useful (rational-mode replay k=12 / rat_wide superseded by number-field lifts) 2026-12-11T07:01:29
+665896 (group) stopped by agent: no longer useful (rational-mode replay k=12 / rat_wide superseded by number-field lifts) 2026-12-11T07:01:29

@@ -1,0 +1,29 @@
+modP s7, A[16][3]+1, node re-solved: Aeta True adm [True, True, True, True, True, True, True, False] dimE [1, 2, 4, 7, 9, 12, 15, 17]
+modP s7, A[6][2]+5, node re-solved: Aeta True adm [True, True, True, True, True, False, False, False] dimE [1, 2, 4, 8, 16, 17, 17, 17]
+Q q6, A[13][2]+1, node re-solved: Aeta True adm [True, True, True, True, True, True, False] dimE [1, 2, 4, 7, 9, 12, 14]
+s7 checked at k = 8: Aeta True adm [True, True, True, True, True, True, True, True, False] dimE [1, 2, 4, 6, 8, 11, 14, 17, 17]
+qnf7.json g = [-55246464, -382165844, 33271160180, 256483885003] factor: (1, [(256483885003*x^3 + 33271160180*x^2 + (-382165844)*x + (-55246464), 1)]) disc>0: True roots: ['[-0.128241683 +/- 8.25e-10] + [+/- 6.44e-10]j', '[-0.041729327 +/- 2.47e-10] + [+/- 2.04e-10]j', '[0.040250735 +/- 2.94e-10] + [+/- 1.28e-10]j']
+qnf8.json g = [-17762256, -117365068, 10823601004, 83189987195] factor: (1, [(83189987195*x^3 + 10823601004*x^2 + (-117365068)*x + (-17762256), 1)]) disc>0: True roots: ['[-0.12810997 +/- 2.43e-9] + [+/- 8.97e-10]j', '[-0.041835344 +/- 3.58e-10] + [+/- 2.30e-10]j', '[0.039838299 +/- 4.15e-10] + [+/- 1.43e-10]j']
+eta zeros mac12.json n = 40 zero positions: []
+eta zeros mac14.json n = 50 zero positions: []
+eta zeros mac16.json n = 61 zero positions: []
+eta zeros mac18.json n = 73 zero positions: []
+eta zeros mac20.json n = 87 zero positions: []
+eta zeros mac24.json n = 114 zero positions: []
+eta zeros q4.json n = 8 zero positions: []
+eta zeros q5.json n = 11 zero positions: [7]
+eta zeros q6.json n = 14 zero positions: []
+eta zeros qnf7.json n = 17 zero positions: []
+eta zeros qnf7_test.json n = 17 zero positions: []
+eta zeros qnf8.json n = 21 zero positions: []
+Traceback (most recent call last):
+  File "~/rk_chk_game_b/controls.py", line 58, in <module>
+    z = [i for i, e in enumerate(d['eta']) if all(v == 0 for v in parse_elem(e, 3))]
+                                                                  ^^^^^^^^^^^^^^^^
+  File "~/rk_chk_game_b/verify_b.py", line 46, in parse_elem
+    c = Fraction(m.group(1)) if m.group(1) is not None else Fraction(1)
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/fractions.py", line 241, in __new__
+    numerator = int(m.group('num') or '0')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 6230 digits; use sys.set_int_max_str_digits() to increase the limit

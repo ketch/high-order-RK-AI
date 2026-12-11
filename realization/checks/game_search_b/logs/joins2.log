@@ -1,0 +1,33 @@
+first system scaled by h1 = 1/c1[1]; z1[1] != 0: True
+first data/w13_B60.json e = 13 n1 = 46 | second data/mac20.json e' = 20 n2 = 87 | order 35 stages 133
+common nodes of the two parts: 1
+second system, reflected rows consistent up to level 20 : True dim = 87
+Traceback (most recent call last):
+  File "~/rk_chk_game_b/join_b.py", line 277, in <module>
+    main()
+  File "~/rk_chk_game_b/join_b.py", line 190, in main
+    assert YC[i][j] == 0, 'common node with nonzero coupling: no diagonalization'
+           ^^^^^^^^^^^^^
+AssertionError: common node with nonzero coupling: no diagonalization
+first system scaled by h1 = 1/c1[1]; z1[1] != 0: True
+first data/mac18.json e = 18 n1 = 73 | second data/mac20.json e' = 20 n2 = 87 | order 40 stages 160
+common nodes of the two parts: 1
+second system, reflected rows consistent up to level 20 : True dim = 87
+Traceback (most recent call last):
+  File "~/rk_chk_game_b/join_b.py", line 277, in <module>
+    main()
+  File "~/rk_chk_game_b/join_b.py", line 190, in main
+    assert YC[i][j] == 0, 'common node with nonzero coupling: no diagonalization'
+           ^^^^^^^^^^^^^
+AssertionError: common node with nonzero coupling: no diagonalization
+first system scaled by h1 = 1/c1[1]; z1[1] != 0: True
+first data/mac20.json e = 20 n1 = 87 | second data/mac20.json e' = 20 n2 = 87 | order 42 stages 174
+common nodes of the two parts: 1
+second system, reflected rows consistent up to level 20 : True dim = 87
+Traceback (most recent call last):
+  File "~/rk_chk_game_b/join_b.py", line 277, in <module>
+    main()
+  File "~/rk_chk_game_b/join_b.py", line 190, in main
+    assert YC[i][j] == 0, 'common node with nonzero coupling: no diagonalization'
+           ^^^^^^^^^^^^^
+AssertionError: common node with nonzero coupling: no diagonalization

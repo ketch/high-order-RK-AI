@@ -1,0 +1,37 @@
+Running as unit: run-rc3d4ee7656bc46e7aef63951d505cbc3.scope; invocation ID: 6e50c96feb9248b2827b42a3d9f07fa2
+  found 8 stages at depth 7 (0.2s)
+k 4 stages 8 d_k 3 repeated 3 verify dimE 8 admissible True Aeta=Ceta True time 0.2s args ['4', '20', '1', '1.0', '1,2,3', '-1', '2', '1', '1']
+d [0, 0, 1, 2, 3]
+orders [4, 1, 2, 3, 4, 4, 4, 4]
+moves [(2041105180, 1, 1, 0, 'fresh'), (2041105180, 1, 2, 2, 'rep'), (1934726781, 2, 3, 0, 'spec'), (501337949, 1, 4, 0, 'fresh'), (2041105180, 1, 4, 4, 'rep'), (1368811661, 1, 4, 0, 'fresh')]
+  found 11 stages at depth 10 (0.7s)
+k 5 stages 11 d_k 5 repeated 3 verify dimE 11 admissible True Aeta=Ceta True time 0.7s args ['5', '20', '1', '1.0', '1,2,3', '-1', '2', '1', '1']
+d [0, 0, 1, 2, 3, 5]
+orders [5, 1, 2, 3, 4, 4, 5, 5, 5, 5, 5]
+moves [(2041105180, 1, 1, 1, 'fresh'), (2041105180, 1, 2, 0, 'rep'), (1934726781, 2, 3, 0, 'spec'), (675301950, 1, 4, 0, 'fresh'), (675301950, 1, 5, 0, 'rep'), (297876927, 1, 5, 5, 'fresh'), (270100483, 1, 4, 4, 'fresh'), (171108773, 1, 5, 5, 'fresh'), (1553360386, 1, 5, 0, 'fresh')]
+  found 14 stages at depth 13 (1.6s)
+k 6 stages 14 d_k 7 repeated 5 verify dimE 14 admissible True Aeta=Ceta True time 1.7s args ['6', '20', '1', '1.0', '1,2,3', '-1', '2', '1', '1']
+d [0, 0, 1, 2, 3, 5, 7]
+orders [6, 1, 2, 3, 4, 4, 5, 5, 6, 6, 6, 6, 6, 6]
+moves [(1621709823, 1, 1, 0, 'fresh'), (1621709823, 1, 2, 2, 'rep'), (1095936067, 2, 3, 0, 'spec'), (129765416, 1, 4, 0, 'fresh'), (129765416, 1, 5, 0, 'rep'), (1621709823, 1, 5, 5, 'rep'), (1795460600, 1, 6, 0, 'fresh'), (1641222805, 1, 6, 0, 'fresh'), (772328008, 1, 6, 6, 'fresh'), (1641222805, 1, 6, 0, 'rep'), (1012260443, 1, 6, 0, 'fresh'), (2053493861, 1, 6, 0, 'fresh')]
+== replay k=4
+  special node 18/5 (gcd poly degree 3) for m=2 H=3
+k 4 stages 8 (mod P: 8) over Q: dimE 8 admissible True Aeta=Ceta True orders [4, 1, 2, 3, 4, 4, 4, 4] max bits in A 25 time 0.0s
+== replay k=5
+  special node 18/5 (gcd poly degree 3) for m=2 H=3
+k 5 stages 11 (mod P: 11) over Q: dimE 11 admissible True Aeta=Ceta True orders [5, 1, 2, 3, 4, 4, 5, 5, 5, 5, 5] max bits in A 63 time 0.0s
+== replay k=6
+  special node 18/5 (gcd poly degree 3) for m=2 H=3
+k 6 stages 14 (mod P: 14) over Q: dimE 14 admissible True Aeta=Ceta True orders [6, 1, 2, 3, 4, 4, 5, 5, 6, 6, 6, 6, 6, 6] max bits in A 85 time 0.0s
+== replay k=7
+  special node -2/23 (gcd poly degree 3) for m=2 H=3
+  special node 558/583 (gcd poly degree 3) for m=1 H=6
+move ['chain', 930053708, 2, 6, 0, 'spec']: no rational special node; gcd polynomial degree 5 [1, 3]
+== replay k=8
+  special node -2/23 (gcd poly degree 3) for m=2 H=3
+  special node 558/583 (gcd poly degree 3) for m=1 H=6
+move ['chain', 1377890761, 2, 6, 0, 'spec']: no rational special node; gcd polynomial degree 5 [1, 3]
+== replay k=9
+  special node -2/23 (gcd poly degree 3) for m=2 H=3
+  special node 558/583 (gcd poly degree 3) for m=1 H=6
+move ['chain', 293064263, 2, 6, 0, 'spec']: no rational special node; gcd polynomial degree 5 [1, 3]

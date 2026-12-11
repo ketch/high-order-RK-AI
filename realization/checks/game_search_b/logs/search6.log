@@ -1,0 +1,87 @@
+=== k = 4
+stages 1: 1 states, best sum u = 10, 0s
+stages 2: 1 states, best sum u = 9, 0s
+stages 3: 1 states, best sum u = 8, 0s
+stages 4: 1 states, best sum u = 6, 0s
+stages 5: 3 states, best sum u = 4, 0s
+stages 6: 5 states, best sum u = 2, 0s
+stages 7: 6 states, best sum u = 1, 0s
+stages 8: 6 states, best sum u = 0, 0s
+RESULT k = 4: 8 stages, orders [4, 1, 2, 3, 4, 4, 4, 4]
+moves: [('start',), ('chain', 1753285899, 2, 1, 'fresh'), ('chain', 1359088219, 2, 3, 'spec'), ('chain', 1108475182, 1, 3, 'fresh'), ('chain', 1155109783, 1, 4, 'fresh'), ('chain', 998768795, 1, 4, 'fresh')]
+=== k = 5
+stages 1: 1 states, best sum u = 15, 0s
+stages 2: 1 states, best sum u = 14, 0s
+stages 3: 1 states, best sum u = 13, 0s
+stages 4: 1 states, best sum u = 11, 0s
+stages 5: 3 states, best sum u = 9, 0s
+stages 6: 5 states, best sum u = 7, 0s
+stages 7: 8 states, best sum u = 5, 0s
+stages 8: 11 states, best sum u = 3, 0s
+stages 9: 16 states, best sum u = 2, 0s
+stages 10: 19 states, best sum u = 1, 0s
+stages 11: 18 states, best sum u = 0, 1s
+RESULT k = 5: 11 stages, orders [5, 1, 2, 3, 4, 4, 5, 5, 5, 5, 5]
+moves: [('start',), ('chain', 1511878184, 2, 1, 'fresh'), ('chain', 876272789, 2, 3, 'spec'), ('chain', 89729710, 2, 4, 'fresh'), ('chain', 1119595922, 1, 4, 'fresh'), ('chain', 1577905485, 1, 5, 'fresh'), ('chain', 437278657, 1, 5, 'fresh'), ('chain', 67513885, 1, 5, 'fresh')]
+=== k = 6
+stages 1: 1 states, best sum u = 21, 0s
+stages 2: 1 states, best sum u = 20, 0s
+stages 3: 1 states, best sum u = 19, 0s
+stages 4: 1 states, best sum u = 17, 0s
+stages 5: 3 states, best sum u = 15, 0s
+stages 6: 5 states, best sum u = 13, 0s
+stages 7: 8 states, best sum u = 11, 0s
+stages 8: 11 states, best sum u = 9, 0s
+stages 9: 18 states, best sum u = 7, 1s
+stages 10: 26 states, best sum u = 5, 1s
+stages 11: 34 states, best sum u = 3, 1s
+stages 12: 33 states, best sum u = 2, 2s
+stages 13: 28 states, best sum u = 1, 2s
+stages 14: 23 states, best sum u = 0, 2s
+RESULT k = 6: 14 stages, orders [6, 1, 2, 3, 4, 4, 5, 5, 6, 6, 6, 6, 6, 6]
+moves: [('start',), ('chain', 445848995, 2, 1, 'fresh'), ('chain', 891697990, 2, 3, 'spec'), ('chain', 844045688, 2, 4, 'fresh'), ('chain', 959613658, 2, 5, 'fresh'), ('chain', 314372390, 1, 6, 'fresh'), ('chain', 2112478146, 1, 5, 'fresh'), ('chain', 1837985953, 1, 6, 'fresh'), ('chain', 1322096290, 1, 6, 'fresh'), ('chain', 897412826, 1, 6, 'fresh')]
+=== k = 7
+stages 1: 1 states, best sum u = 28, 0s
+stages 2: 1 states, best sum u = 27, 0s
+stages 3: 1 states, best sum u = 26, 0s
+stages 4: 1 states, best sum u = 24, 0s
+stages 5: 3 states, best sum u = 22, 0s
+stages 6: 5 states, best sum u = 20, 0s
+stages 7: 8 states, best sum u = 18, 0s
+stages 8: 11 states, best sum u = 16, 0s
+stages 9: 18 states, best sum u = 14, 1s
+stages 10: 25 states, best sum u = 12, 1s
+stages 11: 33 states, best sum u = 9, 2s
+stages 12: 39 states, best sum u = 7, 3s
+stages 13: 42 states, best sum u = 5, 3s
+stages 14: 38 states, best sum u = 3, 4s
+stages 15: 33 states, best sum u = 2, 5s
+stages 16: 26 states, best sum u = 1, 5s
+stages 17: 23 states, best sum u = 0, 5s
+RESULT k = 7: 17 stages, orders [7, 1, 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 7, 7, 7, 7, 7]
+moves: [('start',), ('chain', 484752729, 2, 1, 'fresh'), ('chain', 969505458, 2, 3, 'spec'), ('chain', 1455337143, 2, 4, 'fresh'), ('chain', 636126093, 2, 5, 'fresh'), ('chain', 2035683458, 2, 6, 'spec'), ('chain', 876515662, 1, 7, 'spec'), ('chain', 1853678013, 1, 7, 'fresh'), ('chain', 944271463, 1, 6, 'fresh'), ('chain', 1752472291, 1, 7, 'fresh'), ('chain', 1682765290, 1, 7, 'fresh'), ('chain', 212026758, 1, 7, 'fresh')]
+=== k = 8
+stages 1: 1 states, best sum u = 36, 0s
+stages 2: 1 states, best sum u = 35, 0s
+stages 3: 1 states, best sum u = 34, 0s
+stages 4: 1 states, best sum u = 32, 0s
+stages 5: 3 states, best sum u = 30, 0s
+stages 6: 5 states, best sum u = 28, 0s
+stages 7: 8 states, best sum u = 26, 0s
+stages 8: 11 states, best sum u = 24, 1s
+stages 9: 18 states, best sum u = 22, 1s
+stages 10: 25 states, best sum u = 20, 2s
+stages 11: 35 states, best sum u = 17, 3s
+stages 12: 37 states, best sum u = 16, 4s
+stages 13: 40 states, best sum u = 14, 5s
+stages 14: 38 states, best sum u = 11, 6s
+stages 15: 45 states, best sum u = 10, 7s
+stages 16: 44 states, best sum u = 8, 8s
+stages 17: 36 states, best sum u = 6, 9s
+stages 18: 38 states, best sum u = 4, 10s
+stages 19: 36 states, best sum u = 3, 11s
+stages 20: 27 states, best sum u = 2, 11s
+stages 21: 20 states, best sum u = 1, 12s
+stages 22: 20 states, best sum u = 0, 12s
+RESULT k = 8: 22 stages, orders [8, 1, 2, 3, 4, 4, 5, 5, 6, 6, 6, 7, 7, 8, 7, 8, 8, 8, 8, 8, 8, 8]
+moves: [('start',), ('chain', 1255049631, 2, 1, 'fresh'), ('chain', 362615683, 2, 3, 'spec'), ('chain', 1873873572, 2, 4, 'fresh'), ('chain', 1619883113, 2, 5, 'fresh'), ('chain', 991620615, 1, 6, 'fresh'), ('chain', 1684159086, 2, 6, 'fresh'), ('chain', 1540268832, 2, 7, 'spec'), ('chain', 277523012, 2, 7, 'fresh'), ('chain', 603378466, 1, 7, 'fresh'), ('chain', 778335856, 1, 7, 'fresh'), ('chain', 862641200, 1, 8, 'fresh'), ('chain', 1498288297, 1, 8, 'fresh'), ('chain', 1003030585, 1, 8, 'fresh'), ('chain', 1154583163, 1, 8, 'fresh')]

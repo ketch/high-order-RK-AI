@@ -1,0 +1,59 @@
+first data/mac20.json e = 20 n1 = 87 | second data/mac18.json e' = 18 n2 = 73 | order 40 stages 160
+common nodes of the two parts: 0
+second system, reflected rows consistent up to level 18 : True dim = 73
+A z = C z: True
+zero entries of z: [158]  distinct nodes: 141 of 160
+repair: zero z before: 1  extra stages inserted: 0  now n = 160  A z = C z: True  zeros left: 0
+  |w| <= 0 dim 1 conditions hold
+  |w| <= 10 dim 30 conditions hold
+  |w| <= 20 dim 87 conditions hold
+  |w| <= 30 dim 164 conditions hold
+  |w| <= 37 dim 193 conditions hold
+  |w| <= 38 dim 196 conditions hold
+  |w| <= 39 dim 198 conditions hold
+  |w| <= 40 dim 200 FAIL
+RESULT order 40 stages 160 holds up to |w| <= p-1: True | first failing length: 40
+first data/mac20.json e = 20 n1 = 87 | second data/w13_B60.json e' = 13 n2 = 46 | order 35 stages 133
+common nodes of the two parts: 0
+second system, reflected rows consistent up to level 13 : True dim = 46
+A z = C z: True
+zero entries of z: []  distinct nodes: 94 of 133
+repair: zero z before: 0  extra stages inserted: 0  now n = 133  A z = C z: True  zeros left: 0
+  |w| <= 0 dim 1 conditions hold
+  |w| <= 10 dim 30 conditions hold
+  |w| <= 20 dim 87 conditions hold
+  |w| <= 30 dim 155 conditions hold
+  |w| <= 32 dim 161 conditions hold
+  |w| <= 33 dim 164 conditions hold
+  |w| <= 34 dim 166 conditions hold
+  |w| <= 35 dim 168 FAIL
+RESULT order 35 stages 133 holds up to |w| <= p-1: True | first failing length: 35
+first data/mac18.json e = 18 n1 = 73 | second data/mac16.json e' = 16 n2 = 61 | order 36 stages 134
+common nodes of the two parts: 0
+second system, reflected rows consistent up to level 16 : True dim = 61
+A z = C z: True
+zero entries of z: [132]  distinct nodes: 123 of 134
+repair: zero z before: 1  extra stages inserted: 0  now n = 134  A z = C z: True  zeros left: 0
+  |w| <= 0 dim 1 conditions hold
+  |w| <= 10 dim 30 conditions hold
+  |w| <= 20 dim 99 conditions hold
+  |w| <= 30 dim 153 conditions hold
+  |w| <= 33 dim 163 conditions hold
+  |w| <= 34 dim 166 conditions hold
+  |w| <= 35 dim 168 conditions hold
+  |w| <= 36 dim 170 FAIL
+RESULT order 36 stages 134 holds up to |w| <= p-1: True | first failing length: 36
+first data/mac16.json e = 16 n1 = 61 | second data/mac14.json e' = 14 n2 = 50 | order 32 stages 111
+common nodes of the two parts: 0
+second system, reflected rows consistent up to level 14 : True dim = 50
+A z = C z: True
+zero entries of z: []  distinct nodes: 93 of 111
+repair: zero z before: 0  extra stages inserted: 0  now n = 111  A z = C z: True  zeros left: 0
+  |w| <= 0 dim 1 conditions hold
+  |w| <= 10 dim 30 conditions hold
+  |w| <= 20 dim 96 conditions hold
+  |w| <= 29 dim 136 conditions hold
+  |w| <= 30 dim 139 conditions hold
+  |w| <= 31 dim 141 conditions hold
+  |w| <= 32 dim 143 FAIL
+RESULT order 32 stages 111 holds up to |w| <= p-1: True | first failing length: 32

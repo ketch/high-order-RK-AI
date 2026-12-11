@@ -1,0 +1,54 @@
+Running as unit: run-rb9d3122eeb25448b99525b979d10c9e6.scope; invocation ID: 003c8a2eec8b4714bce4bec2452abffd
+== env.verify rerun
+gs/res/s10_B20.json k 10 stages 29 env.verify -> (29, True, True) stored [29, True, True] OK
+gs/res/s11_B20.json k 11 stages 35 env.verify -> (35, True, True) stored [35, True, True] OK
+gs/res/s12_B20.json k 12 stages 40 env.verify -> (40, True, True) stored [40, True, True] OK
+gs/res/s14_B20.json k 14 stages 52 env.verify -> (52, True, True) stored [52, True, True] OK
+gs/res/s16_B20.json k 16 stages 66 env.verify -> (66, True, True) stored [66, True, True] OK
+gs/res/s18_B20.json k 18 stages 80 env.verify -> (80, True, True) stored [80, True, True] OK
+gs/res/s20_B20.json k 20 stages 96 env.verify -> (96, True, True) stored [96, True, True] OK
+gs/res/s24_B20.json k 24 stages 134 env.verify -> (134, True, True) stored [134, True, True] OK
+gs/res/s4_B20.json k 4 stages 8 env.verify -> (8, True, True) stored [8, True, True] OK
+gs/res/s5_B20.json k 5 stages 11 env.verify -> (11, True, True) stored [11, True, True] OK
+gs/res/s6_B20.json k 6 stages 14 env.verify -> (14, True, True) stored [14, True, True] OK
+gs/res/s7_B20.json k 7 stages 17 env.verify -> (17, True, True) stored [17, True, True] OK
+gs/res/s8_B20.json k 8 stages 21 env.verify -> (21, True, True) stored [21, True, True] OK
+gs/res/s9_B20.json k 9 stages 25 env.verify -> (25, True, True) stored [25, True, True] OK
+gs/res/r10_B20.json k 10 stages 31 env.verify -> (31, True, True) stored [31, True, True] OK
+gs/res/r11_B20.json k 11 stages 36 env.verify -> (36, True, True) stored [36, True, True] OK
+gs/res/r12_B20.json k 12 stages 43 env.verify -> (43, True, True) stored [43, True, True] OK
+gs/res/r4_B20.json k 4 stages 8 env.verify -> (8, True, True) stored [8, True, True] OK
+gs/res/r5_B20.json k 5 stages 11 env.verify -> (11, True, True) stored [11, True, True] OK
+gs/res/r6_B20.json k 6 stages 14 env.verify -> (14, True, True) stored [14, True, True] OK
+gs/res/r7_B20.json k 7 stages 18 env.verify -> (18, True, True) stored [18, True, True] OK
+gs/res/r8_B20.json k 8 stages 22 env.verify -> (22, True, True) stored [22, True, True] OK
+gs/res/r9_B20.json k 9 stages 26 env.verify -> (26, True, True) stored [26, True, True] OK
+gs/res/w11_B60.json k 11 stages 34 env.verify -> (34, True, True) stored [34, True, True] OK
+gs/res/w12_B60.json k 12 stages 39 env.verify -> (39, True, True) stored [39, True, True] OK
+gs/res/w13_B60.json k 13 stages 46 env.verify -> (46, True, True) stored [46, True, True] OK
+gs/res/w14_B60.json k 14 stages 51 env.verify -> (51, True, True) stored [51, True, True] OK
+gs/res/mac12.json k 12 stages 40 env.verify -> (40, True, True) stored [40, True, True] OK
+gs/res/mac14.json k 14 stages 50 env.verify -> (50, True, True) stored [50, True, True] OK
+gs/res/mac16.json k 16 stages 61 env.verify -> (61, True, True) stored [61, True, True] OK
+gs/res/mac18.json k 18 stages 73 env.verify -> (73, True, True) stored [73, True, True] OK
+gs/res/mac20.json k 20 stages 87 env.verify -> (87, True, True) stored [87, True, True] OK
+gs/res/seed12.json k 12 stages 43 env.verify -> (43, True, True) stored [43, True, True] OK
+gs/res/seed20.json k 20 stages 98 env.verify -> (98, True, True) stored [98, True, True] OK
+== exact (plain-rational parser) on all lifted systems
+gs/res/q4.json: field degree 1 k 4 n 8 dimE_k 8 admissible True Aeta=Ceta True repeated nodes 3 zeros(eta) 0 time 0.0s
+gs/res/q5.json: field degree 1 k 5 n 11 dimE_k 11 admissible True Aeta=Ceta True repeated nodes 3 zeros(eta) 1 time 0.0s
+gs/res/q6.json: field degree 1 k 6 n 14 dimE_k 14 admissible True Aeta=Ceta True repeated nodes 5 zeros(eta) 0 time 0.0s
+Traceback (most recent call last):
+  File "~/rk_chk_game_a/chk_exact.py", line 146, in <module>
+    check(f)
+  File "~/rk_chk_game_a/chk_exact.py", line 73, in check
+    F = Field(D.get("field"))
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "~/rk_chk_game_a/chk_exact.py", line 42, in __init__
+    self.g = parse(gstr)
+             ^^^^^^^^^^^
+  File "~/rk_chk_game_a/chk_exact.py", line 28, in parse
+    return fmpq_poly([fmpq(int(num), int(den) if den else 1)])
+                           ^^^^^^^^
+ValueError: invalid literal for int() with base 10: '256483885003*x^3 + 33271160180*x^2 + (-382165844)*x + (-55246464)'
+== done core0b

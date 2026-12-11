@@ -1,0 +1,15 @@
+{"file": "data/qr9.json", "k": 9, "stages_claimed": 26, "strict_lower": true, "Aeta_eq_Ceta": true, "nodes_degree": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "field": "Q", "n": 26, "admissible": [true, true, true, true, true, true, true, true, true, true], "dimE": [1, 2, 4, 6, 8, 11, 14, 18, 22, 26], "d": [0, 0, 1, 2, 3, 5, 7, 10, 13, 16], "d_claimed": null, "dimE_k_eq_n": true, "admissible_at_k": true, "seconds": 13.05, "ALL_OK": true}
+{"file": "data/qr10.json", "k": 10, "stages_claimed": 31, "strict_lower": true, "Aeta_eq_Ceta": true, "nodes_degree": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "field": "Q", "n": 31, "admissible": [true, true, true, true, true, true, true, true, true, true, true], "dimE": [1, 2, 4, 6, 8, 11, 14, 18, 22, 26, 31], "d": [0, 0, 1, 2, 3, 5, 7, 10, 13, 16, 20], "d_claimed": null, "dimE_k_eq_n": true, "admissible_at_k": true, "seconds": 222.73, "ALL_OK": true}
+Traceback (most recent call last):
+  File "~/rk_chk_game_b/verify_b.py", line 359, in <module>
+    r = check_system(f, want_orders=orders)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/rk_chk_game_b/verify_b.py", line 210, in check_system
+    g = parse_field(d['field'])
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/rk_chk_game_b/verify_b.py", line 108, in parse_field
+    c = parse_elem(s, 1)
+        ^^^^^^^^^^^^^^^^
+  File "~/rk_chk_game_b/verify_b.py", line 46, in parse_elem
+    raise ValueError('cannot parse term %r of %r' % (t, s))
+ValueError: cannot parse term 'Q' of 'Q'
