@@ -563,6 +563,10 @@ counting method, and for the nonlinear bounds at orders 9-11 over the reals and 
     (a) Continuous explicit methods of order p >= 6 need at least 2p-1 stages, already for y' = M(t)y. The bound 2p-2 is
     essentially known (Carnicer 1991; Verner and Zennaro 1995), and 11 at order 6 is reported there as attained. No published
     2p-1 for p >= 7 was found, but the literature after 1995 was not searched systematically.
+    **Update (2026-12-11, review of Zhang's archive, checked):** the bound s >= 2m - 1 for explicit methods with a dense
+    output of order m >= 6 is in D. Zhang's RKResearch (`ai-generated/research/erk-dense-width/`, first committed
+    2026-11-26, before (a) was written on 2026-12-07) [Q], for all rooted-tree conditions, over any field or ring in which
+    (m-1)! is a unit. What (a) adds is that the conditions for y' = M(t)y alone already force 2p - 1.
     (b) If a stage may use a linear combination of values of M at several times, five matrix-vector products give order 5 for y' = M(t)y, and
     O(p log p) products give order p. So the order-five barrier comes from using M at a single time in each stage.
     (c) No published minimum stage count for y' = M(t)y at order 10 or above was found.
