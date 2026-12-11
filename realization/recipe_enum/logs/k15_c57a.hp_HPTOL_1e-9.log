@@ -1,0 +1,18 @@
+unknowns 84 equations 39 rank 33, singular values 1.5e+00 .. 1.6e-09, next 6.2e-10
+it 1 residual 5.3e-10
+┌ Warning: Assignment to `v` in soft scope is ambiguous because a global variable by the same name exists: `v` will be treated as a new local. Disambiguate by using `local v` to suppress this warning or `global v` to assign to the existing global variable.
+└ @ ~/rk_recipes/w/fp6.jl:104
+ERROR: LoadError: DomainError with -2.4532605244919901286970829041150882981312052552310278258827670781481616451570161855787135554846881548108514195051784222330290332798224158964634585398325171301:
+node
+Stacktrace:
+ [1] eqs(p::FP{BigFloat}, v::Vector{BigFloat}; detail::Bool, quad::Bool)
+   @ Main ~/rk_recipes/w/fp6.jl:31
+ [2] eqs
+   @ ~/rk_recipes/w/fp6.jl:30 [inlined]
+ [3] es(q::FP{BigFloat}, v::Vector{BigFloat})
+   @ Main ~/rk_recipes/w/fp6hp.jl:8
+ [4] chord(v::Vector{BigFloat})
+   @ Main ~/rk_recipes/w/fp6hp.jl:14
+ [5] top-level scope
+   @ ~/rk_recipes/w/fp6hp.jl:17
+in expression starting at ~/rk_recipes/w/fp6hp.jl:17

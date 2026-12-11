@@ -1,0 +1,21 @@
+Running as unit: run-rb81b9eea9de043f4a4b44615f80117ba.scope; invocation ID: 469afa436d5942d0862820b42d77736b
+methods/search/solutions/s13_p9_hpproj_khashin_j1.txt
+ stages 13, live (|b_i| > 1e-40 max|b|) 10, nonzero but tiny weights: [(2, 8.055389197251009e-81), (3, -2.63843046705578e-80), (4, 2.178819822752631e-80)]; mode exact, kmax 8, 400 bits, seed 1, tau 1e-30
+ dead stages: [2, 3, 4]
+ valuations of single stages (first order with |delta| > 1e-40; 99: none through kmax): [99, 2, 2, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+ setup 2 s
+  order  1: max|E| / max|stage values| = 10^-Inf, rank 0; log10 sv/ref: -Inf -Inf -Inf -Inf
+  order  2: max|E| / max|stage values| = 10^-72.1, rank 0; log10 sv/ref: -72.3 -193.9 -194.4 -195.5
+  order  3: max|E| / max|stage values| = 10^-72.1, rank 0; log10 sv/ref: -72.1 -72.2 -192.5 -195.2
+  order  4: max|E| / max|stage values| = 10^-1.0, rank 1; log10 sv/ref: -0.9 -72.0 -72.2 -73.1 -121.6
+  order  5: max|E| / max|stage values| = 10^-1.0, rank 3; log10 sv/ref: -0.8 -1.0 -2.0 -72.0 -72.5 -73.5 -76.8
+  order  6: max|E| / max|stage values| = 10^-0.8, rank 5; log10 sv/ref: -0.8 -0.9 -1.8 -2.8 -3.9 -72.8 -73.2 -74.9 -77.5
+  order  7: max|E| / max|stage values| = 10^-0.7, rank 7; log10 sv/ref: -0.6 -0.7 -1.6 -2.2 -2.3 -2.9 -5.3 -72.6 -76.3 -Inf
+  order  8: max|E| / max|stage values| = 10^-0.6, rank 8; log10 sv/ref: -0.4 -0.8 -1.7 -2.0 -2.1 -3.0 -3.5 -5.2 -75.9 -Inf
+ v = 4
+  h^4: rank of the base 0, with E_4: 1, new 1; log10 sv/ref around the cut: -0.9 -72.0 -72.2 -73.1
+  h^5: rank of the base 2, with E_5: 3, new 1; log10 sv/ref around the cut: -0.6 -1.0 -1.8 -71.8 -72.2 -72.7
+  h^6: rank of the base 5, with E_6: 5, new 0; log10 sv/ref around the cut: -1.5 -1.9 -3.6 -72.2 -72.4 -74.1
+  h^7: rank of the base 7, with E_7: 7, new 0; log10 sv/ref around the cut: -2.2 -2.5 -4.7 -72.0 -75.2 -Inf
+  h^8: rank of the base 8, with E_8: 8, new 0; log10 sv/ref around the cut: -2.2 -3.1 -4.6 -74.9 -Inf
+ RESULT s13_p9_hpproj_khashin_j1.txt: stages 13, live 10, v = 4, new profiles from h^v on: 1, 1, 0, 0, 0  (5 s)

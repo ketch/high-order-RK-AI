@@ -1,0 +1,34 @@
+methods/realization/moderate/explicit19two/methods/s43_p19_first.txt
+ stages 43, live (|b_i| > 1e-40 max|b|) 28, nonzero but tiny weights: Tuple{Int64, Any}[]; mode span, kmax 12, 400 bits, seed 1, tau 1e-30
+ dead stages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  order condition, trees of order  1: max |b.g - 1/gamma| / scale = 7.3e-106
+  order condition, trees of order  2: max |b.g - 1/gamma| / scale = 5.5e-98
+  order condition, trees of order  3: max |b.g - 1/gamma| / scale = 1.3e-97
+  order condition, trees of order  4: max |b.g - 1/gamma| / scale = 1.8e-97
+  order condition, trees of order  5: max |b.g - 1/gamma| / scale = 2.2e-97
+  order condition, trees of order  6: max |b.g - 1/gamma| / scale = 1.8e-97
+  order condition, trees of order  7: max |b.g - 1/gamma| / scale = 1.6e-97
+  order condition, trees of order  8: max |b.g - 1/gamma| / scale = 2.6e-97
+  order condition, trees of order  9: max |b.g - 1/gamma| / scale = 2.6e-97
+  order condition, trees of order 10: max |b.g - 1/gamma| / scale = 3.0e-97
+  order condition, trees of order 11: max |b.g - 1/gamma| / scale = 9.9e-97
+  order condition, trees of order 12: max |b.g - 1/gamma| / scale = 7.1e-97
+ setup 5 s
+  order  1: max|E| / max|stage values| = 10^-Inf, rank 0; log10 sv/ref: -Inf -Inf -Inf -Inf
+  order  2: max|E| / max|stage values| = 10^-94.7, rank 0; log10 sv/ref: -94.7 -110.7 -113.3 -113.8
+  order  3: max|E| / max|stage values| = 10^-94.8, rank 0; log10 sv/ref: -94.8 -101.4 -113.9 -114.3
+  order  4: max|E| / max|stage values| = 10^-94.6, rank 0; log10 sv/ref: -94.6 -101.2 -105.3 -105.9
+  order  5: max|E| / max|stage values| = 10^-94.5, rank 0; log10 sv/ref: -94.5 -101.0 -105.4 -105.7
+  order  6: max|E| / max|stage values| = 10^-94.5, rank 0; log10 sv/ref: -94.5 -101.0 -105.3 -106.1
+  order  7: max|E| / max|stage values| = 10^-94.4, rank 0; log10 sv/ref: -94.4 -100.9 -105.3 -106.5
+  order  8: max|E| / max|stage values| = 10^-94.3, rank 0; log10 sv/ref: -94.3 -100.8 -105.2 -106.6
+  order  9: max|E| / max|stage values| = 10^0.0, rank 1; log10 sv/ref: 0.0 -104.0 -106.9 -109.4 -109.7
+  order 10: max|E| / max|stage values| = 10^0.0, rank 5; log10 sv/ref: -0.0 -5.4 -12.0 -14.6 -14.7 -107.8 -109.1 -110.0 -111.2
+  order 11: max|E| / max|stage values| = 10^-0.0, rank 10; log10 sv/ref: 0.0 -5.2 -8.1 -13.0 -13.5 -14.7 -15.0 -16.3 -18.5 -20.2 -109.3 -110.9 -111.2 -112.4
+  order 12: max|E| / max|stage values| = 10^-0.1, rank 13; log10 sv/ref: -0.0 -4.5 -8.2 -9.9 -10.0 -13.5 -14.9 -15.6 -15.9 -16.3 -17.3 -18.3 -19.7 -108.2 -111.3 -112.0 -112.5
+ v = 9
+  h^9: rank of the base 0, with E_9: 1, new 1; log10 sv/ref around the cut: 0.0 -104.0 -106.9 -109.4
+  h^10: rank of the base 2, with E_10: 5, new 3; log10 sv/ref around the cut: -11.1 -12.8 -14.6 -106.4 -108.2 -109.3
+  h^11: rank of the base 9, with E_11: 10, new 1; log10 sv/ref around the cut: -15.2 -16.2 -17.4 -109.0 -110.1 -110.6
+  h^12: rank of the base 13, with E_12: 13, new 0; log10 sv/ref around the cut: -15.3 -16.2 -16.4 -108.2 -110.5 -111.1
+ RESULT s43_p19_first.txt: stages 43, live 28, v = 9, new profiles from h^v on: 1, 3, 1, 0  (33 s)

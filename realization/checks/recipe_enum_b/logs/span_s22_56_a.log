@@ -1,0 +1,40 @@
+methods/realization/moderate/explicit20to22/methods/s22_56_a.txt
+ stages 56, live (|b_i| > 1e-40 max|b|) 32, nonzero but tiny weights: [(5, 2.737452441461469e-104), (7, -7.343830740945326e-106), (8, 1.2872104427170275e-106), (9, 4.4129384745873915e-105), (10, 6.3133841802898614e-105), (11, -2.8744443814224837e-105), (12, -3.422503993645377e-104), (13, -1.1424743109278333e-104), (14, -1.0378751144844518e-105), (15, -3.2163583770918915e-105), (16, 4.8088404751669313e-107), (17, 8.755472298554383e-106), (18, -9.181838253533022e-106), (19, -1.0709494972431462e-104), (21, 6.247110434862174e-105), (22, 5.288249607226012e-105), (23, 1.152158772366117e-105), (24, 7.262577682346169e-104), (25, 1.1704230253184414e-105), (26, 1.1783779599590202e-106)]; mode span, kmax 15, 400 bits, seed 1, tau 1e-30
+ dead stages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26]
+  order condition, trees of order  1: max |b.g - 1/gamma| / scale = 2.1e-77
+  order condition, trees of order  2: max |b.g - 1/gamma| / scale = 2.6e-76
+  order condition, trees of order  3: max |b.g - 1/gamma| / scale = 3.8e-76
+  order condition, trees of order  4: max |b.g - 1/gamma| / scale = 6.6e-76
+  order condition, trees of order  5: max |b.g - 1/gamma| / scale = 1.3e-75
+  order condition, trees of order  6: max |b.g - 1/gamma| / scale = 1.2e-75
+  order condition, trees of order  7: max |b.g - 1/gamma| / scale = 5.5e-76
+  order condition, trees of order  8: max |b.g - 1/gamma| / scale = 1.3e-75
+  order condition, trees of order  9: max |b.g - 1/gamma| / scale = 1.2e-75
+  order condition, trees of order 10: max |b.g - 1/gamma| / scale = 1.5e-75
+  order condition, trees of order 11: max |b.g - 1/gamma| / scale = 1.1e-75
+  order condition, trees of order 12: max |b.g - 1/gamma| / scale = 1.8e-75
+  order condition, trees of order 13: max |b.g - 1/gamma| / scale = 2.6e-75
+  order condition, trees of order 14: max |b.g - 1/gamma| / scale = 2.6e-75
+  order condition, trees of order 15: max |b.g - 1/gamma| / scale = 2.5e-75
+ setup 9 s
+  order  1: max|E| / max|stage values| = 10^-Inf, rank 0; log10 sv/ref: -Inf -Inf -Inf -Inf
+  order  2: max|E| / max|stage values| = 10^-70.9, rank 0; log10 sv/ref: -71.2 -115.5 -116.4 -117.0
+  order  3: max|E| / max|stage values| = 10^-70.7, rank 0; log10 sv/ref: -71.0 -74.5 -115.5 -116.3
+  order  4: max|E| / max|stage values| = 10^-70.4, rank 0; log10 sv/ref: -70.8 -74.0 -75.8 -76.2
+  order  5: max|E| / max|stage values| = 10^-70.3, rank 0; log10 sv/ref: -70.7 -73.8 -75.5 -75.9
+  order  6: max|E| / max|stage values| = 10^-70.4, rank 0; log10 sv/ref: -70.6 -73.7 -75.4 -75.9
+  order  7: max|E| / max|stage values| = 10^-70.7, rank 0; log10 sv/ref: -70.7 -73.8 -75.2 -75.8
+  order  8: max|E| / max|stage values| = 10^-70.5, rank 0; log10 sv/ref: -70.6 -73.8 -75.2 -75.6
+  order  9: max|E| / max|stage values| = 10^-70.4, rank 0; log10 sv/ref: -70.5 -73.7 -75.0 -75.5
+  order 10: max|E| / max|stage values| = 10^-70.2, rank 0; log10 sv/ref: -70.3 -73.4 -74.8 -75.4
+  order 11: max|E| / max|stage values| = 10^-70.2, rank 0; log10 sv/ref: -70.3 -73.6 -74.9 -75.4
+  order 12: max|E| / max|stage values| = 10^-0.0, rank 5; log10 sv/ref: -0.0 -4.1 -6.4 -7.1 -8.4 -76.3 -77.7 -78.4 -78.6
+  order 13: max|E| / max|stage values| = 10^-0.0, rank 11; log10 sv/ref: -0.0 -4.2 -5.9 -6.5 -7.2 -7.8 -8.0 -8.1 -8.8 -10.0 -12.3 -77.5 -78.7 -79.2 -79.9
+  order 14: max|E| / max|stage values| = 10^0.0, rank 14; log10 sv/ref: -0.0 -4.0 -5.7 -6.2 -6.5 -7.2 -7.7 -7.8 -8.3 -8.6 -8.7 -9.3 -9.8 -11.3 -78.1 -79.2 -80.0 -81.0
+  order 15: max|E| / max|stage values| = 10^0.0, rank 17; log10 sv/ref: -0.0 -4.1 -5.5 -6.0 -6.4 -7.1 -7.3 -7.7 -8.0 -8.2 -8.7 -8.9 -9.0 -9.1 -9.9 -11.0 -11.3 -78.7 -79.8 -81.1 -82.2
+ v = 12
+  h^12: rank of the base 0, with E_12: 5, new 5; log10 sv/ref around the cut: -6.4 -7.1 -8.4 -76.3 -77.7 -78.4
+  h^13: rank of the base 10, with E_13: 11, new 1; log10 sv/ref around the cut: -8.4 -8.8 -9.5 -77.3 -78.6 -79.1
+  h^14: rank of the base 14, with E_14: 14, new 0; log10 sv/ref around the cut: -8.9 -9.4 -9.5 -77.9 -79.0 -79.8
+  h^15: rank of the base 17, with E_15: 17, new 0; log10 sv/ref around the cut: -9.2 -9.5 -10.7 -78.6 -79.5 -81.1
+ RESULT s22_56_a.txt: stages 56, live 32, v = 12, new profiles from h^v on: 5, 1, 0, 0  (44 s)

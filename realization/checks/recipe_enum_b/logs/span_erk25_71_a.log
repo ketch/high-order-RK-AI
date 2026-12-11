@@ -1,0 +1,42 @@
+methods/realization/moderate/explicit8/methods/erk25_71_a.txt
+ stages 71, live (|b_i| > 1e-40 max|b|) 42, nonzero but tiny weights: [(5, 4.743844153271161e-103), (7, -1.8752136888224824e-101), (8, 3.209071044859903e-103), (9, 2.2323972485981933e-103), (10, -4.643386277084242e-101), (11, 1.7859177988785547e-102), (12, -1.5626780740187353e-102), (13, 3.34859587289729e-102), (14, -1.6073260189906992e-101), (15, -1.1608465692710605e-101), (16, 1.7859177988785547e-102), (17, -1.0715506793271328e-101), (18, -2.4556369734580127e-102), (19, 2.2323972485981933e-103), (21, 3.036060258093543e-101), (22, 3.832163856007336e-108), (23, -5.134513671775845e-102), (24, -1.3952482803738708e-103), (25, -1.2278184867290063e-102), (26, 7.143671195514219e-102), (27, 1.9198616337944463e-101), (28, 1.1161986242990967e-103), (29, 8.371489682243225e-103), (30, 3.488120700934677e-103), (31, 2.0928724205608062e-104)]; mode span, kmax 16, 400 bits, seed 1, tau 1e-30
+ dead stages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  order condition, trees of order  1: max |b.g - 1/gamma| / scale = 1.4e-76
+  order condition, trees of order  2: max |b.g - 1/gamma| / scale = 9.6e-66
+  order condition, trees of order  3: max |b.g - 1/gamma| / scale = 3.4e-65
+  order condition, trees of order  4: max |b.g - 1/gamma| / scale = 3.2e-65
+  order condition, trees of order  5: max |b.g - 1/gamma| / scale = 3.5e-65
+  order condition, trees of order  6: max |b.g - 1/gamma| / scale = 3.2e-65
+  order condition, trees of order  7: max |b.g - 1/gamma| / scale = 4.5e-65
+  order condition, trees of order  8: max |b.g - 1/gamma| / scale = 5.2e-65
+  order condition, trees of order  9: max |b.g - 1/gamma| / scale = 6.3e-65
+  order condition, trees of order 10: max |b.g - 1/gamma| / scale = 6.5e-65
+  order condition, trees of order 11: max |b.g - 1/gamma| / scale = 8.8e-65
+  order condition, trees of order 12: max |b.g - 1/gamma| / scale = 8.8e-65
+  order condition, trees of order 13: max |b.g - 1/gamma| / scale = 8.6e-65
+  order condition, trees of order 14: max |b.g - 1/gamma| / scale = 1.4e-64
+  order condition, trees of order 15: max |b.g - 1/gamma| / scale = 1.8e-63
+  order condition, trees of order 16: max |b.g - 1/gamma| / scale = 1.3e-63
+ setup 16 s
+  order  1: max|E| / max|stage values| = 10^-Inf, rank 0; log10 sv/ref: -Inf -Inf -Inf -Inf
+  order  2: max|E| / max|stage values| = 10^-58.2, rank 0; log10 sv/ref: -58.4 -102.5 -104.0 -105.9
+  order  3: max|E| / max|stage values| = 10^-57.8, rank 0; log10 sv/ref: -58.1 -60.3 -103.8 -105.4
+  order  4: max|E| / max|stage values| = 10^-57.9, rank 0; log10 sv/ref: -58.1 -60.2 -62.8 -64.0
+  order  5: max|E| / max|stage values| = 10^-58.0, rank 0; log10 sv/ref: -58.2 -60.2 -62.6 -63.7
+  order  6: max|E| / max|stage values| = 10^-58.2, rank 0; log10 sv/ref: -58.2 -60.2 -62.9 -63.6
+  order  7: max|E| / max|stage values| = 10^-58.2, rank 0; log10 sv/ref: -58.2 -60.3 -63.2 -63.3
+  order  8: max|E| / max|stage values| = 10^-58.2, rank 0; log10 sv/ref: -58.3 -60.3 -63.1 -63.6
+  order  9: max|E| / max|stage values| = 10^-58.3, rank 0; log10 sv/ref: -58.4 -60.4 -62.9 -63.9
+  order 10: max|E| / max|stage values| = 10^-58.4, rank 0; log10 sv/ref: -58.4 -60.6 -62.8 -64.5
+  order 11: max|E| / max|stage values| = 10^-58.4, rank 0; log10 sv/ref: -58.4 -60.7 -62.9 -64.8
+  order 12: max|E| / max|stage values| = 10^-58.4, rank 0; log10 sv/ref: -58.4 -60.7 -62.5 -65.3
+  order 13: max|E| / max|stage values| = 10^-0.0, rank 7; log10 sv/ref: -0.0 -6.5 -11.0 -13.9 -15.8 -18.0 -21.5 -69.5 -71.0 -71.7 -72.9
+  order 14: max|E| / max|stage values| = 10^0.0, rank 12; log10 sv/ref: 0.0 -2.5 -7.7 -10.5 -12.3 -14.8 -15.4 -16.3 -18.9 -20.2 -21.5 -22.0 -69.9 -71.2 -71.6 -73.2
+  order 15: max|E| / max|stage values| = 10^0.0, rank 17; log10 sv/ref: 0.0 -2.0 -4.7 -7.6 -9.6 -10.8 -11.9 -14.0 -15.4 -16.2 -17.9 -18.2 -19.5 -19.7 -20.3 -21.4 -22.4 -70.2 -71.1 -72.5 -72.8
+  order 16: max|E| / max|stage values| = 10^-0.0, rank 21; log10 sv/ref: -0.0 -1.9 -3.8 -6.9 -7.4 -8.8 -9.2 -9.6 -11.4 -12.7 -13.2 -14.5 -15.7 -16.3 -16.6 -17.8 -19.3 -20.0 -20.5 -21.1 -21.9 -66.0 -71.2 -72.3 -73.2
+ v = 13
+  h^13: rank of the base 0, with E_13: 7, new 7; log10 sv/ref around the cut: -15.8 -18.0 -21.5 -69.5 -71.0 -71.7
+  h^14: rank of the base 12, with E_14: 12, new 0; log10 sv/ref around the cut: -18.9 -20.0 -21.6 -69.9 -70.5 -71.3
+  h^15: rank of the base 17, with E_15: 17, new 0; log10 sv/ref around the cut: -19.7 -20.5 -21.0 -70.1 -70.9 -71.3
+  h^16: rank of the base 21, with E_16: 21, new 0; log10 sv/ref around the cut: -19.8 -20.7 -21.3 -66.0 -70.1 -70.6
+ RESULT erk25_71_a.txt: stages 71, live 42, v = 13, new profiles from h^v on: 7, 0, 0, 0  (119 s)

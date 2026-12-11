@@ -1,0 +1,24 @@
+methods/realization/moderate/explicit20to22/methods/s22_56_a.txt
+ stages 56, live (|b_i| > 1e-40 max|b|) 32, nonzero but tiny weights: [(5, 2.737452441461469e-104), (7, -7.343830740945326e-106), (8, 1.2872104427170275e-106), (9, 4.4129384745873915e-105), (10, 6.3133841802898614e-105), (11, -2.8744443814224837e-105), (12, -3.422503993645377e-104), (13, -1.1424743109278333e-104), (14, -1.0378751144844518e-105), (15, -3.2163583770918915e-105), (16, 4.8088404751669313e-107), (17, 8.755472298554383e-106), (18, -9.181838253533022e-106), (19, -1.0709494972431462e-104), (21, 6.247110434862174e-105), (22, 5.288249607226012e-105), (23, 1.152158772366117e-105), (24, 7.262577682346169e-104), (25, 1.1704230253184414e-105), (26, 1.1783779599590202e-106)]; mode exact, kmax 14, 400 bits, seed 1, tau 1e-30
+ dead stages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26]
+ valuations of single stages (first order with |delta| > 1e-40; 99: none through kmax): [99, 2, 3, 3, 5, 3, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 13, 5, 5, 5, 5, 5, 5, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]
+ setup 71 s
+  order  1: max|E| / max|stage values| = 10^-Inf, rank 0; log10 sv/ref: -Inf -Inf -Inf -Inf
+  order  2: max|E| / max|stage values| = 10^-70.9, rank 0; log10 sv/ref: -71.2 -194.6 -195.4 -195.7
+  order  3: max|E| / max|stage values| = 10^-70.7, rank 0; log10 sv/ref: -71.0 -74.5 -194.6 -194.9
+  order  4: max|E| / max|stage values| = 10^-70.6, rank 0; log10 sv/ref: -70.8 -74.1 -75.9 -76.3
+  order  5: max|E| / max|stage values| = 10^-70.5, rank 0; log10 sv/ref: -70.7 -73.9 -75.6 -76.0
+  order  6: max|E| / max|stage values| = 10^-70.4, rank 0; log10 sv/ref: -70.6 -73.8 -75.2 -75.7
+  order  7: max|E| / max|stage values| = 10^-70.3, rank 0; log10 sv/ref: -70.6 -73.6 -75.0 -75.7
+  order  8: max|E| / max|stage values| = 10^-70.4, rank 0; log10 sv/ref: -70.6 -73.7 -75.1 -75.6
+  order  9: max|E| / max|stage values| = 10^-70.5, rank 0; log10 sv/ref: -70.6 -73.7 -75.1 -75.6
+  order 10: max|E| / max|stage values| = 10^-70.1, rank 0; log10 sv/ref: -70.3 -73.5 -74.9 -75.5
+  order 11: max|E| / max|stage values| = 10^-70.2, rank 0; log10 sv/ref: -70.3 -73.6 -74.8 -75.4
+  order 12: max|E| / max|stage values| = 10^0.0, rank 5; log10 sv/ref: -0.0 -4.4 -6.7 -7.2 -8.6 -76.3 -77.8 -78.5 -78.7
+  order 13: max|E| / max|stage values| = 10^0.0, rank 11; log10 sv/ref: -0.0 -4.2 -5.6 -6.7 -7.2 -7.8 -8.0 -8.1 -8.9 -9.8 -12.2 -77.4 -78.5 -79.1 -79.9
+  order 14: max|E| / max|stage values| = 10^0.0, rank 14; log10 sv/ref: -0.0 -4.2 -5.4 -6.1 -6.6 -7.1 -7.6 -7.9 -8.3 -8.5 -8.9 -9.1 -9.7 -11.1 -77.9 -79.2 -79.8 -80.8
+ v = 12
+  h^12: rank of the base 0, with E_12: 5, new 5; log10 sv/ref around the cut: -6.7 -7.2 -8.6 -76.3 -77.8 -78.5
+  h^13: rank of the base 10, with E_13: 11, new 1; log10 sv/ref around the cut: -8.1 -8.8 -9.0 -77.0 -78.3 -78.7
+  h^14: rank of the base 14, with E_14: 14, new 0; log10 sv/ref around the cut: -8.8 -8.8 -9.1 -77.5 -78.8 -79.3
+ RESULT s22_56_a.txt: stages 56, live 32, v = 12, new profiles from h^v on: 5, 1, 0  (96 s)

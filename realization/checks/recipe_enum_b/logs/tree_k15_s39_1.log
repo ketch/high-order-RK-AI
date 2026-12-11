@@ -1,0 +1,33 @@
+first/k15_s39_1.tab: K = 15, stages 61, nonzero a 1734, max|a| 3.178e+08; max |c(file) - row sums| = 2.5e-101
+  mark stage 40: x = 1.0, |c_s - x| = 3.9e-107
+  mark stage 56: x = 0.6262886745654344, |c_s - x| = 7.7e-106
+  mark stage 57: x = 0.5894539636535051, |c_s - x| = 6.8e-105
+  mark stage 58: x = 0.27973321423097286, |c_s - x| = 6.4e-104
+  mark stage 59: x = 0.6908316939342449, |c_s - x| = 2.1e-104
+  mark stage 60: x = 0.8510593679768459, |c_s - x| = 2.4e-103
+  mark stage 61: x = 0.08797055139049131, |c_s - x| = 3.2e-102
+  smallest distance between mark nodes 3.683e-02
+  trees through order 16: 376464
+  order  1 done (1 trees), 3 s; so far: author's dense rows 6.01e-91, marks 3.25e-102
+  order  2 done (1 trees), 4 s; so far: author's dense rows 1.11e-88, marks 1.30e-99
+  order  3 done (2 trees), 4 s; so far: author's dense rows 1.16e-88, marks 1.36e-99
+  order  4 done (4 trees), 4 s; so far: author's dense rows 1.16e-88, marks 1.36e-99
+  order  5 done (9 trees), 4 s; so far: author's dense rows 1.16e-88, marks 1.36e-99
+  order  6 done (20 trees), 4 s; so far: author's dense rows 2.88e-88, marks 3.38e-99
+  order  7 done (48 trees), 4 s; so far: author's dense rows 5.42e-88, marks 6.35e-99
+  order  8 done (115 trees), 4 s; so far: author's dense rows 8.72e-88, marks 1.02e-98
+  order  9 done (286 trees), 4 s; so far: author's dense rows 1.29e-87, marks 1.51e-98
+  order 10 done (719 trees), 5 s; so far: author's dense rows 1.81e-87, marks 2.12e-98
+  order 11 done (1842 trees), 6 s; so far: author's dense rows 2.44e-87, marks 2.86e-98
+  order 12 done (4766 trees), 10 s; so far: author's dense rows 3.18e-87, marks 3.73e-98
+  order 13 done (12486 trees), 21 s; so far: author's dense rows 5.59e-87, marks 6.47e-98
+  order 14 done (32973 trees), 49 s; so far: author's dense rows 1.23e-86, marks 1.44e-97
+  order 15 done (87811 trees), 126 s; so far: author's dense rows 2.53e-86, marks 2.95e-97
+  order 16 done (235381 trees), 318 s; so far: author's dense rows 5.22e-86, marks 6.11e-97
+  valuations of the stage errors (99: none through order 16): [99, 2, 3, 3, 5, 3, 5, 5, 5, 5, 5, 5, 5, 5, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 99, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 99, 99, 99, 99, 99, 99]
+ (1) author's dense output, all 376464 trees: max defect 5.22e-86 (tree 261869 of order 16, d = 10)
+ (3) marks, all 376464 trees: max defect 6.11e-97 (tree 261869 of order 16, stage 61)
+  own dense output: least-squares residual on the compressed rows 5.30e-88, max|beta| 6.054e+19
+ (2) own dense output b(th) = sum_k th^k beta_k, all 376464 trees, all coefficients: max defect 2.42e-88
+ control, 400 random trees of order 17: max stage error at the marks ["5.0e-106", "2.5e-05", "3.5e-05", "4.5e-04", "1.8e-04", "8.7e-03", "3.7e-02"]
+ done, 414 s

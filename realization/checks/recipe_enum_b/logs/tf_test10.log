@@ -1,0 +1,28 @@
+Running as unit: run-ra2f28af33d1f41ab920150325f8b5fdb.scope; invocation ID: 96f70f6912f24e97a4b809f1c9a350a9
+first/k15_s39_1.tab: K = 15, stages 61, nonzero a 1734, max|a| 3.178e+08; max |c(file) - row sums| = 2.5e-101
+  mark stage 40: x = 1.0, |c_s - x| = 3.9e-107
+  mark stage 56: x = 0.6262886745654344, |c_s - x| = 7.7e-106
+  mark stage 57: x = 0.5894539636535051, |c_s - x| = 6.8e-105
+  mark stage 58: x = 0.27973321423097286, |c_s - x| = 6.4e-104
+  mark stage 59: x = 0.6908316939342449, |c_s - x| = 2.1e-104
+  mark stage 60: x = 0.8510593679768459, |c_s - x| = 2.4e-103
+  mark stage 61: x = 0.08797055139049131, |c_s - x| = 3.2e-102
+  smallest distance between mark nodes 3.683e-02
+  trees through order 10: 1205
+  order  1 done (1 trees), 8 s; so far: author's dense rows 6.01e-91, marks 3.25e-102
+  order  2 done (1 trees), 8 s; so far: author's dense rows 1.11e-88, marks 1.30e-99
+  order  3 done (2 trees), 8 s; so far: author's dense rows 1.16e-88, marks 1.36e-99
+  order  4 done (4 trees), 8 s; so far: author's dense rows 1.16e-88, marks 1.36e-99
+  order  5 done (9 trees), 8 s; so far: author's dense rows 1.16e-88, marks 1.36e-99
+  order  6 done (20 trees), 8 s; so far: author's dense rows 2.88e-88, marks 3.38e-99
+  order  7 done (48 trees), 8 s; so far: author's dense rows 5.42e-88, marks 6.35e-99
+  order  8 done (115 trees), 9 s; so far: author's dense rows 8.72e-88, marks 1.02e-98
+  order  9 done (286 trees), 10 s; so far: author's dense rows 1.29e-87, marks 1.51e-98
+  order 10 done (719 trees), 11 s; so far: author's dense rows 1.81e-87, marks 2.12e-98
+  valuations of the stage errors (99: none through order 10): [99, 2, 3, 3, 5, 3, 5, 5, 5, 5, 5, 5, 5, 5, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 99, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 99, 99, 99, 99, 99, 99]
+ (1) author's dense output, all 1205 trees: max defect 1.81e-87 (tree 1205 of order 10, d = 10)
+ (3) marks, all 1205 trees: max defect 2.12e-98 (tree 1205 of order 10, stage 61)
+  own dense output: least-squares residual on the compressed rows 1.71e-102, max|beta| 1.069e+08
+ (2) own dense output b(th) = sum_k th^k beta_k, all 1205 trees, all coefficients: max defect 1.61e-102
+ control, 400 random trees of order 11: max stage error at the marks ["5.7e-106", "5.2e-102", "6.3e-102", "9.9e-101", "4.2e-101", "2.3e-99", "1.1e-98"]
+ done, 19 s

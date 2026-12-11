@@ -1,0 +1,375 @@
+first parts K=7: 27 structures (0.0 s)
+first parts K=8: 45 structures (0.0 s)
+first parts K=9: 91 structures (0.0 s)
+first parts K=10: 150 structures (0.0 s)
+first parts K=11: 255 structures (0.0 s)
+first parts K=12: 310 structures (0.1 s)
+first parts K=13: 628 structures (0.1 s)
+first parts K=14: 810 structures (0.3 s)
+first parts K=15: 1070 structures (0.8 s)
+first parts K=16: 772 structures (1.3 s)
+first parts K=17: 0 structures (1.3 s)
+first parts K=18: 0 structures (1.3 s)
+first parts K=19: 0 structures (1.3 s)
+first parts K=20: 0 structures (1.3 s)
+second parts e=8: 45 structures (1.3 s)
+second parts e=9: 158 structures (1.3 s)
+second parts e=10: 377 structures (1.3 s)
+second parts e=11: 698 structures (1.3 s)
+second parts e=12: 727 structures (1.4 s)
+second parts e=13: 1190 structures (1.5 s)
+second parts e=14: 1641 structures (1.6 s)
+second parts e=15: 2029 structures (1.9 s)
+second parts e=16: 2245 structures (2.2 s)
+second parts e=17: 2241 structures (2.6 s)
+second parts e=18: 1944 structures (3.0 s)
+second parts e=19: 1474 structures (3.5 s)
+second parts e=20: 914 structures (3.8 s)
+second parts e=21: 406 structures (4.1 s)
+
+order 18: record 39; least count 40 (all), 40 (fixed marks), 40 (fixed marks, no pencil stages), 40 (built first part), 40 (both parts built)
+   40 = 16+7+17  K 7 e 8 I 5 | first s11_p8 w1 2 surplus 6 quad 0 6^1 7^3 BUILT1:explicit2/3 K=7 | second Ialpha t w2 4 l2 0 vis 1 [7^2 8^4] BUILT2:E17 (orders 18,19,21)
+   40 = 16+7+17  K 7 e 8 I 5 | first s11_p8 w1 2 surplus 6 quad 0 6^1 7^3 BUILT1:explicit2/3 K=7 | second open15 - w2 3 l2 0 vis 0 [8^2] hyp2
+
+order 19: record 43; least count 44 (all), 44 (fixed marks), 44 (fixed marks, no pencil stages), 44 (built first part), 44 (both parts built)
+   44 = 19+8+17  K 8 e 8 I 5 | first s15_p10 w1 3 surplus 1 quad 0 7^1 8^2 BUILT1:Stepanov seed / E20b Moenius seed | second Ialpha t w2 4 l2 0 vis 1 [7^2 8^4] BUILT2:E17 (orders 18,19,21)
+   44 = 19+8+17  K 8 e 8 I 5 | first s15_p10 w1 3 surplus 1 quad 0 7^1 8^2 BUILT1:Stepanov seed / E20b Moenius seed | second open15 - w2 3 l2 0 vis 0 [8^2] hyp2
+
+order 20: record 47; least count 47 (all), 48 (fixed marks), 48 (fixed marks, no pencil stages), 48 (built first part), 47 (both parts built)
+   47 = 19+8+20  K 8 e 9 I 5 | first s15_p10 w1 3 surplus 1 quad 0 7^1 8^2 BUILT1:Stepanov seed / E20b Moenius seed | second open15 t w2 4 l2 0 vis -1 JOINT-ONLY [8^1 9^4] BUILT2:E20 (orders 20-22)
+
+order 21: record 52; least count 52 (all), 52 (fixed marks), 52 (fixed marks, no pencil stages), 52 (built first part), 52 (both parts built)
+   52 = 23+9+20  K 9 e 9 I 6 | first s15_p10 w1 3 surplus 11 quad 0 7^1 8^2 9^4 BUILT1:Zhang K=9 | second open15 t w2 4 l2 0 vis 0 [8^1 9^4] BUILT2:E20 (orders 20-22)
+   52 = 23+9+20  K 9 e 9 I 6 | first s15_p10 w1 3 surplus 11 quad 0 7^1 8^2 9^4 BUILT1:Zhang K=9 | second open15 - w2 5 l2 0 vis -1 JOINT-ONLY [8^2 9^3] hyp2
+
+order 22: record 56; least count 56 (all), 56 (fixed marks), 56 (fixed marks, no pencil stages), 56 (built first part), 56 (both parts built)
+   56 = 23+9+24  K 9 e 10 I 6 | first s15_p10 w1 3 surplus 11 quad 0 7^1 8^2 9^4 BUILT1:Zhang K=9 | second open15 t w2 5 l2 0 vis 1 [8^1 9^3 10^5] BUILT2:E9 (order 23)
+   56 = 26+10+20  K 10 e 9 I 6 | first s19_p12 w1 4 surplus 1 quad 3 8^1 9^2 10^3 BUILT1:k10_B1/B2 | second open15 t w2 4 l2 0 vis 0 [8^1 9^4] BUILT2:E20 (orders 20-22)
+   56 = 26+10+20  K 10 e 9 I 6 | first s19_p12 w1 4 surplus 1 quad 3 8^1 9^2 10^3 BUILT1:k10_B1/B2 | second open15 - w2 5 l2 0 vis -1 JOINT-ONLY [8^2 9^3] hyp2
+
+order 23: record 60; least count 60 (all), 60 (fixed marks), 60 (fixed marks, no pencil stages), 60 (built first part), 60 (both parts built)
+   60 = 26+10+24  K 10 e 10 I 6 | first s19_p12 w1 4 surplus 1 quad 3 8^1 9^2 10^3 BUILT1:k10_B1/B2 | second open15 t w2 5 l2 0 vis 1 [8^1 9^3 10^5] BUILT2:E9 (order 23)
+
+order 24: record 65; least count 65 (all), 65 (fixed marks), 65 (fixed marks, no pencil stages), 65 (built first part), 65 (both parts built)
+   65 = 26+10+29  K 10 e 11 I 6 | first s19_p12 w1 4 surplus 1 quad 3 8^1 9^2 10^3 BUILT1:k10_B1/B2 | second open15 t w2 5 l2 0 vis 6 [8^1 9^3 10^4 11^6] BUILT2:word t (orders 24,25)
+
+order 25: record 71; least count 70 (all), 71 (fixed marks), 71 (fixed marks, no pencil stages), 71 (built first part), 71 (both parts built)
+   70 = 31+11+28  K 11 e 11 I 7 | first s19_p12 w1 4 surplus 6 quad 13 8^1 9^2 10^3 11^5 BUILT1:k11_C1 | second open15 t w2 6 l2 1 vis -3 JOINT-ONLY [8^1 9^3 10^4 11^5] hyp2
+
+order 26: record 76; least count 76 (all), 76 (fixed marks), 76 (fixed marks, no pencil stages), 76 (built first part), 76 (both parts built)
+   76 = 31+11+34  K 11 e 12 I 7 | first s19_p12 w1 4 surplus 6 quad 13 8^1 9^2 10^3 11^5 BUILT1:k11_C1 | second open15 Tt w2 6 l2 0 vis 11 [8^1 9^3 10^4 11^5 12^6] BUILT2:word Tt (26,27)
+
+order 27: record 83; least count 83 (all), 83 (fixed marks), 83 (fixed marks, no pencil stages), 83 (built first part), 83 (both parts built)
+   83 = 37+12+34  K 12 e 12 I 8 | first s25_p14 w1 4 surplus 4 quad 15 9^1 10^2 11^3 12^5 BUILT1:k12_W4a4 | second open15 Tt w2 6 l2 0 vis 12 [8^1 9^3 10^4 11^5 12^6] BUILT2:word Tt (26,27)
+   83 = 37+12+34  K 12 e 12 I 7 | first s25_p14 w1 5 surplus 10 quad 12 9^1 10^2 11^4 12^4 BUILT1:k12_A1/B1 | second open15 Tt w2 6 l2 0 vis 11 [8^1 9^3 10^4 11^5 12^6] BUILT2:word Tt (26,27)
+   83 = 42+13+28  K 13 e 11 I 8 | first s31_p16 w1 5 surplus 10 quad 0 10^1 11^2 12^3 13^4 BUILT1:k13_A1 | second open15 - w2 7 l2 1 vis -1 JOINT-ONLY [8^1 9^3 10^5 11^4] hyp2
+   83 = 42+13+28  K 13 e 11 I 8 | first s31_p16 w1 5 surplus 10 quad 0 10^1 11^2 12^3 13^4 BUILT1:k13_A1 | second open15 t w2 6 l2 1 vis -2 JOINT-ONLY [8^1 9^3 10^4 11^5] hyp2
+   83 = 42+13+28  K 13 e 11 I 8 | first s28_p15 w1 5 surplus 16 quad 0 9^1 10^2 11^2 12^3 13^5 PENCIL BUILT1:k13_A1 | second open15 - w2 7 l2 1 vis -1 JOINT-ONLY [8^1 9^3 10^5 11^4] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+   83 = 42+13+28  K 13 e 11 I 8 | first s28_p15 w1 5 surplus 16 quad 0 9^1 10^2 11^2 12^3 13^5 PENCIL BUILT1:k13_A1 | second open15 t w2 6 l2 1 vis -2 JOINT-ONLY [8^1 9^3 10^4 11^5] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+
+order 28: record 88; least count 88 (all), 88 (fixed marks), 88 (fixed marks, no pencil stages), 88 (built first part), 88 (both parts built)
+   88 = 37+12+39  K 12 e 13 I 8 | first s25_p14 w1 4 surplus 4 quad 15 9^1 10^2 11^3 12^5 BUILT1:k12_W4a4 | second open15 TEp w2 6 l2 0 vis 14 [8^1 9^3 10^4 11^4 12^5 13^7] BUILT2:word TEp (28)
+   88 = 37+12+39  K 12 e 13 I 7 | first s25_p14 w1 5 surplus 10 quad 12 9^1 10^2 11^4 12^4 BUILT1:k12_A1/B1 | second open15 TEp w2 6 l2 0 vis 13 [8^1 9^3 10^4 11^4 12^5 13^7] BUILT2:word TEp (28)
+   88 = 42+13+33  K 13 e 12 I 8 | first s31_p16 w1 5 surplus 10 quad 0 10^1 11^2 12^3 13^4 BUILT1:k13_A1 | second open15 Tt w2 7 l2 1 vis 0 [8^1 9^3 10^4 11^5 12^5] hyp2
+   88 = 42+13+33  K 13 e 12 I 8 | first s28_p15 w1 5 surplus 16 quad 0 9^1 10^2 11^2 12^3 13^5 PENCIL BUILT1:k13_A1 | second open15 Tt w2 7 l2 1 vis 0 [8^1 9^3 10^4 11^5 12^5] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+
+order 29: record 94; least count 93 (all), 93 (fixed marks), 93 (fixed marks, no pencil stages), 93 (built first part), 94 (both parts built)
+   93 = 42+13+38  K 13 e 13 I 8 | first s31_p16 w1 5 surplus 10 quad 0 10^1 11^2 12^3 13^4 BUILT1:k13_A1 | second open15 TEp w2 7 l2 1 vis 2 [8^1 9^3 10^4 11^4 12^5 13^6] hyp2
+        note: TEq (l=1): searches q29_1, q29_2 no zero (E13) [N]
+   93 = 42+13+38  K 13 e 13 I 8 | first s28_p15 w1 5 surplus 16 quad 0 9^1 10^2 11^2 12^3 13^5 PENCIL BUILT1:k13_A1 | second open15 TEp w2 7 l2 1 vis 2 [8^1 9^3 10^4 11^4 12^5 13^6] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+        note: TEq (l=1): searches q29_1, q29_2 no zero (E13) [N]
+
+order 30: record 100; least count 99 (all), 99 (fixed marks), 99 (fixed marks, no pencil stages), 100 (built first part), 100 (both parts built)
+   99 = 47+14+38  K 14 e 13 I 8 | first s31_p16 w1 6 surplus 5 quad 15 10^1 11^2 12^3 13^4 14^5 hyp1 | second open15 TEp w2 7 l2 1 vis 2 [8^1 9^3 10^4 11^4 12^5 13^6] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+        note: TEq (l=1): searches q29_1, q29_2 no zero (E13) [N]
+   99 = 47+14+38  K 14 e 13 I 8 | first s28_p15 w1 6 surplus 5 quad 18 9^1 10^2 11^2 12^3 13^4 14^6 PENCIL hyp1 | second open15 TEp w2 7 l2 1 vis 2 [8^1 9^3 10^4 11^4 12^5 13^6] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+        note: TEq (l=1): searches q29_1, q29_2 no zero (E13) [N]
+
+order 31: record 107; least count 106 (all), 106 (fixed marks), 106 (fixed marks, no pencil stages), 107 (built first part), 107 (both parts built)
+  106 = 47+14+45  K 14 e 14 I 8 | first s31_p16 w1 6 surplus 5 quad 15 10^1 11^2 12^3 13^4 14^5 hyp1 | second open15 TEPt w2 7 l2 0 vis 22 [8^1 9^3 10^4 11^4 12^5 13^6 14^7] BUILT2:word TEPt (30-32)
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+  106 = 47+14+45  K 14 e 14 I 8 | first s28_p15 w1 6 surplus 5 quad 18 9^1 10^2 11^2 12^3 13^4 14^6 PENCIL hyp1 | second open15 TEPt w2 7 l2 0 vis 22 [8^1 9^3 10^4 11^4 12^5 13^6 14^7] BUILT2:word TEPt (30-32)
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+
+order 32: record 118; least count 112 (all), 112 (fixed marks), 112 (fixed marks, no pencil stages), 113 (built first part), 118 (both parts built)
+  112 = 47+14+51  K 14 e 15 I 8 | first s31_p16 w1 6 surplus 5 quad 15 10^1 11^2 12^3 13^4 14^5 hyp1 | second open15 TEPEp w2 7 l2 0 vis 26 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  112 = 47+14+51  K 14 e 15 I 8 | first s28_p15 w1 6 surplus 5 quad 18 9^1 10^2 11^2 12^3 13^4 14^6 PENCIL hyp1 | second open15 TEPEp w2 7 l2 0 vis 26 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  113 = 48+14+51  K 14 e 15 I 8 | first s31_p16 w1 6 surplus 20 quad 15 10^1 11^2 12^3 13^5 14^5 BUILT1:k14_E1 | second open15 TEPEp w2 7 l2 0 vis 26 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  113 = 47+14+52  K 14 e 15 I 8 | first s31_p16 w1 6 surplus 5 quad 15 10^1 11^2 12^3 13^4 14^5 hyp1 | second open15 TEPEt w2 7 l2 0 vis 43 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^8] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  113 = 47+14+52  K 14 e 15 I 8 | first s31_p16 w1 6 surplus 5 quad 15 10^1 11^2 12^3 13^4 14^5 hyp1 | second open15 TEPEp w2 6 l2 0 vis 41 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^9] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  113 = 48+14+51  K 14 e 15 I 9 | first s31_p16 w1 5 surplus 13 quad 18 10^1 11^2 12^3 13^4 14^6 hyp1 | second open15 TEPEp w2 7 l2 0 vis 27 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  113 = 48+14+51  K 14 e 15 I 8 | first s28_p15 w1 6 surplus 20 quad 18 9^1 10^2 11^2 12^3 13^5 14^6 PENCIL BUILT1:k14_E1 | second open15 TEPEp w2 7 l2 0 vis 26 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  113 = 47+14+52  K 14 e 15 I 8 | first s28_p15 w1 6 surplus 5 quad 18 9^1 10^2 11^2 12^3 13^4 14^6 PENCIL hyp1 | second open15 TEPEt w2 7 l2 0 vis 43 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^8] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  113 = 47+14+52  K 14 e 15 I 8 | first s28_p15 w1 6 surplus 5 quad 18 9^1 10^2 11^2 12^3 13^4 14^6 PENCIL hyp1 | second open15 TEPEp w2 6 l2 0 vis 41 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^9] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  113 = 48+14+51  K 14 e 15 I 9 | first s28_p15 w1 5 surplus 13 quad 21 9^1 10^2 11^2 12^3 13^4 14^7 PENCIL hyp1 | second open15 TEPEp w2 7 l2 0 vis 27 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  113 = 54+15+44  K 15 e 14 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPt w2 8 l2 1 vis 9 [8^1 9^3 10^4 11^4 12^5 13^6 14^6] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  114 = 48+14+52  K 14 e 15 I 8 | first s31_p16 w1 6 surplus 20 quad 15 10^1 11^2 12^3 13^5 14^5 BUILT1:k14_E1 | second open15 TEPEt w2 7 l2 0 vis 43 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^8] hyp2
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  114 = 48+14+52  K 14 e 15 I 8 | first s31_p16 w1 6 surplus 20 quad 15 10^1 11^2 12^3 13^5 14^5 BUILT1:k14_E1 | second open15 TEPEp w2 6 l2 0 vis 41 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^9] hyp2
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  114 = 47+14+53  K 14 e 15 I 8 | first s31_p16 w1 6 surplus 5 quad 15 10^1 11^2 12^3 13^4 14^5 hyp1 | second open15 TEPE w2 7 l2 0 vis 62 [8^1 9^3 10^4 11^4 12^5 13^5 14^8 15^8] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+  114 = 47+14+53  K 14 e 15 I 8 | first s31_p16 w1 6 surplus 5 quad 15 10^1 11^2 12^3 13^4 14^5 hyp1 | second open15 TEPEt w2 6 l2 0 vis 58 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^9] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+  114 = 47+14+53  K 14 e 15 I 8 | first s31_p16 w1 6 surplus 5 quad 15 10^1 11^2 12^3 13^4 14^5 hyp1 | second open15 TEPEp w2 5 l2 0 vis 54 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^10] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+  114 = 48+14+52  K 14 e 15 I 9 | first s31_p16 w1 5 surplus 13 quad 18 10^1 11^2 12^3 13^4 14^6 hyp1 | second open15 TEPEt w2 7 l2 0 vis 44 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^8] hyp2
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  114 = 48+14+52  K 14 e 15 I 9 | first s31_p16 w1 5 surplus 13 quad 18 10^1 11^2 12^3 13^4 14^6 hyp1 | second open15 TEPEp w2 6 l2 0 vis 42 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^9] hyp2
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  114 = 47+14+53  K 14 e 15 I 8 | first s31_p16 w1 6 surplus 5 quad 15 10^1 11^2 12^3 13^4 14^5 hyp1 | second seed16 - w2 7 l2 0 vis 30 [10^1 11^2 12^3 13^4 14^5 15^6] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+        note: Q32a/b (E12 Sec. 6): no good zero [N]
+  114 = 49+14+51  K 14 e 15 I 10 | first s31_p16 w1 4 surplus 19 quad 21 10^1 11^2 12^3 13^4 14^7 hyp1 | second open15 TEPEp w2 7 l2 0 vis 28 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  114 = 49+14+51  K 14 e 15 I 9 | first s31_p16 w1 5 surplus 28 quad 18 10^1 11^2 12^3 13^5 14^6 hyp1 | second open15 TEPEp w2 7 l2 0 vis 27 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  114 = 49+14+51  K 14 e 15 I 8 | first s31_p16 w1 6 surplus 32 quad 15 10^1 11^2 12^4 13^5 14^5 hyp1 | second open15 TEPEp w2 7 l2 0 vis 26 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  114 = 55+15+44  K 15 e 14 I 10 | first s31_p16 w1 5 surplus 4 quad 55 10^1 11^2 12^3 13^4 14^5 15^8 hyp1 | second open15 TEPt w2 8 l2 1 vis 10 [8^1 9^3 10^4 11^4 12^5 13^6 14^6] hyp2
+  114 = 55+15+44  K 15 e 14 I 9 | first s32_p16 w1 6 surplus 15 quad 33 10^1 11^2 12^3 13^4 14^5 15^7 hyp1 | second open15 TEPt w2 8 l2 1 vis 9 [8^1 9^3 10^4 11^4 12^5 13^6 14^6] hyp2
+  114 = 48+14+52  K 14 e 15 I 8 | first s28_p15 w1 6 surplus 20 quad 18 9^1 10^2 11^2 12^3 13^5 14^6 PENCIL BUILT1:k14_E1 | second open15 TEPEt w2 7 l2 0 vis 43 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  114 = 48+14+52  K 14 e 15 I 8 | first s28_p15 w1 6 surplus 20 quad 18 9^1 10^2 11^2 12^3 13^5 14^6 PENCIL BUILT1:k14_E1 | second open15 TEPEp w2 6 l2 0 vis 41 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+  114 = 47+14+53  K 14 e 15 I 8 | first s28_p15 w1 6 surplus 5 quad 18 9^1 10^2 11^2 12^3 13^4 14^6 PENCIL hyp1 | second open15 TEPE w2 7 l2 0 vis 62 [8^1 9^3 10^4 11^4 12^5 13^5 14^8 15^8] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  114 = 47+14+53  K 14 e 15 I 8 | first s28_p15 w1 6 surplus 5 quad 18 9^1 10^2 11^2 12^3 13^4 14^6 PENCIL hyp1 | second open15 TEPEt w2 6 l2 0 vis 58 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^9] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  114 = 47+14+53  K 14 e 15 I 8 | first s28_p15 w1 6 surplus 5 quad 18 9^1 10^2 11^2 12^3 13^4 14^6 PENCIL hyp1 | second open15 TEPEp w2 5 l2 0 vis 54 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^10] hyp2
+        note: X1(14)=47: searches g14e, fd..fh (E12 Sec. 6, E14, SUPERVISOR_STATE item 9) found no first part [N]
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  114 = 48+14+52  K 14 e 15 I 9 | first s28_p15 w1 5 surplus 13 quad 21 9^1 10^2 11^2 12^3 13^4 14^7 PENCIL hyp1 | second open15 TEPEt w2 7 l2 0 vis 44 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+        note: searched with K=14 (T32*, U32a, V32e*, E32 Sec. 5): no zero [N]
+
+order 33: record None; least count 119 (all), 119 (fixed marks), 120 (fixed marks, no pencil stages), 123 (built first part), None (both parts built)
+  119 = 54+15+50  K 15 e 15 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEp w2 8 l2 1 vis 13 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  120 = 55+15+50  K 15 e 15 I 10 | first s31_p16 w1 5 surplus 4 quad 55 10^1 11^2 12^3 13^4 14^5 15^8 hyp1 | second open15 TEPEp w2 8 l2 1 vis 14 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7] hyp2
+  120 = 55+15+50  K 15 e 15 I 9 | first s32_p16 w1 6 surplus 15 quad 33 10^1 11^2 12^3 13^4 14^5 15^7 hyp1 | second open15 TEPEp w2 8 l2 1 vis 13 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7] hyp2
+  120 = 54+15+51  K 15 e 15 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEt w2 8 l2 0 vis 27 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  120 = 54+15+51  K 15 e 15 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEp w2 7 l2 0 vis 27 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  120 = 54+15+51  K 15 e 15 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPt w2 8 l2 1 vis 23 [8^1 9^3 10^4 11^4 12^5 13^6 14^6 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  120 = 55+15+50  K 15 e 15 I 10 | first s35_p17 w1 5 surplus 16 quad 18 10^1 11^2 12^2 13^3 14^4 15^7 PENCIL hyp1 | second open15 TEPEp w2 8 l2 1 vis 14 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  120 = 55+15+50  K 15 e 15 I 9 | first s36_p17 w1 6 surplus 23 quad 0 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEp w2 8 l2 1 vis 13 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  121 = 55+15+51  K 15 e 15 I 10 | first s31_p16 w1 5 surplus 4 quad 55 10^1 11^2 12^3 13^4 14^5 15^8 hyp1 | second open15 TEPEt w2 8 l2 0 vis 28 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^7] hyp2
+  121 = 55+15+51  K 15 e 15 I 10 | first s31_p16 w1 5 surplus 4 quad 55 10^1 11^2 12^3 13^4 14^5 15^8 hyp1 | second open15 TEPEp w2 7 l2 0 vis 28 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+  121 = 55+15+51  K 15 e 15 I 9 | first s32_p16 w1 6 surplus 15 quad 33 10^1 11^2 12^3 13^4 14^5 15^7 hyp1 | second open15 TEPEt w2 8 l2 0 vis 27 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^7] hyp2
+  121 = 55+15+51  K 15 e 15 I 9 | first s32_p16 w1 6 surplus 15 quad 33 10^1 11^2 12^3 13^4 14^5 15^7 hyp1 | second open15 TEPEp w2 7 l2 0 vis 27 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+  121 = 55+15+51  K 15 e 15 I 10 | first s31_p16 w1 5 surplus 4 quad 55 10^1 11^2 12^3 13^4 14^5 15^8 hyp1 | second open15 TEPt w2 8 l2 1 vis 24 [8^1 9^3 10^4 11^4 12^5 13^6 14^6 15^7] hyp2
+  121 = 55+15+51  K 15 e 15 I 9 | first s32_p16 w1 6 surplus 15 quad 33 10^1 11^2 12^3 13^4 14^5 15^7 hyp1 | second open15 TEPt w2 8 l2 1 vis 23 [8^1 9^3 10^4 11^4 12^5 13^6 14^6 15^7] hyp2
+  121 = 56+15+50  K 15 e 15 I 11 | first s31_p16 w1 4 surplus 8 quad 60 10^1 11^2 12^3 13^4 14^5 15^9 hyp1 | second open15 TEPEp w2 8 l2 1 vis 15 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7] hyp2
+  121 = 56+15+50  K 15 e 15 I 10 | first s32_p16 w1 5 surplus 22 quad 37 10^1 11^2 12^3 13^4 14^5 15^8 hyp1 | second open15 TEPEp w2 8 l2 1 vis 14 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7] hyp2
+  121 = 56+15+50  K 15 e 15 I 9 | first s32_p16 w1 6 surplus 32 quad 34 10^1 11^2 12^3 13^4 14^6 15^7 hyp1 | second open15 TEPEp w2 8 l2 1 vis 13 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7] hyp2
+  121 = 54+15+52  K 15 e 15 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPE w2 8 l2 0 vis 46 [8^1 9^3 10^4 11^4 12^5 13^5 14^8 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  121 = 54+15+52  K 15 e 15 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEt w2 7 l2 0 vis 44 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  121 = 54+15+52  K 15 e 15 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEp w2 6 l2 0 vis 42 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  121 = 54+15+52  K 15 e 15 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEt w2 8 l2 1 vis 35 [8^1 9^3 10^4 11^4 12^6 13^6 14^6 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  121 = 55+15+51  K 15 e 15 I 10 | first s35_p17 w1 5 surplus 16 quad 18 10^1 11^2 12^2 13^3 14^4 15^7 PENCIL hyp1 | second open15 TEPEt w2 8 l2 0 vis 28 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  121 = 55+15+51  K 15 e 15 I 10 | first s35_p17 w1 5 surplus 16 quad 18 10^1 11^2 12^2 13^3 14^4 15^7 PENCIL hyp1 | second open15 TEPEp w2 7 l2 0 vis 28 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  121 = 55+15+51  K 15 e 15 I 9 | first s36_p17 w1 6 surplus 23 quad 0 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEt w2 8 l2 0 vis 27 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  121 = 55+15+51  K 15 e 15 I 9 | first s36_p17 w1 6 surplus 23 quad 0 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEp w2 7 l2 0 vis 27 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  121 = 55+15+51  K 15 e 15 I 10 | first s35_p17 w1 5 surplus 16 quad 18 10^1 11^2 12^2 13^3 14^4 15^7 PENCIL hyp1 | second open15 TEPt w2 8 l2 1 vis 24 [8^1 9^3 10^4 11^4 12^5 13^6 14^6 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  121 = 55+15+51  K 15 e 15 I 9 | first s36_p17 w1 6 surplus 23 quad 0 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPt w2 8 l2 1 vis 23 [8^1 9^3 10^4 11^4 12^5 13^6 14^6 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  121 = 54+15+52  K 15 e 15 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second seed16 - w2 8 l2 1 vis 17 [10^1 11^2 12^3 13^4 14^5 15^5] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  121 = 56+15+50  K 15 e 15 I 11 | first s35_p17 w1 4 surplus 23 quad 20 10^1 11^2 12^2 13^3 14^4 15^8 PENCIL hyp1 | second open15 TEPEp w2 8 l2 1 vis 15 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  121 = 56+15+50  K 15 e 15 I 10 | first s36_p17 w1 5 surplus 34 quad 0 10^1 11^2 12^2 13^3 14^4 15^7 PENCIL hyp1 | second open15 TEPEp w2 8 l2 1 vis 14 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+
+order 34: record None; least count 127 (all), 127 (fixed marks), 128 (fixed marks, no pencil stages), 131 (built first part), None (both parts built)
+  127 = 54+15+58  K 15 e 16 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEPt w2 8 l2 0 vis 40 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  127 = 61+16+50  K 16 e 15 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEp w2 8 l2 1 vis 13 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  128 = 55+15+58  K 15 e 16 I 10 | first s31_p16 w1 5 surplus 4 quad 55 10^1 11^2 12^3 13^4 14^5 15^8 hyp1 | second open15 TEPEPt w2 8 l2 0 vis 41 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+  128 = 55+15+58  K 15 e 16 I 9 | first s32_p16 w1 6 surplus 15 quad 33 10^1 11^2 12^3 13^4 14^5 15^7 hyp1 | second open15 TEPEPt w2 8 l2 0 vis 40 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+  128 = 54+15+59  K 15 e 16 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEP w2 8 l2 0 vis 62 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  128 = 54+15+59  K 15 e 16 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEPt w2 7 l2 0 vis 57 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  128 = 55+15+58  K 15 e 16 I 10 | first s35_p17 w1 5 surplus 16 quad 18 10^1 11^2 12^2 13^3 14^4 15^7 PENCIL hyp1 | second open15 TEPEPt w2 8 l2 0 vis 41 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  128 = 55+15+58  K 15 e 16 I 9 | first s36_p17 w1 6 surplus 23 quad 0 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEPt w2 8 l2 0 vis 40 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  128 = 61+16+51  K 16 e 15 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEt w2 8 l2 0 vis 27 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  128 = 61+16+51  K 16 e 15 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEp w2 7 l2 0 vis 27 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  128 = 61+16+51  K 16 e 15 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPt w2 8 l2 1 vis 23 [8^1 9^3 10^4 11^4 12^5 13^6 14^6 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  128 = 62+16+50  K 16 e 15 I 10 | first s36_p17 w1 6 surplus 23 quad 24 10^1 11^2 12^2 13^3 14^4 15^5 16^8 PENCIL hyp1 | second open15 TEPEp w2 8 l2 1 vis 14 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  128 = 62+16+50  K 16 e 15 I 9 | first s36_p17 w1 7 surplus 31 quad 21 10^1 11^2 12^2 13^3 14^4 15^6 16^7 PENCIL hyp1 | second open15 TEPEp w2 8 l2 1 vis 13 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  129 = 55+15+59  K 15 e 16 I 10 | first s31_p16 w1 5 surplus 4 quad 55 10^1 11^2 12^3 13^4 14^5 15^8 hyp1 | second open15 TEPEP w2 8 l2 0 vis 63 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8 16^8] hyp2
+  129 = 55+15+59  K 15 e 16 I 9 | first s32_p16 w1 6 surplus 15 quad 33 10^1 11^2 12^3 13^4 14^5 15^7 hyp1 | second open15 TEPEP w2 8 l2 0 vis 62 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8 16^8] hyp2
+  129 = 55+15+59  K 15 e 16 I 10 | first s31_p16 w1 5 surplus 4 quad 55 10^1 11^2 12^3 13^4 14^5 15^8 hyp1 | second open15 TEPEPt w2 7 l2 0 vis 58 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^9] hyp2
+  129 = 55+15+59  K 15 e 16 I 9 | first s32_p16 w1 6 surplus 15 quad 33 10^1 11^2 12^3 13^4 14^5 15^7 hyp1 | second open15 TEPEPt w2 7 l2 0 vis 57 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^9] hyp2
+  129 = 56+15+58  K 15 e 16 I 11 | first s31_p16 w1 4 surplus 8 quad 60 10^1 11^2 12^3 13^4 14^5 15^9 hyp1 | second open15 TEPEPt w2 8 l2 0 vis 42 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+  129 = 56+15+58  K 15 e 16 I 10 | first s32_p16 w1 5 surplus 22 quad 37 10^1 11^2 12^3 13^4 14^5 15^8 hyp1 | second open15 TEPEPt w2 8 l2 0 vis 41 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+  129 = 56+15+58  K 15 e 16 I 9 | first s32_p16 w1 6 surplus 32 quad 34 10^1 11^2 12^3 13^4 14^6 15^7 hyp1 | second open15 TEPEPt w2 8 l2 0 vis 40 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+  129 = 54+15+60  K 15 e 16 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEP w2 8 l2 0 vis 83 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^9 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  129 = 54+15+60  K 15 e 16 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEP w2 7 l2 0 vis 79 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8 16^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  129 = 54+15+60  K 15 e 16 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEPt w2 6 l2 0 vis 72 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^10] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  129 = 55+15+59  K 15 e 16 I 10 | first s35_p17 w1 5 surplus 16 quad 18 10^1 11^2 12^2 13^3 14^4 15^7 PENCIL hyp1 | second open15 TEPEP w2 8 l2 0 vis 63 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  129 = 55+15+59  K 15 e 16 I 9 | first s36_p17 w1 6 surplus 23 quad 0 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEP w2 8 l2 0 vis 62 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  129 = 55+15+59  K 15 e 16 I 10 | first s35_p17 w1 5 surplus 16 quad 18 10^1 11^2 12^2 13^3 14^4 15^7 PENCIL hyp1 | second open15 TEPEPt w2 7 l2 0 vis 58 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  129 = 55+15+59  K 15 e 16 I 9 | first s36_p17 w1 6 surplus 23 quad 0 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second open15 TEPEPt w2 7 l2 0 vis 57 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  129 = 54+15+60  K 15 e 16 I 9 | first s35_p17 w1 6 surplus 7 quad 16 10^1 11^2 12^2 13^3 14^4 15^6 PENCIL hyp1 | second seed16 - w2 8 l2 0 vis 50 [10^1 11^2 12^3 13^4 14^5 15^6 16^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  129 = 61+16+52  K 16 e 15 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPE w2 8 l2 0 vis 46 [8^1 9^3 10^4 11^4 12^5 13^5 14^8 15^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  129 = 61+16+52  K 16 e 15 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEt w2 7 l2 0 vis 44 [8^1 9^3 10^4 11^4 12^5 13^5 14^7 15^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+
+order 35: record None; least count 135 (all), 135 (fixed marks), 138 (fixed marks, no pencil stages), None (built first part), None (both parts built)
+  135 = 61+16+58  K 16 e 16 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEPt w2 8 l2 0 vis 40 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  136 = 61+16+59  K 16 e 16 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEP w2 8 l2 0 vis 62 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  136 = 61+16+59  K 16 e 16 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEPt w2 7 l2 0 vis 57 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  136 = 62+16+58  K 16 e 16 I 10 | first s36_p17 w1 6 surplus 23 quad 24 10^1 11^2 12^2 13^3 14^4 15^5 16^8 PENCIL hyp1 | second open15 TEPEPt w2 8 l2 0 vis 41 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  136 = 62+16+58  K 16 e 16 I 9 | first s36_p17 w1 7 surplus 31 quad 21 10^1 11^2 12^2 13^3 14^4 15^6 16^7 PENCIL hyp1 | second open15 TEPEPt w2 8 l2 0 vis 40 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  137 = 61+16+60  K 16 e 16 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEP w2 8 l2 0 vis 83 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^9 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  137 = 61+16+60  K 16 e 16 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEP w2 7 l2 0 vis 79 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8 16^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  137 = 61+16+60  K 16 e 16 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEPt w2 6 l2 0 vis 72 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^10] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  137 = 62+16+59  K 16 e 16 I 10 | first s36_p17 w1 6 surplus 23 quad 24 10^1 11^2 12^2 13^3 14^4 15^5 16^8 PENCIL hyp1 | second open15 TEPEP w2 8 l2 0 vis 63 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  137 = 62+16+59  K 16 e 16 I 9 | first s36_p17 w1 7 surplus 31 quad 21 10^1 11^2 12^2 13^3 14^4 15^6 16^7 PENCIL hyp1 | second open15 TEPEP w2 8 l2 0 vis 62 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^8 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  137 = 62+16+59  K 16 e 16 I 10 | first s36_p17 w1 6 surplus 23 quad 24 10^1 11^2 12^2 13^3 14^4 15^5 16^8 PENCIL hyp1 | second open15 TEPEPt w2 7 l2 0 vis 58 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  137 = 62+16+59  K 16 e 16 I 9 | first s36_p17 w1 7 surplus 31 quad 21 10^1 11^2 12^2 13^3 14^4 15^6 16^7 PENCIL hyp1 | second open15 TEPEPt w2 7 l2 0 vis 57 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  137 = 61+16+60  K 16 e 16 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second seed16 - w2 8 l2 0 vis 50 [10^1 11^2 12^3 13^4 14^5 15^6 16^7] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  137 = 63+16+58  K 16 e 16 I 12 | first s35_p17 w1 4 surplus 3 quad 64 10^1 11^2 12^2 13^3 14^4 15^5 16^10 PENCIL BEYOND2v+1 hyp1 | second open15 TEPEPt w2 8 l2 0 vis 43 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  137 = 63+16+58  K 16 e 16 I 11 | first s36_p17 w1 5 surplus 31 quad 27 10^1 11^2 12^2 13^3 14^4 15^5 16^9 PENCIL hyp1 | second open15 TEPEPt w2 8 l2 0 vis 42 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  137 = 63+16+58  K 16 e 16 I 10 | first s36_p17 w1 6 surplus 41 quad 24 10^1 11^2 12^2 13^3 14^4 15^6 16^8 PENCIL hyp1 | second open15 TEPEPt w2 8 l2 0 vis 41 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  137 = 63+16+58  K 16 e 16 I 9 | first s36_p17 w1 7 surplus 49 quad 21 10^1 11^2 12^2 13^3 14^4 15^7 16^7 PENCIL hyp1 | second open15 TEPEPt w2 8 l2 0 vis 40 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^7 16^8] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+
+order 36: record None; least count 142 (all), 142 (fixed marks), 145 (fixed marks, no pencil stages), None (built first part), None (both parts built)
+  142 = 61+16+65  K 16 e 17 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEPEp w2 8 l2 0 vis 47 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^7 17^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  143 = 61+16+66  K 16 e 17 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEPEt w2 8 l2 0 vis 67 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^8 17^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  143 = 61+16+66  K 16 e 17 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEPEp w2 7 l2 0 vis 64 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^7 17^10] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  143 = 62+16+65  K 16 e 17 I 10 | first s36_p17 w1 6 surplus 23 quad 24 10^1 11^2 12^2 13^3 14^4 15^5 16^8 PENCIL hyp1 | second open15 TEPEPEp w2 8 l2 0 vis 48 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^7 17^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  143 = 62+16+65  K 16 e 17 I 9 | first s36_p17 w1 7 surplus 31 quad 21 10^1 11^2 12^2 13^3 14^4 15^6 16^7 PENCIL hyp1 | second open15 TEPEPEp w2 8 l2 0 vis 47 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^7 17^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  144 = 61+16+67  K 16 e 17 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEPE w2 8 l2 0 vis 89 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^9 17^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  144 = 61+16+67  K 16 e 17 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEPEt w2 7 l2 0 vis 84 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^8 17^10] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  144 = 61+16+67  K 16 e 17 I 9 | first s36_p17 w1 7 surplus 13 quad 21 10^1 11^2 12^2 13^3 14^4 15^5 16^7 PENCIL hyp1 | second open15 TEPEPEp w2 6 l2 0 vis 79 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^7 17^11] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  144 = 62+16+66  K 16 e 17 I 10 | first s36_p17 w1 6 surplus 23 quad 24 10^1 11^2 12^2 13^3 14^4 15^5 16^8 PENCIL hyp1 | second open15 TEPEPEt w2 8 l2 0 vis 68 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^8 17^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  144 = 62+16+66  K 16 e 17 I 9 | first s36_p17 w1 7 surplus 31 quad 21 10^1 11^2 12^2 13^3 14^4 15^6 16^7 PENCIL hyp1 | second open15 TEPEPEt w2 8 l2 0 vis 67 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^8 17^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  144 = 62+16+66  K 16 e 17 I 10 | first s36_p17 w1 6 surplus 23 quad 24 10^1 11^2 12^2 13^3 14^4 15^5 16^8 PENCIL hyp1 | second open15 TEPEPEp w2 7 l2 0 vis 65 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^7 17^10] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  144 = 62+16+66  K 16 e 17 I 9 | first s36_p17 w1 7 surplus 31 quad 21 10^1 11^2 12^2 13^3 14^4 15^6 16^7 PENCIL hyp1 | second open15 TEPEPEp w2 7 l2 0 vis 64 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^7 17^10] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  144 = 63+16+65  K 16 e 17 I 12 | first s35_p17 w1 4 surplus 3 quad 64 10^1 11^2 12^2 13^3 14^4 15^5 16^10 PENCIL BEYOND2v+1 hyp1 | second open15 TEPEPEp w2 8 l2 0 vis 50 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^7 17^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  144 = 63+16+65  K 16 e 17 I 11 | first s36_p17 w1 5 surplus 31 quad 27 10^1 11^2 12^2 13^3 14^4 15^5 16^9 PENCIL hyp1 | second open15 TEPEPEp w2 8 l2 0 vis 49 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^7 17^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  144 = 63+16+65  K 16 e 17 I 10 | first s36_p17 w1 6 surplus 41 quad 24 10^1 11^2 12^2 13^3 14^4 15^6 16^8 PENCIL hyp1 | second open15 TEPEPEp w2 8 l2 0 vis 48 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^7 17^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+  144 = 63+16+65  K 16 e 17 I 9 | first s36_p17 w1 7 surplus 49 quad 21 10^1 11^2 12^2 13^3 14^4 15^7 16^7 PENCIL hyp1 | second open15 TEPEPEp w2 8 l2 0 vis 47 [8^1 9^3 10^4 11^4 12^5 13^5 14^6 15^6 16^7 17^9] hyp2
+        note: first part has stages without parameters (pencil): not programmed in fpt.jl (E32 Sec. 3)
+
+summary: p, record, least (all), fixed marks, fixed+no pencil, built first part, both built
+   (18, 39, 40, 40, 40, 40, 40)
+   (19, 43, 44, 44, 44, 44, 44)
+   (20, 47, 47, 48, 48, 48, 47)
+   (21, 52, 52, 52, 52, 52, 52)
+   (22, 56, 56, 56, 56, 56, 56)
+   (23, 60, 60, 60, 60, 60, 60)
+   (24, 65, 65, 65, 65, 65, 65)
+   (25, 71, 70, 71, 71, 71, 71)
+   (26, 76, 76, 76, 76, 76, 76)
+   (27, 83, 83, 83, 83, 83, 83)
+   (28, 88, 88, 88, 88, 88, 88)
+   (29, 94, 93, 93, 93, 93, 94)
+   (30, 100, 99, 99, 99, 100, 100)
+   (31, 107, 106, 106, 106, 107, 107)
+   (32, 118, 112, 112, 112, 113, 118)
+   (33, None, 119, 119, 120, 123, None)
+   (34, None, 127, 127, 128, 131, None)
+   (35, None, 135, 135, 138, None, None)
+   (36, None, 142, 142, 145, None, None)
+
+time 27.3 s

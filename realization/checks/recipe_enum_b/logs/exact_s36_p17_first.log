@@ -1,0 +1,22 @@
+methods/realization/one_more/order17b/methods/s36_p17_first.txt
+ stages 36, live (|b_i| > 1e-40 max|b|) 24, nonzero but tiny weights: Tuple{Int64, Any}[]; mode exact, kmax 11, 400 bits, seed 1, tau 1e-30
+ dead stages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15]
+ valuations of single stages (first order with |delta| > 1e-40; 99: none through kmax): [99, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+ setup 4 s
+  order  1: max|E| / max|stage values| = 10^-Inf, rank 0; log10 sv/ref: -Inf -Inf -Inf -Inf
+  order  2: max|E| / max|stage values| = 10^-102.7, rank 0; log10 sv/ref: -103.1 -225.3 -225.4 -225.6
+  order  3: max|E| / max|stage values| = 10^-102.4, rank 0; log10 sv/ref: -102.8 -105.3 -224.5 -224.6
+  order  4: max|E| / max|stage values| = 10^-102.3, rank 0; log10 sv/ref: -102.6 -105.0 -106.2 -107.9
+  order  5: max|E| / max|stage values| = 10^-102.4, rank 0; log10 sv/ref: -102.6 -104.6 -105.7 -107.4
+  order  6: max|E| / max|stage values| = 10^-102.3, rank 0; log10 sv/ref: -102.6 -104.5 -105.6 -107.1
+  order  7: max|E| / max|stage values| = 10^-102.3, rank 0; log10 sv/ref: -102.6 -104.5 -105.4 -106.6
+  order  8: max|E| / max|stage values| = 10^0.1, rank 2; log10 sv/ref: 0.1 -1.9 -103.9 -105.3 -106.2 -107.6
+  order  9: max|E| / max|stage values| = 10^0.0, rank 6; log10 sv/ref: 0.0 -1.5 -2.7 -4.3 -5.4 -6.4 -105.9 -107.1 -107.2 -108.9
+  order 10: max|E| / max|stage values| = 10^0.0, rank 9; log10 sv/ref: 0.0 -1.5 -2.5 -3.0 -4.5 -4.6 -5.7 -6.5 -7.8 -107.0 -107.8 -108.1 -109.3
+  order 11: max|E| / max|stage values| = 10^0.0, rank 12; log10 sv/ref: 0.0 -1.5 -2.6 -2.9 -4.4 -4.5 -6.0 -6.1 -6.6 -6.8 -7.1 -9.0 -107.8 -108.3 -109.6 -109.8
+ v = 8
+  h^8: rank of the base 0, with E_8: 2, new 2; log10 sv/ref around the cut: 0.1 -1.9 -103.9 -105.3 -106.2
+  h^9: rank of the base 4, with E_9: 6, new 2; log10 sv/ref around the cut: -3.0 -4.3 -5.6 -104.8 -105.9 -106.9
+  h^10: rank of the base 9, with E_10: 9, new 0; log10 sv/ref around the cut: -4.1 -4.9 -5.4 -105.9 -106.4 -107.3
+  h^11: rank of the base 12, with E_11: 12, new 0; log10 sv/ref around the cut: -5.8 -5.9 -6.6 -106.6 -107.1 -108.7
+ RESULT s36_p17_first.txt: stages 36, live 24, v = 8, new profiles from h^v on: 2, 2, 0, 0  (18 s)

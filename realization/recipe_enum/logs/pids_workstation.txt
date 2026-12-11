@@ -1,0 +1,13 @@
+654837 core=35 log=logs/r1.log cmd=python3 -u recipes.py 17 36 2 start=2026-12-11T04:41:55
+659364 core=35 log=logs/r2.log cmd=python3 -u recipes.py 17 36 2 start=2026-12-11T04:44:17
+663097 core=35 log=logs/r3.log cmd=python3 -u recipes.py 17 36 2 start=2026-12-11T04:46:58
+665349 core=40 log=~/rk_recipes/w/logs/prof_s35.log cmd=python3 -B ~/rk_recipes/w/prof.py ~/rk_recipes/w/data/s35_p17_first.txt 35 ~/rk_recipes/w/data/pr_s35_p17_first.txt start=2026-12-11T04:48:30
+665611 core=35 log=w/logs/a55.log cmd=fpt.jl 16 15 10,11,11,12,12,12,13,13,13,13,14,14,14,14,14,15,15 5 data/pr_s32_p16_first.txt 7 1 801 data/a55.jsonl 10600 10 start=2026-12-11T04:48:46
+665614 core=36 log=w/logs/b56.log cmd=fpt.jl 16 15 10,11,11,12,12,12,13,13,13,13,14,14,14,14,14,14,15,15 5 data/pr_s32_p16_first.txt 7 1 802 data/b56.jsonl 10600 10 start=2026-12-11T04:48:46
+665685 core=40 log=w/logs/c57.log cmd=fpt.jl 17 15 10,11,11,12,12,12,13,13,13,13,14,14,14,14,14,15 5 data/pr_s35_p17_first.txt 7 1 803 data/c57.jsonl 10600 10 start=2026-12-11T04:48:51
+665614 stopped by me at 2026-12-11T04:55:40 (b56, to free core 36)
+680652 core=36 log=w/logs/after_c57a.log cmd=after_first.sh data/c57.jsonl 1 k15_c57a start=2026-12-11T04:55:40
+683765 core=36 log=w/logs/hpvar_c57a.log cmd=hpvar.sh data/c57.jsonl 1 k15_c57a start=2026-12-11T04:57:00
+665685 stopped by me at 2026-12-11T05:04:06 (c57: only degenerate points)
+695186 core=36 log=w/logs/a55b.log cmd=fpt.jl 16 15 10,11,11,12,12,12,13,13,13,13,14,14,14,14,14,15,15 5 data/pr_s32_p16_first.txt 7 1 811 data/a55b.jsonl 10600 10 start=2026-12-11T05:04:08
+695189 core=40 log=w/logs/a55c.log cmd=fpt.jl 16 15 10,11,11,12,12,12,13,13,13,13,14,14,14,14,14,15,15 5 data/pr_s32_p16_first.txt 7 1 812 data/a55c.jsonl 10600 10 start=2026-12-11T05:04:08

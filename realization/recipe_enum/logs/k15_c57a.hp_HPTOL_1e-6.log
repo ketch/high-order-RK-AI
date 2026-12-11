@@ -1,0 +1,32 @@
+unknowns 84 equations 39 rank 23, singular values 1.5e+00 .. 2.5e-06, next 1.2e-06
+it 1 residual 5.3e-10
+it 5 residual 9.3e-11
+it 9 residual 9.3e-11
+it 13 residual 9.3e-11
+it 17 residual 9.3e-11
+it 21 residual 9.3e-11
+it 25 residual 9.3e-11
+it 29 residual 9.3e-11
+it 33 residual 9.3e-11
+it 37 residual 9.3e-11
+it 41 residual 9.3e-11
+it 45 residual 9.3e-11
+it 49 residual 9.3e-11
+it 53 residual 9.3e-11
+it 57 residual 9.3e-11
+it 61 residual 9.3e-11
+it 65 residual 9.3e-11
+it 69 residual 9.3e-11
+it 73 residual 9.3e-11
+it 77 residual 9.3e-11
+┌ Warning: Assignment to `v` in soft scope is ambiguous because a global variable by the same name exists: `v` will be treated as a new local. Disambiguate by using `local v` to suppress this warning or `global v` to assign to the existing global variable.
+└ @ ~/rk_recipes/w/fp6.jl:104
+ERROR: LoadError: no convergence
+Stacktrace:
+ [1] error(s::String)
+   @ Base ./error.jl:35
+ [2] chord(v::Vector{BigFloat})
+   @ Main ~/rk_recipes/w/fp6hp.jl:16
+ [3] top-level scope
+   @ ~/rk_recipes/w/fp6hp.jl:17
+in expression starting at ~/rk_recipes/w/fp6hp.jl:17

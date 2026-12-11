@@ -1,0 +1,24 @@
+methods/search/solutions/s13_p9_hpproj_khashin_j1.txt
+ stages 13, live (|b_i| > 1e-40 max|b|) 10, nonzero but tiny weights: [(2, 8.055389197251009e-81), (3, -2.63843046705578e-80), (4, 2.178819822752631e-80)]; mode span, kmax 7, 400 bits, seed 1, tau 1e-30
+ dead stages: [2, 3, 4]
+  order condition, trees of order  1: max |b.g - 1/gamma| / scale = 2.5e-74
+  order condition, trees of order  2: max |b.g - 1/gamma| / scale = 1.8e-73
+  order condition, trees of order  3: max |b.g - 1/gamma| / scale = 1.5e-73
+  order condition, trees of order  4: max |b.g - 1/gamma| / scale = 1.6e-73
+  order condition, trees of order  5: max |b.g - 1/gamma| / scale = 1.6e-73
+  order condition, trees of order  6: max |b.g - 1/gamma| / scale = 1.7e-73
+  order condition, trees of order  7: max |b.g - 1/gamma| / scale = 1.4e-73
+ setup 3 s
+  order  1: max|E| / max|stage values| = 10^-Inf, rank 0; log10 sv/ref: -Inf -Inf -Inf -Inf
+  order  2: max|E| / max|stage values| = 10^-72.1, rank 0; log10 sv/ref: -72.3 -118.5 -118.9 -120.8
+  order  3: max|E| / max|stage values| = 10^-72.1, rank 0; log10 sv/ref: -72.1 -72.2 -117.9 -119.9
+  order  4: max|E| / max|stage values| = 10^-1.1, rank 1; log10 sv/ref: -0.9 -72.0 -72.2 -73.1 -120.0
+  order  5: max|E| / max|stage values| = 10^-0.7, rank 3; log10 sv/ref: -0.5 -0.9 -1.8 -72.0 -72.5 -72.9 -76.6
+  order  6: max|E| / max|stage values| = 10^-0.9, rank 5; log10 sv/ref: -0.6 -0.8 -1.7 -2.6 -3.6 -72.7 -73.0 -74.6 -77.4
+  order  7: max|E| / max|stage values| = 10^-0.6, rank 7; log10 sv/ref: -0.5 -0.6 -1.6 -2.0 -2.4 -3.2 -5.5 -73.0 -76.3 -Inf
+ v = 4
+  h^4: rank of the base 0, with E_4: 1, new 1; log10 sv/ref around the cut: -0.9 -72.0 -72.2 -73.1
+  h^5: rank of the base 2, with E_5: 3, new 1; log10 sv/ref around the cut: -0.5 -0.9 -1.8 -72.0 -72.5 -72.8
+  h^6: rank of the base 5, with E_6: 5, new 0; log10 sv/ref around the cut: -1.7 -2.5 -3.6 -72.7 -72.9 -74.5
+  h^7: rank of the base 7, with E_7: 7, new 0; log10 sv/ref around the cut: -2.4 -3.1 -5.3 -73.0 -76.1 -Inf
+ RESULT s13_p9_hpproj_khashin_j1.txt: stages 13, live 10, v = 4, new profiles from h^v on: 1, 1, 0, 0  (5 s)
