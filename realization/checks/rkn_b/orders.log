@@ -1,0 +1,240 @@
+== nystrom4_b.txt  (exact; 3 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 0.0, 0.0; 2: 0.0, 0.0; 3: 0.0, 0.0; 4: 0.0, 0.0; 5: 0.0083, 0.0083
+   TREE ORDER = 4
+   order for linear problems (caterpillar conditions only) = 4
+   c = ['0.0', '0.5', '1.0']
+   max|bbar - b(1-c)| = 0.0;  max|abar 1 - c^2/2| = 0.0;  bbar_s = 0.0
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..5:
+     y : 0.0 0.0 0.0 0.0 0.0 0.002
+     y': 0.0 0.0 0.0 0.0 1.3e-82 0.01
+     -> local errors vanish through h^4: observed order 4
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..5:
+     y : 0.0 0.0 1.1e-81 1.1e-81 1.3e-82 0.041
+     y': 0.0 2.1e-81 2.1e-81 5.3e-82 1.1e-81 0.021
+     -> local errors vanish through h^4: observed order 4
+== nystrom5_b.txt  (exact; 4 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 0.0, 0.0; 2: 0.0, 0.0; 3: 0.0, 0.0; 4: 0.0, 0.0; 5: 0.0, 0.0; 6: 0.0011, 0.0011
+   TREE ORDER = 5
+   order for linear problems (caterpillar conditions only) = 5
+   c = ['0.0', '0.2', '0.666667', '1.0']
+   max|bbar - b(1-c)| = 0.0;  max|abar 1 - c^2/2| = 0.0;  bbar_s = 0.0
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..6:
+     y : 0.0 0.0 0.0 2.6e-82 1.3e-82 1.3e-82 0.002
+     y': 0.0 0.0 1.1e-81 5.3e-82 2.6e-82 1.3e-82 0.0017
+     -> local errors vanish through h^5: observed order 5
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..6:
+     y : 0.0 0.0 0.0 1.1e-81 7.9e-82 2.6e-82 0.0055
+     y': 0.0 0.0 2.1e-81 1.6e-81 5.3e-82 1.3e-82 0.002
+     -> local errors vanish through h^5: observed order 5
+== rk4_as_rkn_b.txt  (exact; 4 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 0.0, 0.0; 2: 0.0, 0.0; 3: 0.0, 0.0; 4: 0.0, 0.0; 5: 0.012, 0.0083
+   TREE ORDER = 4
+   order for linear problems (caterpillar conditions only) = 4
+   c = ['0.0', '0.5', '0.5', '1.0']
+   max|bbar - b(1-c)| = 0.0;  max|abar 1 - c^2/2| = 0.125;  bbar_s = 0.0
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..5:
+     y : 0.0 0.0 0.0 0.0 1.3e-82 0.002
+     y': 0.0 0.0 0.0 8.2e-83 1.3e-82 0.019
+     -> local errors vanish through h^4: observed order 4
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..5:
+     y : 0.0 0.0 1.1e-81 1.1e-81 1.3e-82 0.041
+     y': 0.0 2.1e-81 2.1e-81 5.3e-82 1.1e-81 0.02
+     -> local errors vanish through h^4: observed order 4
+== meth/nystrom_o4_s3.txt  (exact; 3 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 0.0, 0.0; 2: 0.0, 0.0; 3: 0.0, 0.0; 4: 0.0, 0.0; 5: 0.0083, 0.0083
+   TREE ORDER = 4
+   order for linear problems (caterpillar conditions only) = 4
+   c = ['0.0', '0.5', '1.0']
+   max|bbar - b(1-c)| = 0.0;  max|abar 1 - c^2/2| = 0.0;  bbar_s = 0.0
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..5:
+     y : 0.0 0.0 0.0 0.0 0.0 0.002
+     y': 0.0 0.0 0.0 0.0 1.3e-82 0.01
+     -> local errors vanish through h^4: observed order 4
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..5:
+     y : 0.0 0.0 1.1e-81 1.1e-81 1.3e-82 0.041
+     y': 0.0 2.1e-81 2.1e-81 5.3e-82 1.1e-81 0.021
+     -> local errors vanish through h^4: observed order 4
+== meth/nystrom_o5_s4.txt  (exact; 4 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 0.0, 0.0; 2: 0.0, 0.0; 3: 0.0, 0.0; 4: 0.0, 0.0; 5: 0.0, 0.0; 6: 0.0011, 0.0011
+   TREE ORDER = 5
+   order for linear problems (caterpillar conditions only) = 5
+   c = ['0.0', '0.2', '0.666667', '1.0']
+   max|bbar - b(1-c)| = 0.0;  max|abar 1 - c^2/2| = 0.0;  bbar_s = 0.0
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..6:
+     y : 0.0 0.0 0.0 2.6e-82 1.3e-82 1.3e-82 0.002
+     y': 0.0 0.0 1.1e-81 5.3e-82 2.6e-82 1.3e-82 0.0017
+     -> local errors vanish through h^5: observed order 5
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..6:
+     y : 0.0 0.0 0.0 1.1e-81 7.9e-82 2.6e-82 0.0055
+     y': 0.0 0.0 2.1e-81 1.6e-81 5.3e-82 1.3e-82 0.002
+     -> local errors vanish through h^5: observed order 5
+== meth/s1_p2_exact.txt  (exact; 1 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 0.0, 0.0; 2: 0.0, 0.0; 3: 0.17, 0.083
+   TREE ORDER = 2
+   order for linear problems (caterpillar conditions only) = 2
+   c = ['0.5']
+   max|bbar - b(1-c)| = 0.0;  max|abar 1 - c^2/2| = 0.125;  bbar_s = 0.5
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..3:
+     y : 0.0 0.0 0.0 0.11
+     y': 0.0 0.0 0.0 0.28
+     -> local errors vanish through h^2: observed order 2
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..3:
+     y : 0.0 0.0 0.0 0.26
+     y': 0.0 0.0 0.0 0.62
+     -> local errors vanish through h^2: observed order 2
+== meth/s2_p3_exact.txt  (exact; 2 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 0.0, 0.0; 2: 0.0, 0.0; 3: 0.0, 0.0; 4: 0.042, 0.028
+   TREE ORDER = 3
+   order for linear problems (caterpillar conditions only) = 3
+   c = ['0.0', '0.666667']
+   max|bbar - b(1-c)| = 0.0;  max|abar 1 - c^2/2| = 0.0;  bbar_s = 0.25
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..4:
+     y : 0.0 0.0 0.0 2.6e-82 0.029
+     y': 0.0 0.0 0.0 5.3e-82 0.016
+     -> local errors vanish through h^3: observed order 3
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..4:
+     y : 0.0 0.0 0.0 5.3e-82 0.081
+     y': 0.0 0.0 2.1e-81 1.1e-81 0.18
+     -> local errors vanish through h^3: observed order 3
+== meth/s4_p5_fulllm_11_38.txt  (60-digit; 4 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 1.8e-47, 0; 2: 8.4e-32, 1.8e-47; 3: 1.7e-31, 2.8e-32; 4: 8.5e-31, 4.2e-32; 5: 8.0e-31, 2.5e-31; 6: 0.024, 0.024
+   TREE ORDER = 5
+   order for linear problems (caterpillar conditions only) = 5
+   c = ['0.872509', '0.644949', '0.155051', '1.0']
+   max|bbar - b(1-c)| = 1.49e-31;  max|abar 1 - c^2/2| = 0.381;  bbar_s = 4.55384e-17
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..6:
+     y : 0.0 0.0 2.6e-47 3.8e-32 5.3e-32 2.0e-31 0.048
+     y': 0.0 2.6e-47 1.1e-31 2.1e-31 7.3e-31 6.6e-31 0.028
+     -> local errors vanish through h^5: observed order 5
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..6:
+     y : 0.0 0.0 3.5e-47 8.9e-32 1.4e-31 7.5e-31 0.1
+     y': 0.0 3.5e-47 2.7e-31 5.7e-31 2.4e-30 1.8e-30 0.13
+     -> local errors vanish through h^5: observed order 5
+== meth/s5_p6_exact_q12.txt  (exact; 5 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 0.0, 0.0; 2: 0.0, 0.0; 3: 0.0, 0.0; 4: 0.0, 0.0; 5: 0.0, 0.0; 6: 0.0, 0.0; 7: 0.00037, 0.00037
+   TREE ORDER = 6
+   order for linear problems (caterpillar conditions only) = 6
+   c = ['0.0', '0.5', '0.25', '0.75', '1.0']
+   max|bbar - b(1-c)| = 0.0;  max|abar 1 - c^2/2| = 0.0;  bbar_s = 0.0
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..7:
+     y : 0.0 0.0 0.0 2.6e-82 1.3e-82 6.6e-83 4.9e-83 0.00032
+     y': 0.0 0.0 1.1e-81 5.3e-82 2.6e-82 2.6e-82 3.3e-83 0.00044
+     -> local errors vanish through h^6: observed order 6
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..7:
+     y : 0.0 0.0 1.1e-81 5.3e-82 2.6e-82 1.3e-82 8.2e-84 0.00082
+     y': 0.0 0.0 2.1e-81 0.0 2.6e-82 3.3e-83 2.6e-82 0.0021
+     -> local errors vanish through h^6: observed order 6
+== meth/s5_p6_exact_q13.txt  (exact; 5 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 0.0, 0.0; 2: 0.0, 0.0; 3: 0.0, 0.0; 4: 0.0, 0.0; 5: 0.0, 0.0; 6: 0.0, 0.0; 7: 0.00066, 0.00066
+   TREE ORDER = 6
+   order for linear problems (caterpillar conditions only) = 6
+   c = ['0.0', '0.333333', '0.5', '0.666667', '1.0']
+   max|bbar - b(1-c)| = 0.0;  max|abar 1 - c^2/2| = 0.0;  bbar_s = 0.0
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..7:
+     y : 0.0 0.0 1.1e-81 5.3e-82 1.7e-82 1.3e-82 3.3e-83 6.7e-5
+     y': 0.0 2.1e-81 1.1e-81 6.6e-82 2.6e-82 1.3e-82 4.9e-83 0.00031
+     -> local errors vanish through h^6: observed order 6
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..7:
+     y : 0.0 0.0 5.3e-82 1.1e-81 7.9e-82 6.6e-83 6.6e-83 0.0021
+     y': 0.0 2.1e-81 2.1e-81 2.1e-81 2.6e-82 4.6e-82 4.4e-82 0.0019
+     -> local errors vanish through h^6: observed order 6
+== meth/s5_p6_exact_q14.txt  (exact; 5 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 0.0, 0.0; 2: 0.0, 0.0; 3: 0.0, 0.0; 4: 0.0, 0.0; 5: 0.0, 0.0; 6: 0.0, 0.0; 7: 0.00037, 0.00037
+   TREE ORDER = 6
+   order for linear problems (caterpillar conditions only) = 6
+   c = ['0.0', '0.25', '0.5', '0.75', '1.0']
+   max|bbar - b(1-c)| = 0.0;  max|abar 1 - c^2/2| = 0.0;  bbar_s = 0.0
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..7:
+     y : 0.0 0.0 0.0 2.6e-82 1.3e-82 9.9e-83 2.5e-83 0.00017
+     y': 0.0 0.0 1.1e-81 5.3e-82 4.0e-82 1.3e-82 4.9e-83 0.00031
+     -> local errors vanish through h^6: observed order 6
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..7:
+     y : 0.0 0.0 1.1e-81 5.3e-82 2.6e-82 2.0e-82 6.6e-83 0.00063
+     y': 0.0 0.0 2.1e-81 1.1e-81 1.1e-81 5.3e-82 2.6e-82 0.00097
+     -> local errors vanish through h^6: observed order 6
+== meth/s5_p6_exact_q15.txt  (exact; 5 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 0.0, 0.0; 2: 0.0, 0.0; 3: 0.0, 0.0; 4: 0.0, 0.0; 5: 0.0, 0.0; 6: 0.0, 0.0; 7: 0.00014, 0.00014
+   TREE ORDER = 6
+   order for linear problems (caterpillar conditions only) = 6
+   c = ['0.0', '0.2', '0.5', '0.8', '1.0']
+   max|bbar - b(1-c)| = 0.0;  max|abar 1 - c^2/2| = 0.0;  bbar_s = 0.0
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..7:
+     y : 0.0 0.0 0.0 0.0 1.3e-82 6.6e-83 3.3e-83 1.7e-5
+     y': 0.0 0.0 5.3e-82 5.3e-82 4.0e-82 2.6e-82 9.9e-83 5.2e-5
+     -> local errors vanish through h^6: observed order 6
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..7:
+     y : 0.0 0.0 0.0 0.0 5.3e-82 2.0e-82 6.6e-83 0.0004
+     y': 0.0 0.0 2.1e-81 2.1e-81 1.1e-81 5.3e-82 5.3e-82 0.00023
+     -> local errors vanish through h^6: observed order 6
+== meth/s5_p6_fulllm_23_0.txt  (60-digit; 5 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 2.2e-46, 0; 2: 2.3e-30, 7.5e-48; 3: 1.4e-30, 1.8e-30; 4: 2.0e-30, 1.7e-30; 5: 1.6e-30, 1.1e-30; 6: 2.8e-30, 5.4e-31; 7: 0.00055, 0.00055
+   TREE ORDER = 6
+   order for linear problems (caterpillar conditions only) = 6
+   c = ['1.22092e-16', '0.290789', '0.643434', '0.664509', '1.0']
+   max|bbar - b(1-c)| = 3.84e-30;  max|abar 1 - c^2/2| = 1.53e-30;  bbar_s = 9.78069e-17
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..7:
+     y : 0.0 0.0 1.1e-47 2.5e-30 2.0e-30 1.3e-30 3.7e-31 5.6e-5
+     y': 0.0 3.2e-46 3.1e-30 1.8e-30 1.5e-30 1.8e-30 1.7e-31 0.00017
+     -> local errors vanish through h^6: observed order 6
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..7:
+     y : 0.0 0.0 1.5e-47 5.8e-30 5.5e-30 2.7e-30 1.3e-30 0.0019
+     y': 0.0 4.3e-46 7.2e-30 4.9e-30 6.9e-30 3.8e-30 6.0e-30 0.001
+     -> local errors vanish through h^6: observed order 6
+== meth/s7_p7_fulllm_81_5171.txt  (60-digit; 7 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 1.0e-47, 0; 2: 1.2e-32, 1.0e-61; 3: 3.9e-33, 7.8e-33; 4: 4.6e-33, 4.3e-33; 5: 3.1e-33, 1.4e-33; 6: 2.4e-33, 8.6e-34; 7: 2.0e-33, 5.4e-34; 8: 0.00051, 0.00027
+   TREE ORDER = 7
+   order for linear problems (caterpillar conditions only) = 7
+   c = ['1.55615e-16', '0.213319', '0.465461', '0.191247', '0.888437', '0.871007', '0.61248']
+   max|bbar - b(1-c)| = 2.27e-32;  max|abar 1 - c^2/2| = 1.21e-32;  bbar_s = 0.144512
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..8:
+     y : 0.0 0.0 1.5e-61 1.1e-32 7.2e-33 2.3e-33 1.5e-33 8.3e-34 0.00024
+     y': 0.0 1.5e-47 1.7e-32 6.6e-33 4.3e-33 3.7e-33 3.5e-33 1.5e-33 0.00042
+     -> local errors vanish through h^7: observed order 7
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..8:
+     y : 0.0 0.0 2.0e-61 2.5e-32 1.6e-32 3.7e-33 4.7e-33 1.0e-33 0.00077
+     y': 0.0 2.0e-47 4.0e-32 1.1e-32 1.6e-32 9.2e-33 5.4e-33 2.6e-33 0.0061
+     -> local errors vanish through h^7: observed order 7
+== meth/s8_p8_fulllm_23_72.txt  (60-digit; 8 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 8.1e-47, 0; 2: 3.0e-29, 2.0e-58; 3: 3.7e-29, 4.0e-29; 4: 6.8e-29, 4.4e-30; 5: 9.2e-29, 1.2e-29; 6: 1.2e-28, 2.2e-29; 7: 1.4e-28, 2.4e-29; 8: 1.6e-28, 2.1e-29; 9: 0.00053, 0.00049
+   TREE ORDER = 8
+   order for linear problems (caterpillar conditions only) = 8
+   c = ['2.43875e-15', '0.205433', '0.829923', '0.185216', '0.0902864', '0.50464', '0.827925', '1.0']
+   max|bbar - b(1-c)| = 6.24e-29;  max|abar 1 - c^2/2| = 2.32e-29;  bbar_s = 3.37368e-16
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..9:
+     y : 0.0 0.0 2.9e-58 5.5e-29 7.5e-30 3.2e-30 2.7e-29 2.0e-29 3.7e-29 0.00073
+     y': 0.0 1.2e-46 4.1e-29 5.1e-29 1.7e-29 1.1e-28 7.2e-29 1.1e-28 1.5e-28 0.00073
+     -> local errors vanish through h^8: observed order 8
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..9:
+     y : 0.0 0.0 3.8e-58 1.3e-28 1.8e-29 5.7e-29 5.8e-29 3.1e-29 9.7e-29 0.0015
+     y': 0.0 1.6e-46 9.6e-29 1.3e-28 3.2e-28 2.8e-28 3.5e-28 2.0e-28 3.2e-28 0.0043
+     -> local errors vanish through h^8: observed order 8
+== meth/s8_p8_fulllm_23_7.txt  (60-digit; 8 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 1.1e-45, 0; 2: 8.2e-29, 1.3e-46; 3: 1.3e-28, 3.5e-29; 4: 1.9e-28, 3.0e-29; 5: 2.5e-28, 3.4e-29; 6: 3.2e-28, 3.7e-29; 7: 3.8e-28, 3.9e-29; 8: 4.4e-28, 4.0e-29; 9: 0.00026, 0.00026
+   TREE ORDER = 8
+   order for linear problems (caterpillar conditions only) = 8
+   c = ['-1.15341e-15', '0.161329', '0.997101', '0.151255', '-0.0537193', '0.647274', '0.0887711', '1.0']
+   max|bbar - b(1-c)| = 5.83e-29;  max|abar 1 - c^2/2| = 6.49e-29;  bbar_s = 2.65963e-14
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..9:
+     y : 0.0 0.0 1.9e-46 4.8e-29 3.7e-29 1.7e-29 9.1e-30 6.5e-30 3.5e-30 0.00014
+     y': 0.0 1.6e-45 1.1e-28 1.6e-28 1.1e-28 9.2e-29 3.9e-29 3.3e-29 1.6e-29 0.00023
+     -> local errors vanish through h^8: observed order 8
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..9:
+     y : 0.0 0.0 2.5e-46 1.1e-28 1.0e-28 7.8e-29 4.3e-29 3.1e-29 1.1e-29 0.00079
+     y': 0.0 2.2e-45 2.6e-28 4.3e-28 3.7e-28 3.9e-28 2.9e-28 2.4e-28 1.9e-28 0.0014
+     -> local errors vanish through h^8: observed order 8

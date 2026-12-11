@@ -1,0 +1,32 @@
+# DPRKN5 tableau as in OrdinaryDiffEq.jl lib/OrdinaryDiffEqRKN/src/rkn_tableaus.jl (downloaded 2026-12-11);
+# 6 stages, FSAL (row 6 = bbar, c6 = 1); a = abar, d = y'-weights (bp there), b = y-weights (b there)
+a 2 1 1/128
+a 3 1 1/96
+a 3 2 1/48
+a 4 1 1/24
+a 4 3 1/12
+a 5 1 9/128
+a 5 3 9/64
+a 5 4 9/128
+a 6 1 7/90
+a 6 3 4/15
+a 6 4 1/15
+a 6 5 4/45
+c 1 0
+c 2 1/8
+c 3 1/4
+c 4 1/2
+c 5 3/4
+c 6 1
+d 1 7/90
+d 2 0
+d 3 16/45
+d 4 2/15
+d 5 16/45
+d 6 7/90
+b 1 7/90
+b 2 0
+b 3 4/15
+b 4 1/15
+b 5 4/45
+b 6 0

@@ -1,0 +1,30 @@
+== lit_dprkn5_ode.txt  (exact; 6 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 0.0, 0.0; 2: 0.0, 0.0; 3: 0.0, 0.0; 4: 0.0, 0.0; 5: 0.0, 0.0; 6: 0.00035, 0.0
+   TREE ORDER = 5
+   order for linear problems (caterpillar conditions only) = 5
+   c = ['0.0', '0.125', '0.25', '0.5', '0.75', '1.0']
+   max|bbar - b(1-c)| = 0.0;  max|abar 1 - c^2/2| = 0.0;  bbar_s = 0.0
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..6:
+     y : 0.0 0.0 0.0 2.6e-82 1.3e-82 3.3e-83 3.3e-83
+     y': 0.0 0.0 1.1e-81 5.3e-82 2.6e-82 1.3e-82 0.00018
+     -> local errors vanish through h^5: observed order 5
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..6:
+     y : 0.0 0.0 1.1e-81 5.3e-82 2.6e-82 1.3e-82 6.6e-83
+     y': 0.0 0.0 2.1e-81 1.1e-81 5.3e-82 5.3e-82 0.00071
+     -> local errors vanish through h^5: observed order 5
+== lit_dprkn6fm_ode.txt  (exact; 6 stages)
+   tree residuals by n (max|d.Phi-gamma| over rho=n, max|b.Phi-gamma| over rho=n-1):
+   1: 0.0, 0.0; 2: 0.0, 0.0; 3: 0.0, 0.0; 4: 0.0, 0.0; 5: 0.0, 0.0; 6: 0.0, 0.0; 7: 0.00044, 0.00044
+   TREE ORDER = 6
+   order for linear problems (caterpillar conditions only) = 6
+   c = ['0.0', '0.1', '0.3', '0.7', '0.68', '1.0']
+   max|bbar - b(1-c)| = 0.0;  max|abar 1 - c^2/2| = 0.0;  bbar_s = 0.0
+   Taylor (problem 101): max|coef h^q| of y-error, y'-error for q=0..7:
+     y : 0.0 0.0 0.0 1.3e-81 5.3e-82 2.6e-82 1.2e-82 3.3e-5
+     y': 0.0 5.3e-82 3.2e-81 2.1e-81 1.1e-81 6.6e-82 2.3e-82 6.6e-5
+     -> local errors vanish through h^6: observed order 6
+   Taylor (problem 202): max|coef h^q| of y-error, y'-error for q=0..7:
+     y : 0.0 0.0 0.0 5.3e-82 7.9e-82 5.3e-82 4.0e-82 0.00036
+     y': 0.0 2.1e-81 4.2e-81 3.2e-81 3.2e-81 1.1e-81 5.3e-82 0.00046
+     -> local errors vanish through h^6: observed order 6

@@ -1,0 +1,29 @@
+# explicit RKN method, order 6 (all SN-tree conditions), 5 stages, exact rationals
+# realization/rkn/exact65.py with c2, c4 = 1/2, 3/4 (2026-12-11); exact order 6 checked by rkn_trees.order_of in Fractions; residual 0
+# structure: c_1 = 0, c_5 = 1, abar 1 = c^2/2, bbar = b(1-c) (HNW notation; here b = bbar, d = HNW b)
+# lines: "a i j value" (abar, strictly lower), "c i value", "d i value" (weights of y'), "b i value" (weights of y)
+a 2 1 1/8
+a 3 1 1/48
+a 3 2 1/96
+a 4 1 0
+a 4 2 1/32
+a 4 3 1/4
+a 5 1 4/21
+a 5 2 1/42
+a 5 3 1/7
+a 5 4 1/7
+c 1 0
+c 2 1/2
+c 3 1/4
+c 4 3/4
+c 5 1
+d 1 7/90
+d 2 2/15
+d 3 16/45
+d 4 16/45
+d 5 7/90
+b 1 7/90
+b 2 1/15
+b 3 4/15
+b 4 4/45
+b 5 0
