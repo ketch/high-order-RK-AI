@@ -1,0 +1,21 @@
+file s35_p17_first.txt  p=17  stages used=35  dps=150  zero=None dead=False
+  max|h| = max|bA - b(I-C)| = 1.3e-103 ; max|b| = 2.6e+6 ; min nonzero |b_i| = 5.9e-7
+start  d_1..d_8 (I): 0 1 2 3 5 7 10 13
+   k= 1 d=  0 dim=  2 cand=  2 new= 1  kept s_min=0.75  dropped s_max=9.3e-144  [adm]
+   k= 2 d=  1 dim=  4 cand=  2 new= 2  kept s_min=0.0097  dropped s_max=-  [adm]
+   k= 3 d=  2 dim=  6 cand=  4 new= 2  kept s_min=0.64  dropped s_max=1.2e-99  [adm]
+   k= 4 d=  3 dim=  8 cand=  4 new= 2  kept s_min=0.31  dropped s_max=1.7e-98  [adm]
+   k= 5 d=  5 dim= 11 cand=  4 new= 3  kept s_min=0.095  dropped s_max=8.5e-100  [adm]
+   k= 6 d=  7 dim= 14 cand=  6 new= 3  kept s_min=0.19  dropped s_max=4.0e-98  [adm]
+   k= 7 d= 10 dim= 18 cand=  6 new= 4  kept s_min=0.067  dropped s_max=1.2e-100  [adm]
+   k= 8 d= 13 dim= 22 cand=  8 new= 4  kept s_min=0.00014  dropped s_max=2.6e-97  [adm]
+finish d_1..d_8 (I): 0 1 2 3 5 7 9 12
+   k= 1 d=  0 dim=  2 cand=  2 new= 1  kept s_min=0.0063  dropped s_max=6.6e-110  [adm]
+   k= 2 d=  1 dim=  4 cand=  2 new= 2  kept s_min=0.0017  dropped s_max=-  [adm]
+   k= 3 d=  2 dim=  6 cand=  4 new= 2  kept s_min=0.00024  dropped s_max=1.0e-108  [adm]
+   k= 4 d=  3 dim=  8 cand=  4 new= 2  kept s_min=0.0097  dropped s_max=8.2e-108  [adm]
+   k= 5 d=  5 dim= 11 cand=  4 new= 3  kept s_min=9.2e-7  dropped s_max=1.7e-108  [adm]
+   k= 6 d=  7 dim= 14 cand=  6 new= 3  kept s_min=0.0046  dropped s_max=8.3e-108  [adm]
+   k= 7 d=  9 dim= 17 cand=  6 new= 3  kept s_min=0.088  dropped s_max=9.6e-107  [adm]
+   k= 8 d= 12 dim= 21 cand=  6 new= 4  kept s_min=8.1e-10  dropped s_max=1.2e-106  [adm]
+time 0.4 s

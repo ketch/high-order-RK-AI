@@ -1,0 +1,81 @@
+file erk32_118_a.txt  p=32  stages used=118  dps=150  zero=1.00000000000000000761622370578234285759930916419271389895138472837095389481447900651438935953211746691245522253373491061798089161657965284746296674712e-50 dead=True
+  zeroed b_12 = -4.21e-88
+  zeroed b_14 = -2.69e-87
+  zeroed b_16 = 2.06e-85
+  zeroed b_17 = 9.37e-89
+  zeroed b_18 = -3.86e-83
+  zeroed b_19 = 1.86e-85
+  zeroed b_20 = -5.77e-81
+  zeroed b_21 = 4.36e-88
+  zeroed b_22 = -2.34e-85
+  zeroed b_23 = -1.16e-88
+  zeroed b_24 = -3.7e-86
+  zeroed b_25 = 4.79e-91
+  zeroed b_26 = -1.02e-86
+  zeroed b_27 = 3.41e-87
+  zeroed b_28 = -6.3e-85
+  zeroed b_29 = -3.49e-88
+  zeroed b_30 = -5.28e-84
+  zeroed b_31 = -4.06e-91
+  zeroed b_32 = 1.21e-84
+  zeroed b_33 = -1.3e-91
+  zeroed b_34 = -3.62e-89
+  zeroed b_35 = 6.21e-89
+  zeroed b_36 = -8.93e-88
+  zeroed b_38 = -1.06e-80
+  zeroed b_39 = -8.54e-84
+  zeroed b_40 = 4.95e-83
+  zeroed b_41 = 1.98e-89
+  zeroed b_42 = 2.15e-90
+  zeroed b_43 = 2.57e-86
+  zeroed b_44 = -6.02e-83
+  zeroed b_45 = -2.87e-81
+  zeroed b_46 = -1.56e-83
+  zeroed b_47 = -2.59e-89
+  zeroed b_48 = -1.37e-87
+  zeroed b_49 = 2.35e-86
+  zeroed b_50 = 1.53e-83
+  zeroed b_51 = -1.3e-80
+  zeroed b_52 = 4.62e-83
+  zeroed b_53 = 1.06e-85
+  zeroed b_54 = 1.48e-80
+  zeroed b_55 = 6.15e-85
+  zeroed b_56 = -2.86e-85
+  zeroed b_57 = -2.25e-83
+  zeroed b_58 = -4.73e-82
+  max|h| = max|bA - b(I-C)| = 9.0e-71 ; max|b| = 1.2e+10 ; min nonzero |b_i| = 3.6e-16
+start  d_1..d_16 (I): 0 1 2 3 5 7 10 14 18 21 25 30 35 41 48 55
+   k= 1 d=  0 dim=  2 cand=  2 new= 1  kept s_min=0.95  dropped s_max=1.0e-117  [adm]
+   k= 2 d=  1 dim=  4 cand=  2 new= 2  kept s_min=0.0014  dropped s_max=-  [adm]
+   k= 3 d=  2 dim=  6 cand=  4 new= 2  kept s_min=0.49  dropped s_max=1.1e-62  [adm]
+   k= 4 d=  3 dim=  8 cand=  4 new= 2  kept s_min=0.0091  dropped s_max=2.5e-63  [adm]
+   k= 5 d=  5 dim= 11 cand=  4 new= 3  kept s_min=1.2e-5  dropped s_max=1.5e-64  [adm]
+   k= 6 d=  7 dim= 14 cand=  6 new= 3  kept s_min=0.015  dropped s_max=1.0e-62  [adm]
+   k= 7 d= 10 dim= 18 cand=  6 new= 4  kept s_min=1.6e-6  dropped s_max=5.3e-62  [adm]
+   k= 8 d= 14 dim= 23 cand=  8 new= 5  kept s_min=8.6e-12  dropped s_max=2.1e-55  [adm]
+   k= 9 d= 18 dim= 28 cand= 10 new= 5  kept s_min=4.7e-5  dropped s_max=2.1e-50  [adm]
+   k=10 d= 21 dim= 32 cand= 10 new= 4  kept s_min=0.04  dropped s_max=4.3e-50  [adm]
+   k=11 d= 25 dim= 37 cand=  8 new= 5  kept s_min=2.3e-5  dropped s_max=3.8e-53  [adm]
+   k=12 d= 30 dim= 43 cand= 10 new= 6  kept s_min=1.2e-6  dropped s_max=8.0e-53  [adm]
+   k=13 d= 35 dim= 49 cand= 12 new= 6  kept s_min=1.3e-5  dropped s_max=2.6e-48  [adm]
+   k=14 d= 41 dim= 56 cand= 12 new= 7  kept s_min=1.4e-5  dropped s_max=6.6e-50  [adm]
+   k=15 d= 48 dim= 64 cand= 14 new= 8  kept s_min=4.9e-6  dropped s_max=1.7e-47  [adm]
+   k=16 d= 55 dim= 72 cand= 16 new= 8  kept s_min=3.3e-9  dropped s_max=2.0e-44  [adm]
+finish d_1..d_16 (I): 0 1 2 3 5 7 9 11 14 18 22 26 31 37 44 55
+   k= 1 d=  0 dim=  2 cand=  2 new= 1  kept s_min=0.035  dropped s_max=1.0e-80  [adm]
+   k= 2 d=  1 dim=  4 cand=  2 new= 2  kept s_min=0.012  dropped s_max=-  [adm]
+   k= 3 d=  2 dim=  6 cand=  4 new= 2  kept s_min=0.001  dropped s_max=1.9e-53  [adm]
+   k= 4 d=  3 dim=  8 cand=  4 new= 2  kept s_min=0.076  dropped s_max=1.9e-53  [adm]
+   k= 5 d=  5 dim= 11 cand=  4 new= 3  kept s_min=8.1e-6  dropped s_max=4.5e-54  [adm]
+   k= 6 d=  7 dim= 14 cand=  6 new= 3  kept s_min=0.01  dropped s_max=5.0e-52  [adm]
+   k= 7 d=  9 dim= 17 cand=  6 new= 3  kept s_min=0.062  dropped s_max=8.9e-52  [adm]
+   k= 8 d= 11 dim= 20 cand=  6 new= 3  kept s_min=0.072  dropped s_max=2.3e-50  [adm]
+   k= 9 d= 14 dim= 24 cand=  6 new= 4  kept s_min=1.7e-7  dropped s_max=1.1e-51  [adm]
+   k=10 d= 18 dim= 29 cand=  8 new= 5  kept s_min=6.6e-9  dropped s_max=1.6e-50  [adm]
+   k=11 d= 22 dim= 34 cand= 10 new= 5  kept s_min=0.00023  dropped s_max=3.8e-50  [adm]
+   k=12 d= 26 dim= 39 cand= 10 new= 5  kept s_min=0.0026  dropped s_max=1.1e-49  [adm]
+   k=13 d= 31 dim= 45 cand= 10 new= 6  kept s_min=2.7e-13  dropped s_max=5.3e-50  [adm]
+   k=14 d= 37 dim= 52 cand= 12 new= 7  kept s_min=4.3e-18  dropped s_max=9.7e-49  [adm]
+   k=15 d= 44 dim= 60 cand= 14 new= 8  kept s_min=2.4e-22  dropped s_max=2.8e-43  [adm]
+   k=16 d= 55 dim= 72 cand= 16 new=12  kept s_min=4.6e-31  dropped s_max=5.8e-36  [adm only if h=0]  <-- threshold 1e-40 gives 16 new
+time 10.7 s

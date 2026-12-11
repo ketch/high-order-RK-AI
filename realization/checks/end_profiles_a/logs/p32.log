@@ -1,0 +1,57 @@
+file erk32_118_a.txt  p=32  stages used=118  dps=150  zero=None dead=False
+  max|h| = max|bA - b(I-C)| = 9.0e-71 ; max|b| = 1.2e+10 ; min nonzero |b_i| = 1.3e-91
+start  d_1..d_16 (I): 0 1 2 3 5 7 10 14 18 21 25 30 35 41 48 55
+   k= 1 d=  0 dim=  2 cand=  2 new= 1  kept s_min=0.95  dropped s_max=1.0e-117  [adm]
+   k= 2 d=  1 dim=  4 cand=  2 new= 2  kept s_min=0.0014  dropped s_max=-  [adm]
+   k= 3 d=  2 dim=  6 cand=  4 new= 2  kept s_min=0.49  dropped s_max=1.1e-62  [adm]
+   k= 4 d=  3 dim=  8 cand=  4 new= 2  kept s_min=0.0091  dropped s_max=2.5e-63  [adm]
+   k= 5 d=  5 dim= 11 cand=  4 new= 3  kept s_min=1.2e-5  dropped s_max=1.5e-64  [adm]
+   k= 6 d=  7 dim= 14 cand=  6 new= 3  kept s_min=0.015  dropped s_max=1.0e-62  [adm]
+   k= 7 d= 10 dim= 18 cand=  6 new= 4  kept s_min=1.6e-6  dropped s_max=5.3e-62  [adm]
+   k= 8 d= 14 dim= 23 cand=  8 new= 5  kept s_min=8.6e-12  dropped s_max=2.1e-55  [adm]
+   k= 9 d= 18 dim= 28 cand= 10 new= 5  kept s_min=4.7e-5  dropped s_max=2.1e-50  [adm]
+   k=10 d= 21 dim= 32 cand= 10 new= 4  kept s_min=0.04  dropped s_max=4.3e-50  [adm]
+   k=11 d= 25 dim= 37 cand=  8 new= 5  kept s_min=2.3e-5  dropped s_max=3.8e-53  [adm]
+   k=12 d= 30 dim= 43 cand= 10 new= 6  kept s_min=1.2e-6  dropped s_max=8.0e-53  [adm]
+   k=13 d= 35 dim= 49 cand= 12 new= 6  kept s_min=1.3e-5  dropped s_max=2.6e-48  [adm]
+   k=14 d= 41 dim= 56 cand= 12 new= 7  kept s_min=1.4e-5  dropped s_max=6.6e-50  [adm]
+   k=15 d= 48 dim= 64 cand= 14 new= 8  kept s_min=4.9e-6  dropped s_max=1.7e-47  [adm]
+   k=16 d= 55 dim= 72 cand= 16 new= 8  kept s_min=3.3e-9  dropped s_max=2.0e-44  [adm]
+start  all-words check (II), k <= 9:
+   k= 1 words=    3 rank=  2 d=  0  s_rank=0.36  s_rank+1=5.3e-151
+   k= 2 words=    7 rank=  4 d=  1  s_rank=0.00044  s_rank+1=2.3e-119
+   k= 3 words=   15 rank=  6 d=  2  s_rank=0.0003  s_rank+1=1.0e-66
+   k= 4 words=   31 rank=  8 d=  3  s_rank=0.0002  s_rank+1=4.9e-67
+   k= 5 words=   63 rank= 11 d=  5  s_rank=8.7e-6  s_rank+1=1.9e-67
+   k= 6 words=  127 rank= 14 d=  7  s_rank=7.0e-8  s_rank+1=6.9e-68
+   k= 7 words=  255 rank= 18 d= 10  s_rank=1.6e-9  s_rank+1=2.0e-68
+   k= 8 words=  511 rank= 23 d= 14  s_rank=9.0e-11  s_rank+1=5.1e-69
+   k= 9 words= 1023 rank= 28 d= 18  s_rank=6.0e-10  s_rank+1=5.6e-70
+finish d_1..d_16 (I): 0 1 2 3 5 7 9 11 14 18 22 26 31 37 44 55
+   k= 1 d=  0 dim=  2 cand=  2 new= 1  kept s_min=0.035  dropped s_max=1.0e-80  [adm]
+   k= 2 d=  1 dim=  4 cand=  2 new= 2  kept s_min=0.012  dropped s_max=-  [adm]
+   k= 3 d=  2 dim=  6 cand=  4 new= 2  kept s_min=0.001  dropped s_max=1.9e-53  [adm]
+   k= 4 d=  3 dim=  8 cand=  4 new= 2  kept s_min=0.076  dropped s_max=1.9e-53  [adm]
+   k= 5 d=  5 dim= 11 cand=  4 new= 3  kept s_min=8.1e-6  dropped s_max=4.5e-54  [adm]
+   k= 6 d=  7 dim= 14 cand=  6 new= 3  kept s_min=0.01  dropped s_max=5.0e-52  [adm]
+   k= 7 d=  9 dim= 17 cand=  6 new= 3  kept s_min=0.062  dropped s_max=8.9e-52  [adm]
+   k= 8 d= 11 dim= 20 cand=  6 new= 3  kept s_min=0.072  dropped s_max=2.3e-50  [adm]
+   k= 9 d= 14 dim= 24 cand=  6 new= 4  kept s_min=1.7e-7  dropped s_max=1.1e-51  [adm]
+   k=10 d= 18 dim= 29 cand=  8 new= 5  kept s_min=6.6e-9  dropped s_max=1.6e-50  [adm]
+   k=11 d= 22 dim= 34 cand= 10 new= 5  kept s_min=0.00023  dropped s_max=3.8e-50  [adm]
+   k=12 d= 26 dim= 39 cand= 10 new= 5  kept s_min=0.0026  dropped s_max=1.1e-49  [adm]
+   k=13 d= 31 dim= 45 cand= 10 new= 6  kept s_min=2.7e-13  dropped s_max=5.3e-50  [adm]
+   k=14 d= 37 dim= 52 cand= 12 new= 7  kept s_min=4.3e-18  dropped s_max=9.7e-49  [adm]
+   k=15 d= 44 dim= 60 cand= 14 new= 8  kept s_min=2.4e-22  dropped s_max=2.8e-43  [adm]
+   k=16 d= 55 dim= 72 cand= 16 new=12  kept s_min=4.6e-31  dropped s_max=5.8e-36  [adm only if h=0]  <-- threshold 1e-40 gives 16 new
+finish all-words check (II), k <= 9:
+   k= 1 words=    3 rank=  2 d=  0  s_rank=0.02  s_rank+1=3.4e-81
+   k= 2 words=    7 rank=  4 d=  1  s_rank=0.0002  s_rank+1=2.9e-56
+   k= 3 words=   15 rank=  6 d=  2  s_rank=4.5e-6  s_rank+1=1.4e-55
+   k= 4 words=   31 rank=  8 d=  3  s_rank=1.5e-6  s_rank+1=3.2e-55
+   k= 5 words=   63 rank= 11 d=  5  s_rank=5.3e-7  s_rank+1=6.3e-55
+   k= 6 words=  127 rank= 14 d=  7  s_rank=2.5e-8  s_rank+1=1.2e-54
+   k= 7 words=  255 rank= 17 d=  9  s_rank=1.4e-8  s_rank+1=1.6e-54
+   k= 8 words=  511 rank= 20 d= 11  s_rank=1.7e-9  s_rank+1=2.2e-54
+   k= 9 words= 1023 rank= 24 d= 14  s_rank=2.3e-10  s_rank+1=3.0e-54
+time 103.7 s

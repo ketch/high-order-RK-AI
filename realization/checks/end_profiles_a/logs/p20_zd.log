@@ -1,0 +1,42 @@
+file s20_47_a.txt  p=20  stages used=47  dps=150  zero=1.00000000000000000761622370578234285759930916419271389895138472837095389481447900651438935953211746691245522253373491061798089161657965284746296674712e-50 dead=True
+  zeroed b_2 = 3.22e-229
+  zeroed b_3 = 5.65e-228
+  zeroed b_4 = -3.77e-227
+  zeroed b_5 = 3.84e-105
+  zeroed b_6 = 2.49e-102
+  zeroed b_7 = 4.88e-108
+  zeroed b_8 = -8.28e-106
+  zeroed b_9 = -1.91e-102
+  zeroed b_10 = 1.79e-104
+  zeroed b_11 = 1.89e-100
+  zeroed b_12 = 1.84e-104
+  zeroed b_13 = 2.47e-104
+  zeroed b_15 = -7.43e-103
+  zeroed b_16 = 2.33e-102
+  zeroed b_17 = -2.56e-100
+  zeroed b_18 = 7.08e-100
+  zeroed b_19 = 9.54e-103
+  max|h| = max|bA - b(I-C)| = 1.6e-70 ; max|b| = 1.2e+3 ; min nonzero |b_i| = 4.5e-10
+start  d_1..d_10 (I): 0 1 2 4 6 8 11 13 17 22
+   k= 1 d=  0 dim=  2 cand=  2 new= 1  kept s_min=0.88  dropped s_max=3.3e-141  [adm]
+   k= 2 d=  1 dim=  4 cand=  2 new= 2  kept s_min=0.37  dropped s_max=-  [adm]
+   k= 3 d=  2 dim=  6 cand=  4 new= 2  kept s_min=0.82  dropped s_max=4.6e-66  [adm]
+   k= 4 d=  4 dim=  9 cand=  4 new= 3  kept s_min=0.19  dropped s_max=4.7e-68  [adm]
+   k= 5 d=  6 dim= 12 cand=  6 new= 3  kept s_min=0.033  dropped s_max=5.7e-65  [adm]
+   k= 6 d=  8 dim= 15 cand=  6 new= 3  kept s_min=0.45  dropped s_max=2.3e-65  [adm]
+   k= 7 d= 11 dim= 19 cand=  6 new= 4  kept s_min=0.02  dropped s_max=6.2e-66  [adm]
+   k= 8 d= 13 dim= 22 cand=  8 new= 3  kept s_min=0.14  dropped s_max=1.1e-64  [adm]
+   k= 9 d= 17 dim= 27 cand=  6 new= 5  kept s_min=1.2e-6  dropped s_max=3.1e-66  [adm]
+   k=10 d= 22 dim= 33 cand= 10 new= 6  kept s_min=7.2e-17  dropped s_max=2.1e-60  [adm]
+finish d_1..d_10 (I): 0 1 2 3 5 7 9 11 14 19
+   k= 1 d=  0 dim=  2 cand=  2 new= 1  kept s_min=0.067  dropped s_max=1.7e-73  [adm]
+   k= 2 d=  1 dim=  4 cand=  2 new= 2  kept s_min=0.16  dropped s_max=-  [adm]
+   k= 3 d=  2 dim=  6 cand=  4 new= 2  kept s_min=0.12  dropped s_max=1.3e-69  [adm]
+   k= 4 d=  3 dim=  8 cand=  4 new= 2  kept s_min=0.024  dropped s_max=4.3e-68  [adm]
+   k= 5 d=  5 dim= 11 cand=  4 new= 3  kept s_min=0.002  dropped s_max=5.1e-67  [adm]
+   k= 6 d=  7 dim= 14 cand=  6 new= 3  kept s_min=0.019  dropped s_max=3.5e-66  [adm]
+   k= 7 d=  9 dim= 17 cand=  6 new= 3  kept s_min=0.012  dropped s_max=2.9e-65  [adm]
+   k= 8 d= 11 dim= 20 cand=  6 new= 3  kept s_min=0.073  dropped s_max=6.7e-65  [adm]
+   k= 9 d= 14 dim= 24 cand=  6 new= 4  kept s_min=1.7e-5  dropped s_max=2.7e-63  [adm]
+   k=10 d= 19 dim= 30 cand=  8 new= 6  kept s_min=3.2e-11  dropped s_max=6.1e-63  [adm only if h=0]
+time 0.9 s

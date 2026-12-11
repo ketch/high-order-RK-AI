@@ -1,0 +1,47 @@
+file erk23_60_a.txt  p=23  stages used=60  dps=150  zero=1.00000000000000000761622370578234285759930916419271389895138472837095389481447900651438935953211746691245522253373491061798089161657965284746296674712e-50 dead=True
+  zeroed b_5 = -2.78e-103
+  zeroed b_7 = 1.23e-103
+  zeroed b_8 = -2.34e-103
+  zeroed b_9 = 3.84e-102
+  zeroed b_10 = -1.36e-102
+  zeroed b_11 = -2.2e-100
+  zeroed b_12 = -3.28e-102
+  zeroed b_13 = -8.43e-102
+  zeroed b_14 = 1.0e-102
+  zeroed b_15 = -2.14e-102
+  zeroed b_16 = 1.8e-103
+  zeroed b_17 = 2.03e-101
+  zeroed b_18 = -5.95e-102
+  zeroed b_19 = -1.45e-102
+  zeroed b_21 = 5.63e-102
+  zeroed b_22 = -4.96e-102
+  zeroed b_23 = -1.93e-102
+  zeroed b_24 = 5.51e-104
+  zeroed b_25 = 7.17e-101
+  zeroed b_26 = -9.76e-101
+  max|h| = max|bA - b(I-C)| = 6.3e-66 ; max|b| = 1.3e+5 ; min nonzero |b_i| = 1.2e-11
+start  d_1..d_11 (I): 0 1 2 3 5 7 10 12 15 19 23
+   k= 1 d=  0 dim=  2 cand=  2 new= 1  kept s_min=0.93  dropped s_max=4.7e-138  [adm]
+   k= 2 d=  1 dim=  4 cand=  2 new= 2  kept s_min=0.0067  dropped s_max=-  [adm]
+   k= 3 d=  2 dim=  6 cand=  4 new= 2  kept s_min=0.97  dropped s_max=2.5e-59  [adm]
+   k= 4 d=  3 dim=  8 cand=  4 new= 2  kept s_min=0.25  dropped s_max=1.9e-60  [adm]
+   k= 5 d=  5 dim= 11 cand=  4 new= 3  kept s_min=0.19  dropped s_max=4.3e-62  [adm]
+   k= 6 d=  7 dim= 14 cand=  6 new= 3  kept s_min=0.13  dropped s_max=1.2e-58  [adm]
+   k= 7 d= 10 dim= 18 cand=  6 new= 4  kept s_min=0.054  dropped s_max=3.0e-59  [adm]
+   k= 8 d= 12 dim= 21 cand=  8 new= 3  kept s_min=0.29  dropped s_max=1.3e-57  [adm]
+   k= 9 d= 15 dim= 25 cand=  6 new= 4  kept s_min=0.032  dropped s_max=1.3e-57  [adm]
+   k=10 d= 19 dim= 30 cand=  8 new= 5  kept s_min=0.0092  dropped s_max=1.1e-55  [adm]
+   k=11 d= 23 dim= 35 cand= 10 new= 5  kept s_min=0.021  dropped s_max=4.2e-54  [adm]
+finish d_1..d_11 (I): 0 1 2 3 5 7 9 11 14 18 23
+   k= 1 d=  0 dim=  2 cand=  2 new= 1  kept s_min=0.024  dropped s_max=5.5e-71  [adm]
+   k= 2 d=  1 dim=  4 cand=  2 new= 2  kept s_min=0.012  dropped s_max=-  [adm]
+   k= 3 d=  2 dim=  6 cand=  4 new= 2  kept s_min=0.039  dropped s_max=8.2e-60  [adm]
+   k= 4 d=  3 dim=  8 cand=  4 new= 2  kept s_min=0.022  dropped s_max=2.7e-59  [adm]
+   k= 5 d=  5 dim= 11 cand=  4 new= 3  kept s_min=9.3e-6  dropped s_max=4.1e-60  [adm]
+   k= 6 d=  7 dim= 14 cand=  6 new= 3  kept s_min=0.038  dropped s_max=3.5e-59  [adm]
+   k= 7 d=  9 dim= 17 cand=  6 new= 3  kept s_min=0.0048  dropped s_max=5.7e-58  [adm]
+   k= 8 d= 11 dim= 20 cand=  6 new= 3  kept s_min=0.11  dropped s_max=1.1e-56  [adm]
+   k= 9 d= 14 dim= 24 cand=  6 new= 4  kept s_min=1.4e-6  dropped s_max=2.3e-56  [adm]
+   k=10 d= 18 dim= 29 cand=  8 new= 5  kept s_min=1.9e-6  dropped s_max=6.5e-56  [adm]
+   k=11 d= 23 dim= 35 cand= 10 new= 6  kept s_min=1.5e-11  dropped s_max=3.6e-55  [adm]
+time 1.5 s

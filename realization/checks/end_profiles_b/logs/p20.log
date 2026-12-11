@@ -1,0 +1,52 @@
+# realization/moderate/explicit20b/methods/s20_47_a.txt  p = 20  n = 47  dps = 110  tau = 1.0e-35
+# max |b^T A - b^T(1-C)| = 1.57e-70
+== start end, k = 0..10: dim, d_k = dim-(k+1), smallest kept sv, largest rejected sv, admissibility residual
+  k= 0 dim=  1 d=  0 kept>=      6.86 rej<=       0.0 adm=0.0
+  k= 1 dim=  2 d=  0 kept>=     0.884 rej<= 5.54e-112 adm=2.32e-112
+  k= 2 dim=  4 d=  1 kept>=     0.374 rej<= 7.91e-112 adm=2.39e-112
+  k= 3 dim=  6 d=  2 kept>=     0.823 rej<=  4.61e-66 adm=1.17e-65
+  k= 4 dim=  9 d=  4 kept>=     0.193 rej<=   2.7e-66 adm=1.03e-65
+  k= 5 dim= 12 d=  6 kept>=    0.0331 rej<=  5.65e-65 adm=2.81e-64
+  k= 6 dim= 15 d=  8 kept>=     0.454 rej<=  2.71e-65 adm=2.54e-64
+  k= 7 dim= 19 d= 11 kept>=    0.0195 rej<=  9.67e-66 adm=1.42e-64
+  k= 8 dim= 22 d= 13 kept>=     0.145 rej<=  1.11e-64 adm=1.53e-63
+  k= 9 dim= 27 d= 17 kept>=   1.21e-6 rej<=  1.96e-65 adm=4.98e-64
+  k=10 dim= 33 d= 22 kept>=  7.23e-17 rej<=  2.07e-60 adm=1.17e-57
+  d-sequence (k=1..): 0 1 2 4 6 8 11 13 17 22
+== finish end, k = 0..10: dim, d_k = dim-(k+1), smallest kept sv, largest rejected sv, admissibility residual
+  k= 0 dim=  1 d=  0 kept>=   1.62e+3 rej<=       0.0 adm=0.0
+  k= 1 dim=  2 d=  0 kept>=    0.0675 rej<=  1.66e-73 adm=4.18e-77
+  k= 2 dim=  4 d=  1 kept>=     0.161 rej<=  1.65e-73 adm=3.63e-75
+  k= 3 dim=  6 d=  2 kept>=     0.124 rej<=  1.35e-69 adm=3.48e-73
+  k= 4 dim=  8 d=  3 kept>=    0.0244 rej<=  4.31e-68 adm=9.51e-71
+  k= 5 dim= 11 d=  5 kept>=   0.00203 rej<=  5.11e-67 adm=6.39e-70
+  k= 6 dim= 14 d=  7 kept>=    0.0192 rej<=  3.52e-66 adm=2.03e-69
+  k= 7 dim= 17 d=  9 kept>=    0.0121 rej<=  2.95e-65 adm=7.78e-68
+  k= 8 dim= 20 d= 11 kept>=    0.0727 rej<=  7.27e-65 adm=1.14e-66
+  k= 9 dim= 24 d= 14 kept>=   1.65e-5 rej<=   2.7e-63 adm=6.07e-66
+  k=10 dim= 30 d= 19 kept>=  3.19e-11 rej<=  6.71e-63 adm=7.44e-66
+  d-sequence (k=1..): 0 1 2 3 5 7 9 11 14 19
+== dual: dim of the start end at lengths p-1-k gives d_k <= n - dim for the finish end
+  k= 1 len=18 dim= 47 kept>=     0.105 rej<= 4.27e-113  bound d_k<=  0  direct d_k=  0
+  k= 2 len=17 dim= 46 kept>=    0.0551 rej<=  5.22e-59  bound d_k<=  1  direct d_k=  1
+  k= 3 len=16 dim= 45 kept>=    0.0953 rej<=  1.15e-57  bound d_k<=  2  direct d_k=  2
+  k= 4 len=15 dim= 44 kept>=    0.0909 rej<=  1.03e-60  bound d_k<=  3  direct d_k=  3
+  k= 5 len=14 dim= 42 kept>=     0.186 rej<=  3.71e-59  bound d_k<=  5  direct d_k=  5
+  k= 6 len=13 dim= 40 kept>=     0.191 rej<=  2.73e-58  bound d_k<=  7  direct d_k=  7
+  k= 7 len=12 dim= 38 kept>=     0.062 rej<=  2.24e-57  bound d_k<=  9  direct d_k=  9
+  k= 8 len=11 dim= 36 kept>=    0.0323 rej<=  2.23e-59  bound d_k<= 11  direct d_k= 11
+  k= 9 len=10 dim= 33 kept>=  7.23e-17 rej<=  2.07e-60  bound d_k<= 14  direct d_k= 14
+  k=10 len= 9 dim= 27 kept>=   1.21e-6 rej<=  1.96e-65  bound d_k<= 20  direct d_k= 19
+  finish bound sequence: 0 1 2 3 5 7 9 11 14 20
+== dual: dim of the finish end at lengths p-1-k gives d_k <= n - dim for the start end
+  k= 1 len=18 dim= 47 kept>=     0.383 rej<= 1.97e-113  bound d_k<=  0  direct d_k=  0
+  k= 2 len=17 dim= 46 kept>=     0.606 rej<=  4.16e-59  bound d_k<=  1  direct d_k=  1
+  k= 3 len=16 dim= 45 kept>=    0.0705 rej<=  6.36e-60  bound d_k<=  2  direct d_k=  2
+  k= 4 len=15 dim= 43 kept>=     0.204 rej<=  7.19e-60  bound d_k<=  4  direct d_k=  4
+  k= 5 len=14 dim= 41 kept>=     0.184 rej<=  4.38e-59  bound d_k<=  6  direct d_k=  6
+  k= 6 len=13 dim= 39 kept>=   0.00357 rej<=  2.41e-58  bound d_k<=  8  direct d_k=  8
+  k= 7 len=12 dim= 36 kept>=     0.153 rej<=  2.15e-57  bound d_k<= 11  direct d_k= 11
+  k= 8 len=11 dim= 34 kept>=   1.07e-8 rej<=  2.28e-56  bound d_k<= 13  direct d_k= 13
+  k= 9 len=10 dim= 30 kept>=  3.19e-11 rej<=  6.71e-63  bound d_k<= 17  direct d_k= 17
+  k=10 len= 9 dim= 24 kept>=   1.65e-5 rej<=   2.7e-63  bound d_k<= 23  direct d_k= 22
+  start bound sequence: 0 1 2 4 6 8 11 13 17 23

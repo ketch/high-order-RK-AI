@@ -1,0 +1,28 @@
+# search/solutions/s13_p9_hpproj_khashin_j1.txt  p = 9  n = 13  dps = 100  tau = 1.0e-35
+# max |b^T A - b^T(1-C)| = 3.42e-73
+== start end, k = 0..4: dim, d_k = dim-(k+1), smallest kept sv, largest rejected sv, admissibility residual
+  k= 0 dim=  1 d=  0 kept>=      3.61 rej<=       0.0 adm=0.0
+  k= 1 dim=  2 d=  0 kept>=     0.708 rej<= 6.15e-102 adm=0.0
+  k= 2 dim=  4 d=  1 kept>=     0.195 rej<= 4.18e-102 adm=2.02e-101
+  k= 3 dim=  6 d=  2 kept>=     0.589 rej<=   9.0e-73 adm=1.73e-72
+  k= 4 dim=  9 d=  4 kept>=     0.186 rej<=  2.07e-72 adm=8.86e-72
+  d-sequence (k=1..): 0 1 2 4
+== finish end, k = 0..4: dim, d_k = dim-(k+1), smallest kept sv, largest rejected sv, admissibility residual
+  k= 0 dim=  1 d=  0 kept>=     262.0 rej<=       0.0 adm=0.0
+  k= 1 dim=  2 d=  0 kept>=   0.00247 rej<=  1.92e-75 adm=1.57e-75
+  k= 2 dim=  4 d=  1 kept>=   0.00491 rej<=  7.31e-76 adm=5.92e-76
+  k= 3 dim=  6 d=  2 kept>=    0.0325 rej<=  1.17e-73 adm=4.37e-74
+  k= 4 dim=  8 d=  3 kept>=    0.0276 rej<=  1.39e-73 adm=3.87e-74
+  d-sequence (k=1..): 0 1 2 3
+== dual: dim of the start end at lengths p-1-k gives d_k <= n - dim for the finish end
+  k= 1 len= 7 dim= 13 kept>=    0.0135 rej<= 4.95e-104  bound d_k<=  0  direct d_k=  0
+  k= 2 len= 6 dim= 12 kept>=    0.0448 rej<=  1.06e-71  bound d_k<=  1  direct d_k=  1
+  k= 3 len= 5 dim= 11 kept>=   0.00136 rej<=  3.27e-72  bound d_k<=  2  direct d_k=  2
+  k= 4 len= 4 dim=  9 kept>=     0.186 rej<=  2.07e-72  bound d_k<=  4  direct d_k=  3
+  finish bound sequence: 0 1 2 4
+== dual: dim of the finish end at lengths p-1-k gives d_k <= n - dim for the start end
+  k= 1 len= 7 dim= 13 kept>=     0.828 rej<= 1.74e-105  bound d_k<=  0  direct d_k=  0
+  k= 2 len= 6 dim= 12 kept>=     0.229 rej<=   9.9e-71  bound d_k<=  1  direct d_k=  1
+  k= 3 len= 5 dim= 11 kept>=    0.0032 rej<=   6.7e-73  bound d_k<=  2  direct d_k=  2
+  k= 4 len= 4 dim=  8 kept>=    0.0276 rej<=  1.39e-73  bound d_k<=  5  direct d_k=  4
+  start bound sequence: 0 1 2 5

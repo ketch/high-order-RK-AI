@@ -1,0 +1,36 @@
+# search/solutions/s19_p12_realization_first.txt  p = 12  n = 19  dps = 110  tau = 1.0e-35
+# max |b^T A - b^T(1-C)| = 4.04e-99
+== start end, k = 0..6: dim, d_k = dim-(k+1), smallest kept sv, largest rejected sv, admissibility residual
+  k= 0 dim=  1 d=  0 kept>=      4.36 rej<=       0.0 adm=0.0
+  k= 1 dim=  2 d=  0 kept>=     0.992 rej<= 3.02e-112 adm=2.32e-112
+  k= 2 dim=  4 d=  1 kept>=   0.00475 rej<= 1.06e-111 adm=1.92e-111
+  k= 3 dim=  6 d=  2 kept>=     0.676 rej<=  1.61e-93 adm=4.21e-93
+  k= 4 dim=  8 d=  3 kept>=     0.182 rej<=  8.86e-94 adm=1.82e-93
+  k= 5 dim= 11 d=  5 kept>=   0.00452 rej<=  5.22e-94 adm=5.8e-94
+  k= 6 dim= 14 d=  7 kept>=   8.39e-5 rej<=  8.11e-93 adm=3.57e-91
+  d-sequence (k=1..): 0 1 2 3 5 7
+== finish end, k = 0..6: dim, d_k = dim-(k+1), smallest kept sv, largest rejected sv, admissibility residual
+  k= 0 dim=  1 d=  0 kept>=     0.423 rej<=       0.0 adm=0.0
+  k= 1 dim=  2 d=  0 kept>=     0.668 rej<=  1.39e-98 adm=5.34e-99
+  k= 2 dim=  4 d=  1 kept>=     0.204 rej<=  1.35e-98 adm=8.9e-99
+  k= 3 dim=  6 d=  2 kept>=     0.449 rej<=  1.33e-93 adm=1.34e-93
+  k= 4 dim=  8 d=  3 kept>=     0.135 rej<=  1.77e-93 adm=8.67e-94
+  k= 5 dim= 11 d=  5 kept>=   0.00865 rej<=   2.2e-93 adm=4.4e-94
+  k= 6 dim= 14 d=  7 kept>=   0.00091 rej<=  5.64e-93 adm=1.5e-92
+  d-sequence (k=1..): 0 1 2 3 5 7
+== dual: dim of the start end at lengths p-1-k gives d_k <= n - dim for the finish end
+  k= 1 len=10 dim= 19 kept>=     0.356 rej<= 1.66e-112  bound d_k<=  0  direct d_k=  0
+  k= 2 len= 9 dim= 18 kept>=     0.597 rej<=  8.02e-92  bound d_k<=  1  direct d_k=  1
+  k= 3 len= 8 dim= 17 kept>=     0.368 rej<=  1.74e-91  bound d_k<=  2  direct d_k=  2
+  k= 4 len= 7 dim= 16 kept>=     0.215 rej<=  3.84e-92  bound d_k<=  3  direct d_k=  3
+  k= 5 len= 6 dim= 14 kept>=   8.39e-5 rej<=  8.11e-93  bound d_k<=  5  direct d_k=  5
+  k= 6 len= 5 dim= 11 kept>=   0.00452 rej<=  5.22e-94  bound d_k<=  8  direct d_k=  7
+  finish bound sequence: 0 1 2 3 5 8
+== dual: dim of the finish end at lengths p-1-k gives d_k <= n - dim for the start end
+  k= 1 len=10 dim= 19 kept>=     0.616 rej<= 7.17e-145  bound d_k<=  0  direct d_k=  0
+  k= 2 len= 9 dim= 18 kept>=     0.349 rej<=  1.71e-90  bound d_k<=  1  direct d_k=  1
+  k= 3 len= 8 dim= 17 kept>=     0.621 rej<=  1.71e-89  bound d_k<=  2  direct d_k=  2
+  k= 4 len= 7 dim= 16 kept>=    0.0875 rej<=  5.52e-91  bound d_k<=  3  direct d_k=  3
+  k= 5 len= 6 dim= 14 kept>=   0.00091 rej<=  5.64e-93  bound d_k<=  5  direct d_k=  5
+  k= 6 len= 5 dim= 11 kept>=   0.00865 rej<=   2.2e-93  bound d_k<=  8  direct d_k=  7
+  start bound sequence: 0 1 2 3 5 8

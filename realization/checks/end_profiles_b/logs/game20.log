@@ -1,0 +1,29 @@
+# realization/moderate/explicit20b/methods/s20_47_a.txt: finish end as a game system, n = 47, dps = 100, relative tau = 1.0e-35
+# node of the first stage of the game system: c'_1 = 1 - c_n = 2.2303e-74; eta'_1 = b_n = 0.014356
+# zero entries of eta' (|eta'_s| < 1e-30): [29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46]
+# smallest |eta'_s|: 3.22e-229
+== k = 8: dim E_k = 20, admissible = True, max|A eta - C eta| = 1.57e-70, pair rank = 20
+   step 1: pair rank 2, smallest kept sv/max 0.0241, largest rejected 7.28e-74
+   step 2: pair rank 4, smallest kept sv/max 0.00388, largest rejected 3.97e-75
+   step 3: pair rank 6, smallest kept sv/max 0.00371, largest rejected 2.0e-70
+   step 4: pair rank 8, smallest kept sv/max 0.00122, largest rejected 1.79e-69
+   step 5: pair rank 11, smallest kept sv/max 0.000354, largest rejected 2.85e-68
+   step 6: pair rank 14, smallest kept sv/max 0.000165, largest rejected 6.56e-67
+   step 7: pair rank 17, smallest kept sv/max 0.000529, largest rejected 2.45e-65
+   step 8: pair rank 20, smallest kept sv/max 0.00035, largest rejected 6.3e-65
+   column rank: kept 1.13e-6, rejected 0.0; polynomial rank 9 (of 9), kept 0.00521
+   d_k = 11
+== k = 9: dim E_k = 24, admissible = True, max|A eta - C eta| = 1.57e-70, pair rank = 24
+   step 1: pair rank 2, smallest kept sv/max 0.0241, largest rejected 7.28e-74
+   step 2: pair rank 4, smallest kept sv/max 0.00388, largest rejected 3.97e-75
+   step 3: pair rank 6, smallest kept sv/max 0.00371, largest rejected 2.0e-70
+   step 4: pair rank 8, smallest kept sv/max 0.00122, largest rejected 1.79e-69
+   step 5: pair rank 11, smallest kept sv/max 0.000354, largest rejected 2.85e-68
+   step 6: pair rank 14, smallest kept sv/max 0.000165, largest rejected 6.56e-67
+   step 7: pair rank 17, smallest kept sv/max 0.000529, largest rejected 2.45e-65
+   step 8: pair rank 20, smallest kept sv/max 0.00035, largest rejected 6.3e-65
+   step 9: pair rank 24, smallest kept sv/max 3.42e-5, largest rejected 9.9e-65
+   column rank: kept 6.3e-8, rejected 0.0; polynomial rank 10 (of 10), kept 0.118
+   d_k = 14
+== env.verify modulo P on the rationalized decimals, k = 8: (dim E_k, admissible, A eta == C eta) = (47, False, False)
+== env.verify modulo P on the rationalized decimals, k = 9: (dim E_k, admissible, A eta == C eta) = (47, False, False)

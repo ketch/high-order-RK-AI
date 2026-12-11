@@ -1,0 +1,41 @@
+file erk30_100_a.txt  p=30  stages used=100  dps=250  zero=None dead=False
+  max|h| = max|bA - b(I-C)| = 5.3e-56 ; max|b| = 1.8e+10 ; min nonzero |b_i| = 2.1e-100
+   start k=13 all singular values: 0.67 0.44 0.3 0.17 0.13 1.8e-7 6.4e-35 1.4e-40 1.1e-43 4.1e-45
+   start k=14 all singular values: 0.62 0.45 0.046 0.035 0.009 0.00058 3.1e-12 1.2e-34 2.0e-38 8.9e-43 1.7e-43 1.7e-47
+   start k=15 all singular values: 0.6 0.1 5.8e-12 8.0e-21 8.7e-22 2.1e-23 2.5e-24 5.6e-26 6.8e-31 1.6e-32 3.6e-33 1.8e-35 4.9e-37 1.7e-60
+start  d_1..d_15 (I): 0 1 2 3 5 7 10 13 16 19 23 27 32 38 50
+   k= 1 d=  0 dim=  2 cand=  2 new= 1  kept s_min=1.1  dropped s_max=2.3e-225  [adm]
+   k= 2 d=  1 dim=  4 cand=  2 new= 2  kept s_min=0.00042  dropped s_max=-  [adm]
+   k= 3 d=  2 dim=  6 cand=  4 new= 2  kept s_min=0.9  dropped s_max=3.2e-40  [adm]  <-- threshold 1e-40 gives 3 new
+   k= 4 d=  3 dim=  8 cand=  4 new= 2  kept s_min=0.036  dropped s_max=7.2e-42  [adm]
+   k= 5 d=  5 dim= 11 cand=  4 new= 3  kept s_min=0.041  dropped s_max=4.5e-43  [adm]
+   k= 6 d=  7 dim= 14 cand=  6 new= 3  kept s_min=0.0034  dropped s_max=5.0e-41  [adm]
+   k= 7 d= 10 dim= 18 cand=  6 new= 4  kept s_min=0.0066  dropped s_max=2.3e-37  [adm]  <-- threshold 1e-40 gives 5 new
+   k= 8 d= 13 dim= 22 cand=  8 new= 4  kept s_min=2.5e-6  dropped s_max=2.5e-35  [adm]  <-- threshold 1e-40 gives 5 new
+   k= 9 d= 16 dim= 26 cand=  8 new= 4  kept s_min=0.0075  dropped s_max=2.5e-34  [adm]  <-- threshold 1e-40 gives 5 new
+   k=10 d= 19 dim= 30 cand=  8 new= 4  kept s_min=0.083  dropped s_max=5.6e-35  [adm]  <-- threshold 1e-40 gives 6 new
+   k=11 d= 23 dim= 35 cand=  8 new= 5  kept s_min=1.3e-6  dropped s_max=2.6e-35  [adm]  <-- threshold 1e-40 gives 6 new
+   k=12 d= 27 dim= 40 cand= 10 new= 5  kept s_min=6.0e-10  dropped s_max=1.6e-28  [adm]  <-- threshold 1e-40 gives 6 new
+   k=13 d= 32 dim= 46 cand= 10 new= 6  kept s_min=1.8e-7  dropped s_max=6.4e-35  [adm]  <-- threshold 1e-40 gives 8 new
+   k=14 d= 38 dim= 53 cand= 12 new= 7  kept s_min=3.1e-12  dropped s_max=1.2e-34  [adm]  <-- threshold 1e-40 gives 9 new
+   k=15 d= 50 dim= 66 cand= 14 new=13  kept s_min=4.9e-37  dropped s_max=1.7e-60  [adm]
+   finish k=13 all singular values: 0.4 0.33 0.095 0.033 0.0025 9.3e-16 1.2e-44 1.9e-47 3.8e-48 9.0e-49
+   finish k=14 all singular values: 0.37 0.17 0.1 0.054 0.016 8.2e-6 3.5e-18 6.2e-44 2.0e-46 7.8e-48 1.5e-48 3.0e-49
+   finish k=15 all singular values: 0.53 0.073 0.0016 0.00045 3.4e-5 1.2e-7 2.4e-11 1.1e-31 3.3e-41 4.1e-44 1.2e-45 2.1e-47 3.7e-48 1.7e-49
+finish d_1..d_15 (I): 0 1 2 3 5 7 9 11 14 18 22 26 31 37 43
+   k= 1 d=  0 dim=  2 cand=  2 new= 1  kept s_min=0.41  dropped s_max=2.6e-66  [adm]
+   k= 2 d=  1 dim=  4 cand=  2 new= 2  kept s_min=0.01  dropped s_max=-  [adm]
+   k= 3 d=  2 dim=  6 cand=  4 new= 2  kept s_min=0.0022  dropped s_max=1.6e-50  [adm]
+   k= 4 d=  3 dim=  8 cand=  4 new= 2  kept s_min=0.044  dropped s_max=2.7e-49  [adm]
+   k= 5 d=  5 dim= 11 cand=  4 new= 3  kept s_min=0.00014  dropped s_max=9.0e-50  [adm]
+   k= 6 d=  7 dim= 14 cand=  6 new= 3  kept s_min=0.00026  dropped s_max=1.5e-49  [adm]
+   k= 7 d=  9 dim= 17 cand=  6 new= 3  kept s_min=0.051  dropped s_max=7.1e-49  [adm]
+   k= 8 d= 11 dim= 20 cand=  6 new= 3  kept s_min=0.12  dropped s_max=6.5e-49  [adm]
+   k= 9 d= 14 dim= 24 cand=  6 new= 4  kept s_min=3.2e-9  dropped s_max=3.5e-48  [adm]
+   k=10 d= 18 dim= 29 cand=  8 new= 5  kept s_min=2.6e-11  dropped s_max=9.2e-47  [adm]
+   k=11 d= 22 dim= 34 cand= 10 new= 5  kept s_min=0.00053  dropped s_max=6.9e-46  [adm]
+   k=12 d= 26 dim= 39 cand= 10 new= 5  kept s_min=0.026  dropped s_max=4.3e-45  [adm]
+   k=13 d= 31 dim= 45 cand= 10 new= 6  kept s_min=9.3e-16  dropped s_max=1.2e-44  [adm]
+   k=14 d= 37 dim= 52 cand= 12 new= 7  kept s_min=3.5e-18  dropped s_max=6.2e-44  [adm]
+   k=15 d= 43 dim= 59 cand= 14 new= 7  kept s_min=2.4e-11  dropped s_max=1.1e-31  [adm only if h=0]  <-- threshold 1e-40 gives 8 new
+time 7.7 s

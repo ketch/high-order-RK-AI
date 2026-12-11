@@ -1,0 +1,77 @@
+s13_p9_hpproj_khashin_j1.txt p=9 stages=13 useful=13
+ start  d: 0 1 2 4 | worst gap 0.0091 4.2e-73
+ finish d: 0 1 2 3 | worst gap 5.2e-5 1.2e-74
+Traceback (most recent call last):
+  File "~/rk_endprof/endprof.py", line 64, in <module>
+    n, m, S, F = prof(fn, p)
+                 ^^^^^^^^^^^
+  File "~/rk_endprof/endprof.py", line 21, in prof
+    scale = max(abs(x) for x in bv)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
+s17_p11_zhang_rkresearch.txt p=11 stages=17 useful=17
+ start  d: 0 1 4 11 11 | worst gap 2.7e-37 2.3e-132
+ finish d: 1 4 11 12 11 | worst gap 2.3e-37 4.2e-262
+s19_p12_realization_first.txt p=12 stages=19 useful=19
+ start  d: 0 1 2 3 5 7 | worst gap 2.6e-6 5.4e-97
+ finish d: 0 1 2 3 5 7 | worst gap 2.5e-6 9.2e-93
+s22_p13_realization_first.txt p=13 stages=22 useful=22
+ start  d: 0 1 2 3 5 7 | worst gap 2.2e-6 9.1e-107
+ finish d: 0 1 2 3 5 7 | worst gap 0.00026 2.7e-104
+s25_p14_realization_small.txt p=14 stages=25 useful=25
+ start  d: 0 1 2 3 5 8 10 | worst gap 2.4e-5 1.0e-106
+ finish d: 0 1 2 3 5 7 9 | worst gap 2.9e-6 1.9e-104
+s28_p15_first.txt p=15 stages=28 useful=28
+ start  d: 0 1 2 3 5 7 10 | worst gap 0.00013 2.1e-109
+ finish d: 0 1 2 3 5 7 9 | worst gap 5.2e-7 5.7e-107
+s31_p16_first.txt p=16 stages=31 useful=31
+ start  d: 0 1 2 3 5 7 10 13 | worst gap 4.1e-7 5.3e-106
+ finish d: 0 1 2 3 5 7 9 12 | worst gap 4.6e-9 1.5e-104
+s35_p17_first.txt p=17 stages=35 useful=35
+ start  d: 0 1 2 3 5 7 10 13 | worst gap 2.5e-5 9.6e-101
+ finish d: 0 1 2 3 5 7 9 12 | worst gap 1.1e-8 4.7e-104
+s39_p18_first.txt p=18 stages=39 useful=39
+ start  d: 0 1 2 3 5 7 9 13 17 | worst gap 1.4e-10 1.6e-104
+ finish d: 0 1 2 3 5 7 9 12 16 | worst gap 5.1e-11 9.8e-100
+s43_p19_first.txt p=19 stages=43 useful=43
+ start  d: 0 1 2 3 5 7 9 12 16 | worst gap 1.6e-19 1.2e-97
+ finish d: 0 1 2 3 5 7 9 12 16 | worst gap 2.7e-12 4.4e-90
+s20_47_a.txt p=20 stages=47 useful=47
+ start  d: 0 1 2 4 6 8 11 13 17 22 | worst gap 1.4e-18 2.4e-66
+ finish d: 0 1 2 3 5 7 9 11 14 19 | worst gap 1.7e-13 1.1e-63
+s21_52_a.txt p=21 stages=52 useful=52
+ start  d: 0 1 2 4 6 8 10 13 16 21 | worst gap 5.3e-16 3.6e-67
+ finish d: 0 1 2 3 5 7 9 11 14 19 | worst gap 9.4e-15 3.0e-67
+s22_56_a.txt p=22 stages=56 useful=56
+ start  d: 0 1 2 3 5 7 10 12 15 19 23 | worst gap 3.5e-7 4.6e-72
+ finish d: 0 1 2 3 5 7 9 11 14 19 25 | worst gap 1.4e-13 9.2e-74
+erk23_60_a.txt p=23 stages=60 useful=60
+ start  d: 0 1 2 3 5 7 10 12 15 19 23 | worst gap 3.2e-10 6.5e-62
+ finish d: 0 1 2 3 5 7 9 11 14 18 23 | worst gap 1.4e-14 8.0e-58
+erk24_65_a.txt p=24 stages=65 useful=65
+ start  d: 0 1 2 3 5 7 10 12 15 19 23 29 | worst gap 6.8e-17 1.4e-64
+ finish d: 0 1 2 3 5 7 9 11 14 18 22 28 | worst gap 2.6e-17 8.4e-61
+erk25_71_a.txt p=25 stages=71 useful=71
+ start  d: 0 1 2 3 5 7 10 12 15 19 23 29 | worst gap 3.4e-12 2.1e-59
+ finish d: 0 1 2 3 5 7 9 11 14 18 22 28 | worst gap 1.2e-16 2.1e-47
+erk26_76_a.txt p=26 stages=76 useful=76
+ start  d: 0 1 2 3 5 7 10 12 15 19 23 29 35 | worst gap 2.6e-26 9.6e-61
+ finish d: 0 1 2 3 5 7 9 11 14 18 22 27 33 | worst gap 1.5e-17 3.1e-48
+erk27_83_a.txt p=27 stages=83 useful=83
+ start  d: 0 1 2 3 5 8 10 13 16 19 23 29 34 | worst gap 1.6e-8 1.4e-54
+ finish d: 0 1 2 3 5 7 9 11 14 18 22 27 33 | worst gap 2.1e-19 9.3e-56
+erk28_88_a.txt p=28 stages=88 useful=88
+ start  d: 0 1 2 3 5 8 10 13 16 19 23 28 34 41 | worst gap 8.7e-18 6.5e-63
+ finish d: 0 1 2 3 5 7 9 11 14 18 22 26 31 38 | worst gap 1.6e-21 5.4e-67
+erk29_94_a.txt p=29 stages=94 useful=94
+ start  d: 0 1 2 3 5 7 10 13 16 19 23 27 32 38 | worst gap 1.3e-13 5.6e-59
+ finish d: 0 1 2 3 5 7 9 11 14 18 22 26 32 38 | worst gap 1.8e-21 1.6e-57
+erk30_100_a.txt p=30 stages=100 useful=100
+ start  d: 0 1 2 3 5 7 10 13 16 19 23 27 32 38 45 | worst gap 5.2e-33 1.4e-44
+ finish d: 0 1 2 3 5 7 9 11 14 18 22 26 31 37 44 | worst gap 5.5e-35 2.3e-46
+erk31_107_a.txt p=31 stages=107 useful=107
+ start  d: 0 1 2 3 5 7 10 13 16 19 23 27 32 39 45 | worst gap 1.5e-18 4.0e-69
+ finish d: 0 1 2 3 5 7 9 11 14 18 22 26 31 37 44 | worst gap 3.3e-28 4.5e-50
+erk32_118_a.txt p=32 stages=118 useful=118
+ start  d: 0 1 2 3 5 7 10 14 18 21 25 30 35 41 48 55 | worst gap 1.3e-20 3.6e-66
+ finish d: 0 1 2 3 5 7 9 11 14 18 22 26 31 37 44 53 | worst gap 5.0e-31 2.9e-48
