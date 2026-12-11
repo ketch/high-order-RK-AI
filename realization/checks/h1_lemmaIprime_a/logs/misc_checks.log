@@ -1,0 +1,34 @@
+(1) levels of check B examples
+  ctrl3.txt                    x=2 b=2 m=4 levels [(41, [2, 3, 4]), (53, [2, 3, 4]), (59, [2, 3, 4]), (61, [2, 3, 4])]
+  ctrl4.txt                    x=2 b=2 m=4 levels [(41, [2, 3, 4]), (53, [2, 3, 4]), (59, [2, 3, 4]), (61, [2, 3, 4])]
+  exA_k10_x7_b4.txt            x=7 b=4 m=11 levels [(41, [3, 5]), (53, [3, 5]), (59, 'bad'), (61, [3, 5])]
+  exB_k10_x7_b4_noHJ.txt       x=7 b=4 m=11 levels [(41, [3, 4]), (53, [3, 4]), (59, [3, 4]), (61, [3, 4])]
+  exC_k8_x5_b3.txt             x=5 b=3 m=8 levels [(41, [3, 4]), (53, [3, 4]), (59, [3, 4]), (61, [3, 4])]
+  exD_k10_x8_b3.txt            x=8 b=3 m=11 levels [(41, [3, 4]), (53, [3, 4]), (59, [3, 4]), (61, [3, 4])]
+  exE_k11_x8_b4_pointmix.txt   x=8 b=4 m=12 levels [(41, [4, 6]), (53, [4, 6]), (59, [4, 6]), (61, [4, 6])]
+  exF_k13_x7_b4_plus.txt       x=7 b=4 m=11 levels [(41, [3, 5]), (53, [3, 5]), (59, [3, 5]), (61, [3, 5])]
+  gap_xi1_k11.txt              x=9 b=3 m=12 levels [(41, [3, 4]), (53, [3, 4]), (59, [3, 4]), (61, [3, 4])]
+  gap_xi1_k7.txt               x=5 b=3 m=8 levels [(41, [3, 4]), (53, [3, 4]), (59, [3, 4]), (61, [3, 4])]
+  gap_xi1_k9.txt               x=7 b=3 m=10 levels [(41, [3, 4]), (53, [3, 4]), (59, [3, 4]), (61, [3, 4])]
+  gap_xi2_k11.txt              x=9 b=3 m=12 levels [(41, [3, 4]), (53, [3, 4]), (59, [3, 4]), (61, [3, 4])]
+  gap_xi2_k7.txt               x=5 b=3 m=8 levels [(41, [3, 4]), (53, [3, 4]), (59, [3, 4]), (61, [3, 4])]
+  gap_xi2_k9.txt               x=7 b=3 m=10 levels [(41, [3, 4]), (53, [3, 4]), (59, [3, 4]), (61, [3, 4])]
+  sharp12.txt                  x=6 b=4 m=10 levels [(41, [4, 7, 10]), (53, [4, 7, 10]), (59, [4, 7, 10]), (61, [4, 7, 10])]
+  sharp6.txt                   x=4 b=3 m=7 levels [(41, [3, 5, 7]), (53, [3, 5, 7]), (59, [3, 5, 7]), (61, [3, 5, 7])]
+  sharp8.txt                   x=4 b=3 m=7 levels [(41, [3, 5, 7]), (53, [3, 5, 7]), (59, [3, 5, 7]), (61, [3, 5, 7])]
+(2) b = 1: W = t^d P_m
+  d=1 m=0 x=1 b=1 closure 1 of 2
+  d=1 m=1 x=2 b=1 closure 1 of 3
+  d=1 m=2 x=3 b=1 closure 1 of 4
+  d=1 m=3 x=4 b=1 closure 1 of 5
+  d=2 m=0 x=1 b=1 closure 1 of 2
+  d=2 m=1 x=2 b=1 closure 1 of 3
+  d=2 m=2 x=3 b=1 closure 1 of 4
+  d=2 m=3 x=4 b=1 closure 1 of 5
+  d=3 m=0 x=1 b=1 closure 1 of 2
+  d=3 m=1 x=2 b=1 closure 1 of 3
+  d=3 m=2 x=3 b=1 closure 1 of 4
+  d=3 m=3 x=4 b=1 closure 1 of 5
+(3) monomial spaces t^e, e in a subset of {1..7}, 2 <= x: killable ones, and max dim L_c vs b
+  112 spaces; killable: []; spaces with some dim L_c >= b: 112
+  check x <= b(b-1) for the killable ones: True

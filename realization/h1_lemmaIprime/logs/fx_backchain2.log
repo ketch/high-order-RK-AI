@@ -1,0 +1,505 @@
+# backchain k=8..12 n=500 seed=41 bmax=4
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 2', 1), ('c', 1)]] | chain[(2, 2, 2), (7, 1, 2)] r1|L2
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 3', 1), ('c - 2', 1), ('c', 1)]] | chain[(2, 3, 2), (3, -1, 0)] r0
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 3, 2), (3, -1, 0)] r0|L3
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 0, 2)] r0
+k=11 x=7 b=4 HJ=1 wt=3 levels=[4, 5] rankW=5 [[('c - 6', 1), ('c - 5', 1), ('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(6, -1, 0), (3, 2, 1), (5, 0, 0)] r0
+k=11 x=8 b=4 HJ=1 wt=4 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, -1, 0), (3, 2, 1), (5, 0, 0)] r0|B6
+k=11 x=9 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, -1, 0), (3, 2, 1), (5, 0, 0)] r0|B6|L6
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 3, 2)] r0
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 3, 2)] r0|L5
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 5', 1), ('c', 1)], [('c - 5', 1)]] | chain[(5, 2, 1)] r1
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 2, 1)] r1|L5
+k=8 x=4 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 3, 2)] r1
+k=8 x=5 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c - 5', 1), ('c', 1)], [('c', 1)]] | chain[(5, 3, 2)] r1|B0
+k=9 x=4 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 1, 2)] r2
+k=9 x=5 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c - 7', 1), ('c', 1)], [('c', 1)]] | chain[(7, 1, 2)] r2|B0
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 0, 1)] r1
+k=11 x=9 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c - 4', 1), ('c', 1)], [('c', 1)]] | chain[(4, 0, 1)] r1|B0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(4, 2, 1)] r1
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(4, 2, 1)] r1|L0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 2, 1)] r1|L0|B4
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, 1, 0)] r1
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(3, 2, 1)] r0
+k=11 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 0, 0)] r1
+k=11 x=7 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 6', 1), ('c - 1', 1), ('c', 1)]] | chain[(6, 0, 2), (1, 0, 0)] r0
+k=11 x=8 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 [[('c - 1', 1), ('c', 1), ('c - 6', 1)], [('c - 6', 1)]] | chain[(6, 0, 2), (1, 0, 0)] r0|B6
+k=11 x=9 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, 0, 2), (1, 0, 0)] r0|B6|B6
+k=9 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 3', 1), ('c - 2', 1), ('c', 1)]] | chain[(3, -1, 0), (2, 1, 0)] r0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, -1, 0), (2, 1, 0)] r0|B2
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 1', 1), ('c', 1)], [('c - 1', 1)]] | chain[(1, 2, 0)] r1
+k=10 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(3, 1, 0), (2, -1, 2)] r2|L7
+k=10 x=6 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(3, 1, 0), (2, -1, 2)] r2|L7|B3
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 7', 1), ('c', 1)], [('c - 7', 1)]] | chain[(7, 2, 2)] r0
+k=8 x=6 b=3 HJ=1 wt=2 levels=[3, 5] rankW=4 [[('c - 7', 1), ('c', 2)], [('c - 7', 1), ('c', 1)]] | chain[(7, 2, 2)] r0|B0
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 1, 0)] r1
+k=11 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 3, 1)] r2
+k=11 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(5, 3, 1)] r2|B-1
+k=11 x=7 b=3 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(7, 0, 0), (1, 1, 0), (6, -1, 2)] r1|B7|L1
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 6', 1), ('c', 1)], [('c - 6', 1)]] | chain[(6, 2, 0)] r0
+k=10 x=5 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 2', 1), ('c - 1', 1), ('c', 1)], [('c - 2', 1)]] | chain[(1, 1, 1), (2, 2, 0)] r2
+k=10 x=6 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(1, 1, 1), (2, 2, 0)] r2|B2
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 0, 2)] r0
+k=8 x=6 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c', 1), ('c - 3', 1)], [('c - 3', 1)]] | chain[(3, 0, 2)] r0|B3
+k=11 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 1, 2)] r2
+k=11 x=7 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 [[('c - 9', 1), ('c - 7', 1), ('c', 1)], [('c - 9', 1)]] | chain[(7, 1, 2)] r2|B9
+k=10 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 0, 0)] r0
+k=9 x=5 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 [[('c - 7', 1), ('c - 6', 1), ('c', 1)], [('c - 6', 1)]] | chain[(6, 2, 1), (7, -1, 1)] r0
+k=9 x=6 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 [[('c - 7', 1), ('c - 6', 1), ('c', 1)], [('c - 6', 1)]] | chain[(6, 2, 1), (7, -1, 1)] r0|L7
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 6', 1), ('c', 1)], [('c - 6', 1)]] | chain[(6, 2, 0)] r1
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 0, 2)] r0
+k=11 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(4, 2, 2)] r1
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 2, 2)] r1|B4
+k=11 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(4, 2, 2)] r1|B4|B7
+k=8 x=5 b=3 HJ=1 wt=3 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(4, 0, 1), (5, 2, 2)] r0|L4|L5
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 6', 1), ('c', 1)], [('c - 6', 1)]] | chain[(6, 2, 1)] r0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, 2, 1)] r0|B6
+k=10 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, -1, 0)] r0
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 3', 1), ('c - 2', 1), ('c', 1)]] | chain[(3, -1, 2), (2, -1, 0)] r1
+k=11 x=7 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 [[('c - 3', 1), ('c - 2', 1), ('c', 1)], [('c', 1)]] | chain[(3, -1, 2), (2, -1, 0)] r1|B0
+k=11 x=8 b=4 HJ=1 wt=3 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, -1, 2), (2, -1, 0)] r1|B0|B3
+k=11 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, -1, 1)] r1
+k=12 x=9 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 2', 1), ('c', 1)]] | chain[(7, 0, 1), (2, -1, 0)] r0
+k=12 x=10 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 0, 1), (2, -1, 0)] r0|B7
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 0, 1), (2, -1, 0)] r0|B7|B5
+k=11 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 6', 1), ('c - 3', 1), ('c', 1)]] | chain[(3, 1, 2), (6, -1, 0)] r0
+k=11 x=8 b=4 HJ=1 wt=3 levels=[4, 5] rankW=4 [[('c - 9', 1), ('c - 6', 1), ('c - 3', 1), ('c', 1)], [('c - 9', 1)]] | chain[(3, 1, 2), (6, -1, 0)] r0|B9
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 7', 1), ('c', 1)], [('c - 7', 1)]] | chain[(7, 2, 2)] r0
+k=12 x=10 b=3 HJ=1 wt=2 levels=[3, 5] rankW=4 [[('c - 7', 1), ('c - 6', 1), ('c', 1)], [('c - 7', 1), ('c - 6', 1)]] | chain[(7, 2, 2)] r0|B6
+k=10 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, -1, 1)] r0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(3, 2, 0)] r2
+k=12 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 1', 1), ('c', 1)], [('c - 1', 1)]] | chain[(1, 2, 2)] r2
+k=12 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 2, 2)] r2|B1
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 1, 2)] r0
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(2, 1, 2)] r0|L2
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 1', 1), ('c', 1)], [('c - 1', 1)]] | chain[(1, 2, 0)] r2
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 1, 1)] r0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(2, 1, 1)] r0|B2
+k=8 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 4', 1), ('c', 1)]] | chain[(4, 3, 0), (7, 1, 0)] r1
+k=8 x=6 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(4, 3, 0), (7, 1, 0)] r1|B0
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 2, 2)] r0|B7
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 2, 2)] r0|B7|B7
+k=12 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 7', 1), ('c - 1', 1), ('c', 1)], [('c - 1', 1)]] | chain[(7, 1, 0), (1, 2, 1)] r2
+k=12 x=8 b=3 HJ=1 wt=3 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(7, 1, 0), (1, 2, 1)] r2|L1
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 5', 1), ('c - 4', 1), ('c', 1)]] | chain[(4, 3, 2), (5, -1, 2)] r0
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 6', 1), ('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(6, -1, 2), (4, 2, 0)] r2
+k=11 x=6 b=3 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, -1, 2), (4, 2, 0)] r2|B4
+k=11 x=7 b=4 HJ=1 wt=3 levels=[2, 3] rankW=2 [[('c - 6', 1), ('c', 1)], [('c', 1)]] | chain[(6, -1, 2), (4, 2, 0)] r2|B4|B0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, -1, 0)] r0
+k=11 x=8 b=4 HJ=1 wt=2 levels=[4] rankW=4 [[('c - 6', 1), ('c - 3', 1), ('c - 1', 1), ('c', 1)]] | chain[(6, 0, 0), (1, 0, 0), (3, 1, 0)] r0
+k=11 x=9 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, 0, 0), (1, 0, 0), (3, 1, 0)] r0|B1
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(3, 2, 1)] r0
+k=8 x=6 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 [[('c - 7', 1), ('c', 2)], [('c', 1)]] | chain[(7, 0, 2)] r0|B0
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 3, 0)] r2
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 1, 2)] r0
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 1', 1), ('c', 1)], [('c - 1', 1)]] | chain[(1, 1, 2)] r0|B1
+k=9 x=7 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 0, 0)] r1
+k=12 x=9 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 [[('c - 6', 1), ('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(3, 2, 0), (6, -1, 1)] r0
+k=12 x=10 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 2, 0), (6, -1, 1)] r0|B0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 2, 0), (6, -1, 1)] r0|B0|L3
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 5', 1), ('c', 1)]] | chain[(5, 3, 1), (7, 0, 2)] r0
+k=11 x=7 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 [[('c - 5', 1), ('c', 1), ('c - 7', 1)], [('c - 7', 1)]] | chain[(5, 3, 1), (7, 0, 2)] r0|B7
+k=12 x=8 b=4 HJ=1 wt=3 levels=[4, 5] rankW=5 [[('c - 7', 1), ('c - 6', 1), ('c - 1', 1), ('c', 1)], [('c - 1', 1)]] | chain[(7, 3, 0), (6, 0, 0), (1, 2, 1)] r0
+k=12 x=9 b=4 HJ=1 wt=4 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 3, 0), (6, 0, 0), (1, 2, 1)] r0|B7
+k=12 x=10 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 3, 0), (6, 0, 0), (1, 2, 1)] r0|B7|B1
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 0, 2)] r0
+k=9 x=7 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 [[('c - 3', 1), ('c', 2)], [('c', 1)]] | chain[(3, 0, 2)] r0|B0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 0, 2)] r0|B0|B0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 2, 1)] r0|B3
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, 3, 1)] r1
+k=12 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, 3, 1)] r1|B5
+k=8 x=6 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 [[('c - 5', 1), ('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(5, 0, 0), (4, 2, 0)] r0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(5, 0, 0), (4, 2, 0)] r0|B5
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 0, 1)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 0, 1)] r0|L7
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 1, 1)] r0
+k=9 x=4 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 0, 2)] r2
+k=9 x=5 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c', 1), ('c - 1', 1)], [('c - 1', 1)]] | chain[(1, 0, 2)] r2|B1
+k=11 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 7', 1), ('c', 1)], [('c - 7', 1)]] | chain[(7, 2, 2)] r2
+k=11 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 2, 2)] r2|B7
+k=10 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 7', 1), ('c - 4', 1), ('c', 1)], [('c - 7', 1)]] | chain[(7, 2, 0), (4, 0, 1)] r0
+k=10 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 2, 0), (4, 0, 1)] r0|B4
+k=10 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 2, 0), (4, 0, 1)] r0|B4|B7
+k=12 x=9 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 7', 1), ('c - 3', 1), ('c', 1)], [('c - 7', 1)]] | chain[(7, 2, 1), (3, 1, 0)] r0
+k=12 x=10 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 2, 1), (3, 1, 0)] r0|B0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 2, 1), (3, 1, 0)] r0|B0|B0
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(3, 2, 0)] r1
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 2, 0)] r1|B0
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 1, 1)] r0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(2, 1, 1)] r0|B2
+k=8 x=5 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 0, 0), (7, 0, 0)] r2|B0
+k=8 x=6 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 0, 0), (7, 0, 0)] r2|B0|L0
+k=12 x=7 b=4 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 5', 1), ('c - 4', 1), ('c', 1)]] | chain[(5, 1, 0), (2, 2, 0), (4, -1, 2)] r1|B5
+k=12 x=8 b=4 HJ=1 wt=4 levels=[1] rankW=1 [[('c', 1)]] | chain[(5, 1, 0), (2, 2, 0), (4, -1, 2)] r1|B5|B5
+k=11 x=7 b=3 HJ=1 wt=3 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(5, 2, 0), (3, 2, 0), (1, -1, 2)] r0|L5
+k=12 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 7', 1), ('c - 2', 1), ('c', 1)], [('c - 7', 1)]] | chain[(2, -1, 0), (7, 2, 2)] r2
+k=12 x=7 b=4 HJ=1 wt=3 levels=[3, 5] rankW=4 [[('c - 7', 1), ('c', 1), ('c - 2', 1)], [('c - 7', 1), ('c - 2', 1)]] | chain[(2, -1, 0), (7, 2, 2)] r2|B2
+k=12 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(2, -1, 0), (7, 2, 2)] r2|B2|B-2
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 3, 2)] r0
+k=10 x=8 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 [[('c - 3', 1), ('c', 2)], [('c', 1)]] | chain[(3, 3, 2)] r0|B0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(5, 0, 0), (2, 2, 0)] r2|B2
+k=11 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 1, 0)] r0
+k=8 x=4 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 3, 1)] r2
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 3, 1)] r2|B3
+k=8 x=6 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 3, 1)] r2|B3|L0
+k=9 x=5 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 6', 1), ('c - 4', 1), ('c', 1)]] | chain[(4, 0, 2), (6, 0, 0)] r0
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 3', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, 3, 0), (3, -1, 2)] r0
+k=10 x=7 b=3 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(1, 3, 0), (3, -1, 2)] r0|B-1
+k=9 x=5 b=3 HJ=1 wt=3 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 2, 2), (1, -1, 0)] r1|B5
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, -1, 0)] r0
+k=11 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, -1, 0)] r0
+k=11 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 7', 1), ('c - 5', 1), ('c', 1)], [('c - 5', 1)]] | chain[(5, 2, 0), (7, 0, 2)] r0
+k=11 x=8 b=3 HJ=1 wt=3 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(5, 2, 0), (7, 0, 2)] r0|L7
+k=11 x=9 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 [[('c - 7', 1), ('c', 1)], [('c - 7', 1)]] | chain[(5, 2, 0), (7, 0, 2)] r0|L7|L7
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 1, 2)] r0
+k=8 x=6 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 [[('c - 9', 1), ('c - 7', 1), ('c', 1)], [('c - 9', 1)]] | chain[(7, 1, 2)] r0|B9
+k=8 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 1, 2)] r0|B9|L4
+k=8 x=5 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, -1, 1)] r1
+k=8 x=6 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, -1, 1)] r1|L0
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 6', 1), ('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(4, 2, 1), (6, 1, 1)] r0
+k=8 x=4 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, -1, 1)] r2
+k=8 x=5 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c - 7', 1), ('c', 1)], [('c', 1)]] | chain[(7, -1, 1)] r2|B0
+k=12 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 3, 2)] r2
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 3', 1), ('c - 2', 1), ('c', 1)]] | chain[(3, -1, 2), (2, 3, 1)] r1
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 3', 1), ('c - 2', 1), ('c', 1)]] | chain[(3, -1, 2), (2, 3, 1)] r1|L0
+k=11 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 3', 1), ('c - 2', 1), ('c', 1)]] | chain[(3, -1, 2), (2, 3, 1)] r1|L0|L2
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 3', 1), ('c - 1', 1), ('c', 1)], [('c - 1', 1)]] | chain[(1, 2, 0), (3, 0, 1)] r2
+k=11 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(1, 2, 0), (3, 0, 1)] r2|L5
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 2', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, 3, 0), (2, 3, 1)] r1
+k=9 x=6 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(1, 3, 0), (2, 3, 1)] r1|B8
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 7', 1), ('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(7, -1, 0), (2, 2, 2)] r0
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(7, -1, 0), (2, 2, 2)] r0|L0
+k=9 x=7 b=3 HJ=1 wt=2 levels=[3, 5] rankW=4 [[('c - 7', 1), ('c - 2', 1), ('c', 1)], [('c - 7', 1), ('c - 2', 1)]] | chain[(7, -1, 0), (2, 2, 2)] r0|L0|B7
+k=9 x=6 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 [[('c - 5', 1), ('c - 3', 1), ('c', 1)], [('c - 5', 1)]] | chain[(3, 0, 0), (5, 2, 0)] r1
+k=9 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 0, 0), (5, 2, 0)] r1|B8
+k=10 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, -1, 2)] r1
+k=10 x=7 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c - 2', 1), ('c', 1)], [('c', 1)]] | chain[(2, -1, 2)] r1|B0
+k=10 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(2, -1, 2)] r1|B0|B-3
+k=11 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 6', 1), ('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(6, 1, 2), (3, 2, 0)] r0
+k=11 x=8 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 [[('c - 6', 1), ('c', 1)], [('c - 6', 1)]] | chain[(6, 1, 2), (3, 2, 0)] r0|B6
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 6', 1), ('c', 1)], [('c - 6', 1)]] | chain[(6, 1, 2), (3, 2, 0)] r0|B6|L3
+k=9 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 0, 0)] r0
+k=10 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 2', 1), ('c - 1', 1), ('c', 1)]] | chain[(2, 3, 0), (1, 0, 1)] r0
+k=10 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(2, 3, 0), (1, 0, 1)] r0|B1
+k=8 x=6 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, -1, 1)] r0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(1, -1, 1)] r0|B0
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 5', 1), ('c - 2', 1), ('c', 1)]] | chain[(2, 3, 1), (5, 1, 2)] r0
+k=11 x=7 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 [[('c - 5', 1), ('c', 1), ('c - 2', 1)], [('c - 2', 1)]] | chain[(2, 3, 1), (5, 1, 2)] r0|B2
+k=8 x=5 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 0, 0)] r2
+k=8 x=6 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 0, 0)] r2|L0
+k=12 x=9 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 3', 1), ('c', 1)]] | chain[(7, 1, 0), (3, 1, 1)] r0
+k=12 x=10 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 [[('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(7, 1, 0), (3, 1, 1)] r0|L3
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 5', 1), ('c', 1)], [('c - 5', 1)]] | chain[(5, 2, 0)] r0
+k=9 x=5 b=3 HJ=1 wt=3 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(3, 2, 0), (4, 3, 1)] r2|L0
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(2, 2, 1)] r0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 2, 1)] r0|B2
+k=9 x=5 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 7', 1), ('c', 1)], [('c - 7', 1)]] | chain[(7, 1, 2)] r2|B7
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 1, 2)] r2|B7|B7
+k=9 x=4 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 3, 2)] r2
+k=9 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 3, 2)] r2|L7
+k=9 x=6 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 3, 2)] r2|L7|B3
+k=10 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 4', 1), ('c - 2', 1), ('c', 1)]] | chain[(4, 3, 1), (2, 1, 0)] r2
+k=10 x=6 b=3 HJ=1 wt=3 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(4, 3, 1), (2, 1, 0)] r2|B2
+k=10 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 3, 1)] r2
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 3, 1)] r2|B5
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(2, 2, 1)] r1
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 2, 1)] r1|B2
+k=10 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(2, 2, 1)] r1|B2|L0
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, 1, 1), (7, 0, 2)] r1
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 1, 0)] r0
+k=11 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, 0, 2)] r1
+k=11 x=8 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c', 1), ('c - 6', 1)], [('c - 6', 1)]] | chain[(6, 0, 2)] r1|B6
+k=11 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, 0, 2)] r1|B6|B6
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 1, 0)] r0
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 5', 1), ('c - 4', 1), ('c', 1)], [('c - 5', 1)]] | chain[(5, 2, 2), (4, 1, 0)] r2
+k=10 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, 1, 2)] r1
+k=10 x=7 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c - 6', 1), ('c', 1)], [('c', 1)]] | chain[(6, 1, 2)] r1|B0
+k=10 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, 1, 2)] r1|B0|B6
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(2, 2, 0)] r2
+k=12 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(2, 2, 0)] r2|B0
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 3, 2)] r0
+k=10 x=5 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 5', 1), ('c - 3', 1), ('c', 1)]] | chain[(3, -1, 2), (5, -1, 1)] r0
+k=10 x=7 b=3 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, -1, 2), (5, -1, 1)] r0|B0|L5
+k=9 x=6 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 5', 1), ('c - 2', 1), ('c', 1)]] | chain[(2, 0, 0), (5, 0, 1)] r0
+k=9 x=7 b=3 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(2, 0, 0), (5, 0, 1)] r0|B-3
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(2, 0, 0), (5, 0, 1)] r0|B-3|B0
+k=11 x=9 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 5', 1), ('c', 1)]] | chain[(7, -1, 0), (5, 3, 0)] r0
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, -1, 0), (5, 3, 0)] r0|B8
+k=11 x=5 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 4', 1), ('c - 2', 1), ('c', 1)]] | chain[(4, -1, 2), (2, -1, 1)] r1
+k=11 x=6 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 4', 1), ('c - 2', 1), ('c', 1)]] | chain[(4, -1, 2), (2, -1, 1)] r1|L4
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 4', 1), ('c', 1)]] | chain[(7, 1, 1), (4, 1, 1)] r0
+k=10 x=7 b=4 HJ=1 wt=3 levels=[4, 5] rankW=4 [[('c - 7', 1), ('c - 4', 1), ('c', 2)], [('c', 1)]] | chain[(7, 1, 1), (4, 1, 1)] r0|B0
+k=10 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 1, 1), (4, 1, 1)] r0|B0|B5
+k=9 x=5 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 3', 1), ('c - 2', 1), ('c', 1)]] | chain[(2, 0, 0), (3, 3, 2)] r0
+k=9 x=7 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(2, 0, 0), (3, 3, 2)] r0|B2|L4
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 0, 2)] r0
+k=9 x=7 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 [[('c - 9', 1), ('c - 2', 1), ('c', 1)], [('c - 9', 1)]] | chain[(2, 0, 2)] r0|B9
+k=11 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 3', 1), ('c - 2', 1), ('c', 1)]] | chain[(2, 1, 0), (3, 1, 1)] r0
+k=11 x=9 b=3 HJ=1 wt=3 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 1, 0), (3, 1, 1)] r0|B2
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 3, 1)] r1
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 3, 1)] r1|L1
+k=10 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 5', 1), ('c', 1)], [('c - 5', 1)]] | chain[(5, 2, 0)] r0
+k=10 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 5', 1), ('c - 3', 1), ('c', 1)]] | chain[(3, -1, 0), (5, 0, 1)] r0
+k=10 x=8 b=3 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(3, -1, 0), (5, 0, 1)] r0|B3
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3, 5] rankW=5 [[('c - 4', 1), ('c - 2', 1), ('c', 1)], [('c - 4', 1), ('c - 2', 1)]] | chain[(2, 2, 2), (4, 2, 0)] r2
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, -1, 2), (1, 1, 0)] r0|L2
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(2, 2, 0)] r1
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 1, 0)] r2
+k=10 x=7 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 [[('c - 6', 1), ('c - 3', 1), ('c', 1)], [('c - 6', 1)]] | chain[(6, 2, 0), (3, -1, 1)] r0
+k=10 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(6, 2, 0), (3, -1, 1)] r0|L6
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 5', 1), ('c', 1)]] | chain[(7, -1, 2), (5, -1, 0)] r2
+k=10 x=7 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 [[('c - 6', 1), ('c - 4', 1), ('c', 1)], [('c - 6', 1)]] | chain[(6, 2, 0), (4, -1, 1)] r0
+k=10 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, 2, 0), (4, -1, 1)] r0|B6
+k=8 x=3 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 3, 2)] r2
+k=12 x=8 b=3 HJ=1 wt=1 levels=[3] rankW=3 [[('c - 5', 1), ('c - 3', 1), ('c', 1)]] | chain[(3, 0, 0), (5, -1, 1)] r1
+k=12 x=9 b=3 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 0, 0), (5, -1, 1)] r1|B1
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 1, 1)] r1
+k=12 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(4, 1, 1)] r1|B8
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 4', 1), ('c - 1', 1), ('c', 1)]] | chain[(4, 0, 1), (1, 0, 1)] r0
+k=10 x=7 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 4', 1), ('c - 1', 1), ('c', 1)]] | chain[(4, 0, 1), (1, 0, 1)] r0|B-1
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 1, 0)] r2
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 2', 1), ('c', 1)]] | chain[(7, 1, 0), (2, 0, 2)] r0
+k=12 x=9 b=4 HJ=1 wt=3 levels=[4, 5] rankW=4 [[('c - 7', 1), ('c - 5', 1), ('c - 2', 1), ('c', 1)], [('c - 5', 1)]] | chain[(7, 1, 0), (2, 0, 2)] r0|B5
+k=9 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 1, 2)] r1
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(4, 1, 2)] r1|L4
+k=8 x=5 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(5, 2, 0), (3, 0, 0)] r2|B5
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 2', 1), ('c - 1', 1), ('c', 1)]] | chain[(2, 1, 2), (1, -1, 0)] r0
+k=11 x=5 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 6', 1), ('c - 3', 1), ('c', 1)]] | chain[(6, 0, 0), (3, -1, 2)] r2
+k=11 x=6 b=3 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(6, 0, 0), (3, -1, 2)] r2|B6
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 5', 1), ('c - 4', 1), ('c', 1)]] | chain[(4, 1, 2), (5, 0, 1)] r0
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 1, 2)] r0
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 7', 1), ('c', 1)], [('c - 7', 1)]] | chain[(7, 1, 2)] r0|L7
+k=11 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 1, 2)] r0|L7|L7
+k=11 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 7', 1), ('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(2, 2, 0), (7, 3, 2)] r0
+k=11 x=8 b=4 HJ=1 wt=3 levels=[4, 6] rankW=5 [[('c - 7', 1), ('c - 2', 1), ('c', 2)], [('c - 2', 1), ('c', 1)]] | chain[(2, 2, 0), (7, 3, 2)] r0|B0
+k=12 x=10 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, -1, 1)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(1, -1, 1)] r0|B0
+k=8 x=6 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 1, 2), (3, 0, 0)] r0|B5|B0
+k=12 x=9 b=3 HJ=1 wt=1 levels=[3] rankW=3 [[('c - 5', 1), ('c - 4', 1), ('c', 1)]] | chain[(5, 0, 0), (4, -1, 1)] r0
+k=12 x=10 b=3 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(5, 0, 0), (4, -1, 1)] r0|B0
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 4', 1), ('c - 1', 1), ('c', 1)]] | chain[(4, -1, 2), (1, 1, 0)] r0
+k=10 x=7 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 4', 1), ('c - 1', 1), ('c', 1)]] | chain[(4, -1, 2), (1, 1, 0)] r0|B8
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 3, 1)] r0
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(3, 2, 1)] r0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 2, 1)] r0|B0
+k=12 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 6', 1), ('c - 4', 1), ('c', 1)]] | chain[(4, 1, 2), (6, 1, 2)] r1
+k=12 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 1, 2)] r1
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(3, 1, 2)] r1|L3
+k=12 x=10 b=3 HJ=1 wt=2 levels=[2, 4] rankW=3 [[('c - 3', 1), ('c', 1)], [('c - 3', 1), ('c', 1)]] | chain[(3, 1, 2)] r1|L3|B0
+k=8 x=5 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 2', 1), ('c - 1', 1), ('c', 1)]] | chain[(2, -1, 1), (1, -1, 0)] r0
+k=8 x=6 b=3 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, -1, 1), (1, -1, 0)] r0|L2
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 3', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, 1, 0), (3, -1, 2)] r1
+k=11 x=7 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 [[('c - 1', 1), ('c', 1), ('c - 3', 1)], [('c - 3', 1)]] | chain[(1, 1, 0), (3, -1, 2)] r1|B3
+k=12 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 3', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, 0, 1), (3, 3, 2)] r2
+k=12 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 3', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, 0, 1), (3, 3, 2)] r2|L0
+k=8 x=5 b=3 HJ=1 wt=3 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 2, 2), (6, 3, 0)] r0|B3
+k=11 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 3, 2)] r2
+k=11 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 3, 2)] r2|B2
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, -1, 2)] r0
+k=9 x=7 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, -1, 2)] r0|B0
+k=8 x=5 b=3 HJ=1 wt=3 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(6, 1, 0), (4, 3, 2)] r0|L4
+k=11 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 0, 0)] r2
+k=11 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(4, 0, 0)] r2|B0
+k=8 x=4 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(4, 2, 2)] r1
+k=8 x=5 b=3 HJ=1 wt=2 levels=[2, 4] rankW=3 [[('c - 4', 1), ('c', 1)], [('c - 4', 1), ('c', 1)]] | chain[(4, 2, 2)] r1|B0
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 6', 1), ('c - 5', 1), ('c', 1)]] | chain[(6, -1, 0), (5, 0, 2)] r0
+k=12 x=9 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 [[('c - 5', 1), ('c', 1), ('c - 6', 1)], [('c - 6', 1)]] | chain[(6, -1, 0), (5, 0, 2)] r0|B6
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 5', 1), ('c - 4', 1), ('c', 1)]] | chain[(5, 0, 2), (4, -1, 0)] r0
+k=9 x=7 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(5, 0, 2), (4, -1, 0)] r0|B5|L-1
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 7', 1), ('c', 1)], [('c - 7', 1)]] | chain[(7, 2, 1)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 2, 1)] r0|B7
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 3, 0)] r0
+k=12 x=8 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 5', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, 0, 0), (5, 0, 2)] r0
+k=12 x=9 b=3 HJ=1 wt=3 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(1, 0, 0), (5, 0, 2)] r0|L5
+k=12 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, -1, 1)] r1
+k=12 x=10 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, -1, 1)] r1|L3
+k=12 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 6', 1), ('c', 1)], [('c - 6', 1)]] | chain[(6, 2, 2)] r1
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 6', 1), ('c', 1)], [('c - 6', 1)]] | chain[(6, 2, 2)] r1|L0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, -1, 0)] r0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 1, 0)] r2
+k=9 x=7 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, -1, 1)] r0
+k=9 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, -1, 1)] r0|L5
+k=12 x=10 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 5', 1), ('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(4, 2, 0), (5, -1, 0)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(4, 2, 0), (5, -1, 0)] r0|L4
+k=12 x=7 b=4 HJ=1 wt=3 levels=[4, 5] rankW=5 [[('c - 7', 1), ('c - 4', 1), ('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(4, 0, 0), (7, 3, 0), (3, 2, 0)] r2
+k=12 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(4, 0, 0), (7, 3, 0), (3, 2, 0)] r2|L-3
+k=12 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(4, 0, 0), (7, 3, 0), (3, 2, 0)] r2|L-3|B4
+k=11 x=9 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 7', 1), ('c - 6', 1), ('c', 1)]] | chain[(6, -1, 0), (7, 0, 0)] r0
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, -1, 0), (7, 0, 0)] r0|L0
+k=12 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, -1, 2)] r1
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, -1, 2)] r1|L0
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, -1, 2)] r1|L0|L2
+k=12 x=7 b=4 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 6', 1), ('c - 3', 1), ('c', 1)]] | chain[(3, 0, 1), (6, 0, 1), (5, 0, 0)] r2|B5|L3
+k=10 x=6 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c', 1), ('c - 2', 1)], [('c - 2', 1)]] | chain[(2, -1, 2)] r2|B2
+k=10 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(2, -1, 2)] r2|B2|L2
+k=10 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 1', 1), ('c', 1)]] | chain[(7, 1, 1), (1, 1, 0)] r2
+k=10 x=6 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 [[('c - 7', 1), ('c', 1)], [('c - 7', 1)]] | chain[(7, 1, 1), (1, 1, 0)] r2|B7
+k=12 x=7 b=4 HJ=1 wt=4 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(4, 0, 0), (5, 3, 1), (1, -1, 0)] r2|L0
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 3, 2)] r0
+k=11 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 1', 1), ('c', 1)], [('c - 1', 1)]] | chain[(1, 2, 2)] r2
+k=11 x=7 b=3 HJ=1 wt=2 levels=[3, 5] rankW=4 [[('c - 1', 1), ('c', 1), ('c + 2', 1)], [('c - 1', 1), ('c + 2', 1)]] | chain[(1, 2, 2)] r2|B-2
+k=11 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(1, 2, 2)] r2|B-2|L0
+k=10 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 5', 1), ('c - 1', 1), ('c', 1)], [('c - 5', 1)]] | chain[(1, 3, 0), (5, 2, 1)] r0
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 5', 1), ('c', 1)], [('c - 5', 1)]] | chain[(1, 3, 0), (5, 2, 1)] r0|L1
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 6', 1), ('c - 3', 1), ('c', 1)], [('c - 6', 1)]] | chain[(3, 3, 1), (6, 2, 0)] r2
+k=11 x=7 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 3, 1), (6, 2, 0)] r2|B7
+k=8 x=6 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 7', 1), ('c - 1', 1), ('c', 1)]] | chain[(7, 3, 0), (1, 0, 0)] r0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 3, 0), (1, 0, 0)] r0|B0
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(3, 2, 2)] r0
+k=10 x=8 b=3 HJ=1 wt=2 levels=[3, 5] rankW=4 [[('c - 3', 1), ('c', 2)], [('c - 3', 1), ('c', 1)]] | chain[(3, 2, 2)] r0|B0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 2, 2)] r0|B0|L4
+k=12 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 2, 1)] r0|B3
+k=12 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 5', 1), ('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(3, 2, 2), (5, 0, 2)] r0
+k=10 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 5', 1), ('c - 1', 1), ('c', 1)], [('c - 5', 1)]] | chain[(5, 2, 0), (1, -1, 0)] r0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(5, 2, 0), (1, -1, 0)] r0|L0
+k=10 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 4', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, 0, 1), (4, -1, 0)] r0
+k=10 x=8 b=3 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 0, 1), (4, -1, 0)] r0|B0
+k=11 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 5', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, 3, 0), (5, 1, 0)] r1
+k=11 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(1, 3, 0), (5, 1, 0)] r1|B1
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 0, 1)] r0
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(1, 0, 1)] r0|B1
+k=12 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 4', 1), ('c', 1)]] | chain[(4, 3, 2), (7, 0, 2)] r0
+k=12 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 4', 1), ('c', 1)]] | chain[(4, 3, 2), (7, 0, 2)] r0|L4
+k=12 x=8 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 [[('c - 7', 1), ('c', 1), ('c - 4', 1)], [('c - 4', 1)]] | chain[(4, 3, 2), (7, 0, 2)] r0|L4|B4
+k=11 x=7 b=4 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 3', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, -1, 1), (6, -1, 0), (3, -1, 1)] r0|L1
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, 0, 2)] r1|L0
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 0, 1)] r0
+k=9 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 0, 1)] r0|B9
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, 1, 1)] r1
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 6', 1), ('c', 1)], [('c - 6', 1)]] | chain[(6, 1, 1)] r1|B6
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 5', 1), ('c - 4', 1), ('c', 1)]] | chain[(4, 1, 0), (5, 0, 2)] r0
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(4, 1, 0), (5, 0, 2)] r0|L0
+k=9 x=7 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c', 1), ('c - 5', 1)], [('c - 5', 1)]] | chain[(4, 1, 0), (5, 0, 2)] r0|L0|B5
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 1, 1)] r1
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(4, 1, 1)] r1|L4
+k=9 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 0, 2)] r1
+k=9 x=6 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 [[('c - 5', 1), ('c', 1), ('c + 3', 1)], [('c + 3', 1)]] | chain[(5, 0, 2)] r1|B-3
+k=11 x=6 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 [[('c - 5', 1), ('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(4, 2, 2), (5, -1, 1)] r0
+k=11 x=7 b=4 HJ=1 wt=3 levels=[4, 6] rankW=5 [[('c - 5', 1), ('c - 4', 1), ('c', 2)], [('c - 4', 1), ('c', 1)]] | chain[(4, 2, 2), (5, -1, 1)] r0|B0
+k=9 x=5 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 [[('c - 6', 1), ('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(2, 2, 0), (6, 0, 0)] r2
+k=9 x=6 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(2, 2, 0), (6, 0, 0)] r2|B0
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 0, 1)] r0
+k=9 x=6 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, -1, 1)] r1
+k=9 x=7 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c - 6', 1), ('c', 1)], [('c', 1)]] | chain[(6, -1, 1)] r1|B0
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 4', 1), ('c - 3', 1), ('c', 1)], [('c - 3', 1)]] | chain[(3, 2, 1), (4, 3, 1)] r0
+k=10 x=7 b=4 HJ=1 wt=3 levels=[3, 5] rankW=4 [[('c - 3', 1), ('c', 1), ('c - 4', 1)], [('c - 3', 1), ('c - 4', 1)]] | chain[(3, 2, 1), (4, 3, 1)] r0|B4
+k=10 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 2, 1), (4, 3, 1)] r0|B4|L0
+k=10 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 6', 1), ('c - 1', 1), ('c', 1)]] | chain[(6, 0, 2), (1, 3, 1)] r0
+k=11 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, -1, 1)] r0
+k=11 x=10 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, -1, 1)] r0|B6
+k=12 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 3, 2)] r2
+k=12 x=8 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c - 7', 1), ('c', 1)], [('c', 1)]] | chain[(7, 3, 2)] r2|B0
+k=12 x=9 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, 3, 2)] r2|B0|L0
+k=8 x=4 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 1, 2)] r1
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 5', 1), ('c', 1)], [('c - 5', 1)]] | chain[(5, 1, 2)] r1|B5
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 4', 1), ('c - 1', 1), ('c', 1)]] | chain[(4, 0, 1), (1, -1, 2)] r1
+k=11 x=7 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 4', 1), ('c - 1', 1), ('c', 1)]] | chain[(4, 0, 1), (1, -1, 2)] r1|B0|L0
+k=9 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 7', 1), ('c - 1', 1), ('c', 1)], [('c - 1', 1)]] | chain[(7, -1, 0), (1, 2, 0)] r0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(7, -1, 0), (1, 2, 0)] r0|B0
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 5', 1), ('c', 1)], [('c - 5', 1)]] | chain[(5, 2, 1)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 2, 1)] r0|L5
+k=9 x=5 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, -1, 0), (1, 2, 0), (2, 3, 0)] r2|B1
+k=9 x=6 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, -1, 0), (1, 2, 0), (2, 3, 0)] r2|B1|B1
+k=10 x=6 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 4', 1), ('c - 2', 1), ('c', 1)]] | chain[(2, 0, 0), (4, 1, 2)] r0
+k=10 x=7 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 [[('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(2, 0, 0), (4, 1, 2)] r0|B4
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 1, 2)] r0
+k=9 x=7 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 [[('c - 2', 1), ('c', 2)], [('c', 1)]] | chain[(2, 1, 2)] r0|B0
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 5', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, 3, 2), (5, 3, 0)] r0
+k=9 x=7 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(1, 3, 2), (5, 3, 0)] r0|B-3|B7
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, -1, 2)] r0
+k=11 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, -1, 2)] r0|B0
+k=12 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(2, 2, 2)] r2
+k=12 x=8 b=3 HJ=1 wt=2 levels=[2, 4] rankW=3 [[('c - 2', 1), ('c', 1)], [('c - 2', 1), ('c', 1)]] | chain[(2, 2, 2)] r2|B0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, 3, 0)] r0
+k=8 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 6', 1), ('c - 5', 1), ('c', 1)]] | chain[(5, 1, 0), (6, 3, 0)] r0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(5, 1, 0), (6, 3, 0)] r0|L5
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 1', 1), ('c', 1)]] | chain[(7, -1, 0), (1, 0, 2)] r0
+k=10 x=7 b=4 HJ=1 wt=3 levels=[4, 5] rankW=4 [[('c - 7', 1), ('c - 1', 1), ('c', 2)], [('c', 1)]] | chain[(7, -1, 0), (1, 0, 2)] r0|B0
+k=12 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 3', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, 1, 1), (3, 3, 1)] r1
+k=12 x=8 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 [[('c - 1', 1), ('c', 1), ('c - 3', 1)], [('c - 3', 1)]] | chain[(1, 1, 1), (3, 3, 1)] r1|B3
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 1, 2)] r0
+k=8 x=5 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 5', 1), ('c - 3', 1), ('c', 1)]] | chain[(5, -1, 1), (3, 3, 0)] r0
+k=8 x=6 b=3 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, -1, 1), (3, 3, 0)] r0|B5
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 6', 1), ('c - 4', 1), ('c', 1)]] | chain[(4, 0, 2), (6, 3, 1)] r1
+k=11 x=7 b=4 HJ=1 wt=4 levels=[1] rankW=1 [[('c', 1)]] | chain[(4, 0, 2), (6, 3, 1)] r1|B4|B6
+k=12 x=8 b=4 HJ=1 wt=3 levels=[4] rankW=4 [[('c - 5', 1), ('c - 2', 1), ('c - 1', 1), ('c', 1)]] | chain[(5, 3, 0), (1, 0, 0), (2, 3, 1)] r0
+k=12 x=9 b=4 HJ=1 wt=4 levels=[1] rankW=1 [[('c', 1)]] | chain[(5, 3, 0), (1, 0, 0), (2, 3, 1)] r0|B0
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 5', 1), ('c - 1', 1), ('c', 1)]] | chain[(5, 3, 1), (1, 1, 1)] r0
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 1', 1), ('c', 1)]] | chain[(7, 0, 1), (1, 1, 2)] r0
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(2, 2, 1)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(2, 2, 1)] r0|B5
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 7', 1), ('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(2, 2, 2), (7, 1, 0)] r2
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 0, 1)] r0
+k=10 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 0, 1)] r0|B0
+k=9 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 6', 1), ('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(6, 3, 1), (4, 2, 0)] r0
+k=9 x=7 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, 3, 1), (4, 2, 0)] r0|B4
+k=11 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, -1, 2)] r1
+k=11 x=8 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 [[('c - 7', 1), ('c', 1)], [('c', 1)]] | chain[(7, -1, 2)] r1|B0
+k=11 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, -1, 2)] r1|B0|L0
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 7', 1), ('c', 1)]] | chain[(7, 3, 2)] r0
+k=10 x=8 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 [[('c - 8', 1), ('c - 7', 1), ('c', 1)], [('c - 8', 1)]] | chain[(7, 3, 2)] r0|B8
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 6', 1), ('c - 3', 1), ('c', 1)]] | chain[(3, 3, 2), (6, 3, 0)] r0
+k=10 x=7 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 [[('c - 3', 1), ('c', 1), ('c - 6', 1)], [('c - 6', 1)]] | chain[(3, 3, 2), (6, 3, 0)] r0|B6
+k=10 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 3, 2), (6, 3, 0)] r0|B6|B-2
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, -1, 2)] r0
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 6', 1), ('c - 3', 1), ('c', 1)]] | chain[(3, 1, 1), (6, 3, 2)] r0
+k=11 x=7 b=4 HJ=1 wt=3 levels=[4, 5] rankW=4 [[('c - 6', 1), ('c - 4', 1), ('c - 3', 1), ('c', 1)], [('c - 4', 1)]] | chain[(3, 1, 1), (6, 3, 2)] r0|B4
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 1, 1)] r0
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(1, 1, 1)] r0|B0
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 3', 1), ('c', 1)]] | chain[(3, 0, 1)] r0
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(3, 0, 1)] r0|B3
+k=12 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, 1, 2)] r1
+k=12 x=9 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 [[('c - 4', 1), ('c - 2', 1), ('c', 1)], [('c - 2', 1)]] | chain[(4, 1, 2)] r1|B2
+k=12 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 0, 1)] r2
+k=12 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 0, 1)] r2|B7
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 3, 1)] r0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 3, 1)] r0|L5
+k=12 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 0, 2)] r2
+k=12 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 0, 2)] r2|L5
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 1, 1)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 5', 1), ('c', 1)], [('c - 5', 1)]] | chain[(5, 1, 1)] r0|B5
+k=8 x=6 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 4', 1), ('c - 3', 1), ('c', 1)]] | chain[(4, 0, 0), (3, -1, 0)] r0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(4, 0, 0), (3, -1, 0)] r0|B1
+k=11 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 6', 1), ('c - 1', 1), ('c', 1)], [('c - 1', 1)]] | chain[(1, 2, 1), (6, 1, 0)] r0
+k=11 x=9 b=3 HJ=1 wt=3 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(1, 2, 1), (6, 1, 0)] r0|B6
+k=10 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 1, 2)] r2
+k=10 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 5', 1), ('c', 1)], [('c - 5', 1)]] | chain[(5, 1, 2)] r2|B5
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 2', 1), ('c - 1', 1), ('c', 1)], [('c - 1', 1)]] | chain[(1, 2, 2), (2, 3, 2)] r0
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 2', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, 2, 2), (2, 3, 2)] r0|L1
+k=11 x=7 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 [[('c - 2', 1), ('c', 1), ('c - 1', 1)], [('c - 1', 1)]] | chain[(1, 2, 2), (2, 3, 2)] r0|L1|B1
+k=11 x=7 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 [[('c - 6', 1), ('c - 3', 1), ('c', 1)], [('c - 6', 1)]] | chain[(6, 2, 0), (3, 0, 0)] r2
+k=11 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, 2, 0), (3, 0, 0)] r2|B3
+k=11 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, 2, 0), (3, 0, 0)] r2|B3|B0
+k=12 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 5', 1), ('c - 2', 1), ('c', 1)]] | chain[(2, -1, 0), (5, -1, 2)] r1
+k=12 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(2, -1, 0), (5, -1, 2)] r1|L2
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 4', 1), ('c', 1)]] | chain[(4, -1, 0)] r0
+k=12 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, -1, 1)] r1
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 3, 1)] r1
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 3, 1)] r1|B5
+k=12 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 7', 1), ('c - 1', 1), ('c', 1)]] | chain[(1, 3, 1), (7, 3, 1)] r2
+k=12 x=7 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 [[('c - 7', 1), ('c', 1), ('c - 1', 1)], [('c - 1', 1)]] | chain[(1, 3, 1), (7, 3, 1)] r2|B1
+k=12 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 [[('c', 1)]] | chain[(1, 3, 1), (7, 3, 1)] r2|B1|B1
+k=10 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 5', 1), ('c', 1)]] | chain[(5, 3, 0)] r0
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(4, 2, 2)] r0
+k=12 x=10 b=3 HJ=1 wt=2 levels=[3, 5] rankW=4 [[('c - 5', 1), ('c - 4', 1), ('c', 1)], [('c - 5', 1), ('c - 4', 1)]] | chain[(4, 2, 2)] r0|B5
+k=10 x=5 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 [[('c - 6', 1), ('c - 5', 1), ('c', 1)], [('c - 6', 1)]] | chain[(5, 0, 2), (6, 2, 0)] r1
+k=10 x=7 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 [[('c - 5', 1), ('c', 2)], [('c', 1)]] | chain[(5, 0, 2), (6, 2, 0)] r1|B0|L0
+k=12 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 4', 1), ('c - 1', 1), ('c', 1)]] | chain[(4, 3, 2), (1, 3, 2)] r1
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 4', 1), ('c', 1)], [('c - 4', 1)]] | chain[(4, 2, 0)] r1
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, -1, 0)] r1
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, -1, 0)] r1|L0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(2, 3, 1)] r1
+k=12 x=8 b=3 HJ=1 wt=2 levels=[3] rankW=3 [[('c - 4', 1), ('c - 2', 1), ('c', 1)]] | chain[(4, 0, 1), (2, -1, 1)] r0
+k=12 x=9 b=4 HJ=1 wt=2 levels=[3, 4] rankW=3 [[('c - 4', 1), ('c', 1), ('c - 2', 1)], [('c - 2', 1)]] | chain[(4, 0, 1), (2, -1, 1)] r0|B2
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 6', 1), ('c - 2', 1), ('c', 1)]] | chain[(6, -1, 0), (2, -1, 2)] r0
+k=10 x=7 b=3 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 2', 1), ('c', 1)]] | chain[(6, -1, 0), (2, -1, 2)] r0|B6
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 [[('c - 1', 1), ('c', 1)], [('c - 1', 1)]] | chain[(1, 2, 1)] r1
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(1, 2, 1)] r1|B1
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 6', 1), ('c', 1)]] | chain[(6, 3, 1)] r0
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 [[('c', 1)]] | chain[(6, 3, 1)] r0|B0
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 [[('c - 5', 1), ('c - 1', 1), ('c', 1)]] | chain[(5, -1, 0), (1, 3, 2)] r0
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 [[('c - 1', 1), ('c', 1)]] | chain[(5, -1, 0), (1, 3, 2)] r0|L-2
+# tested 500 spaces in 864 s
+# b=2: n=253, with a second level: 52, more than two levels: 0, killed: 0
+# b=3: n=209, with a second level: 74, more than two levels: 0, killed: 0
+# b=4: n=38, with a second level: 26, more than two levels: 0, killed: 0

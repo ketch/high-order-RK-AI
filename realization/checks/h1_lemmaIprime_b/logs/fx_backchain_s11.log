@@ -1,0 +1,657 @@
+# backchain k=8..13 n=651 seed=11 bmax=5 P=41
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c']] t=0.4s | chain[(6, 3, 2), (7, 0, 2)] r0
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c']] t=0.5s | chain[(6, 3, 2), (7, 0, 2)] r0|L6
+k=11 x=7 b=4 HJ=1 wt=3 levels=[4, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[4, 5] nodes=[['c - 7', 'c - 6', 'c - 2', 'c'], ['c - 7', 'c - 6', 'c - 2', 'c'], ['c - 2', 'c - 7', 'c - 6', 'c']] t=2.1s | chain[(6, 3, 2), (7, 0, 2)] r0|L6|B2
+k=13 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=1.1s | chain[(4, 1, 1)] r0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.2s | chain[(7, 1, 0), (5, 0, 0)] r2|L7
+k=9 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.3s | chain[(5, 1, 1)] r2
+k=9 x=6 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:[2, 3] nodes=[['c - 5', 'c'], ['c - 5', 'c'], ['c - 5', 'c']] t=0.6s | chain[(5, 1, 1)] r2|B0
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c']] t=0.8s | chain[(3, 3, 1), (4, 1, 2)] r0
+k=13 x=9 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c'], ['c - 3', 'c', 'c - 4']] t=2.0s | chain[(3, 3, 1), (4, 1, 2)] r0|L4
+k=13 x=10 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c'], ['c - 3', 'c', 'c - 4']] t=2.4s | chain[(3, 3, 1), (4, 1, 2)] r0|L4|L3
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.6s | chain[(1, 1, 0)] r2
+k=8 x=6 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.2s | chain[(5, -1, 1)] r0
+k=8 x=4 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 3', 'c'], ['c - 3', 'c'], ['c', 'c - 3']] t=0.2s | chain[(3, 2, 2)] r1
+k=8 x=5 b=3 HJ=1 wt=2 levels=[3, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[3, 5] nodes=[['c - 8', 'c - 3', 'c'], ['c - 8', 'c - 3', 'c'], ['c - 8', 'c', 'c - 3']] t=0.5s | chain[(3, 2, 2)] r1|B8
+k=13 x=10 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:bad nodes=[['c - 6', 'c - 2', 'c'], ['c - 6', 'c - 2', 'c'], ['c - 6', 'c', 'c - 2']] t=2.4s | chain[(2, 2, 0), (6, 0, 1)] r0
+k=13 x=11 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=1.6s | chain[(2, 2, 0), (6, 0, 1)] r0|L6
+k=13 x=12 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.4s | chain[(2, 2, 0), (6, 0, 1)] r0|L6|B4
+k=13 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 1', 'c'], ['c - 1', 'c'], ['c', 'c - 1']] t=0.9s | chain[(1, 2, 2)] r2
+k=13 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 1', 'c'], ['c - 1', 'c'], ['c', 'c - 1']] t=1.1s | chain[(1, 2, 2)] r2|L0
+k=10 x=8 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 3', 'c'], ['c - 6', 'c - 3', 'c']] t=0.7s | chain[(3, 0, 0), (6, -1, 0)] r0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.5s | chain[(3, 0, 0), (6, -1, 0)] r0|B0
+k=11 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 4', 'c'], ['c - 5', 'c - 4', 'c']] t=0.8s | chain[(5, 1, 1), (4, -1, 0)] r0
+k=11 x=9 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 5', 'c'], ['c - 5', 'c'], ['c', 'c - 5']] t=1.7s | chain[(5, 1, 1), (4, -1, 0)] r0|L5
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 4', 'c'], ['c - 5', 'c - 4', 'c'], ['c - 4', 'c', 'c - 5']] t=1.5s | chain[(4, -1, 0), (5, 2, 2)] r1
+k=13 x=9 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=1.0s | chain[(4, -1, 0), (5, 2, 2)] r1|B5
+k=13 x=10 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=1.3s | chain[(4, -1, 0), (5, 2, 2)] r1|B5|L0
+k=12 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 1', 'c'], ['c - 5', 'c - 1', 'c'], ['c - 1', 'c', 'c - 5']] t=0.9s | chain[(1, -1, 2), (5, 2, 2)] r0
+k=12 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 1', 'c'], ['c - 5', 'c - 1', 'c']] t=0.6s | chain[(1, -1, 2), (5, 2, 2)] r0|L5
+k=11 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 3', 'c - 2', 'c'], ['c - 3', 'c - 2', 'c'], ['c - 3', 'c', 'c - 2']] t=1.0s | chain[(2, 2, 1), (3, 3, 1)] r0
+k=11 x=8 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:bad nodes=[['c - 3', 'c', 'c - 2'], ['c - 3', 'c', 'c - 2'], ['c - 3', 'c - 2', 'c']] t=1.7s | chain[(2, 2, 1), (3, 3, 1)] r0|B2
+k=13 x=10 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 3', 'c'], ['c - 6', 'c - 3', 'c']] t=1.3s | chain[(3, 1, 0), (6, 3, 1)] r0
+k=13 x=11 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=1.6s | chain[(3, 1, 0), (6, 3, 1)] r0|B3
+k=9 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.4s | chain[(1, 0, 0)] r0
+k=12 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 2', 'c'], ['c - 4', 'c - 2', 'c']] t=0.5s | chain[(4, 3, 1), (2, -1, 2)] r0
+k=12 x=8 b=4 HJ=1 wt=3 levels=[4, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[4, 5] nodes=[['c - 4', 'c - 2', 'c', 'c + 1'], ['c - 4', 'c - 2', 'c', 'c + 1'], ['c + 1', 'c - 4', 'c - 2', 'c']] t=2.2s | chain[(4, 3, 1), (2, -1, 2)] r0|B-1
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 5', 'c'], ['c - 6', 'c - 5', 'c']] t=0.3s | chain[(5, 1, 1), (6, 0, 1)] r0
+k=9 x=7 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(5, 1, 1), (6, 0, 1)] r0|B5|B6
+k=9 x=5 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.2s | chain[(1, 1, 1), (7, 1, 1)] r2|B1|B1
+k=11 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.8s | chain[(5, 1, 0)] r0
+k=12 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.4s | chain[(1, 3, 1)] r2
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.6s | chain[(1, 3, 1)] r2|B1
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 5', 'c'], ['c - 6', 'c - 5', 'c'], ['c - 5', 'c', 'c - 6']] t=1.5s | chain[(6, 2, 1), (5, 3, 0)] r1
+k=12 x=9 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(6, 2, 1), (5, 3, 0)] r1|B5
+k=12 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.9s | chain[(6, 2, 1), (5, 3, 0)] r1|B5|B5
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.3s | chain[(3, 1, 1)] r0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 3', 'c'], ['c - 3', 'c'], ['c', 'c - 3']] t=0.6s | chain[(3, 1, 1)] r0|L3
+k=13 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.8s | chain[(7, -1, 0)] r2
+k=12 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.3s | chain[(4, 3, 2)] r2
+k=12 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.5s | chain[(4, 3, 2)] r2|L0
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.6s | chain[(4, 3, 2)] r2|L0|B4
+k=10 x=5 b=3 HJ=1 wt=3 levels=[3, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[3, 5] nodes=[['c - 3', 'c - 1', 'c'], ['c - 3', 'c - 1', 'c'], ['c', 'c - 3', 'c - 1']] t=0.7s | chain[(1, 2, 2), (3, 2, 0)] r1
+k=10 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.6s | chain[(2, 3, 0)] r0
+k=11 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.2s | chain[(2, 0, 2)] r2
+k=11 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.3s | chain[(2, 0, 2)] r2|L0
+k=11 x=7 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 5', 'c'], ['c - 6', 'c - 5', 'c']] t=0.6s | chain[(6, -1, 1), (5, 0, 1)] r0
+k=11 x=8 b=4 HJ=1 wt=3 levels=[4, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[4, 5] nodes=[['c - 6', 'c - 5', 'c', 'c + 1'], ['c - 6', 'c - 5', 'c', 'c + 1'], ['c + 1', 'c - 6', 'c - 5', 'c']] t=2.4s | chain[(6, -1, 1), (5, 0, 1)] r0|B-1
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 4', 'c - 2', 'c'], ['c - 4', 'c - 2', 'c'], ['c - 2', 'c', 'c - 4']] t=0.8s | chain[(4, 2, 2), (2, 0, 1)] r0
+k=11 x=7 b=4 HJ=1 wt=3 levels=[4, 6] rankW=5 H=1 S2capK=1 sing=0 p41:[4, 6] nodes=[['c - 4', 'c - 2', 'c'], ['c - 4', 'c - 2', 'c'], ['c - 2', 'c - 4', 'c']] t=1.9s | chain[(4, 2, 2), (2, 0, 1)] r0|B0
+k=9 x=6 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.3s | chain[(7, 0, 0), (2, 0, 0), (1, 1, 1)] r0|L0
+k=9 x=5 b=3 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.2s | chain[(2, -1, 1), (6, 0, 0)] r2|B6
+k=9 x=6 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.2s | chain[(2, -1, 1), (6, 0, 0)] r2|B6|B2
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 6', 'c'], ['c - 6', 'c'], ['c', 'c - 6']] t=0.9s | chain[(6, 2, 0)] r2
+k=11 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.5s | chain[(6, 2, 0)] r2|L0
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.7s | chain[(6, 2, 0)] r2|L0|L0
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.4s | chain[(1, 0, 2)] r0
+k=11 x=9 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 1', 'c'], ['c - 7', 'c - 1', 'c'], ['c - 7', 'c - 1', 'c']] t=1.5s | chain[(1, 0, 2)] r0|B7
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.3s | chain[(2, -1, 0)] r0
+k=13 x=5 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c'], ['c - 3', 'c', 'c - 4']] t=0.6s | chain[(4, 2, 2), (3, -1, 2)] r2
+k=13 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c'], ['c - 3', 'c', 'c - 4']] t=0.9s | chain[(4, 2, 2), (3, -1, 2)] r2|L0
+k=13 x=7 b=4 HJ=1 wt=3 levels=[3, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[3, 5] nodes=[['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c'], ['c - 3', 'c', 'c - 4']] t=1.7s | chain[(4, 2, 2), (3, -1, 2)] r2|L0|B0
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.4s | chain[(5, 0, 1)] r1
+k=10 x=8 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:[2, 3] nodes=[['c - 5', 'c'], ['c - 5', 'c'], ['c - 5', 'c']] t=1.1s | chain[(5, 0, 1)] r1|B0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.6s | chain[(5, 0, 1)] r1|B0|L0
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 3', 'c - 1', 'c'], ['c - 3', 'c - 1', 'c'], ['c - 3', 'c', 'c - 1']] t=1.4s | chain[(3, 1, 1), (1, 2, 0)] r2
+k=13 x=9 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.9s | chain[(3, 1, 1), (1, 2, 0)] r2|B1
+k=13 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(3, 1, 1), (1, 2, 0)] r2|B1|L1
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.3s | chain[(6, -1, 2)] r0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 1', 'c'], ['c - 1', 'c'], ['c', 'c - 1']] t=0.3s | chain[(1, 2, 0)] r2
+k=9 x=4 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.1s | chain[(6, 1, 2)] r2
+k=9 x=5 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 6', 'c'], ['c - 6', 'c'], ['c', 'c - 6']] t=0.3s | chain[(6, 1, 2)] r2|L6
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.2s | chain[(6, 1, 2)] r2|L6|B6
+k=8 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 2', 'c'], ['c - 6', 'c - 2', 'c']] t=0.4s | chain[(2, 1, 0), (6, 1, 0)] r0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(2, 1, 0), (6, 1, 0)] r0|L4
+k=10 x=6 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c']] t=0.4s | chain[(3, 0, 1), (4, 0, 0)] r1
+k=10 x=7 b=3 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.5s | chain[(3, 0, 1), (4, 0, 0)] r1|B4
+k=10 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(3, 0, 1), (4, 0, 0)] r1|B4|B4
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 4', 'c'], ['c - 7', 'c - 4', 'c'], ['c - 7', 'c', 'c - 4']] t=1.0s | chain[(7, 0, 1), (4, 2, 1)] r0
+k=12 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.7s | chain[(5, 0, 0)] r2
+k=12 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(5, 0, 0)] r2|B0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.2s | chain[(1, 0, 2)] r0
+k=8 x=6 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:[2, 3] nodes=[['c', 'c - 1'], ['c', 'c - 1'], ['c - 1', 'c']] t=0.5s | chain[(1, 0, 2)] r0|B1
+k=8 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(1, 0, 2)] r0|B1|B0
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.4s | chain[(4, 3, 1)] r0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(4, 3, 1)] r0|B0
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 2', 'c'], ['c - 2', 'c'], ['c', 'c - 2']] t=1.1s | chain[(2, 2, 2)] r0
+k=12 x=10 b=3 HJ=1 wt=2 levels=[3, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[3, 5] nodes=[['c - 2', 'c'], ['c - 2', 'c'], ['c - 2', 'c']] t=2.2s | chain[(2, 2, 2)] r0|B0
+k=13 x=7 b=4 HJ=1 wt=4 levels=[4, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[4, 5] nodes=[['c - 6', 'c - 3', 'c - 2', 'c'], ['c - 6', 'c - 3', 'c - 2', 'c'], ['c - 3', 'c - 2', 'c', 'c - 6']] t=1.8s | chain[(2, -1, 2), (3, 0, 1), (6, 2, 0)] r0
+k=13 x=8 b=4 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 3', 'c - 2', 'c'], ['c - 3', 'c - 2', 'c']] t=1.2s | chain[(2, -1, 2), (3, 0, 1), (6, 2, 0)] r0|B6
+k=13 x=7 b=4 HJ=1 wt=4 levels=[4, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[4, 5] nodes=[['c - 6', 'c - 4', 'c - 2', 'c'], ['c - 6', 'c - 4', 'c - 2', 'c'], ['c - 6', 'c - 2', 'c', 'c - 4']] t=1.8s | chain[(2, 0, 1), (4, 2, 0), (6, 0, 1)] r1
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 2', 'c'], ['c - 6', 'c - 2', 'c']] t=0.8s | chain[(2, 0, 1), (4, 2, 0), (6, 0, 1)] r1|L-1
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 4', 'c'], ['c - 5', 'c - 4', 'c']] t=0.8s | chain[(5, 3, 2), (4, 0, 1)] r0
+k=13 x=9 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 5', 'c', 'c - 4'], ['c - 5', 'c', 'c - 4'], ['c - 5', 'c - 4', 'c']] t=2.8s | chain[(5, 3, 2), (4, 0, 1)] r0|B4
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 1', 'c'], ['c - 4', 'c - 1', 'c']] t=0.4s | chain[(1, 1, 1), (4, 3, 2)] r0
+k=11 x=7 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 1', 'c', 'c - 4'], ['c - 1', 'c', 'c - 4'], ['c - 4', 'c - 1', 'c']] t=1.5s | chain[(1, 1, 1), (4, 3, 2)] r0|B4
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 4', 'c - 2', 'c'], ['c - 4', 'c - 2', 'c'], ['c - 2', 'c', 'c - 4']] t=1.5s | chain[(4, 2, 2), (2, 1, 0)] r0
+k=12 x=9 b=4 HJ=1 wt=3 levels=[4, 6] rankW=5 H=1 S2capK=1 sing=0 p41:[4, 6] nodes=[['c - 4', 'c - 2', 'c'], ['c - 4', 'c - 2', 'c'], ['c - 2', 'c - 4', 'c']] t=3.1s | chain[(4, 2, 2), (2, 1, 0)] r0|B0
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c']] t=0.8s | chain[(6, -1, 0), (7, 3, 2)] r1
+k=13 x=9 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=1.0s | chain[(6, -1, 0), (7, 3, 2)] r1|L0
+k=13 x=10 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 4', 'c'], ['c - 7', 'c - 4', 'c'], ['c - 4', 'c - 7', 'c']] t=3.8s | chain[(6, -1, 0), (7, 3, 2)] r1|L0|B4
+k=10 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.3s | chain[(5, -1, 2)] r1
+k=10 x=7 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:[2, 3] nodes=[['c', 'c - 5'], ['c', 'c - 5'], ['c - 5', 'c']] t=0.8s | chain[(5, -1, 2)] r1|B5
+k=11 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.5s | chain[(3, -1, 1)] r1
+k=11 x=9 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:[2, 3] nodes=[['c - 3', 'c'], ['c - 3', 'c'], ['c - 3', 'c']] t=1.5s | chain[(3, -1, 1)] r1|B0
+k=11 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 4', 'c'], ['c - 7', 'c - 4', 'c']] t=0.6s | chain[(4, -1, 0), (7, 3, 1)] r1
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.5s | chain[(4, -1, 0), (7, 3, 1)] r1|L2
+k=9 x=5 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.3s | chain[(1, -1, 0), (5, 3, 1), (4, 3, 0)] r1|L1
+k=13 x=11 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=1.1s | chain[(2, 0, 0)] r1
+k=13 x=12 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.2s | chain[(2, 0, 0)] r1|B0
+k=13 x=9 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 2', 'c - 1', 'c'], ['c - 2', 'c - 1', 'c'], ['c - 1', 'c', 'c - 2']] t=1.8s | chain[(1, 3, 1), (2, 2, 0)] r1
+k=13 x=10 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.0s | chain[(1, 3, 1), (2, 2, 0)] r1|B3
+k=8 x=6 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.2s | chain[(3, -1, 1)] r0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(3, -1, 1)] r0|B0
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.2s | chain[(3, 1, 0)] r1
+k=8 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(3, 1, 0)] r1|L0
+k=13 x=9 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 3', 'c'], ['c - 7', 'c - 3', 'c']] t=1.1s | chain[(3, 1, 0), (7, 1, 2)] r0
+k=13 x=10 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 7', 'c'], ['c - 7', 'c'], ['c', 'c - 7']] t=2.4s | chain[(3, 1, 0), (7, 1, 2)] r0|B7
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.2s | chain[(2, 1, 1)] r0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 2', 'c'], ['c - 2', 'c'], ['c', 'c - 2']] t=0.6s | chain[(2, 1, 1)] r0|B2
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.4s | chain[(2, 1, 0)] r0
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 5', 'c'], ['c - 5', 'c'], ['c', 'c - 5']] t=0.6s | chain[(5, 2, 1)] r1
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 5', 'c'], ['c - 5', 'c'], ['c', 'c - 5']] t=0.9s | chain[(5, 2, 1)] r1|L0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.7s | chain[(5, 2, 1)] r1|L0|L5
+k=12 x=8 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 3', 'c - 1', 'c'], ['c - 3', 'c - 1', 'c']] t=0.7s | chain[(3, 0, 0), (1, 1, 1)] r1
+k=12 x=9 b=3 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(3, 0, 0), (1, 1, 1)] r1|B3
+k=11 x=10 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 1', 'c'], ['c - 1', 'c'], ['c', 'c - 1']] t=1.5s | chain[(1, 2, 0)] r0
+k=12 x=9 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 1', 'c'], ['c - 6', 'c - 1', 'c'], ['c - 1', 'c', 'c - 6']] t=2.0s | chain[(1, 3, 1), (6, 2, 0)] r0
+k=12 x=10 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.0s | chain[(1, 3, 1), (6, 2, 0)] r0|B0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.0s | chain[(1, 3, 1), (6, 2, 0)] r0|B0|B0
+k=13 x=9 b=3 HJ=1 wt=3 levels=[3, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[3, 5] nodes=[['c - 4', 'c - 2', 'c'], ['c - 4', 'c - 2', 'c'], ['c', 'c - 4', 'c - 2']] t=2.0s | chain[(2, 2, 0), (4, 2, 2)] r0
+k=13 x=10 b=4 HJ=1 wt=3 levels=[3, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[3, 5] nodes=[['c - 4', 'c', 'c - 2'], ['c - 4', 'c', 'c - 2'], ['c - 2', 'c', 'c - 4']] t=3.2s | chain[(2, 2, 0), (4, 2, 2)] r0|B2
+k=13 x=7 b=4 HJ=1 wt=4 levels=[4, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[4, 5] nodes=[['c - 4', 'c - 2', 'c - 1', 'c'], ['c - 4', 'c - 2', 'c - 1', 'c'], ['c - 2', 'c - 1', 'c', 'c - 4']] t=1.8s | chain[(2, 1, 0), (1, 3, 1), (4, 2, 1)] r1
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 4', 'c - 1', 'c'], ['c - 4', 'c - 1', 'c'], ['c - 1', 'c', 'c - 4']] t=1.5s | chain[(2, 1, 0), (1, 3, 1), (4, 2, 1)] r1|L-2
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.2s | chain[(1, 3, 2), (6, 1, 0)] r0|L0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 5', 'c'], ['c - 5', 'c'], ['c', 'c - 5']] t=1.1s | chain[(5, 2, 0)] r0
+k=11 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 2', 'c - 1', 'c'], ['c - 2', 'c - 1', 'c']] t=0.5s | chain[(2, 1, 1), (1, -1, 0)] r1
+k=11 x=8 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 2', 'c'], ['c - 2', 'c'], ['c', 'c - 2']] t=1.2s | chain[(2, 1, 1), (1, -1, 0)] r1|L2
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.4s | chain[(7, 3, 0)] r0
+k=10 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.2s | chain[(1, 1, 2), (7, -1, 0)] r2|L2
+k=10 x=6 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:[2, 3] nodes=[['c - 1', 'c'], ['c - 1', 'c'], ['c - 1', 'c']] t=0.5s | chain[(1, 1, 2), (7, -1, 0)] r2|L2|B0
+k=10 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:bad nodes=[['c - 5', 'c - 1', 'c'], ['c - 5', 'c - 1', 'c']] t=0.3s | chain[(5, -1, 2), (1, 3, 1)] r0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.2s | chain[(4, 0, 1)] r1
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.2s | chain[(4, 0, 1)] r1|L4
+k=11 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.9s | chain[(4, 3, 0)] r0
+k=10 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.5s | chain[(2, -1, 1)] r0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.5s | chain[(2, -1, 1)] r0|B0
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 4', 'c'], ['c - 4', 'c'], ['c', 'c - 4']] t=0.8s | chain[(4, 2, 0)] r2
+k=12 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 2', 'c - 1', 'c'], ['c - 2', 'c - 1', 'c']] t=0.6s | chain[(2, 1, 0), (1, 1, 1)] r2
+k=12 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.6s | chain[(2, 1, 0), (1, 1, 1)] r2|B6
+k=11 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.3s | chain[(6, 1, 1)] r2
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.5s | chain[(6, 1, 1)] r2|L0
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 6', 'c'], ['c - 6', 'c'], ['c', 'c - 6']] t=1.2s | chain[(6, 1, 1)] r2|L0|B6
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.6s | chain[(6, 1, 2)] r0
+k=12 x=10 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 6', 'c'], ['c - 6', 'c'], ['c - 6', 'c']] t=2.2s | chain[(6, 1, 2)] r0|B0
+k=10 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.6s | chain[(2, 0, 0)] r0
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 3', 'c'], ['c - 6', 'c - 3', 'c']] t=0.3s | chain[(3, 0, 2), (6, 3, 1)] r1
+k=9 x=7 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 3', 'c'], ['c - 7', 'c - 3', 'c']] t=0.6s | chain[(3, 0, 0), (7, -1, 0)] r0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(3, 0, 0), (7, -1, 0)] r0|B7
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 3', 'c - 2', 'c'], ['c - 3', 'c - 2', 'c']] t=0.4s | chain[(3, 1, 0), (2, 3, 0)] r2
+k=10 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(3, 1, 0), (2, 3, 0)] r2|B6
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.8s | chain[(1, -1, 0)] r1
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.9s | chain[(1, -1, 0)] r1|L0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.2s | chain[(3, -1, 0)] r2
+k=8 x=6 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.2s | chain[(3, -1, 0)] r2|B0
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.3s | chain[(2, 3, 1)] r1
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.4s | chain[(2, 3, 1)] r1|B2
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.4s | chain[(7, 1, 0)] r0
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.5s | chain[(7, -1, 0)] r1
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.7s | chain[(2, 1, 2)] r0
+k=12 x=10 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 4', 'c - 2', 'c'], ['c - 4', 'c - 2', 'c'], ['c - 4', 'c - 2', 'c']] t=2.1s | chain[(2, 1, 2)] r0|B4
+k=11 x=7 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 5', 'c'], ['c - 6', 'c - 5', 'c']] t=0.6s | chain[(5, -1, 1), (6, -1, 0)] r1
+k=11 x=8 b=3 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.7s | chain[(5, -1, 1), (6, -1, 0)] r1|L0
+k=13 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.7s | chain[(4, 3, 2)] r1
+k=13 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.8s | chain[(4, 3, 2)] r1|L0
+k=13 x=10 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 3', 'c'], ['c - 3', 'c'], ['c', 'c - 3']] t=1.6s | chain[(3, 2, 2)] r0
+k=13 x=11 b=3 HJ=1 wt=2 levels=[3, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[3, 5] nodes=[['c - 8', 'c - 3', 'c'], ['c - 8', 'c - 3', 'c'], ['c - 8', 'c', 'c - 3']] t=3.1s | chain[(3, 2, 2)] r0|B8
+k=12 x=9 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 1', 'c'], ['c - 7', 'c - 1', 'c'], ['c - 1', 'c', 'c - 7']] t=1.9s | chain[(1, 1, 1), (7, 2, 0)] r0
+k=12 x=10 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 1', 'c'], ['c - 1', 'c'], ['c', 'c - 1']] t=2.0s | chain[(1, 1, 1), (7, 2, 0)] r0|L1
+k=10 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.2s | chain[(6, 0, 2)] r1
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.3s | chain[(6, 0, 2)] r1|L6
+k=9 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 3', 'c'], ['c - 6', 'c - 3', 'c']] t=0.4s | chain[(6, -1, 0), (3, 0, 1)] r0
+k=9 x=7 b=3 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.5s | chain[(6, -1, 0), (3, 0, 1)] r0|B6
+k=8 x=6 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(6, 1, 1), (1, -1, 0)] r1|B0|L6
+k=12 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.4s | chain[(3, 0, 2)] r1
+k=12 x=9 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:bad nodes=[['c - 3', 'c'], ['c - 3', 'c'], ['c - 3', 'c']] t=1.4s | chain[(3, 0, 2)] r1|B0
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.6s | chain[(4, 0, 1)] r0
+k=11 x=10 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.8s | chain[(4, 0, 1)] r0|B0
+k=12 x=10 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 1', 'c'], ['c - 5', 'c - 1', 'c']] t=1.2s | chain[(1, -1, 0), (5, 0, 0)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.0s | chain[(1, -1, 0), (5, 0, 0)] r0|B0
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(4, 0, 1)] r0|B4
+k=13 x=12 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=1.4s | chain[(3, 1, 0)] r0
+k=12 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.5s | chain[(1, 0, 2)] r1
+k=12 x=9 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:[2, 3] nodes=[['c', 'c - 1'], ['c', 'c - 1'], ['c - 1', 'c']] t=1.3s | chain[(1, 0, 2)] r1|B1
+k=12 x=10 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.9s | chain[(1, 0, 2)] r1|B1|B0
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.8s | chain[(3, 1, 1)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.9s | chain[(3, 1, 1)] r0|B0
+k=12 x=7 b=4 HJ=1 wt=4 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:bad nodes=[['c - 7', 'c - 5', 'c'], ['c - 7', 'c - 5', 'c'], ['c - 7', 'c', 'c - 5']] t=1.6s | chain[(5, 1, 1), (1, 2, 0), (7, 1, 2)] r0|L5
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.7s | chain[(6, 3, 0)] r1
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.7s | chain[(6, 3, 0)] r1|B0
+k=11 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 5', 'c'], ['c - 6', 'c - 5', 'c']] t=0.6s | chain[(5, 1, 0), (6, 1, 0)] r2
+k=11 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(5, 1, 0), (6, 1, 0)] r2|B6
+k=9 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 1', 'c'], ['c - 4', 'c - 1', 'c']] t=0.4s | chain[(1, 1, 0), (4, 3, 0)] r1
+k=9 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(1, 1, 0), (4, 3, 0)] r1|L1
+k=12 x=11 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=1.1s | chain[(3, 0, 0)] r0
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[3, 5] nodes=[['c - 6', 'c - 3', 'c'], ['c - 6', 'c - 3', 'c'], ['c', 'c - 6', 'c - 3']] t=1.6s | chain[(6, 2, 0), (3, 2, 2)] r0
+k=12 x=9 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:bad nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.9s | chain[(6, 2, 0), (3, 2, 2)] r0|L3
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.8s | chain[(6, 2, 0), (3, 2, 2)] r0|L3|L0
+k=13 x=11 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=1.1s | chain[(7, 0, 0)] r1
+k=13 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.9s | chain[(3, -1, 2)] r0
+k=13 x=11 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=1.1s | chain[(3, -1, 2)] r0|B-3
+k=13 x=12 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=1.4s | chain[(3, -1, 2)] r0|B-3|B3
+k=13 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 6', 'c'], ['c - 6', 'c'], ['c', 'c - 6']] t=1.1s | chain[(6, 2, 2)] r1
+k=13 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.9s | chain[(6, 2, 2)] r1|B6
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 3', 'c'], ['c - 5', 'c - 3', 'c'], ['c - 3', 'c', 'c - 5']] t=1.5s | chain[(5, 2, 0), (3, 3, 2)] r0
+k=12 x=9 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 3', 'c', 'c - 5'], ['c - 3', 'c', 'c - 5'], ['c - 5', 'c - 3', 'c']] t=2.4s | chain[(5, 2, 0), (3, 3, 2)] r0|B5
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.3s | chain[(5, -1, 0)] r0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.6s | chain[(2, 1, 0)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=1.0s | chain[(2, 1, 0)] r0
+k=10 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 2', 'c'], ['c - 2', 'c'], ['c', 'c - 2']] t=0.4s | chain[(2, 2, 2)] r1
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 2', 'c'], ['c - 5', 'c - 2', 'c'], ['c - 5', 'c', 'c - 2']] t=1.6s | chain[(5, 1, 1), (2, 2, 2)] r0
+k=13 x=9 b=4 HJ=1 wt=3 levels=[4, 6] rankW=5 H=1 S2capK=1 sing=0 p41:[4, 6] nodes=[['c - 2', 'c', 'c - 5'], ['c - 2', 'c', 'c - 5'], ['c', 'c - 5', 'c - 2']] t=3.7s | chain[(5, 1, 1), (2, 2, 2)] r0|B5
+k=13 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=1.0s | chain[(3, 0, 1)] r0
+k=13 x=12 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.3s | chain[(3, 0, 1)] r0|B3
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 3', 'c'], ['c - 5', 'c - 3', 'c'], ['c - 5', 'c', 'c - 3']] t=0.6s | chain[(3, 2, 0), (5, 1, 2)] r2
+k=11 x=6 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 5', 'c'], ['c - 5', 'c'], ['c', 'c - 5']] t=0.7s | chain[(3, 2, 0), (5, 1, 2)] r2|B5
+k=11 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 5', 'c'], ['c - 5', 'c'], ['c', 'c - 5']] t=0.6s | chain[(3, 2, 0), (5, 1, 2)] r2|B5|L3
+k=13 x=12 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=1.4s | chain[(3, -1, 0)] r0
+k=8 x=7 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.3s | chain[(5, 0, 0)] r0
+k=13 x=10 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 4', 'c'], ['c - 6', 'c - 4', 'c'], ['c - 6', 'c', 'c - 4']] t=2.5s | chain[(4, 2, 1), (6, -1, 0)] r0
+k=13 x=11 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=1.6s | chain[(4, 2, 1), (6, -1, 0)] r0|B4
+k=13 x=12 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.4s | chain[(4, 2, 1), (6, -1, 0)] r0|B4|B0
+k=13 x=11 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=1.1s | chain[(5, 0, 0)] r1
+k=9 x=5 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 2', 'c'], ['c - 2', 'c'], ['c', 'c - 2']] t=0.3s | chain[(2, 2, 1)] r2
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 2', 'c'], ['c - 2', 'c'], ['c', 'c - 2']] t=0.4s | chain[(2, 2, 1)] r2|L0
+k=13 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=1.1s | chain[(7, 1, 1)] r0
+k=13 x=12 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.2s | chain[(7, 1, 1)] r0|B0
+k=13 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=1.1s | chain[(5, 1, 1)] r0
+k=13 x=12 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.2s | chain[(5, 1, 1)] r0|B0
+k=13 x=9 b=4 HJ=1 wt=2 levels=[4] rankW=4 H=1 S2capK=0 sing=0 p41:[4] nodes=[['c - 7', 'c - 4', 'c - 3', 'c'], ['c - 7', 'c - 4', 'c - 3', 'c']] t=1.7s | chain[(7, 0, 0), (3, -1, 1), (4, -1, 0)] r0
+k=13 x=10 b=4 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.3s | chain[(7, 0, 0), (3, -1, 1), (4, -1, 0)] r0|B0
+k=13 x=7 b=4 HJ=1 wt=4 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 3', 'c - 2', 'c'], ['c - 3', 'c - 2', 'c']] t=0.9s | chain[(1, -1, 0), (2, 3, 2), (3, -1, 2)] r0|L3
+k=13 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=1.3s | chain[(4, 0, 1)] r0
+k=13 x=12 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=1.4s | chain[(4, 0, 1)] r0|B5
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.2s | chain[(6, -1, 0)] r1
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.4s | chain[(7, 1, 1)] r0
+k=11 x=7 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(2, 1, 0), (6, 2, 0), (1, -1, 0)] r2|L2
+k=11 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.8s | chain[(7, 1, 0)] r0
+k=9 x=7 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.3s | chain[(3, -1, 1)] r0
+k=9 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.4s | chain[(3, -1, 1)] r0|L3
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 4', 'c'], ['c - 4', 'c'], ['c', 'c - 4']] t=0.9s | chain[(4, 2, 1)] r0
+k=11 x=7 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.3s | chain[(7, -1, 1)] r2
+k=11 x=8 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:bad nodes=[['c - 7', 'c'], ['c - 7', 'c'], ['c - 7', 'c']] t=1.0s | chain[(7, -1, 1)] r2|B0
+k=12 x=9 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 4', 'c'], ['c - 7', 'c - 4', 'c']] t=1.1s | chain[(7, -1, 1), (4, 3, 0)] r0
+k=12 x=10 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.9s | chain[(7, -1, 1), (4, 3, 0)] r0|L0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c'], ['c']] t=0.1s | chain[(5, 0, 0), (7, 2, 0)] r2|L7
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.6s | chain[(7, 3, 2)] r0
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.9s | chain[(7, 3, 2)] r0|B7
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.9s | chain[(7, 3, 2)] r0|B7|B8
+k=8 x=5 b=3 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.3s | chain[(6, -1, 2), (4, 3, 0)] r0|B4
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.4s | chain[(3, 3, 2)] r0
+k=11 x=9 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 3', 'c'], ['c - 3', 'c'], ['c - 3', 'c']] t=1.6s | chain[(3, 3, 2)] r0|B0
+k=12 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.6s | chain[(6, 0, 0)] r2
+k=11 x=8 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 5', 'c'], ['c - 6', 'c - 5', 'c']] t=0.8s | chain[(6, -1, 0), (5, -1, 1)] r0
+k=11 x=9 b=3 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=1.0s | chain[(6, -1, 0), (5, -1, 1)] r0|B5
+k=12 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 1', 'c'], ['c - 7', 'c - 1', 'c'], ['c - 1', 'c', 'c - 7']] t=1.2s | chain[(7, 2, 1), (1, -1, 2)] r0
+k=12 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 5', 'c'], ['c - 6', 'c - 5', 'c'], ['c - 5', 'c', 'c - 6']] t=1.1s | chain[(3, 1, 0), (6, 2, 1), (5, 1, 2)] r0|L0
+k=10 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 1', 'c'], ['c - 5', 'c - 1', 'c'], ['c - 1', 'c', 'c - 5']] t=1.4s | chain[(1, 3, 0), (5, 2, 0)] r0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:bad nodes=[['c'], ['c']] t=0.5s | chain[(1, 3, 0), (5, 2, 0)] r0|L1
+k=11 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 1', 'c'], ['c - 6', 'c - 1', 'c'], ['c - 1', 'c', 'c - 6']] t=1.1s | chain[(1, 3, 0), (6, 2, 2)] r0
+k=11 x=8 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.7s | chain[(1, 3, 0), (6, 2, 2)] r0|B6
+k=12 x=7 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 3', 'c'], ['c - 7', 'c - 3', 'c']] t=0.6s | chain[(7, 1, 1), (3, -1, 1)] r1
+k=12 x=8 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 3', 'c'], ['c - 7', 'c - 3', 'c'], ['c - 3', 'c', 'c - 7']] t=1.6s | chain[(7, 1, 1), (3, -1, 1)] r1|L7
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.4s | chain[(1, 0, 1)] r0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.5s | chain[(1, 0, 1)] r0|B1
+k=12 x=9 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 2', 'c - 1', 'c'], ['c - 2', 'c - 1', 'c'], ['c - 2', 'c', 'c - 1']] t=1.8s | chain[(1, 2, 0), (2, 1, 1)] r0
+k=12 x=10 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.0s | chain[(1, 2, 0), (2, 1, 1)] r0|B6
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 1', 'c'], ['c - 1', 'c'], ['c', 'c - 1']] t=0.6s | chain[(1, 2, 1)] r0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(1, 2, 1)] r0|B-2
+k=9 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 3', 'c - 1', 'c'], ['c - 3', 'c - 1', 'c'], ['c - 1', 'c', 'c - 3']] t=0.8s | chain[(1, 3, 1), (3, 2, 0)] r0
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.4s | chain[(1, 3, 1), (3, 2, 0)] r0|L3
+k=12 x=9 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 4', 'c - 2', 'c'], ['c - 4', 'c - 2', 'c'], ['c - 2', 'c', 'c - 4']] t=1.8s | chain[(4, 2, 1), (2, 3, 0)] r0
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 4', 'c'], ['c - 4', 'c'], ['c', 'c - 4']] t=1.6s | chain[(4, 2, 1), (2, 3, 0)] r0|L9
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.0s | chain[(4, 2, 1), (2, 3, 0)] r0|L9|B-3
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 2', 'c'], ['c - 7', 'c - 2', 'c'], ['c - 2', 'c', 'c - 7']] t=1.5s | chain[(7, 2, 2), (2, -1, 0)] r0
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 7', 'c'], ['c - 7', 'c'], ['c', 'c - 7']] t=1.2s | chain[(7, 2, 2), (2, -1, 0)] r0|L-2
+k=12 x=10 b=3 HJ=1 wt=2 levels=[3, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[3, 5] nodes=[['c - 7', 'c - 2', 'c'], ['c - 7', 'c - 2', 'c'], ['c - 2', 'c', 'c - 7']] t=2.4s | chain[(7, 2, 2), (2, -1, 0)] r0|L-2|B2
+k=10 x=5 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 1', 'c'], ['c - 6', 'c - 1', 'c']] t=0.3s | chain[(1, 0, 2), (6, -1, 1)] r0
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c']] t=0.3s | chain[(6, 0, 2), (7, 1, 0)] r0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.2s | chain[(2, 0, 1)] r1
+k=8 x=6 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.2s | chain[(2, 0, 1)] r1|B2
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.3s | chain[(6, -1, 0)] r1
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 4', 'c'], ['c - 6', 'c - 4', 'c']] t=0.4s | chain[(4, 3, 0), (6, 1, 0)] r2
+k=10 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(4, 3, 0), (6, 1, 0)] r2|B6
+k=11 x=6 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c']] t=0.4s | chain[(3, 0, 1), (4, 0, 0)] r2
+k=11 x=7 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c']] t=1.3s | chain[(3, 0, 1), (4, 0, 0)] r2|B0
+k=12 x=10 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.8s | chain[(2, 0, 0)] r1
+k=9 x=5 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.2s | chain[(1, -1, 1), (6, 1, 1)] r2|B6|B0
+k=9 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 4', 'c'], ['c - 7', 'c - 4', 'c']] t=0.6s | chain[(7, 1, 0), (4, 3, 0)] r0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(7, 1, 0), (4, 3, 0)] r0|L7
+k=13 x=12 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=1.4s | chain[(7, -1, 0)] r0
+k=11 x=8 b=4 HJ=1 wt=3 levels=[4] rankW=4 H=1 S2capK=0 sing=0 p41:[4] nodes=[['c - 6', 'c - 4', 'c - 2', 'c'], ['c - 6', 'c - 4', 'c - 2', 'c']] t=1.2s | chain[(2, 3, 0), (6, -1, 0), (4, 0, 0)] r0
+k=11 x=9 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(2, 3, 0), (6, -1, 0), (4, 0, 0)] r0|B6
+k=9 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.2s | chain[(1, 0, 1)] r2
+k=9 x=6 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.2s | chain[(1, 0, 1)] r2|B3
+k=12 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:bad nodes=[['c - 2', 'c - 1', 'c'], ['c - 2', 'c - 1', 'c']] t=0.4s | chain[(2, 3, 2), (1, 0, 2)] r0
+k=8 x=5 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 1', 'c'], ['c - 7', 'c - 1', 'c']] t=0.3s | chain[(7, 0, 0), (1, 1, 1)] r0
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.2s | chain[(7, 0, 0), (1, 1, 1)] r0|L-2
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 1', 'c'], ['c - 1', 'c'], ['c', 'c - 1']] t=0.6s | chain[(7, 0, 0), (1, 1, 1)] r0|L-2|B1
+k=13 x=7 b=4 HJ=1 wt=4 levels=[4] rankW=4 H=1 S2capK=0 sing=0 p41:[4] nodes=[['c - 7', 'c - 6', 'c - 4', 'c'], ['c - 7', 'c - 6', 'c - 4', 'c']] t=1.1s | chain[(4, -1, 2), (7, 3, 0), (6, 3, 1)] r0
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 4', 'c'], ['c - 6', 'c - 4', 'c']] t=0.9s | chain[(4, -1, 2), (7, 3, 0), (6, 3, 1)] r0|L0
+k=13 x=9 b=4 HJ=1 wt=3 levels=[4, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[4, 5] nodes=[['c - 6', 'c - 4', 'c', 'c + 1'], ['c - 6', 'c - 4', 'c', 'c + 1'], ['c + 1', 'c - 6', 'c - 4', 'c']] t=3.4s | chain[(4, -1, 2), (7, 3, 0), (6, 3, 1)] r0|L0|B-1
+k=11 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.9s | chain[(6, 1, 0)] r0
+k=13 x=7 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c'], ['c - 6', 'c', 'c - 7']] t=1.2s | chain[(6, 0, 0), (7, 2, 2)] r2
+k=13 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 7', 'c'], ['c - 7', 'c'], ['c', 'c - 7']] t=1.3s | chain[(6, 0, 0), (7, 2, 2)] r2|L6
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 2', 'c'], ['c - 2', 'c'], ['c', 'c - 2']] t=0.5s | chain[(2, 2, 2)] r0
+k=9 x=7 b=3 HJ=1 wt=2 levels=[3, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[3, 5] nodes=[['c - 2', 'c'], ['c - 2', 'c'], ['c - 2', 'c']] t=1.1s | chain[(2, 2, 2)] r0|B0
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 4', 'c'], ['c - 7', 'c - 4', 'c'], ['c - 4', 'c', 'c - 7']] t=0.9s | chain[(4, 0, 2), (7, 2, 0)] r0
+k=10 x=7 b=4 HJ=1 wt=3 levels=[4, 6] rankW=5 H=1 S2capK=1 sing=0 p41:[4, 6] nodes=[['c - 7', 'c - 4', 'c'], ['c - 7', 'c - 4', 'c'], ['c - 4', 'c - 7', 'c']] t=1.9s | chain[(4, 0, 2), (7, 2, 0)] r0|B0
+k=8 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 1', 'c'], ['c - 6', 'c - 1', 'c']] t=0.4s | chain[(6, -1, 0), (1, 1, 0)] r0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(6, -1, 0), (1, 1, 0)] r0|L6
+k=13 x=12 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=1.8s | chain[(4, 1, 0)] r0
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 6', 'c'], ['c - 6', 'c'], ['c', 'c - 6']] t=0.4s | chain[(6, 2, 1)] r0
+k=13 x=9 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 4', 'c'], ['c - 6', 'c - 4', 'c'], ['c - 4', 'c', 'c - 6']] t=1.9s | chain[(4, 0, 1), (6, 2, 1)] r0
+k=13 x=10 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 4', 'c', 'c - 6'], ['c - 4', 'c', 'c - 6'], ['c - 6', 'c - 4', 'c']] t=3.1s | chain[(4, 0, 1), (6, 2, 1)] r0|B6
+k=13 x=11 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.4s | chain[(4, 0, 1), (6, 2, 1)] r0|B6|B8
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.6s | chain[(3, 0, 1)] r0
+k=11 x=10 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.8s | chain[(3, 0, 1)] r0|B0
+k=13 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 2', 'c'], ['c - 4', 'c - 2', 'c']] t=0.6s | chain[(4, -1, 2), (2, 3, 1)] r1
+k=13 x=8 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 2', 'c', 'c - 4'], ['c - 2', 'c', 'c - 4'], ['c - 4', 'c - 2', 'c']] t=2.0s | chain[(4, -1, 2), (2, 3, 1)] r1|B4
+k=9 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 4', 'c'], ['c - 7', 'c - 4', 'c']] t=0.6s | chain[(7, -1, 0), (4, 1, 0)] r0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(7, -1, 0), (4, 1, 0)] r0|B4
+k=10 x=6 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 2', 'c'], ['c - 7', 'c - 2', 'c'], ['c - 7', 'c', 'c - 2']] t=0.9s | chain[(7, -1, 1), (2, 2, 1)] r0
+k=10 x=7 b=4 HJ=1 wt=2 levels=[3, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[3, 5] nodes=[['c - 2', 'c', 'c - 7'], ['c - 2', 'c', 'c - 7'], ['c - 7', 'c', 'c - 2']] t=1.7s | chain[(7, -1, 1), (2, 2, 1)] r0|B7
+k=12 x=8 b=4 HJ=1 wt=3 levels=[4] rankW=4 H=1 S2capK=0 sing=0 p41:[4] nodes=[['c - 7', 'c - 6', 'c - 3', 'c'], ['c - 7', 'c - 6', 'c - 3', 'c']] t=1.2s | chain[(7, 1, 0), (3, 1, 1), (6, 0, 0)] r0
+k=12 x=9 b=4 HJ=1 wt=4 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.1s | chain[(7, 1, 0), (3, 1, 1), (6, 0, 0)] r0|B0
+k=10 x=5 b=3 HJ=1 wt=3 levels=[3, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[3, 5] nodes=[['c - 5', 'c - 1', 'c'], ['c - 5', 'c - 1', 'c'], ['c', 'c - 5', 'c - 1']] t=0.7s | chain[(5, 2, 1), (1, 2, 2)] r0
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.7s | chain[(6, -1, 2)] r0
+k=12 x=10 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:[2, 3] nodes=[['c', 'c - 6'], ['c', 'c - 6'], ['c - 6', 'c']] t=2.0s | chain[(6, -1, 2)] r0|B6
+k=13 x=9 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 2', 'c'], ['c - 5', 'c - 2', 'c']] t=1.0s | chain[(5, 3, 0), (2, 3, 0)] r2
+k=13 x=10 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.0s | chain[(5, 3, 0), (2, 3, 0)] r2|B0
+k=9 x=5 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 7', 'c'], ['c - 7', 'c'], ['c', 'c - 7']] t=0.5s | chain[(5, 3, 0), (7, 2, 1)] r2|L0
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[3, 5] nodes=[['c - 3', 'c - 2', 'c'], ['c - 3', 'c - 2', 'c'], ['c', 'c - 3', 'c - 2']] t=1.5s | chain[(3, 2, 0), (2, 2, 1)] r1
+k=12 x=9 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(3, 2, 0), (2, 2, 1)] r1|B3
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 3', 'c'], ['c - 3', 'c'], ['c', 'c - 3']] t=0.8s | chain[(3, 2, 1)] r0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.6s | chain[(3, 2, 1)] r0|B3
+k=10 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.2s | chain[(6, 1, 2)] r2
+k=10 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 6', 'c'], ['c - 6', 'c'], ['c', 'c - 6']] t=0.4s | chain[(6, 1, 2)] r2|L6
+k=8 x=4 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.1s | chain[(3, 1, 2)] r1
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 3', 'c'], ['c - 3', 'c'], ['c', 'c - 3']] t=0.3s | chain[(3, 1, 2)] r1|L3
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 1', 'c'], ['c - 5', 'c - 1', 'c']] t=0.3s | chain[(5, 3, 0), (1, 0, 2)] r0
+k=10 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.4s | chain[(1, -1, 1)] r0
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 3', 'c'], ['c - 7', 'c - 3', 'c']] t=0.8s | chain[(3, 3, 0), (7, 0, 2)] r1
+k=13 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.7s | chain[(3, 3, 0), (7, 0, 2)] r1|L3
+k=11 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.3s | chain[(5, 1, 1)] r2
+k=11 x=8 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 5', 'c'], ['c - 5', 'c'], ['c', 'c - 5']] t=0.9s | chain[(5, 1, 1)] r2|B5
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.5s | chain[(2, -1, 0)] r0
+k=9 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 3', 'c - 1', 'c'], ['c - 3', 'c - 1', 'c']] t=0.4s | chain[(3, 1, 1), (1, 3, 0)] r0
+k=9 x=7 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(3, 1, 1), (1, 3, 0)] r0|B0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(3, 1, 1), (1, 3, 0)] r0|B0|L1
+k=13 x=11 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=1.2s | chain[(5, -1, 1)] r0
+k=13 x=12 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=1.3s | chain[(5, -1, 1)] r0|B5
+k=13 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c']] t=0.4s | chain[(6, -1, 2), (7, 1, 1)] r2
+k=13 x=7 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 7', 'c', 'c - 6'], ['c - 7', 'c', 'c - 6'], ['c - 7', 'c - 6', 'c']] t=1.7s | chain[(6, -1, 2), (7, 1, 1)] r2|B6
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 6', 'c'], ['c - 6', 'c'], ['c', 'c - 6']] t=1.3s | chain[(6, 2, 1)] r0
+k=8 x=6 b=3 HJ=1 wt=2 levels=[2, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[2, 4] nodes=[['c - 3', 'c'], ['c - 3', 'c'], ['c', 'c - 3']] t=0.7s | chain[(3, 1, 2)] r1|L3|B0
+k=13 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 5', 'c'], ['c - 6', 'c - 5', 'c']] t=0.6s | chain[(6, 3, 0), (5, 1, 2)] r2
+k=13 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.5s | chain[(6, 3, 0), (5, 1, 2)] r2|L-2
+k=13 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 5', 'c'], ['c - 5', 'c'], ['c', 'c - 5']] t=1.2s | chain[(6, 3, 0), (5, 1, 2)] r2|L-2|B5
+k=13 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 4', 'c'], ['c - 5', 'c - 4', 'c']] t=0.9s | chain[(5, 0, 2), (4, 0, 1)] r1
+k=13 x=8 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 5', 'c', 'c - 4'], ['c - 5', 'c', 'c - 4'], ['c - 5', 'c - 4', 'c']] t=2.7s | chain[(5, 0, 2), (4, 0, 1)] r1|B4
+k=13 x=9 b=4 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.2s | chain[(5, 0, 2), (4, 0, 1)] r1|B4|B5
+k=8 x=3 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.1s | chain[(3, 0, 2)] r2
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c']] t=0.3s | chain[(6, 0, 1), (7, 0, 1)] r0
+k=9 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c']] t=0.5s | chain[(6, 0, 1), (7, 0, 1)] r0|L6
+k=9 x=7 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c']] t=0.7s | chain[(6, 0, 1), (7, 0, 1)] r0|L6|B6
+k=12 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=1.0s | chain[(1, -1, 0)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=1.0s | chain[(7, 1, 0)] r0
+k=9 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.2s | chain[(3, 0, 1)] r2
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.2s | chain[(3, 0, 1)] r2|L0
+k=13 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.9s | chain[(7, 3, 0)] r2
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 3', 'c'], ['c - 3', 'c'], ['c', 'c - 3']] t=1.2s | chain[(3, 2, 1)] r1
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.8s | chain[(3, 2, 1)] r1|B3
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.0s | chain[(3, 2, 1)] r1|B3|B0
+k=12 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 2', 'c - 1', 'c'], ['c - 2', 'c - 1', 'c'], ['c - 1', 'c', 'c - 2']] t=1.1s | chain[(2, 2, 1), (1, 1, 2)] r0
+k=12 x=8 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 1', 'c', 'c - 2'], ['c - 1', 'c', 'c - 2'], ['c - 2', 'c - 1', 'c']] t=1.7s | chain[(2, 2, 1), (1, 1, 2)] r0|B2
+k=12 x=9 b=4 HJ=1 wt=4 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.1s | chain[(2, 2, 1), (1, 1, 2)] r0|B2|B0
+k=8 x=4 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.1s | chain[(1, 3, 2)] r1
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.2s | chain[(1, 3, 2)] r1|L1
+k=10 x=5 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.3s | chain[(5, -1, 2), (3, 3, 0)] r2|L5
+k=13 x=7 b=4 HJ=1 wt=3 levels=[4] rankW=4 H=1 S2capK=0 sing=0 p41:[4] nodes=[['c - 7', 'c - 6', 'c - 2', 'c'], ['c - 7', 'c - 6', 'c - 2', 'c']] t=1.1s | chain[(2, 3, 1), (6, 1, 1), (7, 0, 0)] r1
+k=13 x=9 b=4 HJ=1 wt=4 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:bad nodes=[['c'], ['c']] t=1.3s | chain[(2, 3, 1), (6, 1, 1), (7, 0, 0)] r1|B6|L7
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 2', 'c'], ['c - 5', 'c - 2', 'c']] t=0.3s | chain[(5, 0, 1), (2, 1, 2)] r1
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 2', 'c'], ['c - 5', 'c - 2', 'c'], ['c - 5', 'c', 'c - 2']] t=0.9s | chain[(5, 0, 1), (2, 1, 2)] r1|L2
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 1', 'c'], ['c - 6', 'c - 1', 'c']] t=0.3s | chain[(1, 3, 0), (6, -1, 2)] r0
+k=9 x=6 b=3 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.4s | chain[(1, 3, 0), (6, -1, 2)] r0|B0
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.5s | chain[(1, 1, 1)] r0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.6s | chain[(1, 1, 1)] r0|B8
+k=12 x=11 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 1', 'c'], ['c - 1', 'c'], ['c', 'c - 1']] t=1.9s | chain[(1, 2, 0)] r0
+k=11 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.8s | chain[(3, 1, 0)] r0
+k=12 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c'], ['c - 7', 'c', 'c - 6']] t=0.9s | chain[(7, 1, 2), (6, 2, 2)] r0
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 1', 'c'], ['c - 4', 'c - 1', 'c']] t=0.5s | chain[(4, 1, 1), (1, 1, 0)] r1
+k=10 x=7 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 4', 'c'], ['c - 4', 'c'], ['c', 'c - 4']] t=1.0s | chain[(4, 1, 1), (1, 1, 0)] r1|B4
+k=12 x=7 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 3', 'c'], ['c - 6', 'c - 3', 'c'], ['c - 3', 'c', 'c - 6']] t=1.1s | chain[(3, -1, 1), (6, 2, 2)] r0
+k=12 x=8 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 3', 'c', 'c - 6'], ['c - 3', 'c', 'c - 6'], ['c - 6', 'c - 3', 'c']] t=1.8s | chain[(3, -1, 1), (6, 2, 2)] r0|B6
+k=8 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 1', 'c'], ['c - 6', 'c - 1', 'c']] t=0.3s | chain[(1, 3, 0), (6, -1, 0)] r1
+k=8 x=6 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.2s | chain[(1, 3, 0), (6, -1, 0)] r1|L1
+k=8 x=5 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.2s | chain[(7, 2, 0), (3, 3, 2)] r1|B3|B7
+k=13 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 5', 'c'], ['c - 7', 'c - 5', 'c']] t=0.6s | chain[(5, 1, 2), (7, 3, 1)] r1
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 5', 'c'], ['c - 7', 'c - 5', 'c']] t=0.9s | chain[(5, 1, 2), (7, 3, 1)] r1|L0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 7', 'c'], ['c - 7', 'c'], ['c', 'c - 7']] t=0.6s | chain[(7, 2, 0)] r0
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 1', 'c'], ['c - 6', 'c - 1', 'c'], ['c - 6', 'c', 'c - 1']] t=0.9s | chain[(6, 0, 1), (1, 2, 2)] r0
+k=11 x=7 b=4 HJ=1 wt=3 levels=[4, 6] rankW=5 H=1 S2capK=1 sing=0 p41:[4, 6] nodes=[['c - 6', 'c - 1', 'c'], ['c - 6', 'c - 1', 'c'], ['c - 6', 'c - 1', 'c']] t=2.3s | chain[(6, 0, 1), (1, 2, 2)] r0|B0
+k=11 x=8 b=4 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.9s | chain[(6, 0, 1), (1, 2, 2)] r0|B0|B6
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 2', 'c'], ['c - 6', 'c - 2', 'c'], ['c - 2', 'c', 'c - 6']] t=1.5s | chain[(6, 2, 0), (2, -1, 2)] r0
+k=12 x=9 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.9s | chain[(6, 2, 0), (2, -1, 2)] r0|L2
+k=8 x=3 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.1s | chain[(4, 3, 2)] r2
+k=8 x=4 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.1s | chain[(4, 3, 2)] r2|L0
+k=10 x=5 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 2', 'c - 1', 'c'], ['c - 2', 'c - 1', 'c'], ['c - 2', 'c', 'c - 1']] t=0.5s | chain[(2, 0, 1), (1, 2, 0)] r2
+k=10 x=6 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(2, 0, 1), (1, 2, 0)] r2|B2
+k=10 x=6 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 1', 'c'], ['c - 6', 'c - 1', 'c']] t=0.4s | chain[(1, -1, 1), (6, 0, 1), (3, 2, 0)] r0|L3
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.3s | chain[(3, 3, 1)] r0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.5s | chain[(3, 3, 1)] r0|B3
+k=13 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 5', 'c'], ['c - 6', 'c - 5', 'c']] t=0.6s | chain[(6, 3, 2), (5, 1, 2)] r0
+k=13 x=8 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 5', 'c', 'c - 6'], ['c - 5', 'c', 'c - 6'], ['c - 6', 'c - 5', 'c']] t=2.2s | chain[(6, 3, 2), (5, 1, 2)] r0|B6
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.3s | chain[(5, 3, 1)] r0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.4s | chain[(5, 3, 1)] r0|L5
+k=9 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 4', 'c'], ['c - 6', 'c - 4', 'c'], ['c - 4', 'c', 'c - 6']] t=0.8s | chain[(4, 1, 1), (6, 2, 0)] r0
+k=9 x=7 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(4, 1, 1), (6, 2, 0)] r0|B6
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(4, 1, 1), (6, 2, 0)] r0|B6|B4
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.4s | chain[(4, 3, 1)] r0|L4
+k=8 x=7 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.3s | chain[(1, 0, 0)] r0
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.2s | chain[(5, 3, 2)] r0
+k=9 x=7 b=3 HJ=1 wt=2 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 4', 'c'], ['c - 5', 'c - 4', 'c'], ['c - 4', 'c - 5', 'c']] t=0.9s | chain[(5, 3, 2)] r0|B4
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(5, 3, 2)] r0|B4|B5
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.2s | chain[(2, 1, 0)] r2
+k=13 x=7 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.5s | chain[(2, 0, 0), (7, 0, 2), (3, 2, 0)] r2|L3
+k=12 x=8 b=3 HJ=1 wt=2 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 4', 'c - 1', 'c'], ['c - 4', 'c - 1', 'c'], ['c - 1', 'c', 'c - 4']] t=1.5s | chain[(4, 2, 2), (1, 0, 0)] r0
+k=12 x=9 b=4 HJ=1 wt=3 levels=[4, 6] rankW=5 H=1 S2capK=1 sing=0 p41:[4, 6] nodes=[['c - 4', 'c - 1', 'c'], ['c - 4', 'c - 1', 'c'], ['c - 1', 'c - 4', 'c']] t=3.2s | chain[(4, 2, 2), (1, 0, 0)] r0|B0
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 6', 'c'], ['c - 6', 'c'], ['c', 'c - 6']] t=0.4s | chain[(6, 2, 1)] r1
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.3s | chain[(6, 2, 1)] r1|B6
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(6, 2, 1)] r1|B6|L0
+k=12 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.6s | chain[(2, 3, 2)] r0
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.9s | chain[(2, 3, 2)] r0|L2
+k=12 x=9 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 3', 'c'], ['c - 6', 'c - 3', 'c']] t=1.0s | chain[(3, 0, 0), (6, -1, 0)] r1
+k=12 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(3, 0, 0), (6, -1, 0)] r1|B6
+k=12 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.4s | chain[(4, -1, 2)] r2
+k=12 x=8 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:[2, 3] nodes=[['c - 4', 'c'], ['c - 4', 'c'], ['c - 4', 'c']] t=1.0s | chain[(4, -1, 2)] r2|B0
+k=12 x=9 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(4, -1, 2)] r2|B0|B9
+k=11 x=7 b=4 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 4', 'c'], ['c - 6', 'c - 4', 'c']] t=0.9s | chain[(1, 0, 0), (6, -1, 1), (4, 0, 2)] r0|L4|L6
+k=8 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 2', 'c'], ['c - 5', 'c - 2', 'c'], ['c - 2', 'c', 'c - 5']] t=0.8s | chain[(5, 2, 0), (2, 3, 0)] r0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(5, 2, 0), (2, 3, 0)] r0|B2
+k=11 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.3s | chain[(4, 1, 1)] r2
+k=13 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.9s | chain[(7, 0, 2)] r1|L0
+k=11 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c']] t=0.8s | chain[(3, 3, 0), (4, 0, 1)] r0
+k=11 x=9 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.9s | chain[(3, 3, 0), (4, 0, 1)] r0|L4
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(3, 3, 0), (4, 0, 1)] r0|L4|B8
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.2s | chain[(7, 1, 0)] r2
+k=9 x=7 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.3s | chain[(4, -1, 1)] r0
+k=9 x=7 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.3s | chain[(6, -1, 1)] r0
+k=9 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.5s | chain[(6, -1, 1)] r0|B6
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c']] t=0.3s | chain[(3, -1, 2), (4, 3, 2)] r1|L0
+k=8 x=5 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 7', 'c'], ['c - 7', 'c'], ['c', 'c - 7']] t=0.5s | chain[(7, 1, 2), (4, -1, 0), (3, 2, 0)] r0|L7|L0
+k=9 x=7 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(7, 2, 0), (4, 1, 1), (2, 1, 0)] r0|B9|L2
+k=10 x=6 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.4s | chain[(1, -1, 0), (4, 3, 2), (7, 3, 0)] r0|L1
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.3s | chain[(1, -1, 0), (4, 3, 2), (7, 3, 0)] r0|L1|L0
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.2s | chain[(2, 3, 0)] r2
+k=13 x=11 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=1.1s | chain[(6, -1, 1)] r0
+k=13 x=12 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=1.3s | chain[(6, -1, 1)] r0|L6
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 7', 'c'], ['c - 7', 'c'], ['c', 'c - 7']] t=1.6s | chain[(7, 2, 1)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.0s | chain[(7, 2, 1)] r0|B0
+k=11 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 1', 'c'], ['c - 5', 'c - 1', 'c'], ['c - 5', 'c', 'c - 1']] t=1.4s | chain[(5, 3, 0), (1, 2, 1)] r0
+k=11 x=9 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.9s | chain[(5, 3, 0), (1, 2, 1)] r0|L1
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 4', 'c - 2', 'c'], ['c - 4', 'c - 2', 'c'], ['c - 2', 'c', 'c - 4']] t=0.8s | chain[(3, 2, 0), (2, 1, 1), (4, 2, 1)] r0|L3
+k=12 x=9 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 4', 'c'], ['c - 7', 'c - 4', 'c']] t=1.1s | chain[(4, -1, 1), (7, 3, 0)] r0
+k=12 x=10 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.8s | chain[(4, -1, 1), (7, 3, 0)] r0|L7
+k=13 x=10 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.9s | chain[(5, 0, 0)] r2
+k=9 x=6 b=3 HJ=1 wt=3 levels=[3, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[3, 5] nodes=[['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c'], ['c', 'c - 4', 'c - 3']] t=0.9s | chain[(3, 2, 1), (4, 2, 0)] r0
+k=9 x=7 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(3, 2, 1), (4, 2, 0)] r0|B0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.2s | chain[(6, 0, 2), (3, 0, 0)] r0|L3
+k=10 x=8 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:[2, 3] nodes=[['c - 2', 'c'], ['c - 2', 'c'], ['c - 2', 'c']] t=1.0s | chain[(2, 3, 1)] r1|B0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.5s | chain[(2, 3, 1)] r1|B0|L2
+k=10 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.7s | chain[(3, 1, 0)] r0
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 2', 'c'], ['c - 6', 'c - 2', 'c']] t=0.3s | chain[(2, -1, 2), (6, 3, 0)] r0
+k=9 x=6 b=3 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.3s | chain[(2, -1, 2), (6, 3, 0)] r0|B1
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 3', 'c'], ['c - 5', 'c - 3', 'c']] t=0.7s | chain[(5, 1, 2), (3, 1, 0)] r0
+k=12 x=9 b=4 HJ=1 wt=3 levels=[4, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[4, 5] nodes=[['c - 5', 'c', 'c - 3'], ['c - 5', 'c', 'c - 3'], ['c - 5', 'c', 'c - 3']] t=3.1s | chain[(5, 1, 2), (3, 1, 0)] r0|B3
+k=12 x=10 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.1s | chain[(5, 1, 2), (3, 1, 0)] r0|B3|B3
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 4', 'c'], ['c - 6', 'c - 4', 'c']] t=0.8s | chain[(6, -1, 2), (4, -1, 0)] r0
+k=13 x=9 b=3 HJ=1 wt=3 levels=[3, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[3, 5] nodes=[['c - 5', 'c - 2', 'c'], ['c - 5', 'c - 2', 'c'], ['c', 'c - 5', 'c - 2']] t=2.2s | chain[(2, 2, 1), (5, 2, 0)] r1
+k=13 x=10 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.0s | chain[(2, 2, 1), (5, 2, 0)] r1|B7
+k=13 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.1s | chain[(2, 2, 1), (5, 2, 0)] r1|B7|B2
+k=9 x=5 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:bad nodes=[['c'], ['c']] t=0.2s | chain[(1, 2, 1), (6, 3, 0)] r2|B6
+k=9 x=6 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.2s | chain[(1, 2, 1), (6, 3, 0)] r2|B6|B6
+k=10 x=5 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c']] t=0.3s | chain[(7, 0, 0), (6, 0, 1)] r2
+k=10 x=8 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 3', 'c'], ['c - 3', 'c']] t=0.4s | chain[(3, -1, 1)] r0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.5s | chain[(3, -1, 1)] r0|B0
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.2s | chain[(5, -1, 0)] r2
+k=8 x=6 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.2s | chain[(5, -1, 0)] r2|L0
+k=8 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 1', 'c'], ['c - 4', 'c - 1', 'c']] t=0.3s | chain[(4, 3, 0), (1, 1, 1)] r0
+k=8 x=6 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(4, 3, 0), (1, 1, 1)] r0|B0
+k=13 x=10 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.9s | chain[(7, -1, 1)] r1
+k=13 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.9s | chain[(7, -1, 1)] r1|B6
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 3', 'c'], ['c - 6', 'c - 3', 'c']] t=0.8s | chain[(6, 3, 2), (3, 3, 0)] r0
+k=12 x=9 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 6', 'c', 'c - 3'], ['c - 6', 'c', 'c - 3'], ['c - 6', 'c - 3', 'c']] t=2.4s | chain[(6, 3, 2), (3, 3, 0)] r0|B3
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 3', 'c'], ['c - 6', 'c - 3', 'c']] t=0.8s | chain[(6, 0, 1), (3, 3, 1)] r1
+k=13 x=9 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 3', 'c'], ['c - 6', 'c - 3', 'c'], ['c - 6', 'c - 3', 'c']] t=2.6s | chain[(6, 0, 1), (3, 3, 1)] r1|B0
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.3s | chain[(7, 1, 2)] r0
+k=10 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.6s | chain[(5, 0, 0)] r0
+k=12 x=10 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 1', 'c'], ['c - 7', 'c - 1', 'c'], ['c - 7', 'c', 'c - 1']] t=2.4s | chain[(1, 2, 0), (7, -1, 0)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.0s | chain[(1, 2, 0), (7, -1, 0)] r0|B0
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 4', 'c'], ['c - 4', 'c'], ['c', 'c - 4']] t=0.4s | chain[(4, 2, 0)] r2
+k=12 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.9s | chain[(5, 0, 1)] r0
+k=12 x=11 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=1.1s | chain[(5, 0, 1)] r0|B0
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.2s | chain[(4, 0, 2)] r0
+k=13 x=8 b=4 HJ=1 wt=3 levels=[4, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[4, 5] nodes=[['c - 7', 'c - 6', 'c - 3', 'c'], ['c - 7', 'c - 6', 'c - 3', 'c'], ['c - 7', 'c - 6', 'c', 'c - 3']] t=2.6s | chain[(3, 2, 1), (6, 0, 0), (7, 3, 1)] r0
+k=13 x=9 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 3', 'c'], ['c - 7', 'c - 3', 'c'], ['c - 7', 'c', 'c - 3']] t=2.2s | chain[(3, 2, 1), (6, 0, 0), (7, 3, 1)] r0|L0
+k=8 x=5 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 3', 'c'], ['c - 5', 'c - 3', 'c']] t=0.3s | chain[(5, -1, 1), (3, 1, 0)] r0
+k=8 x=6 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(5, -1, 1), (3, 1, 0)] r0|B0
+k=12 x=9 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 2', 'c'], ['c - 7', 'c - 2', 'c']] t=1.2s | chain[(7, 1, 0), (2, -1, 1)] r0
+k=12 x=10 b=3 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=1.2s | chain[(7, 1, 0), (2, -1, 1)] r0|B2
+k=12 x=11 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.1s | chain[(7, 1, 0), (2, -1, 1)] r0|B2|L-3
+k=11 x=9 b=2 HJ=1 wt=1 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.6s | chain[(6, 0, 0)] r1
+k=11 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 2', 'c'], ['c - 7', 'c - 2', 'c'], ['c - 2', 'c', 'c - 7']] t=1.1s | chain[(2, 1, 1), (7, 2, 1)] r0
+k=11 x=8 b=4 HJ=1 wt=3 levels=[4, 6] rankW=5 H=1 S2capK=1 sing=0 p41:[4, 6] nodes=[['c - 7', 'c - 2', 'c'], ['c - 7', 'c - 2', 'c'], ['c - 2', 'c - 7', 'c']] t=3.2s | chain[(2, 1, 1), (7, 2, 1)] r0|B0
+k=11 x=9 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(2, 1, 1), (7, 2, 1)] r0|B0|L2
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.5s | chain[(1, 3, 1)] r0
+k=10 x=9 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.6s | chain[(1, 3, 1)] r0|B1
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.2s | chain[(7, -1, 2)] r0
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.4s | chain[(7, -1, 2)] r0|L7
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=0.5s | chain[(5, 1, 0)] r0
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[3, 5] nodes=[['c - 3', 'c - 2', 'c'], ['c - 3', 'c - 2', 'c'], ['c', 'c - 3', 'c - 2']] t=0.7s | chain[(3, 2, 1), (2, 2, 1)] r0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 4', 'c'], ['c - 4', 'c'], ['c', 'c - 4']] t=1.9s | chain[(4, 2, 0)] r0
+k=12 x=7 b=4 HJ=1 wt=4 levels=[4, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[4, 5] nodes=[['c - 6', 'c - 4', 'c - 3', 'c'], ['c - 6', 'c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c', 'c - 6']] t=1.8s | chain[(3, 3, 0), (6, 2, 0), (4, -1, 2)] r0
+k=12 x=8 b=4 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=1.0s | chain[(3, 3, 0), (6, 2, 0), (4, -1, 2)] r0|B0
+k=13 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 4', 'c'], ['c - 5', 'c - 4', 'c']] t=0.6s | chain[(4, 0, 2), (5, 1, 2)] r0
+k=13 x=8 b=4 HJ=1 wt=3 levels=[4, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[4, 5] nodes=[['c - 4', 'c', 'c - 5'], ['c - 4', 'c', 'c - 5'], ['c - 4', 'c', 'c - 5']] t=2.6s | chain[(4, 0, 2), (5, 1, 2)] r0|B5
+k=12 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 2', 'c'], ['c - 5', 'c - 2', 'c']] t=0.4s | chain[(5, 1, 0), (2, 3, 2)] r2
+k=12 x=7 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.5s | chain[(5, 1, 0), (2, 3, 2)] r2|B2
+k=13 x=10 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 3', 'c'], ['c - 6', 'c - 3', 'c']] t=1.3s | chain[(6, 0, 1), (3, 1, 0)] r0
+k=13 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=1.2s | chain[(6, 0, 1), (3, 1, 0)] r0|L0
+k=13 x=9 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 2', 'c - 1', 'c'], ['c - 2', 'c - 1', 'c']] t=0.9s | chain[(1, 0, 0), (2, -1, 2)] r0
+k=13 x=10 b=3 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=1.2s | chain[(1, 0, 0), (2, -1, 2)] r0|B0
+k=11 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 3', 'c - 1', 'c'], ['c - 3', 'c - 1', 'c']] t=0.4s | chain[(1, 0, 2), (3, 0, 1)] r0
+k=11 x=7 b=4 HJ=1 wt=3 levels=[4, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[4, 5] nodes=[['c - 3', 'c - 2', 'c - 1', 'c'], ['c - 3', 'c - 2', 'c - 1', 'c'], ['c - 2', 'c - 3', 'c - 1', 'c']] t=1.7s | chain[(1, 0, 2), (3, 0, 1)] r0|B2
+k=8 x=4 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.1s | chain[(7, 3, 2)] r1
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.2s | chain[(7, 3, 2)] r1|B7
+k=11 x=7 b=4 HJ=1 wt=4 levels=[4] rankW=4 H=1 S2capK=0 sing=0 p41:[4] nodes=[['c - 5', 'c - 3', 'c - 2', 'c'], ['c - 5', 'c - 3', 'c - 2', 'c']] t=0.9s | chain[(5, 1, 0), (3, 0, 1), (2, 3, 0)] r0
+k=11 x=8 b=4 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 3', 'c'], ['c - 5', 'c - 3', 'c']] t=1.1s | chain[(5, 1, 0), (3, 0, 1), (2, 3, 0)] r0|B0
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 4', 'c'], ['c - 7', 'c - 4', 'c']] t=0.4s | chain[(4, -1, 0), (7, -1, 2)] r0
+k=10 x=7 b=3 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.5s | chain[(4, -1, 0), (7, -1, 2)] r0|B4
+k=12 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:bad nodes=[['c - 6', 'c - 5', 'c'], ['c - 6', 'c - 5', 'c']] t=0.4s | chain[(6, 0, 2), (5, -1, 2)] r0
+k=12 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 5', 'c'], ['c - 6', 'c - 5', 'c']] t=0.7s | chain[(6, 0, 2), (5, -1, 2)] r0|L6
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(6, -1, 1)] r0|B0
+k=10 x=7 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.5s | chain[(4, 0, 1), (3, 3, 0), (6, -1, 0)] r0|L3
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.4s | chain[(4, 0, 1), (3, 3, 0), (6, -1, 0)] r0|L3|L2
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 2', 'c'], ['c - 5', 'c - 2', 'c'], ['c - 2', 'c', 'c - 5']] t=1.5s | chain[(5, 2, 2), (2, 3, 1)] r0
+k=13 x=9 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 2', 'c'], ['c - 5', 'c - 2', 'c']] t=1.0s | chain[(5, 2, 2), (2, 3, 1)] r0|L5
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 2', 'c'], ['c - 6', 'c - 2', 'c']] t=0.8s | chain[(2, 0, 1), (6, 1, 1)] r1
+k=13 x=9 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 2', 'c'], ['c - 6', 'c - 2', 'c']] t=1.0s | chain[(2, 0, 1), (6, 1, 1)] r1|L2
+k=13 x=10 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 2', 'c'], ['c - 6', 'c - 2', 'c'], ['c - 6', 'c - 2', 'c']] t=3.1s | chain[(2, 0, 1), (6, 1, 1)] r1|L2|B0
+k=12 x=9 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 5', 'c'], ['c - 6', 'c - 5', 'c'], ['c - 5', 'c', 'c - 6']] t=1.9s | chain[(5, 3, 0), (6, 2, 1)] r0
+k=12 x=10 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.1s | chain[(5, 3, 0), (6, 2, 1)] r0|B5
+k=12 x=7 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 2', 'c'], ['c - 7', 'c - 2', 'c']] t=0.6s | chain[(7, 0, 1), (2, 0, 0)] r2
+k=12 x=8 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 2', 'c'], ['c - 7', 'c - 2', 'c'], ['c - 7', 'c - 2', 'c']] t=1.9s | chain[(7, 0, 1), (2, 0, 0)] r2|B0
+k=11 x=7 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 6', 'c - 3', 'c'], ['c - 6', 'c - 3', 'c'], ['c - 3', 'c', 'c - 6']] t=1.1s | chain[(6, 2, 0), (3, 3, 2)] r0
+k=11 x=8 b=4 HJ=1 wt=3 levels=[4, 6] rankW=5 H=1 S2capK=1 sing=0 p41:[4, 6] nodes=[['c - 7', 'c - 6', 'c - 3', 'c'], ['c - 7', 'c - 6', 'c - 3', 'c'], ['c - 7', 'c - 3', 'c', 'c - 6']] t=2.4s | chain[(6, 2, 0), (3, 3, 2)] r0|B7
+k=11 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 4', 'c'], ['c - 7', 'c - 4', 'c']] t=0.6s | chain[(7, 3, 2), (4, -1, 0)] r0
+k=11 x=8 b=4 HJ=1 wt=3 levels=[3, 4] rankW=3 H=1 S2capK=1 sing=0 p41:[3, 4] nodes=[['c - 7', 'c', 'c - 4'], ['c - 7', 'c', 'c - 4'], ['c - 7', 'c - 4', 'c']] t=2.0s | chain[(7, 3, 2), (4, -1, 0)] r0|B4
+k=13 x=10 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 6', 'c'], ['c - 6', 'c'], ['c', 'c - 6']] t=1.7s | chain[(6, 2, 2)] r0
+k=13 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=1.1s | chain[(6, 2, 2)] r0|B6
+k=9 x=5 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.3s | chain[(4, 3, 1), (2, 2, 0)] r2|L0
+k=9 x=6 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.4s | chain[(4, 3, 1), (2, 2, 0)] r2|L0|L0
+k=10 x=5 b=3 HJ=1 wt=3 levels=[3, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[3, 5] nodes=[['c - 6', 'c - 1', 'c'], ['c - 6', 'c - 1', 'c'], ['c', 'c - 6', 'c - 1']] t=0.7s | chain[(6, 2, 2), (1, 2, 1)] r0
+k=10 x=7 b=4 HJ=1 wt=4 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.9s | chain[(6, 2, 2), (1, 2, 1)] r0|B5|L1
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 1', 'c'], ['c - 4', 'c - 1', 'c']] t=0.8s | chain[(1, 3, 0), (4, -1, 2)] r0
+k=12 x=9 b=3 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=1.1s | chain[(1, 3, 0), (4, -1, 2)] r0|B1
+k=11 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c']] t=0.8s | chain[(7, -1, 0), (6, 1, 1)] r0
+k=11 x=9 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.9s | chain[(7, -1, 0), (6, 1, 1)] r0|B-2
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.5s | chain[(2, 3, 0)] r1
+k=10 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.3s | chain[(6, 3, 1)] r2
+k=10 x=7 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:[2, 3] nodes=[['c - 6', 'c'], ['c - 6', 'c'], ['c - 6', 'c']] t=0.7s | chain[(6, 3, 1)] r2|B0
+k=12 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=1.1s | chain[(6, 1, 0)] r0
+k=13 x=11 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 1', 'c'], ['c - 1', 'c'], ['c', 'c - 1']] t=1.8s | chain[(1, 2, 0)] r1
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[3, 5] nodes=[['c - 5', 'c - 3', 'c'], ['c - 5', 'c - 3', 'c'], ['c', 'c - 5', 'c - 3']] t=0.7s | chain[(2, -1, 0), (3, 2, 1), (5, 2, 1)] r0|L0
+k=12 x=7 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 7', 'c'], ['c - 7', 'c'], ['c', 'c - 7']] t=0.8s | chain[(7, 2, 2)] r2
+k=12 x=8 b=3 HJ=1 wt=2 levels=[3, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[3, 5] nodes=[['c - 7', 'c - 2', 'c'], ['c - 7', 'c - 2', 'c'], ['c - 2', 'c', 'c - 7']] t=1.5s | chain[(7, 2, 2)] r2|B2
+k=8 x=6 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 5', 'c - 3', 'c'], ['c - 5', 'c - 3', 'c']] t=0.4s | chain[(5, 3, 0), (3, -1, 0)] r0
+k=8 x=7 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(5, 3, 0), (3, -1, 0)] r0|B5
+k=8 x=4 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 7', 'c'], ['c - 7', 'c'], ['c', 'c - 7']] t=0.2s | chain[(7, 2, 1)] r2
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 7', 'c - 5', 'c'], ['c - 7', 'c - 5', 'c'], ['c - 5', 'c', 'c - 7']] t=0.6s | chain[(7, 2, 1), (5, -1, 2)] r1
+k=9 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.4s | chain[(1, 1, 0)] r0
+k=13 x=9 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 3', 'c - 2', 'c'], ['c - 3', 'c - 2', 'c']] t=1.0s | chain[(2, 1, 2), (3, 3, 0)] r0
+k=13 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.8s | chain[(2, 1, 2), (3, 3, 0)] r0|L0
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.4s | chain[(1, -1, 0)] r1
+k=10 x=9 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.5s | chain[(1, -1, 0)] r1|L0
+k=10 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.3s | chain[(2, 3, 2)] r0
+k=10 x=8 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=0.5s | chain[(2, 3, 2)] r0|L2
+k=9 x=5 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 7', 'c'], ['c - 7', 'c'], ['c', 'c - 7']] t=0.3s | chain[(7, 2, 1)] r2
+k=9 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.2s | chain[(6, 0, 2)] r0
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.3s | chain[(6, 0, 2)] r0|L6
+k=10 x=7 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 3', 'c - 1', 'c'], ['c - 3', 'c - 1', 'c']] t=0.6s | chain[(3, 3, 1), (1, 3, 0)] r0
+k=10 x=8 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.6s | chain[(3, 3, 1), (1, 3, 0)] r0|B7
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c']] t=0.9s | chain[(7, 3, 1), (6, 0, 1)] r1
+k=13 x=9 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 6', 'c'], ['c - 7', 'c - 6', 'c']] t=1.1s | chain[(7, 3, 1), (6, 0, 1)] r1|L6
+k=13 x=10 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=1.3s | chain[(7, 3, 1), (6, 0, 1)] r1|L6|B7
+k=11 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 4', 'c'], ['c - 5', 'c - 4', 'c'], ['c - 5', 'c', 'c - 4']] t=1.6s | chain[(5, 1, 0), (4, 2, 1)] r0
+k=11 x=9 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(5, 1, 0), (4, 2, 1)] r0|B0
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(5, 1, 0), (4, 2, 1)] r0|B0|B5
+k=9 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 6', 'c - 5', 'c'], ['c - 6', 'c - 5', 'c']] t=0.3s | chain[(6, 1, 0), (5, 1, 1)] r1
+k=9 x=6 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(6, 1, 0), (5, 1, 1)] r1|B-3
+k=12 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 5', 'c'], ['c - 5', 'c']] t=1.1s | chain[(5, 3, 0)] r0
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 1', 'c'], ['c - 4', 'c - 1', 'c']] t=0.3s | chain[(4, -1, 0), (1, -1, 2)] r2
+k=11 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.2s | chain[(4, -1, 0), (1, -1, 2)] r2|L-3
+k=8 x=6 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.3s | chain[(1, 3, 0), (7, 1, 0), (5, 2, 0)] r0|L5
+k=9 x=7 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.4s | chain[(7, 1, 1)] r0
+k=9 x=5 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 7', 'c - 1', 'c'], ['c - 7', 'c - 1', 'c']] t=0.3s | chain[(1, 3, 2), (7, 0, 0)] r0
+k=9 x=6 b=3 HJ=1 wt=3 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.4s | chain[(1, 3, 2), (7, 0, 0)] r0|L1
+k=13 x=12 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 2', 'c'], ['c - 2', 'c']] t=1.4s | chain[(2, 3, 0)] r0
+k=13 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.8s | chain[(1, 3, 2)] r0
+k=13 x=11 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=1.1s | chain[(1, 3, 2)] r0|B1
+k=8 x=5 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 7', 'c'], ['c - 7', 'c']] t=0.2s | chain[(7, 1, 1)] r1
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 7', 'c'], ['c - 7', 'c'], ['c', 'c - 7']] t=0.4s | chain[(7, 1, 1)] r1|L7
+k=11 x=5 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 2', 'c'], ['c - 5', 'c - 2', 'c'], ['c - 2', 'c', 'c - 5']] t=0.6s | chain[(2, 3, 2), (5, 2, 2)] r0
+k=13 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 1', 'c'], ['c - 1', 'c']] t=0.8s | chain[(1, 3, 0)] r2
+k=8 x=6 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 6', 'c'], ['c - 6', 'c']] t=0.2s | chain[(6, 1, 0)] r1
+k=12 x=8 b=3 HJ=1 wt=3 levels=[3, 5] rankW=5 H=1 S2capK=0 sing=0 p41:[3, 5] nodes=[['c - 7', 'c - 3', 'c'], ['c - 7', 'c - 3', 'c'], ['c', 'c - 7', 'c - 3']] t=1.8s | chain[(3, 2, 1), (7, 2, 1)] r0
+k=12 x=9 b=4 HJ=1 wt=3 levels=[3, 5] rankW=4 H=1 S2capK=1 sing=0 p41:bad nodes=[['c - 7', 'c', 'c - 3'], ['c - 7', 'c', 'c - 3'], ['c - 3', 'c', 'c - 7']] t=2.7s | chain[(3, 2, 1), (7, 2, 1)] r0|B3
+k=12 x=10 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.2s | chain[(3, 2, 1), (7, 2, 1)] r0|B3|L3
+k=11 x=9 b=2 HJ=1 wt=2 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 1', 'c'], ['c - 1', 'c'], ['c', 'c - 1']] t=1.1s | chain[(1, 2, 1)] r0
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.8s | chain[(1, 2, 1)] r0|B0
+k=9 x=8 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.4s | chain[(7, 1, 1)] r0|B0
+k=13 x=10 b=2 HJ=1 wt=2 levels=[2] rankW=2 H=1 S2capK=0 sing=0 p41:[2] nodes=[['c - 4', 'c'], ['c - 4', 'c']] t=0.8s | chain[(4, 0, 1)] r1
+k=13 x=11 b=3 HJ=1 wt=2 levels=[2, 3] rankW=2 H=1 S2capK=1 sing=0 p41:[2, 3] nodes=[['c - 4', 'c'], ['c - 4', 'c'], ['c - 4', 'c']] t=2.4s | chain[(4, 0, 1)] r1|B0
+k=13 x=12 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=1.3s | chain[(4, 0, 1)] r1|B0|B0
+k=9 x=5 b=3 HJ=1 wt=3 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.2s | chain[(3, 2, 0), (4, 2, 0), (5, 0, 0)] r2|B5
+k=10 x=6 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 3', 'c - 2', 'c'], ['c - 3', 'c - 2', 'c'], ['c - 2', 'c', 'c - 3']] t=0.8s | chain[(5, -1, 0), (2, -1, 2), (3, 2, 1)] r0|L2|L0
+k=11 x=9 b=3 HJ=1 wt=2 levels=[3] rankW=3 H=1 S2capK=0 sing=0 p41:[3] nodes=[['c - 4', 'c - 3', 'c'], ['c - 4', 'c - 3', 'c']] t=1.1s | chain[(3, 0, 0), (4, 1, 0)] r0
+k=11 x=10 b=2 HJ=1 wt=2 levels=[1] rankW=1 H=1 S2capK=0 sing=0 p41:[1] nodes=[['c'], ['c']] t=0.7s | chain[(3, 0, 0), (4, 1, 0)] r0|B4
+k=13 x=8 b=3 HJ=1 wt=3 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 4', 'c'], ['c - 5', 'c - 4', 'c'], ['c - 5', 'c', 'c - 4']] t=1.6s | chain[(5, -1, 0), (4, 2, 2)] r1
+k=13 x=9 b=3 HJ=1 wt=3 levels=[2, 3] rankW=3 H=1 S2capK=0 sing=0 p41:[2, 3] nodes=[['c - 4', 'c'], ['c - 4', 'c'], ['c', 'c - 4']] t=1.7s | chain[(5, -1, 0), (4, 2, 2)] r1|L0
+k=13 x=10 b=4 HJ=1 wt=3 levels=[3, 5] rankW=4 H=1 S2capK=1 sing=0 p41:[3, 5] nodes=[['c - 6', 'c - 4', 'c'], ['c - 6', 'c - 4', 'c'], ['c - 6', 'c', 'c - 4']] t=4.0s | chain[(5, -1, 0), (4, 2, 2)] r1|L0|B6
+k=13 x=7 b=4 HJ=1 wt=4 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 3', 'c'], ['c - 5', 'c - 3', 'c'], ['c - 3', 'c', 'c - 5']] t=1.7s | chain[(3, 3, 1), (4, 0, 0), (5, 2, 2)] r1|L0
+k=13 x=8 b=4 HJ=1 wt=4 levels=[3, 4] rankW=4 H=1 S2capK=0 sing=0 p41:[3, 4] nodes=[['c - 5', 'c - 3', 'c'], ['c - 5', 'c - 3', 'c'], ['c - 3', 'c', 'c - 5']] t=2.5s | chain[(3, 3, 1), (4, 0, 0), (5, 2, 2)] r1|L0|L3
+# tested 652 spaces in 597 s
+# b=2: n=314, with a second level: 49, more than two levels: 0, killed: 0, not (H): 0, singular pencil: 0
+# b=3: n=274, with a second level: 103, more than two levels: 0, killed: 0, not (H): 0, singular pencil: 0
+# b=4: n=64, with a second level: 46, more than two levels: 0, killed: 0, not (H): 0, singular pencil: 0

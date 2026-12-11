@@ -1,0 +1,18 @@
+ctrl3.txt: k=3 x=2 b=2 mono=False HJ=True dim(W+tW)-x=2 | exact levels over Qbar: [2, 3, 4] closure 4 of 4, rank on W 2 of 2 | x<2b-1
+ctrl4.txt: k=4 x=2 b=2 mono=False HJ=True dim(W+tW)-x=2 | exact levels over Qbar: [2, 3, 4] closure 4 of 4, rank on W 2 of 2 | x<2b-1
+exA_k10_x7_b4.txt: k=10 x=7 b=4 mono=False HJ=True dim(W+tW)-x=3 | exact levels over Qbar: [3, 5] closure 5 of 11, rank on W 4 of 7 | x>=2b-1
+exB_k10_x7_b4_noHJ.txt: k=10 x=7 b=4 mono=False HJ=False dim(W+tW)-x=3 | exact levels over Qbar: [3, 4] closure 4 of 11, rank on W 2 of 7 | x>=2b-1
+exC_k8_x5_b3.txt: k=8 x=5 b=3 mono=False HJ=True dim(W+tW)-x=2 | exact levels over Qbar: [3, 4] closure 4 of 8, rank on W 3 of 5 | x>=2b-1
+exD_k10_x8_b3.txt: k=10 x=8 b=3 mono=False HJ=True dim(W+tW)-x=2 | exact levels over Qbar: [3, 4] closure 4 of 11, rank on W 3 of 8 | x>=2b-1
+exE_k11_x8_b4_pointmix.txt: k=11 x=8 b=4 mono=False HJ=True dim(W+tW)-x=3 | exact levels over Qbar: [4, 6] closure 6 of 12, rank on W 5 of 8 | x>=2b-1
+exF_k13_x7_b4_plus.txt: k=13 x=7 b=4 mono=False HJ=True dim(W+tW)-x=3 | exact levels over Qbar: [3, 5] closure 5 of 11, rank on W 4 of 7 | x>=2b-1
+gap_xi1_k11.txt: k=11 x=9 b=3 mono=False HJ=True dim(W+tW)-x=2 | exact levels over Qbar: [3, 4] closure 4 of 12, rank on W 3 of 9 | x>=2b-1
+gap_xi1_k7.txt: k=7 x=5 b=3 mono=False HJ=True dim(W+tW)-x=2 | exact levels over Qbar: [3, 4] closure 4 of 8, rank on W 3 of 5 | x>=2b-1
+gap_xi1_k9.txt: k=9 x=7 b=3 mono=False HJ=True dim(W+tW)-x=2 | exact levels over Qbar: [3, 4] closure 4 of 10, rank on W 3 of 7 | x>=2b-1
+gap_xi2_k11.txt: k=11 x=9 b=3 mono=False HJ=True dim(W+tW)-x=2 | exact levels over Qbar: [3, 4] closure 4 of 12, rank on W 3 of 9 | x>=2b-1
+gap_xi2_k7.txt: k=7 x=5 b=3 mono=False HJ=True dim(W+tW)-x=2 | exact levels over Qbar: [3, 4] closure 4 of 8, rank on W 3 of 5 | x>=2b-1
+gap_xi2_k9.txt: k=9 x=7 b=3 mono=False HJ=True dim(W+tW)-x=2 | exact levels over Qbar: [3, 4] closure 4 of 10, rank on W 3 of 7 | x>=2b-1
+sharp12.txt: k=12 x=6 b=4 mono=False HJ=True dim(W+tW)-x=4 | exact levels over Qbar: [4, 7, 10] closure 10 of 10, rank on W 6 of 6 | x<2b-1
+sharp6.txt: k=6 x=4 b=3 mono=False HJ=True dim(W+tW)-x=3 | exact levels over Qbar: [3, 5, 7] closure 7 of 7, rank on W 4 of 4 | x<2b-1
+sharp8.txt: k=8 x=4 b=3 mono=False HJ=True dim(W+tW)-x=3 | exact levels over Qbar: [3, 5, 7] closure 7 of 7, rank on W 4 of 4 | x<2b-1
+( for f in ../checks/h1_b/ex/*.txt; do; python3 -B exact_levels.py $f | tail )  26.30s user 0.65s system 98% cpu 27.271 total

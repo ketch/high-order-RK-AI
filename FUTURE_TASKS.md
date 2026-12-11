@@ -36,6 +36,9 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   stability equations and the nonzero facts (b_7 c_2 prod a_(i+1,i) != 0) or split into cases before rerunning. A result
   "empty modulo a prime" then needs certification over Q.
 - **Hypothesis H1 of `realization/growth14/NOTES.md`** (unchecked): if F_(k+2) is exhausted at s, then x(s) <= 2 kappa(s).
+  [2026-12-11] Still open. Proved and checked twice (FINDINGS 205): the weaker cap x <= kappa(kappa+1) (Theorem 11 of
+  `realization/h1_lemmaIprime/`), already used in `figures/lower_bounds.txt`. H1 for kappa = 2, 3 now needs only to exclude kills with
+  (x, b) = (5, 3) and (7, 4); the loss comes from kills with an early down stage, which exist.
   For kappa = 2, 3 it would give d_(k+2) >= d_k + 7 from k = 32 and 357 stages at order 100. Part of the second High item;
   listed separately because it is the best-paying next lemma found so far.
   Caution (2026-12-11, `realization/checks/relaxed_games_b/CHECK.md`): in the one-end game with reusable nonzero nodes,
