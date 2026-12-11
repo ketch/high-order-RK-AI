@@ -1,0 +1,30 @@
+Running as unit: run-rc24ea9e62388407b9bbc3f69625f4476.scope; invocation ID: 1b216c85fb63445d90b2eb02c3bf1c00
+prime 1073741789: good nodes 20100, rejected nodes 0 Pair{Int64, Int64}[]
+[M] prod h(f)/f1 = A/B: deg A = 125, deg B = 125 (bound 125), checked on further nodes: true
+    ord_0 A = 0, ord_1 A = 0, ord_0 B = 89, ord_1 B = 0
+[M] prod h(g)/g1 = A/B: deg A = 125, deg B = 125 (bound 125), checked on further nodes: true
+    ord_0 A = 0, ord_1 A = 0, ord_0 B = 0, ord_1 B = 89
+[M] B_f(w) proportional to B_g(1-w): true; A_f(w) proportional to A_g(1-w): true
+[M] NQ   = Pf^2 Pg^4 Norm(Q): degree 910 (bound 910), agrees at all 19189 extra nodes: true; ord_0 = 244, ord_1 = 0
+[M] NIL  = Pg^69 Norm(I_L): degree 11385 (bound 11385), agrees at all 8714 extra nodes: true; ord_0 = 1756, ord_1 = 1032
+[M] NIR  = Pf^69 Norm(I_R): degree 11385 (bound 11385), agrees at all 8714 extra nodes: true; ord_0 = 1032, ord_1 = 1756
+[M] mix1 = Pf^69 Pg^4 Norm(Q h(f)^67 + 1 I_R h(g)^4): degree 11885 (bound 11885), agrees at all 8214 extra nodes: true; ord_0 = 240, ord_1 = 0
+[M] mix2 (z=2): degree 11885 (bound 11885), agrees at all 8214 extra nodes: true; ord_0 = 240, ord_1 = 0
+[M] mix3 (z=3): degree 11885 (bound 11885), agrees at all 8214 extra nodes: true; ord_0 = 240, ord_1 = 0
+[M] mixh (z=1/2): degree 11885 (bound 11885), agrees at all 8214 extra nodes: true; ord_0 = 240, ord_1 = 0
+[M] reg1 = (Pf Pg)^69 Norm(I_L h(f)^69 + 1 I_R h(g)^69): degree 20010 (bound 20010), agrees at all 89 extra nodes: true; ord_0 = 833, ord_1 = 833
+[M] reg2 (z=2): degree 20010 (bound 20010), agrees at all 89 extra nodes: true; ord_0 = 833, ord_1 = 833
+[M] reg3 (z=3): degree 20010 (bound 20010), agrees at all 89 extra nodes: true; ord_0 = 833, ord_1 = 833
+[M] regh (z=1/2): degree 20010 (bound 20010), agrees at all 89 extra nodes: true; ord_0 = 833, ord_1 = 833
+[M] gcd(mix1,mix2) = (w)^240   degree 240
+[M] gcd(mix1,mix2,mix3) = (w)^240
+[M] gcd(reg1,reg2) = (w)^833 * (w + 1073741788)^833   degree 1666
+[M] gcd(reg1,reg2,reg3) = (w)^833 * (w + 1073741788)^833
+[M] gcd(NQ,NIR) = (w)^244 * (w + 536870894)^10 * (w^2 + 184558079*w + 647162383)^2 * (w^2 + 889183708*w + 831720463)^2
+[M] gcd(NIL,NIR) = (w)^1032 * (w + 536870894)^70 * (w + 1073741788)^1032 * (w^2 + 184558079*w + 647162383)^34 * (w^2 + 889183708*w + 831720463)^34
+[M] gcd(NQ,NIL) = NQ (up to scalar): true
+[M] NQ = (w)^244 * (w + 291771544)^1 * (w + 536870894)^10 * (w + 920350104)^4 * (w + 954437145)^6 * (w^2 + 743359699*w + 401178251)^2 * (w^2 + 184558079*w + 647162383)^2 * (w^2 + 208040287*w + 680483509)^10 * (w^2 + 359928663*w + 753196603)^1 * (w^2 + 889183708*w + 831720463)^2 * (w^3 + 712309815*w^2 + 344961833*w + 1059038134)^10 * (deg 5)^6 * (deg 13)^1 * (deg 17)^1 * (deg 20)^1 * (deg 501)^1
+[M] NIR(w) proportional to NIL(1-w): true
+[M] reg1(1-w) proportional to reg1(w): true
+[M] reg2(1-w) proportional to reg_{1/2}(w): true
+[M] constants: reg1(1-w)/reg1(w) = 1 ; reg2(1-w)/(2^40 regh(w)) = 1 (equal: true)

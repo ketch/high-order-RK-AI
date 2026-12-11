@@ -1,0 +1,43 @@
+Running as unit: run-r779a794af03143dcbae743441fc472f1.scope; invocation ID: 613fc22bc5404739be85dd57ae3cb3a5
+read ../work1/integer-system sizes [(41, 126), (40, 126), (40, 126), (40, 126), (40, 126), (40, 126), (40, 251), (40, 251), (40, 251), (40, 251), (40, 251), (1, 126)] 0.1s
+C1 deg H = 125 ; leading row of P == 2 H(1-w): True ; H(0) = nonzero ; H(1) = nonzero
+C2 content of P in Z[w]: 2 ; degree 0
+C3 h(U)-P_Y == 0: True ; y(U)-(Y P_Y - 40 P) == 0 (i.e. y(U) = Y P_Y mod P): True ; h(V)-H P_Y == 0: True
+C4 integer content of P: 2
+C4 central form 1: B(w;U,V) divisible by P: True  (10.9s)
+C4 central form 2: B(w;U,V) divisible by P: True  (21.6s)
+C4 central form 3: B(w;U,V) divisible by P: True  (32.5s)
+C4 central form 4: B(w;U,V) divisible by P: True  (43.2s)
+C4 central form 5: B(w;U,V) divisible by P: True  (54.1s)
+C4 central form 6: B(w;U,V) divisible by P: True  (64.6s)
+C4 central form 7: B(w;U,V) divisible by P: True  (75.2s)
+C4 central form 8: B(w;U,V) divisible by P: True  (85.8s)
+C5 P(0,Y): content 72089600 ; factors (ascending coefficients, multiplicity): [([145, 268], 1), ([-655, 1154], 1), ([137, 333], 1), ([768, 1427], 2), ([-5, 1], 3), ([2, 3], 5), ([-4, 7], 8), ([9, 4], 8), ([7, 13], 11)] ; total degree 40
+   root -145/268 mult 1 ; not a monomial value
+   root 655/1154 mult 1 ; not a monomial value
+   root -137/333 mult 1 ; not a monomial value
+   root -768/1427 mult 2 ; not a monomial value
+   root 5 mult 3 ; equals y_i/h_i of the monomial t^1
+   root -2/3 mult 5 ; equals y_i/h_i of the monomial t^2
+   root 4/7 mult 8 ; equals y_i/h_i of the monomial t^4
+   root -9/4 mult 8 ; equals y_i/h_i of the monomial t^3
+   root -7/13 mult 11 ; equals y_i/h_i of the monomial t^5
+C6 number of terminal factors 17 ; sheets 40
+   e=1 d=1 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('145', '268'), 1)]
+   e=1 d=1 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('-655', '1154'), 1)]
+   e=1 d=1 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('137', '333'), 1)]
+   e=1 d=2 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('768', '1427'), 2), (1, 1, ('3408929782452987', '421475244708459', '8293271592482'), 1)]
+   e=1 d=1 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('-5', '1'), 3), (3, 1, ('-4154304', '1'), 1)]
+   e=1 d=2 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('-5', '1'), 3), (2, 1, ('67409436114405', '252911307', '265'), 1)]
+   e=1 d=1 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('2', '3'), 5), (1, 1, ('17', '18'), 1)]
+   e=1 d=2 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('2', '3'), 5), (1, 1, ('-1156', '-612', '81'), 1)]
+   e=1 d=2 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('2', '3'), 5), (1, 1, ('-2023', '-1071', '162'), 1)]
+   e=1 d=4 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('-4', '7'), 8), (1, 1, ('-23058447952', '5025053488', '1918034048', '-111531252', '823543'), 1)]
+   e=2 d=2 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('-4', '7'), 8), (1, 1, ('237', '49'), 2), (1, 2, ('2500600220312420281993425', '0', '218100022110801505493'), 1)]
+   e=2 d=2 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('-4', '7'), 8), (1, 1, ('316', '49'), 2), (1, 2, ('441779030731698013618176', '0', '14341137697974849125'), 1)]
+   e=1 d=3 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('9', '4'), 8), (1, 1, ('-528143', '40432', '102144', '4096'), 1)]
+   e=1 d=5 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('9', '4'), 8), (1, 1, ('-7153450011', '6464964168', '1232644608', '-1580683264', '13697024', '524288'), 1)]
+   e=1 d=1 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('7', '13'), 11), (1, 1, ('3030', '169'), 1)]
+   e=2 d=2 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('7', '13'), 11), (1, 1, ('404', '169'), 2), (1, 2, ('5674901246157222499581952', '0', '5880699424539225'), 1)]
+   e=8 d=8 path (l, h, edge factor ascending, multiplicity): [(0, 1, ('7', '13'), 11), (1, 1, ('505', '169'), 8), (1, 8, ('2244123080919167921051420027979296875', '0', '0', '0', '0', '0', '0', '0', '3372530111326520519412032424'), 1)]
+done 85.9s
