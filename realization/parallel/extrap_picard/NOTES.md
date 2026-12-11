@@ -185,6 +185,13 @@ PhD thesis, University of Trondheim, 1990; also KbW reference [33]). So the para
 (no DOI). Also relevant and not in `literature/`: E. Hairer, A. Ostermann, *Dense output for extrapolation methods*,
 Numer. Math. 58 (1990) 419-439, doi:10.1007/BF01385634.
 
+**Prior construction in Zhang's archive [Q]** (added 2026-12-11, supervisor, from `realization/zhang_review/GENERAL.md`;
+source read by the supervisor): D. Zhang's RKResearch repository, `ai-generated/research/paid-midpoint-extrapolation/
+PAID-MIDPOINT-EXTRAPOLATION.md` (first committed 2026-11-26, before this note), gives the same construction: unsmoothed
+explicit midpoint with an Euler start, levels n = 1, 3, ..., p for odd p (2, 4, ..., p for even p), Lagrange weights in
+1/n^2, an explicit RK tableau over Z[1/p!] of exact order p with 1 + floor(p^2/4) stages ((p^2+3)/4 for odd p). It has
+no processor counts or schedules; the depth-p schedule on ceil(p/4) processors is not in that note.
+
 **Also checked [X, q <= 11]** (`poly_claim.py`, `logs/poly_claim_q11.log`): for every tree t of order q <= 11 the
 elementary weight of y_n is a polynomial in 1/n^2, of degree <= floor((q-1)/2) on even n >= 2 and <= floor(q/2) on odd
 n >= 1, with value 1/gamma(t) at 0 (tested on the first degree+1 values of n and three more). This is the exact
