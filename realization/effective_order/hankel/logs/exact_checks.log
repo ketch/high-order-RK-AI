@@ -1,0 +1,14 @@
+p = 5: 7 beta unknowns (caterpillars of order 2..p-1), 12 tangent conditions, rank 3 -> tangent space dim 4
+p = 6: 15 beta unknowns (caterpillars of order 2..p-1), 58 tangent conditions, rank 10 -> tangent space dim 5
+p = 7: 31 beta unknowns (caterpillars of order 2..p-1), 212 tangent conditions, rank 24 -> tangent space dim 7
+order 3: 1 beta unknowns (order 2), 1 C-leading trees, rank 1
+order 4: 2 beta unknowns (order 3), 2 C-leading trees, rank 2
+order 5: 4 beta unknowns (order 4), 4 C-leading trees, rank 4
+order 6: 8 beta unknowns (order 5), 8 C-leading trees, rank 8
+order 7: 16 beta unknowns (order 6), 16 C-leading trees, rank 16
+order 8: 32 beta unknowns (order 7), 32 C-leading trees, rank 32
+order 9: 64 beta unknowns (order 8), 64 C-leading trees, rank 64
+order 10: 128 beta unknowns (order 9), 128 C-leading trees, rank 128
+product, density, inverse: OK on 64 caterpillars through order 7
+classical profile min(j,k)+1: OK through p = 8
+Butcher 1969 method: conjugate(beta) = alpha on caterpillars through order 5: OK

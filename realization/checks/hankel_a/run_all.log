@@ -1,0 +1,32 @@
+A: alpha*beta = beta*e on 128 caterpillars of order <= 8: OK; tall-tree values 1/(m+1)!: True
+B: order  3:    1 C-leading rows,    1 columns, rank 1
+B: order  4:    2 C-leading rows,    2 columns, rank 2
+B: order  5:    4 C-leading rows,    4 columns, rank 4
+B: order  6:    8 C-leading rows,    8 columns, rank 8
+B: order  7:   16 C-leading rows,   16 columns, rank 16
+B: order  8:   32 C-leading rows,   32 columns, rank 32
+B: order  9:   64 C-leading rows,   64 columns, rank 64
+B: order 10:  128 C-leading rows,  128 columns, rank 128
+B: order 11:  256 C-leading rows,  256 columns, rank 256
+B: order 12:  512 C-leading rows,  512 columns, rank 512
+B: Jacobian of conjugate at beta=0 equals -N on C-leading rows (n=6): True
+C: stability block nonsingular for q = 0..20: True
+D: p= 5 beta=0: classical profile exact: True; W(e) = 5 at (0, 4, 0, 4, 0, 4) (exact over Q)
+D: p= 6 beta=0: classical profile exact: True; W(e) = 6 at (0, 5, 0, 5, 0, 5) (exact over Q)
+D: p= 7 beta=0: classical profile exact: True; W(e) = 7 at (0, 6, 0, 6, 0, 6) (exact over Q)
+D: p= 8 beta=0: classical profile exact: True; W(e) = 8 at (0, 7, 0, 7, 0, 7) (exact over Q)
+D: p= 9 beta=0: classical profile exact: True; W(e) = 9 at (0, 8, 0, 8, 0, 8) (exact over Q)
+D: p=10 beta=0: classical profile exact: True; W(e) = 10 at (0, 9, 0, 9, 0, 9) (exact over Q)
+E: random explicit tableaux over F_2, F_3, F_5, F_7, F_(2^61-1): {'tests': 400, 'viol': 186, 'viol_explained': 186, 'support_fail': 0}
+E:   violation example (prime, s, p, W, (a,a',j,k,j1,k1)) = (3, 5, 7, 6, (0, 6, 0, 6, 0, 6))
+E:   violation example (prime, s, p, W, (a,a',j,k,j1,k1)) = (7, 1, 5, 4, (0, 4, 0, 4, 0, 4))
+E:   violation example (prime, s, p, W, (a,a',j,k,j1,k1)) = (2, 3, 6, 5, (0, 5, 0, 5, 0, 5))
+E: s=1, A=(0), b=(1), p=4: W = 3 at (0, 3, 0, 3, 0, 3) (violates s >= W)
+E2: corrected Lemma W (a + a' <= s): 300 tableaux, 0 violations
+F: control (b-invisible last stage, s=3, p=6): dims F'_l = [0, 0, 1, 1, 1, 2] full rows: False stall: True
+F: 1110 (tableau, l) checks of dim E_l = r + dim F'_l, inclusion, A/C-invariance: all OK
+F: stalls F'_j = F'_(j+1) != 0 with full row span: 0; without full row span: 30
+F: tableaux with full row span and some F'_j != 0 (j <= p-2), where the growth claim is tested: 65
+G: s=3: b_(s-1)(1-c_(s-1))^2/2 = E2 - E1 - a E1s: True; (b_s a_(s,s-1))^2 in ideal (explicit certificate): True
+G: s=4: b_(s-1)(1-c_(s-1))^2/2 = E2 - E1 - a E1s: True; (b_s a_(s,s-1))^2 in ideal (explicit certificate): True
+G: s=5: b_(s-1)(1-c_(s-1))^2/2 = E2 - E1 - a E1s: True; (b_s a_(s,s-1))^2 in ideal (explicit certificate): True

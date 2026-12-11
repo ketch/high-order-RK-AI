@@ -1,0 +1,90 @@
+s6_p6_eff_p6test_1.txt  s=6 p=6  max|alpha-gamma| on caterpillars of order <= p: 6.22e-61
+      k=  0   1   2   3   4   5
+j=0      1   1   1   1   1   1
+j=1      1   2   2   2   2   .
+j=2      1   2   4   4   .   .
+j=3      1   2   4   .   .   .
+j=4      1   2   .   .   .   .
+j=5      1   .   .   .   .   .
+  max over blocks of sigma_(r+1)/sigma_r: 6.6e-60;  min of sigma_r/max|entry|: 2.2e-03
+s6_p6_eff_p6test_2.txt  s=6 p=6  max|alpha-gamma| on caterpillars of order <= p: 7.78e-62
+      k=  0   1   2   3   4   5
+j=0      1   1   1   1   1   1
+j=1      1   2   2   2   2   .
+j=2      1   2   4   4   .   .
+j=3      1   2   4   .   .   .
+j=4      1   2   .   .   .   .
+j=5      1   .   .   .   .   .
+  max over blocks of sigma_(r+1)/sigma_r: 1.5e-59;  min of sigma_r/max|entry|: 4.7e-04
+s6_p6_eff_p6test_3.txt  s=6 p=6  max|alpha-gamma| on caterpillars of order <= p: 7.78e-62
+      k=  0   1   2   3   4   5
+j=0      1   1   1   1   1   1
+j=1      1   2   3   3   3   .
+j=2      1   2   4   6   .   .
+j=3      1   2   4   .   .   .
+j=4      1   2   .   .   .   .
+j=5      1   .   .   .   .   .
+  max over blocks of sigma_(r+1)/sigma_r: 1.7e-59;  min of sigma_r/max|entry|: 7.6e-04
+s6_p6_eff_p6test_4.txt  s=6 p=6  max|alpha-gamma| on caterpillars of order <= p: 3.11e-61
+      k=  0   1   2   3   4   5
+j=0      1   1   1   1   1   1
+j=1      1   2   3   3   3   .
+j=2      1   2   4   6   .   .
+j=3      1   2   4   .   .   .
+j=4      1   2   .   .   .   .
+j=5      1   .   .   .   .   .
+  max over blocks of sigma_(r+1)/sigma_r: 7.9e-59;  min of sigma_r/max|entry|: 6.0e-05
+s6_p6_eff_p6test_5.txt  s=6 p=6  max|alpha-gamma| on caterpillars of order <= p: 2.33e-61
+      k=  0   1   2   3   4   5
+j=0      1   1   1   1   1   1
+j=1      1   2   3   3   3   .
+j=2      1   2   4   6   .   .
+j=3      1   2   4   .   .   .
+j=4      1   2   .   .   .   .
+j=5      1   .   .   .   .   .
+  max over blocks of sigma_(r+1)/sigma_r: 7.0e-58;  min of sigma_r/max|entry|: 3.6e-05
+s6_p6_eff_p6test_6.txt  s=6 p=6  max|alpha-gamma| on caterpillars of order <= p: 1.56e-61
+      k=  0   1   2   3   4   5
+j=0      1   1   1   1   1   1
+j=1      1   2   2   2   2   .
+j=2      1   2   4   4   .   .
+j=3      1   2   4   .   .   .
+j=4      1   2   .   .   .   .
+j=5      1   .   .   .   .   .
+  max over blocks of sigma_(r+1)/sigma_r: 9.7e-60;  min of sigma_r/max|entry|: 4.3e-03
+s6_p6_eff_p6test_7.txt  s=6 p=6  max|alpha-gamma| on caterpillars of order <= p: 6.22e-61
+      k=  0   1   2   3   4   5
+j=0      1   1   1   1   1   1
+j=1      1   2   3   3   3   .
+j=2      1   2   4   6   .   .
+j=3      1   2   4   .   .   .
+j=4      1   2   .   .   .   .
+j=5      1   .   .   .   .   .
+  max over blocks of sigma_(r+1)/sigma_r: 1.1e-58;  min of sigma_r/max|entry|: 2.0e-04
+s6_p6_eff_p6test_8.txt  s=6 p=6  max|alpha-gamma| on caterpillars of order <= p: 7.39e-61
+      k=  0   1   2   3   4   5
+j=0      1   1   1   1   1   1
+j=1      1   2   2   2   2   .
+j=2      1   2   4   4   .   .
+j=3      1   2   4   .   .   .
+j=4      1   2   .   .   .   .
+j=5      1   .   .   .   .   .
+  max over blocks of sigma_(r+1)/sigma_r: 1.0e-59;  min of sigma_r/max|entry|: 1.7e-03
+
+SUMMARY: 2 distinct profiles
+profile of 4 files: s6_p6_eff_p6test_1.txt s6_p6_eff_p6test_2.txt s6_p6_eff_p6test_6.txt s6_p6_eff_p6test_8.txt
+      k=  0   1   2   3   4   5
+j=0      1   1   1   1   1   1
+j=1      1   2   2   2   2   .
+j=2      1   2   4   4   .   .
+j=3      1   2   4   .   .   .
+j=4      1   2   .   .   .   .
+j=5      1   .   .   .   .   .
+profile of 4 files: s6_p6_eff_p6test_3.txt s6_p6_eff_p6test_4.txt s6_p6_eff_p6test_5.txt s6_p6_eff_p6test_7.txt
+      k=  0   1   2   3   4   5
+j=0      1   1   1   1   1   1
+j=1      1   2   3   3   3   .
+j=2      1   2   4   6   .   .
+j=3      1   2   4   .   .   .
+j=4      1   2   .   .   .   .
+j=5      1   .   .   .   .   .
