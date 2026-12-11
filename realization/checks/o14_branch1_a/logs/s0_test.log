@@ -1,0 +1,32 @@
+Running as unit: run-rbd86621582e941d6b203ba784319aa2e.scope; invocation ID: ae9554ed932d42dd8d9825480653ba52
+      8.6 loaded structure, |O| = 510
+     16.7 S0: 776 elements
+     16.8 phi(S0[1]) = 0: true (34 terms, leading monomial (3, 4, 4), seconds 0.1)
+     18.1 phi(S0[2]) = 0: true (145 terms, leading monomial (2, 7, 9), seconds 1.3)
+     46.9 phi(S0[100]) = 0: true (974 terms, leading monomial (0, 21, 21), seconds 28.7)
+     62.1 phi(S0[388]) = 0: true (703 terms, leading monomial (2, 21, 1), seconds 15.2)
+     62.3 phi(S0[776]) = 0: true (511 terms, leading monomial (0, 0, 14), seconds 0.1)
+     62.3 RESULT s0: 5 elements checked, 0 not mapped to 0
+	Command being timed: "taskset -c 48 ~/.juliaup/bin/julia --project=jlenv run.jl s0 1 2 100 388 776"
+	User time (seconds): 61.19
+	System time (seconds): 1.77
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:02.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2543296
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 616255
+	Voluntary context switches: 8
+	Involuntary context switches: 93
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

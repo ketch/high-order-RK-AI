@@ -1,0 +1,36 @@
+Running as unit: run-r7f8b7416e3c0458ea108c76840248bba.scope; invocation ID: 620aba126e2b400c994e6b0581c1cb73
+    11.6 read 96 elements
+    11.7 normal set size 510
+   218.0 border normal forms 126 seconds 206.4
+  2195.0 times e 1 seconds 1976.9 nonzero coords 510
+  5545.2 times e 2 seconds 3350.2 nonzero coords 510
+  6322.3 times m 1 seconds 777.0 nonzero coords 510
+  7061.8 times m 2 seconds 739.5 nonzero coords 510
+  7600.5 times m 3 seconds 538.8 nonzero coords 510
+  8137.0 times m 4 seconds 536.5 nonzero coords 510
+  8674.5 times m 5 seconds 537.4 nonzero coords 510
+  9212.6 times m 6 seconds 538.1 nonzero coords 0
+  9212.6 RESULT: e^2 m^6 in <Gr>: True modulus none (exact over Q)
+	Command being timed: "taskset -c 46 venv/bin/python b1_cert_flint.py b1_Ip_redGB.txt 2 6"
+	User time (seconds): 9211.58
+	System time (seconds): 0.94
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:33:32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 864844
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 342299
+	Voluntary context switches: 1
+	Involuntary context switches: 10721
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

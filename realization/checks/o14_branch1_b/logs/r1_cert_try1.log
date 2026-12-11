@@ -1,0 +1,33 @@
+Running as unit: run-r43b9034936c84a26b0dfd4a74067d815.scope; invocation ID: bc592489cef74d8fb20a3d609bdd54f6
+deg_X Xr, V: 2 4 3 5
+Sylvester rows checked
+   ? `submat` undefined or  `int` expected while building `submat(`
+   ? error occurred in or before r1_cert.sing line 23: `  C[i]=(-1)^(i+6)*det(submat(S,rr,1..5));`
+   ? `def` * `poly` failed
+   ? expected `poly` * `poly`
+   ? expected `vector` * `poly`
+   ? expected `ideal` * `poly`
+   ? expected `module` * `poly`
+   ? expected `matrix` * `poly`
+   ? error occurred in or before r1_cert.sing line 30: `poly u=C[1]*X^3+C[2]*X^2+C[3]*X+C[4];`
+   ? expected poly-expression. type 'help poly;'
+   ? `def` * `poly` failed
+   ? expected `poly` * `poly`
+   ? expected `vector` * `poly`
+   ? expected `ideal` * `poly`
+   ? expected `module` * `poly`
+   ? expected `matrix` * `poly`
+   ? error occurred in or before r1_cert.sing line 31: `poly v=C[5]*X+C[6];`
+   ? expected poly-expression. type 'help poly;'
+   ? `u` is not defined
+   ? error occurred in or before r1_cert.sing line 32: `poly R=u*Xr+v*V;`
+   ? expected poly-expression. type 'help poly;'
+   ? `R` is not defined
+   ? error occurred in or before r1_cert.sing line 33: `"R = u*Xr+v*V free of X:", deg(R,intvec(1,0,0,0))==0, " terms:", size(R);`
+   ? wrong type declaration. type 'help intvec;'
+   ? `R` is not defined
+   ? error occurred in or before r1_cert.sing line 35: `"det(S) == u*Xr+v*V:", dS==R;`
+Singular resultant == det(S) up to sign: 1
+author R1_Q.txt == det(S) up to sign: 1  terms: 14631
+time (s): 15
+R1CERT_DONE

@@ -1,0 +1,50 @@
+// p3_modp.sing: modulo the prime P (passed via the file prime.txt), standard basis of the
+// homogenized generators J = homog(W, D, E, R1) in (Y,c,b,h), dp (h last).  Writes the exponent
+// vectors of its leading monomials to lm_P.txt (one per line "a b c d").  Then, modulo the same
+// prime, the controls of the membership claim on the dehomogenized ideal I' = <W, D, E, R1>.
+string Ps = read("prime.txt"); execute("int P = " + Ps + ";"); Ps = string(P);
+ring r = P,(Y,c,b,h),dp;
+option(redSB);
+execute("poly W = " + read("W.txt") + ";");
+execute("poly D = " + read("D.txt") + ";");
+execute("poly E = " + read("E.txt") + ";");
+execute("poly R1 = " + read("R1_Q.txt") + ";");
+ideal F = W, D, E, R1;
+ideal J = homog(F, h);
+"homogeneous:", homog(J), "degrees", deg(J[1]), deg(J[2]), deg(J[3]), deg(J[4]);
+int t = rtimer;
+ideal Gp = std(J);
+"std seconds", rtimer - t, "size", size(Gp);
+"dim (Krull, homogeneous)", dim(Gp), "mult", mult(Gp);
+int i; string s; intvec ev;
+link l = ":w lm_" + Ps + ".txt";
+for (i = 1; i <= size(Gp); i++) { ev = leadexp(Gp[i]); write(l, string(ev[1]) + " " + string(ev[2]) + " " + string(ev[3]) + " " + string(ev[4])); }
+close(l);
+"leading exponents written";
+// Hilbert function values from Singular itself (for comparison with the count in p3_count.py)
+intvec hv = hilb(Gp, 1);
+"first Hilbert series numerator length", size(hv);
+// ---- controls on I' modulo P (dehomogenized ring)
+ring rd = P,(Y,c,b),dp;
+option(redSB);
+ideal Fd = imap(r, F);
+ideal Gd = std(Fd);
+"I' modulo P: vdim", vdim(Gd), "size", size(Gd);
+execute("poly lcD = " + read("lcD.txt") + ";");
+poly m = c*Y*(Y-c)*lcD;
+string es = read("e_sing.txt");
+execute("poly e = " + es + ";");
+poly f; int k;
+proc pw(poly base, poly g, int n, ideal GG) { poly f = g; int k; for (k = 1; k <= n; k++) { f = reduce(f*base, GG); } return(f); }
+poly m5 = pw(m, 1, 5, Gd); poly m6 = reduce(m5*m, Gd);
+"e^2 m^6 in I' mod P:", reduce(e*reduce(e*m6, Gd), Gd) == 0;
+"e m^6 in I' mod P (expected 0):", reduce(e*m6, Gd) == 0;
+"e^2 m^5 in I' mod P (expected 0):", reduce(e*reduce(e*m5, Gd), Gd) == 0;
+poly e1 = e + 1;
+"(e+1)^2 m^6 in I' mod P (expected 0):", reduce(e1*reduce(e1*m6, Gd), Gd) == 0;
+poly e2 = e + b^48;
+"(e+b^48)^2 m^6 in I' mod P (expected 0):", reduce(e2*reduce(e2*m6, Gd), Gd) == 0;
+"e^3 m^20 in I' mod P (expected 1):", reduce(e*reduce(e*reduce(e*pw(m, m6, 14, Gd), Gd), Gd), Gd) == 0;
+// saturation exponent check: smallest N with e^2 m^N in I' (expected 6)
+for (k = 0; k <= 7; k++) { "e^2 m^" + string(k) + " in I':", reduce(e*reduce(e*pw(m, 1, k, Gd), Gd), Gd) == 0; }
+quit;

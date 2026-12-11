@@ -1,0 +1,19 @@
+Running as unit: run-r2778cc47e4f94a98a30b565215ce0141.scope; invocation ID: 588ef7a5865441d9a49deb04ff6a5d18
+[X] t(t-1)F - ((-2+bt)JF + 7(6-b)J^2F) = 0
+F_5 = (b - 12)*(b - 11)*(b - 10)*(b - 9)/120
+[X] content of the cubic d(t) in Z[c,b]: c**3*(b - 9)
+[X] lc_t(D) factors: [((0, 1), 1), ((0, 1), 1), ((0, 1), 1), ((6, 6), 1)]
+[X] content of E(Y) in Z[c,b]: 1  degree of E in Y: 3
+[X] Res_Y(D,E): constant 4608 factors (deg_c, deg_b, mult): [(4, 4, 3), (21, 21, 1)]
+[X] quartic factor proportional to F(c)/c: True
+[X] A((t-X)u) = 0 and H((t-X)u) = c^5 u(Y) - Y^3(6Y^2-15Yc+10c^2) u(c) for u in V_5
+compare W terms 253 degrees (0, 0, 21, 21) equal to author up to sign: True
+compare Ds terms 154 degrees (0, 3, 6, 9) equal to author up to sign: True
+compare Es terms 34 degrees (0, 3, 5, 4) equal to author up to sign: True
+compare Xr terms 266 degrees (2, 2, 6, 9) equal to author up to sign: True
+compare V terms 184 degrees (4, 6, 8, 4) equal to author up to sign: True
+lc_Y(D) equal to author lcD.txt up to sign: True
+lc_Y(D) factors: [((0, 1), 1), ((0, 1), 1), ((0, 1), 1), ((6, 6), 1)]
+[X] Res_t(F/t, F(2t)/t) factors: [(b - 12, 1), (b - 4, 1), (b - 11, 2), (b - 10, 3), (b - 9, 4), (73*b**5 - 6064*b**4 + 77997*b**3 - 138074*b**2 - 2100400*b + 8047008, 1)]
+[X] Res_t(F/t, JF/t^2) factors: [(b - 12, 1), (b - 4, 1), (b - 11, 2), (b - 5, 2), (b - 10, 3), (b - 6, 3), (b - 9, 4)]
+DONE

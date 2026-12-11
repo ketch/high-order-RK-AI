@@ -1,0 +1,29 @@
+Running as unit: run-r2d41ca881243419aa53eba1413887c65.scope; invocation ID: 28faf78cd7454f6bb475cad7fe135445
+2.2 deg_X Xr = 2, deg_X V = 4
+18.1 resultant computed: 14631 terms
+19.0 R1_Q.txt: 14631 terms
+19.0 Res_X(Xr, V) = (19/19) * R1: true
+19.0 content of the resultant: 1
+	Command being timed: "taskset -c 14 ~/.juliaup/bin/julia --project=jlenv resultant_check.jl"
+	User time (seconds): 19.62
+	System time (seconds): 0.32
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 502024
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 105033
+	Voluntary context switches: 8
+	Involuntary context switches: 35
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

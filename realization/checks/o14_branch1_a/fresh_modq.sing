@@ -1,0 +1,22 @@
+// fresh_modq.sing: modulo the prime in prime.txt (not one of the 1200 reconstruction primes, all < 2^30),
+// reduced standard bases of J = homog(W, D, E, R1) in (Y,c,b,h) dp and of I' = <W, D, E, R1> in (Y,c,b) dp,
+// written for comparison with the author's G (b1_homog_Ip_GB_rec.txt) and Gr (b1_Ip_redGB.txt) reduced mod q.
+string Ps = read("prime.txt"); execute("int P = " + Ps + ";");
+ring r = P,(Y,c,b,h),dp;
+option(redSB); option(redTail);
+execute("poly W = " + read("W.txt") + ";");
+execute("poly D = " + read("D.txt") + ";");
+execute("poly E = " + read("E.txt") + ";");
+execute("poly R1 = " + read("R1_Q.txt") + ";");
+ideal F = W, D, E, R1;
+ideal Gp = std(homog(F, h));
+short = 0;
+write(":w Gq_homog.txt", Gp);
+"homogeneous basis written, size", size(Gp);
+ring rd = P,(Y,c,b),dp;
+option(redSB); option(redTail);
+short = 0;
+ideal Gd = std(imap(r, F));
+write(":w Gq_dehom.txt", Gd);
+"dehomogenized basis written, size", size(Gd), "vdim", vdim(Gd);
+quit;

@@ -1,0 +1,11 @@
+Running as unit: run-r12ff3dec3c524baca5092c882a7b8df3.scope; invocation ID: cc5a7f4032e54a7caa9c9143d7ad3068
+      8.8 loaded structure, |O| = 510
+     17.0 S0: 776 elements
+     32.5 phi(S0[389]) = 0: true (703 terms, leading monomial (3, 20, 1), seconds 15.4)
+
+[1849098] signal 15: Terminated
+in expression starting at ~/rk_chk_o14b1_a/run.jl:170
+__gmpn_mul_basecase_zen at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libgmp.so.10 (unknown line)
+unknown function (ip: 0x87c6b0777f33c077)
+unknown function (ip: (nil))
+Allocations: 7395800 (Pool: 7389038; Big: 6762); GC: 18

@@ -1,0 +1,41 @@
+// b1_interred.sing: from the dehomogenized Groebner basis S0 of I' (776 elements, dp), keep the
+// elements whose leading monomials are minimal, reduce each completely by the others (division
+// only, so every result lies in <S0> = I' whatever the normalization), make them monic, and write
+// the reduced Groebner basis of I' to b1_Ip_redGB.txt.
+ring r1=0,(Y,c,b),dp;
+option(redSB); option(redTail);
+int t=rtimer; int t0=rtimer;
+execute("ideal S0=" + read("b1_Ip_dehom.txt") + ";");
+"read seconds", rtimer-t, "size", size(S0);
+int i; int j; int n=size(S0); intvec ei; intvec ej; int dv;
+list keep;
+for (i=1;i<=n;i++)
+{
+  ei = leadexp(S0[i]); dv = 0;
+  for (j=1;j<=n;j++)
+  {
+    if (j!=i)
+    {
+      ej = leadexp(S0[j]);
+      if (ej[1]<=ei[1] && ej[2]<=ei[2] && ej[3]<=ei[3]) { dv = 1; }
+    }
+  }
+  if (dv==0) { keep = insert(keep, i, size(keep)); }
+}
+"minimal leading monomials:", size(keep);
+ideal Sm; for (i=1;i<=size(keep);i++) { Sm[i] = S0[keep[i]]; }
+kill S0;
+ideal Gr; ideal Smi; poly g;
+for (i=1;i<=size(Sm);i++)
+{
+  t=rtimer;
+  Smi = Sm; Smi[i] = 0; Smi = simplify(Smi, 2); attrib(Smi,"isSB",1);
+  g = reduce(Sm[i], Smi);
+  if (leadmonom(g) != leadmonom(Sm[i])) { "LEADING MONOMIAL CHANGED at", i; ERROR("lead changed"); }
+  Gr[i] = g / leadcoef(g);
+  "element", i, "terms before", size(Sm[i]), "after", size(Gr[i]), "seconds", rtimer-t;
+}
+ideal LG = lead(Gr); "vdim of leading ideal", vdim(std(LG));
+short=0; write(":w b1_Ip_redGB.txt", Gr);
+"reduced basis written, total seconds", rtimer-t0;
+quit;

@@ -1,0 +1,158 @@
+Running as unit: run-r6c42ae3cc4fd4e08af3ceea1493dda7f.scope; invocation ID: ee06b51d097b4916ab7e9646c76038e0
+e: degree 97
+[X] e = content * product: content 1 factors (degree, multiplicity): [(1, 1), (1, 1), (3, 1), (10, 1), (12, 1), (22, 1), (48, 1)]
+    linear factor x + (-6)
+    linear factor x + (-5)
+[X] no factor of e shares a root with F_5 = (b-9)(b-10)(b-11)(b-12)/120
+[X] middle determinant factors (deg_b, deg_k, mult): [(0, 1, 6), (1, 0, 1), (1, 0, 2), (10, 10, 1)] constant 1/78838240738420228720951296000000000
+    P1 equal to the author's up to sign: True
+    P1 degrees (b,k): (10, 10) leading coefficient in k: [37102665600]
+[X] factor b - 6 : P1(B,k) factors over Q (degree, mult): [(10, 1)]
+[X] orbit (factor degree 1, H degree 10) place p=5003 B=6 K=3070: six middle rows rank 4, partner g0 = [1882, 1439, 4498, 1381, 1]
+    opposite end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok True
+    opposite end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok True
+    opposite end I beta F2 excluded at multidegree (6, 3) generators 8 planted control ok True
+    opposite end I beta F4 excluded at multidegree (6, 3) generators 7 planted control ok True
+    opposite end II alpha F2 excluded at multidegree (6, 3) generators 6 planted control ok True
+    opposite end II alpha F4 excluded at multidegree (6, 3) generators 5 planted control ok True
+    opposite end II beta F2 excluded at multidegree (7, 4, 3) generators 9 planted control ok True
+    opposite end II beta F4 excluded at multidegree (6, 3, 4) generators 8 planted control ok True
+    opposite end: tests NOT excluded: []
+    endpoint end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok None
+    endpoint end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok None
+    endpoint end I beta F2 NOT excluded 8
+    endpoint end I beta F4 NOT excluded 7
+    endpoint end II alpha F2 excluded at multidegree (6, 3) generators 6 planted control ok None
+    endpoint end II alpha F4 excluded at multidegree (6, 3) generators 5 planted control ok None
+    endpoint end II beta F2 NOT excluded 9
+    endpoint end II beta F4 NOT excluded 8
+    endpoint end (for comparison only): tests NOT excluded: ['I-beta F2', 'I-beta F4', 'II-beta F2', 'II-beta F4']
+[X] factor b - 5 : P1(B,k) factors over Q (degree, mult): [(10, 1)]
+[X] orbit (factor degree 1, H degree 10) place p=5003 B=5 K=4622: six middle rows rank 4, partner g0 = [2154, 3767, 947, 1544, 1]
+    opposite end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok True
+    opposite end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok True
+    opposite end I beta F2 excluded at multidegree (6, 3) generators 8 planted control ok True
+    opposite end I beta F4 excluded at multidegree (6, 3) generators 7 planted control ok True
+    opposite end II alpha F2 excluded at multidegree (6, 3) generators 6 planted control ok True
+    opposite end II alpha F4 excluded at multidegree (6, 3) generators 5 planted control ok True
+    opposite end II beta F2 excluded at multidegree (7, 4, 3) generators 9 planted control ok True
+    opposite end II beta F4 excluded at multidegree (6, 3, 4) generators 8 planted control ok True
+    opposite end: tests NOT excluded: []
+    endpoint end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok None
+    endpoint end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok None
+    endpoint end I beta F2 excluded at multidegree (6, 3) generators 8 planted control ok None
+    endpoint end I beta F4 excluded at multidegree (6, 3) generators 7 planted control ok None
+    endpoint end II alpha F2 excluded at multidegree (6, 3) generators 6 planted control ok None
+    endpoint end II alpha F4 excluded at multidegree (6, 3) generators 5 planted control ok None
+    endpoint end II beta F2 excluded at multidegree (6, 5, 4) generators 9 planted control ok None
+    endpoint end II beta F4 excluded at multidegree (6, 4, 3) generators 8 planted control ok None
+    endpoint end (for comparison only): tests NOT excluded: []
+[X] factor of degree 3 : P1(B,k) irreducible of degree 10 mod 107 at simple root B = 35 => one Galois orbit of degree 30
+[X] orbit (factor degree 3) place p=5003 B=1766 K=3905: six middle rows rank 4, partner g0 = [1640, 3619, 1337, 4585, 1]
+    opposite end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok True
+    opposite end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok True
+    opposite end I beta F2 excluded at multidegree (6, 3) generators 8 planted control ok True
+    opposite end I beta F4 excluded at multidegree (6, 3) generators 7 planted control ok True
+    opposite end II alpha F2 excluded at multidegree (6, 3) generators 6 planted control ok True
+    opposite end II alpha F4 excluded at multidegree (6, 3) generators 5 planted control ok True
+    opposite end II beta F2 excluded at multidegree (7, 4, 3) generators 9 planted control ok True
+    opposite end II beta F4 excluded at multidegree (6, 3, 4) generators 8 planted control ok True
+    opposite end: tests NOT excluded: []
+    endpoint end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok None
+    endpoint end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok None
+    endpoint end I beta F2 excluded at multidegree (6, 3) generators 8 planted control ok None
+    endpoint end I beta F4 excluded at multidegree (6, 3) generators 7 planted control ok None
+    endpoint end II alpha F2 NOT excluded 6
+    endpoint end II alpha F4 NOT excluded 5
+    endpoint end II beta F2 NOT excluded 9
+    endpoint end II beta F4 NOT excluded 8
+    endpoint end (for comparison only): tests NOT excluded: ['II-alpha F2', 'II-alpha F4', 'II-beta F2', 'II-beta F4']
+[X] factor of degree 10 : P1(B,k) irreducible of degree 10 mod 313 at simple root B = 252 => one Galois orbit of degree 100
+[X] orbit (factor degree 10) place p=5011 B=3868 K=1755: six middle rows rank 4, partner g0 = [4535, 3209, 4274, 2806, 1]
+    opposite end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok True
+    opposite end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok True
+    opposite end I beta F2 excluded at multidegree (6, 3) generators 8 planted control ok True
+    opposite end I beta F4 excluded at multidegree (6, 3) generators 7 planted control ok True
+    opposite end II alpha F2 excluded at multidegree (6, 3) generators 6 planted control ok True
+    opposite end II alpha F4 excluded at multidegree (6, 3) generators 5 planted control ok True
+    opposite end II beta F2 excluded at multidegree (7, 4, 3) generators 9 planted control ok True
+    opposite end II beta F4 excluded at multidegree (6, 3, 4) generators 8 planted control ok True
+    opposite end: tests NOT excluded: []
+    endpoint end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok None
+    endpoint end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok None
+    endpoint end I beta F2 excluded at multidegree (6, 3) generators 8 planted control ok None
+    endpoint end I beta F4 excluded at multidegree (6, 3) generators 7 planted control ok None
+    endpoint end II alpha F2 excluded at multidegree (6, 3) generators 6 planted control ok None
+    endpoint end II alpha F4 excluded at multidegree (6, 3) generators 5 planted control ok None
+    endpoint end II beta F2 NOT excluded 9
+    endpoint end II beta F4 NOT excluded 8
+    endpoint end (for comparison only): tests NOT excluded: ['II-beta F2', 'II-beta F4']
+[X] factor of degree 12 : P1(B,k) irreducible of degree 10 mod 211 at simple root B = 163 => one Galois orbit of degree 120
+[X] orbit (factor degree 12) place p=5003 B=3993 K=4957: six middle rows rank 4, partner g0 = [4290, 1863, 890, 1824, 1]
+    opposite end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok True
+    opposite end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok True
+    opposite end I beta F2 excluded at multidegree (6, 3) generators 8 planted control ok True
+    opposite end I beta F4 excluded at multidegree (6, 3) generators 7 planted control ok True
+    opposite end II alpha F2 excluded at multidegree (6, 3) generators 6 planted control ok True
+    opposite end II alpha F4 excluded at multidegree (6, 3) generators 5 planted control ok True
+    opposite end II beta F2 excluded at multidegree (7, 4, 3) generators 9 planted control ok True
+    opposite end II beta F4 excluded at multidegree (6, 3, 4) generators 8 planted control ok True
+    opposite end: tests NOT excluded: []
+    endpoint end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok None
+    endpoint end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok None
+    endpoint end I beta F2 excluded at multidegree (6, 3) generators 8 planted control ok None
+    endpoint end I beta F4 excluded at multidegree (6, 3) generators 7 planted control ok None
+    endpoint end II alpha F2 excluded at multidegree (6, 3) generators 6 planted control ok None
+    endpoint end II alpha F4 excluded at multidegree (6, 3) generators 5 planted control ok None
+    endpoint end II beta F2 excluded at multidegree (6, 5, 4) generators 9 planted control ok None
+    endpoint end II beta F4 excluded at multidegree (6, 4, 3) generators 8 planted control ok None
+    endpoint end (for comparison only): tests NOT excluded: []
+[X] factor of degree 22 : P1(B,k) irreducible of degree 10 mod 191 at simple root B = 183 => one Galois orbit of degree 220
+[X] orbit (factor degree 22) place p=5003 B=1792 K=3511: six middle rows rank 4, partner g0 = [3755, 721, 2824, 3013, 1]
+    opposite end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok True
+    opposite end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok True
+    opposite end I beta F2 excluded at multidegree (6, 3) generators 8 planted control ok True
+    opposite end I beta F4 excluded at multidegree (6, 3) generators 7 planted control ok True
+    opposite end II alpha F2 excluded at multidegree (6, 3) generators 6 planted control ok True
+    opposite end II alpha F4 excluded at multidegree (6, 3) generators 5 planted control ok True
+    opposite end II beta F2 excluded at multidegree (7, 4, 3) generators 9 planted control ok True
+    opposite end II beta F4 excluded at multidegree (6, 3, 4) generators 8 planted control ok True
+    opposite end: tests NOT excluded: []
+    endpoint end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok None
+    endpoint end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok None
+    endpoint end I beta F2 excluded at multidegree (6, 3) generators 8 planted control ok None
+    endpoint end I beta F4 excluded at multidegree (6, 3) generators 7 planted control ok None
+    endpoint end II alpha F2 excluded at multidegree (6, 3) generators 6 planted control ok None
+    endpoint end II alpha F4 excluded at multidegree (6, 3) generators 5 planted control ok None
+    endpoint end II beta F2 excluded at multidegree (6, 5, 4) generators 9 planted control ok None
+    endpoint end II beta F4 excluded at multidegree (6, 4, 3) generators 8 planted control ok None
+    endpoint end (for comparison only): tests NOT excluded: []
+[X] factor of degree 48 : P1(B,k) irreducible of degree 10 mod 139 at simple root B = 104 => one Galois orbit of degree 480
+[X] orbit (factor degree 48) place p=5011 B=5000 K=2766: six middle rows rank 4, partner g0 = [1372, 4115, 4793, 445, 1]
+    opposite end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok True
+    opposite end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok True
+    opposite end I beta F2 excluded at multidegree (6, 3) generators 8 planted control ok True
+    opposite end I beta F4 excluded at multidegree (6, 3) generators 7 planted control ok True
+    opposite end II alpha F2 excluded at multidegree (6, 3) generators 6 planted control ok True
+    opposite end II alpha F4 excluded at multidegree (6, 3) generators 5 planted control ok True
+    opposite end II beta F2 excluded at multidegree (7, 4, 3) generators 9 planted control ok True
+    opposite end II beta F4 excluded at multidegree (6, 3, 4) generators 8 planted control ok True
+    opposite end: tests NOT excluded: []
+    endpoint end I alpha F2 excluded at multidegree (6,) generators 5 planted control ok None
+    endpoint end I alpha F4 excluded at multidegree (6,) generators 4 planted control ok None
+    endpoint end I beta F2 excluded at multidegree (6, 3) generators 8 planted control ok None
+    endpoint end I beta F4 excluded at multidegree (6, 3) generators 7 planted control ok None
+    endpoint end II alpha F2 excluded at multidegree (6, 3) generators 6 planted control ok None
+    endpoint end II alpha F4 excluded at multidegree (6, 3) generators 5 planted control ok None
+    endpoint end II beta F2 excluded at multidegree (6, 5, 4) generators 9 planted control ok None
+    endpoint end II beta F4 excluded at multidegree (6, 4, 3) generators 8 planted control ok None
+    endpoint end (for comparison only): tests NOT excluded: []
+SUMMARY (factor degree, orbit, place, opposite-end tests not excluded, endpoint-end tests not excluded):
+    (1, 'P1(6,k) over Q: [(10, 1)]', (5003, 6, 3070), [], ['I-beta F2', 'I-beta F4', 'II-beta F2', 'II-beta F4'])
+    (1, 'P1(5,k) over Q: [(10, 1)]', (5003, 5, 4622), [], [])
+    (3, 'one orbit of degree 30 (irreducible mod 107)', (5003, 1766, 3905), [], ['II-alpha F2', 'II-alpha F4', 'II-beta F2', 'II-beta F4'])
+    (10, 'one orbit of degree 100 (irreducible mod 313)', (5011, 3868, 1755), [], ['II-beta F2', 'II-beta F4'])
+    (12, 'one orbit of degree 120 (irreducible mod 211)', (5003, 3993, 4957), [], [])
+    (22, 'one orbit of degree 220 (irreducible mod 191)', (5003, 1792, 3511), [], [])
+    (48, 'one orbit of degree 480 (irreducible mod 139)', (5011, 5000, 2766), [], [])
+[X] every orbit: the opposite end fails all eight opening tests

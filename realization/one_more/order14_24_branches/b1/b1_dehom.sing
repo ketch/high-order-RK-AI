@@ -1,0 +1,13 @@
+// b1_dehom.sing: from the verified homogeneous Groebner basis of homog(I') (degrevlex, h last),
+// divide each element by the largest power of h (Bayer: a Groebner basis of homog(I'):h^infinity)
+// and set h = 1, which gives a Groebner basis of I' in Q[Y,c,b] (degrevlex).
+ring r=0,(Y,c,b,h),dp;
+option(redSB);
+execute("ideal G=" + read("b1_homog_Ip_GB_mine.txt") + ";");
+int i; poly g; ideal Gs;
+for(i=1;i<=size(G);i++){ g=G[i]; while(subst(g,h,0)==0 && g!=0){ g=g/h; } Gs[i]=g; }
+ideal G1=subst(Gs,h,1);
+short=0;
+write(":w b1_Ip_dehom.txt", G1);
+"dehomogenized basis written, size", size(G1);
+quit;

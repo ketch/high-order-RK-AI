@@ -1,0 +1,53 @@
+Running as unit: run-rfd78c108dd4647d1ac84fd1a93dd65bd.scope; invocation ID: 59e6dc2106094d4392a7161122e39ca5
+      8.2 loaded structure, |O| = 510
+      8.2 e: degree 97, e(5) = 0, e(6) = 0, e(7) == 0: false
+      8.2 lc_Y(D) from b1_polys.txt equals author's lcD.txt: true (49 terms)
+     10.1 after e^0 m^1: seconds 1.8, nonzero coords 510, max numerator bits 8680, denominator bits 8639
+     16.7 after e^0 m^2: seconds 6.6, nonzero coords 510, max numerator bits 9300, denominator bits 9220
+     23.4 after e^0 m^3: seconds 6.6, nonzero coords 510, max numerator bits 9444, denominator bits 9330
+     30.7 after e^0 m^4: seconds 7.3, nonzero coords 510, max numerator bits 9634, denominator bits 9492
+     37.8 after e^0 m^5: seconds 7.1, nonzero coords 510, max numerator bits 9941, denominator bits 9771
+     40.7    Horner step 8: max bits 10191, den bits 9772
+     44.3    Horner step 18: max bits 10737, den bits 10263
+     48.6    Horner step 28: max bits 11771, den bits 11252
+     52.7    Horner step 38: max bits 12806, den bits 12249
+     57.2    Horner step 48: max bits 13832, den bits 13236
+     62.1    Horner step 58: max bits 14869, den bits 14212
+     67.2    Horner step 68: max bits 15923, den bits 15205
+     72.5    Horner step 78: max bits 16956, den bits 16178
+     78.3    Horner step 88: max bits 17988, den bits 17148
+     83.7 after e^1 m^5: seconds 45.9, nonzero coords 510, max numerator bits 18510, denominator bits 17616
+     88.6    Horner step 8: max bits 18714, den bits 17573
+     94.6    Horner step 18: max bits 18831, den bits 17634
+    100.8    Horner step 28: max bits 18938, den bits 17696
+    106.9    Horner step 38: max bits 19058, den bits 17758
+    113.1    Horner step 48: max bits 19180, den bits 17820
+    119.3    Horner step 58: max bits 19298, den bits 17877
+    125.5    Horner step 68: max bits 19426, den bits 17944
+    131.6    Horner step 78: max bits 19548, den bits 18006
+    137.9    Horner step 88: max bits 19671, den bits 18068
+    143.6 after e^2 m^5: seconds 59.9, nonzero coords 510, max numerator bits 11979, denominator bits 10320
+    143.6 RESULT phi(e^2 m^5) = 0: false
+	Command being timed: "taskset -c 48 ~/.juliaup/bin/julia --project=jlenv run.jl cert me 2 5"
+	User time (seconds): 143.02
+	System time (seconds): 1.05
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:24.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1376516
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 322940
+	Voluntary context switches: 8
+	Involuntary context switches: 222
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 13136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

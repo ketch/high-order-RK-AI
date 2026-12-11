@@ -1,0 +1,46 @@
+## bb_try2.log
+# Ia/Ia sat=none vars 20 eqs 38 (dropped []) maxdeg 4 | Ia/Ia | mod 1073741827 | EMPTY | 405 s | 2774 MB
+## bb_iaia9.log
+## bb_iaia_om.log
+# Ia/Ia sat=none vars 17 eqs 32 (dropped []) maxdeg 4 | Ia/Ia/omit=localG | mod 1073741827 | NONEMPTY basis with 497 elements | 127 s | 667 MB
+# Ia/Ia sat=none vars 14 eqs 26 (dropped []) maxdeg 4 | Ia/Ia/omit=localF,localG | mod 1073741827 | NONEMPTY basis with 1064 elements | 24 s | 183 MB
+## bb_order.log
+# Ia/Ia sat=none vars 20 eqs 38 (dropped []) maxdeg 4 | Ia/Ia/order=fl | mod 1073741827 | EMPTY | 278 s | 2432 MB
+# Ia/Ia sat=none vars 20 eqs 38 (dropped []) maxdeg 4 | Ia/Ia/order=rev | mod 1073741827 | EMPTY | 272 s | 2416 MB
+## bb_iaia_p2.log
+# Ia/Ia sat=none vars 20 eqs 38 (dropped []) maxdeg 4 | Ia/Ia/order=fl | mod 1073741789 | EMPTY | 337 s | 2432 MB
+# Ia/Ia sat=none vars 19 eqs 35 (dropped []) maxdeg 4 | Ia/Ia/order=fl/omit=stateG | mod 1073741789 | STOPPED (time) | 1501 s | 2336 MB
+# Ia/Ia sat=none vars 20 eqs 18 (dropped []) maxdeg 3 | Ia/Ia/order=fl/omit=mutual | mod 1073741789 | NONEMPTY basis with 1248 elements | 429 s | 2374 MB
+## bb_iaia_drop.log
+# Ia/Ia sat=none vars 20 eqs 37 (dropped ['localG0']) maxdeg 4 | Ia/Ia/order=fl/drop=32 | mod 1073741827 | NONEMPTY basis with 500 elements | 217 s | 1043 MB
+# Ia/Ia sat=none vars 20 eqs 37 (dropped ['localF0']) maxdeg 4 | Ia/Ia/order=fl/drop=26 | mod 1073741827 | NONEMPTY basis with 326 elements | 158 s | 1127 MB
+# Ia/Ia sat=none vars 20 eqs 37 (dropped ['mutual0']) maxdeg 4 | Ia/Ia/order=fl/drop=6 | mod 1073741827 | EMPTY | 325 s | 2432 MB
+# Ia/Ia sat=none vars 20 eqs 37 (dropped ['stateF0']) maxdeg 4 | Ia/Ia/order=fl/drop=0 | mod 1073741827 | STOPPED (time) | 1501 s | 5184 MB
+## bb_iaia_eb.log
+# Ia/Ia sat=none vars 18 eqs 36 (dropped []) maxdeg 4 | Ia/Ia/order=fl/elimbeta | mod 1073741827 | EMPTY | 867 s | 2627 MB
+## bb_iaia_ex.log
+# Ia/Ia sat=none vars 20 eqs 42 (dropped []) maxdeg 5 | Ia/Ia/order=fl/extra | mod 1073741827 | EMPTY | 351 s | 2433 MB
+## bb_iaia_np.log
+# Ia/Ia sat=nodeprod vars 21 eqs 39 (dropped []) maxdeg 4 | Ia/Ia/order=fl | mod 1073741827 | EMPTY | 300 s | 2489 MB
+## bb_iaia_sp.log
+# Ia/Ia sat=specprod vars 21 eqs 39 (dropped []) maxdeg 5 | Ia/Ia/order=fl | mod 1073741827 | EMPTY | 297 s | 2450 MB
+## bb_ibi.log
+# Ibi/Ibi sat=none vars 18 eqs 36 (dropped []) maxdeg 4 | Ibi/Ibi | mod 1073741827 | STOPPED (time) | 1501 s | 8011 MB
+## bb_iiai.log
+# IIai/IIai sat=none vars 18 eqs 36 (dropped []) maxdeg 4 | IIai/IIai | mod 1073741827 | STOPPED (time) | 1501 s | 8019 MB
+## bb_ianone.log
+# Ia/none sat=none vars 19 eqs 35 (dropped []) maxdeg 4 | Ia/none | mod 1073741827 | STOPPED (time) | 3001 s | 3205 MB
+## bb_iibnone.log
+# IIb/none sat=none vars 21 eqs 37 (dropped []) maxdeg 4 | IIb/none | mod 1073741827 | STOPPED (memory > 9500 MB) | 1276 s | 9503 MB
+## bb_iianone.log
+# IIa/none sat=none vars 20 eqs 36 (dropped []) maxdeg 4 | IIa/none | mod 1073741827 | STOPPED (memory > 9500 MB) | 572 s | 9509 MB
+## bbfl_Ib_Ib_order_fl.log
+# Ib/Ib sat=none vars 22 eqs 40 (dropped []) maxdeg 4 | Ib/Ib/order=fl | mod 1073741827 | STOPPED (memory > 12500 MB) | 756 s | 12845 MB
+## bbfl_Ib_IIa.log
+# Ib/IIa sat=none vars 22 eqs 40 (dropped []) maxdeg 4 | Ib/IIa/order=fl | mod 1073741827 | STOPPED (memory > 10000 MB) | 670 s | 10001 MB
+## bbfl_IIa_IIa_order_fl.log
+# IIa/IIa sat=none vars 22 eqs 40 (dropped []) maxdeg 4 | IIa/IIa/order=fl | mod 1073741827 | STOPPED (memory > 12500 MB) | 842 s | 12691 MB
+## bbfl_IIb_IIb_order_fl.log
+# IIb/IIb sat=none vars 24 eqs 42 (dropped []) maxdeg 4 | IIb/IIb/order=fl | mod 1073741827 | STOPPED (memory > 12500 MB) | 2093 s | 12507 MB
+## bb16_Ib_Ib.log
+# Ib/Ib sat=none vars 22 eqs 40 (dropped []) maxdeg 4 | Ib/Ib/order=fl | mod 65521 | STOPPED (memory > 9000 MB) | 486 s | 9004 MB

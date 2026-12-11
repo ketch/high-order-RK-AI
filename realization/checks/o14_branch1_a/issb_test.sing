@@ -1,0 +1,13 @@
+// issb_test.sing: does std() recompute when its input carries the attribute isSB?  (b1_gb_verify3.sing
+// sets attrib(G,"isSB",1) before std(G); the check is meaningful only if std recomputes.)
+ring r = 0,(x,y,z),dp;
+option(redSB);
+ideal i = x2-y, xy-z, y2-xz+1;   // not a standard basis
+ideal i0 = std(i);
+attrib(i, "isSB", 1);
+ideal i1 = std(i);
+"std of the unmarked ideal:", size(i0), "elements; leading monomials", lead(i0);
+"std of the ideal marked isSB:", size(i1), "elements; leading monomials", lead(i1);
+"same leading ideal as the unmarked computation:", size(reduce(lead(i0), std(lead(i1)))) == 0 && size(reduce(lead(i1), std(lead(i0)))) == 0;
+"input's leading monomials:", lead(i);
+quit;

@@ -1,0 +1,49 @@
+Running as unit: run-r8257bf9d6f80424b928dc1560eddb1c5.scope; invocation ID: 0f427cd8c0a046849d127eb332ab922d
+homogeneous: 1 degrees 42 18 11 96
+std seconds 10 size 776
+dim (Krull, homogeneous) 2 mult 102
+leading exponents written
+   ? `intvec`(hv) = `bigintvec` is not supported
+   ? expected `intvec` = `intvec`
+   ? error occurred in or before p3_modp.sing line 25: `intvec hv = hilb(Gp, 1);`
+   ? expected intvec-expression. type 'help intvec;'
+   ? `hv` is not defined
+   ? error occurred in or before p3_modp.sing line 26: `"first Hilbert series numerator length", size(hv);`
+I' modulo P: vdim 510 size 96
+e^2 m^6 in I' mod P: 1
+e m^6 in I' mod P (expected 0): 0
+e^2 m^5 in I' mod P (expected 0): 0
+(e+1)^2 m^6 in I' mod P (expected 0): 0
+(e+b^48)^2 m^6 in I' mod P (expected 0): 0
+e^3 m^20 in I' mod P (expected 1): 1
+e^2 m^0 in I': 0
+e^2 m^1 in I': 0
+e^2 m^2 in I': 0
+e^2 m^3 in I': 0
+e^2 m^4 in I': 0
+e^2 m^5 in I': 0
+e^2 m^6 in I': 1
+e^2 m^7 in I': 1
+	Command being timed: "taskset -c 14 ~/rk_proofcheck/sing/bin/Singular -q p3_modp.sing"
+	User time (seconds): 246.94
+	System time (seconds): 0.03
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:06.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 48152
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10801
+	Voluntary context switches: 1
+	Involuntary context switches: 123
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 64
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
