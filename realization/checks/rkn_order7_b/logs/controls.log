@@ -1,0 +1,10 @@
+p=7: d-conditions 33 b-conditions 20
+identities p0-p1, p1-p2, p1 = (1-t)^2(2+t)/6: ok
+q14: p=6 conditions + rho0: 37 equations, nonzero: 0
+q14 with d5 += 1/1000: nonzero 23
+q14 at p=7: nonzero 21 of 53
+Hairer (7,7): p=7 conditions 53 max residual 6.0000e-21
+Hairer with d7 += 1/1000: max residual 0.0010000
+Hairer at p=8: max residual 8.6859e-6
+q14 b - d(1-c): [0, 0, 0, 0, 0]
+ALL CONTROLS PASSED

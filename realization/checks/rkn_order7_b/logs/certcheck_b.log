@@ -1,0 +1,18 @@
+E12.sing: 38 generators in the certificate system, 38 of mine; every f_i is a multiple of one of mine: True; every one of mine is a multiple of some f_i: True
+E12_cert_jl.cert: 38 cofactors, 1441 terms, max total degree 7
+sum m_i f_i == 1 over Q: True 
+negative control (one cofactor coefficient changed by 1/7): sum == 1: False
+CERTIFICATE VALID
+python3 certcheck_b.py $C/$1 $C/$2 bhat0,dropb,rho0,c6=1,$3  0.50s user 0.03s system 97% cpu 0.548 total
+E12.sing: 38 generators in the certificate system, 38 of mine; every f_i is a multiple of one of mine: True; every one of mine is a multiple of some f_i: True
+E12_cert2_jl.cert: 38 cofactors, 1246 terms, max total degree 7
+sum m_i f_i == 1 over Q: True 
+negative control (one cofactor coefficient changed by 1/7): sum == 1: False
+CERTIFICATE VALID
+python3 certcheck_b.py $C/$1 $C/$2 bhat0,dropb,rho0,c6=1,$3  0.49s user 0.03s system 97% cpu 0.529 total
+E23.sing: 38 generators in the certificate system, 38 of mine; every f_i is a multiple of one of mine: True; every one of mine is a multiple of some f_i: True
+E23_cert_jl.cert: 38 cofactors, 2952 terms, max total degree 7
+sum m_i f_i == 1 over Q: True 
+negative control (one cofactor coefficient changed by 1/7): sum == 1: False
+CERTIFICATE VALID
+python3 certcheck_b.py $C/$1 $C/$2 bhat0,dropb,rho0,c6=1,$3  0.57s user 0.03s system 97% cpu 0.621 total

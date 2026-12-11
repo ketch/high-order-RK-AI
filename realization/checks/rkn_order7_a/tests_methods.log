@@ -1,0 +1,15 @@
+(5,4) s4_p5: c = ['0.87250877293722042761', '0.64494897427831754549', '0.15505102572168212663', '0.99999999999999959015']  1 - c_4 = 4.1e-16  b_4 = 4.55e-17
+   v = ['-0.38064', '-3.4935e-32', '-2.0191e-33', '-8.3987e-32']   u - (c1/3) v = ['0.0', '0.137', '-0.0782', '-0.366']
+   K^(2)_1 = 30*t**2 - 24*t + 3  roots [0.155051025721682, 0.644948974278318]
+   e_4 - d_4 K(C)1 = ['-0.54422', '4.3165e-16', '-1.0377e-16', '-1.6394e-15'] ; in span{v}? ratio entries 2..4 / v: ['4.32e-16', '-1.04e-16', '-1.64e-15'] -> relation d_4 K(c_k) + alpha v_k = delta_k4 holds with alpha = 1.429753
+   aggregated weights: d = ['8.878049505e-47', '0.5124858262', '0.3764030627', '0.1111111111'] (analog of 'weight 0 at c_1': d_1 = 0)
+   column 1: rho0 = 7.13e-31, rho1 = 0.0815, rho2 = 0.0756
+   column 2: rho0 = 7.35e-31, rho1 = -0.119, rho2 = -0.135
+   column 3: rho0 = -1.55e-30, rho1 = 0.0378, rho2 = 0.0597
+   column 4: rho0 = -9.33e-33, rho1 = -9.33e-33, rho2 = -9.33e-33
+   (negative control) 3c_1 = 2.61753 vs first stage outside S1, c_2 = 0.644949 : the step c_k0 = 3c_1 needs F_3 = F_2 (here d_3 = 2), and indeed fails
+methods/s5_p6_exact_q14.txt: e_n in E_3? True;  e_n - d_n K_1(C)1 in F_3? False;  dim E_3 = 5, dh_3 = 1
+methods_known/hairer1977_o7_s7_table6.txt: e_n in E_3? False;  e_n - d_n K_1(C)1 in F_3? False;  dim E_3 = 5, dh_3 = 1
+Hairer o7s7 column 5 (c = 0.64261576): rho0 = 5.65e-22, rho1 = -0.000188, rho2 = -0.000484, d_j = 0.27743
+Hairer o7s7 column 6 (c = 0.88252766): rho0 = 7.64e-23, rho1 = 5.11e-5, rho2 = 9.93e-5, d_j = 0.18924
+   rho_2 in span{rho_1}? False (holds in END-only (7,6) by dh_3 = dh_4; here dh_4 = 3)

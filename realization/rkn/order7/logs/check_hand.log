@@ -1,0 +1,22 @@
+p_m = (J*)^2 t^m: [True, True, True]
+p0 - p1 = (1-t)^3/6: True
+p1 - p2 = (1-t)^3 (1+t)/12: True
+K1/4 = 35*t**3 - 45*t**2 + 15*t - 1 ; K0/4 = -35*t**3 + 60*t**2 - 30*t + 4
+K1 real root isolating intervals: [((0, 1/3), 1), ((1/3, 1/2), 1), ((1/2, 1), 1)] ; all roots in (0,1): True
+K0 real root isolating intervals: [((0, 1/2), 1), ((1/2, 2/3), 1), ((2/3, 1), 1)] ; all roots in (0,1): True
+res(K1(t), K1(3t)) = 70336000 (no r, 3r both in R1)
+res(K1(t), K1((1+t)/2)) = 8792000 (no r in R1 with (1+r)/2 in R1)
+res(K0(t), K0(2t)) = 8792000 (no r, 2r both in R0)
+res(K0(t), K0(3t-2)) = -70336000 (no r in R0 with 3r-2 in R0)
+K1(0), K1(3) = -1 584
+  Radau IIA node 0.0885879595127 weight 0.220462211177
+  Radau IIA node 0.409466864441 weight 0.388193468843
+  Radau IIA node 0.787659461761 weight 0.328844319980
+  Radau IIA node 1.00000000000 weight 0.0625000000000
+  Radau IIA: weights positive: True
+  Radau IA node 0 weight 0.0625000000000
+  Radau IA node 0.212340538239 weight 0.328844319980
+  Radau IA node 0.590533135559 weight 0.388193468843
+  Radau IA node 0.911412040487 weight 0.220462211177
+  Radau IA: weights positive: True
+Radau IIA weight at 1 = 1/16 and Radau IA weight at 0 = 1/16 (s^-2 for s = 4)

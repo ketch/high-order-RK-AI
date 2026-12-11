@@ -7,6 +7,9 @@ with corrections. The corrections are applied below and marked **[corrected]**.
 Work in progress; sections are filled in as the work proceeds.
 **[2026-12-11, supervisor]** Numerical 9-stage methods of order 9 and 10-stage methods of order 10 were found
 later the same day: S_RKN(9) <= 9 and S_RKN(10) <= 10 [N], see `order10/NOTES.md` (checked twice; FINDINGS 199).
+**[2026-12-11, supervisor]** (7, 6): the branches END only and START only of Section 3.9 are empty over C by hand proofs;
+the branch "neither" is empty modulo four primes only. See `order7/NOTES.md` (checked twice; FINDINGS 202). The "iff" for G_i6 in
+Section 3.9 should read "if F_i6, T_i6 and all E_kl are empty" (it misses END-only points with c_i = c_6 = 1).
 
 **Labels.** [P] proved by hand here; [X] exact computation over Q; [M] computation modulo a prime; [N] numerical;
 [Q] quoted from a source I opened (location given) or whose bibliographic record I checked; [H] interpretation or
