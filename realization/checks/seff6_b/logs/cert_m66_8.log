@@ -1,0 +1,25 @@
+case m66_8 s p cat 6 6 False start ../methods/s6_p6_eff_p6test_8.txt
+system: 29 unknowns, 26 equations
+author fixed: {'a53': '8261/2500', 'a61': '26309/2500', 'a63': '-63227/2000'}
+  [d] start: order-by-order LS for g: max residual per order ['4.2e-131', '3.6e-131', '2.1e-131', '1.2e-131']; H-defect of g (midpoints) 2.7e-131
+  (1) form d, author fixed: n = 26, Newton |F| 3.4e-331; Krawczyk r = 1e-50: PASS = True; max|K - x0| <= 2.5e-92; ||I - Y F'(X)||_inf <= 2.5e-42; max|F(x0)| <= 3.4e-331 (0.1 s)
+  (1) form d: my enclosure inside the author's box in all 26 compared coordinates: True; max |mine - author mid| <= 2.5e-92
+  distance of the zero from the stored numerical method (incl. fixed coords): 1.8e-5
+  [beta] start: order-by-order LS for g: max residual per order ['4.2e-131', '3.6e-131', '2.1e-131', '1.2e-131']; H-defect of g (midpoints) 2.7e-131
+  (1b) form beta, author fixed: n = 26, Newton |F| 4.6e-331; Krawczyk r = 1e-50: PASS = True; max|K - x0| <= 3.9e-92; ||I - Y F'(X)||_inf <= 3.9e-42; max|F(x0)| <= 4.6e-331 (0.1 s)
+    d = beta^(-1) in balls: H-defect of d <= 6.5e-96
+  (1b) form beta: my enclosure inside the author's box in all 26 compared coordinates: True; max |mine - author mid| <= 3.9e-92
+(2) form beta, own fixed coordinates {'a62': '12159/500', 'b1': '301/1000', 'b5': '217/1000'} (best of 600 random sets with a weight b_i, none of the author's; smallest singular value 3.33e-06, condition 1.28e+07)
+  (2) form beta, own fixed: n = 26, Newton |F| 3.3e-326; Krawczyk r = 1e-50: PASS = True; max|K - x0| <= 2.9e-92; ||I - Y F'(X)||_inf <= 2.9e-42; max|F(x0)| <= 3.3e-326 (0.1 s)
+  distance (a, b) of this zero from the stored numerical method: 0.029
+(2) form d, own fixed coordinates {'a62': '12159/500', 'b1': '301/1000', 'b5': '217/1000'} (best of 600 random sets with a weight b_i, none of the author's; smallest singular value 3.34e-06, condition 1.27e+07)
+  (2) form d, own fixed: n = 26, Newton |F| 1.2e-323; Krawczyk r = 1e-50: PASS = True; max|K - x0| <= 2.1e-92; ||I - Y F'(X)||_inf <= 2.1e-42; max|F(x0)| <= 1.2e-323 (0.1 s)
+  distance (a, b) of this zero from the stored numerical method: 0.029
+(3) negative controls (expected: FAIL)
+  fixed value a53 + 1e-40: PASS = False
+  equation E(t) with 1/gamma(t) + 1e-40 for one order-6 tree: PASS = False
+  box center shifted by 1e-45 in a21 (box misses the zero): PASS = False
+  radius 1e-2 (too large for contraction): PASS = False
+  product order swapped (alpha*d - d*e) at the form-d zero: PASS = False
+  positive control, smaller radius 1e-80: PASS = True
+RESULTS {'form_d_author_fixed': True, 'form_d_inside_author_box': True, 'form_beta_author_fixed': True, 'form_beta_inside_author_box': True, 'own_fixed_beta': True, 'own_fixed_d': True, 'ctl_fixed_perturbed': False, 'ctl_equation_perturbed': False, 'ctl_shifted_box': False, 'ctl_large_radius': False, 'ctl_swapped_product': False, 'ctl_small_radius_positive': True}

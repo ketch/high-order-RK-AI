@@ -1,0 +1,11 @@
+box m66_2: ../methods/s6_p6_eff_p6test_2.txt, s = 6, p = 6; 3 fixed coordinates {(4, 2): '1853/1250', (5, 1): '-1513/625', (5, 4): '8219/10000'}; radius 1e-60
+1. D(1) and sum(b) = 1: balls contain 0: True (largest radius 7.18e-60)
+2. E(t) on all 37 trees of order <= 6: every ball contains 0: True; largest |E| bound: kept 3.12e-59, others 1.67e-59
+3. alpha = d^(-1) e d on all 37 trees: balls contain 0: True; largest |difference| bound 3.12e-59
+4. nodes c = ['0.000000', '0.529229', '0.701287', '0.773408', '0.690985', '1.000000']
+   weights b = ['0.205782', '0.457870', '0.407285', '-0.161716', '-0.020554', '0.111333']; all b_i nonzero: True
+   max |a_ij|, |b_i| = 2.5597
+   classical order of the tableau (on these trees): 3 (order 4 fails: some ball excludes 0)
+   d (processor, d(.) = 0, in H) on the free trees: {'[.,.]': '-0.0039737820', '[.,[.]]': '0.00053698766', '[.,.,.]': '0.0017643994', '[[.],[.]]': '-0.0014899550', '[.,[[.]]]': '-0.00012431257', '[.,[.,.]]': '-0.00065685356', '[.,.,[.]]': '-0.00018989734', '[.,.,.,.]': '0.0013730468'}
+5. negative control (a_62 + 1e-6, d refitted by least squares over all 16 values of order 2..5): max |E| = 1.11e-7 [N]
+wrote methods/s6_p6_eff_cert_2.txt

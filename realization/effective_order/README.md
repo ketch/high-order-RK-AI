@@ -13,7 +13,7 @@ language: the shortest element in the conjugacy class of the exact flow, truncat
 - Open: does S_eff(p) grow like p or like p^{3/2}? A first step: find the conjugation-invariant conditions among the
   linear (caterpillar) conditions that our lower-bound proofs use.
 
-**Papers not yet read:** later work on minimal stages for effective order (e.g. Butcher-Sanz-Serna 1996).
+**Papers not yet read:** later work on minimal stages for effective order. (Butcher-Sanz-Serna 1996 was read on 2026-12-11; it contains the lower bound p <= S_eff(p), see `LITERATURE.md`.)
 
 **Literature:** `LITERATURE.md` (Butcher 1969; checked in `../checks/literature_a/CHECK.md`).
 

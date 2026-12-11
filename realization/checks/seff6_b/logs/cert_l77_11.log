@@ -1,0 +1,25 @@
+case l77_11 s p cat 7 7 True start ../methods/s7_p7_eff_cat_p7s7C_11.txt
+system: 43 unknowns, 39 equations
+author fixed: {'a52': '1503/1000', 'a62': '-3/4', 'a63': '-19143/10000', 'a72': '-2081/1000'}
+  [d] start: order-by-order LS for g: max residual per order ['1.6e-120', '6.9e-121', '3.6e-121', '2.5e-121', '1.4e-121']; H-defect of g (midpoints) 6.5e-121
+  (1) form d, author fixed: n = 39, Newton |F| 2.9e-361; Krawczyk r = 1e-50: PASS = True; max|K - x0| <= 9.8e-93; ||I - Y F'(X)||_inf <= 9.8e-43; max|F(x0)| <= 1.6e-360 (0.3 s)
+  (1) form d: my enclosure inside the author's box in all 39 compared coordinates: True; max |mine - author mid| <= 9.8e-93
+  distance of the zero from the stored numerical method (incl. fixed coords): 6.4e-5
+  [beta] start: order-by-order LS for g: max residual per order ['1.6e-120', '6.9e-121', '3.6e-121', '2.4e-121', '1.4e-121']; H-defect of g (midpoints) 6.5e-121
+  (1b) form beta, author fixed: n = 39, Newton |F| 4.1e-361; Krawczyk r = 1e-50: PASS = True; max|K - x0| <= 4.5e-92; ||I - Y F'(X)||_inf <= 4.5e-42; max|F(x0)| <= 1.7e-360 (0.3 s)
+    d = beta^(-1) in balls: H-defect of d <= 6.0e-95
+  (1b) form beta: my enclosure inside the author's box in all 39 compared coordinates: True; max |mine - author mid| <= 4.5e-92
+(2) form beta, own fixed coordinates {'a61': '93/100', 'a65': '487/1000', 'a74': '-207/250', 'b3': '-737/1000'} (best of 600 random sets with a weight b_i, none of the author's; smallest singular value 4.27e-06, condition 8.83e+06)
+  (2) form beta, own fixed: n = 39, Newton |F| 2.5e-361; Krawczyk r = 1e-50: PASS = True; max|K - x0| <= 2.6e-92; ||I - Y F'(X)||_inf <= 2.6e-42; max|F(x0)| <= 1.4e-360 (0.3 s)
+  distance (a, b) of this zero from the stored numerical method: 0.0010
+(2) form d, own fixed coordinates {'a61': '93/100', 'a65': '487/1000', 'a74': '-207/250', 'b3': '-737/1000'} (best of 600 random sets with a weight b_i, none of the author's; smallest singular value 4.27e-06, condition 8.82e+06)
+  (2) form d, own fixed: n = 39, Newton |F| 1.3e-361; Krawczyk r = 1e-50: PASS = True; max|K - x0| <= 6.4e-93; ||I - Y F'(X)||_inf <= 6.4e-43; max|F(x0)| <= 1.2e-360 (0.3 s)
+  distance (a, b) of this zero from the stored numerical method: 0.0010
+(3) negative controls (expected: FAIL)
+  fixed value a52 + 1e-40: PASS = False
+  equation E(t) with 1/gamma(t) + 1e-40 for one order-7 tree: PASS = False
+  box center shifted by 1e-45 in a21 (box misses the zero): PASS = False
+  radius 1e-2 (too large for contraction): PASS = False
+  product order swapped (alpha*d - d*e) at the form-d zero: PASS = False
+  positive control, smaller radius 1e-80: PASS = True
+RESULTS {'form_d_author_fixed': True, 'form_d_inside_author_box': True, 'form_beta_author_fixed': True, 'form_beta_inside_author_box': True, 'own_fixed_beta': True, 'own_fixed_d': True, 'ctl_fixed_perturbed': False, 'ctl_equation_perturbed': False, 'ctl_shifted_box': False, 'ctl_large_radius': False, 'ctl_swapped_product': False, 'ctl_small_radius_positive': True}

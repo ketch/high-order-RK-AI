@@ -1,0 +1,11 @@
+box l77_11: ../methods/s7_p7_eff_cat_p7s7C_11.txt, s = 7, p = 7 (caterpillars); 4 fixed coordinates {(5, 2): '1503/1000', (6, 2): '-3/4', (6, 3): '-19143/10000', (7, 2): '-2081/1000'}; radius 1e-60
+1. D(1) and sum(b) = 1: balls contain 0: True (largest radius 9.29e-60)
+2. E(t) on all 64 trees of order <= 7: every ball contains 0: True; largest |E| bound: kept 6.25e-59, others 3.35e-59
+3. alpha = d^(-1) e d on all 64 trees: balls contain 0: True; largest |difference| bound 6.25e-59
+4. nodes c = ['0.000000', '0.236504', '0.529428', '0.419065', '0.461259', '0.715307', '1.000000']
+   weights b = ['0.236324', '-0.421300', '-0.736832', '1.262019', '0.169622', '0.377730', '0.112439']; all b_i nonzero: True
+   max |a_ij|, |b_i| = 3.4893
+   classical order of the tableau (on these trees): 3 (order 4 fails: some ball excludes 0)
+   d (processor, d(.) = 0, in H) on the free trees: {'[.,.]': '-0.0015685751', '[.,[.]]': '0.0095463771', '[.,.,.]': '0.0020331147', '[.,[[.]]]': '-0.0059441937', '[.,[.,.]]': '-0.0044496061', '[.,.,[.]]': '0.0031038602', '[.,.,.,.]': '0.00015110337', '[.,[[[.]]]]': '0.0019814911', '[.,[[.,.]]]': '0.0029679240', '[.,[.,[.]]]': '0.00041023518', '[.,[.,.,.]]': '-7.3402721e-5', '[.,.,[[.]]]': '-0.0028163841', '[.,.,[.,.]]': '-0.0042033116', '[.,.,.,[.]]': '-0.0013577932', '[.,.,.,.,.]': '-0.0011752210'}
+5. negative control (a_72 + 1e-6, d refitted by least squares over all 31 values of order 2..6): max |E| = 1.12e-7 [N]
+wrote methods/s7_p7_eff_cat_cert_11.txt

@@ -1,0 +1,14 @@
+1. product(a1, a2) = character of the tableau "method 1, then method 2" on all 85 trees of order <= 7, 3 random pairs [X]
+2. e_theta e_phi = e_phi e_theta = e_(theta+phi) through order 7 [X]
+3. positive control: Butcher 7-stage order-6 method: classical order exactly 6 (48 of 48 order-7 conditions fail); with d = identity, E = 0 on all 37 trees of order <= 6, not at order 7 [X]
+4. positive control: Butcher (1969) 5-stage method: a unique d with d(.) = 0 solves all conditions through order 5; order 6 inconsistent [X].  d on orders 3, 4: {'[[.]]': '0', '[.,.]': '0', '[[[.]]]': '-1/960', '[[.,.]]': '-1/480', '[.,[.]]': '1/960', '[.,.,.]': '1/480'}
+   (compare: project NOTES give beta = +-1/960, +-1/480 on order 4; here d = ['-1/480', '-1/960', '1/480', '1/960'])
+   negative control: a_43 + 1/1000, a_41 - 1/1000: inconsistent at order 3 [X]
+5. random D(1) tableaux (c_s = 1, sum b = 1), s = 5, 6, 7: delta_alpha(v) = 0 for all |v| <= 7 [X]
+6. H identity E([v]) + E(v o .) = E(v), all trees: polynomial identity for all 17 trees v with |v| <= 5 [X]
+   caterpillars: polynomial identity for all 32 caterpillars v with |v| <= 6 [X]
+   negative control: with d generic (not in H) the identity fails for 7 of the 8 trees v with |v| <= 4 [X]
+7. E(t) does not involve d on trees of order |t| (generic alpha, d; all 85 trees of order <= 7) [X]
+   caterpillars: polynomial identity for all 128 caterpillars v with |v| <= 8 [X]
+   caterpillars |v| <= 8: identity at 3 random rational points (128 trees v each) [X at those points]
+all tests passed (5.7 s)

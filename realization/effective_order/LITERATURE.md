@@ -1,5 +1,7 @@
 # Literature on effective order: what Butcher (1969) says
 
+**[Correction 2026-12-11, checks `../checks/seff6_a/`, `seff6_b/`; confirmed by the supervisor from the PDF]** The lower bound p <= S_eff(p) is in the literature: Butcher and Sanz-Serna, Appl. Numer. Math. 22 (1996), Section 4, eq. (21), pp. 109-110 (`literature/s0168-9274%2896%2900028-1.pdf`), prove that the tall-tree condition b A^(p-1) 1 = 1/p! is necessary for effective order p (for linear problems effective order and order coincide); for an explicit method with fewer than p stages b A^(p-1) 1 = 0. The statements below that this bound was not found in the literature are superseded. Butcher (1972), Theorem 6.9, p. 95, also lets the processor be replaced by an RK method agreeing with it through order p [Q, check A; whether that method can be explicit was not checked].
+
 Checked on 2026-12-09: ../checks/literature_a/CHECK.md; corrections applied.
 
 Written 2026-12-09 by a research agent, from the PDF in `literature/` (not committed). Checked by a second agent (see above).

@@ -1,0 +1,9 @@
+case l89_3 (s, p, cat) = (9, 8, True) ; enclosure radius max 2.47e-89
+(a) method file s9_p8_eff_cat_cert_3.txt: all a, b within the author's radius 1e-60 of the certified zero: True; max deviation <= 4.9e-89
+    beta lines (orders < p): 63 values; max |file - (d^(-1) from my enclosure)| <= 4.4e-93
+(b) E(t) contains 0 for all 128 trees of order <= 8: True (max |E| <= 2.1e-88)
+    stability polynomial: b A^(n-1) 1 contains 1/n! for n <= p: True; coefficients n > p: ['[-3.68084e-6 +/- 2.17e-12]']
+    classical order-4 conditions alpha(t) - 1/gamma(t): ['-0.001396', '0e-88', '0.001396', '0e-88']; some excludes 0: True
+    classical order-3 conditions contain 0: True
+(c) order 9: 128 equations, 64 unknowns d_8; augmented minor (65 x 65) determinant [-4.8015e+28 +/- 7.50e+22]; excludes 0: True
+    [N] least-squares residual of J d_8 = -rhs: max |.| = 1.349e-05 (rank of J: 64 of 64); max |rhs| = 1.732e-03

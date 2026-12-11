@@ -1,0 +1,13 @@
+data/l77_11.json: s = 7, p = 7, caterpillars; unknowns 21 a + 7 b + 15 d = 43, fixed 4 (all a_ij: True) -> free 39; equations 7 D(1) + 1 + 31 E = 39
+  D(1) (7) and sum b = 1 contain 0 on X: True
+  E1 = d.alpha - e.d contains 0 on all 64 trees |t| <= 7 (31 of them root degree 1, not in the system): True; max |E1| <= 6.25e-59
+  E2 = alpha - dinv.e.d contains 0 on all 64 trees: True;  E1 with other random d on order-7 trees: True
+  c = 0, 0.23650379, 0.52942803, 0.41906510, 0.46125870, 0.71530693, 1.0000000
+  all b_i exclude 0: True; c_s - 1 contains 0: True
+  classical order (on caterpillars) = 3; order-4 conditions excluding 0: 2
+  negative control: free coordinate (2, 1) shifted by 1e-50: equations excluding 0: 33 of 39
+  negative control: d((()())) + 1e-40: E1 excludes 0 on 37 trees
+  Jacobian control: max |central difference (h = 1e-120) - forward-mode J| over all 39 x 39 entries <= 2.76e-240
+  own Krawczyk test on X (n = 39, r = 1e-60): K subset of int X: True; ||I - Y J(X)||_inf <= 9.83e-53; max |K - mid| <= 9.83e-113
+  negative control: Krawczyk on the box shifted by 1e-58 in coordinate 0: passes: False
+  time 0.4 s

@@ -53,7 +53,7 @@ T_n - T_{n-1} (n >= 3), plus one each at orders 1 and 2: in total T_p + 1 throug
 (p = 5..9: 10, 21, 49, 116, 287) [P; X for p <= 9]. [H] This agrees with the expectation from the free Lie algebra
 structure of the Butcher Lie algebra (ad of the one-vertex tree is injective in degrees >= 2); I have not seen
 Butcher and Sanz-Serna (1996), which counts these conditions (doi:10.1016/S0168-9274(96)00028-1; not in
-`literature/`).
+`literature/`). [Update 2026-12-11: the paper is in `literature/` and was read; see `LITERATURE.md` (top), `seff6/NOTES.md` and `hankel/NOTES.md`.]
 For linear problems (caterpillars only; a Hopf subalgebra, `../connections/NOTES.md` Prop. 1): rank = number of
 caterpillars of order n-1, so 2^{n-3} conditions at order n >= 3 and 2^{p-2} + 1 in total [X, n <= 12].
 

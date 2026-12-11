@@ -1,0 +1,22 @@
+method ../methods/s9_p8_eff_cat_p8s9D_3.txt: s = 9, p = 8, caterpillar trees only (linear problems)
+unknowns: 36 a_ij + 9 b_i + 31 d-values = 76; equations: 9 D(1) + 1 + 63 trees = 73
+  d fit 0: max|F| 0.0216, max|step| 0.000465
+  d fit 1: max|F| 4.51e-129, max|step| 4.78e-362
+  d fit 2: max|F| 4.51e-129, max|step| 9.15e-363
+  d fit 3: max|F| 4.51e-129, max|step| 1.23e-362
+stored method with fitted d: max|F| = 4.51e-129 over 73 equations
+Jacobian 73 x 76: smallest singular values 2.18e-07 6.69e-08 1.24e-08 4.13e-09
+last pivot norm 1.515e-09; fixed coordinates: [('a', (7, 2)), ('a', (7, 3)), ('a', (7, 5))]
+fixed values: {(7, 2): '-133817/10000', (7, 3): '86483/10000', (7, 5): '196977/10000'}
+   Newton: max|F| 1.44e-6  max|step| 4.37e-5
+   Newton: max|F| 1.58e-10  max|step| 5.41e-5
+   Newton: max|F| 2.51e-10  max|step| 2.12e-9
+   Newton: max|F| 1.84e-19  max|step| 2.60e-13
+   Newton: max|F| 2.10e-27  max|step| 3.04e-26
+   Newton: max|F| 4.41e-54  max|step| 4.14e-48
+   Newton: max|F| 5.74e-97  max|step| 6.09e-96
+   Newton: max|F| 1.16e-192  max|step| 6.26e-187
+   Newton: max|F| 1.99e-360  max|step| 4.70e-355
+Newton zero: distance from the stored method (a, b, d) 2.58e-5
+   Krawczyk n=73: radius 1.00e-60, max|K-x0| <= 2.47e-109, norm(1-YF') <= 2.47e-49 : PASSED
+box written: data/l89_3.json; enclosure radius <= 2.47e-109; 1.6 s

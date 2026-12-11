@@ -1,0 +1,22 @@
+method ../methods/s6_p6_eff_p6test_8.txt: s = 6, p = 6, all trees
+unknowns: 15 a_ij + 6 b_i + 8 d-values = 29; equations: 6 D(1) + 1 + 19 trees = 26
+  d fit 0: max|F| 0.0466, max|step| 0.00573
+  d fit 1: max|F| 2.15e-129, max|step| 1.32e-362
+  d fit 2: max|F| 2.15e-129, max|step| 8.72e-363
+  d fit 3: max|F| 2.15e-129, max|step| 1.17e-362
+stored method with fitted d: max|F| = 2.15e-129 over 26 equations
+Jacobian 26 x 29: smallest singular values 2.22e-03 3.27e-04 2.37e-04 3.85e-06
+last pivot norm 5.658e-07; fixed coordinates: [('a', (5, 3)), ('a', (6, 1)), ('a', (6, 3))]
+fixed values: {(5, 3): '8261/2500', (6, 1): '26309/2500', (6, 3): '-63227/2000'}
+   Newton: max|F| 4.66e-6  max|step| 1.56e-5
+   Newton: max|F| 9.34e-11  max|step| 6.95e-6
+   Newton: max|F| 4.68e-13  max|step| 1.24e-11
+   Newton: max|F| 1.34e-24  max|step| 2.77e-21
+   Newton: max|F| 9.25e-44  max|step| 3.35e-42
+   Newton: max|F| 1.20e-85  max|step| 9.40e-83
+   Newton: max|F| 1.18e-166  max|step| 5.25e-165
+   Newton: max|F| 3.37e-331  max|step| 1.55e-328
+   Newton: max|F| 4.50e-360  max|step| 1.85e-356
+Newton zero: distance from the stored method (a, b, d) 1.48e-5
+   Krawczyk n=26: radius 1.00e-60, max|K-x0| <= 2.55e-112, norm(1-YF') <= 2.55e-52 : PASSED
+box written: data/m66_8.json; enclosure radius <= 2.55e-112; 0.1 s

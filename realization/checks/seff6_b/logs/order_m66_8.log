@@ -1,0 +1,9 @@
+case m66_8 (s, p, cat) = (6, 6, False) ; enclosure radius max 2.55e-92
+(a) method file s6_p6_eff_cert_8.txt: all a, b within the author's radius 1e-60 of the certified zero: True; max deviation <= 5.1e-92
+    beta lines (orders < p): 16 values; max |file - (d^(-1) from my enclosure)| <= 4.6e-96
+(b) E(t) contains 0 for all 37 trees of order <= 6: True (max |E| <= 1.4e-91)
+    stability polynomial: b A^(n-1) 1 contains 1/n! for n <= p: True; coefficients n > p: []
+    classical order-4 conditions alpha(t) - 1/gamma(t): ['-0.01720', '0e-91', '0.01720', '0e-92']; some excludes 0: True
+    classical order-3 conditions contain 0: True
+(c) order 7: 48 equations, 20 unknowns d_6; augmented minor (21 x 21) determinant [5.1345e+6 +/- 43.8]; excludes 0: True
+    [N] least-squares residual of J d_6 = -rhs: max |.| = 1.448e-03 (rank of J: 20 of 20); max |rhs| = 3.325e-03

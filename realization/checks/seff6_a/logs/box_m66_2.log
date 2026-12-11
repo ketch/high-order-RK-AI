@@ -1,0 +1,13 @@
+data/m66_2.json: s = 6, p = 6, all trees; unknowns 15 a + 6 b + 8 d = 29, fixed 3 (all a_ij: True) -> free 26; equations 6 D(1) + 1 + 19 E = 26
+  D(1) (6) and sum b = 1 contain 0 on X: True
+  E1 = d.alpha - e.d contains 0 on all 37 trees |t| <= 6 (16 of them root degree 1, not in the system): True; max |E1| <= 3.12e-59
+  E2 = alpha - dinv.e.d contains 0 on all 37 trees: True;  E1 with other random d on order-6 trees: True
+  c = 0, 0.52922860, 0.70128746, 0.77340758, 0.69098478, 1.0000000
+  all b_i exclude 0: True; c_s - 1 contains 0: True
+  classical order (on trees) = 3; order-4 conditions excluding 0: 2
+  negative control: free coordinate (2, 1) shifted by 1e-50: equations excluding 0: 21 of 26
+  negative control: d((()())) + 1e-40: E1 excludes 0 on 21 trees
+  Jacobian control: max |central difference (h = 1e-120) - forward-mode J| over all 26 x 26 entries <= 2.00e-240
+  own Krawczyk test on X (n = 26, r = 1e-60): K subset of int X: True; ||I - Y J(X)||_inf <= 9.68e-54; max |K - mid| <= 9.68e-114
+  negative control: Krawczyk on the box shifted by 1e-58 in coordinate 0: passes: False
+  time 0.1 s

@@ -1,0 +1,9 @@
+case l77_11 (s, p, cat) = (7, 7, True) ; enclosure radius max 9.84e-93
+(a) method file s7_p7_eff_cat_cert_11.txt: all a, b within the author's radius 1e-60 of the certified zero: True; max deviation <= 2.0e-92
+    beta lines (orders < p): 31 values; max |file - (d^(-1) from my enclosure)| <= 1.6e-95
+(b) E(t) contains 0 for all 64 trees of order <= 7: True (max |E| <= 3.9e-92)
+    stability polynomial: b A^(n-1) 1 contains 1/n! for n <= p: True; coefficients n > p: []
+    classical order-4 conditions alpha(t) - 1/gamma(t): ['-0.004706', '0e-91', '0.004706', '0e-92']; some excludes 0: True
+    classical order-3 conditions contain 0: True
+(c) order 8: 64 equations, 32 unknowns d_7; augmented minor (33 x 33) determinant [9.8332e+11 +/- 4.77e+6]; excludes 0: True
+    [N] least-squares residual of J d_7 = -rhs: max |.| = 4.431e-05 (rank of J: 32 of 32); max |rhs| = 9.943e-03

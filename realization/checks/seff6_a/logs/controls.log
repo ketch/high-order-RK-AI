@@ -1,0 +1,18 @@
+tree counts 1..8: [1, 1, 2, 4, 9, 20, 48, 115]
+caterpillar counts 1..9: [1, 1, 2, 4, 8, 16, 32, 64, 128]
+F counts: all trees F(5) = 8, F(6) = 19; caterpillars F(6) = 15, F(7) = 31, F(8) = 63
+1. product = concatenated tableau (method 1 first) on all 85 trees |t| <= 7: True; reversed order differs on 78 trees (negative control)
+1. product = concatenated tableau (method 1 first) on all 85 trees |t| <= 7: True; reversed order differs on 78 trees (negative control)
+1. product = concatenated tableau (method 1 first) on all 85 trees |t| <= 7: True; reversed order differs on 78 trees (negative control)
+1b. prod(d, c) reproduces Butcher-Sanz-Serna (9)-(12) for "cd" (d acts first): True
+2. group inverse: d dinv = dinv d = identity through order 7: True
+3. RK4 with d = identity: E = 0 on all 8 trees |t| <= 4, nonzero on 9 of 9 order-5 trees
+4. alpha = d0^-1 RK4 d0 (d0 generic, d0(.) != 0): E1 = E2 = 0 through order 4: True; E1 != 0 on 9 of 9 order-5 trees
+5. Butcher 1969: effective order (d(.) = 0, order-by-order exact solve) = 5; d on order 4: ['-1/480', '-1/960', '1/480', '1/960']
+5. Butcher 1969 with a43 + 1/1000, a41 - 1/1000: effective order (d(.) = 0, order-by-order exact solve) = 2; d on order 4: None
+6a. Lemma 1: delta_alpha(v) = 0 for all |v| <= 6 on random rational D(1) tableaux (s = 5, 6): True
+6b. product formula for delta (Lemma 2 / effective_order NOTES Lemma 1) on all |v| <= 6, random characters: True
+6c. Lemma 3 identity E([v]) + E(v o .) = E(v) for all |v| <= 4 (alpha D(1) tableau, d in H): True; with d([w]) + 1 for one order-4 tree [w] (d not in H): fails for 3 trees v
+6c. Lemma 3 identity E([v]) + E(v o .) = E(v) for all |v| <= 5 (alpha D(1) tableau, d in H): True; with d([w]) + 1 for one order-5 tree [w] (d not in H): fails for 4 trees v
+6c. Lemma 3 identity E([v]) + E(v o .) = E(v) for all |v| <= 6 (alpha D(1) tableau, d in H): True; with d([w]) + 1 for one order-6 tree [w] (d not in H): fails for 5 trees v
+6d. normalization of d(.): e_theta then d works: True; d then e_theta works: False (nonzero E on 3 of 8 trees)

@@ -1,0 +1,63 @@
+ok   tree counts 1..9: [1, 1, 2, 4, 9, 20, 48, 115, 286]
+ok   caterpillar counts 1..9: [1, 1, 2, 4, 8, 16, 32, 64, 128]
+ok   gamma of small trees
+ok   composition (x first, then y) = concatenated tableau on all 85 trees <= 7, and the reversed product does not (trial 0)
+ok   composition (x first, then y) = concatenated tableau on all 85 trees <= 7, and the reversed product does not (trial 1)
+ok   composition (x first, then y) = concatenated tableau on all 85 trees <= 7, and the reversed product does not (trial 2)
+ok   BSS eq (9)
+ok   BSS eq (10)
+ok   BSS eq (11)
+ok   BSS eq (12)
+ok   associativity on trees <= 7
+ok   Lemma 2 (product formula for delta) on all trees v <= 7, random characters
+ok   Lemma 1: random D(1) tableau s=5 is in H (delta = 0 on all v <= 7)
+ok   Lemma 1: random D(1) tableau s=6 is in H (delta = 0 on all v <= 7)
+ok   Lemma 1: random D(1) tableau s=7 is in H (delta = 0 on all v <= 7)
+ok   negative control: random non-D(1) tableau is not in H
+ok   Lemma 3 identity, form d, p=6, cat=False, 17 trees v
+ok   E on order-6 trees independent of g on order 6 (form d, cat=False)
+ok   Lemma 3 identity, form beta, p=6, cat=False, 17 trees v
+ok   E on order-6 trees independent of g on order 6 (form beta, cat=False)
+ok   negative control: g not in H breaks the identity for 16 trees v (p=6, cat=False)
+ok   Lemma 3 identity, form d, p=7, cat=False, 37 trees v
+ok   E on order-7 trees independent of g on order 7 (form d, cat=False)
+ok   Lemma 3 identity, form beta, p=7, cat=False, 37 trees v
+ok   E on order-7 trees independent of g on order 7 (form beta, cat=False)
+ok   negative control: g not in H breaks the identity for 36 trees v (p=7, cat=False)
+ok   Lemma 3 identity, form d, p=8, cat=True, 64 trees v
+ok   E on order-8 trees independent of g on order 8 (form d, cat=True)
+ok   Lemma 3 identity, form beta, p=8, cat=True, 64 trees v
+ok   E on order-8 trees independent of g on order 8 (form beta, cat=True)
+ok   negative control: g not in H breaks the identity for 63 trees v (p=8, cat=True)
+ok   Lemma 3 identity, form d, p=9, cat=True, 128 trees v
+ok   E on order-9 trees independent of g on order 9 (form d, cat=True)
+ok   Lemma 3 identity, form beta, p=9, cat=True, 128 trees v
+ok   E on order-9 trees independent of g on order 9 (form beta, cat=True)
+ok   negative control: g not in H breaks the identity for 127 trees v (p=9, cat=True)
+ok   every [v] of order 3..6 (cat=False) has v o . among the system trees
+     (s,p,cat)=(6,6,False): unknowns 29 (a 15, b 6, g 8), equations 26 (D1 6 + 1 + E 19)
+ok   every [v] of order 3..7 (cat=True) has v o . among the system trees
+     (s,p,cat)=(7,7,True): unknowns 43 (a 21, b 7, g 15), equations 39 (D1 7 + 1 + E 31)
+ok   every [v] of order 3..8 (cat=True) has v o . among the system trees
+     (s,p,cat)=(9,8,True): unknowns 76 (a 36, b 9, g 31), equations 73 (D1 9 + 1 + E 63)
+ok   L_1 (cat=False): rank 0 of 1 columns (injective iff k >= 2)
+ok   L_2 (cat=False): rank 1 of 1 columns (injective iff k >= 2)
+ok   L_3 (cat=False): rank 2 of 2 columns (injective iff k >= 2)
+ok   L_4 (cat=False): rank 4 of 4 columns (injective iff k >= 2)
+ok   L_5 (cat=False): rank 9 of 9 columns (injective iff k >= 2)
+ok   L_6 (cat=False): rank 20 of 20 columns (injective iff k >= 2)
+ok   L_1 (cat=True): rank 0 of 1 columns (injective iff k >= 2)
+ok   L_2 (cat=True): rank 1 of 1 columns (injective iff k >= 2)
+ok   L_3 (cat=True): rank 2 of 2 columns (injective iff k >= 2)
+ok   L_4 (cat=True): rank 4 of 4 columns (injective iff k >= 2)
+ok   L_5 (cat=True): rank 8 of 8 columns (injective iff k >= 2)
+ok   L_6 (cat=True): rank 16 of 16 columns (injective iff k >= 2)
+ok   L_7 (cat=True): rank 32 of 32 columns (injective iff k >= 2)
+ok   L_8 (cat=True): rank 64 of 64 columns (injective iff k >= 2)
+ok   linearized map L_3 agrees with d*e - e*d for d supported on order 3
+ok   linearized map L_4 agrees with d*e - e*d for d supported on order 4
+ok   composition on chains = product of power series, n <= 9
+ok   caterpillars closed under trunks and hanging pieces (all caterpillars <= 9); chains are caterpillars
+ok   alpha(chain_n) = 0 for n > s = 4
+ok   alpha(chain_n) = 0 for n > s = 6
+FAILURES: 0
