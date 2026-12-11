@@ -18,7 +18,7 @@ The note does not claim that DIRK(18,30) is impossible, and nothing here changes
 | 1 (Prop. 1: what 30 stages force; K9) | **correct** [P] for the algebra I checked; K9 recomputed exactly [X]; the role of K9 **confirmed numerically on the four stored 32-stage order-18 tableaux** [N], which satisfy the count with equality; "no stored method of order 18-22 has d_9 = 11 at an end" **correct** [N] for all 16 stored files (the note's log covers 10 of them, correction 4) |
 | 2 (tools for DIRK tableaux) | **correct** where checked: (Z) identity [X], (X), (Fa), (Mo) [P], the (Mo) counterexample [X]. (KK) **can be strengthened**: Q has no real root, so (KK) holds at implicit stages of real tableaux (correction 5). Lemma 3_D not checked in detail by me |
 | 3 (map of ingredients) | dimension consequences **correct** [P]; the node-set example is right only as multisets (correction 6) |
-| 4 (single ends mod 17, 19) | structure and node prediction **reproduced** [M]; 20-stage ends **not yet reproduced** (runs pending); explicit control depends on test (T) (correction 7); K9 degenerate mod 13, 17 (correction 8) |
+| 4 (single ends mod 17, 19) | **reproduced** [M]: 20-stage ends with d_9 = 11 exist mod 17 and 19 (7 of 7 built 14-stage ends extend; 6 degenerate, 1 with the note's v0 structure and faithful to stage 20); structure and node prediction reproduced; explicit control depends on the acceptance rule (correction 7); K9 degenerate mod 13, 17 (correction 8) |
 | stored records (c_1, a_11, first row, origin rows) | **correct** [N]: every stored DIRK tableau of orders 14-22 (29 files) has a literally zero first row, the origin-row space is exactly <e_1>, and the origin-column space is exactly <e_n> |
 
 (Section 4 verdict and the list of corrections are at the end.)
@@ -147,19 +147,37 @@ Results so far [M]:
    equations, but only (a,c) = (0,14), (0,16) keep the words spanning (explicit, nodes y1, y2 of the model); stage 14
    after (0,16) is (0,14) only, and after (0,14) it is (0,16) only. As in the note's items 3 and 5.
    **Negative control of the model**: with a random v in place of v0 the model gives only the node 0.
-3. In that end no stage 15 of order >= 9 was found (all pairs, one random solution each). I have **not yet reproduced
-   a 20-stage end with d_9 = 11** (note's item 1: 6040 in 26 s). Workstation runs (P = 17, 19, cores 23, 24) building
-   14-stage ends and searching 20-stage extensions were still running when this report was written (see the final
-   report); their output is in the workstation folder `rk_dirk18_30_chkB/out/`.
+3. **20-stage ends with d_9 = 11 (workstation runs, 2026-12-11/12; `logs/ws/`, `summarize.py`).** `structure.py` built
+   14-stage DIRK ends (orders 2,3,4,5,5,6,6,7,7,8,8,9,9, no filter, 500 s per seed, 8 seeds per prime) and searched
+   20-stage extensions (stages 15..20 of order >= 9, depth-first over all pairs, at most 30 nodes), once without and once
+   with the faithfulness filter (R_8(m) acts injectively on T_8 for m <= 18 and R_9(m) on T_9 for m <= 20; the KZERO
+   conditions of the note's item 4).
+   - P = 17: 3 of 8 seeds gave 14-stage ends, P = 19: 4 of 8. **All 7 extend to 20 stages** with orders >= 9 at 13..20,
+     and d_8 = 9, d_9 = 11 recomputed from scratch [M]. So **generic DIRK ends with d_9 = 11 and 20 stages exist**
+     (note's item 1), at both primes.
+   - But 6 of the 7 are degenerate: dim U_6(10..12) = 3 or 4 (no v0), and the rows of R_9 stop acting injectively
+     (dim U_9(m) stays at 6-9 from stage 14 or 15 on); they fail the faithfulness filter at stage 14.
+   - **One end (P = 19, seed 6) has exactly the note's structure**: dim U_6(10..13) = 2,1,1,0; U_7(12) = Q_1(v0);
+     U_8(12) = Q_2(v0); U_9(12) = T_9; model nodes {0, 8, 13}; stages 13 and 14 are explicit with node 13 (of the 289
+     pairs, one is accepted at stage 13 and one at stage 14). It **extends to 20 stages with the faithfulness filter**,
+     with dim U_9(12..20) = 9,8,7,6,5,4,3,2,1 [M]. This reproduces the note's item 4 control (complete faithful ends
+     without K9 exist), on one sample.
+   (Earlier laptop sample, P = 17: an end of this type with nodes {0,14,16} had no stage 15.)
 4. 12-stage heads in general position often have U_6(12) = 0 (3 of 4 samples) and then admit at most one stage 13 and
    no stage 14. So the structure of item 2 describes the ends that can be extended, not every general-position head;
    the note's samples were extendable (14-stage) dumps, so its wording "every sample looked at" is right for them.
-5. **Explicit control.** Without further conditions my explicit general-position ends (all a_ii = 0, orders
-   1,2,3,4,4,5,5,6,6,7,7, then >= 8) reach 20 stages easily, with d_8 = 11, but they are degenerate (rows of R_8 act as
-   0: dim U_8(m) stays 6-7). With the faithfulness filter (R_7, R_8 act injectively), 2 of 2 explicit heads have no
-   stage 13 at all (8-10 pairs solvable, none spanning). So the note's control statement ("no end gets past stage 14")
-   depends on the acceptance rule: the note's program `open.cpp` applies test (T) by default (TEST=1), which Section 4
-   does not mention (correction 7).
+5. **Explicit control.** Explicit ends (all a_ii = 0, orders 1,2,3,4,4,5,5,6,6,7,7, then >= 8), same runs.
+   - Without a filter (2 seeds per prime): 3 of 4 reach 20 stages with d_8 = 11 (d_9 = 15), all degenerate (dim U_8(m)
+     stays 7 from stage 13 on) and failing the faithfulness filter at stage 14; the fourth stops at 14.
+   - With the faithfulness filter on every prefix (R_7(m) faithful for m <= 17, R_8(m) for m <= 20; 4 seeds per prime):
+     3 of 8 seeds give 14-stage ends; two (P = 19) have no faithful stage 15, and one (P = 17, seed 3) has a faithful
+     stage 15 but no stage 16 within the search budget. **No faithful explicit end reached 16 stages**, while the faithful
+     DIRK end of item 3 reached 20 [M].
+   So the negative control works in the same direction as the note's (explicit general-position ends stop early, DIRK
+   ends do not), but the result depends on the acceptance rule: without a faithfulness test or test (T) explicit ends
+   reach 20 stages; and with my faithfulness filter one explicit end gets past stage 14 (to 15), against the note's
+   "no end gets past stage 14" (with test (T), which `open.cpp` applies by default; correction 7). Small samples; the
+   searches are random and budget-limited.
 6. **v0 model statistics** (`v0model.py`, `logs/v0model.log`, 4000 random v0 per prime): among v0 with nodes {0,y1,y2},
    both f kill K9 in 11/1167 (P = 13), 5/1326 (17), 10/1438 (19), 2/1532 (23), 1/1602 (31); one or more in about 2/P.
    Consistent with the note's "about 1/P^2" [M, heuristic].
@@ -170,9 +188,12 @@ Results so far [M]:
    frequencies at these primes concern the degenerate reduction. P = 23 keeps degree 9 and Q has no root mod 23;
    mod 19, Q has the root 11 (correction 8).
 
-Verdict for Section 4: items 2, 3, 5 (structure, node prediction, model) **reproduced** [M] on the samples I have;
-item 1 (20-stage ends) **not yet reproduced** by my code (open, runs pending); item 1's explicit control is **correct
-only with test (T)**; items 4, 6 not rechecked.
+Verdict for Section 4: items 1-3 and 5 **reproduced** [M] with my own code: 20-stage general-position DIRK ends with
+d_9 = 11 exist modulo 17 and 19; the v0 structure (U_6, Q_1, Q_2, T_9), the node prediction for stages 13 and 14 and a
+complete faithful 20-stage end were reproduced on one sample at P = 19 (and the structure and node prediction on a
+second one at P = 17). The explicit control behaves as the note says only with an extra acceptance rule (correction 7).
+Item 4 (K9 searches) was not rerun; see correction 8 on K9 modulo 13 and 17. Item 6 is a heuristic count and was not
+rechecked. All workstation jobs finished on their own (no job was stopped); cores 23 and 24 are free.
 
 ## Stored record DIRK methods: first row, c_1, origin rows [N]
 
@@ -200,7 +221,9 @@ requires for 28 < 29).
 6. Section 3, node-set example: valid only as multisets in some order (e.g. left (15,16,17) = (1,0,1), right
    (16,15,14) = (0,1,0)); as written in order it is not compatible.
 7. Section 4 item 1: state that the explicit control (and all searches) used test (T) of `open.cpp` (TEST=1 by
-   default); without it explicit general-position ends reach 20 stages (degenerate ones).
+   default); without it explicit general-position ends reach 20 stages (degenerate ones), and with a faithfulness filter
+   instead one explicit end reached stage 15 (none reached 16). Also say that most 20-stage DIRK ends found without
+   filters are degenerate (6 of 7 here); only the faithful ones have the structure of item 2.
 8. Section 4: K9 mod 17 has degree 7 and mod 13 degree 3; Q has a root mod 19 (11) and mod 31 (8, 25). K9 experiments
    should use P = 23 or larger primes where K9 keeps degree 9 and Q has no root; the statements at P = 13, 17 should
    carry this caveat.

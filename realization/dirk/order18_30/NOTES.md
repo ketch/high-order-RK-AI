@@ -16,7 +16,7 @@ method has 32 (FINDINGS 94).
 | Section 1: what 30 stages force | **[P]**: type O at both ends (type N needs >= 32), d_6..d_9 = 5/6,7,9,11 at both ends, E_9 = Ann(Fh_8), e_30 in E_9 with polynomial 90 b_30 K9 (K9 of degree 9), rows on 2..29 orthogonal to F_9 kill K9, formulas for dim L_k(s); (c) holds numerically on the four stored 32-stage order-18 tableaux [N] (check B, B-9) |
 | Section 2: tools of the explicit proof for DIRK tableaux | **[P]**: (Z) with the diagonal, explicit-stage lemmas, (K0), (Fa), (D), (KK) at explicit stages and, for real or rational tableaux, at every stage (Q has no real root [X], B-5), (Mo) with one more degree (k <= 8, A-7), Lemma 3 with Z on the six words of length <= 2 (one degree more than the explicit proof has) |
 | Section 3: map of the ingredients | the openings (pivots, the explicit Section 3) and the middle (explicit Sections 4-7) **have not been transferred** (A-11): no classification of DIRK openings exists; Lemma 3 needs F_10; by the dimension formulas the two end structures of a 30-stage DIRK tableau meet in two stages, not one [H], so the final contradictions must be derived anew |
-| Section 4: single ends modulo 17, 19 | [M]: ends with d_9 = 11 and 20 stages were found (not yet reproduced by check B; its workstation runs are pending); in the samples, ends with d_9 = 11 have the explicit "type A" structure one stage later (U_6(12) = <v0>, U_8(12) = Q_2(v0)) (reproduced by check B at P = 17); the stages 13, 14 are governed by v0 alone (three possible nodes 0, y1, y2); K9 costs one condition per stage, and in the v0 model two stages killing K9 occur with frequency about 1/P^2 [M], so presumably on a set of codimension two and with no local obstruction at stage 14 [H] (A-11). K9 modulo 13 and 17 has lower degree (B-8) |
+| Section 4: single ends modulo 17, 19 | [M]: ends with d_9 = 11 and 20 stages were found (reproduced by check B at P = 17, 19 with its own code: 7 of 7 14-stage ends extend to 20 stages with d_9 = 11, but 6 of 7 are degenerate (no v0, rows not faithful); one faithful end has the item-2 structure (B-7, CHECK.md Sec. 4)); in the samples, ends with d_9 = 11 have the explicit "type A" structure one stage later (U_6(12) = <v0>, U_8(12) = Q_2(v0)) (reproduced by check B at P = 17); the stages 13, 14 are governed by v0 alone (three possible nodes 0, y1, y2); K9 costs one condition per stage, and in the v0 model two stages killing K9 occur with frequency about 1/P^2 [M], so presumably on a set of codimension two and with no local obstruction at stage 14 [H] (A-11). K9 modulo 13 and 17 has lower degree (B-8) |
 
 **Open (precisely):** (O1) the DIRK analog of [16b], Section 3: ze_8 <= 11 and ze_9 <= 13 at both ends, with the
 faithfulness of R_6(9), R_7(10), R_8(11); this needs a classification of DIRK openings with d_6..d_8 = 5/6, 7, 9
@@ -297,7 +297,11 @@ frequencies concern the degenerate reduction. Also Q of (KK) has the root 11 mod
 experiments should use P >= 23 (K9 keeps degree 9, and Q has no root modulo 23).
 
 1. **Without K9, ends in general position with d_9 = 11 and 20 stages are easy to find** (6040 in 26 s modulo 17) [M].
-   *Not yet reproduced by check B; its workstation runs are pending.*
+   *Reproduced by check B (CHECK.md Section 4, added 2026-12-12) [M]: at P = 17 and 19, all 7 of its 14-stage ends
+   extend to 20 stages with d_8 = 9, d_9 = 11; 6 of the 7 are degenerate (no v0, R_9 rows not injective) and fail the
+   faithfulness filter at stage 14; one (P = 19) has exactly the structure of item 2 and extends faithfully to 20 stages.
+   Explicit control with the faithfulness filter: no faithful explicit end reached 16 stages (one passed stage 14);
+   the explicit control depends on the acceptance rule (test (T) here, the faithfulness filter in check B); small samples.*
    Explicit control (DIAG0=2, orders 1,2,3,4,4,5,5,6,6,7,7,8,...): no end gets past stage 14 in general position, as CE,
    Theorem 2 predicts for generic (type B) explicit ends. This control depends on test (T) (B-7): without it, check B's
    explicit general-position ends reach 20 stages easily, with d_8 = 11, but they are degenerate (rows of R_8 act as 0;
