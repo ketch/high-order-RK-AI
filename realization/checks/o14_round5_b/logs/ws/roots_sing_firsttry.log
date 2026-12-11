@@ -1,0 +1,81 @@
+Running as unit: run-rb0c1d1d9a8b047a2b19b35467b302fc1.scope; invocation ID: d62b230c04ac49f5aee3a53a5fefebc1
+eliminant: integer degree 422, degree mod p 422, squarefree mod p: true
+factor degrees mod p: [1, 2, 4, 6, 9, 31, 34, 37, 45, 253] multiplicities [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+ERROR: LoadError: DivideError: integer division error
+Stacktrace:
+ [1] inv(x::FqFieldElem)
+   @ Nemo ~/.julia/packages/Nemo/WpCnY/src/flint/fq_default.jl:564
+ [2] ia_source(Dv::FqFieldElem, Tv::FqFieldElem)
+   @ Main ~/rk_chk_o14r5_b/code/iacore.jl:45
+ [3] analyze_point(D0::FqFieldElem, T0::FqFieldElem, K::FqField)
+   @ Main ~/rk_chk_o14r5_b/code/roots.jl:48
+ [4] process_factor(gD::FqPolyRingElem, e::Int64, mode::String)
+   @ Main ~/rk_chk_o14r5_b/code/roots.jl:161
+ [5] top-level scope
+   @ ~/rk_chk_o14r5_b/code/roots.jl:192
+in expression starting at ~/rk_chk_o14r5_b/code/roots.jl:181
+II-beta positive control 1: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 2: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 3: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 4: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 5: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta random-moment control 1: (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta random-moment control 2: (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta random-moment control 3: (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta test finds all planted openings: true
+Res_T(C,C_T) degree 1260, Res_T(C,C_D) degree 1259, gcd degree 1058
+  Res(C,C_T) factor degree 1 multiplicity 336  D
+  Res(C,C_T) factor degree 1 multiplicity 2  D + 53082719
+  Res(C,C_T) factor degree 1 multiplicity 48  D + 332748116
+  Res(C,C_T) factor degree 1 multiplicity 8  D + 443615260
+  Res(C,C_T) factor degree 1 multiplicity 10  D + 499122176
+  Res(C,C_T) factor degree 1 multiplicity 3  D + 500658195
+  Res(C,C_T) factor degree 1 multiplicity 8  D + 554629092
+  Res(C,C_T) factor degree 1 multiplicity 1  D + 559762597
+  Res(C,C_T) factor degree 1 multiplicity 18  D + 570425343
+  Res(C,C_T) factor degree 1 multiplicity 3  D + 996708336
+  Res(C,C_T) factor degree 1 multiplicity 12  D + 998244350
+  Res(C,C_T) factor degree 1 multiplicity 224  D + 998244352
+  Res(C,C_T) factor degree 2 multiplicity 1  D^2 + 173417249*D + 523171572
+  Res(C,C_T) factor degree 2 multiplicity 1  D^2 + 291395835*D + 660144557
+  Res(C,C_T) factor degree 3 multiplicity 2
+  Res(C,C_T) factor degree 3 multiplicity 2
+  Res(C,C_T) factor degree 3 multiplicity 2
+  Res(C,C_T) factor degree 3 multiplicity 1
+  Res(C,C_T) factor degree 8 multiplicity 1
+  Res(C,C_T) factor degree 12 multiplicity 1
+  Res(C,C_T) factor degree 32 multiplicity 1
+  Res(C,C_T) factor degree 56 multiplicity 2
+  Res(C,C_T) factor degree 130 multiplicity 2
+  Res(C,C_T) factor degree 138 multiplicity 1
+  Res(C,C_D) factor degree 1 multiplicity 336  D
+  Res(C,C_D) factor degree 1 multiplicity 2  D + 53082719
+  Res(C,C_D) factor degree 1 multiplicity 48  D + 332748116
+  Res(C,C_D) factor degree 1 multiplicity 1  D + 417381065
+  Res(C,C_D) factor degree 1 multiplicity 8  D + 443615260
+  Res(C,C_D) factor degree 1 multiplicity 10  D + 499122176
+  Res(C,C_D) factor degree 1 multiplicity 3  D + 500658195
+  Res(C,C_D) factor degree 1 multiplicity 8  D + 554629092
+  Res(C,C_D) factor degree 1 multiplicity 20  D + 570425343
+  Res(C,C_D) factor degree 1 multiplicity 1  D + 950555751
+  Res(C,C_D) factor degree 1 multiplicity 3  D + 996708336
+  Res(C,C_D) factor degree 1 multiplicity 15  D + 998244350
+  Res(C,C_D) factor degree 1 multiplicity 220  D + 998244352
+  Res(C,C_D) factor degree 3 multiplicity 2
+  Res(C,C_D) factor degree 3 multiplicity 1
+  Res(C,C_D) factor degree 3 multiplicity 2
+  Res(C,C_D) factor degree 3 multiplicity 2
+  Res(C,C_D) factor degree 6 multiplicity 1
+  Res(C,C_D) factor degree 7 multiplicity 1
+  Res(C,C_D) factor degree 11 multiplicity 1
+  Res(C,C_D) factor degree 19 multiplicity 1
+  Res(C,C_D) factor degree 36 multiplicity 1
+  Res(C,C_D) factor degree 36 multiplicity 1
+  Res(C,C_D) factor degree 37 multiplicity 1
+  Res(C,C_D) factor degree 39 multiplicity 1
+  Res(C,C_D) factor degree 56 multiplicity 2
+  Res(C,C_D) factor degree 130 multiplicity 2
+
+=== factor of degree 1 (multiplicity 336): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 17
+  -- point with T in the base field (multiplicity 17)

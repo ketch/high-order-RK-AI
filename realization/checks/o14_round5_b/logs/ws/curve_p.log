@@ -1,0 +1,22 @@
+Running as unit: run-ra91f16e44d4d4ec0ae84a57329f609dd.scope; invocation ID: 3d467e0243434a8fa20fff5cdc1b83f3
+s = (998244347*D*T + 10*D + 10*T + 998244339)//(D + 998244352)
+beta = (998244341*D^2*T + 12*D^2 + 42*D*T + 998244311*D + 998244311*T + 42)//(D + 998244352)
+n0 = (998244281*D^4*T^3 + 180*D^4*T^2 + 998244203*D^4*T + 42*D^4 + 144*D^3*T^3 + 998243927*D^3*T^2 + 418*D^3*T + 998244217*D^3 + 120*D^2*T^2 + 998244123*D^2*T + 110*D^2 + 998244277*D*T^3 + 162*D*T^2 + 998244267*D*T + 998244341*T^3 + 12*T^2)//(D^4*T^3 + 998244352*D^3*T^3)
+n1 = (998244341*D^2*T^2 + 18*D^2*T + 998244347*D^2 + 12*D*T^2 + 998244331*D*T + 10*D + 4*T^2 + 998244349*T)//(D^2*T^2)
+n2 = (2*D + 2*T + 998244351)//(D*T)
+rows 2..6 residuals zero: true
+P denominators lcm: (D + 998244352) * T^3 * D^3
+Q denominators lcm: (D + 998244352)^2 * T^3 * D^3
+deg_c P = 6, leading 998154263; deg_c Q = 7, leading 993379493*D*T
+resultant computed in 2.4 s; degrees (D,T) = 64, 45
+unit: 400966033
+factor bidegree (36, 18) multiplicity 1  (terms 532)
+factor bidegree (0, 1) multiplicity 6  = T + 998244352
+factor bidegree (1, 0) multiplicity 7  = D + 998244352
+factor bidegree (0, 1) multiplicity 21  = T
+factor bidegree (1, 0) multiplicity 21  = D
+moving factor bidegree (36,18) written to curve_998244353.txt
+ia.json curve bidegree (36,18); equal to ours up to a scalar: true
+s agrees with ia.json: true
+beta agrees with ia.json: true
+n0..n6 agree with ia.json: Bool[1, 1, 1, 1, 1, 1, 1]

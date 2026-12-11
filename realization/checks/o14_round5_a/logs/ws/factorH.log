@@ -1,0 +1,20 @@
+Running as unit: run-r109f470eef4f47e59ee40a37e1242ae1.scope; invocation ID: ac079b91f08442678049d3bc8bc79ee6
+deg H = 439, deg F (file) = 422, content F = 1
+H / ((D-1)^3 q2 q6^2 F) constant? true  ratio 10
+factor(H) over Z (1.0 s): unit 1
+  degree 0 multiplicity 1  2
+  degree 0 multiplicity 1  5
+  degree 1 multiplicity 3  D - 1
+  degree 2 multiplicity 1  2*D^2 + 3*D + 2
+  degree 6 multiplicity 2  36*D^6 - 60*D^5 - 39*D^4 + 20*D^3 + 321*D^2 - 470*D + 200
+  degree 422 multiplicity 1
+degree-422 factor equals +-F: true
+factor(F) directly: [(422, 1)]  (0.2 s)
+is_irreducible(F): true
+p = 1009 squarefree true all multiplicities one true degrees [1, 1, 1, 1, 3, 4, 7, 12, 18, 52, 127, 195]  remaining proper degrees 357
+p = 1013 squarefree true all multiplicities one true degrees [1, 2, 144, 275]  remaining proper degrees 14
+p = 1019 squarefree true all multiplicities one true degrees [1, 1, 1, 6, 32, 32, 349]  remaining proper degrees 6
+p = 1021 squarefree true all multiplicities one true degrees [3, 419]  remaining proper degrees 2
+p = 1031 squarefree true all multiplicities one true degrees [1, 49, 127, 245]  remaining proper degrees 0
+p = 1000003 squarefree true all multiplicities one true degrees [1, 2, 4, 81, 128, 206]  remaining proper degrees 0
+gcd(F, F') = 1; gcd(F, (D-1) q2 q6) = 1

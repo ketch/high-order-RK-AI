@@ -1,0 +1,16 @@
+K(1)= 1  K'(0)= 1
+B(K,t^j), j=1..6: [0, 0, 0, 0, 0, 0]
+kappa=B(K,1)= 1/56
+B(t^i,t^j) formula ok: True
+E(0)= 0  deg E = 6
+row 2 recurrence difference: 0
+row 3 recurrence difference: 0
+row 4 recurrence difference: 0
+row 5 recurrence difference: 0
+row 6 recurrence difference: 0
+recurrence rows 2..6 hold: True
+moment matrix entries ok: True  det = -1/638735746723312038248448000000
+m_0 as combination of m_1..m_6: [54, -675, 3300, -7425, 7722, -3003]
+row 1: m_1(E) = a1 m0 + a2 m1 + a3 f1 + a4 Jf(1) with [{a1: -s*y + s + 2*y + 2*z - 4, a2: -beta - 2*s + 6, a3: -y*z/56 + z/56, a4: y*z - y - z + 1}]
+row 1 vs stated (physical, times c): 0
+stated row 1 reproduces m_1(E) up to factor? 1

@@ -1,0 +1,39 @@
+Running as unit: run-r0d69c4ccd12e4e74a27bcb2901a359df.scope; invocation ID: ea0183add01b44af9313424495675eaf
+K = QQFieldElem[0, 1, -27, 225, -825, 1485, -1287, 429]  K'(0)=1 K(1)=1 kappa=B(K,1)=1//56
+K' coefficients: QQFieldElem[1, -54, 675, -3300, 7425, -7722, 3003]
+s = (-6*D*T + 10*D + 10*T - 14)//(D - 1)
+beta = (-12*D^2*T + 12*D^2 + 42*D*T - 42*D - 42*T + 42)//(D - 1)
+n_0 = (-72*D^4*T^3 + 180*D^4*T^2 - 150*D^4*T + 42*D^4 + 144*D^3*T^3 - 426*D^3*T^2 + 418*D^3*T - 136*D^3 + 120*D^2*T^2 - 230*D^2*T + 110*D^2 - 76*D*T^3 + 162*D*T^2 - 86*D*T - 12*T^3 + 12*T^2)//(D^4*T^3 - D^3*T^3)
+n_1 = (-12*D^2*T^2 + 18*D^2*T - 6*D^2 + 12*D*T^2 - 22*D*T + 10*D + 4*T^2 - 4*T)//(D^2*T^2)
+n_2 = (2*D + 2*T - 2)//(D*T)
+n_3 = 6
+n_4 = 12
+n_5 = 20
+n_6 = 30
+n_1*D^2T^2 bidegree (2,2)
+n_2*D^2T^2 bidegree (2,2)
+n_3*D^2T^2 bidegree (2,2)
+n_4*D^2T^2 bidegree (2,2)
+n_5*D^2T^2 bidegree (2,2)
+n_6*D^2T^2 bidegree (2,2)
+deg_c P = 6, deg_c Q = 7
+P coefficient bidegrees: [(4, 3), (4, 3), (4, 3), (4, 3), (4, 3), (4, 3), (4, 3)]
+Q coefficient bidegrees: [(6, 4), (6, 3), (6, 4), (6, 4), (6, 4), (6, 4), (6, 4), (6, 4)]
+Res_c(P,Q) bidegree (64,45)  time 0.5 s
+  factor bidegree (0,1) mult 6  T - 1
+  factor bidegree (0,1) mult 21  T
+  factor bidegree (1,0) mult 21  D
+  factor bidegree (36,18) mult 1
+  factor bidegree (1,0) mult 7  D - 1
+ia.json curve / my factor = 1
+factorization of ia.json curve over Q: [(36, 18, 1)] unit 1
+Res_T(P,Q) bidegree (34,24)  time 0.1 s
+  factor (D,c) bidegree (1,0) mult 2  3*D - 5
+  factor (D,c) bidegree (1,0) mult 1  7*D - 11
+  factor (D,c) bidegree (0,1) mult 2  c
+  factor (D,c) bidegree (1,0) mult 9  D
+  factor (D,c) bidegree (0,4) mult 1
+  factor (D,c) bidegree (18,18) mult 1
+  factor (D,c) bidegree (1,0) mult 4  D - 1
+wrote 1 (18,18) factor(s)
+done

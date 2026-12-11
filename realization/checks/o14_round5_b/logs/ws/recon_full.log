@@ -1,0 +1,16 @@
+Running as unit: run-r965f5b9215b744b3afb940eedf4d7c83.scope; invocation ID: df3b3d3ff2234eec8725844dabc89dea
+distinct samples 31999; used 31499; holdout 500
+interpolated, degree 31498 in 0.2 s
+MQRR: max quotient degree 30569 after 931 steps; deg num 464, deg den 466; time 1.1 s
+holdout agreement 500 / 500; deg num + deg den = 930 < N = 31499
+numerator degree 464 factors (degree, multiplicity): [(1, 1), (1, 2), (1, 2), (1, 2), (1, 2), (1, 2), (1, 2), (1, 10), (1, 12), (2, 1), (4, 1), (4, 2), (6, 1), (9, 1), (31, 1), (34, 1), (37, 1), (45, 1), (253, 1)]
+denominator degree 466 factors (degree, multiplicity): [(3, 1), (5, 1), (16, 1), (28, 1), (123, 1), (126, 1), (165, 1)]
+ChatGPT F: degree 422 mod p; squarefree true
+ChatGPT F degree 422 factors (degree, multiplicity): [(1, 1), (2, 1), (4, 1), (6, 1), (9, 1), (31, 1), (34, 1), (37, 1), (45, 1), (253, 1)]
+F divides numerator to exact power 1; gcd(F, denominator) degree 0
+factor D-1: order in numerator 10, in denominator 0
+factor sextic: order in numerator 2, in denominator 0
+factor D: order in numerator 12, in denominator 0
+factor 2D^2+3D+2: order in numerator 2, in denominator 0
+numerator with F removed: degree 42
+wrote recon_num_998244353.txt and recon_den_998244353.txt

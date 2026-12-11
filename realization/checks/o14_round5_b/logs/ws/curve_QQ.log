@@ -1,0 +1,22 @@
+Running as unit: run-rd4c2da84edee45df98bd3305eed7fcd6.scope; invocation ID: 14b8be4b12a8478aa95ef2d2debcf7ca
+s = (-6*D*T + 10*D + 10*T - 14)//(D - 1)
+beta = (-12*D^2*T + 12*D^2 + 42*D*T - 42*D - 42*T + 42)//(D - 1)
+n0 = (-72*D^4*T^3 + 180*D^4*T^2 - 150*D^4*T + 42*D^4 + 144*D^3*T^3 - 426*D^3*T^2 + 418*D^3*T - 136*D^3 + 120*D^2*T^2 - 230*D^2*T + 110*D^2 - 76*D*T^3 + 162*D*T^2 - 86*D*T - 12*T^3 + 12*T^2)//(D^4*T^3 - D^3*T^3)
+n1 = (-12*D^2*T^2 + 18*D^2*T - 6*D^2 + 12*D*T^2 - 22*D*T + 10*D + 4*T^2 - 4*T)//(D^2*T^2)
+n2 = (2*D + 2*T - 2)//(D*T)
+rows 2..6 residuals zero: true
+P denominators lcm: T^3 * D^3 * (D - 1)
+Q denominators lcm: T^3 * D^3 * (D - 1)^2
+deg_c P = 6, leading -90090; deg_c Q = 7, leading -4864860*D*T
+resultant computed in 2.6 s; degrees (D,T) = 64, 45
+unit: 679324178775462764544000000
+factor bidegree (0, 1) multiplicity 6  = T - 1
+factor bidegree (0, 1) multiplicity 21  = T
+factor bidegree (1, 0) multiplicity 21  = D
+factor bidegree (36, 18) multiplicity 1  (terms 532)
+factor bidegree (1, 0) multiplicity 7  = D - 1
+moving factor bidegree (36,18) written to curve_QQ.txt
+ia.json curve bidegree (36,18); equal to ours up to a scalar: true
+s agrees with ia.json: true
+beta agrees with ia.json: true
+n0..n6 agree with ia.json: Bool[1, 1, 1, 1, 1, 1, 1]

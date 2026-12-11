@@ -1,0 +1,289 @@
+Running as unit: run-r1a83634c56d54f009fc80a0411f204a3.scope; invocation ID: f169a9f4b41842aeba048a832e588a0d
+s = (2013265915*D*T + 10*D + 10*T + 2013265907)//(D + 2013265920)
+beta = (2013265909*D^2*T + 12*D^2 + 42*D*T + 2013265879*D + 2013265879*T + 42)//(D + 2013265920)
+n0 = (2013265849*D^4*T^3 + 180*D^4*T^2 + 2013265771*D^4*T + 42*D^4 + 144*D^3*T^3 + 2013265495*D^3*T^2 + 418*D^3*T + 2013265785*D^3 + 120*D^2*T^2 + 2013265691*D^2*T + 110*D^2 + 2013265845*D*T^3 + 162*D*T^2 + 2013265835*D*T + 2013265909*T^3 + 12*T^2)//(D^4*T^3 + 2013265920*D^3*T^3)
+n1 = (2013265909*D^2*T^2 + 18*D^2*T + 2013265915*D^2 + 12*D*T^2 + 2013265899*D*T + 10*D + 4*T^2 + 2013265917*T)//(D^2*T^2)
+n2 = (2*D + 2*T + 2013265919)//(D*T)
+rows 2..6 residuals zero: true
+P denominators lcm: (D + 2013265920) * T^3 * D^3
+Q denominators lcm: (D + 2013265920)^2 * T^3 * D^3
+deg_c P = 6, leading 2013175831; deg_c Q = 7, leading 2008401061*D*T
+resultant computed in 2.5 s; degrees (D,T) = 64, 45
+unit: 829281482
+factor bidegree (0, 1) multiplicity 6  = T + 2013265920
+factor bidegree (1, 0) multiplicity 7  = D + 2013265920
+factor bidegree (0, 1) multiplicity 21  = T
+factor bidegree (36, 18) multiplicity 1  (terms 532)
+factor bidegree (1, 0) multiplicity 21  = D
+moving factor bidegree (36,18) written to curve_2013265921.txt
+ia.json curve bidegree (36,18); equal to ours up to a scalar: true
+s agrees with ia.json: true
+beta agrees with ia.json: true
+n0..n6 agree with ia.json: Bool[1, 1, 1, 1, 1, 1, 1]
+samples 500 time 6.1
+samples 1000 time 9.8
+samples 1500 time 13.4
+samples 2000 time 17.2
+samples 2500 time 20.9
+samples 3000 time 24.8
+samples 3500 time 28.6
+samples 4000 time 31.9
+samples 4500 time 35.4
+samples 5000 time 39.0
+samples 5500 time 42.6
+samples 6000 time 46.3
+done 6000 samples in 46.3 s; skipped: Dict{String, Int64}()
+distinct samples 6000; used 5000; holdout 1000
+interpolated, degree 4999 in 0.0 s
+MQRR: max quotient degree 4070 after 931 steps; deg num 464, deg den 466; time 0.4 s
+holdout agreement 1000 / 1000; deg num + deg den = 930 < N = 5000
+numerator degree 464 factors (degree, multiplicity): [(1, 2), (1, 2), (1, 10), (1, 12), (2, 2), (2, 2), (3, 1), (4, 2), (6, 1), (22, 1), (391, 1)]
+denominator degree 466 factors (degree, multiplicity): [(2, 1), (2, 1), (26, 1), (44, 1), (392, 1)]
+ChatGPT F: degree 422 mod p; squarefree true
+ChatGPT F degree 422 factors (degree, multiplicity): [(3, 1), (6, 1), (22, 1), (391, 1)]
+F divides numerator to exact power 1; gcd(F, denominator) degree 0
+factor D-1: order in numerator 10, in denominator 0
+factor sextic: order in numerator 2, in denominator 0
+factor D: order in numerator 12, in denominator 0
+factor 2D^2+3D+2: order in numerator 2, in denominator 0
+numerator with F removed: degree 42
+wrote recon_num_2013265921.txt and recon_den_2013265921.txt
+remainder zero: true; cofactor degree 42
+order of D-1 in the cofactor: 10
+order of sextic 36D^6-60D^5-39D^4+20D^3+321D^2-470D+200 in the cofactor: 2
+order of D in the cofactor: 12
+order of 2D^2+3D+2 in the cofactor: 2
+linear factor, multiplicity 12: root 0 = 0/1 (small-rational guess)
+linear factor, multiplicity 2: root 1833291161 = 6242/58639 (small-rational guess)
+linear factor, multiplicity 2: root 1186607719 = 3121/-34001 (small-rational guess)
+linear factor, multiplicity 10: root 1 = 1/1 (small-rational guess)
+factor of degree 2, multiplicity 2: D^2 + 37218212*D + 370792953
+factor of degree 2, multiplicity 2: D^2 + 2013265920*D + 1342177280
+factor of degree 4, multiplicity 2: D^4 + 1304959067*D^3 + 1100974470*D^2 + 245456155*D + 592834271
+eliminant: integer degree 422, degree mod p 422, squarefree mod p: true
+factor degrees mod p: [3, 6, 22, 391] multiplicities [1, 1, 1, 1]
+II-beta positive control 1: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 2: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 3: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 4: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 5: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta random-moment control 1: (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta random-moment control 2: (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta random-moment control 3: (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta test finds all planted openings: true
+
+=== factor of degree 3 (multiplicity 1): C(D0,T) degree 18, squarefree true
+fibre algebra: local identity true, membership true, deg gcd(C, tau) = 1
+  -- point with T in the base field (multiplicity 1)
+  eigenvalues distinct: true
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: true
+  tr(S+I) nonzero: true
+  assignment (simple_node = "w=b/t", eigvec_ok = true, D_mu_g_in_plane = true, opposite_scalar_rows = true, twelve_joint_moments = true, IIbeta = (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false))
+  assignment (simple_node = "other", eigvec_ok = true, D_mu_g_in_plane = true, opposite_scalar_rows = false, twelve_joint_moments = true, IIbeta = (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false))
+time 2.6 s
+
+=== factor of degree 6 (multiplicity 1): C(D0,T) degree 18, squarefree true
+fibre algebra: local identity true, membership true, deg gcd(C, tau) = 1
+  -- point with T in the base field (multiplicity 1)
+  eigenvalues distinct: true
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: true
+  tr(S+I) nonzero: true
+  assignment (simple_node = "w=b/t", eigvec_ok = true, D_mu_g_in_plane = true, opposite_scalar_rows = true, twelve_joint_moments = true, IIbeta = (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false))
+  assignment (simple_node = "other", eigvec_ok = true, D_mu_g_in_plane = true, opposite_scalar_rows = false, twelve_joint_moments = true, IIbeta = (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false))
+time 0.1 s
+
+=== factor of degree 22 (multiplicity 1): C(D0,T) degree 18, squarefree true
+fibre algebra: local identity true, membership true, deg gcd(C, tau) = 1
+  -- point with T in the base field (multiplicity 1)
+  eigenvalues distinct: true
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: true
+  tr(S+I) nonzero: true
+  assignment (simple_node = "w=b/t", eigvec_ok = true, D_mu_g_in_plane = true, opposite_scalar_rows = true, twelve_joint_moments = true, IIbeta = (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false))
+  assignment (simple_node = "other", eigvec_ok = true, D_mu_g_in_plane = true, opposite_scalar_rows = false, twelve_joint_moments = true, IIbeta = (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false))
+time 0.5 s
+
+=== factor of degree 391 (multiplicity 1): C(D0,T) degree 18, squarefree true
+fibre algebra: local identity true, membership true, deg gcd(C, tau) = 1
+  -- point with T in the base field (multiplicity 1)
+  eigenvalues distinct: true
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: true
+  tr(S+I) nonzero: true
+  assignment (simple_node = "w=b/t", eigvec_ok = true, D_mu_g_in_plane = true, opposite_scalar_rows = true, twelve_joint_moments = true, IIbeta = (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false))
+  assignment (simple_node = "other", eigvec_ok = true, D_mu_g_in_plane = true, opposite_scalar_rows = false, twelve_joint_moments = true, IIbeta = (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false))
+time 11.3 s
+total 18.1 s
+eliminant: integer degree 42, degree mod p 42, squarefree mod p: false
+factor degrees mod p: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4] multiplicities [12, 2, 2, 10, 2, 2, 2]
+II-beta positive control 1: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 2: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 3: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 4: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 5: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta random-moment control 1: (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta random-moment control 2: (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta random-moment control 3: (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta test finds all planted openings: true
+
+=== factor D (multiplicity 12): excluded by the guard D(D-1) != 0; skipped
+
+=== factor of degree 1 (multiplicity 2): C(D0,T) degree 18, squarefree false
+fibre algebra failed (152629074*T + 1860636847 is not invertible in Residue ring o); analysing every point of the fibre
+  -- point with T in the base field (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: false
+  tr(S+I) nonzero: true
+  -- point with T in the base field (multiplicity 2)
+  T in {0, 1, D}: excluded by the guard T(T-1)(D-T) != 0
+  -- point with T of relative degree 4 (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: false
+  tr(S+I) nonzero: true
+  -- point with T of relative degree 5 (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: false
+  tr(S+I) nonzero: true
+  -- point with T of relative degree 6 (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: false
+  tr(S+I) nonzero: true
+time 1.5 s
+
+=== factor of degree 1 (multiplicity 2): C(D0,T) degree 18, squarefree false
+fibre algebra failed (1860868507*T + 152397414 is not invertible in Residue ring o); analysing every point of the fibre
+  -- point with T in the base field (multiplicity 2)
+  T in {0, 1, D}: excluded by the guard T(T-1)(D-T) != 0
+  -- point with T of relative degree 3 (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: false
+  tr(S+I) nonzero: true
+  -- point with T of relative degree 3 (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: false
+  tr(S+I) nonzero: true
+  -- point with T of relative degree 10 (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: false
+  tr(S+I) nonzero: true
+time 0.0 s
+
+=== factor D + 2013265920 (multiplicity 10): excluded by the guard D(D-1) != 0; skipped
+
+=== factor of degree 2 (multiplicity 2): C(D0,T) degree 18, squarefree true
+fibre algebra failed (four-row rank below 4); analysing every point of the fibre
+  -- point with T in the base field (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: false
+  tr(S+I) nonzero: true
+  -- point with T in the base field (multiplicity 1)
+  f1, u1 nonzero: (false, false)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[0, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  opposite construction: four-row rank < 4 (excluded, Section 9)
+  scale gcd degree: 1
+  -- point with T of relative degree 4 (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: false
+  tr(S+I) nonzero: true
+  -- point with T of relative degree 12 (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: false
+  tr(S+I) nonzero: true
+time 0.5 s
+
+=== factor of degree 2 (multiplicity 2): C(D0,T) degree 18, squarefree false
+fibre algebra failed ((402401831*w + 149960478)*T^17 + (1619165270*w + 315517009)*); analysing every point of the fibre
+  -- point with T in the base field (multiplicity 3)
+  f1, u1 nonzero: (false, false)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[0, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  opposite construction: four-row rank < 4 (excluded, Section 9)
+  scale gcd degree: 3
+  -- point with T of relative degree 15 (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: false
+  tr(S+I) nonzero: true
+time 0.8 s
+
+=== factor of degree 4 (multiplicity 2): C(D0,T) degree 18, squarefree true
+fibre algebra failed (four-row rank below 4); analysing every point of the fibre
+  -- point with T in the base field (multiplicity 1)
+  f1, u1 nonzero: (false, false)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[0, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  opposite construction: four-row rank < 4 (excluded, Section 9)
+  scale gcd degree: 1
+  -- point with T of relative degree 17 (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 1
+  tau zero: false
+  tr(S+I) nonzero: true
+time 9.0 s
+total 15.9 s
+CHAIN DONE

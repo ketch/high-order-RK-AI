@@ -1,0 +1,62 @@
+Running as unit: run-r578b3a2c5ba64cd2be34537d9ca8e274.scope; invocation ID: e744860decc6470f9358c9e648b7e5e3
+
+[2129782] signal 15: Terminated
+in expression starting at ~/rk_chk_o14r5_a/code/fibre_algebra.jl:76
+__gmpn_mod_1_fat at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libgmp.so.10 (unknown line)
+fmpz_get_nmod at /workspace/srcdir/flint-3.6.0/src/fmpz/get.c:185
+_fmpz_vec_get_nmod_vec at /workspace/srcdir/flint-3.6.0/src/fmpz_vec/get_nmod_vec.c:23
+_fmpz_poly_resultant_modular at /workspace/srcdir/flint-3.6.0/src/fmpz_poly/resultant_modular.c:113
+_fmpz_poly_xgcd_modular at /workspace/srcdir/flint-3.6.0/src/fmpz_poly/xgcd_modular.c:31
+_fmpz_poly_xgcd at /workspace/srcdir/flint-3.6.0/src/fmpz_poly.h:612 [inlined]
+_fmpq_poly_xgcd at /workspace/srcdir/flint-3.6.0/src/fmpq_poly/xgcd.c:90
+fmpq_poly_xgcd at /workspace/srcdir/flint-3.6.0/src/fmpq_poly/xgcd.c:217
+fmpq_poly_xgcd at /workspace/srcdir/flint-3.6.0/src/fmpq_poly/xgcd.c:134
+_nf_elem_inv at /workspace/srcdir/flint-3.6.0/src/nf_elem/inv.c:50
+_nf_elem_div at /workspace/srcdir/flint-3.6.0/src/nf_elem/div.c:21
+nf_elem_div at /workspace/srcdir/flint-3.6.0/src/nf_elem/div.c:42
+#divexact#601 at ~/.julia/packages/Nemo/WpCnY/src/antic/nf_elem.jl:509
+divexact at ~/.julia/packages/Nemo/WpCnY/src/antic/nf_elem.jl:504 [inlined]
+// at ~/.julia/packages/AbstractAlgebra/EhqRn/src/Fields.jl:13
+unknown function (ip: 0x727f7df5e7c9)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+jl_apply at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia.h:1979 [inlined]
+do_call at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:126
+eval_value at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:223
+eval_stmt_value at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:174 [inlined]
+eval_body at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:617
+jl_interpret_toplevel_thunk at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:775
+jl_toplevel_eval_flex at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:934
+jl_toplevel_eval_flex at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:877
+ijl_toplevel_eval_in at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:985
+eval at ./boot.jl:385 [inlined]
+include_string at ./loading.jl:2162
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+_include at ./loading.jl:2222
+include at ./Base.jl:495
+jfptr_include_46667.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+exec_options at ./client.jl:316
+_start at ./client.jl:550
+jfptr__start_83280.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+jl_apply at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia.h:1979 [inlined]
+true_main at /cache/build/linux-amdci7-3/julialang/julia-ci/src/jlapi.c:596
+jl_repl_entrypoint at /cache/build/linux-amdci7-3/julialang/julia-ci/src/jlapi.c:745
+main at /cache/build/linux-amdci7-3/julialang/julia-ci/cli/loader_exe.c:58
+unknown function (ip: 0x727f8542a1c9)
+__libc_start_main at /lib/x86_64-linux-gnu/libc.so.6 (unknown line)
+unknown function (ip: 0x4010b8)
+unknown function (ip: (nil))
+Allocations: 6475290 (Pool: 6470158; Big: 5132); GC: 2824
+base degree 2 e = 1: deg_T C = 18, squarefree over K: false, deg gcd(C, C_T) = 1
+  U mod C == 0: false; deg gcd(C,U) = 17; deg gcd(C,J) = 2; deg gcd(C, gcd(U,J)) = 1
+  degree of the part of C with G0 != 0 and U != 0: 0
+base degree 6 e = 2: deg_T C = 18, squarefree over K: true, deg gcd(C, C_T) = 0
+  U mod C == 0: false; deg gcd(C,U) = 17; deg gcd(C,J) = 17; deg gcd(C, gcd(U,J)) = 17
+  degree of the part of C with G0 != 0 and (U,J) != (0,0): 1
+  deg gcd(R, Res_c(P,Q)) = 1  !!! needs inspection
+degree-422 base: fibre polynomials built in 91.1 s; C_18 != 0: true, U_17 != 0: true

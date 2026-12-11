@@ -1,0 +1,15 @@
+Running as unit: run-r338615d31aff4a93b267d5f8b864e025.scope; invocation ID: 70490f2c7fb548ffbe108c4acda5dffd
+base degree 2 e = 1: deg_T C = 18
+  T(T-1)(T-D) C_T * U mod C == 0: true
+base degree 6 e = 2: deg_T C = 18
+  T(T-1)(T-D) C_T * U mod C == 0: false
+  T(T-1)(T-D) C_T * J mod C == 0: false
+
+[2144791] signal 15: Terminated
+in expression starting at ~/rk_chk_o14r5_a/code/fibre_algebra.jl:79
+__gmpn_mul_basecase_zen at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libgmp.so.10 (unknown line)
+unknown function (ip: 0x1886133434ce48dd)
+unknown function (ip: (nil))
+Allocations: 6412431 (Pool: 6407308; Big: 5123); GC: 43
+  degree of the part of C with G0 != 0 and (U,J) != (0,0): 1
+  deg gcd(R, Res_c(P,Q)) = 1  !!! needs inspection

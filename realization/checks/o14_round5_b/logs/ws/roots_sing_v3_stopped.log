@@ -1,0 +1,235 @@
+Running as unit: run-r970f408a35dd438e9cde0d2c1ada667e.scope; invocation ID: 4db6dea1379c4bfb84dc2c466e046663
+eliminant: integer degree 422, degree mod p 422, squarefree mod p: true
+factor degrees mod p: [1, 2, 4, 6, 9, 31, 34, 37, 45, 253] multiplicities [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+II-beta positive control 1: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 2: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 3: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 4: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta positive control 5: (survives = true, deg_case_a = 1, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta random-moment control 1: (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta random-moment control 2: (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta random-moment control 3: (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false)
+II-beta test finds all planted openings: true
+Res_T(C,C_T) degree 1260, Res_T(C,C_D) degree 1259, gcd degree 1058
+  Res(C,C_T) factor degree 1 multiplicity 336  D
+  Res(C,C_T) factor degree 1 multiplicity 2  D + 53082719
+  Res(C,C_T) factor degree 1 multiplicity 48  D + 332748116
+  Res(C,C_T) factor degree 1 multiplicity 8  D + 443615260
+  Res(C,C_T) factor degree 1 multiplicity 10  D + 499122176
+  Res(C,C_T) factor degree 1 multiplicity 3  D + 500658195
+  Res(C,C_T) factor degree 1 multiplicity 8  D + 554629092
+  Res(C,C_T) factor degree 1 multiplicity 1  D + 559762597
+  Res(C,C_T) factor degree 1 multiplicity 18  D + 570425343
+  Res(C,C_T) factor degree 1 multiplicity 3  D + 996708336
+  Res(C,C_T) factor degree 1 multiplicity 12  D + 998244350
+  Res(C,C_T) factor degree 1 multiplicity 224  D + 998244352
+  Res(C,C_T) factor degree 2 multiplicity 1  D^2 + 173417249*D + 523171572
+  Res(C,C_T) factor degree 2 multiplicity 1  D^2 + 291395835*D + 660144557
+  Res(C,C_T) factor degree 3 multiplicity 2
+  Res(C,C_T) factor degree 3 multiplicity 2
+  Res(C,C_T) factor degree 3 multiplicity 2
+  Res(C,C_T) factor degree 3 multiplicity 1
+  Res(C,C_T) factor degree 8 multiplicity 1
+  Res(C,C_T) factor degree 12 multiplicity 1
+  Res(C,C_T) factor degree 32 multiplicity 1
+  Res(C,C_T) factor degree 56 multiplicity 2
+  Res(C,C_T) factor degree 130 multiplicity 2
+  Res(C,C_T) factor degree 138 multiplicity 1
+  Res(C,C_D) factor degree 1 multiplicity 336  D
+  Res(C,C_D) factor degree 1 multiplicity 2  D + 53082719
+  Res(C,C_D) factor degree 1 multiplicity 48  D + 332748116
+  Res(C,C_D) factor degree 1 multiplicity 1  D + 417381065
+  Res(C,C_D) factor degree 1 multiplicity 8  D + 443615260
+  Res(C,C_D) factor degree 1 multiplicity 10  D + 499122176
+  Res(C,C_D) factor degree 1 multiplicity 3  D + 500658195
+  Res(C,C_D) factor degree 1 multiplicity 8  D + 554629092
+  Res(C,C_D) factor degree 1 multiplicity 20  D + 570425343
+  Res(C,C_D) factor degree 1 multiplicity 1  D + 950555751
+  Res(C,C_D) factor degree 1 multiplicity 3  D + 996708336
+  Res(C,C_D) factor degree 1 multiplicity 15  D + 998244350
+  Res(C,C_D) factor degree 1 multiplicity 220  D + 998244352
+  Res(C,C_D) factor degree 3 multiplicity 2
+  Res(C,C_D) factor degree 3 multiplicity 1
+  Res(C,C_D) factor degree 3 multiplicity 2
+  Res(C,C_D) factor degree 3 multiplicity 2
+  Res(C,C_D) factor degree 6 multiplicity 1
+  Res(C,C_D) factor degree 7 multiplicity 1
+  Res(C,C_D) factor degree 11 multiplicity 1
+  Res(C,C_D) factor degree 19 multiplicity 1
+  Res(C,C_D) factor degree 36 multiplicity 1
+  Res(C,C_D) factor degree 36 multiplicity 1
+  Res(C,C_D) factor degree 37 multiplicity 1
+  Res(C,C_D) factor degree 39 multiplicity 1
+  Res(C,C_D) factor degree 56 multiplicity 2
+  Res(C,C_D) factor degree 130 multiplicity 2
+
+=== factor D (multiplicity 336): excluded by the guard D(D-1) != 0; skipped
+
+=== factor of degree 1 (multiplicity 2): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 1
+  -- point with T in the base field (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 2
+  tau zero: false
+  tr(S+I) nonzero: true
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 2
+  tau zero: false
+  tr(S+I) nonzero: true
+time 1.0 s
+
+=== factor of degree 1 (multiplicity 48): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 5
+  -- point with T in the base field (multiplicity 5)
+  T in {0, 1, D}: excluded by the guard T(T-1)(D-T) != 0
+time 0.0 s
+
+=== factor of degree 1 (multiplicity 8): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 2
+  -- point with T in the base field (multiplicity 2)
+  f1, u1 nonzero: (false, false)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[0, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  opposite construction: four-row rank < 4 (excluded, Section 9)
+  scale gcd degree: 3
+time 0.0 s
+
+=== factor of degree 1 (multiplicity 10): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 2
+  -- point with T in the base field (multiplicity 2)
+  T in {0, 1, D}: excluded by the guard T(T-1)(D-T) != 0
+time 0.0 s
+
+=== factor of degree 1 (multiplicity 3): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 1
+  -- point with T in the base field (multiplicity 1)
+  T in {0, 1, D}: excluded by the guard T(T-1)(D-T) != 0
+time 0.0 s
+
+=== factor of degree 1 (multiplicity 8): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 2
+  -- point with T in the base field (multiplicity 2)
+  f1, u1 nonzero: (false, false)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[0, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  opposite construction: four-row rank < 4 (excluded, Section 9)
+  scale gcd degree: 3
+time 0.0 s
+
+=== factor of degree 1 (multiplicity 18): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 3
+  -- point with T in the base field (multiplicity 3)
+  T in {0, 1, D}: excluded by the guard T(T-1)(D-T) != 0
+time 0.0 s
+
+=== factor of degree 1 (multiplicity 3): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 1
+  -- point with T in the base field (multiplicity 1)
+  T in {0, 1, D}: excluded by the guard T(T-1)(D-T) != 0
+time 0.0 s
+
+=== factor of degree 1 (multiplicity 12): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 2
+  -- point with T in the base field (multiplicity 2)
+  T in {0, 1, D}: excluded by the guard T(T-1)(D-T) != 0
+time 0.0 s
+
+=== factor D + 998244352 (multiplicity 220): excluded by the guard D(D-1) != 0; skipped
+
+=== factor of degree 3 (multiplicity 2): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 1
+  -- point with T in the base field (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale field relative degree: 2
+  scale gcd degree: 2
+  tau zero: false
+  tr(S+I) nonzero: true
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale field relative degree: 2
+  scale gcd degree: 2
+  tau zero: false
+  tr(S+I) nonzero: true
+time 0.3 s
+
+=== factor of degree 3 (multiplicity 2): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 1
+  -- point with T in the base field (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale field relative degree: 2
+  scale gcd degree: 2
+  tau zero: false
+  tr(S+I) nonzero: true
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale field relative degree: 2
+  scale gcd degree: 2
+  tau zero: false
+  tr(S+I) nonzero: true
+time 0.0 s
+
+=== factor of degree 3 (multiplicity 2): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 1
+  -- point with T in the base field (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale field relative degree: 2
+  scale gcd degree: 2
+  tau zero: false
+  tr(S+I) nonzero: true
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale field relative degree: 2
+  scale gcd degree: 2
+  tau zero: false
+  tr(S+I) nonzero: true
+time 0.0 s
+
+=== factor of degree 56 (multiplicity 2): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 1
+  -- point with T in the base field (multiplicity 1)
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 2
+  tau zero: false
+  tr(S+I) nonzero: true
+  f1, u1 nonzero: (true, true)
+  guards nonzero (c, D, T, D-1, T-1, D-T, d=n2/2-1): Bool[1, 1, 1, 1, 1, 1, 1]
+  local identity: true
+  membership: true
+  scale gcd degree: 2
+  tau zero: false
+  tr(S+I) nonzero: true
+time 0.3 s
+
+[2174645] signal 15: Terminated
+in expression starting at ~/rk_chk_o14r5_b/code/roots.jl:213
+__gmpn_mul_basecase_zen at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libgmp.so.10 (unknown line)
+unknown function (ip: (nil))
+Allocations: 13308828 (Pool: 13296120; Big: 12708); GC: 11992
+
+=== factor of degree 130 (multiplicity 2): C(D0,T) degree 18, squarefree false
+common zeros of C, C_T, C_D in the fibre: degree 1
+  -- point with T in the base field (multiplicity 1)
