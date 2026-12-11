@@ -1,0 +1,9 @@
+5c5
+< import sys, json, random, time
+---
+> import sys, json, random, time, traceback
+88c88,89
+<         print('seed', seed, 'failed:', str(e)[:100], flush=True)
+---
+>         tb = traceback.extract_tb(e.__traceback__)
+>         print('seed', seed, 'failed:', str(e)[:100], '|', ' <- '.join('%s:%d:%s' % (fr.filename.split('/')[-1], fr.lineno, fr.name) for fr in tb[::-1][:4]), flush=True)

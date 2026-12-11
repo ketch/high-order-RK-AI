@@ -1,0 +1,7 @@
+stage 10 nu perturbed                    exit=1  FAIL: stage 10: nu does not kill W_x(H)
+stage 12 node replaced by 1/2            exit=1  FAIL: stage 12: nu does not kill W_x(H)
+stage 10 node replaced by 1              exit=1  FAIL: stage 10: nu does not kill W_x(H)
+stage 6 node repeats stage 4             exit=1  FAIL: stage 6: node repeated
+last stage dropped                       exit=1  FAIL: U_k != 0 at the end (dim 1)
+stage 2 order 1 -> 0                     exit=1  FAIL: stage 2: nu has nonzero entry nu(t^1) beyond P_H
+stage 17 nu equals stage 16 nu           exit=1  FAIL: stage 17: nu kills U_H

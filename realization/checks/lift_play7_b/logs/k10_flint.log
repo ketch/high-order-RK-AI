@@ -1,0 +1,64 @@
+field polynomial g0,g1,g2 = [-3432403171886131447148750800861780684566189583142572/52612804134383931166709148650210941460187424884527, 1204311171455019621722477273994289823556684665640217/315676824806303587000254891901265648761124549307162, 1]
+discriminant g1^2 - 4 g0 g2 = 27455088631837738973862951938924793535578267495227872895969199465712758084814445679396479180248888623025/99651857719789687698221777341187332670998214629267592564458684011993628518049201499982478534224494244  (> 0: True)
+discriminant a rational square: False
+file play10_s3.json key k10: 31 moves, k = 10 (functionals of length 11)
+stage  1  x=[0]  H=10  dimU_H=11 dimW=10 slack=1  rank W at random y: [11, 11, 11, 11] -> generic slack = 0 [exact]  SPECIAL cut=(0, 10)  dims=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+stage  2  x=[-38/5]  H=1  dimU_H=1 dimW=0 slack=1  rank W at random y: [0, 0, 0, 0] -> generic slack <= 1   cut=(1, 1)  dims=[0, 0, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+stage  3  x=[-39]  H=2  dimU_H=2 dimW=0 slack=2  rank W at random y: [0, 0, 0, 0] -> generic slack <= 2   cut=(2, 2)  dims=[0, 0, 1, 3, 4, 5, 6, 7, 8, 9, 10]
+stage  4  x=[-13/6]  H=3  dimU_H=3 dimW=2 slack=1  rank W at random y: [2, 2, 2, 2] -> generic slack <= 1   cut=(2, 3)  dims=[0, 0, 0, 2, 4, 5, 6, 7, 8, 9, 10]
+stage  5  x=[13/3]  H=3  dimU_H=2 dimW=0 slack=2  rank W at random y: [0, 0, 0, 0] -> generic slack <= 2   cut=(3, 3)  dims=[0, 0, 0, 1, 4, 5, 6, 7, 8, 9, 10]
+stage  6  x=[48]  H=4  dimU_H=4 dimW=2 slack=2  rank W at random y: [2, 2, 2, 2] -> generic slack <= 2   cut=(4, 4)  dims=[0, 0, 0, 1, 3, 5, 6, 7, 8, 9, 10]
+stage  7  x=[-49/5]  H=4  dimU_H=3 dimW=2 slack=1  rank W at random y: [2, 2, 2, 2] -> generic slack <= 1   cut=(3, 4)  dims=[0, 0, 0, 0, 2, 5, 6, 7, 8, 9, 10]
+stage  8  x=[46/7]  H=5  dimU_H=5 dimW=4 slack=1  rank W at random y: [4, 4, 4, 4] -> generic slack <= 1   cut=(4, 5)  dims=[0, 0, 0, 0, 1, 4, 6, 7, 8, 9, 10]
+stage  9  x=[-2970657046/320599893]  H=5  dimU_H=4 dimW=2 slack=2  rank W at random y: [2, 2, 2, 2] -> generic slack <= 2   cut=(4, 5)  dims=[0, 0, 0, 0, 0, 3, 6, 7, 8, 9, 10]
+stage 10  x=[31/5]  H=6  dimU_H=6 dimW=5 slack=1  rank W at random y: [6, 6, 6, 6] -> generic slack = 0 [exact]  SPECIAL cut=(5, 6)  dims=[0, 0, 0, 0, 0, 2, 5, 7, 8, 9, 10]
+stage 11  x=[15]  H=6  dimU_H=5 dimW=4 slack=1  rank W at random y: [4, 4, 4, 4] -> generic slack <= 1   cut=(5, 6)  dims=[0, 0, 0, 0, 0, 1, 4, 7, 8, 9, 10]
+stage 12  x=[-1254127854/48677941]  H=7  dimU_H=7 dimW=6 slack=1  rank W at random y: [7, 7, 7, 7] -> generic slack = 0 [exact]  SPECIAL cut=(6, 7)  dims=[0, 0, 0, 0, 0, 1, 3, 6, 8, 9, 10]
+stage 13  x=[7]  H=7  dimU_H=6 dimW=5 slack=1  rank W at random y: [5, 5, 5, 5] -> generic slack <= 1   cut=(5, 7)  dims=[0, 0, 0, 0, 0, 0, 2, 5, 8, 9, 10]
+stage 14  x=[-93447298/8959451]  H=8  dimU_H=8 dimW=7 slack=1  rank W at random y: [8, 8, 8, 8] -> generic slack = 0 [exact]  SPECIAL cut=(6, 8)  dims=[0, 0, 0, 0, 0, 0, 1, 4, 7, 9, 10]
+stage 15  x=[-58/3]  H=7  dimU_H=4 dimW=2 slack=2  rank W at random y: [2, 2, 2, 2] -> generic slack <= 2   cut=(6, 7)  dims=[0, 0, 0, 0, 0, 0, 0, 3, 7, 9, 10]
+stage 16  x=[-8]  H=8  dimU_H=7 dimW=6 slack=1  rank W at random y: [6, 6, 6, 6] -> generic slack <= 1   cut=(7, 8)  dims=[0, 0, 0, 0, 0, 0, 0, 2, 6, 9, 10]
+stage 17  x=[153645618869015021/20646848675...]  H=9  dimU_H=9 dimW=8 slack=1  rank W at random y: [9, 9, 9, 9] -> generic slack = 0 [exact]  SPECIAL cut=(7, 9)  dims=[0, 0, 0, 0, 0, 0, 0, 1, 5, 8, 10]
+stage 18  x=[32/7]  H=8  dimU_H=5 dimW=2 slack=3  rank W at random y: [2, 2, 2, 2] -> generic slack <= 3   cut=(7, 8)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 4, 8, 10]
+stage 19  x=[0, 1]  H=9  dimU_H=8 dimW=7 slack=1  rank W at random y: [8, 8, 8, 8] -> generic slack = 0 [exact]  SPECIAL cut=(8, 9)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 3, 7, 10]
+stage 20  x=[-18/5]  H=9  dimU_H=7 dimW=6 slack=1  rank W at random y: [6, 6, 6, 6] -> generic slack <= 1   cut=(8, 9)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 2, 6, 10]
+stage 21  x=[136283165018118963127809834103..., 639885514869326061998485084320...]  H=10  dimU_H=10 dimW=9 slack=1  rank W at random y: [10, 10, 10, 10] -> generic slack = 0 [exact]  SPECIAL cut=(8, 10)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 1, 5, 9]
+stage 22  x=[20/7]  H=9  dimU_H=5 dimW=2 slack=3  rank W at random y: [2, 2, 2, 2] -> generic slack <= 3   cut=(8, 9)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 9]
+stage 23  x=[57/5]  H=10  dimU_H=9 dimW=8 slack=1  rank W at random y: [8, 8, 8, 8] -> generic slack <= 1   cut=(9, 10)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 8]
+stage 24  x=[-3/4]  H=10  dimU_H=8 dimW=6 slack=2  rank W at random y: [6, 6, 6, 6] -> generic slack <= 2   cut=(9, 10)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 7]
+stage 25  x=[-31/6]  H=10  dimU_H=7 dimW=4 slack=3  rank W at random y: [4, 4, 4, 4] -> generic slack <= 3   cut=(9, 10)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 6]
+stage 26  x=[2]  H=10  dimU_H=6 dimW=2 slack=4  rank W at random y: [2, 2, 2, 2] -> generic slack <= 4   cut=(9, 10)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5]
+stage 27  x=[43/6]  H=10  dimU_H=5 dimW=0 slack=5  rank W at random y: [0, 0, 0, 0] -> generic slack <= 5   cut=(10, 10)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4]
+stage 28  x=[8]  H=10  dimU_H=4 dimW=0 slack=4  rank W at random y: [0, 0, 0, 0] -> generic slack <= 4   cut=(10, 10)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3]
+stage 29  x=[12]  H=10  dimU_H=3 dimW=0 slack=3  rank W at random y: [0, 0, 0, 0] -> generic slack <= 3   cut=(10, 10)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]
+stage 30  x=[20]  H=10  dimU_H=2 dimW=0 slack=2  rank W at random y: [0, 0, 0, 0] -> generic slack <= 2   cut=(10, 10)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+stage 31  x=[49/5]  H=10  dimU_H=1 dimW=0 slack=1  rank W at random y: [0, 0, 0, 0] -> generic slack <= 1   cut=(10, 10)  dims=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+number of stages: 31
+U_k = 0: True;  final dims of U_j: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+d = (d_0, ..., d_k) = (0, 0, 1, 2, 4, 6, 8, 10, 13, 16, 20)
+orders: [10, 1, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 7, 8, 9, 8, 9, 9, 10, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+special stages (rank of W at node < rank at a random y): [1, 10, 12, 14, 17, 19, 21]
+ALL CHECKS PASSED
+	Command being timed: "~/rk_gamesearch/venv/bin/python verify_game.py play10_s3.json k10"
+	User time (seconds): 26.37
+	System time (seconds): 0.03
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 40360
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 6845
+	Voluntary context switches: 22
+	Involuntary context switches: 38
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,23 @@
+stage  1: order 8, cut [0,8], slack at the node 1, slack at the node 104729/31: 0
+stage  2: order 1, cut [1,1], slack at the node 1, slack at the node 104729/31: 1
+stage  3: order 2, cut [2,2], slack at the node 2, slack at the node 104729/31: 2
+stage  4: order 3, cut [2,3], slack at the node 1, slack at the node 104729/31: 1
+stage  5: order 3, cut [3,3], slack at the node 2, slack at the node 104729/31: 2
+stage  6: order 4, cut [3,4], slack at the node 2, slack at the node 104729/31: 2
+stage  7: order 4, cut [4,4], slack at the node 3, slack at the node 104729/31: 3
+stage  8: order 5, cut [4,5], slack at the node 1, slack at the node 104729/31: 1
+stage  9: order 5, cut [4,5], slack at the node 2, slack at the node 104729/31: 2
+stage 10: order 6, cut [5,6], slack at the node 1, slack at the node 104729/31: 0
+stage 11: order 6, cut [5,6], slack at the node 1, slack at the node 104729/31: 1
+stage 12: order 7, cut [6,7], slack at the node 1, slack at the node 104729/31: 0
+stage 13: order 7, cut [5,7], slack at the node 1, slack at the node 104729/31: 1
+stage 14: order 7, cut [6,7], slack at the node 1, slack at the node 104729/31: 1
+stage 15: order 8, cut [7,8], slack at the node 1, slack at the node 104729/31: 1
+stage 16: order 8, cut [6,8], slack at the node 2, slack at the node 104729/31: 2
+stage 17: order 8, cut [7,8], slack at the node 2, slack at the node 104729/31: 2
+stage 18: order 8, cut [8,8], slack at the node 3, slack at the node 104729/31: 3
+stage 19: order 8, cut [7,8], slack at the node 2, slack at the node 104729/31: 2
+stage 20: order 8, cut [8,8], slack at the node 3, slack at the node 104729/31: 3
+stage 21: order 8, cut [8,8], slack at the node 2, slack at the node 104729/31: 2
+stage 22: order 8, cut [8,8], slack at the node 1, slack at the node 104729/31: 1
+sympy replay passed: d = [0, 0, 1, 2, 4, 6, 8, 10, 13]
