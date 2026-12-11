@@ -19,6 +19,13 @@ changes." This replaces the earlier rule that every session could commit its own
   typically includes PDFs generated from `.tex` files: commit the `.tex` source (and any inputs it needs),
   not the PDF or the LaTeX build files. `.gitignore` ignores `explainers/*.pdf` and `writeup/**/*.pdf`.
 
+## Before deciding how to tackle a new task (user's instruction, 2026-12-11)
+
+Read `realization/strategy_review/REVIEW.md` (which techniques have worked in this project, which have stalled and
+why, and Section 5: suggestions for each open goal) and `realization/strategy_review/NEW_APPROACHES.md` (approaches
+not yet tried). They are one agent's review of the record as of 2026-12-11, not checked results: use them to choose
+an approach, and check the cited FINDINGS items and files before relying on a statement.
+
 ## Compute
 
 - **Laptop limit:** Agents and sessions, as a group, must not use more than 50% of the laptop's resources (7 of 14 cores, 18 of 36 GB of memory) without special permission from the user (user's instruction, 2026-12-03, after the laptop ran out of memory and had to be powered off). Sessions cannot see each other's usage, so each session or agent
