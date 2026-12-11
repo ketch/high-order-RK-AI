@@ -1,0 +1,61 @@
+=== test_gform (author, run from a copy of eff2 without struct.py) Fri Dec 11 06:24:17 AM +03 2026
+D(1) defects of Butcher's method: [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
+opts [] perturbed=False: 17 equations, 22 unknowns, nonzero: 0
+opts [] perturbed=True: 17 equations, 22 unknowns, nonzero: 16
+opts ['stab'] perturbed=False: 22 equations, 22 unknowns, nonzero: 0
+opts ['d1'] perturbed=False: 21 equations, 17 unknowns, nonzero: 0
+opts ['d1'] perturbed=True: 21 equations, 17 unknowns, nonzero: 14
+opts ['d1', 'stab'] perturbed=False: 26 equations, 17 unknowns, nonzero: 0
+time 0.58 s maxrss 48296 KB
+=== item4 Fri Dec 11 06:24:17 AM +03 2026
+file 1: eff. residual 2.33e-61, D(1) defect 7.78e-62, (*) error 2.26e-61, d^T Phi = delta_alpha error 2.09e-61, m0 = None
+file 2: eff. residual 3.89e-62, D(1) defect 3.89e-62, (*) error 1.56e-61, d^T Phi = delta_alpha error 7.54e-62, m0 = None
+file 3: eff. residual 3.89e-62, D(1) defect 0.0614, (*) error 5.89e-62, d^T Phi = delta_alpha error 2.81e-62, m0 = 1, leaf-sum identity error at order m0+1: 0.0, max |delta_alpha| there 0.0185; d^T c = 0.0184932, -2 beta([.]) = 0.0184932
+file 4: eff. residual 3.11e-61, D(1) defect 1.68, (*) error 1.24e-60, d^T Phi = delta_alpha error 1.85e-61, m0 = 1, leaf-sum identity error at order m0+1: 2.36e-61, max |delta_alpha| there 0.00864; d^T c = 0.00863977, -2 beta([.]) = 0.00863977
+file 5: eff. residual 1.56e-61, D(1) defect 0.0279, (*) error 3.11e-61, d^T Phi = delta_alpha error 6.56e-62, m0 = 1, leaf-sum identity error at order m0+1: 8.02e-62, max |delta_alpha| there 0.0189; d^T c = -0.0188509, -2 beta([.]) = -0.0188509
+file 6: eff. residual 3.89e-62, D(1) defect 3.89e-62, (*) error 2.04e-62, d^T Phi = delta_alpha error 2.25e-62, m0 = None
+file 7: eff. residual 3.11e-61, D(1) defect 3.46, (*) error 6.22e-61, d^T Phi = delta_alpha error 6.32e-61, m0 = 1, leaf-sum identity error at order m0+1: 4.86e-63, max |delta_alpha| there 0.0276; d^T c = 0.0275594, -2 beta([.]) = 0.0275594
+file 8: eff. residual 2.33e-61, D(1) defect 2.33e-61, (*) error 4.67e-61, d^T Phi = delta_alpha error 9.58e-62, m0 = None
+time 0.35 s maxrss 15532 KB
+=== search75 Fri Dec 11 06:24:18 AM +03 2026
+start 0: max residual 3.05e-15, max |x| 1.32
+refine 0: max residual 5.92e-15
+refine 1: max residual 1.8e-27
+refine 2: max residual 2.27e-55
+refine 3: max residual 4.08e-60
+written ~/rk_chk_eff_a/s7_effo5_stab7_seed1.txt
+T_5 trees per order: [1, 1, 2, 4, 9, 9, 9]
+T_5, order 1: 1 conditions, max |gamma F| = 0.0
+T_5, order 2: 1 conditions, max |gamma F| = 3.11e-61
+T_5, order 3: 2 conditions, max |gamma F| = 1.17e-61
+T_5, order 4: 4 conditions, max |gamma F| = 3.89e-61
+T_5, order 5: 9 conditions, max |gamma F| = 2.92e-60
+T_5, order 6: 9 conditions, max |gamma F| = 9.33e-60
+T_5, order 7: 9 conditions, max |gamma F| = 2.29e-58
+all trees, order 1: max |gamma F| = 0.0
+all trees, order 2: max |gamma F| = 3.11e-61
+all trees, order 3: max |gamma F| = 1.17e-61
+all trees, order 4: max |gamma F| = 3.89e-61
+all trees, order 5: max |gamma F| = 2.92e-60
+all trees, order 6: max |gamma F| = 13.8
+nodes ['0.0', '-0.293209', '1.00748', '-0.228302', '-0.669033', '0.220183', '-1.044'] max coef 1.318 b_7 a_76...a_21 = 0.0001984127 (1/5040 = 0.0001984127 )
+time 1.53 s maxrss 69348 KB
+=== gform_qq Fri Dec 11 06:24:19 AM +03 2026
+s6_p6_eff_p6test_3.txt             (s,p)=(6,6) d1=False lin=False stab=True pert=False: 37 unknowns, 43 equations, max |eq| = 5.83e-62, #|eq|>1e-40: 0 (beta LS residual 2.42e-62)
+s6_p6_eff_p6test_3.txt             (s,p)=(6,6) d1=False lin=False stab=True pert=True: 37 unknowns, 43 equations, max |eq| = 0.0358, #|eq|>1e-40: 35 (beta LS residual 2.42e-62)
+s6_p6_eff_p6test_1.txt             (s,p)=(6,6) d1=True lin=False stab=True pert=False: 28 unknowns, 48 equations, max |eq| = 4.08e-61, #|eq|>1e-40: 0 (beta LS residual 6.93e-62)
+s6_p6_eff_p6test_1.txt             (s,p)=(6,6) d1=True lin=False stab=True pert=True: 28 unknowns, 48 equations, max |eq| = 0.992, #|eq|>1e-40: 37 (beta LS residual 6.93e-62)
+s6_p6_eff_p6test_1.txt             (s,p)=(6,6) d1=False lin=False stab=True pert=False: 37 unknowns, 43 equations, max |eq| = 4.86e-61, #|eq|>1e-40: 0 (beta LS residual 6.93e-62)
+s6_p6_eff_p6test_1.txt             (s,p)=(6,6) d1=False lin=False stab=True pert=True: 37 unknowns, 43 equations, max |eq| = 0.992, #|eq|>1e-40: 35 (beta LS residual 6.93e-62)
+s7_p7_eff_cat_p7s7C_1.txt          (s,p)=(7,7) d1=True lin=True stab=True pert=False: 42 unknowns, 77 equations, max |eq| = 2.64e-60, #|eq|>1e-40: 0 (beta LS residual 4.47e-61)
+s7_p7_eff_cat_p7s7C_1.txt          (s,p)=(7,7) d1=True lin=True stab=True pert=True: 42 unknowns, 77 equations, max |eq| = 0.851, #|eq|>1e-40: 64 (beta LS residual 4.47e-61)
+s7_p7_eff_cat_p7s7C_1.txt          (s,p)=(7,7) d1=False lin=True stab=True pert=False: 59 unknowns, 71 equations, max |eq| = 1.23e-60, #|eq|>1e-40: 0 (beta LS residual 4.47e-61)
+s7_p7_eff_cat_p7s7C_1.txt          (s,p)=(7,7) d1=False lin=True stab=True pert=True: 59 unknowns, 71 equations, max |eq| = 0.806, #|eq|>1e-40: 62 (beta LS residual 4.47e-61)
+s8_p7_eff_p7s8A_1.txt              (s,p)=(8,7) d1=True lin=False stab=True pert=False: 54 unknowns, 99 equations, max |eq| = 1.71e-60, #|eq|>1e-40: 0 (beta LS residual 1.43e-61)
+s8_p7_eff_p7s8A_1.txt              (s,p)=(8,7) d1=True lin=False stab=True pert=True: 54 unknowns, 99 equations, max |eq| = 0.256, #|eq|>1e-40: 85 (beta LS residual 1.43e-61)
+s8_p7_eff_p7s8A_1.txt              (s,p)=(8,7) d1=False lin=False stab=True pert=False: 72 unknowns, 92 equations, max |eq| = 4.86e-61, #|eq|>1e-40: 0 (beta LS residual 1.43e-61)
+s8_p7_eff_p7s8A_1.txt              (s,p)=(8,7) d1=False lin=False stab=True pert=True: 72 unknowns, 92 equations, max |eq| = 0.128, #|eq|>1e-40: 83 (beta LS residual 1.43e-61)
+s9_p8_eff_cat_p8s9D_1.txt          (s,p)=(9,8) d1=True lin=True stab=True pert=False: 75 unknowns, 144 equations, max |eq| = 2.53e-61, #|eq|>1e-40: 0 (beta LS residual 5.09e-62)
+s9_p8_eff_cat_p8s9D_1.txt          (s,p)=(9,8) d1=True lin=True stab=True pert=True: 75 unknowns, 144 equations, max |eq| = 0.00703, #|eq|>1e-40: 128 (beta LS residual 5.09e-62)
+time 3.71 s maxrss 72916 KB
+ALLDONE

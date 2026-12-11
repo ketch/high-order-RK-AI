@@ -1,0 +1,119 @@
+=== s6_p6_eff_p6test_1.txt 6 all  Fri Dec 11 06:17:27 AM +03 2026
+file s6_p6_eff_p6test_1.txt s = 6 p = 6 class all dps 60
+sum b - 1 = 0.0, max D(1) defect 7.78e-62, c_s = 1.0
+order  1:    1 conditions,    0 unknowns (beta on order 0); max |gamma*F| after least squares = 0.0
+order  2:    1 conditions,    0 unknowns (beta on order 1); max |gamma*F| after least squares = 0.0
+order  3:    2 conditions,    1 unknowns (beta on order 2); max |gamma*F| after least squares = 1.17e-61
+order  4:    4 conditions,    2 unknowns (beta on order 3); max |gamma*F| after least squares = 1.56e-61
+order  5:    9 conditions,    4 unknowns (beta on order 4); max |gamma*F| after least squares = 9.72e-61
+order  6:   20 conditions,    9 unknowns (beta on order 5); max |gamma*F| after least squares = 1.4e-60
+order  7:   48 conditions,   20 unknowns (beta on order 6); max |gamma*F| after least squares = 5.33
+max |beta(file) - beta(here)| on orders 2..p-1: 4.27e-62 over 16 values
+classical order (on the class): 3
+g-form trial 0: |beta*g|+|g*beta| = 9.22e-64, max |gamma*((g*alpha)-(e*g))| over |t|<=p: 1.46e-60
+H_(p-2) defects |v| <= p-2 (8 trees): max |delta_g| = 7.78e-62, max |delta_beta| = 7.78e-62
+g-form trial 1: |beta*g|+|g*beta| = 1.34e-62, max |gamma*((g*alpha)-(e*g))| over |t|<=p: 7.0e-60
+max |a_ij|,|b_i| = 2.3942; min |b_i| = 0.0248; nodes ['0.0', '-0.827012', '0.618159', '1.29474', '1.7968', '1.0']
+smallest node gaps: [('0.295', 4, 6), ('0.382', 3, 6), ('0.502', 4, 5)]
+time 0.32 s, maxrss 16556 KB
+=== s6_p6_eff_p6test_3.txt 6 all  Fri Dec 11 06:17:28 AM +03 2026
+file s6_p6_eff_p6test_3.txt s = 6 p = 6 class all dps 60
+sum b - 1 = 0.0, max D(1) defect 0.0614, c_s = 0.86371713251179748668
+order  1:    1 conditions,    0 unknowns (beta on order 0); max |gamma*F| after least squares = 0.0
+order  2:    1 conditions,    0 unknowns (beta on order 1); max |gamma*F| after least squares = 0.0
+order  3:    2 conditions,    1 unknowns (beta on order 2); max |gamma*F| after least squares = 0.0
+order  4:    4 conditions,    2 unknowns (beta on order 3); max |gamma*F| after least squares = 2.33e-61
+order  5:    9 conditions,    4 unknowns (beta on order 4); max |gamma*F| after least squares = 4.38e-61
+order  6:   20 conditions,    9 unknowns (beta on order 5); max |gamma*F| after least squares = 1.82e-60
+order  7:   48 conditions,   20 unknowns (beta on order 6); max |gamma*F| after least squares = 77.3
+max |beta(file) - beta(here)| on orders 2..p-1: 1.5e-62 over 16 values
+classical order (on the class): 2
+g-form trial 0: |beta*g|+|g*beta| = 3.04e-64, max |gamma*((g*alpha)-(e*g))| over |t|<=p: 1.9e-60
+H_(p-2) defects |v| <= p-2 (8 trees): max |delta_g| = 0.0185, max |delta_beta| = 0.0185
+g-form trial 1: |beta*g|+|g*beta| = 1.37e-62, max |gamma*((g*alpha)-(e*g))| over |t|<=p: 4.67e-60
+max |a_ij|,|b_i| = 7.21041; min |b_i| = 0.000407; nodes ['0.0', '0.478516', '0.576236', '0.550926', '0.780391', '0.863717']
+smallest node gaps: [('0.0253', 3, 4), ('0.0724', 2, 4), ('0.0833', 5, 6)]
+time 0.31 s, maxrss 16620 KB
+=== s7_p7_eff_cat_p7s7C_1.txt 7 cat  Fri Dec 11 06:17:28 AM +03 2026
+file s7_p7_eff_cat_p7s7C_1.txt s = 7 p = 7 class cat dps 60
+sum b - 1 = 0.0, max D(1) defect 9.33e-61, c_s = 1.0
+order  1:    1 conditions,    0 unknowns (beta on order 0); max |gamma*F| after least squares = 0.0
+order  2:    1 conditions,    0 unknowns (beta on order 1); max |gamma*F| after least squares = 2.02e-60
+order  3:    2 conditions,    1 unknowns (beta on order 2); max |gamma*F| after least squares = 2.68e-60
+order  4:    4 conditions,    2 unknowns (beta on order 3); max |gamma*F| after least squares = 2.88e-60
+order  5:    8 conditions,    4 unknowns (beta on order 4); max |gamma*F| after least squares = 4.57e-60
+order  6:   16 conditions,    8 unknowns (beta on order 5); max |gamma*F| after least squares = 1.05e-59
+order  7:   32 conditions,   16 unknowns (beta on order 6); max |gamma*F| after least squares = 2.47e-59
+order  8:   64 conditions,   32 unknowns (beta on order 7); max |gamma*F| after least squares = 1.0
+max |beta(file) - beta(here)| on orders 2..p-1: 1.34e-60 over 31 values
+classical order (on the class): 3
+g-form trial 0: |beta*g|+|g*beta| = 1.28e-64, max |gamma*((g*alpha)-(e*g))| over |t|<=p: 1.84e-59
+H_(p-2) defects |v| <= p-2 (16 trees): max |delta_g| = 2.68e-60, max |delta_beta| = 2.68e-60
+g-form trial 1: |beta*g|+|g*beta| = 2.01e-62, max |gamma*((g*alpha)-(e*g))| over |t|<=p: 3.27e-59
+max |a_ij|,|b_i| = 5.95944; min |b_i| = 0.182; nodes ['0.0', '0.466348', '0.476992', '0.530926', '1.06899', '0.946281', '1.0']
+smallest node gaps: [('0.0106', 2, 3), ('0.0537', 6, 7), ('0.0539', 3, 4)]
+time 0.90 s, maxrss 17580 KB
+=== s11_p9_eff_vpcat_p9s11r20_1.txt 9 cat  Fri Dec 11 06:17:29 AM +03 2026
+file s11_p9_eff_vpcat_p9s11r20_1.txt s = 11 p = 9 class cat dps 60
+sum b - 1 = 1.56e-61, max D(1) defect 6.22e-61, c_s = 1.0
+order  1:    1 conditions,    0 unknowns (beta on order 0); max |gamma*F| after least squares = 1.56e-61
+order  2:    1 conditions,    0 unknowns (beta on order 1); max |gamma*F| after least squares = 1.09e-60
+order  3:    2 conditions,    1 unknowns (beta on order 2); max |gamma*F| after least squares = 2.8e-60
+order  4:    4 conditions,    2 unknowns (beta on order 3); max |gamma*F| after least squares = 4.67e-60
+order  5:    8 conditions,    4 unknowns (beta on order 4); max |gamma*F| after least squares = 6.71e-60
+order  6:   16 conditions,    8 unknowns (beta on order 5); max |gamma*F| after least squares = 1.72e-59
+order  7:   32 conditions,   16 unknowns (beta on order 6); max |gamma*F| after least squares = 3.25e-59
+order  8:   64 conditions,   32 unknowns (beta on order 7); max |gamma*F| after least squares = 8.69e-59
+order  9:  128 conditions,   64 unknowns (beta on order 8); max |gamma*F| after least squares = 2.41e-58
+order 10:  256 conditions,  128 unknowns (beta on order 9); max |gamma*F| after least squares = 0.372
+max |beta(file) - beta(here)| on orders 2..p-1: 2.33e-61 over 127 values
+classical order (on the class): 4
+g-form trial 0: |beta*g|+|g*beta| = 1.39e-65, max |gamma*((g*alpha)-(e*g))| over |t|<=p: 2.4e-58
+H_(p-2) defects |v| <= p-2 (64 trees): max |delta_g| = 4.67e-61, max |delta_beta| = 4.67e-61
+g-form trial 1: |beta*g|+|g*beta| = 1.61e-62, max |gamma*((g*alpha)-(e*g))| over |t|<=p: 3.53e-57
+max |a_ij|,|b_i| = 9.82417; min |b_i| = 0.058; nodes ['0.0', '0.199736', '0.227422', '0.302955', '0.361508', '0.233899', '0.057066', '0.54065', '0.533736', '0.771503', '1.0']
+smallest node gaps: [('0.00648', 3, 6), ('0.00691', 8, 9), ('0.0277', 2, 3)]
+time 36.68 s, maxrss 33964 KB
+=== s12_p9_eff_d1cat_p9s12r20_1.txt 9 cat  Fri Dec 11 06:18:05 AM +03 2026
+file s12_p9_eff_d1cat_p9s12r20_1.txt s = 12 p = 9 class cat dps 60
+sum b - 1 = -2.33e-61, max D(1) defect 3.11e-61, c_s = 1.0
+order  1:    1 conditions,    0 unknowns (beta on order 0); max |gamma*F| after least squares = 2.33e-61
+order  2:    1 conditions,    0 unknowns (beta on order 1); max |gamma*F| after least squares = 4.67e-61
+order  3:    2 conditions,    1 unknowns (beta on order 2); max |gamma*F| after least squares = 2.33e-61
+order  4:    4 conditions,    2 unknowns (beta on order 3); max |gamma*F| after least squares = 3.11e-61
+order  5:    8 conditions,    4 unknowns (beta on order 4); max |gamma*F| after least squares = 4.86e-61
+order  6:   16 conditions,    8 unknowns (beta on order 5); max |gamma*F| after least squares = 7.0e-61
+order  7:   32 conditions,   16 unknowns (beta on order 6); max |gamma*F| after least squares = 1.4e-60
+order  8:   64 conditions,   32 unknowns (beta on order 7); max |gamma*F| after least squares = 6.25e-60
+order  9:  128 conditions,   64 unknowns (beta on order 8); max |gamma*F| after least squares = 1.71e-59
+order 10:  256 conditions,  128 unknowns (beta on order 9); max |gamma*F| after least squares = 0.474
+max |beta(file) - beta(here)| on orders 2..p-1: 1.69e-61 over 127 values
+classical order (on the class): 3
+g-form trial 0: |beta*g|+|g*beta| = 9.18e-66, max |gamma*((g*alpha)-(e*g))| over |t|<=p: 1.69e-59
+H_(p-2) defects |v| <= p-2 (64 trees): max |delta_g| = 2.05e-61, max |delta_beta| = 2.05e-61
+g-form trial 1: |beta*g|+|g*beta| = 1.62e-62, max |gamma*((g*alpha)-(e*g))| over |t|<=p: 2.35e-57
+max |a_ij|,|b_i| = 14.6818; min |b_i| = 0.00811; nodes ['0.0', '0.288085', '0.334188', '0.367364', '0.2762', '-0.0216159', '0.552339', '0.863525', '0.643757', '0.75157', '0.75157', '1.0']
+smallest node gaps: [('2.33e-61', 10, 11), ('0.0119', 2, 5), ('0.0216', 1, 6)]
+time 36.91 s, maxrss 33964 KB
+=== s12_p9_eff_c3k4_p9s12_br7_1.txt 9 all  Fri Dec 11 06:18:42 AM +03 2026
+file s12_p9_eff_c3k4_p9s12_br7_1.txt s = 12 p = 9 class all dps 60
+sum b - 1 = -7.78e-62, max D(1) defect 3.89e-62, c_s = 1.0
+order  1:    1 conditions,    0 unknowns (beta on order 0); max |gamma*F| after least squares = 7.78e-62
+order  2:    1 conditions,    0 unknowns (beta on order 1); max |gamma*F| after least squares = 7.78e-62
+order  3:    2 conditions,    1 unknowns (beta on order 2); max |gamma*F| after least squares = 0.0
+order  4:    4 conditions,    2 unknowns (beta on order 3); max |gamma*F| after least squares = 1.17e-61
+order  5:    9 conditions,    4 unknowns (beta on order 4); max |gamma*F| after least squares = 2.92e-61
+order  6:   20 conditions,    9 unknowns (beta on order 5); max |gamma*F| after least squares = 2.33e-61
+order  7:   48 conditions,   20 unknowns (beta on order 6); max |gamma*F| after least squares = 6.7e-61
+order  8:  115 conditions,   48 unknowns (beta on order 7); max |gamma*F| after least squares = 3.37e-60
+order  9:  286 conditions,  115 unknowns (beta on order 8); max |gamma*F| after least squares = 8.53e-60
+order 10:  719 conditions,  286 unknowns (beta on order 9); max |gamma*F| after least squares = 0.334
+max |beta(file) - beta(here)| on orders 2..p-1: 8.03e-62 over 199 values
+classical order (on the class): 5
+g-form trial 0: |beta*g|+|g*beta| = 4.26e-66, max |gamma*((g*alpha)-(e*g))| over |t|<=p: 8.27e-60
+H_(p-2) defects |v| <= p-2 (85 trees): max |delta_g| = 1.21e-61, max |delta_beta| = 1.21e-61
+g-form trial 1: |beta*g|+|g*beta| = 1.53e-65, max |gamma*((g*alpha)-(e*g))| over |t|<=p: 1.76e-57
+max |a_ij|,|b_i| = 4.08535; min |b_i| = 1.64e-129; nodes ['0.0', '0.0524505', '0.0244593', '0.232611', '0.387068', '0.0103858', '0.367683', '0.383884', '0.510847', '0.663716', '0.831455', '1.0']
+smallest node gaps: [('0.00318', 5, 8), ('0.0104', 1, 6), ('0.0141', 3, 6)]
+time 286.87 s, maxrss 92952 KB
+ALLDONE

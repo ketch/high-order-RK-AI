@@ -1,0 +1,7 @@
+D(1) defects of Butcher's method: [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
+opts [] perturbed=False: 17 equations, 22 unknowns, nonzero: 0
+opts [] perturbed=True: 17 equations, 22 unknowns, nonzero: 16
+opts ['stab'] perturbed=False: 22 equations, 22 unknowns, nonzero: 0
+opts ['d1'] perturbed=False: 21 equations, 17 unknowns, nonzero: 0
+opts ['d1'] perturbed=True: 21 equations, 17 unknowns, nonzero: 14
+opts ['d1', 'stab'] perturbed=False: 26 equations, 17 unknowns, nonzero: 0

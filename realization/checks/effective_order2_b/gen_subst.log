@@ -1,0 +1,34 @@
+cmp regenerated vs job input s7p7d1.ms: identical
+e0e5bfdbcd7d489328a68a2291edd3e9  regen_s7p7d1.ms
+e0e5bfdbcd7d489328a68a2291edd3e9  ~/rk_effective/eff2/gen/eff2/ms/s7p7d1.ms
+46 variables, 98 equations, max total degree 7, max terms 136, P = 2147483629
+s7p7d1.ms: 46 variables (19 g-unknowns), characteristic 2147483629, 98 polynomials; QQ build: 98 polynomials; equal as lists of polynomials mod P: True; as sets: True
+   largest numerator/denominator in the QQ system: 5040 (< 2^31: True)
+s6_p6_eff_p6test_1.txt           build(s=6,p=6,d1=False,lin=False,stab) pert=None: 37 vars (16 g), 43 eqs | my eff. residual 3.95e-95 | max |eq| 3.28e-97, max relative 2.46e-96
+s6_p6_eff_p6test_1.txt           build(s=6,p=6,d1=True,lin=False,stab) pert=None: 28 vars (8 g), 48 eqs | my eff. residual 3.95e-95 | max |eq| 1.64e-96, max relative 2.3e-96 | |c_s - 1| 1.82e-97
+s6_p6_eff_p6test_2.txt           build(s=6,p=6,d1=False,lin=False,stab) pert=None: 37 vars (16 g), 43 eqs | my eff. residual 1.48e-99 | max |eq| 8.71e-102, max relative 2.21e-100
+s6_p6_eff_p6test_2.txt           build(s=6,p=6,d1=True,lin=False,stab) pert=None: 28 vars (8 g), 48 eqs | my eff. residual 1.48e-99 | max |eq| 8.93e-102, max relative 7.3e-101 | |c_s - 1| 0.0
+s6_p6_eff_p6test_3.txt           build(s=6,p=6,d1=False,lin=False,stab) pert=None: 37 vars (16 g), 43 eqs | my eff. residual 1.49e-99 | max |eq| 7.03e-102, max relative 1.29e-100
+s6_p6_eff_p6test_3.txt           build(s=6,p=6,d1=True,lin=False,stab) pert=None: 28 vars (8 g), 48 eqs | my eff. residual 1.49e-99 | max |eq| 0.213, max relative 0.99 | |c_s - 1| 0.136
+s6_p6_eff_p6test_4.txt           build(s=6,p=6,d1=False,lin=False,stab) pert=None: 37 vars (16 g), 43 eqs | my eff. residual 1.57e-98 | max |eq| 1.19e-100, max relative 1.13e-99
+s6_p6_eff_p6test_4.txt           build(s=6,p=6,d1=True,lin=False,stab) pert=None: 28 vars (8 g), 48 eqs | my eff. residual 1.57e-98 | max |eq| 1.87, max relative 0.777 | |c_s - 1| 0.58
+s6_p6_eff_p6test_5.txt           build(s=6,p=6,d1=False,lin=False,stab) pert=None: 37 vars (16 g), 43 eqs | my eff. residual 2.26e-99 | max |eq| 1.52e-101, max relative 8.73e-101
+s6_p6_eff_p6test_5.txt           build(s=6,p=6,d1=True,lin=False,stab) pert=None: 28 vars (8 g), 48 eqs | my eff. residual 2.26e-99 | max |eq| 0.0424, max relative 0.0834 | |c_s - 1| 0.0864
+s6_p6_eff_p6test_6.txt           build(s=6,p=6,d1=False,lin=False,stab) pert=None: 37 vars (16 g), 43 eqs | my eff. residual 8.18e-92 | max |eq| 5.06e-94, max relative 3.57e-93
+s6_p6_eff_p6test_6.txt           build(s=6,p=6,d1=True,lin=False,stab) pert=None: 28 vars (8 g), 48 eqs | my eff. residual 8.18e-92 | max |eq| 3.73e-94, max relative 5.98e-94 | |c_s - 1| 2.12e-95
+s6_p6_eff_p6test_7.txt           build(s=6,p=6,d1=False,lin=False,stab) pert=None: 37 vars (16 g), 43 eqs | my eff. residual 4.04e-90 | max |eq| 2.07e-92, max relative 1.01e-91
+s6_p6_eff_p6test_7.txt           build(s=6,p=6,d1=True,lin=False,stab) pert=None: 28 vars (8 g), 48 eqs | my eff. residual 4.04e-90 | max |eq| 5.75, max relative 0.883 | |c_s - 1| 0.602
+s6_p6_eff_p6test_8.txt           build(s=6,p=6,d1=False,lin=False,stab) pert=None: 37 vars (16 g), 43 eqs | my eff. residual 1.06e-99 | max |eq| 2.99e-101, max relative 1.13e-100
+s6_p6_eff_p6test_8.txt           build(s=6,p=6,d1=True,lin=False,stab) pert=None: 28 vars (8 g), 48 eqs | my eff. residual 1.06e-99 | max |eq| 6.97e-101, max relative 1.34e-100 | |c_s - 1| 7.14e-102
+s6_p6_eff_p6test_1.txt           build(s=6,p=6,d1=True,lin=False,stab) pert=1e-3: 28 vars (8 g), 48 eqs | my eff. residual 0.799 | max |eq| 0.00695, max relative 0.00836 | |c_s - 1| 0.001
+s8_p7_eff_p7s8A_1.txt            build(s=8,p=7,d1=True,lin=False,stab) pert=None: 54 vars (19 g), 99 eqs | my eff. residual 2.61e-98 | max |eq| 3.27e-100, max relative 4.5e-100 | |c_s - 1| 4.29e-101
+s8_p7_eff_p7s8A_1.txt            build(s=8,p=7,d1=False,lin=False,stab) pert=None: 72 vars (36 g), 92 eqs | my eff. residual 2.61e-98 | max |eq| 1.32e-100, max relative 2.7e-99
+s8_p7_eff_p7s8A_3.txt            build(s=8,p=7,d1=True,lin=False,stab) pert=None: 54 vars (19 g), 99 eqs | my eff. residual 1.79e-89 | max |eq| 1.42e-90, max relative 4.45e-92 | |c_s - 1| 9.46e-96
+s8_p7_eff_p7s8A_3.txt            build(s=8,p=7,d1=False,lin=False,stab) pert=None: 72 vars (36 g), 92 eqs | my eff. residual 1.79e-89 | max |eq| 2.26e-92, max relative 5.33e-91
+s8_p7_eff_p7s8A_9.txt            build(s=8,p=7,d1=True,lin=False,stab) pert=None: 54 vars (19 g), 99 eqs | my eff. residual 1.4e-98 | max |eq| 1.12e-101, max relative 2.21e-100 | |c_s - 1| 2.14e-101
+s8_p7_eff_p7s8A_9.txt            build(s=8,p=7,d1=False,lin=False,stab) pert=None: 72 vars (36 g), 92 eqs | my eff. residual 1.4e-98 | max |eq| 1.67e-101, max relative 1.19e-99
+s8_p7_eff_p7s8A_1.txt            build(s=8,p=7,d1=True,lin=False,stab) pert=1e-3: 54 vars (19 g), 99 eqs | my eff. residual 3.9 | max |eq| 0.00179, max relative 0.0239 | |c_s - 1| 0.001
+s7_p7_eff_cat_p7s7C_1.txt        build(s=7,p=7,d1=True,lin=True,stab) pert=None: 42 vars (15 g), 77 eqs | my eff. residual 3.06e-97 | max |eq| 2.86e-100, max relative 9.67e-101 | |c_s - 1| 2.14e-101
+s7_p7_eff_cat_p7s7C_10.txt       build(s=7,p=7,d1=True,lin=True,stab) pert=None: 42 vars (15 g), 77 eqs | my eff. residual 1.46e-98 | max |eq| 1.43e-101, max relative 4.99e-100 | |c_s - 1| 7.14e-102
+s7_p7_eff_cat_p7s7C_11.txt       build(s=7,p=7,d1=True,lin=True,stab) pert=None: 42 vars (15 g), 77 eqs | my eff. residual 5.27e-98 | max |eq| 2.32e-101, max relative 8.21e-101 | |c_s - 1| 1.43e-101
+exit 0

@@ -65,3 +65,5 @@ removed on 2026-12-11.
 | job | where | what happened | why useful |
 |---|---|---|---|
 | msolve `-g 1` on `elim_s7_p7_d1.ms` (7 stages, effective order 7, D(1)) and the control `elim_s6_p6.ms` | `realization/effective_order/lower7/`, workstation `~/rk_eff7/` | OOM-killed at 32 GB after 9 min and at 16 GB after 14 min (2026-12-11) | S_eff(7) >= 8 modulo a prime; the control must not be empty. Reformulate first (Medium item above); a direct rerun would need far more memory |
+| msolve `-g 1` on `s7p7d1.ms` (g-form, 7 stages, effective order 7, D(1), 19 g-unknowns) | `realization/effective_order/eff2/`, workstation `~/rk_effective/eff2/gen/eff2/ms/` | OOM-killed at 32 GB after 35 min CPU (2026-12-11 05:48, found by checker `effective_order2_b`); the (6,6) 3-slice control reached 27.9 GB | S_eff(7) >= 8 modulo a prime; needs both controls to finish non-empty first |
+| msolve, unreduced (7,6) RKN system | `realization/rkn/`, workstation `~/rk_rkn/` | killed at 16 GB (2026-12-11) | S_RKN(7) = 7; the 20 reduced systems may make it unnecessary |

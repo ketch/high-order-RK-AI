@@ -1,0 +1,122 @@
+=== test_gform (author) Fri Dec 11 06:23:46 AM +03 2026
+Traceback (most recent call last):
+  File "~/rk_chk_eff_a/eo/eff2/test_gform.py", line 7, in <module>
+    from effcheck import check_effective
+  File "~/rk_chk_eff_a/eo/eff2/../effcheck.py", line 13, in <module>
+    import sympy as sp
+  File "/usr/lib/python3/dist-packages/sympy/__init__.py", line 30, in <module>
+    from sympy.core.cache import lazy_function
+  File "/usr/lib/python3/dist-packages/sympy/core/__init__.py", line 4, in <module>
+    from .sympify import sympify, SympifyError
+  File "/usr/lib/python3/dist-packages/sympy/core/sympify.py", line 8, in <module>
+    from sympy.core.random import choice
+  File "/usr/lib/python3/dist-packages/sympy/core/random.py", line 25, in <module>
+    from sympy.utilities.iterables import is_sequence
+  File "/usr/lib/python3/dist-packages/sympy/utilities/__init__.py", line 4, in <module>
+    from .iterables import (flatten, group, take, subsets,
+  File "/usr/lib/python3/dist-packages/sympy/utilities/iterables.py", line 16, in <module>
+    from sympy.utilities.misc import as_int
+  File "/usr/lib/python3/dist-packages/sympy/utilities/misc.py", line 172, in <module>
+    ARCH = str(struct.calcsize('P') * 8) + "-bit"
+               ^^^^^^^^^^^^^^^
+AttributeError: module 'struct' has no attribute 'calcsize'
+Command exited with non-zero status 1
+time 0.16 s maxrss 26940 KB
+=== quot (author) Fri Dec 11 06:23:46 AM +03 2026
+p=7 all trees: (49, [1, 1, 1, 2, 5, 11, 28])
+p=7 caterpillars: (33, [1, 1, 1, 2, 4, 8, 16])
+p=7 Gamma^j(v), |v|<=3: 12 trees, conditions (7, [1, 1, 1, 1, 1, 1, 1])
+p=7 Gamma^j(v), |v|<=4: 20 trees, conditions (8, [1, 1, 1, 2, 1, 1, 1])
+p=7 Gamma^j(v), |v|<=5: 35 trees, conditions (12, [1, 1, 1, 2, 5, 1, 1])
+p=7 Gamma^j(v), |v|<=6: 57 trees, conditions (22, [1, 1, 1, 2, 5, 11, 1])
+p=8 all trees: (116, [1, 1, 1, 2, 5, 11, 28, 67])
+p=8 caterpillars: (65, [1, 1, 1, 2, 4, 8, 16, 32])
+p=8 Gamma^j(v), |v|<=3: 14 trees, conditions (8, [1, 1, 1, 1, 1, 1, 1, 1])
+p=8 Gamma^j(v), |v|<=4: 24 trees, conditions (9, [1, 1, 1, 2, 1, 1, 1, 1])
+p=8 Gamma^j(v), |v|<=5: 44 trees, conditions (13, [1, 1, 1, 2, 5, 1, 1, 1])
+p=8 Gamma^j(v), |v|<=6: 77 trees, conditions (23, [1, 1, 1, 2, 5, 11, 1, 1])
+p=9 all trees: (287, [1, 1, 1, 2, 5, 11, 28, 67, 171])
+p=9 caterpillars: (129, [1, 1, 1, 2, 4, 8, 16, 32, 64])
+p=9 Gamma^j(v), |v|<=3: 16 trees, conditions (9, [1, 1, 1, 1, 1, 1, 1, 1, 1])
+p=9 Gamma^j(v), |v|<=4: 28 trees, conditions (10, [1, 1, 1, 2, 1, 1, 1, 1, 1])
+p=9 Gamma^j(v), |v|<=5: 53 trees, conditions (14, [1, 1, 1, 2, 5, 1, 1, 1, 1])
+p=9 Gamma^j(v), |v|<=6: 97 trees, conditions (24, [1, 1, 1, 2, 5, 11, 1, 1, 1])
+time 1.22 s maxrss 21676 KB
+=== item4 Fri Dec 11 06:23:47 AM +03 2026
+Traceback (most recent call last):
+  File "~/rk_chk_eff_a/item4.py", line 10, in <module>
+    from gform_qq import my_beta_g
+  File "~/rk_chk_eff_a/gform_qq.py", line 12, in <module>
+    import gen_gform
+  File "~/rk_chk_eff_a/eo/eff2/gen_gform.py", line 26, in <module>
+    from sympy.polys.rings import ring
+  File "/usr/lib/python3/dist-packages/sympy/__init__.py", line 30, in <module>
+    from sympy.core.cache import lazy_function
+  File "/usr/lib/python3/dist-packages/sympy/core/__init__.py", line 4, in <module>
+    from .sympify import sympify, SympifyError
+  File "/usr/lib/python3/dist-packages/sympy/core/sympify.py", line 8, in <module>
+    from sympy.core.random import choice
+  File "/usr/lib/python3/dist-packages/sympy/core/random.py", line 25, in <module>
+    from sympy.utilities.iterables import is_sequence
+  File "/usr/lib/python3/dist-packages/sympy/utilities/__init__.py", line 4, in <module>
+    from .iterables import (flatten, group, take, subsets,
+  File "/usr/lib/python3/dist-packages/sympy/utilities/iterables.py", line 16, in <module>
+    from sympy.utilities.misc import as_int
+  File "/usr/lib/python3/dist-packages/sympy/utilities/misc.py", line 172, in <module>
+    ARCH = str(struct.calcsize('P') * 8) + "-bit"
+               ^^^^^^^^^^^^^^^
+AttributeError: module 'struct' has no attribute 'calcsize'
+Command exited with non-zero status 1
+time 0.10 s maxrss 26952 KB
+=== gform_qq Fri Dec 11 06:23:47 AM +03 2026
+Traceback (most recent call last):
+  File "~/rk_chk_eff_a/gform_qq.py", line 12, in <module>
+    import gen_gform
+  File "~/rk_chk_eff_a/eo/eff2/gen_gform.py", line 26, in <module>
+    from sympy.polys.rings import ring
+  File "/usr/lib/python3/dist-packages/sympy/__init__.py", line 30, in <module>
+    from sympy.core.cache import lazy_function
+  File "/usr/lib/python3/dist-packages/sympy/core/__init__.py", line 4, in <module>
+    from .sympify import sympify, SympifyError
+  File "/usr/lib/python3/dist-packages/sympy/core/sympify.py", line 8, in <module>
+    from sympy.core.random import choice
+  File "/usr/lib/python3/dist-packages/sympy/core/random.py", line 25, in <module>
+    from sympy.utilities.iterables import is_sequence
+  File "/usr/lib/python3/dist-packages/sympy/utilities/__init__.py", line 4, in <module>
+    from .iterables import (flatten, group, take, subsets,
+  File "/usr/lib/python3/dist-packages/sympy/utilities/iterables.py", line 16, in <module>
+    from sympy.utilities.misc import as_int
+  File "/usr/lib/python3/dist-packages/sympy/utilities/misc.py", line 172, in <module>
+    ARCH = str(struct.calcsize('P') * 8) + "-bit"
+               ^^^^^^^^^^^^^^^
+AttributeError: module 'struct' has no attribute 'calcsize'
+Command exited with non-zero status 1
+time 0.10 s maxrss 26916 KB
+=== search75 Fri Dec 11 06:23:47 AM +03 2026
+start 0: max residual 3.05e-15, max |x| 1.32
+refine 0: max residual 5.92e-15
+refine 1: max residual 1.8e-27
+refine 2: max residual 2.27e-55
+refine 3: max residual 4.08e-60
+written ~/rk_chk_eff_a/s7_effo5_stab7_seed1.txt
+T_5 trees per order: [1, 1, 2, 4, 9, 9, 9]
+T_5, order 1: 1 conditions, max |gamma F| = 0.0
+T_5, order 2: 1 conditions, max |gamma F| = 3.11e-61
+T_5, order 3: 2 conditions, max |gamma F| = 1.17e-61
+T_5, order 4: 4 conditions, max |gamma F| = 3.89e-61
+T_5, order 5: 9 conditions, max |gamma F| = 2.92e-60
+Traceback (most recent call last):
+  File "~/rk_chk_eff_a/search75.py", line 185, in <module>
+    main()
+  File "~/rk_chk_eff_a/search75.py", line 146, in main
+    xx, _ = mp.qr_solve(J, mp.matrix([-v for v in F0]))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/mpmath/matrices/linalg.py", line 409, in qr_solve
+    H, p, x, r = ctx.householder(ctx.extend(A, b))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/mpmath/matrices/linalg.py", line 343, in householder
+    raise ValueError('matrix is numerically singular')
+ValueError: matrix is numerically singular
+Command exited with non-zero status 1
+time 1.54 s maxrss 77620 KB
+ALLDONE

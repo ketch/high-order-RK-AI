@@ -1,0 +1,96 @@
+== s6_p6_eff_p6test_1.txt s = 6
+k=0  cols: dim E=1 dim F=0 sep=0 | rows: dim R=1 dim Fh=0 sep=0
+k=1  cols: dim E=2 dim F=0 sep=0 | rows: dim R=2 dim Fh=0 sep=0
+k=2  cols: dim E=4 dim F=1 sep=0 | rows: dim R=4 dim Fh=1 sep=0
+k=3  cols: dim E=6 dim F=4 sep=2 | rows: dim R=6 dim Fh=4 sep=2
+k=4  cols: dim E=6 dim F=5 sep=4 | rows: dim R=6 dim Fh=5 sep=4
+pairing ranks <R_j,F_k> / <Fh_j,E_k> / <Fh_j,F_k>  (rows j, columns k):
+  j=0: 0/0/0  0/0/0  0/0/0  1/0/0  1/0/0
+  j=1: 0/0/0  0/0/0  1/0/0  2/0/0  2/0/0
+  j=2: 0/0/0  0/1/0  1/1/0  4/1/1  4/1/1
+  j=3: 0/1/0  0/2/0  1/4/1  4/4/4  5/4/4
+  j=4: 0/1/0  0/2/0  1/4/1  4/5/4  5/5/4
+== s6_p6_eff_p6test_3.txt s = 6
+k=0  cols: dim E=1 dim F=0 sep=0 | rows: dim R=1 dim Fh=0 sep=0
+k=1  cols: dim E=2 dim F=0 sep=0 | rows: dim R=3 dim Fh=1 sep=0
+k=2  cols: dim E=4 dim F=1 sep=0 | rows: dim R=6 dim Fh=4 sep=1
+k=3  cols: dim E=6 dim F=4 sep=2 | rows: dim R=6 dim Fh=6 sep=4
+k=4  cols: dim E=6 dim F=5 sep=4 | rows: dim R=6 dim Fh=6 sep=5
+pairing ranks <R_j,F_k> / <Fh_j,E_k> / <Fh_j,F_k>  (rows j, columns k):
+  j=0: 0/0/0  0/0/0  1/0/0  1/0/0  1/0/0
+  j=1: 0/0/0  0/1/0  1/1/0  3/1/1  3/1/1
+  j=2: 0/1/0  0/2/0  1/4/1  4/4/4  5/4/4
+  j=3: 0/1/0  0/2/0  1/4/1  4/6/4  5/6/5
+  j=4: 0/1/0  0/2/0  1/4/1  4/6/4  5/6/5
+== s7_p7_eff_cat_p7s7C_1.txt s = 7
+k=0  cols: dim E=1 dim F=0 sep=0 | rows: dim R=1 dim Fh=0 sep=0
+k=1  cols: dim E=2 dim F=0 sep=0 | rows: dim R=2 dim Fh=0 sep=0
+k=2  cols: dim E=4 dim F=1 sep=0 | rows: dim R=4 dim Fh=1 sep=0
+k=3  cols: dim E=7 dim F=4 sep=1 | rows: dim R=7 dim Fh=4 sep=1
+k=4  cols: dim E=7 dim F=6 sep=4 | rows: dim R=7 dim Fh=6 sep=4
+pairing ranks <R_j,F_k> / <Fh_j,E_k> / <Fh_j,F_k>  (rows j, columns k):
+  j=0: 0/0/0  0/0/0  0/0/0  1/0/0  1/0/0
+  j=1: 0/0/0  0/0/0  1/0/0  2/0/0  2/0/0
+  j=2: 0/0/0  0/1/0  1/1/0  4/1/1  4/1/1
+  j=3: 0/1/0  0/2/0  1/4/1  4/4/3  6/4/4
+  j=4: 0/1/0  0/2/0  1/4/1  4/6/4  6/6/5
+== s8_p7_eff_p7s8A_1.txt s = 8
+k=0  cols: dim E=1 dim F=0 sep=0 | rows: dim R=1 dim Fh=0 sep=0
+k=1  cols: dim E=2 dim F=0 sep=0 | rows: dim R=2 dim Fh=0 sep=0
+k=2  cols: dim E=4 dim F=1 sep=0 | rows: dim R=4 dim Fh=1 sep=0
+k=3  cols: dim E=7 dim F=3 sep=0 | rows: dim R=8 dim Fh=4 sep=0
+k=4  cols: dim E=8 dim F=7 sep=4 | rows: dim R=8 dim Fh=7 sep=4
+pairing ranks <R_j,F_k> / <Fh_j,E_k> / <Fh_j,F_k>  (rows j, columns k):
+  j=0: 0/0/0  0/0/0  0/0/0  0/0/0  1/0/0
+  j=1: 0/0/0  0/0/0  0/0/0  1/0/0  2/0/0
+  j=2: 0/0/0  0/0/0  1/1/0  3/1/1  4/1/1
+  j=3: 0/0/0  0/1/0  1/3/1  3/4/2  7/4/4
+  j=4: 0/1/0  0/2/0  1/4/1  3/7/3  7/7/6
+== s9_p8_eff_cat_p8s9D_1.txt s = 9
+k=0  cols: dim E=1 dim F=0 sep=0 | rows: dim R=1 dim Fh=0 sep=0
+k=1  cols: dim E=2 dim F=0 sep=0 | rows: dim R=2 dim Fh=0 sep=0
+k=2  cols: dim E=4 dim F=1 sep=0 | rows: dim R=4 dim Fh=1 sep=0
+k=3  cols: dim E=8 dim F=4 sep=0 | rows: dim R=7 dim Fh=3 sep=0
+k=4  cols: dim E=9 dim F=8 sep=4 | rows: dim R=9 dim Fh=8 sep=4
+pairing ranks <R_j,F_k> / <Fh_j,E_k> / <Fh_j,F_k>  (rows j, columns k):
+  j=0: 0/0/0  0/0/0  0/0/0  0/0/0  1/0/0
+  j=1: 0/0/0  0/0/0  0/0/0  1/0/0  2/0/0
+  j=2: 0/0/0  0/0/0  1/1/0  3/1/1  4/1/1
+  j=3: 0/0/0  0/1/0  1/3/1  4/3/2  7/3/3
+  j=4: 0/1/0  0/2/0  1/4/1  4/8/4  8/8/7
+== s10_p8_eff_d1_p8s10_ar21_1.txt s = 10
+k=0  cols: dim E=1 dim F=0 sep=0 | rows: dim R=1 dim Fh=0 sep=0
+k=1  cols: dim E=2 dim F=0 sep=0 | rows: dim R=2 dim Fh=0 sep=0
+k=2  cols: dim E=4 dim F=1 sep=0 | rows: dim R=4 dim Fh=1 sep=0
+k=3  cols: dim E=6 dim F=2 sep=0 | rows: dim R=7 dim Fh=4 sep=1
+k=4  cols: dim E=9 dim F=4 sep=0 | rows: dim R=8 dim Fh=6 sep=3
+pairing ranks <R_j,F_k> / <Fh_j,E_k> / <Fh_j,F_k>  (rows j, columns k):
+  j=0: 0/0/0  0/0/0  0/0/0  0/0/0  0/0/0
+  j=1: 0/0/0  0/0/0  0/0/0  0/0/0  1/0/0
+  j=2: 0/0/0  0/0/0  0/0/0  0/1/0  1/1/0
+  j=3: 0/0/0  0/0/0  0/1/0  0/2/0  1/4/1
+  j=4: 0/0/0  0/1/0  0/2/0  0/3/0  2/6/2
+== s12_p9_eff_p9s12G_4.txt s = 12
+k=0  cols: dim E=1 dim F=0 sep=0 | rows: dim R=1 dim Fh=0 sep=0
+k=1  cols: dim E=2 dim F=0 sep=0 | rows: dim R=2 dim Fh=0 sep=0
+k=2  cols: dim E=4 dim F=1 sep=0 | rows: dim R=4 dim Fh=1 sep=0
+k=3  cols: dim E=6 dim F=2 sep=0 | rows: dim R=7 dim Fh=3 sep=0
+k=4  cols: dim E=9 dim F=4 sep=0 | rows: dim R=9 dim Fh=7 sep=3
+pairing ranks <R_j,F_k> / <Fh_j,E_k> / <Fh_j,F_k>  (rows j, columns k):
+  j=0: 0/0/0  0/0/0  0/0/0  0/0/0  0/0/0
+  j=1: 0/0/0  0/0/0  0/0/0  0/0/0  1/0/0
+  j=2: 0/0/0  0/0/0  0/0/0  0/1/0  1/1/0
+  j=3: 0/0/0  0/0/0  0/1/0  0/2/0  1/3/1
+  j=4: 0/0/0  0/1/0  0/2/0  0/3/0  1/5/1
+== s11_p9_eff_vpcat_p9s11r20_1.txt s = 11
+k=0  cols: dim E=1 dim F=0 sep=0 | rows: dim R=1 dim Fh=0 sep=0
+k=1  cols: dim E=2 dim F=0 sep=0 | rows: dim R=2 dim Fh=0 sep=0
+k=2  cols: dim E=4 dim F=1 sep=0 | rows: dim R=4 dim Fh=1 sep=0
+k=3  cols: dim E=7 dim F=3 sep=0 | rows: dim R=7 dim Fh=3 sep=0
+k=4  cols: dim E=11 dim F=8 sep=2 | rows: dim R=11 dim Fh=8 sep=2
+pairing ranks <R_j,F_k> / <Fh_j,E_k> / <Fh_j,F_k>  (rows j, columns k):
+  j=0: 0/0/0  0/0/0  0/0/0  0/0/0  1/0/0
+  j=1: 0/0/0  0/0/0  0/0/0  1/0/0  2/0/0
+  j=2: 0/0/0  0/0/0  1/1/0  3/1/1  4/1/1
+  j=3: 0/0/0  0/1/0  1/3/1  3/3/2  7/3/3
+  j=4: 0/1/0  0/2/0  1/4/1  3/7/3  8/8/7
