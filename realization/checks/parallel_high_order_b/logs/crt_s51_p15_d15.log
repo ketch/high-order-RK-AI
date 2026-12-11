@@ -1,0 +1,57 @@
+file methods/s51_p15_d15_pipe_exact.txt stages 51 P 15 mode crt
+bits(LA) 5181 bits(Lb) 553 ||A||_inf 1.713e+15 ||b||_1 4.651e+11; bits(Nmax) 73866
+exact over Q: b.c^15 - 1/16 = 1.436119e-05 (nonzero: True)
+trees generated through order 16 total 376464 0.0s
+first prime 67108859 fails by order (1..16): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 235381] 0.4s
+primes 100 bits 2600 / 73874  12s
+primes 200 bits 5200 / 73874  23s
+primes 300 bits 7800 / 73874  35s
+primes 400 bits 10400 / 73874  46s
+primes 500 bits 13000 / 73874  57s
+primes 600 bits 15600 / 73874  69s
+primes 700 bits 18200 / 73874  80s
+primes 800 bits 20800 / 73874  92s
+primes 900 bits 23400 / 73874  103s
+primes 1000 bits 26000 / 73874  115s
+primes 1100 bits 28600 / 73874  126s
+primes 1200 bits 31200 / 73874  138s
+primes 1300 bits 33800 / 73874  149s
+primes 1400 bits 36400 / 73874  160s
+primes 1500 bits 39000 / 73874  172s
+primes 1600 bits 41600 / 73874  183s
+primes 1700 bits 44199 / 73874  195s
+primes 1800 bits 46799 / 73874  206s
+primes 1900 bits 49399 / 73874  217s
+primes 2000 bits 51999 / 73874  229s
+primes 2100 bits 54599 / 73874  240s
+primes 2200 bits 57199 / 73874  251s
+primes 2300 bits 59799 / 73874  262s
+primes 2400 bits 62399 / 73874  274s
+primes 2500 bits 64999 / 73874  285s
+primes 2600 bits 67599 / 73874  296s
+primes 2700 bits 70199 / 73874  308s
+primes 2800 bits 72799 / 73874  319s
+RESULT [X via CRT]: all 141083 trees through order 15 hold exactly over Q; 2842 primes, product 73890 bits > bits(Nmax)+1 = 73874; 324s
+	Command being timed: "python3 ordercheck.py methods/s51_p15_d15_pipe_exact.txt 15 crt"
+	User time (seconds): 273.66
+	System time (seconds): 49.91
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:23.72
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 338756
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 14876437
+	Voluntary context switches: 5
+	Involuntary context switches: 533
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 80
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,69 @@
+file methods/s41_p14_d14_pipe_exact.txt stages 41 P 14 mode crt
+bits(LA) 8085 bits(Lb) 1088 ||A||_inf 4.518e+06 ||b||_1 1.586e+10; bits(Nmax) 106539
+exact over Q: b.c^14 - 1/15 = 9.128395e-02 (nonzero: True)
+trees generated through order 15 total 141083 0.0s
+first prime 67108859 fails by order (1..15): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 87811] 0.2s
+primes 100 bits 2600 / 106547  3s
+primes 200 bits 5200 / 106547  6s
+primes 300 bits 7800 / 106547  8s
+primes 400 bits 10400 / 106547  11s
+primes 500 bits 13000 / 106547  14s
+primes 600 bits 15600 / 106547  17s
+primes 700 bits 18200 / 106547  19s
+primes 800 bits 20800 / 106547  22s
+primes 900 bits 23400 / 106547  25s
+primes 1000 bits 26000 / 106547  27s
+primes 1100 bits 28600 / 106547  30s
+primes 1200 bits 31200 / 106547  33s
+primes 1300 bits 33800 / 106547  36s
+primes 1400 bits 36400 / 106547  38s
+primes 1500 bits 39000 / 106547  41s
+primes 1600 bits 41600 / 106547  44s
+primes 1700 bits 44199 / 106547  46s
+primes 1800 bits 46799 / 106547  49s
+primes 1900 bits 49399 / 106547  52s
+primes 2000 bits 51999 / 106547  54s
+primes 2100 bits 54599 / 106547  57s
+primes 2200 bits 57199 / 106547  60s
+primes 2300 bits 59799 / 106547  63s
+primes 2400 bits 62399 / 106547  65s
+primes 2500 bits 64999 / 106547  68s
+primes 2600 bits 67599 / 106547  71s
+primes 2700 bits 70199 / 106547  73s
+primes 2800 bits 72799 / 106547  76s
+primes 2900 bits 75398 / 106547  79s
+primes 3000 bits 77998 / 106547  82s
+primes 3100 bits 80598 / 106547  84s
+primes 3200 bits 83198 / 106547  87s
+primes 3300 bits 85798 / 106547  90s
+primes 3400 bits 88398 / 106547  92s
+primes 3500 bits 90998 / 106547  95s
+primes 3600 bits 93598 / 106547  98s
+primes 3700 bits 96197 / 106547  100s
+primes 3800 bits 98797 / 106547  103s
+primes 3900 bits 101397 / 106547  106s
+primes 4000 bits 103997 / 106547  109s
+RESULT [X via CRT]: all 53272 trees through order 14 hold exactly over Q; 4099 primes, product 106571 bits > bits(Nmax)+1 = 106547; 111s
+	Command being timed: "python3 ordercheck.py methods/s41_p14_d14_pipe_exact.txt 14 crt"
+	User time (seconds): 111.29
+	System time (seconds): 0.15
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:51.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 143836
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 36504
+	Voluntary context switches: 88
+	Involuntary context switches: 67
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

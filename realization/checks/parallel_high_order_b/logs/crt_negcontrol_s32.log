@@ -1,0 +1,6 @@
+file logs/s32_perturbed.txt stages 32 P 12 mode crt
+bits(LA) 2676 bits(Lb) 572 ||A||_inf 1.408e+08 ||b||_1 7.687e+06; bits(Nmax) 30349
+exact over Q: b.c^12 - 1/13 = 2.036446e-02 (nonzero: True)
+trees generated through order 13 total 20299 0.0s
+FAIL modulo 67108859 fails by order [0, 0, 1, 2, 4, 9, 19, 42, 89, 191, 402, 847, 1763, 12486]
+RESULT: order conditions through 12 VIOLATED (nonzero mod q implies nonzero over Q)

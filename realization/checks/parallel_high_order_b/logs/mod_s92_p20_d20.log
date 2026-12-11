@@ -1,0 +1,30 @@
+file methods/s92_p20_d20_pipe_exact.txt stages 92 P 20 mode mod
+bits(LA) 15219 bits(Lb) 1299 ||A||_inf 5.090e+20 ||b||_1 9.715e+14; bits(Nmax) 291876
+exact over Q: b.c^20 - 1/21 = -1.722159e-05 (nonzero: True)
+trees generated through order 20 total 20247374 0.9s
+first prime 67108859 fails by order (1..20): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] 34.9s
+RESULT [M]: all 20247374 trees through order 20 hold modulo 3 primes (largest 67108864); 104s
+	Command being timed: "python3 ordercheck.py methods/s92_p20_d20_pipe_exact.txt 20 mod 3 --no-p1"
+	User time (seconds): 82.82
+	System time (seconds): 20.86
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:43.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6587864
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1492741
+	Voluntary context switches: 11
+	Involuntary context switches: 139
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+ALLDONE

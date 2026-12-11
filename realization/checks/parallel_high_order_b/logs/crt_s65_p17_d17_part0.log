@@ -1,0 +1,57 @@
+file methods/s65_p17_d17_pipe_exact.txt stages 65 P 17 mode crt
+bits(LA) 8645 bits(Lb) 1260 ||A||_inf 1.039e+12 ||b||_1 2.001e+10; bits(Nmax) 140293
+exact over Q: b.c^17 - 1/18 = 1.280116e-04 (nonzero: True)
+trees generated through order 18 total 2732470 0.2s
+split 0/2: this job needs 70154 bits
+first prime 67108859 fails by order (1..18): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1721157] 3.5s
+primes 100 bits 2600 / 70154  123s
+primes 200 bits 5200 / 70154  243s
+primes 300 bits 7800 / 70154  364s
+primes 400 bits 10400 / 70154  484s
+primes 500 bits 13000 / 70154  605s
+primes 600 bits 15600 / 70154  725s
+primes 700 bits 18200 / 70154  851s
+primes 800 bits 20800 / 70154  972s
+primes 900 bits 23400 / 70154  1092s
+primes 1000 bits 26000 / 70154  1217s
+primes 1100 bits 28600 / 70154  1334s
+primes 1200 bits 31199 / 70154  1452s
+primes 1300 bits 33799 / 70154  1567s
+primes 1400 bits 36399 / 70154  1682s
+primes 1500 bits 38999 / 70154  1798s
+primes 1600 bits 41599 / 70154  1913s
+primes 1700 bits 44199 / 70154  2028s
+primes 1800 bits 46799 / 70154  2144s
+primes 1900 bits 49399 / 70154  2258s
+primes 2000 bits 51998 / 70154  2372s
+primes 2100 bits 54598 / 70154  2486s
+primes 2200 bits 57198 / 70154  2600s
+primes 2300 bits 59798 / 70154  2713s
+primes 2400 bits 62398 / 70154  2827s
+primes 2500 bits 64998 / 70154  2941s
+primes 2600 bits 67597 / 70154  3054s
+RESULT PART 0/2: all 1011311 trees through order 17 hold modulo 2699 primes (eligible index = 0 mod 2), product 70171 bits > 70154 bits; first 67108859 last 67011799; 3167s
+	Command being timed: "python3 ordercheck.py methods/s65_p17_d17_pipe_exact.txt 17 crt --split=0/2"
+	User time (seconds): 2471.06
+	System time (seconds): 695.43
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 52:46.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1170924
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 93791117
+	Voluntary context switches: 5
+	Involuntary context switches: 11029
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+ALLDONE

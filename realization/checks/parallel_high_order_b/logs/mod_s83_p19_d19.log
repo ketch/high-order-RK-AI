@@ -1,0 +1,29 @@
+file methods/s83_p19_d19_pipe_exact.txt stages 83 P 19 mode mod
+bits(LA) 19866 bits(Lb) 1527 ||A||_inf 8.537e+33 ||b||_1 2.081e+11; bits(Nmax) 361235
+exact over Q: b.c^19 - 1/20 = 1.097930e-06 (nonzero: True)
+trees generated through order 19 total 7421146 0.6s
+first prime 67108859 fails by order (1..19): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] 12.2s
+RESULT [M]: all 7421146 trees through order 19 hold modulo 4 primes (largest 67108864); 46s
+	Command being timed: "python3 ordercheck.py methods/s83_p19_d19_pipe_exact.txt 19 mod 4 --no-p1"
+	User time (seconds): 37.24
+	System time (seconds): 9.24
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:46.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2632152
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 846634
+	Voluntary context switches: 1
+	Involuntary context switches: 61
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

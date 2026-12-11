@@ -1,0 +1,74 @@
+file methods/s57_p16_d16_pipe_exact.txt stages 57 P 16 mode crt
+bits(LA) 7705 bits(Lb) 1232 ||A||_inf 1.039e+12 ||b||_1 2.216e+10; bits(Nmax) 117471
+exact over Q: b.c^16 - 1/17 = -4.094131e-04 (nonzero: True)
+trees generated through order 17 total 1011311 0.1s
+first prime 67108859 fails by order (1..17): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 634847] 1.1s
+primes 100 bits 2600 / 117479  40s
+primes 200 bits 5200 / 117479  78s
+primes 300 bits 7800 / 117479  117s
+primes 400 bits 10400 / 117479  156s
+primes 500 bits 13000 / 117479  194s
+primes 600 bits 15600 / 117479  233s
+primes 700 bits 18200 / 117479  272s
+primes 800 bits 20800 / 117479  312s
+primes 900 bits 23400 / 117479  351s
+primes 1000 bits 26000 / 117479  391s
+primes 1100 bits 28600 / 117479  431s
+primes 1200 bits 31200 / 117479  471s
+primes 1300 bits 33800 / 117479  510s
+primes 1400 bits 36400 / 117479  550s
+primes 1500 bits 39000 / 117479  589s
+primes 1600 bits 41600 / 117479  628s
+primes 1700 bits 44199 / 117479  668s
+primes 1800 bits 46799 / 117479  707s
+primes 1900 bits 49399 / 117479  747s
+primes 2000 bits 51999 / 117479  786s
+primes 2100 bits 54599 / 117479  825s
+primes 2200 bits 57199 / 117479  863s
+primes 2300 bits 59799 / 117479  902s
+primes 2400 bits 62399 / 117479  941s
+primes 2500 bits 64999 / 117479  980s
+primes 2600 bits 67599 / 117479  1018s
+primes 2700 bits 70199 / 117479  1057s
+primes 2800 bits 72799 / 117479  1096s
+primes 2900 bits 75398 / 117479  1135s
+primes 3000 bits 77998 / 117479  1175s
+primes 3100 bits 80598 / 117479  1214s
+primes 3200 bits 83198 / 117479  1254s
+primes 3300 bits 85798 / 117479  1294s
+primes 3400 bits 88398 / 117479  1334s
+primes 3500 bits 90998 / 117479  1373s
+primes 3600 bits 93598 / 117479  1413s
+primes 3700 bits 96197 / 117479  1452s
+primes 3800 bits 98797 / 117479  1492s
+primes 3900 bits 101397 / 117479  1531s
+primes 4000 bits 103997 / 117479  1571s
+primes 4100 bits 106597 / 117479  1610s
+primes 4200 bits 109197 / 117479  1650s
+primes 4300 bits 111796 / 117479  1690s
+primes 4400 bits 114396 / 117479  1730s
+primes 4500 bits 116996 / 117479  1770s
+RESULT [X via CRT]: all 376464 trees through order 16 hold exactly over Q; 4519 primes, product 117490 bits > bits(Nmax)+1 = 117479; 1778s
+	Command being timed: "python3 ordercheck.py methods/s57_p16_d16_pipe_exact.txt 16 crt"
+	User time (seconds): 1327.40
+	System time (seconds): 450.56
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 29:38.02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 714416
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 96177687
+	Voluntary context switches: 1
+	Involuntary context switches: 2366
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 368
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

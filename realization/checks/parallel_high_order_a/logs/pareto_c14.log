@@ -1,0 +1,30 @@
+16 7 3 [(1, 1), (2, 2), (3, 3), (4, 6)] 52 [16, 16] 0.8
+patterns/p16_lw3.json stages 52 effective 49 depth 18
+  D=22: width 3 feasible (greedy; verified schedule, profile [1, 2, 3, 3, 1, 2, 1, 2, 3, 3, 3, 1, 3, 1, 3, 3, 3, 3, 3, 3, 1]); window lower bound 3
+patterns/p16_lw3.json stages 52 effective 49 depth 18
+  D=22: width 2: milp says infeasible; window lower bound 3
+19 9 4 [(1, 1), (2, 2), (3, 3), (4, 8)] 74 [19, 19] 2.3
+patterns/p19_lw4.json stages 74 effective 71 depth 21
+  D=23: width 4 feasible (greedy; verified schedule, profile [1, 2, 3, 4, 4, 4, 3, 2, 4, 3, 4, 4, 1, 4, 2, 4, 4, 4, 4, 4, 4, 1]); window lower bound 4
+patterns/p19_lw4.json stages 74 effective 71 depth 21
+  D=23: width 3: milp says infeasible; window lower bound 4
+20 9 3 [(1, 1), (2, 2), (3, 3), (4, 8)] 71 [20, 20] 1.6
+patterns/p20_lw3.json stages 71 effective 68 depth 24
+  D=27: width 3 feasible (greedy; verified schedule, profile [1, 2, 3, 3, 1, 3, 1, 2, 3, 3, 3, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1]); window lower bound 3
+patterns/p20_lw3.json stages 71 effective 68 depth 24
+  D=27: width 2: milp says infeasible; window lower bound 3
+23 11 5 [(1, 1), (2, 2), (3, 3), (4, 4), (5, 10)] 109 [23, 23] 6.5
+patterns/p23_lw5.json stages 109 effective 105 depth 25
+  D=27: width 5 feasible (greedy; verified schedule, profile [1, 2, 3, 4, 5, 5, 5, 4, 3, 5, 5, 5, 5, 5, 1, 5, 4, 5, 5, 5, 5, 5, 5, 5, 1, 1]); window lower bound 5
+patterns/p23_lw5.json stages 109 effective 105 depth 25
+  D=27: width 4: milp says infeasible; window lower bound 5
+29 14 4 [(1, 1), (2, 2), (3, 3), (4, 5), (6, 13)] 132 [29, 29] 7.1
+patterns/p29_lw4.json stages 132 effective 128 depth 34
+  D=69: width 2 feasible (greedy; verified schedule, profile [1, 2, 2, 1, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 0]); window lower bound 2
+patterns/p29_lw4.json stages 132 effective 128 depth 34
+  D=69: width 1: milp says infeasible; window lower bound 2
+32 15 5 [(1, 1), (2, 2), (3, 3), (4, 6), (7, 14)] 163 [32, 32] 13.8
+patterns/p32_lw5.json stages 163 effective 159 depth 37
+  D=40: width 5 feasible (greedy; verified schedule, profile [1, 2, 3, 4, 3, 2, 4, 5, 2, 5, 2, 2, 4, 3, 4, 4, 4, 5, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 1]); window lower bound 5
+patterns/p32_lw5.json stages 163 effective 159 depth 37
+  D=40: width 4: milp says infeasible; window lower bound 5

@@ -1,0 +1,34 @@
+file methods/s23_p10_d11_pipe_exact.txt stages 23 P 10 mode crt
+bits(LA) 1592 bits(Lb) 318 ||A||_inf 2.431e+05 ||b||_1 5.895e+09; bits(Nmax) 14856
+exact over Q: b.c^10 - 1/11 = -4.907150e+00 (nonzero: True)
+trees generated through order 11 total 3047 0.0s
+first prime 67108859 fails by order (1..11): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1842] 0.0s
+primes 100 bits 2600 / 14864  0s
+primes 200 bits 5200 / 14864  0s
+primes 300 bits 7800 / 14864  0s
+primes 400 bits 10400 / 14864  0s
+primes 500 bits 13000 / 14864  0s
+RESULT [X via CRT]: all 1205 trees through order 10 hold exactly over Q; 572 primes, product 14872 bits > bits(Nmax)+1 = 14864; 1s
+	Command being timed: "python3 ordercheck.py methods/s23_p10_d11_pipe_exact.txt 10 crt"
+	User time (seconds): 0.60
+	System time (seconds): 0.02
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 37296
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 5504
+	Voluntary context switches: 1
+	Involuntary context switches: 0
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

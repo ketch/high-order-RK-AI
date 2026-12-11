@@ -1,0 +1,46 @@
+file methods/s37_p13_d13_pipe_exact.txt stages 37 P 13 mode crt
+bits(LA) 3631 bits(Lb) 733 ||A||_inf 4.191e+06 ||b||_1 3.671e+08; bits(Nmax) 44624
+exact over Q: b.c^13 - 1/14 = -2.537680e-02 (nonzero: True)
+trees generated through order 14 total 53272 0.0s
+first prime 67108859 fails by order (1..14): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 32973] 0.1s
+primes 100 bits 2600 / 44632  1s
+primes 200 bits 5200 / 44632  2s
+primes 300 bits 7800 / 44632  3s
+primes 400 bits 10400 / 44632  4s
+primes 500 bits 13000 / 44632  5s
+primes 600 bits 15600 / 44632  6s
+primes 700 bits 18200 / 44632  7s
+primes 800 bits 20800 / 44632  8s
+primes 900 bits 23400 / 44632  9s
+primes 1000 bits 26000 / 44632  10s
+primes 1100 bits 28600 / 44632  11s
+primes 1200 bits 31200 / 44632  11s
+primes 1300 bits 33800 / 44632  12s
+primes 1400 bits 36400 / 44632  13s
+primes 1500 bits 39000 / 44632  14s
+primes 1600 bits 41600 / 44632  15s
+primes 1700 bits 44199 / 44632  16s
+RESULT [X via CRT]: all 20299 trees through order 13 hold exactly over Q; 1717 primes, product 44641 bits > bits(Nmax)+1 = 44632; 16s
+	Command being timed: "python3 ordercheck.py methods/s37_p13_d13_pipe_exact.txt 13 crt"
+	User time (seconds): 16.41
+	System time (seconds): 0.06
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.48
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 73656
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 25764
+	Voluntary context switches: 1
+	Involuntary context switches: 23
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
