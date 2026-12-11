@@ -1,0 +1,30 @@
+file erk32_115_Z32s_120d.txt stages 115 prec bits 400 coefficient rounding none (as stored)
+c range [-0.481816, 1.26893] max|a| 4.95e+26 max|b| 2.62e+8 sum b - 1 1.26e-85
+
+problem P3, local error (one step from t0 = 1/4)
+   h            error        log2 ratio
+   2^-1  stage blowup (|Y| > 1e3) at stage 68
+   2^-2     2.286e-23  
+   2^-3     4.786e-33  32.153
+   2^-4     7.636e-43  32.545
+   2^-5     1.038e-52  32.777
+   2^-6     1.304e-62  32.89
+   2^-7     1.576e-72  32.946
+   2^-8     2.566e-82  32.516
+   2^-9     1.742e-83  3.8808
+   2^-10     4.354e-84  2.0001
+   2^-11     1.088e-84  2.0001
+problem P3, global error at t = 1 (N steps of 1/N from t = 0)
+   N            error        log2 ratio
+      2  stage blowup (|Y| > 1e3) at stage 68 of step 1
+      4     2.162e-21  
+      8     2.453e-31  33.037
+     16     4.588e-41  32.316
+     32     1.006e-50  32.086
+     64     2.287e-60  32.035
+    128     5.263e-70  32.017
+    256     1.173e-79  32.063
+    512     7.017e-81  4.0636
+   1024     3.509e-81  0.99986
+
+time 94 s

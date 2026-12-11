@@ -269,7 +269,7 @@ any of them. After about 2 minutes: a55 at most 5 of 12 rows, b56 6 of 13, c57 9
 
 **Status, 2026-12-11, 08:05 workstation time.** The order-32 search with 115 stages (`Z32s`: `popup2.jl` TEPt with the
 first part `k15_s39_1`, Section 9.5 item 1) is running on 8 workstation cores until about 14:00 workstation time. It has no
-complete zero yet: its last group pool is empty.
+complete zero yet: its last group pool is empty. [corrected 2026-12-11, `../diag32/NOTES.md`: this was a misreading of the status lines; zeros are printed on their own "zero r" lines and counted in the "zeros N" field, not kept in the pools. Z32s had found its first zero at 4,274 s (about 07:13 workstation time) and found 231 in all; two of them give 115-stage methods of order 32, checked twice (FINDINGS 193).]
 
 ## 8. Files
 

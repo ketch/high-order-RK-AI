@@ -1,0 +1,19 @@
+erk32_115_Z32s_231d.txt md5 843571d07c5f1a05717b8edac721f1ca
+    # explicit Runge-Kutta method, 115 stages, constructed for classical order 32; numerical, 110 digits
+    # layout: a i j value, b i value (1-based)
+    # first part: dense order 16 with 61 stages (k15_s39_1.json), seed s39_p18_first.txt
+    # second part: linearized correction after M. Moenius, doi:10.5281/zenodo.24887326; opening 5 (type IIa) of realization/moderate/explicit20to22; Z32s_231.json
+    # hidden parameters ['0.321972', '0.572584', '0.047197', '0.894844', '-0.138937'], node order wppw False
+   a entries 5550 (nonzero 5550) of 6555 strictly lower; b entries 115 (nonzero 102)
+   stages that influence the output: 115 of 115 ; rows of A with entries: 114 ; highest stage index used: 115
+   pairs of stages with equal nodes (|c_i - c_k| < 1e-30): 10 ; largest row difference for each: (4,5): 0.4, (6,7): 0.026, (12,15): 12.0, (35,36): 2.3, (39,40): 4.6e+3, (55,56): 6.3e+4, (101,104): 1.5e+8, (102,103): 5.6e+11, (109,110): 4.7e+11, (111,112): 2.7e+8
+erk32_115_Z32s_120d.txt md5 aad6c2244e67611cc3acd87ae29dc94d
+    # explicit Runge-Kutta method, 115 stages, constructed for classical order 32; numerical, 110 digits
+    # layout: a i j value, b i value (1-based)
+    # first part: dense order 16 with 61 stages (k15_s39_1.json), seed s39_p18_first.txt
+    # second part: linearized correction after M. Moenius, doi:10.5281/zenodo.24887326; opening 5 (type IIa) of realization/moderate/explicit20to22; Z32s_120.json
+    # hidden parameters ['1.281388', '0.258005', '0.055469', '0.730051', '0.596434'], node order wppw True
+   a entries 5548 (nonzero 5548) of 6555 strictly lower; b entries 115 (nonzero 102)
+   stages that influence the output: 115 of 115 ; rows of A with entries: 114 ; highest stage index used: 115
+   pairs of stages with equal nodes (|c_i - c_k| < 1e-30): 10 ; largest row difference for each: (4,5): 0.37, (6,7): 0.024, (12,15): 11.0, (35,36): 2.1, (39,40): 4.3e+3, (55,56): 5.9e+4, (101,104): 1.1e+15, (102,103): 5.4e+11, (109,110): 2.8e+11, (111,112): 1.0e+12
+difference: max|a1 - a2| 6.4e+27; entries differing by more than 1e-6: 5433 of 5553; max|b1 - b2| 1.84e+9; max|c1 - c2| 0.603

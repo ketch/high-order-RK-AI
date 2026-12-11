@@ -1,0 +1,67 @@
+file: erk32_115_Z32s_120d.txt
+MFULL=12 NRAND_LO=20 NRAND_HI=40 SEED=7 PERTURB=b,100,1e-30
+control: b100 = 3.47073e-08  +  1e-30
+stages s = 115
+entries a_ij with j >= i or out of range: 0 []
+nonzero a_ij (j<i): 5548 of 6555 ; exact zeros listed in file: 0
+c range: [-0.481816, 1.26893]
+max |a_ij| = 4.95e+26, max |b_i| = 2.621e+08, min |b_i| = 0, zero b_i: 13
+DJ-reducible (inessential) stages: []
+identical rows of A (exact): []
+S-reducibility: coarsest partition has 115 classes; classes with >1 stage: []
+min gap between sorted c values: 7e-113
+pairs of stages with |c_i - c_k| < 1e-20 (i, k, c): [(4, 5, 0.24820656280565734), (6, 7, 0.03898196302521988), (12, 15, 0.27034211055133267), (35, 36, 0.23783443944948027), (39, 40, 0.4437993451398644), (55, 56, 0.2779465036406534), (101, 104, 0.03732073324948997), (102, 103, 0.5986838880329404), (109, 110, 0.9063336484647555), (111, 112, 0.372667819875602)]
+   rows 4 and 5 of A differ by up to 0.3723 in some entry
+   rows 6 and 7 of A differ by up to 0.02395 in some entry
+   rows 12 and 15 of A differ by up to 11.25 in some entry
+   rows 35 and 36 of A differ by up to 2.142 in some entry
+   rows 39 and 40 of A differ by up to 4280 in some entry
+   rows 55 and 56 of A differ by up to 5.869e+04 in some entry
+   rows 101 and 104 of A differ by up to 1.052e+15 in some entry
+   rows 102 and 103 of A differ by up to 5.352e+11 in some entry
+   rows 109 and 110 of A differ by up to 2.819e+11 in some entry
+   rows 111 and 112 of A differ by up to 1.045e+12 in some entry
+stages with exactly equal c: []
+sum b - 1 = 1e-30
+common denominator D: 220 decimal digits
+
+all rooted trees through order 12: counts [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842, 4766] (match A000081)
+order   trees  max rel def       median  argmax
+    1       1      1.0e-30      1.0e-30  ()   (0 s)
+    2       1     2.54e-30     2.54e-30  ((),)   (0 s)
+    3       2     4.83e-30     4.83e-30  ((), ())   (0 s)
+    4       4     8.17e-30     8.17e-30  ((), (), ())   (0 s)
+    5       9      1.3e-29      1.3e-29  ((), (), (), ())   (0 s)
+    6      20     1.97e-29     1.97e-29  ((), (), (), (), ())   (0 s)
+    7      48     2.92e-29     2.92e-29  ((), (), (), (), (), ())   (0 s)
+    8     115     4.24e-29     4.24e-29  ((), (), (), (), (), (), ())   (1 s)
+    9     286     6.05e-29     6.05e-29  ((), (), (), (), (), (), (), ())   (4 s)
+   10     719     8.53e-29     8.53e-29  ((), (), (), (), (), (), (), (), ())   (11 s)
+   11    1842     1.19e-28     1.19e-28  ((), (), (), (), (), (), (), (), (), ())   (32 s)
+   12    4766     1.65e-28     1.65e-28  ((), (), (), (), (), (), (), (), (), (), ())   (35 s)
+
+random trees: per order NRAND_LO (to 24) or NRAND_HI (25-33), mix: RANRUT (uniform) 60%, random recursive 20%, random deep 20%, plus chain, bush and three other fixed shapes
+order   trees  max rel def       median          min  argmax (chain/bush defects)
+   13      25     2.27e-28     2.27e-28     2.27e-28  tree#0  (chain 2.27e-28, bush 2.27e-28)   (35 s)
+   14      25      3.1e-28      3.1e-28      3.1e-28  tree#0  (chain 3.1e-28, bush 3.1e-28)   (35 s)
+   15      25     4.21e-28     4.21e-28     4.21e-28  tree#0  (chain 4.21e-28, bush 4.21e-28)   (35 s)
+   16      25      5.7e-28      5.7e-28      5.7e-28  tree#0  (chain 5.7e-28, bush 5.7e-28)   (35 s)
+   17      25     7.68e-28     7.68e-28     7.68e-28  tree#0  (chain 7.68e-28, bush 7.68e-28)   (36 s)
+   18      25     2.02e-11     1.03e-27     1.03e-27  tree#0  (chain 2.02e-11, bush 1.03e-27)   (36 s)
+   19      25     1.65e-10     1.38e-27     1.38e-27  tree#0  (chain 1.65e-10, bush 1.38e-27)   (36 s)
+   20      25     4.93e-10     3.27e-17     1.85e-27  tree#0  (chain 4.93e-10, bush 1.85e-27)   (37 s)
+   21      25      3.74e-9      1.5e-16     2.46e-27  tree#0  (chain 3.74e-9, bush 2.46e-27)   (37 s)
+   22      25      2.57e-8     1.29e-17     3.27e-27  tree#0  (chain 2.57e-8, bush 3.27e-27)   (38 s)
+   23      25      5.45e-8     7.48e-14     4.34e-27  tree#0  (chain 5.45e-8, bush 4.34e-27)   (39 s)
+   24      25      7.22e-8     6.04e-13     5.74e-27  tree#2  (chain 6.95e-8, bush 5.74e-27)   (40 s)
+   25      45      6.86e-7     3.05e-13     7.59e-27  tree#0  (chain 6.86e-7, bush 7.59e-27)   (41 s)
+   26      45      2.16e-6     1.24e-13      1.0e-26  tree#0  (chain 2.16e-6, bush 1.0e-26)   (43 s)
+   27      45      4.88e-6     5.81e-13     1.32e-26  tree#0  (chain 4.88e-6, bush 1.32e-26)   (45 s)
+   28      45      9.71e-6     1.17e-12     1.74e-26  tree#0  (chain 9.71e-6, bush 1.74e-26)   (46 s)
+   29      45       1.8e-5     1.84e-12     2.28e-26  tree#0  (chain 1.8e-5, bush 2.28e-26)   (49 s)
+   30      45      3.06e-5     2.51e-11      3.0e-26  tree#0  (chain 3.06e-5, bush 3.0e-26)   (51 s)
+   31      45      4.61e-5      2.5e-12     3.93e-26  tree#0  (chain 4.61e-5, bush 3.93e-26)   (53 s)
+   32      45      6.17e-5     7.17e-12     5.15e-26  tree#0  (chain 6.17e-5, bush 5.15e-26)   (56 s)
+   33      45     1.57e+18      2.11e-9     1.61e-13  tree#0  (chain 1.57e+18, bush 1.61e-13)   (59 s)
+order 33: 45 of 45 trees have relative defect > 1e-30
+done, 59 s
