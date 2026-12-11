@@ -3,7 +3,7 @@
 Notation: $s_{\min}(p)$ is the smallest number of stages $s$ for which an explicit
 Runge–Kutta method of order $p$ exists. (This is OEIS A187102.)
 
-Compiled 2026-12-02, last updated 2026-12-11 (the latest item cited is FINDINGS 174). Item (†) is supported only by a secondary source; the primary
+Compiled 2026-12-02, last updated 2026-12-11 (the latest item cited is FINDINGS 203). Item (†) is supported only by a secondary source; the primary
 source could not be accessed.
 
 | order $p$ | lower bound | best known upper bound | status | source of upper bound |
@@ -35,6 +35,7 @@ source could not be accessed.
 | 28, 29, 30 | 66, 70, 72¶ | **88, 94, 100** (numerical) | open | this project, 2026-12-08: coefficients to 80 digits, all order conditions tested numerically, existence of exact methods not proved (FINDINGS 156, 140, 152). With exact real algebraic coefficients: 94, 100, 106, constructed by ChatGPT for this project (FINDINGS 123); at order 28 since 2026-12-11: 89, existence proved by interval arithmetic and checked twice (FINDINGS 174); at orders 29 and 30 since 2026-12-11: 94 and 100, by the same method (FINDINGS 191, 190) |
 | 31 | 75¶ | **107** (numerical) | open | this project, 2026-12-08: as at order 28, 110 digits (FINDINGS 162). Before that: 113, numerical, constructed by ChatGPT for this project (FINDINGS 113). With exact real algebraic coefficients: 116, also by ChatGPT (FINDINGS 112). Not peer reviewed |
 | 32 | 78¶ | **115** (numerical) | open | this project, 2026-12-11: 110 digits, all order conditions tested numerically, existence of an exact method not proved (FINDINGS 193; earlier 118, FINDINGS 170, the first explicit method of order 32 known to us). Not peer reviewed |
+| 33 | 82¶ | **122** (numerical) | open | this project, 2026-12-11: 110 digits, all order conditions tested numerically, existence of an exact method not proved (FINDINGS 203). Before that: 186, the rational construction of FINDINGS 55; 155 and 130 (the latter modulo a prime only) from the constructions of `realization/nonlinear/build/`. Not peer reviewed |
 | general $p$ | $6q-18$ for $p=2q\ge18$, $6q-14$ ($q$ even) or $6q-15$ ($q$ odd) for $p=2q+1\ge19$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes

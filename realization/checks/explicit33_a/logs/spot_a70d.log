@@ -1,0 +1,303 @@
+chk33.py methods/erk33_123_A33a_70d.txt --full 12 --rand 300 --omin 13 --omax 34 --seed 1770 --nokappa --stageorders --out logs/spot_a70d
+== structure
+stages s = 123; a entries stored 6450 of 7503 below the diagonal; entries on or above the diagonal: 0
+significant digits of stored entries: min 0, max 110
+nonzero a_ij: 6450; b_i = 0 exactly: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+nonzero a_ij with |a_ij| < 1e-60: 30 (largest 5.10e-94)
+nonzero b_i with |b_i| < 1e-60: [(15, -6.173675941958421e-86), (16, 8.034345092642892e-87), (17, -6.769129342925174e-85), (18, 2.6197377277561318e-87), (19, -1.257783382211257e-86), (20, 8.438240757500262e-86), (21, 2.56991042908336e-87), (22, -1.323752393834611e-87), (23, -9.200715018163473e-89), (24, 1.269073187883101e-98), (25, 6.074708617698019e-86), (26, 5.085820830048445e-86), (27, 8.677454991152062e-84), (28, 1.0304305001903095e-84), (29, -2.381401240015927e-86), (30, -4.32530564131443e-83), (31, -1.676391260706409e-92), (32, 2.2773284585516153e-86), (33, 2.2383356825659263e-89), (34, -6.864090846917893e-85), (35, -1.9205316182190043e-84), (36, 1.1252270586425947e-84), (37, 4.233602204472759e-87), (38, 2.4963722089732e-86), (39, 3.607109832798295e-88), (41, 1.3670058027206661e-84), (42, -5.229323450226028e-85), (43, -6.60618241716823e-88), (44, -5.563848715325276e-85), (45, 6.699439852091807e-87), (46, 7.811779067659956e-87), (47, 6.9885854571978435e-87), (48, -7.522302098745012e-86), (49, -5.166437349298881e-88), (50, -6.064571339692179e-88), (51, 2.3821866949703748e-86), (52, -4.577668292721814e-87), (53, 3.318955619117576e-84), (54, -3.2470707816865283e-83), (55, 4.0052557219344356e-86), (56, -1.8041900303662205e-85), (57, 1.7874598398364858e-85), (58, -1.4123830081671457e-86), (59, 1.1294213880993451e-84), (60, -9.830950573605227e-87), (61, 1.1643387880993148e-85), (62, 3.3555494745359448e-87)]
+max |a_ij| = 3.539e+37, max |b_i| = 4.426e+08, sum b - 1 = -6.748e-83
+c range [-0.6565, 1.9690]
+DJ-reducible (unused) stages, exact zeros: []
+DJ-reducible stages when entries with |x| <= 1e-60 count as zero: []
+DJ-reducible stages when entries with |x| <= 1e-30 count as zero: []
+DJ-reducible stages when entries with |x| <= 1e-12 count as zero: [115]
+identical rows of A (exact): []
+closest pair of rows of A: stages (119, 120), relative max-norm distance 8.934e-09
+smallest node gaps |c_i - c_j|: ['0.00e+00 (4,5)', '0.00e+00 (6,7)', '0.00e+00 (12,15)', '0.00e+00 (35,36)', '0.00e+00 (39,40)', '0.00e+00 (109,112)', '0.00e+00 (110,111)', '0.00e+00 (117,118)', '0.00e+00 (119,120)', '2.42e-05 (79,119)', '3.13e-05 (46,65)', '4.21e-05 (103,42)']
+S-reducibility, relative tolerance 1e-40: 123 classes; classes with > 1 stage: []
+S-reducibility, relative tolerance 1e-20: 123 classes; classes with > 1 stage: []
+S-reducibility, relative tolerance 1e-10: 123 classes; classes with > 1 stage: []
+== row scalings: rows with largest ||a_i||_1 / max(|c_i|, 1e-300) (cancellation in c_i = sum_j a_ij)
+  stage  ||a_i||_1/|c_i|   ||a_i||_1   max|a_ij|   c_i        b_i
+   105   5.763e+37      1.135e+38   3.539e+37   +1.9690   -1.929e-20
+   115   5.004e+34      3.285e+34   1.024e+34   -0.6565   -9.588e-19
+    86   6.524e+33      8.778e+33   2.737e+33   +1.3455   +3.079e-09
+   108   2.964e+32      3.574e+32   1.115e+32   +1.2058   -6.784e-05
+    85   4.605e+31      5.231e+31   1.631e+31   +1.1360   +1.142e-01
+   116   4.141e+31      4.689e+31   1.462e+31   +1.1324   -1.218e-01
+   101   1.808e+31      1.995e+31   6.223e+30   +1.1038   +9.120e-01
+    76   1.265e+31      1.382e+31   4.311e+30   +1.0926   -9.309e+00
+    91   7.837e+30      8.448e+30   2.635e+30   +1.0779   +3.964e+01
+   100   4.926e+30      5.243e+30   1.635e+30   +1.0643   -5.851e+01
+    82   1.869e+30      1.939e+30   6.047e+29   +1.0377   -4.125e+03
+    81   1.830e+30      1.898e+30   5.920e+29   +1.0371   +4.521e+03
+   102   1.158e+30      1.187e+30   3.702e+29   +1.0255   -4.031e+02
+    83   5.839e+29      5.894e+29   1.838e+29   +1.0095   -1.320e+03
+   123   3.776e+29      3.776e+29   1.178e+29   +1.0000   +1.552e+04
+    88   3.468e+29      3.462e+29   1.080e+29   +0.9982   -1.563e+04
+    96   3.146e+29      3.134e+29   9.775e+28   +0.9962   -4.770e+02
+    92   2.496e+29      2.475e+29   7.718e+28   +0.9915   +1.683e+03
+   113   6.822e+28      1.015e+28   3.167e+27   -0.1488   -3.727e-07
+    84   5.859e+28      5.659e+28   1.765e+28   +0.9658   +7.491e+02
+    89   5.811e+27      5.462e+27   1.704e+27   +0.9401   -1.034e+03
+   118   3.210e+27      2.891e+27   9.016e+26   +0.9006   +1.699e+03
+   117   3.210e+27      2.891e+27   9.016e+26   +0.9006   +6.291e+02
+    90   1.735e+27      1.529e+27   4.768e+26   +0.8812   -3.660e+03
+    75   5.444e+26      4.696e+26   1.465e+26   +0.8626   +2.525e+03
+== all trees through order 12 (prec 1400 bits)
+tree counts: [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842, 4766] (A000081 checked)
+order  1 all    trees       1  max |delta| 6.75e-83  median 6.75e-83  min 6.75e-83  max rad/|delta| 0.0e+00
+    worst tree: *
+    time 0 s, max RSS 0.03 GB
+order  2 all    trees       1  max |delta| 4.13e-78  median 4.13e-78  min 4.13e-78  max rad/|delta| 0.0e+00
+    worst tree: [*]
+    time 0 s, max RSS 0.03 GB
+order  3 all    trees       2  max |delta| 4.93e-77  median 4.93e-77  min 2.21e-77  max rad/|delta| 0.0e+00
+    worst tree: [[*]]
+    time 0 s, max RSS 0.03 GB
+order  4 all    trees       4  max |delta| 1.23e-76  median 1.22e-76  min 3.83e-78  max rad/|delta| 0.0e+00
+    worst tree: [[*,*]]
+    time 0 s, max RSS 0.03 GB
+order  5 all    trees       9  max |delta| 3.16e-76  median 1.27e-76  min 1.15e-77  max rad/|delta| 0.0e+00
+    worst tree: [[[*,*]]]
+    time 0 s, max RSS 0.03 GB
+order  6 all    trees      20  max |delta| 6.81e-76  median 2.16e-76  min 1.61e-77  max rad/|delta| 0.0e+00
+    worst tree: [[[*,*,*]]]
+    time 1 s, max RSS 0.04 GB
+order  7 all    trees      48  max |delta| 1.23e-75  median 2.36e-76  min 1.72e-79  max rad/|delta| 0.0e+00
+    worst tree: [[[*,*,*,*]]]
+    time 1 s, max RSS 0.05 GB
+order  8 all    trees     115  max |delta| 1.96e-75  median 2.88e-76  min 6.27e-79  max rad/|delta| 0.0e+00
+    worst tree: [[[*,*,*,*,*]]]
+    time 1 s, max RSS 0.07 GB
+order  9 all    trees     286  max |delta| 3.88e-75  median 3.35e-76  min 1.64e-80  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[*,*,*]]]]]]
+    time 2 s, max RSS 0.09 GB
+order 10 all    trees     719  max |delta| 1.41e-74  median 3.92e-76  min 2.52e-78  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[*,*,*,*]]]]]]
+    time 3 s, max RSS 0.13 GB
+order 11 all    trees    1842  max |delta| 4.19e-74  median 4.73e-76  min 3.68e-79  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[*,*,*,*,*]]]]]]
+    time 4 s, max RSS 0.13 GB
+order 12 all    trees    4766  max |delta| 1.09e-73  median 5.71e-76  min 2.19e-79  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[*,*,*,*,*,*]]]]]]
+    time 4 s, max RSS 0.13 GB
+== stage (dense) orders: max over trees t with |t| = n of |gamma(t) (A Y(t))_i - c_i^n| / max(1,|c_i|)^n
+  tolerance 1e-60
+  tolerance 1e-30
+  stage  c_i       b_i         ||a_i||_1   q(1e-60) q(1e-30)  max defect for n <= q(1e-60)  defect at n = q+1
+     1  +0.0000  +1.588e+00  0.000e+00    10       10       0.00e+00                    nan
+     2  +0.0900  +0.000e+00  8.997e-02     1        1       0.00e+00                    8.10e-03
+     3  +0.1350  +0.000e+00  1.350e-01     2        2       1.35e-112                    2.46e-03
+     4  +0.2699  +0.000e+00  1.080e+00     2        2       3.24e-111                    9.83e-03
+     5  +0.2699  +0.000e+00  2.699e-01     4        4       2.55e-112                    1.43e-03
+     6  +0.0424  +0.000e+00  5.770e-02     2        2       1.04e-113                    4.09e-04
+     7  +0.0424  +0.000e+00  4.702e-02     4        4       9.49e-114                    4.33e-05
+     8  +0.1411  +0.000e+00  6.616e-01     4        4       8.04e-112                    2.01e-04
+     9  +0.6507  +0.000e+00  8.471e+02     4        4       1.96e-108                    9.46e-01
+    10  +0.2294  +0.000e+00  3.714e+00     4        4       5.54e-111                    1.04e-04
+    11  +0.7857  +0.000e+00  3.594e+03     4        4       1.20e-107                    3.38e+00
+    12  +0.2940  +0.000e+00  2.784e+01     4        4       2.31e-109                    2.02e-02
+    13  +0.1470  +0.000e+00  7.874e-01     4        4       4.71e-112                    1.03e-04
+    14  -0.0810  +0.000e+00  1.340e+01     4        4       4.89e-110                    7.19e-03
+    15  +0.2940  -6.174e-86  3.000e-01     8        8       2.79e-111                    1.57e-04
+    16  +0.1200  +8.034e-87  2.606e-01     8        8       1.04e-111                    9.81e-06
+    17  +0.4273  -6.769e-85  1.872e+01     8        8       1.45e-109                    2.28e-03
+    18  +0.0759  +2.620e-87  1.531e-01     8        8       3.10e-112                    2.22e-06
+    19  +0.3982  -1.258e-86  1.267e+01     8        8       1.07e-109                    1.75e-03
+    20  +0.0268  +8.438e-86  6.709e-01     8        8       2.21e-111                    4.18e-05
+    21  +0.1972  +2.570e-87  1.040e+01     8        8       2.30e-110                    4.94e-04
+    22  +0.1641  -1.324e-87  5.360e+01     8        8       1.50e-109                    2.55e-03
+    23  +0.5046  -9.201e-89  9.844e+03     8        8       6.81e-107                    5.86e-01
+    24  -0.5240  +1.269e-98  1.462e+08     8        8       5.70e-103                    7.56e+03
+    25  +0.4490  +6.075e-86  3.156e+02     8        8       9.54e-109                    1.85e-02
+    26  +0.4850  +5.086e-86  3.130e+03     8        8       1.05e-107                    1.94e-01
+    27  +0.2629  +8.677e-84  8.630e+02     8        8       1.71e-108                    4.08e-02
+    28  +0.4292  +1.030e-84  1.643e+01     8        8       9.17e-110                    1.77e-03
+    29  +0.4838  -2.381e-86  2.472e+03     8        8       8.95e-108                    1.56e-01
+    30  +0.2625  -4.325e-83  8.962e+02     8        8       1.78e-108                    4.24e-02
+    31  +0.5665  -1.676e-92  6.978e+04     8        8       1.28e-103                    2.80e+00
+    32  +0.3649  +2.277e-86  1.871e+02     8        8       2.07e-107                    8.45e-03
+    33  +0.5178  +2.238e-89  1.930e+04     8        8       6.03e-106                    1.11e+00
+    34  +0.3281  -6.864e-85  2.549e+02     8        8       1.27e-107                    1.16e-02
+    35  +0.2586  -1.921e-84  1.308e+03     8        8       7.37e-108                    6.19e-02
+    36  +0.2586  +1.125e-84  1.313e+03     8        8       1.50e-107                    6.19e-02
+    37  +0.3102  +4.234e-87  1.722e+02     8        8       3.12e-107                    7.54e-03
+    38  +0.4121  +2.496e-86  3.269e+02     8        8       1.24e-105                    2.89e-03
+    39  +0.4826  +3.607e-88  1.708e+04     8        8       7.15e-105                    8.31e-01
+    40  +0.4826  -1.178e+05  2.554e+03    10       10       8.97e-105                    nan
+    41  +0.4573  +1.367e-84  9.835e+02     8        8       1.75e-105                    3.77e-02
+    42  +0.3236  -5.229e-85  2.815e+02     8        8       2.37e-106                    1.12e-02
+    43  -0.0458  -6.606e-88  1.260e+05     8        8       1.17e-102                    3.76e-02
+    44  +0.2536  -5.564e-85  2.939e+03     8        8       2.67e-107                    1.39e-01
+    45  +0.1901  +6.699e-87  4.187e+01     8        8       9.55e-107                    1.47e-03
+    46  +0.3718  +7.812e-87  2.983e+02     8        8       6.88e-106                    6.74e-03
+    47  +0.1036  +6.989e-87  1.284e+03     8        8       5.71e-105                    6.02e-05
+    48  +0.2505  -7.522e-86  9.787e+03     8        8       3.31e-106                    4.61e-01
+    49  +0.0962  -5.166e-88  1.633e+03     8        8       5.08e-105                    1.70e-05
+    50  +0.4919  -6.065e-88  6.694e+03     8        8       3.40e-105                    3.08e-01
+    51  +0.3491  +2.382e-86  6.085e+02     8        8       1.67e-105                    1.18e-02
+    52  +0.0379  -4.578e-87  1.919e+02     8        8       3.70e-105                    1.04e-05
+    53  -0.0098  +3.319e-84  8.794e+03     8        8       8.58e-105                    2.30e-04
+    54  -0.0072  -3.247e-83  5.333e+03     8        8       4.97e-105                    1.16e-04
+    55  -0.0368  +4.005e-86  1.409e+05     8        8       1.85e-103                    1.11e-02
+    56  +0.4514  -1.804e-85  5.977e+02     8        8       9.82e-106                    2.32e-02
+    57  +0.4672  +1.787e-85  1.710e+03     8        8       2.24e-105                    7.70e-02
+    58  +0.0803  -1.412e-86  9.430e+02     8        8       3.76e-105                    3.95e-06
+    59  -0.0021  +1.129e-84  1.054e+03     8        8       9.34e-106                    1.32e-05
+    60  -0.0306  -9.831e-87  9.188e+04     8        8       1.10e-103                    5.61e-03
+    61  +0.4796  +1.164e-85  3.334e+03     8        8       1.87e-105                    1.77e-01
+    62  +0.1696  +3.356e-87  5.865e+02     8        8       2.11e-104                    2.22e-03
+    63  +0.2468  +9.391e+00  1.592e+09    10       10       6.89e-98                    nan
+    64  +0.1596  +7.056e+01  8.721e+08    10       10       1.29e-98                    nan
+    65  +0.3719  -6.545e+00  2.369e+09    10       10       1.10e-97                    nan
+    66  +0.1132  +4.854e+01  1.379e+09    10       10       5.15e-98                    nan
+    67  +0.0505  +2.169e+01  1.812e+09    10       10       4.49e-98                    nan
+    68  +0.0280  -6.921e+00  5.019e+09    10       10       1.14e-97                    nan
+    69  +0.4403  +1.073e+04  6.895e+11    10       10       1.60e-95                    nan
+    70  +0.4922  +1.554e+05  2.021e+12    10       10       4.20e-95                    nan
+    71  +0.1952  -2.888e+01  1.147e+10    10       10       2.39e-97                    nan
+    72  +0.6049  +4.426e+08  8.762e+19    10       10       1.81e-87                    nan
+    73  +0.7478  +4.068e+06  6.128e+23    10       10       1.09e-83                    nan
+    74  +0.6099  -3.516e+08  6.121e+19    10       10       1.34e-87                    nan
+    75  +0.8626  +2.525e+03  4.696e+26    10       10       6.97e-81                    nan
+    76  +1.0926  -9.309e+00  1.382e+31    10       10       4.44e-76                    nan
+    77  +0.7172  -7.008e+05  1.430e+25    10       10       1.87e-81                    nan
+    78  +0.7536  -1.611e+08  9.209e+24    10       10       1.08e-81                    nan
+    79  +0.3339  -2.184e+05  9.342e+21    10       10       8.32e-84                    nan
+    80  -0.0248  +8.976e-01  1.079e+24    10       10       2.39e-81                    nan
+    81  +1.0371  +4.521e+03  1.898e+30    10       10       8.29e-77                    nan
+    82  +1.0377  -4.125e+03  1.939e+30    10       10       8.44e-77                    nan
+    83  +1.0095  -1.320e+03  5.894e+29    10       10       2.61e-77                    nan
+    84  +0.9658  +7.491e+02  5.659e+28    10       10       5.67e-78                    nan
+    85  +1.1360  +1.142e-01  5.231e+31    10       10       2.39e-75                    nan
+    86  +1.3455  +3.079e-09  8.778e+33    10       10       2.13e-73                    nan
+    87  +0.8013  -1.879e+04  1.761e+26    10       10       2.51e-80                    nan
+    88  +0.9982  -1.563e+04  3.462e+29    10       10       1.63e-77                    nan
+    89  +0.9401  -1.034e+03  5.462e+27    10       10       3.06e-78                    nan
+    90  +0.8812  -3.660e+03  1.529e+27    10       10       1.68e-79                    nan
+    91  +1.0779  +3.964e+01  8.448e+30    10       10       2.79e-76                    nan
+    92  +0.9915  +1.683e+03  2.475e+29    10       10       1.21e-77                    nan
+    93  +0.4225  -3.628e+03  3.762e+21    10       10       1.60e-82                    nan
+    94  +0.0678  -2.586e+01  2.792e+21    10       10       3.08e-81                    nan
+    95  +0.6638  +3.779e+06  3.104e+24    10       10       5.15e-82                    nan
+    96  +0.9962  -4.770e+02  3.134e+29    10       10       1.44e-77                    nan
+    97  +0.7536  +1.574e+08  9.304e+24    10       10       1.10e-81                    nan
+    98  +0.6849  +4.077e+07  7.506e+24    10       10       1.09e-81                    nan
+    99  +0.6739  -2.882e+07  4.959e+24    10       10       7.67e-82                    nan
+   100  +1.0643  -5.851e+01  5.243e+30    10       10       1.93e-76                    nan
+   101  +1.1038  +9.120e-01  1.995e+31    10       10       9.05e-76                    nan
+   102  +1.0255  -4.031e+02  1.187e+30    10       10       5.45e-77                    nan
+   103  +0.3235  +3.248e+02  9.820e+21    10       10       2.33e-79                    nan
+   104  +0.5898  -2.288e+08  4.274e+22    10       10       6.81e-82                    nan
+   105  +1.9690  -1.929e-20  1.135e+38    10       10       3.26e-63                    nan
+   106  +0.1364  -8.732e+01  1.412e+21    10       10       6.38e-79                    nan
+   107  +0.5795  +1.759e+08  7.240e+22    10       10       2.02e-81                    nan
+   108  +1.2058  -6.784e-05  3.574e+32    10       10       2.75e-73                    nan
+   109  +0.5739  -1.240e+08  8.225e+22    10       10       3.05e-81                    nan
+   110  -0.0221  -8.292e+00  7.513e+23    10       10       2.04e-77                    nan
+   111  -0.0221  +6.990e+00  7.513e+23    10       10       3.25e-77                    nan
+   112  +0.5739  +5.573e+07  8.225e+22    10       10       3.05e-81                    nan
+   113  -0.1488  -3.727e-07  1.015e+28    10       10       3.50e-70                    nan
+   114  +0.6913  -1.970e+07  9.145e+24    10       10       1.21e-81                    nan
+   115  -0.6565  -9.588e-19  3.285e+34     9       10       8.16e-61                    2.27e-60
+   116  +1.1324  -1.218e-01  4.689e+31    10       10       2.22e-75                    nan
+   117  +0.9006  +6.291e+02  2.891e+27    10       10       2.78e-77                    nan
+   118  +0.9006  +1.699e+03  2.891e+27    10       10       9.85e-78                    nan
+   119  +0.3340  -2.807e+06  9.340e+21    10       10       4.35e-82                    nan
+   120  +0.3340  +3.026e+06  9.340e+21    10       10       3.61e-82                    nan
+   121  +0.7767  +1.478e+05  7.093e+25    10       10       7.77e-81                    nan
+   122  +0.6307  +3.429e+07  2.686e+23    10       10       3.39e-82                    nan
+   123  +1.0000  +1.552e+04  3.776e+29    10       10       1.77e-77                    nan
+order 13: 305 distinct trees (303 random draws, 5 fixed shapes)
+order 14: 305 distinct trees (301 random draws, 5 fixed shapes)
+order 15: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 16: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 17: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 18: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 19: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 20: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 21: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 22: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 23: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 24: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 25: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 26: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 27: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 28: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 29: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 30: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 31: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 32: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 33: 305 distinct trees (300 random draws, 5 fixed shapes)
+order 34: 305 distinct trees (300 random draws, 5 fixed shapes)
+proper subtrees needing A Y: 19852, by order {11: 1272, 12: 1642, 13: 1701, 14: 1582, 15: 1490, 16: 1362, 17: 1276, 18: 1149, 19: 1025, 20: 932, 21: 869, 22: 803, 23: 770, 24: 679, 25: 592, 26: 557, 27: 502, 28: 448, 29: 363, 30: 312, 31: 249, 32: 183, 33: 94}
+    subtrees done, time 50 s, max RSS 0.75 GB
+order 13 sample trees     305  max |delta| 6.02e-74  median 6.85e-76  min 3.90e-78  max rad/|delta| 0.0e+00
+    worst tree: [*,[[[[[*,*,*,[*,*]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 14 sample trees     305  max |delta| 2.06e-73  median 8.43e-76  min 2.86e-78  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[*,*,[[*]],[[*]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 15 sample trees     305  max |delta| 2.57e-73  median 1.31e-75  min 1.06e-77  max rad/|delta| 0.0e+00
+    worst tree: [*,[[*,[[[*,*,*,*,*,[*]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 16 sample trees     305  max |delta| 1.13e-72  median 1.68e-75  min 8.35e-79  max rad/|delta| 0.0e+00
+    worst tree: [*,[[[[[[*,[[*,*,*,[*]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 17 sample trees     305  max |delta| 1.69e-72  median 2.30e-75  min 4.35e-78  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[[[[*,*]]],[[[*,*,*]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 18 sample trees     305  max |delta| 7.91e-72  median 3.36e-75  min 5.56e-77  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[[*,[[*,*,*,[*]]]],[[*]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 19 sample trees     305  max |delta| 2.27e-72  median 5.08e-75  min 6.55e-79  max rad/|delta| 0.0e+00
+    worst tree: [*,[[*,[[[[[*,*],[*,[*,*,[*]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 20 sample trees     305  max |delta| 2.62e-57  median 1.07e-74  min 9.65e-79  max rad/|delta| 0.0e+00
+    worst tree: [*,[[[[[[[[[[[[[[[[[*]]]]]]]]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 21 sample trees     305  max |delta| 6.18e-53  median 3.77e-74  min 1.46e-76  max rad/|delta| 0.0e+00
+    worst tree: [*,[[*,*,*,[*,*,[*]]],[[*,[*,*]],[[*]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 22 sample trees     305  max |delta| 9.13e-51  median 7.56e-74  min 5.68e-78  max rad/|delta| 0.0e+00
+    worst tree: [*,*,[[*,*,*,*,[*],[*]],[[*,[[[*,[*]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 23 sample trees     305  max |delta| 8.44e-52  median 7.84e-63  min 4.90e-77  max rad/|delta| 0.0e+00
+    worst tree: [*,[[[*,*],[*,*,[*]]],[[*,*,*,*,[[*,[*]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 24 sample trees     305  max |delta| 9.59e-52  median 1.95e-60  min 1.85e-76  max rad/|delta| 0.0e+00
+    worst tree: [*,[[[[[[[[[[[[[[[[[[[[[*]]]]]]]]]]]]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 25 sample trees     305  max |delta| 2.79e-46  median 3.21e-58  min 2.31e-76  max rad/|delta| 0.0e+00
+    worst tree: [[[*,[*]],[[*,*,*,*,*,[*,*]],[*,[*],[[[[*]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 26 sample trees     305  max |delta| 1.27e-46  median 4.88e-57  min 1.88e-75  max rad/|delta| 0.0e+00
+    worst tree: [[*],[[*],[[*,*,*,[*],[*,*,*]],[[*,*,[*,[[*]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 27 sample trees     305  max |delta| 1.58e-46  median 9.66e-57  min 2.95e-76  max rad/|delta| 0.0e+00
+    worst tree: [[[[*]],[[[*,*,*,*,[*],[*,*,*]],[[[*]],[[[*,*]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 28 sample trees     305  max |delta| 5.06e-46  median 7.87e-56  min 1.33e-75  max rad/|delta| 0.0e+00
+    worst tree: [[*,*],[*,*,[[[*,*],[*,[[*]]]],[[*,*,*,[[*,*,*,*]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 29 sample trees     305  max |delta| 1.43e-44  median 1.32e-54  min 3.47e-76  max rad/|delta| 0.0e+00
+    worst tree: [[[*],[*,[[[*,[*,*,[[[*,[[*]]]]]]],[[[*,[[*,[*]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 30 sample trees     305  max |delta| 3.14e-45  median 1.38e-54  min 4.09e-75  max rad/|delta| 0.0e+00
+    worst tree: [[[[*,[[*,*,*,*,[*],[[*,*,*]]],[*,[*,*,[*,[*]]]]]],[[*]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 31 sample trees     305  max |delta| 2.17e-45  median 1.25e-53  min 2.39e-74  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[[*,[[[*],[[*,[[*]]]]],[[*,*,[*,[[[*,*,[*]]]]]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 32 sample trees     305  max |delta| 8.11e-43  median 2.71e-53  min 8.26e-75  max rad/|delta| 0.0e+00
+    worst tree: [*,*,[[[[[*],[*,[[*,[*,*,*],[*,*,*]]],[[[*],[[*,*,*,*]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 33 sample trees     305  max |delta| 4.88e-42  median 7.23e-52  min 1.43e-74  max rad/|delta| 0.0e+00
+    worst tree: [[[[[*,*],[*,[*,[*,*],[[[*,*]]]],[[*,[[*,*,[[*]]]]]]],[[[*]]]]]]]
+    trees with |delta| > 1e-30: 0 of 305
+order 34 sample trees     305  max |delta| 7.78e+21  median 1.41e-11  min 2.12e-14  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[*]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+    trees with |delta| > 1e-30: 305 of 305
+== max |delta| by order: 1: 6.7e-83, 2: 4.1e-78, 3: 4.9e-77, 4: 1.2e-76, 5: 3.2e-76, 6: 6.8e-76, 7: 1.2e-75, 8: 2.0e-75, 9: 3.9e-75, 10: 1.4e-74, 11: 4.2e-74, 12: 1.1e-73, 13: 6.0e-74, 14: 2.1e-73, 15: 2.6e-73, 16: 1.1e-72, 17: 1.7e-72, 18: 7.9e-72, 19: 2.3e-72, 20: 2.6e-57, 21: 6.2e-53, 22: 9.1e-51, 23: 8.4e-52, 24: 9.6e-52, 25: 2.8e-46, 26: 1.3e-46, 27: 1.6e-46, 28: 5.1e-46, 29: 1.4e-44, 30: 3.1e-45, 31: 2.2e-45, 32: 8.1e-43, 33: 4.9e-42, 34: 7.8e+21
+time 51 s, max RSS 0.75 GB

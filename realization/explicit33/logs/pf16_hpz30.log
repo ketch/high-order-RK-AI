@@ -1,0 +1,41 @@
+Running as unit: run-r2ca14d3b570d4c409699acd6a3c214a6.scope; invocation ID: 266bfdecc62e4dc7a4923acb75f5ad14
+unknowns 47 equations 41 rank 11, singular values 2.2e+00 .. 6.8e-04, next 2.5e-08
+it 1 residual 1.6e-06
+it 5 residual 1.4e-16
+it 9 residual 9.0e-26
+it 13 residual 1.0e-33
+it 17 residual 1.2e-41
+it 21 residual 1.3e-49
+it 25 residual 1.6e-57
+it 29 residual 1.9e-65
+it 33 residual 2.3e-73
+it 37 residual 2.8e-81
+it 41 residual 3.4e-89
+it 45 residual 4.0e-97
+it 49 residual 4.7e-105
+it 53 residual 5.6e-113
+it 57 residual 6.6e-121
+stage  1 order 11 node 0.1111 z 3.255e-01 relative 1.905e-04
+stage  2 order 12 node 0.4574 z 1.835e+00 relative 8.922e-04
+stage  3 order 12 node 0.8165 z -2.266e+02 relative 1.910e-03
+stage  4 order 13 node 1.3066 z -7.712e-07 relative 3.648e-09
+stage  5 order 13 node 1.0020 z -2.381e+05 relative 6.443e-01
+stage  6 order 13 node 0.1039 z -6.322e+01 relative 4.570e-04
+stage  7 order 14 node 1.0075 z -1.007e+03 relative 3.685e-01
+stage  8 order 14 node 0.6711 z 6.811e+01 relative 2.091e-04
+stage  9 order 14 node 0.6463 z 4.336e+06 relative 3.606e-01
+stage 10 order 14 node 0.6892 z 2.112e+08 relative 4.823e-02
+stage 11 order 15 node 0.8046 z -9.371e-01 relative 4.038e-04
+stage 12 order 15 node 0.3003 z -7.387e-01 relative 4.537e-06
+stage 13 order 15 node 0.4353 z 4.518e+04 relative 2.015e-03
+stage 14 order 15 node 1.3856 z -7.592e-02 relative 1.716e-10
+stage 15 order 15 node 1.0852 z 7.272e+04 relative 9.595e-06
+stage 16 order 16 node 0.3849 z 1.373e+03 relative 4.749e-04
+stage 17 order 16 node -0.0208 z 8.196e+00 relative 2.821e-08
+stage 18 order 16 node 0.9565 z -2.441e+05 relative 4.357e-04
+stage 19 order 16 node -0.0587 z 5.391e+01 relative 7.597e-09
+stage 20 order 16 node 0.8103 z 3.199e+06 relative 2.032e-03
+stage 21 order 16 node 0.1729 z -7.787e+01 relative 7.014e-07
+┌ Warning: Assignment to `v` in soft scope is ambiguous because a global variable by the same name exists: `v` will be treated as a new local. Disambiguate by using `local v` to suppress this warning or `global v` to assign to the existing global variable.
+└ @ ~/rk_explicit33/w/fp6.jl:104
+marks [0.17292114809640038, 0.8339524819070102, 0.6103866757706148, 0.24424907414861396, 0.5345320750426906, 0.14643497531548597, 0.9156136717571238] nodes [0.1111474387449457, 0.45736967014911223, 0.8165029554530516, 1.3065939705602587, 1.0020044849894167, 0.10387257622037331, 1.0074723692835417, 0.6711487251835332, 0.6462996623810777, 0.689237968406396, 0.8045544831059598, 0.300301298715362, 0.43534857968379015, 1.3856004144165126, 1.085193099255079, 0.3848656373416812, -0.020769321722975367, 0.9564778662141662, -0.058724474418753364, 0.8103031780690708, 0.17292114809640038]

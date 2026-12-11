@@ -1,0 +1,85 @@
+file erk33_122_A33t_1d.txt md5 103ab857e662071df801ef8bdd918e38 stages 122 prec bits 600 coefficients rounded to 100 digits
+c in [-0.747448, 2.42701], max|a| 5.57e+34, max|b| 2.71e+11, sum b - 1 = 2.41e-86
+
+problem L, local error (one step from t0 = 0.3)
+   h        error        log2 ratio
+   2^-1   stage blowup (|Y| > 1e3) at stage 85
+   2^-2   stage blowup (|Y| > 1e3) at stage 106
+   2^-3   stage blowup (|Y| > 1e3) at stage 107
+   2^-4      1.282e-42  
+   2^-5      5.744e-53  34.377
+   2^-6       2.79e-63  34.261
+   2^-7      1.764e-73  33.88
+   2^-8      2.714e-77  12.667
+   2^-9      6.799e-78  1.997
+   2^-10     1.701e-78  1.9985
+   2^-11     4.256e-79  1.9993
+   2^-12     1.064e-79  1.9996
+problem L, global error at t = 1 (N steps of 1/N from t = 0)
+   N        error        log2 ratio
+   2      stage blowup (|Y| > 1e3) at stage 85 of step 1
+   4      stage blowup (|Y| > 1e3) at stage 106 of step 1
+   8      stage blowup (|Y| > 1e3) at stage 106 of step 1
+   16        1.483e-41  
+   32        1.422e-51  33.279
+   64        1.478e-61  33.164
+   128       1.618e-71  33.088
+   256        5.25e-75  11.59
+   512       2.631e-75  0.99647
+   1024      1.317e-75  0.99824
+
+problem R, local error (one step from t0 = 0.3)
+   h        error        log2 ratio
+   2^-1   stage blowup (|Y| > 1e3) at stage 80
+   2^-2   stage blowup (|Y| > 1e3) at stage 106
+   2^-3   stage blowup (|Y| > 1e3) at stage 106
+   2^-4      3.297e-27  
+   2^-5      6.206e-39  38.951
+   2^-6      1.149e-50  38.975
+   2^-7      2.107e-62  38.988
+   2^-8      3.848e-74  38.994
+   2^-9       8.66e-79  15.44
+   2^-10     2.161e-79  2.0028
+   2^-11     5.397e-80  2.0014
+   2^-12     1.349e-80  2.0007
+problem R, global error at t = 1 (N steps of 1/N from t = 0)
+   N        error        log2 ratio
+   2      stage blowup (|Y| > 1e3) at stage 80 of step 1
+   4      stage blowup (|Y| > 1e3) at stage 106 of step 1
+   8      stage blowup (|Y| > 1e3) at stage 106 of step 1
+   16         3.32e-24  
+   32         1.58e-35  37.612
+   64         6.48e-47  37.827
+   128       2.493e-58  37.919
+   256       9.318e-70  37.961
+   512       5.479e-76  20.698
+   1024      2.735e-76  1.0021
+
+problem K, local error (one step from t0 = 0.3)
+   h        error        log2 ratio
+   2^-1   stage blowup (|Y| > 1e3) at stage 71
+   2^-2   stage blowup (|Y| > 1e3) at stage 75
+   2^-3   stage blowup (|Y| > 1e3) at stage 106
+   2^-4   stage blowup (|Y| > 1e3) at stage 106
+   2^-5      2.928e-26  
+   2^-6      1.548e-37  37.461
+   2^-7      1.148e-48  36.973
+   2^-8      8.499e-60  36.975
+   2^-9      6.273e-71  36.979
+   2^-10     6.152e-78  23.281
+   2^-11     1.539e-78  1.9994
+   2^-12     3.848e-79  1.9997
+problem K, global error at t = 1 (N steps of 1/N from t = 0)
+   N        error        log2 ratio
+   2      stage blowup (|Y| > 1e3) at stage 24 of step 1
+   4      stage blowup (|Y| > 1e3) at stage 71 of step 1
+   8      stage blowup (|Y| > 1e3) at stage 75 of step 1
+   16     stage blowup (|Y| > 1e3) at stage 106 of step 1
+   32     stage blowup (|Y| > 1e3) at stage 106 of step 1
+   64        2.725e-29  
+   128       3.205e-41  39.629
+   256       6.457e-53  38.853
+   512       2.823e-64  37.735
+   1024      6.817e-75  35.269
+
+time 183 s

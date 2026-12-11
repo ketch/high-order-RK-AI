@@ -1,0 +1,51 @@
+erk33_122_A33t_1d.txt md5 103ab857e662071df801ef8bdd918e38
+   a entries 6334 (nonzero 6334) of 7381 strictly lower; nonzero b 109 of 122
+   stages that influence the output: 122 of 122; missing: []
+   nodes in [-0.747448, 2.42701]; max|a| 5.57e+34; max|b| 2.71e+11; sum b - 1 = 2.42e-86
+   pairs of equal nodes (|c_i - c_k| < 1e-30): 10
+     (4, 5) c = 0.304174, max row difference 0.456
+     (6, 7) c = 0.0477719, max row difference 0.0294
+     (12, 15) c = 0.331301, max row difference 13.8
+     (35, 36) c = 0.291463, max row difference 2.62
+     (39, 40) c = 0.543871, max row difference 5.24e+3
+     (61, 62) c = 0.0861855, max row difference 1.11e+6
+     (108, 110) c = 0.550519, max row difference 1.31e+12
+     (109, 111) c = -0.0782172, max row difference 6.16e+18
+     (116, 117) c = 0.895092, max row difference 2.05e+19
+     (118, 119) c = 0.297377, max row difference 2.61e+7
+   smallest nonzero node gaps: 1.3e-5 (78,79), 0.00013 (77,74), 0.00035 (64,42), 0.00039 (73,97), 0.00046 (55,121), 0.00049 (30,27)
+erk33_122_A33t_2d.txt md5 a50a5e15d8fdc933f26762fb88f6ea4c
+   a entries 6333 (nonzero 6333) of 7381 strictly lower; nonzero b 109 of 122
+   stages that influence the output: 122 of 122; missing: []
+   nodes in [-0.74694, 2.42589]; max|a| 5.47e+34; max|b| 1.33e+11; sum b - 1 = -6.12e-86
+   pairs of equal nodes (|c_i - c_k| < 1e-30): 10
+     (4, 5) c = 0.304183, max row difference 0.456
+     (6, 7) c = 0.0477734, max row difference 0.0294
+     (12, 15) c = 0.331311, max row difference 13.8
+     (35, 36) c = 0.291472, max row difference 2.62
+     (39, 40) c = 0.543887, max row difference 5.24e+3
+     (61, 62) c = 0.0861881, max row difference 1.11e+6
+     (108, 110) c = 0.55065, max row difference 1.49e+12
+     (109, 111) c = -0.0779039, max row difference 5.71e+18
+     (116, 117) c = 0.895123, max row difference 2.67e+19
+     (118, 119) c = 0.297581, max row difference 3.72e+7
+   smallest nonzero node gaps: 1.3e-5 (78,79), 4.3e-5 (74,77), 0.00023 (96,8), 0.00035 (64,42), 0.00049 (30,27), 0.00055 (55,121)
+erk33_122_A33u_1d.txt md5 3a7fa738e821663f064743c8a5ab33a2
+   a entries 6334 (nonzero 6334) of 7381 strictly lower; nonzero b 109 of 122
+   stages that influence the output: 122 of 122; missing: []
+   nodes in [-0.745444, 2.45763]; max|a| 1.4e+34; max|b| 1.79e+8; sum b - 1 = -6.71e-86
+   pairs of equal nodes (|c_i - c_k| < 1e-30): 10
+     (4, 5) c = 0.308509, max row difference 0.463
+     (6, 7) c = 0.0484528, max row difference 0.0298
+     (12, 15) c = 0.336023, max row difference 14.0
+     (35, 36) c = 0.295617, max row difference 2.66
+     (39, 40) c = 0.551622, max row difference 5.32e+3
+     (61, 62) c = 0.0953871, max row difference 4.88e+6
+     (108, 111) c = 0.551035, max row difference 6.73e+12
+     (109, 110) c = -0.0769804, max row difference 1.15e+18
+     (116, 117) c = 0.895212, max row difference 2.98e+17
+     (118, 119) c = 0.298183, max row difference 1.26e+10
+   smallest nonzero node gaps: 8.3e-5 (79,78), 0.0002 (88,80), 0.00024 (45,29), 0.0004 (54,120), 0.00049 (30,27), 0.00059 (111,40)
+erk33_122_A33t_1d.txt vs erk33_122_A33t_2d.txt: max|a1-a2| 1.39e+33, entries differing by > 1e-6: 5568 of 6334; max|b1-b2| 1.4e+11; max|c1-c2| 0.031; max difference in rows 1..68: 2.01e+5
+erk33_122_A33t_1d.txt vs erk33_122_A33u_1d.txt: max|a1-a2| 6.93e+34, entries differing by > 1e-6: 6089 of 6342; max|b1-b2| 2.71e+11; max|c1-c2| 0.629; max difference in rows 1..68: 5.94e+9
+erk33_122_A33t_2d.txt vs erk33_122_A33u_1d.txt: max|a1-a2| 6.83e+34, entries differing by > 1e-6: 6087 of 6341; max|b1-b2| 1.33e+11; max|c1-c2| 0.629; max difference in rows 1..68: 5.94e+9

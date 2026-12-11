@@ -1,0 +1,160 @@
+file erk33_122_A33t_2d.txt ; first part k16T1.json ; c_40 = 0.543887304816 (endpoint of the seed)
+new first-part stages 1..21 = tableau stages 41..61: largest |c_s/c_40 - node| = 1.97e-99
+
+focus stages:
+stage  54 (new first-part stage 14, order 15): c = 0.766582, nearest node 0.0021, max|a_sj| 6.58e+9, sum|a_sj| 2.17e+10, column use 1.91e+23, rho 0.466
+     stage 83 has node 0.758983 (distance 0.0076); largest row difference 3.66e+21
+     stage 120 has node 0.76453 (distance 0.0021); largest row difference 3.66e+21
+stage  57 (new first-part stage 17, order 16): c = -0.0165701, nearest node 0.017, max|a_sj| 2.18e+9, sum|a_sj| 6.14e+9, column use 2.36e+24, rho 0.203
+stage  59 (new first-part stage 19, order 16): c = -0.0365233, nearest node 0.02, max|a_sj| 5.57e+7, sum|a_sj| 2.01e+8, column use 4.91e+25, rho 0.179
+
+summary over all 122 stages:
+  nearest node     min 3.2e-112, 10% 2.9e-96, median 0.0029, 90% 0.019, max 0.16
+  max|a_sj|        min 0.0, 10% 0.61, median 4.0e+7, 90% 1.4e+22, max 5.5e+34
+  sum|a_sj|        min 0.0, 10% 1.2, median 1.3e+8, 90% 7.9e+22, max 3.0e+35
+  column use       min 1.5e-14, 10% 1.3e+4, median 1.6e+24, 90% 9.7e+31, max 5.5e+34
+  rho              min 0.0, 10% 0.11, median 0.23, 90% 0.73, max 3.5
+
+summary over stages 41-61:
+  nearest node     min 1.9e-104, 10% 0.00055, median 0.0031, 90% 0.013, max 0.02
+  max|a_sj|        min 20.0, 10% 66.0, median 1.4e+3, 90% 5.6e+7, max 6.6e+9
+  sum|a_sj|        min 86.0, 10% 3.5e+2, median 3.4e+3, 90% 2.0e+8, max 2.2e+10
+  column use       min 1.9e+23, 10% 4.9e+25, median 6.4e+30, 90% 1.7e+34, max 3.8e+34
+  rho              min 0.12, 10% 0.14, median 0.16, 90% 0.28, max 0.47
+
+summary over stages 62-122:
+  nearest node     min 1.9e-104, 10% 2.2e-87, median 0.0029, 90% 0.024, max 0.16
+  max|a_sj|        min 1.0e+6, 10% 4.6e+7, median 7.9e+17, 90% 1.0e+23, max 5.5e+34
+  sum|a_sj|        min 3.5e+6, 10% 2.2e+8, median 4.3e+18, 90% 5.7e+23, max 3.0e+35
+  column use       min 1.5e-14, 10% 6.2e+2, median 4.3e+19, 90% 1.1e+27, max 3.0e+28
+  rho              min 0.11, 10% 0.13, median 0.43, 90% 0.8, max 3.5
+
+all stages:
+  stage   1: c = 0.0, nearest node 0.017, max|a_sj| 0.0, sum|a_sj| 0.0, column use 3.96e+26, rho 0.0
+  stage   2: c = 0.101394, nearest node 0.0016, max|a_sj| 0.101, sum|a_sj| 0.101, column use 0.456, rho 0.0717
+  stage   3: c = 0.152092, nearest node 0.0067, max|a_sj| 0.114, sum|a_sj| 0.152, column use 41.9, rho 0.0837
+  stage   4: c = 0.304183, nearest node 4.0e-111, max|a_sj| 0.608, sum|a_sj| 1.22, column use 66.7, rho 0.137
+  stage   5: c = 0.304183, nearest node 4.0e-111, max|a_sj| 0.203, sum|a_sj| 0.304, column use 2.62e+6, rho 0.117
+  stage   6: c = 0.0477734, nearest node 3.2e-112, max|a_sj| 0.0331, sum|a_sj| 0.065, column use 1.86e+3, rho 0.0688
+  stage   7: c = 0.0477734, nearest node 3.2e-112, max|a_sj| 0.0294, sum|a_sj| 0.053, column use 1.69e+7, rho 0.0597
+  stage   8: c = 0.158997, nearest node 0.00023, max|a_sj| 0.395, sum|a_sj| 0.746, column use 4.94e+7, rho 0.0949
+  stage   9: c = 0.733337, nearest node 0.0067, max|a_sj| 453.0, sum|a_sj| 955.0, column use 1.34e+4, rho 0.428
+  stage  10: c = 0.258556, nearest node 0.012, max|a_sj| 1.59, sum|a_sj| 4.18, column use 3.27e+6, rho 0.131
+  stage  11: c = 0.885419, nearest node 0.0097, max|a_sj| 1.91e+3, sum|a_sj| 4.05e+3, column use 2.21e+3, rho 0.552
+  stage  12: c = 0.331311, nearest node 1.4e-110, max|a_sj| 13.7, sum|a_sj| 31.4, column use 3.33e+5, rho 0.198
+  stage  13: c = 0.165671, nearest node 0.0067, max|a_sj| 0.434, sum|a_sj| 0.887, column use 4.97e+7, rho 0.0996
+  stage  14: c = -0.091255, nearest node 0.013, max|a_sj| 4.54, sum|a_sj| 15.1, column use 1.22e+5, rho 0.161
+  stage  15: c = 0.331311, nearest node 1.4e-110, max|a_sj| 0.127, sum|a_sj| 0.338, column use 3.79e+34, rho 0.103
+  stage  16: c = 0.135278, nearest node 0.0041, max|a_sj| 0.109, sum|a_sj| 0.294, column use 1.97e+29, rho 0.0754
+  stage  17: c = 0.481561, nearest node 0.0021, max|a_sj| 6.49, sum|a_sj| 21.1, column use 6.24e+31, rho 0.138
+  stage  18: c = 0.0854953, nearest node 0.00069, max|a_sj| 0.0698, sum|a_sj| 0.173, column use 2.51e+30, rho 0.0678
+  stage  19: c = 0.448755, nearest node 0.0096, max|a_sj| 3.95, sum|a_sj| 14.3, column use 2.21e+29, rho 0.134
+  stage  20: c = 0.0301907, nearest node 0.0086, max|a_sj| 0.252, sum|a_sj| 0.756, column use 8.61e+26, rho 0.0894
+  stage  21: c = 0.222199, nearest node 0.017, max|a_sj| 3.52, sum|a_sj| 11.7, column use 1.67e+30, rho 0.117
+  stage  22: c = 0.184922, nearest node 0.019, max|a_sj| 18.1, sum|a_sj| 60.4, column use 2.1e+28, rho 0.141
+  stage  23: c = 0.568634, nearest node 0.0021, max|a_sj| 3.41e+3, sum|a_sj| 1.11e+4, column use 1.82e+30, rho 0.246
+  stage  24: c = -0.590478, nearest node 0.16, max|a_sj| 4.97e+7, sum|a_sj| 1.65e+8, column use 1.38e+18, rho 0.674
+  stage  25: c = 0.50596, nearest node 0.0032, max|a_sj| 108.0, sum|a_sj| 356.0, column use 1.02e+31, rho 0.168
+  stage  26: c = 0.546525, nearest node 0.0013, max|a_sj| 1.09e+3, sum|a_sj| 3.53e+3, column use 2.58e+31, rho 0.219
+  stage  27: c = 0.296254, nearest node 0.00049, max|a_sj| 292.0, sum|a_sj| 973.0, column use 5.47e+34, rho 0.183
+  stage  28: c = 0.483671, nearest node 0.0021, max|a_sj| 4.95, sum|a_sj| 18.5, column use 7.89e+31, rho 0.134
+  stage  29: c = 0.545214, nearest node 0.0013, max|a_sj| 866.0, sum|a_sj| 2.79e+3, column use 2.21e+31, rho 0.215
+  stage  30: c = 0.295767, nearest node 0.00049, max|a_sj| 303.0, sum|a_sj| 1.01e+3, column use 5.42e+34, rho 0.183
+  stage  31: c = 0.63846, nearest node 0.0092, max|a_sj| 1.46e+4, sum|a_sj| 7.86e+4, column use 9.54e+27, rho 0.305
+  stage  32: c = 0.411205, nearest node 0.013, max|a_sj| 61.6, sum|a_sj| 211.0, column use 9.7e+31, rho 0.164
+  stage  33: c = 0.583567, nearest node 0.013, max|a_sj| 6.6e+3, sum|a_sj| 2.17e+4, column use 3.14e+29, rho 0.263
+  stage  34: c = 0.36978, nearest node 0.0012, max|a_sj| 85.5, sum|a_sj| 287.0, column use 2.08e+34, rho 0.161
+  stage  35: c = 0.291472, nearest node 8.6e-108, max|a_sj| 442.0, sum|a_sj| 1.47e+3, column use 2.16e+33, rho 0.191
+  stage  36: c = 0.291472, nearest node 8.6e-108, max|a_sj| 442.0, sum|a_sj| 1.48e+3, column use 1.95e+32, rho 0.191
+  stage  37: c = 0.349566, nearest node 0.0033, max|a_sj| 55.1, sum|a_sj| 194.0, column use 2.88e+34, rho 0.153
+  stage  38: c = 0.464459, nearest node 0.0029, max|a_sj| 162.0, sum|a_sj| 368.0, column use 1.37e+30, rho 0.143
+  stage  39: c = 0.543887, nearest node 1.9e-107, max|a_sj| 5.24e+3, sum|a_sj| 1.93e+4, column use 4.57e+29, rho 0.247
+  stage  40: c = 0.543887, nearest node 1.9e-107, max|a_sj| 1.38e+3, sum|a_sj| 2.88e+3, column use 3.15e+28, rho 0.116
+  stage  41 (new first-part stage 1, order 11): c = 0.0705916, nearest node 0.0031, max|a_sj| 5.22e+3, sum|a_sj| 1.1e+4, column use 1.79e+29, rho 0.147
+  stage  42 (new first-part stage 2, order 12): c = 0.312315, nearest node 0.00035, max|a_sj| 97.9, sum|a_sj| 365.0, column use 7.82e+33, rho 0.163
+  stage  43 (new first-part stage 3, order 12): c = 0.375138, nearest node 0.001, max|a_sj| 264.0, sum|a_sj| 843.0, column use 2.85e+33, rho 0.162
+  stage  44 (new first-part stage 4, order 13): c = 0.629279, nearest node 0.0092, max|a_sj| 1.18e+5, sum|a_sj| 2.9e+5, column use 2.63e+28, rho 0.298
+  stage  45 (new first-part stage 5, order 13): c = 0.558129, nearest node 0.002, max|a_sj| 2.13e+3, sum|a_sj| 7.31e+3, column use 1.19e+31, rho 0.234
+  stage  46 (new first-part stage 6, order 13): c = 0.073726, nearest node 0.0031, max|a_sj| 4.96e+3, sum|a_sj| 1.04e+4, column use 3.26e+29, rho 0.146
+  stage  47 (new first-part stage 7, order 14): c = 0.499136, nearest node 0.0037, max|a_sj| 66.4, sum|a_sj| 354.0, column use 5.51e+31, rho 0.159
+  stage  48 (new first-part stage 8, order 14): c = 0.326509, nearest node 0.0018, max|a_sj| 19.6, sum|a_sj| 86.0, column use 3.3e+34, rho 0.139
+  stage  49 (new first-part stage 9, order 14): c = 0.346218, nearest node 0.0033, max|a_sj| 47.2, sum|a_sj| 177.0, column use 3.83e+34, rho 0.151
+  stage  50 (new first-part stage 10, order 14): c = 0.368555, nearest node 0.0012, max|a_sj| 84.8, sum|a_sj| 408.0, column use 1.71e+34, rho 0.161
+  stage  51 (new first-part stage 11, order 15): c = 0.502809, nearest node 0.0032, max|a_sj| 89.7, sum|a_sj| 462.0, column use 2.74e+31, rho 0.165
+  stage  52 (new first-part stage 12, order 15): c = 0.139387, nearest node 0.0041, max|a_sj| 1.38e+3, sum|a_sj| 2.9e+3, column use 1.56e+29, rho 0.13
+  stage  53 (new first-part stage 13, order 15): c = 0.246504, nearest node 0.0029, max|a_sj| 1.55e+3, sum|a_sj| 3.43e+3, column use 6.39e+30, rho 0.155
+  stage  54 (new first-part stage 14, order 15): c = 0.766582, nearest node 0.0021, max|a_sj| 6.58e+9, sum|a_sj| 2.17e+10, column use 1.91e+23, rho 0.466
+  stage  55 (new first-part stage 15, order 15): c = 0.609924, nearest node 0.00055, max|a_sj| 1.17e+5, sum|a_sj| 5.46e+5, column use 2.65e+28, rho 0.277
+  stage  56 (new first-part stage 16, order 16): c = 0.23892, nearest node 0.0047, max|a_sj| 1.24e+3, sum|a_sj| 2.81e+3, column use 1.37e+30, rho 0.146
+  stage  57 (new first-part stage 17, order 16): c = -0.0165701, nearest node 0.017, max|a_sj| 2.18e+9, sum|a_sj| 6.14e+9, column use 2.36e+24, rho 0.203
+  stage  58 (new first-part stage 18, order 16): c = 0.556166, nearest node 0.002, max|a_sj| 1.94e+3, sum|a_sj| 8.44e+3, column use 1.41e+31, rho 0.232
+  stage  59 (new first-part stage 19, order 16): c = -0.0365233, nearest node 0.02, max|a_sj| 5.57e+7, sum|a_sj| 2.01e+8, column use 4.91e+25, rho 0.179
+  stage  60 (new first-part stage 20, order 16): c = 0.42462, nearest node 0.013, max|a_sj| 440.0, sum|a_sj| 2.18e+3, column use 4.49e+31, rho 0.16
+  stage  61 (new first-part stage 21, order 16): c = 0.0861881, nearest node 1.9e-104, max|a_sj| 1.22e+3, sum|a_sj| 4.75e+3, column use 2.38e+30, rho 0.122
+  stage  62: c = 0.0861881, nearest node 1.9e-104, max|a_sj| 1.11e+6, sum|a_sj| 3.51e+6, column use 1.08e+27, rho 0.115
+  stage  63: c = 0.458316, nearest node 0.0061, max|a_sj| 4.57e+7, sum|a_sj| 2.17e+8, column use 1.2e+27, rho 0.118
+  stage  64: c = 0.311968, nearest node 0.00035, max|a_sj| 3.99e+7, sum|a_sj| 1.35e+8, column use 4.83e+27, rho 0.125
+  stage  65: c = 0.129079, nearest node 0.0062, max|a_sj| 9.31e+6, sum|a_sj| 3.57e+7, column use 1.88e+26, rho 0.121
+  stage  66: c = 0.323025, nearest node 0.0035, max|a_sj| 3.97e+7, sum|a_sj| 1.34e+8, column use 8.1e+27, rho 0.124
+  stage  67: c = 0.0997899, nearest node 0.0016, max|a_sj| 1.04e+6, sum|a_sj| 7.06e+6, column use 1.99e+26, rho 0.115
+  stage  68: c = 0.49218, nearest node 0.007, max|a_sj| 3.94e+8, sum|a_sj| 2.2e+9, column use 6.85e+23, rho 0.146
+  stage  69: c = 0.307576, nearest node 0.0034, max|a_sj| 3.96e+7, sum|a_sj| 1.34e+8, column use 4.04e+27, rho 0.125
+  stage  70: c = 0.477999, nearest node 0.0036, max|a_sj| 2.47e+8, sum|a_sj| 1.37e+9, column use 3.42e+24, rho 0.143
+  stage  71: c = 0.857056, nearest node 0.019, max|a_sj| 3.3e+19, sum|a_sj| 1.8e+20, column use 9.4e+17, rho 0.524
+  stage  72: c = 0.553905, nearest node 0.0023, max|a_sj| 7.83e+11, sum|a_sj| 4.27e+12, column use 1.3e+22, rho 0.215
+  stage  73: c = 0.328289, nearest node 0.00093, max|a_sj| 8.91e+9, sum|a_sj| 4.87e+10, column use 2.98e+28, rho 0.172
+  stage  74: c = 0.740062, nearest node 4.3e-5, max|a_sj| 1.22e+18, sum|a_sj| 6.65e+18, column use 3.4e+22, rho 0.441
+  stage  75: c = 0.995316, nearest node 0.0013, max|a_sj| 6.98e+21, sum|a_sj| 3.81e+22, column use 5.86e+18, rho 0.696
+  stage  76: c = 0.946318, nearest node 0.024, max|a_sj| 8.36e+21, sum|a_sj| 4.56e+22, column use 7.68e+15, rho 0.702
+  stage  77: c = 0.740105, nearest node 4.3e-5, max|a_sj| 3.0e+17, sum|a_sj| 1.64e+18, column use 3.4e+22, rho 0.405
+  stage  78: c = 0.0215916, nearest node 1.3e-5, max|a_sj| 1.96e+16, sum|a_sj| 1.07e+17, column use 1.19e+22, rho 0.358
+  stage  79: c = 0.0216045, nearest node 1.3e-5, max|a_sj| 1.87e+16, sum|a_sj| 1.02e+17, column use 1.19e+22, rho 0.357
+  stage  80: c = 0.974743, nearest node 0.0045, max|a_sj| 2.47e+22, sum|a_sj| 1.35e+23, column use 1.05e+18, rho 0.745
+  stage  81: c = 0.996644, nearest node 0.0011, max|a_sj| 2.03e+21, sum|a_sj| 1.11e+22, column use 5.03e+18, rho 0.649
+  stage  82: c = 0.997758, nearest node 0.0011, max|a_sj| 2.77e+21, sum|a_sj| 1.51e+22, column use 1.47e+18, rho 0.667
+  stage  83: c = 0.758983, nearest node 0.0055, max|a_sj| 3.66e+21, sum|a_sj| 1.99e+22, column use 5.15e+19, rho 0.674
+  stage  84: c = 0.875571, nearest node 0.0098, max|a_sj| 3.43e+21, sum|a_sj| 1.87e+22, column use 2.97e+17, rho 0.672
+  stage  85: c = 1.03478, nearest node 0.025, max|a_sj| 1.33e+24, sum|a_sj| 7.23e+24, column use 4.47e+14, rho 0.92
+  stage  86: c = 0.0773238, nearest node 0.0036, max|a_sj| 4.2e+16, sum|a_sj| 2.29e+17, column use 8.12e+20, rho 0.372
+  stage  87: c = 0.77782, nearest node 0.0058, max|a_sj| 9.01e+21, sum|a_sj| 4.92e+22, column use 9.44e+19, rho 0.707
+  stage  88: c = 0.970221, nearest node 0.0045, max|a_sj| 2.21e+22, sum|a_sj| 1.21e+23, column use 7.45e+17, rho 0.741
+  stage  89: c = 0.243577, nearest node 0.0029, max|a_sj| 9.25e+16, sum|a_sj| 5.05e+17, column use 1.49e+21, rho 0.386
+  stage  90: c = 0.286171, nearest node 0.0053, max|a_sj| 3.68e+14, sum|a_sj| 2.01e+15, column use 8.04e+24, rho 0.294
+  stage  91: c = 0.783614, nearest node 0.0058, max|a_sj| 2.17e+22, sum|a_sj| 1.19e+23, column use 3.61e+19, rho 0.74
+  stage  92: c = 0.570722, nearest node 0.0021, max|a_sj| 5.18e+16, sum|a_sj| 2.83e+17, column use 2.67e+21, rho 0.377
+  stage  93: c = 0.302807, nearest node 0.0014, max|a_sj| 3.47e+12, sum|a_sj| 1.89e+13, column use 9.96e+26, rho 0.233
+  stage  94: c = 0.694952, nearest node 0.021, max|a_sj| 1.82e+18, sum|a_sj| 9.94e+18, column use 4.3e+19, rho 0.451
+  stage  95: c = 1.00262, nearest node 0.0026, max|a_sj| 3.22e+22, sum|a_sj| 1.75e+23, column use 1.03e+18, rho 0.756
+  stage  96: c = 0.158764, nearest node 0.00023, max|a_sj| 6.98e+16, sum|a_sj| 3.81e+17, column use 2.09e+20, rho 0.382
+  stage  97: c = 0.329218, nearest node 0.00093, max|a_sj| 1.85e+11, sum|a_sj| 1.01e+12, column use 2.36e+28, rho 0.2
+  stage  98: c = 0.376136, nearest node 0.001, max|a_sj| 1.45e+15, sum|a_sj| 7.91e+15, column use 9.04e+24, rho 0.314
+  stage  99: c = 0.467395, nearest node 0.0029, max|a_sj| 7.23e+14, sum|a_sj| 3.94e+15, column use 2.62e+23, rho 0.304
+  stage 100: c = 1.00934, nearest node 0.0067, max|a_sj| 1.05e+23, sum|a_sj| 5.71e+23, column use 6.96e+16, rho 0.805
+  stage 101: c = 0.80255, nearest node 0.019, max|a_sj| 9.75e+21, sum|a_sj| 5.32e+22, column use 9.47e+18, rho 0.71
+  stage 102: c = 0.353356, nearest node 0.0038, max|a_sj| 2.28e+14, sum|a_sj| 1.24e+15, column use 6.1e+25, rho 0.286
+  stage 103: c = 0.396292, nearest node 0.015, max|a_sj| 2.8e+15, sum|a_sj| 1.53e+16, column use 1.57e+24, rho 0.325
+  stage 104: c = 0.912179, nearest node 0.017, max|a_sj| 3.1e+22, sum|a_sj| 1.69e+23, column use 1.45e+15, rho 0.754
+  stage 105: c = 0.619571, nearest node 0.0091, max|a_sj| 7.89e+17, sum|a_sj| 4.3e+18, column use 1.12e+16, rho 0.432
+  stage 106: c = 2.29172, nearest node 0.13, max|a_sj| 1.56e+34, sum|a_sj| 8.52e+34, column use 0.000374, rho 3.3
+  stage 107: c = 2.42589, nearest node 0.13, max|a_sj| 5.47e+34, sum|a_sj| 2.98e+35, column use 6.68e-5, rho 3.54
+  stage 108: c = 0.55065, nearest node 1.2e-93, max|a_sj| 1.5e+15, sum|a_sj| 8.18e+15, column use 6.72e+19, rho 0.315
+  stage 109: c = -0.0779039, nearest node 1.4e-85, max|a_sj| 4.65e+21, sum|a_sj| 2.54e+22, column use 1.65e+10, rho 0.682
+  stage 110: c = 0.55065, nearest node 1.2e-93, max|a_sj| 1.5e+15, sum|a_sj| 8.19e+15, column use 5.42e+19, rho 0.315
+  stage 111: c = -0.0779039, nearest node 1.4e-85, max|a_sj| 4.66e+21, sum|a_sj| 2.54e+22, column use 4.48e+9, rho 0.682
+  stage 112: c = -0.211593, nearest node 0.12, max|a_sj| 2.86e+24, sum|a_sj| 1.56e+25, column use 2.22e+6, rho 0.956
+  stage 113: c = 0.674449, nearest node 0.021, max|a_sj| 2.94e+18, sum|a_sj| 1.61e+19, column use 1.7e+15, rho 0.463
+  stage 114: c = -0.74694, nearest node 0.16, max|a_sj| 1.15e+30, sum|a_sj| 6.28e+30, column use 1.5e-14, rho 1.95
+  stage 115: c = 1.13959, nearest node 0.1, max|a_sj| 6.65e+26, sum|a_sj| 3.63e+27, column use 4.3e-7, rho 1.29
+  stage 116: c = 0.895123, nearest node 2.2e-87, max|a_sj| 9.9e+21, sum|a_sj| 5.4e+22, column use 5.16, rho 0.71
+  stage 117: c = 0.895123, nearest node 2.2e-87, max|a_sj| 9.93e+21, sum|a_sj| 5.42e+22, column use 0.824, rho 0.71
+  stage 118: c = 0.297581, nearest node 2.9e-96, max|a_sj| 2.57e+13, sum|a_sj| 1.4e+14, column use 9.4e+9, rho 0.258
+  stage 119: c = 0.297581, nearest node 2.9e-96, max|a_sj| 2.57e+13, sum|a_sj| 1.4e+14, column use 3.7e+9, rho 0.258
+  stage 120: c = 0.76453, nearest node 0.0021, max|a_sj| 3.66e+21, sum|a_sj| 2.0e+22, column use 624.0, rho 0.674
+  stage 121: c = 0.610474, nearest node 0.00055, max|a_sj| 6.46e+17, sum|a_sj| 3.52e+18, column use 7.61e+4, rho 0.428
+  stage 122: c = 1.0, nearest node 0.0022, max|a_sj| 1.45e+22, sum|a_sj| 7.88e+22, column use 7.4e+4, rho 0.725
+
+removal test: forest defects at orders 1..11 after deleting one stage (column of A and b entry set to 0)
+  none (the method itself): 7.8e-52 9.4e-51 6.2e-49 2.4e-46 2.8e-43 1.1e-42 3.8e-42 1.7e-40 1.7e-40 1.7e-39 2.7e-38
+  stage  54 removed: first order with defect > 1e-20: 3; defects 7.8e-52 7.7e-51 0.004 3.0 4.7 5.9 7.0 8.0 9.0 10.0 11.0
+  stage  57 removed: first order with defect > 1e-20: 3; defects 7.8e-52 8.5e-51 0.004 3.0 4.7 5.9 7.0 8.0 9.0 10.0 11.0
+  stage  59 removed: first order with defect > 1e-20: 3; defects 7.8e-52 1.2e-50 0.004 3.0 4.7 5.9 7.0 8.0 9.0 10.0 11.0

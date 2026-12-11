@@ -1,0 +1,37 @@
+double precision residual 7.05186133638256e-14
+unknowns 56 equations 20 independent 20, singular values 3e+04 1e+03 7e+02 4e+01 2e+01 9e+00 6e+00 4e+00 2e+00 1e+00 3e-01 2e-01 2e-01 2e-02 7e-03 5e-03 3e-03 2e-03 1e-04 3e-05
+it 1 residual 5.9e-14
+it 5 residual 9.3e-56
+unknowns 56 equations 20 independent 20, singular values 3e+04 1e+03 7e+02 4e+01 2e+01 9e+00 6e+00 4e+00 2e+00 1e+00 3e-01 2e-01 2e-01 2e-02 7e-03 5e-03 3e-03 2e-03 1e-04 3e-05
+it 9 residual 1.2e-98
+ERROR: LoadError: SingularException(3)
+Stacktrace:
+ [1] checknonsingular
+   @ ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/factorization.jl:68 [inlined]
+ [2] generic_lufact!(A::Matrix{BigFloat}, pivot::RowMaximum; check::Bool)
+   @ LinearAlgebra ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/lu.jl:196
+ [3] generic_lufact!
+   @ ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/lu.jl:139 [inlined]
+ [4] lu!
+   @ ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/lu.jl:137 [inlined]
+ [5] #lu#164
+   @ ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/lu.jl:305 [inlined]
+ [6] lu (repeats 2 times)
+   @ ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/lu.jl:304 [inlined]
+ [7] \(A::Matrix{BigFloat}, B::Vector{BigFloat})
+   @ LinearAlgebra ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/generic.jl:1125
+ [8] eig!(l::Tuple{Symbol, Int64, Matrix{BigFloat}, Matrix{BigFloat}})
+   @ Main ~/rk_explicit33/w/hpr.jl:34
+ [9] top-level scope
+   @ ~/rk_explicit33/w/hpr.jl:36
+in expression starting at ~/rk_explicit33/w/hpr.jl:36
+unknowns 56 equations 20 independent 20, singular values 3e+04 1e+03 7e+02 4e+01 2e+01 9e+00 6e+00 4e+00 2e+00 1e+00 3e-01 2e-01 2e-01 2e-02 7e-03 5e-03 3e-03 2e-03 1e-04 3e-05
+first triple: 2.8165739845399394e-130
+   consistency n(s.) = zn on sF: 4.3033001417212645e-124
+   nodes [-1.098169967509712, 0.6153478972944252, 1.0688143053420591] distance 0.04793389470421905
+   consistency n(s.) = zn on sF: 2.1264543400486682e-122
+   nodes [0.11260582543474162, 0.6453088866766007, 1.685738241478112] distance 0.02372238722748965
+   consistency n(s.) = zn on sF: 4.2901084888993287e-125
+   nodes [0.09466769042251122, 0.2421103984002739, 0.33197831840864217] distance 0.017809303087667316
+   special node 0.006150123637117665 residual 4.523194353766972e-129
+   special node 0.50178674284331 residual 4.6209975992335836e-130

@@ -1,0 +1,134 @@
+chk33.py methods/erk33_122_A33t_1d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --randpert 1e-110 --pseed 1 --prows 44,55,58 --out logs/ctl_t1d_rpz2_1
+rows [44, 55, 58] of A multiplied entrywise by 1 + 1e-110 r, r uniform in [-1, 1] (seed 1)
+== all trees through order 10 (prec 1400 bits)
+tree counts: [1, 1, 2, 4, 9, 20, 48, 115, 286, 719] (A000081 checked)
+order  1 all    trees       1  max |delta| 2.42e-86  median 2.42e-86  min 2.42e-86  max rad/|delta| 0.0e+00
+    worst tree: *
+    time 0 s, max RSS 0.03 GB
+order  2 all    trees       1  max |delta| 6.77e-83  median 6.77e-83  min 6.77e-83  max rad/|delta| 0.0e+00
+    worst tree: [*]
+    time 0 s, max RSS 0.03 GB
+order  3 all    trees       2  max |delta| 2.02e-82  median 2.02e-82  min 6.40e-83  max rad/|delta| 0.0e+00
+    worst tree: [*,*]
+    time 0 s, max RSS 0.03 GB
+order  4 all    trees       4  max |delta| 4.03e-82  median 2.19e-82  min 4.09e-83  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*]
+    time 0 s, max RSS 0.03 GB
+order  5 all    trees       9  max |delta| 6.69e-82  median 2.11e-82  min 2.25e-83  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*]
+    time 0 s, max RSS 0.03 GB
+order  6 all    trees      20  max |delta| 9.99e-82  median 1.88e-82  min 1.15e-83  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*]
+    time 0 s, max RSS 0.03 GB
+order  7 all    trees      48  max |delta| 1.39e-81  median 1.78e-82  min 5.59e-84  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*]
+    time 0 s, max RSS 0.05 GB
+order  8 all    trees     115  max |delta| 1.85e-81  median 1.81e-82  min 2.49e-84  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*]
+    time 1 s, max RSS 0.07 GB
+order  9 all    trees     286  max |delta| 2.37e-81  median 1.93e-82  min 6.29e-85  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*,*]
+    time 1 s, max RSS 0.07 GB
+order 10 all    trees     719  max |delta| 2.96e-81  median 1.29e-82  min 4.23e-87  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*,*,*]
+    time 1 s, max RSS 0.07 GB
+order 11: 105 distinct trees (103 random draws, 5 fixed shapes)
+order 12: 105 distinct trees (102 random draws, 5 fixed shapes)
+order 13: 105 distinct trees (102 random draws, 5 fixed shapes)
+order 14: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 15: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 16: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 17: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 18: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 19: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 20: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 21: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 22: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 23: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 24: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 25: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 26: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 27: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 28: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 29: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 30: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 31: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 32: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 33: 105 distinct trees (100 random draws, 5 fixed shapes)
+order 34: 105 distinct trees (100 random draws, 5 fixed shapes)
+proper subtrees needing A Y: 7684, by order {9: 278, 10: 506, 11: 616, 12: 616, 13: 601, 14: 535, 15: 482, 16: 459, 17: 407, 18: 339, 19: 350, 20: 342, 21: 307, 22: 270, 23: 251, 24: 209, 25: 198, 26: 202, 27: 164, 28: 140, 29: 123, 30: 105, 31: 73, 32: 64, 33: 47}
+    subtrees done, time 18 s, max RSS 0.32 GB
+order 11 sample trees     105  max |delta| 3.60e-81  median 1.30e-82  min 3.22e-85  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*,*,*,*]
+    trees with |delta| > 1e-30: 0 of 105
+order 12 sample trees     105  max |delta| 4.31e-81  median 2.60e-82  min 1.29e-84  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*,*,*,*,*]
+    trees with |delta| > 1e-30: 0 of 105
+order 13 sample trees     105  max |delta| 5.08e-81  median 2.76e-82  min 1.02e-84  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*,*,*,*,*,*]
+    trees with |delta| > 1e-30: 0 of 105
+order 14 sample trees     105  max |delta| 5.91e-81  median 2.85e-82  min 3.42e-85  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*,*,*,*,*,*,*]
+    trees with |delta| > 1e-30: 0 of 105
+order 15 sample trees     105  max |delta| 6.79e-81  median 4.61e-82  min 4.18e-84  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*,*,*,*,*,*,*,*]
+    trees with |delta| > 1e-30: 0 of 105
+order 16 sample trees     105  max |delta| 7.74e-81  median 2.73e-82  min 1.34e-86  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*,*,*,*,*,*,*,*,*]
+    trees with |delta| > 1e-30: 0 of 105
+order 17 sample trees     105  max |delta| 1.80e-80  median 3.62e-82  min 2.76e-85  max rad/|delta| 0.0e+00
+    worst tree: [[[[[*,[[*],[[*,[[*],[*]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 18 sample trees     105  max |delta| 1.21e-79  median 5.02e-82  min 8.06e-85  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[*,[[*],[*],[[[*,[*]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 19 sample trees     105  max |delta| 2.59e-79  median 5.69e-82  min 1.91e-84  max rad/|delta| 0.0e+00
+    worst tree: [[[*,[[[*,[[[*],[[*,[*,[*]]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 20 sample trees     105  max |delta| 2.43e-64  median 1.24e-81  min 7.25e-86  max rad/|delta| 0.0e+00
+    worst tree: [*,[[[[[[[[[[[[[[[[[*]]]]]]]]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 21 sample trees     105  max |delta| 5.59e-63  median 3.12e-81  min 8.94e-85  max rad/|delta| 0.0e+00
+    worst tree: [*,[[[[[[[[[[[[[[[[[[*]]]]]]]]]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 22 sample trees     105  max |delta| 5.55e-62  median 2.59e-79  min 3.74e-83  max rad/|delta| 0.0e+00
+    worst tree: [*,[[[[[[[[[[[[[[[[[[[*]]]]]]]]]]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 23 sample trees     105  max |delta| 3.08e-61  median 4.48e-77  min 1.37e-83  max rad/|delta| 0.0e+00
+    worst tree: [*,[[[[[[[[[[[[[[[[[[[[*]]]]]]]]]]]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 24 sample trees     105  max |delta| 1.35e-59  median 4.96e-68  min 7.59e-83  max rad/|delta| 0.0e+00
+    worst tree: [[*,[[[[*,*],[[*],[*]]],[[[*,[*,*],[[*]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 25 sample trees     105  max |delta| 1.52e-59  median 1.34e-67  min 6.34e-83  max rad/|delta| 0.0e+00
+    worst tree: [[*,[[*,*,[[*,*,*,[[*]],[[[*,*],[[[[*]]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 26 sample trees     105  max |delta| 8.51e-58  median 6.45e-66  min 6.36e-82  max rad/|delta| 0.0e+00
+    worst tree: [[*,[[*,[[[[*,*,*,[[*]]]]]]],[*,[[[[[*],[*]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 27 sample trees     105  max |delta| 1.29e-58  median 7.75e-66  min 6.70e-82  max rad/|delta| 0.0e+00
+    worst tree: [[*,*,[*,[*,[*],[[*],[[*]]]],[*,[[*,*],[[*,[*]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 28 sample trees     105  max |delta| 1.72e-56  median 1.86e-65  min 1.49e-81  max rad/|delta| 0.0e+00
+    worst tree: [[*,[[[[*,[[*]],[[*],[[*]]]],[[[[*,*,[[*,*,*]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 29 sample trees     105  max |delta| 9.16e-56  median 2.53e-64  min 7.18e-81  max rad/|delta| 0.0e+00
+    worst tree: [[[*,[[*],[[*,*,[[*,[[*]]]]],[[*,*],[[*,*,[*],[*]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 30 sample trees     105  max |delta| 4.02e-56  median 1.66e-63  min 1.75e-81  max rad/|delta| 0.0e+00
+    worst tree: [[[*],[*,*,[[*,*,*,[[*,[*]]]],[[[*,[[[*],[*,[*,*]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 31 sample trees     105  max |delta| 6.39e-55  median 3.38e-63  min 5.27e-81  max rad/|delta| 0.0e+00
+    worst tree: [*,[[*,[[[*,*,[*],[[[*],[[[[*,[*,*,[[[[[[*]]]]]]]]]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 32 sample trees     105  max |delta| 1.67e-54  median 8.55e-62  min 8.46e-81  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,[*,*,[*,*,[[[*,[[[*],[[*,[*]]]]]],[[*,*,[[*,*,*]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 33 sample trees     105  max |delta| 2.57e-53  median 5.21e-62  min 4.81e-81  max rad/|delta| 0.0e+00
+    worst tree: [[[*]],[[[[[*,[*],[[[*,*,[*,[*,*,*]]]],[[[[*],[[*],[*]]]]]]]]]]]]
+    trees with |delta| > 1e-30: 0 of 105
+order 34 sample trees     105  max |delta| 2.67e+16  median 6.57e-11  min 7.12e-15  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[*]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+    trees with |delta| > 1e-30: 105 of 105
+== max |delta| by order: 1: 2.4e-86, 2: 6.8e-83, 3: 2.0e-82, 4: 4.0e-82, 5: 6.7e-82, 6: 1.0e-81, 7: 1.4e-81, 8: 1.9e-81, 9: 2.4e-81, 10: 3.0e-81, 11: 3.6e-81, 12: 4.3e-81, 13: 5.1e-81, 14: 5.9e-81, 15: 6.8e-81, 16: 7.7e-81, 17: 1.8e-80, 18: 1.2e-79, 19: 2.6e-79, 20: 2.4e-64, 21: 5.6e-63, 22: 5.6e-62, 23: 3.1e-61, 24: 1.4e-59, 25: 1.5e-59, 26: 8.5e-58, 27: 1.3e-58, 28: 1.7e-56, 29: 9.2e-56, 30: 4.0e-56, 31: 6.4e-55, 32: 1.7e-54, 33: 2.6e-53, 34: 2.7e+16
+time 19 s, max RSS 0.32 GB

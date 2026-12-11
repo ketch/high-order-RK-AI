@@ -1,0 +1,9 @@
+1702477 core=19 log=logs/job_tools.out cmd=./run_tools.sh A33t_1d A33t_2d A33u_1d start=2026-12-11T18:05:20
+1702480 core=20 log=logs/job_series_ode_u.out cmd=bash -c ./run_series.sh A33t_1d A33t_2d A33u_1d; ./run_ode.sh A33u_1d start=2026-12-11T18:05:20
+1702483 core=23 log=logs/job_ode_t.out cmd=bash -c ./run_ode.sh A33t_1d; ./run_ode.sh A33t_2d start=2026-12-11T18:05:20
+1715008 core=19 log=logs/job_rest19.out cmd=./run_rest19.sh 1702477 start=2026-12-11T18:11:02
+1715012 core=20 log=logs/job_rest20.out cmd=./run_rest20.sh 1702480 start=2026-12-11T18:11:02
+1716044 core=23 log=logs/job_rank23.out cmd=./run_rank23.sh 1702483 start=2026-12-11T18:11:15
+1716044 stopped by me (rank job moved to core 19)
+1739919 core=19 log=logs/job_rank19.out cmd=./run_rank23.sh 1 start=2026-12-11T18:19:10
+1768969 core=19 log=logs/job_rank19b.out cmd=./run_rank23.sh 1 start=2026-12-11T18:32:40

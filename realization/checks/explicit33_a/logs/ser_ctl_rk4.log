@@ -1,0 +1,12 @@
+series33.py controls/rk4.txt --L 7 --prec 300
+system: N = 3, M = 3, alpha = ['-29/40', '33/200', '147/200'], beta = [['643/1000', '141/250', '-871/1000'], ['-239/500', '-759/1000', '7/500'], ['279/500', '-2/25', '-33/1000']], w = [['167/500', '-223/1000', '123/200'], ['-571/1000', '-101/125', '-1/1000'], ['-471/500', '829/1000', '711/1000']]
+time 0 s
+ n   e_n (relative series defect)   radius/|y_n|   max_k |y_n,k|
+ 1   1.107e-89                      1e-89        1.180e+00  (|defect| below the radius: upper bound)
+ 2   3.286e-89                      1e-89        6.047e-01  (|defect| below the radius: upper bound)
+ 3   5.485e-89                      1e-88        5.216e-01  (|defect| below the radius: upper bound)
+ 4   9.077e-89                      1e-88        3.827e-01  (|defect| below the radius: upper bound)
+ 5   1.255e-01                      1e-88        1.760e-01
+ 6   6.650e-01                      1e-87        6.079e-02
+ 7   6.131e-01                      1e-87        4.316e-02
+time 0 s

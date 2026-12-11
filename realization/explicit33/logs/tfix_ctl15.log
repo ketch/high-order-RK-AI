@@ -1,0 +1,68 @@
+Running as unit: run-re849cd4d01c845e183341c08204570ef.scope; invocation ID: 5d17ec94e6684dc4a25e396006fe871d
+q 18 K 15 ords [11, 12, 12, 13, 13, 13, 14, 14, 14, 14] nT 5 marks [0.626288674565, 0.589453963654, 0.279733214231, 0.690831693934, 0.851059367977]: unknowns 25 (marks fixed), equations 29
+582 starts, zeros 0, good 0, best 4.1e-12, 60 s
+t 582 r 4e-12 nodes 6.0e-03 rank 9 (with marks 9) sv 1.1e+00..3.1e-05 next 4.9e-11 GOOD last [0.088, 0.3969] y [0.3983, 0.5681, 0.2331, 0.8209, 0.7465, -0.1657, 0.9699, 1.045, 0.4645, 0.954, -0.006, 0.9767, 1.0264, 0.1737, 0.6263]
+
+[1231608] signal 15: Terminated
+in expression starting at ~/rk_explicit33/w/tfix.jl:23
+maybe_record_alloc_to_profile at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gc-alloc-profiler.h:41 [inlined]
+jl_gc_alloc_ at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia_internal.h:486 [inlined]
+jl_gc_alloc at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gc.c:3581
+jl_gc_alloc_buf at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia_internal.h:516 [inlined]
+jl_gc_alloc_buf at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia_internal.h:514 [inlined]
+array_resize_buffer at /cache/build/linux-amdci7-3/julialang/julia-ci/src/array.c:697
+jl_array_grow_at_end at /cache/build/linux-amdci7-3/julialang/julia-ci/src/array.c:892
+_growend! at ./array.jl:1072 [inlined]
+push! at ./array.jl:1119 [inlined]
+proj at ~/rk_explicit33/w/game.jl:74
+unknown function (ip: 0x76a14537a209)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+stages at ~/rk_explicit33/w/game.jl:92
+#eqs#90 at ~/rk_explicit33/w/fp6.jl:31
+eqs at ~/rk_explicit33/w/fp6.jl:30 [inlined]
+lin at ~/rk_explicit33/w/tfix.jl:8 [inlined]
+safe at ~/rk_explicit33/w/game.jl:134
+unknown function (ip: 0x76a145391aa9)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+#lm#53 at ~/rk_explicit33/w/game.jl:140
+lm at ~/rk_explicit33/w/game.jl:135 [inlined]
+main at ~/rk_explicit33/w/tfix.jl:12
+unknown function (ip: 0x76a1453595e2)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+jl_apply at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia.h:1979 [inlined]
+do_call at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:126
+eval_value at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:223
+eval_stmt_value at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:174 [inlined]
+eval_body at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:617
+jl_interpret_toplevel_thunk at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:775
+jl_toplevel_eval_flex at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:934
+jl_toplevel_eval_flex at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:877
+ijl_toplevel_eval_in at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:985
+eval at ./boot.jl:385 [inlined]
+include_string at ./loading.jl:2162
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+_include at ./loading.jl:2222
+include at ./Base.jl:495
+jfptr_include_46667.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+exec_options at ./client.jl:316
+_start at ./client.jl:550
+jfptr__start_83280.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+jl_apply at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia.h:1979 [inlined]
+true_main at /cache/build/linux-amdci7-3/julialang/julia-ci/src/jlapi.c:596
+jl_repl_entrypoint at /cache/build/linux-amdci7-3/julialang/julia-ci/src/jlapi.c:745
+main at /cache/build/linux-amdci7-3/julialang/julia-ci/cli/loader_exe.c:58
+unknown function (ip: 0x76a14c82a1c9)
+__libc_start_main at /lib/x86_64-linux-gnu/libc.so.6 (unknown line)
+unknown function (ip: 0x4010b8)
+unknown function (ip: (nil))
+Allocations: 379689648 (Pool: 378900237; Big: 789411); GC: 3015
+┌ Warning: Assignment to `v` in soft scope is ambiguous because a global variable by the same name exists: `v` will be treated as a new local. Disambiguate by using `local v` to suppress this warning or `global v` to assign to the existing global variable.
+└ @ ~/rk_explicit33/w/fp6.jl:104

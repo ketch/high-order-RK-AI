@@ -1,0 +1,7 @@
+ERROR: LoadError: BoundsError: attempt to access 7-element Vector{BigFloat} at index [8]
+Stacktrace:
+ [1] getindex(A::Vector{BigFloat}, i1::Int64)
+   @ Base ./essentials.jl:13
+ [2] top-level scope
+   @ ~/rk_explicit33/w/hpr.jl:4
+in expression starting at ~/rk_explicit33/w/hpr.jl:4

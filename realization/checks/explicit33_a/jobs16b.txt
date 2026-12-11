@@ -1,0 +1,5 @@
+ex_t1d methods/erk33_122_A33t_1d.txt --exact --full 10 --rand 40 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --out logs/ex_t1d
+arb_t1d methods/erk33_122_A33t_1d.txt --full 10 --rand 40 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --out logs/arb_t1d
+ctl_u1d_base methods/erk33_122_A33u_1d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --out logs/ctl_u1d_base
+ctl_u1d_round100 methods/erk33_122_A33u_1d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --round 100 --out logs/ctl_u1d_round100
+ctl_u1d_rp110_1 methods/erk33_122_A33u_1d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --randpert 1e-110 --pseed 1 --out logs/ctl_u1d_rp110_1

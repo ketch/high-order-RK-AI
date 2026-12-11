@@ -1,0 +1,10 @@
+Running as unit: run-r3cd3f1c4458a457da4aa7cb5e748e8d3.scope; invocation ID: 3c4c605573ac4331bac05c8c7cd7bf58
+unknowns 30 equations 29 rank 9, singular values 4.0e+00 .. 9.5e-03, next 1.0e-09
+it 1 residual 1.5e-10
+it 5 residual 2.7e-40
+it 9 residual 6.4e-69
+it 13 residual 3.1e-97
+it 17 residual 1.5e-125
+┌ Warning: Assignment to `v` in soft scope is ambiguous because a global variable by the same name exists: `v` will be treated as a new local. Disambiguate by using `local v` to suppress this warning or `global v` to assign to the existing global variable.
+└ @ ~/rk_explicit33/w/fp6.jl:104
+marks [0.3591049558337437, 0.33162229510149266, 0.8380516825200449, 0.5329666383399154, 0.8161448359437403, 0.10090067409042443] nodes [0.8552197879644134, 0.2593967680452408, 0.4847479226711698, 0.9911101988221911, 0.8853309084443415, 0.6937822647373184, 0.4490957556075669, 0.5528266081929911, 0.9601768493463393, 0.9049413648927788, 0.8515935541871172, 0.6169814643165401, 0.9982765712944192, 0.8844902390509458, 0.3591049558337437]

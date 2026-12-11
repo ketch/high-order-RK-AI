@@ -1,0 +1,53 @@
+chk33.py methods/erk33_122_A33t_2d.txt --full 16 --nokappa --nostruct
+== all trees through order 16 (prec 1400 bits)
+tree counts: [1, 1, 2, 4, 9, 20, 48, 115, 286, 719, 1842, 4766, 12486, 32973, 87811, 235381] (A000081 checked)
+order  1 all    trees       1  max |delta| 6.12e-86  median 6.12e-86  min 6.12e-86  max rad/|delta| 0.0e+00
+    worst tree: *
+    time 1 s, max RSS 0.08 GB
+order  2 all    trees       1  max |delta| 1.98e-82  median 1.98e-82  min 1.98e-82  max rad/|delta| 0.0e+00
+    worst tree: [*]
+    time 1 s, max RSS 0.08 GB
+order  3 all    trees       2  max |delta| 5.93e-82  median 5.93e-82  min 1.90e-82  max rad/|delta| 0.0e+00
+    worst tree: [*,*]
+    time 1 s, max RSS 0.08 GB
+order  4 all    trees       4  max |delta| 1.18e-81  median 6.49e-82  min 1.23e-82  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*]
+    time 1 s, max RSS 0.08 GB
+order  5 all    trees       9  max |delta| 1.97e-81  median 6.34e-82  min 6.59e-83  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*]
+    time 1 s, max RSS 0.08 GB
+order  6 all    trees      20  max |delta| 2.96e-81  median 5.66e-82  min 3.10e-83  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*]
+    time 1 s, max RSS 0.08 GB
+order  7 all    trees      48  max |delta| 4.14e-81  median 5.36e-82  min 1.20e-83  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*]
+    time 1 s, max RSS 0.08 GB
+order  8 all    trees     115  max |delta| 5.52e-81  median 5.49e-82  min 1.90e-84  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*]
+    time 1 s, max RSS 0.10 GB
+order  9 all    trees     286  max |delta| 7.10e-81  median 5.85e-82  min 1.96e-85  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*,*]
+    time 2 s, max RSS 0.12 GB
+order 10 all    trees     719  max |delta| 8.87e-81  median 3.40e-82  min 3.06e-87  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*,*,*]
+    time 3 s, max RSS 0.16 GB
+order 11 all    trees    1842  max |delta| 1.08e-80  median 3.55e-82  min 5.13e-86  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*,*,*,*]
+    time 8 s, max RSS 0.27 GB
+order 12 all    trees    4766  max |delta| 1.30e-80  median 3.81e-82  min 2.46e-86  max rad/|delta| 0.0e+00
+    worst tree: [*,*,*,*,*,*,*,*,*,*,*]
+    time 18 s, max RSS 0.51 GB
+order 13 all    trees   12486  max |delta| 1.95e-80  median 4.09e-82  min 2.73e-86  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[[*]]]],[[[[*]]]]]]]
+    time 47 s, max RSS 0.95 GB
+order 14 all    trees   32973  max |delta| 2.60e-80  median 4.51e-82  min 4.60e-87  max rad/|delta| 0.0e+00
+    worst tree: [[[*,[[[[*]]]],[[[[*]]]]]]]
+    time 123 s, max RSS 1.97 GB
+order 15 all    trees   87811  max |delta| 1.05e-79  median 5.71e-82  min 5.29e-88  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[[[[*]]]],[[[[*]]]]]]]]]
+    time 137 s, max RSS 1.98 GB
+order 16 all    trees  235381  max |delta| 1.64e-79  median 7.72e-82  min 1.31e-88  max rad/|delta| 0.0e+00
+    worst tree: [[[[[[[[[[*]]]],[[[[*]]]]]]]]]]
+    time 177 s, max RSS 2.01 GB
+== max |delta| by order: 1: 6.1e-86, 2: 2.0e-82, 3: 5.9e-82, 4: 1.2e-81, 5: 2.0e-81, 6: 3.0e-81, 7: 4.1e-81, 8: 5.5e-81, 9: 7.1e-81, 10: 8.9e-81, 11: 1.1e-80, 12: 1.3e-80, 13: 1.9e-80, 14: 2.6e-80, 15: 1.1e-79, 16: 1.6e-79
+time 177 s, max RSS 2.01 GB

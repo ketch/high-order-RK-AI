@@ -1,0 +1,64 @@
+1191432 core=14 log=w/logs/L62a.log cmd=fpt.jl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 1001 data/L62a.jsonl 1700 10 start=2026-12-11T14:43:10
+1191435 core=15 log=w/logs/T61a.log cmd=fpt.jl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 1002 data/T61a.jsonl 3500 10 start=2026-12-11T14:43:10
+1199117 core=16 log=w/logs/af_k16La.log cmd=bash -c ./after_first.sh data/L62a.jsonl 6111 k16La data/s39_p18_first.txt && python3 -B fbuild.py data/k16La.json data/s39_p18_first.txt 0 > logs/k16La.tree.log 2>&1 start=2026-12-11T14:45:58
+1199120 core=17 log=w/logs/af_k16Lb.log cmd=bash -c ./after_first.sh data/L62a.jsonl 9805 k16Lb data/s39_p18_first.txt && python3 -B fbuild.py data/k16Lb.json data/s39_p18_first.txt 0 > logs/k16Lb.tree.log 2>&1 start=2026-12-11T14:45:58
+1199123 core=18 log=w/logs/af_k16Lc.log cmd=bash -c ./after_first.sh data/L62a.jsonl 10156 k16Lc data/s39_p18_first.txt && python3 -B fbuild.py data/k16Lc.json data/s39_p18_first.txt 0 > logs/k16Lc.tree.log 2>&1 start=2026-12-11T14:45:58
+1199126 core=19 log=w/logs/af_k16Ld.log cmd=bash -c ./after_first.sh data/L62a.jsonl 7859 k16Ld data/s39_p18_first.txt && python3 -B fbuild.py data/k16Ld.json data/s39_p18_first.txt 0 > logs/k16Ld.tree.log 2>&1 start=2026-12-11T14:45:58
+1201600 core=14 log=w/logs/A33a_c14.log cmd=popup2.jl TEPt 5 16 data/marks_k16La.txt 14 A33a 29500 start=2026-12-11T14:47:05
+1201603 core=20 log=w/logs/A33a_c20.log cmd=popup2.jl TEPt 5 16 data/marks_k16La.txt 20 A33a 29500 start=2026-12-11T14:47:05
+1201606 core=23 log=w/logs/A33a_c23.log cmd=popup2.jl TEPt 5 16 data/marks_k16La.txt 23 A33a 29500 start=2026-12-11T14:47:05
+1206954 core=15 log=w/logs/ctl.log cmd=./ctl.sh start=2026-12-11T14:49:06
+1209876 core=15 log=w/logs/ctl.log cmd=./ctl.sh start=2026-12-11T14:50:05
+1231601 core=15 log=w/logs/tfix_ctl15.log cmd=tfix.jl 18 15 11,12,12,13,13,13,14,14,14,14 5 data/pr_s39_p18_first.txt 9 4 5 1100 data/tfix_ctl15.jsonl 0.6262886745650,0.5894539636540,0.2797332142310,0.6908316939340,0.8510593679770 start=2026-12-11T14:58:22
+1233916 core=16 log=w/logs/k16La.tree.log cmd=python3 -B fbuild.py data/k16La.json data/s39_p18_first.txt 0 start=2026-12-11T14:59:14
+1233919 core=17 log=w/logs/A33a_c17.log cmd=popup2.jl TEPt 5 16 data/marks_k16La.txt 17 A33a 29500 start=2026-12-11T14:59:14
+1233922 core=18 log=w/logs/A33a_c18.log cmd=popup2.jl TEPt 5 16 data/marks_k16La.txt 18 A33a 29500 start=2026-12-11T14:59:14
+1233925 core=19 log=w/logs/A33a_c19.log cmd=popup2.jl TEPt 5 16 data/marks_k16La.txt 19 A33a 29500 start=2026-12-11T14:59:14
+1236938 core=15 log=w/logs/tfix16_La.log cmd=tfix.jl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 7 3600 data/tfix16_La.jsonl 0.51145037294983242,0.33061049654159524,0.77047685094846619,0.23453089344243438,0.10461258116610274,0.058026891701588465 start=2026-12-11T15:00:02
+1248975 core=17 log=w/logs/post_A33a_1.log cmd=./postR.sh A33a 1 data/k16La.json data/s39_p18_first.txt 123 33 start=2026-12-11T15:03:45
+1248978 core=18 log=w/logs/post_A33a_35.log cmd=./postR.sh A33a 35 data/k16La.json data/s39_p18_first.txt 123 33 start=2026-12-11T15:03:45
+1248981 core=19 log=w/logs/post_A33a_70.log cmd=./postR.sh A33a 70 data/k16La.json data/s39_p18_first.txt 123 33 start=2026-12-11T15:03:45
+1265378 core=14 log=w/logs/ctlq16K14.log cmd=fpt.jl 16 14 10,11,11,12,12,12,13,13,13,13 5 data/pr_s31_p16_first.txt 20 1 31 data/ctlq16K14.jsonl 1200 10 start=2026-12-11T15:11:14
+1272962 core=17 log=w/logs/forest23_35d.log cmd=python3 -B tools/forest_random.py tmp/erk33_123_A33a_35d.txt 123 34 23 150 start=2026-12-11T15:13:23
+1272965 core=18 log=w/logs/forest23_70d.log cmd=python3 -B tools/forest_random.py tmp/erk33_123_A33a_70d.txt 123 34 23 150 start=2026-12-11T15:13:23
+1272967 core=19 log=w/logs/series160_35d.log cmd=python3 -B tools/series_test_dps.py tmp/erk33_123_A33a_35d.txt 123 34 start=2026-12-11T15:13:23
+1276537 core=19 log=w/logs/series160_70d.log cmd=python3 -B tools/series_test_dps.py tmp/erk33_123_A33a_70d.txt 123 34 start=2026-12-11T15:14:39
+1277604 core=20 log=w/logs/tfrom_a.log cmd=tfrom.jl data/L62a.jsonl 1 16177 2300 data/tfrom_a.jsonl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 start=2026-12-11T15:15:03
+1291167 core=17 log=w/logs/pf15_ctl.log cmd=popfp16.jl 18 15 11,12,12,13,13,13,14,14,14,14 5 data/pr_s39_p18_first.txt 9 4 41 pf15 1700 start=2026-12-11T15:19:17
+1291170 core=18 log=w/logs/pf16_a.log cmd=popfp16.jl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 42 pf16 7100 start=2026-12-11T15:19:17
+1291172 core=19 log=w/logs/pf16_b.log cmd=popfp16.jl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 43 pf16 7100 start=2026-12-11T15:19:17
+1298114 core=14 log=w/logs/ctlq16K14_hp2.log cmd=fp6hp.jl data/ctlq16K14.jsonl 2 data/ctlq16K14_2.json start=2026-12-11T15:20:49
+1304282 core=14 log=w/logs/k16Lb.tree.log cmd=python3 -B fbuild.py data/k16Lb.json data/s39_p18_first.txt 0 start=2026-12-11T15:22:26
+1304285 core=17 log=w/logs/A33b_c17.log cmd=popup2.jl TEPt 5 16 data/marks_k16Lb.txt 17 A33b 13800 start=2026-12-11T15:22:26
+1304288 core=23 log=w/logs/A33b_c23.log cmd=popup2.jl TEPt 5 16 data/marks_k16Lb.txt 23 A33b 13800 start=2026-12-11T15:22:26
+1306624 core=15 log=w/logs/pf16x_a.log cmd=popfp16x.jl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 51 pf16x 7100 start=2026-12-11T15:22:59
+1306626 core=19 log=w/logs/pf16x_b.log cmd=popfp16x.jl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 52 pf16x 7100 start=2026-12-11T15:22:59
+1309410 core=18 log=w/logs/pf16_c.log cmd=popfp16.jl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 44 pf16 7100 start=2026-12-11T15:23:36
+1317139 core=20 log=w/logs/pf16z_a.log cmd=popfp16z.jl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 61 pf16z 7100 start=2026-12-11T15:25:42
+1364686 core=15 log=w/logs/pf17_c15.log cmd=popfp16.jl 20 17 12,13,13,14,14,14,15,15,15,15,16,16,16,16,16 6 data/pr_s47_p20_cb.txt 20 4 15 pf17 5300 start=2026-12-11T15:38:08
+1364689 core=18 log=w/logs/pf17_c18.log cmd=popfp16.jl 20 17 12,13,13,14,14,14,15,15,15,15,16,16,16,16,16 6 data/pr_s47_p20_cb.txt 20 4 18 pf17 5300 start=2026-12-11T15:38:08
+1434603 core=18 log=w/logs/pf17_hp8.log cmd=fp6hp.jl data/pf17.jsonl 8 data/pf17_8.json start=2026-12-11T15:57:59
+1437978 core=18 log=w/logs/pf17_hpz8.log cmd=fp6hpz.jl data/pf17.jsonl 8 data/pf17_8z.json start=2026-12-11T15:59:16
+1437980 core=16 log=w/logs/pf16_hpz1.log cmd=fp6hpz.jl data/pf16.all.jsonl 1 data/pf16_1z.json start=2026-12-11T15:59:16
+1446453 core=15 log=w/logs/k16T1.tree.log cmd=python3 -B fbuild.py data/k16T1.json data/s39_p18_first.txt 0 start=2026-12-11T16:01:50
+1446456 core=14 log=w/logs/A33t_c14.log cmd=popup2.jl TEPt 5 16 data/marks_k16T1.txt 14 A33t 29500 start=2026-12-11T16:01:50
+1446459 core=17 log=w/logs/A33t_c17.log cmd=popup2.jl TEPt 5 16 data/marks_k16T1.txt 17 A33t 29500 start=2026-12-11T16:01:50
+1446462 core=18 log=w/logs/A33t_c18.log cmd=popup2.jl TEPt 5 16 data/marks_k16T1.txt 18 A33t 29500 start=2026-12-11T16:01:50
+1446466 core=20 log=w/logs/A33t_c20.log cmd=popup2.jl TEPt 5 16 data/marks_k16T1.txt 20 A33t 29500 start=2026-12-11T16:01:50
+1446469 core=23 log=w/logs/A33t_c23.log cmd=popup2.jl TEPt 5 16 data/marks_k16T1.txt 23 A33t 29500 start=2026-12-11T16:01:50
+1507257 core=14 log=w/logs/post_A33t_1.log cmd=./postR.sh A33t 1 data/k16T1.json data/s39_p18_first.txt 122 33 start=2026-12-11T16:21:39
+1507259 core=20 log=w/logs/post_A33t_2.log cmd=./postR.sh A33t 2 data/k16T1.json data/s39_p18_first.txt 122 33 start=2026-12-11T16:21:39
+1510510 core=15 log=w/logs/k16T1.tree.log cmd=python3 -B fbuild_lm.py data/k16T1.json data/s39_p18_first.txt 0 start=2026-12-11T16:22:35
+1510512 core=16 log=w/logs/k16La.tree.log cmd=python3 -B fbuild_lm.py data/k16La.json data/s39_p18_first.txt 0 start=2026-12-11T16:22:35
+1517439 core=18 log=w/logs/forest23_t1d.log cmd=python3 -B tools/forest_random.py tmp/erk33_122_A33t_1d.txt 122 34 23 150 start=2026-12-11T16:25:43
+1517442 core=14 log=w/logs/series160_t1d.log cmd=python3 -B tools/series_test_dps.py tmp/erk33_122_A33t_1d.txt 122 34 start=2026-12-11T16:25:43
+1523842 core=18 log=w/logs/forest23_t2d.log cmd=python3 -B tools/forest_random.py tmp/erk33_122_A33t_2d.txt 122 34 23 150 start=2026-12-11T16:28:54
+1523845 core=20 log=w/logs/series160_t2d.log cmd=python3 -B tools/series_test_dps.py tmp/erk33_122_A33t_2d.txt 122 34 start=2026-12-11T16:28:54
+1523848 core=14 log=w/logs/series160_70d.log.2 cmd=true start=2026-12-11T16:28:54
+1534014 core=18 log=w/logs/pf16_hpz30.log cmd=fp6hpz.jl data/pf16.all.jsonl 30 data/pf16_30z.json start=2026-12-11T16:33:48
+1535601 core=14 log=w/logs/A33u_c14.log cmd=popup2.jl TEPt 5 16 data/marks_k16T2.txt 14 A33u 19800 start=2026-12-11T16:34:49
+1535604 core=17 log=w/logs/A33u_c17.log cmd=popup2.jl TEPt 5 16 data/marks_k16T2.txt 17 A33u 19800 start=2026-12-11T16:34:49
+1535607 core=20 log=w/logs/A33u_c20.log cmd=popup2.jl TEPt 5 16 data/marks_k16T2.txt 20 A33u 19800 start=2026-12-11T16:34:49
+1535610 core=23 log=w/logs/A33u_c23.log cmd=popup2.jl TEPt 5 16 data/marks_k16T2.txt 23 A33u 19800 start=2026-12-11T16:34:49
+1535613 core=18 log=w/logs/k16T2.tree.log cmd=python3 -B fbuild_lm.py data/k16T2.json data/s39_p18_first.txt 0 start=2026-12-11T16:34:49
+1593934 core=14 log=w/logs/follow_u.log cmd=./follow_u.sh start=2026-12-11T17:03:21

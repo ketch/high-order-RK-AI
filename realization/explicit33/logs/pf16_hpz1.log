@@ -1,0 +1,33 @@
+Running as unit: run-rad20d869dfe549d087e6660bb5154817.scope; invocation ID: ae5765f1925e436c8021ddfd4706a169
+unknowns 47 equations 41 rank 11, singular values 3.2e+00 .. 2.0e-03, next 9.3e-09
+it 1 residual 2.1e-08
+it 5 residual 6.4e-29
+it 9 residual 4.7e-48
+it 13 residual 1.5e-66
+it 17 residual 4.7e-85
+it 21 residual 1.5e-103
+it 25 residual 4.5e-122
+stage  1 order 11 node 0.1298 z 4.239e-01 relative 2.617e-04
+stage  2 order 12 node 0.5742 z -1.813e+02 relative 3.939e-02
+stage  3 order 12 node 0.6897 z -1.405e+03 relative 2.749e-03
+stage  4 order 13 node 1.1570 z -6.151e-02 relative 8.065e-06
+stage  5 order 13 node 1.0262 z -5.412e+02 relative 5.470e-03
+stage  6 order 13 node 0.1356 z 9.940e+01 relative 2.656e-04
+stage  7 order 14 node 0.9177 z -6.122e+01 relative 1.160e-02
+stage  8 order 14 node 0.6003 z -1.605e+05 relative 2.309e-01
+stage  9 order 14 node 0.6366 z 4.504e+06 relative 2.079e-01
+stage 10 order 14 node 0.6776 z -5.509e+08 relative 1.142e-01
+stage 11 order 15 node 0.9245 z 3.868e+02 relative 1.670e-01
+stage 12 order 15 node 0.2563 z -1.496e+01 relative 1.849e-05
+stage 13 order 15 node 0.4532 z 1.897e+03 relative 3.828e-05
+stage 14 order 15 node 1.4095 z -6.531e-04 relative 8.592e-13
+stage 15 order 15 node 1.1214 z -7.676e+02 relative 5.395e-08
+stage 16 order 16 node 0.4393 z 5.958e+03 relative 9.697e-05
+stage 17 order 16 node -0.0305 z 5.939e-04 relative 9.387e-13
+stage 18 order 16 node 1.0226 z -1.174e+05 relative 1.809e-04
+stage 19 order 16 node -0.0672 z 5.931e-01 relative 5.561e-11
+stage 20 order 16 node 0.7807 z 1.646e+05 relative 9.130e-05
+stage 21 order 16 node 0.1585 z -1.252e+02 relative 1.785e-06
+┌ Warning: Assignment to `v` in soft scope is ambiguous because a global variable by the same name exists: `v` will be treated as a new local. Disambiguate by using `local v` to suppress this warning or `global v` to assign to the existing global variable.
+└ @ ~/rk_explicit33/w/fp6.jl:104
+marks [0.15846688561690742, 0.842667562118613, 0.573589219031193, 0.23732689280901353, 0.593919337722574, 0.1834752434876771, 0.9049294088295705] nodes [0.12979089737567803, 0.5742267500681512, 0.6897352937169331, 1.1570030379035354, 1.0261855135459061, 0.135553797944865, 0.9177202984880574, 0.6003238255288228, 0.6365627959181615, 0.6776313927333267, 0.9244724153610561, 0.25627988558392967, 0.4532265478174475, 1.4094509056724105, 1.1214165997257912, 0.4392826052542841, -0.030466069980684612, 1.022575328528395, -0.06715227838079693, 0.780712321527305, 0.15846688561690742]

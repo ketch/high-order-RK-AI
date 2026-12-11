@@ -1,0 +1,65 @@
+chk33.py controls/rk4.txt --full 6 --rand 20 --omin 5 --omax 8 --prec 400 --relexp 300 --nokappa --maxrad 1e-100
+== structure
+stages s = 4; a entries stored 3 of 6 below the diagonal; entries on or above the diagonal: 0
+significant digits of stored entries: min 1, max 3
+nonzero a_ij: 3; b_i = 0 exactly: []
+nonzero a_ij with |a_ij| < 1e-60: 0 (largest 0.00e+00)
+nonzero b_i with |b_i| < 1e-60: []
+max |a_ij| = 1.000e+00, max |b_i| = 3.333e-01, sum b - 1 = 0.000e+00
+c range [0.0000, 1.0000]
+DJ-reducible (unused) stages, exact zeros: []
+DJ-reducible stages when entries with |x| <= 1e-60 count as zero: []
+DJ-reducible stages when entries with |x| <= 1e-30 count as zero: []
+DJ-reducible stages when entries with |x| <= 1e-12 count as zero: []
+identical rows of A (exact): []
+closest pair of rows of A: stages (1, 2), relative max-norm distance 5.000e-01
+smallest node gaps |c_i - c_j|: ['0.00e+00 (2,3)', '5.00e-01 (1,2)', '5.00e-01 (3,4)']
+S-reducibility, relative tolerance 1e-40: 4 classes; classes with > 1 stage: []
+S-reducibility, relative tolerance 1e-20: 4 classes; classes with > 1 stage: []
+S-reducibility, relative tolerance 1e-10: 4 classes; classes with > 1 stage: []
+== row scalings: rows with largest ||a_i||_1 / max(|c_i|, 1e-300) (cancellation in c_i = sum_j a_ij)
+  stage  ||a_i||_1/|c_i|   ||a_i||_1   max|a_ij|   c_i        b_i
+     4   1.000e+00      1.000e+00   1.000e+00   +1.0000   +1.667e-01
+     3   1.000e+00      5.000e-01   5.000e-01   +0.5000   +3.333e-01
+     2   1.000e+00      5.000e-01   5.000e-01   +0.5000   +3.333e-01
+     1   0.000e+00      0.000e+00   0.000e+00   +0.0000   +1.667e-01
+== all trees through order 6 (prec 400 bits)
+tree counts: [1, 1, 2, 4, 9, 20] (A000081 checked)
+order  1 all    trees       1  max |delta| 2.13e-120  median 2.13e-120  min 2.13e-120  max rad/|delta| 6.4e-01
+    worst tree: *
+    time 0 s, max RSS 0.02 GB
+order  2 all    trees       1  max |delta| 9.68e-121  median 9.68e-121  min 9.68e-121  max rad/|delta| 6.0e-01
+    worst tree: [*]
+    time 0 s, max RSS 0.02 GB
+order  3 all    trees       2  max |delta| 9.68e-121  median 9.68e-121  min 9.68e-121  max rad/|delta| 6.0e-01
+    worst tree: [[*]]
+    time 0 s, max RSS 0.02 GB
+order  4 all    trees       4  max |delta| 9.68e-121  median 9.68e-121  min 9.68e-121  max rad/|delta| 6.0e-01
+    worst tree: [[*,*]]
+    time 0 s, max RSS 0.02 GB
+order  5 all    trees       9  max |delta| 1.00e+00  median 1.67e-01  min 4.17e-02  max rad/|delta| 4.5e-119
+    worst tree: [[[[*]]]]
+    time 0 s, max RSS 0.02 GB
+order  6 all    trees      20  max |delta| 1.00e+00  median 3.75e-01  min 9.68e-121  max rad/|delta| 6.0e-01
+    worst tree: [[*,[[*]]]]
+    time 0 s, max RSS 0.02 GB
+order 5: 9 distinct trees (400 random draws, 5 fixed shapes)
+order 6: 20 distinct trees (400 random draws, 5 fixed shapes)
+order 7: 25 distinct trees (38 random draws, 5 fixed shapes)
+order 8: 25 distinct trees (25 random draws, 5 fixed shapes)
+proper subtrees needing A Y: 33, by order {5: 9, 6: 15, 7: 9}
+    subtrees done, time 0 s, max RSS 0.02 GB
+order  5 sample trees       9  max |delta| 1.00e+00  median 1.67e-01  min 4.17e-02  max rad/|delta| 4.5e-119
+    worst tree: [[[[*]]]]
+    trees with |delta| > 1e-30: 9 of 9
+order  6 sample trees      20  max |delta| 1.00e+00  median 3.75e-01  min 9.68e-121  max rad/|delta| 6.0e-01
+    worst tree: [[[[[*]]]]]
+    trees with |delta| > 1e-30: 19 of 20
+order  7 sample trees      25  max |delta| 1.62e+00  median 1.00e+00  min 9.38e-02  max rad/|delta| 2.0e-119
+    worst tree: [[[*]],[[*]]]
+    trees with |delta| > 1e-30: 25 of 25
+order  8 sample trees      25  max |delta| 1.00e+00  median 1.00e+00  min 6.25e-02  max rad/|delta| 2.2e-119
+    worst tree: [[[[[[[*]]]]]]]
+    trees with |delta| > 1e-30: 25 of 25
+== max |delta| by order: 1: 2.1e-120, 2: 9.7e-121, 3: 9.7e-121, 4: 9.7e-121, 5: 1.0e+00, 6: 1.0e+00, 7: 1.6e+00, 8: 1.0e+00
+time 0 s, max RSS 0.02 GB
