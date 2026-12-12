@@ -345,55 +345,48 @@ The corresponding sets of columns and rows are
   b\mathcal W=\{bw:w\in\mathcal W\}.
 \]
 
+Minimality gives $\eta_1\ne0$ and $b_n\ne0$. Indeed, if $\eta_1=0$,
+then every column $w\eta$ has first entry zero, since the first row of $A$
+is zero and $C$ is diagonal. We could therefore delete the first stage.
+Likewise, if $b_n=0$, every row $bw$ has last entry zero and we could
+delete the last stage. In either case, deletion preserves $A\eta=C\eta$
+and every product $bw\eta$. Since $\eta_1\ne0$, the first component of
+$A\eta=C\eta$ gives $c_1=0$.
+
 \begin{lemma}\label{lem:min}
-The set $\mathcal W\eta$ spans $\K^n$, and $b\mathcal W$ spans the space of rows. Hence $\eta_1\ne0$, $c_1=0$ and $b_n\ne0$.
+The columns in $\mathcal W\eta$ span $\K^n$, and the rows in $b\mathcal W$
+span the space of all rows.
 \end{lemma}
 \begin{proof}
-Suppose the columns in $\mathcal W\eta$ span a space $U$ of dimension $m<n$.
-The empty word gives $\eta\in U$, and prefixing a word by either letter
-shows that $A$ and $C$ map $U$ into itself.
-Choose a basis $u_1,\ldots,u_m$
-of $U$ and write $P=[u_1\ \cdots\ u_m]$. Let $A_m,C_m$ represent the actions
-of $A,C$ on $U$ in this basis, so that $AP=PA_m$ and $CP=PC_m$.
-Choose $\eta_m$ such that $P\eta_m=\eta$ and set $b_m=bP$.
+Suppose the columns fail to span $\K^n$. Among the nonzero rows $u$
+annihilating every $w\eta$, choose one for which the index $j$ of the
+last nonzero entry is as small as possible. Both $uA$ and $u(C-c_jI)$
+annihilate every $w\eta$, since $Aw$ and $Cw$ are also words.
+Both rows vanish at indices $j,\ldots,n$, so the choice of $j$ gives
+\[
+  uA=0,\qquad uC=c_ju,\qquad u\eta=0,
+\]
+where the last equality follows from the empty word.
 
-For a word $w$, write $w(U_1,U_2)$ for the product obtained by replacing
-$A$ by $U_1$ and $C$ by $U_2$ in $w$. In these coordinates, $A\eta=C\eta$ gives $A_m\eta_m=C_m\eta_m$, and
-$b_m w(A_m,C_m)\eta_m=bw\eta$ for every word $w$.
-Thus, if we can choose the basis so that $A_m$ is strictly lower triangular
-and $C_m$ is diagonal, then $(A_m,C_m,\eta_m,b_m)$ is an $m$-stage
-generalized tableau of order $p$, contradicting the minimality of $n$,
-thus proving $U=\K^n$.
+Replace row $j$ of the identity matrix by $u$ to obtain an invertible
+lower triangular matrix $T$. Since $uC=c_ju$, we have $TC=CT$. Thus
+\[
+  (TAT^{-1},C,T\eta,bT^{-1})
+\]
+is again a generalized tableau of order $p$: the first matrix is strictly
+lower triangular, and the change of coordinates preserves $A\eta=C\eta$
+and every product $bw\eta$. Now row $j$ of $TAT^{-1}$ and entry $j$ of
+$T\eta$ are zero. As for the first stage above, we can delete stage $j$,
+contradicting minimality.
 
-Since $C$ is diagonal, its restriction to the invariant subspace $U$ is diagonalizable.
-Choose a basis in each eigenspace of this restriction and use Gaussian elimination
-within that eigenspace to give its basis vectors distinct first nonzero indices.
-Vectors belonging to different eigenspaces have disjoint supports:
-if $Cx=\lambda x$ and $x_i\ne0$, then $c_i=\lambda$.
-Order the resulting basis of $U$ by increasing index of the first nonzero entry.
-If a basis vector $x$ has its first nonzero entry at $i$, then the first $i$ entries
-of $Ax$ are zero. Hence $Ax$ is a combination of later basis vectors:
-in any nonzero combination, the first nonzero entry of the earliest basis vector
-with nonzero coefficient cannot cancel. Thus $A$ is strictly lower triangular
-in this basis, and $C$ is diagonal because the basis consists of eigenvectors.
-Thus we have a contradiction, hence $U=\K^n$.
-
-For the rows, let $V=\spn(b\mathcal W)$. For every $bw\in b\mathcal W$,
-both $(bw)A$ and $(bw)C$ also belong to $b\mathcal W$. This time choose a
-basis of $V$ consisting of row eigenvectors of $C$, using elimination from
-the right so that their \emph{last} nonzero entries have distinct indices.
-Order the rows by increasing last nonzero index and collect them in a matrix $L$.
-Right multiplication by $A$ sends each basis row into the span of the earlier rows,
-since it moves the last nonzero entry to a smaller index or gives zero.
-Thus $LA=A'L$ and $LC=C'L$ for a strictly lower triangular $A'$ and a diagonal $C'$.
-Write $b=b'L$ and set $\eta'=L\eta$. Then $A'\eta'=LA\eta=LC\eta=C'\eta'$.
-For every word $w$, moving $L$ past each letter gives $bw\eta=b'w(A',C')\eta'$.
-This yields a tableau with $\dim V$ stages, so minimality again forces $\dim V=n$.
-
-For an ordinary tableau, $c_1=0$ follows directly from $c=A\one$ since the first row of $A$ is zero.
-For the generalized tableau considered here, every $w\eta$ has first entry a multiple of $\eta_1$.
-Since these columns span $\K^n$, we have $\eta_1\ne0$. The first component of $A\eta=C\eta$ then gives
-$0=c_1\eta_1$, hence $c_1=0$. Likewise the row spanning assertion gives $b_n\ne0$.
+Similarly, if the rows fail to span, among the nonzero columns $x$ annihilated
+by every $bw$, choose one for which the index $j$ of the first nonzero entry
+is as large as possible. The columns $Ax$ and $(C-c_jI)x$ are also annihilated by every
+$bw$ and vanish at indices $1,\ldots,j$. Thus $Ax=0$, $Cx=c_jx$ and $bx=0$.
+This time replace column $j$ of the identity by $x$ to obtain an invertible
+lower triangular matrix $T$ commuting with $C$. In the generalized tableau
+$(T^{-1}AT,C,T^{-1}\eta,bT)$, column $j$ of $T^{-1}AT$ and entry $j$ of
+$bT$ are zero. Again we can delete stage $j$, a contradiction.
 \end{proof}
 
 \section{Counting dimensions: orders 5, 6 and 7}\label{sec:count}
@@ -498,6 +491,9 @@ $0\le a\le q$. Subtracting consecutive equations gives $\ang{t(1-t)\,Q\,t^a}=0$ 
 
 \paragraph{The order-five bound.}
 Butcher \cite{Butcher1964} proved that an explicit method of classical order five needs at least six stages. We recover this bound using only the caterpillar conditions.
+Hairer, N{\o}rsett, and Wanner \cite[\S II.5, Theorem~5.1]{HairerNorsettWanner1993}
+use the same residual $Ac-c^2/2$ in a rank argument on stages $2,3,4$.
+Here we count independent columns in $E_2$ and independent rows that annihilate them.
 For $p=5$, take row prefixes of length at most $k=2$ and column suffixes
 of length at most $\ell=2$. Since $k+\ell=4=p-1$, \eqref{eq:cut-E} gives $n\ge\dim E_2+\dim\hF_2$. 
 We first compute $\dim E_2$. By \cref{lem:sep}, $\dim E_2=3+\dim F_2$.
@@ -1190,7 +1186,21 @@ At order $10$, \cref{lem:two} with $k=5$ gives $\dim F_6\ge7$. The tableaux with
 
 \section{Remarks}
 
-\paragraph{Where the special form of a tableau enters.} The diagonal form of $C$ is used in four ways: to choose a basis of eigenvectors (\cref{lem:min} and situation (ii) in \cref{sec:higher}); through the matrix $C^+$ (\cref{lem:growth}, Step 1 of \cref{lem:opening,lem:two}, and \cref{lem:typezero}); in \cref{lem:prefix} and after it, where a row whose first entry is zero retains that property when multiplied by $C$; and in \eqref{eq:diag} and \cref{lem:six,lem:typezero,lem:two}, where equal nodes force a coefficient to vanish. If $C$ is only required to be lower triangular, polynomials modulo $t^p$, with
+\paragraph{Relation to Butcher's stage barriers.}
+Butcher's proofs explain how a restriction on the first few stages can have
+consequences at every higher order. In his 1965 proof, removing the last
+stage and replacing $b$ by $bA$ lowers the order of the conditions by one
+and changes their right-hand sides. By proving nonexistence for this wider
+family of conditions, Butcher propagated the obstructions at orders five and
+seven to all subsequent orders \cite[Theorems~1 and~2]{Butcher1965}.
+Our count gives the bounds at orders five, six, and seven as instances of
+one inequality for each parity. At order eight the count alone leaves ten
+stages possible. Equality in the count, applied at both ends of the tableau,
+leads to the paired abscissae and the orthogonal cubic that Butcher identified
+in his ten-stage analysis. By carrying the shift through that analysis,
+Butcher proved $s\ge p+3$ for every $p\ge8$ \cite{Butcher1985}.
+
+\paragraph{Where the special form of a tableau enters.} The diagonal form of $C$ is used in four ways: to make a change of coordinates that commutes with $C$ (\cref{lem:min} and situation (ii) in \cref{sec:higher}); through the matrix $C^+$ (\cref{lem:growth}, Step 1 of \cref{lem:opening,lem:two}, and \cref{lem:typezero}); in \cref{lem:prefix} and after it, where a row whose first entry is zero retains that property when multiplied by $C$; and in \eqref{eq:diag} and \cref{lem:six,lem:typezero,lem:two}, where equal nodes force a coefficient to vanish. If $C$ is only required to be lower triangular, polynomials modulo $t^p$, with
 $A=J$ and $C$ multiplication by $t$, satisfy all conditions of order $p$ in dimension $p$. So none of the bounds above $p$ can be proved from triangularity alone.
 
 \paragraph{Why the next stage escapes.} With one more stage the count leaves one spare dimension. At order $8$ with $11$ stages the row $v$ reaches stage $6$, where it is no longer determined by $u_4$. At order $9$ with $13$ stages the row and the column of \cref{fig:nine} overlap in three stages instead of two, so $vA^2x$ need not vanish. At order $10$ with $15$ stages $\dim F_4=3$ is no longer forced at both ends, and Stepanov's method has $\dim F_4=4$ at one end.
