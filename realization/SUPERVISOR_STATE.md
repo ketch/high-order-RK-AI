@@ -31,6 +31,11 @@ Updated 2026-12-12 07:44 +03.
   `~/rk_o14_round5_runs/verify/*.out` (need Ib >= 3,864, IIa >= 3,796; run extra ranges if short), update NOTES,
   have the result checked, and report.
 
+- **ChatGPT: 147-stage order-36 method** (`cgpt/order36-gap/`, tableau `search/solutions/s147_p36_reduced_1.txt`,
+  record so far 148). Checks A (arguments, reproduction) and B (own numerics) started 2026-12-12 16:35, folders
+  `realization/checks/cgpt_order36_147_{a,b}/`. When both pass: FINDINGS entry, README/stage_bounds row 36, figures,
+  commit (cgpt/order36-gap/ too; cgpt/reduced33-38/reduce.py and certify-18-19/common.py carry ChatGPT's changes).
+
 ## Committed today (latest)
 - seff7_repeated + checks, FINDINGS 226 (both effective-order-7 searches).
 - 9c47e2b: per-pair bound note + both checks (no FINDINGS entry; user may want one).
