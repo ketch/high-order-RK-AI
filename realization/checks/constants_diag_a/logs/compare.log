@@ -1,0 +1,13 @@
+stored   own DP (GMAX 100) = author (GMAX 220) at all orders 20..5000: True []
+         equal to figures/lower_bounds.txt at 20..100: True
+thm11    own DP (GMAX 100) = author (GMAX 220) at all orders 20..5000: True []
+         equal to figures/lower_bounds.txt at 20..100: True
+stored12 own DP (GMAX 100) = author (GMAX 220) at all orders 20..5000: True []
+         equal to figures/lower_bounds.txt at 20..100: True
+none     own DP (GMAX 100) = author (GMAX 220) at all orders 20..5000: True []
+         equal to figures/lower_bounds.txt at 20..100: False
+stored vs stored12: equal up to 265: True  larger at 4735 of 266..5000; never smaller: True
+values (stored12, stored, thm11) at 300, 500, 1000: [(1552, 1556, 1562), (3002, 3182, 3198), (7820, 8527, 8585)]
+thm11 vs stored12: first orders with a larger bound: [110, 111, 112, 162, 163, 164]  number of such orders <= 265: 83
+stored  table g+h <= 40 gives the same bound as g+h <= 80 at all orders 20..2117; first difference at [2118]; never larger: True
+thm11   table g+h <= 40 gives the same bound as g+h <= 80 at all orders 20..1985; first difference at [1986]; never larger: True

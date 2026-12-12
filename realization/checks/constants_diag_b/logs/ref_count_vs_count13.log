@@ -1,0 +1,8 @@
+flags () caps {} pairs g+h<=12 differing from count13: []
+flags ('last', 'm2', 'm3', 'l45', 'fxi', 'abr') caps {} pairs g+h<=12 differing from count13: []
+flags ('last',) caps {} pairs g+h<=12 differing from count13: []
+flags ('last', 'm2', 'l45', 'fxi') caps {} pairs g+h<=12 differing from count13: []
+flags ('last', 'm2', 'm3', 'l45') caps {} pairs g+h<=12 differing from count13: []
+flags ('last', 'm2', 'm3', 'l45', 'fxi', 'abr') caps {(2, True): 6, (3, True): 12} pairs g+h<=12 differing from count13: []
+flags ('last', 'm2', 'm3', 'l45', 'fxi', 'abr') caps {(1, False): 3, (2, False): 5} pairs g+h<=12 differing from count13: []
+stored: N(2,2..5) = [8, 13, 18, 23] N(3,2), N(3,3), N(4,2) = 20 27 34

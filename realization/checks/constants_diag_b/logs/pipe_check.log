@@ -1,0 +1,19 @@
+# transcribed from the workstation log (the workstation stopped accepting ssh before the file could be copied); timings in seconds
+tail k 22 count 113 pipe_counts.json N_pipe 113 0.5s
+tail k 25 count 137 pipe_counts.json N_pipe 137 1.1s
+tail k 28 count 161 pipe_counts.json N_pipe 161 1.1s
+tail k 31 count 187 pipe_counts.json N_pipe 187 2.4s
+tail k 35 count 223 pipe_counts.json N_pipe 223 3.0s
+tail k 38 count 251 pipe_counts.json N_pipe 251 6.3s
+tail k 42 count 291 pipe_counts.json N_pipe 291 5.9s
+tail k 45 count 321 pipe_counts.json N_pipe 321 11.6s
+full k 19 count 92 pipe_counts.json N_pipe 92 0.7s
+full k 20 count 99 pipe_counts.json N_pipe 99 1.0s
+full k 21 count 106 pipe_counts.json N_pipe 106 1.5s
+full k 22 count 113 pipe_counts.json N_pipe 113 2.1s
+full k 23 count 121 pipe_counts.json N_pipe 121 3.1s
+full k 25 count 137 pipe_counts.json N_pipe 137 6.6s
+full k 26 count 145 pipe_counts.json N_pipe 145 9.7s
+full k 27 count 153 pipe_counts.json N_pipe 153 13.7s
+full k 28 count 161 pipe_counts.json N_pipe 161 19.3s
+# the line for full k = 24 was not seen (only the last lines of the log were displayed); k = 24 is therefore not claimed

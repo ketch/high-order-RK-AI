@@ -1,0 +1,14 @@
+no rules                                   equal on 66 pairs: True  (15.4 s) []
+ALL                                        equal on 66 pairs: True  (20.3 s) []
+ALL + caps kappa(kappa+1), kappa 2..11     equal on 66 pairs: True  (20.6 s) []
+ALL + H1 caps 2 kappa                      equal on 66 pairs: True  (21.2 s) []
+ALL + caps kappa                           equal on 66 pairs: True  (20.9 s) []
+ALL + caps (kappa, False)                  equal on 66 pairs: True  (21.0 s) []
+ALL + rows r24_13                          equal on 66 pairs: True  (19.7 s) []
+ALL + rows r3any_9                         equal on 66 pairs: True  (14.6 s) []
+last,m2,l45,fxi                            equal on 66 pairs: True  (19.7 s) []
+capfn kappa(kappa+1) = caps dict (kappa 1..11): True
+worst sequence (2, 4) (18, 'A+ B+ r+ A+ B+ r+ r+ B+ r+ r+ r+ B+ r+ r+ r+ r+ rd [<=2]')
+worst sequence (3, 3) (28, 'A+ B+ r+ A+ B+ r+ r+ A+ r+ r+ r+ r+ r+ r+ B+ r+ r+ r+ r+ r+ r+ rd r+ r+ r+ r+ r+ rd [<=2]')
+worst sequence (3, 2) (21, 'A+ B+ r+ A+ rd r+ r+ r+ A+ r+ r+ r+ r+ r+ B+ r+ r+ r+ r+ r+ rd [<=2]')
+worst sequence (4, 2) (36, 'A+ B+ r+ A+ rd r+ r+ r+ A+ r+ r+ r+ r+ r+ A+ r+ r+ r+ r+ r+ r+ r+ B+ r+ r+ r+ r+ r+ r+ r+ rd r+ r+ r+ r+ r+ rd [<=2]')

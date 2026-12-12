@@ -1,0 +1,10 @@
+stored vs stored12: first differing order 266  number of differing orders in 266..5000: 4735  any stored < stored12: False  gains at 300, 500, 1000: [4, 180, 707]
+stored12 - thm1only at p = 1000, 2000, 5000: [333, 333, 333]
+thm1only pairs (g_k, g_(k+1)) on the least path to d_2500 at k = 1000, 1001, 2400, 2401: [(29, 2), (2, 29), (46, 2), (2, 46)]
+stored12 pairs (g_k, g_(k+1)) on the least path to d_2500 at k = 1000, 1001, 2400, 2401: [(29, 2), (2, 29), (46, 2), (2, 46)]
+stored pairs (g_k, g_(k+1)) on the least path to d_2500 at k = 1000, 1001, 2400, 2401: [(16, 16), (16, 16), (25, 25), (25, 25)]
+capkF pairs (g_k, g_(k+1)) on the least path to d_2500 at k = 1000, 1001, 2400, 2401: [(17, 17), (17, 17), (26, 26), (26, 26)]
+p = 100: stored 351 thm11 351 H1 357 capk 362
+stored fit d_K = al K^1.5 + be K + ga on [500, 2500]: al = 0.3327, al/sqrt2 = 0.2353
+thm11 fit d_K = al K^1.5 + be K + ga on [500, 2500]: al = 0.3332, al/sqrt2 = 0.2356
+blkhalf fit d_K = al K^1.5 + be K + ga on [500, 2500]: al = 0.4716, al/sqrt2 = 0.3335

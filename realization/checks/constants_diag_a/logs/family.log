@@ -1,0 +1,20 @@
+family valid under cap0F (all rules) for 4 <= g, 3 <= h <= 60; value = 2g^2 + 2gh - 8g - h + 3 at every pair: True
+negative control L1 rejected: (15, 'r+', 'L1', 7, 3)
+negative control last rejected: (98, 'B0', 'last')
+negative control cap0F rejected: ('cap', 35, 6, 52, 0)
+none    table >= family at all 2775 pairs (4 <= g, 3 <= h, g+h <= 80): True; equal at 0 pairs []
+stored  table >= family at all 2775 pairs (4 <= g, 3 <= h, g+h <= 80): True; equal at 0 pairs []
+thm11   table >= family at all 2775 pairs (4 <= g, 3 <= h, g+h <= 80): True; equal at 0 pairs []
+H1      table >= family at all 2775 pairs (4 <= g, 3 <= h, g+h <= 80): True; equal at 0 pairs []
+capk    table >= family at all 2775 pairs (4 <= g, 3 <= h, g+h <= 80): True; equal at 0 pairs []
+cap0    table >= family at all 2775 pairs (4 <= g, 3 <= h, g+h <= 80): True; equal at 0 pairs []
+capkF   table >= family at all 2775 pairs (4 <= g, 3 <= h, g+h <= 80): True; equal at 0 pairs []
+cap0F   table >= family at all 2775 pairs (4 <= g, 3 <= h, g+h <= 80): True; equal at 2775 pairs []
+none    NOTES 1.4 closed form exact at all 1891 pairs 10 <= g, h, g+h <= 80: True
+stored  NOTES 1.4 closed form exact at all 1891 pairs 10 <= g, h, g+h <= 80: True
+thm11   NOTES 1.4 closed form exact at all 1891 pairs 10 <= g, h, g+h <= 80: True
+H1      NOTES 1.4 closed form exact at all 1891 pairs 10 <= g, h, g+h <= 80: True
+capk    NOTES 1.4 closed form exact at all 1891 pairs 10 <= g, h, g+h <= 80: True
+cap0    NOTES 1.4 closed form exact at all 1891 pairs 10 <= g, h, g+h <= 80: True
+capkF   NOTES 1.4 closed form exact at all 1891 pairs 10 <= g, h, g+h <= 80: True
+cap0F   NOTES 1.4 closed form exact at all 1891 pairs 10 <= g, h, g+h <= 80: True
