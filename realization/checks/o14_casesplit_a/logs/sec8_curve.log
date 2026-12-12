@@ -1,0 +1,10 @@
+[X] endpoint shape satisfies t(t-k)f = (a+bt)Jf + dJ^2f for m=1,2
+[X] m=1: determinant factors (degree in b, degree in k, multiplicity): [(1, 0, 1), (1, 0, 2), (0, 1, 6), (10, 10, 1)]
+    P_1: total degree 10, degree in k 10, leading coefficient in k 37102665600
+    F_5 = (b - 12)*(b - 11)*(b - 10)*(b - 9)/120
+[X] m=2: determinant factors (degree in b, degree in k, multiplicity): [(1, 0, 1), (1, 0, 2), (0, 1, 6), (5, 5, 1)]
+    P_2: total degree 5, degree in k 5, leading coefficient in k 240240
+    F_5 = (b - 12)*(b - 11)*(b - 10)/60
+[X] {0,1} pair valuations (1,1): 1 in <six moments, uT-1>: True; zeros without uT-1 (lex basis tail): [(c - 9)*(c - 1)*(b + c - 11), (c - 10)*(c - 9)*(c - 2)*(c - 1)]
+[X] {0,1} pair valuations (1,2): 1 in <six moments, uT-1>: True; zeros without uT-1 (lex basis tail): [(c - 10)*(b + c - 11), (c - 11)*(c - 10)*(c - 2)]
+[X] {0,1} pair valuations (2,2): 1 in <six moments, uT-1>: True; zeros without uT-1 (lex basis tail): [b + c - 11, (c - 10)*(c - 1)]

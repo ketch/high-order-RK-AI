@@ -1,0 +1,18 @@
+s19_p12_realization_first.txt: n = 19, order 12; max linear-condition residual 1.11e-107
+  h = bA - b(1-C): max 4.19e-107
+  left: d_k (k=1..6) = [0, 1, 2, 3, 5, 7]  dim E_k = [2, 4, 6, 8, 11, 14]
+    Piv F_4 = [2, 3, 4]
+    Piv F_5 = [2, 3, 4, 5, 6]
+    Piv F_6 = [2, 3, 4, 5, 6, 7, 8]
+  right: d_k (k=1..6) = [0, 1, 2, 3, 5, 7]  dim E_k = [2, 4, 6, 8, 11, 14]
+    Piv F_4 = [2, 3, 4]
+    Piv F_5 = [2, 3, 4, 5, 6]
+    Piv F_6 = [2, 3, 4, 5, 6, 7, 8]
+  left: n = dim E_6 + d'_5: True;  formula for T_6(s) fails at 0 cuts, for T_5(s) at 0 cuts
+    dim T_6(s), s=1..18: [13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 1, 1, 1, 1, 1]
+    dim T_5(s): [10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+    dim T_4(s): [7, 6, 5, 4, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  right: n = dim E_6 + d'_5: True;  formula for T_6(s) fails at 0 cuts, for T_5(s) at 0 cuts
+    dim T_6(s), s=1..18: [13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 1, 1, 1, 1, 1]
+    dim T_5(s): [10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+    dim T_4(s): [7, 6, 5, 4, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]

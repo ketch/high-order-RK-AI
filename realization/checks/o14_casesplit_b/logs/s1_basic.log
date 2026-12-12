@@ -1,0 +1,34 @@
+PASS B(t^i,t^j) = int_0^1 t^i (1-t)^j dt = i!j!/(i+j+1)!, 0<=i,j<=8
+PASS six pairing constraints on V_7 have rank 6
+PASS kernel element normalized K'(0)=1 equals README K
+PASS K(1) = 1
+PASS B(K,t^j) = 0 for j = 1..6 (K kills V_6)
+PASS B(K,t^0) = kappa = 1/56
+PASS B(K,t^7) != 0 (K not orthogonal to V_7)
+PASS Ann(P_6) in P_7 is a line
+PASS that line is the shifted Legendre P_7 (prop. to legendre(7,2t-1))
+PASS P_7(1) != 0 and P_7(0) != 0
+PASS J^2 f = t Jf - J(t f) for f = t^i, i<=8
+PASS B(J^2 t^i, t^j) = i!j!/(i+j+3)!, 1<=i<=5, 0<=j<=7
+PASS J^2 f, f in V_5\0, never proportional to K (zero t-coefficient)
+PASS six-moment matrix i!j!/(i+j+2)! (1<=i,j<=6) invertible
+PASS it equals B(J t^i, t^j)
+PASS pairing V_6 x V_6 invertible
+PASS first row of inverse 6x6 pairing = (-336,7560,-50400,138600,-166320,72072) = -56(7-j)K_j
+PASS Gram matrix of P_5 for weight t^3 nonsingular
+PASS Gram matrix of P_5 for weight t(1-t) nonsingular
+PASS B(K',g) = kappa g'(0) for g in V_6
+PASS B(t K',g) = kappa g'(0) for g in V_6
+PASS B(f',g) = B(f,g') for f,g in V_6
+PASS J D_z f = (t-z) f - J f + z f'(0) K
+PASS det[1/(1-lam_i-mu_j)] has numerator +-(l1-l2)(m1-m2): (l1 - l2)*(m1 - m2)/((l1 + m1 - 1)*(l1 + m2 - 1)*(l2 + m1 - 1)*(l2 + m2 - 1))
+PASS II: a = k^3(6k^2-15k+10) equals Jq(k)/Jq(1) for q = t(t-1)(t-1/2)(t-k), i.e. F kills Jq
+PASS I-beta: 60 J^2 q = 2t^6 - 6t^5 + 5t^4
+PASS I-beta: gcd(L(P),L(D)) = 1 over Q
+PASS Ib: table identity of degree 3 vanishes at physical scale (lam c^j v_j)
+PASS Ib: table identity of degree 4 vanishes at physical scale (lam c^j v_j)
+PASS Ib: negative control (v_6+1) breaks the cubic
+PASS IIa: table identity of degree 3 vanishes at physical scale (lam c^j v_j)
+PASS IIa: table identity of degree 4 vanishes at physical scale (lam c^j v_j)
+PASS IIa: negative control (v_6+1) breaks the cubic
+ALL PASS

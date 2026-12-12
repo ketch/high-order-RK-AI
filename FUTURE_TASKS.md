@@ -16,9 +16,14 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   quoted inputs (FINDINGS 215; common quartic/common quartic checked once); the B-B pairs I-alpha/II-beta (FINDINGS 213)
   and the five pairs involving I-beta or II-alpha (FINDINGS 229). Open: the B-B pair II-beta/II-beta (ChatGPT's round-6
   pilot runs: `realization/one_more/order14_24_round6_runs/`); branch 2, which ChatGPT claims to exclude (checks
-  running: `realization/checks/o14_branch2_{a,b}/`); the reduction itself, Sections 1-10 of the README (Sections 1-5
-  checked once on 2026-12-09, `realization/checks/order14_24_a/`; checks running: `realization/checks/o14_casesplit_{a,b}/`);
-  and the quoted inputs listed in FINDINGS 213, 215 and 229.
+  running: `realization/checks/o14_branch2_{a,b}/`); the B-B pairs I-alpha/I-alpha, I-alpha/I-beta, I-alpha/II-alpha,
+  quoted by the README as closed but shown only empty modulo one prime in an older model and never checked
+  (`realization/one_more/order14_proof7/NOTES.md`; a likely cheap fix: test round 5's 422-point I-alpha orbit at its
+  degree-one place against the I-alpha, I-beta and II-alpha openings); the A2 one-end reduction to ordinary II-beta F2
+  (`cgpt/order14-24/interior/end_checks/`, never checked); in branch 1, README Section 8 beyond {0,1}; the gamma family
+  P4 of the lower-bound framework ([M] at two primes). The reduction (README Sections 1-10) was checked twice on
+  2026-12-12 (`realization/checks/o14_casesplit_{a,b}/`): the case list is complete given these inputs; check A's rerun
+  of ChatGPT's Section 1-9 programs is not yet compared.
 - **Order 15 with 27 stages** (lower bound 27, best method 28). A 27-stage tableau of linear order 15 exists modulo 31 but
   none of 32 lifts modulo 31^2 (`realization/one_more/order15_27c/`, unchecked); no real tableau found numerically. Next:
   decide between an exclusion proof (as at order 14) and a search for real 27-stage linear tableaux.

@@ -1,0 +1,18 @@
+[X] f=t+v t^5: gcd of six-row minors v**2
+[X] det of first five coefficient rows of F,JF,t^2F,tJF,J^2F: -(r + 1)/5760
+[X] rank of [F,tF,t^2F,JF,tJF,J^2F] at r=1/3 (generic): 5
+[X] Groebner basis (lex x>r) of the two augmented minors: last element factors (r - 1)*(r + 1)**2*(2*r - 1)*(2*r + 1)*(7*r - 1)*(8*r - 1)*(9*r - 1)*(10*r - 1)*(11*r - 1)
+    r=1: F=[1, 1, 1/2, 1/8, 1/80] gcd in x: 8640*x**2
+    r=-1: F=[1, 1, 0, 0, 0] gcd in x: 0
+    r=1/2: F=[1, 1, 3/8, 1/16, 1/256] gcd in x: x
+    r=-1/2: F=[1, 1, 1/8, 0, 0] gcd in x: 2471040*x**5
+    r=1/7: F=[1, 1, 2/7, 3/98, 3/2744] gcd in x: (14*x + 1)/14
+    r=1/8: F=[1, 1, 9/32, 15/512, 33/32768] gcd in x: (16*x + 1)**2/256
+    r=1/9: F=[1, 1, 5/18, 55/1944, 11/11664] gcd in x: (18*x + 1)**3/5832
+    r=1/10: F=[1, 1, 11/40, 11/400, 143/160000] gcd in x: (20*x + 1)**4/160000
+    r=1/11: F=[1, 1, 3/11, 13/484, 91/106480] gcd in x: (22*x + 1)**5/5153632
+[X] d=7 f=[1, -14, 56, -84, 42] K in Q_2(f); A1 kernel dim 1 supported on exponents [1]; A2 zero columns [1], gcd of 4-row minors 1
+[X] d=8 f=[1, -16, 72, -120, 66] K in Q_2(f); A1 kernel dim 2 supported on exponents [1, 2]; A2 zero columns [2], gcd of 4-row minors w - 1
+[X] d=9 f=[1, -18, 90, -165, 99] K in Q_2(f); A1 kernel dim 2 supported on exponents [2, 3]; A2 zero columns [3], gcd of 4-row minors (w - 1)**2
+[X] d=10 f=[1, -20, 110, -220, 143] K in Q_2(f); A1 kernel dim 2 supported on exponents [3, 4]; A2 zero columns [4], gcd of 4-row minors (w - 1)**2
+[X] d=11 f=[1, -22, 132, -286, 1001/5] K in Q_2(f); A1 kernel dim 2 supported on exponents [4, 5]; A2 zero columns [5], gcd of 4-row minors (w - 1)**2

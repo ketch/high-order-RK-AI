@@ -1,0 +1,20 @@
+case beta=0, f = t + v t^5: gcd of 6x6 minors of [f,Jf,t^2f,tJf,tf,K] = v**2
+  J^2 f in <t^2 f, tJf> for f = t + v t^5: True
+case beta=1: degree-7 coefficient after solving = (3*eps + 6*gam + zet)*(4*eps + 12*gam + zet)*(5*eps + 20*gam + zet)*(6*eps + 30*gam + zet)*(7*eps + 42*gam + zet)/120960  (f_5 != 0 forces the bracket = 0)
+  f = [1, 2*(eps + 9*gam), (eps + 9*gam)*(eps + 10*gam), (eps + 9*gam)*(eps + 10*gam)*(eps + 11*gam)/6, (eps + 9*gam)*(eps + 10*gam)*(eps + 11*gam)*(eps + 12*gam)/120]
+  det of first five coefficient rows of the five columns: -(eps + 9*gam)**2*(eps + 10*gam)/720
+  common factor of the two augmented minors: (eps + 9*gam)**2*(eps + 10*gam)
+  each common factor divides f_5 (so is excluded by f_5 != 0): True
+  Res_eps of the cofactors = -17303*(gam + 1)**15/35629426958597064462686717214720000000000000
+  number of solutions (gam,eps): 5
+   gam,eps = -1 -2  f coefficients [1, -22, 132, -286, 1001/5]  rank of the five columns 5
+   gam,eps = -1 -1  f coefficients [1, -20, 110, -220, 143]  rank of the five columns 5
+   gam,eps = -1 0  f coefficients [1, -18, 90, -165, 99]  rank of the five columns 5
+   gam,eps = -1 1  f coefficients [1, -16, 72, -120, 66]  rank of the five columns 5
+   gam,eps = -1 2  f coefficients [1, -14, 56, -84, 42]  rank of the five columns 5
+  admissible shapes match README list (d = 7..11): True
+  d=7: A1 kernel dim 1 support exponents [1]; A2 kernel dim 1 support [1]; A2 zero columns (exponents) [1]; gcd of 4x4 minors of others: 1
+  d=8: A1 kernel dim 2 support exponents [1, 2]; A2 kernel dim 1 support [2]; A2 zero columns (exponents) [2]; gcd of 4x4 minors of others: w - 1
+  d=9: A1 kernel dim 2 support exponents [2, 3]; A2 kernel dim 1 support [3]; A2 zero columns (exponents) [3]; gcd of 4x4 minors of others: (w - 1)**2
+  d=10: A1 kernel dim 2 support exponents [3, 4]; A2 kernel dim 1 support [4]; A2 zero columns (exponents) [4]; gcd of 4x4 minors of others: (w - 1)**2
+  d=11: A1 kernel dim 2 support exponents [4, 5]; A2 kernel dim 1 support [5]; A2 zero columns (exponents) [5]; gcd of 4x4 minors of others: (w - 1)**2
