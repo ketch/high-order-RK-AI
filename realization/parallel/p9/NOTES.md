@@ -238,7 +238,7 @@ Sources [corrected, check B]: the stored `.log` and `.out` of the 144-unknown ru
 only by the systemd journal of its scope (started 15:12:02, "killed by the OOM killer" 15:14:21, 2 min 21.9 s CPU)
 [Q: `journalctl --user`]. The cap of 30 GB is from my launch (environment MEM=30G passed to `run.sh`, which sets the
 scope's MemoryMax; the launch line itself shows only `ulimit -v 60000000`, a 60 GB virtual-memory cap) and from my own
-note in `ws_scripts/pids.txt`; it is not in the journal lines. The resident sizes of the two scaling runs (24 and 25
+launch record in the workstation folder `rk_par_p9`; it is not in the journal lines. The resident sizes of the two scaling runs (24 and 25
 GB after 20 min) are from `ps` while they ran, not from a log. The other rows: logs in `ms/` (laptop) and
 `rk_par_p9/ms/`.
 
@@ -276,7 +276,7 @@ complex solutions (Section 3.1), so its basis is not [1].
 This folder: `NOTES.md`; programs listed in Section 2; `inspect.py` (quick look at stored depth-p tableaux: D(1)
 residual, stage orders); `ms/` (laptop msolve control inputs and outputs, small); `ws_jx/` (copies of a few
 workstation points, used for the checks above); `methods/` (the complex tableau); `ws_scripts/` (workstation
-launchers and the PID record).
+launchers).
 Workstation `rk_par_p9/`: `logs/`, `out*/` (points), `ms/` (msolve inputs, the 144-unknown input is 10.7 MB),
 `pids.txt`.
 
