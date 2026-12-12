@@ -24,10 +24,10 @@ Updated 2026-12-12 07:44 +03.
 172 and 180 (ChatGPT, FINDINGS 225, exact, committed 421d44f).
 
 ## Running agents and what to do when they report
-- **ChatGPT round 5, order 14 / 24 stages** (`realization/one_more/order14_24_round5_runs/`): runner agent has
-  reported; the exact verification queue of the I-beta identity (prime chunks) still runs on the workstation under
-  `rk_o14_round5_runs/`. No agent reads it: when it ends, read its logs, update the NOTES and decide whether to propose
-  a round-6 prompt to the user. Two polling loops of the runner remain on the laptop (harmless).
+- Nothing runs. **ChatGPT round 5, order 14 / 24 stages** (`realization/one_more/order14_24_round5_runs/`, untracked
+  like the rest of the order-14/24 work): all jobs ended 2026-12-12 14:06. Ib identity exact on 1,786 fibres (46% of
+  the pole bound), IIa on 26; no failure. Finishing needs ~250-270 core-hours (continue from `verify/Ib.next`).
+  Asked the user whether to continue or write a round-6 prompt for ChatGPT.
 
 ## Committed today (latest)
 - seff7_repeated + checks, FINDINGS 226 (both effective-order-7 searches).
