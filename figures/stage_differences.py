@@ -7,7 +7,7 @@ The top axis gives the number of new order conditions at order p (rooted trees w
 """
 from order_conditions import trees
 from stage_bounds import (AQUA, BLUE, GRID, MUTED, ORANGE, best, conditions_axis, dot, exact, here, line, lower, numerical,
-                          orders, plt, tight)
+                          orders, plt, proved, tight)
 
 
 def diff(s):
@@ -17,12 +17,15 @@ def diff(s):
 d_lower, d_best, d_exact = diff(lower), diff(best), diff(exact)
 P = orders[1:]
 first = min(numerical)
-num = [p for p in P if p >= first - 1]
+num = [p for p in P if first - 1 <= p <= max(numerical) + 1]
 assert all(d_exact[p] == d_best[p] for p in P if p < first)
 
 fig, ax = plt.subplots(figsize=(8, 4.6), facecolor="white")
-PE = sorted(d_exact)
-ax.plot(PE, [d_exact[p] for p in PE], color=ORANGE, zorder=3, **line)
+# Differences of the exact curve only where both orders have an exact method of their own (no inherited value):
+# at order 32 the bound 122 comes from the order-33 method, so the curve has a gap there.
+PE = sorted(p for p in d_exact if p in proved and p - 1 in proved)
+PE_line = [q for p in PE for q in ([p - 0.5] if p - 1 not in PE and p - 1 > PE[0] else []) + [p]]
+ax.plot(PE_line, [d_exact[p] if p in d_exact else float('nan') for p in PE_line], color=ORANGE, zorder=3, **line)
 ax.plot(num, [d_best[p] for p in num], color=AQUA, zorder=3, **line)
 ax.plot(P, [d_lower[p] for p in P], color=BLUE, zorder=4, **line)
 ax.plot(PE, [d_exact[p] for p in PE], "s", color=ORANGE, zorder=5, **(dot | {"markersize": 9}))  # larger: visible where curves coincide

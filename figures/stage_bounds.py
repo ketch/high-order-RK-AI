@@ -88,7 +88,7 @@ for p in range(max(proved) + 1, orders[-1] + 1):
 assert all(proved[p] >= best[p] for p in proved)
 # A method of order q also has every lower order.
 # Plotted up to the last order with an exact method in README (beyond it only the general construction, far off scale).
-exact_orders = range(1, max(EXACT) + 1)
+exact_orders = range(1, max(set(EXACT) | (set(best) - numerical)) + 1)
 exact = {p: min(s for q, s in proved.items() if q >= p) for p in exact_orders}
 assert all(lower[p] <= best[p] <= exact[p] for p in exact_orders)
 
@@ -123,13 +123,13 @@ ax.fill_between(list(exact), [best[p] for p in exact], list(exact.values()), col
 
 line = dict(linewidth=2, solid_capstyle="round", solid_joinstyle="round")
 first = min(numerical)
-num = [p for p in orders if p >= first - 1]
+num = [p for p in orders if first - 1 <= p <= max(numerical) + 1]  # exact methods take over after the last numerical order
 ax.plot(list(exact), list(exact.values()), color=ORANGE, zorder=3, **line)
 ax.plot(num, [best[p] for p in num], color=AQUA, zorder=3, **line)
 ax.plot(orders, lo, color=BLUE, zorder=4, **line)
 
 dot = dict(linestyle="none", markersize=6, markeredgewidth=1, markeredgecolor="white")
-own = sorted(p for p in exact if proved[p] == exact[p] and p not in ZHANG)
+own = sorted(p for p in exact if proved.get(p) == exact[p] and p not in ZHANG)
 ax.plot(own, [exact[p] for p in own], "s", color=ORANGE, zorder=5, **dot)
 hollow = dict(linestyle="none", markersize=5.5, markerfacecolor="white", markeredgecolor=ORANGE, markeredgewidth=1.6)
 quoted = sorted(p for p in ZHANG if ZHANG[p] == exact[p])

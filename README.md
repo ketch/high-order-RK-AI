@@ -11,21 +11,21 @@ This repository contains proofs, constructed methods, programs and working notes
 
 Lower bounds from this project, and the methods with the fewest stages known to us. Unless marked otherwise, the methods were constructed in this project.
 
-![Lower and upper bounds on the number of stages of explicit Runge–Kutta methods of orders 1 to 32; the top axis gives the number of order conditions (rooted trees with at most p vertices)](figures/stage_bounds.svg)
+![Lower and upper bounds on the number of stages of explicit Runge–Kutta methods of orders 1 to 38; the top axis gives the number of order conditions (rooted trees with at most p vertices)](figures/stage_bounds.svg)
 
 Explicit methods. The minimum is known up to order 13. Exact methods have exact coefficients or a proof of existence.
 
-| explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 30 | 33 | 36 | 39 | 42 | 46 | 48 | 51 | 54 | 58 | 60 | 63 | 66 | 70 | 72 | 75 | 78 |
-| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31 | 35 | 39 | 43 | 47 | 52 | 56 | 60 | 65 | 71 | 76 | 83 | 88\* | 94\* | 100\* | 107\* | 115\* |
+| explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 30 | 33 | 36 | 39 | 42 | 46 | 48 | 51 | 54 | 58 | 60 | 63 | 66 | 70 | 72 | 75 | 78 | 82 | 85 | 89 | 92 | 96 | 99 |
+| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31 | 35 | 39 | 43 | 47 | 52 | 56 | 60 | 65 | 71 | 76 | 83 | 88\* | 94\* | 100\* | 107\* | 115\* | 122ᶜ | 131ᶜ | 140ᶜ | 148ᶜ | 157ᶜ | 166ᶜ |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 | 38 | 40 |
 | method with | 15ᶻ | 18ᶻ | 20 | 23 | 26 | 29 | 32\* | 36\* | 39\* | 43\* | 47\* |
 
-At order 33 the best explicit method has 122 stages and at order 34 131 stages: methods of this project found numerically (FINDINGS 203, 219), whose existence with real algebraic coefficients was proved by ChatGPT with interval arithmetic (FINDINGS 219, `cgpt/exact33-34/`). Exact methods of orders 35, 36, 37 and 38 have 140, 148, 157 and 166 stages (FINDINGS 221; constructed by ChatGPT, `cgpt/reduced33-38/`). The lower bounds at orders 33 to 38 are 82, 85, 89, 92, 96 and 99.
+ᶜ At orders 33 and 34: methods of this project found numerically (FINDINGS 203, 219), whose existence with real algebraic coefficients was proved by ChatGPT (FINDINGS 219, `cgpt/exact33-34/`); at orders 35 to 38: exact methods constructed by ChatGPT (FINDINGS 221, `cgpt/reduced33-38/`).
 
 \* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods of this project, existence is proved by hand together with interval arithmetic.
 
@@ -41,7 +41,7 @@ The existence proofs at orders 16 to 27 and the method of order 31 were construc
 
 The next figure shows the first differences of the curves above: the increase in the number of stages from order p−1 to order p.
 
-![Increase in the number of stages from order p−1 to order p, for the lower bound and the best known explicit methods of orders 2 to 32; the top axis gives the number of new order conditions (rooted trees with exactly p vertices)](figures/stage_differences.svg)
+![Increase in the number of stages from order p−1 to order p, for the lower bound and the best known explicit methods of orders 2 to 38; the top axis gives the number of new order conditions (rooted trees with exactly p vertices)](figures/stage_differences.svg)
 
 So the minimum is 19 stages at order 12 and 22 at order 13 for explicit methods, and 20 at order 14 and 23 at order 15 for DIRK methods with real coefficients. The lower bounds use only the order conditions for linear problems y′ = M(t)y, and hold over every field of characteristic 0.
 

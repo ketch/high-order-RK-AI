@@ -31,7 +31,7 @@ assert all(up[p] <= upper_formula[p] for p in upper_formula)
 assert all(best[p] <= upper_formula[p] for p in best if p >= 3)
 
 fig, ax = plt.subplots(figsize=(8, 5.2), facecolor="white")
-known = sorted(p for p in best if p >= min(numerical) - 1)
+known = sorted(p for p in best if min(numerical) - 1 <= p <= max(numerical))
 P = sorted(up)
 dashed = dict(linewidth=1.5, linestyle=(0, (4, 3)))
 ax.fill_between(P, [low[p] for p in P], [up[p] for p in P], color=BLUE, alpha=0.14, linewidth=0)
