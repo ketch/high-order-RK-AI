@@ -1,0 +1,246 @@
+===== build
+local degrees 45 85 trace multiplier 1050
+Ib extreme factors (2*k - 1)*(2*k**2 - 2*k - 1) 5*k**2*(2*k - 5) surface bound 12
+IIa extreme factors -2*(2*k - 1)*(3*k**2 - 3*k - 1) -30*k**2*(k - 2) surface bound 12
+IIb extreme factors -(2*k - 1)*(3*k**2 - 3*k - 1) -5*k**2*(k - 2) surface bound 12
+IIb graph bound 9*G*H + 2*H**2 <= 87 trace bound 91350
+	Command being timed: "sh -c ulimit -v 33554432; . ~/rk_o14_round6_iib/env.sh; cd $S && sh check.sh $W build"
+	User time (seconds): 56.80
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:58.43
+	Maximum resident set size (kbytes): 737632
+	Exit status: 0
+===== quick
+E [(9, 7), (9, 7), (9, 7), (9, 6)]
+t [(7, 7), (7, 7), (7, 7)]
+s [(7, 7), (7, 7), (7, 7)]
+beta [(7, 7), (7, 7), (7, 7), (7, 7)]
+u [(7, 7), (7, 7), (7, 7)]
+moments [(4, 4), (4, 4), (4, 4), (4, 4), (4, 4), (4, 4)]
+guards [(1, 0), (0, 1), (1, 3), (8, 6), (16, 12), (18, 14), (2, 2)]
+accepted 2 in 0.110 CPU seconds
+Both 612-sheet rows agree.
+1009 28 586 396 179 [(1, 'simple, both assignments fail the IIb opening')]
+1009 379 317 167 77 [(1, 'simple, both assignments fail the IIb opening')]
+1009 444 50 607 425 [(1, 'simple, both assignments fail the IIb opening')]
+1 degree numerator 2 denominator 3 matched 200
+X degree numerator 2 denominator 3 matched 200
+D degree numerator 2 denominator 3 matched 200
+c degree numerator 2 denominator 3 matched 200
+simple part 3
+shared simple part 3
+checking proposed layer 3
+[(3, 'simple, both assignments fail the IIb opening')]
+checking proposed layer 3
+perturbed X correctly rejected
+accepted 1 in 0.021 CPU seconds
+proposed max degree 2 common denominator degree 1
+all 3 coefficients agree at 150 fibres
+zero and pole above 37 recovered although norm is constant
+held-out perturbation rejected
+	Command being timed: "sh -c ulimit -v 33554432; . ~/rk_o14_round6_iib/env.sh; sh $S/iib/run.sh $W quick"
+	User time (seconds): 37.61
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.16
+	Maximum resident set size (kbytes): 144608
+	Exit status: 0
+===== measure
+skip 1475 ramified
+accepted 3129 in 79.611 CPU seconds
+accepted fibres 3129
+scale [352, 352]
+D [534, 534]
+z [1032, 1032]
+f no verified fit at 1548
+u no verified fit at 1548
+W no verified fit at 1548
+opposite plane no verified fit at 1548
+	Command being timed: "sh -c ulimit -v 33554432; . ~/rk_o14_round6_iib/env.sh; sh $S/iib/run.sh $W measure"
+	User time (seconds): 79.62
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:19.88
+	Maximum resident set size (kbytes): 39508
+	Exit status: 0
+===== fit-1000003
+1 degree numerator 14168 denominator 14166 matched 39998
+X degree numerator 14452 denominator 14450 matched 39998
+D degree numerator 14656 denominator 14654 matched 39998
+c degree numerator 13974 denominator 13973 matched 39998
+simple part 13909
+shared simple part 13829
+	Command being timed: "sh -c ulimit -v 33554432; . ~/rk_o14_round6_iib/env.sh; sh $S/iib/run.sh $W fit 1000003"
+	User time (seconds): 7.57
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.71
+	Maximum resident set size (kbytes): 109872
+	Exit status: 0
+===== replay-1000003
+checking proposed layer 13829
+[(13829, 'simple, both assignments fail the IIb opening')]
+	Command being timed: "sh -c ulimit -v 33554432; . ~/rk_o14_round6_iib/env.sh; sh $S/iib/run.sh $W replay 1000003"
+	User time (seconds): 31.51
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.60
+	Maximum resident set size (kbytes): 116856
+	Exit status: 0
+===== charfit-1000003
+proposed max degree 14757 common denominator degree 14747
+all 325 coefficients agree at 39998 fibres
+	Command being timed: "sh -c ulimit -v 33554432; . ~/rk_o14_round6_iib/env.sh; sh $S/iib/run.sh $W charfit 1000003"
+	User time (seconds): 80.62
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:20.84
+	Maximum resident set size (kbytes): 343100
+	Exit status: 0
+===== negctl-traces
+perturbed traces-1000003-16669-18336.txt line 700 column 2
+Traceback (most recent call last):
+ValueError: insufficient samples for 1 at 39950
+Command exited with non-zero status 1
+	Command being timed: "sh -c ulimit -v 33554432; . ~/rk_o14_round6_iib/env.sh; sh ~/rk_o14_round6_iib/negctl.sh traces"
+	User time (seconds): 2.08
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.18
+	Maximum resident set size (kbytes): 109124
+	Exit status: 1
+===== negctl-char
+perturbed char-1000003-17394-19133.txt line 700 column 101
+Traceback (most recent call last):
+ValueError: more samples needed
+Command exited with non-zero status 1
+	Command being timed: "sh -c ulimit -v 33554432; . ~/rk_o14_round6_iib/env.sh; sh ~/rk_o14_round6_iib/negctl.sh char"
+	User time (seconds): 2.91
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.10
+	Maximum resident set size (kbytes): 343804
+	Exit status: 1
+===== negctl-replay
+perturbed constant coefficient of the proposed X
+checking proposed layer 13829
+Traceback (most recent call last):
+ValueError: source equation fails
+Command exited with non-zero status 1
+	Command being timed: "sh -c ulimit -v 33554432; . ~/rk_o14_round6_iib/env.sh; sh ~/rk_o14_round6_iib/negctl.sh replay"
+	User time (seconds): 1.80
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.89
+	Maximum resident set size (kbytes): 95124
+	Exit status: 1
+===== fit-1000033
+1 degree numerator 14168 denominator 14166 matched 39998
+X degree numerator 14452 denominator 14450 matched 39998
+D degree numerator 14656 denominator 14654 matched 39998
+c degree numerator 13974 denominator 13973 matched 39998
+simple part 13909
+shared simple part 13829
+	Command being timed: "sh -c ulimit -v 33554432; . ~/rk_o14_round6_iib/env.sh; sh $S/iib/run.sh $W fit 1000033"
+	User time (seconds): 7.67
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.80
+	Maximum resident set size (kbytes): 103976
+	Exit status: 0
+===== replay-1000033
+checking proposed layer 13829
+[(13829, 'simple, both assignments fail the IIb opening')]
+	Command being timed: "sh -c ulimit -v 33554432; . ~/rk_o14_round6_iib/env.sh; sh $S/iib/run.sh $W replay 1000033"
+	User time (seconds): 31.36
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.46
+	Maximum resident set size (kbytes): 116620
+	Exit status: 0
+===== charfit-1000033
+proposed max degree 14757 common denominator degree 14747
+all 325 coefficients agree at 39998 fibres
+	Command being timed: "sh -c ulimit -v 33554432; . ~/rk_o14_round6_iib/env.sh; sh $S/iib/run.sh $W charfit 1000033"
+	User time (seconds): 80.69
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:20.83
+	Maximum resident set size (kbytes): 343348
+	Exit status: 0
+===== sample summary traces 1000003
+files 24 lines 39998
+accepted 39998 cpu_s 912.464
+skip reason nonunit 1
+skip reason ramified 1
+skip 1475 ramified
+skip 35605 nonunit
+===== sample summary char 1000003
+files 23 lines 39998
+accepted 39998 cpu_s 1008.67
+skip reason nonunit 1
+skip reason ramified 1
+skip 1475 ramified
+skip 35605 nonunit
+===== zero_section 1000003
+deg N0 14721  deg Ntop 14747  deg h 13829
+h divides N0: yes
+deg gcd(N0/h, h) 0
+deg gcd(N0, Ntop) 28
+deg gcd(h, Ntop) 0
+deg N0/h 892
+N0/h factors (degree x multiplicity): 2x1 59x2 1x2 1x2 1x2 1x2 1x2 1x2 1x2 2x2 2x2 4x2 4x2 4x2 5x2 5x2 5x2 7x2 8x2 13x2 16x2 16x2 17x2 22x2 1x3 1x3 1x3 4x4 2x4 2x8 1x9 1x16 1x16 1x16 1x32 1x32 2x42 1x104 1x140  [total 892]
+  low-degree factor (monic, ascending coefficients) mult 1: 1000002 166666 1
+  low-degree factor (monic, ascending coefficients) mult 2: 161128 1
+  low-degree factor (monic, ascending coefficients) mult 2: 308482 1
+  low-degree factor (monic, ascending coefficients) mult 2: 808958 1
+  low-degree factor (monic, ascending coefficients) mult 2: 330498 1
+  low-degree factor (monic, ascending coefficients) mult 2: 876017 1
+  low-degree factor (monic, ascending coefficients) mult 2: 467727 1
+  low-degree factor (monic, ascending coefficients) mult 2: 200640 1
+  low-degree factor (monic, ascending coefficients) mult 2: 954074 827884 1
+  low-degree factor (monic, ascending coefficients) mult 2: 167288 738874 1
+  low-degree factor (monic, ascending coefficients) mult 3: 615482 1
+  low-degree factor (monic, ascending coefficients) mult 3: 92298 1
+  low-degree factor (monic, ascending coefficients) mult 3: 792223 1
+  low-degree factor (monic, ascending coefficients) mult 4: 154217 418111 1
+  low-degree factor (monic, ascending coefficients) mult 8: 611112 611112 1
+  low-degree factor (monic, ascending coefficients) mult 9: 1000001 1
+  low-degree factor (monic, ascending coefficients) mult 16: 749679 1
+  low-degree factor (monic, ascending coefficients) mult 16: 500001 1
+  low-degree factor (monic, ascending coefficients) mult 16: 250323 1
+  low-degree factor (monic, ascending coefficients) mult 32: 500000 1
+  low-degree factor (monic, ascending coefficients) mult 32: 666667 1
+  low-degree factor (monic, ascending coefficients) mult 42: 333336 499999 1
+  low-degree factor (monic, ascending coefficients) mult 104: 1000002 1
+  low-degree factor (monic, ascending coefficients) mult 140: 0 1
+Ntop squarefree parts (degree x multiplicity): 27x2 4883x3 4x4 1x28
+gcd(N0,Ntop) factors (degree x multiplicity): 1x28  [total 28]
+  low-degree factor (monic, ascending coefficients) mult 28: 0 1
+===== sample summary traces 1000033
+files 12 lines 39998
+accepted 39998 cpu_s 913.362
+skip reason nonunit 1
+skip reason ramified 1
+skip 11132 ramified
+skip 716 nonunit
+===== sample summary char 1000033
+files 12 lines 39998
+accepted 39998 cpu_s 1008.89
+skip reason nonunit 1
+skip reason ramified 1
+skip 11132 ramified
+skip 716 nonunit
+===== zero_section 1000033
+deg N0 14721  deg Ntop 14747  deg h 13829
+h divides N0: yes
+deg gcd(N0/h, h) 0
+deg gcd(N0, Ntop) 28
+deg gcd(h, Ntop) 0
+deg N0/h 892
+N0/h factors (degree x multiplicity): 1x1 1x1 57x2 1x2 1x2 1x2 1x2 1x2 1x2 1x2 1x2 1x2 2x2 2x2 2x2 3x2 3x2 3x2 3x2 4x2 4x2 4x2 4x2 4x2 6x2 9x2 10x2 20x2 23x2 24x2 2x3 1x3 3x4 3x4 2x8 1x9 2x16 1x16 1x32 1x32 2x42 1x104 1x140  [total 892]
+  low-degree factor (monic, ascending coefficients) mult 1: 928519 1
+  low-degree factor (monic, ascending coefficients) mult 1: 238185 1
+  low-degree factor (monic, ascending coefficients) mult 2: 25791 1
+  low-degree factor (monic, ascending coefficients) mult 2: 796986 1
+  low-degree factor (monic, ascending coefficients) mult 2: 633062 1
+  low-degree factor (monic, ascending coefficients) mult 2: 472251 1
+  low-degree factor (monic, ascending coefficients) mult 2: 612970 1
+  low-degree factor (monic, ascending coefficients) mult 2: 405888 1
+  low-degree factor (monic, ascending coefficients) mult 2: 468350 1
+  low-degree factor (monic, ascending coefficients) mult 2: 203046 1
+  low-degree factor (monic, ascending coefficients) mult 2: 527781 1
+  low-degree factor (monic, ascending coefficients) mult 2: 861723 950742 1
+  low-degree factor (monic, ascending coefficients) mult 2: 57668 290374 1
+  low-degree factor (monic, ascending coefficients) mult 2: 610791 951256 1
+  low-degree factor (monic, ascending coefficients) mult 3: 217766 551458 1
+  low-degree factor (monic, ascending coefficients) mult 3: 948590 1
+  low-degree factor (monic, ascending coefficients) mult 8: 277786 277786 1
+  low-degree factor (monic, ascending coefficients) mult 9: 1000031 1
+  low-degree factor (monic, ascending coefficients) mult 16: 333344 1000032 1
+  low-degree factor (monic, ascending coefficients) mult 16: 500016 1
+  low-degree factor (monic, ascending coefficients) mult 32: 666687 1
+  low-degree factor (monic, ascending coefficients) mult 32: 500015 1
+  low-degree factor (monic, ascending coefficients) mult 42: 333346 500014 1
+  low-degree factor (monic, ascending coefficients) mult 104: 1000032 1
+  low-degree factor (monic, ascending coefficients) mult 140: 0 1
+Ntop squarefree parts (degree x multiplicity): 27x2 4883x3 4x4 1x28
+gcd(N0,Ntop) factors (degree x multiplicity): 1x28  [total 28]
+  low-degree factor (monic, ascending coefficients) mult 28: 0 1
