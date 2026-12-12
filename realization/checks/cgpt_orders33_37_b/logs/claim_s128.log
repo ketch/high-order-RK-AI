@@ -1,0 +1,21 @@
+file tab/s128_p33_dense17_1.txt  claimed order 33  exhaustive through 6  samples/order 100  seed 4242  input relerr 1e-101  prec 1000 bits
+stages s = 128; header lines 4; a entries listed 7258; b entries listed 128
+entries on or above the diagonal or out of range: 0  => strictly lower triangular (explicit)
+row 1 entries: 0
+b indices listed: min 1 max 128
+listed zeros: a 123, b 19
+nonzero entries below 1e-100 in absolute value: a 227, b 48; e.g. a(27, 26) = -8.9473684210526315789473...; magnitudes in [0.000e+00, 9.283e-179]
+stages whose increment is never used (all a_{k,i} and b_i zero): Int64[]
+stages unused if entries below 1e-100 are set to zero: Int64[]
+max |a| = 6.0655e+33  max |b| = 1.5676e+19
+nodes c = A1: min -0.971382 max 1.456582; c_s = 1.000000000000000; b.1 - 1 = [+/- 3.61e-82]
+EX order  1 trees      1  max|d| <= 3.60e-82  max radius 3.60e-82  min|d| >= 0.00e+00  (1 s)
+EX order  2 trees      1  max|d| <= 3.30e-54  max radius 3.30e-54  min|d| >= 0.00e+00  (2 s)
+EX order  3 trees      2  max|d| <= 1.60e-50  max radius 1.60e-50  min|d| >= 0.00e+00  (2 s)
+EX order  4 trees      4  max|d| <= 1.07e-48  max radius 1.07e-48  min|d| >= 0.00e+00  (2 s)
+EX order  5 trees      9  max|d| <= 2.88e-47  max radius 2.88e-47  min|d| >= 0.00e+00  (2 s)
+EX order  6 trees     20  max|d| <= 5.76e-46  max radius 5.76e-46  min|d| >= 0.00e+00  (2 s)
+RS order 32 tested  102 distinct  102 of 2809934352700  max|d| <= 1.63e-12  max radius 1.63e-12  min|d| >= 0.00e+00  bush d in [-1.056042824992e-56, 1.056042824992e-56]  (3 s)
+RS order 33 tested  102 distinct  102 of 7929819784355  max|d| <= 1.00e-13  max radius 1.00e-13  min|d| >= 0.00e+00  bush d in [-8.209254421325e-57, 8.209254421325e-57]  (5 s)
+RS order 34 tested  102 distinct  102 of 22409533673568  max|d| <= 2.12e+35  max radius 2.20e-13  min|d| >= 5.06e-16  bush d in [4.254085306161e-12, 4.254085306161e-12]  (6 s)
+done

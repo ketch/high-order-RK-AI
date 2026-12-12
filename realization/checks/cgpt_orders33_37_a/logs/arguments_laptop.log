@@ -1,0 +1,24 @@
+  [X] predictor (order-18 seed): dim U_j = {9: 0, 10: 1, 11: 3, 12: 5, 13: 7, 14: 9, 15: 11, 16: 13}
+  [X] adjoint (reflected order-14 seed): dim U_j = {5: 0, 6: 0, 7: 0, 8: 1, 9: 3, 10: 5, 11: 7, 12: 9}
+  [X] predictor: after the signed rows (generic count), dim U_j = {10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 5, 16: 13}
+  [X] adjoint: after the signed rows (generic count), dim U_j = {8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 6}
+== order 33: the midpoint functional
+  rank of the 16 listed degree-16 functionals on P_16 (dim 17): 16
+  [X] I_{1/2} lies in their span; E_{1/2} completes P_16^*.
+  [X] control: I_{4/23} is NOT in the span (rank 17).
+  [X] xi = int t w^2 / int w^2 = 1/2
+  [X] u = (w^2 (t-1/2))' has degree 16 and is killed by all 16; u(1/2) = 154550410641/1436196826776883757056
+== order 34: seventeen evaluations and the seed quadrature
+  [X] int_0^1 w = -255433138401349423/18739941138657801562500000
+  [X] the 17 evaluations and int_0^1 form a basis of P_17^*.
+== order 35
+  [X] order 35: Q of degree 13 is squarefree, has 13 real roots in (0,1), none at 0, 1 or another node
+  [N, 400 digits] with 2+13+(i-1) nodes, int_0^(y_i) of the interpolant is exact on P_18: max error 2.04e-397; error on t^19 (nonzero expected for i >= 2; step 1 has surplus moments): ['9.8e-408', '7.62e-18', '1.08e-14', '5.92e-11']
+== order 36
+  [X] order 36: Q of degree 11 is squarefree, has 11 real roots in (0,1), none at 0, 1 or another node
+  [N, 400 digits] with 5+11+(i-1) nodes, int_0^(y_i) of the interpolant is exact on P_19: max error 2.87e-398; error on t^20 (nonzero expected for i >= 2; step 1 has surplus moments): ['1.2e-406', '2.72e-19', '8.83e-17', '7.47e-13']
+== order 37
+  [X] order 37: Q of degree 12 is squarefree, has 12 real roots in (0,1), none at 0, 1 or another node
+  [N, 400 digits] with 5+12+(i-1) nodes, int_0^(y_i) of the interpolant is exact on P_20: max error 1.98e-397; error on t^21 (nonzero expected for i >= 2; step 1 has surplus moments): ['3.13e-407', '4.84e-20', '3.35e-17', '4.45e-13']
+== [X] remainder bookkeeping: deg r = 4-i, multiplier degree 4-h < m_h, and base+deg(Q)+4 = n, for orders 35-37
+all argument checks passed

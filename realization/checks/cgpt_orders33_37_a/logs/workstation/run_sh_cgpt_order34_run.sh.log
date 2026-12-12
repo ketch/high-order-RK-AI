@@ -1,0 +1,72 @@
+start: nu_12(J.), nu_12((t-w3).) in <values at w0, w0', w1, w2>: errors 4.5e-116 1.24e-114
+file cert_s25_p14_small.txt | fixed: c_2 = c_4/3 | 1600 bits
+  Newton: |F| 8.08e-104, |dx| 2.42e-109
+  Newton: |F| 1.72e-208, |dx| 3.94e-212
+  Newton: |F| 7.55e-418, |dx| 1.33e-421
+18 equations for d k w0 w0' w1 w2 w3 s0 c D w w' r2 r3 x6 x8 x10 theta
+  Krawczyk: box radius 1.00e-90, largest image radius 4.69e-154, largest shift 4.52e-473: PASSED
+  Krawczyk: box radius 1.00e-230, largest image radius 4.69e-434, largest shift 4.52e-473: PASSED
+  d     = 0.707192768344958  k     = 0.145717956864121  w0    = 0.423172569833070  w0'   = 0.718534244679639
+  w1    = 0.164901648993564  w2    = 0.034216132963397  w3    = 0.988112789262756  s0    = 0.371937003159452
+  c     = 0.370267017116043  D     = -0.061185153938967  w     = -0.006423504517477  w'    = 0.357171346484626
+  r2    = 0.638292839353281  r3    = 0.756270199971258  x6    = 0.064872065280031  x8    = 0.419339390648148
+  x10   = 0.448732371394123  theta = -0.114603442044728
+F_6 has dimension 8 (left half) and 7 (right half)
+  t_1 at stage 25: [2.16e-472 +/- 3.41e-418]; relation of Lemma D: [1.43e-472 +/- 3.08e-413]
+  t_2 at stage 25: [1.91e-472 +/- 2.18e-418]; relation of Lemma D: [1.96e-472 +/- 1.94e-413]
+tree equations on the enclosure that exclude 0: [] | b_25 - 1/56: [-7.07e-477 +/- 1.01e-420]
+353 numbers certified nonzero; the smallest: minor of F_6, right 1.24e-12, minor of F_6, left 7.13e-11, left f_5(w2) 3.09e-9, left zeta_12 2.04e-4, left L1 on B_5 4.95e-4, det [t1, t2, ct1, ct2] on stages 8..11 5.73e-4, c_9-c_23 1.44e-3, c_19-c_21 4.75e-3, c_19-c_22 4.75e-3
+largest radius of a coefficient: A 2.32e-412, b 9.69e-418
+largest distance from the stored tableau: A 5.00e-111, b 4.77e-111
+max |a_ij| 4.78e2, max |b_i| 7.81e1 (time 3 s)
+trees of orders 1..14: 53272; residuals that exclude 0: 0; 0 of 8192 caterpillars, 0 of 43490 other trees, 0 of 1590 trees that use (13)-(18) | by order: {}
+largest |residual| bound 5.59e-286; order 15: 1000 of 1000 trees exclude 0
+time 23 s
+case resources: 23.9s, 115.3 MiB maximum sampled resident set
+  Newton: max|F| 2.42e-112, max|step| 1.87e-111
+  Newton: max|F| 6.90e-223, max|step| 2.79e-221
+  Krawczyk: box radius 1.00e-230; image radius <= 3.75e-455; norm of 1-YF' <= 3.75e-225; max|Y F(x0)| <= 3.53e-441: PASSED
+  Newton: max|F| 4.88e-117, max|step| 8.45e-111
+  Newton: max|F| 9.17e-225, max|step| 1.05e-215
+  Krawczyk: box radius 1.00e-155; image radius <= 4.22e-274; norm of 1-YF' <= 4.22e-119; max|Y F(x0)| <= 7.73e-429: PASSED
+Defect ranks at least 5 and 13 and reflected degree-eight rank 9 verified.
+All 780 coefficients; maximum scaled distance 1.2556075630791782e-107
+Next bush [-3.79e-8 +- 2.02e-211]
+case resources: 2.0s, 19.5 MiB maximum sampled resident set
+Generic predictor rows complete
+Seventh interior node: 1/2 (by symmetry)
+Dense order 18 certified: 87 stages including marks
+Adjoint degree 14 certified: 56 stages, 12 marks, 7 chain stages
+Coefficient maxima |A| and |b|, approximately: 4.34e18 2.49e19
+Order-35 bush in (1.4156070961e-12, 1.4156070963e-12).
+All printed coefficients have certified scaled error < 1e-136.
+case resources: 16.7s, 46.0 MiB maximum sampled resident set
+Reconstructed tableau matches the stored file byte for byte.
+system 1 relative defects at orders 1..35: 4.3e-131 1.4e-124 2.5e-124 2.8e-124 2.0e-124 2.3e-124 1.8e-124 1.7e-124 1.9e-124 2.1e-124 2.4e-124 2.7e-124 3.2e-124 3.8e-124 4.4e-124 5.2e-124 6.0e-124 2.8e-124 2.0e-122 9.6e-121 3.1e-114 2.2e-103 2.0e-96 2.3e-95 1.1e-94 9.5e-94 6.0e-93 2.9e-92 1.1e-91 3.7e-91 1.1e-90 2.8e-90 6.8e-90 1.5e-89 2.3e+10
+system 2 relative defects at orders 1..35: 4.3e-131 1.4e-124 1.5e-124 2.0e-124 2.6e-124 2.9e-124 3.3e-124 3.6e-124 4.1e-124 4.5e-124 5.1e-124 5.7e-124 6.4e-124 7.2e-124 8.1e-124 9.2e-124 1.0e-123 1.6e-123 2.9e-122 3.9e-121 4.3e-115 2.9e-103 3.5e-97 2.8e-96 1.7e-95 4.9e-95 2.2e-94 1.4e-93 6.5e-93 2.3e-92 6.8e-92 1.8e-91 4.3e-91 9.4e-91 1.2e+10
+system 3 relative defects at orders 1..35: 4.3e-131 1.4e-124 3.5e-124 2.4e-124 1.3e-123 2.5e-123 1.3e-124 1.8e-123 1.5e-122 4.0e-124 1.7e-123 5.2e-123 4.2e-122 5.2e-123 3.4e-123 1.3e-122 1.8e-121 2.5e-119 1.4e-118 6.7e-117 9.4e-109 2.0e-99 7.8e-91 3.3e-89 5.5e-88 4.1e-88 1.1e-87 8.4e-87 9.5e-86 7.4e-86 1.8e-85 8.1e-85 5.8e-84 3.4e-84 8.6e+16
+stages 143 implicit 0 max|a| 4.344e+18 max|b| 2.487e+19
+case resources: 18.0s, 48.1 MiB maximum sampled resident set
+	Command being timed: "taskset -c 61 bash -c sh cgpt/order34/run.sh"
+	User time (seconds): 60.21
+	System time (seconds): 0.24
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:00.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 117468
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 59956
+	Voluntary context switches: 640
+	Involuntary context switches: 695
+	Swaps: 0
+	File system inputs: 232
+	File system outputs: 2832
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
