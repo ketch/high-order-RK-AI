@@ -16,8 +16,8 @@ def diff(s):
 
 d_lower, d_best, d_exact = diff(lower), diff(best), diff(exact)
 P = orders[1:]
-first = min(numerical)
-num = [p for p in P if first - 1 <= p <= max(numerical) + 1]
+first = min(numerical, default=orders[-1] + 1)
+num = [p for p in P if first - 1 <= p <= max(numerical, default=0) + 1]
 assert all(d_exact[p] == d_best[p] for p in P if p < first)
 
 fig, ax = plt.subplots(figsize=(8, 4.6), facecolor="white")
@@ -26,18 +26,22 @@ fig, ax = plt.subplots(figsize=(8, 4.6), facecolor="white")
 PE = sorted(p for p in d_exact if p in proved and p - 1 in proved)
 PE_line = [q for p in PE for q in ([p - 0.5] if p - 1 not in PE and p - 1 > PE[0] else []) + [p]]
 ax.plot(PE_line, [d_exact[p] if p in d_exact else float('nan') for p in PE_line], color=ORANGE, zorder=3, **line)
-ax.plot(num, [d_best[p] for p in num], color=AQUA, zorder=3, **line)
+if num:
+    ax.plot(num, [d_best[p] for p in num], color=AQUA, zorder=3, **line)
 ax.plot(P, [d_lower[p] for p in P], color=BLUE, zorder=4, **line)
 ax.plot(PE, [d_exact[p] for p in PE], "s", color=ORANGE, zorder=5, **(dot | {"markersize": 9}))  # larger: visible where curves coincide
-ax.plot(num[1:], [d_best[p] for p in num[1:]], "o", color=AQUA, zorder=6, **dot)
+if num:
+    ax.plot(num[1:], [d_best[p] for p in num[1:]], "o", color=AQUA, zorder=6, **dot)
 ax.plot([p for p in P if p > tight], [d_lower[p] for p in P if p > tight], "D", color=BLUE, zorder=6, **(dot | {"markersize": 5}))
 
 ax.annotate(f"all curves coincide\nup to order {tight}", (tight, d_best[tight]), (-30, 40), textcoords="offset points",
             ha="right", va="bottom", color=MUTED, arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=1, shrinkB=5))
 white = dict(markeredgecolor="white", linewidth=2)
-ax.legend(handles=[plt.Line2D([], [], color=ORANGE, marker="s", label="upper bound, exact methods", **white),
-                   plt.Line2D([], [], color=AQUA, marker="o", label="best numerical methods (existence not proved)", **white),
-                   plt.Line2D([], [], color=BLUE, marker="D", markersize=5, label="lower bound", **white)],
+handles = [plt.Line2D([], [], color=ORANGE, marker="s", label="upper bound, exact methods", **white),
+           plt.Line2D([], [], color=BLUE, marker="D", markersize=5, label="lower bound", **white)]
+if num:
+    handles.insert(1, plt.Line2D([], [], color=AQUA, marker="o", label="best numerical methods (existence not proved)", **white))
+ax.legend(handles=handles,
           loc="upper left", fontsize=10, facecolor="white", edgecolor="none", framealpha=1)
 top = max(max(d.values()) for d in (d_lower, d_best, d_exact))
 ax.set_xlabel("order p")

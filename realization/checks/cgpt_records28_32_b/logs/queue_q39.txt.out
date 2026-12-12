@@ -1,0 +1,28 @@
+Running as unit: run-r1aa9183fda2242979ce7c030023a26d6.scope; invocation ID: 486b29ec45b8475dbef09e37ccb38bf9
+2026-12-12T07:05:18 start own_new_b28w_1: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt2832_b/env -t1 code/own_trees.jl tab/new_b28w_1.txt 28 15 200 20261215
+2026-12-12T07:06:52 end own_new_b28w_1 exit 0
+2026-12-12T07:06:52 start own_new_Z32s_231: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt2832_b/env -t1 code/own_trees.jl tab/new_Z32s_231.txt 32 15 200 20261215
+2026-12-12T07:09:33 end own_new_Z32s_231 exit 0
+2026-12-12T07:09:33 start forest_old_j31P_94: python3 code/forest_random.py tab/old_j31P_94.txt 107 31 271828 200
+2026-12-12T07:11:45 end forest_old_j31P_94 exit 0
+2026-12-12T07:11:45 start forest_old_Z32s_120: python3 code/forest_random.py tab/old_Z32s_120.txt 115 32 271828 200
+2026-12-12T07:14:26 end forest_old_Z32s_120 exit 0
+2026-12-12T07:14:26 start forest_old_Z32s_231: python3 code/forest_random.py tab/old_Z32s_231.txt 115 32 271828 200
+2026-12-12T07:17:06 end forest_old_Z32s_231 exit 0
+2026-12-12T07:17:06 start own_old_j31P_94: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt2832_b/env -t1 code/own_trees.jl tab/old_j31P_94.txt 31 13 200 20261215
+2026-12-12T07:18:21 end own_old_j31P_94 exit 0
+2026-12-12T07:18:21 start own_old_Z32s_231: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt2832_b/env -t1 code/own_trees.jl tab/old_Z32s_231.txt 32 13 200 20261215
+2026-12-12T07:19:45 end own_old_Z32s_231 exit 0
+2026-12-12T07:19:45 start own_rk4: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt2832_b/env -t1 code/own_trees.jl tab/rk4.txt 4 8 50 7
+2026-12-12T07:19:51 end own_rk4 exit 0
+2026-12-12T07:19:51 start claim_Z32s_120: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt2832_b/env -t1 code/own_trees.jl tab/new_Z32s_120.txt 32 6 200 4244 1e-88 31
+2026-12-12T07:20:01 end claim_Z32s_120 exit 0
+2026-12-12T07:20:01 start series200_old_b28w_1: python3 code/series_test_dps200_sys456.py tab/old_b28w_1.txt 88 28
+2026-12-12T07:20:08 end series200_old_b28w_1 exit 0
+2026-12-12T07:20:08 start series200_old_j31P_94: python3 code/series_test_dps200_sys456.py tab/old_j31P_94.txt 107 31
+2026-12-12T07:20:19 end series200_old_j31P_94 exit 0
+2026-12-12T07:20:19 start series200_old_Z32s_120: python3 code/series_test_dps200_sys456.py tab/old_Z32s_120.txt 115 32
+2026-12-12T07:20:31 end series200_old_Z32s_120 exit 0
+2026-12-12T07:20:31 start series200_old_Z32s_231: python3 code/series_test_dps200_sys456.py tab/old_Z32s_231.txt 115 32
+2026-12-12T07:20:44 end series200_old_Z32s_231 exit 0
+2026-12-12T07:20:44 queue done

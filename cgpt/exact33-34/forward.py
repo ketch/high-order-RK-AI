@@ -2,6 +2,7 @@
 from common import *
 work=Path(sys.argv[1]); name=sys.argv[2]; is20=name=='k17T1'
 q,K,n0,precision=(20,17,47,290) if is20 else (18,16,39,179)
+if name=='k15_recovered':K=15
 setprec(1440)
 D=json.loads((work/(name+'-moments.json')).read_text())
 A=[[R(0)]*i for i in range(n0)]; b=[R(0)]*n0
@@ -46,7 +47,7 @@ idx=[0,n0]
 for x in marks:
     idx.append(len(A));stage(K+1,x,pows(x,K+1),True)
 B=[combo(K,unit(i,K+1)) for i in range(K+1)]
-assert len(A)==(76 if is20 else 68)
+assert len(A)==(61 if name=='k15_recovered' else 76 if is20 else 68)
 (work/(name+'-predictor.json')).write_text(json.dumps(dict(K=K,A=[list(map(enc,r)) for r in A],
                 B=[list(map(enc,r)) for r in B],mark_stages=idx,ratios=list(map(enc,marks)))))
 print('Certified predictor:',len(A),'stages, dense order',K+1,'maximum tableau radius',small(biggest([v.rad() for r in A for v in r])))

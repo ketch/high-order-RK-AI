@@ -30,16 +30,16 @@ def inverse(M):
     vals=[X(p) for p in out]
     return [vals[i*n:(i+1)*n] for i in range(n)]
 
-def isolate(F,v0,mode,path,noise=None,radius='1e-190'):
+def isolate(F,v0,mode,path,noise=None,radius='1e-190',slice_bits=440,wide_qr=False):
     # Each mode is independently replayable; fixed coordinates are exact decimal rationals.
     setprec(1440)
     if mode=='slice':
-        setprec(440)
+        setprec(slice_bits)
         f,j=jac(F,v0)
         matrix=np.array([[real(a) for a in row] for row in j])
         matrix/=np.linalg.norm(matrix,axis=1)[:,None]
         _,tri,idx=qr(matrix,mode='economic',pivoting=True)
-        if len(f)>200:
+        if len(f)>200 or wide_qr:
             lib.slice_columns.argtypes=[P,P,L_,L_]; lib.slice_columns.restype=None
             order=(L_*len(v0))()
             lib.slice_columns(order,arr(flat(j)),len(f),len(v0))

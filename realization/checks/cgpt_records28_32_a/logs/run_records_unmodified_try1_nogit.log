@@ -1,0 +1,39 @@
+fatal: not a git repository (or any of the parent directories): .git
+Traceback (most recent call last):
+  File "WORK/repo/cgpt/certify-records-28-32/predictor.py", line 11, in <module>
+    dense=importlib.util.module_from_spec(spec); spec.loader.exec_module(dense)
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "WORK/repo/cgpt/certify-28-30/predict.py", line 18, in <module>
+    data=json.loads(tracked("realization/moderate/explicit5/data/k13_A1.json" if shared else "realization/moderate/explicit12/data/k12_W4a4.json"))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "WORK/repo/cgpt/certify-28-30/predict.py", line 14, in tracked
+    subprocess.run(["git","ls-files","--error-unmatch",path],cwd=root,check=True,stdout=subprocess.DEVNULL)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'ls-files', '--error-unmatch', 'realization/moderate/explicit12/data/k12_W4a4.json']' returned non-zero exit status 128.
+Command exited with non-zero status 1
+	Command being timed: "sh cgpt/certify-records-28-32/run.sh"
+	User time (seconds): 0.54
+	System time (seconds): 0.09
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 60100
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24176
+	Voluntary context switches: 51
+	Involuntary context switches: 23
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2888
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

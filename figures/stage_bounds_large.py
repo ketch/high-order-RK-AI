@@ -31,14 +31,15 @@ assert all(up[p] <= upper_formula[p] for p in upper_formula)
 assert all(best[p] <= upper_formula[p] for p in best if p >= 3)
 
 fig, ax = plt.subplots(figsize=(8, 5.2), facecolor="white")
-known = sorted(p for p in best if min(numerical) - 1 <= p <= max(numerical))
+known = sorted(p for p in best if numerical and min(numerical) - 1 <= p <= max(numerical))
 P = sorted(up)
 dashed = dict(linewidth=1.5, linestyle=(0, (4, 3)))
 ax.fill_between(P, [low[p] for p in P], [up[p] for p in P], color=BLUE, alpha=0.14, linewidth=0)
 ax.plot(list(upper_formula), list(upper_formula.values()), color=ORANGE,
         label=r"upper bound for every $p \geq 3$:  $\frac{2}{3}p^{3/2}+4p$", **dashed)
 ax.plot(P, [up[p] for p in P], color=ORANGE, label="best upper bound, exact methods", **line)
-ax.plot(known, [best[p] for p in known], color=AQUA, label=f"best numerical methods, orders {min(numerical)} to {known[-1]}", **line)
+if known:
+    ax.plot(known, [best[p] for p in known], color=AQUA, label=f"best numerical methods, orders {min(numerical)} to {known[-1]}", **line)
 ax.plot(P, [low[p] for p in P], color=BLUE, label="best lower bound", **line)
 ax.plot(list(lower_formula), list(lower_formula.values()), color=BLUE,
         label=r"lower bound for every $p \geq 6$:  $\frac{2}{3}(q-3)^{3/2}-\frac{q}{2}$,  $q=\lfloor p/2\rfloor$", **dashed)

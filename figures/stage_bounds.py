@@ -53,10 +53,12 @@ def construction(p):
 assert [construction(p) for p in (12, 20, 30, 40, 60, 100)] == [40, 90, 163, 253, 449, 932]
 
 
-def read_rows(head, rows):
+def read_rows(head, rows, optional=False):
     """Return the cells, without the first column, of some rows of the table that starts with head."""
     lines = (here.parent / "README.md").read_text().splitlines()
     start = [i for i, s in enumerate(lines) if s.startswith(head)]
+    if optional and not start:
+        return None
     assert len(start) == 1
     cells = [[c.strip() for c in lines[start[0] + k].strip("|").split("|")[1:]] for k in rows]
     assert len({len(r) for r in cells}) == 1
@@ -79,9 +81,11 @@ best.update(CLASSICAL)
 orders = sorted(best)
 assert orders == list(range(1, orders[-1] + 1))
 
-EXACT = ZHANG | {int(p): int(s) for p, s in zip(*read_rows("| exact, order |", (0, 2)))}
+# The table "exact, order" lists exact methods at orders whose best method is numerical; it is absent when there are none.
+exact_rows = read_rows("| exact, order |", (0, 2), optional=True)
+EXACT = ZHANG | ({int(p): int(s) for p, s in zip(*exact_rows)} if exact_rows else {})
 # Numerical orders above the last exact method in README use the count of the general construction (loop below).
-assert set(EXACT) <= numerical and all(p > max(EXACT) for p in numerical - set(EXACT))
+assert set(EXACT) <= numerical and all(p > max(EXACT, default=0) for p in numerical - set(EXACT))
 proved = {p: s for p, s in best.items() if p not in numerical} | EXACT
 for p in range(max(proved) + 1, orders[-1] + 1):
     proved[p] = construction(p)
@@ -122,10 +126,10 @@ ax.fill_between(orders, lo, up, color=BLUE, alpha=0.14, linewidth=0)
 ax.fill_between(list(exact), [best[p] for p in exact], list(exact.values()), color=ORANGE, alpha=0.14, linewidth=0)
 
 line = dict(linewidth=2, solid_capstyle="round", solid_joinstyle="round")
-first = min(numerical)
-num = [p for p in orders if first - 1 <= p <= max(numerical) + 1]  # exact methods take over after the last numerical order
+num = [p for p in orders if numerical and min(numerical) - 1 <= p <= max(numerical) + 1]  # exact methods take over after the last numerical order
 ax.plot(list(exact), list(exact.values()), color=ORANGE, zorder=3, **line)
-ax.plot(num, [best[p] for p in num], color=AQUA, zorder=3, **line)
+if num:
+    ax.plot(num, [best[p] for p in num], color=AQUA, zorder=3, **line)
 ax.plot(orders, lo, color=BLUE, zorder=4, **line)
 
 dot = dict(linestyle="none", markersize=6, markeredgewidth=1, markeredgecolor="white")
@@ -134,7 +138,8 @@ ax.plot(own, [exact[p] for p in own], "s", color=ORANGE, zorder=5, **dot)
 hollow = dict(linestyle="none", markersize=5.5, markerfacecolor="white", markeredgecolor=ORANGE, markeredgewidth=1.6)
 quoted = sorted(p for p in ZHANG if ZHANG[p] == exact[p])
 ax.plot(quoted, [exact[p] for p in quoted], "s", zorder=5, **hollow)
-ax.plot(sorted(numerical), [best[p] for p in sorted(numerical)], "o", color=AQUA, zorder=5, **dot)
+if numerical:
+    ax.plot(sorted(numerical), [best[p] for p in sorted(numerical)], "o", color=AQUA, zorder=5, **dot)
 
 last = orders[-1]
 tight = max(p for p in orders if lower[p] == best[p])
@@ -142,8 +147,10 @@ ax.annotate(f"minimum known\nup to order {tight}", (tight, best[tight]), (-14, 3
             ha="right", va="bottom", color=MUTED, arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=1, shrinkB=5))
 
 handles = [plt.Line2D([], [], color=ORANGE, marker="s", markeredgecolor="white", linewidth=2, label="upper bound, exact methods"),
-           plt.Line2D([], [], color=AQUA, marker="o", markeredgecolor="white", linewidth=2, label="best numerical methods (existence not proved)"),
            plt.Line2D([], [], color=BLUE, linewidth=2, label="lower bound")]
+if numerical:
+    handles.insert(1, plt.Line2D([], [], color=AQUA, marker="o", markeredgecolor="white", linewidth=2,
+                                 label="best numerical methods (existence not proved)"))
 if quoted:
     handles.insert(1, plt.Line2D([], [], marker="s", label="exact methods stated by D. K. Zhang, not checked here", **hollow))
 ax.legend(handles=handles, loc="upper left", fontsize=10, facecolor="white", edgecolor="none", framealpha=1)
