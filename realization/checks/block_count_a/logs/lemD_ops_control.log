@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "lemD_ops.py", line 345, in <module>
+    st, rec = analyze(f, control)
+              ~~~~~~~^^^^^^^^^^^^
+  File "lemD_ops.py", line 290, in analyze
+    raise RuntimeError(f"diagonal of tau != node: {path} k={k} stage {blk_new[i]} "
+                       f"tau={tau[i, i]} node={nodes[i]}")
+RuntimeError: diagonal of tau != node: ../../game_search/res/s12_B20.json k=4 stage 8 tau=0 node=1440122693

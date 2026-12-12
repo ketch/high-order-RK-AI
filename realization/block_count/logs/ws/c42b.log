@@ -1,0 +1,18 @@
+bud10 HT 80 KMAX 2500 GMAX 220 table 152.1s dp 20.0s largest increment on the path to d_KMAX 49 largest degree with a near-optimal value at GMAX (0 = none) 2500
+bud10 S=80 K=2500: 172.31 s, max RSS 9598660 KB
+Exception in thread Thread-1 (main):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "~/rk_block_count/realization/block_count/bounds_big.py", line 104, in main
+    t0 = time.time(); T = ntable(scen, HT, binary); t1 = time.time()
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/rk_block_count/realization/block_count/bounds_big.py", line 41, in ntable
+    out = subprocess.run([binary, scen, str(HT)], capture_output=True, text=True, check=True).stdout.split('\n')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['./count_big', 'bud30', '80']' died with <Signals.SIGABRT: 6>.
+bud30 S=80 K=2500: 159.30 s, max RSS 11802328 KB

@@ -1,0 +1,61 @@
+== tables g + h <= 80 ==
+bud0 == blkhalf (all g, h >= 1): True
+stored: equal to constants_diag check B table at 3160 of 3160 pairs
+blkhalf: equal to constants_diag check B table at 3160 of 3160 pairs
+stored: equal to the author's stored table at 3003 of 3003 pairs (pairs present in the author's array)
+bud0: equal to the author's stored table at 3003 of 3003 pairs (pairs present in the author's array)
+bud1: equal to the author's stored table at 3003 of 3003 pairs (pairs present in the author's array)
+bud3: equal to the author's stored table at 3003 of 3003 pairs (pairs present in the author's array)
+bud10: equal to the author's stored table at 3003 of 3003 pairs (pairs present in the author's array)
+bud0 <= g^2 + gh + 3g + 2h + 1 on all 3160 pairs (g, h >= 1, g + h <= 80): violations [] 0
+   least slack: 5
+bud0 = g^2 + gh + h - 1 for 10 <= g, h: exceptions 0 of 1891
+== min(N_R, N_gen) = min(N_gen, N_0 + R) ==
+S=80 R=1: pairs (g,h>=2) 3003; relation fails at 0 []; N_R = N_0 + R at 3002; N_R = N_gen < N_0 + R at 1; N_R > N_gen at 0
+S=80 R=2: pairs (g,h>=2) 3003; relation fails at 0 []; N_R = N_0 + R at 3001; N_R = N_gen < N_0 + R at 2; N_R > N_gen at 0
+S=80 R=3: pairs (g,h>=2) 3003; relation fails at 0 []; N_R = N_0 + R at 3001; N_R = N_gen < N_0 + R at 2; N_R > N_gen at 0
+S=80 R=5: pairs (g,h>=2) 3003; relation fails at 0 []; N_R = N_0 + R at 2999; N_R = N_gen < N_0 + R at 4; N_R > N_gen at 0
+S=80 R=10: pairs (g,h>=2) 3003; relation fails at 0 []; N_R = N_0 + R at 2994; N_R = N_gen < N_0 + R at 9; N_R > N_gen at 0
+== stage bounds (table g + h <= 80, KMAX 2500) ==
+stored: orders 20..5000; strict (outside pairs forbidden) differs at 0 orders []; max increment on path 47, pairs outside table on path 0
+blkhalf: orders 20..5000; strict (outside pairs forbidden) differs at 0 orders []; max increment on path 49, pairs outside table on path 0
+bud0: orders 20..5000; strict (outside pairs forbidden) differs at 0 orders []; max increment on path 49, pairs outside table on path 0
+bud1: orders 20..5000; strict (outside pairs forbidden) differs at 0 orders []; max increment on path 49, pairs outside table on path 0
+bud3: orders 20..5000; strict (outside pairs forbidden) differs at 0 orders []; max increment on path 49, pairs outside table on path 0
+bud10: orders 20..5000; strict (outside pairs forbidden) differs at 0 orders []; max increment on path 49, pairs outside table on path 0
+bud0 == blkhalf at all orders 20..5000: True
+stored: author's S_lb equal at 4981 of 4981 orders 20..5000; differing []
+bud0: author's S_lb equal at 4981 of 4981 orders 20..5000; differing []
+bud1: author's S_lb equal at 4981 of 4981 orders 20..5000; differing []
+bud3: author's S_lb equal at 4981 of 4981 orders 20..5000; differing []
+bud10: author's S_lb equal at 4981 of 4981 orders 20..5000; differing []
+p           40      50      60      80     100     150     200     300     500    1000    2000    5000
+general     106     143     178     259     351     604     890    1556    3182    8527   23199   88524
+pi<=10      106     143     178     259     354     634     974    1788    3852   10867   30611  120212
+pi<=3       106     143     181     273     374     676    1028    1863    3964   11047   30877  120665
+pi<=1       107     143     185     278     383     688    1044    1887    3996   11099   30955  120795
+pi=0        108     144     187     282     388     695    1052    1898    4012   11125   30994  120860
+bud0: first order with S_lb > general: 38; orders >= 38 where not larger: [47, 48, 49] (3); orders where smaller than general: 0
+bud1: first order with S_lb > general: 40; orders >= 40 where not larger: [47, 48, 49, 50, 51] (5); orders where smaller than general: 0
+bud3: first order with S_lb > general: 44; orders >= 44 where not larger: [47, 48, 49, 50, 51, 52, 53, 54, 55] (9); orders where smaller than general: 0
+bud10: first order with S_lb > general: 84; orders >= 84 where not larger: [91, 92, 93, 94, 95, 96, 97] (7); orders where smaller than general: 0
+== fits S_lb(p) = a p^(3/2) + b p + c ==
+[1000,5000] stored  a = 0.2353  b = 1.060  c = 31.7
+[1000,5000] bud0    a = 0.3336  b = 0.592  c = -18.0
+[1000,5000] bud1    a = 0.3337  b = 0.572  c = -28.5
+[1000,5000] bud3    a = 0.3339  b = 0.533  c = -49.4
+[1000,5000] bud10   a = 0.3348  b = 0.393  c = -119.1
+
+[2000,5000] stored  a = 0.2353  b = 1.062  c = 29.2
+[2000,5000] bud0    a = 0.3335  b = 0.598  c = -24.5
+[2000,5000] bud1    a = 0.3336  b = 0.580  c = -37.6
+[2000,5000] bud3    a = 0.3338  b = 0.545  c = -63.7
+[2000,5000] bud10   a = 0.3345  b = 0.422  c = -151.4
+
+[500,2000] stored  a = 0.2350  b = 1.083  c = 17.7
+[500,2000] bud0    a = 0.3338  b = 0.577  c = -10.3
+[500,2000] bud1    a = 0.3341  b = 0.547  c = -15.1
+[500,2000] bud3    a = 0.3347  b = 0.485  c = -24.4
+[500,2000] bud10   a = 0.3369  b = 0.268  c = -53.0
+
+1/3 = 0.3333333333333333  1/(3 sqrt 2) = 0.2357022603955158

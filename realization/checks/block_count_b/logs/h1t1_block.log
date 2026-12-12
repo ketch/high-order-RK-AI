@@ -1,0 +1,21 @@
+dim W = 6, dim W1 = 9, gap b = 3, kappa = 2, dim Q_1(U) = 4, dim U_(k+1)(b) = 5
+dim (U_(k+1)(b) cap W) = 2 (U has dim 2; U inside both: True )
+J^2 = 0 on Q*: True ; tJ = Jt: True
+eigenvalue: (dim eigenspace, rank J on it): {Fraction(0, 1): (1, 0), Fraction(1, 1): (2, 1), Fraction(3, 1): (1, 0)}  sum of dims = 4
+q = 4, rank J = 1, dim ker J = 3, e = 1, pairs = 1
+Lemma D: q = 4 <= kappa + e + pairs = 4: True
+dim ker J <= kappa + e: True
+negative control, false version q <= kappa + e: False
+negative control, false version q <= kappa + pairs (no e): False
+after the down stage U_(k+1) would be Q_1(U), dim 4
+---
+dim W = 6, dim W1 = 9, gap b = 3, kappa = 2, dim Q_1(U) = 4, dim U_(k+1)(b) = 5
+dim (U_(k+1)(b) cap W) = 2 (U has dim 2; U inside both: True )
+J^2 = 0 on Q*: True ; tJ = Jt: True
+eigenvalue: (dim eigenspace, rank J on it): {Fraction(0, 1): (2, 0), Fraction(1, 1): (2, 1)}  sum of dims = 4
+q = 4, rank J = 1, dim ker J = 3, e = 1, pairs = 2
+Lemma D: q = 4 <= kappa + e + pairs = 5: True
+dim ker J <= kappa + e: True
+negative control, false version q <= kappa + e: False
+negative control, false version q <= kappa + pairs (no e): True
+after the down stage U_(k+1) would be Q_1(U), dim 4

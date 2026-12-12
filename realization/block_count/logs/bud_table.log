@@ -1,0 +1,30 @@
+p       stored   bud10    bud3    bud1    bud0
+20          42      42      42      42      42
+25          58      58      58      58      58
+30          72      72      72      72      72
+40         106     106     106     107     108
+50         143     143     143     143     144
+60         178     178     181     185     187
+80         259     259     273     278     282
+100        351     354     374     383     388
+150        604     634     676     688     695
+200        890     974    1028    1044    1052
+300       1556    1788    1863    1887    1898
+500       3182    3852    3964    3996    4012
+1000      8527   10867   11047   11099   11125
+2000     23199   30611   30877   30955   30994
+5000     88524  120212  120665  120795  120860
+stored fit a,b,c over [1000,5000]: [ 0.2353  1.0603 31.7349]
+bud10 fit a,b,c over [1000,5000]: [   0.3348    0.3932 -119.1375]
+bud3 fit a,b,c over [1000,5000]: [  0.3339   0.5325 -49.3807]
+bud1 fit a,b,c over [1000,5000]: [  0.3337   0.5722 -28.5309]
+bud0 fit a,b,c over [1000,5000]: [  0.3336   0.5921 -18.0451]
+bud10 first order above stored: 84  number of orders above (<=5000): 4910
+bud3 first order above stored: 44  number of orders above (<=5000): 4948
+bud1 first order above stored: 40  number of orders above (<=5000): 4956
+bud0 first order above stored: 38  number of orders above (<=5000): 4960
+# Lower bounds on the number of stages of explicit methods of order p (FINDINGS 49, 50, 51, 151, 153, 160, 161, 163, 164, 166, 173).
+# Written by realization/growth12/count12.py; orders 12 to 17 from realization/growth9b.
+# Order 16: 30 instead of 29, order 17: 33 instead of 32, order 18: 36 instead of 35, by separate proofs (FINDINGS 151, 166, 164).
+# Orders 48-56 and 66-100 raised by realization/growth13/bounds13.py (FINDINGS 173; 2026-12-10).
+# Orders 46-48 and 64-100 raised by Theorem 11 of realization/h1_lemmaIprime/ (caps x <= kappa(kappa+1) for kappa = 2, 3; FINDINGS 205; 2026-12-11), v

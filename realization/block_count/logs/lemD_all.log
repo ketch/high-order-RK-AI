@@ -1,0 +1,8 @@
+# ../game_search/res/qnf7_test.json: SKIPPED (number field system, not handled)
+# ../game_search/res/qnf7.json: SKIPPED (number field system, not handled)
+# ../game_search/res/qnf8.json: SKIPPED (number field system, not handled)
+# ../game_search/res/qr10.json: SKIPPED (Exceeds the limit (4300 digits) for integer string conversion: value has 6322 digits; use sys.set_int_max_str_digits() to increase the limit)
+# ../game_search/res/qr11.json: SKIPPED (Exceeds the limit (4300 digits) for integer string conversion: value has 4556 digits; use sys.set_int_max_str_digits() to increase the limit)
+exact blocks: 1829; with a repeated node among their new stages: 19; with q > kappa + e: 1 (of these with a repeated node: 1)
+   excess block (file, k, kappa, e, q, pairs): ('wm38.json', 35, 8, 0, 9, 3)
+python3 -B lemD_test.py ../game_search/res/q*.json         125.52s user 3.34s system 93% cpu 2:17.35 total
