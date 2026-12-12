@@ -1,0 +1,16 @@
+file tab/s157_p37_reduced_1.txt  claimed order 37  exhaustive through 2  samples/order 1000  seed 99  input relerr 1e-65  prec 1500 bits
+stages s = 157; header lines 2; a entries listed 11097; b entries listed 157
+entries on or above the diagonal or out of range: 0  => strictly lower triangular (explicit)
+row 1 entries: 0
+b indices listed: min 1 max 157
+listed zeros: a 169, b 26
+nonzero entries below 1e-100 in absolute value: a 336, b 55; e.g. a(146, 121) = 1.60297327009320853502795...; magnitudes in [0.000e+00, 1.496e-159]
+stages whose increment is never used (all a_{k,i} and b_i zero): Int64[]
+stages unused if entries below 1e-100 are set to zero: Int64[]
+max |a| = 1.0798e+53  max |b| = 2.5802e+25
+nodes c = A1: min -0.971382 max 1.577709; c_s = 1.000000000000000; b.1 - 1 = [+/- 9.74e-40]
+EX order  1 trees      1  max|d| <= 9.74e-40  max radius 9.74e-40  min|d| >= 0.00e+00  excl0 0  (0 s)
+EX order  2 trees      1  max|d| <= 2.40e-02  max radius 2.40e-02  min|d| >= 0.00e+00  excl0 0  (1 s)
+  excl0 tree (((((((((((((((((((((((((((((((((((((())))))))))))))))))))))))))))))))))))))  d in [-2.19e+50, -2.19e+50]
+RS order 38 tested 1002 distinct 1002 of 1447023384581029  max|d| <= 8.11e+68  max radius 8.11e+68  min|d| >= 0.00e+00  excl0 1  bush d in [-6.880605431442e-08, 1.804765053721e-06]  (13 s)
+done

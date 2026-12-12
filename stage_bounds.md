@@ -37,9 +37,10 @@ source could not be accessed.
 | 32 | 78¶ | **115** (numerical) | open | this project, 2026-12-11: 110 digits, all order conditions tested numerically, existence of an exact method not proved (FINDINGS 193; earlier 118, FINDINGS 170, the first explicit method of order 32 known to us). Not peer reviewed |
 | 33 | 82¶ | **122** | open | this project, 2026-12-11: found numerically (FINDINGS 203); existence of methods with real algebraic coefficients near the three stored tableaux proved by ChatGPT with interval arithmetic, checked (FINDINGS 219), not peer reviewed. Before that, exact: 127 (FINDINGS 218). Before that: 186, the rational construction of FINDINGS 55; 155 and 130 (the latter modulo a prime only) from the constructions of `realization/nonlinear/build/`. Not peer reviewed |
 | 34 | 85¶ | **131** | open | this project, 2026-12-12: found numerically (`realization/explicit34/`); existence of methods with real algebraic coefficients near the two stored tableaux proved by ChatGPT with interval arithmetic, checked (FINDINGS 219), not peer reviewed. Before that, exact: 143 (FINDINGS 218), 167 from the construction of FINDINGS 55 |
-| 35 | 89¶ | **158** | open | ChatGPT for this project, 2026-12-12 (as order 34; FINDINGS 218). Before that: 183 |
-| 36 | 92¶ | **174** | open | ChatGPT for this project, 2026-12-12 (as order 34; FINDINGS 218). Before that: 189 |
-| 37 | 96¶ | **191** | open | ChatGPT for this project, 2026-12-12 (as order 34; FINDINGS 218). Before that: 196 |
+| 35 | 89¶ | **140** | open | ChatGPT for this project, 2026-12-12: real algebraic coefficients, existence proved with interval arithmetic, checked (FINDINGS 221), not peer reviewed. Before that: 158 (FINDINGS 218), 183 |
+| 36 | 92¶ | **148** | open | ChatGPT for this project, 2026-12-12 (as order 35; FINDINGS 221). Before that: 174 (FINDINGS 218), 189 |
+| 37 | 96¶ | **157** | open | ChatGPT for this project, 2026-12-12 (as order 35; FINDINGS 221). Before that: 191 (FINDINGS 218), 196 |
+| 38 | 99¶ | **166** | open | ChatGPT for this project, 2026-12-12 (as order 35; FINDINGS 221; also a 209-stage method). Before that: 202 from the construction of FINDINGS 55 |
 | general $p$ | $6q-18$ for $p=2q\ge18$, $6q-14$ ($q$ even) or $6q-15$ ($q$ odd) for $p=2q+1\ge19$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes

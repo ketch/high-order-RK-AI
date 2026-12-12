@@ -1,0 +1,19 @@
+file tab/s148_p36_reduced_1.txt  claimed order 36  exhaustive through 2  samples/order 300  seed 99  input relerr 1e-65  prec 1500 bits
+stages s = 148; header lines 2; a entries listed 9745; b entries listed 148
+entries on or above the diagonal or out of range: 0  => strictly lower triangular (explicit)
+row 1 entries: 0
+b indices listed: min 1 max 148
+listed zeros: a 160, b 26
+nonzero entries below 1e-100 in absolute value: a 277, b 47; e.g. a(104, 101) = 3.47826665902924495499747...; magnitudes in [0.000e+00, 5.132e-158]
+stages whose increment is never used (all a_{k,i} and b_i zero): Int64[]
+stages unused if entries below 1e-100 are set to zero: Int64[]
+max |a| = 1.3022e+41  max |b| = 1.3993e+27
+nodes c = A1: min -0.971382 max 1.577709; c_s = 1.000000000000000; b.1 - 1 = [+/- 5.47e-38]
+EX order  1 trees      1  max|d| <= 5.46e-38  max radius 5.46e-38  min|d| >= 0.00e+00  excl0 0  (0 s)
+EX order  2 trees      1  max|d| <= 1.61e-10  max radius 1.61e-10  min|d| >= 0.00e+00  excl0 0  (1 s)
+  excl0 tree (()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()())  d in [1.71e-05, 1.71e-05]
+  excl0 tree ((((((((((((((((((((((((((((((((((((()))))))))))))))))))))))))))))))))))))  d in [-1.64e+40, -1.64e+40]
+  excl0 tree ((((((((())()))(()))(()))(()()))()())(((((((()))((())))()()))((())()))()))  d in [3.92e+47, 3.92e+47]
+  excl0 tree (((((((((((((((()())))())())))(()()))))))))((())()()())((())())(()()()()))  d in [-9.09e+22, -8.12e+22]
+RS order 37 tested  302 distinct  302 of 509588049810620  max|d| <= 3.92e+47  max radius 8.26e+44  min|d| >= 0.00e+00  excl0 4  bush d in [1.709060521388e-05, 1.709060523098e-05]  (5 s)
+done

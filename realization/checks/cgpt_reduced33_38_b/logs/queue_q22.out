@@ -1,0 +1,42 @@
+Running as unit: run-r3d61e398a61d47ae84d7b60690126c07.scope; invocation ID: 58b6fe55c2a64ddc9d21a24845788ef2
+2026-12-12T05:01:39 start own_s166: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s166_p38_reduced_1.txt 38 15 200 20261213
+2026-12-12T05:15:58 end own_s166 exit 0
+2026-12-12T05:15:58 start own_c143: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s143_p34_dense18_1.txt 34 15 200 20261213
+2026-12-12T05:22:04 end own_c143 exit 0
+2026-12-12T05:22:04 start series300_s166: python3 code/series_test_args.py tab/s166_p38_reduced_1.txt 166 38 300 4,5,6
+2026-12-12T05:22:38 end series300_s166 exit 0
+2026-12-12T05:22:38 start series200_s166: python3 code/series_test_args.py tab/s166_p38_reduced_1.txt 166 38 200 7,8,9
+2026-12-12T05:23:06 end series200_s166 exit 0
+2026-12-12T05:23:06 start series300_c143: python3 code/series_test_args.py tab/s143_p34_dense18_1.txt 143 34 300 4,5,6
+2026-12-12T05:23:27 end series300_c143 exit 0
+2026-12-12T05:23:27 start claim_s157: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s157_p37_reduced_1.txt 37 8 100 4243 1e-65 1
+2026-12-12T05:23:58 end claim_s157 exit 0
+2026-12-12T05:23:58 start claim_s166: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s166_p38_reduced_1.txt 38 8 100 4243 1e-65 1
+2026-12-12T05:24:32 end claim_s166 exit 0
+2026-12-12T05:24:32 start forest_s148: python3 code/forest_random.py tab/s148_p36_reduced_1.txt 148 36 31337 300
+2026-12-12T05:32:00 end forest_s148 exit 0
+2026-12-12T05:32:00 start forest_s157: python3 code/forest_random.py tab/s157_p37_reduced_1.txt 157 37 31337 300
+2026-12-12T05:40:54 end forest_s157 exit 0
+2026-12-12T05:40:54 start forest_s166: python3 code/forest_random.py tab/s166_p38_reduced_1.txt 166 38 31337 300
+2026-12-12T05:51:25 end forest_s166 exit 0
+2026-12-12T05:51:25 start forest_c143: python3 code/forest_random.py tab/s143_p34_dense18_1.txt 143 34 31337 300
+2026-12-12T05:57:26 end forest_c143 exit 0
+2026-12-12T05:57:26 start pown_s148: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl pert/s148_pert.txt 36 10 30 777
+2026-12-12T05:58:12 end pown_s148 exit 0
+2026-12-12T05:58:12 start pforest_s148: python3 code/forest_random.py pert/s148_pert.txt 148 36 31337 300
+2026-12-12T06:05:40 end pforest_s148 exit 0
+2026-12-12T06:05:40 start pseries300_s148: python3 code/series_test_args.py pert/s148_pert.txt 148 36 300 4,5,6
+2026-12-12T06:06:06 end pseries300_s148 exit 0
+2026-12-12T06:06:06 start pown_s157: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl pert/s157_pert.txt 37 10 30 777
+2026-12-12T06:06:58 end pown_s157 exit 0
+2026-12-12T06:06:58 start pforest_s157: python3 code/forest_random.py pert/s157_pert.txt 157 37 31337 300
+2026-12-12T06:15:55 end pforest_s157 exit 0
+2026-12-12T06:15:55 start pseries300_s157: python3 code/series_test_args.py pert/s157_pert.txt 157 37 300 4,5,6
+2026-12-12T06:16:25 end pseries300_s157 exit 0
+2026-12-12T06:16:25 start pown_s166: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl pert/s166_pert.txt 38 10 30 777
+2026-12-12T06:17:29 end pown_s166 exit 0
+2026-12-12T06:17:29 start pforest_s166: python3 code/forest_random.py pert/s166_pert.txt 166 38 31337 300
+2026-12-12T06:28:08 end pforest_s166 exit 0
+2026-12-12T06:28:08 start pseries300_s166: python3 code/series_test_args.py pert/s166_pert.txt 166 38 300 4,5,6
+2026-12-12T06:28:43 end pseries300_s166 exit 0
+2026-12-12T06:28:43 queue done

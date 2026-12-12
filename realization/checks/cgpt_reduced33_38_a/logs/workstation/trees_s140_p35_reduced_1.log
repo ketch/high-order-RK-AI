@@ -1,0 +1,43 @@
+# Classical order 35, 140 explicit stages. cgpt/reduced33-38/reduce.py
+# Certified scaled decimal error < 1e-65; next bush in (1622842514332929/500000000000000000000000,162284251433293/50000000000000000000000).
+file ~/rk_cgpt_red38_a/repo60/search/solutions/s140_p35_reduced_1.txt: 140 stages, 8700 nonzero a_ij listed, 26 b_i exactly 0
+max |a_ij| = 2.34e32  max |b_i| = 1.07e18  min c = -9.71e-1  max c = 1.58e0
+normalized bush defects (k+1) b.c^k - 1, k = 0..p-1: max 6.15e-114 ; k = p: 3.24568502867e-9; k = p+1: 5.623e-8
+  order  1:    1 trees, max relative defect 8.15e-132, min 8.15e-132 
+  order  2:    1 trees, max relative defect 3.20e-114, min 3.20e-114 
+  order  3:    2 trees, max relative defect 8.53e-114, min 5.37e-114 
+  order  4:    4 trees, max relative defect 1.61e-113, min 6.15e-114 
+  order  5:    9 trees, max relative defect 2.44e-113, min 6.01e-114 
+  order  6:   20 trees, max relative defect 3.34e-113, min 5.38e-114 
+  order  7:   48 trees, max relative defect 4.29e-113, min 4.58e-114 
+  order  8:  115 trees, max relative defect 5.24e-113, min 3.76e-114 
+  order  9:   45 trees, max relative defect 6.10e-113, min 3.02e-114 
+  order 10:   45 trees, max relative defect 6.82e-113, min 2.37e-114 
+  order 11:   45 trees, max relative defect 4.88e-112, min 1.60e-114 
+  order 12:   45 trees, max relative defect 9.40e-112, min 1.87e-116 
+  order 13:   45 trees, max relative defect 6.76e-111, min 1.06e-114 
+  order 14:   45 trees, max relative defect 1.52e-110, min 7.90e-115 
+  order 15:   45 trees, max relative defect 6.66e-110, min 5.82e-115 
+  order 16:   45 trees, max relative defect 8.41e-110, min 4.24e-115 
+  order 17:   45 trees, max relative defect 8.20e-110, min 2.28e-115 
+  order 18:   45 trees, max relative defect 1.79e-108, min 2.15e-115 
+  order 19:   45 trees, max relative defect 7.48e-108, min 1.50e-115 
+  order 20:   45 trees, max relative defect 3.44e-105, min 1.02e-115 
+  order 21:   45 trees, max relative defect 3.16e-98, min 6.67e-116 
+  order 22:   45 trees, max relative defect 9.47e-97, min 3.45e-116 
+  order 23:   45 trees, max relative defect 8.08e-95, min 2.41e-116 
+  order 24:   45 trees, max relative defect 1.05e-95, min 1.19e-116 
+  order 25:   45 trees, max relative defect 1.83e-94, min 3.60e-117 
+  order 26:   45 trees, max relative defect 6.13e-95, min 1.88e-117 
+  order 27:   45 trees, max relative defect 1.57e-92, min 5.34e-117 
+  order 28:   45 trees, max relative defect 1.08e-88, min 7.38e-117 
+  order 29:   45 trees, max relative defect 1.18e-91, min 8.43e-117 
+  order 30:   45 trees, max relative defect 1.29e-90, min 7.33e-117 
+  order 31:   45 trees, max relative defect 3.81e-85, min 8.75e-117 
+  order 32:   45 trees, max relative defect 8.63e-89, min 8.40e-117 
+  order 33:   45 trees, max relative defect 1.92e-88, min 7.88e-117 
+  order 34:   45 trees, max relative defect 1.13e-88, min 7.27e-117 
+  order 35:   45 trees, max relative defect 7.24e-87, min 6.61e-117 
+  order 36:   45 trees, max relative defect 1.64e26, min 3.13e-11 ORDER p+1
+RESULT: 1460 trees; through order 35 max |gamma Phi - 1| = 3.81e-85; order 36: max 1.64e26, 45 trees; time 295 s
+294.96 s 157860 kB

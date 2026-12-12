@@ -1,0 +1,70 @@
+  Newton: max|F| 2.42e-112, max|step| 1.87e-111
+  Newton: max|F| 6.90e-223, max|step| 2.79e-221
+  Krawczyk: box radius 1.00e-230; image radius <= 3.75e-455; norm of 1-YF' <= 3.75e-225; max|Y F(x0)| <= 3.53e-441: PASSED
+  Newton: max|F| 4.88e-117, max|step| 8.45e-111
+  Newton: max|F| 9.17e-225, max|step| 1.05e-215
+  Krawczyk: box radius 1.00e-155; image radius <= 4.22e-274; norm of 1-YF' <= 4.22e-119; max|Y F(x0)| <= 7.73e-429: PASSED
+Defect ranks at least 5 and 13 and reflected degree-eight rank 9 verified.
+All 780 coefficients; maximum scaled distance 1.2556075630791782e-107
+Next bush [-3.79e-8 +- 2.02e-211]
+case resources: 2.0s, 19.5 MiB maximum sampled resident set
+Certified 39 independent word columns through degree 16 and nonzero final weight.
+Words: 1,A,AA,CA,AAA,CAA,AAAA,CAAA,AAAAA,CAAAA,ACAAA,AAAAAA,CAAAAA,ACAAAA,AAAAAAA,CAAAAAA,ACAAAAA,AAAAAAAA,CAAAAAAA,ACAAAAAA,CCAAAAAA,AACAAAAA,AAAAAAAAA,CAAAAAAAA,ACAAAAAAA,AACAAAAAA,ACCAAAAAA,AAAAAAAAAA,CAAAAAAAAA,ACAAAAAAAA,AAAAAAAAAAA,CAAAAAAAAAA,AAAAAAAAAAAA,CAAAAAAAAAAA,AAAAAAAAAAAAA,CAAAAAAAAAAAA,AAAAAAAAAAAAAA,AAAAAAAAAAAAAAA,AAAAAAAAAAAAAAAA
+case resources: 0.7s, 30.1 MiB maximum sampled resident set
+Generic predictor rows complete
+Seventh interior node: 1/2 (by symmetry)
+case resources: 5.9s, 37.4 MiB maximum sampled resident set
+Root bracket level, radius exponent 6 420
+Prepared 6 at 0.34121263226613713
+Root bracket level, radius exponent 5 360
+Prepared 5 at 0.3115520930080578
+Root bracket level, radius exponent 4 300
+Prepared 4 at 0.6624391350332662
+Root bracket level, radius exponent 3 240
+Prepared 3 at 0.9859789865469073
+Root bracket level, radius exponent 2 195
+Prepared 2 at 0.0005001061406043381
+Root bracket level, radius exponent 1 150
+Prepared 1 at 0.24234165273632213
+Certified adjoint with 69 stages
+case resources: 5.1s, 37.9 MiB maximum sampled resident set
+Blocks 71 69 n,e 17 16
+Next bush: 1622842514332929/500000000000000000000000 162284251433293/50000000000000000000000
+Coefficient error bound 2.366021452101791e-97
+Wrote /tmp/tmp.GS35nW8Hgd/s140_p35_reduced_1.txt
+case resources: 11.8s, 48.6 MiB maximum sampled resident set
+Byte-for-byte reconstruction passed for s140_p35_reduced_1.txt
+140 stages, order-36 normalized bush of printed tableau = 3.24568502867e-09 (inside certified interval)
+case resources: 1.4s, 16.5 MiB maximum sampled resident set
+system 1 relative defects at orders 1..36: 8.1e-132 3.2e-114 5.7e-114 6.3e-114 7.2e-114 6.2e-114 6.7e-114 6.0e-114 5.3e-114 4.4e-114 3.4e-114 2.5e-114 2.4e-114 2.7e-114 3.6e-114 5.4e-114 8.6e-114 1.4e-113 2.2e-113 5.8e-111 1.6e-102 3.0e-96 1.9e-95 1.1e-94 4.6e-94 1.5e-93 4.3e-93 1.1e-92 2.4e-92 5.1e-92 9.0e-92 1.3e-91 5.2e-91 1.8e-90 6.4e-90 3.3e+8
+stages 140 implicit 0 max|a| 2.339e+32 max|b| 1.069e+18
+case resources: 6.6s, 48.1 MiB maximum sampled resident set
+system 2 relative defects at orders 1..36: 8.1e-132 3.2e-114 5.0e-114 6.7e-114 8.6e-114 9.3e-114 1.0e-113 1.1e-113 1.1e-113 1.1e-113 1.1e-113 1.1e-113 1.1e-113 1.1e-113 1.1e-113 1.1e-113 1.1e-113 1.1e-113 1.2e-113 4.8e-110 1.3e-102 2.0e-96 2.8e-95 1.9e-94 7.8e-94 2.5e-93 6.9e-93 1.6e-92 3.4e-92 6.7e-92 1.7e-91 7.0e-91 3.4e-90 1.4e-89 5.1e-89 8.2e+8
+stages 140 implicit 0 max|a| 2.339e+32 max|b| 1.069e+18
+case resources: 6.6s, 48.0 MiB maximum sampled resident set
+system 3 relative defects at orders 1..36: 8.1e-132 3.2e-114 7.8e-114 6.0e-114 7.8e-114 3.8e-113 4.2e-113 1.4e-112 1.5e-111 1.2e-112 5.8e-113 5.9e-113 8.4e-112 3.7e-112 9.4e-112 5.4e-111 6.7e-110 3.4e-110 6.3e-110 3.8e-108 1.1e-98 1.2e-90 3.4e-90 2.1e-89 1.9e-88 1.8e-88 5.4e-88 3.1e-87 2.5e-86 2.0e-86 6.2e-86 3.2e-85 2.6e-84 1.3e-84 1.2e-84 7.1e+12
+stages 140 implicit 0 max|a| 2.339e+32 max|b| 1.069e+18
+case resources: 6.6s, 48.1 MiB maximum sampled resident set
+	Command being timed: "taskset -c 60 bash -c sh cgpt/reduced33-38/run.sh 35"
+	User time (seconds): 46.31
+	System time (seconds): 0.38
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:47.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 52028
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 95516
+	Voluntary context switches: 525
+	Involuntary context switches: 545
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 21576
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

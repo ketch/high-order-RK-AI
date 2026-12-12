@@ -1,0 +1,34 @@
+  Newton: max|F| 2.42e-112, max|step| 1.87e-111
+  Newton: max|F| 6.90e-223, max|step| 2.79e-221
+  Krawczyk: box radius 1.00e-230; image radius <= 3.75e-455; norm of 1-YF' <= 3.75e-225; max|Y F(x0)| <= 3.53e-441: PASSED
+  Newton: max|F| 4.88e-117, max|step| 8.45e-111
+  Newton: max|F| 9.17e-225, max|step| 1.05e-215
+  Krawczyk: box radius 1.00e-155; image radius <= 4.22e-274; norm of 1-YF' <= 4.22e-119; max|Y F(x0)| <= 7.73e-429: PASSED
+Defect ranks at least 5 and 13 and reflected degree-eight rank 9 verified.
+All 780 coefficients; maximum scaled distance 1.2556075630791782e-107
+Next bush [-3.79e-8 +- 2.02e-211]
+case resources: 2.2s, 29.8 MiB maximum sampled resident set
+Certified 39 independent word columns through degree 16 and nonzero final weight.
+Words: 1,A,AA,CA,AAA,CAA,AAAA,CAAA,AAAAA,CAAAA,ACAAA,AAAAAA,CAAAAA,ACAAAA,AAAAAAA,CAAAAAA,ACAAAAA,AAAAAAAA,CAAAAAAA,ACAAAAAA,CCAAAAAA,AACAAAAA,AAAAAAAAA,CAAAAAAAA,ACAAAAAAA,AACAAAAAA,ACCAAAAAA,AAAAAAAAAA,CAAAAAAAAA,ACAAAAAAAA,AAAAAAAAAAA,CAAAAAAAAAA,AAAAAAAAAAAA,CAAAAAAAAAAA,AAAAAAAAAAAAA,CAAAAAAAAAAAA,AAAAAAAAAAAAAA,AAAAAAAAAAAAAAA,AAAAAAAAAAAAAAAA
+case resources: 0.8s, 37.5 MiB maximum sampled resident set
+Dense predictor generic rows certified
+Dense predictor integration preparations certified
+Dense order 18 certified with 80 stages
+case resources: 13.0s, 37.9 MiB maximum sampled resident set
+Certified adjoint with 77 stages
+case resources: 11.4s, 63.0 MiB maximum sampled resident set
+Blocks 80 77 n,e 18 17
+Next bush: 108497437462904477/125000000000000000000000 433989749851617909/500000000000000000000000
+Coefficient error bound 7.666735407790368e-88
+Wrote /var/folders/4f/16zz_k_1613dp4gfx2nrtkcw0000gq/T/tmp.mxuBHFoHDW/s157_p37_reduced_1.txt
+case resources: 31.8s, 91.5 MiB maximum sampled resident set
+Byte-for-byte reconstruction passed for s157_p37_reduced_1.txt
+system 1 relative defects at orders 1..38: 5.6e-201 3.2e-163 6.0e-163 6.9e-163 7.5e-163 6.9e-163 6.9e-163 6.0e-163 5.5e-163 4.6e-163 3.8e-163 3.0e-163 2.9e-163 3.5e-163 5.1e-163 8.4e-163 1.4e-162 2.3e-162 3.8e-162 7.5e-155 4.1e-125 3.9e-110 4.4e-99 6.1e-98 4.3e-97 2.0e-96 7.5e-96 2.3e-95 6.3e-95 1.5e-94 3.4e-94 7.0e-94 1.4e-93 2.5e-93 4.4e-93 7.5e-93 1.3e-92 1.2e+36
+stages 157 implicit 0 max|a| 1.08e+53 max|b| 2.58e+25
+case resources: 6.9s, 64.2 MiB maximum sampled resident set
+system 2 relative defects at orders 1..38: 5.6e-201 3.2e-163 5.0e-163 7.0e-163 9.4e-163 1.0e-162 1.2e-162 1.2e-162 1.3e-162 1.3e-162 1.4e-162 1.4e-162 1.4e-162 1.5e-162 1.5e-162 1.5e-162 1.6e-162 1.7e-162 1.9e-162 1.3e-155 8.4e-125 2.6e-110 9.5e-99 1.3e-97 9.0e-97 4.0e-96 1.4e-95 3.8e-95 9.0e-95 1.9e-94 3.4e-94 5.4e-94 6.8e-94 5.0e-94 7.8e-94 4.8e-93 1.5e-92 2.9e+36
+stages 157 implicit 0 max|a| 1.08e+53 max|b| 2.58e+25
+case resources: 7.0s, 63.9 MiB maximum sampled resident set
+system 3 relative defects at orders 1..38: 5.6e-201 3.2e-163 8.2e-163 6.8e-163 1.0e-162 3.5e-162 4.0e-162 1.3e-161 1.3e-160 8.6e-162 3.1e-162 5.4e-162 1.5e-160 6.7e-161 1.6e-160 9.6e-160 1.2e-158 6.2e-159 1.2e-158 3.0e-150 1.9e-119 1.5e-104 5.1e-94 1.4e-92 7.0e-91 1.3e-90 5.8e-90 4.5e-89 4.8e-88 4.1e-88 1.2e-87 7.3e-87 6.4e-86 4.6e-86 1.1e-85 5.6e-85 4.4e-84 6.3e+42
+stages 157 implicit 0 max|a| 1.08e+53 max|b| 2.58e+25
+case resources: 14.5s, 63.8 MiB maximum sampled resident set

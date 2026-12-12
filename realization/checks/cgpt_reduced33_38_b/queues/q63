@@ -1,0 +1,22 @@
+own_s140 env PREC=1500 JL code/own_trees.jl tab/s140_p35_reduced_1.txt 35 15 200 20261213
+own_s148 env PREC=1500 JL code/own_trees.jl tab/s148_p36_reduced_1.txt 36 15 200 20261213
+own_s157 env PREC=1500 JL code/own_trees.jl tab/s157_p37_reduced_1.txt 37 15 200 20261213
+series300_s140 python3 code/series_test_args.py tab/s140_p35_reduced_1.txt 140 35 300 4,5,6
+series200_s140 python3 code/series_test_args.py tab/s140_p35_reduced_1.txt 140 35 200 7,8,9
+series300_s148 python3 code/series_test_args.py tab/s148_p36_reduced_1.txt 148 36 300 4,5,6
+series200_s148 python3 code/series_test_args.py tab/s148_p36_reduced_1.txt 148 36 200 7,8,9
+series300_s157 python3 code/series_test_args.py tab/s157_p37_reduced_1.txt 157 37 300 4,5,6
+series200_s157 python3 code/series_test_args.py tab/s157_p37_reduced_1.txt 157 37 200 7,8,9
+claim_s134 env PREC=1500 JL code/own_trees.jl tab/s134_p34_reduced_1.txt 34 8 100 4243 1e-65 1
+claim_s140 env PREC=1500 JL code/own_trees.jl tab/s140_p35_reduced_1.txt 35 8 100 4243 1e-65 1
+claim_s148 env PREC=1500 JL code/own_trees.jl tab/s148_p36_reduced_1.txt 36 8 100 4243 1e-65 1
+forest_s126 python3 code/forest_random.py tab/s126_p33_reduced_1.txt 126 33 31337 300
+forest_s134 python3 code/forest_random.py tab/s134_p34_reduced_1.txt 134 34 31337 300
+forest_s140 python3 code/forest_random.py tab/s140_p35_reduced_1.txt 140 35 31337 300
+pown_s134 env PREC=1500 JL code/own_trees.jl pert/s134_pert.txt 34 10 30 777
+pforest_s134 python3 code/forest_random.py pert/s134_pert.txt 134 34 31337 300
+pseries300_s134 python3 code/series_test_args.py pert/s134_pert.txt 134 34 300 4,5,6
+pown_s140 env PREC=1500 JL code/own_trees.jl pert/s140_pert.txt 35 10 30 777
+pforest_s140 python3 code/forest_random.py pert/s140_pert.txt 140 35 31337 300
+pseries300_s140 python3 code/series_test_args.py pert/s140_pert.txt 140 35 300 4,5,6
+pforest_s209 python3 code/forest_random.py pert/s209_pert.txt 209 38 31337 300

@@ -1,0 +1,46 @@
+Running as unit: run-re25701a702624a44a2a328551e3701ec.scope; invocation ID: ef1a88083f7f4d9fb9a067320a1f4c7d
+2026-12-12T05:01:39 start own_s140: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s140_p35_reduced_1.txt 35 15 200 20261213
+2026-12-12T05:09:42 end own_s140 exit 0
+2026-12-12T05:09:42 start own_s148: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s148_p36_reduced_1.txt 36 15 200 20261213
+2026-12-12T05:18:10 end own_s148 exit 0
+2026-12-12T05:18:10 start own_s157: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s157_p37_reduced_1.txt 37 15 200 20261213
+2026-12-12T05:27:47 end own_s157 exit 0
+2026-12-12T05:27:47 start series300_s140: python3 code/series_test_args.py tab/s140_p35_reduced_1.txt 140 35 300 4,5,6
+2026-12-12T05:28:11 end series300_s140 exit 0
+2026-12-12T05:28:11 start series200_s140: python3 code/series_test_args.py tab/s140_p35_reduced_1.txt 140 35 200 7,8,9
+2026-12-12T05:28:30 end series200_s140 exit 0
+2026-12-12T05:28:30 start series300_s148: python3 code/series_test_args.py tab/s148_p36_reduced_1.txt 148 36 300 4,5,6
+2026-12-12T05:28:57 end series300_s148 exit 0
+2026-12-12T05:28:57 start series200_s148: python3 code/series_test_args.py tab/s148_p36_reduced_1.txt 148 36 200 7,8,9
+2026-12-12T05:29:20 end series200_s148 exit 0
+2026-12-12T05:29:20 start series300_s157: python3 code/series_test_args.py tab/s157_p37_reduced_1.txt 157 37 300 4,5,6
+2026-12-12T05:29:50 end series300_s157 exit 0
+2026-12-12T05:29:50 start series200_s157: python3 code/series_test_args.py tab/s157_p37_reduced_1.txt 157 37 200 7,8,9
+2026-12-12T05:30:16 end series200_s157 exit 0
+2026-12-12T05:30:16 start claim_s134: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s134_p34_reduced_1.txt 34 8 100 4243 1e-65 1
+2026-12-12T05:30:39 end claim_s134 exit 0
+2026-12-12T05:30:39 start claim_s140: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s140_p35_reduced_1.txt 35 8 100 4243 1e-65 1
+2026-12-12T05:31:05 end claim_s140 exit 0
+2026-12-12T05:31:05 start claim_s148: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s148_p36_reduced_1.txt 36 8 100 4243 1e-65 1
+2026-12-12T05:31:34 end claim_s148 exit 0
+2026-12-12T05:31:34 start forest_s126: python3 code/forest_random.py tab/s126_p33_reduced_1.txt 126 33 31337 300
+2026-12-12T05:36:06 end forest_s126 exit 0
+2026-12-12T05:36:06 start forest_s134: python3 code/forest_random.py tab/s134_p34_reduced_1.txt 134 34 31337 300
+2026-12-12T05:41:34 end forest_s134 exit 0
+2026-12-12T05:41:34 start forest_s140: python3 code/forest_random.py tab/s140_p35_reduced_1.txt 140 35 31337 300
+2026-12-12T05:47:54 end forest_s140 exit 0
+2026-12-12T05:47:54 start pown_s134: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl pert/s134_pert.txt 34 10 30 777
+2026-12-12T05:48:31 end pown_s134 exit 0
+2026-12-12T05:48:31 start pforest_s134: python3 code/forest_random.py pert/s134_pert.txt 134 34 31337 300
+2026-12-12T05:53:59 end pforest_s134 exit 0
+2026-12-12T05:53:59 start pseries300_s134: python3 code/series_test_args.py pert/s134_pert.txt 134 34 300 4,5,6
+2026-12-12T05:54:20 end pseries300_s134 exit 0
+2026-12-12T05:54:20 start pown_s140: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl pert/s140_pert.txt 35 10 30 777
+2026-12-12T05:55:00 end pown_s140 exit 0
+2026-12-12T05:55:00 start pforest_s140: python3 code/forest_random.py pert/s140_pert.txt 140 35 31337 300
+2026-12-12T06:01:20 end pforest_s140 exit 0
+2026-12-12T06:01:20 start pseries300_s140: python3 code/series_test_args.py pert/s140_pert.txt 140 35 300 4,5,6
+2026-12-12T06:01:44 end pseries300_s140 exit 0
+2026-12-12T06:01:44 start pforest_s209: python3 code/forest_random.py pert/s209_pert.txt 209 38 31337 300
+2026-12-12T06:16:21 end pforest_s209 exit 0
+2026-12-12T06:16:21 queue done

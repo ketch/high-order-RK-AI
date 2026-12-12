@@ -1,0 +1,46 @@
+Running as unit: run-r4b323438716248ecbb7f679d00e841da.scope; invocation ID: ebdc2a30df2e4e7bbb67b60bad36d526
+2026-12-12T05:01:39 start own_rk4: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/rk4.txt 4 8 50 7
+2026-12-12T05:01:46 end own_rk4 exit 0
+2026-12-12T05:01:46 start own_s209: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s209_p38_dense22_1.txt 38 15 200 20261213
+2026-12-12T05:10:29 end own_s209 exit 0
+2026-12-12T05:10:29 start own_s126: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s126_p33_reduced_1.txt 33 15 200 20261213
+2026-12-12T05:16:09 end own_s126 exit 0
+2026-12-12T05:16:09 start own_s134: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s134_p34_reduced_1.txt 34 15 200 20261213
+2026-12-12T05:22:39 end own_s134 exit 0
+2026-12-12T05:22:39 start series300_s209: python3 code/series_test_args.py tab/s209_p38_dense22_1.txt 209 38 300 4,5,6
+2026-12-12T05:23:12 end series300_s209 exit 0
+2026-12-12T05:23:12 start series200_s209: python3 code/series_test_args.py tab/s209_p38_dense22_1.txt 209 38 200 7,8,9
+2026-12-12T05:23:40 end series200_s209 exit 0
+2026-12-12T05:23:40 start series300_s126: python3 code/series_test_args.py tab/s126_p33_reduced_1.txt 126 33 300 4,5,6
+2026-12-12T05:23:59 end series300_s126 exit 0
+2026-12-12T05:23:59 start series200_s126: python3 code/series_test_args.py tab/s126_p33_reduced_1.txt 126 33 200 7,8,9
+2026-12-12T05:24:14 end series200_s126 exit 0
+2026-12-12T05:24:14 start series300_s134: python3 code/series_test_args.py tab/s134_p34_reduced_1.txt 134 34 300 4,5,6
+2026-12-12T05:24:35 end series300_s134 exit 0
+2026-12-12T05:24:35 start series200_s134: python3 code/series_test_args.py tab/s134_p34_reduced_1.txt 134 34 200 7,8,9
+2026-12-12T05:24:53 end series200_s134 exit 0
+2026-12-12T05:24:53 start claim_s209: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s209_p38_dense22_1.txt 38 8 100 4243 1e-148 1
+2026-12-12T05:25:39 end claim_s209 exit 0
+2026-12-12T05:25:39 start claim_s126: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s126_p33_reduced_1.txt 33 8 100 4243 1e-65 1
+2026-12-12T05:26:00 end claim_s126 exit 0
+2026-12-12T05:26:00 start forest_s209: python3 code/forest_random.py tab/s209_p38_dense22_1.txt 209 38 31337 300
+2026-12-12T05:40:33 end forest_s209 exit 0
+2026-12-12T05:40:33 start pown_s209: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl pert/s209_pert.txt 38 10 30 777
+2026-12-12T05:41:17 end pown_s209 exit 0
+2026-12-12T05:41:17 start pseries300_s209: python3 code/series_test_args.py pert/s209_pert.txt 209 38 300 4,5,6
+2026-12-12T05:41:49 end pseries300_s209 exit 0
+2026-12-12T05:41:49 start pown_s126: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl pert/s126_pert.txt 33 10 30 777
+2026-12-12T05:42:20 end pown_s126 exit 0
+2026-12-12T05:42:20 start pseries300_s126: python3 code/series_test_args.py pert/s126_pert.txt 126 33 300 4,5,6
+2026-12-12T05:42:39 end pseries300_s126 exit 0
+2026-12-12T05:42:39 start pforest_s126: python3 code/forest_random.py pert/s126_pert.txt 126 33 31337 300
+2026-12-12T05:47:13 end pforest_s126 exit 0
+2026-12-12T05:47:13 start claimx_s157: env PREC=1500 SHOWEXCL=1 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s157_p37_reduced_1.txt 37 8 100 4243 1e-65 1
+2026-12-12T05:47:45 end claimx_s157 exit 0
+2026-12-12T05:47:45 start claimy_s157: env PREC=1500 SHOWEXCL=1 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s157_p37_reduced_1.txt 37 2 1000 99 1e-65 38
+2026-12-12T05:48:03 end claimy_s157 exit 0
+2026-12-12T05:48:03 start claimy_s166: env PREC=1500 SHOWEXCL=1 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s166_p38_reduced_1.txt 38 2 300 99 1e-65 39
+2026-12-12T05:48:14 end claimy_s166 exit 0
+2026-12-12T05:48:14 start claimy_s148: env PREC=1500 SHOWEXCL=1 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3338_b/env -t1 code/own_trees.jl tab/s148_p36_reduced_1.txt 36 2 300 99 1e-65 37
+2026-12-12T05:48:24 end claimy_s148 exit 0
+2026-12-12T05:48:24 queue done

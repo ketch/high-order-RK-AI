@@ -1,6 +1,6 @@
 # A 143-stage explicit Runge–Kutta method of classical order 34
 
-**[P, I] The real algebraic tableau has order exactly 34 for general nonlinear systems.** The largest absolute coefficients are approximately \(4.34\times10^{18}\) in \(A\) and \(2.49\times10^{19}\) in \(b\). Each exported coefficient has certified error below \(10^{-136}\max(1,|x|)\), where \(x\) is the exact value. The project also reports a 131-stage numerical construction [N]. [143-stage tableau](../../search/solutions/s143_p34_dense18_1.txt) · [Exact coefficient specification](build.py) · [131-stage results](../../realization/explicit34/NOTES.md)
+**[P, I] The real algebraic tableau has order exactly 34 for general nonlinear systems.** The largest absolute coefficients are approximately \(4.34\times10^{18}\) in \(A\) and \(2.49\times10^{19}\) in \(b\). Each exported coefficient has certified error below \(10^{-136}\max(1,|x|)\), where \(x\) is the exact value. Both 131-stage tableaux now have [real algebraic certificates](../exact33-34/README.md). [143-stage tableau](../../search/solutions/s143_p34_dense18_1.txt) · [Exact coefficient specification](build.py) · [131-stage results](../../realization/explicit34/NOTES.md)
 
 ## Raising the dense order by one
 

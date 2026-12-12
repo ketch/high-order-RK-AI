@@ -25,7 +25,7 @@ Explicit methods. The minimum is known up to order 13. Exact methods have exact 
 | stages needed, at least | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 | 38 | 40 |
 | method with | 15ᶻ | 18ᶻ | 20 | 23 | 26 | 29 | 32\* | 36\* | 39\* | 43\* | 47\* |
 
-At order 33 the best explicit method has 122 stages and at order 34 131 stages: methods of this project found numerically (FINDINGS 203, 219), whose existence with real algebraic coefficients was proved by ChatGPT with interval arithmetic (FINDINGS 219, `cgpt/exact33-34/`). Exact methods of orders 35, 36 and 37 have 158, 174 and 191 stages (FINDINGS 218; constructed by ChatGPT, `cgpt/order35/` to `cgpt/order37/`). The lower bounds at orders 33 to 37 are 82, 85, 89, 92 and 96.
+At order 33 the best explicit method has 122 stages and at order 34 131 stages: methods of this project found numerically (FINDINGS 203, 219), whose existence with real algebraic coefficients was proved by ChatGPT with interval arithmetic (FINDINGS 219, `cgpt/exact33-34/`). Exact methods of orders 35, 36, 37 and 38 have 140, 148, 157 and 166 stages (FINDINGS 221; constructed by ChatGPT, `cgpt/reduced33-38/`). The lower bounds at orders 33 to 38 are 82, 85, 89, 92, 96 and 99.
 
 \* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods of this project, existence is proved by hand together with interval arithmetic.
 

@@ -1,6 +1,6 @@
 # A 127-stage explicit Runge–Kutta method of classical order 33
 
-**[P, I] There exists a 127-stage explicit Runge–Kutta tableau with real algebraic coefficients and classical order exactly 33.** This covers all rooted trees and hence general smooth nonlinear systems. The project gives the lower bound 82 and has three 122-stage numerical tableaux. Their existence over the reals remains uncertified. [Project bounds](../../README.md) · [122-stage methods and tests](../../realization/explicit33/NOTES.md)
+**[P, I] There exists a 127-stage explicit Runge–Kutta tableau with real algebraic coefficients and classical order exactly 33.** This covers all rooted trees and hence general smooth nonlinear systems. The project gives the lower bound 82. All three smaller 122-stage tableaux now have [real algebraic certificates](../exact33-34/README.md). [Project bounds](../../README.md) · [122-stage methods and tests](../../realization/explicit33/NOTES.md)
 
 | Stages | Dense predictor + adjoint | Normalized order-34 bush defect, certified interval | Certified scaled error of each stored coefficient |
 |---:|---:|---:|---:|

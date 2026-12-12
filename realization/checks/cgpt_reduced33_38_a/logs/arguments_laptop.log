@@ -1,0 +1,21 @@
+== adjoint bookkeeping (README table "Constructing the adjoint")
+  [X] order 33: dim U_(e-1) before the 6 preparations = [6, 5, 4, 3, 2, 1] (variable nodes: True); dim U_e after F_0 row = 6, chain stages that need full degree-e rank: [7]; 26+15+6+1+7 = 55
+  [X] order 34: dim U_(e-1) before the 5 preparations = [5, 4, 3, 2, 1] (variable nodes: True); dim U_e after F_0 row = 5, chain stages that need full degree-e rank: [6, 7]; 40+10+5+1+7 = 63
+  [X] order 35: dim U_(e-1) before the 6 preparations = [6, 5, 4, 3, 2, 1] (variable nodes: True); dim U_e after F_0 row = 6, chain stages that need full degree-e rank: [7]; 40+15+6+1+7 = 69
+  [X] order 36: dim U_(e-1) before the 7 preparations = [6, 5, 4, 3, 2, 1, 0] (variable nodes: False); dim U_e after F_0 row = 7, chain stages that need full degree-e rank: []; 40+22+7+1+7 = 77
+  [X] order 37: dim U_(e-1) before the 7 preparations = [6, 5, 4, 3, 2, 1, 0] (variable nodes: False); dim U_e after F_0 row = 7, chain stages that need full degree-e rank: []; 40+22+7+1+7 = 77
+  [X] order 38: dim U_(e-1) before the 8 preparations = [7, 6, 5, 4, 3, 2, 1, 0] (variable nodes: False); dim U_e after F_0 row = 8, chain stages that need full degree-e rank: []; 40+30+8+1+8 = 87
+== dense-order-18 predictor (orders 37, 38) bookkeeping
+  [X] rank on P_17 (dim 18) after 7 evaluations: 18
+  [X] rank on P_17 (dim 18) after 8 evaluations: 18
+  [X] order 37: n = 18, e = 17, marks = 12, I = 7, n+e+2 = 37
+  [X] order 38: n = 18, e = 18, marks = 11, I = 8, n+e+2 = 38
+  [X] totals {33: 126, 34: 134, 35: 140, 36: 148, 37: 157, 38: 166}
+  [X] regeneration table counts agree: {(34, 15): 136, (35, 16): 142, (36, 16): 158, (37, 16): 173, (38, 16): 189, (36, 17): 149, (37, 17): 165, (38, 17): 180} + (37, 17, direct): 158
+== order 38 (209 stages): Q, interpolation remainder, marks
+  [X] Q (monic, degree 13) exists (moment matrix nonsingular), is squarefree, has 13 real roots, all in (0,1), none at the base nodes, the y_i or 1
+  [X] node counts 17+i, deg r = 4-i, multiplier degree 4-h < m_h (7,3,2,1), 5+13+4 = 22 nodes
+  [N, 400 digits] int_0^(y_i) of the interpolant on 17+i nodes is exact on P_21: max error 2.35e-396; error on t^22 (control): ['1.66e-406', '8.7e-21', '1.27e-17', '2.66e-13']
+  [N] the 22 interpolation nodes lie in [0.0, 0.798], smallest gap 0.001
+  [X] 16 distinct marks; 125+13+4+11 = 153, 153+56 = 209, I = 22+1-16 = 7, order 22+14+2 = 38, 2n+3 = 47 >= p+1 = 39
+all argument checks passed

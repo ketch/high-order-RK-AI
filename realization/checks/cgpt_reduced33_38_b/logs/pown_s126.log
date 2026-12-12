@@ -1,0 +1,56 @@
+file pert/s126_pert.txt  claimed order 33  exhaustive through 10  samples/order 30  seed 777  input relerr 0  prec 1500 bits
+stages s = 126; header lines 3; a entries listed 7027; b entries listed 126
+entries on or above the diagonal or out of range: 0  => strictly lower triangular (explicit)
+row 1 entries: 0
+b indices listed: min 1 max 126
+listed zeros: a 121, b 19
+nonzero entries below 1e-100 in absolute value: a 193, b 47; e.g. a(27, 26) = -8.9473684210526315789473...; magnitudes in [0.000e+00, 9.283e-179]
+stages whose increment is never used (all a_{k,i} and b_i zero): Int64[]
+stages unused if entries below 1e-100 are set to zero: Int64[]
+max |a| = 1.1700e+27  max |b| = 6.5251e+14
+nodes c = A1: min -0.971382 max 1.456582; c_s = 1.000000000000000; b.1 - 1 = [9.159541299350748100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e-136 +/- 3.28e-437]
+EX order  1 trees      1  max|d| <= 9.16e-136  max radius 0.00e+00  min|d| >= 9.16e-136  excl0 1  (0 s)
+EX order  2 trees      1  max|d| <= 1.99e-49  max radius 0.00e+00  min|d| >= 1.99e-49  excl0 1  (1 s)
+EX order  3 trees      2  max|d| <= 5.04e-49  max radius 0.00e+00  min|d| >= 2.32e-49  excl0 2  (1 s)
+EX order  4 trees      4  max|d| <= 8.22e-49  max radius 0.00e+00  min|d| >= 1.81e-49  excl0 4  (1 s)
+EX order  5 trees      9  max|d| <= 1.18e-48  max radius 0.00e+00  min|d| >= 1.17e-49  excl0 9  (1 s)
+EX order  6 trees     20  max|d| <= 1.53e-48  max radius 0.00e+00  min|d| >= 6.83e-50  excl0 20  (1 s)
+EX order  7 trees     48  max|d| <= 1.71e-48  max radius 0.00e+00  min|d| >= 3.72e-50  excl0 48  (1 s)
+EX order  8 trees    115  max|d| <= 1.87e-48  max radius 0.00e+00  min|d| >= 1.93e-50  excl0 115  (2 s)
+EX order  9 trees    286  max|d| <= 2.26e-48  max radius 0.00e+00  min|d| >= 9.65e-51  excl0 286  (3 s)
+EX order 10 trees    719  max|d| <= 3.26e-48  max radius 0.00e+00  min|d| >= 4.69e-51  excl0 719  (3 s)
+RS order  1 tested   32 distinct    1 of 1  max|d| <= 9.16e-136  max radius 0.00e+00  min|d| >= 9.16e-136  excl0 32  bush d in [9.159541299351e-136, 9.159541299351e-136]  (1 s)
+RS order  2 tested   32 distinct    1 of 1  max|d| <= 1.99e-49  max radius 0.00e+00  min|d| >= 1.99e-49  excl0 32  bush d in [1.987982867272e-49, 1.987982867272e-49]  (1 s)
+RS order  3 tested   32 distinct    2 of 2  max|d| <= 5.04e-49  max radius 0.00e+00  min|d| >= 2.32e-49  excl0 32  bush d in [2.320071538464e-49, 2.320071538464e-49]  (1 s)
+RS order  4 tested   32 distinct    4 of 4  max|d| <= 8.22e-49  max radius 0.00e+00  min|d| >= 1.81e-49  excl0 32  bush d in [1.805089984160e-49, 1.805089984160e-49]  (1 s)
+RS order  5 tested   32 distinct    8 of 9  max|d| <= 1.18e-48  max radius 0.00e+00  min|d| >= 1.17e-49  excl0 32  bush d in [1.170348197205e-49, 1.170348197205e-49]  (1 s)
+RS order  6 tested   32 distinct   15 of 20  max|d| <= 1.53e-48  max radius 0.00e+00  min|d| >= 6.83e-50  excl0 32  bush d in [6.829262935635e-50, 6.829262935635e-50]  (1 s)
+RS order  7 tested   32 distinct   22 of 48  max|d| <= 1.68e-48  max radius 0.00e+00  min|d| >= 3.72e-50  excl0 32  bush d in [3.719369745266e-50, 3.719369745266e-50]  (2 s)
+RS order  8 tested   32 distinct   28 of 115  max|d| <= 1.74e-48  max radius 0.00e+00  min|d| >= 1.93e-50  excl0 32  bush d in [1.929192545218e-50, 1.929192545218e-50]  (2 s)
+RS order  9 tested   32 distinct   30 of 286  max|d| <= 2.21e-48  max radius 0.00e+00  min|d| >= 9.65e-51  excl0 32  bush d in [9.649116031983e-51, 9.649116031983e-51]  (2 s)
+RS order 10 tested   32 distinct   31 of 719  max|d| <= 2.98e-48  max radius 0.00e+00  min|d| >= 4.69e-51  excl0 32  bush d in [4.692075873676e-51, 4.692075873676e-51]  (3 s)
+RS order 11 tested   32 distinct   32 of 1842  max|d| <= 2.60e-48  max radius 0.00e+00  min|d| >= 2.23e-51  excl0 32  bush d in [2.230913268186e-51, 2.230913268186e-51]  (3 s)
+RS order 12 tested   32 distinct   32 of 4766  max|d| <= 3.97e-48  max radius 0.00e+00  min|d| >= 1.04e-51  excl0 32  bush d in [1.041433196132e-51, 1.041433196132e-51]  (4 s)
+RS order 13 tested   32 distinct   32 of 12486  max|d| <= 9.00e-48  max radius 0.00e+00  min|d| >= 4.79e-52  excl0 32  bush d in [4.787949580721e-52, 4.787949580721e-52]  (4 s)
+RS order 14 tested   32 distinct   32 of 32973  max|d| <= 6.07e-48  max radius 0.00e+00  min|d| >= 2.17e-52  excl0 32  bush d in [2.173020595369e-52, 2.173020595369e-52]  (5 s)
+RS order 15 tested   32 distinct   32 of 87811  max|d| <= 5.02e-47  max radius 0.00e+00  min|d| >= 9.75e-53  excl0 32  bush d in [9.753920996640e-53, 9.753920996640e-53]  (5 s)
+RS order 16 tested   32 distinct   32 of 235381  max|d| <= 6.13e-47  max radius 0.00e+00  min|d| >= 4.34e-53  excl0 32  bush d in [4.336493153132e-53, 4.336493153132e-53]  (6 s)
+RS order 17 tested   32 distinct   32 of 634847  max|d| <= 1.06e-46  max radius 0.00e+00  min|d| >= 1.91e-53  excl0 32  bush d in [1.911894006491e-53, 1.911894006491e-53]  (7 s)
+RS order 18 tested   32 distinct   32 of 1721159  max|d| <= 8.05e-46  max radius 0.00e+00  min|d| >= 8.37e-54  excl0 32  bush d in [8.367270680583e-54, 8.367270680583e-54]  (7 s)
+RS order 19 tested   32 distinct   32 of 4688676  max|d| <= 1.41e-45  max radius 0.00e+00  min|d| >= 3.64e-54  excl0 32  bush d in [3.637943774167e-54, 3.637943774167e-54]  (8 s)
+RS order 20 tested   32 distinct   32 of 12826228  max|d| <= 3.52e-40  max radius 0.00e+00  min|d| >= 1.57e-54  excl0 32  bush d in [1.572464890944e-54, 1.572464890944e-54]  (9 s)
+RS order 21 tested   32 distinct   32 of 35221832  max|d| <= 1.09e-39  max radius 0.00e+00  min|d| >= 6.76e-55  excl0 32  bush d in [6.761049814128e-55, 6.761049814128e-55]  (10 s)
+RS order 22 tested   32 distinct   32 of 97055181  max|d| <= 1.50e-32  max radius 0.00e+00  min|d| >= 2.89e-55  excl0 32  bush d in [2.893172346091e-55, 2.893172346091e-55]  (11 s)
+RS order 23 tested   32 distinct   32 of 268282855  max|d| <= 9.81e-32  max radius 0.00e+00  min|d| >= 1.23e-55  excl0 32  bush d in [1.232679946956e-55, 1.232679946956e-55]  (12 s)
+RS order 24 tested   32 distinct   32 of 743724984  max|d| <= 2.55e-30  max radius 0.00e+00  min|d| >= 5.23e-56  excl0 32  bush d in [5.231260852488e-56, 5.231260852488e-56]  (12 s)
+RS order 25 tested   32 distinct   32 of 2067174645  max|d| <= 6.70e-28  max radius 0.00e+00  min|d| >= 2.21e-56  excl0 32  bush d in [2.212004638650e-56, 2.212004638650e-56]  (13 s)
+RS order 26 tested   32 distinct   32 of 5759636510  max|d| <= 7.86e-27  max radius 0.00e+00  min|d| >= 9.32e-57  excl0 32  bush d in [9.322140067537e-57, 9.322140067537e-57]  (14 s)
+RS order 27 tested   32 distinct   32 of 16083734329  max|d| <= 1.88e-27  max radius 0.00e+00  min|d| >= 3.92e-57  excl0 32  bush d in [3.916578756064e-57, 3.916578756064e-57]  (16 s)
+RS order 28 tested   32 distinct   32 of 45007066269  max|d| <= 9.82e-23  max radius 0.00e+00  min|d| >= 1.64e-57  excl0 32  bush d in [1.640812786381e-57, 1.640812786381e-57]  (17 s)
+RS order 29 tested   32 distinct   32 of 126186554308  max|d| <= 1.94e-26  max radius 0.00e+00  min|d| >= 6.86e-58  excl0 32  bush d in [6.855841204220e-58, 6.855841204220e-58]  (18 s)
+RS order 30 tested   32 distinct   32 of 354426847597  max|d| <= 7.55e-20  max radius 0.00e+00  min|d| >= 2.86e-58  excl0 32  bush d in [2.857534336509e-58, 2.857534336509e-58]  (19 s)
+RS order 31 tested   32 distinct   32 of 997171512998  max|d| <= 1.35e-25  max radius 0.00e+00  min|d| >= 1.19e-58  excl0 32  bush d in [1.188290535264e-58, 1.188290535264e-58]  (20 s)
+RS order 32 tested   32 distinct   32 of 2809934352700  max|d| <= 1.32e-18  max radius 0.00e+00  min|d| >= 4.93e-59  excl0 32  bush d in [4.930816561279e-59, 4.930816561279e-59]  (21 s)
+RS order 33 tested   32 distinct   32 of 7929819784355  max|d| <= 8.22e-18  max radius 0.00e+00  min|d| >= 2.04e-59  excl0 32  bush d in [2.041919311196e-59, 2.041919311196e-59]  (23 s)
+RS order 34 tested   32 distinct   32 of 22409533673568  max|d| <= 9.31e+23  max radius 0.00e+00  min|d| >= 5.98e-15  excl0 32  bush d in [6.198254194315e-13, 6.198254194315e-13]  (24 s)
+done

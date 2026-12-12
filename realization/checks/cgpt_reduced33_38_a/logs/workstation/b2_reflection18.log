@@ -1,0 +1,9 @@
+(a) c_39 - 1 = -1.700e-179; b_39 = 2.349598e-01
+    max_j |(b^T A)_j - (b^T (I-C))_j| = 5.004e-173   (max |b_j| = 2.532e+03)
+(b) max |b_j|, j = 2..14: 0.000e+00
+(c) max |A* z* - C* z*| = 5.004e-173
+    all 16369 pairs (w, j) with |w| + j <= 12: max defect 8.59e-173
+    1500 random pairs with 13 <= |w| + j <= 17: max defect 3.33e-171
+    control, 200 random pairs with |w| + j = 18: max defect 1.42e-08, 200 of 200 above 1e-20
+all reflection checks passed
+17.57_s_58512_kB
