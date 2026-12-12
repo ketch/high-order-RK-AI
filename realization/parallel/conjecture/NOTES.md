@@ -73,7 +73,7 @@ n_j - 1 "slots"; GBS(2, 4, ..., 2r) needs r^2 slots.
 | `ws_logs/` | copies of the workstation logs (search logs, polish logs, `pids.txt`). |
 
 Workstation folder `~/rk_par_conj` (Julia environment `~/rk_julia/jlenv_ns`; my own environment `jlenv_mf` with
-MultiFloats and GenericLinearAlgebra). Cores 26-31, one process per core, 4-12 GB caps (peak resident memory of the
+MultiFloats and GenericLinearAlgebra). One process per core, 4-12 GB caps (peak resident memory of the
 order-12 searches about 0.9 GB).
 
 ## 2. Calibration where float64 works [N]

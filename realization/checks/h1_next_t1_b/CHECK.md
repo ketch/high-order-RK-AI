@@ -132,7 +132,7 @@ parameters (Section 3.1).
 
 ## 3. Survey (own constructions and families, all exact)
 
-### 3.1 [T1]'s constructions with a wider range (`sweep_t1.py`, `fam_t1.py`; workstation core 34)
+### 3.1 [T1]'s constructions with a wider range (`sweep_t1.py`, `fam_t1.py`)
 
 My own implementation of [T1] Section 4 from its formulas: x' = 2 (case X1, c = 1, delta = 1) and x' = 1 (case K2,
 mu = 1), r = 2..7, d = r + 3..14, lam in {3, -1, 2, 5, 1/2, -3, 0, 1, 7/3, -2/5, 4} (one random q each, which is no
@@ -164,7 +164,7 @@ W = <u, u', tu', s1, s2> with s1 in {(tu')', u'', t u'', an eigen-element} and s
 node): 107 have b = 3, no monomial and x = 5, and none of them has a block of 4 + down stage with W(4) = <u>. So outside
 the K2 recurrence no configuration was found; this is a weak negative result (random u only).
 
-### 3.2 Random spaces: Claim D, T1k, T2, Lemma A (`survey.py`, `gen.py`; workstation cores 33, 34)
+### 3.2 Random spaces: Claim D, T1k, T2, Lemma A (`survey.py`, `gen.py`)
 
 Own families (`gen.py`): kernels in V_k of 2 or 3 point conditions (J^j w)(xi) = 0 (`node`, `node3`), chains of such
 conditions at 2 or 3 nodes (`chain`, `chain3`), two-node chains sized like the sharp examples (`sharp`, x = 4),
@@ -397,7 +397,7 @@ arithmetic with Fractions.
 | `sweep_t1.py`, `summ_sweep.py` | sweeps of Section 3.1 and their summary |
 | `t_controls.py`, `t_sparse.py`, `t_partial_pm.py`, `t_cfg.py`, `t_fam_t1.py`, `t_sweepfiles.py`, `t_lemmaB.py`, `t_lemmaC.py`, `t_negctrl.py`, `t_ctrl_b2.py`, `t_b3.py`, `t_gen.py`, `t_kills.py` | single tests (Sections 1, 2, 4) |
 | `gains_b.py` | conditional stage bounds (Section 5) |
-| `run_ws.sh`, `run_ws2.sh`, `run_ws3.sh`, `run_ws4.sh`, `run_ws5.sh` | workstation launches (cores 33, 34; 16 GB cap; PIDs in the workstation's `pids.txt`) |
+| `run_ws.sh`, `run_ws2.sh`, `run_ws3.sh`, `run_ws4.sh`, `run_ws5.sh` | workstation launches (16 GB cap; PIDs in the workstation's `pids.txt`) |
 | `logs/` | all logs and summaries |
 
 Reproduce: `python3 -B t_cfg.py cc_2_8 x1_2_7_3 neg_cc` (Section 2, about 10 s); `python3 -B sweep_t1.py x2 1`
@@ -406,5 +406,5 @@ Reproduce: `python3 -B t_cfg.py cc_2_8 x1_2_7_3 neg_cc` (Section 2, about 10 s);
 `logs/survey1_node_11_partial.log` (stopped by me, by its recorded PID, after 148 spaces; not used in the tables). The
 core-33 loop of the second run was stopped (by PID) after the family `sparse`, and the last three families were
 split over both cores (`run_ws5.sh`); `logs/job*.out` are the (empty) outputs of the launch shells.
-Compute: workstation cores 33 and 34, one single-threaded process each, 16 GB virtual-memory cap; laptop runs under
+Compute: workstation, one single-threaded process per job, 16 GB virtual-memory cap; laptop runs under
 one minute each except one gains run (about 100 s, one thread, little memory). No Runge-Kutta method was computed.

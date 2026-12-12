@@ -3,7 +3,7 @@
 Date: 2026-12-11. Independent checker B (one AI agent). I checked from the statements, with my own code. I did not read
 or run the author's programs; I used only the stored plays (`../../relaxed_games/logs/*.json`, read as data). Labels:
 [P] proved, [X] exact, [M] modulo a prime (over F_q), [N] numerical, [H] hypothesis.
-All computation ran on the workstation (`~/rk_chk_rg_b`, core 37, one single-threaded process at a time, 4 GB cap,
+All computation ran on the workstation (`~/rk_chk_rg_b`, one single-threaded process at a time, 4 GB cap,
 peak memory far below the cap). Logs and plays are in `logs/`.
 
 ## Verdict

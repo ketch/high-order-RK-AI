@@ -55,7 +55,7 @@ finitely many nonvanishing and rank conditions, of the coefficient enclosures an
 
 ## 2. Reproduction [I]
 
-Workstation, cores 60-63, one process per core (`taskset`), `ulimit -v` 16 GB, scratch copies of the repository
+Workstation, one process per core (`taskset`), `ulimit -v` 16 GB, scratch copies of the repository
 (the six stored tableaux in the copies have the same md5 as in the repository). Each `run.sh` rebuilds the order-14
 seed certificate (`realization/checks/order14_nonlinear/certify.py`), the order-18 seed (`cgpt/order33/seed18.py`),
 the tableau, compares it with `cmp`, and runs `realization/explicit33/series_test_dps.py`.

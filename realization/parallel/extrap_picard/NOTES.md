@@ -309,11 +309,11 @@ and nonlinear conditions. Nothing in it changes a bound on P(p).
 ## 7. Workstation runs
 
 Folder `rk_extrap` on the workstation (venv with numba layered on the system Python; launcher `run.sh`, PIDs in
-`pids.txt`), cores 40 and 42 only, MemoryMax 4-8 GB, single-threaded.
-- `verify_odd.py 7` and `8` (core 40 and 42): done, logs copied to `logs/verify_odd_R7.log`, `_R8.log`; both "all trees
+`pids.txt`), MemoryMax 4-8 GB, single-threaded.
+- `verify_odd.py 7` and `8`: done, logs copied to `logs/verify_odd_R7.log`, `_R8.log`; both "all trees
   hold exactly"; a few seconds each, resident memory well under 1 GB.
-- Exhaustive p = 8, budget 14 (2 processors), wider libraries (Section 3): `ex8_mideul12` (core 40, 36 min),
-  `ex8_midwide` (core 42, 5 min), `ex8_lin_mideul12` (core 42, 33 min); resident memory under 0.3 GB. All finished;
+- Exhaustive p = 8, budget 14 (2 processors), wider libraries (Section 3): `ex8_mideul12` (36 min),
+  `ex8_midwide` (5 min), `ex8_lin_mideul12` (33 min); resident memory under 0.3 GB. All finished;
   logs copied to `logs/`; launcher copied as `logs/ws_run.sh`. Two earlier launches of the first two searches without
   the depth pruning were stopped by their recorded PIDs (too slow) and their logs discarded. No jobs running; cores
   40 and 42 are free.

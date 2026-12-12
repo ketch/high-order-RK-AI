@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Two agents, one after the other (Sections 1 to 6a: the first; 6b to 6d: the second, with the left end and the programs of the first). **Methods were found for (order, stages) = (19,36) and (20,40), numerical. 39 stages at order 20: no method yet.** No existence certificate, not peer reviewed, not formalized. The supervisor repeated both all-trees tests for `s36_p19_first` and `s40_p20_first`.
 
-**Update 2026-12-11:** a DIRK method of order 20 with 39 stages was found later (`../order20c/`, FINDINGS 125; numerical). "39 stages at order 20: no method yet" and the list of jobs "Running at the time of writing" (near the end) are the state of 2026-12-08.
+**Current status (2026-12-12):** a DIRK method of order 20 with 39 stages was found later (`../order20c/`, FINDINGS 125; numerical). "39 stages at order 20: no method yet" and the list of jobs "Running at the time of writing" (near the end) are the state of 2026-12-08.
 
 **Result, order 20 [N].** *`methods/s40_p20_first.txt` is a real DIRK tableau (A lower triangular, c = A1, 40 stages, 109 digits) of classical order 20.*
 
@@ -152,7 +152,7 @@ The live part of F_10 has dimension 4, so (T) is four equations.
 
 *Chain (logs of 39 stages: `logs/*_39.txt`):* `tmp/ya.jl` (node zeros) -> `tmp/yw.jl` (walk) -> `tmp/va.jl` (visible zeros) -> `tmp/vw.jl` (real right end); `tmp/wa.jl` -> `tmp/wb.jl` (left ends, walk); `tmp/yj.jl` -> `tmp/yt.jl` -> `build39.jl`. Arguments: first line of each program.
 
-**Running at the time of writing:** `yj4` to `yj8` (cores 44 to 47, 62; 1300 s each), `lin39` (core 43, at most 900 s) and `pipe_pa` to `pipe_pd` (cores 40, 41, 42, 61; at most 14000 s). Logs: `logs_ws/pipe_p?.log`, `logs_ws/yj?.log` on the workstation, folder `rk_dirk20`. "ALL" marks a joint zero, "SOL" a solution of the tree equations, which is followed by the two all-trees tests of `built/p?_i.txt`.
+**Running at the time of writing:** `yj4` to `yj8` (1300 s each), `lin39` (at most 900 s) and `pipe_pa` to `pipe_pd` (at most 14000 s). Logs: `logs_ws/pipe_p?.log`, `logs_ws/yj?.log` on the workstation, folder `rk_dirk20`. "ALL" marks a joint zero, "SOL" a solution of the tree equations, which is followed by the two all-trees tests of `built/p?_i.txt`.
 
 ## 6e. Orders 21 and 22: counts only [C]
 Bounds of the same kind: n >= 12+d_10+dh_10 (p = 21), n >= 12+d_11+dh_10 and n >= 12+dh_11+d_10 (p = 22). I extrapolated them from orders 17 to 20 and did not prove them.

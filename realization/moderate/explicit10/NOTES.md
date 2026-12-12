@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Continues `../explicit9/NOTES.md` (E9), `../explicit8/NOTES.md` (E8), `../explicit7/NOTES.md` (E7), `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified. The derivations were not checked by anyone else.
 
-**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08; the last note of this series is `../explicit32/NOTES.md` (2026-12-10).
+**Current status (2026-12-12):** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08. The series continues to `../explicit32/NOTES.md` (2026-12-10) and then `../../diag32/`, `../../explicit33/` and `../../explicit34/` (2026-12-11/12; FINDINGS 193, 203, 219).
 
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 
@@ -45,21 +45,21 @@ Observation: within one point (one component of the solution set?) the tries oft
 
 Jobs on the workstation, folder `rk_explicit10`, PIDs (process groups) in `pids.txt`, state of 15:05:
 
-| PID | core | log | what, end |
-|---|---|---|---|
-| 3729447, 3729454 | 13, 14 | `logs/P29T_3, P29T_4.log` | TTt, order 29 with 95; about 18:47 |
-| 3729482, 3729492 | 20, 25 | `logs/P29E_7, P29E_8.log` | TEt, order 29 with 94; about 18:47 |
-| 3723876, 3738418 | 15, 23 | `logs/pTt_fit, pTt3_1.log` | Tt, control; about 15:08 and 15:13 |
-| 3749321 | 49 | `logs/auto_49.log` | `auto10.sh`: high precision, tableau and both tests for every new zero; about 20:35 |
+| log | what, end |
+|---|---|
+| `logs/P29T_3, P29T_4.log` | TTt, order 29 with 95; about 18:47 |
+| `logs/P29E_7, P29E_8.log` | TEt, order 29 with 94; about 18:47 |
+| `logs/pTt_fit, pTt3_1.log` | Tt, control; about 15:08 and 15:13 |
+| `logs/auto_49.log` | `auto10.sh`: high precision, tableau and both tests for every new zero; about 20:35 |
 
-Started by E7 and still running there: Q32a, Q32b (cores 63, 27), g14e (core 30). Stopped here: H*, I* (E9), ct3, ct4 (E9), K29* (`rsk.jl`, about 5 minutes), P30*, P31* (`TEPt`; pools mixed with points of `FORM=tls`).
+Started by E7 and still running there: Q32a, Q32b, g14e. Stopped here: H*, I* (E9), ct3, ct4 (E9), K29* (`rsk.jl`, about 5 minutes), P30*, P31* (`TEPt`; pools mixed with points of `FORM=tls`).
 `./look10.sh P29` shows the pools, zeros and tests. A method is `methods/erk29_*` there; copy it to `methods/` here and run both tests from the root.
 
 **Next steps.** 1. Look at P29T, P29E. 2. If the supervisor and the user agree to the refused step: correct the string in `redr.jl`, `redr2.jl`; check with `tst.jl`; control with Tt; then TTt, TEt, TEPt (K = 13, 14), TEp, TEPTt with `pop4.jl` (`run10.sh`). 3. Without it, `pop.jl` with `redq.jl` and `FORM=fit` is the validated version.
 
     FORM=fit ./jl.sh CORE 14000 logs/LOG.log pop.jl TEt 5 13 data/marks13_A1.txt SEED NAME 13800       # same NAME: shared pool
 
-**Compute rules not kept:** short tests (`tst.jl`, `chkz.jl`, `dbg.jl`, `rlt.jl`) ran for up to about three minutes on cores where another job of mine was running (cores 15, 21, 22, 26).
+**Compute rules not kept:** short tests (`tst.jl`, `chkz.jl`, `dbg.jl`, `rlt.jl`) ran for up to about three minutes on cores where another job of mine was running.
 **Before running:** copy the unchanged programs and data of `../explicit9` (and the folders listed there).
 **To commit:** `NOTES.md`; `pop.jl, pop2.jl, pop3.jl, chkz.jl, dbg.jl, lt.jl, rlt.jl, sl.jl, rsl10.jl, tst.jl, hpr.jl, auto10.sh, run10.sh, look10.sh`; `data/pTt_fit.zeros.jsonl, pTt_fit_1.json`; `logs/`. Not yet, because they do not load or are untested: `redr.jl, redr2.jl, pop4.jl, prof.jl`.
 Attributions: second parts after M. Moenius (doi:10.5281/zenodo.24887326), reflected seeds after ChatGPT (`cgpt/order27`); see `THIRD_PARTY.md`.

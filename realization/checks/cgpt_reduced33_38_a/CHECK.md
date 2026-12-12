@@ -75,7 +75,7 @@ check.
 
 ## 2. Reproduction [I]
 
-Workstation, cores 60 and 61, one process per core (`taskset`), `ulimit -v` 16 GB, scratch copies of `cgpt/`,
+Workstation, one process per core (`taskset`), `ulimit -v` 16 GB, scratch copies of `cgpt/`,
 `realization/`, `search/` (the stored tableaux in the copies have the same md5 as in the repository). In both copies
 `limited.py 58` was changed to `limited.py 1800` in `cgpt/order38/run.sh` and `cgpt/reduced33-38/run.sh` (originals
 kept as `*.orig58`); all step times were recorded, so it is visible which steps would have exceeded 58 s.

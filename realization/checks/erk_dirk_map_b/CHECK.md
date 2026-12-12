@@ -215,5 +215,5 @@ Low-order Singular dimensions (Section 4, first table), the cone dimension by ra
 
 `rkb.py` (common code), `t1_profiles.py`, `t1_mismatch.py`, `t2_zhang.py`, `t3_rl.py`, `t3b_last.py`, `t4_tangent.py`,
 `t5_diag.py`, `t6_alphavar.py`;
-logs in `logs/`; `methods/zhang_dirk_s11_p10_exact120.txt`. Workstation jobs ran on cores 63 and 7 (one process
+logs in `logs/`; `methods/zhang_dirk_s11_p10_exact120.txt`. Workstation jobs: one process
 each, 16 GB virtual-memory cap).

@@ -39,10 +39,9 @@ there is still no (8, 9) method, and nothing in the logs points toward a genuine
 
 **1.2 Decision and stops.** No log showed progress toward a genuine solution at the open cases (8, 9), (9, 11),
 (10, 13), (10, 14), and more (9, 12) methods do not change a bound. I stopped all 21 jobs by their recorded PIDs
-(SIGTERM 2026-12-11 04:59 +03; 2672712 ignored it and was stopped with SIGKILL), recorded in
-`~/rk_effective/stopped_runs_summary.txt`: 2672718 2672727 2672734 2873010 2429403 2429410 2873006 2873008 2672712
-2873535 2873537 2873539 2873012 2873014 2280581 2280583 2873018 2873023 2873034 2873040 2873028.
-The refinement daemon `refdaemon.sh` (PID 2430395, core 63) was left to finish the queue (see Section 6).
+(SIGTERM 2026-12-11 04:59 +03; one ignored it and was stopped with SIGKILL), recorded in
+`~/rk_effective/stopped_runs_summary.txt`.
+The refinement daemon `refdaemon.sh` was left to finish the queue (see Section 6).
 
 **1.3 Methods found by the old searches and not yet in `methods/`** (all copied to `methods/` today, 54 files):
 
@@ -138,13 +137,13 @@ unknowns, 92 equations, total degree <= 7, at most 191 terms per equation; D(1) 
 resident by systemd-run, 24 h limit):
 - (5, 6) negative control (31 unknowns): **[1]**, i.e. empty modulo P [M], in under 1 s, 6 MB (as it must be: a
   5-stage method cannot have effective order 6, by the stability function).
-- **(7, 7) D(1)** (46 unknowns; the target D(1) case, msolve PID 710737): **killed by the OOM killer at its 32 GB
+- **(7, 7) D(1)** (46 unknowns; the target D(1) case): **killed by the OOM killer at its 32 GB
   resident cap at 2026-12-11 05:48:33 +03**, after about 35 minutes of CPU time, **with no result** (empty output;
   the kill took the whole scope, so `runms.sh` wrote no exit line; found by checker B from the kernel log and
   `journalctl --user`). It is on the `FUTURE_TASKS.md` list of jobs to rerun with a higher memory cap.
 - Positive controls, still running at 06:27 +03 (checker B), no output yet: (5, 5) D(1) (17 unknowns; contains
-  Butcher's method; PID 710736, 74 min, 5.4 GB) and (6, 6) D(1) with 3 random affine slices (28 unknowns; the D(1)
-  solutions at (6, 6) have local dimension 3 [N]; PID 710731, 74 min, 27.9 GB, close to its 32 GB cap).
+  Butcher's method, 74 min, 5.4 GB) and (6, 6) D(1) with 3 random affine slices (28 unknowns; the D(1)
+  solutions at (6, 6) have local dimension 3 [N], 74 min, 27.9 GB, close to its 32 GB cap).
 - Stopped by me to stay within the shared machine's memory (9 runs at up to 32 GB each would have exceeded the
   free memory): (7, 7) general, (7, 7) general with the Rabinowitsch variable, (7, 7) D(1) with Rabinowitsch,
   (6, 6) general with 3 slices, (7, 7) linear D(1) with 4 slices, (8, 8) linear D(1). They reached 1.3-4.5 GB in the
@@ -282,17 +281,17 @@ PID files `~/rk_effective/eff2/pids_eff2.txt` (launcher PIDs) and `pids_msolve_c
 
 ## 6. Jobs
 
-Stopped (by recorded PID): the 21 old searches (Section 1.2) and `refdaemon.sh` 2430395 (core 63, idle after its
-queue; `refd/state.txt` shows all candidates processed). Not touched: `refdaemon2.sh` 2672765 (core 53, not in my
-list of cores).
-Started (all in `~/rk_effective/eff2/`): independent checks on cores 22-25 (finished); `genall.sh` on core 29
-(finished); ten msolve runs on cores 22, 23, 24, 25, 27, 28, 30, 37, 38, 39 (launcher PIDs 710688-710697): (5, 6)
-finished ([1]); six stopped by me for memory (msolve PIDs 710730, 710733, 710734, 710735, 710738, 710739).
-**Corrected after the checks:** msolve 710737 (core 27, **(7, 7) D(1)**) did **not** keep running: it was killed by
+Stopped (by recorded PID): the 21 old searches (Section 1.2) and `refdaemon.sh` (idle after its
+queue; `refd/state.txt` shows all candidates processed). Not touched: `refdaemon2.sh` (not one of my
+jobs).
+Started (all in `~/rk_effective/eff2/`): independent checks (finished); `genall.sh`
+(finished); ten msolve runs: (5, 6)
+finished ([1]); six stopped by me for memory.
+**Corrected after the checks:** the msolve run of **(7, 7) D(1)** did **not** keep running: it was killed by
 the OOM killer at its 32 GB resident cap at 05:48:33 +03 (about 35 min of CPU time), with empty output (checker B);
-it is on the `FUTURE_TASKS.md` rerun list (higher memory cap). Still running at 06:27 +03 (checker B): msolve 710736
-((5, 5) D(1) control; launched for core 23, checker B saw it on CPU 25; 5.4 GB) and 710731 (core 24, (6, 6) D(1)
-with 3 slices, control; 27.9 GB, close to its cap), each capped at 32 GB resident and 24 h; outputs
+it is on the `FUTURE_TASKS.md` rerun list (higher memory cap). Still running at 06:27 +03 (checker B): msolve
+(5, 5) D(1) (control; 5.4 GB) and (6, 6) D(1)
+with 3 slices control; 27.9 GB, close to its cap), each capped at 32 GB resident and 24 h; outputs
 `~/rk_effective/eff2/gen/eff2/ms/out_<name>.txt`, logs (with peak memory from /usr/bin/time) `log_<name>.txt`.
 How to read a future (7, 7) result: "[1]" in out_s7p7d1.txt means no D(1) method with 7 stages and effective order 7 exists
 modulo P = 2147483629 [M]; it counts only if both controls finish with a basis different from [1], and then needs a

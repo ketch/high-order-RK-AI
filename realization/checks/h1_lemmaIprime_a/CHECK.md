@@ -224,9 +224,9 @@ Results (all families together):
 | `families.py`, `survey.py`, `summarize.py` | families of spaces, survey, tables; `python3 -B survey.py FAMILY P KMIN KMAX N SEED NSEQ relax` |
 | `misc_checks.py` | levels of check B's examples; gap-1 and monomial spaces |
 | `gains_check.py` | stage bounds with the caps; `python3 -B gains_check.py cap23` (about 40 s) |
-| `run_ws.sh` | workstation launch (cores 63 and 7, 16 GB cap each) |
+| `run_ws.sh` | workstation launch (16 GB cap each) |
 | `ex/gap_*.txt` | killable spaces of check B's hand family with small k (kills with an early down stage) |
 | `logs/` | all logs |
 
-Laptop runs: each under one minute. Workstation: two single-threaded processes (cores 63 and 7), 16 GB virtual-memory cap,
+Laptop runs: each under one minute. Workstation: two single-threaded processes, 16 GB virtual-memory cap,
 peak resident memory about 50 MB, about 30 minutes per core. No Runge-Kutta method was computed.

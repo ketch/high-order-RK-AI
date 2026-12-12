@@ -1,6 +1,6 @@
 # DIRK methods of order 15 for all rooted trees with 23 stages
 
-Date: 2026-12-08. One agent. **Not checked independently; there was no existence certificate when this was written** (corrected 2026-12-11: checked, and existence proved, in `../../checks/dirk_order15/CHECK.md`, see the next line; FINDINGS 75). Not peer reviewed, not formalized.
+Date: 2026-12-08. One agent. **Checked independently, and the existence of exact methods proved, in `../../checks/dirk_order15/CHECK.md` (see the next line; FINDINGS 75).** Not peer reviewed, not formalized.
 **Added by the supervisor:** Lemma 1 is confirmed and the existence of exact methods near both stored ones is proved in `../../checks/dirk_order15/CHECK.md`, which lists five small corrections (none changes a result).
 Labels: [P] proved here by hand; [X] exact; [I] interval arithmetic; [N] numerical; [Q] quoted; [C] conjecture or count.
 O14 = `../order14_nonlinear/NOTES.md`, CHECK14 = `../../checks/dirk_order14_nonlinear/CHECK.md`, LIN14 = `../order14/NOTES.md`, LOWER = `../lower/NOTES.md`, UPPER = `../upper/NOTES.md`, E13 = `../../one_more/order13_nonlinear/NOTES.md`.
@@ -63,8 +63,8 @@ Nonzero numbers: node differences, the numbers z of UPPER, Lemma 2', B(u,v), the
 4. *Walks that prefer a short Gauss-Newton step* (`explore.jl`, first version) are attracted to poles (b_i = 0), where the step is short and the residual is about 1. Scaling (E) by its largest terms attracts Newton's method to merging nodes, because the scale grows there.
 5. *What worked:* (a) `pool.jl`: a long walk in the 8-parameter family that prefers separated nodes, moderate t and weights away from 0; max abs t falls from 1e6 to below 100. (b) `explore.jl` from these points, with fixed weights of the equations and a barrier term in the two free directions: **5 zeros in about 3300 Newton runs, 4 cores, about 10 minutes** (two more runs were stopped early). Parameters in `logs/zeros.txt`; lines 1 and 2 are `second` and `first`. The other three were not refined or tested. Whether the five lie in one family is not known.
 
-**Refused command.** A permission check refused one command that would have started four further random-start searches for linear zeros (15 minutes each) and a diagnostic of one zero. It was my mistake: the loop used cores 57 to 60, and core 60 was not assigned to this task. Nothing of it ran. The four searches were left out and not started again. Later work (the diagnostics in `build.jl`, the searches of items 3 to 5) was done with new programs on assigned cores only; the launcher now rejects other cores.
-**Another mistake:** a copy of the folder overwrote the list of PIDs on the workstation, so four of my own jobs could not be stopped by PID. They ended at their time limit of 10 minutes on cores assigned to this task.
+**Refused command.** A permission check refused one command that would have started four further random-start searches for linear zeros (15 minutes each) and a diagnostic of one zero. It was my mistake: the loop used a core that was not assigned to this task. Nothing of it ran. The four searches were left out and not started again. Later work (the diagnostics in `build.jl`, the searches of items 3 to 5) was done with new programs on assigned cores only; the launcher now rejects other cores.
+**Another mistake:** a copy of the folder overwrote the list of PIDs on the workstation, so four of my own jobs could not be stopped by PID. They ended at their time limit of 10 minutes.
 
 ## 7. Next
 
@@ -81,5 +81,3 @@ Certificate and independent check of `second`; smaller coefficients along the 2-
     julia pool.jl logs/linear_zero.txt SEED SECONDS OUT;  julia explore.jl POOL SEED SECONDS OUT 0.4
 
 **To commit:** `NOTES.md`, `*.jl`, `*.py`, `start14.txt`, `methods/`, `logs/`. Not `tmp/` (scratch).
-
-(Note 2026-12-11: this folder was committed on 2026-12-08, commit 3dce18e.)

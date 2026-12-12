@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Continues `../explicit8/NOTES.md` (E8), `../explicit7/NOTES.md` (E7), `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified. The derivations were not checked by anyone else.
 
-**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08; the last note of this series is `../explicit32/NOTES.md` (2026-12-10).
+**Current status (2026-12-12):** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08. The series continues to `../explicit32/NOTES.md` (2026-12-10) and then `../../diag32/`, `../../explicit33/` and `../../explicit34/` (2026-12-11/12; FINDINGS 193, 203, 219).
 
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 
@@ -59,24 +59,23 @@ If (3) works, repeat it for Tt from a new zero of `rsq.jl`, then use it for TEPt
 
 **Jobs on the workstation,** folder `rk_explicit9`; the PIDs are process groups, also in `pids.txt`; one core each, 3 GB cap. Started 2026-12-08, 14:41 to 14:44. The searches end after 20,000 s (about 20:15 to 20:17), the pipelines after 23,000 s at the latest (about 21:07). All equations at once, opening 5 (`piped.sh`: search, high precision, tableau, both tests; next random seed if a step fails).
 
-| tags | PIDs | cores | word, K | order, stages |
-|---|---|---|---|---|
-| H29a, b, c | 3695086, 3695092, 3695096 | 9, 10, 11 | TTt, 13 | 29 with 95 |
-| I29a, b | 3702041, 3702046 | 18, 19 | TTt, 13 | 29 with 95 |
-| H29d, e, f | 3696609, 3696614, 3696620 | 12, 13, 14 | TEt, 13 | 29 with 94 |
-| I29c | 3702051 | 20 | TEt, 13 | 29 with 94 |
-| H30a, b | 3696626, 3696632 | 15, 25 | TEPt, 13 | 30 with 100 |
-| I30a, b | 3702057, 3702063 | 29, 31 | TTTt, 13 | 30 with 101 |
-| I31a | 3702069 | 50 | TEPt, 14 | 31 with 107 |
-| I28a | 3702080 | 52 | TEp, 12 | 28 with 88 |
+| tags | word, K | order, stages |
+|---|---|---|
+| H29a, b, c | TTt, 13 | 29 with 95 |
+| I29a, b | TTt, 13 | 29 with 95 |
+| H29d, e, f | TEt, 13 | 29 with 94 |
+| I29c | TEt, 13 | 29 with 94 |
+| H30a, b | TEPt, 13 | 30 with 100 |
+| I30a, b | TTTt, 13 | 30 with 101 |
+| I31a | TEPt, 14 | 31 with 107 |
+| I28a | TEp, 12 | 28 with 88 |
 
 First state (150 s): 1,100 to 1,400 starts each for TTt, no zero, smallest residual 9e-6.
-Tests that end by themselves before 15:15: r4, r5, r6 (3693067, 3693074, 3693080; cores 21, 22, 24; word Tt, FORM = fit, tls, proj), s3, s4 (3694307, 3694315; cores 53, 60; Tt with TRI=1), u1, u2, u3 (3698088, 3698094, 3698099; cores 26, 28, 51; t with Broyden updates), u4 (3698107; core 23; Tt, Broyden), y25 (3700638; core 8; see below), ct3, ct4 (3700643, 3700648; cores 16, 17; Section 4). x25a and n4 (3664031, 3685283) share core 52 with I28a until about 14:50.
-Free cores afterwards: 8, 16, 17, 21 to 24, 26, 28, 48, 49, 51, 53, 60.
+Tests that end by themselves before 15:15: r4, r5, r6 (word Tt, FORM = fit, tls, proj), s3, s4 (Tt with TRI=1), u1, u2, u3 (t with Broyden updates), u4 (Tt, Broyden), y25 (see below), ct3, ct4 (Section 4). x25a and n4 share a core with I28a until about 14:50.
 
 **High precision for `rsq.jl` (`hpl.jl`) is not validated completely.** For the first zero of word t it converged (1.2e-70, 4.7e-123; rank 11 as counted), and then stopped because the variable name DD was used twice. This was corrected at 14:45, after the last look; the job y25 reads the corrected file for its next zeros (`logs/y25_?.hp0.log, .build.log, series_*, forest_*`; order 25 with 71 stages, a known case). **Look at y25 first.** If a pipeline found a zero but a later step failed, the zero is still in `data/TAG_k.jsonl`: use `postl.sh`.
 
-The scripts `runH.sh`, `runI.sh` and the commands in `pids.txt` give all parameters (FORM, RR). Still running from E7: Q32a, Q32b (cores 63, 27), g14e (core 30). All pipelines C of E8 were stopped (about 2,000 s; no zero except the control).
+The scripts `runH.sh`, `runI.sh` and the commands in `pids.txt` give all parameters (FORM, RR). Still running from E7: Q32a, Q32b, g14e. All pipelines C of E8 were stopped (about 2,000 s; no zero except the control).
 
 `./look9.sh H I` (on the workstation, in the folder) shows all pipelines. A method is `methods/erk<order>_<stages>_<tag>_<k>.txt` there.
 
@@ -95,4 +94,4 @@ After a success: copy `methods/erk<order>_<stages>_TAG_k.txt` to `methods/erk<or
 
 **To commit:** `NOTES.md`; `methods/erk23_60_a.txt`; programs `red7.jl, rs7.jl, hp7.jl, z7.jl, t7.jl, post7.sh` (order 23), `dd.jl, redq.jl, rsq.jl, hpl.jl, piped.sh, postl.sh, runH.sh, runI.sh, look9.sh, contk.jl, tq.jl, tacc.jl, dg.jl`, `game.jl, red.jl` (changed copies: the interval RR of the basis); `data/g23_1.jsonl, g23_1.json, z23_1.jsonl`; `logs/`. May be left out (no result or replaced): `redp.jl, rsp.jl, rsd.jl, redl.jl, rsl.jl, td.jl, tp.jl, tl.jl, tn.jl, tnl.jl, tacl.jl, tz.jl, pth.jl, runD.sh, runF.sh, ll.sh, hpk.jl`. Not `tmp/`, the other files of `data/` and the copies of unchanged programs.
 Attributions: second parts after M. Moenius (doi:10.5281/zenodo.24887326), reflected seeds after ChatGPT (`cgpt/order27`); see `THIRD_PARTY.md`. The control of `nle` follows P. Deuflhard, Newton Methods for Nonlinear Problems (Springer, 2004); written from memory, the book was not consulted.
-**Compute rules not kept:** several times two short jobs ran on the same core for up to a minute or two (cores 50, 52, 53).
+**Compute rules not kept:** several times two short jobs ran on the same core for up to a minute or two.

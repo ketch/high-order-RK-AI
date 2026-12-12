@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. One AI agent. Not peer reviewed, not formalized.
 
-**Update 2026-12-11:** "No change at the other orders up to 100" no longer holds: FINDINGS 173 (`../growth13/`) raised the bounds at orders 48 to 56 and 66 to 100. Current values: `../../figures/lower_bounds.txt`.
+**Current status (2026-12-12):** "No change at the other orders up to 100" (Status) refers to the theorems of this note; later work raised the bounds at orders 46 to 56 and 64 to 100 (FINDINGS 173, `../growth13/`; FINDINGS 205, `../h1_lemmaIprime/`). Current values: `../../figures/lower_bounds.txt`.
 
 **Checked twice, separately:** `../checks/growth12a/CHECK.md` (line by line) and `../checks/growth12b/CHECK.md` (own derivation of Section 3, recomputation of the rest, new searches modulo primes). Both theorems and the bounds are correct. Both checkers found that the formula for m2 in (5.1), case (S2), is not the one of [G9] that is quoted; it is true, and both proved it in the same way. Other omissions are closed there too. The places are marked **[corrected]** below.
 

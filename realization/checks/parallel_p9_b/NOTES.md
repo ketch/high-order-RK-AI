@@ -11,7 +11,7 @@ is not there.
 - Methods stored (`methods/`): two tableaux of linear order 9 (not classical order 9), 19 stages, depth 10, two
   stages per level, 80 digits, defects <= 1.2e-73 and 2.2e-77. They are positive controls, not new results:
   the note already has a depth-10 control (its k11), and FINDINGS 179 reports such solutions.
-- Workstation use: cores 57 and 45, one process each, 16 GB cap per job; all jobs finished, nothing is running.
+- Workstation use: one process per job, 16 GB cap per job; all jobs finished, nothing is running.
   Two msolve control runs (p = 4 widths (2,1,1) and p = 5 widths (1,1,1,1,1), full formulation) were stopped by
   the out-of-memory killer at the 16 GB cap; they are controls and need not be rerun.
 - Laptop: one msolve control (full formulation, p = 7) ran for 50 s and reached 7 GB resident before its time limit,

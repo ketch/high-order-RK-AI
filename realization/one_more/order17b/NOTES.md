@@ -4,7 +4,7 @@
 Date: 2026-12-08. Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] heuristic count.
 Nothing in this folder was checked by anyone else. Numerical methods; that exact methods exist nearby was not proved.
 
-**Result [N].** *Explicit methods with 36 stages satisfy all order conditions of orders 1 to 17 numerically* (known before: 37; lower bound 32 [Q, `../../growth/PROOF.md`]). 110 digits are stored. (Update 2026-12-11: later 35 stages, `../order17c/`, FINDINGS 132, 145; lower bound now 33, FINDINGS 166.)
+**Result [N].** *Explicit methods with 36 stages satisfy all order conditions of orders 1 to 17 numerically* (known before: 37). 110 digits are stored. The best known methods now have 35 stages (`../order17c/`, FINDINGS 132; exact, FINDINGS 145), and the lower bound is 33 (FINDINGS 166).
 
 | file in `methods/` | max abs a, max abs b | smallest nonzero weight | `forest_random.py`, seed 5: orders 1..17; 18 | `series_test_own.py`, three systems: orders 1..17; 18 |
 |---|---|---|---|---|
@@ -94,8 +94,8 @@ with C, theta, La, E, F depending only on the visible unknowns and x8, x10, w', 
 *Use for 35 stages:* t(1') = 0 gives beta. t(2') = 0 is T_t(1-cz)g_0(z) = Pi0(1-cz)g_t(z) at z = r2 (g_t = sum t_p g_p, T_t = sum t_p T_p), an equation for r2 alone for given x8, x10, w', w''. Then k6 = 12/(beta + D - (1-2s)/p), s = r2+r3, p = r2 r3, so phi(theta_k) is a rational function of r3. Five equations remain in x8, x10, w', w'', r3 and the parameter of the curve of linear solutions.
 
 *Jobs* (started 2026-12-08, folder `rk_order17b` on the workstation, PIDs in `pids.txt`, all with time limits; no result yet when this was written):
-- cores 0 to 11: `lin35.jl`, 800 s: `out/k0.log` ... `out/k11.log`, solutions `out/k*.txt`. In the first three minutes one zero, with nodes that nearly coincide. An earlier run without the two-phase start gave one zero, which did not converge in 200 bits.
-- cores 48, 49, 50: `chain35.sh` 0, 1, 2 (at most 2.5 hours): more linear solutions (`out/kk*.log`), curves (`out/cc*.log`), planted tree equations (`out/pp*.log`), real tree equations (`out/rr*.log`, zeros `out/rr*.txt`).
+- 12 processes: `lin35.jl`, 800 s: `out/k0.log` ... `out/k11.log`, solutions `out/k*.txt`. In the first three minutes one zero, with nodes that nearly coincide. An earlier run without the two-phase start gave one zero, which did not converge in 200 bits.
+- three processes: `chain35.sh` 0, 1, 2 (at most 2.5 hours): more linear solutions (`out/kk*.log`), curves (`out/cc*.log`), planted tree equations (`out/pp*.log`), real tree equations (`out/rr*.log`, zeros `out/rr*.txt`).
 `cont35.jl` and `nl35.jl` have not been tested yet: so far there is no usable linear solution. If the planted runs give no zeros, the runs for the real problem mean nothing.
 
 *Next steps for 35.* (1) Usable linear solutions: if `lin35.jl` gives too few, start from the five-parameter family without a dead stage and drive the four values t_q(y5..y8) to 0. (2) If the planted runs fail: the reduction at the end of Section 5 (five equations), with the values phi(theta_k) as extra unknowns as in `../order16_31/red5.h`. (3) A zero needs a program that builds the tableau: left half from `half91.jl` with w3 and the stages of order 8, the two mixings for n^2, right half and join as in `build12.jl` with 18 instead of 19 left stages. The lemma for all trees in Section 4 is only a sketch; the two test programs decide.

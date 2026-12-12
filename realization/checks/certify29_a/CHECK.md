@@ -213,7 +213,7 @@ contains 0. That is the lower end of |x| as arb gives it and has no meaning; it 
 
 Here: `own29.py` (own certificate), `trees29.py` (tree tests), `export_cert2.py` (runs `cert2.py` unchanged through runpy and
 writes its certified tableau enclosure), `launch.sh` (pinning, `MemoryMax`, `nohup setsid`, PID record), `run.sh` (every command in
-order), and `logs/` (paths shortened to WORK/, plus `workstation_pids.txt`). Workstation folder: cores 28 and 31, one process each.
+order), and `logs/` (paths shortened to WORK/, plus `workstation_pids.txt`). Workstation: one process per run.
 Peak memory was at most 0.9 GB for `own29.py`, 184 MB for `trees29.py` and 126 MB for `cert2.py`. Each run took under 3 minutes. Data that
 was not copied and can be regenerated in a few minutes with `run.sh`: `own_*.json` (my certified zeros, 700-digit midpoints) and
 `exp/tab29s_balls.json` (tableau enclosure).

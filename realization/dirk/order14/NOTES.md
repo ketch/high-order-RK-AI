@@ -4,7 +4,7 @@ Date: 2026-12-08. One agent; checked independently in `../../checks/dirk_order14
 Labels: [P] proved here by hand; [I] proved with interval arithmetic (`certify.py`); [X] exact computation; [N] numerical; [Q] quoted; [C] conjecture or count.
 LOWER = `../lower/NOTES.md`, UPPER = `../upper/NOTES.md`. *Linear problems*: y' = M(t)y, that is, the caterpillar conditions b w(A,C)1 = <w(J,t)1>, |w| <= p-1.
 
-**Update 2026-12-11:** the open question of Result 2 is answered: classical order 14 is attained with 20 stages, so 20 is the minimum over the reals (FINDINGS 70; `../order14_nonlinear/`).
+**Current status (2026-12-12):** the open question of Result 2 is answered: classical order 14 is attained with 20 stages, so 20 is the minimum over the reals (FINDINGS 70; `../order14_nonlinear/`).
 
 ## 1. Results
 
@@ -115,8 +115,6 @@ Take one evaluation row for each of the three distinct nonzero nodes that appear
     python3 -W ignore calib13.py 1 45;  python3 hermite_check.py;  python3 seed_curve.py;  (cd tmp && python3 e2.py 1)
 
 `half.py`: one half in double precision. `halfn.py`, `leftn.py`, `search_nl.py`, `seed_curve.py`: the excluded nonlinear case. `check_cat.py` and `trees.py` read only the tableau file.
-Workstation: folder `rk_dirk_order14` in the home directory, cores 62 and 63; all jobs were stopped by PID.
+Workstation: folder `rk_dirk_order14` in the home directory; all jobs were stopped by PID.
 
 **To commit:** `NOTES.md`, all `*.py`, `certify.log`, `zero_lin.txt`, `methods/lin14_s20.txt`, `tmp/ch.py`, `tmp/e2.py`. Not the rest of `tmp/`.
-
-(Note 2026-12-11: this folder was committed on 2026-12-08, commit 3c5ddf5.)

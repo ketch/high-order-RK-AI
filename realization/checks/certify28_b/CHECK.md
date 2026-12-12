@@ -158,7 +158,7 @@ order of `ratios`), variable names (`A, z` -> `Ab, zb`), the (H3) block moved be
 
 ## 5. Independent second formulation (my own programs)
 
-All runs on the workstation (cores 9 and 34, one process each, memory cap 6-12 GB, peak 560 MB), python-flint 0.9.0, 2000 bits.
+All runs on the workstation (one process each, memory cap 6-12 GB, peak 560 MB), python-flint 0.9.0, 2000 bits.
 
 ### 5.1 `own2.py`: own certificate of the second part [I]
 

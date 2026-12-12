@@ -155,7 +155,7 @@ Butcher 1995 (scalar order is weaker than system order) in the opposite directio
 | $\mathrm{Sp}(5,5)$, msolve | 16/15 | GB $=[1]$ (empty over $\overline{\mathbb F}_{65521}$) |
 | $\mathrm{Sp}(6,6)$, msolve (laptop and workstation) | 32/21 | GB $=[1]$ |
 | $\mathrm{Sp}(4,4)$, msolve control | 8/10 | positive-dimensional |
-| $\mathrm{Sp}(7,8)$, msolve | 64/36 | **still running** on the workstation (CPU 1, about 10 GB, started 05:59) |
+| $\mathrm{Sp}(7,8)$, msolve | 64/36 | **still running** on the workstation (about 10 GB, started 05:59) |
 | LM, 10–12 random starts: $\mathrm{Sp}(6,7)$, $(7,9)$, $(8,11)$ | | solutions found (residual $\sim10^{-16}$, coefficients $\le2.5$) |
 | LM: $\mathrm{Sp}(5,5)$, $(6,6)$, $(7,8)$, $(8,10)$ | | no success; residuals $10^{-5}$–$10^{-4}$, coefficients drifting to $10^2$–$10^5$ |
 

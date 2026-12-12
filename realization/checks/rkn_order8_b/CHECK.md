@@ -109,7 +109,7 @@ So no difference was found between the author's systems and my own reading of Se
 
 My inputs (`mkjobs.py`: the 89 jobs of `queue_p2nd.txt`, written by `genc.py` modulo 1000000007, plus four positive
 controls); current-source msolve `~/rk_msolve/inst/bin/msolve` (prints 0.11.0), `-g 2 -t 1`, one process per core on
-workstation cores 19, 20, 23, 54 (`taskset`), `systemd-run --user --scope -p MemoryMax=30G -p MemorySwapMax=0`, limit
+the workstation (`taskset`), `systemd-run --user --scope -p MemoryMax=30G -p MemorySwapMax=0`, limit
 3600 s (`runc.sh`; `logs/ms_summary_1000000007.log`, `logs/results_1000000007.txt`).
 
 | family | runs | result | time per run | peak resident memory |

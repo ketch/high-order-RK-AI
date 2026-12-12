@@ -211,7 +211,7 @@ Section 3's phrase "with alternating signs" should also say "negatives isolated"
 - Workstation folder: `~/rk_chk_real_b`. Copies of the methods are in `methods/` and `exact/`, and the 155
   counterexample-search tableaux are in `cex/`. These are not copied here; they can be regenerated with
   `cex_search.py`.
-- Every run was single-threaded on core 23, with `ulimit -v` 6 GB, and is finished. Total about 1 hour of CPU. The
+- Every run was single-threaded, with `ulimit -v` 6 GB, and is finished. Total about 1 hour of CPU. The
   PIDs are in `~/rk_chk_real_b/pids.txt`, and no job is running.
 - Rank decisions use eigenvalue thresholds of 1e-80 on Gram matrices. Each log prints the gap. Over all 211 logs, the
   largest "zero" eigenvalue is 6.7e-101 and the smallest "nonzero" one is 1.9e-41, so no decision is ambiguous.

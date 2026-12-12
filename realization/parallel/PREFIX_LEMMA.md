@@ -1,6 +1,6 @@
 # The first m+1 steps of a depth-p method form a weighted method of order m+1
 
-Date: 2026-12-09. Research agent (parallel RK). Proof by hand, not checked by anyone else when written (corrected 2026-12-11: checked in `../checks/parallel_a/CHECK.md`, Section 2: Lemma 1, Theorem 2 and Corollary 3 correct; the reason in the last section was wrong and is corrected below). Labels: [P] proved
+Date: 2026-12-09. Research agent (parallel RK). Proof by hand, checked three times (next paragraph). The first check (`../checks/parallel_a/CHECK.md`, Section 2) found the reason given in the last section wrong; it is corrected below. Labels: [P] proved
 here, [H] heuristic, [Q] quoted with location.
 
 **Checked three times:** `../checks/parallel_a/CHECK.md` (2026-12-09, Section 2), `../checks/parallel_prefix_a/CHECK.md`

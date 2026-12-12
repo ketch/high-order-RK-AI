@@ -215,7 +215,7 @@ spectra (`logs/chain29e.out`, `logs/xspec_a.out`), job scripts and `pids.txt` (i
 Point files (z layout, 32-64 digits) stay on the workstation in `~/rk_chk_pconj_b/out` (start, end and polished
 points; about 3 MB).
 
-Compute: workstation cores 28 and 29, about 3 hours each; resident memory about 1 GB for the BigFloat spectrum job
+Compute: workstation, two processes, about 3 hours each; resident memory about 1 GB for the BigFloat spectrum job
 (the only one I measured; cap 16 GB for every job). One
 run was replaced because my first LM (no geodesic acceleration) was too slow (`out/cal_plainlm_aborted`), and the
 Float64x2 run from the 1e-3 start was stopped after 185 iterations once it had matched float64 for 180.

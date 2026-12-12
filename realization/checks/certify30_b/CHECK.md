@@ -7,7 +7,7 @@ Labels: [P] proved or checked by hand here; [X] exact computation; [I] interval 
 to `realization/certify28/`): `cert2.py` 564fbd39a505, `pred28.py` 1371d73a0f04, `cgpt_pred_dump.py` 9938891a0408, `make_opening.py`
 c76ea317e479, `marks_from_json.py` f56118bc5ab6; data `data/opening30.json` 46bc1f3f35b4, `data/out30/box.json` ff080cf4b92b,
 `data/out30/tableau.txt` 6f13954465dc; inputs `moderate/explicit12/data/u30P_1.json` ac622703d021, `methods/erk30_100_a.txt` 4e27ad956616.
-Workstation copy of the repository in a folder of its own; one process per core on cores 32 and 33, memory capped (8-16 GB), peak
+Workstation copy of the repository in a folder of its own; one process per core, memory capped (8-16 GB), peak
 resident memory 344 MB.
 
 ## Verdict

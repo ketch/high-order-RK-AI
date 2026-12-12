@@ -6,15 +6,19 @@ Date: 2026-12-11. One AI agent, second task (supervisor's request). Notation and
 "[corrected, check A]" or "[corrected, check B]". The most important one (check B): in the free-reuse relaxation used in B,
 H1'' and even H1 are false [M]; H1'' survives only the distinct-node tests. Parts of A1 are superseded by the exact
 construction of `../lift_play7/NOTES.md` (FINDINGS 176).
+**Current status (2026-12-12):** the plays are exact upper bounds: d_7 <= 10 and d_8 <= 13 over Q, d_9 <= 16 and
+d_10 <= 20 over a real quadratic field (`../lift_play7/NOTES.md`, FINDINGS 176). A1 below records an attempt that failed
+because it fixed stages 1-10: the cut [6, 7] at stage 12 is one polynomial condition on the state after stage 10,
+independent of the node of stage 11 (FINDINGS 176). The lower bounds quoted here were corrected in place after
+`../checks/growth_measure_a/` and `../checks/growth_measure_b/` (FINDINGS 188): for tableau ends the proved bounds at
+k = 7..11 are d_k >= 9, 11, 14, 16, 18 (general bounds, not specific to distinct nodes), and for game plays only d_4 >= 4
+improves on d_k >= k - 1. H1'' and H1 are false in the free-reuse relaxation and have survived only the distinct-node
+tests [M] (Section B; FINDINGS 182).
 Labels: [P] proved here; [X] exact computation over Q or a number field; [M] over a finite field F_q; [H] hypothesis.
-All computation on the workstation (folder `rk_relaxed/`, cores 0, 4, 22, 23, one single-threaded process per core, memory cap
+All computation on the workstation (folder `rk_relaxed/`, one single-threaded process per core, memory cap
 16 GB each, launched with `run.sh`).
 
 ## A1. Exact construction of the d_7 = 10 play
-
-**Superseded (2026-12-11).** A later agent built the play exactly over Q: `../lift_play7/NOTES.md` (FINDINGS 176). There the
-cut [6, 7] at stage 12 is one polynomial condition C(p) on the state after stage 10, independent of the node of stage 11.
-That explains why the attempt below, which fixed stages 1-10, failed. The account below is kept as a record of that attempt.
 
 Program: `exact.py` (sympy; exact linear algebra over Q or over a number field with `DomainMatrix`). Steps (stage numbers of the
 d_7 = 10 pattern, `NOTES.md` Section 2):
@@ -153,17 +157,16 @@ Three tools were tried (distinct nodes, over F_q).
   a special node exists at level 7 afterwards) has probability about 1/q and is not rewarded by any local key.
 - `relaxed_budget.py` (the generic game of NOTES.md, Section 3, plus s moves with one extra unit of slack at their top level;
   a planning tool, not a bound): s = 0..4 gives 11, 10, 9, 9, 8 at k = 7; 14, 12, 11, 11, 10 at k = 8; 17, 15, 14, 13, 13 at k = 9;
-  20, 18, 16, 15, 15 at k = 10; 23, 21, 19, 18, 17 at k = 11 (`logs/rb.log`). These values are too optimistic: d_7 = 9 is
-  below the proved distinct-node bound 10 [corrected 2026-12-11, checks growth_measure_a/b: 10 is not proved; the proved
-  bound for tableau ends is 9, so d_7 = 9 is not excluded by a proof], and **none of its patterns with s >= 1 could be realized** over F_q (`pattern_play.py`,
+  20, 18, 16, 15, 15 at k = 10; 23, 21, 19, 18, 17 at k = 11 (`logs/rb.log`). These values are too optimistic: **none of its patterns with s >= 1 could be realized** over F_q (`pattern_play.py`,
   300 attempts each, k = 7..11; every attempt fails at stage 4 or 5, `logs/pp.log`, `logs/pp11.log`): the generic game's moves
-  (exact cut intervals) are not all realizable, so its patterns are not useful templates.
+  (exact cut intervals) are not all realizable, so its patterns are not useful templates. (Its d_7 = 9 is not excluded by a
+  proof: the proved bound for tableau ends is d_7 >= 9, FINDINGS 188.)
 - Random play with a strong preference for special nodes (`sample.py`, `logs/r9.log`, `r9b.log`, `r10.log`, `r11.log`).
 
 Results of the random play with special nodes [M] (each run checked move by move while sampling; the best play of each run in
 `r*_best.json` on the workstation; the k = 10 play replayed exactly, `logs/replay_r10.log`):
 
-| k | runs (plays) | q | best d_k found | generic value (NOTES.md, nosp,gen) | proved distinct-node bound (see the correction below: 14, 16, 18 are the general tableau-end bounds) |
+| k | runs (plays) | q | best d_k found | generic value (NOTES.md, nosp,gen) | proved bound for tableau ends (general bounds, not specific to distinct nodes; FINDINGS 153, 188) |
 |---|---|---|---|---|---|
 | 9 | 9 x 4000 | 37, 31 | 17 | 17 | 14 |
 | 10 | 4 x 2500 | 41 | **20** (one run; the others 22) | 20 | 16 |
@@ -176,22 +179,19 @@ the generic value 17. (Confirmed by both checkers; built exactly over a real qua
 nodes lower d_7, d_8, d_9 by one each, but d_10 equals the generic value 20.
 
 **Conclusion for A2.** Over F_q, special nodes at every level lower the distinct-node values to (d_7, d_8, d_9, d_10) <= (10, 13,
-16, 20) [M], against the generic 11, 14, 17, 20 and the proved 10, 12, 14, 16. The gap to the proved bounds is 0, 1, 2, 4 at
-k = 7..10, so it does not close; whether better plays exist is open, because the searches are random and weak (at k = 11 the
+16, 20) [M], against the generic 11, 14, 17, 20 and the bounds 9, 11, 14, 16 proved for tableau ends. The gap to the proved bounds is
+1, 2, 2, 4 at k = 7..10, so it does not close; whether better plays exist is open, because the searches are random and weak (at k = 11 the
 best found is 28, far above the generic 23).
-[corrected, check A] The "proved distinct-node bounds" 10, 12, 14, 16, 18 (here and in the table above) are proved for ends of
-tableaux, not for game plays; in the game only d_k >= k - 1 is shown. So the gaps 0, 1, 2, 4 are gaps for tableau ends, and the
-plays give upper bounds d_7 <= 10, d_8 <= 13, d_9 <= 16, d_10 <= 20 in the game. Game evidence for the lower bounds [M]
+[corrected, check A] The proved bounds 9, 11, 14, 16, 18 (here and in the table above) are for ends of tableaux, not for
+game plays; in the game only d_k >= k - 1 is shown, and d_4 >= 4 (`../checks/growth_measure_b/CHECK.md`, Section 4a). So the
+gaps 1, 2, 2, 4 are gaps for tableau ends, and the plays give upper bounds d_7 <= 10, d_8 <= 13, d_9 <= 16, d_10 <= 20 in the game. Game evidence for the lower bounds [M]
 (checker A, exhaustive search): no distinct-node play has d_4 <= 3 (F_11, F_13) or d_5 <= 5 (F_13). Checker B's random search
 (about 245,000 plays, F_31 and F_101) found no play with d_7 <= 9 [M].
-[corrected 2026-12-11, checks growth_measure_a/b: the bounds 10 and 12 at k = 7, 8 are not proved for tableau ends either. They were derived from d_5 >= 6 and
-d_6 >= 8, and d_5 >= d_4 + 2 is unproved at k = 4 (`../growth/PROOF.md`, Lemma 2, needs k >= 5; its Section 7 and
-`../checks/growth/CHECK.md`, Remarks item 3). For tableau ends with distinct nodes the proved bounds at k = 7, 8 are the
-general d_7 >= 9, d_8 >= 11. At k = 9, 10, 11 the column values 14, 16, 18 still hold for tableau ends (of large enough order),
-but from the general results, independent of distinct nodes: d_9 >= 14 (`../growth9b/NOTES.md`, FINDINGS 153) and growth by two
-from k = 5 on. So the gaps between the proved tableau-end bounds and the plays at k = 7..10 are 1, 2, 2, 4 (9, 11, 14, 16 against
-10, 13, 16, 20), not 0, 1, 2, 4. For game plays only d_4 >= 4 improves on d_k >= k - 1 (`../checks/growth_measure_b/CHECK.md`,
-Section 4a).]
+Sources of the proved bounds: at k = 7, 8 the general d_7 >= 9, d_8 >= 11; the distinct-node bounds 10 and 12 are not proved,
+since they were derived from d_5 >= 6 and d_6 >= 8, and d_5 >= d_4 + 2 is unproved at k = 4 (`../growth/PROOF.md`, Lemma 2,
+needs k >= 5; its Section 7 and `../checks/growth/CHECK.md`, Remarks item 3). At k = 9, 10, 11 the bounds 14, 16, 18 hold for
+tableau ends (of large enough order) by the general results, independent of distinct nodes: d_9 >= 14 (`../growth9b/NOTES.md`,
+FINDINGS 153) and growth by two from k = 5 on.
 
 ## Status of earlier statements, and files
 
@@ -200,9 +200,6 @@ d_7 = 10 and d_8 = 13 for distinct nodes remain [M] (F_31, F_101, F_211). New [X
 `exact.py` (seed 1), stage 10 is special over Q, the special nodes at level 7 after stage 11 form a rational curve in (x_11, z),
 and no point of it continues the pattern. H1' is now refuted [M] (it was only ever [H]); the gains of NOTES.md Section 4 for
 H1' are void, and the same numbers hold for the weaker H1'' (x <= kappa) [X, conditional on H1''].
-**Update after the checks (2026-12-11).** The plays are now [X] as upper bounds: `../lift_play7/NOTES.md` (FINDINGS 176) builds
-d_7 <= 10 and d_8 <= 13 over Q and d_9 <= 16, d_10 <= 20 over a real quadratic field. H1'' is false in the free-reuse relaxation
-(as is H1) and has survived only the distinct-node tests [M] (check B; Section B above).
 
 New programs (all run on the workstation with `run.sh`):
 

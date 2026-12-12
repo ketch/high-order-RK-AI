@@ -6,7 +6,7 @@ orders 11 and 12, which have 3047 and 7813 conditions. Methods compared:
 - residual + Jacobian;
 - gradient $J^Tr$.
 
-**Setup.** Workstation (AMD Threadripper 7980X), physical cores 4–7, with their sibling threads 68–71 left
+**Setup.** Workstation (AMD Threadripper 7980X), four physical cores, with their sibling threads left
 idle. Each process is single-threaded. Four jobs ran at a time, each capped at 12 GB.
 - Point: $x_i = 0.4\sin(1+i)$, the same in every implementation.
 - Residual: weighted, $\gamma(t)\,b\cdot\Phi(t)-1$.
@@ -135,7 +135,7 @@ The first Julia port (`kernel_rev!`) took 1.3–1.55× as long as numba's `TriJa
 - A variant without `@simd` and with `muladd` in the short inner loops (`kernel_rev3!`) was 5–8% slower,
   and is kept only as a record.
 
-**Clean comparison.** Each kernel ran alone on one physical core (CPU 4, sibling idle), one after another,
+**Clean comparison.** Each kernel ran alone on one physical core (sibling idle), one after another,
 in 3 repeats (`results/results5.txt`, `results/results6.txt`). Times in ms, as ranges over the repeats:
 
 | (s,p) | Julia `kernel_rev!` (before) | Julia `kernel_rev2!` (after) | numba `TriJacRev` | ratio after |

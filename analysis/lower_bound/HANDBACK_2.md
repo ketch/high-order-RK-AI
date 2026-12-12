@@ -29,13 +29,13 @@ yet. No new mathematical obstacle, only computational cost.
    splits into finitely many cases, each adding equations linking $\alpha$, $c_7$ and $y:z$.
 
 ## Jobs started about 10:50 (workstation, `~/rk_lowerbound/ms/`)
-| job | CPU | note |
-|---|---|---|
-| `gfa_6_7_S` (generic branch, f4sat) | 0 | 32 GB cgroup, 4 h timeout |
-| `A79_gamma_S` (f4sat) | 44 | 32 GB cgroup, 4 h |
-| `A79_beta_S` (f4sat) | 48 | 32 GB cgroup, 4 h |
-| `spec_5_5_1mt` (exact weight spectrum, eliminating the 14 block variables) | 49 | 32 GB cgroup, 2 h |
-| `gfa_6_7_p` (older, mod 65521, `ulimit -v` 31 GB) | 3 | 3 h timeout; may hit its virtual cap |
+| job | note |
+|---|---|
+| `gfa_6_7_S` (generic branch, f4sat) | 32 GB cgroup, 4 h timeout |
+| `A79_gamma_S` (f4sat) | 32 GB cgroup, 4 h |
+| `A79_beta_S` (f4sat) | 32 GB cgroup, 4 h |
+| `spec_5_5_1mt` (exact weight spectrum, eliminating the 14 block variables) | 32 GB cgroup, 2 h |
+| `gfa_6_7_p` (older, mod 65521, `ulimit -v` 31 GB) | 3 h timeout; may hit its virtual cap |
 
 Outputs `<name>.out`; summaries `runS_summary.txt`, `runE_summary.txt`, `runms_summaryC.txt`.
 

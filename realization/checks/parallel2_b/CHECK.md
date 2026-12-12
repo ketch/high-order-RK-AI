@@ -1,7 +1,7 @@
 # Independent check B of `realization/parallel/NOTES2.md` (2026-12-11)
 
 Checker B, own code, written from the statements before reading the author's scripts (I did not read `round2/` or
-`check_method.py`). Runs on the workstation, `~/rk_chk_par_b/` (core 13, single-threaded, `ulimit -v` 8 GB); outputs
+`check_method.py`). Runs on the workstation, `~/rk_chk_par_b/` (single-threaded, `ulimit -v` 8 GB); outputs
 copied here. Labels: [P] proved, [X] exact, [M] modulo a prime, [N] numerical, [H] hypothesis.
 
 **Verdict: holds with corrections.** All method claims reproduce. Lemmas 3.1, 3.2, 3.3 and 3.6 hold, with three
@@ -196,4 +196,4 @@ values. I agree with NOTES2 that this is weak evidence [H].
 Workstation `~/rk_chk_par_b/`: `run_all.sh` (chk_methods.py then a first chk_lemmas.py run, which stopped at a wrong
 example of mine; fixed), `run3.sh` (chk_merge120.py and the final chk_lemmas.py; started three times by a retry loop
 of mine after ssh connection resets, the three copies finished within minutes and wrote identical outputs), and
-chk_lemma36_completion.py. The output of the failed first lemma run was discarded. All on core 13 only, under 1 GB, minutes each.
+chk_lemma36_completion.py. The output of the failed first lemma run was discarded. All on one core, under 1 GB, minutes each.

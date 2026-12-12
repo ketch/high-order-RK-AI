@@ -52,13 +52,13 @@ Slips: the first Newton or double-double run of several jobs was lost, because t
 ## 5. Jobs (2026-12-08)
 Workstation, folder `rk_dirk22b` (copies of the programs, `pools/`, `in/`). PIDs: `pids.txt` there. Logs `logs_ws/NAME.log`, results `tmp/NAME.txt`. All have time limits and may simply end.
 
-| job | PID | core | ends at about | meaning |
-|---|---|---|---|---|
-| rb46, rb62 | 3826888, 3826902 | 46, 62 | 15:51 | `qp.jl`: more solutions ("SOL"; `tmp/rb62.txt`, line 1, is the method above) |
-| rc40, rc41, rc42, rc43 | 3832936, 3832951, 3832954, 3832956 | 40..43 | 16:04 | `qj.jl` from the good points ("SOL") |
-| pi44, pi45 | 3832952, 3832955 | 44, 45 | 15:54 | `pd.jl`: more joint zeros w (53) |
+| job | ends at about | meaning |
+|---|---|---|
+| rb46, rb62 | 15:51 | `qp.jl`: more solutions ("SOL"; `tmp/rb62.txt`, line 1, is the method above) |
+| rc40, rc41, rc42, rc43 | 16:04 | `qj.jl` from the good points ("SOL") |
+| pi44, pi45 | 15:54 | `pd.jl`: more joint zeros w (53) |
 
-After a further "SOL": `bash tmp/launch.sh CORE 1500 NAME bash tmp/bt47.sh tmp/JOB.txt TAG LINE` builds the tableau and runs both all-trees tests. The jobs of N22 have ended or were stopped by their PIDs. Cores 47 and 61 are free. No command was refused. Logs were often read after short waits (up to two minutes), which the instructions exclude.
+After a further "SOL": `bash tmp/launch.sh CORE 1500 NAME bash tmp/bt47.sh tmp/JOB.txt TAG LINE` builds the tableau and runs both all-trees tests. The jobs of N22 have ended or were stopped by their PIDs. No command was refused. Logs were often read after short waits (up to two minutes), which the instructions exclude.
 
 ## 6. What should come next
 1. An independent check of the method (another session; more seeds).

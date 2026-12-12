@@ -1,6 +1,6 @@
 # Order 28 with 88 stages, order 31 with 107 stages; a false branch of the word TEp, a bound on w, searches
 
-**Order 28 with 88 stages: found at 20:39 by the search `b28w` (Section 0, added by the supervisor).** Sections 1 to 8 were written before that, at 19:24, when there was no new method. Two findings there: the two zeros for order 28 with 88 stages lie in a false branch of the equations (Section 2), and TEt with K = 12 is impossible (Section 3). Searches with corrected equations are running (update 2026-12-11: order 31 with 107 stages was found later in this folder, FINDINGS 162; the work continued in `../explicit14/` and `../explicit32/`). Successor: Sections 5 to 7 have the jobs, the building of zeros, and the commands.
+**Order 28 with 88 stages: found at 20:39 by the search `b28w` (Section 0, added by the supervisor).** Sections 1 to 8 were written before that, at 19:24, when there was no new method. Two findings there: the two zeros for order 28 with 88 stages lie in a false branch of the equations (Section 2), and TEt with K = 12 is impossible (Section 3). Searches with corrected equations followed; order 31 with 107 stages was found in this folder (FINDINGS 162), and the work continued in `../explicit14/` and `../explicit32/`. Successor: Sections 5 to 7 have the jobs, the building of zeros, and the commands.
 
 Date: 2026-12-08. Continues `../explicit12/NOTES.md` (E12), `../explicit11/NOTES.md` (E11), `../explicit10/NOTES.md` (E10), `../explicit8/NOTES.md` (E8), `../explicit7/NOTES.md` (E7), `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified. The derivations were not checked by anyone else, except that the supervisor followed the claim of Section 2 and the proposition of Section 3 step by step and found no error.
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
@@ -94,33 +94,33 @@ Letter u (the same for words ending with t) is in `redo.jl` too, but the only ca
 
 ## 5. Jobs on the workstation, folder `rk_explicit13`
 
-PIDs (process groups) are in `pids.txt` there. One core each, 2.5 GB cap (`auto_28`: 4 GB). `auto_28` uses little CPU time, so `team_cores.sh` usually does not count it. **Left running on purpose:**
+PIDs (process groups) are in `pids.txt` there. One core each, 2.5 GB cap (`auto_28`: 4 GB). **Left running on purpose:**
 
-| name | PID | core | program, word | K, first part | goal | ends by itself |
-|---|---|---|---|---|---|---|
-| `u31P_1` | 4104483 | 26 | `popu.jl`, TEPt | 14, `k14_E1` | 31 with 107 | Dec 9, 03:00 |
-| `b28w_1` | 4137185 | 20 | `popup.jl`, TEp | 12, `k12_W4a4` | 28 with 88 | Dec 9, 00:17 |
-| `b28w_2` | 4137190 | 24 | the same, seed 2, common pool | 12, `k12_W4a4` | 28 with 88 | Dec 9, 00:17 |
-| `b28v_1` | 4137197 | 29 | `popup.jl`, TEp | 12, `k12_B1` | 28 with 88 | Dec 9, 00:17 |
-| `q29_1` | 4137206 | 31 | `popo.jl`, TEq | 13, `k13_A1` | 29 with 93 | Dec 9, 00:17 |
-| `auto_28` | 4104491 | 28 | `auto12.sh` | | builds and tests all zeros of these jobs | Dec 9, 05:02 |
+| name | program, word | K, first part | goal | ends by itself |
+|---|---|---|---|---|
+| `u31P_1` | `popu.jl`, TEPt | 14, `k14_E1` | 31 with 107 | Dec 9, 03:00 |
+| `b28w_1` | `popup.jl`, TEp | 12, `k12_W4a4` | 28 with 88 | Dec 9, 00:17 |
+| `b28w_2` | the same, seed 2, common pool | 12, `k12_W4a4` | 28 with 88 | Dec 9, 00:17 |
+| `b28v_1` | `popup.jl`, TEp | 12, `k12_B1` | 28 with 88 | Dec 9, 00:17 |
+| `q29_1` | `popo.jl`, TEq | 13, `k13_A1` | 29 with 93 | Dec 9, 00:17 |
+| `auto_28` | `auto12.sh` | | builds and tests all zeros of these jobs | Dec 9, 05:02 |
 
 State at 19:24 (no zero anywhere): `b28w` five of eight groups solved after 240 s; `b28v` three of eight; `q29` three of eight (the fourth, five equations for N and T(4): 0 of about 290 tries, best residual 7e-5).
 
 **Stopped by me** (my own jobs, by PID): `u28E_1, u28E_2` (Section 3); `b28p_1` (`pop4.jl` with `redb.jl`, 692 s, two of five groups; replaced by `popup.jl`); `w14a` (first part K = 14, X1 = 48 with five marks, 604 s, once five of six rows solved; only useful for w = 8, which is excluded).
 
-**Older jobs of `rk_explicit12`** (E12, Section 7; do not kill). Those of `rk_explicit10` with logs `R*` have ended. At 19:24 the team used 32 of 32 cores. End times from E12:
+**Older jobs of `rk_explicit12`** (E12, Section 7; do not kill). Those of `rk_explicit10` with logs `R*` have ended. End times from E12:
 
-| cores | jobs | end (about) |
-|---|---|---|
-| 45, 46 | `h12b, h12c` | 19:28 |
-| 15, 16, 17, 18, 19, 21, 22, 23, 25 | `f30E_1 .. 3, u30E_1, P30E_1, f30P_1, f30P_2, u30P_1, f31P_1` | 19:35 |
-| 27, 30, 63 | `P30P_3, P30P_4, P31P_3` | 19:40 |
-| 12, 53 | `P30E_3, P30P_1` | 19:50 |
-| 11, 44, 60, 62 | `P31P_1, P31P_2, P30P_2, P30E_4` | 19:51 to 20:01 |
-| 13 | `auto_13` (idle unless a zero appears) | 22:23 |
+| jobs | end (about) |
+|---|---|
+| `h12b, h12c` | 19:28 |
+| `f30E_1 .. 3, u30E_1, P30E_1, f30P_1, f30P_2, u30P_1, f31P_1` | 19:35 |
+| `P30P_3, P30P_4, P31P_3` | 19:40 |
+| `P30E_3, P30P_1` | 19:50 |
+| `P31P_1, P31P_2, P30P_2, P30E_4` | 19:51 to 20:01 |
+| `auto_13` (idle unless a zero appears) | 22:23 |
 
-So cores 16 to 19, 21 to 23, 25, 27, 30 become free between 19:35 and 19:40. `P31P_*`, `f31P_1` also search for order 31 with 107; `auto_13` puts their methods in `methods/` of `rk_explicit12`.
+`P31P_*`, `f31P_1` also search for order 31 with 107; `auto_13` puts their methods in `methods/` of `rk_explicit12`.
 
 ## 6. How zeros are built and tested
 
@@ -134,9 +134,9 @@ After a success copy the tableau to `methods/` here, with the zero, the `.json` 
 
 ## 7. Next commands
 
-In `rk_explicit13`. Before each launch run `~/rk_sup_dec8/team_cores.sh` (at most 32 for the team; cores 16 to 31 only, at most 16) and check that the core is free. `jl.sh CORE LIMIT LOG PROGRAM ...` starts a detached job and records the PID; processes with the same NAME share their pool.
+In `rk_explicit13`. Before each launch check that the assigned core is free. `jl.sh CORE LIMIT LOG PROGRAM ...` starts a detached job and records the PID; processes with the same NAME share their pool.
 
-    ./jl.sh 16 28800 logs/u31P_2.log popu.jl TEPt 5 14 data/marks14_E1.txt 2 u31P 28600          # 31 with 107; cores 17, 18, ..: seeds 3, 4, .. (log u31P_3, ..)
+    ./jl.sh 16 28800 logs/u31P_2.log popu.jl TEPt 5 14 data/marks14_E1.txt 2 u31P 28600          # 31 with 107; on further cores: seeds 3, 4, .. (log u31P_3, ..)
     INIT=data/u30P.zeros.jsonl ./jl.sh 19 28800 logs/i31P_1.log popup2.jl TEPt 5 14 data/marks14_E1.txt 1 i31P 28600      # the same, starting from the zeros of 30 with 100
     echo "i31P 107 data/k14_E1.json data/s31_p16_first.txt hpr.jl redup" >> auto.cfg              # needed once for i31P
     ./jl.sh 21 18000 logs/q29_2.log popo.jl TEq 5 13 data/marks13_A1.txt 2 q29 17800              # 29 with 93

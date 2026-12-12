@@ -217,7 +217,7 @@ denominator) with x^k mod g precomputed; dot products use one common denominator
 
 ## 4. Tests and controls
 
-All logs in `logs/`. Laptop: quick runs; workstation: cores 39, 41, 47, 53, single-threaded, 16 GB cap each
+All logs in `logs/`. Laptop: quick runs; workstation: single-threaded, 16 GB cap each
 (`tests/ws_job*.sh`).
 
 | test | result | label | time, peak memory | log |
@@ -278,8 +278,8 @@ approximation, the [M] mode with a root line, and the documentation. All were ap
 | B-6: `field ... 0` accepted | a zero last coefficient of the field line is an error |
 | B-7: underscores, non-ASCII digits | numbers must match an ASCII pattern (integer, p/q, decimal with exponent); indices ASCII digits; the expression tokenizer uses `re.ASCII`; variable names are checked; P, PRIME and `--root-mod` are ASCII integers |
 
-Tests after the corrections (logs in `logs/after_corrections/`; laptop runs under a minute each; workstation cores
-19-21, single-threaded, 8 GB cap, `tests/ws_rerun_corrections.sh`):
+Tests after the corrections (logs in `logs/after_corrections/`; laptop runs under a minute each; workstation,
+single-threaded, 8 GB cap, `tests/ws_rerun_corrections.sh`):
 
 | test | where | result |
 |---|---|---|
@@ -292,11 +292,11 @@ Tests after the corrections (logs in `logs/after_corrections/`; laptop runs unde
 | check B, other `adv/` files: 4400-digit integer, residual 1e-5000 over Q(sqrt 2), 5001-digit denominators, tower zero-divisor residual (P = 2, 3, 4) | laptop | the 4400-digit input is accepted (was exit 2); the 1e-5000 residual prints "about 1.000e-5000"; the zero-divisor tower still stops with exit 2 (`checkB_adv_extra.log`) |
 | check B, `code/run_compare.py` (128 exact runs vs its brute force) | laptop | 0 problems (was 3: the approximations of sdirk2_sqrt2, colloc4_cbrt2_order4/5, now 4.044e-02, -1.673e-04, 5.577e-05, equal to the brute force at the root) (`checkB_compare_exact.log`) [X] |
 | check B, `code/run_compare.py --prime` (128 runs) | laptop | verdict lines identical to check B's log; the same 6 entries flagged by its matching (two roots mod P of x^2-6 for a two-component m = (x^2-6)(x^2-5), correction 4), which now carry the root-line warning (where a root line is given) and the note on factors without roots mod P (`checkB_compare_prime_auto.log`) [M] |
-| `tests/run_bruteforce.py` (41 comparisons), `zhang_replay.py`, small towers | workstation core 19 | identical to the earlier logs apart from times: all 41 agree; Zhang's four F_193 rows agree [X]/[M] |
-| certify18, Zhang DIRK tower, Moenius tower (each with P, P+1, `auto`, a perturbation), oddGBS, parallel `*_pipe_exact.txt` | workstation core 19 | every result line identical to the earlier logs (the `auto` runs with a root line now also print the warning) [X]/[M] |
-| ChatGPT s58 (P = 21, 22), s56 (21, 22), s62 (22) | workstation cores 19-21 | identical to the earlier logs, including "about 9.851e-08" (s58) and "about 6.692e-09" (s56) [X] |
-| ChatGPT s62 at P = 23 | workstation core 21 | first failure at 23, unit residual, about 2.549e-01, 1374 candidates, 475 s, 65 MB [X]; same tree and value as the finished first run that check B copied (`spancheck_tool_b/logs/tool_ws/`, [Q]) |
-| exit status out of memory (`ulimit -v` 16-60 MB on s58) | workstation core 20 | 24, 30, 40 MB: `error: out of memory (MemoryError)`, exit 2; 16 and 20 MB: the Python interpreter itself fails to start (exit 1), before the program runs (`oom_exit_status.log`) |
+| `tests/run_bruteforce.py` (41 comparisons), `zhang_replay.py`, small towers | workstation | identical to the earlier logs apart from times: all 41 agree; Zhang's four F_193 rows agree [X]/[M] |
+| certify18, Zhang DIRK tower, Moenius tower (each with P, P+1, `auto`, a perturbation), oddGBS, parallel `*_pipe_exact.txt` | workstation | every result line identical to the earlier logs (the `auto` runs with a root line now also print the warning) [X]/[M] |
+| ChatGPT s58 (P = 21, 22), s56 (21, 22), s62 (22) | workstation | identical to the earlier logs, including "about 9.851e-08" (s58) and "about 6.692e-09" (s56) [X] |
+| ChatGPT s62 at P = 23 | workstation | first failure at 23, unit residual, about 2.549e-01, 1374 candidates, 475 s, 65 MB [X]; same tree and value as the finished first run that check B copied (`spancheck_tool_b/logs/tool_ws/`, [Q]) |
+| exit status out of memory (`ulimit -v` 16-60 MB on s58) | workstation | 24, 30, 40 MB: `error: out of memory (MemoryError)`, exit 2; 16 and 20 MB: the Python interpreter itself fails to start (exit 1), before the program runs (`oom_exit_status.log`) |
 | converters | laptop | `cgpt_json.py` (s56, s58, s62), `zhang_tower.py`, `moenius_tower.py` rerun into a scratch folder: outputs byte-identical to `inputs/`; a JSON with a changed entry stops ("differ ... by 0.25"), a JSON float and an underscore number stop with an error, nothing written |
 
 Peak memory of every workstation run: at most 65 MB (cap 8 GB). Verdicts: unchanged in every rerun case.

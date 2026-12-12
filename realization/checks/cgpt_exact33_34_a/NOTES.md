@@ -10,4 +10,4 @@ The report is `CHECK.md` (verdicts, what the claim rests on, corrections, reprod
   archives to about 1e-71; order p+1 fails in both.
 - Six corrections, all on wording or robustness; none changes a result.
 - No methods were found by this check (nothing in `methods/`). Workstation folder: `~/rk_cgpt_exact3334_a/` (scratch copy;
-  can be deleted). Cores 23 and 24 are free once the forest jobs end (Section 4 of CHECK.md).
+  can be deleted).

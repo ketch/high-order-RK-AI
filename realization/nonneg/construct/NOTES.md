@@ -4,6 +4,8 @@
 integer arithmetic (Section 5); **[N]** numerical; **[Q]** quoted; **[Conj]** conjecture.
 The forced structure and the lower bounds for small p are in `../structure/NOTES.md`.
 
+**Current status (2026-12-12):** the conjecture s_+(6) = 10 at the end of Section 7 is proved (FINDINGS 73, `../order6b/`).
+
 ## 1. Results
 
 s_+(p): least number of stages of an explicit method with A >= 0, b >= 0 and classical order p (all rooted trees).
@@ -145,7 +147,7 @@ A failed search is evidence, not a proof. Residual: largest |gamma(t) b Phi_t - 
 
 At order 6 the layer vectors cover every nonnegative method, so the search is complete in that sense. At orders 7 and 8 only a small part of the possible layer vectors was tried. Elimination of a stage (`eliminate.py`) also failed from 10 to 9 stages at order 6 (677 attempts) and from 14 to 13 at order 7 (279 attempts).
 The iteration limit matters: at order 9 with 38 stages no start succeeded with 4000 iterations (45 starts), and 5 of 21 did with 60000. Three runs were stopped unfinished when this report was due: order 6 with 9 stages and 40000 iterations (no success until then), order 8 with 19 stages and 60000 iterations (not reached), and stage elimination at order 9 (from 38 to 35 until then). So the failures at order 8 with 19 stages are weak evidence.
-So s_+(6) = 10 is plausible [Conj]; for orders 7 and 8 we make no such claim. (Update 2026-12-11: proved, FINDINGS 73, `../order6b/`.)
+So s_+(6) = 10 is plausible [Conj]; for orders 7 and 8 we make no such claim.
 
 ## 8. What failed
 

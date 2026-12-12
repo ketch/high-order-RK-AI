@@ -155,7 +155,7 @@ Workstation folder `~/rk_chk_cgpt3338_b` (code in `code/`, tableaux in `tab/`, p
 `JULIA_DEPOT_PATH=<own depot>:~/rk_certnum/depot`. `bash code/launch.sh CORE queues/qNN` runs a queue (16 GB cap, one
 core, single-threaded). Run times: own check 5-14 min per file (NEX = 15, NSAMP = 200, 1500 bits; peak 6.6 GB for s209);
 forest_random 4.5-15 min (peak 1.3 GB); series tests under 1 min; ball runs with the stated bounds under 1 min.
-Cores 62, 63, 22, from 05:01 to 06:28 (workstation time) on 2026-12-12; all jobs exited with status 0; none running.
+Runs from 05:01 to 06:28 (workstation time) on 2026-12-12; all jobs exited with status 0; none running.
 `python3 summarize.py` here rebuilds `logs/summary.txt`; `python3 bush_vs_header.py FILE P` the exact bush comparison
 (a few seconds per file on the laptop).
 

@@ -253,7 +253,7 @@ construction from these systems "would change the linear term, not the constant"
 | `gmax12.py` | the increment cap of `bounds13.py` (correction 3) | laptop, 20 s |
 | `l1bound.py` | the bound of 2.3 against the C++ counts | workstation, 32 s (g + h <= 70) |
 | `cpp_vs_py.py` | C++ = Python count, stored and thm11, g + h <= 40 | workstation |
-| `run_ws.sh` | workstation launches (cores 13-15, 16 GB cap) | |
+| `run_ws.sh` | workstation launches (16 GB cap) | |
 | `logs/` | all outputs; `my_*.json` own stage bounds | |
 
 Workstation copy: folder `rk_cdiag_check_a` in the workstation home (repository subset). Build: `g++ -O2 -std=c++17 -o count_big count_big.cpp -lpthread` in

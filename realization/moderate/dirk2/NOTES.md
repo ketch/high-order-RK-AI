@@ -7,7 +7,7 @@ By the user's instruction, methods with more than 30 stages are given with about
 
 ## 1. Results
 
-1. **[N] Order 20 with 41 stages** (Zhang [Q]: 42; lower bound 35). `methods/order20_41.txt`, 65 digits, max |a_ij| = 89, max |b_i| = 0.068. (Update 2026-12-11: later 40 and 39 stages, FINDINGS 111, 125; `../../dirk/order20/`, `../../dirk/order20c/`.)
+1. **[N] Order 20 with 41 stages** (Zhang [Q]: 42; lower bound 35). `methods/order20_41.txt`, 65 digits, max |a_ij| = 89, max |b_i| = 0.068. The best DIRK methods of order 20 now have 39 stages (FINDINGS 125, `../../dirk/order20c/`; 40 stages: FINDINGS 111, `../../dirk/order20/`).
 2. **[N] Order 19 with 37 stages, small coefficients:** `methods/order19_37b.txt`, max |a_ij| = 35 (the method of NOTES1: 88,000). The count is that of NOTES1.
 3. [N] The first block with front 9 is completely solved by elimination (Section 2): three scalar equations in one unknown each, instead of 20 coupled ones. About 25 solutions per second instead of one in many thousand starts.
 4. No count was lowered at p = 14 to 18. Section 4 gives a necessary condition and says what is missing.
@@ -104,6 +104,6 @@ Run in this directory, one core, under a minute each unless stated. `mkdir -p tm
     python3 -W ignore components.py 8 8 SEED SECONDS                        # components of the 8-stage family
 
 Copied from `../dirk/`: `prefix, mpla, refine, endblock, core, zseeds, seed, seed10, trees, series, check_file, build19` (unchanged), `prefred` (bug fixed; only `marks` is used), `assemble` (`add_single` added). `tmp/m20_a.txt` is a faulty method (order 14, the pitfall in Section 3); do not use it. `tmp/diag2.py FIRSTBLOCK.json` (with PYTHONPATH=.) tests the two blocks separately. `tmp/zh/`: pages read.
-Workstation: folder `rk_moderate_dirk2` in the home directory, cores 62 and 63. All jobs have ended or were stopped by PID checked at the end with `ps`.
+Workstation: folder `rk_moderate_dirk2` in the home directory. All jobs have ended or were stopped by PID checked at the end with `ps`.
 
 **To commit:** `NOTES.md`, all `*.py`, `alltrees.cpp`, `methods/` (4 files), `data/` (a copy of `../dirk/data/`, needed by `seed10.py`), `tmp/diag2.py`. Not the rest of `tmp/` and not `__pycache__`.

@@ -230,4 +230,4 @@ START/END in Lemmas 2-3 and j0 in Lemma G refer to the same normalized tableau (
 ## 6. Files
 
 `count_G.py` (the count), `table_G.txt` (output for p = 3..100), `explore_step3.py` (exploration, not used in the proof).
-No workstation jobs were run; core 43 was not used.
+No workstation jobs were run.

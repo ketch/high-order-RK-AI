@@ -25,11 +25,12 @@ not committed at that time).  Copies of the ChatGPT programs used are in `cgpt_c
   none of the seven open pairs finished within the limits used (up to 25.7 GB): not reached.
 * **Branch 1, exactness of the list.** An exact route (Groebner basis of a homogenized ideal over Q,
   verified as in Singular's modStd, then exact saturation and FGLM) is set up and checked modulo a
-  prime; the exact run was still going when this note was written (see the end).  **Superseded
-  2026-12-11:** the list is exact; see "Branch 1: exact chain completed (2026-12-11)".
-
-**Update 2026-12-11 (superseded later the same day: completeness is now [X], see "Branch 1: exact
-chain completed (2026-12-11)" and "Checks (2026-12-11)")** (from `../../SUPERVISOR_STATE.md` and `../../../FUTURE_TASKS.md`): the 600-prime chain failed at the rational reconstruction and was rerun with 1200 primes; `b1_homog_Ip.sing` stopped at its 25 GB cap and was not rerun; Singular's `verifyGB` segfaulted three times on this input; the remaining test, `b1_gb_verify3.sing` (std(G) over Q, comparison of leading monomials), was still running on 2026-12-11 (FUTURE_TASKS.md, High item "Order 14 with 24 stages"). So the completeness of the branch-1 list is still [M].
+  prime, and completed over Q with 1200 primes: the list is exact; see "Branch 1: exact chain
+  completed (2026-12-11)" (FINDINGS 208).
+* **Current status (2026-12-12).** Branch 1 is excluded over Q (FINDINGS 208). Of branch 4 (B-B),
+  ChatGPT's round 5 excluded the pair I-alpha/II-beta (FINDINGS 213); six pairs remain. Order 14
+  with 24 stages is still open (FINDINGS 215; `../../../FUTURE_TASKS.md`, High). None of the jobs
+  under "Jobs left running" at the end (state of 2026-12-09) is running.
 
 * **msolve defect.** msolve 0.11.0 misreads integer coefficients of absolute value >= 2^31 (not only
   above 2^63, as first written here; supervisor's correction 2026-12-09) in input files over a
@@ -235,7 +236,7 @@ non-memberships hold even without step 1, since I' is contained in <Gr>).
    certificate.  Modulo 536870909 the saturation exponent of I' by m is 6, I' cap Q[b] has degree 228,
    e^2 m^6 is in I' and e m^6, e^2 m^5 are not (`b1/b1_cert_gen.py` dry runs; Singular).
 4. Certificate, three routes (supervisor's allocation; the first to finish counts):
-   * **Counted route** (interreduction on core 48, certificate on core 46): `b1/b1_interred.sing` keeps the 96 elements of S0 with minimal
+   * **Counted route** (interreduction and certificate as separate jobs): `b1/b1_interred.sing` keeps the 96 elements of S0 with minimal
      leading monomials and reduces each by the other 95 (Singular `reduce`, a division, so each result
      lies in <S0>, whatever Singular's normalization), monic: the reduced basis Gr of I'
      (`b1_Ip_redGB.txt`, 262 MB, at most 511 terms per element, vdim of the leading ideal 510);
@@ -247,11 +248,11 @@ non-memberships hold even without step 1, since I' is contained in <Gr>).
      (log `b1/logs/b1_final_flint.log`).  Controls: the same program modulo 536870909 on Singular's
      reduced basis gives 0 for e^2 m^6 and 510 nonzero coordinates for e m^6 and e^2 m^5, as
      Singular does.
-   * Singular on S0 (`b1/b1_cert_gen.py 0 b1_Ip_dehom.txt 2 6 1`, `b1/b1_final_cert.sh`, core 21,
+   * Singular on S0 (`b1/b1_cert_gen.py 0 b1_Ip_dehom.txt 2 6 1`, `b1/b1_final_cert.sh`,
      every step checked by a second `reduce`): the first multiplication by e took 14029 s; stopped
      after 4 h 52 min (log `b1/logs/b1_final_cert.log`, peak 3.2 GB).  Unchecked steps cost about
      70 s each, rising by 0.5 s per step (`b1/logs/steptime_c46.log`).
-   * Singular on Gr (`b1/b1_final_red.sh`, core 48, checked steps): the first multiplication by e
+   * Singular on Gr (`b1/b1_final_red.sh`, checked steps): the first multiplication by e
      took 10100 s; stopped after 2 h 51 min (log `b1/logs/b1_final_red.log`, peak 0.78 GB).
 5. **Status.**  The completeness of the branch-1 list of b is now [X]: every admissible point of the
    remaining component has e(b) = 0, and every root of e is excluded [X] (items 3-5 of Results).  So
@@ -414,7 +415,7 @@ Reading of the table:
   `tableaux.py`), and the 19-stage order-12 methods have different cuts (README Sec. 11).
 
 ## Workstation runs and resources
-Workstation folder `~/rk_o14branches/` (cores 16-23 only, one thread per process; msolve under
+Workstation folder `~/rk_o14branches/` (one thread per process; msolve under
 `systemd-run --scope -p MemoryMax=...`, Singular under `ulimit -v`).  Peak memory per run is in the
 tables and logs.  Python on the workstation: a venv with python-flint 0.9.0 and sympy 1.14.
 
@@ -440,10 +441,7 @@ tables and logs.  Python on the workstation: a venv with python-flint 0.9.0 and 
 
 ## Jobs left running (workstation `~/rk_o14branches/`, 2026-12-09 about 16:30 +03)
 
-**Update 2026-12-11, same as in the Summary (superseded later the same day: completeness is now
-[X], see "Branch 1: exact chain completed (2026-12-11)"; none of the jobs below is running)** (from `../../SUPERVISOR_STATE.md` and `../../../FUTURE_TASKS.md`): the 600-prime chain failed at the rational reconstruction and was rerun with 1200 primes; `b1_homog_Ip.sing` stopped at its 25 GB cap and was not rerun; Singular's `verifyGB` segfaulted three times on this input; the remaining test, `b1_gb_verify3.sing` (std(G) over Q, comparison of leading monomials), was still running on 2026-12-11 (FUTURE_TASKS.md, High item "Order 14 with 24 stages"). So the completeness of the branch-1 list is still [M].
-
-* `b1_exact_chain.sh`, PID 1786170 (core 16, address space 32 GB): the exact completeness chain of
+* `b1_exact_chain.sh` (address space 32 GB): the exact completeness chain of
   branch 1 (reconstruction from 600 primes, then Singular's final test, dehomogenization,
   saturation, FGLM).  Log `b1_exact_chain.log`; success = the lines
   "VERIFIED: Groebner basis of homog(I) written", "e divides squarefree part: 1",
@@ -453,7 +451,7 @@ tables and logs.  Python on the workstation: a venv with python-flint 0.9.0 and 
   elements with coefficients of about 8000 bits) is unknown.  If the reconstruction were not
   stable over the last 25 primes the chain stops with an AssertionError (then more primes are
   needed).
-* `b1_homog_Ip.sing`, PID 1628761 (core 21, `ulimit -v` 25 GB): Singular's own single-core `modStd`
+* `b1_homog_Ip.sing` (`ulimit -v` 25 GB): Singular's own single-core `modStd`
   on homog(I'), then dehomogenization, the e m^k membership tests and the basis written to
   `b1_homog_Ip_GB.txt`.  If it finishes first, run `b1_post_sat.py` on its dehomogenized basis
   (as in the chain).

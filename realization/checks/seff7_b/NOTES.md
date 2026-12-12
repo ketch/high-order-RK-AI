@@ -1,7 +1,7 @@
 # Checker B of `effective_order/seff7/NOTES.md`: own code, how to reproduce (2026-12-11)
 
 Labels: [P] proved, [X] exact computation, [N] numerical, [H] heuristic, [Q] quoted. A failed search is not a proof.
-Verdict and discussion: `CHECK.md`. Workstation folder `rk_chk_seff7_b` (cores 63 and 7).
+Verdict and discussion: `CHECK.md`. Workstation folder `rk_chk_seff7_b`.
 
 Notation: alpha(t) = b^T Phi(t) (character of the method), e(t) = 1/gamma(t) (exact flow), beta = conjugating
 character with beta(.) = 0, product (chi*psi)(t) = sum over admissible cuts of t of chi(pruned forest) psi(trunk)

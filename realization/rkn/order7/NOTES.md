@@ -312,7 +312,7 @@ Julia environment `jlenv/` = copy of an existing Groebner.jl environment plus Ne
 3. An exact or interval certificate of a 7-stage method of order 7 (the upper bound currently rests on Hairer 1977 [Q]
    and a 20-digit numerical check [N]).
 
-**Jobs.** None running. All runs of this note have finished (cores 35, 36 free). The last ones: F_36 modulo
+**Jobs.** None running. All runs of this note have finished. The last ones: F_36 modulo
 2147483629 [1] (2098 s, 2.6 GB); the F patterns F_, F_2..F_6 modulo 65521 [1] (`logs/ms_pat.log`); Groebner.jl
 certificate attempts for F_56, F_46, G_56, G_46 with two variable orders all hit the 300 s limit (3.2-7.9 GB;
 `logs/certd8.log`, `logs/certdf.log`).

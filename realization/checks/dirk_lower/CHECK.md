@@ -60,7 +60,7 @@ Own code; nothing is taken from `chains.cpp`, `test_tableaux.py` or `bounds.py`.
  - Lemma D(i), both types, and D(ii): no solutions. Dimensions 1,2,3,5,6: no solutions.
  - An emptiness result holds over every field of characteristic 0. It is not a formal proof: it relies on Singular.
 
- Commands: `python3 groebner.py in && python3 meet.py in`; then `SINGULAR=<path> ./run_groebner.sh in/*.sing` (workstation, cores 56-59); then `python3 check_logs.py log`. Logs without the library messages: `singular_logs/`, summary `check_logs.log`.
+ Commands: `python3 groebner.py in && python3 meet.py in`; then `SINGULAR=<path> ./run_groebner.sh in/*.sing` (workstation); then `python3 check_logs.py log`. Logs without the library messages: `singular_logs/`, summary `check_logs.log`.
 2. **Lemma A** [C]: `python3 lemma_A.py` (2 s, sympy).
 3. **Zhang, order 12, 15 stages** [C]: `python3 -I zhang12.py DIR`. His formulas are evaluated modulo primes at which the defining equations (degrees 36, 3, 2) have roots: 4 primes, 24 reductions, all with the same result. The conditions through order 12 (and failure at 13), types, and dimensions are computed with `lib.py`.
  Dimensions modulo P are at most those in characteristic 0. Since the count already gives 15, d_6 = 5 and dh_5 = 3 (and the reflected values) hold in characteristic 0 too, if the method is right there.

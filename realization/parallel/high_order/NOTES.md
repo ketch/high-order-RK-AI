@@ -349,7 +349,7 @@ effective stages, order exactly 30 by the series test [M]; W(D) = 6, 5, 5, 4 at 
 
 ### 3.6 Results of the fewest-layer builds [M; X where stated]
 
-`scan_lw.py` (cores 14-17, 19; `scan/lw_c*.jsonl`; summary `python3 lwshow.py`): orders 12-34, 36, 38, 40 with
+`scan_lw.py` (`scan/lw_c*.jsonl`; summary `python3 lwshow.py`): orders 12-34, 36, 38, 40 with
 W = 3, 4, 5, 6, 8 (order 33 only up to W = 6), order 30 also with W = 10, 12 and order 40 with W = 10; two or three
 generation lists each. The runs for orders 44-60 with W up to 12 were stopped at hand-back without results. Every
 build passes the series test (classical order exactly p) [M].

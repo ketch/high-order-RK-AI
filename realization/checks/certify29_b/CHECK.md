@@ -193,7 +193,7 @@ I did not recheck ChatGPT's certificate itself; it is checked in `../certify28_a
 Here: `CHECK.md`; `own29.py` (independent certificate), `own_series29.py` (series test), `compare29.py`, `opening_nodes.py` (laptop,
 seconds), `launch.sh` (pinned, memory-capped, detached job; PIDs recorded), `pipeline.sh` (steps `own_s`, `own_0`, `ctl`, `opening`,
 `series`, `series_ctl`); `logs/` (all logs, paths shortened to REPO/, PY and WORK/; `pids.txt`; `trial_s.log` is a first trial at
-1000 bits and box 1e-100, same results at lower precision). Workstation runs on cores 59 and 61, one
+1000 bits and box 1e-100, same results at lower precision). Workstation runs: one
 process each, memory cap 8-12 GB, peak 410 MB. Data (not copied, regenerated in about 4 minutes): `own29s.json`, `own29.json`
 (certified boxes of all 327 coordinates, 700-digit midpoints with covering radii) in the work folder on the workstation.
 

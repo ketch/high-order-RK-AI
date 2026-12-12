@@ -405,8 +405,8 @@ both F_i6 and T_i6 are, for the purposes here.
 Results modulo 65521 ([M], msolve, reduced Groebner basis [1] = empty over the algebraic closure of F_65521):
 - E_ij: all 15 empty (each in 1 to 160 s, at most 1.1 GB).
 - G_46, G_56 empty (seconds). Also G_12, G_13, G_14 (not needed) empty.
-- G_36: not finished in 1800 s (stopped by its time limit). G_16, G_26: running (core 26, 3600 s each). F_i6, T_i6: running
-  (core 60, 2400 s each).
+- G_36: not finished in 1800 s (stopped by its time limit). G_16, G_26: running (3600 s each). F_i6, T_i6: running
+  (2400 s each).
 So, modulo 65521, no 6-stage method of order 7 exists unless one with c_i = c_6 for i in {1, 2, 3} does. Results modulo
 one prime are evidence, not proof (an empty system modulo p can have solutions over Q only if p is one of finitely many
 exceptional primes); a proof needs either these systems over Q (or modulo several primes plus a degree argument), or a
@@ -423,7 +423,7 @@ A success is max |scaled residual| < 1e-11; successes are written as raw double 
 `refine_rkn.py` (Gauss-Newton with minimum-norm steps in mpmath, truncated SVD at 1e-12 relative), then stored in
 `methods/`. The project's fast RK evaluators (rkjit, TriJacRev) do not apply: they evaluate RK, not RKN, conditions;
 the RKN systems here have at most a few hundred equations.
-Workstation runs: `~/rk_rkn/`, cores 26, 54, 55, 60, one process per core, MemoryMax 16G (`launch.sh`, `batchj.sh`).
+Workstation runs: `~/rk_rkn/`, one process per core, MemoryMax 16G (`launch.sh`, `batchj.sh`).
 
 ### 4.1 Results so far (2026-12-11, 05:15 workstation time) [N unless marked]
 
@@ -544,12 +544,12 @@ not finish (time limit and memory).
 
 ## 8. Jobs still running on the workstation (2026-12-11, 05:58 workstation time), all in `~/rk_rkn/`
 
-| core | batch PID (child PID) | what | ends at the latest | output |
-|---|---|---|---|---|
-| 26 | 768427 (msolve 768446) | G_26 then G_16 of Section 3.9, 3600 s each, own MemoryMax 15G | ~08:00 | `ms/batchR_65521.log` |
-| 54 | 760649 (julia 760651) | (9, 9) search, 3600 s | ~06:50 | `logs/Q_p9_s9_full_91.log`, raw solutions `sols/raw_s9_p9_*` |
-| 55 | 712712 (julia 762875) | (10, 10) search, 3600 s | ~06:52 | `logs/P_p10_s10_full_82.log`, `sols/raw_s10_p10_*` |
-| 60 | 760466 (msolve 760507) | F_i6, T_i6 (i = 1..5) of Section 3.9, 2400 s each | ~12:40 (10 runs) | `ms/batchB_65521.log` |
+| what | ends at the latest | output |
+|---|---|---|
+| G_26 then G_16 of Section 3.9, 3600 s each, own MemoryMax 15G | ~08:00 | `ms/batchR_65521.log` |
+| (9, 9) search, 3600 s | ~06:50 | `logs/Q_p9_s9_full_91.log`, raw solutions `sols/raw_s9_p9_*` |
+| (10, 10) search, 3600 s | ~06:52 | `logs/P_p10_s10_full_82.log`, `sols/raw_s10_p10_*` |
+| F_i6, T_i6 (i = 1..5) of Section 3.9, 2400 s each | ~12:40 (10 runs) | `ms/batchB_65521.log` |
 
 Stop a batch by killing its batch PID and then its current child PID (both exact PIDs; `pids.txt` lists batch PIDs).
 Successful (9,9)/(10,10) runs leave raw double solutions; refine with `python3 refine_rkn.py methods_ws sols/raw_...`

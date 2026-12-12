@@ -4,7 +4,7 @@ Date: 2026-12-11. Independent checker A (another checker may work on the same no
 the note. Scope (from the brief): (1) the two reductions (R1), (R2), line by line; (2) the complex tableau
 `methods/s17_p9lin_d9_w22222222_complex_k18.txt` with my own evaluator and my own Newton iteration in high precision;
 (3) the step from one complex solution to "the ideal is not [1]" and the remark about primes.
-Computations: laptop for quick checks (under 1 s each), workstation cores 55 and 56 (single-threaded, MemoryMax 16 GB)
+Computations: laptop for quick checks (under 1 s each), workstation (single-threaded, MemoryMax 16 GB)
 for the Newton runs; logs copied to this folder. All programs here are mine; I did not run or read the author's
 `check_tab.py`, `check_full.py`, `polish_cf.jl` or `screen.jl` (I read `cfree.jl` only to see its variable layout, and
 used the author's c-free float64 points of two stalled real runs as negative controls).

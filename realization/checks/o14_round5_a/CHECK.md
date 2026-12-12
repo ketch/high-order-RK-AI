@@ -8,7 +8,7 @@ characteristic 0** [P, X]. The other round-five material (I-beta and II-alpha re
 sections k = 2X+4, 2X+5, the workstation drivers) is not checked here.
 Version checked: copy in `src/` taken 2026-12-11 22:18 (+03); SHA-256 of every file in `src_manifest.sha256`.
 Nothing in `cgpt/` was edited. **None of ChatGPT's programs was run or reused**: all code in `code/` is mine
-(Julia 1.10 + Nemo 0.51 on the workstation, cores 60 and 61), written from the definitions in README.md
+(Julia 1.10 + Nemo 0.51 on the workstation), written from the definitions in README.md
 Sections 1, 3, 9 and bb/README.md ("Moments of the scalar identity", "I-alpha"). Only ChatGPT's data files are
 used as the objects under test: the curve of `bb/ia.json` (after checking it against my own derivation),
 the integer certificate `bb/round5/ia-inverse.txt.gz` (H and U), and `bb/round5/ia-eliminant.txt` (F).

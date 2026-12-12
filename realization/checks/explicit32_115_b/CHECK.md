@@ -39,7 +39,7 @@ The linear nonautonomous problem, whose error terms do not involve the large ent
 
 ## 2. Project tools with new settings [N]
 
-Run on the workstation, one core each (cores 11 and 13), 16 GB cap; peak memory 285 MB, 2.2 min (forest) and 11 s (series).
+Run on the workstation, one core each, 16 GB cap; peak memory 285 MB, 2.2 min (forest) and 11 s (series).
 
 - `forest_random.py FILE 115 33 37 110`: seed 37 and 110 digits (the author used seed 4711 and 140 digits,
   `diag32/NOTES.md` Sec. 2).
@@ -128,4 +128,4 @@ None in the claim. Remarks for the write-up:
 its first version also started ODE runs, which I stopped because of the stage blowup and replaced by `run_ode.sh`),
 `run_ode.sh` (P1, P2), `run_ode3.sh` (P3); logs `forest_*_s37.log`, `series_*_789.log`, `ode_*.log`, `ode3_*.log`,
 `odefinal_*_p400.log`, `structure.log`, `runode*_*.out` (md5 sums); `*.time` (time and memory from `/usr/bin/time -v`).
-Work copy on the workstation: folder `rk_chk115_b` in the home directory. No job of mine is running; cores 11 and 13 are free.
+Work copy on the workstation: folder `rk_chk115_b` in the home directory. No job of mine is running.

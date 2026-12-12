@@ -1,7 +1,7 @@
 # Independent check B of `realization/game_search/NOTES.md`
 
 Date: 2026-12-11. Checker B (one AI agent). Not peer reviewed. All computations on the workstation
-(`~/rk_chk_game_b/`, cores 4 and 6, one single-threaded process per core, memory caps 4-12 GB; the
+(`~/rk_chk_game_b/`, one single-threaded process per core, memory caps 4-12 GB; the
 longest job took a few minutes). Labels: [P] proved (short argument here), [X] exact over Q or a number
 field, [M] exact modulo the prime P = 2147483579 (a statement about a system over F_P, not over the reals),
 [N] numerical, [H] hypothesis.

@@ -245,7 +245,7 @@ subsumed by the rank lemma.
 - All uses of e depend on single-prime classifications (FINDINGS 21, 22).
 - General n: the (5,5) inputs for block D(1) are computed for n <= 3 only.
 
-## 6. Runs (workstation `~/rk_proof/ms/`, CPUs 0-6 of the assigned 0-7, 40-47; msolve -S, prime 1073741827)
+## 6. Runs (workstation `~/rk_proof/ms/`; msolve -S, prime 1073741827)
 
 | system | meaning | result | time, peak memory |
 |---|---|---|---|
@@ -386,8 +386,8 @@ the support). [Derivation only.] Together with 9.1 (c_5 = 0 or c_4 = c_5) these 
 [numerical check of 9.1] On 8 numerical Sp_1(7,9) points (c_9 = 1, δ = 0): dim K = 3 and ρ(K) = 0, i.e. they
 lie in case (Z), which is nonempty when c_9 = 1 (there D_2 = span{ε} has dimension 1). Consistent with 9.1;
 no numerical point exists in the c_9 ≠ 1 branches to test the c_5 = 0 / c_4 = c_5 dichotomy directly.
-Run at 150 GB (only one, per the user): A79r_gamma1_ci (γ1c(i)), `~/rk_proof/ms/g150/`, CPU 0, msolve PID
-3317172, started about 13:20 on 2026-12-04, 12 h timeout.
+Run at 150 GB (only one, per the user): A79r_gamma1_ci (γ1c(i)), `~/rk_proof/ms/g150/`, msolve
+started about 13:20 on 2026-12-04, 12 h timeout.
 
 ## 10. F(n,7,9) for every integer n >= 0: the right-cut proof (ChatGPT, `cgpt/right-cut-proof.md`), checked here [proved]
 

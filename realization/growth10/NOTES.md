@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. One AI agent. Not peer reviewed, not formalized.
 
-**Update 2026-12-11:** (a) The formula 6q-19 / 6q-16 below is superseded: 6q-18 for p = 2q >= 20, and 6q-14 (q even) or 6q-15 (q odd) for p = 2q+1 >= 19 (FINDINGS 163, `../growth12/`), with more from order 32 on (FINDINGS 161, 173); current values in `../../figures/lower_bounds.txt`. (b) The open question (b), d_10 >= 17, is proved in `../growth12/NOTES.md`, Theorem 1 (FINDINGS 163). (c) Section 9: the bound m1 = 7 assumed there is false for functionals (`../growth11/NOTES.md`, Status).
+**Current status (2026-12-12):** (a) The formula 6q-19 / 6q-16 below is superseded: 6q-18 for p = 2q >= 18, and 6q-14 (q even) or 6q-15 (q odd) for p = 2q+1 >= 19 (FINDINGS 163, 164; `../growth12/`), with more from order 32 on (FINDINGS 161, 173, 205); current values in `../../figures/lower_bounds.txt`. (b) The open question (b), d_10 >= 17, is proved in `../growth12/NOTES.md`, Theorem 1 (FINDINGS 163). (c) Section 9: the bound m1 = 7 assumed there is false for functionals (`../growth11/NOTES.md`, Status).
 
 **Checked twice, separately:** `../checks/growth10/CHECK.md` (an agent) and `../../cgpt/growth10-proof-check/README.md` (ChatGPT). The theorem and the bounds are correct, **but two steps written here were wrong or not proved. Both checkers found the same two, and each closed them:**
 1. *Lemma 4 (ii), spaces spanned by monomials.* "All later nodes are 0, also the last one" is false for the last node. x <= 4 is true. Two different proofs: CHECK.md, Section 2.1; README of ChatGPT, "Lemmas 3 and 4".

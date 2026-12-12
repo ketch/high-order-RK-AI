@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Continues `../order20c/NOTES.md` (N20c). No existence certificate, not peer reviewed, not formalized.
 
-**Update 2026-12-11:** the 43-stage join was completed later: DIRK methods of order 21 with 43 stages are in `../order21b/` (FINDINGS 135; numerical). The title and "43 stages: no method yet" are the state of 2026-12-08.
+**Current status (2026-12-12):** the 43-stage join was completed later: DIRK methods of order 21 with 43 stages are in `../order21b/` (FINDINGS 135; numerical). The title and "43 stages: no method yet" are the state of 2026-12-08.
 
 Labels: [P] proved by hand; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] count or conjecture. Notation: `../order18/NOTES.md`, Section 0, `../order20/NOTES.md` (N20) and N20c.
 
@@ -79,12 +79,12 @@ The ten equations of N20c, Section 6, were not pursued further: the seven jobs `
 ## 9. Jobs
 Workstation, folder `rk_dirk21` (copies of these programs, `pools/`, `in/`). PIDs: `pids.txt` there. "ALL" marks a joint zero, "SOL" a solution of the tree equation; then the tableaux `built/TAG_ROUND_i.txt` are built and tested in the same log.
 
-| job | core | limit | what |
-|---|---|---|---|
-| pe, pf (`pipe43.sh`) | 45, 44 | 7000 s | join with `zl.jl`, tree equation, tableaux, tests |
-| qb (`pipeq.sh`) | 42 | 7000 s | right ends for joint visible zeros, tree equation, tableaux, tests |
-| zl6, zl7, zl8 | 61, 46, 62 | 1400 s | joint zeros (`tmp/jo_zl?.txt`) |
-| zm3, zm5, zm6, zm7 | 40, 43, 41, 47 | 850 s | joint visible zeros (`tmp/jv_?.txt`) |
+| job | limit | what |
+|---|---|---|
+| pe, pf (`pipe43.sh`) | 7000 s | join with `zl.jl`, tree equation, tableaux, tests |
+| qb (`pipeq.sh`) | 7000 s | right ends for joint visible zeros, tree equation, tableaux, tests |
+| zl6, zl7, zl8 | 1400 s | joint zeros (`tmp/jo_zl?.txt`) |
+| zm3, zm5, zm6, zm7 | 850 s | joint visible zeros (`tmp/jv_?.txt`) |
 
 All other jobs of this folder and of `rk_dirk20c` were stopped by their PIDs or have ended. Stop: `bash tmp/stop.sh NAME`. Two jobs did not end after `kill` and shared a core with a new job for one to a few minutes (`ts44c6`, `sa5`; then `kill -9`).
 By hand from a file of joint zeros (45 numbers per line): `bash tmp/launch.sh CORE 1500 NAME bash tmp/first.sh FILE TAG`. Final tests of a method: `bash realization/dirk/order21/tmp/tests43.sh FILE 43 TAG` from the repository root.

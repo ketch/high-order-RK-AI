@@ -1,6 +1,6 @@
 # Better explicit methods of order 13 (22 stages) and order 14 (25 stages)
 
-Date: 2026-12-08. Status: order 14 improved [N], order 13 not improved; stopped for a successor (Section 6; update 2026-12-11: not continued, since the user decided on 2026-12-08 that only stage counts matter, not error constants). Nothing here was checked by others (update 2026-12-11: the supervisor's program verified all 53,272 order conditions of the stored order-14 methods, FINDINGS 80). Labels: [N] numerical; [I] certified with ball arithmetic; [P] argument given here; [Q] quoted.
+Date: 2026-12-08. Status: order 14 improved [N], order 13 not improved. The work was stopped and not continued (Section 6), since the user decided on 2026-12-08 that only stage counts matter, not error constants. The supervisor's program verified all 53,272 order conditions of the stored order-14 methods (FINDINGS 80); nothing else here was checked by others. Labels: [N] numerical; [I] certified with ball arithmetic; [P] argument given here; [Q] quoted.
 Notation: `../order14_nonlinear2/NOTES.md` (N14), `../order13_nonlinear/NOTES.md` (N13), `../order12_opt/NOTES.md`. Primes: reflected stages.
 C_{p+1} = 2-norm over the rooted trees of order p+1 of (b.Phi - 1/gamma)/sigma; E = s C_{p+1}^(1/p). E values of different orders p are not comparable as error predictions.
 

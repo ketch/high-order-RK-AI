@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Continues `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified here. The existence of the method of order 24 with 65 stages was proved later (`../../checks/orders24_25_exact/`). The derivations were not checked by anyone else.
 
-**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08; the last note of this series is `../explicit32/NOTES.md` (2026-12-10).
+**Current status (2026-12-12):** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08. The series continues to `../explicit32/NOTES.md` (2026-12-10) and then `../../diag32/`, `../../explicit33/` and `../../explicit34/` (2026-12-11/12; FINDINGS 193, 203, 219).
 
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 
@@ -87,22 +87,22 @@ So this sequence needs a repeated node p or w, with at least one more equation (
 ## 7. State and commands
 
 **Refused by the permission check** (2026-12-08): one command that wrote `red7.jl` and `rs7.jl` (Section 3), copied the folder to the workstation and ran a test of 20 s there in the foreground on an occupied core. Reported to the supervisor; not repeated in any form.
-Compute rules not kept: two short tests (`tmp/t1.jl`, `tmp/t2.jl`) ran in the foreground of ssh on core 53, the second one while the job `a1` was running there.
+Compute rules not kept: two short tests (`tmp/t1.jl`, `tmp/t2.jl`) ran in the foreground of ssh, the second one on the core of the running job `a1`.
 
 **Jobs on the workstation,** folder `rk_explicit7`, PIDs (process groups) in `pids.txt`, all with time limits:
 
-| PID | core | log | what |
-|---|---|---|---|
-| 3508807, 3508813, 3508822, 3508896 | 15, 16, 19, 60 | `logs/t26a, t26b, t26c, t26d.log` | order 26 with 76; 14,000 s |
-| 3508832, 3508842, 3508852, 3508908 | 20, 21, 22, 29 | `logs/t27a .. t27d.log` | order 27 with 83 |
-| 3508863, 3508875, 3508886, 3508918 | 23, 51, 52, 13 | `logs/t28a .. t28d.log` | order 28 with 89 |
-| 3498948, 3500308, 3508929 | 17, 14, 28 | `logs/s25a, s25c, t25d.log` | order 25 with 71; the first two with the old factor |
-| 3511213 | 18 | `logs/s25c_2.hp0.log, s25c_2.build.log, series_erk25_71_s25c_2.log, forest_erk25_71_s25c_2.log` | **order 25 with 71: candidate;** the method would be `methods/erk25_71_s25c_2.txt` there |
-| 3507241 | 24 | `logs/s26a_1.*, s26a_2.*` | `postx.sh` for the two doubtful zeros of order 26 |
-| 3485233, 3491706 | 63, 27 | `logs/Q32a, Q32b.search.log`, then `.hp0`, `.build`, `series_*`, `forest_*` | order 32 with 115; 20,000 s |
-| 3491702 | 30 | `logs/g14e.log` | K = 14 with X1 = 47; 19,000 s |
-| 3481035 | 53 | `logs/a1.log` | order 23 with 60, `rs.jl` with the old bases; 3,600 s |
-| 3438987 (folder `rk_explicit6`) | 25 | `logs/g14b.log` there | more first parts with X1 = 48 |
+| log | what |
+|---|---|
+| `logs/t26a, t26b, t26c, t26d.log` | order 26 with 76; 14,000 s |
+| `logs/t27a .. t27d.log` | order 27 with 83 |
+| `logs/t28a .. t28d.log` | order 28 with 89 |
+| `logs/s25a, s25c, t25d.log` | order 25 with 71; the first two with the old factor |
+| `logs/s25c_2.hp0.log, s25c_2.build.log, series_erk25_71_s25c_2.log, forest_erk25_71_s25c_2.log` | **order 25 with 71: candidate;** the method would be `methods/erk25_71_s25c_2.txt` there |
+| `logs/s26a_1.*, s26a_2.*` | `postx.sh` for the two doubtful zeros of order 26 |
+| `logs/Q32a, Q32b.search.log`, then `.hp0`, `.build`, `series_*`, `forest_*` | order 32 with 115; 20,000 s |
+| `logs/g14e.log` | K = 14 with X1 = 47; 19,000 s |
+| `logs/a1.log` | order 23 with 60, `rs.jl` with the old bases; 3,600 s |
+| `logs/g14b.log` there | more first parts with X1 = 48 |
 
 A line "zero t ..." in `t*.log` is a candidate (line N of `data/TAG.jsonl`). Continue with, for example,
 

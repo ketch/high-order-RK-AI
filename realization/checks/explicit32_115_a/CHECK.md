@@ -47,7 +47,7 @@ Nothing here proves that an exact method exists near the decimals.
     in J is the same for every i in I. Equality is taken with relative tolerance 1e-40.
   - The c values, max |a_ij| and max |b_i|.
 
-Runs: workstation, single thread pinned to one core each (cores 8 and 9), `ulimit -v` 16 GB. Each main run took about
+Runs: workstation, single thread pinned to one core each, `ulimit -v` 16 GB. Each main run took about
 9.5 minutes, with resident memory about 3.4 GB during orders 14-15. Logs: `logs/main_231d.log`, `logs/main_120d.log`,
 `logs/ctl_*.log`. The scripts and method files used on the workstation are identical to the repository files (same md5).
 

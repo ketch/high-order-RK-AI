@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Status: **Sections 1 to 3 checked independently in `../../checks/nonlinear/CHECK.md` (no error found); a shorter version of the proof is `../PROOF.md`.** Section 4 (Lemmas C, D) and the search were not checked. Stage counts: the supervisor verified the files in `methods/` (orders 10 to 14, all rooted trees, own program, modulo two primes) and, with the checker's independent series test, the methods of the table at p = 8, 10, 12, 14 to 20, 24, 30. Not peer reviewed, not formalized.
 
-(Note 2026-12-11: the stage counts in this file are those of this construction; the best known methods at moderate orders have far fewer stages, for example 47 at order 20: `../../../README.md`.)
+**Current status (2026-12-12):** the stage counts in this file are those of this construction; the best known methods at moderate orders have far fewer stages, for example 47 at order 20 (`../../../README.md`).
 
 Labels: [P] proved here; [X] computed exactly modulo P = 2147483579 (see "What [X] means" in Section 6); [Q-exact] computed over the rational numbers; [N] numerical; [Q] quoted; [C] conjecture or open.
 

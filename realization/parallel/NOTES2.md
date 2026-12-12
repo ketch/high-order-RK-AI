@@ -1,7 +1,6 @@
 # Parallel explicit RK methods, round 2: P(9), S_dep(8), structural lower bounds
 
-**[2026-12-11, supervisor]** P(9) <= 3 is now exact, and P(11) <= 4: truncated GBS extrapolation methods with rational coefficients (FINDINGS 201; `../checks/parallel_conj_a/CHECK.md` Section 4, `truncgbs_check/`).
-**[2026-12-11, supervisor]** Odd-step GBS extrapolation gives P(p) <= ceil(p/4) for every odd p, so P(11) <= 3, P(15) <= 4, P(7) = 2, and S_dep(9) <= 21 (FINDINGS 204; `extrap_picard/NOTES.md`).
+**Current status (2026-12-12):** P(9) <= 3 exactly, by truncated GBS extrapolation with rational coefficients (FINDINGS 201; `../checks/parallel_conj_a/CHECK.md` Section 4, `truncgbs_check/`); P(9) >= 3 is not proved (FINDINGS 206, `p9/`). Odd-step GBS extrapolation gives P(p) <= ceil(p/4) for every odd p, so P(11) <= 3, P(15) <= 4, P(7) = 2, and S_dep(9) <= 21 (FINDINGS 204; `extrap_picard/NOTES.md`).
 
 Date: 2026-12-11. Research agent for the realization supervisor. Continues `NOTES.md` (not modified). Scripts and
 logs: `round2/` here; runs on the workstation in `~/rk_parallel2/` (logs stay there).
@@ -420,7 +419,7 @@ round were confirmed by both checkers with their own testers. The 25-stage table
 
 ## 8. Jobs, logs and files
 
-Workstation directory `~/rk_parallel2/` (cores 46, 47, 50, 51, 52, 58, 59, 62; launcher `run.sh`, PIDs in `pids.txt`;
+Workstation directory `~/rk_parallel2/` (launcher `run.sh`, PIDs in `pids.txt`;
 every job single-threaded, pinned, MemoryMax=16G, no swap). Logs: `logs/run_NAME.out`; search logs and float64 points
 in `lin9/`, `lin9w3/`, `lin9d10/`, `lin9one3/`, `lin10/`, `cal8/`, `pre/`, `p9one3/`, `lin10w3/`, `lin11w3/`; polished
 files in `pol/`. Copies of all job scripts and a snapshot of `pids.txt`: `round2/ws_scripts/`. Searches launched directly
@@ -428,12 +427,12 @@ files in `pol/`. Copies of all job scripts and a snapshot of `pids.txt`: `round2
 stopped early); linear order 10 on 2 processors, 18 of 100 starts (`lin10n`, stopped to free the core); linear order 9 at
 depth 10 on 2 processors, 60 starts (`lin9d10`); prefix tests `pre_lin.sh`.
 
-**Still running at hand-back** (stop only by these PIDs):
+**Still running at hand-back** (stop only by the PIDs recorded in `pids.txt`):
 
-| name | PID | core | what | expected |
-|---|---|---|---|---|
-| lin10w3 | 745665 | 52 | conjecture test: linear order 10, depth 10, 3 processors (28 stages), 30 starts + Newton screen | about 5 min per start, 2.5 h |
-| lin11w3 | 745668 | 62 | the same for linear order 11, 31 stages, 20 starts | several hours |
+| name | what | expected |
+|---|---|---|
+| lin10w3 | conjecture test: linear order 10, depth 10, 3 processors (28 stages), 30 starts + Newton screen | about 5 min per start, 2.5 h |
+| lin11w3 | the same for linear order 11, 31 stages, 20 starts | several hours |
 
 Files in this folder: `NOTES2.md`; `round2/` (`newton64.jl`, `psearch_w.jl`, `make_tables_w.py`, `lemma_tests.py`,
 `gaps.py`, `show.py`, `summarize_logs.py`, `run.sh`, `ws_scripts/`); 14 new files in `methods/` (Section 7; three of them copied from checker A).

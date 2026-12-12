@@ -5,7 +5,7 @@ Labels: [P] proved (here: checked by hand); [X] exact computation over Q or a nu
 field F_q; [N] numerical; [Q] quoted.
 Computation: workstation, folder `~/rk_chk_lift_a` (`orig/` = copy of the repository's `realization/lift_play7/`, `run/` = a
 second copy in which the author's programs were rerun, `mine/` = my programs, `rg/` = `relaxed_games/exact.py` and `engine.py`),
-cores 46 and 47, one single-threaded process per core, `ulimit -v` 6 GB (peak resident memory 56 MB). Nothing was run on the
+one single-threaded process per core, `ulimit -v` 6 GB (peak resident memory 56 MB). Nothing was run on the
 laptop. python-flint 0.9 from `~/rk_gamesearch/venv`; numba from `~/rk_relaxed/venv` for the F_q replays.
 
 Notation (as in the notes): P_j = polynomials of degree <= j; J = integration from 0; t = multiplication by t; U_j = the

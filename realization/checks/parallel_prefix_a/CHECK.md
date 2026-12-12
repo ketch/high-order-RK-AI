@@ -2,7 +2,7 @@
 
 Date: 2026-12-11. Independent checker A (another checker works on the same files in parallel; no coordination).
 Line-by-line reading of both proofs against their sources, own code for the cited facts, reruns of the cited scripts.
-Computations: laptop for the two reruns (under 1 s each), workstation (cores 38 and 58, single-threaded, `ulimit -v`
+Computations: laptop for the two reruns (under 1 s each), workstation (single-threaded, `ulimit -v`
 8 GB) for the rest; logs copied here. Labels as in `realization/parallel/NOTES.md`: [P] proof by hand, [X] exact
 computation (over Q or modulo a prime, said which), [N] numerical, [Q] quoted, [H] heuristic.
 

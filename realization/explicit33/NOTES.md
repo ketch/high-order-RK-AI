@@ -79,7 +79,7 @@ Largest coefficient of the first part 4.5e11. Tree test (all rooted trees throug
 was stopped by the 16 GB cap after 81 minutes; `fbuild_lm.py` needs about a third of the memory.)
 
 *Second part*: `INIT=data/Z32s.zeros.jsonl popup2.jl TEPt 5 16 data/marks_k16La.txt SEED A33a LIMIT` (the 231 zeros of the
-order-32 search Z32s as starting points; same unknowns, I = 9). Three processes (cores 14, 20, 23), three more after
+order-32 search Z32s as starting points; same unknowns, I = 9). Three processes, three more after
 about 13 minutes; the first zero came between 394 and 454 s after the start (logs of c23 and c20), 70 zeros after about
 16 minutes, 211 when the search was stopped (about 40 minutes). Then
 `postR.sh A33a LINE data/k16La.json data/s39_p18_first.txt 123 33` (hpr.jl, `build12d.py`, both tests). Line 1 failed in
@@ -205,14 +205,14 @@ threshold `TOL()` of `parts.py`.
 *Second tight first part `k16T2`* (`data/k16T2.json`, marks 0.1729, 0.8340, 0.6104, 0.2442, 0.5345, 0.1464, last 0.9156;
 largest coefficient 9.9e9): line 30 of `pf16.all.jsonl` (`data/pf16_all_line30.jsonl`), refined by `fp6hpz.jl` to
 6.6e-121 (rank 11; smallest relative z 1.7e-10 (stage 14), 3.6e-9 (stage 4), 7.6e-9 (stage 19)). Second-part search A33u
-(`popup2.jl`, INIT = the A33t and Z32s zeros, cores 14, 17, 20, 23): first zeros after about 52 minutes; `follow_u.sh`
+(`popup2.jl`, INIT = the A33t and Z32s zeros): first zeros after about 52 minutes; `follow_u.sh`
 then stopped the search (31 zeros, `data/A33u.zeros_final.jsonl`), built the tableau from zero 1 (`postR.sh A33u 1
 data/k16T2.json ...`) and ran the second test set: `methods/erk33_122_A33u_1d.txt` (Section 1).
 
 **Jobs.** Running at the end of this run (workstation folder `rk_explicit33/w`, PIDs in `rk_explicit33/pids.txt`):
-the tree test of `k16T2` through order 17 (`fbuild_lm.py`, core 18, started 16:35 workstation time; it reached order 16 at
+the tree test of `k16T2` through order 17 (`fbuild_lm.py`, started 16:35 workstation time; it reached order 16 at
 about 17:12 and should end between about 18:15 and 18:30; result in `logs/k16T2.tree.log`, line "TEST first part"). Everything else has
-ended or was stopped by its recorded PID. Cores 14, 15, 16, 17, 19, 20, 23 are free.
+ended or was stopped by its recorded PID.
 
 ## 6. Consequences and open points
 

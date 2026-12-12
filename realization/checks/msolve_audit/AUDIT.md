@@ -4,7 +4,7 @@ Question: which project results could be wrong because msolve 0.11.0 misreads in
 absolute value >= 2^31 in input files over a prime field (CLAUDE.md, "msolve caveats")? Scope: every
 `*.ms` / `*.msolve` file in the repository (not `literature/`, tracked and untracked) and on the workstation
 (home directory, except `envs`, `.juliaup`, `.julia`, `.lake` and this audit's own folder). Rerun: workstation
-msolve built from current source (`~/rk_msolve/inst/bin/msolve`, now commit f5216f9), cores 26-27.
+msolve built from current source (`~/rk_msolve/inst/bin/msolve`, now commit f5216f9).
 
 Labels as in the project: [M] modulo a prime, [X] exact over Q, [P] proved by hand.
 
@@ -59,7 +59,7 @@ inputs (`b1_msolve_worker.py`, reduced modulo p, fine) and one that writes input
 
 ## 3. Rerun with the fixed msolve (85 inputs: 81 same, 3 changed, `p_Ia_Ia` below)
 
-Same command line as the original runs (`-g 2 -t 1`), single thread, 16 GB cap, 1800 s limit, cores 26 and 27 (`rerun.py`;
+Same command line as the original runs (`-g 2 -t 1`), single thread, 16 GB cap, 1800 s limit (`rerun.py`;
 results `rerun_results_26.tsv`, `rerun_results_27.tsv`; input lists `list_A.txt`, `list_B.txt`). Comparison: class (empty / nonempty,
 number of basis elements) and the complete text of the Groebner basis.
 

@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Continues `../explicit4/NOTES.md` (E4) and `../explicit3/NOTES.md` (E3). Work in progress. Numerical; nothing is certified; not checked by anyone else.
 
-**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08; the last note of this series is `../explicit32/NOTES.md` (2026-12-10).
+**Current status (2026-12-12):** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08. The series continues to `../explicit32/NOTES.md` (2026-12-10) and then `../../diag32/`, `../../explicit33/` and `../../explicit34/` (2026-12-11/12; FINDINGS 193, 203, 219).
 
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 BUILD = `../../nonlinear/build/NOTES.md`.
@@ -103,7 +103,7 @@ Totals with these numbers: 26 with 78 (K 11, e 12 tight), 28 with 90 (13, 12 tig
 *K = 11, 12 with quadratic conditions:* no admissible zero yet; `fp6.jl` accepted rows that were not solved. `fpq.jl` solves row after row and gives up early.
 
 **Running on the workstation, folder `rk_explicit5`** (PIDs in `pids.txt` there; all stop by themselves):
-- `logs/A28a, A28b, A29c, A29d, A30c .search.log` (cores 26, 63, 24, 29, 31; at most 6 h): `pipe2.sh`, search, then high precision, tableau and both tests; results in `methods/` and `logs/{series,forest}_erk*_A*.log` there.
+- `logs/A28a, A28b, A29c, A29d, A30c .search.log` (at most 6 h): `pipe2.sh`, search, then high precision, tableau and both tests; results in `methods/` and `logs/{series,forest}_erk*_A*.log` there.
 - `f12a.log` (53), `f11a.log` (30), `f10a.log` (28, validation): `fpq.jl`; solutions in `f12.jsonl`, `f11.jsonl`, `f10.jsonl`; continue with `fp6hp.jl`, `fbuild.py`, `mkmarks.py`.
 - `i22b.log` (25): validation of `sp7.jl` with the end I alpha on a known case (order 22 with 57 stages); `i23b.log` (27): order 23 with 61 stages; `topI23.log`, `topI24.log` (28).
 

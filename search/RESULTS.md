@@ -115,7 +115,7 @@ The two new (9,13) methods (double precision, max weighted residual about $10^{-
 
 ### (9,12) in the reduced parametrization — running
 
-The search runs on the workstation, in `~/rk_reduced/out912`: 12 workers pinned to cores 68–79, seeds
+The search runs on the workstation, in `~/rk_reduced/out912`: 12 pinned workers, seeds
 201–212, 600 starts each. Seeds 101–112 were stopped early, and their logs are kept as extra starts.
 This parametrization covers every 12-stage order-9 method with $b_2=0$, $C(2)$ at stages $\ge3$, $D(1)$
 and $r_3=1$, whatever its type at higher levels.

@@ -2,7 +2,7 @@
 
 Date: 2026-12-09. Research agent (parallel RK). Proof by hand from the construction of
 `../quadratic/lower/NOTES.md` (called LOWER below; checked there and in `../checks/quadratic/CHECK.md`), and a
-computation. Not checked by anyone else when written (corrected 2026-12-11: checked in `../checks/parallel_a/CHECK.md`, Section 3: the schedule statement is correct; the [H] remark on processors at depth exactly p was found inconsistent there). Labels as in `NOTES.md`.
+computation. Checked three times (next paragraph). The first check (`../checks/parallel_a/CHECK.md`, Section 3) found the schedule statement correct and the [H] remark on processors at depth exactly p inconsistent. Labels as in `NOTES.md`.
 
 **Checked three times:** `../checks/parallel_a/CHECK.md` (2026-12-09, Section 3), `../checks/parallel_prefix_a/CHECK.md`
 (2026-12-11, Section 2) and `../checks/parallel_prefix_b/CHECK.md` (2026-12-11, Section 3). All three find that the

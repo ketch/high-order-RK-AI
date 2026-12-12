@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. **Nonexistence is not proved, and no method was found. The branch X3 is not closed.**
 
-**Update 2026-12-11:** this approach was followed by `../order14_proof/` to `../order14_proof12/` and then by `../../../cgpt/order14-24/`, `../order14_24_branches/` and `../order14_24_finish/`; the question is still open (`../../../FUTURE_TASKS.md`, High).
+**Current status (2026-12-12):** this approach was followed by `../order14_proof/` to `../order14_proof12/` (not continued) and then by ChatGPT's case split. Order 14 with 24 stages is still open. Of ChatGPT's case split (`../../../cgpt/order14-24/`), branch 1 is excluded over Q (FINDINGS 208), the A2 cases are excluded given quoted inputs (FINDINGS 215) and one of the seven B-B state pairs is excluded (FINDINGS 213); six B-B pairs remain, and branch 2 is claimed by ChatGPT but unchecked (`../order14_24_branches/`, `../order14_24_finish/`; `../../../FUTURE_TASKS.md`, High).
 
 Checked by a separate agent in `../order16_29/CHECK.md`: Lemmas 1 to 4, Theorem 1 and Corollaries 2 and 3 are
 correct under their hypotheses. Sections 6 and 7 are not checked, and some notes quoted here are not in the repository. New here: a family of inequalities (Theorem 1) that uses forests with 8 to 10

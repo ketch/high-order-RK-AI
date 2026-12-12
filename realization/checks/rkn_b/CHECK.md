@@ -2,7 +2,7 @@
 
 Date: 2026-12-11. Checker B. NOTES.md was not edited. All code in this folder was written from the statements in NOTES.md
 before I read any of the author's code; the only author file I opened afterwards is `exact65.py` (to see what "two-parameter
-family" means, item 2). Computations ran on the workstation (`~/rk_chk_rkn_b/`, cores 17 and 18).
+family" means, item 2). Computations ran on the workstation (`~/rk_chk_rkn_b/`).
 
 Labels: **[P]** re-derived by hand; **[X]** exact computation over Q; **[M]** modulo a prime (msolve, current-source build
 `~/rk_msolve/inst/bin/msolve`, coefficients reduced modulo the prime, no parentheses in the input); **[N]** numerical

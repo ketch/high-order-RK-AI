@@ -4,6 +4,8 @@ Date: 2026-12-08. Status: proofs by hand and exact computations. **Checked indep
 Labels: [P] proved here; [X] computed exactly modulo P = 2147483579 (Section 8 says what this proves); [Q] quoted; [H] heuristic.
 Sources: the linearization about a dense predictor and the endpoint correction are due to M. Moenius (doi:10.5281/zenodo.24887326). PROOF = `../../nonlinear/PROOF.md`, CONSTRUCT = `../../quadratic/construct/NOTES.md`, LOWER = `../../quadratic/lower/NOTES.md`, BUILD = `../../nonlinear/build/NOTES.md`. Zhang: D. K. Zhang, `dzhang314/RKResearch`, revision c225b7b0, tables as in `../LEADS.md`; AI-generated, not checked here.
 
+**Current status (2026-12-12):** the DIRK counts in this note (the tables of Section 7 and the paragraph "Added after the check" in Section 9) are those of its construction. The best DIRK methods now have 20, 23, 26, 29, 32, 36, 39 stages at orders 14-20, below Zhang's explicit counts there (FINDINGS 70, 75, 79, 88, 94, 104, 125; `../../../README.md`).
+
 Notation. A is lower triangular, c = A1, C = diag(c). P_j: polynomials in t of degree <= j. J: integral from 0. A word w(A,C) of length |w| acts on polynomials by A -> J, C -> t; w^ = w(J,t)1. <f>: integral over [0,1]. *Linear problems:* y' = M(t)y, that is, b w(A,C)1 = <w^> for |w| <= p-1. *Nonlinear problems:* all rooted trees. A row r has *order j* and functional nu in P_j^* if r w(A,C)1 = nu(w^) for |w| <= j. A is *admissible at k* if every functional on P_k belongs to a row of order k. *Invertible:* all a_ii != 0. *SDIRK:* all a_ii = gamma != 0. A stage is implicit if a_ii != 0.
 
 ## 1. Results
@@ -182,8 +184,6 @@ For linear problems our counts agree with Zhang's counts for nonlinear problems 
 - Size of the coefficients and stability: not studied.
 
 **Added after the check.** Explicit methods are DIRK methods, and Zhang states explicit methods with 17, 20, 23, 26, 31, 34, 38, 42, 46, 51 stages for p = 11..20. Our nonlinear DIRK counts (19, 21, 25, 28, 32, 35, 39, 43, 47, 51) are not below these. In Section 1, item 5, the nodes must be distinct, and the explicit system obtained may have some z_s = 0.
-
-(Update 2026-12-11: these are the counts of the construction of this note. The best DIRK methods now have 20, 23, 26, 29, 32, 36, 39 stages at orders 14-20, below Zhang's explicit counts there; FINDINGS 70, 75, 79, 88, 94, 104, 125; `../../README.md`.)
 
 ## 10. Files and commands
 

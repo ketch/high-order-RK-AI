@@ -49,7 +49,7 @@ x = 1/n^2 (constant term free) through the first deg+1 values, with deg = floor(
 | QMAX | trees | result | where |
 |---|---|---|---|
 | 12 | 7 813 | all hold (odd and even) | `logs/expansion_q12.log` (laptop, 12 s) |
-| 14 | 53 272 | all hold (odd and even) | `logs/expansion_q14.log` (workstation core 40) |
+| 14 | 53 272 | all hold (odd and even) | `logs/expansion_q14.log` |
 
 Also, at every order q the largest degree actually reached is exactly the bound (floor(q/2) on odd n, which is the
 statement bhat_2j(x0) != 0: the term bhat_2j(x0+H)(H/n)^(2j) contributes to order q = 2j), and for all trees of even
@@ -125,7 +125,7 @@ Trees: own generator (`rtrees.py`), counts checked against OEIS A000081 through 
 | `s21_p9_d9_oddgbs3_5_7_9_exact.txt` | 21 | yes (486) | 719 of 719 | `logs/check_p9.log` |
 | `s31_p11_d11_oddgbs3_5_7_9_11_exact.txt` | 31 | yes (3 047) | 4 766 of 4 766 | `logs/check_s31_p11_d11_oddgbs3_5_7_9_11.log` |
 | `s43_p13_d13_oddgbs3_5_7_9_11_13_exact.txt` | 43 | yes (20 299) | 32 973 of 32 973 | `logs/check_p13.log` |
-| `s57_p15_d15_oddgbs3_5_7_9_11_13_15_exact.txt` | 57 | yes (141 083) | 235 381 of 235 381 | `logs/check_p15.log` (workstation core 42) |
+| `s57_p15_d15_oddgbs3_5_7_9_11_13_15_exact.txt` | 57 | yes (141 083) | 235 381 of 235 381 | `logs/check_p15.log` |
 
 Controls (`controls.py`, `logs/controls.log`): positive: RK4 (order 4, all 9 trees of order 5 fail), GBS(2,4,6) built
 by the control code (order 6), the stored truncated GBS order-9 tableau of `../parallel_conj_a/methods/` (order 9, all
@@ -170,6 +170,6 @@ n = 1..9 with h-weights instead of h^2-weights (order 5 only). All as expected. 
 
 `rtrees.py` (trees), `expansion.py QMAX [lowdeg|mixed]` (expansion structure and its negative controls),
 `check_tableau.py FILE R [--fraction]` (rebuild, exact order check, depth, schedules), `controls.py`, `tradeoff.py`;
-`logs/`. Laptop runs take seconds (q = 12 expansion: 12 s; p = 13 tableau: 7 s). Workstation (cores 40 and 42,
-`ulimit -v` 16 GB, `nohup setsid taskset`): `expansion.py 14` (core 40, about 3.5 min, resident memory about 110 MB when polled; peak not measured) and
-`check_tableau.py` on the p = 15 file (core 42, about 5.5 min; peak memory not measured, under the 16 GB cap); logs copied to `logs/`. No jobs left running.
+`logs/`. Laptop runs take seconds (q = 12 expansion: 12 s; p = 13 tableau: 7 s). Workstation
+(`ulimit -v` 16 GB, `nohup setsid taskset`): `expansion.py 14` (about 3.5 min, resident memory about 110 MB when polled; peak not measured) and
+`check_tableau.py` on the p = 15 file (about 5.5 min; peak memory not measured, under the 16 GB cap); logs copied to `logs/`. No jobs left running.

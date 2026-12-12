@@ -4,6 +4,8 @@ Supervisor, 2026-12-08. User's request: "investigate construction of ERK methods
 Class: A strictly lower triangular, A >= 0, b >= 0 (so c = A1 >= 0), real. Classical order (all rooted trees). s_+(p): least number of stages. Notation as in `writeup/proof/short_proofs.tex`, but **E_k and F_k now include componentwise products** (all rooted trees with at most k+1 vertices): E_k = span of the stage vectors of trees of degree <= k, F_k = those combinations whose polynomial is zero. E_i E_j in E_{i+j}, A E_i in E_{i+1}, F_i E_j in F_{i+j}. If v in F_k then b w v = 0 for k + |w| <= p-1.
 **Unchecked unless stated.**
 
+**Current status (2026-12-12):** the minimum is known at orders 5 and 6: 7 and 10 stages (FINDINGS 61, 73). The question "Open: order 5" under Background is answered: there is a 7-stage method of order 5 with gamma > 0 (`structure/NOTES.md`, Proposition 5; FINDINGS 61).
+
 ## Background
 
 - For a positive SSP coefficient one needs more than A, b >= 0: after reduction b > 0 and incidence conditions (Kraaijevanger 1991), and then p <= 4 for explicit methods. Without them there is no such barrier, see 1. (Secondary sources sometimes state "nonnegative coefficients imply p <= 4"; this is about SSP methods.)
@@ -31,4 +33,4 @@ I. Fekete, D. I. Ketcheson, L. Loczi, Positivity for convective semi-discretizat
 
 **Lead 8 (supervisor): an order barrier for gamma.** (Now proved and checked: `structure/NOTES.md`, Corollary 4. Order 5 is possible: Proposition 5 there.) Let A, b >= 0 and let a stage j have distance d >= 2 from the output (lead 2), with a shortest path i_0 -> i_1 -> ... -> i_d = j, so b_{i_0} a_{i_0 i_1} ... a_{i_{d-1} i_d} > 0. Set xi = 0 except for the variables of i_0 and i_1 in cell k, i_2 in cell k-1, ..., i_d in cell k-d+1. In P_d only the chain "i_0 stays, i_1, ..., i_d move one cell each" contributes: any other contribution needs d moves in the cells k, ..., k-d+1, hence a path of length d-1 from j to the output, which does not exist. Its sign is negative. So P_d < 0 for arbitrarily small xi > 0, and **gamma = 0 if some stage has distance >= 2**.
 By lead 2 the second stage has distance >= p-4. So **gamma > 0 implies p <= 5.**
-Open: order 5. Is there an explicit method of order 5 with gamma > 0? All stages must then have distance <= 1. Which further conditions follow from small xi (for example for paths i > j > l with b_i a_ij a_jl > 0: one of b_j a_jl, b_i a_il must be positive), and are they compatible with the structure at order 5? (Update 2026-12-11: answered, yes: a 7-stage method with gamma > 0, `structure/NOTES.md`, Proposition 5; FINDINGS 61.)
+Open: order 5. Is there an explicit method of order 5 with gamma > 0? All stages must then have distance <= 1. Which further conditions follow from small xi (for example for paths i > j > l with b_i a_ij a_jl > 0: one of b_j a_jl, b_i a_il must be positive), and are they compatible with the structure at order 5?

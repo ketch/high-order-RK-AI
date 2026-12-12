@@ -11,11 +11,18 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
 - **(User, 2026-12-10) Narrow the gap between the constants of the asymptotic bounds**, 0.236 p^{3/2} (lower, `realization/superlinear/PROOF.md`, Corollary 2) and 0.667 p^{3/2} (upper, FINDINGS 53 and 55). The gap is a question about linear problems y' = M(t)y: the lower bound uses only their conditions, and the linear construction has the same constant 2/3. It is the factor 2 sqrt 2 between the growth of d_k = dim F_k forced by Theorem 1 there (about sqrt j per two degrees) and the growth of the construction (about sqrt(2k) per degree). Steps: (1) **measure the true growth**: least stage counts and least growth of d_k for one end at moderate k, by exact/finite-field and numerical searches on the workstation (started 2026-12-10, `realization/growth_measure/`); (2) sharpen Theorem 1, or find better constructions, depending on what (1) shows. Caveat: the construction is not optimal at small orders (24 stages at order 12, where 19 is the minimum).
 - **(User, 2026-12-10) The next lower bound of the form "at least g more stages per order beyond some order".** Now: about 3 per order (6q - 18, growth10 + growth11: the increments of d_k average at least 3 per degree from degree 9/13 on). d_(k+2) >= d_k + 7 holds for k >= 37 (`realization/growth13/`, FINDINGS 173; before: k >= 42 from the count of `superlinear/step_two`, not 55 as this entry first said). Target: d_(k+2) >= d_k + 7 from a small degree K0, i.e. exclude (2,4), (3,3), (3,2) and (4,2) (the average 3.5 per degree needs all but (4,2)); about 3.5 stages per order. Needed lemmas (growth13/NOTES.md Section 3): a bound on rows with two alpha and four beta while no row acts as 0; bounds on rows with three alpha; the analog of growth10 Lemmas 4 and 5 for b = 3. `count13.make` takes hypothetical rules, so the gain of a candidate lemma can be computed first. First test with the measurements of the previous item (searches modulo small primes for ends with these increments at k = 10..20), then a proof in the style of growth10-growth12.
 - **Order 14 with 24 stages** (lower bound 24, best method 25; FINDINGS 60, 74). Excluding 24 stages for linear problems
-  raises the lower bound for all explicit methods to 25 and settles order 14. State: `cgpt/order14-24/README.md` (ChatGPT,
-  rounds 1-3), `realization/one_more/order14_24_branches/` (branch 1 excluded orbit by orbit over Q; the exact Groebner-basis
-  verification std(G) over Q is running on the workstation), `realization/one_more/order14_24_finish/` (A2 by same-point
-  norms, [M] modulo two primes; open: the order of vanishing at w = 0, 1 in characteristic 0; B-B candidate exclusions).
-  Next: ChatGPT round 4 (`realization/prompts/chatgpt_2026-12-11_order14_24_round4.md`), then two full checks.
+  raises the lower bound for all explicit methods to 25 and settles order 14. Case split: `cgpt/order14-24/README.md`
+  (ChatGPT, rounds 1-5). Excluded: branch 1, over Q (FINDINGS 208, `realization/one_more/order14_24_branches/`); the
+  three A2 subcases, over characteristic 0 given quoted inputs (FINDINGS 215; common quartic/common quartic checked
+  once); the B-B pair I-alpha/II-beta (FINDINGS 213). Open: six B-B pairs (I-beta/I-beta, I-beta/II-alpha,
+  I-beta/II-beta, II-alpha/II-alpha, II-alpha/II-beta, II-beta/II-beta; modular samples only), and branch 2, which
+  ChatGPT claims to exclude (unchecked). Workstation runs of ChatGPT's round-5 computations,
+  `realization/one_more/order14_24_round5_runs/NOTES.md` (interim, 2026-12-12 morning; unchecked): the identities for the
+  sources `Ib` and `IIa` (I-beta, II-alpha) were reconstructed from 600 primes and hold exactly on the first 177 and
+  26 fibres [X], but full verification needs about 3,870 fibres for `Ib` alone, estimated at 150-250 core-hours [H];
+  the II-beta/II-beta interpolation from sampled lines is incomplete at 2,048 lines (degrees of about 2,070 or more
+  [M]) and was stopped as not feasible in that run's budget; direct msolve runs on three pair systems were killed at
+  their 30 GB caps.
 - **Order 15 with 27 stages** (lower bound 27, best method 28). A 27-stage tableau of linear order 15 exists modulo 31 but
   none of 32 lifts modulo 31^2 (`realization/one_more/order15_27c/`, unchecked); no real tableau found numerically. Next:
   decide between an exclusion proof (as at order 14) and a search for real 27-stage linear tableaux.
@@ -35,24 +42,26 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   `realization/effective_order/lower7/` are too large for direct msolve runs (see the rerun list below); next: add the
   stability equations and the nonzero facts (b_7 c_2 prod a_(i+1,i) != 0) or split into cases before rerunning. A result
   "empty modulo a prime" then needs certification over Q.
-- **Hypothesis H1 of `realization/growth14/NOTES.md`** (unchecked): if F_(k+2) is exhausted at s, then x(s) <= 2 kappa(s).
-  [2026-12-11] Still open. Proved and checked twice (FINDINGS 205): the weaker cap x <= kappa(kappa+1) (Theorem 11 of
-  `realization/h1_lemmaIprime/`), already used in `figures/lower_bounds.txt`. H1 for kappa = 2, 3 now needs only to exclude kills with
-  (x, b) = (5, 3) and (7, 4); the loss comes from kills with an early down stage, which exist.
-  For kappa = 2, 3 it would give d_(k+2) >= d_k + 7 from k = 32 and 357 stages at order 100. Part of the second High item;
-  listed separately because it is the best-paying next lemma found so far.
-  Caution (2026-12-11, `realization/checks/relaxed_games_b/CHECK.md`): in the one-end game with reusable nonzero nodes,
-  x <= 2 kappa fails for some states ((x, kappa) = (3,1), (4,1) can be killed, always by reusing a node); with distinct nodes
-  no violation was found. A proof of H1 must therefore use more than the one-end game with repeated nodes.
-  [Corrected 2026-12-11 after checks `realization/checks/growth14_a/`, `growth14_b/`:] all these violations have kappa = 1,
-  where H1 is growth10 Lemma 5 (proved, checked twice), so they say nothing about kappa >= 2; the free-reuse game lacks valid
-  relations (the reuses violate Lemma M of `realization/h1/`, unchecked). Checker B's stronger closure model ("model+") is
-  the natural setting for a proof; in it x = 2 kappa is reached (b = 3, 4) and no violation was found in about 154,000 spaces [M].
+- **Hypothesis H1 of `realization/growth14/NOTES.md`** (FINDINGS 187): if F_(k+2) is exhausted at s, then x(s) <= 2 kappa(s).
+  Open for kappa >= 2 (for kappa = 1 it is growth10 Lemma 5); work on it is paused (user, 2026-12-11; FINDINGS 210). Proved
+  and checked twice (FINDINGS 205): the weaker cap x <= kappa(kappa+1) (Theorem 11 of `realization/h1_lemmaIprime/`), already
+  used in `figures/lower_bounds.txt`. H1 for kappa = 2, 3 needs only to exclude kills with (x, b) = (5, 3) and (7, 4); the
+  loss comes from kills with an early down stage, which exist (FINDINGS 205). Reductions tried: Lemma I is false (FINDINGS
+  192); Claim D [H] implies H1 [P]; T1(3) in its local form is false, and its version in a kill, T1k(3), is open (FINDINGS
+  210). For kappa = 2, 3 H1 would give d_(k+2) >= d_k + 7 from k = 32 and 357 stages at order 100. Part of the second High
+  item; listed separately because it is the best-paying next lemma found so far. The one-end game with reusable nonzero
+  nodes violates x <= 2 kappa only with kappa = 1, where H1 holds, and by kill paths that Lemma M of `realization/h1/`
+  (FINDINGS 192) rules out, so it says nothing about kappa >= 2 (`realization/checks/relaxed_games_b/CHECK.md`,
+  `realization/checks/growth14_a/`, `growth14_b/`). Checker B's stronger closure model ("model+") is the natural setting for
+  a proof; in it x = 2 kappa is reached (b = 3, 4) and no violation was found in about 154,000 spaces [M].
 - **RKN orders 9 and 10: certify the numerical methods** (FINDINGS 199). S_RKN(9) <= 9 and S_RKN(10) <= 10 rest on
   numerical methods only (`realization/rkn/order10/`). A Krawczyk certificate must fix START and END (c_1 = 0, c_s = 1,
   b_s = 0) exactly and slice the 2-dimensional family through method 1250 (check B, `realization/checks/rkn_order10_b/`).
-- **Parallel methods:** P(9) and the depth S_dep(8) were open (2026-12-11: S_dep(8) = 11 numerically, FINDINGS 179; P(9) <= 3 exactly by truncated GBS, FINDINGS 201; P(p) <= ceil(p/4) for odd p by odd-step GBS, FINDINGS 204; open: p = 0 mod 4, e.g. P(8) = 2 and P(12) = 3, and lower bounds); no structural lower bound on the number of processors
-  (`realization/parallel/NOTES.md`; FINDINGS 168, 169).
+- **Parallel methods** (`realization/parallel/README.md`): P(7) = 2 exactly and P(p) <= ceil(p/4) for every odd p by
+  odd-step GBS (FINDINGS 204); P(8) = 2 and S_dep(8) = 11 numerically (FINDINGS 169, 179); P(9) <= 3 exactly by truncated
+  GBS (FINDINGS 201), P(9) >= 3 not proved (FINDINGS 206). Open: p = 0 mod 4 (P(8) = 2 is numerical only; the conjecture
+  P(p) = ceil(p/4) is undecided at p = 12, FINDINGS 207), and lower bounds: no structural lower bound on the number of
+  processors (FINDINGS 168, 169).
 
 ## Low
 

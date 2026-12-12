@@ -1,7 +1,7 @@
 # S_eff(7): can 7 explicit stages give effective order 7? Working notes (2026-12-11)
 
 **Status: checked twice (checks/seff7_a, checks/seff7_b); corrections applied** (Section 8).
-Research agent, 2026-12-11. Workstation folder `rk_seff7` (cores 60, 62, 63).
+Research agent, 2026-12-11. Workstation folder `rk_seff7`.
 Continues `../lower7/NOTES.md` (FINDINGS 185) and `../NOTES2.md`; those files were not edited.
 
 Labels: [P] proved here; [X] exact computation; [M] exact modulo one prime; [N] numerical; [Q] quoted;
@@ -297,8 +297,8 @@ fixed (`s8_p7_eff_chkB_c2q_36.txt`, c_2 = 1/4; `s8_p7_eff_chkB_c2half_s35.txt`, 
 ## 7. Jobs
 
 All jobs of this session on the workstation were stopped by their recorded PIDs at the end (`rk_seff7/runs/pids.txt`);
-cores 60, 62, 63 are free. Three Julia searches had survived SIGTERM and were stopped with SIGKILL. The (5, 5) D(1)
-control of the earlier session (msolve PID 710736, not mine) was still running at about 26 GB after 10 h; not touched.
+Three Julia searches had survived SIGTERM and were stopped with SIGKILL. The (5, 5) D(1)
+control of the earlier session (an msolve run, not mine) was still running at about 26 GB after 10 h; not touched.
 
 ## 8. Checks
 

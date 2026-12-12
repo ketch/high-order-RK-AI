@@ -3,7 +3,7 @@
 Notation: (p,s) = (order, stages). Sp_n(p,s) = weighted spine system with weight (1-t)^n (as in
 `analysis/proof/NOTES.md`). Status: **paused on the manager's instruction** (a public repository,
 dzhang314/RKResearch, claims s_min(10) >= 15 over the reals; not read or checked here). No PLAN.md was
-written. No workstation job was launched, and nothing ran on CPUs 0-7.
+written. No workstation job was launched.
 
 ## What was read
 FINDINGS 1-30, stage_bounds.md, FUTURE_TASKS.md, MANAGER_STATE.md, `analysis/proof/NOTES.md` Secs. 0-2 and

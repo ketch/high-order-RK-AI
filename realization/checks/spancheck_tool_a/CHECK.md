@@ -2,7 +2,7 @@
 
 Date: 2026-12-12. Checker A (proof and code), independent of checker B; no coordination. The tool's folder was not
 edited. Everything here is in `realization/checks/spancheck_tool_a/` (`code/`, `inputs/`, `logs/`). Laptop only
-(under 1 minute per run); no workstation jobs (core 22 not used).
+(under 1 minute per run); no workstation jobs.
 
 Labels: [P] checked by hand, [X] exact computation (over Q, Q[x]/(g), a tower algebra, or in the finite field F_P when
 the statement being tested is about the algorithm over F_P), [M] modulo a prime as evidence for a statement over Q,

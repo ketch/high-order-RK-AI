@@ -297,7 +297,7 @@ My encoding is independent of `pa2/symA.py`; it is in `check/check_A_sym.py`. He
   ideal.
 
 Run times: the cases with families 1 and 2, and family 0 with tails 1-3, take under 5 s on the laptop.
-Family 0 with tail 4 took 39 s on the workstation (CPU 2, 8 GB cap).
+Family 0 with tail 4 took 39 s on the workstation (8 GB cap).
 
 ### Results
 

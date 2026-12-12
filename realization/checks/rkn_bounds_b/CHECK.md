@@ -157,4 +157,4 @@ monotonicity in p. Smallest gaps: 0 at p = 3..6 (exact values), 1 at p = 7, 8; 2
   old with the Theorem-3 extension, old without it, new without the extension, floor((3p-11)/2), worst branch/cut).
 - `consistency.py`: lower bounds against the upper bounds listed above.
 - `span_check.py`: rank of the columns w 1 and rows d w, b w of a stored RKN tableau (used for C3).
-- No workstation jobs were run; core 50 was not used.
+- No workstation jobs were run.

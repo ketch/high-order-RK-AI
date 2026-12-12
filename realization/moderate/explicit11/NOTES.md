@@ -3,7 +3,7 @@
 **No new method.** Read Section 5 first: the subsystem for W_2 used in E7 to E10 is singular at every solution. Section 8 lists the jobs and the next steps.
 Date: 2026-12-08. Continues `../explicit10/NOTES.md` (E10), `../explicit9/NOTES.md` (E9), `../explicit8/NOTES.md` (E8), `../explicit7/NOTES.md` (E7), `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified. The derivations were not checked by anyone else.
 
-**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08; the last note of this series is `../explicit32/NOTES.md` (2026-12-10).
+**Current status (2026-12-12):** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08. The series continues to `../explicit32/NOTES.md` (2026-12-10) and then `../../diag32/`, `../../explicit33/` and `../../explicit34/` (2026-12-11/12; FINDINGS 193, 203, 219).
 
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 
@@ -67,22 +67,22 @@ Groups: chain; n; f_1 (m = 5 only); W_(m-2), .., W_3 (k+2 equations each, with t
 
 PIDs (process groups) are in `pids.txt` of each folder. State of 2026-12-08, 15:36. No zero for e >= 13 so far.
 
-| folder | logs | cores | what | end (about) |
-|---|---|---|---|---|
-| `rk_explicit10` | `P29T_3, P29T_4` | 13, 14 | TTt, order 29 with 95 (`pop.jl`) | 18:47 |
-| | `P29E_7, P29E_8` | 20, 25 | TEt, 29 with 94 (`pop.jl`) | 18:47 |
-| | `R29T_101 .. 104` | 15 to 18 | TTt, 29 with 95 (`pop4.jl`) | 19:00 |
-| | `R29E_111 .. 114` | 19, 21, 22, 23 | TEt, 29 with 94 | 19:00 |
-| | `R30_121 .. 123` | 24, 26, 28 | TEPt, K = 13, 30 with 100 | 19:00 |
-| | `R31_131 .. 133` | 29, 31, 48 | TEPt, K = 14, 31 with 107 | 19:00 |
-| | `R28_151 .. 153` | 50, 51, 52 | TEp, 28 with 88 | 19:00 |
-| | `auto_49` | 49 | high precision, tableau, both tests for every zero of the jobs above | 20:35 |
-| `rk_explicit11` | `sTt_1` | 12 | Tt, control (second form of the groups) | 15:58 |
-| | `qTt_1` | 53 | Tt, control, `redu.jl` | 15:58 |
-| | `fTt_1, fTt_2` | 8, 60 | Tt, control, `redf.jl` | 15:59 |
-| | `f29T_1`, `f29E_1` | 11, 9 | TTt, TEt with `popf.jl` | 16:05 |
+| folder | logs | what | end (about) |
+|---|---|---|---|
+| `rk_explicit10` | `P29T_3, P29T_4` | TTt, order 29 with 95 (`pop.jl`) | 18:47 |
+| | `P29E_7, P29E_8` | TEt, 29 with 94 (`pop.jl`) | 18:47 |
+| | `R29T_101 .. 104` | TTt, 29 with 95 (`pop4.jl`) | 19:00 |
+| | `R29E_111 .. 114` | TEt, 29 with 94 | 19:00 |
+| | `R30_121 .. 123` | TEPt, K = 13, 30 with 100 | 19:00 |
+| | `R31_131 .. 133` | TEPt, K = 14, 31 with 107 | 19:00 |
+| | `R28_151 .. 153` | TEp, 28 with 88 | 19:00 |
+| | `auto_49` | high precision, tableau, both tests for every zero of the jobs above | 20:35 |
+| `rk_explicit11` | `sTt_1` | Tt, control (second form of the groups) | 15:58 |
+| | `qTt_1` | Tt, control, `redu.jl` | 15:58 |
+| | `fTt_1, fTt_2` | Tt, control, `redf.jl` | 15:59 |
+| | `f29T_1`, `f29E_1` | TTt, TEt with `popf.jl` | 16:05 |
 
-Started by E7 and still running: Q32a, Q32b (cores 63, 27), g14e (core 30).
+Started by E7 and still running: Q32a, Q32b, g14e.
 **Reading.** `rk_explicit10`: `./look10.sh P29 R29 R30 R31 R28`; a method is `methods/erk<order>_<stages>_*` there. `rk_explicit11`: `./look11.sh fTt qTt sTt f29`; "lm" and "path" give solved/tried/seconds for every group. Zeros there are in `data/NAME.zeros.jsonl` (NAMEs `sTta, qTta, fTta, fTtb, f29T, f29E`) and are **not** built automatically (`postw.sh` has not been run yet):
 
     RED=redf ./postw.sh CORE f29T "1 2 3" 95 data/k13_A1.json data/s31_p16_first.txt        # f29E: 94; RED=redu for qTta; Tt: 76 data/k11_C1b.json data/s19_p12_smallcoef.txt
@@ -97,7 +97,7 @@ Started by E7 and still running: Q32a, Q32b (cores 63, 27), g14e (core 30).
 5. Choose the points of the pools by the natural size of the last equations, not by the number of tries (Section 3, item 1).
 
 **Refused by the permission check** (one command, about 15:18): reading two logs inside a loop on the workstation that waited until they were finished. Such waiting loops are excluded by the rules; it was my mistake. It was not repeated; the logs were read once with a plain command. Nothing else was refused; all four permitted steps were carried out.
-**Compute rules not kept:** two short tests shared a core with another job of mine for about a minute (core 11: `tv1` with `wTt_2`; core 9: `conv5` with `f29E_1`). Logs were read more often than the rules allow.
+**Compute rules not kept:** two short tests shared a core with another job of mine for about a minute (`tv1` with `wTt_2`; `conv5` with `f29E_1`). Logs were read more often than the rules allow.
 
 **Before running:** copy the unchanged programs and data of `../explicit10`, `../explicit9` and the folders listed there.
 **To commit:** `NOTES.md`; `redr.jl, redr2.jl, pop4.jl, prof.jl` (corrected copies, now validated with Tt); `redw.jl, redu.jl, redf.jl, nf.jl, popw.jl, popu.jl, popf.jl, rsw.jl, postw.sh, look11.sh, dump.jl, conv.jl, wco.jl, fail.jl, flow.jl, tflow.jl, tstw.jl, tw3.jl`; for Section 2 `countseed.py, reds.jl, tsts.jl, trk.jl`; `data/zTt.jsonl, U29T.pool.jsonl`; `logs/`. May be left out (no result): `redv.jl, pops.jl, rss.jl, hps.jl, pipes.sh`. Not `tmp/`.

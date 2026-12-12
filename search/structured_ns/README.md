@@ -78,7 +78,7 @@ julia -t 1 --project=../../analysis/optlib_code/jlenv_ns validate.jl stepanov15_
 ```
 
 On the workstation (`~/rk_search/search/structured_ns`), with environment `~/rk_julia/jlenv_ns`,
-`run_calib_ns.sh` runs geodesic NS on starts 0–1199 (CPU 32) and 1200–2399 (CPU 33), with
+`run_calib_ns.sh` runs geodesic NS on starts 0–1199 and 1200–2399, with
 `maxiters = 3000`. Results go to `~/rk_search/calib_ns`. Then:
 
 ```bash
@@ -96,7 +96,7 @@ python3 summarize_ns.py stepanov15_p10 OUTDIR ../calib_lm_stepanov15.txt
 
 ### All 2400 starts
 
-Geodesic NS ran with `maxiters = 3000` on CPUs 32 and 33, 1200 starts each. Scipy's figures are from
+Geodesic NS ran with `maxiters = 3000` on two CPUs, 1200 starts each. Scipy's figures are from
 the earlier `calib_lm.py` run.
 
 | solver | successes | 95% interval | CPU-s per start | CPU-s per success |
@@ -114,7 +114,7 @@ the earlier `calib_lm.py` run.
 
 ### Clean timing: starts 0–199, run at the same time
 
-NS ran on CPUs 32 and 33, and scipy (`scipy_arm.py`, `max_nfev = 2000`) on CPU 44.
+NS ran on two CPUs, and scipy (`scipy_arm.py`, `max_nfev = 2000`) on a third.
 
 | solver | successes | CPU-s per start | CPU-s per success | starts solved |
 |---|---|---|---|---|

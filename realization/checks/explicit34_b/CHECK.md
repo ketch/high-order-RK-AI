@@ -73,12 +73,12 @@ fact it can be acted on at once. Main results:
    lines contradict this [X, from `logs/search_logs_heads_and_tails.txt` and the code of `popoe.jl`]: in `popoe.jl` a
    solved group counts in "ok" only after the acceptance test (`good = sv[4][GI[g]] > 1e-7 && (g == nG || cplx(P, z) ==
    0)`), and is then added to the next pool. The "ok" entries from pool 2 to group 3 are 116, 84, 25 (E34u, three
-   processes), 123 (E34v), 82 (E34s), and from pool 3 to group 4 they are 1 and 1 (E34u cores 31, 35). So points solving
+   processes), 123 (E34v), 82 (E34s), and from pool 3 to group 4 they are 1 and 1 (the two E34u processes). So points solving
    groups 1-3 (and twice groups 1-4) **passed** the rank test and entered the pools; pool 3 was empty at the end because
    pool points are dropped after TMAX tries (`filter!(p -> p.tries < TMAX, a)`), here after about 7,000 tries from pool 3
    without reaching group 5. Where a solution was rejected, the counters cannot tell the singular-value test from the
    complex-node test. Also "reaches group 3 only through its Newton-path solver" is not quite right (lm 9 of 16,842 tries,
-   path 116 of 16,865, E34u core 31). Suggested wording: "groups 1-3 solved and kept many times, groups 1-4 twice; group 5
+   path 116 of 16,865, one E34u process). Suggested wording: "groups 1-3 solved and kept many times, groups 1-4 twice; group 5
    never (best 2e-3); the reason is not known". The statement about rank deficiency should be removed or relabeled [H]
    (the chain zeros with coinciding nodes, Log 22:00, are a separate observation and are not affected).
 5. **"Below 131: no zero." (Summary item 2, bold heading).** Read alone it sounds like an exclusion. Suggested: "Below
@@ -233,7 +233,7 @@ check the chain-rank statements (`chkchain.jl`).
 | `logs/` | all logs named above |
 
 Workstation folder `rk_chk34b` (`w/` = scratch copy of the author's programs, `s20/` = copy of the `explicit20b` folder),
-cores 31, 35, 36, one process per core, 16 GB cap each (`systemd-run --scope -p MemoryMax=16G`); every step took under 6
+one process per core, 16 GB cap each (`systemd-run --scope -p MemoryMax=16G`); every step took under 6
 minutes (forest tests about 5 minutes, Newton check about 5 minutes, tree tests about 3 minutes per tableau). All jobs have
 ended; PIDs in `rk_chk34b/pids.txt`. Laptop: only `bookkeeping.py` (about 10 s) and the RK4 control.
 

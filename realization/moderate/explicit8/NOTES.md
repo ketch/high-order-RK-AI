@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Continues `../explicit7/NOTES.md` (E7) and `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified here. The existence of the methods with 71, 76 and 83 stages was proved later (`../../checks/orders24_25_exact/`, `../../checks/orders26_27_exact/`). The derivations were not checked by anyone else.
 
-**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08; the last note of this series is `../explicit32/NOTES.md` (2026-12-10).
+**Current status (2026-12-12):** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08. The series continues to `../explicit32/NOTES.md` (2026-12-10) and then `../../diag32/`, `../../explicit33/` and `../../explicit34/` (2026-12-11/12; FINDINGS 193, 203, 219).
 
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 
@@ -134,16 +134,16 @@ In the same way a level that begins with two elements left after a seed has at m
 
 **Jobs on the workstation,** folder `rk_explicit8`, PIDs (process groups) in `pids.txt`, one core each, 3 GB cap, search limit 20,000 s, started 2026-12-08 about 14:00 (`runsk3.sh`):
 
-| tags | PIDs | cores | word, K | order, stages |
-|---|---|---|---|---|
-| C29a..f | 3566188, 3566193, 3566199, 3566206, 3566216, 3566225 | 12 to 17 | TEt, 13 | 29 with 94 |
-| C30a..d | 3566235, 3566245, 3566252, 3566261 | 18 to 21 | TEPt, 13 | 30 with 100 |
-| C31a..c | 3566274, 3566285, 3566295 | 22, 24, 26 | TEPt, 14 | 31 with 107 |
-| C32a, b | 3566310, 3566319 | 28, 29 | TEPTt, 14 | 32 with 114 |
-| C28a..d | 3566334, 3566349, 3566359, 3566369 | 31, 23, 51, 52 | TEp, 12 | 28 with 88 |
-| C26a | 3566327 | 60 | Tt, 11 | control: 26 with 76 |
+| tags | word, K | order, stages |
+|---|---|---|
+| C29a..f | TEt, 13 | 29 with 94 |
+| C30a..d | TEPt, 13 | 30 with 100 |
+| C31a..c | TEPt, 14 | 31 with 107 |
+| C32a, b | TEPTt, 14 | 32 with 114 |
+| C28a..d | TEp, 12 | 28 with 88 |
+| C26a | Tt, 11 | control: 26 with 76 |
 
-Taken over from E7, folder `rk_explicit7`: Q32a, Q32b (3485233, 3491706; cores 63, 27; order 32 with 115, seeds), g14e (3491702; core 30; K = 14 with X1 = 47), a1 (3481035; core 53; see above); folder `rk_explicit6`: g14b (3438987; core 25). All other jobs of E7 were stopped after orders 25 to 28 had been found.
+Taken over from E7, folder `rk_explicit7`: Q32a, Q32b (order 32 with 115, seeds), g14e (K = 14 with X1 = 47), a1 (see above); folder `rk_explicit6`: g14b. All other jobs of E7 were stopped after orders 25 to 28 had been found.
 
 `./look8.sh C` (on the workstation, in the folder) shows for all pipelines: starts, groups solved, tries, zeros, high precision, build, tests. A method is `methods/erk<order>_<stages>_<tag>_<k>.txt` there. After a success: copy it to `methods/erk<order>_<stages>_a.txt` here with `data/<tag>_<k>.jsonl, .json` and the logs, then `./take8.sh erk29_94_a 94 29` (both tests from the root).
 
@@ -153,7 +153,7 @@ Taken over from E7, folder `rk_explicit7`: Q32a, Q32b (3485233, 3491706; cores 6
 
 **Next steps.** 1. Read the pipelines. If a group is never solved, look at that group: W_2 (the fourth group for TEt) was the bottleneck so far. 2. If the special words give nothing, the words TTt (order 29 with 95), TTTt (30 with 101, 31 with 108) run with the same programs. 3. Order 32 with 113: letter E at level 14, where three of four new nodes have to be chosen (not programmed). 4. l = 1 with 11 (4): order 29 with 93 (visible surplus 2). 5. `lev12.py` was run only for opening 5; `eig12.jl` for openings 5 and 2.
 
-**Mistakes and deviations.** The first version of the group solver (tags q*) used all equations in every group because of a scope error; its logs were not used. Two processes were started for a few seconds on cores where another job of mine was running (cores 12 and 31).
+**Mistakes and deviations.** The first version of the group solver (tags q*) used all equations in every group because of a scope error; its logs were not used. Two processes were started for a few seconds on cores where another job of mine was running.
 
 **Before running:** copy the unchanged programs and data from `../explicit7`, `../explicit6`, `../explicit5` (lists there), and `openings.json` from `../explicit20to22/data`.
 **To commit:** `NOTES.md`; `methods/erk25_71_a.txt, erk26_76_a.txt, erk27_83_a.txt, erk28_89_a.txt`; programs `redk.jl, rsk.jl, hpk.jl, postk.sh, pipek.sh, runsk3.sh, look8.sh, tk.jl, redh.jl, rsh.jl, hph.jl, th.jl, prec.jl, eig12.jl, lev12.py, rep64.py, rep64b.py, count13.py, count5t.py, take8.sh, jl.sh, seq.sh` (the last two with smaller memory caps); `data/s25c.jsonl, s25c_2.json, t26c.jsonl, t26c_1.json, t27d.jsonl, t27d_1.json, t28b.jsonl, t28b_1.json, A25a_1.jsonl`; `logs/` (all files). Not `tmp/`, `data/openings.json`, and the copies of unchanged programs.

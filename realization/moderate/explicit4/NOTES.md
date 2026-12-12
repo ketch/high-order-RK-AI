@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Continues `../explicit3/NOTES.md` (below E3). Numerical; nothing is certified; not peer reviewed. The supervisor repeated both tests for order 29.
 
-**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`.
+**Current status (2026-12-12):** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`.
 
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 BUILD = `../../nonlinear/build/NOTES.md`.
@@ -144,5 +144,5 @@ Programs run in this directory (Julia environment with ForwardDiff; Python with 
 `k13_A1.json` was computed before the last changes of `game.jl` and `fp.jl`: a new search gives other solutions. The methods can be rebuilt exactly from the json files in `data/` with `build4.py`.
 *New:* `fp.jl, fphp.jl` (first parts), `sp.jl, sphp.jl` (second parts), `prof.py, fbuild.py, build4.py, mkmarks.py, counts.py, countIa.py, summ.py, test_both.sh, jq.sh, mine.sh, sync.sh`. *Copied from `../explicit3`, changed:* `game.jl`. *Copied, unchanged:* `real.py, info.py, first.py, second.py, parts.py, jl.sh, py.sh`; the other copies are not needed (`gen.jl, genhp.jl, mix.jl, build*.py` except `build4.py`, `first10.py, red7b.py, refine*.py, rev2.py, seed8.py, seedlin.py, moveseed.py, marks.py, series_test.py`).
 `q*.txt`: queues of the searches (not needed). `logs/search/`: search logs without warnings.
-*Still running when these notes were finished* (they stop by themselves after at most 50 minutes; folder `rk_explicit4` on the workstation): `k12f2.log` (core 24), `k11k2.log` (26), `k11k3.log` (27), `s24t1.log` (28), `s24t2.log` (29), `s29t2.log` (31), `s29t.log` (53), `k10v.log` (30). A line with GOOD is a candidate, stored in the jsonl file named in `q*.txt`; continue with `fphp.jl` or `sphp.jl`.
+*Still running when these notes were finished* (they stop by themselves after at most 50 minutes; folder `rk_explicit4` on the workstation): `k12f2.log`, `k11k2.log` (26), `k11k3.log` (27), `s24t1.log` (28), `s24t2.log` (29), `s29t2.log` (31), `s29t.log` (53), `k10v.log` (30). A line with GOOD is a candidate, stored in the jsonl file named in `q*.txt`; continue with `fphp.jl` or `sphp.jl`.
 **To commit:** the new programs, `game.jl`, the unchanged copies, `NOTES.md`, `methods/`, `data/`, `logs/`. Not `tmp/`.

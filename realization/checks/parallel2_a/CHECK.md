@@ -1,7 +1,7 @@
 # Check of `realization/parallel/NOTES2.md` (round 2), checker A
 
 Date: 2026-12-11. Independent checker A: line-by-line reading of the proofs, reruns of the author's tests, and my own
-tester. All computations on the workstation, core 11, in `~/rk_chk_par_a/` (logs copied here). Labels as in NOTES2:
+tester. All computations on the workstation, in `~/rk_chk_par_a/` (logs copied here). Labels as in NOTES2:
 [P] proved by hand, [X] exact, [M] modulo a prime, [N] numerical, [H] heuristic or interpretation.
 
 Notation. As in NOTES2: s stages, depth = number of levels, n_L = stages on level L, P(p) = least number of processors
@@ -235,5 +235,5 @@ linear: 150 nodes (3 successes) + 84 gauss (0)).
   files: dim U = s, n'_j = n_j, and d_1..d_4 = 0, 1, 2, 4. For the merged 24-stage k135: dim U = 24, n'_j = n_j, and
   d_1..d_4 = 0, 1, 3, 8.
 
-Compute: one core (11) on the workstation, every job single-threaded and under 16 GB virtual memory. The total was
+Compute: one core on the workstation, every job single-threaded and under 16 GB virtual memory. The total was
 about one hour of CPU time, mostly the BigFloat polishes.

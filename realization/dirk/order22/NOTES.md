@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Continues `../order21b/NOTES.md` (N21b). No existence certificate, not peer reviewed, not formalized.
 
-**Update 2026-12-11:** the five tree equations were solved later: a DIRK method of order 22 with 47 stages is in `../order22b/` (FINDINGS 139; numerical). "No method of order 22 for all trees yet" is the state of 2026-12-08.
+**Current status (2026-12-12):** the five tree equations were solved later: a DIRK method of order 22 with 47 stages is in `../order22b/` (FINDINGS 139; numerical). "No method of order 22 for all trees yet" is the state of 2026-12-08.
 
 Labels: [P] proved by hand; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] count or conjecture. Notation: `../order18/NOTES.md`, Section 0, `../order20/NOTES.md`, and N21b, Section 3. Primes: stages counted from the end; s = 1-t; J = integral from 0; i' has the diagonal entry k_i and the node x_i (variable s).
 
@@ -79,12 +79,12 @@ The programs need those of `../order21/` and then `../order21b/` in the same fol
 ## 9. Jobs
 Workstation, folder `rk_dirk22` (copies of the programs of `../order21/`, `../order21b/`, and the files here; `pools/`, `in/`). PIDs: `pids.txt` there. Logs `logs_ws/NAME.log`, results `tmp/NAME.txt`.
 
-| job | PID | core | ends at about | meaning |
-|---|---|---|---|---|
-| pt6_40, pt6_47 | 3617050, 3617039 | 40, 47 | 14:51 | tree equations with `pt.jl` ("SOL": solution, input of `build47.jl`) |
-| pw4, pw6 | 3612161, 3617051 | 41, 45 | 14:46, 14:51 | tree equations with `pw.jl` ("SOL") |
-| ptp4, pwp1 | 3617053, 3612169 | 42, 46 | 14:34 | planted tests of `pt.jl` and `pw.jl` |
-| pf43, pf44, pf61, pf62 | 3609060, 3609064, 3612170, 3612176 | 43, 44, 61, 62 | 14:36 | more joint zeros w (53) with `pd.jl` |
+| job | ends at about | meaning |
+|---|---|---|
+| pt6_40, pt6_47 | 14:51 | tree equations with `pt.jl` ("SOL": solution, input of `build47.jl`) |
+| pw4, pw6 | 14:46, 14:51 | tree equations with `pw.jl` ("SOL") |
+| ptp4, pwp1 | 14:34 | planted tests of `pt.jl` and `pw.jl` |
+| pf43, pf44, pf61, pf62 | 14:36 | more joint zeros w (53) with `pd.jl` |
 
 After a "SOL": `bash tmp/launch.sh CORE 1500 NAME bash tmp/bt47.sh tmp/pt6_40.txt TAG 1` builds the tableau and runs both all-trees tests; then `bash realization/dirk/order22/tmp/tests47.sh FILE TAG` from the repository root.
 

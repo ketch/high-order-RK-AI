@@ -59,7 +59,7 @@ As `../certify28/NOTES.md`, Section 4, items 1-7, with e = 14, I = 8, n = 14, g 
 
 ## 5. Results
 
-All on the workstation, one core per run (cores 32, 33), logs in `logs/`.
+All on the workstation, one core per run, logs in `logs/`.
 
 ### 5.1 First part [I, using ChatGPT's certificate]
 

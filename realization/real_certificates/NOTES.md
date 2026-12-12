@@ -310,7 +310,7 @@ the real tests leave over at (16,25) or (17,28), Idea B has no target there yet.
 
 ## 5. Files, commands, jobs
 
-All computations ran on the workstation in `~/rk_realcert/` (cores 5 and 34, one process each, `run.sh`, PIDs in
+All computations ran on the workstation in `~/rk_realcert/` (one process each, `run.sh`, PIDs in
 `~/rk_realcert/pids.txt`); the laptop was used only to edit files.
 - `defects.py FILE P`: the tests of Section 2 (under one minute per tableau). `batch1.sh`, `batch2.sh`, `batch3.sh`:
   the runs; final logs `logs/def_*.log` (earlier versions with the bugs of Section 2 are in `~/rk_realcert/logs/v1..v4`
@@ -325,7 +325,7 @@ All computations ran on the workstation in `~/rk_realcert/` (cores 5 and 34, one
   `../dirk/order16/check_cat.py`), `chk_fam.sh`: all words of length <= 16 for five of them.
 - `sos_test.py`, `realroots.py`, `sos_batch*.sh`, `install_venv.sh` (cvxpy 1.9.4 with Clarabel, in
   `~/rk_realcert/venv`, own directory), `after.sh`: Section 4.
-- Jobs: none running. The last job (`sos_batch3.sh`, PID 685740, core 34) finished; `logs/sos3.log` is its full log
+- Jobs: none running. The last job (`sos_batch3.sh`) finished; `logs/sos3.log` is its full log
   (no certificate in any of its runs).
 - Home-directory paths in the Python tracebacks and warnings of `logs/sos.log`, `logs/sos2.log`, `logs/sos3.log` were
   replaced by `~` when the corrections were applied; nothing else in the logs was changed.

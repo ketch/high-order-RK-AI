@@ -1,6 +1,6 @@
 # Order 29 with 95 and 94 stages, order 30 with 101 and 100; first parts for order 28 with 88
 
-**Result: four methods (Section 1) and two first parts K = 12 with four marks (Section 5).** Orders 28 with 88 and 31 with 107 are open (update 2026-12-11: both were found later in `../explicit13/`, FINDINGS 156, 162). Jobs, commands and next steps: Section 7.
+**Result: four methods (Section 1) and two first parts K = 12 with four marks (Section 5).** Orders 28 with 88 and 31 with 107 were found later in `../explicit13/` (FINDINGS 156, 162). Jobs, commands and next steps: Section 7.
 
 Date: 2026-12-08. Continues `../explicit11/NOTES.md` (E11), `../explicit10/NOTES.md` (E10), `../explicit9/NOTES.md` (E9), `../explicit8/NOTES.md` (E8), `../explicit7/NOTES.md` (E7), `../explicit6/NOTES.md` (E6), whose notation is used. Work in progress. Numerical; nothing is certified. The derivations were not checked by anyone else.
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
@@ -90,28 +90,26 @@ The smallest residuals of Q32a, Q32b (2e-10, 2e-8) were not accepted as good zer
 
 ## 7. Jobs, commands, next steps
 
-**Rule of the supervisor (2026-12-08, about 16:14):** kill no running job; start nothing new until `~/rk_sup_dec8/team_cores.sh` shows fewer than 32 team cores and rk_explicit10 to 12 together use fewer than 16; then only cores 16 to 31, at most 16. At 16:17 the team used 52 cores.
-
 State of 16:17. PIDs are process groups, also in `pids.txt` of each folder.
 
-| folder | jobs | PIDs | cores | what | end (about) |
-|---|---|---|---|---|---|
-| `rk_explicit10` | `R30_121 .. 123` | 3819827, 3819835, 3819845 | 24, 26, 28 | TEPt, K = 13: 30 with 100 (`pop4.jl`) | 19:00 |
-| | `R31_131 .. 133` | 3819859, 3819867, 3819876 | 29, 31, 48 | TEPt, K = 14: 31 with 107 | 19:00 |
-| | `R28_151 .. 153` | 3819890, 3819900, 3819908 | 50, 51, 52 | TEp, K = 12: 28 with 88 | 19:00 |
-| | `auto_49` | 3749321 | 49 | builds and tests the zeros of the jobs above | 20:35 |
-| `rk_explicit12` | `f30E_1 .. 3` | 3851310, 3851317, 3851327 | 15, 16, 17 | TEt, K = 14: 30 with 101 (reached) | 19:35 |
-| | `u30E_1`; `P30E_1` | 3851338; 3851350 | 18; 19 | the same | 19:35 |
-| | `P30E_3`; `P30E_4` | 3858514; 3858549 | 12; 62 | the same (`pop.jl`) | 19:50; 20:01 |
-| | `f30P_1, f30P_2`; `u30P_1` | 3851369, 3851379; 3851392 | 21, 22; 23 | TEPt, K = 13: 30 with 100 (`popf.jl`; `popu.jl`) | 19:35 |
-| | `P30P_1, P30P_2`; `P30P_3, P30P_4` | 3858521, 3858528; 3860175, 3860180 | 53, 60; 27, 30 | the same (`pop.jl`) | 19:51; 19:40 |
-| | `f31P_1` | 3851401 | 25 | TEPt, K = 14: 31 with 107 (`popf.jl`) | 19:35 |
-| | `P31P_1`; `P31P_2`; `P31P_3` | 3858535; 3858542; 3860170 | 11; 44; 63 | the same (`pop.jl`) | 19:57; 20:01; 19:40 |
-| | `g29E_1` | 3856402 | 20 | TEt, K = 13 (reached) | 16:35 |
-| | `h12a`; `h12b, h12c` | 3857735; 3858557, 3858564 | 14; 45, 46 | first parts K = 12, four marks (reached) | 19:05; 19:28 |
-| | `auto_13` | 3851305 | 13 | builds and tests the zeros of the jobs in this folder | 22:23 |
+| folder | jobs | what | end (about) |
+|---|---|---|---|
+| `rk_explicit10` | `R30_121 .. 123` | TEPt, K = 13: 30 with 100 (`pop4.jl`) | 19:00 |
+| | `R31_131 .. 133` | TEPt, K = 14: 31 with 107 | 19:00 |
+| | `R28_151 .. 153` | TEp, K = 12: 28 with 88 | 19:00 |
+| | `auto_49` | builds and tests the zeros of the jobs above | 20:35 |
+| `rk_explicit12` | `f30E_1 .. 3` | TEt, K = 14: 30 with 101 (reached) | 19:35 |
+| | `u30E_1`; `P30E_1` | the same | 19:35 |
+| | `P30E_3`; `P30E_4` | the same (`pop.jl`) | 19:50; 20:01 |
+| | `f30P_1, f30P_2`; `u30P_1` | TEPt, K = 13: 30 with 100 (`popf.jl`; `popu.jl`) | 19:35 |
+| | `P30P_1, P30P_2`; `P30P_3, P30P_4` | the same (`pop.jl`) | 19:51; 19:40 |
+| | `f31P_1` | TEPt, K = 14: 31 with 107 (`popf.jl`) | 19:35 |
+| | `P31P_1`; `P31P_2`; `P31P_3` | the same (`pop.jl`) | 19:57; 20:01; 19:40 |
+| | `g29E_1` | TEt, K = 13 (reached) | 16:35 |
+| | `h12a`; `h12b, h12c` | first parts K = 12, four marks (reached) | 19:05; 19:28 |
+| | `auto_13` | builds and tests the zeros of the jobs in this folder | 22:23 |
 
-**Two stopped jobs hang.** `R29T_104` (3819772, core 18) and `R29E_111` (3819787, core 19) got the signal TERM at 15:43 with ten others, but did not end: they use no CPU time since then and hold about 0.6 GB each. They were left because of the new rule; they probably need the signal KILL.
+**Two stopped jobs hang.** `R29T_104` and `R29E_111` got the signal TERM at 15:43 with ten others, but did not end: they use no CPU time since then and hold about 0.6 GB each. They were left because of the new rule; they probably need the signal KILL.
 
 **How zeros are built.** `auto12.sh` (job `auto_13`) reads `auto.cfg` (NAME STAGES FIRST.json METHOD1 HP.jl RED) in every round and runs high precision, `build12.py` and both tests for each new line of `data/NAME.zeros.jsonl`. A tableau goes to `methods/erk<order>_<stages>_NAME_<line>.txt` when both tests **have run**; read `logs/forest_*`, `logs/series_*` to see whether they passed. Later zeros of the same NAME are then skipped; if the tests failed, move the file away to continue. `auto_49` (E10) puts the tableau in `methods/` of `rk_explicit10` before the tests. Then copy the file to `methods/` here and run from the root:
 

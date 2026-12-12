@@ -2,6 +2,8 @@
 
 Date: 2026-12-07. **Theorems 1 and 2, Corollary 3 and the tables were checked by the supervisor (the two theorems, by hand) and independently in `../../checks/quadratic_construct/CHECK.md` (no error in the proofs).** Not peer reviewed, not formalized. Labels: [P] proved here; [X] computed exactly (modulo the prime P = 2147483579 unless stated otherwise); [N] numerical; [Q] quoted; [C] conjecture or open.
 
+**Current status (2026-12-12):** for nonlinear problems the constant 2/3 was reached by another route, linearization about a dense predictor (FINDINGS 55, `../../nonlinear/PROOF.md`); this does not decide the conjecture "What might survive" of Section 7.
+
 This builds on `../lower/NOTES.md` (below: LOWER), in particular its Lemma 1 (adding a stage) and Lemma 3 (the functionals span). Notation from there and from `../LEADS.md`: P_j, polynomials of degree <= j; J, integral from 0; a word w(A,C) acts on polynomials by A -> J, C -> t, and w^ = w(J,t)1; <f> = integral of f over [0,1], <f,g> = <fg>; T(m) = m(m+1)/2; r_i = least integer with T(r_i) >= i, about sqrt(2i).
 m(k): least dim E_k of a system admissible at k. S(p): least number of stages for the caterpillar conditions of order p.
 A *system* is (A,C,z) with A strictly lower triangular, C = diag(c), Az = Cz. If all z_s != 0 it is rescaled to z = 1, c = A1 (an *ordinary* tableau). A row r has *order j* and functional nu if r w(A,C)z = nu(w^) for |w| <= j.
@@ -115,7 +117,7 @@ The same method compressed at e = 6 has 14 stages and lacks one functional of or
 
 - In these examples the classical order is at least that of the method from which the first system was taken, and the added layers do not raise it (10,10). [Observation in these six examples. It does not hold in general: the checker's 22-stage method of linear order 12, built from a method of order 11, has classical order 6.]
 - *What fails* [argument]: with branching trees the diagonal matrix of every column of a subtree is another letter. The proof of Theorem 2 would need (1) for these letters, that is, the subtree columns on the second part would have to be prescribed. But they are W x, where W comes from the joining. For Lemma 1 of LOWER, r = delta_s - m would have to satisfy r(xy) = nu(x^ y^) for products xy of columns, while delta_s(xy) = delta_s(x) delta_s(y). This is a quadratic condition, which holds if m kills the columns with polynomial zero, and then delta_s is evaluation at the node. I see no way to keep generic functionals; this is not a proof that it is impossible.
-- *What might survive* [C]: joining two systems that are admissible for all trees, if the subtree columns that occur have their polynomial values on the second part. He and Huang's count for full order is exactly the sum in Theorem 2, which suggests this. (Update 2026-12-11: for nonlinear problems the constant 2/3 was reached by another route, linearization about a dense predictor: FINDINGS 55, `../../nonlinear/PROOF.md`.)
+- *What might survive* [C]: joining two systems that are admissible for all trees, if the subtree columns that occur have their polynomial values on the second part. He and Huang's count for full order is exactly the sum in Theorem 2, which suggests this.
 
 ## 8. Files and commands
 

@@ -176,9 +176,9 @@ tree, about 6e4 times 1/gamma; it is what the file gives, confirmed in two ways.
 
 ## 5. Timing (task item 4)
 
-Laptop (`logs/timing_laptop.log`, three runs each) and workstation core 21 (`logs/timing_ws.log`).
+Laptop (`logs/timing_laptop.log`, three runs each) and the workstation (`logs/timing_ws.log`).
 
-| claim (README, "Measured times") | laptop (3 runs) | workstation core 21 |
+| claim (README, "Measured times") | laptop (3 runs) | workstation |
 |---|---|---|
 | certify18 (11,18), P = 11, exact: 1.2 s | 0.98, 0.98, 1.06 s | 1.13 s |
 | Zhang DIRK (10,11) tower, P = 10: 0.75 s | 0.61, 0.62, 0.64 s | 0.75 s |

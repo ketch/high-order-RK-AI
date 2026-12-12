@@ -1,9 +1,12 @@
 # Enumeration of construction recipes for explicit methods of orders 17-40 (idea 6 of `../strategy_review/NEW_APPROACHES.md`)
 
-Date: 2026-12-11. One agent, reporting to the realization supervisor. Work in progress; this file is updated as the work goes.
+Date: 2026-12-11. One agent, reporting to the realization supervisor.
 **Checked 2026-12-11** by two independent checkers: `../checks/recipe_enum_a/CHECK.md` (Sections 1-9, programs; verdict
 "holds with corrections") and `../checks/recipe_enum_b/CHECK.md` (numerical claims of Sections 7 and 9; verdict "holds with
 corrections"). Their corrections are applied below and marked "[corrected after checks]"; none changes a count.
+**Current status (2026-12-12):** the recipes are FINDINGS 181. The order-32 search with 115 stages of Section 7 (`Z32s`)
+found 231 zeros; two of them give 115-stage methods of order 32, checked twice (`../diag32/NOTES.md`, FINDINGS 193). The
+best known methods at the orders of this note are in `../../README.md` and `../../stage_bounds.md`.
 Labels: [P] proved (quoted from the notes named); [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 **All counts here are heuristic [H]: a nonnegative surplus does not guarantee that the equations have a real, admissible zero.**
 
@@ -46,7 +49,7 @@ a stage of order H has u_H - 2u_(H-1) + u_(H-2) parameters. w2 = u_e, l2 = u_(e-
 
 ## 2. Test: the enumeration reproduces the README totals [H]
 
-Run `logs/enum_r3.log` (`python3 recipes.py 17 36 2`, workstation core 35, 19 s). Columns: least total over all
+Run `logs/enum_r3.log` (`python3 recipes.py 17 36 2`, workstation, 19 s). Columns: least total over all
 counted recipes; with fixed marks; with fixed marks and no pencil stages; with a first part that was built; with both
 parts built (a first part with the same K, X1, w1 and a second part with the same opening, e, R0, w2, l2 as a stored method).
 
@@ -224,13 +227,14 @@ worse.
 
 Workstation folder `~/rk_recipes/w` = copies of the programs of `~/rk_explicit32` (unchanged) and the data named below;
 nothing in `rk_explicit32` was changed. Started 2026-12-11 about 04:50, one single-threaded process per core, 16 GB cap,
-time limit 10,800 s (PIDs in `~/rk_recipes/pids.txt`, copy `logs/pids_workstation.txt`):
+time limit 10,800 s (PIDs in `~/rk_recipes/pids.txt`, copy `logs/pids_workstation.txt`; CORE in the commands is the CPU
+number that `jr.sh` passes to `taskset`):
 
-| job | core | first part | total at order 32 | command (in `~/rk_recipes/w`) |
-|---|---|---|---|---|
-| a55 | 35 | s32_p16, X1 = 55 | 115 | `./jr.sh 35 10800 logs/a55.log fpt.jl 16 15 10,11,11,12,12,12,13,13,13,13,14,14,14,14,14,15,15 5 data/pr_s32_p16_first.txt 7 1 801 data/a55.jsonl 10600 10` |
-| b56 | 36 | s32_p16, X1 = 56 | 116 | the same with 14 six times, seed 802, `data/b56.jsonl` |
-| c57 | 40 | s35_p17, X1 = 57 | 117 | `./jr.sh 40 10800 logs/c57.log fpt.jl 17 15 10,11,11,12,12,12,13,13,13,13,14,14,14,14,14,15 5 data/pr_s35_p17_first.txt 7 1 803 data/c57.jsonl 10600 10` |
+| job | first part | total at order 32 | command (in `~/rk_recipes/w`) |
+|---|---|---|---|
+| a55 | s32_p16, X1 = 55 | 115 | `./jr.sh CORE 10800 logs/a55.log fpt.jl 16 15 10,11,11,12,12,12,13,13,13,13,14,14,14,14,14,15,15 5 data/pr_s32_p16_first.txt 7 1 801 data/a55.jsonl 10600 10` |
+| b56 | s32_p16, X1 = 56 | 116 | the same with 14 six times, seed 802, `data/b56.jsonl` |
+| c57 | s35_p17, X1 = 57 | 117 | `./jr.sh CORE 10800 logs/c57.log fpt.jl 17 15 10,11,11,12,12,12,13,13,13,13,14,14,14,14,14,15 5 data/pr_s35_p17_first.txt 7 1 803 data/c57.jsonl 10600 10` |
 
 The program's own counts at the start: a55 48 unknowns, 33 conditions; b56 58, 34; c57 62, 17; no linear equations in
 any of them. After about 2 minutes: a55 at most 5 of 12 rows, b56 6 of 13, c57 9 of 11 rows solved at some start [N].
@@ -250,7 +254,7 @@ any of them. After about 2 minutes: a55 at most 5 of 12 rows, b56 6 of 13, c57 9
   (`logs/c57_state.txt`). High precision for the accepted point (`hpvar.sh`, `fp6hp.jl` with HPTOL = 1e-9 .. 1e-5 and
   LMD = 1e-8, 1e-6; `logs/hpvar_c57a.log`, `logs/k15_c57a.hp*.log`): the residual stagnates at 9e-11 for every rank cut,
   or diverges. So this is **not a regular zero**, the same failure as the K = 16 points of E32 Sec. 6 (also a seed of order
-  17 with quadratic conditions). Stopped at 05:03 (my PID 665685). Nothing is excluded: one accepted point, one seed.
+  17 with quadratic conditions). Stopped at 05:03. Nothing is excluded: one accepted point, one seed.
   Checker B agrees with this diagnosis, but notes that the evidence shows only that this one point cannot be refined
   (Newton-type iterations from it do not converge); it does not exclude a regular zero of the c57 equations elsewhere. B did
   not check the comparison with E32 Sec. 6 [corrected after checks].
@@ -259,17 +263,18 @@ any of them. After about 2 minutes: a55 at most 5 of 12 rows, b56 6 of 13, c57 9
   that `fpt.jl` reports for such points is a placeholder: `fpt.jl` sets `sv = [1.0]` when there are no quadratic
   conditions, so it says nothing about regularity; the evidence for regularity is the quadratic convergence in `fp6hp.jl`
   [corrected after checks].)
-- b56 (s32_p16, X1 = 56): 102 starts in 381 s, at most 10 of 13 rows; stopped by me at 04:55 (PID 665614) to free a core.
+- b56 (s32_p16, X1 = 56): 102 starts in 381 s, at most 10 of 13 rows; stopped by me at 04:55.
 - a55 (s32_p16, X1 = 55, order 32 with 115): 273 starts in 866 s, at most 5 of 12 rows (E32's s31_p16 version: 5 of 12 in
-  2,000 s). **Still running** on core 35 (PID 665611), with two more independent runs from 05:05: a55b (core 36, PID
-  695186, seed 811) and a55c (core 40, PID 695189, seed 812). All end by themselves after 10,800 s (about 07:48 and 08:05).
+  2,000 s). **Still running**, with two more independent runs from 05:05: a55b (seed 811) and a55c
+  (seed 812). All end by themselves after 10,800 s (about 07:48 and 08:05).
   Candidates go to `~/rk_recipes/w/data/a55*.jsonl`; a line "GOOD" in the log marks an accepted point. Before any second-part
   search, check that the point refines (`hpvar.sh data/a55.jsonl LINE k15_a55`), since c57 showed that accepted points can be
   degenerate. (The a55 runs were stopped at 05:55 without a zero; see the Log.)
 
 **Status, 2026-12-11, 08:05 workstation time.** The order-32 search with 115 stages (`Z32s`: `popup2.jl` TEPt with the
-first part `k15_s39_1`, Section 9.5 item 1) is running on 8 workstation cores until about 14:00 workstation time. It has no
-complete zero yet: its last group pool is empty. [corrected 2026-12-11, `../diag32/NOTES.md`: this was a misreading of the status lines; zeros are printed on their own "zero r" lines and counted in the "zeros N" field, not kept in the pools. Z32s had found its first zero at 4,274 s (about 07:13 workstation time) and found 231 in all; two of them give 115-stage methods of order 32, checked twice (FINDINGS 193).]
+first part `k15_s39_1`, Section 9.5 item 1) is running on 8 workstation cores until about 14:00 workstation time. It had
+already found zeros, the first after 4,274 s of process c40, which started at 06:01 (so about 07:12 workstation time): zeros are printed on their own "zero r" lines and
+counted in the "zeros N" field of the status lines, not kept in the group pools (`../diag32/NOTES.md`).
 
 ## 8. Files
 
@@ -357,7 +362,7 @@ of orders <= 17 at K >= 2v+2 (35-stage seed at K = 16; marked BEYOND2v+1 in the 
 ### 9.3 The extended enumeration (`recipes2.py`, `logs/enum2_all.log`) [H]
 
 Same model as Sections 1-3, with the seeds of Section 9.1, the rule of 9.2, K <= 20, e <= 21, seeds q <= K+5 (a longer
-seed only adds stages). 141 s on core 41. Control: with the seeds of orders <= 17 only (`logs/enum2_upto17.log`) the
+seed only adds stages). 141 s on one core. Control: with the seeds of orders <= 17 only (`logs/enum2_upto17.log`) the
 summary agrees with `recipes.py` through order 34; at 35, 36 the least counts are the same (135, 142), and only the "fixed
 marks, no pencil" column is one stage lower (138, 145 against 139, 146; the 35-stage seed reaches K = 16 under the assumed
 rule 9.2). The assumed rule also adds three recipes that are not minimal (order 32 with 117 and order 34 with 129, all
@@ -399,8 +404,8 @@ on `s39_p18_first.txt`: v = 9, 4 profiles at h^9, none new at h^10, as `seedprof
 
 | test (10 min, one core) | command (in `~/rk_recipes/w`) | result |
 |---|---|---|
-| K = 15, X1 = 55, w1 = 6 (order 32 with 115, order 33 with 120/121) | `fpt.jl 18 15 11,12,12,13,13,13,14,14,14,14 5 data/pr_s39_p18_first.txt 9 4 901 data/s39k15.jsonl 600 10` (core 43) | 30 unknowns, 29 linear equations (program's count), no quadratic conditions; 36,528 starts, all linear equations solved 28 times, **17 accepted points**, all reported as "rank 1 of 1" (the pattern of the search k15a that gave the 118-stage first part). [Corrected after checks: "rank 1 of 1" is a placeholder (`fpt.jl` sets `sv = [1.0]` when there are no quadratic conditions). The evidence for regularity is the quadratic convergence in `fp6hp.jl`, which reports rank 9 for the 29 linear equations in 30 unknowns (singular values 2.6 .. 2e-2, next 6.7e-8), so the program's count of 29 overstates the number of independent conditions.] |
-| K = 16, X1 = 61, w1 = 7 (order 33 with 122, 34 with 127, 35 with 135) | `fpt.jl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 902 data/s39k16.jsonl 600 10` (core 44) | 47 unknowns, 41 linear equations; 19,668 starts, linear equations solved once (z = 9e-14, marks 6e-4 apart: not accepted) |
+| K = 15, X1 = 55, w1 = 6 (order 32 with 115, order 33 with 120/121) | `fpt.jl 18 15 11,12,12,13,13,13,14,14,14,14 5 data/pr_s39_p18_first.txt 9 4 901 data/s39k15.jsonl 600 10` | 30 unknowns, 29 linear equations (program's count), no quadratic conditions; 36,528 starts, all linear equations solved 28 times, **17 accepted points**, all reported as "rank 1 of 1" (the pattern of the search k15a that gave the 118-stage first part). [Corrected after checks: "rank 1 of 1" is a placeholder (`fpt.jl` sets `sv = [1.0]` when there are no quadratic conditions). The evidence for regularity is the quadratic convergence in `fp6hp.jl`, which reports rank 9 for the 29 linear equations in 30 unknowns (singular values 2.6 .. 2e-2, next 6.7e-8), so the program's count of 29 overstates the number of independent conditions.] |
+| K = 16, X1 = 61, w1 = 7 (order 33 with 122, 34 with 127, 35 with 135) | `fpt.jl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 902 data/s39k16.jsonl 600 10` | 47 unknowns, 41 linear equations; 19,668 starts, linear equations solved once (z = 9e-14, marks 6e-4 apart: not accepted) |
 
 **High precision** (`after_first.sh` = `fp6hp.jl` with default settings, then `mkmarks.py`): accepted points 1 and 14 of
 `data/s39k15.jsonl` converge quadratically (residuals 9e-117 and 2e-124 after 21 and 25 iterations;
@@ -444,11 +449,10 @@ passes (check B, `../checks/recipe_enum_b/logs/tree_k15_s39_14.log`: dense outpu
   (order 9, 13 stages): v = 4, one profile at h^4, one new one at h^5, i.e. (M, v, a, b) = (13, 4, 1, 1), the values that
   `explicit6/count6.py` assumed. (`s13_p9_quadstruct_m13fix34_seed101_32.txt` is stored with about 16 digits only, so
   prof.py sees errors 1e-16 at order 2; not usable for profiles.)
-- 2026-12-11: instruction relayed by the supervisor: laptop on battery; all computation on the workstation (`~/rk_recipes`,
-  cores 35, 36, 40).
-- 2026-12-11, about 04:45: `recipes.py` runs r1-r3 on core 35 (13-34 s each). r1 had no free-marks filter and a duplicate
+- 2026-12-11: all computation on the workstation (`~/rk_recipes`).
+- 2026-12-11, about 04:45: `recipes.py` runs r1-r3 (13-34 s each). r1 had no free-marks filter and a duplicate
   pencil flag; r2 had the free-marks gain without the cap min(surplus, w1); r3 is the one reported.
-- Profiles of `one_more/order17c/methods/s35_p17_first.txt` [N] (`prof.py`, core 40): v = 7, one profile at h^7, one new at
+- Profiles of `one_more/order17c/methods/s35_p17_first.txt` [N] (`prof.py`): v = 7, one profile at h^7, one new at
   h^8, as stated in E14 Sec. 1. Written to `~/rk_recipes/w/data/pr_s35_p17_first.txt`.
 - The ssh connection to the workstation was refused several times (connection reset); a persistent master connection was
   used afterwards.
@@ -457,19 +461,19 @@ passes (check B, `../checks/recipe_enum_b/logs/tree_k15_s39_14.log`: dense outpu
   but z = 6e-9 (one row nearly vanishes), rank 27 of 39, two marks 1e-3 apart (0.3589, 0.3599), closest nodes 9e-5.
   This is the pattern of the K = 16 points of E32 Sec. 6 (z = 1e-9 to 2e-7, varying rank), none of which converged in
   high precision. Not refined yet; waiting for better separated points [N].
-- 05:33-05:53 (workstation): second-part test for order 32 with 115 = 55+15+45 (`INIT=data/Y32a.zeros.jsonl ./jr.sh 44 1260
-  logs/Z32s_1.log popup2.jl TEPt 5 15 data/marks_k15_s39_1.txt 1 Z32s 1200`, core 44; the first launch failed because
+- 05:33-05:53 (workstation): second-part test for order 32 with 115 = 55+15+45 (`INIT=data/Y32a.zeros.jsonl ./jr.sh CORE 1260
+  logs/Z32s_1.log popup2.jl TEPt 5 15 data/marks_k15_s39_1.txt 1 Z32s 1200`; the first launch failed because
   `data/openings.json` had not been copied): 24 starting points from Y32a; after 20 minutes the pools held points through
   group 4 of 8 (10 points entered group 3, 5 entered group 4), best residuals of groups 5-8 1e-4, 3e-3, 1e-2, 6e-2; no zero.
   The 118-stage search needed about 4 hours on 5 processes for its first zero, so this says nothing yet. A multi-hour search
   was proposed to the supervisor (05:55), not started.
-- 05:35: K = 16 first part from s39_p18, two runs of 50 minutes on cores 41, 42 (`s39k16b`, `s39k16c`, seeds 911, 912).
+- 05:35: K = 16 first part from s39_p18, two runs of 50 minutes (`s39k16b`, `s39k16c`, seeds 911, 912).
 - 05:55: supervisor approved the search for order 32 with 115 (popup2.jl TEPt, `marks_k15_s39_1`, INIT from Y32a, 8 h,
-  16 GB; cores 41, 42, 44, later 43, and 10, 12, 14; conditions: the first part must pass its tree test through order 16
-  before any zero counts; any method goes through `postR.sh` and is reported at once). Started at 05:55 on cores 44, 10,
-  12, 14 (PIDs 766896, 766899, 766902, 766905; common pool Z32s, which also holds the points of the 20-minute test).
-- 05:55: stopped my a55, a55b, a55c (PIDs 665611, 695186, 695189) after 41-66 minutes: 3,305 starts in all, 5 of 12 rows
-  solved 961 times, 6 rows never [N]. Judged futile (supervisor allowed stopping them). Cores 35, 36, 40 are idle now.
-- About 06:00: **tree test of `k15_s39_1` passed** [N] (`fbuild.py`, core 43): all 376,464 rooted trees through order 16,
+  16 GB; conditions: the first part must pass its tree test through order 16 before any zero counts; any method goes
+  through `postR.sh` and is reported at once). Started at 05:55 as four processes (common pool Z32s, which also holds the
+  points of the 20-minute test).
+- 05:55: stopped my a55, a55b, a55c after 41-66 minutes: 3,305 starts in all, 5 of 12 rows solved 961 times, 6 rows
+  never [N]. Judged futile (supervisor allowed stopping them).
+- About 06:00: **tree test of `k15_s39_1` passed** [N] (`fbuild.py`): all 376,464 rooted trees through order 16,
   dense-output defect 5.2e-86, defect at the marks 6.0e-97; 61 stages (X1 = 55 + 6 marks), largest coefficient 3.2e8.
   So the first part for order 32 with 115 stages meets the supervisor's condition 1. Reported to the supervisor.

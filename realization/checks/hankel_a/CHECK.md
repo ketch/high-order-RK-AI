@@ -171,7 +171,7 @@ Tests [X mod 2^61-1] (part F), on 200 random explicit tableaux with p = 3..8:
   under test) and `trees.py` from `effective_order/`. Log: `run_all.log`.
 - `exact_stratum_W.py <p> <n> [seed]`: W and the profile at an exact rational point of S_n. Log:
   `exact_stratum_W.log`.
-- No workstation jobs were run (cores 3 and 5 unused). No methods were found, so there is no `methods/` folder.
+- No workstation jobs were run. No methods were found, so there is no `methods/` folder.
 
 ## Recommendation
 

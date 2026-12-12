@@ -1,7 +1,7 @@
 # Check B of `effective_order/seff7/NOTES.md` (S_eff(7): numerical findings), 2026-12-11
 
 Checker B, independent code (`NOTES.md` in this folder: code, tests, how to reproduce). Workstation folder
-`rk_chk_seff7_b`, cores 63 and 7, about 2.5 core-hours of searches. Logs copied to `runs/`.
+`rk_chk_seff7_b`, about 2.5 core-hours of searches. Logs copied to `runs/`.
 
 Labels: [P] proved, [X] exact computation, [N] numerical, [H] heuristic, [Q] quoted. A failed search is not a proof.
 Notation as in `NOTES.md` here: "(s, p)" = s stages, effective order p; c_2 = a_21; "res" = max over the trees of

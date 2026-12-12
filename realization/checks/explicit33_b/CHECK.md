@@ -207,7 +207,7 @@ job scripts `launch.sh`, `run_tools.sh`, `run_series.sh`, `run_ode.sh`, `run_res
 `forest_random.py` was used unchanged from `../tools/`. Logs: `logs/` (forest, series, ODE, `fp_*`, `z_*`, `lser_*`,
 `structure.log`, `*.time` with time and peak memory, `job_*.out` with md5 sums, `pids_workstation.txt`), `jl/logs/` and
 `jl/jac_k16T1.txt` (the 41 x 47 Jacobian), `controls/` (RK4 runs of `ode33.py` and `local_series.py`).
-Workstation folder `~/rk_chk33_b` (cores 19, 20, 23; one process per core, 16 GB resident cap each; peak memory 587 MB
+Workstation folder `~/rk_chk33_b` (one process per core, 16 GB resident cap each; peak memory 587 MB
 (Julia), 347 MB (forest)). Commands (in that folder; `jl/` holds copies of `fp6.jl`, `game.jl`, `data/pr_s39_p18_first.txt`
 from the author's workstation folder and `data/pf16_all_line1.jsonl` from `realization/explicit33/data/`):
 

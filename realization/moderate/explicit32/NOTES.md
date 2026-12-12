@@ -3,6 +3,8 @@
 Date: 2026-12-09. Continues `../explicit13/NOTES.md` (E13) and the notes cited there (E6 to E12), whose notation is used: p = K+e+3, total = X1(K) + K + R0(e), I = K - (number of marks), w = u_e before the chain.
 Labels: [P] proved; [N] numerical; [H] heuristic count; [Q] quoted (file, section). Numerical; nothing is certified. The derivations of Sections 1 to 3 were not checked by anyone else.
 
+**Current status (2026-12-12):** the jobs of Section 8 all ended (read-only check of the workstation logs on 2026-12-11): the logs of `V32e1_1` to `V32e4_1` and `X33e1_1` contain no line "ZERO", `h16a` ended with 4 accepted first-part points (as in Section 6), and the log of the delayed `auto32` is empty; so this folder has no result beyond the 118-stage methods of order 32 (FINDINGS 170). Later work: order 32 with 115 stages (`../../diag32/`, FINDINGS 193), order 33 with 122 stages (`../../explicit33/`, FINDINGS 203; exact methods nearby, FINDINGS 219) and order 34 with 131 stages (`../../explicit34/`, FINDINGS 219). "Order 33 (in progress)" and the next steps below are the state of 2026-12-10.
+
 ## 1. Which constructions reach order 32 and higher [H, Q]
 
 1. **Order 32 needs K >= 14** [Q]: e <= K+1 (Theorem E, `../../nonlinear/build/NOTES.md`; E8, Section 5) and p = K+e+3, so p <= 2K+4. With the first part `k14_E1` (K = 14, X1 = 48, six marks, I = 8; E7) order 32 means e = 15.
@@ -78,21 +80,19 @@ Attributions: second parts after M. Moenius (doi:10.5281/zenodo.24887326), as in
 
 ## 8. Jobs left running (workstation folder `rk_explicit32`, state 04:00 on 2026-12-10)
 
-**Update 2026-12-11:** read-only check of the workstation folder `rk_explicit32`: all jobs ended; no PID recorded in `pids.txt` was alive, and the newest log was written on 2026-12-10 at 07:09. The logs of `V32e1_1` to `V32e4_1` and `X33e1_1` contain no line "ZERO"; `h16a` ended with 4 accepted first-part points (as in Section 6), and the log of the delayed `auto32` is empty. No result beyond the 118-stage methods of order 32 (FINDINGS 170) is recorded. `../../../FUTURE_TASKS.md` (2026-12-11) lists no search for order 32 with fewer stages or for order 33; "Order 33 (in progress)" and the next steps below are the state of 2026-12-10.
-
 PIDs are process groups, recorded in `pids.txt` there. All end by themselves.
 
-| jobs | PIDs | cores | what | end (about) |
-|---|---|---|---|---|
-| V32e1_1 .. V32e4_1 | 2404048, 2404071, 2404095, 2404121 | 1, 2, 3, 5 | order 32 with 113 (TEPEt) | 05:10 |
-| X33e1_1 | 2421983 | 17 | order 33 with 124 (TEPEt, K = 15) | 05:25 |
-| h16a, h16b | 2657823, 2616751 | 6, 7 | first part K = 16, X1 = 65 | 08:00, 06:55 |
-| h16_9 .. h16_20 | 3007297 .. 3007383 | 9, 10, 12, 13, 16, 18, 19, 20 | the same | 05:45 |
-| i16_* | 3033710 .. 3033783 | 0, 8, 11, 31, 32, 33, 35 | first part K = 16, X1 = 66 | 06:00 |
-| auto32 | 2336719 | 36 | builds and tests zeros named in `auto.cfg` | 05:15 |
-| delayed auto32 | 2968024 | 36 | starts about 05:20, runs 21,600 s | 11:20 |
+| jobs | what | end (about) |
+|---|---|---|
+| V32e1_1 .. V32e4_1 | order 32 with 113 (TEPEt) | 05:10 |
+| X33e1_1 | order 33 with 124 (TEPEt, K = 15) | 05:25 |
+| h16a, h16b | first part K = 16, X1 = 65 | 08:00, 06:55 |
+| h16_9 .. h16_20 | the same | 05:45 |
+| i16_* | first part K = 16, X1 = 66 | 06:00 |
+| auto32 | builds and tests zeros named in `auto.cfg` | 05:15 |
+| delayed auto32 | starts about 05:20, runs 21,600 s | 11:20 |
 
-The K = 16 jobs only write candidates (`data/h16*.jsonl`, `data/i16_*.jsonl`); none has passed `fp6hp.jl` so far (`logs/k16_*.hp*.log`), so they can be stopped if the cores are needed. W33a_1 (2421970) was meant to be stopped at about 02:00 with W33a_2 but kept running on core 8; it was stopped at 03:58.
+The K = 16 jobs only write candidates (`data/h16*.jsonl`, `data/i16_*.jsonl`); none has passed `fp6hp.jl` so far (`logs/k16_*.hp*.log`), so they can be stopped if the cores are needed. W33a_1 was meant to be stopped at about 02:00 with W33a_2 but kept running; it was stopped at 03:58.
 
 **Next steps.** 1. Order 33: a regular first part with K = 16 (then `popup2e.jl` TEPt, K = 16 with `INIT` from `data/Y32a.zeros.jsonl`, which has the same unknowns, I = 9: 126 stages). Before more random starts, check whether the accepted points of `fpt.jl` for K = 16 are regular at all (rank of the equations at a point found to high accuracy), or whether the count of Section 6 hides a degenerate structure as in E8, Section 7. The first part with pencil stages (X1 = 55 for K = 15) would also need new code. 2. Fewer stages at order 32: TEPTt (114) and TEPEt (113) with K = 14 did not get past groups 3 to 4; the same words with K = 15 would give 119 and 117 only. 3. Order 34 needs e = 16 with K = 15 or 16 (words TEPEPt, TEPTTt of `layout`; not run).
 **To commit:** `NOTES.md`; `methods/`; the programs of Section 7; `data/` and `logs/` here.

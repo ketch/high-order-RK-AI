@@ -1,8 +1,8 @@
 # Effective order: least number of stages (working notes, 2026-12-09)
 
-Research agent, started 2026-12-09. Not yet checked by a second agent when written (corrected 2026-12-11: checked twice, `../checks/effective_order_a/CHECK.md` and `../checks/effective_order_b/CHECK.md`; FINDINGS 171, commit 6b25f8d).
+Research agent, started 2026-12-09. Checked twice: `../checks/effective_order_a/CHECK.md` and `../checks/effective_order_b/CHECK.md` (FINDINGS 171).
 
-**Update 2026-12-11:** (a) The searches listed as running (Section 4 table, Section 5) were still running on the workstation at 04:50 on 2026-12-11 (workstation time): 31 of the 34 jobs in `live_jobs.txt` were alive (read-only check by a documentation agent). For (10, 13) and (10, 14) the logs had about 940 to 1,190 starts per job and no converged start (no "ok 1" line, empty `.sol` files). (b) Refinement of (9, 12) candidates continued: the workstation folder `methods_raw/` had 51 files `s12_p9_*` (the newest written at 04:41 on 2026-12-11) and one file `s11_p9_eff_vpcat_p9s11r20_1.txt` (11 stages, effective order 9, conditions of linear problems only according to the naming rule of `README.md`; its header gives a defect of 7e-103), written at 21:51 on 2026-12-10. None of these was checked or copied here. (c) Next step 1 (Groebner bases for S_eff(7) >= 8) was taken up in `lower7/` (2026-12-11); see the note there.
+**Current status (2026-12-12):** (a) The searches listed below as running (Section 4 table, Section 5) were stopped on 2026-12-11; none found a method for all rooted trees at (8, 9), (9, 11), (10, 13) or (10, 14) (`NOTES2.md`, Section 1). (b) The candidates of the old searches gave 54 more methods of effective order 9, among them an 11-stage method of effective order 9 for linear problems, so S_eff^lin(9) <= 11 (FINDINGS 175, `NOTES2.md`, Section 1). (c) S_eff(6) = 6 is proved (FINDINGS 194, `seff6/`). S_eff(7) >= 8 is not proved: Next step 1 was taken up in `lower7/` without a result (FINDINGS 185), and searches for 7 stages find only confluent limits (FINDINGS 200, `seff7/`). For linear problems S_eff^lin(7) = 7 and S_eff^lin(8) <= 9 (FINDINGS 194). (d) Butcher and Sanz-Serna (1996), which Section 1 says was not available, has since been read; it contains the lower bound p <= S_eff(p) (`LITERATURE.md`, top; also `seff6/NOTES.md`, `hankel/NOTES.md`).
 
 **Labels.** [P] proved by hand here (full argument given); [X] exact computation (rational arithmetic, or rank
 modulo two large primes where stated); [N] numerical (floating point or high-precision refinement); [Q] quoted;
@@ -53,7 +53,7 @@ T_n - T_{n-1} (n >= 3), plus one each at orders 1 and 2: in total T_p + 1 throug
 (p = 5..9: 10, 21, 49, 116, 287) [P; X for p <= 9]. [H] This agrees with the expectation from the free Lie algebra
 structure of the Butcher Lie algebra (ad of the one-vertex tree is injective in degrees >= 2); I have not seen
 Butcher and Sanz-Serna (1996), which counts these conditions (doi:10.1016/S0168-9274(96)00028-1; not in
-`literature/`). [Update 2026-12-11: the paper is in `literature/` and was read; see `LITERATURE.md` (top), `seff6/NOTES.md` and `hankel/NOTES.md`.]
+`literature/`).
 For linear problems (caterpillars only; a Hopf subalgebra, `../connections/NOTES.md` Prop. 1): rank = number of
 caterpillars of order n-1, so 2^{n-3} conditions at order n >= 3 and 2^{p-2} + 1 in total [X, n <= 12].
 

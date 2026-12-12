@@ -79,7 +79,7 @@ My best residuals (1e-5) are worse than the author's (4e-10); my start distribut
 ## 5. Jobs
 
 All finished (msolve batch 02:58:58, searches about 02:42 workstation time); PIDs were recorded in the workstation
-folder `rk_dirk_lowc1_chkB/pids.txt`; nothing was stopped by hand. Cores 14, 15, 33, 34 are free.
+folder `rk_dirk_lowc1_chkB/pids.txt`; nothing was stopped by hand.
 
 ## 6. Verdict
 

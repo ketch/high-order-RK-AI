@@ -193,7 +193,7 @@ d_9 = 11 exist modulo 17 and 19; the v0 structure (U_6, Q_1, Q_2, T_9), the node
 complete faithful 20-stage end were reproduced on one sample at P = 19 (and the structure and node prediction on a
 second one at P = 17). The explicit control behaves as the note says only with an extra acceptance rule (correction 7).
 Item 4 (K9 searches) was not rerun; see correction 8 on K9 modulo 13 and 17. Item 6 is a heuristic count and was not
-rechecked. All workstation jobs finished on their own (no job was stopped); cores 23 and 24 are free.
+rechecked. All workstation jobs finished on their own (no job was stopped).
 
 ## Stored record DIRK methods: first row, c_1, origin rows [N]
 

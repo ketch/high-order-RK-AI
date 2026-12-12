@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Continues `../explicit5/NOTES.md` (E5), `../explicit4/NOTES.md` (E4), `../explicit3/NOTES.md` (E3). Work in progress. Numerical; nothing is certified. The supervisor repeated both tests for orders 23 and 27; the derivations were not checked by anyone else.
 
-**Note 2026-12-11:** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08; the last note of this series is `../explicit32/NOTES.md` (2026-12-10).
+**Current status (2026-12-12):** the stage counts here are those of 2026-12-08; current best methods: `../../../README.md`. "Work in progress" and the jobs described here as running are the state of 2026-12-08. The series continues to `../explicit32/NOTES.md` (2026-12-10) and then `../../diag32/`, `../../explicit33/` and `../../explicit34/` (2026-12-11/12; FINDINGS 193, 203, 219).
 
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 
@@ -123,14 +123,14 @@ X1 = 48: the same with the seed of 31 stages (15 quadratic conditions), or the 3
 
 **Running on the workstation, folder `rk_explicit6`** (state of 2026-12-08, 12:59; PID = process group, also in `pids.txt` there; one job per core, address space capped at 16 GB; peak memory was not measured). Stop a job with `kill -9 -- -PID`: Julia ignored SIGTERM once. No job of E5 is left.
 
-| PID | core | log | what it does, limit | what a result means |
-|---|---|---|---|---|
-| 3454139 | 30 | `logs/P31a.search.log`, then `.hp0`, `.build`, `logs/{series,forest}_erk31_110_P31a.log` | order 31 with 110; search at most 20,000 s | `methods/erk31_110_P31a.txt` exists: run `take.sh P31a 31 110 erk31_110_a` |
-| 3454144 | 28 | the same with `P32a`, `erk32_116` | order 32 with 116; 20,000 s | `take.sh P32a 32 116 erk32_116_a` |
-| 3447446, 3447452 | 26, 27 | `logs/k14_D1.tree.log`, `k14_D4.tree.log` | all trees through order 15 for the first parts K = 14; 14,000 s | "TEST first part" with defects near 1e-60: X1(14) = 49 is confirmed |
-| 3458470, 3458475 | 53, 29 | `logs/o23e.log`, `o23f.log` | order 23 with 60 (all openings; opening 5); 7,000 s | GOOD: candidate in `data/o23e.jsonl`; `post12.sh CORE o23e "1 2 3" 60 "data/k10_B1q.json data/k10_B2q.json" data/s19_p12_smallcoef.txt` |
-| 3458482, 3458487 | 31, 63 | `logs/o24e.log`, `o24f.log` | order 24 with 65; 7,000 s | the same with `o24e`, 65 |
-| 3438982, 3438987 | 24, 25 | `logs/g14a.log`, `g14b.log` | K = 14 with X1 = 48; 19,000 s | GOOD: candidate in `data/g14a.jsonl`; `postf.sh CORE data/g14a.jsonl LINE k14_E1 data/s31_p16_first.txt 0`, then second parts as for `P31a`: 109 and 115 stages |
+| log | what it does, limit | what a result means |
+|---|---|---|
+| `logs/P31a.search.log`, then `.hp0`, `.build`, `logs/{series,forest}_erk31_110_P31a.log` | order 31 with 110; search at most 20,000 s | `methods/erk31_110_P31a.txt` exists: run `take.sh P31a 31 110 erk31_110_a` |
+| the same with `P32a`, `erk32_116` | order 32 with 116; 20,000 s | `take.sh P32a 32 116 erk32_116_a` |
+| `logs/k14_D1.tree.log`, `k14_D4.tree.log` | all trees through order 15 for the first parts K = 14; 14,000 s | "TEST first part" with defects near 1e-60: X1(14) = 49 is confirmed |
+| `logs/o23e.log`, `o23f.log` | order 23 with 60 (all openings; opening 5); 7,000 s | GOOD: candidate in `data/o23e.jsonl`; `post12.sh CORE o23e "1 2 3" 60 "data/k10_B1q.json data/k10_B2q.json" data/s19_p12_smallcoef.txt` |
+| `logs/o24e.log`, `o24f.log` | order 24 with 65; 7,000 s | the same with `o24e`, 65 |
+| `logs/g14a.log`, `g14b.log` | K = 14 with X1 = 48; 19,000 s | GOOD: candidate in `data/g14a.jsonl`; `postf.sh CORE data/g14a.jsonl LINE k14_E1 data/s31_p16_first.txt 0`, then second parts as for `P31a`: 109 and 115 stages |
 
 Only a complete build and both tests decide. A zero marked "zero" or "-" is not admissible.
 

@@ -32,7 +32,7 @@ Negative tests (`negative_tests.py`, `logs/neg.log`): seven corrupted copies of 
 stage 10, other nodes at stages 10 and 12, a repeated node, last stage dropped, order lowered, a functional that kills U_H)
 are all rejected, each for the expected reason.
 
-All runs on the workstation (`~/rk_chk_lift_b`), cores 48 and 49, one single-threaded process per core, memory cap 4-8 GB
+All runs on the workstation (`~/rk_chk_lift_b`), one single-threaded process per core, memory cap 4-8 GB
 (peak resident 40 MB; the k = 10 run took 26 s, all others under 2 s). The input files on the workstation have the same MD5
 as the repository copies (`play_best.json` acbfaa64..., `play10_s3.json` 28e43e19...).
 

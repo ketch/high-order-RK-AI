@@ -108,7 +108,7 @@ are smaller than delta and cannot be compared with it directly.
 
 **Runs.**
 
-- Workstation, cores 14-17, one single-threaded process per core, memory cap 16 GB per job (systemd scope), detached.
+- Workstation, one single-threaded process per core, memory cap 16 GB per job (systemd scope), detached.
 - Largest run: `main_t1d`, 665 s and 8.3 GB resident. `full17_t1d`: 477 s and 5.0 GB.
 - Series tests and `rows33.py` ran on the laptop, in under 1 s each.
 - The method files on the workstation have the same md5 as the repository files.

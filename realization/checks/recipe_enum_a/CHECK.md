@@ -1,6 +1,6 @@
 # Check A of `realization/recipe_enum` (NOTES Sections 1-9, `recipes.py`, `recipes2.py`, `seedprof.py`), line by line
 
-Date: 2026-12-11. Independent checker A. All computation on the workstation (core 38, folder `~/rk_chk_rec_a`, 8 GB cap per
+Date: 2026-12-11. Independent checker A. All computation on the workstation (folder `~/rk_chk_rec_a`, 8 GB cap per
 job); the files there are copies of the files in `realization/recipe_enum` (same md5) and of the project programs named below.
 Labels: [P] proved, [X] exact, [M] modulo a prime, [N] numerical, [H] hypothesis or heuristic count.
 
@@ -52,7 +52,7 @@ Two differences from the cited programs, neither of which changes any output (Se
 
 ## 2. Rerun of `recipes.py 17 36 2` [H]
 
-`logs/enum_r3_rerun.log` (25.7 s, core 38) is identical to `recipe_enum/logs/enum_r3.log` line by line, except the systemd
+`logs/enum_r3_rerun.log` (25.7 s) is identical to `recipe_enum/logs/enum_r3.log` line by line, except the systemd
 line and the timings. Summary column "both parts built" = README (`README.md` l. 21) at every order 20-32: 47, 52, 56, 60,
 65, 71, 76, 83, 88, 94, 100, 107, 118 [H]; 40, 44 at orders 18, 19 (records 39, 43 come from the both-ends structure, as
 NOTES Sec. 2 says). An independent recomputation of this column (`check_dp.py`, part 3, which uses all recipes and not only
@@ -161,7 +161,7 @@ IndexError for the seeds with v >= 15.
   O(h^(K+2))). These are the two properties of a first part that Theorem E uses (dense order n = K+1; nodes with v >= n+1).
   Tolerance 1e-55 at 110 digits; the defects are 30-40 orders below it.
 - **Rerun** with the project's `explicit4/fbuild.py` (same md5 as the workstation copy), my copy of `k15_s39_1.json` and the
-  project's seed file (core 38, about 30 min, peak resident memory above 5 GB): **the same output line for line**
+  project's seed file (about 30 min, peak resident memory above 5 GB): **the same output line for line**
   (376,464 trees through order 16, dense-output defect 5.15e-86, defect at the marks 6.02e-97, 61 stages, the same
   valuations; `logs/k15_s39_1.tree_chk.log`). So the first part `k15_s39_1` has dense order 16 and six marks (plus the
   endpoint) with stage errors O(h^17), to 85 digits [N].

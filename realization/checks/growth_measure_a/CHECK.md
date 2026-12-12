@@ -168,7 +168,7 @@ S7. **Section 2, "the generic game is not a game on dimension vectors".** Refine
 - **Section 4** (opening): checked against lem:opening in `writeup/proof/short_proofs.tex` (lines 630-678); see S2.
 
 ### B. Generic beam (`beam.py`, `gen.py`) [M]
-Workstation, core 8, one single-threaded process, cap 8 GB (peak well below 1 GB), about 5 minutes. A copy of the item's
+Workstation, one single-threaded process, cap 8 GB (peak well below 1 GB), about 5 minutes. A copy of the item's
 programs (`orig/`) and my scripts (`mine/`); `job8.sh` here.
 - The workstation copy used for the original runs differs from the repository copy only by the optional `special` argument
   (default off), so the reruns use the repository code.
@@ -188,7 +188,7 @@ programs (`orig/`) and my scripts (`mine/`); `job8.sh` here.
   realization fail at that stage (k = 7 and k = 10 plays; alpha and/or sigma do not exist).
 
 ### C. Row model (`beam3.py`, `rows.py`) [M]
-Workstation, core 9, same setup (`job9.sh`), seeds from the original job file, nrep = 3, pairs = 1.
+Workstation, same setup (`job9.sh`), seeds from the original job file, nrep = 3, pairs = 1.
 - **All 42 runs at k = 4..10 (B = 20, 60; lam = 0.5, 1, 2) reproduce the original logs exactly** (same stage counts, d_k and
   numbers of repeated nodes; first lines identical apart from the run time). Stage counts 9, 12, 15, 19, 23, 28, 33, the same
   as the generic beam; every best system uses repeated nodes (1 to 21 repeated stages).

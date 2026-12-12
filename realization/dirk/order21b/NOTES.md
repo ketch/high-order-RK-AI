@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Continues `../order21/NOTES.md` (N21). No existence certificate, not peer reviewed, not formalized.
 
-**Update 2026-12-11:** a DIRK method of order 22 with 47 stages was found later (`../order22b/`, FINDINGS 139; numerical). The jobs described below as "in work" and "running" are the state of 2026-12-08.
+**Current status (2026-12-12):** a DIRK method of order 22 with 47 stages was found later (`../order22b/`, FINDINGS 139; numerical). The jobs described below as "in work" and "running" are the state of 2026-12-08.
 
 Labels: [P] proved by hand; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] count or conjecture. Notation: `../order18/NOTES.md`, Section 0, `../order20/NOTES.md` (N20), `../order20c/NOTES.md` (N20c) and N21. Primes: stages counted from the end.
 
@@ -94,17 +94,17 @@ Other way: `tmp/oe.jl` starts from a real right end 1'..18' of the pools and giv
 ## 6. Jobs
 Workstation, folder `rk_dirk21b` (copies of the programs of `../order21/`, the files here, `pools/`, `in/`). Start: `bash tmp/launch.sh CORE SECONDS NAME COMMAND`; log `logs_ws/NAME.log`, PID in `pids.txt`; stop: `bash tmp/stop.sh NAME`.
 
-| job | PID | core | ends at about | result file | meaning |
-|---|---|---|---|---|---|
-| oe1 | 3564110 | 46 | 14:22 | `tmp/oe1.txt` | zeros Q (35) of `F22`: nodes and a real right end 1'..20' |
-| oe2 | 3564122 | 47 | 14:22 | `tmp/oe2.txt` | the same |
-| oe3 | 3564121 | 62 | 14:22 | `tmp/oe3.txt` | the same |
-| oe4 | 3564124 | 61 | 14:22 | `tmp/oe4.txt` | the same |
-| nu1 | 3565742 | 42 | 14:13 | `tmp/nu1.txt` | zeros y (35) of `fU`: nodes and U_2, real stages not yet required |
-| nu2 | 3566576 | 40 | 14:24 | `tmp/nu2.txt` | the same |
-| nu3 | 3566578 | 45 | 14:24 | `tmp/nu3.txt` | the same |
-| nl1 | 3558266 | 44 | 14:09 | `tmp/nl1.txt` | "ALL": node zero joined with a left end, u, L (23) |
-| nb4 | 3558265 | 43 | 14:07 | `tmp/nb4.txt` | "GOOD": node zeros u (13) |
+| job | ends at about | result file | meaning |
+|---|---|---|---|
+| oe1 | 14:22 | `tmp/oe1.txt` | zeros Q (35) of `F22`: nodes and a real right end 1'..20' |
+| oe2 | 14:22 | `tmp/oe2.txt` | the same |
+| oe3 | 14:22 | `tmp/oe3.txt` | the same |
+| oe4 | 14:22 | `tmp/oe4.txt` | the same |
+| nu1 | 14:13 | `tmp/nu1.txt` | zeros y (35) of `fU`: nodes and U_2, real stages not yet required |
+| nu2 | 14:24 | `tmp/nu2.txt` | the same |
+| nu3 | 14:24 | `tmp/nu3.txt` | the same |
+| nl1 | 14:09 | `tmp/nl1.txt` | "ALL": node zero joined with a left end, u, L (23) |
+| nb4 | 14:07 | `tmp/nb4.txt` | "GOOD": node zeros u (13) |
 
 State at 13:57: no "ZERO" in `oe?` and `nu?`; all nine jobs running. Columns of `oe?`: "Newton" = smallest and tenth-percentile size of the last Newton correction (best 0.046 in oe4; a zero needs less than 1e-8); "|c| after the walk" = size of the correction at the start of Newton's method (best 0.089). Columns of `nu?`: residuals after Levenberg-Marquardt (best 0.0075), last Newton corrections (best 0.15). These runs are too short for a conclusion.
 

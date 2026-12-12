@@ -6,7 +6,7 @@ Labels: [P] proved (short argument, checked here by hand), [X] exact computation
 
 Object of the check: `../../game_search/NOTES.md` (236 lines, as of 05:28 on 2026-12-11) and its scripts and results.
 The files in the repository (`*.py`, `res/*.json`) are byte-identical to those in `~/rk_gamesearch/` on the workstation (md5).
-All computations below ran on the workstation in `~/rk_chk_game_a/` (cores 0 and 2, one single-threaded process per core,
+All computations below ran on the workstation in `~/rk_chk_game_a/` (one single-threaded process per core,
 MemoryMax = 8G, python-flint 0.9.0, sympy 1.12); their logs are copied to `logs/`: `core0.log` (cubics, negative controls,
 lem:opening, mod-P checks; its first `env.verify` and exact parts failed on two bugs of mine, fixed and rerun),
 `core0b_first.log` (`env.verify` rerun), `core0b.log` (exact checks), `core0c.log` (determinism, `test_opening.py`),

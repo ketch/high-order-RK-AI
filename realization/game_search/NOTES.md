@@ -268,9 +268,8 @@ Commands, from `~/rk_gamesearch` with `venv/bin/python` (numba, python-flint):
 ### Workstation jobs (final status, 2026-12-11)
 
 All finished or stopped; PIDs in `~/rk_gamesearch/pids.txt` (copy: `pids.txt`).
-- core 18, PID 707772: macro beam k = 24, finished (114 stages).
-- core 19, PID 707776: macro beam k = 29, finished (154 stages).
-- core 20, PID 700653: plain beam k = 29, finished (193 stages).
-- core 33, PIDs 665896 / 682325 (Q replay of the rational-mode 43-stage system at k = 12, running for 2 h) and
-  673422 (queued `rat_wide.sh`): stopped by the agent at 07:01 as no longer useful (the k = 12 rational system
+- macro beam k = 24, finished (114 stages).
+- macro beam k = 29, finished (154 stages).
+- plain beam k = 29, finished (193 stages).
+- Q replay of the rational-mode 43-stage system at k = 12 (running for 2 h) and the queued `rat_wide.sh`: stopped by the agent at 07:01 as no longer useful (the k = 12 rational system
   is worse than the modular ones, and the number-field lifts of Section 3 supersede `rat_wide.sh`).

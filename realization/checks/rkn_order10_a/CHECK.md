@@ -145,4 +145,4 @@ Tolerance for "zero": 1e-40 (all residuals are below 1e-56, all nonzero entries 
 ## 5. Reproduce
 
 Laptop, a few seconds each (mpmath 1.3.0, Python 3.13): `python3 run_checks.py count | controls | targets`,
-`python3 extra_checks.py`, `python3 gscaled.py`. The workstation (cores 38, 39) was not used.
+`python3 extra_checks.py`, `python3 gscaled.py`. The workstation was not used.

@@ -110,7 +110,7 @@ At order 33: 121 = 61+16+44 (`k16T1` + TEPu, e = 14, l2 = 1, w2 = 8; allowed sin
 ## Log
 
 - Workstation folder `rk_explicit34/w` = copy of `rk_explicit33/w` without logs and tmp; `jr.sh`, `rs.sh` changed to
-  this folder. Cores 26-31, 35, 36.
+  this folder.
 - `redoe.jl` (new): `redo.jl` with the letter E of `redue.jl` (only the line of the letter E changed, `edrop` and `ESEL`
   appended).
 - 20:20-20:35 (workstation time) structure tests (`to.jl`, `to2.jl` = `to.jl` with repeated random starts when the
@@ -140,12 +140,12 @@ At order 33: 121 = 61+16+44 (`k16T1` + TEPu, e = 14, l2 = 1, w2 = 8; allowed sin
 - Searches started 20:34-20:45 (one process per core, 16 GB cap, 30,000 s limit), via `whenfree.sh` (starts a job when
   my previous job on that core has ended):
 
-| name | cores | program | word, K | order, stages |
-|---|---|---|---|---|
-| B34a | 29, 30 | `popup2.jl`, INIT = `init34_I10.jsonl` | TEPt, 17 (I = 10) | 34, 131 |
-| C34e1, C34e2 | 36, 26 | `popupe.jl` (`redue.jl`, ESEL = 1, 2) | TEPEt, 16 | 34, 128 |
-| D34q1..4 | 27, 28, 31, 35 | `popoe.jl` (new: `popo.jl` with `redoe.jl` and the `cplx` guard of `popupe.jl`), ESEL = 1..4 | TEPEq, 16 | 34, 127 |
-- 21:46 B34a found its first zeros (TEPt, K = 17, I = 10, 131 stages), about 65 minutes after the start (cores 29, 30);
+| name | program | word, K | order, stages |
+|---|---|---|---|
+| B34a | `popup2.jl`, INIT = `init34_I10.jsonl` | TEPt, 17 (I = 10) | 34, 131 |
+| C34e1, C34e2 | `popupe.jl` (`redue.jl`, ESEL = 1, 2) | TEPEt, 16 | 34, 128 |
+| D34q1..4 | `popoe.jl` (new: `popo.jl` with `redoe.jl` and the `cplx` guard of `popupe.jl`), ESEL = 1..4 | TEPEq, 16 | 34, 127 |
+- 21:46 B34a found its first zeros (TEPt, K = 17, I = 10, 131 stages), about 65 minutes after the start;
   71 zeros in two clusters (single linkage 0.2: 66 and 5 points) when stopped at 21:52 (PIDs recorded).
 - `postX.sh B34a 1 data/k17T1.json data/s47_p20_first.txt 131 34 hpr.jl redup`: `hpr.jl` converges
   (4.8e-15, 5.6e-61, 5.9e-102 at iterations 1, 5, 9; first written "quadratically": it is a chord iteration with
@@ -160,23 +160,23 @@ At order 33: 121 = 61+16+44 (`k16T1` + TEPu, e = 14, l2 = 1, w2 = 8; allowed sin
 - 21:52-21:55: TEPEt (C34e1, C34e2: ESEL = 1, 2) and TEPEq (D34q1..4) after about 70 minutes: groups 1-3 solved, the
   fourth group never (best residuals: TEPEt group 4 (W_3, 4 equations) 2e-4, 3e-4; TEPEq group 4 (N and T(m-1), five
   equations) 3e-5 to 4e-4). This is where TEPEt stopped in E32 (K = 14, 15) and where TEq stopped in E13 (q29).
-  C34e1, C34e2 stopped; C34e3 (ESEL = 3) started on core 36.
+  C34e1, C34e2 stopped; C34e3 (ESEL = 3) started.
 - Zero 59 of B34a (the second cluster): `hpr.jl` 1.3e-14, 9.8e-61, 1.3e-104 (iterations 1, 5, 9); max|a| 9.0e28,
   max|b| 2.0e5; forest test through order 34 at most 5.3e-45, at 35 4.2e-14; series (160 digits) through 34 at most
   7.4e-35, 6.2e-35, 3.4e-24, at 35 0.8, 2.3, 2.8e5 [N].
-- TEPu chain with the marks of `k17T1` (`chkchain.jl`, 25 random starts, core 26): a **regular** chain zero (rank 6 of
+- TEPu chain with the marks of `k17T1` (`chkchain.jl`, 25 random starts): a **regular** chain zero (rank 6 of
   6, singular values 22 .. 0.58, refined in BigFloat to 1.1e-69; x well separated) and a degenerate one, whose rank 3
   comes with four equal chain nodes x_6 = .. = x_9 = 0.2086. So the rank-deficient zeros of Section "TEPu" above are
   most likely the branch of coinciding chain nodes, which `popo.jl` penalizes [H]. TEPu with K = 17 gives order 34
-  with 69+17+44 = **130** stages: searches E34u (popoe.jl, RED = redoe, K = 17) started 22:00 on cores 31, 35, and 26
-  when free; D34q3, D34q4 stopped for this.
-- Queued on core 30: `fpt.jl` for a K = 17 first part from `s39_p18` (110 digits; orders 11, 12 (2), .., 16 (6),
+  with 69+17+44 = **130** stages: searches E34u (popoe.jl, RED = redoe, K = 17) started 22:00 (three processes, the third when a
+  core became free); D34q3, D34q4 stopped for this.
+- Queued: `fpt.jl` for a K = 17 first part from `s39_p18` (110 digits; orders 11, 12 (2), .., 16 (6),
   17 (2), then T_6..T_1; X1 = 69, w1 = 7, the count of R), to get a 131/130-stage method with more digits.
-- Started on core 29 (21:53): tree test of `k17T1` (`fbuild_lm.py`, all trees through order 18).
+- Started 21:53: tree test of `k17T1` (`fbuild_lm.py`, all trees through order 18).
 - 22:28 status: TEPu, K = 17 (E34u, three processes, 25 min): 54 unknowns, groups [6, 14, 18, 28, 32, 35, 38]
   (independent [6, 14, 18, 23, 27, 30, 33]); groups 1-3 solved, group 4 (W_3) best 1e-4. TEPEt ESEL = 3 (C34e3):
   group 4 best 4e-3. TEPEq (D34q1, D34q2, 2.5 h): group 4 best 3e-5, 8e-5.
-- K = 17 first part from `s39_p18` (L17a, `fpt.jl`, core 30, 1200 s): the structure has no equations (as the loose
+- K = 17 first part from `s39_p18` (L17a, `fpt.jl`, 1200 s): the structure has no equations (as the loose
   K = 16 of E33): 204,865 starts, all zeros, 93,200 "GOOD"; `sel.py` chose line 74784 (marks at least 0.054 apart,
   nodes 0.0027 apart, rows 2e6, last mark 0.7808); `after_first.sh` (fp6hp.jl, mkmarks.py): `data/k17S.json`,
   marks `data/marks_k17S.txt` (0.3564, 0.1964, 0.2502, 0.4701, 0.1269, 0.4142, last 0.7808).
@@ -184,34 +184,34 @@ At order 33: 121 = 61+16+44 (`k16T1` + TEPu, e = 14, l2 = 1, w2 = 8; allowed sin
   80-digit seed); running.
 - 22:30 the workstation became unreachable from the laptop (ssh "operation timed out"); the detached jobs are not
   affected.
-- 22:40 connection back. B34s started (core 30): `popup2.jl` TEPt, K = 17, marks of `k17S`, INIT = the 71 B34a zeros.
+- 22:40 connection back. B34s started: `popup2.jl` TEPt, K = 17, marks of `k17S`, INIT = the 71 B34a zeros.
   `follow_s.sh` (detached) stops B34s after 3 zeros and runs `postX.sh B34s 1 data/k17S.json data/s39_p18_first.txt
-  131 34 hpr.jl redup`. C34e3 (TEPEt, ESEL = 3; group 4 best 4e-3 after 45 min) stopped; core 36 now E33u = TEPu with
+  131 34 hpr.jl redup`. C34e3 (TEPEt, ESEL = 3; group 4 best 4e-3 after 45 min) stopped; in its place E33u = TEPu with
   K = 16 (`k16T1`), order 33 with 61+16+44 = 121 stages.
 - 00:00 (Dec 12): B34s no zero after 80 min (last group best 2e-2; B34a needed 65 min). E33u (TEPu, K = 16): no chain
   zero accepted in 75 min (group 1 reached 3e-15 but its points were not kept, as expected from `chkchain.jl`).
   E34u (TEPu, K = 17): groups 1-2 in the pools, group 3 (4 equations, no new unknown) and group 4 (W_3) reached 1e-14
   a few times, but no point kept beyond group 2; group 5 best 2e-3. [Corrected, B-4: the "ok" counters of `popoe.jl`
   count a solved group only after its acceptance test; from pool 2 to group 3 they are 116, 84, 25 for the three E34u
-  processes, and from pool 3 to group 4 they are 1 and 1 (cores 31, 35). So points solving groups 1-3, and twice
+  processes, and from pool 3 to group 4 they are 1 and 1. So points solving groups 1-3, and twice
   groups 1-4, were kept; pool 3 was empty at the end because pool points are dropped after TMAX tries.] TEPEq D34q1/2 (5 h): group 4 best 3e-5, 6e-5.
 - `popoe2.jl` (new): `popoe.jl` + for a group that brings exactly one new unknown (the node y of W_k in the "fit"
   form of `redo.jl`), a grid scan of the group residual over that unknown and a random local minimum as start
-  (probability SCANP = 0.7). E34v (core 26) replaces one E34u process.
+  (probability SCANP = 0.7). E34v replaces one E34u process.
 - 01:00 diagnostic `diagg.jl` (lmd on groups 1-3 of TEPu, K = 17, from 30 pool points of group 2): no convergence
   (residuals 4e-6 to 0.4). The search reaches group 3 only through its Newton-path solver, and such points are then
   rejected by the rank test (sv[GI] > 1e-7) of `popo.jl`: so at those solutions the Jacobian of groups 1-3 has rank
   below the count 18 [N, from the log counters; not examined further]. [Withdrawn, B-4: the counters show that many
   points solving groups 1-3 passed the acceptance test (rank test and complex-node test) and entered the pools; where
   a solution was rejected, the counters cannot tell the two tests apart; and the Levenberg-Marquardt solver also
-  reached group 3 (lm 9 of 16,842 tries, path 116 of 16,865, E34u core 31). The rank-deficiency statement is at
+  reached group 3 (lm 9 of 16,842 tries, path 116 of 16,865, one E34u process). The rank-deficiency statement is at
   most [H].]
 - Tree tests of the K = 17 first parts with `fbuild_lm.py` (16 GB cap): `k17T1` through order 16: dense output
   1.1e-49, marks 1.3e-62 (seed with 80 digits); it then stopped without a message during order 17 (most likely the
   memory cap; its RSS was not recorded). `k17S` through order 16: **2.4e-71, 1.3e-81**; stopped by me at 10.6 GB RSS
   during order 17, since order 17-18 need more than 16 GB (to rerun with a higher cap: FUTURE_TASKS).
 - 01:50 B34s (k17S marks): 3 h 10 min, no zero yet; pools up to group 7, last group best 5e-3. E34s (TEPu, K = 17,
-  marks of `k17S`, `popoe2.jl`) started on core 36.
+  marks of `k17S`, `popoe2.jl`) started.
 - 04:50 second forest seed (23, 150 digits): `erk34_131_B34a_1d` through 34 at most 3.2e-49, at 35 6.8e-13;
   `erk34_131_B34a_59d` 3.6e-45, 3.3e-14 [N]. The stored files (with the added header lines) have the same data lines
   as the tested files (md5 of the non-comment lines).
@@ -314,9 +314,9 @@ is `../moderate/explicit20b/methods/s20_47_a.txt`, the seed of order 18 `../mode
 
 ## Jobs at the end of this run (2026-12-12, 04:55 workstation time)
 
-Stopped by their recorded PIDs: E34u (cores 31, 35), D34q2 (core 28); all other searches earlier. Still running,
-ending by themselves: B34s on core 30 (PID 2143904, ends about 07:00) and core 27 (PID 2933814, ends about 08:25),
-and `follow_s.sh` (PID 2145126): if B34s finds 3 zeros before 07:00, it stops PID 2143904 and runs
-`postX.sh B34s 1 data/k17S.json data/s39_p18_first.txt 131 34 hpr.jl redup` on core 30 (results in
+Stopped by their recorded PIDs: E34u, D34q2; all other searches earlier. Still running,
+ending by themselves: two B34s processes (ending about 07:00 and about 08:25),
+and `follow_s.sh`: if B34s finds 3 zeros before 07:00, it stops the first B34s process and runs
+`postX.sh B34s 1 data/k17S.json data/s39_p18_first.txt 131 34 hpr.jl redup` (results in
 `rk_explicit34/w/logs/{B34s_1.*,series_erk34_131_B34s_1d.log,forest_erk34_131_B34s_1d.log}`, tableau in `tmp/`).
-PID 2933814 is not stopped by it. Cores 26, 28, 29, 31, 35, 36 are free.
+The second B34s process is not stopped by it.

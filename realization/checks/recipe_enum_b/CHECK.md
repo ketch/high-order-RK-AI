@@ -4,7 +4,7 @@ Date: 2026-12-11. Independent checker B, with my own code, written from the stat
 `seedprof.py` or `prof.py`. For item 2 the author's builder (`fbuild.build_first`, imported read-only) was used only to turn
 the JSON description into a tableau (`dump_first.py`); every test of that tableau is my own code.
 Labels: [P] proved, [X] exact, [M] modulo a prime, [N] numerical, [H] heuristic count / hypothesis.
-Workstation folder `~/rk_chk_rec_b` (core 45; 8 GB resident cap per job; single-threaded; every job about 10 minutes or less);
+Workstation folder `~/rk_chk_rec_b` (8 GB resident cap per job; single-threaded; every job about 10 minutes or less);
 logs copied to `logs/` here.
 
 **Verdict: holds with corrections.** Items 2, 3 and 4 hold as stated. Item 1 holds for 17 of the 19 seeds (orders 9-30), with
@@ -174,5 +174,5 @@ level H with u_(H-2) = 1).
 | `dump_first.py` | item 2: tableau of a first part from its JSON (author's builder, read-only import) |
 | `tree_first_b.jl` | item 2: all-tree test of a first part (dense output, marks, own dense weights, control) |
 | `counts_by_hand.md` | item 4: the three counts level by level |
-| `run.sh`, `batch1.sh`, `batch2.sh`, `batch4.sh`, `batch6.sh`, `pids.txt` | launch scripts and PIDs on the workstation (core 45) |
+| `run.sh`, `batch1.sh`, `batch2.sh`, `batch4.sh`, `batch6.sh`, `pids.txt` | launch scripts and PIDs on the workstation |
 | `logs/` | all run logs: `span_*`, `exact_*` (item 1), `span2_*` (orders 30-32, cut 1e-30), `span3_*` (orders 31-32, cut in the gap, live-set variant), `tree_*` (item 2), `t13_*`, `tf_test10.log` (first tests) |

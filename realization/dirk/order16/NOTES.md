@@ -3,7 +3,7 @@
 Date: 2026-12-08. One agent. **Not checked independently; no existence certificate.** Not peer reviewed, not formalized.
 **Added by the supervisor:** all 65535 conditions for linear problems were tested on both stored tableaux with separate code (relative errors at most 2e-76; order 17 fails). The counts for all trees were not checked.
 
-**Update 2026-12-11:** superseded for all rooted trees: DIRK methods of order 16 with 26 stages were found in `../order16b/` (FINDINGS 79), and the existence of exact ones is proved in `../../checks/dirk_order16/CHECK.md` (FINDINGS 81), so the minimum is 25 or 26. The title, the statements below that no method with 25 or 26 stages was found and that (16,26) was not studied, and "Next", are the state of 2026-12-08.
+**Current status (2026-12-12):** for all rooted trees, DIRK methods of order 16 with 26 stages were found in `../order16b/` (FINDINGS 79), and the existence of exact ones is proved in `../../checks/dirk_order16/CHECK.md` (FINDINGS 81), so the minimum is 25 or 26. The title, the statements below that no method with 25 or 26 stages was found and that (16,26) was not studied, and "Next", are the state of 2026-12-08.
 
 ## 0. Status
 - **Linear problems, (16,25) [N].** `methods/lin16_s25_4.txt` and `methods/lin16_s25_2.txt` are real DIRK tableaux (A lower triangular, c = A1, 25 stages, 109 digits). From the file alone (`check_cat.py`, `logs/check_lin16_s25_*.log`) all 65535 words of length <= 15 hold with residuals <= 5.7e-105 (file 4) and <= 4.4e-107 (file 2); all 65536 words of length 16 fail (largest residual 4.5e-9 and 1.1e-8). The lower bound is 25 (`../lower/NOTES.md`, Theorem 11 [Q]), so 25 is the minimum for linear problems once existence is certified.
@@ -90,5 +90,3 @@ The zeros of Section 6 violate kappa_11 = 0 [N, `tmp/dg.jl`: residual 0.78]; so 
     g++ -O3 -o match16 match16.cpp;  ./match16 17 1 10000 12000000 t7 OUT 1   (30 minutes)
 
 **To commit:** `NOTES.md`, `*.jl`, `match16.cpp`, `check_cat.py`, `start14.txt`, `methods/`, `logs/`, and from `tmp/` the scripts quoted above: `ps.jl`, `walk.jl`, `walk7.jl`, `both.jl`, `rc.jl`, `rel.jl`, `k2.jl`, `dg.jl`, `im.jl`, `ob.jl`, `pl.jl`, `lr.jl`, `l1.jl`, `s7.jl`, `sj.jl`, `cnt.jl`. Not the rest of `tmp/`. Jobs: none running.
-
-(Note 2026-12-11: this folder was committed on 2026-12-08, commit 1ad4dfe.)

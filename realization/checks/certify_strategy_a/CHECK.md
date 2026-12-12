@@ -31,7 +31,7 @@ How ranks are decided: only by the threshold on Gram-Schmidt norms; in the stage
 
 ### 3.2 Reruns [N]
 
-On the workstation (cores 32, 33, one process each, memory cap 16 GB; mpmath 1.2.1 with the gmpy backend), from a copy of the repository files:
+On the workstation (one process each, memory cap 16 GB; mpmath 1.2.1 with the gmpy backend), from a copy of the repository files:
 
 | run | result | the note's log |
 |---|---|---|

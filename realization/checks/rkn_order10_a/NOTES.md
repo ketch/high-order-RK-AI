@@ -10,5 +10,5 @@ Files:
 - `extra_checks.py` (simplifying assumptions, equal nodes, 1639 vs 2883) -> `extra_out.txt`; `gscaled.py`
   (gamma-scaled residuals) -> `gscaled_out.txt`.
 
-All runs are on the laptop, a few seconds each, 150-digit mpmath. No workstation jobs; cores 38 and 39 were not used.
+All runs are on the laptop, a few seconds each, 150-digit mpmath. No workstation jobs.
 No new methods were found (none stored).

@@ -4,7 +4,7 @@ Date: 2026-12-11. One AI agent (checker A), line-by-line check. Not peer reviewe
 Labels: [P] proved (here: checked by hand); [X] exact computation; [M] computation over a finite field F_q; [N] numerical;
 [H] hypothesis.
 Computation: workstation, folder `~/rk_chk_rg_a` (`orig/` = copy of `realization/relaxed_games/`, `mine/` = this folder),
-core 34, one single-threaded process, memory cap 8-16 GB (peak below 0.3 GB). Nothing was run on the laptop.
+one single-threaded process, memory cap 8-16 GB (peak below 0.3 GB). Nothing was run on the laptop.
 
 **Verdict: holds with corrections.** Every proved fact (F1)-(F8) is correct, up to two small imprecisions in the rules for the
 defect when L = H. Every stored play passes an independent exact replay over F_q: d_7 = 10, d_8 = 13, and the k = 10 play

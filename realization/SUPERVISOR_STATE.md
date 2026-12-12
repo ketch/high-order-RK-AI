@@ -1,65 +1,52 @@
 # Supervisor state (read first after a context reset)
 
-Updated 2026-12-08, 18:26. FINDINGS go up to 150; the next number is 151. A background command of the session waits until the team uses fewer than 32 cores; then start the successor for orders 28 to 31 (see its row).
+Current state only (user's instruction, 2026-12-12: keep nothing that is not currently relevant; history is in git).
+Updated 2026-12-12 07:44 +03.
 
-## Agents running
-| Task | Directory | Notes |
-|---|---|---|
-| (finished 2026-12-08, 17:43) Check of ChatGPT's existence proofs for order 18 with 39 and order 19 with 43 stages: correct (FINDINGS 148, 149) | `checks/orders18_19_exact/` (pushed) | `cgpt/certify-18-19/` is committed completely. |
-| (running since 2026-12-08, about 17:55; Opus/high; agent a5147fbc8c69b996c) Order 16 with 29 stages, continuation: exclude the remaining ends (type A, gamma, dim F_4 = 4, degenerate type B), first without the polynomial K | `one_more/order16_29b/` | Workstation cores 0-7, at most 8 jobs, only if the team stays at 32 or below. If all ends are excluded without K, the general lower bounds may increase from order 16 on. |
-| (running since 2026-12-08, about 18:20; Opus/high; started after the check of order 16) Prove or refute dim F_9 >= 14 at every end of an explicit method. It would raise the lower bounds to 35, 39, 41 at orders 18, 19, 20 and to 5q-9 (p = 2q >= 20), 5q-6 (p = 2q+1 >= 19) | `realization/growth9/` | Workstation cores 8-15, at most 8 jobs, only if the team stays at 32 or below. Any proof needs an independent check before the bounds are changed. |
-| (finished 2026-12-08, 18:15) Check of Proposition 1 and Theorem 2 of `one_more/order16_29/`: correct (FINDINGS 150). The remaining cases need the polynomial K. New target: dim F_9 >= 14 at every end | `checks/order16_end/` (pushed) | - |
-| (finished 2026-12-08, 17:44) Order 16 with 29 stages: the inequalities of `order14_idea/` are correct (`CHECK.md`); nonexistence is reduced to one end of the method, and the main type of end (type B) is excluded (Theorem 2). The inequalities themselves say nothing for a small support of u | `one_more/order16_29/` | Pushed after the check. |
-| (finished 2026-12-08, 17:01) One attempt with a Fable agent (permission of the user for this agent only): no proof. New inequalities for forest defects with 8 to 10 vertices (Theorem 1) exclude or reduce the branches X1, X2 under a rank condition (zeta_5 = 1 or zeta_6 = 1) for all openings; the main branch X3 (b*u not 0) is open | `one_more/order14_idea/` (NOTES.md) | Not committed, not checked. **Paused by the user, 2026-12-08, 17:10.** Possible use at other orders, first order 16 with 29 stages: `OTHER_ORDERS.md` there (unchecked, not committed). To resume: first check Lemma 2, Theorem 1, Corollary 3, then compute zeta_5, zeta_6 for each left type. |
-| (no agent; read 2026-12-08, 18:05) ChatGPT's note `cgpt/order14-lobatto/` on order 14 with 24 stages, branches X1, X2 (b*u = 0) only: (1) if all weights are at Lobatto nodes (so for zeta_5 = 1), the right ends II alpha, II beta (F1 to F4) and I alpha F4 are impossible; (2) for zeta_5 <= 2 with at most eight nodes inside and one of them off the Lobatto grid, F_6 vanishes on Pi and F_7 is one known line there. The branch X3 is untouched | `cgpt/order14-lobatto/` (not committed) | Supervisor: programs rerun, log identical; (2) followed by hand and found right, given Theorem 1 of `order14_idea/`. (1) is not checked; it uses the unchecked classification of the openings. Check it only if order 14 is resumed. |
-| (no agent; read 2026-12-08, 18:20) ChatGPT's note `cgpt/order14-nine-node/`: in case X1 with u nonzero at all of the stages 3 to 12, the last open right end (II alpha F4) is impossible. With `one_more/order14_proof12/`, Section 3, this would finish that part of X1 for all right ends. X1 with pure stages, X2, X3 and the other patterns of d stay open | `cgpt/order14-nine-node/` (not committed) | Supervisor: programs rerun, log identical. The argument is not checked; it uses the note above and the unchecked classification. Check all of it together if order 14 is resumed. |
-| (no agent; paused) Order 14 with 24 stages: nonexistence, parts 1 to 12. Part 12 excludes one branch of the classical statement (weights times u = Ad equal to 0) by a count of quadrature nodes, for all openings except II alpha F4; the main branch (b*u not 0) has no method yet. Judgment of the agent: the classical route is unlikely to be completed as it stands; the linear computation needs better reductions and several further parts | `one_more/order14_proof12/` (NOTES.md, Section 0: all cases) | Not committed, not checked. Running jobs of parts 9 to 12 end by themselves (`re_Ia`, `re_Ib` by 00:25). Read at 17:30: the retries with longer limits settle systems (`re_Ia` two, `re_Ib` one, all empty modulo a prime, 1627 to 3048 s; none failed so far), and `tr7_1` to `tr7_4` are finished. Useful for a restart: cores 32, 34, 36 to 39, 56, 57, 59 (`uni10.py`, `aa9.py`, `reopen.py`). The queues `qG1`, `qG2`, `qJ1`, `qL1`, `q1`, `q2`, `q3` (cores 58, 33, 3, 0, 1, 2, 54; `gfix.py`) gave almost only time limits and were stopped on 2026-12-08, 17:31, with the user's permission. Their current steps `gf2_b` (wrong list), `gsA1_IIbF2`, `gf1_2`, `gf2B_b`, `gf2B_a`, `gf2B_4`, `gf2B_2` are incomplete, and the later entries of `qG1`, `qG2`, `qJ1` were not run; their cases are open. Keep the workstation folders `rk_o14proof9` to `rk_o14proof12`. `fibA.py` of part 9 was wrong. If proved: independent check of all computations. |
-| (finished 2026-12-08, 16:47) Check of ChatGPT's existence proof for order 17 with 35 stages: correct (FINDINGS 145) | `checks/order17_exact/` (pushed) | The order-17 section of ChatGPT's note is `PROOF.md`. |
-| (finished 2026-12-08, 16:56) Check of ChatGPT's existence proofs for order 20 with 47 and order 23 with 60 stages: correct (FINDINGS 146, 147) | `checks/orders20_23_exact/` (pushed) | `cgpt/certify-17-20-23/` is committed completely. |
-| (finished 2026-12-08, 15:52) Check of the existence proof for order 22 with 56 stages: correct (FINDINGS 141) | `checks/order22_exact/` (pushed) | Cores 8-10 are free. Of `cgpt/priority-work/` only the notes themselves and the programs on orders 14 and 23 are not committed (not checked). |
-| (finished 2026-12-08, 15:32) Check of the existence proofs for order 16 with 31 and order 21 with 52 stages: correct (FINDINGS 137, 138) | `checks/orders16_21_exact/` (pushed) | The note `cgpt/priority-work/README.md` itself is not committed, because its sections on orders 14 and 23 are not checked; its two checked sections are `PROOF.md`. The rest of `cgpt/priority-work/` (orders 14, 22, 23) waits for checks. |
-| (finished) Check of the closed system of this proof (parts 5 and 6): correct after small repairs | `checks/order14_lower_closed/` | Not committed, as the proof is not complete. |
-| (finished 2026-12-08, 14:43) Order 16 with 30 stages (now 31; lower bound 29): the special (9,11) ends are accidents of a few primes, no solution over Q for both kinds that occur; no method, nonexistence not proved | `one_more/order16_30b/` | Not committed (unchecked, no result). Not continued. Open: ends without an end column; check the family in `order16_30/NOTES.md`, Section 6, before using it. Cores 0-7 went to the order-14 proof. |
-| (finished 2026-12-08, 15:38) DIRK order 22 with 47 stages: found (FINDINGS 139; lower bound 40) | `dirk/order22b/` (pushed) | Jobs end by 16:04; then cores 40-47, 61, 62 are free. Order 23: counts only in `dirk/order22/NOTES.md`, Sections 6 and 8. |
-| (finished 2026-12-08, 16:40) Explicit order 19 with 43 stages: found (FINDINGS 144). Order 20 with 46: overdetermined by one in the branch examined (right end I alpha); it needs a right end with one more visible parameter. 38 at order 18 and 42 at order 19 have negative counts with the known ends | `moderate/explicit19two/` (pushed) | No agent. Possible next task: other right ends for order 20 with 46 (cores 8-15 when the team is below 32). |
-| (finished) Explicit order 20 with 47 stages (FINDINGS 127); one stage fewer at orders 18, 19, 21, 22: counts negative or not realistic, not searched | `moderate/explicit20b/` (pushed) | Cores 12-23, 51, 52, 60 are free. |
-| (no agent now; start a successor when the team is below 32 cores) Explicit orders 28 to 31, part 10: first order 28 with 88 (TEt, K = 12; first parts `data/k12_W4a4.json`, `k12_W4a3.json` are ready), then 31 with 107, 30 with 100 | `moderate/explicit12/` (pushed; NOTES.md, Section 7: jobs and commands) | Cores 16-31. Jobs run until 19:00 to 20:01; `auto_49` (until 20:35) and `auto_13` (until 22:23) build and test every zero: look in `methods/` of `rk_explicit10` and `rk_explicit12`. `R29T_104`, `R29E_111` hang without using CPU time (not killed, user's rule). |
-| (finished 2026-12-08) Graphics 4, 6, 8, 9, 10 of the structure of high-order methods, data checked for all 35 methods | `figures/structure/final/` (NOTES.md) | Pushed, with the page `figures/structure/README.md`. **Do not update the page or the figures for new methods; update them once, when the project is finished** (user, 2026-12-08; `FUTURE_TASKS.md`, top). |
+## Rules to remember
+- Standing rules: global and project `CLAUDE.md`, the memory index, and `prompts/agent_common_rules_2026-12-11.md`
+  (every agent brief starts by pointing to it). Read `strategy_review/REVIEW.md` and `NEW_APPROACHES.md` before
+  choosing an approach for a new task.
+- Every new result is checked twice before it is committed; checked results may be pushed without asking.
+- Never commit personal data: before each commit grep the staged diff for home paths, account names, e-mail and IP
+  addresses. ChatGPT logs that contain a home path stay uncommitted (`cgpt/` is the user's folder: never edit it).
+- Current-state documents are overwritten when a result supersedes them (README, `stage_bounds.md`, figures, folder
+  READMEs, FUTURE_TASKS); record documents keep history with one "Current status" pointer.
+- Do not record cores, PIDs or the history of workstation rules in any prose document.
+- Name non-record methods by class and stage count, not only by order.
+- Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
+- Every final message starts with "# Answer".
 
-**Finished 2026-12-08, 11:50:** existence proof for DIRK order 17 with 29 stages (`checks/dirk_order17/`, FINDINGS 93, checked, pushed).
-`cgpt/order21` to `order24`, `order27` are checked, recorded and pushed. Tool for all rooted trees at any order, in seconds: `checks/tools/forest_random.py FILE STAGES ORDER [SEED] [DIGITS]`.
+## Next FINDINGS number: 225
 
-Not committed: `one_more/order14_proof3/` to `order14_proof6/` (unchecked).
+## Records (explicit, classical order; all exact from order 28 to 38)
+88, 94, 100, 107, 115, 122, 131, 140, 148, 157, 166 at orders 28-38 (FINDINGS 190, 191, 219, 221, 224). Orders 39, 40:
+ChatGPT's 172 and 180 stages (`cgpt/order39-40/`), under check.
 
-## Standing instructions from the user
-- Zenodo: `.zenodo.json` and `CITATION.cff` are prepared for release v1.0. **The user wants to finish cleaning up `writeup/proof/short_proofs.tex` before getting a DOI (2026-12-08); do not ask about the release again until they bring it up.** Then: the user enables the repository in Zenodo, update version and date in both files, create the GitHub release.
-- **New plan (user, 2026-12-08): D. K. Zhang, M. Moenius and the user combine their results and publish them together. No separate write-up.** This folder was switched on 2026-12-08 to the cleaned history; its remote is `ketch/high-order-RK-AI` (**public since 2026-12-08**; every push is visible at once). Local hooks (`.git/hooks/check_private.py`) block commits and pushes that contain private data; never bypass them. New results that have been checked may be pushed to this repository without asking (user, 2026-12-08); unchecked results, history rewrites and changes of visibility need approval. Treat everything committed from now on as public.
-- No limit on weekly usage for now (user, 2026-12-08, about 10:35: "It's okay to keep going past 40%. I'll let you know if there is a limit later on."). The earlier limits of 30% and 40% no longer apply.
-- Agents at most Opus/high. Laptop: at most 25% for the whole team. **Workstation: at most 32 of the 64 cores for the whole team (user, 2026-12-08, about 16:10, because of another research team; before: 64). Go down gradually: kill no running jobs, start no new ones until the team is below 32.** `~/rk_sup_dec8/team_cores.sh` on the workstation prints the number of cores in use (52 at 16:14). New allocation, for new jobs only: order 14: 0-7; explicit order 19 and 20: 8-15 (first in line); explicit orders 28 to 31: 16-31. The core numbers in the table above are from before. Put the cap into every agent brief. Memory limits per agent 30 to 70 GB (251 GB in all).
-- Numerical searches are fine when a success would improve on the best known result. Do not search where the result would be worse than something Zhang already claims, and do not spend time checking such results; improve them instead.
-- For methods with numerical coefficients and more than 30 stages, do not look for exact values or existence proofs for now (`FUTURE_TASKS.md`, item 8b).
-- **Only bounds on the number of stages matter now (user, 2026-12-08).** No searches for smaller error constants or coefficients; mention them at most as a minor note for methods of the same order and number of stages.
-- Check every new result at least twice before committing; commit, then push (see above); no private information in files or file names.
-- `writeup/proof/short_proofs.tex` is the user's working document and is never committed by us. Sections 1 to 9 are theirs; 10 to 12 are ours. Edit it only when asked; re-read it first, replace exact strings only, confirm that nothing else changed, and remind the user to reload. `writeup/proof/dirk_bounds.tex` is committed; the user may edit it.
-- Tell the user when this session's context reaches each multiple of 100k tokens from 400k on, and when an agent's context gets very high (threshold 400k; replace it from its notes file).
-- The laptop shell is zsh with `noclobber` (see `CLAUDE.md`); mention it in every agent brief.
-- Every final message starts with "# Answer". Plain language, they/them for people whose pronouns are not known, say directly when something said earlier was wrong.
-- If a command of an agent is refused by a permission check, nobody runs it in another form; tell the user.
-- `cgpt/` (ChatGPT's work) is the user's folder: do not edit it; its methods and notes are committed once checked, without the large exact tableaux. The two deleted scripts there (`order15-extension-test.py`, `order15-stage-replacement.py`) are the user's matter; leave them. `literature/` is never committed.
-- `cgpt/rk-research-techniques.md` (read, not committed; links to the untracked `writeup/proof/short_proofs_revised.tex`): the only idea not in use, continuation between first parts with the reduced systems, was sent to the agent of `moderate/explicit9/`.
-- `cgpt/order31/` and `cgpt/exact-stage-gaps/` are checked and recorded (FINDINGS 112, 113, 122, 123).
+## Running agents and what to do when they report
+- **Cleanup of useless data, items 1-7** (user's instruction): agent deletes from disk and lists everything in
+  `realization/cleanup/DELETED.md`. Then: review, `git add -A` the deletions, commit.
+- **ERK method deduplication** (user: one copy of each method, only record-count methods; not parallel): phase 1
+  writes `realization/cleanup/METHODS.md` and waits for "go". Review, send "go", then commit with the citation edits.
+- **Orders 39 and 40** (ChatGPT): check A (arguments, reproduction) and check B (own tree tests; asked to finish).
+  If both pass: FINDINGS 225, README table and `stage_bounds.md` to order 40, regenerate figures.
+- **Per-pair bound** (`realization/pair_bound/`): how many levels one equal-node pair can lengthen a block
+  (follow-up of FINDINGS 223). Two checks when it reports.
+- **7-stage effective order 7 with a repeated node** (`realization/effective_order/seff7_repeated/`): asked to
+  finish and report. Then commit it together with `seff7_search/` (checked twice, corrections applied) and its checks.
+- **ChatGPT round 5, order 14 / 24 stages** (`realization/one_more/order14_24_round5_runs/`): the II-beta/II-beta
+  line fit was stopped as infeasible; the exact verification queue of the I-beta identity was still running.
+  Await its final report; then decide whether to propose a round-6 prompt to the user.
 
-## Results: where they are
-README (tables with the best counts), `stage_bounds.md`, `FINDINGS.md` (items 61 to 150 are from 2026-12-08). Best counts now: explicit, orders 12 to 31: 19, 22, 25, 28, 31, 35, 39, 43, 47, 52, 56, 60, 65, 71, 76, 83, 89, 94, 101, 109 (orders 12 to 23 proved, the others numerical; exact at orders 24 to 31: 73, 76, 81, 88, 94, 100, 106, 116); DIRK, orders 14 to 22: 20, 23, 26, 29, 32, 36, 39, 43, 47 (orders 14 to 17 proved).
-**Procedure for a new numerical method:** `python3 realization/checks/tools/forest_random.py FILE STAGES ORDER SEED 110` and `realization/checks/tools/series_test_own.py FILE STAGES ORDER`; both must hold through the order and fail at the next. Use both: a degenerate tableau with entries of size 1e156 passed `forest_random.py` (and "held" at the next order too), while `series_test_own.py` rejected it. Then FINDINGS, README (table and list of locations), `stage_bounds.md`, rerun `python3 figures/stage_bounds.py` and `python3 figures/stage_bounds_large.py` (they read the two README tables for explicit methods, best and exact), commit, push. Commit notes and programs when the agent has finished (its NOTES.md lists the files).
-**Permissions given by the user on 2026-12-08:** `N1.py` (order-14 agent), `typeA.py` (order-14 agent) and the precision test `k1.jl` (order-17 agent), all on the workstation only. Also `bb5.py` with the edits of `st7.py` and `aux7.py`, the copy to the workstation and the two jobs (order-14 agent, part 7): one job per core, assigned cores only. On 2026-12-08, 14:15, "Yes, allow all three": `amin.py` with three jobs (order 14, part 9); `red7.jl`, `rs7.jl`, copy and search (order 23 with 60); four runs of `halves8` (order 16); all on the workstation. Later on 2026-12-08, "allow the refused run on the workstation": `el4.py`, the extension of `gfix.py` by two conditions, the queue `qG2.txt` with nine runs (order 14, part 10), as background jobs. "Yes, stop them": jobs `qF2`, `qF3`, `fA_2G0` (done). "Yes, allow it" (about 15:07): correct `redr.jl`, `redr2.jl`, copy four programs, move 20 failed logs into a subfolder, a timing test and 19 searches (explicit, part 8), control first. Any other refused command: nobody repeats it in another form; ask the user.
+## Uncommitted work ready to commit (after review of the diff)
+- Documentation rewrite: `stale_audit/REWRITE.md` (first and second pass), checks `checks/stale_rewrite/`,
+  `checks/stale_rewrite2/` (all their errors fixed); removal of core/PID and workstation-rule history from about
+  166 prose files; `MANAGER_STATE.md` deleted (README line updated). Commit as one documentation commit; exclude
+  unrelated uncommitted changes in `cgpt/`, `writeup/`, `search/hi/`, and untracked notes that were never committed.
+- Core/PID mentions still left in files the rewrite agent was editing: `recipe_enum/NOTES.md`, `lift_play7/NOTES.md`,
+  `relaxed_games/NOTES.md`, `relaxed_games/NOTES2.md`, `certified_numerics/NOTES.md`, `FUTURE_TASKS.md` (one line),
+  `stale_audit/REWRITE.md`; also `search/hi/STATE.md` and `lean/` notes (other sessions' files: leave).
 
-## Not committed
-- Unchecked: `one_more/order14/` (contains errors), `one_more/order14_proof/`, `order14_proof2/` to `order14_proof6/`, `one_more/order17/` (no method yet), `one_more/order14_enum/`, `one_more/order14_nonlinear/` (first attempt, no method).
-- Scratch: every `tmp/` and `__pycache__/` in `realization/`, `realization/cat10_search/`, `realization/one_more/lin19.npz`, `nonneg/order6b/cert_II*.txt` (regenerated by `run_II.sh`).
-- Postponed by the user, do not offer again: maximizing gamma at order 5 (`FUTURE_TASKS.md`, 8c); exact values above 30 stages (8b).
-
-## Earlier results and tools
-FINDINGS 46 to 76, `stage_bounds.md`, `realization/PLAN.md`. Suggested but not started: Lean proofs of Sections 10 and 11 of `short_proofs.tex`; a sentence in its Section 1 that announces Section 12.
-Programs for testing a stored method: `checks/one_more_order12_nonlinear/supervisor_alltrees.py FILE STAGES ORDER` (explicit, all rooted trees), `checks/dirk_order15/supervisor_alltrees_dirk.py` (DIRK), `checks/moderate_dirk/series_test.py` (power series). `checks/tools/series_test_own.py FILE STAGES ORDER` (power series, explicit and DIRK, any size, seconds); `checks/tools/forest_spans_field.py EXACT.json.gz ORDER+1 SEED STAGES` (all rooted trees of ChatGPT's exact tableaux modulo two random primes). ChatGPT's exact checks are rerun in a scratch copy of `cgpt/`, because `construct.py` overwrites its output. Agent ids and `agent_context.py` are in the session's scratchpad.
-Workstation folders of finished agents can be deleted: `rk_o14proof2`, `rk_o14_nl`, `order13_nl`, `rk_sup_o12`, `rk_o12_nl`, `rk_check_one_more12`, `rk_cert15`, `nonneg_order6`, `nonneg_order6b`, `rk_dirk_order14`, `rk_moderate_dirk2`.
+## Open questions for the user
+- History in `CLAUDE.md` files and memory notes (dated origins of the laptop and load rules, the 32-core memory note):
+  ask whether to remove.

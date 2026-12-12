@@ -1,7 +1,7 @@
 # Check A of `realization/rkn/NOTES.md` (explicit RKN methods for y'' = f(t, y))
 
 Checker A, 2026-12-11. Line-by-line check of NOTES.md as of 05:58 workstation time (457 lines) and of its code.
-Computations ran on the workstation (`~/rk_chk_rkn_a/`, cores 15 and 16, each job memory-capped); the scripts are in
+Computations ran on the workstation (`~/rk_chk_rkn_a/`, each job memory-capped); the scripts are in
 this folder. Labels: [P] proved (checked by hand here), [X] exact computation over Q, [M] modulo a prime, [N]
 numerical, [H] hypothesis.
 

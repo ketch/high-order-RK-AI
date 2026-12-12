@@ -2,7 +2,7 @@
 
 Date: 2026-12-07. Status: **Sections 1-3 checked independently (`../checks/order12/CHECK_ORDER12.md`) and corrected accordingly. The remaining case n = 18, h = 0 is treated in `PROOF_H0.md`.**
 
-**Update 2026-12-11:** answered: yes, Cat(12,18) is empty, so order 12 needs at least 19 stages (`README.md`, `PROOF_H0.md`; FINDINGS 46).
+**Current status (2026-12-12):** answered: yes, Cat(12,18) is empty, so order 12 needs at least 19 stages (`README.md`, `PROOF_H0.md`; FINDINGS 46).
 
 Notation and lemma names are those of `writeup/proof/short_proofs.tex`: generalized tableau (A, C, eta, b) with the fewest stages n; E_k, F_k columns and column defects;
 Eh_k, Fh_k (hats in the document) rows and row defects; h = bA - b(I-C) in Fh_1; <f> = int_0^1 f; J = int_0^t, J* = int_t^1; P_k = polynomials of degree <= k; K has characteristic 0.

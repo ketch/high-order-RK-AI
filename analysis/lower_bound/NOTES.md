@@ -410,7 +410,7 @@ $G((1-t)(\alpha-t);6,7)$ has solutions only at $\alpha=1$.
 **Computational limit reached.** msolve 0.11 segfaults (exit 139, at 14–23 GB, below the
 `ulimit -v` caps of 16–30 GB) on every system of 30 or more unknowns tried here: `gfa_6_7` (char 0),
 `A79_direct`, `A79_beta_D1`. `A79_gamma_D1` also segfaulted (26 GB). I stopped `A79_beta` and
-`A79_gamma` (larger than the D1 variants). `gfa_6_7_p` (mod 65521, CPU 3, cap 31 GB, timeout 3 h)
+`A79_gamma` (larger than the D1 variants). `gfa_6_7_p` (mod 65521, cap 31 GB, timeout 3 h)
 was left running: result in `~/rk_lowerbound/ms/gfa_6_7_p.out`, summary line in `runms_summaryC.txt`.
 So the (A') branch systems (46 unknowns) and `gfa_6_7` (30 unknowns) are not settled. The previous
 agent's Sp(7,8) and Sp(8,10) runs probably hit the same wall.

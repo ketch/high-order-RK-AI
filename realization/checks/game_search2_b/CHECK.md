@@ -3,7 +3,7 @@
 Date: 2026-12-11. Checker B (one AI agent). Not peer reviewed. Labels: [P] proved (short argument here),
 [M] exact computation modulo the prime P = 2147483579 (a statement about objects over F_P, not over Q or R),
 [N] numerical (mpmath, 130 digits; rank from a gap), [Q] quoted, [H] hypothesis.
-All computation on the workstation (folder `~/rk_chk_gs2_b`, cores 48 and 49, one single-threaded process per
+All computation on the workstation (folder `~/rk_chk_gs2_b`, one single-threaded process per
 core, memory cap 16 GB each; peak use well below 1 GB). Logs are in `logs/`.
 
 **Verdict: holds with corrections.** Every stored play I tested satisfies what the notes say about it, the joined
@@ -200,8 +200,8 @@ the larger orders. u_7, u_8, u_9 = 2, 5, 8 after stage 15 at order 20, as stated
 ## 6. Not checked
 
 The lifts to K and L (Section 4 of the notes, [X]); the rank gaps quoted for `play.py` (my algorithm gives different,
-also clean, gaps); the special-node marks of the stage listing other than stage 11; the k = 29 run (still running on
-core 47 under the author's PID; I did not touch it).
+also clean, gaps); the special-node marks of the stage listing other than stage 11; the k = 29 run (still running
+under the author's PID; I did not touch it).
 
 ## 7. Reproduce
 

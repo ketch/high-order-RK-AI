@@ -185,7 +185,7 @@ only regular admissible zeros. Branch 1 meets none of these conditions.
 
 ## 6. Files (this folder) and how to run
 
-Workstation folder `~/rk_chk_cn_b` (core 32, `ulimit -v` 8 GB, detached). Singular 4.4.1
+Workstation folder `~/rk_chk_cn_b` (`ulimit -v` 8 GB, detached). Singular 4.4.1
 (`~/rk_proofcheck/sing/bin/Singular`); Python with sympy 1.14 and python-flint 0.9.0 (`~/rk_o14branches/venv`).
 
 - `run_all.sh`, `run2.sh`: the runs (one core, capped).

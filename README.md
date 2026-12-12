@@ -71,7 +71,7 @@ Coefficients of the new methods:
 - DIRK, orders 17 and 18: `realization/dirk/order17/methods/`, `realization/dirk/order18b/methods/`
 - DIRK, order 19: `realization/dirk/order20/methods/`; order 20: `realization/dirk/order20c/methods/`; order 21: `realization/dirk/order21b/methods/`; order 22: `realization/dirk/order22b/methods/`
 
-Files such as `CLAUDE.md`, `MANAGER_STATE.md` and `SUPERVISOR_STATE.md` are instructions and status notes of the AI agents, kept as a record. Paths and machine names in the files were replaced by placeholders, so some scripts need their paths adjusted.
+Files such as `CLAUDE.md` and `realization/SUPERVISOR_STATE.md` are instructions and current status notes of the AI agents. Paths and machine names in the files were replaced by placeholders, so some scripts need their paths adjusted.
 
 ## License
 

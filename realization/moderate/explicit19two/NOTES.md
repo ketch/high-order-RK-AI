@@ -4,7 +4,7 @@ Date: 2026-12-08. One agent. Continues `../explicit18two/NOTES.md` (N18). Existe
 Labels: [P] proved here by hand (short, not checked by anyone else); [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] count or conjecture.
 
 ## 1. Result [N]
-***`methods/s43_p19_first.txt` is an explicit tableau with 43 stages and classical order 19*** (110 digits). Known before: 44 stages; lower bound 37 [Q]. (Update 2026-12-11: lower bound now 39, FINDINGS 153.)
+***`methods/s43_p19_first.txt` is an explicit tableau with 43 stages and classical order 19*** (110 digits). Known before: 44 stages. The lower bound is 39 (FINDINGS 153).
 
 | test | result |
 |---|---|
@@ -72,8 +72,8 @@ Condition 1 after elimination of y4 and y3 (`nod46.jl`): seven equations in k, x
 Unchanged copies from N18: `o16.jl`, `pol.jl`, `live39.jl`, `elim.jl`, `live.jl`, `leftA.jl`, `leftS.jl`, `halfS.jl`, `x1213.jl`, `dims.py`, `logs/live_zeros_39.txt`.
 
 ## 8. Jobs
-**No job is running.** Workstation folder `rk_explicit19two`: only the runs of the old `build43.jl` and its tests (cores 8, 10, 40 to 43, a few minutes) and one test that stopped with an error. When the team limit of 32 cores was announced, no job of this folder was running; none was started after that, since the team used 51 or 52 cores at every check. Everything in Sections 1, 4 and 6 was computed on the laptop, one process at a time, 110 s at most (a few runs were longer than the one minute that was intended).
-`tmp/launch.sh` now refuses to start a job if the team uses 32 cores or more, if the core is not one of 8 to 15, or if it is busy (this version was never used). No command was refused by a permission check; one `sleep` was blocked by the tool. Logs on the workstation were read repeatedly at short intervals at the beginning, which the instructions exclude.
+**No job is running.** Workstation folder `rk_explicit19two`: only the runs of the old `build43.jl` and its tests (a few minutes) and one test that stopped with an error. Everything in Sections 1, 4 and 6 was computed on the laptop, one process at a time, 110 s at most (a few runs were longer than the one minute that was intended).
+`tmp/launch.sh` now checks the team's core use and the assigned core before it starts a job (this version was never used). No command was refused by a permission check; one `sleep` was blocked by the tool. Logs on the workstation were read repeatedly at short intervals at the beginning, which the instructions exclude.
 
 ## 9. Files to commit
 For the method: `o16.jl`, `pol.jl`, `live39.jl`, `elim.jl`, `live.jl`, `blib.jl`, `leftA.jl`, `leftS.jl`, `halfS.jl`, `live2.jl`, `find43b.jl`, `build43b.jl`.

@@ -349,9 +349,9 @@ Run from this folder (laptop, each under one minute):
 - `python3 -B alg_test.py SCRATCHPREFIX`
 - `python3 -B gains_mine.py 5 12` and `4 12` (about 37 s each)
 
-Workstation: `rblocks.py 6 11` on core 63 and `rblocks.py 6 12` on core 7. Each was launched with
+Workstation: `rblocks.py 6 11` and `rblocks.py 6 12`. Each was launched with
 `nohup setsid taskset -c CORE`, `ulimit -v 16000000`, single-threaded, with PIDs recorded. Both finished in about 10
 minutes. Peak memory was not measured; these are single-threaded Python runs with sympy on matrices below 30 x 30.
 The workstation copy has been removed, and its logs are in `logs/`.
 
-Both cores (63, 7) are free. No job is running. No Runge-Kutta method was computed.
+No job is running. No Runge-Kutta method was computed.

@@ -145,7 +145,7 @@ reading, as the note says in Section 1 and Section 7). PC1 gives a 15-element li
 (not needed).
 
 **My runs at a new prime, 1000000007** (my inputs, current-source msolve `~/rk_msolve/inst/bin/msolve` (prints 0.11.0;
-`inst` links to `inst_master`), `-g 2 -t 1`, pinned to cores 33/34, MemoryMax 8G, no swap; `logs/ms_summary.log`):
+`inst` links to `inst_master`), `-g 2 -t 1`, one pinned process each, MemoryMax 8G, no swap; `logs/ms_summary.log`):
 
 | system | result mod 1000000007 | time | peak memory |
 |---|---|---|---|

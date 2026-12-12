@@ -6,7 +6,7 @@ files listed in `eff2/logs/check_new_p9_methods.log`. Background, not rechecked:
 table of 3.3 (`rightside.py`) and the structure data of 2.2 (`struct.py`).
 
 Labels: [P] proved, [X] exact, [M] modulo a prime, [N] numerical, [H] hypothesis.
-All computations ran on the workstation (`~/rk_chk_eff_a/`, core 8, one process, memory capped; each run took
+All computations ran on the workstation (`~/rk_chk_eff_a/`, one process, memory capped; each run took
 under 5 minutes, peak memory under 100 MB). Notation as in NOTES2: alpha = character of the method, beta = conjugating
 character, e = exact flow, g = beta^(-1), delta_chi(v) = chi([v]) + chi(v∘•) - chi(•)chi(v), d = b^T(A + C - I),
 Gamma(v) = [v], T_m = {Gamma^j(v) : |v| <= m}.

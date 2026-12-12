@@ -301,13 +301,13 @@ check before they enter `figures/lower_bounds.txt`, and this is one of the two.
 | `b5_search.py` | b = 5 failure, mod 41, 53 and exact |
 | `seq_tests.py`, `lemma_fam.py`, `s2rank.py` | tests of Lemmas 2-5, 9, Theorem 10 (stage sequences) |
 | `bounds_caps.py` | conditional stage bounds (own driver of count13 / bounds13) |
-| `run_ws.sh`, `run_ws2.sh` | workstation launches (cores 33, 34; 16 GB cap; PIDs in the workstation folder) |
+| `run_ws.sh`, `run_ws2.sh` | workstation launches (16 GB cap; PIDs in the workstation folder) |
 | `logs/` | all logs (workstation logs copied here) |
 
 The programs import `../h1_b/run_fam.py` and `lemi.py` (generators of the families only), and the count code of
 `../../growth13`, `../../growth10`. Compute: laptop runs under one minute each except `bounds_caps.py` (4.3 min, one
-thread, < 200 MB); workstation cores 33 and 34, one single-threaded process each, memory cap 16 GB (`ulimit -v`),
+thread, < 200 MB), one single-threaded process each, memory cap 16 GB (`ulimit -v`),
 peak resident memory about 100 MB. The replica runs took 2-15 minutes each; the b <= 5 run (seed 101) and
 the two `lemma_fam` runs were stopped by their recorded PIDs once enough data were in (their logs hold every space
-finished). No job of mine is running; cores 33 and 34 are free.
+finished). No job of mine is running.
 No Runge-Kutta method was computed, so there is no `methods/` folder.

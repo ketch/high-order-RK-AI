@@ -300,7 +300,7 @@ Nothing here is peer reviewed.
       the three γ1 swap sub-cases (c_8 = 1; c_8 != c_9; c_8 = c_9) out of memory at 24 GB in every formulation
       tried, including Krylov coordinates. n = 2: same. Hand derivation (NOTES Sec. 9, proved; one step uses
       γ2 = ∅ mod p): every point of β1 ∪ γ1 has c_5 = 0 or c_4 = c_5. One system (γ1c(i)) is rerunning at 150 GB
-      (12 h, started 13:37, CPU 0, `~/rk_proof/ms/g150/`).
+      (12 h, started 13:37, `~/rk_proof/ms/g150/`).
       n = 2: generic branch (split by the ν = 2 weights) and γ2 empty; β1, β2, γ1 out of memory.
     - **Independent check (2026-12-04, `analysis/proof/CHECK_RED_RANK.md`): no errors** in Lemma Red, Lemma
       Rank (statement and proof; text corrections: injectivity is used only in Note (b); Note (c) overstates
@@ -438,7 +438,7 @@ Nothing here is peer reviewed.
     13 <= s) builds with the standard axioms only. Palomar's comparator (`lake comparator --inadvisably-no-sandbox`, user
     approved, 2026-12-04; 11.4 min, 3.2 GB): "Lean default kernel accepts the solution. Your solution is okay!";
     leanchecker replay crashed (segfault, 61 min), rerun
-    PID 3718991. Their 17-stage witness: residual 1.5e-31 at 40 digits over 3047 trees (rkfast);
+    started. Their 17-stage witness: residual 1.5e-31 at 40 digits over 3047 trees (rkfast);
     `search/solutions/s17_p11_zhang_rkresearch.txt`.
     **Note (2026-12-04, later):** the 18-stage long run `o18_long2` was stopped by the user's request after about 8 h
     (37,016 starts on the main and variant designs); 4 more numerical (11,18) methods (k3460, k4251, k8477 on o123333;

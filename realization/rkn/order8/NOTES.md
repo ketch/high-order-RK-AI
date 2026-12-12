@@ -175,7 +175,7 @@ summary_1073741789.log` prints 41 of 41 settled). No run on a main system, for e
 
 **Numerical search [N].** `rkn_ns8.jl` (copy of `../rkn_ns.jl` with a mode B0: b = d(I-C) as soft equations;
 NonlinearSolve.jl LM with geodesic acceleration, all 122 order conditions, scaled residuals; success = max residual
-< 1e-11), driver `batchj8.sh`, core 54, 150 s per structure mode, seed 11. Modes: B0R<i>7 (N branch), S0B0R<i>7 (S),
+< 1e-11), driver `batchj8.sh`, 150 s per structure mode, seed 11. Modes: B0R<i>7 (N branch), S0B0R<i>7 (S),
 E0R<i><j> (E), S0E0R<i><j> (SE), with R<i><j> the soft equation c_i = c_j. Completed modes (about 290 starts each):
 all 12 N and S modes, E0R12-E0R16, S0E0R13-S0E0R16, plus one 90 s test (B0R37); about 6,300 starts in all; stopped
 after these to free the core for msolve (the E and SE branches were already settled modulo 65521). **No success**; best

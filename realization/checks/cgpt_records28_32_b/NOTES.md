@@ -32,7 +32,7 @@ repository files.
 - `make_perturbed.py` (one entry + 1e-60, exact decimal arithmetic), `setup_ws.sh` (makes the negative controls),
   `runqueue.sh`, `launch.sh`, `queues/` (job lists), `summarize.py` (tables from `logs/`; output `logs/summary.txt`), `rk4.txt`.
 
-Workstation runs: cores 39, 47, 53 (taskset), 16 GB resident cap each (systemd-run scope), single-threaded, 2026-12-12
+Workstation runs: 16 GB resident cap each (systemd-run scope), single-threaded, 2026-12-12
 07:05-07:21, folder `~/rk_chk_cgpt2832_b` (PIDs in its `pids.txt`). 41 jobs, all exited 0. Peak resident memory 4.7 GB
 (own_trees through order 15). No job is still running.
 

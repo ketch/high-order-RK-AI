@@ -1,6 +1,6 @@
 # Order 13 with 22 stages, all rooted trees
 
-Date: 2026-12-08. Status: **a method was found.** Numerically certain (Section 3). When this was written there was no certificate that an exact method exists, and nothing here was checked independently (corrected 2026-12-11: existence is proved in `../../checks/order13_nonlinear/CHECK.md`, see the supervisor's line below; FINDINGS 71).
+Date: 2026-12-08. Status: **a method was found.** Numerically certain (Section 3). The existence of an exact method is proved, and this note was checked, in `../../checks/order13_nonlinear/CHECK.md` (see the supervisor's line below; FINDINGS 71).
 
 **Result [N].** *An explicit Runge-Kutta method with 22 stages satisfies all 20,299 order conditions of orders 1 to 13 (all rooted trees):* `methods/s22_p13_first.txt`, 110 digits. D. K. Zhang states 23 stages. The lower bound is 22 [Q, `../../growth/PROOF.md`], so once existence is certified, 22 is the minimum at order 13.
 **Added by the supervisor:** Lemma 1 is confirmed and the existence of an exact method is proved in `../../checks/order13_nonlinear/CHECK.md`, which lists a few omissions here (its Section 8; no statement is wrong).

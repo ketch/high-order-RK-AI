@@ -10,4 +10,4 @@ Date 2026-12-11. The results, labels and verdict are in `CHECK.md`; this file on
   Hairer's order-10 method, in `realization/rkn/`: `python3 cutspaces.py methods_known/hairer1982_o10_s11_table2.txt 8 15`
   (rank tolerance 1e-15, since the stored data have 20 digits).
 - Open (not attempted): Lemma G at k = j0+2 (would give S_RKN(9) >= 9, S_RKN(10) >= 10 by the author's count).
-- No workstation jobs; core 50 unused.
+- No workstation jobs.

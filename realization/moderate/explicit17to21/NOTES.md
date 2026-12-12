@@ -1,6 +1,6 @@
 # Explicit methods of orders 18 to 22 with 40, 44, 48, 53, 57 stages: dense first part, end I alpha as second part
 
-Date: 2026-12-08. The author of these notes ran both test programs on all methods of Section 3; nobody else has checked the derivations. Numerical methods, no existence proofs (update 2026-12-11: methods with 40 and 44 stages and real algebraic coefficients at orders 18 and 19, built from the second part of the methods here, exist, FINDINGS 122; the counts at orders 18 to 20 are superseded by 39, 43 and 47, FINDINGS 148, 149, 146).
+Date: 2026-12-08. The author of these notes ran both test programs on all methods of Section 3; nobody else has checked the derivations. Numerical methods. Methods with 40 and 44 stages and real algebraic coefficients at orders 18 and 19, built from the second part of the methods here, exist (FINDINGS 122). The counts at orders 18 to 22 are superseded by 39, 43, 47, 52 and 56 stages (FINDINGS 148, 149, 146, 138, 141).
 Labels: [P] proved here (short, not checked); [N] numerical; [Q] quoted; [H] heuristic count.
 BUILD = `../../nonlinear/build/NOTES.md`, EXPLICIT3 = `../explicit3/NOTES.md`, O16 = `../../one_more/order16/NOTES.md`, O14 = `../../checks/order14_nonlinear/CHECK.md`.
 

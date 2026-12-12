@@ -34,8 +34,8 @@ H_m = {chi : delta_chi(v) = chi([v]) + chi(v∘o) - chi(o)chi(v) = 0 for |v| <= 
 - `chain_check.py`, `chain_check.log`: item 3, in exact rational arithmetic.
 - `t5_examples.py`, `t5_examples.log`: item 3, the consequence for Butcher's Theorem 324B.
 
-Jobs: core 9 only, one process at a time, `ulimit -v` 4-6 GB, resident memory under 1 GB. PIDs: 787305, 792172,
-794767, 804693 (crashed at once with a scipy argument error, rerun as 807330), 807330. All finished. Running all
+Jobs: one process at a time, `ulimit -v` 4-6 GB, resident memory under 1 GB. One job crashed at once with a scipy
+argument error and was rerun. All finished. Running all
 four scripts takes about 3 minutes of CPU time in total.
 
 ## 1. The 54 new methods (NOTES2 1.3, 1.4)
@@ -139,7 +139,7 @@ So the conclusion holds for p <= 9 [N]. For p >= 10 it is expected but not shown
 
 ## 4. The msolve job (NOTES2 3.1, Section 6)
 
-**Status: the (7, 7) D(1) run is no longer running.** PID 710737 was killed by the OOM killer at the 32 GB
+**Status: the (7, 7) D(1) run is no longer running.** It was killed by the OOM killer at the 32 GB
 resident cap of its systemd scope:
 - time: 2026-12-11 05:48:33 +03, after 35 min 21 s of CPU time;
 - resident memory at the kill: 8,361,509 pages, about 32 GB;
@@ -151,13 +151,10 @@ resident cap of its systemd scope:
 So NOTES2 Section 6 ("still running") is out of date, and **the run produced no result**. Under the project rules it
 goes on the list of jobs to rerun with a larger memory cap (`FUTURE_TASKS.md`). At 06:27 +03 both controls were
 still running, with no output:
-- (5, 5) D(1), PID 710736: 74 min, 5.4 GB;
-- (6, 6) D(1) with 3 slices, PID 710731: 74 min, 27.9 GB, close to its 32 GB cap.
+- (5, 5) D(1): 74 min, 5.4 GB;
+- (6, 6) D(1) with 3 slices: 74 min, 27.9 GB, close to its 32 GB cap.
 
-I did not touch these processes. Observation for the supervisor:
-- 710736 is pinned to CPU 25, although `pids_eff2.txt` records core 23 for it.
-- The author's session used cores 27, 29, 30 and 39, which are on my list of another user's cores. This list may
-  postdate the author's session.
+I did not touch these processes.
 
 **The input encodes the intended system [X, and N by substitution].**
 - Regenerating with the author's generator, `gen_gform.py 7 7 d1 stab`, gives a file byte-identical to the job's

@@ -1,6 +1,6 @@
 # Order 14 with 25 stages, all rooted trees
 
-Date: 2026-12-08. Status: **methods were found.** Numerically certain (Section 1). When this was written there was no certificate that an exact method exists, and nothing here was checked by anyone else (corrected 2026-12-11: existence is proved in `../../checks/order14_nonlinear/CHECK.md`, see the next line; FINDINGS 74).
+Date: 2026-12-08. Status: **methods were found.** Numerically certain (Section 1). The existence of exact methods is proved, and this note was checked, in `../../checks/order14_nonlinear/CHECK.md` (see the next line; FINDINGS 74).
 **Added by the supervisor:** the existence of exact methods near all three stored ones is proved in `../../checks/order14_nonlinear/CHECK.md`, which found no wrong statement here and lists some omissions.
 
 **Result [N].** *An explicit Runge-Kutta method with 25 stages and real coefficients satisfies all 53,272 order conditions of orders 1 to 14:* `methods/s25_p14_small.txt`, 110 digits, max |a_ij| = 478, max |b_i| = 78, nodes in [0, 1.0065]. D. K. Zhang states 26 stages. The lower bound is 24 [Q].

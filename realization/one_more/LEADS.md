@@ -3,6 +3,8 @@
 Supervisor, 2026-12-08. User's request: "Have one or more agents continue the approach of constructing ERKs by adding one stage beyond the non-existence result and investigating why the non-existence proof fails." The approach started in `cgpt/lower-bound-slack-constructions.md`: keep the structure that the nonexistence proof forces, and find out which equation the extra stage makes solvable.
 Notation: `writeup/proof/short_proofs.tex` (n stages, E_k, F_k, hat spaces, h = bA - b(I-C), end column e, reflection). d_k = dim F_k, dh_k = dim hat-F_k. **The table and the leads are unchecked arithmetic from proved bounds.**
 
+**Current status (2026-12-12):** the smallest known methods are now 19, 22 and 25 stages at orders 12, 13 and 14 (FINDINGS 67, 71, 74; `../../README.md`), and 19 and 22 are the minimum; the column "smallest known" of the table below is the state of 2026-12-08. Order 14 with 24 stages ("Work in `order14/`" below) is still open; later work: `order14_proof/` to `order14_proof12/` (not continued), ChatGPT's case split `../../cgpt/order14-24/` (parts excluded: FINDINGS 208, 213, 215), `order14_24_branches/` and `order14_24_finish/` (`../../FUTURE_TASKS.md`, High).
+
 Proved lower bounds on dimensions: d_k >= 0,0,1,2,3,5,7,9,11 for k = 0..8 (two per degree from 5 on), the same for dh_k if h = 0. If h != 0: dh_k >= k for k <= 5, dh_5 >= 6 (lem:hsix in the notes, `../order12/NOTES.md`), then two per degree; without an end column dh_4 >= 5, dh_5 >= 6.
 
 | order p | nonexistence | next n | smallest known | the count at this n |
@@ -14,8 +16,6 @@ Proved lower bounds on dimensions: d_k >= 0,0,1,2,3,5,7,9,11 for k = 0..8 (two p
 | 12 | 18 | 19 | 20 (Zhang, stated) | h = 0: (7+7)+5 = 19, **no spare**; h != 0: at least 20 |
 | 13 | 21 | 22 | 23 (Zhang, stated) | h = 0: (7+7)+1+7 = 22, **no spare**; h != 0 with an end column: 14+1+8 = 23; without: 14+8 = 22, no spare |
 | 14 | 23 | 24 | 26 (Zhang, stated) | h = 0: (8+9)+7 = 24, **no spare**; h != 0: 17+8 = 25 |
-
-**Update 2026-12-11:** the smallest known methods are now 19, 22 and 25 stages at orders 12, 13 and 14 (FINDINGS 67, 71, 74; `../../README.md`); 19 and 22 are the minimum. Order 14 with 24 stages ("Work in `order14/`" below): later work in `order14_proof/` to `order14_proof12/`, `../../cgpt/order14-24/`, `order14_24_branches/` and `order14_24_finish/`; still open (`../../FUTURE_TASKS.md`, High).
 
 So at orders 12 and 14 one more stage means: h = 0, the method can be reflected, and all dimensions are determined at both ends: order 12 with 19 stages: d_6 = dh_6 = 7, d_5 = dh_5 = 5, E_6 = Ann(hat-F_5) and hat-E_6 = Ann(F_5); order 14 with 24 stages: d_7 = dh_7 = 9, d_6 = dh_6 = 7, E_7 = Ann(hat-F_6).
 Either these structures can be completed to a method (a new record), or they lead to a contradiction (a better lower bound). Both outcomes are valuable. Two versions: caterpillar conditions only (linear problems) and all rooted trees.

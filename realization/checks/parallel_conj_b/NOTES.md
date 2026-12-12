@@ -32,5 +32,5 @@ julia --project=ENV xspec.jl 4 FILE...                            # spectra at p
 P=10 julia evalcond.jl METHODFILE
 ```
 
-Workstation folder `~/rk_chk_pconj_b`, cores 28 and 29, 16 GB caps (`run.sh`: systemd-run scope, taskset,
+Workstation folder `~/rk_chk_pconj_b`, 16 GB caps (`run.sh`: systemd-run scope, taskset,
 detached); PIDs in `pids.txt`.

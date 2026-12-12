@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Not checked by anyone else (except that both methods passed the supervisor's two numerical tests), not peer reviewed, not formalized.
 
-**Update 2026-12-11:** the existence of a 28-stage method with real algebraic coefficients within 4e-111 of `methods/s28_p15_first.txt` is proved and checked (`../../checks/order15_28/CHECK.md`, FINDINGS 82), so order 15 needs 27 or 28 stages. 27 stages (Section 9f) were studied later in `../order15_27/`, `../order15_27b/` and `../order15_27c/`; still open (`../../../FUTURE_TASKS.md`, High). At order 16 (Section 9g) the bounds are now 30 to 31 (FINDINGS 151; 95, 137).
+**Current status (2026-12-12):** the existence of a 28-stage method with real algebraic coefficients within 4e-111 of `methods/s28_p15_first.txt` is proved and checked (`../../checks/order15_28/CHECK.md`, FINDINGS 82), so order 15 needs 27 or 28 stages. 27 stages (Section 9f) were studied later in `../order15_27/`, `../order15_27b/` and `../order15_27c/`; still open (`../../../FUTURE_TASKS.md`, High). At order 16 (Section 9g) the bounds are now 30 and 31 (FINDINGS 151; 95, 137).
 
 Labels: [P] proved here; [X] exact computation; [M] exact modulo a prime; [N] numerical; [Q] quoted; [C] heuristic count.
 

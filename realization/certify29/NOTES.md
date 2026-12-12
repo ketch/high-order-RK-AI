@@ -74,7 +74,7 @@ What is used and not proved here: the first part (ChatGPT's `predict.py 29`, its
 
 ## 5. Results
 
-All on the workstation, one core per run (cores 28 and 31), 2000 bits; logs in `logs/`.
+All on the workstation, one core per run, 2000 bits; logs in `logs/`.
 
 ### 5.1 Second part and join [I] (`c29.log`; `c29s.log` identical except where noted)
 
@@ -135,6 +135,6 @@ All steps run with `sh run.sh REPO WORK STEP` (REPO: a copy of the repository; W
 | `num29` | `numbuild.py` | numerical builds (115 digits) with the opening node order fixed, compared with `out29/tableau.txt` and `erk29_94_a.txt` | 7 s each |
 | `ctl29` | `cert2.py ... controls` | negative controls | 224 s |
 
-Order used: `open29`, `t29`, `c29`, `trees29`, `num29` (core 28); `open29s`, `c29s`, `trees29s`, `ctl29` (core 31). Peak memory of every run below 190 MB. These final runs repeat a first round with the same programs except `make_opening.py` before the swap argument was added; apart from the line "swap False" in `open29.log`, the logs of the two rounds agree except for times. `logs/workstation_pids.txt`: PIDs and cores of all runs (all finished).
+Order used: `open29`, `t29`, `c29`, `trees29`, `num29`; `open29s`, `c29s`, `trees29s`, `ctl29`. Peak memory of every run below 190 MB. These final runs repeat a first round with the same programs except `make_opening.py` before the swap argument was added; apart from the line "swap False" in `open29.log`, the logs of the two rounds agree except for times. `logs/workstation_pids.txt`: PIDs and cores of all runs (all finished).
 
 Files here: `cert2.py` (copy of `../certify28/cert2.py`, unchanged), `make_opening.py` (copy with the swap argument), `marks_from_json.py` (copy, unchanged), `numbuild.py` (new), `run.sh`; `logs/` (all logs of the final runs; paths shortened to REPO/ and WORK/); `data/`: `opening29.json`, `opening29s.json` (exact openings), `out29/box.json`, `out29s/box.json` (certified boxes: all coordinates, active ones as balls, fixed ones as exact decimals; the left-out monomials), `out29/tableau.txt`, `out29s/tableau.txt` (94 stages, midpoints of the certified enclosures, 150 digits), `out29_trial/box.json`. Not kept (regenerated in seconds by `num29`): `num29_wppw0.txt`, `num29_wppw1.txt`. The first part is read from `../certify28/data/pred28_exact.json`.

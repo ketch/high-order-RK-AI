@@ -145,4 +145,4 @@ modulo P unlikely, but these values are still [M]: a lift to characteristic 0 wi
 In this folder: `fields.py` (exact arithmetic, parser), `verify_sys.py` (exact and modular verifiers), `chk_lift.py`,
 `dsq.py`, `ctrl.py` (claim 1), `chk_opening.py` (claim 2), `chk_mod.py`, `replay_p2.py` (claim 3), `run.sh`
 (all runs), `logs/` (all logs). Workstation folder `~/rk_chk_gs2_a` (regenerated lift files, 0.9, 2.7 and 17 MB; not
-copied). Cores 45 and 46, at most a few minutes each, peak memory below 0.5 GB.
+copied). At most a few minutes each, peak memory below 0.5 GB.

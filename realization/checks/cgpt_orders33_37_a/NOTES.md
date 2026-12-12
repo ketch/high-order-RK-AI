@@ -20,7 +20,7 @@ Date: 2026-12-12. Verdicts and corrections: `CHECK.md`.
 - `code/reflection.py`: reflection identities of the order-14 seed (laptop, 3 s). Log `logs/reflection_laptop.log`.
 - `code/tableau_check.py FILE STAGES ORDER NRANDOM SEED`: own tree test of a stored tableau (workstation, minutes).
   Logs `logs/workstation/trees_*.log`.
-- `code/launch.sh`, `code/go.sh`, `code/trees.sh`: the workstation launchers (cores 60-63, `ulimit -v` 16 GB,
+- `code/launch.sh`, `code/go.sh`, `code/trees.sh`: the workstation launchers (`ulimit -v` 16 GB,
   `nohup setsid`). They assume a folder `~/rk_cgpt33_37_a/` with scratch copies `repo60` ... `repo63` of the
   repository (`cgpt/`, `realization/`, `search/`).
 - `logs/workstation/run_*.log`: the six reproduction runs (with `/usr/bin/time -v`).

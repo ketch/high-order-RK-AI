@@ -79,7 +79,7 @@ The other runs ended with $\phi_j$ between $10^{-2}$ and $10^{4}$.
 
 Script: `hp_projected.py`, version ca03466. The runs used that version. The null-dimension stop added in
 c0d0c08 came after they started. Logs and final points are in `hp_ws/`. The workstation runs used
-CPUs 14–31 and 36–53, one process per physical core, with up to 5000 steps each, at 320 bits.
+36 physical cores, one process per core, with up to 5000 steps each, at 320 bits.
 
 ## Method
 

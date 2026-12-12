@@ -172,7 +172,7 @@ come from the dual bound of Section 2.
 
 ## 6. Files and runs
 
-Workstation, cores 19 and 20, one process each, `ulimit -v` 8 GB, about 80 minutes in all (peak memory below
+Workstation, one process each, `ulimit -v` 8 GB, about 80 minutes in all (peak memory below
 100 MB). All jobs finished; nothing is running.
 - `spans_b.py`: d-sequences, gaps, admissibility residuals, dual bounds. Logs `logs/p<p>.log`, reruns
   `p30_t30.log`, `p31_t40.log`, `p32_t40.log`, `p20_310.log` (310-digit tableau).

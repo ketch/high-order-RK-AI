@@ -156,5 +156,5 @@ A positive control with r = 1e-80 passes. Exact tests of the code (`tests_b.py`,
 `logs/` (cert, order, tests, normalization, indep_own); `data/box_*.json` (my enclosures: form d with the author's
 fixed values, 150-digit K midpoints and radii; own-fixed form-beta x0); `methods/*_chkB_own_*.txt` (four new
 certified methods with beta values). Runtime: under 1 s per (6,6) case, 1-2 s for l77_11, about 40 s for l89_3 (the
-homotopy). The runs used workstation cores 9 and 58, one process each, under a 16 GB cap (`ulimit -v`); I did not measure peak memory. The exact tests take 1 s on the
+homotopy). The runs used the workstation, one process each, under a 16 GB cap (`ulimit -v`); I did not measure peak memory. The exact tests take 1 s on the
 laptop.

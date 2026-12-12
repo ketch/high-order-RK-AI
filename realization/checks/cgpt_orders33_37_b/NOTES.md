@@ -91,7 +91,7 @@ Workstation folder `~/rk_chk_cgpt3337_b` (code in `code/`, tableaux in `tab/`, p
 `logs/`); Julia environment = copy of the `Project.toml`/`Manifest.toml` of `~/rk_certnum/env`, with
 `JULIA_DEPOT_PATH=<own depot>:~/rk_certnum/depot` (packages are loaded from that depot, nothing is written there).
 `bash code/launch.sh CORE queues/qNN` runs a queue (16 GB cap, one core). Run times: own check 2-4 min per file at
-NEX = 15, NSAMP = 200 (peak 4.9 GB); forest_random 3.5-9 min; series tests 15-60 s. Cores 19-24 used, all jobs finished
+NEX = 15, NSAMP = 200 (peak 4.9 GB); forest_random 3.5-9 min; series tests 15-60 s. All jobs finished
 by 04:27 (workstation time) on 2026-12-12.
 
 ## Open

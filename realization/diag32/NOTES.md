@@ -107,5 +107,4 @@ workstation (`~/rk_diag32/tmp/`). That folder also holds `data/Z32s_LINE.json`, 
 ## Log
 
 - 14:20 (workstation local time): copied the search folder of R (without logs) to `~/rk_diag32`. Ran `postR.sh` on zero
-  lines 1, 60, 120, 231 (cores 8, 9, 11, 13; PIDs 1143142, 1143148, 1143154, 1143160), then lines 200, 213 (cores 8, 9;
-  PIDs 1150734, 1150737). All ended by themselves within about 3 minutes each. No job of mine is running.
+  lines 1, 60, 120, 231, then lines 200, 213. All ended by themselves within about 3 minutes each. No job of mine is running.

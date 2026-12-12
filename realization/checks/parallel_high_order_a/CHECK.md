@@ -127,8 +127,8 @@ those builds; they cannot test the free-stage issue of C1. Only the scheduling c
    even, top, dp; all with series order exactly p): observed depth <= D_layer for the same generation list and n, by 1
    to 7 (histogram in `logs/test_builds.log`), and the recorded W(D') at the largest computed D' <= D_spread is
    <= ceil(p^(1/2)) + 2 in all 337 [M, `test_builds.py`].
-2. **41 builds of my own** (p = 10..41, 44, 45, 48, 50, 52, 55, 56, 60, 64; bottom-up doubling; workstation cores 14
-   and 15; `roles.py`, `logs/roles_c1*.jsonl`), with the role of every stage recorded: series order exactly p in all;
+2. **41 builds of my own** (p = 10..41, 44, 45, 48, 50, 52, 55, 56, 60, 64; bottom-up doubling; workstation;
+   `roles.py`, `logs/roles_c1*.jsonl`), with the role of every stage recorded: series order exactly p in all;
    every layer-j stage of a generation has level <= (pool level) + j (0 violations); role form of the support statement
    (a layer-j stage depends directly only on stage 1, earlier generations, the pool, and layers < j): 0 violations;
    second (reflected linear) system: layer j at relative level <= h_e + 1 - j, its stage 1 at <= h_e + 1; depth
@@ -158,7 +158,7 @@ formulation different from the author's; every schedule verified; positive contr
 exhaustive enumeration, all equal, `control_sched.py`, `logs/control_sched.log`). T entries: the build was regenerated
 with the author's code from the scan record's parameters (stage count and depth equal to the record in every case,
 series order exactly p), and widths W and W-1 were tested at the given D (`rebuild.py`, `pareto_job.sh`,
-`logs/pareto_c1*.log`, workstation cores 14-15).
+`logs/pareto_c1*.log`).
 
 | p | D | table | own result | G | stored best |
 |---|---|---|---|---|---|
@@ -213,5 +213,5 @@ In this folder (`realization/checks/parallel_high_order_a/`):
   `logs/stored_spot.log`, `logs/s41_spot.log`.
 - `table_check.py` -> `logs/table_check.log`.
 Workstation folder `rk_par_ho_chkA` (copies of `nonlinear/build` and the author's folder, patterns of the regenerated
-builds). All workstation jobs ran on cores 14-15 under `ulimit -v` 16 GB and have finished; peak memory was not
+builds). All workstation jobs ran under `ulimit -v` 16 GB and have finished; peak memory was not
 recorded (no job came near the cap).

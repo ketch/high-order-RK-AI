@@ -54,7 +54,7 @@ componentwise). Classical order p means gamma(t) Phi(t) = 1 for all t with |t| <
 | item | code (this folder) | where | log |
 |---|---|---|---|
 | tree enumeration, elementary weights mod q | `trees.py` | | |
-| order check (CRT exact, or modulo primes) | `ordercheck.py` | workstation, cores 16, 17 | `logs/crt_*.log`, `logs/mod_*.log` |
+| order check (CRT exact, or modulo primes) | `ordercheck.py` | workstation | `logs/crt_*.log`, `logs/mod_*.log` |
 | exact GBS / oddGBS tableaux (controls) | `gbs.py` | | |
 | depth, W(D), schedules, reducibility | `graph.py`, `methods_graph.py` | laptop, 1 s | `logs/methods_graph.jsonl` |
 | second integer-program formulation | `graph_xcheck.py` | laptop, 3 s | `logs/graph_xcheck.log` |

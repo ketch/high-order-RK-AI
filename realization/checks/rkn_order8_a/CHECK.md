@@ -150,5 +150,5 @@ All in this folder: `enum_dims.py` (+ `enum_dims.log`: `python3 enum_dims.py p n
 (9,8), (8,8)), `ablation.py` (+ `.log`), `rknspaces.py` (spaces, words, polynomials, order conditions), `tests_methods.py`
 (+ `.log`; reads `../../rkn/methods*/`), `coverage.py` (+ `.log`; reads `../../rkn/order8/summary_*.log` and
 `queue_*.txt`), `ws/` (rerun of `sN47k2bb` modulo 65521: `.gen` record, msolve output [1], time log, PIDs). All laptop
-runs take under 30 s. Workstation: one msolve run on core 44 (91 s, 1.44 GB, MemoryMax 16G), finished; folder
+runs take under 30 s. Workstation: one msolve run (91 s, 1.44 GB, MemoryMax 16G), finished; folder
 `~/rk_check_rkn8a/` there. No methods were found or needed, so there is no `methods/` folder.

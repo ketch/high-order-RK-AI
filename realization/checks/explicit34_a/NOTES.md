@@ -18,7 +18,7 @@ The following were run unchanged from the repository, as copies in the workstati
 
 ## Runs
 
-The queues are in `queues/` (q26, q26b, q26c on core 26; q28, q28b, q28c on core 28; q29, q29b on core 29). The
+The queues are in `queues/` (q26, q26b, q26c; q28, q28b, q28c; q29, q29b; one queue group per core). The
 workstation folder is `rk_chk_e34a` with subfolders `tab/`, `code/`, `logs/`, `dumps/`. `tab/` held copies of:
 
 - the two method files;
@@ -63,4 +63,3 @@ Project/Manifest):
 ## Workstation state
 
 All jobs have finished; the recorded PIDs (`pids.txt` in the workstation folder) are no longer running.
-Cores 26, 28 and 29 are free.

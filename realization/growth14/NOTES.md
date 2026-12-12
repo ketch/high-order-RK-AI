@@ -7,6 +7,12 @@ holds with corrections; no number of these notes changes. The corrections are ap
 [corrected, check B]. The main ones: the caution about H1 in Section 2 drew the wrong conclusion; the model of 3.1 is a relaxation
 of a stronger model ("model+", 3.1), in which two of the three sharp examples of 3.2 are not killable.
 
+**Current status (2026-12-12):** H1 is still open for kappa >= 2, and work on it is paused (FINDINGS 210). Later results:
+Lemma M of `../h1/NOTES.md` (proved, checked twice) shows that the free-reuse kill paths discussed in Section 2 are not real
+moves, and the reduction of H1 to Lemma I fails because Lemma I is false (FINDINGS 192); the weaker cap
+x <= kappa(kappa + 1) is proved and raises the lower bounds at 37 orders from 46 on (`../h1_lemmaIprime/`, FINDINGS 205); Claim D [H]
+implies H1 [P], and T1(3) in its local form is false (`../h1_next/`, `../h1_t1/`, FINDINGS 210).
+
 Labels: [P] proved here (by hand); [Q] quoted from a checked file; [X] exact computation over the integers (in the checks also over Q and Q-bar); [M] computation modulo
 primes; [H] hypothesis. [G10], [G11], [G13] = `../growth10/NOTES.md`, `../growth11/NOTES.md`, `../growth13/NOTES.md`;
 [CK10] = `../checks/growth10/CHECK.md`; [S2] = `../superlinear/step_two/NOTES.md`.

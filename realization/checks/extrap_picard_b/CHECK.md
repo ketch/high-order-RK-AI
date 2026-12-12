@@ -234,10 +234,9 @@ All in `realization/checks/extrap_picard_b/`:
 - `skel_search_b.py p BUDGET NLIST {author|branch} [plain|reduced] [shard nshards]`: exact skeleton search.
 - `picard_b.py DMAX NODES...`: exact Picard family check.
 - `lastlayer_b.py p K {odd|trunc} NSTARTS SEED`: numerical final-layer test (env MAXNFEV).
-- `run_ws.sh`, `run_ws_ll.sh`: workstation launchers (cores 35, 36, MemoryMax 16G); `logs/`.
+- `run_ws.sh`, `run_ws_ll.sh`: workstation launchers (MemoryMax 16G); `logs/`.
 
-Laptop runs took under 35 s each and under 0.4 GB. Workstation (folder `rk_extrap_b`, cores 35 and 36, MemoryMax 16G,
+Laptop runs took under 35 s each and under 0.4 GB. Workstation (folder `rk_extrap_b`, MemoryMax 16G,
 single-threaded; PIDs in `logs/ws_pids.txt`): `run_ws.sh` A (p = 7 searches, p = 8 shard 0) and B (p = 8 shard 1),
 about 5 min per author shard and 12.5 min per branch shard; `run_ws_ll.sh` C and D (final layer). The first launch of D
 failed at once (it ran from the wrong directory) and was relaunched; nothing else failed. All jobs have finished;
-cores 35 and 36 are free.

@@ -1,7 +1,7 @@
 # Check A of `realization/certified_numerics/NOTES.md` (certified numerics for finite exclusion steps)
 
 Checker A, 2026-12-11. Independent of the author and of checker B. Labels: [P] proved (here, by hand),
-[X] exact over Q, [M] modulo a prime, [N] numerical, [H] hypothesis. Computations on the workstation, core 31,
+[X] exact over Q, [M] modulo a prime, [N] numerical, [H] hypothesis. Computations on the workstation,
 folder `~/rk_chk_cn_a` (copies of the author's scripts, compared byte for byte with `~/rk_certnum/scripts`:
 identical; the author's folder was only read). Julia ran with its own depot `~/rk_chk_cn_a/depot` stacked in
 front of the author's (read-only use of the installed packages). Logs and my scripts are in this folder.
@@ -259,4 +259,4 @@ In this folder:
 - `logs/job1.log` ... `logs/job4.log` (Singular's "redefining" warnings removed).
 
 On the workstation: `~/rk_chk_cn_a` (certified points `calib/c*_points.txt`, Singular inputs, raw logs).
-All my jobs ran on core 31 under `systemd-run` memory caps of 4-8 GB and have finished.
+All my jobs ran under `systemd-run` memory caps of 4-8 GB and have finished.

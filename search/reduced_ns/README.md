@@ -27,7 +27,7 @@ $J_x(x(z))\,dx/dz$, using the triangular kernel and ForwardDiff.
 - `gen_reduced_starts.py`: writes `data/rstarts_s{s}_p{p}.txt`, the random starts of
   `../reduced_search.start` drawn with `default_rng(seed)`, plus reference residual and Jacobian files.
 - `summarize_reduced.py`: success table. It also rechecks the saved solutions with `rkjit` and $D(1)$.
-- `run912ns.sh`: launch script. It runs 12 workers pinned to cores 68–79 at nice 15; worker $w$ takes
+- `run912ns.sh`: launch script. It runs 12 pinned workers at nice 15; worker $w$ takes
   starts $[2000w,\,2000(w+1))$.
 
 Two scripts were edited after copying. `gen_starts.py` and `gen_reduced_starts.py` now look for
@@ -109,7 +109,7 @@ solutions had basins of attraction like those of the (9,13) solutions. The run f
 
 ## Follow-up of near-misses with larger coefficient bounds (2026-12-03)
 
-The manager approved this follow-up and assigned CPUs 48–49 for it.
+The manager approved this follow-up.
 
 - `ns_reduced_followup.jl`: the same model and solver as `ns_reduced_driver.jl`. It takes the bound
   as an argument and runs in 500-iteration chunks, each a new `solve()` from the previous end point. It

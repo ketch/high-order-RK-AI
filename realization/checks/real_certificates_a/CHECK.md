@@ -4,7 +4,7 @@
 Labels: [P] proof read line by line and rederived by hand; [X] exact computation (rational arithmetic);
 [N] numerical; [Q] quoted, not checked here.
 
-Workstation folder: `~/rk_chk_real_a` (core 22, one process at a time, 8 GB cap; total run time a few minutes).
+Workstation folder: `~/rk_chk_real_a` (one process at a time, 8 GB cap; total run time a few minutes).
 My programs, written without using the author's code: `cor4_own.py`, `count_patterns.py`, `sos_own.py`,
 `run_all.sh`; logs `logs/`.
 

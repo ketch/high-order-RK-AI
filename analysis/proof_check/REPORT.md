@@ -62,10 +62,10 @@ exactly over $\mathbb Q$ (Singular).
 - Numerical least squares: 0 of 40 starts converge on ga_5_5, ga1_5_5, gw1_5_5_c1 (best 4-5e-7); 0/12
   on ga_6_6; controls converge.
 - Chart c3: the analyzer's run crashed at 15.8 GB (likely the `ulimit -v` cap); rerun mod p under a 32 GB
-  systemd scope (PID 2724656, CPU 2, 8 h timeout) was at 14.4 GB after 64 min, past where earlier runs died.
+  systemd scope (8 h timeout) was at 14.4 GB after 64 min, past where earlier runs died.
 
-Jobs left running (16 GB scopes, Singular 3 h timeout): msolve c3 mod p (CPU 2), Singular gw3_6_6_c1
-(CPU 4), c2 (5), ga_6_6 (7), c0 and c2 in $c_i$ variables (6, 1). Logs in `~/rk_proofcheck/ms/` and
+Jobs left running (16 GB scopes, Singular 3 h timeout): msolve c3 mod p, Singular gw3_6_6_c1,
+c2, ga_6_6, c0 and c2 in $c_i$ variables. Logs in `~/rk_proofcheck/ms/` and
 `~/rk_proofcheck/singrun/`.
 
 ## 4. Gaps and suggested fixes

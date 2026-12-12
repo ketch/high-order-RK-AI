@@ -2,6 +2,8 @@
 
 **[Correction 2026-12-11, checks `../checks/seff6_a/`, `seff6_b/`; confirmed by the supervisor from the PDF]** The lower bound p <= S_eff(p) is in the literature: Butcher and Sanz-Serna, Appl. Numer. Math. 22 (1996), Section 4, eq. (21), pp. 109-110 (`literature/s0168-9274%2896%2900028-1.pdf`), prove that the tall-tree condition b A^(p-1) 1 = 1/p! is necessary for effective order p (for linear problems effective order and order coincide); for an explicit method with fewer than p stages b A^(p-1) 1 = 0. The statements below that this bound was not found in the literature are superseded. Butcher (1972), Theorem 6.9, p. 95, also lets the processor be replaced by an RK method agreeing with it through order p [Q, check A; whether that method can be explicit was not checked].
 
+**Current status (2026-12-12):** item 3 of "Consequences for our work" below is answered: S_eff(6) = 6, with existence proved by interval arithmetic (FINDINGS 171, 194; `seff6/`).
+
 Checked on 2026-12-09: ../checks/literature_a/CHECK.md; corrections applied.
 
 Written 2026-12-09 by a research agent, from the PDF in `literature/` (not committed). Checked by a second agent (see above).
@@ -101,7 +103,7 @@ J. C. Butcher, *Numerical Methods for Ordinary Differential Equations*, 3rd ed.,
    For a search at effective order 6 with 6 or 7 stages, the analogous approach is: impose C(2)-type assumptions,
    reduce the order-6 conditions to a few invariants under conjugation by restricted d, then solve. [H]
 3. Quick test worth doing [H]: does S_eff(6) = 6? The stability function forces b A^{k-1} 1 = 1/k! for k <= 6, so at
-   least 6 stages; whether 6 suffice is open (the 1969 paper shows the analogous statement at order 5). (Update 2026-12-11: yes, numerically, S_eff(6) = 6; FINDINGS 171.)
+   least 6 stages; whether 6 suffice is open (the 1969 paper shows the analogous statement at order 5).
 
 ## Further papers worth getting
 

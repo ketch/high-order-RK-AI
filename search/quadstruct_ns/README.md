@@ -48,7 +48,7 @@ triangular kernel `../reduced_ns/trijac_kernel.jl`; $dx/dz$ and the other rows c
 
 **Setup.**
 - Design `moenius13_fix34_bfreeTrue`, starts 0–3999 of seed 1001.
-- 8 single-threaded workers on CPUs 17–27, at nice 10 and MemoryMax 3G each.
+- 8 single-threaded workers at nice 10 and MemoryMax 3G each.
 - Each worker alternates chunks of 25 starts between the Julia driver (NS geo LM, maxiters 8000) and
   `qs_search.py --range` (MINPACK, maxfev 8000) on the same starts. Both arms therefore saw the same
   machine load.
@@ -106,7 +106,7 @@ copies of `../quadstruct.py`, `../qs_search.py`, `../rkorder.py`, `../rkfast.py`
 - Every design keeps $c_2=1$, $c_3=0.87695938265476$ and $c_4=0.24$ fixed (also $c_9$ and $c_{10}$ in
   the tie designs).
 - 10000 starts per design, seed 2001. NS geo LM, maxiters 8000.
-- 25 workers on CPUs 17–31 and 54–63, MemoryMax 4G each (`workstation/ns12_worker.sh`, `launch_ns12.sh`).
+- 25 workers, MemoryMax 4G each (`workstation/ns12_worker.sh`, `launch_ns12.sh`).
 - About 171 CPU hours in all.
 
 **Result: no 12-stage order-9 method.** The columns give the share of starts whose final max order

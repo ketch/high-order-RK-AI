@@ -28,7 +28,7 @@ d = (p+1) b.c^p - 1 (componentwise power), the "normalized next bush" of the REA
 - `make_perturbed.py` (one entry + 1e-60, exact decimal arithmetic), `setup_ws.sh` (makes the controls), `runqueue.sh`,
   `launch.sh`, `queues/` (job lists), `summarize.py` (tables below from `logs/`; output `logs/summary.txt`), `rk4.txt`.
 
-Workstation runs: cores 39, 47, 53 (taskset), 16 GB resident cap each (systemd-run scope), single-threaded, 2026-12-12
+Workstation runs: 16 GB resident cap each (systemd-run scope), single-threaded, 2026-12-12
 05:01-05:32. Peak resident memory 4.7 GB (own_trees through order 15), 0.4 GB (forest). All 51 jobs exited 0.
 
 Reproduce: copy the five new and five old files to `tab/new_<id>.txt`, `tab/old_<id>.txt`, run `code/setup_ws.sh`, then

@@ -23,13 +23,13 @@ None of the corrections below affects a result.
 
 ## 1. Reproduction [I]
 
-- Scratch copy of `cgpt/`, `realization/`, `search/solutions/` on the workstation (core 23), FLINT 3.6.0 (an existing
+- Scratch copy of `cgpt/`, `realization/`, `search/solutions/` on the workstation, FLINT 3.6.0 (an existing
   conda prefix; `pkg-config` does not find FLINT on the workstation by default, so `code/env.sh` sets `PKG_CONFIG_PATH` and
   `LD_LIBRARY_PATH`), Python 3 with numpy 1.26.4, scipy 1.11.4, sympy 1.12.
 - `sh cgpt/exact33-34/run.sh` (unmodified, all five tags; `logs/run_unmodified.log`): exit status 0, **"Verified every byte"
   for all five files**. Wall time 2 min 16 s for everything, peak resident memory 275 MB; the slowest single case took
   14.5 s, so the 58 s per-case limit of `run.sh` was **not** raised (it was never approached).
-- A second run with the work folder kept (`run_keep.sh` = `run.sh` with two lines changed, `code/make_run_keep.sh`; core 24;
+- A second run with the work folder kept (`run_keep.sh` = `run.sh` with two lines changed, `code/make_run_keep.sh`;
   `logs/run_keep.log`): same result. The regenerated `*-box.json` and `*-chart.json` of all eight systems are byte-identical
   to `cgpt/exact33-34/certificates/`.
 - Every number in ChatGPT's `logs/order33.log`, `logs/order34.log` (residuals, Krawczyk norms and displacements, Lemma-D
@@ -186,7 +186,7 @@ Not used and not needed: uniqueness beyond the slice, the [N] tree tests.
 ## 4. Tree tests [N]
 
 `realization/checks/tools/forest_random.py`, seed 7, 200 digits, all rooted trees on random elements of the spans, printed
-through order p+2 (`logs/forest_new.log`, `logs/forest_old.log`; about 3.5 min per file, cores 23 and 24):
+through order p+2 (`logs/forest_new.log`, `logs/forest_old.log`; about 3.5 min per file):
 
 | tableau | new export: largest relative defect, orders 1..p | archive (110 digits): orders 1..p | order p+1 (both files) |
 |---|---|---|---|

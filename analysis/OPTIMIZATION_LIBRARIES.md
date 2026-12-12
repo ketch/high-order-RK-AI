@@ -277,7 +277,7 @@ In this section cases are written **(s, p) = (stages, order)**, as in the file n
 **Purpose.** This run checks the manager's choice of NonlinearSolve's geodesic-accelerated LM as the default solver; it is not a pass/fail gate. It also estimates the cost per success at (13,9).
 
 **Setup.**
-- Workstation CPUs 19, 22, 24, 28, 29, 30, 31: one CPU per pair of single-threaded workers, pinned with `taskset`, nice 10. Run 2026-12-03, 06:59–08:59.
+- Workstation, 7 CPUs: one CPU per pair of single-threaded workers, pinned with `taskset`, nice 10. Run 2026-12-03, 06:59–08:59.
 - 3000 shared reduced starts: `gen_reduced_starts.py 13 9 3000 913`, i.e. `reduced_search.start` with `default_rng(913)`.
 - Code: `followup/reduced_ws/`.
   - `ns_reduced_worker.jl` and `minpack_reduced_worker.py` are long-lived workers that take start indices from a FIFO.

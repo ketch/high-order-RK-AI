@@ -1,19 +1,21 @@
 # Certified numerics for finite exclusion steps (idea 1 of `../strategy_review/NEW_APPROACHES.md`)
 
-Started 2026-12-11. Research agent for the realization supervisor. Not checked by anyone else.
+Started 2026-12-11. Research agent for the realization supervisor.
 Labels: [P] proved here by hand; [X] exact over Q; [M] modulo a prime; [N] numerical (floating point,
 not certified); [NC] certified numerics (interval/ball arithmetic, rigorous given correct software);
 [Q] quoted (file and section); [H] heuristic.
 
 Work folders: this folder (notes, scripts, small data, copied logs); workstation `~/rk_certnum/`
-(cores 10-17, jobs in `~/rk_certnum/pids.txt`, own Julia depot `~/rk_certnum/depot`).
-Since the laptop runs on battery (supervisor's message, 2026-12-11), every computation runs on the
-workstation; this file is updated as the work proceeds.
+(jobs in `~/rk_certnum/pids.txt`, own Julia depot `~/rk_certnum/depot`).
+Every computation runs on the workstation; this file is updated as the work proceeds.
 
 **Checked 2026-12-11** by two independent checkers: `../checks/certified_numerics_b/CHECK.md` ("holds",
 no corrections) and `../checks/certified_numerics_a/CHECK.md` ("holds with corrections"; its five corrections
 are applied below: Rabinowitsch item of Section 1, Corollary 3', the II alpha multiplicity log, the
 overlap handling in `scripts/solve_cert.jl`, Section 8).
+
+**Current status (2026-12-12):** the results are FINDINGS 178. The job listed in Section 10 as still running
+was stopped by the supervisor at about 06:30 on 2026-12-11, before it printed a result; nothing depends on it.
 
 ## Summary
 
@@ -404,7 +406,7 @@ about 4 unknowns. I would not start B-B before branch 1 has been closed this way
    zero.
 My judgment [H]: items 1-3 are each of the size of the whole calibration, and item 2 needs exact
 computation over number fields of degree up to 10; for branch 1 this route is not clearly cheaper than
-the exact verification already running (`b1_gb_verify3`, PID 2955461, not touched).
+the exact verification already running (`b1_gb_verify3`, not touched).
 
 ## 7. Costs (workstation, one core per job; peak resident memory)
 
@@ -476,16 +478,14 @@ Larger outputs (certified points at 1024 bits, HC endpoints) stay on the worksta
 ## 10. Jobs
 
 Still running when this was written (2026-12-11 05:47 workstation time):
-- *Update 2026-12-11 (supervisor):* PID 727348 below was stopped by the supervisor at about 06:30, before it printed a result; nothing depends on it.
-- **PID 727348**, core 11, cap 16 GB (resident about 1 GB), `~/rk_certnum/I_drop3.sing`, log
+- `~/rk_certnum/I_drop3.sing`, cap 16 GB (resident about 1 GB), log
   `~/rk_certnum/logs/I_drop3.log`: the blown-up square system (W, Ds, Xr, V) in (X, w, g, be) modulo
   536870909: dimension of the affine chart, the part with w = 0, the saturation by w, and the positive-
   dimensional components. If "affine chart: dim 0" appears, the blow-up has removed the X-lines in the
   affine chart, and the next step is the 15 other charts of (P^1)^4 (`scripts/tailH.sing` with DROP = 3
-  does all 16). If dim 1, the components printed show what remains. Stop it with `kill 727348` if the
-  core is needed; nothing depends on it.
+  does all 16). If dim 1, the components printed show what remains. Nothing depends on it.
 All other jobs of this work have finished or were stopped by PID (`~/rk_certnum/pids.txt`, copy in
-`logs/workstation_pids.txt`). Not touched: PID 2955461 (`b1_gb_verify3`).
+`logs/workstation_pids.txt`). Not touched: `b1_gb_verify3`.
 
 ## Log of work
 - 2026-12-11 04:35-05:45 (workstation clock): everything above. All jobs are listed in

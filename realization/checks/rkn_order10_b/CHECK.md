@@ -254,7 +254,7 @@ table in NOTES Section 6 [N]:
   - `s10_p10_chkB_2883_shift1e-3.txt`: a point of the 2883 family.
   - `ref_hairer1982_o10_s11_chkB.txt`: Hairer's method refined with START/END exact.
 
-Workstation folder `~/rk_chk_rkn10_b` (cores 40 and 42; every job capped at 16 GB of virtual memory; all jobs
+Workstation folder `~/rk_chk_rkn10_b` (every job capped at 16 GB of virtual memory; all jobs
 finished). Reproduce, e.g.:
 
     python3 ode_orders.py M.txt

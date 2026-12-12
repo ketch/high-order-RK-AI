@@ -15,6 +15,6 @@
 Reproduce (laptop, seconds): `python3 run_tests.py known`, `python3 run_tests.py rkq`, `python3 run_tests.py combo 8 10`,
 `python3 chk_count.py 100`, `python3 lemG_test.py ../../rkn/methods_known/hairer1982_o10_s11_table2.txt 10 mp`.
 The `built` runs need a private copy of `realization/nonlinear/build` (NLBUILD) and numba; they ran on the workstation
-(`~/rk_chk_rknG_a/run.sh P1 P2 SEEDS LOG`, core 43, ulimit -v 16 GB).
+(`~/rk_chk_rknG_a/run.sh P1 P2 SEEDS LOG`, ulimit -v 16 GB).
 
 Open: Lemma G at k = j0+2 (the notes' open item 1); whether the raw (9,9) solutions of the RKN search are methods.

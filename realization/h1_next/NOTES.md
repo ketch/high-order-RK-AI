@@ -350,5 +350,5 @@ each row]:
 | `ex/ex_b3x3_sparse.json`, `ex/ex_b3x4_pm.json` | the spaces of 3.3 and 3.2 (check B's format) |
 
 Exact closures: check B's `xclos.py` (`../checks/h1_lemmaIprime_b/`), called on the two `ex/` files (`analyze`).
-Compute: workstation cores 63, 7, 33, 34, one single-threaded process each, 16 GB virtual-memory cap, 8 jobs of
+Compute: workstation, single-threaded processes, 16 GB virtual-memory cap, 8 jobs of
 1-10 minutes each (all finished); laptop runs under one minute each. No Runge-Kutta method was computed.

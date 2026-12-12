@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Third agent; continues `../order20/NOTES.md` (N20), Sections 6d and 6e. No existence certificate, not peer reviewed, not formalized. Labels: [P] proved by hand; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] count or conjecture. Notation: `../order18/NOTES.md`, Section 0, and N20.
 
-**Update 2026-12-11:** order 21 was reached later with 45 stages (`../order21/`, FINDINGS 130) and then 43 stages (`../order21b/`, FINDINGS 135), both numerical. The title and the statements below on order 21 ("no method yet", next steps) are the state of 2026-12-08.
+**Current status (2026-12-12):** order 21 was reached later with 45 stages (`../order21/`, FINDINGS 130) and then 43 stages (`../order21b/`, FINDINGS 135), both numerical. The title and the statements below on order 21 ("no method yet", next steps) are the state of 2026-12-08.
 
 **Result [N].** *`methods/s39_p20_first.txt` is a real DIRK tableau (A lower triangular, c = A1, 39 stages) of classical order 20.* Known before: 40 stages (N20); lower bound 35 [Q, `../lower/NOTES.md`].
 
@@ -107,18 +107,18 @@ These counts should be confirmed with numerical ranks before a long search.
 ## 10. Jobs, commands, refused commands
 Workstation, folder `rk_dirk20c` (copies of these programs, `pools/`, `tmp/bw_1.txt` = 4942 left ends of type T'; not in the repository). Start: `bash tmp/launch.sh CORE SECONDS NAME COMMAND`. Started 2026-12-08 13:14, limit 3600 s (the programs stop after 3300 s), 3 GB each:
 
-| job | PID | core | log | result file |
-|---|---|---|---|---|
-| ts44c1 | 3491574 | 40 | `logs_ws/ts44c1.log` | `tmp/ts44c1.txt` |
-| ts44c2 | 3491583 | 42 | `logs_ws/ts44c2.log` | `tmp/ts44c2.txt` |
-| ts44c3 | 3491584 | 44 | `logs_ws/ts44c3.log` | `tmp/ts44c3.txt` |
-| ts44c4 | 3491582 | 45 | `logs_ws/ts44c4.log` | `tmp/ts44c4.txt` |
-| ts44c5 | 3491585 | 46 | `logs_ws/ts44c5.log` | `tmp/ts44c5.txt` |
-| ts44c6 | 3491581 | 47 | `logs_ws/ts44c6.log` | `tmp/ts44c6.txt` |
-| ts44c7 | 3491587 | 62 | `logs_ws/ts44c7.log` | `tmp/ts44c7.txt` |
-| ts45c (45 stages) | 3491586 | 41 | `logs_ws/ts45c.log` | `tmp/ts45c.txt` |
+| job | log | result file |
+|---|---|---|
+| ts44c1 | `logs_ws/ts44c1.log` | `tmp/ts44c1.txt` |
+| ts44c2 | `logs_ws/ts44c2.log` | `tmp/ts44c2.txt` |
+| ts44c3 | `logs_ws/ts44c3.log` | `tmp/ts44c3.txt` |
+| ts44c4 | `logs_ws/ts44c4.log` | `tmp/ts44c4.txt` |
+| ts44c5 | `logs_ws/ts44c5.log` | `tmp/ts44c5.txt` |
+| ts44c6 | `logs_ws/ts44c6.log` | `tmp/ts44c6.txt` |
+| ts44c7 | `logs_ws/ts44c7.log` | `tmp/ts44c7.txt` |
+| ts45c (45 stages) | `logs_ws/ts45c.log` | `tmp/ts45c.txt` |
 
-Meaning: "|S|" = results of the descent; "Newton ... |c|" = correction after Newton's method in double precision; "finish |c|" = after double-double; "SOL" = solution of all equations in double-double arithmetic. Everything else was stopped or has ended, also the jobs of N20. Cores 43 and 61 are free.
+Meaning: "|S|" = results of the descent; "Newton ... |c|" = correction after Newton's method in double precision; "finish |c|" = after double-double; "SOL" = solution of all equations in double-double arithmetic. Everything else was stopped or has ended, also the jobs of N20.
 Commands for order 21 (arguments: first line of each program): `tmp/l45.jl` -> `tmp/ts.jl 45`; `tmp/l44.jl` -> `tmp/j44.jl` -> `tmp/ts.jl 44`.
 No command was refused. The instructions exclude waiting; none was used, but several logs were read repeatedly at short intervals.
 

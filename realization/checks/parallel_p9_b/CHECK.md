@@ -78,7 +78,7 @@ Own code `search.py`: full-tableau formulation (above), analytic Jacobian, scipy
 (`method='lm'`, MINPACK scaling), up to 4000 evaluations plus up to 4 more rounds of 4000 while the residual keeps
 halving; two start types alternating ("nodes": nodes spread by level, rows with noise; "rand": entries N(0, 0.25^2)).
 Not the project's fast kernel or NonlinearSolve: a different solver and formulation were the point of an independent
-check, and at 145-181 unknowns and 256 conditions the cost (40-250 s per start) was not limiting. Cores 57 and 45.
+check, and at 145-181 unknowns and 256 conditions the cost (40-250 s per start) was not limiting.
 
 | problem | unknowns | starts | residual <= 1e-15 and Gauss-Newton screen stable | best of the rest |
 |---|---|---|---|---|

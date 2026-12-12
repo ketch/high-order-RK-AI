@@ -170,7 +170,7 @@ exact rational sign change on an interval of width 2^-1069 inside [0.149, 0.150]
 
 Here: `exact_open_own.py` (exact check of the opening hypotheses), `own30.py` (own formulation, Krawczyk, Lemma D, Lemma-A build,
 (H3), words), `trees_own.py` (trees), `launch.sh` (pinned, memory-capped, detached job), `seq34.sh`, `run.sh` (all commands),
-`logs/` (all logs; `pids.txt`). Workstation: cores 34 and 37, one process each, `ulimit -v` 32 GB. Peak memory 0.73 GB for
+`logs/` (all logs; `pids.txt`). Workstation: one process per run, `ulimit -v` 32 GB. Peak memory 0.73 GB for
 `own30.py` (about 2 minutes per run), 2.8 GB for the trees through 16 vertices (3.7 minutes) and 7.4 GB through 17 (12 minutes). Superseded: the first three
 launches of `own_theirs` (two stopped at once on program errors; the third passed with the nominal-radius bound and was overwritten
 by the final run).

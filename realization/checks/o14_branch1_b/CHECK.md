@@ -198,7 +198,7 @@ B-B (seven pairs), plus independent checks of README Secs. 6-10, including the b
 * `logs/`: all logs (`r1_cert_try1.log`, `r1_cert_try2.log`: first runs that stopped at a Singular syntax error
   in the cofactor part; their other lines agree with the final run).
 Workstation: python 3.12 with python-flint 0.9.0 and sympy 1.14 (the venv of `~/rk_o14branches`, used read-only),
-Singular 4.4.1; folder `~/rk_chk_o14b1_b/`; cores 15-17, one process per core, memory cap 32 GB per job.
+Singular 4.4.1; folder `~/rk_chk_o14b1_b/`, one process per core, memory cap 32 GB per job.
 Peak memory (resident): `mk_system.py` 82 MB, `orbits_b.py` 143 MB (reruns under `/usr/bin/time -v`,
 `logs/mk_system_rerun.log`, `logs/orbits_b_rerun.log`; the reruns reproduce the first runs line by line apart
 from the random planted points); Singular jobs about 40 MB when observed. The reruns took 6 s and 124 s.

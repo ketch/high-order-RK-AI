@@ -1,9 +1,9 @@
 # Order 17, explicit, all rooted trees, 35 stages: left part of type (9,1) with one stage of order 7 of weight zero
 
 Date: 2026-12-08. Labels: [P] proved here (short, not checked by anyone else); [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] heuristic count.
-Numerical methods; that exact methods exist nearby was not proved when this was written (corrected 2026-12-11: proved, `../../checks/order17_exact/`, FINDINGS 145). The lower bounds quoted below are now 33 at order 17 (FINDINGS 166) and 30 at order 16 (FINDINGS 151).
+Numerical methods; the existence of exact methods nearby is proved in `../../checks/order17_exact/` (FINDINGS 145). Lower bounds: 33 at order 17 (FINDINGS 166) and 30 at order 16 (FINDINGS 151); the body quotes the bounds of 2026-12-08.
 
-**Result [N].** *Explicit methods with 35 stages satisfy all order conditions of orders 1 to 17 numerically* (known before: 36, `../order17b/`; lower bound 32 [Q, `../../growth/PROOF.md`]). 110 digits are stored.
+**Result [N].** *Explicit methods with 35 stages satisfy all order conditions of orders 1 to 17 numerically* (known before: 36, `../order17b/`; lower bound 33, FINDINGS 166). 110 digits are stored.
 
 | file in `methods/` | max abs a, max abs b | smallest nonzero weight | `forest_random.py`, seed 5: orders 1..17; 18 | `series_test_own.py`, three systems: orders 1..17; 18 |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ n = d_7 + dh_7 + 16 - be, be: number of stages of orders (8,8) in the middle (`.
 
 ## 9. Jobs
 
-**No job is running.** Workstation folder `rk_order17c`, PIDs in `pids.txt`. All jobs of `rk_order17b` named in O17b (cores 0 to 11 and 48 to 50) were stopped; `out/cc*`, `out/pp*`, `out/rr*` were never produced. Stopped here: `chainA.sh` (cores 0 to 7, PIDs 3504455, 60, 65, 70, 75, 80, 85, 90; 8 of 29 to 51 linear solutions each were done) and the planted runs (cores 8 to 11, PIDs 3504737, 42, 48, 53). The refinements (cores 48 to 50, PIDs 3512810, 15, 20) finished. 307 refined linear solutions are in `out/c0.txt` to `out/c7.txt` there, candidates in `out/z0.txt` to `out/z7.txt`.
+**No job is running.** Workstation folder `rk_order17c`, PIDs in `pids.txt`. All jobs of `rk_order17b` named in O17b were stopped; `out/cc*`, `out/pp*`, `out/rr*` were never produced. Stopped here: `chainA.sh` (eight processes; 8 of 29 to 51 linear solutions each were done) and the planted runs. The refinements finished. 307 refined linear solutions are in `out/c0.txt` to `out/c7.txt` there, candidates in `out/z0.txt` to `out/z7.txt`.
 
 ## 10. Files and commands
 

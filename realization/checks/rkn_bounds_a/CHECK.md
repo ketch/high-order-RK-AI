@@ -201,5 +201,5 @@ In this folder: `lemG_test.py` (tableau tests; `python3 lemG_test.py FILE p [mp|
 (`known`, `rkq`, `combo p N`, `raw p tol FILES`, `built P1 P2 SEEDS`; `built` needs NLBUILD = a private copy of
 `realization/nonlinear/build` and numba), `chk_count.py` (independent count), logs `known.log`, `rkq.log`, `combo.log`,
 `built_8_60.log`, `raw99.log`, `raw88.log`, `hairer1982_detail.log`, `hairer1977_o8_detail.log`, `dep_o8_detail.log`,
-`count_G_check.log`. Workstation: `~/rk_chk_rknG_a/` (core 43, ulimit -v 16 GB; the job was stopped by its PID during order 46, nothing is running). No methods were found,
+`count_G_check.log`. Workstation: `~/rk_chk_rknG_a/` (ulimit -v 16 GB; the job was stopped by its PID during order 46, nothing is running). No methods were found,
 so `methods/` is empty.
