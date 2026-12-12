@@ -1,0 +1,69 @@
+# Explicit classical order 40, 180 stages. Exact specification in cgpt/order39-40/README.md.
+# Every printed coefficient has error below 1e-200 times max(1,abs(printed value)).
+file search/solutions/s180_p40_exact_1.txt: 180 stages, 16110 nonzero a_ij listed, 34 b_i exactly 0
+max |a_ij| = 5.20e89  max |b_i| = 2.46e24  min c = -8.12e1  max c = 1.15e0
+normalized bush defects (k+1) b.c^k - 1, k = 0..p-1: max 3.53e-146 ; k = p: 2.78430150483e-8; k = p+1: -1.726e-6
+  order  1:    1 trees, max relative defect 2.12e-201, min 2.12e-201 
+  order  2:    1 trees, max relative defect 1.20e-162, min 1.20e-162 
+  order  3:    2 trees, max relative defect 3.06e-162, min 2.27e-162 
+  order  4:    4 trees, max relative defect 5.42e-162, min 5.70e-163 
+  order  5:    9 trees, max relative defect 1.21e-161, min 1.28e-162 
+  order  6:   20 trees, max relative defect 1.99e-161, min 1.82e-162 
+  order  7:   48 trees, max relative defect 3.20e-161, min 7.73e-164 
+  order  8:  115 trees, max relative defect 4.30e-161, min 5.41e-163 
+  order  9:   45 trees, max relative defect 4.91e-161, min 9.45e-163 
+  order 10:   45 trees, max relative defect 6.39e-161, min 5.58e-163 
+  order 11:   45 trees, max relative defect 7.04e-161, min 8.18e-163 
+  order 12:   45 trees, max relative defect 2.20e-157, min 7.93e-163 
+  order 13:   45 trees, max relative defect 2.25e-157, min 4.01e-163 
+  order 14:   45 trees, max relative defect 1.47e-155, min 4.35e-163 
+  order 15:   45 trees, max relative defect 4.53e-155, min 3.17e-163 
+  order 16:   45 trees, max relative defect 4.53e-155, min 2.29e-163 
+  order 17:   45 trees, max relative defect 6.55e-154, min 1.64e-163 
+  order 18:   45 trees, max relative defect 2.19e-153, min 5.12e-164 
+  order 19:   45 trees, max relative defect 4.35e-153, min 8.20e-164 
+  order 20:   45 trees, max relative defect 4.93e-153, min 5.76e-164 
+  order 21:   45 trees, max relative defect 7.43e-153, min 4.02e-164 
+  order 22:   45 trees, max relative defect 6.26e-127, min 2.80e-164 
+  order 23:   45 trees, max relative defect 3.71e-124, min 1.94e-164 
+  order 24:   45 trees, max relative defect 1.18e-118, min 1.34e-164 
+  order 25:   45 trees, max relative defect 6.10e-120, min 9.22e-165 
+  order 26:   45 trees, max relative defect 2.90e-117, min 6.34e-165 
+  order 27:   45 trees, max relative defect 9.11e-117, min 4.35e-165 
+  order 28:   45 trees, max relative defect 3.45e-115, min 2.98e-165 
+  order 29:   45 trees, max relative defect 3.24e-115, min 2.06e-165 
+  order 30:   45 trees, max relative defect 1.15e-111, min 1.70e-166 
+  order 31:   45 trees, max relative defect 2.75e-113, min 1.38e-163 
+  order 32:   45 trees, max relative defect 2.86e-107, min 1.18e-161 
+  order 33:   45 trees, max relative defect 1.97e-112, min 2.81e-160 
+  order 34:   45 trees, max relative defect 2.21e-105, min 1.88e-158 
+  order 35:   45 trees, max relative defect 7.94e-102, min 2.46e-156 
+  order 36:   45 trees, max relative defect 1.15e-96, min 1.87e-154 
+  order 37:   45 trees, max relative defect 3.33e-89, min 9.27e-154 
+  order 38:   45 trees, max relative defect 3.62e-90, min 1.54e-152 
+  order 39:   45 trees, max relative defect 2.80e-88, min 4.78e-152 
+  order 40:   45 trees, max relative defect 1.83e-89, min 1.06e-147 
+  order 41:   45 trees, max relative defect 3.39e90, min 1.98e-10 ORDER p+1
+RESULT: 1685 trees; through order 40 max |gamma Phi - 1| = 2.80e-88; order 41: max 3.39e90, 45 trees; time 702 s
+	User time (seconds): 701.38
+	System time (seconds): 0.23
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:41.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 262304
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 67678
+	Voluntary context switches: 3
+	Involuntary context switches: 962
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

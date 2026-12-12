@@ -1,0 +1,14 @@
+Running as unit: run-r7965032575ce455ca17d749a10fc591e.scope; invocation ID: 274c72b64c4f45b6b438cf1dbae937af
+2026-12-12T07:32:51 start forest_s172: python3 code/forest_random.py tab/s172_p39_exact_1.txt 172 39 4040 400
+2026-12-12T07:48:17 end forest_s172 exit 0
+2026-12-12T07:48:17 start forest_s180: python3 code/forest_random.py tab/s180_p40_exact_1.txt 180 40 4040 400
+2026-12-12T08:06:09 end forest_s180 exit 0
+2026-12-12T08:06:09 start own_c166: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3940_b/env -t1 code/own_trees.jl tab/s166_p38_reduced_1.txt 38 15 200 20261214
+2026-12-12T08:16:45 end own_c166 exit 0
+2026-12-12T08:16:45 start series300_c166: python3 code/series_test_args.py tab/s166_p38_reduced_1.txt 166 38 300 4,5,6
+2026-12-12T08:17:18 end series300_c166 exit 0
+2026-12-12T08:17:18 start forest_c166: python3 code/forest_random.py tab/s166_p38_reduced_1.txt 166 38 4040 400
+2026-12-12T08:31:05 end forest_c166 exit 0
+2026-12-12T08:31:05 start pforest_s172: python3 code/forest_random.py pert/s172_pert.txt 172 39 4040 400
+2026-12-12T08:46:30 end pforest_s172 exit 0
+2026-12-12T08:46:30 queue done

@@ -1,0 +1,7 @@
+own_s172 env PREC=2000 JL code/own_trees.jl tab/s172_p39_exact_1.txt 39 15 200 20261214
+series300_s172 python3 code/series_test_args.py tab/s172_p39_exact_1.txt 172 39 300 4,5,6
+series400_s172 python3 code/series_test_args.py tab/s172_p39_exact_1.txt 172 39 400 7,8,9
+claim_s172 env PREC=2000 SHOWEXCL=1 JL code/own_trees.jl tab/s172_p39_exact_1.txt 39 8 100 4243 1e-200 1
+pown_s172 env PREC=2000 JL code/own_trees.jl pert/s172_pert.txt 39 10 30 777
+pseries300_s172 python3 code/series_test_args.py pert/s172_pert.txt 172 39 300 4,5,6
+own_rk4 env PREC=1500 JL code/own_trees.jl tab/rk4.txt 4 8 50 7

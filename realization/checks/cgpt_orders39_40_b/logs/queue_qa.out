@@ -1,0 +1,16 @@
+Running as unit: run-r766ca7cad9c24bdfb276659dc21b5dd4.scope; invocation ID: a9f6ba91b5d04948918e0c15e8b4be84
+2026-12-12T07:32:51 start own_s180: env PREC=2000 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3940_b/env -t1 code/own_trees.jl tab/s180_p40_exact_1.txt 40 15 200 20261214
+2026-12-12T07:49:55 end own_s180 exit 0
+2026-12-12T07:49:55 start series300_s180: python3 code/series_test_args.py tab/s180_p40_exact_1.txt 180 40 300 4,5,6
+2026-12-12T07:50:37 end series300_s180 exit 0
+2026-12-12T07:50:37 start series400_s180: python3 code/series_test_args.py tab/s180_p40_exact_1.txt 180 40 400 7,8,9
+2026-12-12T07:51:27 end series400_s180 exit 0
+2026-12-12T07:51:27 start claim_s180: env PREC=2000 SHOWEXCL=1 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3940_b/env -t1 code/own_trees.jl tab/s180_p40_exact_1.txt 40 8 100 4243 1e-200 1
+2026-12-12T07:52:53 end claim_s180 exit 0
+2026-12-12T07:52:53 start pown_s180: env PREC=2000 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3940_b/env -t1 code/own_trees.jl pert/s180_pert.txt 40 10 30 777
+2026-12-12T07:54:29 end pown_s180 exit 0
+2026-12-12T07:54:29 start pseries300_s180: python3 code/series_test_args.py pert/s180_pert.txt 180 40 300 4,5,6
+2026-12-12T07:55:11 end pseries300_s180 exit 0
+2026-12-12T07:55:11 start pforest_s180: python3 code/forest_random.py pert/s180_pert.txt 180 40 4040 400
+2026-12-12T08:13:08 end pforest_s180 exit 0
+2026-12-12T08:13:08 queue done

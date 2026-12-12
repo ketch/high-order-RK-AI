@@ -1,0 +1,195 @@
+# Explicit classical order 39, 172 stages. Exact specification in cgpt/order39-40/README.md.
+# Every printed coefficient has error below 1e-200 times max(1,abs(printed value)).
+file search/solutions/s172_p39_exact_1.txt: 172 stages, 14706 nonzero a_ij listed, 34 b_i exactly 0
+max |a_ij| = 1.49e54  max |b_i| = 1.73e27  min c = -4.98e-1  max c = 1.15e0
+normalized bush defects (k+1) b.c^k - 1, k = 0..p-1: max 5.22e-154 ; k = p: -6.70731073247e-11; k = p+1: -1.337e-9
+  order  1:    1 trees, max relative defect 7.16e-199, min 7.16e-199 
+  order  2:    1 trees, max relative defect 1.40e-154, min 1.40e-154 
+  order  3:    2 trees, max relative defect 2.96e-154, min 2.44e-154 
+  order  4:    4 trees, max relative defect 4.60e-154, min 4.89e-155 
+  order  5:    9 trees, max relative defect 8.05e-154, min 1.61e-154 
+  order  6:   20 trees, max relative defect 1.29e-153, min 1.26e-154 
+  order  7:   48 trees, max relative defect 2.05e-153, min 1.71e-155 
+  order  8:  115 trees, max relative defect 2.86e-153, min 1.74e-155 
+  order  9:   45 trees, max relative defect 3.80e-153, min 2.87e-155 
+  order 10:   45 trees, max relative defect 4.70e-153, min 7.96e-155 
+  order 11:   45 trees, max relative defect 5.09e-153, min 2.57e-155 
+  order 12:   45 trees, max relative defect 9.81e-150, min 2.06e-154 
+  order 13:   45 trees, max relative defect 7.50e-150, min 2.91e-155 
+  order 14:   45 trees, max relative defect 2.85e-148, min 5.60e-155 
+  order 15:   45 trees, max relative defect 6.28e-148, min 5.08e-155 
+  order 16:   45 trees, max relative defect 1.35e-147, min 1.28e-154 
+  order 17:   45 trees, max relative defect 9.98e-147, min 1.03e-154 
+  order 18:   45 trees, max relative defect 1.83e-146, min 8.16e-155 
+  order 19:   45 trees, max relative defect 3.54e-146, min 2.29e-155 
+  order 20:   45 trees, max relative defect 1.89e-145, min 5.05e-155 
+  order 21:   45 trees, max relative defect 6.19e-145, min 3.94e-155 
+  order 22:   45 trees, max relative defect 5.85e-113, min 3.06e-155 
+  order 23:   45 trees, max relative defect 1.08e-112, min 2.37e-155 
+  order 24:   45 trees, max relative defect 1.20e-109, min 1.82e-155 
+  order 25:   45 trees, max relative defect 5.26e-107, min 1.40e-155 
+  order 26:   45 trees, max relative defect 1.00e-105, min 1.07e-155 
+  order 27:   45 trees, max relative defect 1.57e-105, min 8.15e-156 
+  order 28:   45 trees, max relative defect 1.21e-104, min 6.20e-156 
+  order 29:   45 trees, max relative defect 1.78e-103, min 4.70e-156 
+  order 30:   45 trees, max relative defect 8.12e-102, min 3.56e-156 
+  order 31:   45 trees, max relative defect 2.16e-102, min 2.68e-156 
+  order 32:   45 trees, max relative defect 5.93e-100, min 2.02e-156 
+  order 33:   45 trees, max relative defect 2.93e-100, min 1.52e-156 
+  order 34:   45 trees, max relative defect 5.83e-99, min 1.14e-156 
+  order 35:   45 trees, max relative defect 1.60e-97, min 8.53e-157 
+  order 36:   45 trees, max relative defect 9.10e-94, min 6.38e-157 
+  order 37:   45 trees, max relative defect 5.75e-96, min 4.76e-157 
+  order 38:   45 trees, max relative defect 3.42e-95, min 3.55e-157 
+  order 39:   45 trees, max relative defect 3.37e-95, min 2.64e-157 
+  order 40:   45 trees, max relative defect 1.09e65, min 6.06e-12 ORDER p+1
+RESULT: 1640 trees; through order 39 max |gamma Phi - 1| = 9.10e-94; order 40: max 1.09e65, 45 trees; time 612 s
+   k = [0.1493090176191356050449069 +/- 5.73e-27]; residual of s b - 2 J b = L0 u + L1 s u + L2 J u (exact by exact_opening.py): 1.14e-1191
+   stored q lies in U6 to 2.93e-133
+   det of J on U(7) after T: 2.38e-119 , trace 1.95e-118
+   40 equations, start: max|F| 2.77e-116 ; number 40 40
+   Newton: max|F| 2.77e-116  max|step| 3.09e-115
+   Newton: max|F| 6.24e-232  max|step| 5.24e-230
+   Newton: max|F| 1.60e-461  max|step| 9.68e-459
+   Newton: max|F| 1.09e-919  max|step| 8.09e-917
+   Newton: max|F| 8.74e-1192  max|step| 2.33e-1192
+   Krawczyk n=40: radius 1.00e-87, max|K-x0| <= 2.06e-158, norm(1-YF') <= 2.06e-71 : PASSED
+   Krawczyk n=40: radius 1.00e-400, max|K-x0| <= 2.06e-784, norm(1-YF') <= 2.06e-384 : PASSED
+     s     [0.529064442308953707582249122164 +/- 2.55e-31]
+     alpha [-2.96719375812611690906387981642 +/- 9.73e-31]
+     x1    [0.386172056684149077813480434490 +/- 4.48e-31]
+     x2    [0.629840349690769951243805611045 +/- 4.03e-31]
+     x3    [0.426616984891026779972462429637 +/- 3.36e-31]
+     h1    [-0.167187618033988652912507268444 +/- 1.39e-31]
+     h2    [0.318749588575468255459000156854 +/- 3.87e-31]
+     t1    [1.28186202670568067603955570419 +/- 4.57e-30]
+     t2    [-0.745780488999261949055064441104 +/- 9.54e-32]
+     sg    [-1.29377723832232082604183833666 +/- 8.64e-31]
+     n1    [0.522880402485179930209768108511 +/- 1.23e-32]
+     n2    [0.386172056684149077813480434490 +/- 4.48e-31]
+     f1    [-0.286948703299910415838285241177 +/- 2.75e-31]
+     f2    [0.940742435299505122787345828951 +/- 3.76e-31]
+     f3    [-1.37368653595878594776233931193 +/- 1.74e-30]
+     g1    [8.45327314634247422419217068432 +/- 4.50e-30]
+     g2    [-5.66461341193308804418151793954 +/- 4.88e-31]
+     d     [0.627271296506368374321106407225 +/- 3.47e-31]
+     a     [0.709040590432840511685163907527 +/- 1.82e-31]
+     c2    [0.406694008597522838586121612234 +/- 1.23e-31]
+     c3    [0.132104908868540625313681673225 +/- 3.37e-31]
+     c4    [0.316688457089642990466420806149 +/- 2.04e-31]
+     c5    [0.140035437377006407909017502763 +/- 8.66e-32]
+     y1    [0.540365761789414222719558327259 +/- 4.04e-31]
+     y2    [0.613351474685247870980785848710 +/- 4.93e-31]
+     b1    [1.54303704158435699420601170753 +/- 4.02e-30]
+     rh    [26.7233770727020678933749177996 +/- 3.01e-29]
+     th    [-52.3097799917643941447858242554 +/- 4.74e-29]
+     al    [36.2451563604560723611667558331 +/- 2.46e-29]
+     be    [-6.77997595480917643140185642967 +/- 3.60e-30]
+     X     [1.04068581424852819642232788770 +/- 3.07e-30]
+     k1    [0.0611317198495023217370201593076 +/- 3.90e-32]
+     k3    [0.166998396967958460051740428849 +/- 1.57e-32]
+     k4    [0.0344382885116048616064565433817 +/- 1.00e-32]
+     z21   [0.0652313596866902172230994888793 +/- 2.83e-32]
+     z31   [-0.372438494576052670492403041832 +/- 1.58e-31]
+     z32   [0.137745578337480780334800548346 +/- 4.09e-31]
+     z41   [2.93110272701736245901271696360 +/- 1.97e-30]
+     z42   [-0.544900433558409043053894497056 +/- 1.37e-31]
+     z43   [-0.0841589373775938164753764564084 +/- 2.10e-32]
+   nonzero: H1(g) = [-0.00018975614 +/- 3.39e-12]
+   nonzero: H2(f) = I_x1(f) = [3.6393469e-6 +/- 2.56e-14]
+   T is not 0 on U(8)
+   k = [0.1493090176191356050449069 +/- 5.73e-27]; residual of s b - 2 J b = L0 u + L1 s u + L2 J u (exact by exact_opening.py): 1.14e-1191
+   stored q lies in U6 to 2.93e-133
+   det of J on U(7) after T: 2.38e-119 , trace 1.95e-118
+   distance of the functionals of S6, S7, T, H1, H2 from the stored representatives: 2.19e-100 2.16e-96 2.39e-96 7.28e-97 1.96e-96
+   equations 16 residuals at the stored decimals <= 2.46e-118
+   fixed parameters: c2 c3 c4 c7 a76 th
+   Newton: max|F| 2.46e-118  max|step| 1.13e-111
+   Newton: max|F| 1.99e-225  max|step| 4.39e-223
+   Newton: max|F| 2.38e-448  max|step| 4.05e-445
+   Newton: max|F| 3.40e-776  max|step| 3.91e-780
+   Newton: max|F| 3.40e-776  max|step| 2.48e-779
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 2.02e-123, norm(1-YF') <= 2.02e-51 : PASSED
+   Krawczyk n=16: radius 1.00e-300, max|K-x0| <= 2.02e-579, norm(1-YF') <= 2.02e-279 : PASSED
+   largest distance of the seed from the stored decimals 2.59e-112 ; b = 0 exactly at stages [2, 3, 4] ; smallest other |b| 2.10e-5
+   [I] the five forward actions at the live stages, largest |residual|: 1.89e-570 8.35e-571 4.63e-571 1.33e-572 4.14e-571
+   [I] the six backward actions, all 13 columns: 2.23e-571 1.00e-571 6.55e-572 4.82e-572 1.87e-573 1.12e-573
+   profile t at the live stages: 0 -0.013995 -0.0017446 -0.44286 -0.0046569 -0.0010853 0.0074409 -0.00074268 -0.0017243 -0.0010587
+   entry of the multiplication row of T at S7 (0 by proof): [+/- 2.04e-780]
+   nine independent rows of order >= 8 (regular solve): dense order 9; stages 22
+   r t^2 for T, H1, H2: [+/- 9.16e-573] [+/- 3.32e-573] [+/- 1.44e-572] ; sum |r| t^2: 0.000286 6.69e-5 7.77e-5
+   nodes not certified different: [(10, 9), (14, 13), (17, 16), (20, 19)] ; smallest other distance 0.00618 ; max|a| 75.3 ; largest radius 1.75e-563
+   [N] seed, all rooted trees by spans:
+     order  1: dim S_0 = 1, largest defect 4.74e-1204, gap of the rank decisions 2^0 / 2^-999999
+     order  2: dim S_1 = 1, largest defect 1.13e-585, gap of the rank decisions 2^0 / 2^-999999
+     order  3: dim S_2 = 2, largest defect 2.34e-583, gap of the rank decisions 2^-1 / 2^-999999
+     order  4: dim S_3 = 3, largest defect 6.95e-582, gap of the rank decisions 2^0 / 2^-1924
+     order  5: dim S_4 = 5, largest defect 1.77e-580, gap of the rank decisions 2^-6 / 2^-1919
+     order  6: dim S_5 = 7, largest defect 1.63e-580, gap of the rank decisions 2^-9 / 2^-1915
+     order  7: dim S_6 = 9, largest defect 3.73e-579, gap of the rank decisions 2^-12 / 2^-1915
+     order  8: dim S_7 = 11, largest defect 9.19e-579, gap of the rank decisions 2^-7 / 2^-1916
+     order  9: dim S_8 = 12, largest defect 2.51e-577, gap of the rank decisions 2^-8 / 2^-1915
+     order 10: dim S_9 = 13, largest defect 0.831, gap of the rank decisions 2^-7 / 2^-999999
+   [N] predictor, forests with 0 vertices: dense rows 4.99e-563, marks 5.79e-572
+   [N] predictor, forests with 1 vertices: dense rows 1.46e-563, marks 1.61e-572
+   [N] predictor, forests with 2 vertices: dense rows 4.37e-564, marks 4.61e-573
+   [N] predictor, forests with 3 vertices: dense rows 1.35e-564, marks 1.37e-573
+   [N] predictor, forests with 4 vertices: dense rows 2.46e-564, marks 2.39e-573
+   [N] predictor, forests with 5 vertices: dense rows 6.51e-564, marks 7.94e-573
+   [N] predictor, forests with 6 vertices: dense rows 7.69e-564, marks 8.91e-573
+   [N] predictor, forests with 7 vertices: dense rows 1.90e-563, marks 3.10e-572
+   [N] predictor, forests with 8 vertices: dense rows 2.64e-563, marks 3.22e-572
+   [N] predictor, forests with 9 vertices: dense rows 8.42e+10, marks 75.3
+Exact opening kernel in degree 7 has dimension 2
+Exact opening kernel in degree 8 has dimension 5
+Exact opening kernel in degree 9 has dimension 8
+All 1023 words through length nine covered; all declared rows and the additional degree-nine row verified.
+   k = [0.1493090176191356050449069 +/- 5.73e-27]; residual of s b - 2 J b = L0 u + L1 s u + L2 J u (exact by exact_opening.py): 1.14e-1191
+   stored q lies in U6 to 2.93e-133
+   det of J on U(7) after T: 2.38e-119 , trace 1.95e-118
+   the matrix f_i(U_j), i, j = 1..4, is regular (certified solve); nodes y1, y2, y4, X = 0.540365761789 0.613351474685 0.927612397949 1.04068581425
+   ten rows of order >= 9 are independent on P_9 (regular solve): admissible at e = 9; second part: 25 stages
+    functional of order 8: distance from the stored one 7.97e-118
+    functional of order 9: distance from the stored one 4.84e-115
+    functional of order 9: distance from the stored one 2.38e-115
+    entry of the multiplication row of stage 18 at stage 16 (0 by proof): [+/- 8.90e-778]; next entry [-0.016908 +/- 3.34e-7]
+    functional of order 9: distance from the stored one 1.19e-117
+    functional of order 9: distance from the stored one 2.04e-117
+   [N] largest residual of the overdetermined systems 3.03e-761
+   stages with equal nodes: [(5, 4), (7, 6), (14, 12), (15, 13), (18, 16)] ; smallest other distance (physical) 0.00542
+   [N] 200 random words: (H1), (H2) defect 7.68e-771; coefficient rows 1.15e-759; control (i = I, length e+1) 9.27e-10
+   (H3): all 25 entries of rho nonzero, smallest 1.17e-8; smallest distance node - mark 0.0131; smallest distance of two marks 0.0287
+   stages: 22 + 25 = 47, strictly lower triangular; largest radius 1.44e-549
+   largest distance, relative to max(1, |a|): from s47-p20.txt 4.38e-85; from the stored numerical method 4.78e-80
+   21 b c^20 - 1 = [4.27410817687e-9 +/- 1.52e-21]: nonzero, the order is exactly 20; max|a|, |b|: 4.69e+11, 1.24e+3
+All seed entries have absolute export error below 1e-290.
+(a) c_47 - 1 = 4.332e-304; b_47 = 1.435595e-02
+    max_j |(b^T A)_j - (b^T (I-C))_j| = 4.920e-301   (max |b_j| = 1.239e+03)
+(b) max |b_j| on the 17 unmarked stages (1-based [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19]): 0.000e+00; smallest other |b_j| 4.453e-10
+(c) max |A* z* - C* z*| = 4.920e-301
+    all 16369 pairs (w, j) with |w| + j <= 12: max defect 2.40e-301
+    2100 random pairs with 13 <= |w| + j <= 19: max defect 6.43e-300
+    control, 200 random pairs with |w| + j = 20: max defect 4.23e-07, 200 of 200 above 1e-20
+all reflection checks passed
+	User time (seconds): 667.09
+	System time (seconds): 0.38
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:07.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 238784
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 110988
+	Voluntary context switches: 42
+	Involuntary context switches: 974
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
