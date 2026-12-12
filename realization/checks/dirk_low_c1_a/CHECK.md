@@ -266,7 +266,8 @@ and 0.14, weights of the same sign)
 - `run_ms_queue.sh`, `run_sing_queue.sh`: workstation queues (one core, memory cap, timeout).
 - `sing/`: Singular scripts (std or slimgb over Q, ordering dp; one modulo 1000003) made from own inputs (`*_Q.ms`, char 0;
   `logs/compare_own_Q.log` checks them against the own polynomials). Outputs: `logs/workstation/*.out`, timings and peak
-  memory `*.time`, queue records `*queue*.txt`, PID record `pids.txt`.
+  memory `*.time`, exit status of each job `queue_records.txt` (exit 124 = stopped at the time limit; jobs missing
+  there were stopped by hand once they were no longer needed, as stated in Section 2).
 - `methods/s5_p6_rational_a22_2over11_a33_3over13.txt`: exact rational 5-stage order-6 DIRK found as a control;
   `verify_rational_p6.py`.
 - `ctrl_dim.py` (`logs/ctrl_dim.log`): local dimension of the p = 6 control family.

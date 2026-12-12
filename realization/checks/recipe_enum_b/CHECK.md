@@ -174,5 +174,5 @@ level H with u_(H-2) = 1).
 | `dump_first.py` | item 2: tableau of a first part from its JSON (author's builder, read-only import) |
 | `tree_first_b.jl` | item 2: all-tree test of a first part (dense output, marks, own dense weights, control) |
 | `counts_by_hand.md` | item 4: the three counts level by level |
-| `run.sh`, `batch1.sh`, `batch2.sh`, `batch4.sh`, `batch6.sh`, `pids.txt` | launch scripts and PIDs on the workstation |
+| `run.sh`, `batch1.sh`, `batch2.sh`, `batch4.sh`, `batch6.sh` | launch scripts used on the workstation |
 | `logs/` | all run logs: `span_*`, `exact_*` (item 1), `span2_*` (orders 30-32, cut 1e-30), `span3_*` (orders 31-32, cut in the gap, live-set variant), `tree_*` (item 2), `t13_*`, `tf_test10.log` (first tests) |

@@ -1,5 +1,6 @@
 #!/bin/bash
-# Launch the four node-value jobs (two primes x two node ranges) on cores 54-57.
+# Launch the four node-value jobs (two primes x two node ranges).
+# Usage: bash code/run_nodes.sh C1 C2 C3 C4   (four assigned CPU numbers)
 # Each job: one core (taskset), single thread, 32 GB resident cap, survives logout.
 cd ~/rk_chk_o14r4_b || exit 1
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 JULIA_NUM_THREADS=1
@@ -13,7 +14,8 @@ launch () { # core prime first last tag
     > logs/nodes_$2_$5.log 2>&1 < /dev/null &
   echo "$! core=$1 prime=$2 range=[$3,$4) tag=$5" >> pids.txt
 }
-launch 54 $P1 2 10052 a
-launch 55 $P1 10052 20102 b
-launch 56 $P2 2 10052 a
-launch 57 $P2 10052 20102 b
+[ $# -eq 4 ] || { echo 'give four CPU numbers'; exit 1; }
+launch $1 $P1 2 10052 a
+launch $2 $P1 10052 20102 b
+launch $3 $P2 2 10052 a
+launch $4 $P2 10052 20102 b

@@ -178,7 +178,7 @@ NonlinearSolve.jl LM with geodesic acceleration, all 122 order conditions, scale
 < 1e-11), driver `batchj8.sh`, 150 s per structure mode, seed 11. Modes: B0R<i>7 (N branch), S0B0R<i>7 (S),
 E0R<i><j> (E), S0E0R<i><j> (SE), with R<i><j> the soft equation c_i = c_j. Completed modes (about 290 starts each):
 all 12 N and S modes, E0R12-E0R16, S0E0R13-S0E0R16, plus one 90 s test (B0R37); about 6,300 starts in all; stopped
-after these to free the core for msolve (the E and SE branches were already settled modulo 65521). **No success**; best
+after these (the E and SE branches were already settled modulo 65521). **No success**; best
 max residual per mode between 8e-9 and 6e-4. The single near-miss (residual 7.9e-9, mode S0E0R15) has nodes
 0, 0.00016, 0.311, 0.689, 0, 0.99989, 1 and coefficients up to 1.1e3: c_2 is close to c_1 = 0, the merged case
 excluded in Section 2, so it looks like an approach to a degenerate (6-stage) limit [H].

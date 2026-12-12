@@ -253,7 +253,7 @@ nodes, hyperplane degree 125).
 Workstation folder (outside the repository) with Julia 1.10 and an environment containing Nemo and
 Groebner.jl (copied from an existing project environment). Single-threaded, one core per job, 32 GB caps.
 
-1. `bash code/run_nodes.sh` (four jobs, about 25 minutes each): node values at p1, p2 for nodes 2..20101.
+1. `bash code/run_nodes.sh C1 C2 C3 C4` (four jobs, about 25 minutes each): node values at p1, p2 for nodes 2..20101.
 2. `julia --project=env code/post.jl p runs/nodes_p_a.txt runs/nodes_p_b.txt` for p = p1, p2 (writes
    `polys_p.txt`; about 10 minutes).
 3. Control: `julia code/ctrl.jl p1 2 5902 ...` and `... 5902 11702 ...`, then `code/post_ctrl.jl`.

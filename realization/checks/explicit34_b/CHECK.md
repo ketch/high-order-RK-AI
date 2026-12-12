@@ -233,9 +233,8 @@ check the chain-rank statements (`chkchain.jl`).
 | `logs/` | all logs named above |
 
 Workstation folder `rk_chk34b` (`w/` = scratch copy of the author's programs, `s20/` = copy of the `explicit20b` folder),
-one process per core, 16 GB cap each (`systemd-run --scope -p MemoryMax=16G`); every step took under 6
-minutes (forest tests about 5 minutes, Newton check about 5 minutes, tree tests about 3 minutes per tableau). All jobs have
-ended; PIDs in `rk_chk34b/pids.txt`. Laptop: only `bookkeeping.py` (about 10 s) and the RK4 control.
+16 GB memory cap per job; every step took under 6 minutes (forest tests about 5 minutes, Newton check about 5 minutes,
+tree tests about 3 minutes per tableau). All jobs have ended. Laptop: only `bookkeeping.py` (about 10 s) and the RK4 control.
 
 Not done: existence of exact methods near these decimals (not claimed by the author); the series test with new random
 systems and ODE integrations (checker A's or earlier checks' approach); the k17S / B34s part.
