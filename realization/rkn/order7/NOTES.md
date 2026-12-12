@@ -295,7 +295,7 @@ file names), `mkinputs.sh`, `runms.sh`, `runcert.sh`, `cert.jl`, `cert2.jl`, `ce
 `verify_cert.py`, `gen_patE.py`, `gen_pat.py`, `check_hand.py` (exact checks for Section 4), `runsing.sh`,
 `runsing2.sh` (Singular attempts). `certs/`: the two certificates. `logs/`: msolve logs per prime, certificate logs, input comparisons.
 Workstation: `~/rk_rkn_o7/` (inputs in `ms/`, `sing/`, `singd/` (b-conditions dropped), `singe/`, `singf/`, `singx/`
-(extra structure), `singp/`, `singq/`, `ms_pat/` (patterns); outputs in `cert*/`, `logs/`; PIDs in `pids_*.txt`;
+(extra structure), `singp/`, `singq/`, `ms_pat/` (patterns); outputs in `cert*/`, `logs/`;
 Julia environment `jlenv/` = copy of an existing Groebner.jl environment plus Nemo).
 
 **Reproduce.** `python3 gen7.py 7 6 bhat0,rho0,c6=1,R12 ms out.ms 1073741789` then
