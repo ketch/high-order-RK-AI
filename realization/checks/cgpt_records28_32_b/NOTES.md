@@ -10,12 +10,12 @@ p: claimed order; s: number of stages; A, b: the tableau, c = A1. For a rooted t
 Phi(t) = prod_i (A Phi(u_i)) (entrywise; Phi(single vertex) = 1), gamma(t) = |t| prod_i gamma(u_i). Normalized defect
 d(t) = gamma(t) b.Phi(t) - 1; order p holds iff d(t) = 0 for all t with |t| <= p. Bush tree of order p+1:
 d = (p+1) b.c^p - 1 (componentwise power), the README's "next bush".
-"new": the 150-digit exports in `cgpt/certify-records-28-32/tableaux/`: `s88_p28_exactb28w_1.txt` (id b28w_1),
+"new": the 150-digit exports in `search/solutions/`: `s88_p28_exactb28w_1.txt` (id b28w_1),
 `s107_p31_exactj31P_94.txt` (j31P_94), `s115_p32_exactZ32s_120.txt` (Z32s_120), `s115_p32_exactZ32s_231.txt` (Z32s_231).
-"old" (archived numerical tableaux): `realization/moderate/explicit13/methods/erk28_88_a.txt` (FINDINGS 156; 80 digits;
-header names `b28w_1.json`), `realization/moderate/explicit13/methods/erk31_107_a.txt` (FINDINGS 162; 110 digits; header
-`z94_0.json`, the README calls the root "j31P, line 94"), `realization/diag32/methods/erk32_115_Z32s_120d.txt` and
-`erk32_115_Z32s_231d.txt` (FINDINGS 193; 110 digits). The md5 sums of the copies run on the workstation equal those of the
+"old" (archived numerical tableaux): `realization/moderate/explicit13/methods/erk28_88_a.txt` (removed 2026-12-12; kept copy `search/solutions/s88_p28_exactb28w_1.txt`; see realization/cleanup/METHODS.md) (FINDINGS 156; 80 digits;
+header names `b28w_1.json`), `realization/moderate/explicit13/methods/erk31_107_a.txt` (removed 2026-12-12; kept copy `search/solutions/s107_p31_exactj31P_94.txt`; see realization/cleanup/METHODS.md) (FINDINGS 162; 110 digits; header
+`z94_0.json`, the README calls the root "j31P, line 94"), `search/solutions/s115_p32_exactZ32s_120.txt` and
+`erk32_115_Z32s_231d.txt` (removed 2026-12-12; kept copy `search/solutions/s115_p32_exactZ32s_231.txt`; see realization/cleanup/METHODS.md) (FINDINGS 193; 110 digits). The md5 sums of the copies run on the workstation equal those of the
 repository files.
 
 ## Programs (this folder)

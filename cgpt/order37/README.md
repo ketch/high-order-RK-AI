@@ -1,6 +1,6 @@
 # A 191-stage explicit Runge–Kutta method of classical order 37
 
-The tableau joins a 135-stage predictor of dense order 21 to a 56-stage adjoint of degree 14. The coefficients are real algebraic. The certified error of each printed coefficient is less than \(10^{-149}\max(1,|x|)\) for its exact value \(x\). [Tableau](../../search/solutions/s191_p37_dense21_1.txt) · [Exact specification](method37.py) · [Verification log](verify.log)
+The tableau joins a 135-stage predictor of dense order 21 to a 56-stage adjoint of degree 14. The coefficients are real algebraic. The certified error of each printed coefficient is less than \(10^{-149}\max(1,|x|)\) for its exact value \(x\). [Tableau](../../search/solutions/s191_p37_dense21_1.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) · [Exact specification](method37.py) · [Verification log](verify.log)
 
 ## Dense predictor
 

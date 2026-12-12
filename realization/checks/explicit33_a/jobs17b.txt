@@ -1,4 +1,4 @@
 spot_a70d methods/erk33_123_A33a_70d.txt --full 12 --rand 300 --omin 13 --omax 34 --seed 1770 --nokappa --stageorders --out logs/spot_a70d
-ctl115 methods/erk32_115_Z32s_120d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --out logs/ctl115
-kappa_t1d methods/erk33_122_A33t_1d.txt --full 12 --rand 100 --omin 13 --omax 34 --seed 7 --nostruct --out logs/kappa_t1d
-prec2000_t1d methods/erk33_122_A33t_1d.txt --full 10 --rand 40 --omin 11 --omax 34 --seed 7 --prec 2000 --nokappa --nostruct --out logs/prec2000_t1d
+ctl115 methods/s115_p32_exactZ32s_120.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --out logs/ctl115
+kappa_t1d methods/s122_p33_exactA33t_1.txt --full 12 --rand 100 --omin 13 --omax 34 --seed 7 --nostruct --out logs/kappa_t1d
+prec2000_t1d methods/s122_p33_exactA33t_1.txt --full 10 --rand 40 --omin 11 --omax 34 --seed 7 --prec 2000 --nokappa --nostruct --out logs/prec2000_t1d

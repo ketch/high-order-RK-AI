@@ -73,7 +73,7 @@ for p, s, q in ((5, 6, 2), (6, 7, 3), (7, 9, 3)):
             lev = words(A, C, np.ones(s), 4); Fr4 = np.array([x-P.polyval(c, w) for L in lev for x, w in L]); assert rank(np.vstack([Fr4, Rv]), 1e-6) == rank(Fr4, 1e-6)
 
 print('2. stored methods of order >= 10')
-files = sorted(glob.glob(ROOT+'/search/solutions/s15_p10*'))[::12]+[ROOT+'/search/solutions/'+n for n in ('s17_p11_zhang_rkresearch.txt', 's18_p11_exact_lob18_k156A.txt', 's18_p11_nsgeo_lob18_k156.txt')]
+files = sorted(glob.glob(ROOT+'/search/solutions/s15_p10*'))[::12]+[ROOT+'/search/solutions/'+n for n in ('s17_p11_zhang_rkresearch.txt', 's18_p11_exact_lob18_k156A.txt', 's18_p11_nsgeo_lob18_k156.txt')]  # s18_p11_exact_lob18_k156A.txt, s18_p11_nsgeo_lob18_k156.txt removed 2026-12-12; see realization/cleanup/METHODS.md
 assert len(files) >= 5
 for f in files:
     A, b = load(f); p = int(re.search(r'_p(\d+)_', f).group(1)); c = A.sum(1); s = len(b)

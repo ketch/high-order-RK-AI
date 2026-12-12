@@ -5,7 +5,7 @@ The enclosures of one system enter the next one as balls: the tests are uniform 
 from stages import *
 K = Balls(); b = K.b; R = b.R
 root = os.path.join(here, '..', '..', '..')
-FILES = {18: (39, 'realization/moderate/explicit18two/methods/s39_p18_first.txt'), 19: (43, 'realization/moderate/explicit19two/methods/s43_p19_first.txt')}
+FILES = {18: (39, 'search/solutions/s39_p18_realization_first.txt'), 19: (43, 'search/solutions/s43_p19_realization_first.txt')}
 def table(p):
     s, name = FILES[p]; L = open(os.path.join(root, name)).read().splitlines(); par = [x.split(' = ')[-1].split() for x in L[2:3]+L[3].split(';')]; A = [[Fr(0)]*i for i in range(s)]; w = [None]*s; cnt = 0
     for l in L[4:]:

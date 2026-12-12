@@ -36,8 +36,8 @@ F_6 = F_5 + C F_5; "one-spill" means dim(F_5 + C F_5) = 6 < f_6 = 7.
 **What we claim [Q].** FINDINGS 67 and 72: five 19-stage tableaux of classical order 12 with real algebraic
 coefficients (existence by hand plus Krawczyk/ball arithmetic, `realization/checks/one_more_order12_nonlinear/CHECK.md`);
 lower bound 19 over every field of characteristic 0 from the linear (caterpillar) conditions (FINDINGS 46, 49).
-Files: `realization/one_more/order12_nonlinear/methods/s19_p12_{small,first}.txt`,
-`realization/one_more/order12_opt/methods/s19_p12_{balanced,minerr,smallcoef}.txt`.
+Files: `search/solutions/s19_p12_realization_{small,first}.txt`,
+`search/solutions/s19_p12_realization_{balanced,minerr,smallcoef}.txt`.
 
 **My checks.**
 - [N] Own program (`erk_scripts/treecheck.py`, fixed-point integers with 110 digits, trees generated independently,
@@ -47,7 +47,7 @@ Files: `realization/one_more/order12_nonlinear/methods/s19_p12_{small,first}.txt
   entry of `s19_p12_small` by 1e-30 gives defects of 1e-31 at every order >= 2. (Check B, own program: 8.3e-100,
   2.0e-96, 1.0e-110, 1.5e-110, 5.6e-111; the last digits of the three smallest differ through rounding, all far below
   the accuracy of the stored decimals.)
-- [I] Reran `realization/checks/one_more_order12_nonlinear/certify.py` on `s19_p12_small.txt`: both Krawczyk tests
+- [I] Reran `realization/checks/one_more_order12_nonlinear/certify.py` on `search/solutions/s19_p12_realization_small.txt`: both Krawczyk tests
   PASSED, 131 quantities certified nonzero, 7 s. (I did not reread the hand proof.)
 - [N] Placement of our tableaux in Zhang's case tree (`erk_scripts/zhangpred.py`, `pure.py`, `ranks.py`, `catL.py`;
   60-90 digits; every rank decision had a gap of at least 1e-6 versus 1e-57 or smaller; check B, with its own code and
@@ -91,7 +91,7 @@ Files: `realization/one_more/order12_nonlinear/methods/s19_p12_{small,first}.txt
   `five-head-three-adjoint-protected-solitary-complete` assume full spread; `folded-high-pure` and `large-raw-ingress`
   are about f_6 = 8; `high-pure-rank`, `aligned-five-seven-unprotected`, `aligned-five-seven-terminal-alias-ranks` give
   necessary conditions that ours meet. The one exclusion not mentioned above, `erk12-nineteen-five-pure-localized-spill`
-  (one-spill, (5,7)), needs a single-clock vector eta in F_6 outside F_5 + C F_5; `s19_p12_small.txt` has none: every
+  (one-spill, (5,7)), needs a single-clock vector eta in F_6 outside F_5 + C F_5; `search/solutions/s19_p12_realization_small.txt` has none: every
   single-clock part of F_6 lies in F_5 + C F_5 [N, check A, `realization/checks/zhang_review_a/singleclock.py`, 80
   digits, tolerance 1e-40]. So **no exclusion among the 277 notes that mention a spread hypothesis covers our tableau**;
   the about 667 notes that mention neither were not read.
@@ -100,7 +100,7 @@ Files: `realization/one_more/order12_nonlinear/methods/s19_p12_{small,first}.txt
 our construction; our method lies in the aligned, protected, one-spill (5,7) branch that Zhang has not treated. Zhang's
 necessary conditions for 19-stage methods hold for our tableaux, which is a check of both sides. With our tableaux
 (existence [I]+[P], not peer reviewed) the minimum over the reals is 19. Zhang's agents are still spending effort on
-excluding 19 stages (Dec 11 update), so telling Zhang about `s19_p12_small.txt` and its invariants (table above)
+excluding 19 stages (Dec 11 update), so telling Zhang about `search/solutions/s19_p12_realization_small.txt` and its invariants (table above)
 would be useful to both projects (the user decides; I sent nothing). Remark: Zhang's derived structure in the
 full-spread "two-escape core" (`erk12-nineteen-aligned-five-seven-two-escape-core-cubic`: Ac - c^2/2 on a single
 clock c_2, c_4 = c_5 = 2c_3) is also the structure of our tableaux.
@@ -125,11 +125,11 @@ no ERK exclusion at a width where we have a method (Zhang's ERK16 work is at wid
 only ERK13 and ERK15 folders are a rational control and a fixed-chart scout).
 
 My checks of our methods at these orders [N] (`erk_scripts/treesample.py`, 110-120 digits):
-- order 13, `realization/one_more/order13_nonlinear/methods/s22_p13_first.txt`: all 20,299 trees <= 5.3e-107; all
+- order 13, `search/solutions/s22_p13_realization_first.txt`: all 20,299 trees <= 5.3e-107; all
   32,973 trees of order 14 checked, max defect 6.7e-7 (fails).
-- order 14, `realization/one_more/order14_nonlinear2/methods/s25_p14_small.txt`: all 53,272 trees <= 2.0e-107;
+- order 14, `search/solutions/s25_p14_realization_small.txt`: all 53,272 trees <= 2.0e-107;
   40,000 random trees of order 15, max 1.8e-6 (fails). Check B checked all 87,811 trees of order 15 (max 1.76e-6).
-- order 16, `realization/one_more/order16_31/methods/s31_p16_first.txt`: all trees through order 13 and 15,000 random
+- order 16, `search/solutions/s31_p16_realization_first.txt`: all trees through order 13 and 15,000 random
   trees at each order 14-16, max 6.3e-110; order 17 sample max 7.8e-4 (fails). In double precision
   (`treecheck_np.py`) all 376,464 trees through order 16 are <= 3.4e-10 and order 17 reaches 5e-3. The existence
   proof (FINDINGS 137, `realization/checks/orders16_21_exact/`) was not rerun.
@@ -196,15 +196,15 @@ it gives weaker bounds than our counts for linear problems, so it will not move 
 
 ```
 S=realization/zhang_review/erk_scripts
-python3 $S/treecheck.py realization/one_more/order12_nonlinear/methods/s19_p12_small.txt 19 12 110
-python3 $S/zhangpred.py realization/one_more/order12_nonlinear/methods/s19_p12_small.txt 19 10
-python3 $S/pure.py      realization/one_more/order12_nonlinear/methods/s19_p12_small.txt 19
-python3 $S/ranks.py     realization/one_more/order12_nonlinear/methods/s19_p12_small.txt 19 10
-python3 $S/catL.py      realization/one_more/order12_nonlinear/methods/s19_p12_small.txt 19 6
-python3 $S/catF.py      realization/one_more/order12_nonlinear/methods/s19_p12_small.txt 19 8
-python3 $S/treesample.py realization/one_more/order16_31/methods/s31_p16_first.txt 31 16 15000 115
-python3 $S/treecheck_np.py realization/one_more/order16_31/methods/s31_p16_first.txt 31 16
-(cd realization/checks/one_more_order12_nonlinear && python3 certify.py ../../one_more/order12_nonlinear/methods/s19_p12_small.txt)
+python3 $S/treecheck.py search/solutions/s19_p12_realization_small.txt 19 12 110
+python3 $S/zhangpred.py search/solutions/s19_p12_realization_small.txt 19 10
+python3 $S/pure.py      search/solutions/s19_p12_realization_small.txt 19
+python3 $S/ranks.py     search/solutions/s19_p12_realization_small.txt 19 10
+python3 $S/catL.py      search/solutions/s19_p12_realization_small.txt 19 6
+python3 $S/catF.py      search/solutions/s19_p12_realization_small.txt 19 8
+python3 $S/treesample.py search/solutions/s31_p16_realization_first.txt 31 16 15000 115
+python3 $S/treecheck_np.py search/solutions/s31_p16_realization_first.txt 31 16
+(cd realization/checks/one_more_order12_nonlinear && python3 certify.py ../../../search/solutions/s19_p12_realization_small.txt)
 ```
 
 Open: the about 667 `erk12-nineteen-*` notes that mention neither full spread nor one-spill were not read (check A read

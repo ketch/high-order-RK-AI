@@ -11,10 +11,10 @@ E = s C13^(1/12), s = number of stages: for equal numbers of function evaluation
 
 | method | s | C13 | max abs a_ij | sum abs b_i | nodes in | E | real | imag |
 |---|---|---|---|---|---|---|---|---|
-| **`methods/s19_p12_balanced.txt`** | 19 | 6.66e-8 | 42.97 | 4.56 | [0, 1] | 4.79 | 4.20 | 2.74 |
-| **`methods/s19_p12_minerr.txt`** | 19 | 5.63e-8 | 51.1 | 5.81 | [0, 1] | 4.73 | 4.20 | 2.74 |
-| **`methods/s19_p12_smallcoef.txt`** | 19 | 1.38e-6 | **4.18** | 1.77 | [0, 1.0358] | 6.17 | 3.45 | 2.42 |
-| previous best, `s19_p12_small.txt` | 19 | 1.42e-7 | 137.5 | 3.99 | [0, 1.0693] | 5.11 | 4.63 | 2.89 |
+| **`search/solutions/s19_p12_realization_balanced.txt`** | 19 | 6.66e-8 | 42.97 | 4.56 | [0, 1] | 4.79 | 4.20 | 2.74 |
+| **`search/solutions/s19_p12_realization_minerr.txt`** | 19 | 5.63e-8 | 51.1 | 5.81 | [0, 1] | 4.73 | 4.20 | 2.74 |
+| **`search/solutions/s19_p12_realization_smallcoef.txt`** | 19 | 1.38e-6 | **4.18** | 1.77 | [0, 1.0358] | 6.17 | 3.45 | 2.42 |
+| previous best, `search/solutions/s19_p12_realization_small.txt` | 19 | 1.42e-7 | 137.5 | 3.99 | [0, 1.0693] | 5.11 | 4.63 | 2.89 |
 | Feagin 12(10) [Q] | 25 | 1.37e-7 | 12.4 | 1.74 | [0, 1] | 6.70 | 3.01 | 1.06 |
 | Ono 12(9) [Q] | 29 | 3.15e-8 | 212 | 3.94 | [0, 1] | 6.88 | 3.02 | 2.41 |
 
@@ -37,7 +37,7 @@ Then, with y = 1 - c_11: rho = -(1+kappa)/d, h_8 = d(d-y)/((d-y) - kappa y), and
 The nonlinear problem (3 equations) reduces to **2 equations for (r_3, h_6)**: t_19 = 0 and sum b_i (c_i - c_15) t_i^2 = 0 do not contain th, because c_15 = c_16. Then sum b_i t_i^2 = 0 is linear in th/(1-th).
 
 Time (one core): middle equations 5 microseconds, (r_3, h_6)-equations 9 microseconds in 80-bit arithmetic (22 and 58 in quadruple precision), all trees through order 13: 0.65 ms in double precision. The middle equations are solved in quadruple precision, the rest in 80-bit arithmetic.
-Control: for `s19_p12_small.txt` C13 = 1.42205e-7 with `family.hpp` and with `errnorm.py` (no common code).
+Control: for `search/solutions/s19_p12_realization_small.txt` C13 = 1.42205e-7 with `family.hpp` and with `errnorm.py` (no common code).
 
 ## 3. Solutions of the middle equations (`middle_search.cpp`) [N]
 

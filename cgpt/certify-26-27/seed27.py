@@ -8,7 +8,7 @@ sys.path.insert(0,str(lib))
 import halves as H
 from halves import *
 from types import SimpleNamespace
-src=root/'realization/moderate/explicit7/data/s25_p14_minerr.txt'
+src=root/'search/solutions/s25_p14_realization_minerr.txt'
 lines=src.read_text().splitlines()
 def numbers(line): return [Q(Fr(s)) for s in line.split(' = ')[-1].split()]
 Y=numbers(lines[2]); hidden=numbers(lines[3])

@@ -1,9 +1,9 @@
-ctl_t1d_base methods/erk33_122_A33t_1d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --out logs/ctl_t1d_base
-ctl_t1d_a100_50 methods/erk33_122_A33t_1d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --perturb a:100:50:1e-40 --out logs/ctl_t1d_a100_50
-ctl_t1d_a40_20 methods/erk33_122_A33t_1d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --perturb a:40:20:1e-40 --out logs/ctl_t1d_a40_20
-ctl_t1d_b100 methods/erk33_122_A33t_1d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --perturb b:100:1e-40 --out logs/ctl_t1d_b100
-ctl_t1d_round100 methods/erk33_122_A33t_1d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --round 100 --out logs/ctl_t1d_round100
-ctl_t1d_round90 methods/erk33_122_A33t_1d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --round 90 --out logs/ctl_t1d_round90
-ctl_t1d_rp110_1 methods/erk33_122_A33t_1d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --randpert 1e-110 --pseed 1 --out logs/ctl_t1d_rp110_1
-ctl_t1d_rp110_2 methods/erk33_122_A33t_1d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --randpert 1e-110 --pseed 2 --out logs/ctl_t1d_rp110_2
-ctl_t1d_rp100_1 methods/erk33_122_A33t_1d.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --randpert 1e-100 --pseed 1 --out logs/ctl_t1d_rp100_1
+ctl_t1d_base methods/s122_p33_exactA33t_1.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --out logs/ctl_t1d_base
+ctl_t1d_a100_50 methods/s122_p33_exactA33t_1.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --perturb a:100:50:1e-40 --out logs/ctl_t1d_a100_50
+ctl_t1d_a40_20 methods/s122_p33_exactA33t_1.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --perturb a:40:20:1e-40 --out logs/ctl_t1d_a40_20
+ctl_t1d_b100 methods/s122_p33_exactA33t_1.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --perturb b:100:1e-40 --out logs/ctl_t1d_b100
+ctl_t1d_round100 methods/s122_p33_exactA33t_1.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --round 100 --out logs/ctl_t1d_round100
+ctl_t1d_round90 methods/s122_p33_exactA33t_1.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --round 90 --out logs/ctl_t1d_round90
+ctl_t1d_rp110_1 methods/s122_p33_exactA33t_1.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --randpert 1e-110 --pseed 1 --out logs/ctl_t1d_rp110_1
+ctl_t1d_rp110_2 methods/s122_p33_exactA33t_1.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --randpert 1e-110 --pseed 2 --out logs/ctl_t1d_rp110_2
+ctl_t1d_rp100_1 methods/s122_p33_exactA33t_1.txt --full 10 --rand 100 --omin 11 --omax 34 --seed 7 --nokappa --nostruct --randpert 1e-100 --pseed 1 --out logs/ctl_t1d_rp100_1

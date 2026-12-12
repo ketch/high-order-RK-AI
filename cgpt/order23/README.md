@@ -36,7 +36,7 @@ Starting from the 23-stage prefix, five degree-ten rows at 6 through 10 prepare 
 
 The coefficient field is \(\mathbb Q(\sqrt3,\alpha)\), where \(\alpha=\sqrt{(7+2\sqrt7)/21}\). The predictor test enumerates all 3,047 rooted trees through order eleven and checks its dense coefficients and marked evaluations. The adjoint certificate checks the required word identities over the same field by propagating homogeneous word spaces. Theorem E then certifies the full nonlinear order. The linear-chain condition at order 24 distinguishes exact order 23 from higher order.
 
-The decimal tableau is `s68-p23.txt`, with 150 significant digits. The regenerated exact archive uses one-based keys `a i j` and `b i`. Values are lists of rational coefficients in ascending powers of \(\sqrt3+\alpha\). Missing entries are zero. From the repository root, reproduce the construction and test the exported exact tableau at two split primes with
+The decimal tableau is `s68-p23.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md), with 150 significant digits. The regenerated exact archive uses one-based keys `a i j` and `b i`. Values are lists of rational coefficients in ascending powers of \(\sqrt3+\alpha\). Missing entries are zero. From the repository root, reproduce the construction and test the exported exact tableau at two split primes with
 
 ```sh
 cc -shared -fPIC -O2 cgpt/order21/field.c $(pkg-config --cflags --libs flint) -o /tmp/rk-field.so

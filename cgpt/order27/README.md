@@ -6,7 +6,7 @@ For general nonlinear systems the construction gives
 \]
 The previous constructed count in the project's [table](../../realization/nonlinear/build/table.log) was 93, tested in a prime field. This closes five of the 36 stages between that count and the lower bound. The [higher-order search](../../realization/moderate/explicit3/NOTES.md) also projects 86 at order 27. Its count is marked heuristic.
 
-The exact tableau is specified by [construct.py](construct.py) and the joining formula in [Theorem E](../../realization/nonlinear/build/NOTES.md), using two previously certified real algebraic seeds. [s88-p27.txt](s88-p27.txt) is its decimal approximation with one-based indices. The polynomial moment problems below have rational data. Interval arithmetic is used to verify strict inequalities involving the seed coefficients and to enclose the final tableau.
+The exact tableau is specified by [construct.py](construct.py) and the joining formula in [Theorem E](../../realization/nonlinear/build/NOTES.md), using two previously certified real algebraic seeds. [s88-p27.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)](s88-p27.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) is its decimal approximation with one-based indices. The polynomial moment problems below have rational data. Interval arithmetic is used to verify strict inequalities involving the seed coefficients and to enclose the final tableau.
 
 ## The 47-stage predictor
 
@@ -48,8 +48,8 @@ From the repository root, run
 
 ```sh
 python3 -B cgpt/order27/construct.py
-python3 -B realization/checks/tools/forest_random.py cgpt/order27/s88-p27.txt 88 27 7 145
-python3 -B realization/moderate/explicit2/series_test.py cgpt/order27/s88-p27.txt 88 27
+python3 -B realization/checks/tools/forest_random.py cgpt/order27/s88-p27.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 88 27 7 145
+python3 -B realization/moderate/explicit2/series_test.py cgpt/order27/s88-p27.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 88 27
 ```
 
 The constructor checks each rational row representation, each predictor normalization, and each adjoint support inequality. Generalized predictor rows are normalized by diagonal similarity before joining, which gives the ordinary explicit tableau. The export propagates the certified seed enclosures through the join. Its scaled coefficient error is bounded by \(1.6\times 10^{-65}\), where the scale is the larger of one and the absolute coefficient. The independent randomized forest-span test and the three nonlinear series tests read only the decimal tableau. See [certificate.log](certificate.log), [forest.log](forest.log), and [series.log](series.log).

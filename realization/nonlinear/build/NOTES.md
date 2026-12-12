@@ -162,7 +162,7 @@ Columns. *Lower bound:* `stage_bounds.md` [Q]; `table.py` asserts that no count 
 
 **What [X] means.** All random numbers are residues of integers, and every step is a linear solve or the choice of an element of a solution space. The conditions "not zero" and "independent" carry over from residues to the rational construction. A solution space could be larger modulo P than over Q by accident; this is improbable for random parameters (and it would have to happen for both primes), but it is not excluded rigorously. For p = 10..14 the rational coefficients settle the matter. For the plain construction existence over Q is proved. **So for p >= 15 the counts in the column "here" are computed modulo a prime, not proved in characteristic 0.**
 
-**Over the reals [N]** (`convergence.py`, high precision, 4 to 64 steps). The method of order 12 in `methods/order12.txt` has all nodes in [0,1], max |a_ij| = 2.1e3, max |b_i| = 314 (the second smallest max |a_ij| among about 30 random choices of small rational parameters; no optimization). Observed orders on two nonlinear problems: 12.38, 12.27, 12.12, 11.99 (Jacobi elliptic functions) and 12.58, 12.29, 12.15, 12.07. In double precision (16 digits) the error stagnates near 3e-15. The other methods have larger coefficients (2.2e5 at order 11, 2.7e9 at order 13).
+**Over the reals [N]** (`convergence.py`, high precision, 4 to 64 steps). The method of order 12 in `methods/order12.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) has all nodes in [0,1], max |a_ij| = 2.1e3, max |b_i| = 314 (the second smallest max |a_ij| among about 30 random choices of small rational parameters; no optimization). Observed orders on two nonlinear problems: 12.38, 12.27, 12.12, 11.99 (Jacobi elliptic functions) and 12.58, 12.29, 12.15, 12.07. In double precision (16 digits) the error stagnates near 3e-15. The other methods have larger coefficients (2.2e5 at order 11, 2.7e9 at order 13).
 
 ## 7. LEADS.md, item by item
 
@@ -188,9 +188,9 @@ Run in this directory with `PYTHONPATH=.`; one core, under a minute each, except
     python3 -O negative.py              # negative controls
     python3 series.py                   # controls of the series test, cross-check with ../../quadratic/construct/tools.py
     python3 linear_systems.py 22        # linear systems and joins, tested with the same tools.py
-    NLBITS=2203 python3 rational.py 12 5600 methods/order12.txt 8 --test
-    python3 -I verify_file.py methods/order12.txt 12
-    python3 convergence.py methods/order12.txt 60; python3 convergence.py methods/order12.txt 45 2
+    NLBITS=2203 python3 rational.py 12 5600 methods/order12.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 8 --test
+    python3 -I verify_file.py methods/order12.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 12
+    python3 convergence.py methods/order12.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 60; python3 convergence.py methods/order12.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 45 2
     python3 table.py
 
-`game.py`: polynomial spaces, layers, pairs. `nl.py`: Lemmas A, C, D, Theorem E, tree tests. `plans.py`: whole methods. `methods/order10.txt` and `order11.txt`: NLBITS=4423, seed 0, denominators up to 7; `order13.txt` and `order14.txt`: NLBITS=9689, seed 0, 29. `tmp/` is scratch and can be deleted.
+`game.py`: polynomial spaces, layers, pairs. `nl.py`: Lemmas A, C, D, Theorem E, tree tests. `plans.py`: whole methods. `methods/order10.txt` and `order11.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md): NLBITS=4423, seed 0, denominators up to 7; `order13.txt` and `order14.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md): NLBITS=9689, seed 0, 29. `tmp/` is scratch and can be deleted.

@@ -9,11 +9,11 @@ if name in records:
     predictor=f'pred{order}'
     file=f'erk{order}_{size}_{tag}'
     if order==32:
-        ref=root/f'realization/diag32/methods/{file}d.txt'
+        ref=root/f'search/solutions/s{size}_p{order}_exact{tag}.txt'
         second=work/f'{tag}.json'
     else:
         directory=root/'realization/moderate/explicit13'
-        ref=directory/f'methods/erk{order}_{size}_a.txt'
+        ref=root/f'search/solutions/s{size}_p{order}_exact{tag}.txt'
         second=directory/f'data/{tag}.json'
     proof_dir='certify-records-28-32'
 else:
@@ -21,7 +21,7 @@ else:
     size=131 if order==34 else 122
     predictor={'A33t':'k16T1','A33u':'k16T2','B34a':'k17T1'}[name]
     file=f'erk{order}_{size}_{tag}'
-    ref=root/f'realization/explicit{order}/methods/{file}d.txt'
+    ref=root/f'search/solutions/s{size}_p{order}_exact{tag}.txt'
     second=root/f'realization/explicit{order}/data/{tag}.json'
     proof_dir='exact33-34'
 old=root/'realization/certify30/cert2.py'

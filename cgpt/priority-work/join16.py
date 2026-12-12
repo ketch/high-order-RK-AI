@@ -24,7 +24,7 @@ def system(v):
     determinant=sum((-1)**sum(p[i]>p[j] for i in range(4) for j in range(i+1,4))*prod(M[i][p[i]] for i in range(4)) for p in permutations(range(4)))
     return [b.ev(coeff,xi)]+[pair(t,l) for t in [b.J(g),b.mul(b.lin(X),g)] for l in left]+[determinant]
 def run():
-    tab=root/'realization/one_more/order16_31/methods/s31_p16_first.txt'
+    tab=root/'search/solutions/s31_p16_realization_first.txt'
     v=list(map(iv,tab.read_text().splitlines()[1].split(' = ')[1].split()))
     xi=newton(lambda u:[b.ev(coeff,u[0])],[iv('1.02538122293959')],5)[0]
     center=[xi]+v[:9]

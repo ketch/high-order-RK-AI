@@ -38,12 +38,12 @@ For K = e = 9: 26 + 6 + R0, with R0 = 26, 24 in the two methods of order 21. The
 
 | order | before | here | K, e | first part + chain + second part before the chain | file in `methods/` | series test, through p | all trees (`forest_random.py`), through p |
 |---|---|---|---|---|---|---|---|
-| 21 | 56 (ChatGPT) | **54** | 9, 9 | 26 + 6 + 22 | `erk21_54_a.txt` | 9e-69 | 2e-72 at p |
-| 22 | 60 (ChatGPT) | **58** | 9, 10 | 26 + 6 + 26 | `erk22_58_a.txt` | 2e-59 | 2e-71 at p |
-| 23 | 68 (ChatGPT) | **62** | 10, 10 | 30 + 6 + 26 | `erk23_62_a.txt`, `erk23_62_b.txt` | 6e-68 | 2e-67 at p |
-| 24 | 75, 76 (modulo a prime) | **67** | 10, 11 | 30 + 6 + 31 | `erk24_67_a.txt` | 5e-67 | 2e-71 at p |
-| 25 | 81 (modulo a prime) | **74** | 11, 11 | 36 + 7 + 31 | `erk25_74_a.txt` | 8e-60 | 6e-63 |
-| 26 | 87 (modulo a prime) | **79** | 11, 12 | 36 + 7 + 36 | `erk26_79_a.txt` | 1e-59 | 1e-64 |
+| 21 | 56 (ChatGPT) | **54** | 9, 9 | 26 + 6 + 22 | `erk21_54_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 9e-69 | 2e-72 at p |
+| 22 | 60 (ChatGPT) | **58** | 9, 10 | 26 + 6 + 26 | `erk22_58_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 2e-59 | 2e-71 at p |
+| 23 | 68 (ChatGPT) | **62** | 10, 10 | 30 + 6 + 26 | `erk23_62_a.txt`, `erk23_62_b.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 6e-68 | 2e-67 at p |
+| 24 | 75, 76 (modulo a prime) | **67** | 10, 11 | 30 + 6 + 31 | `erk24_67_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 5e-67 | 2e-71 at p |
+| 25 | 81 (modulo a prime) | **74** | 11, 11 | 36 + 7 + 31 | `erk25_74_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 8e-60 | 6e-63 |
+| 26 | 87 (modulo a prime) | **79** | 11, 12 | 36 + 7 + 36 | `erk26_79_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 1e-59 | 1e-64 |
 
 In every test the next order fails. Control at order 25: one coefficient changed by a relative 1e-30 gives defects of 1e-23 (`logs/control25_pert.log`). 80 digits are stored. No existence proofs. Coefficients are large (up to 1.4e14, weights up to 1.3e10 at order 26); no attempt was made to reduce them.
 
@@ -55,12 +55,12 @@ By-products, two new dense blocks [N]:
 
 ### 4a. First parts
 - *K = 9:* D. K. Zhang's 26 stages, five marks, as in EXPLICIT2 (seed: Stepanov, order 10).
-- *K = 10:* seed = 19-stage method of order 12 (`../../one_more/order12_opt/methods/s19_p12_smallcoef.txt`) and its endpoint. q spans U(7). Stages S (order 8), T, H (order 9), T1, T2, T3 (order 10), then the marks x1..x4 (order 11): 19 + 1 + 6 + 4 = 30.
+- *K = 10:* seed = 19-stage method of order 12 (`search/solutions/s19_p12_realization_smallcoef.txt`) and its endpoint. q spans U(7). Stages S (order 8), T, H (order 9), T1, T2, T3 (order 10), then the marks x1..x4 (order 11): 19 + 1 + 6 + 4 = 30.
  T3 = I_x1, T2 = I_x2 + a1 I_x1 + a2 E_x1, T1 = I_x3 + c1 I_x1 + c2 E_x1 + c3 I_x2 + c4 E_x2; x4 is a zero of Ju, u the last element of U(10).
  This is "integrals in reverse order of need" (found independently in `cgpt/order22_60` and `cgpt/order23`; in the second parts it was used in EXPLICIT), here with equations for the nodes.
  11 equations in 15 unknowns (branch A) or 14 (branch B: T has the node of S and vanishes on (t-s1)q).
 - *Quadratic conditions for K = 10* [P, short argument; confirmed by the tree test]. Lemma A of BUILD needs 2v >= 11 for rows of order 10, but at the live stages (weight not 0) of the seed v = 5. There the errors are t_s D h^5 + O(h^6), with one profile t and one vector D [N: rank 1, `profile12.py`]. The only missing term is h^11 f''(D,D) (r t^2)/2, t^2 = squares of the entries. So the rows r of T1, T2, T3 must satisfy **r t^2 = 0, three equations.** For the rows b, bC of the seed this follows from its order 12. No other hypothesis changes. *A seed whose stage errors are too large by one order can be used at the price of a few equations.*
-- *K = 11:* the same 11 equations with a seed of order 14 (25 stages, `../../one_more/order13_14_opt/methods/s25_p14_smallcoef.txt`). v = 6 there, so 2v >= 12 and no quadratic condition is needed. 25 + 1 + 6 + 4 = 36. Families of dimension 4 and 3; in 70 s there were 104 and 81 solutions.
+- *K = 11:* the same 11 equations with a seed of order 14 (25 stages, `search/solutions/s25_p14_realization_smallcoef.txt`). v = 6 there, so 2v >= 12 and no quadratic condition is needed. 25 + 1 + 6 + 4 = 36. Families of dimension 4 and 3; in 70 s there were 104 and 81 solutions.
 
 ### 4b. Seeds for the second part, and (H3)
 [N] Near Stepanov's method the 15-stage methods of order 10 for linear problems form a family of dimension 13 (rank 107 of 120 unknowns); c_2..c_6 can be prescribed, and the generic member has no zero weight. Near the 19-stage methods of order 12 the dimension is 10 (rank 180 of 190), and again all weights can be nonzero, but b_2 stays small (6e-7). So neither the conjugation T nor marks at reflected nodes are needed.
@@ -123,33 +123,33 @@ Programs run in this directory (Julia environment with ForwardDiff; Python with 
     python3 red7b.py 9 9 0 60000 1                     # candidates -> data/red7b_e9K9br0_1.jsonl (line 1)
     python3 refine20.py data/red7b_e9K9br0_1.jsonl data/refined21 140
     python3 seeds10.py 12 1 data/seed10_free.jsonl
-    python3 build9.py data/refined21_1.json data/seed10_free.jsonl:1 methods/erk21_54_a.txt
+    python3 build9.py data/refined21_1.json data/seed10_free.jsonl:1 methods/erk21_54_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
     # order 22
     python3 red7b.py 10 9 0 100000 4; python3 refine20.py data/red7b_e10K9br0_4.jsonl data/refined22a 140
-    python3 build9.py data/refined22a_1.json data/s19_p12_smallcoef.txt:-:1:0.1 methods/erk22_58_a.txt
+    python3 build9.py data/refined22a_1.json ../../../search/solutions/s19_p12_realization_smallcoef.txt:-:1:0.1 methods/erk22_58_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
     # first part K = 10
-    python3 profile12.py data/s19_p12_smallcoef.txt data/prof_smallcoef.txt
+    python3 profile12.py ../../../search/solutions/s19_p12_realization_smallcoef.txt data/prof_smallcoef.txt
     julia k10q.jl B data/prof_smallcoef.txt 1000000 3 q10B_sc.jsonl 400
     julia k10hp.jl q10B_sc.jsonl 1 data/prof_smallcoef.txt data/k10_B1.json       # line 2: k10_B2.json
-    python3 first10.py data/k10_B1.json data/s19_p12_smallcoef.txt                # tree test
+    python3 first10.py data/k10_B1.json ../../../search/solutions/s19_p12_realization_smallcoef.txt                # tree test
     # order 23 (a: first part B2; b: first part B1, candidates _22.jsonl line 4, seed ...:-:1:0.15)
     python3 red7b.py 10 10 0 100000 23
-    python3 build10.py data/red7b_e10K10br0_23.jsonl 1 data/k10_B2.json data/s19_p12_smallcoef.txt data/s19_p12_smallcoef.txt:-:1:0.1 methods/erk23_62_a.txt
+    python3 build10.py data/red7b_e10K10br0_23.jsonl 1 data/k10_B2.json ../../../search/solutions/s19_p12_realization_smallcoef.txt ../../../search/solutions/s19_p12_realization_smallcoef.txt:-:1:0.1 methods/erk23_62_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
     # order 24
     julia gen.jl 12 11 10 8,9,9,10,10,10,11,11 3 100000 1 g_24b.jsonl 1000
     julia genhp.jl data/g_24b.jsonl 1 data/s24_1.json data/k10_B1.json
-    python3 build_gen.py data/s24_1.json data/k10_B1.json:data/s19_p12_smallcoef.txt data/s19_p12_smallcoef.txt:-:1:0.1 methods/erk24_67_a.txt
+    python3 build_gen.py data/s24_1.json data/k10_B1.json:../../../search/solutions/s19_p12_realization_smallcoef.txt ../../../search/solutions/s19_p12_realization_smallcoef.txt:-:1:0.1 methods/erk24_67_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
     # first part K = 11
     QS=14 julia k10.jl 11 A 1000000 1 k11A.jsonl 70; QS=14 julia k11hp.jl data/k11A.jsonl 50 data/k11_A1.json
-    python3 first10.py data/k11_A1.json data/s25_p14_smallcoef.txt
+    python3 first10.py data/k11_A1.json ../../../search/solutions/s25_p14_realization_smallcoef.txt
     # order 25 (the search was run with FIXD=0, EQ=0)
     FIXD=0 julia mix.jl 12 11 11 8,9,9,10,10,10,11,11 3 1000000 1 m_25.jsonl 900
     julia genhp.jl data/m_25.jsonl 2 data/s25_1.json data/k11_A1.json
-    python3 build_gen.py data/s25_1.json data/k11_A1.json:data/s25_p14_smallcoef.txt data/s19_p12_smallcoef.txt:-:1:0.1 methods/erk25_74_a.txt
+    python3 build_gen.py data/s25_1.json data/k11_A1.json:../../../search/solutions/s25_p14_realization_smallcoef.txt ../../../search/solutions/s19_p12_realization_smallcoef.txt:-:1:0.1 methods/erk25_74_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
     # order 26
     EQ=1 julia mix.jl 12 12 11 8,9,9,10,10,10,11,11,11,11,12,12,12 3 1000000 1 m_26w5.jsonl 200
     EQG=1 julia genhp.jl data/m_26w5.jsonl 1 data/s26_w5.json data/k11_A1.json
-    python3 build_gen.py data/s26_w5.json data/k11_A1.json:data/s25_p14_smallcoef.txt data/s19_p12_smallcoef.txt:-:1:0.1 methods/erk26_79_a.txt
+    python3 build_gen.py data/s26_w5.json data/k11_A1.json:../../../search/solutions/s25_p14_realization_smallcoef.txt ../../../search/solutions/s19_p12_realization_smallcoef.txt:-:1:0.1 methods/erk26_79_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
     # tests
     python3 series_test.py methods/FILE STAGES ORDER; python3 -B ../../checks/tools/forest_random.py methods/FILE STAGES ORDER
 

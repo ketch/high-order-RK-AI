@@ -15,7 +15,7 @@ Seed modes: 'exact' = every entry of the seed tableau (also the zeros of the str
 then the output encloses the exact first part. 'decimal' = the decimals are taken as exact numbers (a numerical first part, for tests).
 
 usage: python3 -B pred28.py SEED.txt DUMP.json OUT.json BITS exact|decimal [EPS]
-  EPS: proved bound on |seed entry - decimal| / max(1, |decimal|) (default 2.81e-49, for the 115-digit file s31_p16_first.txt;
+  EPS: proved bound on |seed entry - decimal| / max(1, |decimal|) (default 2.81e-49, for the 115-digit file s31_p16_first.txt, now search/solutions/s31_p16_realization_first.txt;
   1e-318 for the 320-digit file s31_320.txt written by ../checks/orders16_21_exact/b16.py, whose enclosure has radius 7.4e-607)"""
 import sys, os, json, time
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'checks', 'orders20_23_exact'))

@@ -11,7 +11,7 @@ Accepted layouts (see README.md, "Input formats"):
 2. rkjit layout: one number per line, the strict lower part of A row by row, then b (explicit methods only). The
    layout is recognized by the count alone (N = s(s+1)/2 numbers): a file holding only the strict lower part of A
    of an (s+1)-stage method (no b) has the same count and is read as an s-stage method whose b is the last row of A.
-3. number-field layout (the layout of analysis/certify18/s18_p11_exact_lob18_k156A.txt, extended):
+3. number-field layout (the layout of analysis/certify18/s18_p11_exact_lob18_k156A.txt (removed 2026-12-12; see realization/cleanup/METHODS.md), extended):
        field m0 m1 ... md        minimal polynomial m(x) = m0 + m1 x + ... + md x^d (rationals, md != 0: a zero
                                  last coefficient is an error)
        root lo hi                optional: a rational interval containing exactly one real root theta of m

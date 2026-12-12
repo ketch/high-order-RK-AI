@@ -34,7 +34,7 @@ for tag do
     if [ "$tag" = A33t_2 ] && [ -f "$work/erk33_122_A33t_1-open.json" ]; then
         cp "$work/erk33_122_A33t_1-open.json" "$work/$base-open.json"
     else
-        run "$here/open.py" "$root/realization/explicit$p/methods/${base}d.txt" "$work/$base-open.json"
+        run "$here/open.py" "$root/search/solutions/s${s}_p${p}_exact${tag}.txt" "$work/$base-open.json"
     fi
     run "$here/opening_span.py" "$work/$base-open.json"
     run "$here/correct.py" "$work" "$tag" box

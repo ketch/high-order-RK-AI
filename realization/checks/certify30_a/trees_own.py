@@ -1,4 +1,4 @@
-"""Checker A of realization/certify30: own tree tests of the exported tableau (out30/tableau.txt, 100 stages, midpoints, 150 digits).
+"""Checker A of realization/certify30: own tree tests of the exported tableau (../../../search/solutions/s100_p30_certify30.txt, 100 stages, midpoints, 150 digits).
 Own code (python-flint arb only).
 
 1. [N, computed rigorously for the midpoint tableau] every rooted tree with at most NMAX vertices, one by one:
@@ -7,7 +7,7 @@ Own code (python-flint arb only).
 3. [I] the bushy tree of order 31: every entry of the file is a ball of radius 1e-149 max(1,|v|) + 1e-260, which contains the
    certified tableau (150 significant digits of the midpoints; certified radius 4.37e-264 per NOTES); 31 b c^30 - 1 in balls.
    Same ball test for the bushy trees of orders 1..30 (must contain 0) and for the tall tree b A^(k-1) 1 (k = 1..31).
-4. distance to the stored method erk30_100_a.txt (relative to max(1,|a|)).
+4. distance to the stored method erk30_100_a.txt (removed 2026-12-12; kept copy `search/solutions/s100_p30_certify30.txt`; see realization/cleanup/METHODS.md) (relative to max(1,|a|)).
 usage: python3 trees_own.py tableau.txt erk30_100_a.txt NMAX COUNT   (env BITS, default 800)"""
 import sys, os, time, random
 from flint import arb, arb_mat, ctx

@@ -146,7 +146,7 @@ Modes: A, every last plane E; C, the same with a faster start; B, a down stage c
 A degree counts as decided only under the conditions in the header of the program: gap between accepted and rejected norms >= 1e10, accepted norms >= 1e-30, growth, and a gap >= 1e20 where the two scalings of the stages do not agree.
 
 - **No violation in the 444 decided pairs (k,k+2), k >= 9, of 460.** The smallest value of d_(k+2)-d_k is 7, so the data are not close to the bound 5. The smallest gap at a decided degree is 1e20.
-- 16 pairs at 13 ends are undecided (the last one or two degrees, coefficients too large for the stored digits). One end has no decided pair: the right end of `cgpt/exact-stage-gaps/s49-p20.txt`, a method with a coefficient of size 2e63.
+- 16 pairs at 13 ends are undecided (the last one or two degrees, coefficients too large for the stored digits). One end has no decided pair: the right end of `cgpt/exact-stage-gaps/s49-p20.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md), a method with a coefficient of size 2e63.
 - At 16 ends the two scalings do not both decide all degrees; there the result with the smaller dimension is used from that degree on (`logs/data10.log` gives both).
 - Consistency: (q+1)+d_q+(dimension for the rows) <= number of stages holds for all 68 files where both are decided. The d_k for k <= 10 that are printed in `growth10/logs/states.log` for `s47-p20` and `s22_56_a`/`s56-p22` agree.
 

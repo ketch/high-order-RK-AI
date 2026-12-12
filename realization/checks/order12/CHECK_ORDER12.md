@@ -209,7 +209,7 @@ Q3: the formulas of 5.3, the cubic of 5.7, and <(1-t) L_6' g> = -g(0). Q5: the w
 No example exists on which Section 3 itself (q = 6, n = 18) or 5.4 and 5.5 could be tested.
 
 **Scripts of the notes, rerun.** `test_equality.py` gives the stated results. `test_dims.py` [N]: all 112 readable files in `search/solutions` have |h| <= 1.3e-10, as stated. `test_h_nonzero.py` [N]: 308 cases (220, 74, 14 for p = 7, 8, 9), all with an end column, smallest dim Fh_5 = 10, as stated.
-One file, `s18_p11_nsgeo_lob18_k.txt`, contains only a header. `test_dims.py` stops on it, and `test_h_nonzero.py` catches the exception and skips it with a message.
+One file, `s18_p11_nsgeo_lob18_k.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md), contains only a header. `test_dims.py` stops on it, and `test_h_nonzero.py` catches the exception and skips it with a message.
 
 ## 7. Remarks on the text of the notes
 

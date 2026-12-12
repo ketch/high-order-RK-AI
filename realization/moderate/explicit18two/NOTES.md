@@ -4,7 +4,7 @@ Date: 2026-12-08. One agent; the supervisor repeated the tests of the method. Ex
 Labels: [P] proved here by hand (short, not checked by anyone else); [X] exact; [N] numerical; [Q] quoted; [C] count or conjecture.
 
 ## 1. Result [N]
-***`methods/s39_p18_first.txt` is an explicit tableau with 39 stages and classical order 18*** (110 digits). Known before: 40 (`../explicit17to21/`). The lower bound is 36 (FINDINGS 164).
+***`search/solutions/s39_p18_realization_first.txt` is an explicit tableau with 39 stages and classical order 18*** (110 digits). Known before: 40 (`../explicit17to21/`). The lower bound is 36 (FINDINGS 164).
 
 | test | result |
 |---|---|
@@ -19,8 +19,8 @@ Not done: perturbation test, enumeration of all trees, a search for better coeff
 
 Rebuild (Julia 1.10 with ForwardDiff, JULIA_PROJECT set, in this folder, below one minute): `julia build39.jl logs/live_zeros_39.txt 1 NEWFILE 110`. Tests from the repository root:
 
-    python3 realization/checks/tools/forest_random.py realization/moderate/explicit18two/methods/s39_p18_first.txt 39 18 5 110
-    python3 realization/checks/tools/series_test_own.py realization/moderate/explicit18two/methods/s39_p18_first.txt 39 18
+    python3 realization/checks/tools/forest_random.py search/solutions/s39_p18_realization_first.txt 39 18 5 110
+    python3 realization/checks/tools/series_test_own.py search/solutions/s39_p18_realization_first.txt 39 18
 
 ## 2. Notation and structure
 F_k: defects of words of length <= k (columns), d_k = dim F_k; Fh_k, dh_k: rows. J: integral from 0. V_j = tP_(j-1). A row of order j annihilates F_j and has a functional on V_j. U_j: common kernel in V_j of the functionals of the rows of order >= j, u_j = dim U_j. B(g,f) = int_0^1 g(1-t)f(t)dt. Z: stages of weight 0 at the left end, K^Z: columns supported on Z; "live": weight not 0. delta_x f = f(x). Primes: stages counted from the end, s = 1-t. I alpha, II alpha, F4, type A: `../../one_more/order14_proof2/NOTES.md`.

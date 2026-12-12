@@ -159,7 +159,7 @@ planted; mut6: 68 discrepancies in 60 CRT cases; mut5 stops with "root tracking 
 
 README examples rerun (`logs/readme_examples.log`): RK4 fails at 5 with residual 1/80 as printed in README;
 certify18 holds through 11, fails at 12 (unit residual); Zhang's DIRK tower holds through 10, fails at 11;
-`cgpt_s58_p21_nf.txt` modulo the auto prime 1000000009: all 8 roots hold through 21 and fail at 22 [M]
+`cgpt_s58_p21_nf.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) modulo the auto prime 1000000009: all 8 roots hold through 21 and fail at 22 [M]
 (0.6 s). These agree with the tool's NOTES Section 4 [Q].
 
 ## 4. Corrections (numbered)

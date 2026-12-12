@@ -26,14 +26,14 @@ What I checked:
    its own opening lists, its own Lemma-D monomials and its own code (python-flint only). It passes on cert2's slice, where its box
    overlaps cert2's box in all 327 coordinates, and on a slice of its own. On the box it builds the 47-stage linear system and
    verifies the front, (H1), (H2) and (H3). It also tests all 32,767 words of length <= 14 for every row (Section 6).
-7. **Tree tests with my own code** on the 94-stage tableau. On the midpoints of `data/out29s/tableau.txt` (and `out29/tableau.txt`),
+7. **Tree tests with my own code** on the 94-stage tableau. On the midpoints of `search/solutions/s94_p29_certify29_c29s.txt` (and `search/solutions/s94_p29_certify29_c29.txt`),
    all 20,299 rooted trees with at most 13 vertices hold to 1.8e-132 (relative), and random trees of 14 to 29 vertices hold to
    3.8e-123 [N]. On the **certified enclosure** of the tableau (exported from an unchanged rerun of `cert2.py`), every one of the
    20,299 trees gives a defect ball containing 0, and so do 3,191 random trees of 14 to 29 vertices [I, consistency]. At 30
    vertices, all 200 random trees fail with certified nonzero defects, and so does 30 b c^29 - 1 = -2.33945342165e-11 +/- 2e-23
    (Section 7).
 8. The certificate is reproduced: rerunning `run.sh ... open29s` and `c29s` on the workstation gives byte-identical
-   `opening29s.json`, `out29s/box.json` and `out29s/tableau.txt`. The logs are identical to the committed ones apart from times and
+   `opening29s.json`, `out29s/box.json` and `search/solutions/s94_p29_certify29_c29s.txt`. The logs are identical to the committed ones apart from times and
    one path.
 
 Remarks (no correction needed):
@@ -113,7 +113,7 @@ off the hypotheses and where e enters:
   call `op.run(tuple(h), SWAP)` and the field `swap` in the json.
 - `openings.py` (`build15`, docstring and line `if swap: p,w=w,p`) shows that swap exchanges the two zeros p, w of g. `opening5.run`
   passes it through. `build12.py` tries both values and keeps the one with the smaller max|a|. The header of
-  `erk29_94_a.txt` says "node order wppw True", with the same hidden parameters.
+  `search/solutions/s94_p29_certify29_c29s.txt` says "node order wppw True", with the same hidden parameters.
 - I reran `run.sh ... open29s` (`logs/rerun_open29s.log`, `rerun_exact_opening29s.log`). The regenerated `opening29s.json` is
   byte-identical to `data/opening29s.json` (SHA-1 `6d260e4e...`), and the `exact_opening.py` output is identical. Both committed
   logs (`exact_opening29.log`, `exact_opening29s.log`) report the following [X]: the quintic is irreducible, disc is not a square,
@@ -124,8 +124,8 @@ off the hypotheses and where e enters:
   sqrt(disc).
 - The two certified second-part zeros have the same slice, the same fixed values and the same left-out monomials. Their midpoints
   agree to 1.65e-573, and the box radius is 1.8e-445 (I recomputed this from the two `box.json` files). This agrees with NOTES.
-  The joined tableaux differ: `out29s/tableau.txt` is 4.81e-80 from `erk29_94_a.txt` (relative to max(1,|a|), my own comparison),
-  while `out29/tableau.txt` is 8.3e3 from it, as NOTES says.
+  The joined tableaux differ: `search/solutions/s94_p29_certify29_c29s.txt` is 4.81e-80 from `erk29_94_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (relative to max(1,|a|), my own comparison),
+  while `search/solutions/s94_p29_certify29_c29.txt` is 8.3e3 from it, as NOTES says.
 
 ## 5. Inputs [X, Q]
 
@@ -201,8 +201,8 @@ gamma(t) b.Phi(t) - 1 with Phi(t) = product over the children of A Phi(child), a
 
 | tableau | all 20,299 trees with <= 13 vertices | random trees, 14-29 vertices (about 200 per order) | 30 vertices |
 |---|---|---|---|
-| `data/out29s/tableau.txt`, midpoints as exact [N] | <= 1.84e-132 | <= 3.2e-123 | random: 1.65e-3; bushy -2.34e-11; tall -1.18e12 |
-| `data/out29/tableau.txt`, midpoints as exact [N] | <= 2.5e-132 | <= 3.8e-123 | random 1.65e-3; bushy -2.34e-11 |
+| `search/solutions/s94_p29_certify29_c29s.txt`, midpoints as exact [N] | <= 1.84e-132 | <= 3.2e-123 | random: 1.65e-3; bushy -2.34e-11; tall -1.18e12 |
+| `search/solutions/s94_p29_certify29_c29.txt`, midpoints as exact [N] | <= 2.5e-132 | <= 3.8e-123 | random 1.65e-3; bushy -2.34e-11 |
 | certified enclosure of the c29s tableau (balls, exported from an unchanged rerun of `cert2.py`) [I] | every ball contains 0 (<= 9.6e-272) | every ball contains 0 (<= 3.2e-264) | **all 200 random trees certified nonzero** (>= 1.65e-3 for the largest); 30 b c^29 - 1 = -2.33945342165e-11 +/- 2e-23 |
 
 Control (`logs/trees_ctl.log`): with a_70,50 + 1e-200 in the ball tableau, the trees fail from 2 vertices on (all 1,204 trees with

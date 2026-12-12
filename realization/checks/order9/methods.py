@@ -101,9 +101,9 @@ if __name__ == '__main__':
         both(os.path.basename(fn), MPF('1e-40'), *lib.load(fn, 11), 8)
     L = [(R + 'search/solutions/s13_p9_reduced_seed2_57_mp150.txt', 13, 9, 140), (R + 'search/solutions/s13_p9_typeA_fixed_mp1500.txt', 13, 9, 200), (R + 'data/khashin13_order9_refined_S1.txt', 13, 9, 110)]
     L += [(x, 13, 9, 75) for x in sorted(glob.glob(R + 'search/solutions/s13_p9_hpproj_*.txt'))]
-    L += [(R + 'data/zhang16_order10_A1.txt', 16, 10, 65), (R + 'data/zhang16_order10_A2.txt', 16, 10, 65), (R + 'search/solutions/s17_p11_zhang_rkresearch.txt', 17, 11, 34)]
+    L += [(R + 'data/zhang16_order10_A1.txt', 16, 10, 65), (R + 'data/zhang16_order10_A2.txt', 16, 10, 65), (R + 'search/solutions/s17_p11_zhang_rkresearch.txt', 17, 11, 34)]  # data/zhang16_order10_A1.txt, A2.txt removed 2026-12-12; see realization/cleanup/METHODS.md
     for fn, s, p, dg in L:
         mp.mp.dps = dg + 15; K = MPF(mp.mpf(10)**(-int(dg*.6))); both(os.path.basename(fn), K, *lib.load(fn, s), p); print('     pivots: smallest accepted', mp.nstr(K.lo, 3), 'largest rejected', mp.nstr(K.hi, 3))
     P, A, b = lib.stepanov_mod(R + 'data/stepanov15_order10.txt'); both('Stepanov(10,15)', Fp(P), A, b, 10)
-    P, A, b = lib.exact18_mod(R + 'analysis/certify18/s18_p11_exact_lob18_k156A.txt'); both('(11,18) exact', Fp(P), A, b, 11)
+    P, A, b = lib.exact18_mod(R + 'analysis/certify18/s18_p11_exact_lob18_k156A.txt'); both('(11,18) exact', Fp(P), A, b, 11)  # s18_p11_exact_lob18_k156A.txt removed 2026-12-12; see realization/cleanup/METHODS.md
     print('\n'.join(f'{v:4d}  {k}' for k, v in tally.items())); print('OK')

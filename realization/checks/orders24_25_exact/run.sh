@@ -8,7 +8,7 @@ BALLC=$work/ballc.so; OMP_NUM_THREADS=1; OPENBLAS_NUM_THREADS=1; VECLIB_MAXIMUM_
 py() { out=$1; shift; echo "$out"; python3 -B "$@" > "$logs/$out.log" 2>&1; }
 C=$copy/cgpt/certify-24; M=$copy/realization/moderate; K=$M/explicit7/data/k11_C1b.json
 py libtest "$here/libtest.py"
-mkdir before; cp "$C"/s65-p24.txt "$C"/s71-p25.txt "$C"/opening.json "$C"/opening25.json "$C"/predictor25.pkl before
+mkdir before; cp "$copy"/search/solutions/s65_p24_cgpt.txt before/s65-p24.txt; cp "$copy"/search/solutions/s71_p25_cgpt.txt before/s71-p25.txt; cp "$C"/opening.json "$C"/opening25.json "$C"/predictor25.pkl before
 py seed_rerun "$copy/cgpt/priority-work/seed22.py" seed.json
 for w in open24 open25 pred 24 25; do py audit_$w "$here/audit.py" "$copy" seed.json $w; done
 py dump_pred "$here/dump.py" "$copy" seed.json pred pred.json; for p in 24 25; do py dump_$p "$here/dump.py" "$copy" seed.json $p b$p.json; done
@@ -19,7 +19,7 @@ py pred24 "$lib/p23.py" seed.json "$M/explicit3/data/q10B_sc.jsonl" 1 pred24.pkl
 py pred25own "$here/pred25own.py" seed.json "$K" pred.json pred25.pkl "$C/predictor25.pkl" 4000
 py pred25own_controls "$here/pred25own.py" seed.json "$K" pred.json none "$C/predictor25.pkl" 1600 controls
 # second parts and full tableaux
-a24="24 $M/explicit7/data/s24b_1.json $C/opening.json pred24.pkl b24.json $C/s65-p24.txt $M/explicit7/methods/erk24_65_a.txt 4000"
-a25="25 $M/explicit8/data/s25c_2.json $C/opening25.json pred25.pkl b25.json $C/s71-p25.txt $M/explicit8/methods/erk25_71_a.txt 4000"
+a24="24 $M/explicit7/data/s24b_1.json $C/opening.json pred24.pkl b24.json $C/../../search/solutions/s65_p24_cgpt.txt $M/../../search/solutions/s65_p24_cgpt.txt 4000"
+a25="25 $M/explicit8/data/s25c_2.json $C/opening25.json pred25.pkl b25.json $C/../../search/solutions/s71_p25_cgpt.txt $M/../../search/solutions/s71_p25_cgpt.txt 4000"
 py second24 "$here/second.py" $a24 s65_310.txt; py second25 "$here/second.py" $a25 s71_310.txt
 py second24_controls "$here/second.py" $a24 none controls; py second25_controls "$here/second.py" $a25 none controls; echo finished

@@ -61,10 +61,10 @@ Count: eight equations in d, zeta, a, x_1..x_I (and three marks for K = 9): 12 u
 
 | order | before | here | K, e | first part + I + R0 | file in `methods/` | max abs a, b | `forest_random.py` (seed 7) through p; at p+1 | `series_test_own.py`, three systems, through p; at p+1 |
 |---|---|---|---|---|---|---|---|---|
-| 22 | 57 | **56** | 10, 9 | 30+6+20 | `s22_56_a.txt` | 1.8e8, 1.6e3 | 4.4e-73; 2.5e-6 | 1.5e-70; 1e-9 to 2e-3 |
-| 21 | 53 | **52** | 9, 9 | 26+6+20 | `s21_52_a.txt` | 5.8e12, 1.4e4 | 1.8e-68; 6.6e-8 | 1.9e-58; 1.8 to 590 |
+| 22 | 57 | **56** | 10, 9 | 30+6+20 | `search/solutions/s56_p22_realization_a.txt` | 1.8e8, 1.6e3 | 4.4e-73; 2.5e-6 | 1.5e-70; 1e-9 to 2e-3 |
+| 21 | 53 | **52** | 9, 9 | 26+6+20 | `search/solutions/s52_p21_realization_a.txt` | 5.8e12, 1.4e4 | 1.8e-68; 6.6e-8 | 1.9e-58; 1.8 to 590 |
 
-Numerical, 80 digits. The supervisor tested both files as well. `s21_52_b.txt` is a second method of order 21 with smaller coefficients (1.5e8, 1.6e3); `forest_random.py` (seed 1): 1.1e-67 through order 21, 2.2e-11 at order 22. Another method of order 22 and three more of order 21 were built and are not stored here.
+Numerical, 80 digits. The supervisor tested both files as well. `search/solutions/s52_p21_realization_b.txt` is a second method of order 21 with smaller coefficients (1.5e8, 1.6e3); `forest_random.py` (seed 1): 1.1e-67 through order 21, 2.2e-11 at order 22. Another method of order 22 and three more of order 21 were built and are not stored here.
 
 ## 6. Other orders [H]
 
@@ -102,14 +102,14 @@ If `seedq.py` finds no zero: other seeds (all 13-stage methods with three dead s
 
 ## 9. Files and commands
 
-Programs copied unchanged from `../explicit17to21` and `../explicit3` are not listed for commit; copy them into this folder before running anything: `real, parts, first, first10, second, refine, rev2, build, build9, build10, build_gen, moveseed, info, marks_hp, seed8, seedlin, red7b (.py)`, `build_ia.py` (for `step1.py`), `e8.jl, e8r.jl, marks.txt, jl.sh, py.sh`, `data/marks8_*.json, data/k10_B?.json, data/s19_p12_smallcoef.txt, data/stepanov15_order10.txt`, and `forest_random.py, series_test_own.py` from `../../checks/tools`.
+Programs copied unchanged from `../explicit17to21` and `../explicit3` are not listed for commit; copy them into this folder before running anything: `real, parts, first, first10, second, refine, rev2, build, build9, build10, build_gen, moveseed, info, marks_hp, seed8, seedlin, red7b (.py)`, `build_ia.py` (for `step1.py`), `e8.jl, e8r.jl, marks.txt, jl.sh, py.sh`, `data/marks8_*.json, data/k10_B?.json, search/solutions/s19_p12_realization_smallcoef.txt, data/stepanov15_order10.txt`, and `forest_random.py, series_test_own.py` from `../../checks/tools`.
 *New:* `dead888.py, dead7889.py, row7889.py, step1.py, step2.py, count20.py` (Section 2), `openA.py, openings.py, mkopen.py` (Section 3), `n9.jl, n9hp.jl, build_n.py, postn.sh` (Sections 4, 5), `countn.py` (Section 6), `j8.jl, j8s.jl, j8hp.jl, first8s.py, tquad.py, seedq.py, post8j.sh` (Section 7).
 
     MODE=2 julia n9.jl K SEED SECONDS out.jsonl [OPENING, 0 = all]                   # K = 9, 10: orders 21, 22
     ./postn.sh CORE K out.jsonl TAG FIRSTLINE LASTLINE                               # refinement, tableau, both tests; by hand:
     julia n9hp.jl data/m2_10_1.jsonl 1 data/s22_56_d2_1.json data/k10_B1.json
-    python3 build_n.py data/s22_56_d2_1.json data/k10_B1.json:data/s19_p12_smallcoef.txt methods/s22_56_a.txt
-    python3 build_n.py data/s21_52_b1_1.json - methods/s21_52_a.txt                  # data/n9_9_1.jsonl line 1; s21_52_b: data/s21_52_b2_5.json, data/n9_9_2.jsonl line 5
+    python3 build_n.py data/s22_56_d2_1.json data/k10_B1.json:../../../search/solutions/s19_p12_realization_smallcoef.txt ../../../search/solutions/s56_p22_realization_a.txt
+    python3 build_n.py data/s21_52_b1_1.json - ../../../search/solutions/s52_p21_realization_a.txt                  # data/n9_9_1.jsonl line 1; s21_52_b: data/s21_52_b2_5.json, data/n9_9_2.jsonl line 5
     python3 forest_random.py methods/FILE STAGES ORDER SEED 110;  python3 series_test_own.py methods/FILE STAGES ORDER
 
-**To commit:** `NOTES.md`, the new programs, `methods/s*.txt`, `data/openings.*`, `data/j8_b2.jsonl, data/j8_b4.jsonl`, `data/m2_10_1.jsonl, data/n9_9_1.jsonl, data/n9_9_2.jsonl, data/s22_56_d2_1.json, data/s21_52_b1_1.json, data/s21_52_b2_5.json, data/seeds9/`, `logs/forest_s*, logs/series_s*, logs/step1.log`. Not `tmp/`.
+**To commit:** `NOTES.md`, the new programs, `methods/s*.txt`, `data/openings.*`, `data/j8_b2.jsonl, data/j8_b4.jsonl`, `data/m2_10_1.jsonl, data/n9_9_1.jsonl, data/n9_9_2.jsonl, data/s22_56_d2_1.json, data/s21_52_b1_1.json, data/s21_52_b2_5.json, data/seeds9/` (`data/seeds9/` removed 2026-12-12: copies of files in `search/solutions/`; see realization/cleanup/METHODS.md), `logs/forest_s*, logs/series_s*, logs/step1.log`. Not `tmp/`.

@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Status: **a method was found.** Numerically certain (Section 2); the existence of an exact method is proved. An independent proof with its own certificates for both stored methods is in `../../checks/one_more_order12_nonlinear/CHECK.md`, which also confirms Lemmas 1 to 4 and fills two small omissions (Lemma 1: al != 0; Lemma 2: the case phi_9 A = 0).
 
-**Result.** *There is an explicit Runge-Kutta method with 19 stages and classical order 12 (all 7813 rooted trees).* `methods/s19_p12_first.txt`, 100 digits. D. K. Zhang states 20 stages. With the lower bound 19 [Q, `../../growth/PROOF.md`], 19 is the minimum.
+**Result.** *There is an explicit Runge-Kutta method with 19 stages and classical order 12 (all 7813 rooted trees).* `methods/s19_p12_first.txt` (removed 2026-12-12; kept copy `search/solutions/s19_p12_realization_first.txt`; see realization/cleanup/METHODS.md), 100 digits. D. K. Zhang states 20 stages. With the lower bound 19 [Q, `../../growth/PROOF.md`], 19 is the minimum.
 Labels: [P] proved here (not checked by others); [I] certified with ball arithmetic; [X] exact computation; [N] numerical; [Q] quoted; [C] conjecture or heuristic count.
 Notation: `checks/one_more_order12/CHECK.md`, `order12/PROOF_H0.md`. Rows are compared at stages >= 2. nu_k(r) = r C^k 1/k!.
 "The row r acts as phi" : r P(C)1 = phi(P) for P(0) = 0 and the degrees available. delta_x: P -> P(x), D_x: P -> P'(x), d_0: P -> P'(0), I_x: P -> int_0^x P.
@@ -61,7 +61,7 @@ Middle equations (`search_I1.py`, `logs/middle_*.log`, 2 runs of 25 minutes): ab
 | (c_7/a, c_8/a, c_9/a, a, c_10/a) | methods found |
 |---|---|
 | 0.24354, 0.65891, 3.22211, 0.47684, 4.70690 | first method; 54 starts gave 19 methods (all max abs a = 24197, which comes from the first 11 stages) |
-| 0.15409, 1.83947, 0.47165, 0.58128, 1.56070 | yes, **max abs a = 137.5**, nodes in [0, 1.07]: `logs/small_coefficients.txt`. Added by the supervisor: refined to 100 digits with `hp.py` (`methods/s19_p12_small.txt`, `logs/hp_small.log`); all 7813 conditions hold to 1.1e-97 in a separate test. Not certified |
+| 0.15409, 1.83947, 0.47165, 0.58128, 1.56070 | yes, **max abs a = 137.5**, nodes in [0, 1.07]: `logs/small_coefficients.txt`. Added by the supervisor: refined to 100 digits with `hp.py` (`methods/s19_p12_small.txt` (removed 2026-12-12; kept copy `search/solutions/s19_p12_realization_small.txt`; see realization/cleanup/METHODS.md), `logs/hp_small.log`); all 7813 conditions hold to 1.1e-97 in a separate test. Not certified |
 | 0.23603, 0.55234, 1.60182, 0.52686, 1.74284 | one found with max abs a = 3.4e5 |
 | 0.17126, 0.50904, 1.92735, 0.43011, 2.20388 | none; few starts passed the accuracy test, so no conclusion |
 | 0.45350, 0.21363, ...; 0.36302, 0.15183, ...; 0.25613, 0.23224, ...; 1.06257, -0.46496, ... | none or not tried. Nearly all starts were rejected by the accuracy test; the last two were seen to be degenerate or ill-conditioned. No conclusion |
@@ -86,7 +86,7 @@ Middle equations (`search_I1.py`, `logs/middle_*.log`, 2 runs of 25 minutes): ab
 
 ## 8. What a checker should look at first
 
-1. The file `methods/s19_p12_first.txt` with their own tree test. 2. Lemma 4 and the derivation of its hypotheses. 3. Section 4: the spaces U_j, hat-U_l for the split 11 | 8, and that the selected subsystems imply the others at an exact zero. 4. `certify.py`: Cauchy estimates and the use of Brouwer's theorem. 5. Lemmas 1 to 3 are not needed for the existence result.
+1. The file `search/solutions/s19_p12_realization_first.txt` with their own tree test. 2. Lemma 4 and the derivation of its hypotheses. 3. Section 4: the spaces U_j, hat-U_l for the split 11 | 8, and that the selected subsystems imply the others at an exact zero. 4. `certify.py`: Cauchy estimates and the use of Brouwer's theorem. 5. Lemmas 1 to 3 are not needed for the existence result.
 
 ## 9. Next steps
 
@@ -94,4 +94,4 @@ Middle equations (`search_I1.py`, `logs/middle_*.log`, 2 runs of 25 minutes): ab
 
 ## 10. Files
 
-`hp.py`, `certify.py` need python-flint; run `certify.py methods/s19_p12_first.txt -2013/10000` in this folder (2 minutes, one core). `check_trees.py FILE DIGITS`. Search: `chain.py`, `kii.py`, `search_I1.py`, `refine_s.py` (middle equations), `mid.py`, `build.py`, `fastjoin.py`, `fastjoin_words.py` (tableau), `nl3.py`, `nl4.py`, `run_all.py`, `opt.py` (nonlinear equations), `trees.py`. `supports.py`: defect spaces of a stored method. `tmp/`: scratch, not to be committed.
+`hp.py`, `certify.py` need python-flint; run `certify.py methods/s19_p12_first.txt (removed 2026-12-12; kept copy `search/solutions/s19_p12_realization_first.txt`; see realization/cleanup/METHODS.md) -2013/10000` in this folder (2 minutes, one core). `check_trees.py FILE DIGITS`. Search: `chain.py`, `kii.py`, `search_I1.py`, `refine_s.py` (middle equations), `mid.py`, `build.py`, `fastjoin.py`, `fastjoin_words.py` (tableau), `nl3.py`, `nl4.py`, `run_all.py`, `opt.py` (nonlinear equations), `trees.py`. `supports.py`: defect spaces of a stored method. `tmp/`: scratch, not to be committed.

@@ -1,6 +1,6 @@
 """Order 23: second part (15 + 9 + 6 stages), hypotheses of Theorem E, 60-stage tableau, all rooted trees. The zero of adj23.py, the predictor of p23.py, the exact opening of dump.py.
 Every condition that a new stage needs (its functional is 0 on J U and (s-x) U, U = kernel before the stage) is evaluated on an explicit basis of U, and the dimension of U after the stage is certified.
-usage: second23.py CHAIN.json PRED.pkl ADJ.pkl OPENING.json s60-p23.txt STORED.txt BITS OUT.txt"""
+usage: second23.py CHAIN.json PRED.pkl ADJ.pkl OPENING.json search/solutions/s60_p23_cgpt.txt STORED.txt BITS OUT.txt"""
 import sys, pickle
 import adj23 as ad
 from adj23 import *

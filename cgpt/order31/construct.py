@@ -21,7 +21,7 @@ def restrictions(U, x):
     return [v for u in U for v in (J(u), tx(u, x))]
 
 def predictor(I):
-    A,b = load(src/'data/s32_p16_first.txt',32)
+    A,b = load(src/'data/s32_p16_first.txt',32)  # data/s32_p16_first.txt removed 2026-12-12; see realization/cleanup/METHODS.md
     S = Sys(A,b,16,True)
     lo,hi=27,28
     assert abs(S.c[lo]-S.c[hi])<mpf('1e-90')
@@ -66,7 +66,7 @@ def predictor(I):
     return S,marked,coefrows(S,14)
 
 def adjoint(marks,I,d):
-    A,b = load(src/'data/s25_p14_smallcoef.txt',25)
+    A,b = load(src/'../../../search/solutions/s25_p14_realization_smallcoef.txt',25)
     S = reflected(A,b,14,44)
     e = 14
     orders = [9]+[10]*2+[11]*3+[12]*4+[13]*5+({5:[14]*2,6:[13],7:[]}[I])

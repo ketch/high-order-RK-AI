@@ -4,8 +4,8 @@ There is a **116-stage real algebraic method of classical order exactly 31**. A 
 
 | Stages | Predictor | Adjoint | Coefficients | Verification |
 |---:|---:|---:|---|---|
-| 116 | 60 | 56 | [decimal enclosure centres](s116-p31-exact.txt), [exact specification](exact.py) | [certificate](certificate.log), [forest test](forest116.log), [nonlinear series](series116.log) |
-| 113 | 57 | 56 | [decimal tableau](s113-p31.txt), [constructor](construct.py) | [forest test](forest113.log), [nonlinear series](series113.log) |
+| 116 | 60 | 56 | [decimal enclosure centres](s116-p31-exact.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md), [exact specification](exact.py) | [certificate](certificate.log), [forest test](forest116.log), [nonlinear series](series116.log) |
+| 113 | 57 | 56 | [decimal tableau](s113-p31.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md), [constructor](construct.py) | [forest test](forest113.log), [nonlinear series](series113.log) |
 
 The [finite-field comparison](../lower-bound-slack-constructions.md), [lower bound](../../realization/nonlinear/build/table.log), and [projected counts](../../realization/moderate/explicit4/NOTES.md) give the benchmarks.
 
@@ -73,8 +73,8 @@ From the repository root, with Python, SymPy and mpmath, these commands rebuild 
 out=$(mktemp -d)
 python3 -B cgpt/order31/exact.py "$out"
 python3 -B cgpt/order31/construct.py "$out"
-cmp "$out/s116-p31-exact.txt" cgpt/order31/s116-p31-exact.txt
-cmp "$out/s113-p31.txt" cgpt/order31/s113-p31.txt
+cmp "$out/s116-p31-exact.txt" cgpt/order31/s116-p31-exact.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
+cmp "$out/s113-p31.txt" cgpt/order31/s113-p31.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
 python3 -B realization/checks/tools/forest_random.py "$out/s113-p31.txt" 113 31 7 155
 python3 -B realization/moderate/explicit2/series_test.py "$out/s113-p31.txt" 113 31
 ```

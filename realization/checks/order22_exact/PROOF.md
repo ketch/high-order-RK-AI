@@ -7,7 +7,7 @@ Checked in [CHECK.md](CHECK.md), which also closes one gap in the argument of `j
 
 There exists a strictly explicit 56-stage Runge–Kutta method with real algebraic coefficients and classical order exactly 22. The new certificate matches the numerical stage count in the project's [order-22 construction](../../moderate/explicit20to22/NOTES.md). The exported coefficients realize the same layout, with free choices in the reflected stages. Every exported coefficient has error below $4.76\times10^{-85}\max(1,|a|)$, where $a$ denotes its exact value. The project's lower bound is 44.
 
-[Tableau](../../../cgpt/priority-work/s56-p22.txt) · [Certificate driver](../../../cgpt/priority-work/full22.py) · [Interval log](../../../cgpt/priority-work/full22.log)
+[Tableau](../../../search/solutions/s56_p22_cgpt.txt) · [Certificate driver](../../../cgpt/priority-work/full22.py) · [Interval log](../../../cgpt/priority-work/full22.log)
 
 ### The predictor
 

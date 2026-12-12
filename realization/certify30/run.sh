@@ -14,7 +14,7 @@ M12=$R/realization/moderate/explicit12; X=$R/realization/checks/orders20_23_exac
 py() { log=$1; shift; echo "== $(date) python3 -B $*" > "logs/$log.log"; /usr/bin/time -v python3 -B "$@" >> "logs/$log.log" 2>&1; }
 mkdir -p logs
 case $3 in
-seed16) C16=$R/realization/checks/orders16_21_exact; S31=$R/realization/one_more/order16_31/methods/s31_p16_first.txt   # needs python-flint (PYTHONPATH)
+seed16) C16=$R/realization/checks/orders16_21_exact; S31=$R/search/solutions/s31_p16_realization_first.txt   # needs python-flint (PYTHONPATH)
         py a16 "$C16/a16.py" "$S31" a16.pkl 4000
         py b16 "$C16/b16.py" a16.pkl "$S31" 4000 s31_320.txt ;;
 pred)   py pred_dump "$H/cgpt_pred_dump.py" "$R" pred_dump.json
@@ -22,7 +22,7 @@ pred)   py pred_dump "$H/cgpt_pred_dump.py" "$R" pred_dump.json
         sha1sum pred28_exact.json "$R/realization/certify28/data/pred28_exact.json" >> logs/pred28_exact.log ;;
 open30) py open30 "$H/make_opening.py" "$R" "$M12/data/u30P_1.json" opening30.json
         py exact_opening30 "$X/exact_opening.py" opening30.json ;;
-c30)    CERT_COMPARE=$M12/methods/erk30_100_a.txt; export CERT_COMPARE
+c30)    CERT_COMPARE=$M12/../../../search/solutions/s100_p30_certify30.txt; export CERT_COMPARE
         py c30 "$H/cert2.py" "$M12/data/u30P_1.json" opening30.json pred28_exact.json 2000 out30 ${BOX30:-1e-150,1e-200} ;;
 t30)    python3 -B "$H/marks_from_json.py" "$M12/data/u30P_1.json" 1e-1200 marks30_trial.json
         py t30 "$H/cert2.py" "$M12/data/u30P_1.json" opening30.json marks30_trial.json 2000 out30_trial ${BOX30:-1e-150,1e-200} ;;

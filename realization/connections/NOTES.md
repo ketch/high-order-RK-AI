@@ -523,7 +523,7 @@ c_i = eps^{2^{p-i}}, all nodes tend to 0; Section 1.3, item 5.)
 
 Run in this folder, single-threaded (`OMP_NUM_THREADS=1`). Each command takes under one minute.
 
-    python3 depth_of_methods.py ../../search/solutions/s13_p9_hpproj_khashin_j1.txt ../one_more/order12_opt/methods/s19_p12_balanced.txt
+    python3 depth_of_methods.py ../../search/solutions/s13_p9_hpproj_khashin_j1.txt ../../search/solutions/s19_p12_realization_balanced.txt
     python3 depth_search.py 5 1,1,2,1 30 0          # order, widths of levels 1..p-1, starts, seed
     python3 depth_search.py 6 1,1,1,2,1 15 1        # a profile in which seven-stage solutions exist (low success rate)
 

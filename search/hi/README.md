@@ -18,9 +18,9 @@ the methods probably lie on families of positive dimension.
 
 | stages | file | max residual, order ≤ 11 | max\|A\| | nodes |
 |---|---|---|---|---|
-| 20 | `s20_p11_nsgeo_rad20_k321.txt` | 3.4e-13 | 6.07 | all in [0, 1] |
-| 20 | `s20_p11_nsgeo_rad20s1_k121.txt` | 4.5e-12 | 22.3 | all in [0, 1] |
-| 20 | `s20_p11_nsgeo_rad20_k10.txt` | 1.4e-12 | 39.5 | one node 1.31 |
+| 20 | `s20_p11_nsgeo_rad20_k321.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 3.4e-13 | 6.07 | all in [0, 1] |
+| 20 | `s20_p11_nsgeo_rad20s1_k121.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 4.5e-12 | 22.3 | all in [0, 1] |
+| 20 | `s20_p11_nsgeo_rad20_k10.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 1.4e-12 | 39.5 | one node 1.31 |
 | 21 | `s21_p11_nsgeo_rad21_k23`, `_k81`, `_k140` | 5.6e-13 to 1.7e-13 | 7.6–15.8 | all in [0, 1] |
 | 21 | `s21_p11_nsgeo_lob21_k92`, `_k125` | 1.8e-14, 6.9e-14 | 7.8, 6.8 | all in [0, 1] |
 | 23 | `s23_p11_nsgeo_lob23_k8`, `_k54` | 3.9e-14, 1.3e-14 | 3.0, 4.8 | all in [0, 1] |

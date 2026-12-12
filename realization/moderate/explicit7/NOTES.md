@@ -10,9 +10,9 @@ Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quote
 
 | order | before | here | K, e | X1, R0 | file | `forest_random.py` through p; at p+1 | `series_test_own.py` through p; at p+1 |
 |---|---|---|---|---|---|---|---|
-| 24 | 66 (E5) | **65** | 10, 11 | 26, 29 | `methods/erk24_65_a.txt` | 1.7e-63; 0.33 (seed 7, 110 digits) | 5.1e-64; 6.1e-7, 7.4e-7, 620 |
-| 31 | 113 (ChatGPT, `cgpt/order31`) | **110** | 14, 14 | 49, 47 | `methods/erk31_110_a.txt` | 9.7e-50; 2.0e-10 (seed 7, 110 digits); 4.1e-49; 2.0e-10 (default seed) | 4.8e-37; 0.002, 0.045, 4.9e5 |
-| 31 | 113 | **109** | 14, 14 | 48, 47 | `methods/erk31_109_a.txt` | 7.4e-55 at order 31; 3.5e-11 at 32 (seed 7, 110 digits); largest 3.2e-54; 3.2e-11 (default seed) | 1.5e-35; 1.2, 0.059, 2.4e8 |
+| 24 | 66 (E5) | **65** | 10, 11 | 26, 29 | `methods/erk24_65_a.txt` (removed 2026-12-12; kept copy `search/solutions/s65_p24_cgpt.txt`; see realization/cleanup/METHODS.md) | 1.7e-63; 0.33 (seed 7, 110 digits) | 5.1e-64; 6.1e-7, 7.4e-7, 620 |
+| 31 | 113 (ChatGPT, `cgpt/order31`) | **110** | 14, 14 | 49, 47 | `methods/erk31_110_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 9.7e-50; 2.0e-10 (seed 7, 110 digits); 4.1e-49; 2.0e-10 (default seed) | 4.8e-37; 0.002, 0.045, 4.9e5 |
+| 31 | 113 | **109** | 14, 14 | 48, 47 | `methods/erk31_109_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 7.4e-55 at order 31; 3.5e-11 at 32 (seed 7, 110 digits); largest 3.2e-54; 3.2e-11 (default seed) | 1.5e-35; 1.2, 0.059, 2.4e8 |
 
 max abs a, b: 9.1e12, 2.6e5 (order 24); 1.2e20, 1.8e9 (110 stages); 1.5e22, 2.4e9 (109). At order 31 the large coefficients cost 25 to 45 of the 80 stored digits.
 110 stages: first part `k14_D1`, job `P31a` of E6 (`sp11.jl`, start 15,453, 584 s). 109 stages: first part `k14_E1`, job `Q31b` (`sp11.jl`, random seed 22, start 1,913, 79 s).
@@ -106,10 +106,10 @@ Compute rules not kept: two short tests (`tmp/t1.jl`, `tmp/t2.jl`) ran in the fo
 
 A line "zero t ..." in `t*.log` is a candidate (line N of `data/TAG.jsonl`). Continue with, for example,
 
-    ./postx.sh CORE t26a "1 2 3" 76 data/k11_C1b.json data/s19_p12_smallcoef.txt
-    ./postx.sh CORE t27a "1 2 3" 83 data/k12_B1.json data/s25_p14_minerr.txt
-    ./postx.sh CORE t28a "1 2 3" 89 data/k13_A1.json data/s31_p16_first.txt
-    ./postx.sh CORE t25d "1 2 3" 71 data/k11_C1b.json data/s19_p12_smallcoef.txt
+    ./postx.sh CORE t26a "1 2 3" 76 data/k11_C1b.json ../../../search/solutions/s19_p12_realization_smallcoef.txt
+    ./postx.sh CORE t27a "1 2 3" 83 data/k12_B1.json ../../../search/solutions/s25_p14_realization_minerr.txt
+    ./postx.sh CORE t28a "1 2 3" 89 data/k13_A1.json ../../../search/solutions/s31_p16_realization_first.txt
+    ./postx.sh CORE t25d "1 2 3" 71 data/k11_C1b.json ../../../search/solutions/s19_p12_realization_smallcoef.txt
 
 `postx.sh`: high precision and the nodes of the triples (`hpx.jl`, the hidden node of each triple is chosen for real and well separated nodes), tableau (`build12.py`), both tests. For zeros of `rs.jl` (order 23) this step is not written.
 
@@ -117,5 +117,5 @@ A line "zero t ..." in `t*.log` is a candidate (line N of `data/TAG.jsonl`). Con
     julia rs.jl 5 10 marks.txt 1 out.jsonl 3600;  julia rsx.jl 11 all 10 marks.txt 2 out.jsonl 7000      # order 24: data/s24b.jsonl
 
 Programs not listed below are unchanged copies from E6.
-**To commit:** `NOTES.md`, `methods/erk24_65_a.txt, erk31_109_a.txt, erk31_110_a.txt`, programs `red.jl, rs.jl, red11.jl, red12.jl, rsx.jl, hpx.jl, postx.sh, chk.jl, chkn.jl, chkr.jl, chk64c.jl, shift.py, special.py`, `data/P31a.*, Q31b.*, k14_E1.json, g14a_1.jsonl, marks14_E1.txt, marks12_B1.txt, s24b.jsonl, s24b_1.json`, `logs/` (all files). Not `rs11.jl, chk64b.jl, free10.py` (replaced by `rsx.jl, chk64c.jl, shift.py`), `tmp/`, `__pycache__/`.
+**To commit:** `NOTES.md`, `search/solutions/s65_p24_cgpt.txt, erk31_109_a.txt, erk31_110_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md), programs `red.jl, rs.jl, red11.jl, red12.jl, rsx.jl, hpx.jl, postx.sh, chk.jl, chkn.jl, chkr.jl, chk64c.jl, shift.py, special.py`, `data/P31a.*, Q31b.*, k14_E1.json, g14a_1.jsonl, marks14_E1.txt, marks12_B1.txt, s24b.jsonl, s24b_1.json`, `logs/` (all files). Not `rs11.jl, chk64b.jl, free10.py` (replaced by `rsx.jl, chk64c.jl, shift.py`), `tmp/`, `__pycache__/`.
 Attributions: second parts after M. Moenius (doi:10.5281/zenodo.24887326), reflected seeds after ChatGPT (`cgpt/order27`); see `THIRD_PARTY.md`.

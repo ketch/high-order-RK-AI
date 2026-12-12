@@ -68,7 +68,7 @@ def both(name, K, A, b, p, taps=1):
 if __name__ == '__main__':
     from lib import stepanov_mod, exact18_mod
     Q, A, b = stepanov_mod(ROOT+'data/stepanov15_order10.txt'); K = Mod(Q); both('Stepanov (10,15)', K, [[K.c(v) for v in r] for r in A], [K.c(v) for v in b], 10)
-    Q, A, b = exact18_mod(ROOT+'analysis/certify18/s18_p11_exact_lob18_k156A.txt'); K = Mod(Q); both('(11,18)', K, [[K.c(v) for v in r] for r in A], [K.c(v) for v in b], 11)
-    for f, s, p, dps, tol in (('search/solutions/s17_p11_zhang_rkresearch.txt', 17, 11, 40, '1e-20'), ('search/solutions/s13_p9_typeA_fixed_mp1500.txt', 13, 9, 200, '1e-60'), ('data/zhang16_order10_A1.txt', 16, 10, 70, '1e-40')):
+    Q, A, b = exact18_mod(ROOT+'analysis/certify18/s18_p11_exact_lob18_k156A.txt'); K = Mod(Q); both('(11,18)', K, [[K.c(v) for v in r] for r in A], [K.c(v) for v in b], 11)  # s18_p11_exact_lob18_k156A.txt removed 2026-12-12; see realization/cleanup/METHODS.md
+    for f, s, p, dps, tol in (('search/solutions/s17_p11_zhang_rkresearch.txt', 17, 11, 40, '1e-20'), ('search/solutions/s13_p9_typeA_fixed_mp1500.txt', 13, 9, 200, '1e-60'), ('data/zhang16_order10_A1.txt', 16, 10, 70, '1e-40')):  # data/zhang16_order10_A1.txt removed 2026-12-12; see realization/cleanup/METHODS.md
         mp.mp.dps = dps; A, b = load(ROOT+f, s); both(f.split('/')[-1], MP(tol), A, b, p)
     print('ALL ASSERTIONS PASSED')

@@ -7,12 +7,12 @@ tiny entries, unused stages, and the distance between the two order-32 exports (
 from decimal import Decimal, getcontext
 getcontext().prec = 500
 
-T = 'cgpt/certify-records-28-32/tableaux/'
+T = 'search/solutions/'
 PAIRS = [
-    ('b28w_1', T + 's88_p28_exactb28w_1.txt', 'realization/moderate/explicit13/methods/erk28_88_a.txt', 88, '1e-67', '1e-131'),
-    ('j31P_94', T + 's107_p31_exactj31P_94.txt', 'realization/moderate/explicit13/methods/erk31_107_a.txt', 107, '1e-66', '1e-88'),
-    ('Z32s_120', T + 's115_p32_exactZ32s_120.txt', 'realization/diag32/methods/erk32_115_Z32s_120d.txt', 115, '1e-58', '1e-88'),
-    ('Z32s_231', T + 's115_p32_exactZ32s_231.txt', 'realization/diag32/methods/erk32_115_Z32s_231d.txt', 115, '1e-45', '1e-88'),
+    ('b28w_1', T + 's88_p28_exactb28w_1.txt', 'search/solutions/s88_p28_exactb28w_1.txt', 88, '1e-67', '1e-131'),
+    ('j31P_94', T + 's107_p31_exactj31P_94.txt', 'search/solutions/s107_p31_exactj31P_94.txt', 107, '1e-66', '1e-88'),
+    ('Z32s_120', T + 's115_p32_exactZ32s_120.txt', 'search/solutions/s115_p32_exactZ32s_120.txt', 115, '1e-58', '1e-88'),
+    ('Z32s_231', T + 's115_p32_exactZ32s_231.txt', 'search/solutions/s115_p32_exactZ32s_231.txt', 115, '1e-45', '1e-88'),
 ]
 
 

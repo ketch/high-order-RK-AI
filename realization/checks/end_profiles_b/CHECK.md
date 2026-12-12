@@ -31,7 +31,7 @@ observation 4 (order 18), the definition of N, the labels, and some entries at l
    exact method). The NOTES should say which N is meant and cite this.
 3. **Label.** "N(8) <= 20 and N(9) <= 24 [N]" can be stated as [I]+[P] for real systems, resting on the
    existence proof of the order-20 method (`../orders20_23_exact/CHECK.md`, one check; it certifies that the
-   stored file `s20_47_a.txt` is within 4.8e-80 of an exact method with real algebraic coefficients). The same
+   stored file `s20_47_a.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md) is within 4.8e-80 of an exact method with real algebraic coefficients). The same
    holds for the order-23 method. A eta = C eta (D(1) of the tableau) holds to 1.6e-70 but is not certified
    (it is not part of admissibility; it is needed for Corollary 3 / `env.verify`).
 4. **Orders 30 and 32 at large k: entries not confirmed.** With my route (SVD of projected candidates), the
@@ -73,7 +73,7 @@ J* p = int_t^1 p, and t), and for every rejected right singular vector the polyn
 - **Gaps for the claim, finish end, k = 8 and 9** (smallest kept / largest rejected singular value):
   order 20: 7.3e-2 / 7.3e-65 and 1.7e-5 / 2.7e-63; orders 21-32: kept >= 5e-12, rejected <= 4e-48 in every
   case (e.g. order 32: 7.2e-2 / 2.4e-50 and 1.7e-7 / 2.4e-50).
-- **Precision test, order 20.** The 310-digit tableau `s47_310.txt` (midpoints of the 4000-bit enclosure of
+- **Precision test, order 20.** The 310-digit tableau `s47_310.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md) (midpoints of the 4000-bit enclosure of
   `../orders20_23_exact/`) gives the same sequences with identical kept singular values, while all rejected
   ones drop from about 1e-65 to about 1e-295. So the rank drops follow the accuracy of the coefficients.
 - **Dual bound (row form).** [P] For a tableau of order p, every u = w''(A,C)e with |w''| <= p-1-k is a row
@@ -92,7 +92,7 @@ J* p = int_t^1 p, and t), and for every rejected right singular vector the polyn
 
 ## 3. Exact statements [I]+[P] (`cert_b.py`)
 
-Ball arithmetic (FLINT, 1600 bits). Every coefficient of the stored files `s20_47_a.txt` and `erk23_60_a.txt`
+Ball arithmetic (FLINT, 1600 bits). Every coefficient of the stored files `s20_47_a.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md) and `erk23_60_a.txt` (removed 2026-12-12; kept copy `search/solutions/s60_p23_cgpt.txt`; see realization/cleanup/METHODS.md)
 is replaced by a ball of radius 2e-78 max(1, |x|), which contains the exact method by the [I] distances
 4.8e-80 and 4.9e-80 of `../orders20_23_exact/CHECK.md`, Section 1. Words are chosen numerically; the
 determinant of a D x D minor of the word columns is then evaluated in balls; 0 not in the ball proves rank >= D.

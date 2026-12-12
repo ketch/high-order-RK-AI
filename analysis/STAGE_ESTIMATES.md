@@ -147,6 +147,6 @@ coefficients grew without bound as the residual fell.
 - `type_survey.py`, `type_survey_out/`: random-method survey.
 - `stepanov_structure.py`, `zhangA1_structure.txt`, `zhangA2_structure.txt`: Stepanov's structural
   quantities for Zhang's methods.
-- `../data/zhang16_order10_A1.txt`, `../data/zhang16_order10_A2.txt`: Zhang's coefficients from
+- `../data/zhang16_order10_A1.txt`, `../data/zhang16_order10_A2.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md): Zhang's coefficients from
   Appendix A of arXiv:1911.00318 (about 67 digits, extracted from the PDF text). Not in the repository;
   see `../data/README.md`.

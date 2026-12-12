@@ -8,7 +8,7 @@ BUILD = `../../nonlinear/build/NOTES.md`. EXPLICIT2 = `../explicit2/NOTES.md` (t
 
 ## 1. Results
 
-1. **Theorem 1 [P]+[I].** *There is an explicit Runge-Kutta method with 30 stages and real algebraic coefficients that has classical order 15 (all rooted trees).* Its order is exactly 15. Every coefficient is within 1e-99 of `erk15_30_cert.txt`; max |a_ij| = 1688, max |b_i| = 0.82 (EXPLICIT2: 5.9e4 and 95). The method is a new one: the same zero of the equations as in `../explicit2/methods/erk15_30_b.txt`, but with w and 1-X_4 exchanged, and other free parameters.
+1. **Theorem 1 [P]+[I].** *There is an explicit Runge-Kutta method with 30 stages and real algebraic coefficients that has classical order 15 (all rooted trees).* Its order is exactly 15. Every coefficient is within 1e-99 of `erk15_30_cert.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md); max |a_ij| = 1688, max |b_i| = 0.82 (EXPLICIT2: 5.9e4 and 95). The method is a new one: the same zero of the equations as in `../explicit2/methods/erk15_30_b.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md), but with w and 1-X_4 exchanged, and other free parameters.
 2. **Theorem F [P]** (Section 2), for general orders: a stage of the first part with the error O(h^n) instead of O(h^(n+1)) can replace a stage of the second part, if the second part has a null row of order e+1 with a nonzero last entry, e <= n-2, and the two stages have matching nodes. This proves the statement marked [C] in Section 4 of EXPLICIT2, in a direct way: **no overdetermined linear system has to be solved; the method is given by formulas.**
 3. [X] The same formulas give methods over F_131 that satisfy all 141,083 order conditions exactly modulo 131 (Section 7).
 
@@ -140,7 +140,7 @@ w and 1-X_4 enter only through a symmetric function, so they can be exchanged (t
 `certify.py` (Python integers only; intervals with end points in 2^-1000 Z, rounded outward):
 1. *Krawczyk's test* for the 20 equations on a box of radius 2^-700 around the rational center in `param.json`. Passed: so there is exactly one zero in the box, the Jacobian matrix is nonsingular there, and the coordinates are algebraic numbers (isolated zero of polynomials over Q).
 2. The construction of Sections 2 to 4 with intervals for the zero and for sqrt 21; the free parameters are rational. All certified inequalities are collected by `Rec.nonzero`: pivots (independence), differences of nodes, z, rho_s, pi(1-ct_s), the numbers named in Sections 3 and 4. A linear system is solved from a square part with certified pivots. The remaining equations hold by the proofs above; as a test, their intervals contain 0.
-3. Output: enclosures of all coefficients (`enclosures.txt`).
+3. Output: enclosures of all coefficients (`enclosures.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md)).
 
 | | `certify.log` |
 |---|---|
@@ -179,12 +179,12 @@ This is a test, not the proof: an interval that contains 0 does not prove equali
 
     python3 -B selftest.py                                  # selftest.log: interval operations, derivatives, q
     python3 -B cv_check.py                                  # cv_check.log
-    python3 -B certify.py param.json enclosures.txt         # certify.log
-    python3 -I check_trees.py enclosures.txt 16             # trees.log
-    python3 -B certify.py param.json tmp/n5.txt null5 ; python3 -I check_trees.py tmp/n5.txt 15      # controls.log
+    python3 -B certify.py param.json enclosures.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)         # certify.log
+    python3 -I check_trees.py enclosures.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 16             # trees.log
+    python3 -B certify.py param.json tmp/n5.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) null5 ; python3 -I check_trees.py tmp/n5.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 15      # controls.log
     python3 -B certify.py param.json tmp/sh.txt shift
-    python3 -I check_trees.py enclosures.txt 15 a 25 9
-    python3 -B decimals.py enclosures.txt erk15_30_cert.txt
+    python3 -I check_trees.py enclosures.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 15 a 25 9
+    python3 -B decimals.py enclosures.txt erk15_30_cert.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
     python3 -B modp.py 100 180                              # modp.log; needs numpy, numba; 50 s
 
 `arith.py`: intervals, differentiation, prime fields. `build.py`: Sections 2 to 4 over any of these number types. `equations.py`: Section 5. `start.py`: Newton's method from the candidates (needs numpy; not part of the proof). `scan.py`: search for free parameters with small coefficients (not part of the proof). `tmp/` is scratch.

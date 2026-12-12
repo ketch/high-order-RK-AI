@@ -29,7 +29,7 @@ Status: the high-precision refinement is done (numerical). The rigorous existenc
    - rad20_k10: max|G| 6e-135; all 3047 conditions <= 1.2e-131.
 
    Order 12 fails (float, max residual 173 and 16.7). The points are stored in
-   search/solutions/s21_p11_rad21_k23_hp130.txt and s20_p11_rad20_k10_hp130.txt.
+   search/solutions/s21_p11_rad21_k23_hp130.txt and s20_p11_rad20_k10_hp130.txt (removed 2026-12-12; see realization/cleanup/METHODS.md).
 3. **The stage-order side of the proof is exact [proved, via exact RREF over Q in reduce.derive_zeros].** It gives
    100 atom equations with rank 88. The 12 dependencies are exact: on rows >= 10, A(A X3) = X3_3 * (A a_.3) and
    A(A(A X2)) = a_32 X2_2 * (A a_.3) are proportional.

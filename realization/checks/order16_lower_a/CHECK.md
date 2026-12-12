@@ -95,6 +95,6 @@ The contradiction needs e_n in E_8 and the same structure at the other end. Both
     python3 exact.py
     python3 chains.py 23
     python3 stages.py 2 2
-    python3 dims.py ../../one_more/order12_nonlinear/methods/s19_p12_first.txt 19 12 6 80 40
+    python3 dims.py ../../../search/solutions/s19_p12_realization_first.txt 19 12 6 80 40
 
 **Steps with the least margin for error**, where a third reader should look first: 2.2 for T_7; 3.4, case i = 6; Proposition 5, Steps 3 to 5. I have no specific doubt about them.

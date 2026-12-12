@@ -12,7 +12,7 @@ import sys, os, hashlib, subprocess, runpy
 root = os.path.abspath(sys.argv[1]); mode = sys.argv[2]
 HASH = {'realization/moderate/explicit5/data/k13_A1.json': 'e4b4f189ba75e8a5e36cf89d3268d1635681941d',
         'realization/moderate/explicit4/data/pr_s31_p16_first.txt': 'b7e6f03da17cb47a1eac9b5c36debf17a5059f77',
-        'realization/one_more/order16_31/methods/s31_p16_first.txt': '4ba850366a512caba1f50ff5874038044cc43fb2',
+        'search/solutions/s31_p16_realization_first.txt': '4ba850366a512caba1f50ff5874038044cc43fb2',
         'realization/moderate/explicit12/data/P29E_fit_1.json': '5092c29fbc2383d2e0f6c4b7785554ede770fd53'}
 def blob_check(cmd, cwd=None, check=None, **k):
     assert cmd[:3] == ['git', 'ls-files', '--error-unmatch'] and len(cmd) == 4, cmd

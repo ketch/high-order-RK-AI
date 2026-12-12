@@ -11,7 +11,7 @@ for f in $D/*oddgbs*_exact.txt; do
   python3 spancheck.py $f $p --dims
   python3 spancheck.py $f $((p+1))
 done > logs/oddgbs.log 2>&1
-C=../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt
+C=../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt  # s18_p11_exact_lob18_k156A.txt removed 2026-12-12; see realization/cleanup/METHODS.md
 { python3 spancheck.py $C 11 --dims; python3 spancheck.py $C 12; python3 spancheck.py $C 12 auto; } > logs/certify18.log 2>&1
 Z=inputs/zhang_dirk_s11_p10_tower.txt
 { python3 spancheck.py $Z 10 --dims; python3 spancheck.py $Z 11; python3 spancheck.py $Z 11 auto;

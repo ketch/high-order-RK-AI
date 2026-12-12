@@ -6,7 +6,7 @@ No code of the author is used; the stored tableau gives starting values only. `b
 
 ## Verdict
 
-**Theorem 1 [P]+[X]+[I].** *There is an explicit Runge-Kutta method with 22 stages, real algebraic coefficients, and classical order 13: all 20299 order conditions of orders 1 to 13 hold exactly. Its order is not 14. Every coefficient is within 1e-104 of `methods/s22_p13_first.txt` (max |a_ij| = 1.19e5).*
+**Theorem 1 [P]+[X]+[I].** *There is an explicit Runge-Kutta method with 22 stages, real algebraic coefficients, and classical order 13: all 20299 order conditions of orders 1 to 13 hold exactly. Its order is not 14. Every coefficient is within 1e-104 of `search/solutions/s22_p13_realization_first.txt` (max |a_ij| = 1.19e5).*
 
 **Theorem 2 [P]+[I].** *Near this method the explicit 22-stage methods of order 13 form a manifold of dimension exactly 2, with the coordinates c_2/c_5 and (1-c_21)/(1-c_18).*
 
@@ -136,7 +136,7 @@ Every other regular system (kernels, dual basis, 7 nodes, F_5 of the right half)
 At the exact zero the 17 equations hold, and Sections 2 to 5 give all order conditions as equalities. *Algebraic* [P]: the system is rational over Q and regular at the zero, so the zero is isolated and algebraic. This proves the first statement of Theorem 1.
 *Order 14 fails* [I]: 1000 trees of order 14 were evaluated; all 1000 residuals exclude 0.
 
-**Not part of the proof:** with the enclosures of the coefficients (radius <= 9.8e-409) all 20299 residuals contain 0, with bounds <= 3.3e-404. The supervisor's tree program on `cert_s22_p13_first.txt`: at most 9.5e-103 at order 13, 2.1 at order 14 [N].
+**Not part of the proof:** with the enclosures of the coefficients (radius <= 9.8e-409) all 20299 residuals contain 0, with bounds <= 3.3e-404. The supervisor's tree program on `search/solutions/s22_p13_realization_first.txt`: at most 9.5e-103 at order 13, 2.1 at order 14 [N].
 
 ## 7. The family (Theorem 2)
 
@@ -183,9 +183,9 @@ At the exact zero the 17 equations hold, and Sections 2 to 5 give all order cond
 ## 10. Files and commands (one core, 35 s or less each, on the laptop)
 
     python3 identities.py
-    python3 certify.py ../../one_more/order13_nonlinear/methods/s22_p13_first.txt NEWFILE
-    python3 certify.py ../../one_more/order13_nonlinear/methods/s22_p13_first.txt control NAME      (shift moment const sixE c10 theta h6 E H M)
-    python3 structure.py cert_s22_p13_first.txt
-    python3 tangent.py cert_s22_p13_first.txt
+    python3 certify.py ../../../search/solutions/s22_p13_realization_first.txt NEWFILE
+    python3 certify.py ../../../search/solutions/s22_p13_realization_first.txt control NAME      (shift moment const sixE c10 theta h6 E H M)
+    python3 structure.py ../../../search/solutions/s22_p13_realization_first.txt
+    python3 tangent.py ../../../search/solutions/s22_p13_realization_first.txt
 
-`ball.py`: ball arithmetic, linear solver, Krawczyk's test. `halves.py`: Sections 2 to 5. `start.py`: starting values. `cert_s22_p13_first.txt`: decimals within 1e-109 of the exact method. `supervisor_alltrees.*`: the supervisor's numerical test. `tmp/`: scratch, not to be committed.
+`ball.py`: ball arithmetic, linear solver, Krawczyk's test. `halves.py`: Sections 2 to 5. `start.py`: starting values. `search/solutions/s22_p13_realization_first.txt`: decimals within 1e-109 of the exact method. `supervisor_alltrees.*`: the supervisor's numerical test. `tmp/`: scratch, not to be committed.

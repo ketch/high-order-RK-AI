@@ -44,9 +44,9 @@ Examples (from this folder):
 ```sh
 python3 spancheck.py ../../../parallel/high_order/methods/s92_p20_d20_pipe_exact.txt 20     # [X] all hold over Q
 python3 spancheck.py ../../../parallel/high_order/methods/s92_p20_d20_pipe_exact.txt 21     # [X] first failure at 21
-python3 spancheck.py ../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt 11       # [X] over Q(g), degree 8
+python3 spancheck.py ../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 11       # [X] over Q(g), degree 8
 python3 spancheck.py inputs/zhang_dirk_s11_p10_tower.txt 10                                 # [X] in Zhang's tower
-python3 spancheck.py inputs/cgpt_s58_p21_nf.txt 21 auto                                     # [M] modulo a prime
+python3 spancheck.py inputs/cgpt_s58_p21_nf.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 21 auto                                     # [M] modulo a prime
 ```
 
 Typical output line:
@@ -71,7 +71,7 @@ indices < 1 are errors.
    prints the count and s. A file holding only the strict lower part of A of an (s+1)-stage method, without b, has
    the same count s(s+1)/2 and is read, without an error, as an s-stage method whose b is the last row of A (for
    an FSAL method this happens to be the intended method; otherwise usually a low-order failure).
-3. **Number field, coefficient lists** (the layout of `analysis/certify18/s18_p11_exact_lob18_k156A.txt`):
+3. **Number field, coefficient lists** (the layout of `analysis/certify18/s18_p11_exact_lob18_k156A.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md)):
    ```
    field m0 m1 ... md          # m(x) = m0 + m1 x + ... + md x^d, rationals, md != 0 (an error if md = 0; need not be monic)
    root lo hi                  # optional: rational interval containing exactly one real root theta of m

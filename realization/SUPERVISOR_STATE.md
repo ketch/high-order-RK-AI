@@ -9,7 +9,8 @@ Updated 2026-12-12 07:44 +03.
   choosing an approach for a new task.
 - Every new result is checked twice before it is committed; checked results may be pushed without asking.
 - Never commit personal data: before each commit grep the staged diff for home paths, account names, e-mail and IP
-  addresses. ChatGPT logs that contain a home path stay uncommitted (`cgpt/` is the user's folder: never edit it).
+  addresses. ChatGPT logs that contain a home path stay uncommitted (`cgpt/` is the user's folder: never edit it, except
+  the method dedup, which the user allowed).
 - Current-state documents are overwritten when a result supersedes them (README, `stage_bounds.md`, figures, folder
   READMEs, FUTURE_TASKS); record documents keep history with one "Current status" pointer.
 - Do not record cores, PIDs or the history of workstation rules in any prose document.
@@ -17,36 +18,34 @@ Updated 2026-12-12 07:44 +03.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 225
+## Next FINDINGS number: 226
 
 ## Records (explicit, classical order; all exact from order 28 to 38)
-88, 94, 100, 107, 115, 122, 131, 140, 148, 157, 166 at orders 28-38 (FINDINGS 190, 191, 219, 221, 224). Orders 39, 40:
-ChatGPT's 172 and 180 stages (`cgpt/order39-40/`), under check.
+88, 94, 100, 107, 115, 122, 131, 140, 148, 157, 166 at orders 28-38 (FINDINGS 190, 191, 219, 221, 224); orders 39, 40: Orders 39, 40:
+172 and 180 (ChatGPT, FINDINGS 225, exact, committed 421d44f).
 
 ## Running agents and what to do when they report
-- **Cleanup of useless data, items 1-7** (user's instruction): agent deletes from disk and lists everything in
-  `realization/cleanup/DELETED.md`. Then: review, `git add -A` the deletions, commit.
-- **ERK method deduplication** (user: one copy of each method, only record-count methods; not parallel): phase 1
-  writes `realization/cleanup/METHODS.md` and waits for "go". Review, send "go", then commit with the citation edits.
-- **Orders 39 and 40** (ChatGPT): check A (arguments, reproduction) and check B (own tree tests; asked to finish).
-  If both pass: FINDINGS 225, README table and `stage_bounds.md` to order 40, regenerate figures.
-- **Per-pair bound** (`realization/pair_bound/`): how many levels one equal-node pair can lengthen a block
-  (follow-up of FINDINGS 223). Two checks when it reports.
-- **7-stage effective order 7 with a repeated node** (`realization/effective_order/seff7_repeated/`): asked to
-  finish and report. Then commit it together with `seff7_search/` (checked twice, corrections applied) and its checks.
+- **ERK method deduplication, phase 2** (fresh agent; plan `realization/cleanup/METHODS.md`). User's decisions
+  2026-12-12: delete seed copies and repoint scripts (F8); delete non-record methods incl. the exact 18-stage order-11
+  method and fix README (F9); edit every citation incl. FINDINGS/CHECK.md (not raw logs); cgpt/ may be changed for
+  this task. F7 released (agent applies it).
+  When it reports: review git status/diff, then commit.
+- **Per-pair bound** (`realization/pair_bound/`): reported (no bound; persistence lemma; no gain below order 38).
+  Checks A and B running (`checks/pair_bound_a/`, `pair_bound_b/`). Commit note + checks after both.
+- **7-stage effective order 7 with a repeated node** (`realization/effective_order/seff7_repeated/`): reported, none
+  found in 101,698 starts. Checks A and B running (`checks/seff7_repeated_a/`, `_b/`). Then commit it with a FINDINGS
+  entry covering both seff7_search (committed a4ff536, no FINDINGS entry yet) and seff7_repeated.
 - **ChatGPT round 5, order 14 / 24 stages** (`realization/one_more/order14_24_round5_runs/`): the II-beta/II-beta
   line fit was stopped as infeasible; the exact verification queue of the I-beta identity was still running.
   Await its final report; then decide whether to propose a round-6 prompt to the user.
 
-## Uncommitted work ready to commit (after review of the diff)
-- Documentation rewrite: `stale_audit/REWRITE.md` (first and second pass), checks `checks/stale_rewrite/`,
-  `checks/stale_rewrite2/` (all their errors fixed); removal of core/PID and workstation-rule history from about
-  166 prose files; `MANAGER_STATE.md` deleted (README line updated). Commit as one documentation commit; exclude
-  unrelated uncommitted changes in `cgpt/`, `writeup/`, `search/hi/`, and untracked notes that were never committed.
-- Core/PID mentions still left in files the rewrite agent was editing: `recipe_enum/NOTES.md`, `lift_play7/NOTES.md`,
-  `relaxed_games/NOTES.md`, `relaxed_games/NOTES2.md`, `certified_numerics/NOTES.md`, `FUTURE_TASKS.md` (one line),
-  `stale_audit/REWRITE.md`; also `search/hi/STATE.md` and `lean/` notes (other sessions' files: leave).
+## Committed today (latest)
+- 421d44f: orders 39 and 40 (FINDINGS 225), README/stage_bounds/figures to order 40. a4ff536: seff7_search.
+- Cleanup items 1-7 committed (DELETED.md). Open: 110 untracked tableau files kept inside tmp/ folders, and about
+  1,850 tracked logs kept because their folder's notes cite `logs/` generically: ask the user.
+- f80dcca: project CLAUDE.md without dated history; storing rule = record ERK methods only, one copy. Global
+  CLAUDE.md and memory notes cleaned (not in git).
+- 02863b3: documentation rewrite, core/PID history removed, MANAGER_STATE.md deleted, this file rewritten.
 
 ## Open questions for the user
-- History in `CLAUDE.md` files and memory notes (dated origins of the laptop and load rules, the 32-core memory note):
-  ask whether to remove.
+- 110 untracked tableau files kept inside tmp/ folders and about 1,850 generically cited logs: delete them too?

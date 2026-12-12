@@ -3,7 +3,7 @@
 Date: 2026-12-11. Independent checker A (an AI agent), for the realization supervisor. Not checked by anyone else. Another checker
 works in parallel; we did not coordinate.
 Checked: `../../certify30/NOTES.md` (all of it), `run.sh`, the copied programs, `logs/`, `data/opening30.json`,
-`data/out30/box.json`, `data/out30/tableau.txt`; against `../../certify28/NOTES.md` (Sections 2-4), BUILD =
+`data/out30/box.json`, `search/solutions/s100_p30_certify30.txt`; against `../../certify28/NOTES.md` (Sections 2-4), BUILD =
 `../../nonlinear/build/NOTES.md` (Sections 1, 3, 4) and `../nonlinear/CHECK.md` (Theorem E rows).
 Labels: [P] proved or rederived by hand here; [X] exact computation; [I] interval (ball) arithmetic; [N] numerical; [Q] quoted.
 
@@ -21,7 +21,7 @@ trees with at most 17 vertices one by one, and fails at order 31 [N, and I for t
 
 ## Corrections
 
-1. **NOTES, Section 5.3 (wording; no effect on the claim).** The table is headed "`out30/tableau.txt`, midpoints, 150 digits". Its
+1. **NOTES, Section 5.3 (wording; no effect on the claim).** The table is headed "`search/solutions/s100_p30_certify30.txt`, midpoints, 150 digits". Its
    first row ("all rooted trees by spans, `ballc.trees`, in `c30.log`, largest defect 9.0e-174") was not computed on that file.
    `cert2.py` calls `trees(AA, bb, ...)` on the midpoints of the in-memory 2000-bit enclosure. On the 150-digit file the defects
    are limited by the printing: about 5e-125 absolute for every tree with at most 16 vertices (Section 7). That is 1e-150 relative
@@ -150,7 +150,7 @@ exact rational sign change on an interval of width 2^-1069 inside [0.149, 0.150]
   wJ28_4, wS29_10 or c2_6 (6/6, 5/5, 3/3). This run used the Krawczyk bound with the nominal radii r_j instead of the box radii
   (a difference of 1e-331 relative). The later runs use the box radii.
 
-## 7. Tree tests on `data/out30/tableau.txt` (item 7)
+## 7. Tree tests on `search/solutions/s100_p30_certify30.txt` (item 7)
 
 `trees_own.py` is my own code (own tree generator; arb at 800 bits). The tableau entries are the exact decimals of the file.
 - **All rooted trees with at most 17 vertices, one by one [N; each defect is enclosed in a ball for the decimal tableau, and the
@@ -164,7 +164,7 @@ exact rational sign change on an interval of width 2^-1069 inside [0.149, 0.150]
 - **Order 31 in balls [I]:** I gave every entry a radius of 1e-149 max(1,|v|) + 1e-260. This covers the 150-digit printing of
   cert2's enclosure midpoints (enclosure radius 4.37e-264), so the balls contain the certified tableau. Then **31 b c^30 - 1 =
   5.18606580102e-12 (ball excludes 0)** and 31! b A^30 1 - 1 = -1.59e14 (excludes 0). For orders 1..30 both the bushy and the
-  tall conditions contain 0. Distance of the file to `erk30_100_a.txt`, relative to max(1,|a|): 4.95e-80.
+  tall conditions contain 0. Distance of the file to `erk30_100_a.txt` (removed 2026-12-12; kept copy `search/solutions/s100_p30_certify30.txt`; see realization/cleanup/METHODS.md), relative to max(1,|a|): 4.95e-80.
 
 ## 8. Files
 

@@ -5,7 +5,7 @@ Not peer reviewed, not formalized. No code of the author is used; the stored tab
 
 ## Verdict
 
-**Theorem 1 [P]+[X]+[I].** *There is an explicit Runge-Kutta method with 19 stages, real algebraic coefficients, and classical order 12 (all 7813 rooted trees). One such method lies within 1e-97 (every coefficient) of `methods/s19_p12_small.txt` (max |a_ij| = 137.5), another one within 1e-95 of `methods/s19_p12_first.txt` (max |a_ij| = 24197).*
+**Theorem 1 [P]+[X]+[I].** *There is an explicit Runge-Kutta method with 19 stages, real algebraic coefficients, and classical order 12 (all 7813 rooted trees). One such method lies within 1e-97 (every coefficient) of `methods/s19_p12_small.txt` (removed 2026-12-12; kept copy `search/solutions/s19_p12_realization_small.txt`; see realization/cleanup/METHODS.md) (max |a_ij| = 137.5), another one within 1e-95 of `methods/s19_p12_first.txt` (removed 2026-12-12; kept copy `search/solutions/s19_p12_realization_first.txt`; see realization/cleanup/METHODS.md) (max |a_ij| = 24197).*
 
 With the lower bound 19 [Q: `growth/PROOF.md`, checked in `checks/growth/CHECK.md`; not rechecked here], the minimal number of stages for order 12 is 19.
 
@@ -117,7 +117,7 @@ Claim: for a tree with k <= 11 vertices other than the root, the stage vector is
 | singular 2 x 2 systems | rejected by the solver |
 
 - `ball.py`: 1.4 million random operations compared with rational arithmetic.
-- The supervisor's tree program on `cert_s19_p12_small.txt`: 1.8e-102 at order 12 [N].
+- The supervisor's tree program on `search/solutions/s19_p12_realization_small.txt`: 1.8e-102 at order 12 [N].
 
 **Dimension of the family.** c_11, r_2 and c_2 are free. By the implicit function theorem the methods near each certified one contain a family with exactly these three parameters [P]+[I]; different parameters give different nodes. c_2 changes only A, not b or the other nodes.
 For the small method the Jacobian of all 7813 conditions in the 190 coefficients has rank 187 in double precision (singular values 1.3e-9, then 2.6e-16) [N, `tangent.log`], so there are no other methods of order 12 nearby [N]. For the first method double precision does not decide the rank.
@@ -137,8 +137,8 @@ No wrong statement found. Small omissions: the two in Section 8 (al != 0, phi_9 
 ## 10. Commands (one core, under 15 s each)
 
     python3 identities.py
-    python3 certify.py ../../one_more/order12_nonlinear/methods/s19_p12_small.txt cert_s19_p12_small.txt     (the same with first)
-    python3 certify.py ../../one_more/order12_nonlinear/methods/s19_p12_small.txt control NAME               (form shift1 shift2 node10 theta h6)
-    python3 tangent.py cert_s19_p12_small.txt
+    python3 certify.py ../../../search/solutions/s19_p12_realization_small.txt cert_s19_p12_small.txt     (the same with first)
+    python3 certify.py ../../../search/solutions/s19_p12_realization_small.txt control NAME               (form shift1 shift2 node10 theta h6)
+    python3 tangent.py ../../../search/solutions/s19_p12_realization_small.txt
 
 `ball.py`: ball arithmetic, linear solver, Krawczyk's test. `halves.py`: Sections 2 to 4. `cert_*.txt`: decimals within 1e-109 of the exact methods. `tmp/`: scratch, not to be committed.

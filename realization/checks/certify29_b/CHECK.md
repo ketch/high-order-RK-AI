@@ -6,8 +6,8 @@ Labels: [P] proved or checked by hand here; [X] exact computation; [I] interval 
 **Version checked** (SHA-1, first 12 digits; the workstation copy had the same hashes): `cert2.py` 564fbd39a505 (byte-identical to
 `../../certify28/cert2.py`, and the SHA-1 that `../../certify28/NOTES.md`, Section 5.7, gives for its final runs), `make_opening.py`
 12ca37fe9e99, `run.sh` 7ecbac0ba23f, `NOTES.md` aeb356f05b49, `data/opening29.json` bf8a0ad9ae7b, `data/opening29s.json` 6d260e4e6b1d,
-`data/out29/box.json` c787dab4397e, `data/out29s/box.json` 0a2195a6ee20, `data/out29/tableau.txt` 996011459bc5,
-`data/out29s/tableau.txt` 4a9c7a6c8abd. Inputs: `../../certify28/data/pred28_exact.json` (git blob 339ccd4, the committed file of
+`data/out29/box.json` c787dab4397e, `data/out29s/box.json` 0a2195a6ee20, `search/solutions/s94_p29_certify29_c29.txt` 996011459bc5,
+`search/solutions/s94_p29_certify29_c29s.txt` 4a9c7a6c8abd. Inputs: `../../certify28/data/pred28_exact.json` (git blob 339ccd4, the committed file of
 certify28) and `../../moderate/explicit12/data/P29E_fit_1.json` (git blob 5092c29, committed).
 
 Notation as in `../../certify28/NOTES.md`, Section 1: P_j polynomials of degree <= j in s; J integration from 0; L(j) the functionals
@@ -30,7 +30,7 @@ My own program (`own29.py`, a formulation with the fit weights as unknowns, shar
 `data/out29/box.json` with the other opening). On the certified box it checks Lemma D's minors, the linear system of the second part
 (built by LOWER Lemma 1 from the certified weights), the front e = 13, (H1)-(H3) and all 32767 words through length 14. A series test
 of my own on the exported tableaux (three random nonlinear systems, 150 digits) agrees: coefficients of h^1..h^29 exact to the
-precision of the decimals, h^30 wrong by O(1). `erk29_94_a.txt` was built with swap = True, and the certified tableau `c29s` is the
+precision of the decimals, h^30 wrong by O(1). `search/solutions/s94_p29_certify29_c29s.txt` was built with swap = True, and the certified tableau `c29s` is the
 one within 4.8e-80 of it.
 
 ## Corrections
@@ -157,7 +157,7 @@ The author's controls (`logs/ctl29.log` of certify29: 4 centers, 7 equations, 5 
   a = 0.535581573326 from the box.
 - **Series test of the tableaux** (`own_series29.py`, own code, mpmath, 150 digits; `logs/series.log`): the one-step map and the exact
   flow as power series in h to h^30, for three random systems y' = f(y) (dimensions 3, 4, 5; f linear + quadratic + exponential, so
-  that every elementary differential occurs), y(0) random. For both `out29s/tableau.txt` and `out29/tableau.txt`: the coefficients of
+  that every elementary differential occurs), y(0) random. For both `search/solutions/s94_p29_certify29_c29s.txt` and `search/solutions/s94_p29_certify29_c29.txt`: the coefficients of
   h^1..h^29 agree to relative 1.1e-124, 1.2e-124, 2.0e-123 (the floor set by the 150-digit decimals and max|a| = 1.6e18); the
   coefficient of h^30 is wrong by 1.98, 0.38, 2.53 (relative). Also (j+1) b c^j - 1: at most 1.3e-132 for j <= 28, and
   -2.33945342165e-11 at j = 29, matching cert2's ball. This is a test, not a proof (a random system can only reveal failing
@@ -175,16 +175,16 @@ I did not recheck ChatGPT's certificate itself; it is checked in `../certify28_a
 
 ## 6. The swap issue [X, N]
 
-- `erk29_94_a.txt`, header line 5: "node order wppw True". In `build12.py` this is `''.join(best[2]), best[3]`, i.e. od = (w, p, p, w)
+- `search/solutions/s94_p29_certify29_c29s.txt`, header line 5: "node order wppw True". In `build12.py` this is `''.join(best[2]), best[3]`, i.e. od = (w, p, p, w)
   and sw = True, the argument `swap` of `openings.build15` ("swap exchanges the two zeros of g"). ChatGPT's `opening5.run(hidden, swap,
   order=('w','p','p','w'))` passes `swap` to the same `build15`. So the stored method was built with swap = True.
 - `make_opening.py` with SWAP = 1 reproduces `data/opening29s.json` byte for byte (its field "swap" is true), with SWAP = 0
   `opening29.json` (`logs/opening.log`).
 - Opening nodes in the tableaux (`opening_nodes.py`, `logs/opening_nodes.log`; the second part enters reversed with nodes 1 - d c, so the
-  opening is the last 15 stages): `opening29s.json` matches the last 15 nodes of `out29s/tableau.txt` and of `erk29_94_a.txt` (2.7e-47,
-  limited by this script's 60 digits), and differs from those of `out29/tableau.txt` by 0.555; `opening29.json` the other way round.
-- Whole tableaux (`logs/compare29.log`, relative to max(1, |a_ij|)): `out29s/tableau.txt` vs `erk29_94_a.txt` 4.81e-80;
-  `out29/tableau.txt` vs `erk29_94_a.txt` 8.31e3. So the certified box `out29s` (opening29s, swap = True) is the one near the stored
+  opening is the last 15 stages): `opening29s.json` matches the last 15 nodes of `search/solutions/s94_p29_certify29_c29s.txt` and of `erk29_94_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (2.7e-47,
+  limited by this script's 60 digits), and differs from those of `search/solutions/s94_p29_certify29_c29.txt` by 0.555; `opening29.json` the other way round.
+- Whole tableaux (`logs/compare29.log`, relative to max(1, |a_ij|)): `search/solutions/s94_p29_certify29_c29s.txt` vs `erk29_94_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) 4.81e-80;
+  `search/solutions/s94_p29_certify29_c29.txt` vs `erk29_94_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) 8.31e3. So the certified box `out29s` (opening29s, swap = True) is the one near the stored
   method, as NOTES Section 0, item 2 says. Both certificates are valid; they are two different exact methods of order 29 with the same
   second-part coordinates (my two runs: both within 1e-571 of their author boxes).
 

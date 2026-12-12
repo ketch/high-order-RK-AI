@@ -41,7 +41,7 @@ if __name__ == "__main__":
     import mpmath as mp
     from spaces import load
     mp.mp.dps = 30
-    A, b = load("../certify19/points/lob19_k7050_struct110.txt")
+    A, b = load("../certify19/points/lob19_k7050_struct110.txt")  # lob19_k7050_struct110.txt removed 2026-12-12; see realization/cleanup/METHODS.md
     cc = [sum(r) for r in A]
     pt = {"c2": cc[1], "c3": cc[2], "c5": cc[4], "c6": cc[5], "c7": cc[6], "c8": cc[7], "a65": A[5][4], "a87": A[7][6]}
     # symbolic in c3, c8 only; others numeric (as exact rationals close to the point) for factor identification

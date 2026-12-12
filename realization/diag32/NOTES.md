@@ -36,7 +36,7 @@ and from pool 7 to group 8 (e.g. 11/21517) show that both last steps succeeded.
 
 ## 2. High precision and order tests [N]
 
-The tests use the pipeline of R Sec. 7 (`postR.sh Z32s LINE data/k15_s39_1.json data/s39_p18_first.txt 115 32`, which
+The tests use the pipeline of R Sec. 7 (`postR.sh Z32s LINE data/k15_s39_1.json search/solutions/s39_p18_realization_first.txt 115 32`, which
 runs `hpr.jl` with RED = redup, `build12d.py`, `tools/series_test_own.py`, and `tools/forest_random.py` with seed 4711 and
 140 digits). They were run in a copy of the search folder on four single-threaded cores, with a 32 GB cap. Each run took
 about 2 minutes.
@@ -65,7 +65,7 @@ clusters of a positive-dimensional solution set. It is not proved that an exact 
 same status as the 118-stage methods. The coefficients are smaller than those of the 118-stage method (max a 5e26 to
 8e31 against 1.4e35).
 
-Files: `methods/erk32_115_Z32s_231d.txt` and `methods/erk32_115_Z32s_120d.txt` (110 digits; layout "a i j value",
+Files: `methods/erk32_115_Z32s_231d.txt` (removed 2026-12-12; kept copy `search/solutions/s115_p32_exactZ32s_231.txt`; see realization/cleanup/METHODS.md) and `methods/erk32_115_Z32s_120d.txt` (removed 2026-12-12; kept copy `search/solutions/s115_p32_exactZ32s_120.txt`; see realization/cleanup/METHODS.md) (110 digits; layout "a i j value",
 "b i value"; the header names the first part, the seed and the zero). `logs/`: high precision (`Z32s_*.hp0.log`), build
 (`*.buildd.log`), series and forest tests, for all six lines. The tableaux for lines 1, 60, 200, 213 are only on the
 workstation (`~/rk_diag32/tmp/`). That folder also holds `data/Z32s_LINE.json`, a copy of the zeros file, and `pids.txt`.

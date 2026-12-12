@@ -1,4 +1,4 @@
-"""Negative controls for p22.py and for the tableaux: small changes must be noticed. usage: controls22.py SEED.pkl q10B_sc.jsonl TABLEAU_310 s56-p22.txt"""
+"""Negative controls for p22.py and for the tableaux: small changes must be noticed. usage: controls22.py SEED.pkl q10B_sc.jsonl TABLEAU_310 search/solutions/s56_p22_cgpt.txt"""
 import sys
 import p22, spans
 from p22 import *

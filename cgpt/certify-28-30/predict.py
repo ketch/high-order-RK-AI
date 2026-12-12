@@ -21,7 +21,7 @@ profile=[list(map(R,line.split())) for line in tracked("realization/moderate/exp
 if shared:
     profile=[r[:2] for r in profile]
     # Coefficientwise comparison theorem from the checked order-16 seed.
-    seed=tracked("realization/one_more/order16_31/methods/s31_p16_first.txt")
+    seed=tracked("search/solutions/s31_p16_realization_first.txt")
     cc=[R(0) for _ in range(31)]
     bb=cc[:];rr=cc[:]
     for line in seed.splitlines():

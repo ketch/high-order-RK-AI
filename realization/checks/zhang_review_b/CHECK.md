@@ -234,11 +234,11 @@ discussion, FINDINGS 44's wording, and the [H] rankings.
 ## Reproduce (from this folder; Python 3 with mpmath; each command < 40 s)
 
 ```
-python3 code/ordercheck.py ../../one_more/order12_nonlinear/methods/s19_p12_small.txt 13 130
-python3 code/ordercheck.py ../../one_more/order12_nonlinear/methods/s19_p12_small.txt 12 130 --perturb 10 3 1e-30
-python3 code/erk_invariants.py ../../one_more/order12_nonlinear/methods/s19_p12_small.txt 10 130
-python3 code/terminal_read.py ../../one_more/order12_nonlinear/methods/s19_p12_small.txt
-python3 code/ordercheck.py ../../one_more/order14_nonlinear2/methods/s25_p14_small.txt 15 130
+python3 code/ordercheck.py ../../../search/solutions/s19_p12_realization_small.txt 13 130
+python3 code/ordercheck.py ../../../search/solutions/s19_p12_realization_small.txt 12 130 --perturb 10 3 1e-30
+python3 code/erk_invariants.py ../../../search/solutions/s19_p12_realization_small.txt 10 130
+python3 code/terminal_read.py ../../../search/solutions/s19_p12_realization_small.txt
+python3 code/ordercheck.py ../../../search/solutions/s25_p14_realization_small.txt 15 130
 python3 -I code/dirk_json_scan.py ../../../external/RKResearch/ai-generated/research
 python3 -I code/zhang_dirk_records.py ../../../external/RKResearch/ai-generated/research
 python3 code/dirk_invariants.py ../../dirk/order14_nonlinear/methods/s20_p14_first.txt 11 120

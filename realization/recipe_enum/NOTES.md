@@ -188,13 +188,13 @@ unexamined branches; its count is -1 or 0 [H].**
 **1. Order 32 with 115, 116 or 117 stages: a new first part with K = 15, w1 = 6 (I = 9), and the second part TEPt of the
 118-stage method.** Only the first part is new; every program exists.
 - *First part* (`fpt.jl`, row by row; E6 Sec. 9, E14 Sec. 2): seed, endpoint, free stages, T_5..T_1, six marks.
-  - 115 = 55+15+45: seed s32_p16 (`explicit4/data/s32_p16_first.txt`, profiles `pr_s32_p16_first.txt`: v = 7, one profile
+  - 115 = 55+15+45: seed s32_p16 (`explicit4/data/s32_p16_first.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md), profiles `pr_s32_p16_first.txt`: v = 7, one profile
     at h^7, three new ones at h^8); free stages 10, 11 (2), 12 (3), 13 (4), 14 (5), 15 (2). Equations: no linear ones (the
     program reports 0); 33 quadratic conditions on the stage-error profiles (r t^2 = 0 for the 5 rows of order 14;
     r t^2 = 0 and r t ta_j = 0, j = 1..3, for the 7 rows of order 15); 48 unknowns. Count: surplus 15.
   - 116 = 56+15+45: the same seed with 14 (6); 34 conditions, 58 unknowns (program), surplus 24 (my count: 32; the
     difference was not examined).
-  - 117 = 57+15+45: seed s35_p17 (`one_more/order17c/methods/s35_p17_first.txt`; profiles computed here [N]: v = 7, a = 1,
+  - 117 = 57+15+45: seed s35_p17 (`search/solutions/s35_p17_realization_first.txt`; profiles computed here [N]: v = 7, a = 1,
     b = 1); free stages 10, 11 (2), 12 (3), 13 (4), 14 (5), 15; 17 conditions (1 per row of order 14, 2 per row of
     order 15), 62 unknowns, surplus 45.
 - *Second part:* word TEPt, K = 15, e = 14, I = 9, R0 = 45 (orders 8, 9 (3), 10 (4), 11 (4), 12 (5), 13 (6), 14 (7) after
@@ -241,12 +241,12 @@ any of them. After about 2 minutes: a55 at most 5 of 12 rows, b56 6 of 13, c57 9
 
 *After a zero* ("good" > 0 in the log; the zero is a line of `data/NAME.jsonl`):
 
-    ./after_first.sh data/c57.jsonl LINE k15_c57 data/s35_p17_first.txt        # fp6hp.jl (high precision), mkmarks.py
-    python3 -B fbuild.py data/k15_c57.json data/s35_p17_first.txt 0              # tree test of the first part (all trees through order 16; long)
+    ./after_first.sh data/c57.jsonl LINE k15_c57 ../../search/solutions/s35_p17_realization_first.txt        # fp6hp.jl (high precision), mkmarks.py
+    python3 -B fbuild.py data/k15_c57.json ../../search/solutions/s35_p17_realization_first.txt 0              # tree test of the first part (all trees through order 16; long)
     INIT=data/Y32a.zeros.jsonl ./jr.sh CORE 25000 logs/Z32c_1.log popup2.jl TEPt 5 15 data/marks_k15_c57.txt 1 Z32c 24800
-    ./postR.sh Z32c LINE data/k15_c57.json data/s35_p17_first.txt 117 32       # high precision, 110-digit tableau, both tests through order 33
+    ./postR.sh Z32c LINE data/k15_c57.json ../../search/solutions/s35_p17_realization_first.txt 117 32       # high precision, 110-digit tableau, both tests through order 33
 
-(For a55, b56: seed file `data/s32_p16_first.txt`, totals 115, 116.)
+(For a55, b56: seed file `data/s32_p16_first.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md), totals 115, 116.)
 
 **Result so far [N] (2026-12-11, 05:05 workstation time).**
 - c57 (s35_p17, X1 = 57, order 32 with 117): 401 starts in 860 s, 9 candidate points, 1 accepted ("GOOD"). All nine have a
@@ -329,21 +329,21 @@ exactly counts those stages as live and gets v = 2.
 | s32_p16 (`explicit4/data/s32_p16_first`) | 16 | 32 | 23 | 7 | 1, 3, 0, 0, 0 |
 | s35_p17 (`one_more/order17c/.../s35_p17_first`) | 17 | 35 | 25 | 7 | 1, 1, 2, 0, 0 |
 | s36_p17 (`one_more/order17b/.../s36_p17_first`) | 17 | 36 | 24 | 8 | 2, 2, 0, 0, 0 |
-| s39_p18 (`explicit18two/methods/s39_p18_first`) | 18 | 39 | 26 | 9 | 4, 0, 0, 0, 0 |
-| s43_p19 (`explicit19two/methods/s43_p19_first`) | 19 | 43 | 28 | 9 | 1, 3, 1, 0, 0 |
-| s47_p20 (`explicit20b/methods/s20_47_a`) | 20 | 47 | 30 | 10 | 5, 0, 0, 0, 0 |
-| s52_p21 (`explicit20to22/methods/s21_52_a`) | 21 | 52 | 31 | 11 | 6, 0, 0, 0, 0 |
-| s56_p22 (`explicit20to22/methods/s22_56_a`) | 22 | 56 | 32 | 12 | 5, 1, 0, 0, 0 |
-| s60_p23 (`explicit9/methods/erk23_60_a`) | 23 | 60 | 36 | 12 | 5, 1, 0, 0, 0 |
-| s65_p24 (`explicit7/methods/erk24_65_a`) | 24 | 65 | 41 | 12 | 5, 1, 0, 0, 0 |
-| s71_p25 (`explicit8/methods/erk25_71_a`) | 25 | 71 | 42 | 13 | 7, 0, 0, 0, 0 |
-| s76_p26 (`explicit8/methods/erk26_76_a`) | 26 | 76 | 47 | 13 | 6, 0, 0, 0, 0 |
-| s83_p27 (`explicit8/methods/erk27_83_a`) | 27 | 83 | 48 | 14 | 6, 1, 0, 0, 0 |
-| s88_p28 (`explicit13/methods/erk28_88_a`) | 28 | 88 | 53 | 14 | 6, 1, 0, 0, 0 |
-| s94_p29 (`explicit12/methods/erk29_94_a`) | 29 | 94 | 54 | 15 | 6, 1, 1, 0 |
-| s100_p30 (`explicit12/methods/erk30_100_a`) | 30 | 100 | 59 | 15 | 6, 1, 1, 0 (check B agrees; `seedprof.py` pools truncated beyond h^v) |
-| s107_p31 (`explicit13/methods/erk31_107_a`) | 31 | 107 | 61 | 16 | 7, 3 or 1, 0 (check B; `seedprof.py` gave 4, 2, 2) [corrected after checks] |
-| s118_p32 (`explicit32/methods/erk32_118_a`) | 32 | 118 | 62 | 17 | 8, 1, 0 (check B; `seedprof.py` gave 7, 3) [corrected after checks] |
+| s39_p18 (`search/solutions/s39_p18_realization_first`) | 18 | 39 | 26 | 9 | 4, 0, 0, 0, 0 |
+| s43_p19 (`search/solutions/s43_p19_realization_first`) | 19 | 43 | 28 | 9 | 1, 3, 1, 0, 0 |
+| s47_p20 (`search/solutions/s47_p20_cgpt`) | 20 | 47 | 30 | 10 | 5, 0, 0, 0, 0 |
+| s52_p21 (`search/solutions/s52_p21_realization_a`) | 21 | 52 | 31 | 11 | 6, 0, 0, 0, 0 |
+| s56_p22 (`search/solutions/s56_p22_realization_a`) | 22 | 56 | 32 | 12 | 5, 1, 0, 0, 0 |
+| s60_p23 (`search/solutions/s60_p23_cgpt`) | 23 | 60 | 36 | 12 | 5, 1, 0, 0, 0 |
+| s65_p24 (`search/solutions/s65_p24_cgpt`) | 24 | 65 | 41 | 12 | 5, 1, 0, 0, 0 |
+| s71_p25 (`search/solutions/s71_p25_cgpt`) | 25 | 71 | 42 | 13 | 7, 0, 0, 0, 0 |
+| s76_p26 (`search/solutions/s76_p26_cgpt`) | 26 | 76 | 47 | 13 | 6, 0, 0, 0, 0 |
+| s83_p27 (`search/solutions/s83_p27_cgpt`) | 27 | 83 | 48 | 14 | 6, 1, 0, 0, 0 |
+| s88_p28 (`search/solutions/s88_p28_exactb28w_1`) | 28 | 88 | 53 | 14 | 6, 1, 0, 0, 0 |
+| s94_p29 (`search/solutions/s94_p29_certify29_c29s`) | 29 | 94 | 54 | 15 | 6, 1, 1, 0 |
+| s100_p30 (`search/solutions/s100_p30_certify30`) | 30 | 100 | 59 | 15 | 6, 1, 1, 0 (check B agrees; `seedprof.py` pools truncated beyond h^v) |
+| s107_p31 (`search/solutions/s107_p31_exactj31P_94`) | 31 | 107 | 61 | 16 | 7, 3 or 1, 0 (check B; `seedprof.py` gave 4, 2, 2) [corrected after checks] |
+| s118_p32 (`explicit32/methods/erk32_118_a` (removed 2026-12-12; see realization/cleanup/METHODS.md)) | 32 | 118 | 62 | 17 | 8, 1, 0 (check B; `seedprof.py` gave 7, 3) [corrected after checks] |
 
 (Lists end where the run stopped: order 18, or four orders after v.) **Obstacle (b) disappears for these seeds:** v grows
 with the order (about K+2 for the two-part methods, whose first parts have dense order K+1; 9 for the both-ends methods
@@ -399,7 +399,7 @@ orders 33-40. At orders 18 and 19 it was one stage better than the two-part coun
 ### 9.4 Short tests of the new first parts from the 39-stage seed of order 18 [N]
 
 Profile file for `fpt.jl`: `prof.py` (my copy in `~/rk_recipes/w`, tree loop extended to order 10 by the variable KTOP)
-on `s39_p18_first.txt`: v = 9, 4 profiles at h^9, none new at h^10, as `seedprof.py` found. Output
+on `search/solutions/s39_p18_realization_first.txt`: v = 9, 4 profiles at h^9, none new at h^10, as `seedprof.py` found. Output
 `~/rk_recipes/w/data/pr_s39_p18_first.txt`.
 
 | test (10 min, one core) | command (in `~/rk_recipes/w`) | result |
@@ -422,7 +422,7 @@ passes (check B, `../checks/recipe_enum_b/logs/tree_k15_s39_14.log`: dense outpu
 1. **Order 32 with 115 stages** (record 118): first part `k15_s39_1` (built numerically, Section 9.4; tree test passed, checked by A and B)
    + second part TEPt, K = 15, e = 14, I = 9, R0 = 45. Program: `INIT=data/Y32a.zeros.jsonl popup2.jl TEPt 5 15
    data/marks_k15_s39_1.txt SEED Z32s LIMIT` (several processes sharing the pool Z32s), then `postR.sh Z32s LINE
-   data/k15_s39_1.json data/s39_p18_first.txt 115 32`. Expected cost: the 118-stage search with the same word and I needed
+   data/k15_s39_1.json search/solutions/s39_p18_realization_first.txt 115 32`. Expected cost: the 118-stage search with the same word and I needed
    about 4 hours on 5 processes for its first zero; the 20-minute test reached group 4 of 8. Second first part
    `k15_s39_14` (also passes the tree test, check B) gives an independent problem.
 2. **Order 33 with 121 or 122 stages** (no method yet):
@@ -438,7 +438,7 @@ passes (check B, `../checks/recipe_enum_b/logs/tree_k15_s39_14.log`: dense outpu
    (TEPEPt, R0 = 58) and e = 17 (R0 = 65). E32 Sec. 8 says TEPEPt can be laid out by `layout` (never run); the others need
    new code. Everything depends on a K = 16 first part.
 4. **Orders 37-40 with 149-150, 157-158, 166-167, 174-175:** first parts K = 17 (s39_p18, X1 = 69, no quadratic
-   conditions) and K = 18 (s47_p20 = `explicit20b/methods/s20_47_a`, X1 = 76, no quadratic conditions; v = 10), chains of
+   conditions) and K = 18 (s47_p20 = `search/solutions/s47_p20_cgpt`, X1 = 76, no quadratic conditions; v = 10), chains of
    I = 10, second parts at e = 17-19 with 64-81 stages before the chain (words TEPEPEp, TEPEPEPt, ...), most with l2 = 1.
    Programs: `fpt.jl` for the first parts (as in 9.4, untested at K = 17, 18); no tested program for these second parts.
    These are proposals from counts only.
@@ -452,7 +452,7 @@ passes (check B, `../checks/recipe_enum_b/logs/tree_k15_s39_14.log`: dense outpu
 - 2026-12-11: all computation on the workstation (`~/rk_recipes`).
 - 2026-12-11, about 04:45: `recipes.py` runs r1-r3 (13-34 s each). r1 had no free-marks filter and a duplicate
   pencil flag; r2 had the free-marks gain without the cap min(surplus, w1); r3 is the one reported.
-- Profiles of `one_more/order17c/methods/s35_p17_first.txt` [N] (`prof.py`): v = 7, one profile at h^7, one new at
+- Profiles of `search/solutions/s35_p17_realization_first.txt` [N] (`prof.py`): v = 7, one profile at h^7, one new at
   h^8, as stated in E14 Sec. 1. Written to `~/rk_recipes/w/data/pr_s35_p17_first.txt`.
 - The ssh connection to the workstation was refused several times (connection reset); a persistent master connection was
   used afterwards.

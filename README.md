@@ -53,19 +53,19 @@ Explicit methods up to order 100. Dashed: the bounds given by formulas. Solid: t
 | `realization/` | most of the results above: proofs, methods, and independent checks in `realization/checks/` |
 | `lean/` | Lean 4 proof that order p ≥ 9 needs at least p+4 stages, and that 13 is the minimum at order 9 |
 | `search/` | numerical searches; methods found in `search/solutions/` |
-| `analysis/` | earlier analysis and certificates, including an exact 18-stage method of order 11 |
+| `analysis/` | earlier analysis and certificates |
 | `figures/` | the plots above and the scripts that draw them; [`figures/structure/`](figures/structure/README.md) explains the structure of the methods in five figures (as of 2026-12-08) |
 | `data/` | published methods by other authors, with sources |
 | `cgpt/` | notes and scripts written by ChatGPT, kept for the record; not all of them were checked |
 
 Coefficients of the new methods:
 
-- Explicit, order 12: `realization/one_more/order12_opt/methods/` (the most practical ones) and `realization/one_more/order12_nonlinear/methods/`
-- Explicit, orders 13 and 14: `realization/one_more/order13_nonlinear/methods/`, `realization/one_more/order14_nonlinear2/methods/`; numerical methods of order 14 with smaller errors or coefficients: `realization/one_more/order13_14_opt/methods/`
-- Explicit, order 15: `realization/checks/order15_28/cert_s28_p15.txt`
-- Explicit, order 16: `realization/one_more/order16_31/methods/` (existence proof: `realization/checks/orders16_21_exact/`)
-- Explicit, order 17: `realization/one_more/order17c/methods/` (existence proof: `realization/checks/order17_exact/`); order 18: `realization/moderate/explicit18two/methods/`; order 19: `realization/moderate/explicit19two/methods/` (existence proofs for both: `realization/checks/orders18_19_exact/`); order 20: `cgpt/certify-17-20-23/s47-p20.txt` (existence proof: `realization/checks/orders20_23_exact/`); order 21: `cgpt/priority-work/s52-p21.txt` (existence proof: `realization/checks/orders16_21_exact/`); order 22: `cgpt/priority-work/s56-p22.txt` (existence proof: `realization/checks/order22_exact/`)
-- Explicit, order 23: `cgpt/certify-17-20-23/s60-p23.txt` (existence proof: `realization/checks/orders20_23_exact/`); orders 24 and 25: `cgpt/certify-24/s65-p24.txt` and `s71-p25.txt` (existence proofs: `realization/checks/orders24_25_exact/`); orders 26 and 27: `cgpt/certify-26-27/s76-p26.txt` and `s83-p27.txt` (existence proofs: `realization/checks/orders26_27_exact/`); orders 28 and 31: `realization/moderate/explicit13/methods/`; orders 29 and 30: `realization/moderate/explicit12/methods/`
+- Explicit, order 12: `search/solutions/s19_p12_realization_{balanced,minerr,smallcoef}.txt` (the most practical ones), `s19_p12_realization_opt_try1.txt` and `s19_p12_realization_{first,small}.txt`
+- Explicit, orders 13 and 14: `search/solutions/s22_p13_realization_first.txt`, `search/solutions/s25_p14_realization_{first,small,smaller}.txt`; numerical methods of order 14 with smaller errors or coefficients: `search/solutions/s25_p14_realization_{medium,minerr,smallcoef}.txt`
+- Explicit, order 15: `search/solutions/s28_p15_realization_first.txt`
+- Explicit, order 16: `search/solutions/s31_p16_realization_first.txt` (existence proof: `realization/checks/orders16_21_exact/`)
+- Explicit, order 17: `search/solutions/s35_p17_realization_{first,a,b,c}.txt` (existence proof: `realization/checks/order17_exact/`); order 18: `search/solutions/s39_p18_realization_first.txt`; order 19: `search/solutions/s43_p19_realization_first.txt` (existence proofs for both: `realization/checks/orders18_19_exact/`); order 20: `search/solutions/s47_p20_cgpt.txt` (existence proof: `realization/checks/orders20_23_exact/`); order 21: `search/solutions/s52_p21_cgpt.txt` (existence proof: `realization/checks/orders16_21_exact/`); order 22: `search/solutions/s56_p22_cgpt.txt` (existence proof: `realization/checks/order22_exact/`)
+- Explicit, order 23: `search/solutions/s60_p23_cgpt.txt` (existence proof: `realization/checks/orders20_23_exact/`); orders 24 and 25: `search/solutions/s65_p24_cgpt.txt` and `search/solutions/s71_p25_cgpt.txt` (existence proofs: `realization/checks/orders24_25_exact/`); orders 26 and 27: `search/solutions/s76_p26_cgpt.txt` and `search/solutions/s83_p27_cgpt.txt` (existence proofs: `realization/checks/orders26_27_exact/`); orders 28 and 31: `search/solutions/s88_p28_exactb28w_1.txt` and `search/solutions/s107_p31_exactj31P_94.txt`; orders 29 and 30: `search/solutions/s94_p29_certify29_c29.txt`, `s94_p29_certify29_c29s.txt` and `search/solutions/s100_p30_certify30.txt`
 - DIRK, orders 14 and 15: `realization/dirk/order14_nonlinear/methods/`, `realization/dirk/order15/methods/`
 - DIRK, order 16: `realization/dirk/order16b/methods/`
 - DIRK, orders 17 and 18: `realization/dirk/order17/methods/`, `realization/dirk/order18b/methods/`

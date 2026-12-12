@@ -1,4 +1,4 @@
-"""Writes the midpoints of the enclosures as decimals (layout 'a i j value', 'b i value'). python3 -B decimals.py enclosures.txt out.txt [digits]"""
+"""Writes the midpoints of the enclosures as decimals (layout 'a i j value', 'b i value'). python3 -B decimals.py enclosures.txt out.txt (enclosures.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)) [digits]"""
 import sys
 from fractions import Fraction
 D = int(sys.argv[3]) if len(sys.argv) > 3 else 100; out = open(sys.argv[2], 'x'); out.write('# explicit Runge-Kutta method, 30 stages, classical order 15; an exact method with real algebraic coefficients is proved to exist\n# within 1e-%d of these numbers (absolute error of every coefficient; NOTES.md in this directory)\n# layout: a i j value, b i value (1-based)\n' % (D - 1))

@@ -7,7 +7,7 @@ Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quote
 
 ## 0. Order 28 with 88 stages [N]
 
-`methods/erk28_88_a.txt`: word TEp in the admissible branch (Section 2), K = 12, e = 13; first part `k12_W4a4` of E12 (dense order 13, 41 stages), second part with 47 stages. Largest coefficient 1.3e15, largest weight 2.8e9, 80 digits.
+`methods/erk28_88_a.txt` (removed 2026-12-12; kept copy `search/solutions/s88_p28_exactb28w_1.txt`; see realization/cleanup/METHODS.md): word TEp in the admissible branch (Section 2), K = 12, e = 13; first part `k12_W4a4` of E12 (dense order 13, 41 stages), second part with 47 stages. Largest coefficient 1.3e15, largest weight 2.8e9, 80 digits.
 The zero is in `data/b28w.zeros.jsonl`, its high-precision values in `data/b28w_1.json` (logs `b28w_1.hp0.log`, `b28w_1.build.log`). Three processes shared the pool, so the time to the zero was about 1.3 hours with two cores and 1.1 hours with a third. `logs/b28w_1.log` is the log of the first process until 20:46.
 
 | test | through order 28 | at order 29 |
@@ -17,7 +17,7 @@ The zero is in `data/b28w.zeros.jsonl`, its high-precision values in `data/b28w_
 
 Existence of an exact method near these decimals is not proved.
 
-**Order 31 with 107 stages [N]** (added by the supervisor, 2026-12-09). `methods/erk31_107_a.txt`: word TEPt, K = 14, e = 14; first part `k14_E1` of E7 (dense order 15, 54 stages), second part with 53 stages. Found at about 23:10 by `popup2.jl` (`popup.jl` here) with `INIT=data/u30P.zeros.jsonl` (starting points: the zeros for order 30 with 100 stages), name `j31P`, seeds 31 to 34, four processes with a common pool since 21:32. The same program with seeds 21 to 26 and another pool, and `popu.jl` without these starting points (five processes, up to four hours), had no zero by then.
+**Order 31 with 107 stages [N]** (added by the supervisor, 2026-12-09). `search/solutions/s107_p31_exactj31P_94.txt`: word TEPt, K = 14, e = 14; first part `k14_E1` of E7 (dense order 15, 54 stages), second part with 53 stages. Found at about 23:10 by `popup2.jl` (`popup.jl` here) with `INIT=data/u30P.zeros.jsonl` (starting points: the zeros for order 30 with 100 stages), name `j31P`, seeds 31 to 34, four processes with a common pool since 21:32. The same program with seeds 21 to 26 and another pool, and `popu.jl` without these starting points (five processes, up to four hours), had no zero by then.
 Once one zero was found, the pool gave many more (1059 by 00:35). 188 of the first 194 were built with 110 digits (`build12.py` with `digits=110`); their largest coefficients are between 1.9e38 and 8.3e41. Stored: number 94, the smallest one (`data/j31P_zero94.jsonl`, `data/j31P_94.json`, `logs/j31P_94.*`). Largest weight 7.5e8.
 
 | test | through order 31 | at order 32 |
@@ -138,7 +138,7 @@ In `rk_explicit13`. Before each launch check that the assigned core is free. `jl
 
     ./jl.sh 16 28800 logs/u31P_2.log popu.jl TEPt 5 14 data/marks14_E1.txt 2 u31P 28600          # 31 with 107; on further cores: seeds 3, 4, .. (log u31P_3, ..)
     INIT=data/u30P.zeros.jsonl ./jl.sh 19 28800 logs/i31P_1.log popup2.jl TEPt 5 14 data/marks14_E1.txt 1 i31P 28600      # the same, starting from the zeros of 30 with 100
-    echo "i31P 107 data/k14_E1.json data/s31_p16_first.txt hpr.jl redup" >> auto.cfg              # needed once for i31P
+    echo "i31P 107 data/k14_E1.json ../../../search/solutions/s31_p16_realization_first.txt hpr.jl redup" >> auto.cfg              # needed once for i31P
     ./jl.sh 21 18000 logs/q29_2.log popo.jl TEq 5 13 data/marks13_A1.txt 2 q29 17800              # 29 with 93
     ./jl.sh 22 18000 logs/b28w_3.log popup2.jl TEp 5 12 data/marks12_W4a4.txt 3 b28w 17800        # 28 with 88
     python3 coin.py b28w data/marks12_W4a4.txt 12                                                  # coincidences in a pool: all points should be "none"

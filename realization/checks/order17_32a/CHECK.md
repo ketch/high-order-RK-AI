@@ -107,9 +107,9 @@ Errors of my own on the way: the bound for d_(q+1) in `ends17.py` was first too 
 
 Laptop, one thread, each run below one minute. From this folder:
 
-    python3 ends17.py FILE:p ...         s22_p13_realization_first.txt:13, cert_s28_p15.txt:15, s35_p17_first.txt:17, s35_p17_a.txt:17     logs/ends17.log
+    python3 ends17.py FILE:p ...         s22_p13_realization_first.txt:13, s28_p15_realization_first.txt:15, s35_p17_realization_first.txt:17, s35_p17_realization_a.txt:17     logs/ends17.log
     python3 local17.py 19 0 1;  python3 local17.py 19 1 19;  python3 local17.py 23 0 1;  python3 local17.py 23 1 23                      logs/local17.log
     python3 equations17.py                                                                                                              logs/equations17.log
     WORK=scratch_folder sh run_msolve.sh                                                                                                logs/msolve.log
 
-The methods are in `search/solutions/`, `realization/checks/order15_28/` and `realization/one_more/order17c/methods/`.
+The methods are in `search/solutions/`, `realization/checks/order15_28/` and `realization/one_more/order17c/methods/` (methods moved to `search/solutions/` on 2026-12-12; see realization/cleanup/METHODS.md).

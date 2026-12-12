@@ -19,10 +19,10 @@ total = X1(K) + K + R0(e); X1(K), R0(e): stages before the marks, before the cha
 
 | order | before | here | K, e | X1, R0 | file in `methods/` | `forest_random.py` through p; at p+1 | `series_test_own.py` through p |
 |---|---|---|---|---|---|---|---|
-| 24 | 67 (E3) | **66** | 10, 11 | 26, 30 | `erk24_66_a.txt` | 1.6e-71; 0.039 | 1.3e-71 |
-| 25 | 74 (E3) | **73** | 11, 11 | 32, 30 | `erk25_73_a.txt` | 4.0e-64; 3.4e-7 | 7.3e-59 |
-| 26 | 79 (E3) | **78** | 11, 12 | 32, 35 | `erk26_78_a.txt` | 9.3e-60; 5.5e-5 | 5.4e-54 |
-| 27 | 86 (E4) | **85** | 13, 11 | 42, 30 | `erk27_85_a.txt` | 9.8e-58; 2.0e-6 | 7.4e-54 |
+| 24 | 67 (E3) | **66** | 10, 11 | 26, 30 | `erk24_66_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 1.6e-71; 0.039 | 1.3e-71 |
+| 25 | 74 (E3) | **73** | 11, 11 | 32, 30 | `erk25_73_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 4.0e-64; 3.4e-7 | 7.3e-59 |
+| 26 | 79 (E3) | **78** | 11, 12 | 32, 35 | `erk26_78_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 9.3e-60; 5.5e-5 | 5.4e-54 |
+| 27 | 86 (E4) | **85** | 13, 11 | 42, 30 | `erk27_85_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 9.8e-58; 2.0e-6 | 7.4e-54 |
 
 Coefficients are large: max abs a = 5.8e7, 8.0e9, 2.6e15, 1.0e16, max abs b = 21, 2.4e6, 1.6e6, 1.5e4 at orders 24 to 27; not optimized.
 80 digits are stored. No existence proofs. First parts and seeds are those of E3.
@@ -115,13 +115,13 @@ Totals with these numbers: 26 with 78 (K 11, e 12 tight), 28 with 90 (13, 12 tig
 
     julia sp5.jl 12 11 10 8,9,9,10,10,10 4 marks.txt 1000000 1 w11a.jsonl 300                              # order 24; data/s24_66.jsonl
     julia sp5hp.jl data/s24_66.jsonl 1 data/s24_66_1.json data/k10_B2.json
-    python3 build4.py data/s24_66_1.json data/k10_B2q.json data/s19_p12_smallcoef.txt data/s19_p12_smallcoef.txt methods/erk24_66_a.txt 0
+    python3 build4.py data/s24_66_1.json data/k10_B2q.json ../../../search/solutions/s19_p12_realization_smallcoef.txt ../../../search/solutions/s19_p12_realization_smallcoef.txt methods/erk24_66_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 0
     julia sp5.jl 12 11 11 8,9,9,10,10,10 4 marks.txt 1000000 1 w11b.jsonl 300                              # order 25; data/s25_73.jsonl, line 2; first part data/k11_A1.json
-    python3 build4.py data/s25_73_2.json data/k11_A1.json data/s25_p14_smallcoef.txt data/s19_p12_smallcoef.txt methods/erk25_73_a.txt 0
+    python3 build4.py data/s25_73_2.json data/k11_A1.json ../../../search/solutions/s25_p14_realization_smallcoef.txt ../../../search/solutions/s19_p12_realization_smallcoef.txt methods/erk25_73_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 0
     PAT=40 IT=500 julia sp5.jl 12 12 11 8,9,9,10,10,10,11,11,11,11 5 marks.txt 1000000 11 t26.jsonl 600    # order 26; data/s26_78.jsonl
-    python3 build4.py data/s26_78_1.json data/k11_A1.json data/s25_p14_smallcoef.txt data/s19_p12_smallcoef.txt methods/erk26_78_a.txt 0
+    python3 build4.py data/s26_78_1.json data/k11_A1.json ../../../search/solutions/s25_p14_realization_smallcoef.txt ../../../search/solutions/s19_p12_realization_smallcoef.txt methods/erk26_78_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 0
     julia sp5.jl 12 11 13 8,9,9,10,10,10 4 data/marks13_A1.txt 1000000 2 t27.jsonl 3000                    # order 27; data/s27_85.jsonl
-    python3 build4.py data/s27_85_1.json data/k13_A1.json data/s31_p16_first.txt data/s19_p12_smallcoef.txt methods/erk27_85_a.txt 0
+    python3 build4.py data/s27_85_1.json data/k13_A1.json ../../../search/solutions/s31_p16_realization_first.txt ../../../search/solutions/s19_p12_realization_smallcoef.txt methods/erk27_85_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 0
     bash test_both.sh erk24_66_a 66 24; python3 summ.py erk24_66_a 24
 
 `data/k10_B2q.json` is `k10_B2.json` with the entries q and w added. **To commit:** everything except `tmp/` and `__pycache__/`.

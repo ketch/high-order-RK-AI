@@ -20,7 +20,7 @@ print("nodes 1-s, second part:", f([1 - x for x in reversed(L.c)]))
 print("rho reversed:", f([rho[i] for i in range(12, -1, -1)]))
 print("null row reversed:", f([eps[i] for i in range(12, -1, -1)]))
 print("largest radius of a coefficient:", max(float(Q(x.r, ONE)) for r in rows + [b] for x in r.values()))
-A, bb = read("../../moderate/cert15/erk15_30_cert.txt")
+A, bb = read("../../moderate/cert15/erk15_30_cert.txt")  # erk15_30_cert.txt removed 2026-12-12; see realization/cleanup/METHODS.md
 big = 0
 for R, D in zip(rows + [b], A + [bb]):
     for j in range(30):

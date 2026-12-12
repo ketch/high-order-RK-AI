@@ -105,7 +105,7 @@ For Y1, D = 7 the elimination stops after 56218 pivots; MK = 0 for all rows give
 - Exactly one relation, with the coefficients 2 (A nu), 0 (nu) and -fz (u), so (U); Zu = Z nu = 0; nu, A nu, (C-z)u, Au span T_8(16); Lemma 3.
 - nu0 has order 1 and is in <G v0, u0>, u_16 != 0, D = 7; (REC) for f1(t^k), k = 3..9.
 
-All relative residuals are below 1e-44. Accepted pivots are at least 1e-25, rejected ones below 1e-43; the smallest gap within one file is about 22 orders of magnitude (`erk28_89_a.txt`).
+All relative residuals are below 1e-44. Accepted pivots are at least 1e-25, rejected ones below 1e-43; the smallest gap within one file is about 22 orders of magnitude (`erk28_89_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md)).
 *What does not hold there, as expected:* dim T_7(17) = 0, nu_17 != 0, f and om both != 0, f1(tS) != 0.
 
 **Both ends** (`tight_odd.py`). For p = 2q+1 the count n = dim E_q+1+dim hat-F_q is an equality for the stored methods of order 11 with 17 stages (q = 5; 35 digits) and order 13 with 22 stages (q = 6; one method, the two files in the log are identical). At both ends of each:

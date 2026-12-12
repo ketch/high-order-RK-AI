@@ -1,4 +1,4 @@
-"""Manager's independent exact check of analysis/certify18/s18_p11_exact_lob18_k156A.txt (written separately
+"""Manager's independent exact check of analysis/certify18/s18_p11_exact_lob18_k156A.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) (written separately
 from verify18.py; shares only the input file and python-flint's exact fmpq_poly arithmetic).
 Checks: m(x) changes sign on the stated rational interval (a real root exists there); A strictly lower
 triangular; b^T Phi(t) = 1/gamma(t) exactly in Q[x]/(m) for all rooted trees of order <= 11 (count 3047)."""

@@ -71,13 +71,13 @@ if __name__ == '__main__':
             if P % 4 == 3 and mp.libmp.isprime(P) and sqrt_mod(21, P): break
         K = Mod(P); taps('Cooper-Verner(8,11) exact mod P', K, *cooper_verner(sqrt_mod(21, P), lambda n, d: K.conv(Fraction(n, d))), 8)
         P, A, b = stepanov_mod(ROOT + 'data/stepanov15_order10.txt'); taps('Stepanov(10,15) exact mod P', Mod(P), A, b, 10)
-        P, A, b = exact18_mod(ROOT + 'analysis/certify18/s18_p11_exact_lob18_k156A.txt'); taps('(11,18) exact mod P', Mod(P), A, b, 11)
+        P, A, b = exact18_mod(ROOT + 'analysis/certify18/s18_p11_exact_lob18_k156A.txt'); taps('(11,18) exact mod P', Mod(P), A, b, 11)  # s18_p11_exact_lob18_k156A.txt removed 2026-12-12; see realization/cleanup/METHODS.md
     elif mode == 'hp':
         for f, s, p, dig in [('search/solutions/s13_p9_reduced_seed2_57_mp150.txt', 13, 9, 140), ('search/solutions/s13_p9_typeA_fixed_mp1500.txt', 13, 9, 200),
                         ('search/solutions/s13_p9_hpproj_khashin_j1.txt', 13, 9, 75), ('search/solutions/s13_p9_hpproj_moenius0_j4.txt', 13, 9, 75),
-                        ('data/khashin13_order9_refined_S1.txt', 13, 9, 120), ('data/zhang16_order10_A1.txt', 16, 10, 65), ('data/zhang16_order10_A2.txt', 16, 10, 65),
-                        ('search/solutions/s17_p11_zhang_rkresearch.txt', 17, 11, 34), ('search/solutions/s20_p11_rad20_k10_hp130.txt', 20, 11, 125),
-                        ('search/solutions/s21_p11_rad21_k23_hp130.txt', 21, 11, 125)]:
+                        ('data/khashin13_order9_refined_S1.txt', 13, 9, 120), ('data/zhang16_order10_A1.txt', 16, 10, 65), ('data/zhang16_order10_A2.txt', 16, 10, 65),  # data/zhang16_order10_A1.txt, A2.txt removed 2026-12-12; see realization/cleanup/METHODS.md
+                        ('search/solutions/s17_p11_zhang_rkresearch.txt', 17, 11, 34), ('search/solutions/s20_p11_rad20_k10_hp130.txt', 20, 11, 125),  # s20_p11_rad20_k10_hp130.txt removed 2026-12-12; see realization/cleanup/METHODS.md
+                        ('search/solutions/s21_p11_rad21_k23_hp130.txt', 21, 11, 125)]:  # s21_p11_rad21_k23_hp130.txt removed 2026-12-12; see realization/cleanup/METHODS.md
             mp.mp.dps = dig + 15; A, b = load(ROOT + f, s); K = MP(mp.mpf(10) ** (-int(dig * .62)))
             taps(f.split('/')[-1], K, A, b, p) if dig > 100 else check(f.split('/')[-1], K, A, b, 0, p)
     elif mode == 'f64':

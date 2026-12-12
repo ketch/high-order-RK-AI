@@ -105,4 +105,4 @@ repository. Their coefficients, and those of Feagin's methods, are not in this p
 - Sections of `short_proofs.tex` that the proof does not use (the theorems for orders 8, 9, 10, 12, 13 and lem:eight, lem:seven,
   lem:noendsix).
 - Methods of orders 12 to 14 with few stages (not available here), and methods of order >= 10 with h != 0 and few stages.
-- `search/solutions/s18_p11_nsgeo_lob18_k.txt` contains only a header and no coefficients; it was skipped.
+- `search/solutions/s18_p11_nsgeo_lob18_k.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) contains only a header and no coefficients; it was skipped.

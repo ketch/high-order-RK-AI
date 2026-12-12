@@ -51,7 +51,7 @@ for i,x in enumerate(D['xs'],1):
     new=S.stage(13,x,fl[i][:14],B[:13],prev=rho);B.append(new);rho=new[2]
 H=[S.row(B[:13],[R(int(i==k)) for i in range(13)],12) for k in range(13)]
 A,bb=join(S,rho,H,V[0],[R(0),V[1]]+[V[1]*x for x in ad.ratios],([0,19,31,32,33,34] if order==26 else [0,25,37,38,39,40,41]),ad.PR[0],ad.PR[1],V[1],12,R(1))
-ref=root/'realization/moderate/explicit8/methods'/('erk26_76_a.txt' if order==26 else 'erk27_83_a.txt')
+ref=root/'search/solutions'/('s76_p26_cgpt.txt' if order==26 else 's83_p27_cgpt.txt')
 print('scaled coefficient distance',small(compare(A,bb,ref)))
 c=[sum(row,R(0)) for row in A]; fail=(order+1)*dot(bb,[x**order for x in c])-1;chk(fail); print('next quadrature defect',fail.str(13))
 entries=[t for r in A+[bb] for t in r]

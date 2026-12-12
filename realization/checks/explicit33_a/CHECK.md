@@ -2,10 +2,10 @@
 
 Date: 2026-12-11. Checker A, reporting to the realization supervisor. I worked independently of checker B.
 
-**Claim checked [N]** (`../../explicit33/NOTES.md` Sec. 1 and 1b): the tableaux `erk33_122_A33t_1d.txt`,
-`erk33_122_A33t_2d.txt` and `erk33_122_A33u_1d.txt` in `../../explicit33/methods/` (122 stages, 110 digits) are explicit
+**Claim checked [N]** (`../../explicit33/NOTES.md` Sec. 1 and 1b): the tableaux `search/solutions/s122_p33_exactA33t_1.txt`,
+`erk33_122_A33t_2d.txt` (removed 2026-12-12; kept copy `search/solutions/s122_p33_exactA33t_2.txt`; see realization/cleanup/METHODS.md) and `erk33_122_A33u_1d.txt` (removed 2026-12-12; kept copy `search/solutions/s122_p33_exactA33u_1.txt`; see realization/cleanup/METHODS.md) in `../../explicit33/methods/` (122 stages, 110 digits) are explicit
 Runge-Kutta methods of classical order 33 and not 34, to the precision of the stored digits. The same holds for the
-123-stage tableaux `erk33_123_A33a_35d.txt` and `_70d.txt`. No method of order 33 was known before (Sec. 6).
+123-stage tableaux `erk33_123_A33a_35d.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) and `_70d.txt`. No method of order 33 was known before (Sec. 6).
 
 **Verdict: holds [N].** Here is the evidence for the three 122-stage tableaux:
 
@@ -220,7 +220,7 @@ out a full test.
 - **Positive controls.**
   - Classical RK4, as exact rationals (`controls/rk4.txt`). Defects are 0 within 1e-120 through order 4. Order 5 fails
     with delta = 1.0. The series test gives the same (`logs/ctl_rk4.log`, `logs/ser_ctl_rk4.log`).
-  - The 115-stage method of order 32 `../../diag32/methods/erk32_115_Z32s_120d.txt` (`logs/ctl115.log`,
+  - The 115-stage method of order 32 `search/solutions/s115_p32_exactZ32s_120.txt` (`logs/ctl115.log`,
     `logs/ser_ctl115_120d_s1.log`). My program reproduces the values of the order-32 check A: 1.3e-85 at order 1, 5.2e-78
     at order 2, 2.1e-62 at order 19, and an order-33 minimum of 7.31e-15. Order 33 fails: the series gives 5.9 at n = 33
     and <= 6e-61 for n <= 32.

@@ -128,9 +128,9 @@ digits; `logs/prof_s39.log`, `prof_s43.log`, `prof_s47.log`):
 
 | seed | live | prof.py: v, profiles at h^v, new at h^(v+1) | NOTES 9.1 / seedprof |
 |---|---|---|---|
-| s39_p18 (`explicit18two/methods/s39_p18_first.txt`) | 26 | 9, 4, 0 (ranks 4, 8 at orders 9, 10) | 9, 4, 0 — agrees |
-| s43_p19 (`explicit19two/methods/s43_p19_first.txt`) | 28 | 9, 1, 3 (ranks 1, 5) | 9, 1, 3 — agrees |
-| s47_p20 (`explicit20b/methods/s20_47_a.txt`) | 30 | 10, 5, 0 (ranks 5, 9) | 10, 5, 0 — agrees |
+| s39_p18 (`search/solutions/s39_p18_realization_first.txt`) | 26 | 9, 4, 0 (ranks 4, 8 at orders 9, 10) | 9, 4, 0 — agrees |
+| s43_p19 (`search/solutions/s43_p19_realization_first.txt`) | 28 | 9, 1, 3 (ranks 1, 5) | 9, 1, 3 — agrees |
+| s47_p20 (`search/solutions/s47_p20_cgpt.txt`) | 30 | 10, 5, 0 (ranks 5, 9) | 10, 5, 0 — agrees |
 
 With the four seeds of the validation (s13_p9, s32_p16, s35_p17, s36_p17), seedprof now agrees with the exhaustive program
 on seven seeds, including the three that set the least counts at orders 33-40.

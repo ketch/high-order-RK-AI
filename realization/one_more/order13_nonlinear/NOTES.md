@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Status: **a method was found.** Numerically certain (Section 3). The existence of an exact method is proved, and this note was checked, in `../../checks/order13_nonlinear/CHECK.md` (see the supervisor's line below; FINDINGS 71).
 
-**Result [N].** *An explicit Runge-Kutta method with 22 stages satisfies all 20,299 order conditions of orders 1 to 13 (all rooted trees):* `methods/s22_p13_first.txt`, 110 digits. D. K. Zhang states 23 stages. The lower bound is 22 [Q, `../../growth/PROOF.md`], so once existence is certified, 22 is the minimum at order 13.
+**Result [N].** *An explicit Runge-Kutta method with 22 stages satisfies all 20,299 order conditions of orders 1 to 13 (all rooted trees):* `search/solutions/s22_p13_realization_first.txt`, 110 digits. D. K. Zhang states 23 stages. The lower bound is 22 [Q, `../../growth/PROOF.md`], so once existence is certified, 22 is the minimum at order 13.
 **Added by the supervisor:** Lemma 1 is confirmed and the existence of an exact method is proved in `../../checks/order13_nonlinear/CHECK.md`, which lists a few omissions here (its Section 8; no statement is wrong).
 Labels: [P] proved here; [X] exact computation; [I] interval arithmetic; [N] numerical; [Q] quoted; [C] heuristic count.
 Notation: `../order12_nonlinear/NOTES.md`, `../../checks/one_more_order12_nonlinear/CHECK.md`, `../pattern/NOTES.md`. E_k, F_k: columns of words of length <= k, and those with polynomial 0. Fn_k: the same for forests with at most k vertices. Primes: reflected stages 1'..11' (stage i' is stage 23-i). <f>: integral over [0,1].
@@ -83,15 +83,15 @@ The equations are rational, with many poles (equal nodes, b_i = 0). A start is u
 
 ## 8. What a checker should look at first
 
-1. `methods/s22_p13_first.txt` with their own tree test. 2. Lemma 1, in particular that (b_j t_j) is in hat-F_5, and the list of products of degree 12. 3. A certificate for the reduced system (Section 4).
+1. `search/solutions/s22_p13_realization_first.txt` with their own tree test. 2. Lemma 1, in particular that (b_j t_j) is in hat-F_5, and the list of products of degree 12. 3. A certificate for the reduced system (Section 4).
 
 ## 9. Files
 
 Needed: `hp13.py` (reduced equations and tableau, mpmath), `finish.py` (Newton, file, tree test), `check_trees.py`, `regular.py`, `calibrate12.py`.
 Search: `fast.py` (equations, numba), `grid.py`, `search.py`, `search3.py`, `search4.py` (helpers), `ezeros.py`, `branch.py`, `efast.py`, `first_zero.py`, `walk.py`; `family.py`, `sizes.py` (size of the coefficients along a family). Failed approaches: `fun.py`, `red.py`, `join.py`, `full.py`, `full2.py`, `homot.py`, `special.py`, `searchS.py`. `tmp/`: scratch, not to be committed.
 
-    python3 check_trees.py methods/s22_p13_first.txt 120 13       (3 s)
+    python3 check_trees.py ../../../search/solutions/s22_p13_realization_first.txt 120 13       (3 s)
     python3 finish.py OUT 110 8 C0 Y1 .. Y11 13                   (8 s; C0 and Y from the header of the method file)
-    python3 hp13.py test 13;  python3 calibrate12.py ../order12_nonlinear/methods/s19_p12_small.txt;  python3 regular.py methods/s22_p13_first.txt
+    python3 hp13.py test 13;  python3 calibrate12.py ../../../search/solutions/s19_p12_realization_small.txt;  python3 regular.py ../../../search/solutions/s22_p13_realization_first.txt
     python3 first_zero.py                                         (the run that found the first zero, under 1 minute)
     python3 efast.py SEED SECONDS OUT                             (search)

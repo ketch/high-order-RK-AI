@@ -5,7 +5,7 @@ Labels: [P] proved by hand (here or in the note cited); [X] exact computation; [
 
 ## 0. Status
 
-1. **Order 30 with 100 stages [I + P].** There is an explicit Runge-Kutta method with 100 stages and real algebraic coefficients that satisfies the order conditions of all rooted trees of orders 1 to 30; 31 b c^30 - 1 = 5.18606580102e-12 (radius 1.5e-24; this is the radius of the printed 12-digit ball, a valid enclosure, the computed one is narrower [check A]), so its order is exactly 30. It lies within 4.95e-80 (relative to max(1, |a_ij|)) of the stored numerical method `../moderate/explicit12/methods/erk30_100_a.txt` (FINDINGS 152). The proof is the one of `../certify28/` applied to the second part `u30P_1` (word TEPt, e = 14): a Krawczyk test on the full Lemma-A system of the second part minus the equations of Lemma D (271 equations in 271 unknowns, 2000 bits), uniformly over the enclosed marks of the first part, plus Lemma D, Lemma A and Theorem E of BUILD. The first part is the same 47-stage predictor as at order 28 with 89 stages (ChatGPT's certificate `cgpt/certify-28-30/predict.py 29`, checked in `../checks/certify28_a/`); its enclosure `pred28_exact.json` was regenerated here and is byte-identical to `../certify28/data/pred28_exact.json`.
+1. **Order 30 with 100 stages [I + P].** There is an explicit Runge-Kutta method with 100 stages and real algebraic coefficients that satisfies the order conditions of all rooted trees of orders 1 to 30; 31 b c^30 - 1 = 5.18606580102e-12 (radius 1.5e-24; this is the radius of the printed 12-digit ball, a valid enclosure, the computed one is narrower [check A]), so its order is exactly 30. It lies within 4.95e-80 (relative to max(1, |a_ij|)) of the stored numerical method `../moderate/explicit12/methods/erk30_100_a.txt` (removed 2026-12-12; kept copy `search/solutions/s100_p30_certify30.txt`; see realization/cleanup/METHODS.md) (FINDINGS 152). The proof is the one of `../certify28/` applied to the second part `u30P_1` (word TEPt, e = 14): a Krawczyk test on the full Lemma-A system of the second part minus the equations of Lemma D (271 equations in 271 unknowns, 2000 bits), uniformly over the enclosed marks of the first part, plus Lemma D, Lemma A and Theorem E of BUILD. The first part is the same 47-stage predictor as at order 28 with 89 stages (ChatGPT's certificate `cgpt/certify-28-30/predict.py 29`, checked in `../checks/certify28_a/`); its enclosure `pred28_exact.json` was regenerated here and is byte-identical to `../certify28/data/pred28_exact.json`.
 2. No program of `../certify28/` was changed: `cert2.py`, `pred28.py`, `cgpt_pred_dump.py`, `make_opening.py`, `marks_from_json.py` are copies with the same SHA-1 as there (Section 6). Only `run.sh` is new (the steps for 30/100).
 3. No word-specific theory is used. The letters E, P of TEPt, which stopped ChatGPT's reductions (`../certify_strategy/STRATEGY.md`, Section 3), enter only as stages with given orders and nodes; Lemma A needs only that each new node differs from all earlier nodes, which is certified (smallest physical distance 3.55e-5).
 4. The frozen choices of the program (minors, kernel bases, the monomials left out by Lemma D, and the rows left out of the fits) are justified at the certified point in Section 4.1; this is the point of `STRATEGY.md`, Section 4.2, step 1, "Frozen pivots".
@@ -83,18 +83,18 @@ Steps `seed16` and `pred` rerun here: `a16.log`, `b16.log` (the checker's seed e
 | tableau (47 + 53 = 100 stages): largest radius; max|a|; max|b| | 4.37e-264; 1.46e28; 1.82e10 |
 | (j+1) b c^j - 1, j = 0..29 (0 by the proof): every ball tested to contain 0 | yes, largest 7.1e-268 |
 | **31 b c^30 - 1** | **5.18606580102e-12 +/- 1.49e-24** |
-| distance to `erk30_100_a.txt` relative to max(1,|a|) | 4.95e-80 |
+| distance to `erk30_100_a.txt` (removed 2026-12-12; kept copy `search/solutions/s100_p30_certify30.txt`; see realization/cleanup/METHODS.md) relative to max(1,|a|) | 4.95e-80 |
 | run time; peak memory | 221 s; 177 MB |
 
 The image radius (1.99e-336) is far above the marks' radius (1e-587): the marks' width does not limit the test here (compare `../certify28/NOTES.md`, Section 5.5, factor about 1e37).
 
 Real algebraic: as `../certify28/NOTES.md`, Section 5.2 (opening exact over Q(k)(sqrt disc) [X], seed and first part regular zeros of rational systems, second part a regular zero of a polynomial system with real algebraic coefficients and decimal-rational fixed values; the tableau is rational in all of these).
 
-### 5.3 Tests of the tableau [N] (`out30/tableau.txt`, midpoints, 150 digits)
+### 5.3 Tests of the tableau [N] (`search/solutions/s100_p30_certify30.txt`, midpoints, 150 digits)
 
 | test | orders 1-30 | order 31 |
 |---|---|---|
-| all rooted trees by spans (`ballc.trees`, in `c30.log`) | largest defect 9.0e-174 [corrected, check A: computed on the 2000-bit midpoints in memory, not on the 150-digit `tableau.txt`; on the file the defects are about 5e-125, limited by printing (1e-150 relative times max|a| = 1.46e28)] | 1.8e10 (fails) |
+| all rooted trees by spans (`ballc.trees`, in `c30.log`) | largest defect 9.0e-174 [corrected, check A: computed on the 2000-bit midpoints in memory, not on the 150-digit `search/solutions/s100_p30_certify30.txt`; on the file the defects are about 5e-125, limited by printing (1e-150 relative times max|a| = 1.46e28)] | 1.8e10 (fails) |
 | `forest_random.py`, seed 1, 150 digits (`forest30.log`) | largest relative defect 2.8e-122 | 1.9e-9 (fails) |
 | `series_test_own.py`, three random nonlinear systems, 100 digits (`series30.log`) | relative defects <= 1.6e-69, 9.5e-69, 6.9e-62 | 5.0e7, 2.8e8, 2.7e17 (fails) |
 
@@ -112,7 +112,7 @@ Real algebraic: as `../certify28/NOTES.md`, Section 5.2 (opening exact over Q(k)
 3. Section 4.1: the justification of the frozen choices, in particular that the chain lists stop at e + 1 functionals and that the 8th chain condition follows from the certified 15 x 15 combination in the join.
 4. Sufficiency (Section 4): Theorem E with n = 14, e = 14 (e = n is allowed: BUILD, Theorem E, needs e <= n), g = 7, I = 8, mark stages [0, 31, 42..46].
 5. The first part, as for 28/89 (already checked: `../checks/certify28_a/`).
-6. Independently: a second formulation of the second part, and the trees/series tests on `out30/tableau.txt`.
+6. Independently: a second formulation of the second part, and the trees/series tests on `search/solutions/s100_p30_certify30.txt`.
 
 ## 6. Commands and files
 
@@ -120,4 +120,4 @@ All steps run with `sh run.sh REPO WORK STEP` (as `../certify28/NOTES.md`, Secti
 
 SHA-1 of the programs (identical to `../certify28/`): cert2.py 564fbd39a505, pred28.py 1371d73a0f04, cgpt_pred_dump.py 9938891a0408, make_opening.py c76ea317e479, marks_from_json.py f56118bc5ab6.
 
-Files here: the programs, `run.sh`; `logs/` (all logs); `data/`: `opening30.json` (exact opening), `out30/box.json` (certified box: all coordinates, active as balls, fixed as decimal rationals; slice; left-out monomials), `out30/tableau.txt` (100 stages, midpoints, 150 digits). Not copied (regenerate with the steps above in seconds): `pred28_exact.json`, `pred_dump.json` (identical to `../certify28/data/`), `s31_320.txt`, `a16.pkl`, the boxes of `t30` and `ctl30`.
+Files here: the programs, `run.sh`; `logs/` (all logs); `data/`: `opening30.json` (exact opening), `out30/box.json` (certified box: all coordinates, active as balls, fixed as decimal rationals; slice; left-out monomials), `search/solutions/s100_p30_certify30.txt` (100 stages, midpoints, 150 digits). Not copied (regenerate with the steps above in seconds): `pred28_exact.json`, `pred_dump.json` (identical to `../certify28/data/`), `s31_320.txt`, `a16.pkl`, the boxes of `t30` and `ctl30`.

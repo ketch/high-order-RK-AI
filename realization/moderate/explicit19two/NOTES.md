@@ -4,7 +4,7 @@ Date: 2026-12-08. One agent. Continues `../explicit18two/NOTES.md` (N18). Existe
 Labels: [P] proved here by hand (short, not checked by anyone else); [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] count or conjecture.
 
 ## 1. Result [N]
-***`methods/s43_p19_first.txt` is an explicit tableau with 43 stages and classical order 19*** (110 digits). Known before: 44 stages. The lower bound is 39 (FINDINGS 153).
+***`search/solutions/s43_p19_realization_first.txt` is an explicit tableau with 43 stages and classical order 19*** (110 digits). Known before: 44 stages. The lower bound is 39 (FINDINGS 153).
 
 | test | result |
 |---|---|
@@ -20,8 +20,8 @@ The coefficients are large. Not done: a search for better coefficients, perturba
 
 Rebuild (Julia 1.10 with ForwardDiff, in this folder, about 12 s; done once in a copy that contained only the twelve programs of the first line of Section 9 and the input file, the result was identical to the stored file): `julia build43b.jl logs/live_zeros_43b.txt 1 NEWFILE 110 1`. Tests from the repository root:
 
-    python3 realization/checks/tools/forest_random.py realization/moderate/explicit19two/methods/s43_p19_first.txt 43 19 5 110
-    python3 realization/checks/tools/series_test_own.py realization/moderate/explicit19two/methods/s43_p19_first.txt 43 19
+    python3 realization/checks/tools/forest_random.py search/solutions/s43_p19_realization_first.txt 43 19 5 110
+    python3 realization/checks/tools/series_test_own.py search/solutions/s43_p19_realization_first.txt 43 19
 
 ## 2. Notation, and an error in N18, Section 6
 Notation of N18, Section 2: F_k, Fh_k (defects of columns and rows), d_k, dh_k, J = integral from 0, V_j = tP_(j-1), U_j, B(g,f) = int_0^1 g(1-t)f(t)dt, s = 1-t, primes = stages counted from the end. om, v0: polynomials of the right end I alpha (parameters c, D). phi(f) = B(om,f), psi(f) = B(v0,f). x_1..x_5, s_1 = 1, s_2..s_5: nodes and values of the live defect t on the stages 17..21 of the left end S''. p = t prod(t-x_j); T: polynomial of degree <= 5 with T(0) = 0, T(x_j) = s_j. L = U_9(21) = pP_3+<T>, dimension 5.

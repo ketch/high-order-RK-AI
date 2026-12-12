@@ -1,9 +1,9 @@
 # Order 20 with 47 stages
 
-Date: 2026-12-08. Continues `../explicit20to22/NOTES.md` (below E20), Section 7, whose notation is used. Numerical; an exact method within 5e-80 of `methods/s20_47_a.txt` exists (`../../checks/orders20_23_exact/`, FINDINGS 146). Nobody else has checked the derivations.
+Date: 2026-12-08. Continues `../explicit20to22/NOTES.md` (below E20), Section 7, whose notation is used. Numerical; an exact method within 5e-80 of `methods/s20_47_a.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md) exists (`../../checks/orders20_23_exact/`, FINDINGS 146). Nobody else has checked the derivations.
 Labels: [P] proved here (short, not checked); [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [H] heuristic count.
 
-**Result [N].** `methods/s20_47_a.txt`: explicit, 47 stages, classical order 20 (before: 48), 22 + 5 + 20 stages (first part, chain, rest of the second part), 80 digits, max abs a, b = 4.7e11, 1.2e3.
+**Result [N].** `methods/s20_47_a.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md): explicit, 47 stages, classical order 20 (before: 48), 22 + 5 + 20 stages (first part, chain, rest of the second part), 80 digits, max abs a, b = 4.7e11, 1.2e3.
 
 | test | largest relative defect through order 20 | at order 21 |
 |---|---|---|
@@ -43,7 +43,7 @@ Seeds of order 9 with only four stages (orders 7, 8, 8, 8) before the marks: the
 2. `scan.py`: evaluates the three conditions for all members of the pool and 81 values of y6 (T does not depend on y6) and starts Levenberg-Marquardt in the tangent space from the best ones. For the joint zero e2 of E20 the T value is positive for 7% and the H1 value for 8% of the pool, so random starts, as in E20, are mostly on the wrong side.
 3. `refine3.py`: Newton's method in 125 digits.
 
-*Result for the first part e2 of E20* (`data/s20_47_e2_1.first.json`): the first of six starts gave a zero, y6 = 0.1971, max abs coefficient of the seed 29 (start of the walk: `s13_p9_quadstruct_m13fix34_seed101_32.txt`); the other five did not converge before the job was stopped (`logs/scan_t1.log`). In 125 digits the three conditions have singular values 0.17, 0.012, 0.00087, so the zero is regular. The build was then successful at the first attempt (`logs/fin_s20_47_e2_B.log`).
+*Result for the first part e2 of E20* (`data/s20_47_e2_1.first.json`): the first of six starts gave a zero, y6 = 0.1971, max abs coefficient of the seed 29 (start of the walk: `search/solutions/s13_p9_quadstruct_m13fix34_seed101_32.txt`); the other five did not converge before the job was stopped (`logs/scan_t1.log`). In 125 digits the three conditions have singular values 0.17, 0.012, 0.00087, so the zero is regular. The build was then successful at the first attempt (`logs/fin_s20_47_e2_B.log`).
 The solver was not validated on an independent case with a known zero, because none was known; the tree test of the first part replaces this.
 18 joint zeros in double precision are in `data/joint_a.jsonl` (opening 5; jobs of E20). Only one was used; the others were not tried.
 
@@ -70,13 +70,13 @@ What could help: a seed of order 8 with one more row of order 6 or 7 (Section 3)
 Copy the programs and data of `../explicit20to22` (and what is listed there as copied) into this folder first.
 *New:* `seedq3.py` (conditions in closed form, fast Jacobian), `pool.py`, `scan.py`, `refine3.py`, `finish.sh`, `hpall.sh`, `seedq2.py` (gives false zeros; only its helper functions are used), `seed8dead.py` (Section 3), `countb.py` (Section 5).
 
-    python3 pool.py data/seeds9/SEED.txt data/pool_1.npy 1 400                                    # pool of seeds
+    python3 pool.py ../../../search/solutions/SEED.txt data/pool_1.npy 1 400                                    # pool of seeds
     python3 scan.py data/s20_47_e2_1.first.json zeros.jsonl 200 1 data/pool_1.npy ...             # zeros of the quadratic conditions
     python3 refine3.py data/scan_t1.jsonl 1 data/s20_47_e2_B.seed data/s20_47_e2_1.first.json     # 125 digits (the output file must not exist)
     python3 first8s.py data/s20_47_e2_1.first.json data/s20_47_e2_B.seed                          # tree test of the first part
-    python3 build_n.py data/s20_47_e2_1.json data/s20_47_e2_1.first.json:data/s20_47_e2_B.seed OUT.txt      # 3 s; reproduces methods/s20_47_a.txt exactly
+    python3 build_n.py data/s20_47_e2_1.json data/s20_47_e2_1.first.json:data/s20_47_e2_B.seed OUT.txt      # 3 s; reproduces methods/s20_47_a.txt (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md) exactly
     julia j8hp.jl data/j8_b2.jsonl 1 data/s20_47_e2_1                                             # the two json files
 
 **Attribution.** Seeds of the type of M. Moenius (13 stages, order 9); linearized correction after M. Moenius; see `THIRD_PARTY.md` and the header of the method.
 
-**To commit:** `NOTES.md`, the new programs, `methods/s20_47_a.txt`, `data/s20_47_e2_1.json`, `data/s20_47_e2_1.first.json`, `data/s20_47_e2_B.seed`, `data/scan_t1.jsonl`, `data/joint_a.jsonl`, `logs/` (five files). Not `tmp/`, and not the copies from `../explicit20to22`.
+**To commit:** `NOTES.md`, the new programs, `methods/s20_47_a.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md), `data/s20_47_e2_1.json`, `data/s20_47_e2_1.first.json`, `data/s20_47_e2_B.seed`, `data/scan_t1.jsonl`, `data/joint_a.jsonl`, `logs/` (five files). Not `tmp/`, and not the copies from `../explicit20to22`.

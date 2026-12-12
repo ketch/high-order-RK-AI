@@ -35,7 +35,7 @@ All computations take place in \(K=\mathbb Q(\sqrt3,\alpha)\) with \(\alpha=\sqr
 \]
 The exact run checks all 1,205 rooted trees of orders 1 through 10 for the dense predictor and its marks. For each of the 1,023 words in two letters of length at most nine, it checks the endpoint functional and all ten coefficient rows of the transformed adjoint. It also checks the support hypothesis, the final row sums, and strict lower triangularity. Theorem E then gives the full nonlinear order. Direct computation over \(K\) gives \(22!b^TA^{21}\mathbf1\ne1\), establishing failure at order 22.
 
-The file `s58-p21-exact.json.gz` contains a sparse JSON object. Keys have the form `a i j` or `b i` with one-based indices. Each value lists rational coefficients in ascending powers of \(\theta\), starting with the constant coefficient. Omitted entries are zero. The corresponding 150-significant-digit tableau is `s58-p21.txt`. The maximum difference between the exact and decimal entries, scaled by the larger of one and the exact entry's magnitude, is below \(4.5\times10^{-150}\).
+The file `s58-p21-exact.json.gz` contains a sparse JSON object. Keys have the form `a i j` or `b i` with one-based indices. Each value lists rational coefficients in ascending powers of \(\theta\), starting with the constant coefficient. Omitted entries are zero. The corresponding 150-significant-digit tableau is `s58-p21.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md). The maximum difference between the exact and decimal entries, scaled by the larger of one and the exact entry's magnitude, is below \(4.5\times10^{-150}\).
 
 From the repository root, with FLINT 3 and the Python dependencies of the existing dense-block generator installed, run
 
@@ -43,7 +43,7 @@ From the repository root, with FLINT 3 and the Python dependencies of the existi
 cc -shared -fPIC -O2 cgpt/order21/field.c $(pkg-config --cflags --libs flint) -o /tmp/rk21-field.so
 RK21_FIELD=/tmp/rk21-field.so python3 -B cgpt/order21/construct.py
 python3 -B cgpt/order21/check_tableau.py
-python3 realization/moderate/explicit2/series_test.py cgpt/order21/s58-p21.txt 58 21
+python3 realization/moderate/explicit2/series_test.py cgpt/order21/s58-p21.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 58 21
 ```
 
 The second Python command checks the saved exact tableau directly by generating homogeneous forest spans in a prime field. The final command checks the decimal tableau on three independent nonlinear series examples.

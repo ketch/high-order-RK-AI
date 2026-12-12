@@ -14,8 +14,8 @@ No gap was found in the arguments, and no repair is needed. The gap of the earli
 
 | | (A) | (B) |
 |---|---|---|
-| my tableau against the authors' text file (`s65-p24.txt`, `s71-p25.txt`) | 4.4e-125 | 2.9e-120 |
-| against the stored numerical method (`erk24_65_a.txt`, `erk25_71_a.txt`) | 4.8e-80 | 5.4e-68 |
+| my tableau against the authors' text file (`search/solutions/s65_p24_cgpt.txt`, `search/solutions/s71_p25_cgpt.txt`) | 4.4e-125 | 2.9e-120 |
+| against the stored numerical method (`erk24_65_a.txt` (removed 2026-12-12; kept copy `search/solutions/s65_p24_cgpt.txt`; see realization/cleanup/METHODS.md), `erk25_71_a.txt` (removed 2026-12-12; kept copy `search/solutions/s71_p25_cgpt.txt`; see realization/cleanup/METHODS.md)) | 4.8e-80 | 5.4e-68 |
 | (p+1) b c^p - 1 [I] | 1.71049993910e-9 | 2.16668143000e-10 |
 
 Distances are largest differences divided by max(1, abs value).
@@ -158,7 +158,7 @@ The span test samples products of basis elements by random integer combinations.
 
 ## 9. Versions, files, what was not checked
 
-SHA-1 (first 12 digits). In `cgpt/certify-24/`: README.md cb9c4ce93b50, certificate.py f3f5d9354a7a, predict25.py d154f925a2fb, open24.py f04488703dc4, build.py 14b9e271f0d8, run.sh f9e0fbf45b33, verify_logs.py 7d849b1572ba, s65-p24.txt 53f038bc0b51, s71-p25.txt 54c682c50658. In `cgpt/priority-work/`: seed22.py 9ae721583165, opening5.py 7d1afd01e4ee (both as in C22, C23). In `../orders20_23_exact/`: ballc.c df9d4c8b7045, ballc.py 1e5e97ac7829, p23.py 90bf6566fa9c, adj23.py 29d1be737a47, opening.py 260b639b84a6, exact_opening.py 275eaa9742ad. `cgpt/certify-24` did not change during the check.
+SHA-1 (first 12 digits). In `cgpt/certify-24/`: README.md cb9c4ce93b50, certificate.py f3f5d9354a7a, predict25.py d154f925a2fb, open24.py f04488703dc4, build.py 14b9e271f0d8, run.sh f9e0fbf45b33, verify_logs.py 7d849b1572ba, s65-p24.txt (moved 2026-12-12 to `search/solutions/s65_p24_cgpt.txt`, with a header added; see realization/cleanup/METHODS.md) 53f038bc0b51, s71-p25.txt (moved 2026-12-12 to `search/solutions/s71_p25_cgpt.txt`, with a header added; see realization/cleanup/METHODS.md) 54c682c50658. In `cgpt/priority-work/`: seed22.py 9ae721583165, opening5.py 7d1afd01e4ee (both as in C22, C23). In `../orders20_23_exact/`: ballc.c df9d4c8b7045, ballc.py 1e5e97ac7829, p23.py 90bf6566fa9c, adj23.py 29d1be737a47, opening.py 260b639b84a6, exact_opening.py 275eaa9742ad. `cgpt/certify-24` did not change during the check.
 
 *Needed by the proofs and not in the repository* (from a log of the files that the programs open): the programs and the text in `cgpt/certify-24/`, and **`realization/moderate/explicit7/data/k11_C1b.json`** (starting values and fixed numbers of the predictor of (B)). The `.pkl` and `.json` files in `cgpt/certify-24/` are written by `run.sh`.
 

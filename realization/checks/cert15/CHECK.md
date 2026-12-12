@@ -56,7 +56,7 @@ Count: 18 + 13 - 1 = 30; p = 8+5+2 = 15.
 - `zero15.py`: the 20 equations, written from (A) to (D). With T(x) = x - Y F(x) on a box of radius 2^-700: abs(Y F(x0)) <= 9.6e-345, norm of 1 - Y F' <= 5.1e-196. So there is exactly one zero, F' is nonsingular, and the coordinates are algebraic. The zero is also unique in a box of radius 2^-60. It agrees with the center in `param.json` to 3.3e-286 (there r is written in powers of 1-t).
   F' is badly conditioned (smallest singular value about 2e-15 [N]), which does no harm at 1200 bits.
 - `construct15.py`, `run15.py`: the whole construction with balls. Every inequality used in the proof is recorded: pivots, node differences on supports, z, rho_s, pi(1-ct_s), differences of the marks, the last entry of the null row, and T((t-s1)q), H(Jq), E_W(JJq). **All are proved nonzero: 341 numbers in my list too; the smallest is H(Jq) = 3.4e-9 in the second part.** Orders and valuations are asserted with integers.
-- The coefficients that I obtain have radius at most 1.3e-319 and differ from `erk15_30_cert.txt` by at most 5.0e-101. So "within 1e-99" is correct. max abs(a) = 1688.007 (entry 20,17), max abs(b) = 0.817.
+- The coefficients that I obtain have radius at most 1.3e-319 and differ from `erk15_30_cert.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) by at most 5.0e-101. So "within 1e-99" is correct. max abs(a) = 1688.007 (entry 20,17), max abs(b) = 0.817.
 - *Controls* (`controls15.py`, `zero15.log`): the contraction test fails after a change of X2 by 1e-30, after a change of the right side of (D) by 1e-60, and with the 12-digit start values. The construction stops if any one of d, w, m1, m2, m3, X2, X3, X4 or sqrt 21 is changed by 1e-30, and if s1 is a node in use.
 
 ## 4. Do these parts give all 141,083 conditions exactly?
@@ -82,7 +82,7 @@ Not checked: `scan.py`, the statement that all six zeros give methods, the enume
 
 ## 6. Other points
 
-- *Exchange of w and 1-X_4* [I]: the exchanged point also satisfies the equations, and the construction passes for all six roles of the marks (12 choices tried, max abs(a) between 1.9e5 and 2.4e9). The marks, w and 1-X_4 in `explicit2/methods/erk15_30_b.txt` are those of the exchanged point [N, double precision]. **So exact methods of order 15 exist for the exchanged point too** (with my free parameters; those of that file were not certified).
+- *Exchange of w and 1-X_4* [I]: the exchanged point also satisfies the equations, and the construction passes for all six roles of the marks (12 choices tried, max abs(a) between 1.9e5 and 2.4e9). The marks, w and 1-X_4 in `explicit2/methods/erk15_30_b.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) are those of the exchanged point [N, double precision]. **So exact methods of order 15 exist for the exchanged point too** (with my free parameters; those of that file were not certified).
 - *Order 20, 49 stages (EXPLICIT2)*: **Theorem F has the right form for it, but existence is not proved.** n = 10, e = 8, v = 10, m = 1, g = 5, I = 6: 2v = 20 = p, null row of order 9, 26 + 24 - 1 = 49 stages. There is no margin in 2v >= p.
   - [N] From the tableau (`other15.py`): stages 16, 24, 25, 26 have errors O(h^11) and nodes equal to interior 11-point Lobatto nodes; stage 23 (w = 0.711433580217) has an error O(h^10), not better; all functionals on P_9 belong to rows of order 9 of the first 26 stages (inconsistency 4e-72), so the dense order is 10.
   - [P] (H4): t times the derivative of P(t) represents f(1) on P_9, where P is the Legendre polynomial of degree 10 on [0,1]: integrate by parts. Its zeros are 0 and the nine interior Lobatto nodes. So the corollary applies if w is none of the other five nodes, which is true.
@@ -92,7 +92,7 @@ Not checked: `scan.py`, the statement that all six zeros give methods, the enume
 
     python3 -B numbers15.py ; python3 -B cv15.py ; python3 -B zero15.py ; python3 -B run15.py
     python3 -B theoremF.py ; python3 -B prime15.py ; python3 -B controls15.py ; python3 -B other15.py
-    python3 -B treetest.py ../../moderate/cert15/erk15_30_cert.txt 15        (trees15.log; 16: trees16.log)
-    python3 -B treetest.py ../../moderate/cert15/erk15_30_cert.txt 9 25 9 1e-30      (trees_control.log)
+    python3 -B treetest.py ../../moderate/cert15/erk15_30_cert.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 15        (trees15.log; 16: trees16.log)
+    python3 -B treetest.py ../../moderate/cert15/erk15_30_cert.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 9 25 9 1e-30      (trees_control.log)
 
 mpmath is used only for approximations (Newton's method, the matrix Y) and for printing. The bounds use Python integers only.

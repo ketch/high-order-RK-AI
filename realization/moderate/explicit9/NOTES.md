@@ -10,9 +10,9 @@ Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quote
 
 | order | before | here | K, e | X1, R0 | file in `methods/` | `forest_random.py` (seed 8, 110 digits) through p; at p+1 | `series_test_own.py`, three systems, through p; at p+1 | max abs a, b |
 |---|---|---|---|---|---|---|---|---|
-| 23 | 61 (E6) | **60** | 10, 10 | 26, 24 | `erk23_60_a.txt` | 7.1e-59; 2.1e-6 | 3.1e-65, 9.0e-66, 9.0e-60; 1.8e-7, 2.2e-8, 7.3e-3 | 9.5e14, 1.3e5 |
+| 23 | 61 (E6) | **60** | 10, 10 | 26, 24 | `search/solutions/s60_p23_cgpt.txt` | 7.1e-59; 2.1e-6 | 3.1e-65, 9.0e-66, 9.0e-60; 1.8e-7, 2.2e-8, 7.3e-3 | 9.5e14, 1.3e5 |
 
-80 digits are stored. First part `k10_B2q.json` (E6), seed `s19_p12_smallcoef.txt`, opening 5. Zero: `data/g23_1.jsonl` (line 41 of the first 85 zeros of `rs7.jl`, random seeds 1 and 2), high precision `data/g23_1.json` (rank 7 of 7 equations).
+80 digits are stored. First part `k10_B2q.json` (E6), seed `search/solutions/s19_p12_realization_smallcoef.txt`, opening 5. Zero: `data/g23_1.jsonl` (line 41 of the first 85 zeros of `rs7.jl`, random seeds 1 and 2), high precision `data/g23_1.json` (rank 7 of 7 equations).
 Control: the pipeline C26a of E8 (word Tt, order 26 with 76 stages) gave a second method after 180 starts, 480 s; 6.5e-66 through order 26, 0.65 at order 27 (`forest_random.py`); max abs a 1.1e13. So the solver of E8, Section 6, is validated for the word Tt.
 
 ## 2. Order 23 with 60 stages: seven equations (`red7.jl`, `rs7.jl`, `hp7.jl`, `post7.sh`)
@@ -80,7 +80,7 @@ The scripts `runH.sh`, `runI.sh` and the commands in `pids.txt` give all paramet
 `./look9.sh H I` (on the workstation, in the folder) shows all pipelines. A method is `methods/erk<order>_<stages>_<tag>_<k>.txt` there.
 
     ./jl.sh CORE 4000 logs/a.log rs7.jl 5 marks.txt 2 data/a.jsonl 3600;  ./jl.sh CORE 600 logs/z.log z7.jl data/a.jsonl;  ./post7.sh CORE a "1 2 3"       # order 23; choose lines with y_0 different from y_1
-    FORM=fit RR=1.2 ./piped.sh CORE TAG TTt 5 13 data/marks13_A1.txt 1 95 data/k13_A1.json data/s31_p16_first.txt 20000
+    FORM=fit RR=1.2 ./piped.sh CORE TAG TTt 5 13 data/marks13_A1.txt 1 95 data/k13_A1.json ../../../search/solutions/s31_p16_realization_first.txt 20000
     RR=1.2 ./postl.sh CORE TAG "1 2" STAGES data/FIRST.json data/SEED.txt      # zeros of rsq.jl in data/TAG.jsonl; RR as in the search
 
 After a success: copy `methods/erk<order>_<stages>_TAG_k.txt` to `methods/erk<order>_<stages>_a.txt` here, with `data/TAG_k.jsonl, TAG_k.json` and the logs; then from the root
@@ -92,6 +92,6 @@ After a success: copy `methods/erk<order>_<stages>_TAG_k.txt` to `methods/erk<or
 
 **Before running:** copy the unchanged programs and data of `../explicit8`, `../explicit7`, `../explicit6`, `../explicit5` (lists there) and `openings.json` from `../explicit20to22/data`.
 
-**To commit:** `NOTES.md`; `methods/erk23_60_a.txt`; programs `red7.jl, rs7.jl, hp7.jl, z7.jl, t7.jl, post7.sh` (order 23), `dd.jl, redq.jl, rsq.jl, hpl.jl, piped.sh, postl.sh, runH.sh, runI.sh, look9.sh, contk.jl, tq.jl, tacc.jl, dg.jl`, `game.jl, red.jl` (changed copies: the interval RR of the basis); `data/g23_1.jsonl, g23_1.json, z23_1.jsonl`; `logs/`. May be left out (no result or replaced): `redp.jl, rsp.jl, rsd.jl, redl.jl, rsl.jl, td.jl, tp.jl, tl.jl, tn.jl, tnl.jl, tacl.jl, tz.jl, pth.jl, runD.sh, runF.sh, ll.sh, hpk.jl`. Not `tmp/`, the other files of `data/` and the copies of unchanged programs.
+**To commit:** `NOTES.md`; `search/solutions/s60_p23_cgpt.txt`; programs `red7.jl, rs7.jl, hp7.jl, z7.jl, t7.jl, post7.sh` (order 23), `dd.jl, redq.jl, rsq.jl, hpl.jl, piped.sh, postl.sh, runH.sh, runI.sh, look9.sh, contk.jl, tq.jl, tacc.jl, dg.jl`, `game.jl, red.jl` (changed copies: the interval RR of the basis); `data/g23_1.jsonl, g23_1.json, z23_1.jsonl`; `logs/`. May be left out (no result or replaced): `redp.jl, rsp.jl, rsd.jl, redl.jl, rsl.jl, td.jl, tp.jl, tl.jl, tn.jl, tnl.jl, tacl.jl, tz.jl, pth.jl, runD.sh, runF.sh, ll.sh, hpk.jl`. Not `tmp/`, the other files of `data/` and the copies of unchanged programs.
 Attributions: second parts after M. Moenius (doi:10.5281/zenodo.24887326), reflected seeds after ChatGPT (`cgpt/order27`); see `THIRD_PARTY.md`. The control of `nle` follows P. Deuflhard, Newton Methods for Nonlinear Problems (Springer, 2004); written from memory, the book was not consulted.
 **Compute rules not kept:** several times two short jobs ran on the same core for up to a minute or two.

@@ -11,12 +11,12 @@ with weight 0 (the "dead" stages); t_1, t_2: the two error profiles of a seed (l
 
 ## Verdicts
 
-| new tableau (`cgpt/certify-records-28-32/tableaux/`) | archive | verdict |
+| new tableau (`search/solutions/`) | archive | verdict |
 |---|---|---|
-| `s88_p28_exactb28w_1.txt` (88 stages) | `realization/moderate/explicit13/methods/erk28_88_a.txt` (FINDINGS 156) | **holds** [P, I, Q], with the corrections below |
-| `s107_p31_exactj31P_94.txt` (107 stages) | `realization/moderate/explicit13/methods/erk31_107_a.txt` (FINDINGS 162) | **holds** [P, I, Q], same |
-| `s115_p32_exactZ32s_120.txt` (115 stages) | `realization/diag32/methods/erk32_115_Z32s_120d.txt` (FINDINGS 193) | **holds** [P, I, Q], same |
-| `s115_p32_exactZ32s_231.txt` (115 stages) | `realization/diag32/methods/erk32_115_Z32s_231d.txt` (FINDINGS 193) | **holds** [P, I, Q], same |
+| `s88_p28_exactb28w_1.txt` (88 stages) | `realization/moderate/explicit13/methods/erk28_88_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (FINDINGS 156) | **holds** [P, I, Q], with the corrections below |
+| `s107_p31_exactj31P_94.txt` (107 stages) | `realization/moderate/explicit13/methods/erk31_107_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (FINDINGS 162) | **holds** [P, I, Q], same |
+| `s115_p32_exactZ32s_120.txt` (115 stages) | `realization/diag32/methods/erk32_115_Z32s_120d.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (FINDINGS 193) | **holds** [P, I, Q], same |
+| `s115_p32_exactZ32s_231.txt` (115 stages) | `realization/diag32/methods/erk32_115_Z32s_231d.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (FINDINGS 193) | **holds** [P, I, Q], same |
 
 For each of the four, there is an explicit Runge-Kutta tableau with real algebraic coefficients and classical order exactly
 p (28 with 88 stages, 31 with 107, 32 with 115 twice). Its distance from the archived decimals, max |u - v| / max(1, |v|),

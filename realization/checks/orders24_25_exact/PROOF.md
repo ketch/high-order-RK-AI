@@ -7,8 +7,8 @@ There exist explicit Runge–Kutta tableaux over the real algebraic numbers with
 
 | Exact order | Stages | Predictor + correction | Reference | Distance, rounded up | Tableau |
 |---:|---:|---:|---|---:|---|
-| 24 | 65 | 30 + 35 | `erk24_65_a.txt` | $4.8\times10^{-80}$ | [s65-p24.txt](../../../cgpt/certify-24/s65-p24.txt) |
-| 25 | 71 | 35 + 36 | `erk25_71_a.txt` | $5.4\times10^{-68}$ | [s71-p25.txt](../../../cgpt/certify-24/s71-p25.txt) |
+| 24 | 65 | 30 + 35 | `erk24_65_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | $4.8\times10^{-80}$ | [search/solutions/s65_p24_cgpt.txt](../../../search/solutions/s65_p24_cgpt.txt) |
+| 25 | 71 | 35 + 36 | `erk25_71_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | $5.4\times10^{-68}$ | [search/solutions/s71_p25_cgpt.txt](../../../search/solutions/s71_p25_cgpt.txt) |
 
 The decimals are approximations to a single exact tableau at each order. Each entry has absolute error below $10^{-88}$. Every entry printed as nonzero also has relative error below $10^{-85}$. A printed zero may represent a ball containing zero. An entry above or on the diagonal is exactly zero. The file format uses one-based indices.
 

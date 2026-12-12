@@ -98,7 +98,7 @@ each design):
   1e-12 at the best of the 3 reference points. Those 3 pilots were relaunched by `hi/run_new_retry.sh` on CPUs 11, 13 and 46.
   Exported sizes: lob17 layered 39 and 43 params, lob19 68, lob21 84/87, rad21 84, lob23 111, lob24 129.
 - **FOUND (about 25 min into the pilots): numerical order-11 methods with 21 and 23 stages** (reported to the manager).
-  - `search/solutions/s21_p11_nsgeo_rad21_k23.txt`, `s21_p11_nsgeo_rad21_k81.txt`, `s23_p11_nsgeo_lob23_k8.txt`.
+  - `search/solutions/s21_p11_nsgeo_rad21_k23.txt`, `s21_p11_nsgeo_rad21_k81.txt`, `s23_p11_nsgeo_lob23_k8.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md).
   - After one Gauss-Newton step on the full tableau (`hi/refine_p11.py`), max residual over the trees of order <= 11 is
     5.6e-13, 7.1e-13 and 3.9e-14 (rkjit, `hi/verify_p11.py`). Order 12 fails clearly.
   - J is rank-deficient (192/231 and 215/276) at consistent points, so the solution sets probably have positive dimension.
@@ -106,7 +106,7 @@ each design):
     first), and push to 19-20 stages with Radau designs.
 - **Certification moved** to a dedicated certifier agent (`analysis/certify_p11/`). My 220-digit refinement files
   are in `~/rk_search/p11/cert/`. They show a rank undercount in `hi/hp_newton.py`, which I handed over and won't fix myself.
-- **20 STAGES:** `solutions/s20_p11_nsgeo_rad20_k10.txt` (design rad20_p11_o12333444_q5_seq3451122345_u012,
+- **20 STAGES:** `solutions/s20_p11_nsgeo_rad20_k10.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (design rad20_p11_o12333444_q5_seq3451122345_u012,
   section (e) of `designs_hi`). Residual 1.4e-12, max|A| 39.5, one node 1.31. More 21-stage methods: lob21_k92 and k125,
   rad21_k140. 19-20-stage runs: `hi/run_small.sh`, output `~/rk_search/p11/small/`, PIDs in `small/pids.txt`.
 - (superseded) **Waiting on the manager:** a request for 8 more cores to run `hi/run_new.sh CPU1..CPU8`, which exports each new design (1000

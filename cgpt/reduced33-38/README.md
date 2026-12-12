@@ -4,8 +4,8 @@
 
 | Classical order | Previous | New tableau | Saved | Predictor + adjoint | Dense order n | Adjoint degree e |
 |---:|---:|---:|---:|---:|---:|---:|
-| 33 | 127 | [126](../../search/solutions/s126_p33_reduced_1.txt) | 1 | 71 + 55 | 17 | 14 |
-| 34 | 143 | [134](../../search/solutions/s134_p34_reduced_1.txt) | 9 | 71 + 63 | 17 | 15 |
+| 33 | 127 | [126](../../search/solutions/s126_p33_reduced_1.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) | 1 | 71 + 55 | 17 | 14 |
+| 34 | 143 | [134](../../search/solutions/s134_p34_reduced_1.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) | 9 | 71 + 63 | 17 | 15 |
 | 35 | 158 | [140](../../search/solutions/s140_p35_reduced_1.txt) | 18 | 71 + 69 | 17 | 16 |
 | 36 | 174 | [148](../../search/solutions/s148_p36_reduced_1.txt) | 26 | 71 + 77 | 17 | 17 |
 | 37 | 191 | [157](../../search/solutions/s157_p37_reduced_1.txt) | 34 | 80 + 77 | 18 | 17 |

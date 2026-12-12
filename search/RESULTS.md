@@ -108,7 +108,7 @@ The two new (9,13) methods (double precision, max weighted residual about $10^{-
 `solutions/`:
 - `s13_p9_reduced_seed6_93.txt`: type 1,1,2,2,2,2,1,1. It looks like Moenius's component: $b_3=b_4=b_7=0$,
   $a_{i2}=0$ for most $i$, and coincident nodes.
-- `s13_p9_reduced_seed2_57.txt`: type 1,1,1,2,3,2,1,1. This breaks the
+- `search/solutions/s13_p9_reduced_seed2_57_mp150.txt`: type 1,1,1,2,3,2,1,1. This breaks the
   $1,1,2^{p-5},1,1$ pattern; the sum is still $12=s-1$. It has coincident nodes $c_4=c_5=c_{12}$, and
   nearly all its weights are nonzero. It is apparently a third kind of 13-stage order-9 method.
   Its order is so far only numerical.
@@ -122,7 +122,7 @@ and $r_3=1$, whatever its type at higher levels.
 
 ## The (9,13) method of type 1,1,1,2,3,2,1,1: high-precision evidence (2026-12-03)
 
-Source: `solutions/s13_p9_reduced_seed2_57.txt`, found by `reduced_search.py`.
+Source: `search/solutions/s13_p9_reduced_seed2_57_mp150.txt`, found by `reduced_search.py`.
 
 - **Refinement.** `refine_mp.py` runs Gauss–Newton with the exact mpmath Jacobian from `rkfast`,
   using minimum-norm steps on the rank-86 Jacobian. The max weighted residual goes

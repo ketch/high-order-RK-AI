@@ -9,14 +9,14 @@ Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quote
 
 | order | before | here | K, e | X1, R0 | word | file in `methods/` | `forest_random.py` (seed 11, 110 digits) through p; at p+1 | `series_test_own.py`, three systems, through p; at p+1 | max abs a, b |
 |---|---|---|---|---|---|---|---|---|---|
-| 29 | 96 (E6) | 95 | 13, 13 | 42, 40 | TTt | `erk29_95_a.txt` | 4.0e-53; 9.2e-11 | 1.4e-53, 1.1e-52, 3.6e-45; 2.7e-4, 2.2e-4, 3.1e3 | 2.0e21, 1.5e7 |
-| 29 | 96 (E6) | **94** | 13, 13 | 42, 39 | TEt | `erk29_94_a.txt` | 9.5e-57; 5.9e-9 | 2.6e-60, 2.9e-59, 4.2e-51; 8.7e-6, 1.3e-5, 1.2 | 1.6e18, 1.4e10 |
-| 30 | 102 (E6) | **101** | 14, 13 | 48, 39 | TEt | `erk30_101_a.txt` | 4.7e-52; 4.2e-7 | 1.4e-45, 1.0e-44, 3.4e-37; 82, 3.3, 3.2e8 | 4.0e24, 1.7e7 |
-| 30 | 101 | **100** | 13, 14 | 42, 45 | TEPt | `erk30_100_a.txt` | 6.3e-53 (seed 4711); 1.0e-9 | 2.3e-48, 1.4e-47, 8.4e-41; 5.0e7, 2.8e8, 2.7e17 | 1.5e28, 1.8e10 |
+| 29 | 96 (E6) | 95 | 13, 13 | 42, 40 | TTt | `erk29_95_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 4.0e-53; 9.2e-11 | 1.4e-53, 1.1e-52, 3.6e-45; 2.7e-4, 2.2e-4, 3.1e3 | 2.0e21, 1.5e7 |
+| 29 | 96 (E6) | **94** | 13, 13 | 42, 39 | TEt | `search/solutions/s94_p29_certify29_c29s.txt` | 9.5e-57; 5.9e-9 | 2.6e-60, 2.9e-59, 4.2e-51; 8.7e-6, 1.3e-5, 1.2 | 1.6e18, 1.4e10 |
+| 30 | 102 (E6) | **101** | 14, 13 | 48, 39 | TEt | `erk30_101_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 4.7e-52; 4.2e-7 | 1.4e-45, 1.0e-44, 3.4e-37; 82, 3.3, 3.2e8 | 4.0e24, 1.7e7 |
+| 30 | 101 | **100** | 13, 14 | 42, 45 | TEPt | `search/solutions/s100_p30_certify30.txt` | 6.3e-53 (seed 4711); 1.0e-9 | 2.3e-48, 1.4e-47, 8.4e-41; 5.0e7, 2.8e8, 2.7e17 | 1.5e28, 1.8e10 |
 
 *Added by the supervisor, 2026-12-08, 19:00:* the method with 100 stages came from the job `u30P_1` of Section 7 (one core, first zero after about 9,800 s) and was built by `auto12.sh`. Zero: `data/u30P_zero1.jsonl`; high precision: `data/u30P_1.json`; logs `*u30P_1*`. First part `k13_A1.json`. The sentences below and Section 7 describe the state of 16:17.
 
-80 digits are stored. Both tests were run from the project root. First parts `k13_A1.json` (29) and `k14_E1.json` (30), seed `s31_p16_first.txt`, opening 5. Zeros: `data/P29T_fit.zeros.jsonl`, `data/P29E_fit.zeros.jsonl`, line 1 of each, and `data/u30E_1.jsonl`; high precision `data/P29T_fit_1.json`, `P29E_fit_1.json`, `u30E_1.json`.
+80 digits are stored. Both tests were run from the project root. First parts `k13_A1.json` (29) and `k14_E1.json` (30), seed `search/solutions/s31_p16_realization_first.txt`, opening 5. Zeros: `data/P29T_fit.zeros.jsonl`, `data/P29E_fit.zeros.jsonl`, line 1 of each, and `data/u30E_1.jsonl`; high precision `data/P29T_fit_1.json`, `P29E_fit_1.json`, `u30E_1.json`.
 
 ## 2. How the zeros were found
 
@@ -65,7 +65,7 @@ Zeros of one run come in clusters, so their number does not measure the rate; th
 
 K = w + I (w: marks of the first part, I: chain stages). TEt has w = 7 elements left before the chain and needs I = 8 (E6: at most I-1). The first parts `k12_A1`, `k12_B1` have five marks, so I = 7, and TEt is not possible with them; this is why E8 used the word TEp.
 **A first part with K = 12, X1 = 37 and four marks** would give I = 8 and 37+12+39 = 88 stages with TEt. The count of E5 (Section 7) has such a structure: seed of order 14, orders 9, 10 (2), 11 (3), 12 (5), 15 quadratic conditions, surplus 4 [H]. It was tried in E4 and E5 only with all equations at once (`fp6.jl`), without success. `fpt.jl` (row by row, the program that found K = 14 with X1 = 48) had not been used for it.
-**Two first parts found** [N] (job `h12a`, seed `s25_p14_minerr.txt`; `data/h12a.jsonl`, lines 4 and 3; six accepted zeros of `h12a`, `h12b` by 16:14):
+**Two first parts found** [N] (job `h12a`, seed `search/solutions/s25_p14_realization_minerr.txt`; `data/h12a.jsonl`, lines 4 and 3; six accepted zeros of `h12a`, `h12b` by 16:14):
 
 | file | marks (last one: two choices) | trees through order 13 | dense output, marks | max abs a |
 |---|---|---|---|---|
@@ -121,7 +121,7 @@ State of 16:17. PIDs are process groups, also in `pids.txt` of each folder.
     ./jl.sh CORE 14000 logs/u28E_1.log popu.jl TEt 5 12 data/marks12_W4a4.txt 1 u28E 13800        # order 28 with 88
     ./jl.sh CORE 14000 logs/u30P_2.log popu.jl TEPt 5 13 data/marks13_A1.txt 2 u30P 13800         # order 30 with 100
     ./jl.sh CORE 14000 logs/u31P_1.log popu.jl TEPt 5 14 data/marks14_E1.txt 1 u31P 13800         # order 31 with 107
-    echo "u28E 88 data/k12_W4a4.json data/s25_p14_minerr.txt hpr.jl redu" >> auto.cfg             # not entered yet; u30P and u31P are in auto.cfg
+    echo "u28E 88 data/k12_W4a4.json ../../../search/solutions/s25_p14_realization_minerr.txt hpr.jl redu" >> auto.cfg             # not entered yet; u30P and u31P are in auto.cfg
     ./auto12.sh CORE 24000 auto.cfg                                                               # only if auto_13 has ended
 
 The command for K = 12 was not tested. I = 8 follows from the number of marks in the file. `popu.jl` uses the first line of the marks file (last mark 0.1995).
@@ -133,5 +133,5 @@ The command for K = 12 was not tested. I = 8 follows from the number of marks in
 **Deviations from the rules.** The logs were read too often between 15:40 and 15:50. One ssh command contained a wait of 45 s. A second wait was blocked by a hook and not repeated in that form; later one timer ran in the background on the laptop. No command was refused by a permission check.
 
 **Before running:** copy the unchanged programs and data of `../explicit11`, `../explicit10`, `../explicit9` and the folders listed there.
-**To commit:** `NOTES.md`; `methods/erk29_95_a.txt, erk29_94_a.txt, erk30_101_a.txt`; `popg.jl, redu1.jl, afollow.jl, origin.py, auto12.sh, auto.cfg, later.sh`; `data/` (all files); `logs/` (all files). Not `tmp/`.
+**To commit:** `NOTES.md`; `methods/erk29_95_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md), search/solutions/s94_p29_certify29_c29s.txt, erk30_101_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md); `popg.jl, redu1.jl, afollow.jl, origin.py, auto12.sh, auto.cfg, later.sh`; `data/` (all files); `logs/` (all files). Not `tmp/`.
 Attributions: second parts after M. Moenius (doi:10.5281/zenodo.24887326), reflected seeds after ChatGPT (`cgpt/order27`); see `THIRD_PARTY.md`.

@@ -22,8 +22,8 @@ The queues are in `queues/` (q26, q26b, q26c; q28, q28b, q28c; q29, q29b; one qu
 workstation folder is `rk_chk_e34a` with subfolders `tab/`, `code/`, `logs/`, `dumps/`. `tab/` held copies of:
 
 - the two method files;
-- `ctrl122.txt` = `realization/explicit33/methods/erk33_122_A33t_1d.txt`;
-- `seed_s20_47_a.txt` = `realization/moderate/explicit20b/methods/s20_47_a.txt`;
+- `ctrl122.txt` = `search/solutions/s122_p33_exactA33t_1.txt`;
+- `seed_s20_47_a.txt` = `realization/moderate/explicit20b/methods/s20_47_a.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md);
 - the perturbed files, made by `python3 code/make_variants.py tab/e34_1.txt tab/e34_1_pertB.txt 76 55`, by the same
   command for `e34_59` with `84 77`, and with `2 1` for the `_pert` files.
 

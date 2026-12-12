@@ -110,7 +110,7 @@ Multidegrees and target monomials are those of [N35b], so this is a second compu
 
 ## 5. Tests on stored methods [N]
 
-`ends35.py` (110 digits, own code: E_k from pairs (column, polynomial), T_k(s) by elimination in the order of the stages). 79 files, both ends of each. At one end (the left end of `s49-p20.txt`, largest node 5e5) the ranks could not be decided; the program says so.
+`ends35.py` (110 digits, own code: E_k from pairs (column, polynomial), T_k(s) by elimination in the order of the stages). 79 files, both ends of each. At one end (the left end of `s49-p20.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md), largest node 5e5) the ranks could not be decided; the program says so.
 **25 right ends have d_5..d_9 = 5, 7, 9, 11, 14; they belong to 17 different methods** (8 files are refined copies; orders 20 to 31). No left end has these dimensions. In all 25:
 - Piv F_8 = {2..12}, Piv F_9 = {2..14,16}, F_7 exhausted at 11 or before; dim T_5(11) = 1; Zv = ZAv = ZCv = 0; dim Q_2(v0) = 6; psi kills Q_2(v0); dim R_9(15) = 1; (2.1) as the *only* relation between f1C^2, f1C, f1, f1A^2; x != y, both nodes of 12..15; (REC) for f1(t^k), k = 3..9.
 - Lemmas 1, 2, 3; dim T_7(16) = 1; (R3) with the coefficients 0 of B and 2 of AB; (R4); ZB = Zu = 0; (4.1); (SC) wherever its hypotheses hold.

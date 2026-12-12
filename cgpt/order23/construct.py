@@ -141,7 +141,7 @@ if exact_run:
     alpha_numeric = numeric.sqrt((7+2*numeric.sqrt(7))/21)
     theta_numeric = numeric.sqrt(3)+alpha_numeric
     saved = {}
-    for line in (here/'s68-p23.txt').read_text().splitlines():
+    for line in (here/'s68-p23.txt').read_text().splitlines():  # s68-p23.txt removed 2026-12-12; see realization/cleanup/METHODS.md
         if line.startswith('#'): continue
         w = line.split()
         saved[tuple(w[:-1])] = numeric.mpf(w[-1])

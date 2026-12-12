@@ -1,5 +1,5 @@
 """Rank of the Jacobian of the 20299 order conditions with respect to the 253 coefficients (CHECK.md, Section 7).
-Double precision chooses 251 trees [N]; ball arithmetic proves that their gradients are independent [I].   python3 tangent.py cert_s22_p13_first.txt"""
+Double precision chooses 251 trees [N]; ball arithmetic proves that their gradients are independent [I].   python3 tangent.py ../../../search/solutions/s22_p13_realization_first.txt"""
 import sys, time
 import numpy as np, scipy.linalg as sl
 import ball

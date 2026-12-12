@@ -6,7 +6,7 @@ Version of the notes: SHA-1 begins with 0d43dedba730 (an earlier version was rea
 
 ## 1. Result
 
-**Theorem [P]+[X]+[I].** *There is an explicit Runge-Kutta method with 28 stages and real algebraic coefficients that satisfies c = A1 and all 141,083 order conditions of orders 1 to 15. Its order is exactly 15. Every coefficient differs by less than 4e-111 from the decimals in `one_more/order15/methods/s28_p15_first.txt`.*
+**Theorem [P]+[X]+[I].** *There is an explicit Runge-Kutta method with 28 stages and real algebraic coefficients that satisfies c = A1 and all 141,083 order conditions of orders 1 to 15. Its order is exactly 15. Every coefficient differs by less than 4e-111 from the decimals in `one_more/order15/methods/s28_p15_first.txt` (removed 2026-12-12; kept copy `search/solutions/s28_p15_realization_first.txt`; see realization/cleanup/METHODS.md).*
 
 With the lower bound 27 [Q, not rechecked] the minimal number of stages for order 15 is 27 or 28.
 
@@ -195,9 +195,9 @@ Incomplete or implicit in the notes, supplied here:
 
     mkdir -p tmp
     python3 identities28.py                                                       (5 s; needs sympy)
-    python3 certify28.py ../../one_more/order15/methods/s28_p15_first.txt         (8 s; "out NEWFILE" writes decimals, "control NAME" runs a control)
+    python3 certify28.py ../../../search/solutions/s28_p15_realization_first.txt         (8 s; "out NEWFILE" writes decimals, "control NAME" runs a control)
     python3 trees28.py tmp/tab_cert.pkl                                           (30 s; after certify28.py)
     bash controls28.sh                                                            (all controls, about 10 minutes)
-    python3 values28.py NOTES_FILE cert_s28_p15.txt
+    python3 values28.py NOTES_FILE ../../../search/solutions/s28_p15_realization_first.txt
 
-`iv.py`: interval arithmetic, gradients, linear solver, Krawczyk's test. `build28.py`: the construction. `cert_s28_p15.txt`: decimals within 1e-129 of the exact method. Logs: `*.log`. `tmp/`: scratch, not to be committed.
+`iv.py`: interval arithmetic, gradients, linear solver, Krawczyk's test. `build28.py`: the construction. `search/solutions/s28_p15_realization_first.txt`: decimals within 1e-129 of the exact method. Logs: `*.log`. `tmp/`: scratch, not to be committed.

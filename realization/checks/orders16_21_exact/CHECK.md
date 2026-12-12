@@ -6,9 +6,9 @@ Labels: [P] proved by hand (here or rederived here); [X] exact; [I] interval or 
 
 ## 1. Verdicts
 
-**(A) Correct.** There is an explicit Runge-Kutta method with 31 stages and real algebraic coefficients that satisfies the order conditions of all rooted trees of orders 1 to 16. Its order is exactly 16. My enclosure is within 4.5e-109 of the decimals in `one_more/order16_31/methods/s31_p16_first.txt`.
+**(A) Correct.** There is an explicit Runge-Kutta method with 31 stages and real algebraic coefficients that satisfies the order conditions of all rooted trees of orders 1 to 16. Its order is exactly 16. My enclosure is within 4.5e-109 of the decimals in `search/solutions/s31_p16_realization_first.txt`.
 
-**(B) Correct, with one small repair of the program's argument (Section 5), which does not change any number.** The same for order 21 with 52 stages; the order is exactly 21. My enclosure agrees with `cgpt/priority-work/s52-p21.txt` to 4.4e-85 (difference divided by max(1, abs value)), the rounding of that file.
+**(B) Correct, with one small repair of the program's argument (Section 5), which does not change any number.** The same for order 21 with 52 stages; the order is exactly 21. My enclosure agrees with `search/solutions/s52_p21_cgpt.txt` to 4.4e-85 (difference divided by max(1, abs value)), the rounding of that file.
 
 (B) uses Theorem E and Lemma B of `nonlinear/build/NOTES.md`. I read the proof of Theorem E for n = 10, e = 9 and found no error. Of the predictor I checked the exact output, not the derivation.
 
@@ -106,14 +106,14 @@ Center shifted by 1e-40, or 1e-40 added to one equation: Krawczyk's test fails (
 
 ## 8. Versions, files that must be committed, what was not checked
 
-SHA-1 (first 12 digits): join16 f336af84ac4c, trees16 129606b3f2ab, rank16 836d0eb0b189, tableau16 2e4fee192fb6, opening5 01b26746fa93, chain21 152ac9dd516f, export21 0934c10f2d49, join21 5162e1fbae79, s52-p21.txt a3be16b97c47. `join21.py` was changed during the check (before: 14a5fe693f2e). The change adds optional arguments. The new version was read and rerun; it writes the same tableau, byte for byte. `README.md` was also changed (one added link in the part compared).
+SHA-1 (first 12 digits): join16 f336af84ac4c, trees16 129606b3f2ab, rank16 836d0eb0b189, tableau16 2e4fee192fb6, opening5 01b26746fa93, chain21 152ac9dd516f, export21 0934c10f2d49, join21 5162e1fbae79, search/solutions/s52_p21_cgpt.txt a3be16b97c47. `join21.py` was changed during the check (before: 14a5fe693f2e). The change adds optional arguments. The new version was read and rerun; it writes the same tableau, byte for byte. `README.md` was also changed (one added link in the part compared).
 `opening5.py` needs `realization/moderate/explicit20to22/real.py`, which was not in the repository (identical to `moderate/explicit/real.py`).
 
 Not checked: minimality or lower bounds; orders 14, 22, 23 in `cgpt/priority-work`; the derivation of the predictor; FINDINGS 112, 113, 122, 123; FLINT, sympy and the two older interval libraries (their code was read in part). My programs share the starting values and, for (B), the exact opening and predictor with the authors' programs.
 
 ## 9. Files and commands
 
-`ball.py` (gradients, solver, Krawczyk on flint balls), `spans.py` (F_k, all trees). Logs: `logs/`. Python with python-flint and sympy; each run took about a minute or less on one core. COPY is a scratch copy of the repository, because the authors' programs write files. METHOD = `one_more/order16_31/methods/s31_p16_first.txt`, CHAIN = `moderate/explicit20to22/data/s21_52_b1_1.json`.
+`ball.py` (gradients, solver, Krawczyk on flint balls), `spans.py` (F_k, all trees). Logs: `logs/`. Python with python-flint and sympy; each run took about a minute or less on one core. COPY is a scratch copy of the repository, because the authors' programs write files. METHOD = `search/solutions/s31_p16_realization_first.txt`, CHAIN = `moderate/explicit20to22/data/s21_52_b1_1.json`.
 
     python ident16.py
     python a16.py METHOD a16.pkl 4000
@@ -121,6 +121,6 @@ Not checked: minimality or lower bounds; orders 14, 22, 23 in `cgpt/priority-wor
     RK21_FIELD=field.so python dump21.py COPY opening.json predictor.json
     python open21.py opening.json
     python pred21.py predictor.json
-    python b21.py CHAIN opening.json predictor.json s52-p21.txt 3600 s52_310.txt
+    python b21.py CHAIN opening.json predictor.json ../../../search/solutions/s52_p21_cgpt.txt 3600 s52_310.txt
     python ranks21.py COPY
     python controls.py s31_320.txt s52_310.txt METHOD a16.pkl

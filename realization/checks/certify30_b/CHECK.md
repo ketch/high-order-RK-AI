@@ -6,7 +6,7 @@ Labels: [P] proved or checked by hand here; [X] exact computation; [I] interval 
 **Item checked.** `realization/certify30/NOTES.md` and its files as of 14:07 on 2026-12-11 (untracked in git). Programs (SHA-1, identical
 to `realization/certify28/`): `cert2.py` 564fbd39a505, `pred28.py` 1371d73a0f04, `cgpt_pred_dump.py` 9938891a0408, `make_opening.py`
 c76ea317e479, `marks_from_json.py` f56118bc5ab6; data `data/opening30.json` 46bc1f3f35b4, `data/out30/box.json` ff080cf4b92b,
-`data/out30/tableau.txt` 6f13954465dc; inputs `moderate/explicit12/data/u30P_1.json` ac622703d021, `methods/erk30_100_a.txt` 4e27ad956616.
+`search/solutions/s100_p30_certify30.txt` 6f13954465dc; inputs `moderate/explicit12/data/u30P_1.json` ac622703d021, `methods/erk30_100_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) 4e27ad956616.
 Workstation copy of the repository in a folder of its own; one process per core, memory capped (8-16 GB), peak
 resident memory 344 MB.
 
@@ -129,9 +129,9 @@ j = 0..29 (largest 2.9e-233); 31 b c^30 - 1 = [5.18606580102e-12 +/- 1.49e-24], 
 `compare30.py` (`logs/compare.log`):
 - in `pred28_exact.json` the nodes of the mark stages [0, 31, 42..46] contain 0, 1 and the five mark ratios (first-part unit;
   largest |node - mark| 5.8e-301), so the mark stages are the evaluations at the marks that the join uses;
-- `certify30/data/out30/tableau.txt`: largest distance from my enclosure 4.9e-150 relative to max(1, |entry|), and every 150-digit
+- `search/solutions/s100_p30_certify30.txt`: largest distance from my enclosure 4.9e-150 relative to max(1, |entry|), and every 150-digit
   entry lies in my ball widened by its printing error (so cert2's join and mine give the same method);
-- `erk30_100_a.txt` (stored numerical method): 4.95e-80, as in NOTES.
+- `search/solutions/s100_p30_certify30.txt` (stored numerical method): 4.95e-80, as in NOTES.
 
 ### 3.3 All tree conditions by spans [I per element, N for completeness] (`own_trees30.py`, `logs/trees3.log`)
 

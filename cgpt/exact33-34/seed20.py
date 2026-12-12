@@ -5,7 +5,7 @@ root=Path(__file__).resolve().parents[2]; checks=root/'realization/checks/orders
 work=Path(sys.argv[1]); pre=Path(sys.argv[2])
 sys.path.insert(0,str(checks))
 from ballc import *
-sys.argv=list(map(str,[checks/'second20.py',pre/'joint20.pkl',source/'data/s20_47_e2_1.first.json',source/'data/s20_47_e2_1.json',pre/'op20.json',pre/'pred20.pkl',root/'cgpt/certify-17-20-23/s47-p20.txt',source/'methods/s20_47_a.txt',4000,work/'seed20.txt']))
+sys.argv=list(map(str,[checks/'second20.py',pre/'joint20.pkl',source/'data/s20_47_e2_1.first.json',source/'data/s20_47_e2_1.json',pre/'op20.json',pre/'pred20.pkl',root/'search/solutions/s47_p20_cgpt.txt',root/'search/solutions/s47_p20_cgpt.txt',4000,work/'seed20.txt']))
 # All mathematical work including the join precedes the optional numerical tree survey.
 src=Path(sys.argv[0]).read_text().split("print('   [N] all rooted trees by spans:")[0]
 scope={'__name__':'__main__'}

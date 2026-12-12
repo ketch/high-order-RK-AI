@@ -4,7 +4,7 @@ Date: 2026-12-08. Finished by this agent; no job is running.
 
 **Current status (2026-12-12):** a 31-stage method was found later (`../order16_31/`, FINDINGS 95), and its existence is proved (FINDINGS 137). The lower bound is now 30 (FINDINGS 151).
 
-**Result [N].** *`methods/s32_p16_first.txt` (32 stages, 110 digits, max |a_ij| = 4329, max |b_i| = 4707) satisfies all 376,464 order conditions of orders 1 to 16:* `supervisor_alltrees.py FILE 32 16` gives relative errors <= 6.0e-103 (235,381 trees at order 16), and order 17 fails with 4.8e-7 in the first 3000 trees (`logs/alltrees_s32_first.log`).
+**Result [N].** *`methods/s32_p16_first.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (32 stages, 110 digits, max |a_ij| = 4329, max |b_i| = 4707) satisfies all 376,464 order conditions of orders 1 to 16:* `supervisor_alltrees.py FILE 32 16` gives relative errors <= 6.0e-103 (235,381 trees at order 16), and order 17 fails with 4.8e-7 in the first 3000 trees (`logs/alltrees_s32_first.log`).
 Second test, other tree generator (`check_trees.py FILE 130 16`, `logs/check_trees_s32_first.log`): all 376,464 trees, absolute errors <= 1.2e-106 at orders 12 to 16. Control: a_20,15 changed by 1e-40 gives errors up to 5.8e-34 at order 13 (`logs/control_s32.log`).
 **31 stages:** no method for all trees was found. The conditions for linear problems are solved numerically with 31 stages, and eight equations in eight unknowns remain (Section 7).
 The supervisor tested the 32-stage file separately (power series; all trees, at least through order 15). Nothing else here was checked by anyone else. Not peer reviewed, not formalized.
@@ -154,5 +154,5 @@ Tests: `supervisor_alltrees.py`, `check_trees.py`, `structure.py` (copies), `con
 
     julia nl91.jl 32 1 160 OUT                                   (search; Julia 1.10 with ForwardDiff)
     julia build91.jl logs/zeros32_b1.txt 2 OUT 110               (tableau, about 1 minute)
-    python3 supervisor_alltrees.py methods/s32_p16_first.txt 32 16        (about 3 minutes)
+    python3 supervisor_alltrees.py methods/s32_p16_first.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 32 16        (about 3 minutes)
     python3 s31.py SEED SECONDS > Z;  julia lin31b.jl LIN Z;  julia nl31r.jl LIN SEED SECONDS OUT 0

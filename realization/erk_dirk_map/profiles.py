@@ -16,24 +16,24 @@ import rkstruct as R  # noqa: E402
 M_ = "realization/"
 # (name, file, stages, order, kind, digits)
 FILES = [
-    ("erk12_smallcoef", M_ + "one_more/order12_opt/methods/s19_p12_smallcoef.txt", 19, 12, "explicit", 100),
-    ("erk12_balanced", M_ + "one_more/order12_opt/methods/s19_p12_balanced.txt", 19, 12, "explicit", 100),
+    ("erk12_smallcoef", M_ + "../search/solutions/s19_p12_realization_smallcoef.txt", 19, 12, "explicit", 100),
+    ("erk12_balanced", M_ + "../search/solutions/s19_p12_realization_balanced.txt", 19, 12, "explicit", 100),
     ("dirk14_first", M_ + "dirk/order14_nonlinear/methods/s20_p14_first.txt", 20, 14, "DIRK", 90),
     ("dirk14_second", M_ + "dirk/order14_nonlinear/methods/s20_p14_second.txt", 20, 14, "DIRK", 90),
-    ("erk13_first", M_ + "one_more/order13_nonlinear/methods/s22_p13_first.txt", 22, 13, "explicit", 100),
+    ("erk13_first", M_ + "../search/solutions/s22_p13_realization_first.txt", 22, 13, "explicit", 100),
     ("dirk15_first", M_ + "dirk/order15/methods/s23_p15_first.txt", 23, 15, "DIRK", 100),
     ("dirk15_second", M_ + "dirk/order15/methods/s23_p15_second.txt", 23, 15, "DIRK", 100),
-    ("erk14_small", M_ + "one_more/order14_nonlinear2/methods/s25_p14_small.txt", 25, 14, "explicit", 100),
-    ("erk14_first", M_ + "one_more/order14_nonlinear2/methods/s25_p14_first.txt", 25, 14, "explicit", 100),
+    ("erk14_small", M_ + "../search/solutions/s25_p14_realization_small.txt", 25, 14, "explicit", 100),
+    ("erk14_first", M_ + "../search/solutions/s25_p14_realization_first.txt", 25, 14, "explicit", 100),
     ("dirk16_first", M_ + "dirk/order16b/methods/s26_p16_first.txt", 26, 16, "DIRK", 100),
     ("dirk16_small", M_ + "dirk/order16b/methods/s26_p16_small.txt", 26, 16, "DIRK", 100),
-    ("erk15_cert", M_ + "checks/order15_28/cert_s28_p15.txt", 28, 15, "explicit", 120),
+    ("erk15_cert", M_ + "../search/solutions/s28_p15_realization_first.txt", 28, 15, "explicit", 120),
     ("dirk17_first", M_ + "dirk/order17/methods/s29_p17_first.txt", 29, 17, "DIRK", 100),
-    ("erk16_first", M_ + "one_more/order16_31/methods/s31_p16_first.txt", 31, 16, "explicit", 110),
+    ("erk16_first", M_ + "../search/solutions/s31_p16_realization_first.txt", 31, 16, "explicit", 110),
     ("dirk18_first", M_ + "dirk/order18b/methods/s32_p18_first.txt", 32, 18, "DIRK", 100),
     ("dirk18_second", M_ + "dirk/order18b/methods/s32_p18_second.txt", 32, 18, "DIRK", 100),
     ("dirk18_small", M_ + "dirk/order18b/methods/s32_p18_small.txt", 32, 18, "DIRK", 100),
-    ("erk17_first", M_ + "one_more/order17c/methods/s35_p17_first.txt", 35, 17, "explicit", 100),
+    ("erk17_first", M_ + "../search/solutions/s35_p17_realization_first.txt", 35, 17, "explicit", 100),
     ("dirk19_first", M_ + "dirk/order20/methods/s36_p19_first.txt", 36, 19, "DIRK", 100),
 ]
 

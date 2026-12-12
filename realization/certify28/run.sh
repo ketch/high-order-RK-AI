@@ -13,7 +13,7 @@ M8=$R/realization/moderate/explicit8; X=$R/realization/checks/orders20_23_exact
 py() { log=$1; shift; echo "== $(date) python3 -B $*" > "logs/$log.log"; /usr/bin/time -v python3 -B "$@" >> "logs/$log.log" 2>&1; }
 mkdir -p logs
 case $3 in
-seed16) C16=$R/realization/checks/orders16_21_exact; S31=$R/realization/one_more/order16_31/methods/s31_p16_first.txt   # needs python-flint (PYTHONPATH)
+seed16) C16=$R/realization/checks/orders16_21_exact; S31=$R/search/solutions/s31_p16_realization_first.txt   # needs python-flint (PYTHONPATH)
         py a16 "$C16/a16.py" "$S31" a16.pkl 4000
         py b16 "$C16/b16.py" a16.pkl "$S31" 4000 s31_320.txt ;;
 pred)   py pred_dump "$H/cgpt_pred_dump.py" "$R" pred_dump.json
@@ -25,7 +25,7 @@ open28) py open28 "$H/make_opening.py" "$R" "$M8/data/t28b_1.json" opening28.jso
         py exact_opening28 "$X/exact_opening.py" opening28.json ;;
 c26)    python3 -B "$H/marks_from_json.py" "$M8/data/t26c_1.json" 1e-120 marks26.json
         py c26 "$H/cert2.py" "$M8/data/t26c_1.json" opening26.json marks26.json 2000 out26 1e-70,1e-75 ;;
-c28)    CERT_COMPARE=$M8/methods/erk28_89_a.txt; export CERT_COMPARE
+c28)    CERT_COMPARE=$M8/methods/erk28_89_a.txt; export CERT_COMPARE  # erk28_89_a.txt removed 2026-12-12; see realization/cleanup/METHODS.md
         py c28 "$H/cert2.py" "$M8/data/t28b_1.json" opening28.json pred28_exact.json 2000 out28 1e-200,1e-250 ;;
 t28)    python3 -B "$H/marks_from_json.py" "$M8/data/t28b_1.json" 1e-1200 marks28_trial.json
         py t28 "$H/cert2.py" "$M8/data/t28b_1.json" opening28.json marks28_trial.json 2000 out28_trial 1e-90,1e-100 ;;

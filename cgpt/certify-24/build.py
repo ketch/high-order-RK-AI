@@ -49,7 +49,7 @@ for i,x in enumerate(D['xs'],1):
     new=S.stage(12,x,fl[i][:13],B[:12],prev=rho);B.append(new);rho=new[2]
 H=[S.row(B[:12],[R(int(i==k)) for i in range(12)],11) for k in range(12)]
 A,bb=join(S,rho,H,V[0],[R(0),V[1]]+[V[1]*x for x in ad.ratios],([0,19,26,27,28,29] if order==24 else [0,19,31,32,33,34]),ad.PR[0],ad.PR[1],V[1],11,R(1))
-ref=root/('realization/moderate/explicit7/methods/erk24_65_a.txt' if order==24 else 'realization/moderate/explicit8/methods/erk25_71_a.txt')
+ref=root/('search/solutions/s65_p24_cgpt.txt' if order==24 else 'search/solutions/s71_p25_cgpt.txt')
 print('scaled coefficient distance',small(compare(A,bb,ref)))
 c=[sum(row,R(0)) for row in A]; fail=(order+1)*dot(bb,[x**order for x in c])-1;chk(fail); print('next quadrature defect',fail.str(13))
 entries=[t for r in A+[bb] for t in r]

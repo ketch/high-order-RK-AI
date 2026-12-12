@@ -150,7 +150,7 @@ at p = 12..20); `research/dirk-depth-over-rings/` (ceil(p/2) layers, R = AC - CA
   assume full spread; `folded-high-pure` and `large-raw-ingress` are about f_6 = 8; `high-pure-rank`,
   `aligned-five-seven-unprotected`, `aligned-five-seven-terminal-alias-ranks` give necessary conditions that ours meet.
   The one exclusion ERK.md does not mention, `erk12-nineteen-five-pure-localized-spill` (one-spill, (5,7)), needs a
-  single-clock eta in F_6 outside F_5 + C F_5. **[N] Our `s19_p12_small.txt` has none:** every single-clock part of F_6
+  single-clock eta in F_6 outside F_5 + C F_5. **[N] Our `search/solutions/s19_p12_realization_small.txt` has none:** every single-clock part of F_6
   lies in F_5 + C F_5 (`singleclock.py`, 80 digits, tolerance 1e-40, `logs/singleclock_small.log`); I also reproduced
   dim(F_5 + C F_5) = 6 < f_6 = 7 and dim V_6 = 0 with ERK.md's `pure.py`. So no exclusion among the 277 notes that
   mention a spread hypothesis covers our tableau; about 667 notes that mention neither were not read (as ERK.md says).

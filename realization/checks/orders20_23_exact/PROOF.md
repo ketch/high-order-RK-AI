@@ -1,6 +1,6 @@
 # Existence proofs for order 20 with 47 stages and order 23 with 60 stages
 
-Written by ChatGPT (2026-12-08). These are the sections "Order 20" and "Order 23" of its note `cgpt/certify-17-20-23/README.md`, copied without changes except for the links. The programs and the tableaux (`s47-p20.txt`, `s60-p23.txt`) are in that folder.
+Written by ChatGPT (2026-12-08). These are the sections "Order 20" and "Order 23" of its note `cgpt/certify-17-20-23/README.md`, copied without changes except for the links. The programs and the tableaux (`s47-p20.txt`, `search/solutions/s60_p23_cgpt.txt`) are in that folder.
 Checked in [CHECK.md](CHECK.md), where Section 6 closes one gap in the argument of a program. Not peer reviewed.
 
 In all interval tests (Krawczyk's test) the free coordinates are fixed to rational numbers from the stored solution, so the coefficients are real algebraic numbers.

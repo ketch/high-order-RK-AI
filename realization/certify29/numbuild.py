@@ -1,5 +1,5 @@
 """Numerical build (115 digits) of the method of a stored second part with a prescribed node order of the opening, for comparison only [N].
-The build of the stored method erk29_94_a.txt (realization/moderate/explicit9/build12.py) tries four node orders of the opening
+The build of the stored method erk29_94_a.txt (removed 2026-12-12; kept copy `search/solutions/s94_p29_certify29_c29s.txt`; see realization/cleanup/METHODS.md) (realization/moderate/explicit9/build12.py) tries four node orders of the opening
 (od in wppw, wpwp; swap False/True) and keeps the one with the smallest max|a|; for P29E_fit_1 it kept "wppw True". The certified
 tableau uses ChatGPT's exact opening (cgpt/priority-work/opening5.py, run(h, False): order wppw, swap False), a different opening
 tableau with the same spaces U(j). This program is build12.py's main block with the node order fixed, so the certified tableau

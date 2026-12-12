@@ -206,7 +206,7 @@ ROOT = '../../'
 def methods():
     A, b_ = butcher67(); yield '(6,7)', Mod(2 ** 61 - 1), A, b_, 6
     P_, A, b_ = stepanov_mod(ROOT + 'data/stepanov15_order10.txt'); yield '(10,15) Stepanov', Mod(P_), A, b_, 10
-    P_, A, b_ = exact18_mod(ROOT + 'analysis/certify18/s18_p11_exact_lob18_k156A.txt'); yield '(11,18)', Mod(P_), A, b_, 11
+    P_, A, b_ = exact18_mod(ROOT + 'analysis/certify18/s18_p11_exact_lob18_k156A.txt'); yield '(11,18)', Mod(P_), A, b_, 11  # s18_p11_exact_lob18_k156A.txt removed 2026-12-12; see realization/cleanup/METHODS.md
     mp.mp.dps = 85
     for f in ('reduced_seed2_57_mp150', 'typeA_fixed_mp1500', 'hpproj_khashin_j1', 'hpproj_khashin_j3', 'hpproj_khashin_j9', 'hpproj_moenius0_j11', 'hpproj_moenius10_j4', 'hpproj_moenius15_j9', 'hpproj_moenius3_j9'):
         yield f, MP('1e-40'), *load(ROOT + f'search/solutions/s13_p9_{f}.txt', 13), 9

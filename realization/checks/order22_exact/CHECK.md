@@ -8,7 +8,7 @@ Labels: [P] proved by hand (here or rederived here); [X] exact; [I] interval or 
 
 **Correct, with the same small repair as at order 21 (Section 5).** There is an explicit Runge-Kutta method with 56 stages and real algebraic coefficients that satisfies the order conditions of all rooted trees of orders 1 to 22. Its order is exactly 22. No number changes.
 
-My enclosure agrees with `cgpt/priority-work/s56-p22.txt` to 4.8e-85 (difference divided by max(1, abs value)), the rounding of that file.
+My enclosure agrees with `search/solutions/s56_p22_cgpt.txt` to 4.8e-85 (difference divided by max(1, abs value)), the rounding of that file.
 
 The proof uses the 19-stage seed of order 12 (`../one_more_order12_nonlinear/CHECK.md`, below C12), Theorem E and Lemmas A, B of `../../nonlinear/build/NOTES.md` (BUILD), and the check of the second part at order 21 (`../orders16_21_exact/CHECK.md`, C21). The text only sketches the extension of Lemma A to rows of order 10; a full proof is in Section 3.
 
@@ -109,7 +109,7 @@ Not mentioned in the text, and harmless: y3 = x1 exactly ([X]: I_x1(tu) = x1 I_x
 | equal nodes in the second part | (4,5), (6,7), (13,14), (12,15), (16,18); all others differ by at least 0.0120 |
 | (H1), (H2), 300 random words [N] | 3.5e-736; control with one letter more 2.4e-12 |
 | 56-stage tableau, all rooted trees by spans [N] | orders 1 to 22: defects <= 6.0e-724 (both representatives); order 23 fails |
-| `s56-p22.txt` read back, the same test [N] | orders 1 to 22: defects <= 1.0e-62; order 23 fails |
+| `search/solutions/s56_p22_cgpt.txt` read back, the same test [N] | orders 1 to 22: defects <= 1.0e-62; order 23 fails |
 | `full22.py` rerun in a scratch copy | same lines in the log, same tableau byte for byte |
 | opening, all 1023 words (`open21.py`, copied) | [X] right |
 
@@ -117,15 +117,15 @@ Not mentioned in the text, and harmless: y3 = x1 exactly ([X]: I_x1(tu) = x1 I_x
 
 ## 7. Versions, files, what was not checked
 
-SHA-1 (first 12 digits): full22.py 3f8c8d5464b0, seed22.py 9ae721583165, predict22.py bc3e40e67619, predict22_audit.py 17f18a03544a, export22.py 400f15dbed07, join21.py 5162e1fbae79, chain21.py 152ac9dd516f, opening5.py 01b26746fa93, join16.py f336af84ac4c, trees16.py 129606b3f2ab, s56-p22.txt 2151c3adb27f, order22-and-IIbeta.md efa3aa8a03a7; `order12_opt/refine.py` e28992f1afae, s19_p12_smallcoef.txt e88aee22c1b9; C12 `halves.py` a850e3c98397, `ball.py` 3feda91cc5eb; `order15_28/iv.py` 7b43dce7868c, `build28.py` 0b5a72e1a6c2; q10B_sc.jsonl c85da8a34546, s22_56_d2_1.json 3aee6f54a36b. None of them changed during the check.
+SHA-1 (first 12 digits): full22.py 3f8c8d5464b0, seed22.py 9ae721583165, predict22.py bc3e40e67619, predict22_audit.py 17f18a03544a, export22.py 400f15dbed07, join21.py 5162e1fbae79, chain21.py 152ac9dd516f, opening5.py 01b26746fa93, join16.py f336af84ac4c, trees16.py 129606b3f2ab, search/solutions/s56_p22_cgpt.txt 2151c3adb27f, order22-and-IIbeta.md efa3aa8a03a7; `order12_opt/refine.py` e28992f1afae, search/solutions/s19_p12_realization_smallcoef.txt e88aee22c1b9; C12 `halves.py` a850e3c98397, `ball.py` 3feda91cc5eb; `order15_28/iv.py` 7b43dce7868c, `build28.py` 0b5a72e1a6c2; q10B_sc.jsonl c85da8a34546, s22_56_d2_1.json 3aee6f54a36b. None of them changed during the check.
 
-*Needed by the proof and not in the repository* (found by logging every file that `full22.py` opens): in `cgpt/priority-work/`: `full22.py`, `seed22.py`, `predict22.py`, `export22.py`, the tableau `s56-p22.txt`, and the text `order22-and-IIbeta.md`. Linked from the text: `README.md`, `predict22_audit.py`, `full22.log`, `predict22_audit.log`, `series22.log`, `forest22.log`. All other files that the program opens are tracked and unchanged.
+*Needed by the proof and not in the repository* (found by logging every file that `full22.py` opens): in `cgpt/priority-work/`: `full22.py`, `seed22.py`, `predict22.py`, `export22.py`, the tableau `search/solutions/s56_p22_cgpt.txt`, and the text `order22-and-IIbeta.md`. Linked from the text: `README.md`, `predict22_audit.py`, `full22.log`, `predict22_audit.log`, `series22.log`, `forest22.log`. All other files that the program opens are tracked and unchanged.
 
 Not checked: the lower bound 44; the section on order 14 in the same text; a second formulation of the seed equations (only another arithmetic; the equations were checked in C12); the proofs in C12, C21 and of Theorem E beyond the steps named above [Q]; FLINT and sympy. My programs share the starting values and the exact opening with the authors' programs; `b22.py`, `ball.py`, `spans.py`, `open21.py` come from C21.
 
 ## 8. Files and commands
 
-Logs: `logs/`. Each run took less than 90 s on one core and less than 140 MB. COPY is a scratch copy of the repository, because the authors' programs write files. START = `moderate/explicit3/data/q10B_sc.jsonl`, CHAIN = `moderate/explicit20to22/data/s22_56_d2_1.json`, REF = `cgpt/priority-work/s56-p22.txt`. `full22_rerun.log`, `audit22_rerun.log`: the authors' programs. `series22_rerun.log`: `../tools/series_test_own.py` on the tableau with the representative "top".
+Logs: `logs/`. Each run took less than 90 s on one core and less than 140 MB. COPY is a scratch copy of the repository, because the authors' programs write files. START = `moderate/explicit3/data/q10B_sc.jsonl`, CHAIN = `moderate/explicit20to22/data/s22_56_d2_1.json`, REF = `search/solutions/s56_p22_cgpt.txt`. `full22_rerun.log`, `audit22_rerun.log`: the authors' programs. `series22_rerun.log`: `../tools/series_test_own.py` on the tableau with the representative "top".
 
     python ident22.py
     python COPY/cgpt/priority-work/seed22.py seed22.json

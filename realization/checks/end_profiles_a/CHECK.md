@@ -232,7 +232,7 @@ I did not test them separately. All of these relations are exact in the construc
 is exact ([X, Q]). So an exact method near the numerical one has the same d_8 and d_9, given the designed orders
 of 16'-20' (Section 6).
 
-Side remark (outside the scope): the header of `s20_47_a.txt` says "node order wpwp False", but the stored stages have
+Side remark (outside the scope): the header of `s20_47_a.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md) says "node order wpwp False", but the stored stages have
 the pattern w, p, w, p (c_36 = c_34, c_35 = c_33), as does the exact opening log. The meaning of the flag may differ.
 
 ## 8. The comparison table [N]+[Q]

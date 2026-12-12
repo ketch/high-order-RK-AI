@@ -14,7 +14,7 @@ d = (p+1) b.c^p - 1 (componentwise power), the quantity in the file headers. Tal
 
 ## Files (in `search/solutions/`, uncommitted at the time of the check; descriptions `cgpt/order38/README.md`, `cgpt/reduced33-38/README.md`, read only; no cgpt code run or imported)
 
-`s209_p38_dense22_1.txt` (p = 38), `s126_p33_reduced_1.txt`, `s134_p34_reduced_1.txt`, `s140_p35_reduced_1.txt`,
+`s209_p38_dense22_1.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (p = 38), `s126_p33_reduced_1.txt`, `s134_p34_reduced_1.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md), `s140_p35_reduced_1.txt`,
 `s148_p36_reduced_1.txt`, `s157_p37_reduced_1.txt`, `s166_p38_reduced_1.txt`. Short names below: s209, s126, ..., s166.
 
 ## Programs (all in this folder)
@@ -136,7 +136,7 @@ shows at higher order (6.7e-12 among the random trees, from order 22 above 1e-40
 ### Positive controls [N]
 
 - RK4: orders 1..4 hold (to the 188-digit rounding of `rk4.txt`), all 9 trees of order 5 fail.
-- `search/solutions/s143_p34_dense18_1.txt` (FINDINGS 218, checked twice): all trees through order 15 max 3.3e-120 (the
+- `search/solutions/s143_p34_dense18_1.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (FINDINGS 218, checked twice): all trees through order 15 max 3.3e-120 (the
   same value as in `realization/checks/cgpt_orders33_37_b/`), random trees with the new seed through order 34 at most
   5.9e-79, order 35 fails (min 1.2e-17), bush 1.415607096277e-12 (as before); forest_random (new seed, 300 digits)
   1.2e-120 / 6.4e-17; series 300 digits systems 4-6: 5.9e-87 / 1.1e12 (identical to the earlier 200-digit run on the

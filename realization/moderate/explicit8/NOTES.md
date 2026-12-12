@@ -10,10 +10,10 @@ Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quote
 
 | order | before | here | K, e | X1, R0 | file in `methods/` | `forest_random.py` (seed 7, 110 digits) through p; at p+1 | `series_test_own.py`, three systems, through p; at p+1 | max abs a, b |
 |---|---|---|---|---|---|---|---|---|
-| 25 | 72 (E6) | **71** | 11, 11 | 31, 29 | `erk25_71_a.txt` | 1.6e-55; 1.1e-7 | 1.1e-61, 2.7e-60, 8.3e-55; 1.9e-6, 4.9e-6, 4.1e-3 | 1.7e20, 1.8e3 |
-| 26 | 77 (E6) | **76** | 11, 12 | 31, 34 | `erk26_76_a.txt` | 7.2e-55; 17 | 4.0e-58, 2.4e-57, 8.6e-52; 4.4e4, 4.6e6, 2.4e12 | 1.0e19, 1.0e6 |
-| 27 | 84 (E6) | **83** | 12, 12 | 37, 34 | `erk27_83_a.txt` | 9.5e-56; 1.1e-8 | 5.3e-60, 9.4e-60, 3.2e-54; 7.8e-8, 1.2e-7, 1.3e-4 | 1.6e17, 1.3e7 |
-| 28 | 90 (E6) | **89** | 13, 12 | 42, 34 | `erk28_89_a.txt` | 2.8e-50; 1.9e-8 | 2.7e-53, 3.0e-51, 5.6e-44; 1.9e-2, 1.7e-2, 1.9e4 | 3.8e25, 1.0e6 |
+| 25 | 72 (E6) | **71** | 11, 11 | 31, 29 | `search/solutions/s71_p25_cgpt.txt` | 1.6e-55; 1.1e-7 | 1.1e-61, 2.7e-60, 8.3e-55; 1.9e-6, 4.9e-6, 4.1e-3 | 1.7e20, 1.8e3 |
+| 26 | 77 (E6) | **76** | 11, 12 | 31, 34 | `search/solutions/s76_p26_cgpt.txt` | 7.2e-55; 17 | 4.0e-58, 2.4e-57, 8.6e-52; 4.4e4, 4.6e6, 2.4e12 | 1.0e19, 1.0e6 |
+| 27 | 84 (E6) | **83** | 12, 12 | 37, 34 | `search/solutions/s83_p27_cgpt.txt` | 9.5e-56; 1.1e-8 | 5.3e-60, 9.4e-60, 3.2e-54; 7.8e-8, 1.2e-7, 1.3e-4 | 1.6e17, 1.3e7 |
+| 28 | 90 (E6) | **89** | 13, 12 | 42, 34 | `erk28_89_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 2.8e-50; 1.9e-8 | 2.7e-53, 3.0e-51, 5.6e-44; 1.9e-2, 1.7e-2, 1.9e4 | 3.8e25, 1.0e6 |
 
 80 digits are stored. The programs are those of E7 (`rsx.jl`, `hpx.jl`, `build12.py`, `postx.sh`), all with opening 5. First parts and seeds as in E7, Section 7.
 
@@ -147,8 +147,8 @@ Taken over from E7, folder `rk_explicit7`: Q32a, Q32b (order 32 with 115, seeds)
 
 `./look8.sh C` (on the workstation, in the folder) shows for all pipelines: starts, groups solved, tries, zeros, high precision, build, tests. A method is `methods/erk<order>_<stages>_<tag>_<k>.txt` there. After a success: copy it to `methods/erk<order>_<stages>_a.txt` here with `data/<tag>_<k>.jsonl, .json` and the logs, then `./take8.sh erk29_94_a 94 29` (both tests from the root).
 
-    TRY=10 STEP=.3 ./pipek.sh CORE TAG TEt 5 13 data/marks13_A1.txt 1 94 data/k13_A1.json data/s31_p16_first.txt 20000     # search, high precision, build, tests; next random seed if a step fails
-    julia rsk.jl TEt 5 13 data/marks13_A1.txt 1 out.jsonl 3600;  julia hpk.jl out.jsonl 1 out.json data/k13_A1.json 0;  python3 build12.py out.json data/k13_A1.json data/s31_p16_first.txt method.txt 0
+    TRY=10 STEP=.3 ./pipek.sh CORE TAG TEt 5 13 data/marks13_A1.txt 1 94 data/k13_A1.json ../../../search/solutions/s31_p16_realization_first.txt 20000     # search, high precision, build, tests; next random seed if a step fails
+    julia rsk.jl TEt 5 13 data/marks13_A1.txt 1 out.jsonl 3600;  julia hpk.jl out.jsonl 1 out.json data/k13_A1.json 0;  python3 build12.py out.json data/k13_A1.json ../../../search/solutions/s31_p16_realization_first.txt method.txt 0
     julia tk.jl TEPt 13 data/marks13_A1.txt;  julia eig12.jl 13 data/marks13_A1.txt 14;  python3 lev12.py 5 1;  python3 rep64b.py;  python3 count13.py
 
 **Next steps.** 1. Read the pipelines. If a group is never solved, look at that group: W_2 (the fourth group for TEt) was the bottleneck so far. 2. If the special words give nothing, the words TTt (order 29 with 95), TTTt (30 with 101, 31 with 108) run with the same programs. 3. Order 32 with 113: letter E at level 14, where three of four new nodes have to be chosen (not programmed). 4. l = 1 with 11 (4): order 29 with 93 (visible surplus 2). 5. `lev12.py` was run only for opening 5; `eig12.jl` for openings 5 and 2.
@@ -156,5 +156,5 @@ Taken over from E7, folder `rk_explicit7`: Q32a, Q32b (order 32 with 115, seeds)
 **Mistakes and deviations.** The first version of the group solver (tags q*) used all equations in every group because of a scope error; its logs were not used. Two processes were started for a few seconds on cores where another job of mine was running.
 
 **Before running:** copy the unchanged programs and data from `../explicit7`, `../explicit6`, `../explicit5` (lists there), and `openings.json` from `../explicit20to22/data`.
-**To commit:** `NOTES.md`; `methods/erk25_71_a.txt, erk26_76_a.txt, erk27_83_a.txt, erk28_89_a.txt`; programs `redk.jl, rsk.jl, hpk.jl, postk.sh, pipek.sh, runsk3.sh, look8.sh, tk.jl, redh.jl, rsh.jl, hph.jl, th.jl, prec.jl, eig12.jl, lev12.py, rep64.py, rep64b.py, count13.py, count5t.py, take8.sh, jl.sh, seq.sh` (the last two with smaller memory caps); `data/s25c.jsonl, s25c_2.json, t26c.jsonl, t26c_1.json, t27d.jsonl, t27d_1.json, t28b.jsonl, t28b_1.json, A25a_1.jsonl`; `logs/` (all files). Not `tmp/`, `data/openings.json`, and the copies of unchanged programs.
+**To commit:** `NOTES.md`; `search/solutions/s71_p25_cgpt.txt, search/solutions/s76_p26_cgpt.txt, search/solutions/s83_p27_cgpt.txt, erk28_89_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md); programs `redk.jl, rsk.jl, hpk.jl, postk.sh, pipek.sh, runsk3.sh, look8.sh, tk.jl, redh.jl, rsh.jl, hph.jl, th.jl, prec.jl, eig12.jl, lev12.py, rep64.py, rep64b.py, count13.py, count5t.py, take8.sh, jl.sh, seq.sh` (the last two with smaller memory caps); `data/s25c.jsonl, s25c_2.json, t26c.jsonl, t26c_1.json, t27d.jsonl, t27d_1.json, t28b.jsonl, t28b_1.json, A25a_1.jsonl`; `logs/` (all files). Not `tmp/`, `data/openings.json`, and the copies of unchanged programs.
 Attributions: second parts after M. Moenius (doi:10.5281/zenodo.24887326), reflected seeds after ChatGPT (`cgpt/order27`); see `THIRD_PARTY.md`.

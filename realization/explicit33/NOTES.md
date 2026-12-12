@@ -25,9 +25,9 @@ marks, I = 9; Section 2); second part TEPt (e = 14, R0 = 45), the word and progr
 
 | file (`methods/`) | first part | zero | `forest_random.py`, through order 33 / at 34 | `series_test_own.py` (160 digits), systems 1-3, through 33 / at 34 | max a, max b |
 |---|---|---|---|---|---|
-| `erk33_122_A33t_1d.txt` | `k16T1` | A33t line 1 | 7.7e-70 / 1.4e-9 (seed 4711, 140 digits); 8.0e-71 / 2.4e-10 (seed 23, 150 digits) | 1.2e-60, 1.0e-60, 4.6e-54 / 6.5, 5.2, 6.8e3 | 5.6e34, 2.7e11 |
-| `erk33_122_A33t_2d.txt` | `k16T1` | A33t line 2 | 3.3e-70 / 3.4e-10 (seed 4711); 9.0e-71 / 3.4e-10 (seed 23) | 9.1e-61, 6.8e-61, 4.7e-54 / 6.4, 5.1, 6.8e3 | 5.5e34, 1.3e11 |
-| `erk33_122_A33u_1d.txt` | `k16T2` | A33u line 1 | 9.6e-72 / 3.1e-11 (seed 4711); 4.2e-71 / 5.1e-12 (seed 23) | 4.0e-61, 1.2e-60, 6.9e-54 / 3.4, 0.97, 1.0e5 | 1.4e34, 1.8e8 |
+| `erk33_122_A33t_1d.txt` (removed 2026-12-12; kept copy `search/solutions/s122_p33_exactA33t_1.txt`; see realization/cleanup/METHODS.md) | `k16T1` | A33t line 1 | 7.7e-70 / 1.4e-9 (seed 4711, 140 digits); 8.0e-71 / 2.4e-10 (seed 23, 150 digits) | 1.2e-60, 1.0e-60, 4.6e-54 / 6.5, 5.2, 6.8e3 | 5.6e34, 2.7e11 |
+| `search/solutions/s122_p33_exactA33t_2.txt` | `k16T1` | A33t line 2 | 3.3e-70 / 3.4e-10 (seed 4711); 9.0e-71 / 3.4e-10 (seed 23) | 9.1e-61, 6.8e-61, 4.7e-54 / 6.4, 5.1, 6.8e3 | 5.5e34, 1.3e11 |
+| `search/solutions/s122_p33_exactA33u_1.txt` | `k16T2` | A33u line 1 | 9.6e-72 / 3.1e-11 (seed 4711); 4.2e-71 / 5.1e-12 (seed 23) | 4.0e-61, 1.2e-60, 6.9e-54 / 3.4, 0.97, 1.0e5 | 1.4e34, 1.8e8 |
 
 (With 100 digits, the default of `series_test_own.py`: through 33 at most 3.6e-45, 4.8e-45, 5.3e-45; at 34 the same values
 as above.) The third method uses a second tight first part `k16T2` (another point of the same family of first parts,
@@ -44,7 +44,7 @@ last mark 0.9049): 68 stages (61 + 7 marks), largest coefficient 1.2e10 (`fbuild
 *Second part*: `INIT=data/Z32s.zeros.jsonl,data/A33a.zeros.jsonl popup2.jl TEPt 5 16 data/marks_k16T1.txt SEED A33t LIMIT`
 (442 starting points: the zeros of the order-32 search Z32s and of the 123-stage search A33a below). Five processes; the
 first zeros after about 19 minutes, 12 zeros when the search was stopped after about 30 minutes. Then `postR.sh A33t LINE data/k16T1.json
-data/s39_p18_first.txt 122 33`, and the second set of tests (forest seed 23 with 150 digits, series with 160 digits).
+search/solutions/s39_p18_realization_first.txt 122 33`, and the second set of tests (forest seed 23 with 150 digits, series with 160 digits).
 
 ## 1b. Methods of order 33 with 123 stages [N] (found first)
 
@@ -54,8 +54,8 @@ part TEPt (e = 14, R0 = 45), the word and program of the 115-stage order-32 meth
 
 | file (`methods/`) | first part | zero | `forest_random.py`, through order 33 / at 34 | `series_test_own.py` (160 digits), systems 1-3, through 33 / at 34 | max a, max b |
 |---|---|---|---|---|---|
-| `erk33_123_A33a_35d.txt` | `k16La` | A33a line 35 | 1.8e-68 / 1.9e-13 (seed 4711, 140 digits); 7.7e-70 / 2.0e-13 (seed 23, 150 digits) | 2.6e-54, 2.4e-53, 3.0e-46 / 1.5e4, 9.0e3, 1.0e8 | 1.5e36, 1.0e10 |
-| `erk33_123_A33a_70d.txt` | `k16La` | A33a line 70 | 3.2e-68 / 1.2e-13 (seed 4711); 1.2e-66 / 1.2e-13 (seed 23) | 5.7e-51, 3.7e-50, 4.9e-44 / 1.5e5, 1.1e5, 2.8e8 | 3.5e37, 4.4e8 |
+| `erk33_123_A33a_35d.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | `k16La` | A33a line 35 | 1.8e-68 / 1.9e-13 (seed 4711, 140 digits); 7.7e-70 / 2.0e-13 (seed 23, 150 digits) | 2.6e-54, 2.4e-53, 3.0e-46 / 1.5e4, 9.0e3, 1.0e8 | 1.5e36, 1.0e10 |
+| `erk33_123_A33a_70d.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | `k16La` | A33a line 70 | 3.2e-68 / 1.2e-13 (seed 4711); 1.2e-66 / 1.2e-13 (seed 23) | 5.7e-51, 3.7e-50, 4.9e-44 / 1.5e5, 1.1e5, 2.8e8 | 3.5e37, 4.4e8 |
 
 Both tableaux have 110 digits (`build12d.py`), layout "a i j value", "b i value", with a header giving the source, the
 high-precision residuals and these tests. The tests are the project's `realization/checks/tools/forest_random.py` and
@@ -82,7 +82,7 @@ was stopped by the 16 GB cap after 81 minutes; `fbuild_lm.py` needs about a thir
 order-32 search Z32s as starting points; same unknowns, I = 9). Three processes, three more after
 about 13 minutes; the first zero came between 394 and 454 s after the start (logs of c23 and c20), 70 zeros after about
 16 minutes, 211 when the search was stopped (about 40 minutes). Then
-`postR.sh A33a LINE data/k16La.json data/s39_p18_first.txt 123 33` (hpr.jl, `build12d.py`, both tests). Line 1 failed in
+`postR.sh A33a LINE data/k16La.json search/solutions/s39_p18_realization_first.txt 123 33` (hpr.jl, `build12d.py`, both tests). Line 1 failed in
 `hpr.jl` (SingularException in `eig!` after the Newton step had converged to 1e-98; not examined).
 
 ## 2. The tight first part K = 16, X1 = 61 (for 122 stages) [N]
@@ -146,11 +146,11 @@ starts mostly ran into type (a).
 
 | file | what |
 |---|---|
-| `methods/erk33_122_A33t_1d.txt`, `erk33_122_A33t_2d.txt` | the two 122-stage tableaux (110 digits) |
-| `methods/erk33_123_A33a_35d.txt`, `erk33_123_A33a_70d.txt` | the two 123-stage tableaux (110 digits) |
+| `methods/erk33_122_A33t_1d.txt` (removed 2026-12-12; kept copy `search/solutions/s122_p33_exactA33t_1.txt`; see realization/cleanup/METHODS.md), `erk33_122_A33t_2d.txt` (removed 2026-12-12; kept copy `search/solutions/s122_p33_exactA33t_2.txt`; see realization/cleanup/METHODS.md) | the two 122-stage tableaux (110 digits) |
+| `methods/erk33_123_A33a_35d.txt`, `erk33_123_A33a_70d.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | the two 123-stage tableaux (110 digits) |
 | `data/k16T1.json`, `data/marks_k16T1.txt`, `data/pf16_all_line1.jsonl` | tight first part (high precision), its marks, the `popfp16.jl` point |
 | `data/A33t_1.json`, `data/A33t_2.json`, `data/A33t.zeros_final.jsonl` | second-part zeros for `k16T1` in high precision; all 12 zeros of A33t |
-| `methods/erk33_122_A33u_1d.txt`; `data/k16T2.json`, `data/marks_k16T2.txt`, `data/pf16_all_line30.jsonl`; `data/A33u_1.json`, `data/A33u.zeros_final.jsonl` | the third 122-stage tableau; the second tight first part; its second-part zero in high precision and all 31 zeros of A33u |
+| `search/solutions/s122_p33_exactA33u_1.txt`; `data/k16T2.json`, `data/marks_k16T2.txt`, `data/pf16_all_line30.jsonl`; `data/A33u_1.json`, `data/A33u.zeros_final.jsonl` | the third 122-stage tableau; the second tight first part; its second-part zero in high precision and all 31 zeros of A33u |
 | `follow_u.sh` | waits for zeros of A33u, stops the search, builds and tests the tableau |
 | `data/k16La.json`, `data/marks_k16La.txt`, `data/L62a_6111.jsonl` | first part (high precision), its marks, the `fpt.jl` point |
 | `data/A33a_35.json`, `data/A33a_70.json` | second-part zeros in high precision (`hpr.jl`) |
@@ -174,20 +174,20 @@ Workstation folder `rk_explicit33/w` (a copy of `rk_recipes/w` without its logs;
     ./jr.sh 18 7200 logs/pf16_a.log popfp16.jl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 42 pf16 7100
     ./jr.sh 16 1200 logs/pf16_hpz1.log fp6hpz.jl data/pf16.all.jsonl 1 data/pf16_1z.json      # then cp to data/k16T1.json
     python3 -B mkmarks.py data/marks_k16T1.txt data/k16T1.json:0
-    python3 -B fbuild_lm.py data/k16T1.json data/s39_p18_first.txt 0
+    python3 -B fbuild_lm.py data/k16T1.json ../../search/solutions/s39_p18_realization_first.txt 0
     INIT=data/Z32s.zeros.jsonl,data/A33a.zeros.jsonl ./jr.sh CORE 30000 logs/A33t_cCORE.log popup2.jl TEPt 5 16 data/marks_k16T1.txt CORE A33t 29500
-    ./postR.sh A33t 1 data/k16T1.json data/s39_p18_first.txt 122 33
+    ./postR.sh A33t 1 data/k16T1.json ../../search/solutions/s39_p18_realization_first.txt 122 33
     ./jr.sh 14 1800 logs/L62a.log fpt.jl 18 16 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15,15 6 data/pr_s39_p18_first.txt 9 4 1001 data/L62a.jsonl 1700 10
     python3 sel.py logs/L62a.log 20
-    ./after_first.sh data/L62a.jsonl 6111 k16La data/s39_p18_first.txt
-    python3 -B fbuild.py data/k16La.json data/s39_p18_first.txt 0
+    ./after_first.sh data/L62a.jsonl 6111 k16La ../../search/solutions/s39_p18_realization_first.txt
+    python3 -B fbuild.py data/k16La.json ../../search/solutions/s39_p18_realization_first.txt 0
     INIT=data/Z32s.zeros.jsonl ./jr.sh CORE 30000 logs/A33a_cCORE.log popup2.jl TEPt 5 16 data/marks_k16La.txt CORE A33a 29500
-    ./postR.sh A33a 35 data/k16La.json data/s39_p18_first.txt 123 33
+    ./postR.sh A33a 35 data/k16La.json ../../search/solutions/s39_p18_realization_first.txt 123 33
     python3 -B tools/forest_random.py tmp/erk33_123_A33a_35d.txt 123 34 23 150
     DPS=160 python3 -B tools/series_test_dps.py tmp/erk33_123_A33a_35d.txt 123 34
 
 Attributions: second parts after M. Moenius (doi:10.5281/zenodo.24887326), as in the earlier notes; the seed of order 18
-is `../moderate/explicit18two/methods/s39_p18_first.txt`.
+is `search/solutions/s39_p18_realization_first.txt`.
 
 ## 5. Tree tests of the first parts, second tight first part, jobs (state at the end of this run)
 
@@ -207,7 +207,7 @@ largest coefficient 9.9e9): line 30 of `pf16.all.jsonl` (`data/pf16_all_line30.j
 6.6e-121 (rank 11; smallest relative z 1.7e-10 (stage 14), 3.6e-9 (stage 4), 7.6e-9 (stage 19)). Second-part search A33u
 (`popup2.jl`, INIT = the A33t and Z32s zeros): first zeros after about 52 minutes; `follow_u.sh`
 then stopped the search (31 zeros, `data/A33u.zeros_final.jsonl`), built the tableau from zero 1 (`postR.sh A33u 1
-data/k16T2.json ...`) and ran the second test set: `methods/erk33_122_A33u_1d.txt` (Section 1).
+data/k16T2.json ...`) and ran the second test set: `search/solutions/s122_p33_exactA33u_1.txt` (Section 1).
 
 **Jobs.** Running at the end of this run (workstation folder `rk_explicit33/w`, PIDs in `rk_explicit33/pids.txt`):
 the tree test of `k16T2` through order 17 (`fbuild_lm.py`, started 16:35 workstation time; it reached order 16 at

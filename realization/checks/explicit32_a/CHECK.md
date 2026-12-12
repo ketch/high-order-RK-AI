@@ -1,6 +1,6 @@
 # Supervisor's check of the order-32 methods (2026-12-10)
 
-Files: `realization/moderate/explicit32/methods/erk32_118_a.txt`, `erk32_118_b.txt` (copies of the committed files, md5 checked).
+Files: `realization/moderate/explicit32/methods/erk32_118_a.txt`, `erk32_118_b.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (copies of the committed files, md5 checked).
 Programs: `realization/checks/tools/forest_random.py FILE 118 33 23 110` (seed 23; the search agent used 11) and
 `series_456.py` = `realization/checks/tools/series_test_own.py` with the random systems 4, 5, 6 instead of 1, 2, 3.
 

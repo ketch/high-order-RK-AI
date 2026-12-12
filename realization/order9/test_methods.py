@@ -95,7 +95,7 @@ for f in sorted(glob.glob('../checks/points/cat[57]*.txt')):
     p, s = map(int, re.search(r'cat(\d+)_(\d+)', f).groups()); mp.mp.dps = 95; run(f.split('/')[-1], MP('1e-50'), *load(f, s), p)
 for f, s, p, dig in [('search/solutions/s13_p9_reduced_seed2_57_mp150.txt', 13, 9, 140), ('search/solutions/s13_p9_typeA_fixed_mp1500.txt', 13, 9, 200),
         ('search/solutions/s13_p9_hpproj_khashin_j1.txt', 13, 9, 75), ('search/solutions/s13_p9_hpproj_moenius0_j4.txt', 13, 9, 75), ('data/khashin13_order9_refined_S1.txt', 13, 9, 120),
-        ('data/zhang16_order10_A1.txt', 16, 10, 65), ('search/solutions/s17_p11_zhang_rkresearch.txt', 17, 11, 34)]:
+        ('data/zhang16_order10_A1.txt', 16, 10, 65), ('search/solutions/s17_p11_zhang_rkresearch.txt', 17, 11, 34)]:  # data/zhang16_order10_A1.txt removed 2026-12-12; see realization/cleanup/METHODS.md
     mp.mp.dps = dig + 15; run(f.split('/')[-1], MP(mp.mpf(10)**(-int(dig*.62))), *load(R + f, s), p)
 P, A, b = stepanov_mod(R + 'data/stepanov15_order10.txt'); run('Stepanov(10,15)', Mod(P), A, b, 10)
 print('OK')

@@ -7,10 +7,10 @@ Both methods exist over the real algebraic numbers and attain the indicated clas
 
 | Exact order | Predictor stages + correction stages | Certified tableau | Maximum scaled distance from the numerical reference |
 |---:|---:|---|---:|
-| 26 | 35 + 41 | [s76-p26.txt](../../../cgpt/certify-26-27/s76-p26.txt) | $<3.9\times10^{-66}$ |
-| 27 | 42 + 41 | [s83-p27.txt](../../../cgpt/certify-26-27/s83-p27.txt) | $<6.5\times10^{-69}$ |
+| 26 | 35 + 41 | [search/solutions/s76_p26_cgpt.txt](../../../search/solutions/s76_p26_cgpt.txt) | $<3.9\times10^{-66}$ |
+| 27 | 42 + 41 | [search/solutions/s83_p27_cgpt.txt](../../../search/solutions/s83_p27_cgpt.txt) | $<6.5\times10^{-69}$ |
 
-The references are the two tableaux in `realization/moderate/explicit8/methods`. The divisor in the distance is the larger of 1 and the magnitude of the corresponding reference entry.
+The references are the two tableaux in `realization/moderate/explicit8/methods` (removed 2026-12-12; see realization/cleanup/METHODS.md). The divisor in the distance is the larger of 1 and the magnitude of the corresponding reference entry.
 
 Run `sh cgpt/certify-26-27/run.sh` from the repository root with Python, NumPy, SciPy, SymPy, mpmath, a C compiler and FLINT available through pkg-config. The sole inherited numerical enclosure is the certified order-25 predictor, used at order 26. Its digest is checked before use. Its complete regeneration is in [the preceding certificate](../../../cgpt/certify-24/README.md). The order-27 seed, predictor, and both correction systems are generated here.
 
@@ -26,7 +26,7 @@ The numerical checks are on the exported decimals. The exact order follows from 
 
 ## The order-14 seed for the second predictor
 
-The reference uses the F2 seed with 25 stages, `s25_p14_minerr.txt`. Its defining residuals had previously been evaluated numerically. We certify this seed separately. We use the notation and Lemmas A, B and C of [the two-half order-14 proof](../order14_nonlinear/CHECK.md). There is no assumption that this seed satisfies the hypotheses proved there for a different right opening.
+The reference uses the F2 seed with 25 stages, `search/solutions/s25_p14_realization_minerr.txt`. Its defining residuals had previously been evaluated numerically. We certify this seed separately. We use the notation and Lemmas A, B and C of [the two-half order-14 proof](../order14_nonlinear/CHECK.md). There is no assumption that this seed satisfies the hypotheses proved there for a different right opening.
 
 On the right half use the coordinate $s$ with the shared node of stages 4 and 5 equal to 1. Physical right nodes are obtained by multiplying by $c$. Let $J$ denote integration from zero, $q=s(s-1)$, $h=Jq^2$, and put
 $$

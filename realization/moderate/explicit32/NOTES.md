@@ -25,7 +25,7 @@ After .., 13 (5) the pencil M1 - y M0 (dim A = dim R = 6) has the eigenvalues 0,
 
 ## 3. A first part with K = 15 from a seed of order 17 [N]
 
-*Seed.* The methods of order 17 with 36 stages (`../../one_more/order17b/methods/s36_p17_{first,a,b}.txt`) have stage errors of valuation v = 8, with two profiles at h^8 and two new ones at h^9 (`../explicit5/prof.py`; the 35-stage methods of `order17c` have v = 7). Quadratic conditions appear only for rows of order >= 2v = 16 > K, so **a first part with K = 15 from this seed has no quadratic conditions** [H, from the rule of E4, Section 2].
+*Seed.* The methods of order 17 with 36 stages (`../../one_more/order17b/methods/s36_p17_{first,a,b}.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md)) have stage errors of valuation v = 8, with two profiles at h^8 and two new ones at h^9 (`../explicit5/prof.py`; the 35-stage methods of `order17c` have v = 7). Quadratic conditions appear only for rows of order >= 2v = 16 > K, so **a first part with K = 15 from this seed has no quadratic conditions** [H, from the rule of E4, Section 2].
 *Count* (`count5.py` with this seed added; stages without parameters, which `fp6.jl` does not support, excluded): X1 = 58, w = 6, free stages 10, 11 (2), 12 (3), 13 (4), 14 (5), 15, then T_5..T_1; surplus 62. (With the pencil stages of `count5.py`: X1 = 55, not programmed.) The seed of order 16 gives X1 = 55 with 12 rows and 50 quadratic conditions: `fpt.jl` reached at most 5 of the 12 rows in about 2,000 s (jobs `f15*`, `g15*`, stopped).
 *Programs.* `fpt.jl` and `fp6hp.jl` were changed (rk_explicit32 only) so that they accept an empty set of equations. Then every random start is a solution: 41,499 accepted points in 600 s (`k15a`). Chosen: the points with the smallest coefficients and well separated marks and nodes (`data/k15sel.jsonl`, lines 9546, 10252, 15395, 26030 of `k15a`); high precision: `data/k15_S1.json` .. `k15_S3.json`.
 *Test* of `k15_S1` (`fbuild.py`, which = 0, `logs/k15_S1.tree.log`): 64 stages (58 + 6 marks), **all 376,464 rooted trees through order 16: dense output defect 2.7e-80, at the marks 2.8e-91.** Largest coefficient 1.7e14. Marks file `data/marks15_S1.txt` (I = 9).
@@ -33,8 +33,8 @@ So orders 33 (e = 15) and 34 (e = 16) are open to the construction: 58+15+52 = 1
 
 ## 4. Order 32 with 118 stages [N]
 
-**`methods/erk32_118_a.txt`**: word TEPt, K = 15, e = 14 (32 = 15+14+3), first part `k15_S1` (Section 3, 64 stages, X1 = 58), second part with 54 stages (R0 = 45, I = 9); 58+15+45 = 118. 110 digits (`build12d.py`), largest coefficient 1.4e35, largest weight 1.2e10. Zero: line 1 of `Y32a.zeros.jsonl` (`data/Y32a_zero1.jsonl`), high precision `data/Y32a_1.json` (`hpr.jl`, RED=redup; residual 4e-97 at the last printed iteration), logs `logs/Y32a_1.*`.
-**`methods/erk32_118_b.txt`**: zero 2 of the same search (`data/Y32a_zero2.jsonl`, `Y32a_2.json`; residual 3.7e-102); largest coefficient 1.0e37, weight 1.2e10.
+**`methods/erk32_118_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md)**: word TEPt, K = 15, e = 14 (32 = 15+14+3), first part `k15_S1` (Section 3, 64 stages, X1 = 58), second part with 54 stages (R0 = 45, I = 9); 58+15+45 = 118. 110 digits (`build12d.py`), largest coefficient 1.4e35, largest weight 1.2e10. Zero: line 1 of `Y32a.zeros.jsonl` (`data/Y32a_zero1.jsonl`), high precision `data/Y32a_1.json` (`hpr.jl`, RED=redup; residual 4e-97 at the last printed iteration), logs `logs/Y32a_1.*`.
+**`methods/erk32_118_b.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md)**: zero 2 of the same search (`data/Y32a_zero2.jsonl`, `Y32a_2.json`; residual 3.7e-102); largest coefficient 1.0e37, weight 1.2e10.
 
 | test (from the project root) | `erk32_118_a`: through order 32 | at order 33 | `erk32_118_b`: through 32 | at 33 |
 |---|---|---|---|---|
@@ -74,7 +74,7 @@ e <= K+1 with the working word TEPt (e = 14) needs K = 16 for order 33: 33 = 16+
 | `st.sh`, `wt.sh` | state of the jobs; wait for a zero |
 | `data/k15_S1.json`, `marks15_S1.txt`, `k15sel.jsonl`, `pr_s36_p17_*.txt` | first part K = 15, its marks, the four chosen points, profiles of the seeds |
 
-Commands (in `rk_explicit32`): first part `fpt.jl 17 15 10,11,11,12,12,12,13,13,13,13,14,14,14,14,14,15 5 data/pr_s36_p17_first.txt 8 2 701 data/k15a.jsonl 600 10`; high precision `fp6hp.jl data/k15sel.jsonl 1 data/k15_S1.json`; marks `mkmarks.py data/marks15_S1.txt data/k15_S1.json:0`; tree test `fbuild.py data/k15_S1.json data/s36_p17_first.txt 0`; second part `jl.sh CORE 25200 LOG popup.jl TEPt 5 15 data/marks15_S1.txt SEED Y32a 25000`; build `post32.sh Y32a LINE`.
+Commands (in `rk_explicit32`): first part `fpt.jl 17 15 10,11,11,12,12,12,13,13,13,13,14,14,14,14,14,15 5 data/pr_s36_p17_first.txt 8 2 701 data/k15a.jsonl 600 10`; high precision `fp6hp.jl data/k15sel.jsonl 1 data/k15_S1.json`; marks `mkmarks.py data/marks15_S1.txt data/k15_S1.json:0`; tree test `fbuild.py data/k15_S1.json data/s36_p17_first.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 0`; second part `jl.sh CORE 25200 LOG popup.jl TEPt 5 15 data/marks15_S1.txt SEED Y32a 25000`; build `post32.sh Y32a LINE`.
 
 Attributions: second parts after M. Moenius (doi:10.5281/zenodo.24887326), as in E13; the seed of order 17 is the method of `../../one_more/order17b`.
 

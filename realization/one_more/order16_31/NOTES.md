@@ -3,7 +3,7 @@
 Date: 2026-12-08. The method file passed the supervisor's own tests (`forest_random.py` and the power-series test; communicated to me). Nothing else here was checked by anyone else; not peer reviewed, not formalized. No job of this folder is needed any more (Section 3: the last search ends by itself).
 Labels: [P] proved here; [X] exact; [M] modulo a prime; [N] numerical; [Q] quoted; [C] heuristic count.
 
-**Result [N].** *`methods/s31_p16_first.txt` (31 stages, explicit, 115 digits, max |a_ij| = 1.80e7, max |b_i| = 7007, nodes in [-0.021, 1.205]) satisfies the order conditions of orders 1 to 16 numerically* (Section 1). Known before: 32 stages (`../order16/`). The lower bound is 30 (FINDINGS 151).
+**Result [N].** *`search/solutions/s31_p16_realization_first.txt` (31 stages, explicit, 115 digits, max |a_ij| = 1.80e7, max |b_i| = 7007, nodes in [-0.021, 1.205]) satisfies the order conditions of orders 1 to 16 numerically* (Section 1). Known before: 32 stages (`../order16/`). The lower bound is 30 (FINDINGS 151).
 An exact method within 5e-109 exists (`../../checks/orders16_21_exact/`, FINDINGS 137).
 
 ## 1. Tests
@@ -99,7 +99,7 @@ F_8 has dimension 13, so dimension 5 on the live stages: t_1, t_2, c t_1, c t_2 
 `core.h` (rows, sums), `theta.h` (form (e)), `red5.h` (Newton), `lift.h`, `grid31.cpp` (search), `lev.jl` (levels, 300 bits), `export.jl` (constants `logs/const10.txt`), `zero7.jl` (refinement, th), `build31.jl` (tableau; copy from `../order16/`, reads the zeros with all digits).
 Unchanged copies from `../order16/`: `o16.jl`, `o31.jl`, `lm.jl`, `nl31.jl`, `red8.jl`, `nl31r.jl`, `lin31b.jl`, `s31.py`, `jl.sh`, `py.sh`, `check_trees.py`, `structure.py`. `supervisor_alltrees.py`: copy. Jobs: `bg.sh`, `sync.sh`. `tmp/`: scratch, not to be committed.
 
-**To commit:** this file, all programs in this folder except as noted, `methods/s31_p16_first.txt`, `logs/` (inputs: `linear31_usable.txt`, `const10.txt`, `zeros31_first.txt`; test logs). Failed programs, only for the record: `mono.cpp`, `lift.cpp`.
+**To commit:** this file, all programs in this folder except as noted, `search/solutions/s31_p16_realization_first.txt`, `logs/` (inputs: `linear31_usable.txt`, `const10.txt`, `zeros31_first.txt`; test logs). Failed programs, only for the record: `mono.cpp`, `lift.cpp`.
 Linear part, from `../order16/`: `s31.py`, `lin31b.jl`, `o16.jl`, `o31.jl`, `lm.jl`, `logs/linear31_usable.txt`. I did not rerun `s31.py` and `lin31b.jl`. What I checked of the linear part: the consistency of the functionals for all ten solutions (1e-84 or better, `export.jl`), and the finished method, which tests it for solution 5.
 
     python3 s31.py SEED SECONDS > Z;  julia lin31b.jl LIN Z           (linear solutions, not rerun)
@@ -108,5 +108,5 @@ Linear part, from `../order16/`: `s31.py`, `lin31b.jl`, `o16.jl`, `o31.jl`, `lm.
     ./grid31 CONST 5 1 40 GRID 0 1e9                                  (linear solution 5, seed 1, 40 s)
     julia zero7.jl logs/linear31_usable.txt GRID ZEROS
     julia build31.jl logs/linear31_usable.txt ZEROS 1 OUT 115         (10 s)
-    python3 ../../checks/tools/series_test_own.py methods/s31_p16_first.txt 31 16
-    python3 supervisor_alltrees.py methods/s31_p16_first.txt 31 16    (about 4 minutes)
+    python3 ../../checks/tools/series_test_own.py ../../../search/solutions/s31_p16_realization_first.txt 31 16
+    python3 supervisor_alltrees.py ../../../search/solutions/s31_p16_realization_first.txt 31 16    (about 4 minutes)

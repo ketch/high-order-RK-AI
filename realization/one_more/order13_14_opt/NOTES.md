@@ -26,9 +26,9 @@ All order-14 rows: the conditions of orders <= 14 hold at rounding level in exte
 
 | file in `methods/` | C15 | max abs a | sum abs b | nodes in | E | all 53,272 conditions, orders <= 14 |
 |---|---|---|---|---|---|---|
-| `s25_p14_minerr.txt` | 8.03e-8 | 17810 | 127 | [0, 1] | 7.78 | order 14: 3.5e-103 |
-| `s25_p14_medium.txt` | 1.86e-7 | 8248 | 108 | [0, 1] | 8.27 | 6.8e-104 |
-| `s25_p14_smallcoef.txt` | 2.59e-6 | 250 | 24.5 | [-0.022, 1] | 9.97 | 5.4e-104 |
+| `search/solutions/s25_p14_realization_minerr.txt` | 8.03e-8 | 17810 | 127 | [0, 1] | 7.78 | order 14: 3.5e-103 |
+| `search/solutions/s25_p14_realization_medium.txt` | 1.86e-7 | 8248 | 108 | [0, 1] | 8.27 | 6.8e-104 |
+| `search/solutions/s25_p14_realization_smallcoef.txt` | 2.59e-6 | 250 | 24.5 | [-0.022, 1] | 9.97 | 5.4e-104 |
 
 Last column: `supervisor_alltrees.py FILE 25 14`, largest |gamma b.Phi - 1| at order 14 (`logs/alltrees_*.txt`, all orders there); order 15 fails (3.6, 0.84, 40 among the first 3000 trees). **No certificate** (Section 6, item 2).
 

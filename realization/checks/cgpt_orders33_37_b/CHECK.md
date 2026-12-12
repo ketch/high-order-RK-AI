@@ -4,8 +4,8 @@ Checker B (independent numerical verification of the stored tableaux; another ch
 [N] numerical, [I] interval (ball) arithmetic, [Q] quoted, [H] heuristic. Details, reproduction and all numbers: `NOTES.md`.
 
 Files checked (in `search/solutions/`, 150-digit decimals, uncommitted at the time of the check):
-`s127_p33_dense17_1.txt`, `s128_p33_dense17_1.txt` (control), `s143_p34_dense18_1.txt`, `s158_p35_dense19_1.txt`,
-`s174_p36_dense20_1.txt`, `s191_p37_dense21_1.txt`. Descriptions: `cgpt/order33/README.md` .. `cgpt/order37/README.md`
+`s127_p33_dense17_1.txt`, `s128_p33_dense17_1.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (control), `s143_p34_dense18_1.txt`, `s158_p35_dense19_1.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md),
+`s174_p36_dense20_1.txt`, `s191_p37_dense21_1.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md). Descriptions: `cgpt/order33/README.md` .. `cgpt/order37/README.md`
 (read only; no cgpt code was run or imported).
 
 ## Verdicts

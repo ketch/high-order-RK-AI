@@ -1,6 +1,6 @@
 # An explicit 29-stage construction for classical order 15
 
-The construction uses the 15-stage left block and 14-stage reflected right block in `realization/one_more/order15`. The first tableau in that directory already passes all the nonlinear order conditions numerically. The tableau `s29-p15-rational-opening.txt` is a different member of the same construction. The data file contains all 406 strictly lower triangular entries, the 29 output weights, and the parameters used to generate them. Entries are one-based; take the nodes to be the row sums.
+The construction uses the 15-stage left block and 14-stage reflected right block in `realization/one_more/order15`. The first tableau in that directory already passes all the nonlinear order conditions numerically. The tableau `s29-p15-rational-opening.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) is a different member of the same construction. The data file contains all 406 strictly lower triangular entries, the 29 output weights, and the parameters used to generate them. Entries are one-based; take the nodes to be the row sums.
 
 ## Constructing the tableau
 

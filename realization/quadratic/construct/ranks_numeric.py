@@ -28,7 +28,7 @@ def lam(A,j):
         lev=new;W+=lev
     X=np.array([x for x,_ in W]).T;H=np.array([q for _,q in W]).T
     rX=np.linalg.matrix_rank(X,tol=1e-7); rS=np.linalg.matrix_rank(np.vstack([X,H]),tol=1e-7); return rX, j+1-(rS-rX), np.linalg.svd(np.vstack([X,H]))[1][[rS-1,min(rS,len(X)+len(H)-1)]]
-for f in ['s17_p11_zhang_rkresearch.txt','s15_p10_structgeo_k0.txt','s13_p9_reduced_seed2_57.txt','s18_p11_exact_lob18_k156A.txt','s20_p11_nsgeo_rad20_k10.txt']:
+for f in ['s17_p11_zhang_rkresearch.txt','s15_p10_structgeo_k0.txt','s13_p9_reduced_seed2_57_mp150.txt','s18_p11_exact_lob18_k156A.txt','s20_p11_nsgeo_rad20_k10.txt']:  # s18_p11_exact_lob18_k156A.txt, s20_p11_nsgeo_rad20_k10.txt removed 2026-12-12; see realization/cleanup/METHODS.md
     A=load('../../../search/solutions/'+f)
     for e in (4,5,6):
         B,rows=comp(A,e); print(f[:12],'compressed at',e,'stages',len(B),'(rank,dim Lambda_j) j=e..e+3',[lam(B,j)[:2] for j in range(e,e+4)])

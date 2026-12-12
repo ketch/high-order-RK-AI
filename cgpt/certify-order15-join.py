@@ -83,7 +83,7 @@ def residual(v,h):
     return list(E)+[sum(t,Q(0)) for t in terms]+[sum((a*b*b for a,b in zip(L.ann[-1][1],n)),Q(0))]
 
 def run():
-    path=Path(sys.argv[1]) if len(sys.argv)>1 else root/'cgpt/s29-p15-rational-opening.txt'
+    path=Path(sys.argv[1]) if len(sys.argv)>1 else root/'cgpt/s29-p15-rational-opening.txt'  # cgpt/s29-p15-rational-opening.txt removed 2026-12-12; see realization/cleanup/METHODS.md
     lines=path.read_text().splitlines()
     v=[Q(t) for t in lines[1].split(' = ')[1].split()]
     h=[Q(t) for t in lines[2].split(' = ')[1].split()]

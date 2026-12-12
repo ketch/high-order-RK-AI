@@ -1,8 +1,8 @@
 # Check B of the 122-stage methods of order 33 (2026-12-11)
 
 Checker B, reporting to the realization supervisor; independent of checker A (no contact). Claims checked
-(`realization/explicit33/NOTES.md`, Sec. 1, 2, 5): the tableaux `methods/erk33_122_A33t_1d.txt`, `erk33_122_A33t_2d.txt`,
-`erk33_122_A33u_1d.txt` (110 digits) are explicit Runge-Kutta methods with 122 stages and classical order 33 [N]; the
+(`realization/explicit33/NOTES.md`, Sec. 1, 2, 5): the tableaux `search/solutions/s122_p33_exactA33t_1.txt`, `search/solutions/s122_p33_exactA33t_2.txt`,
+`erk33_122_A33u_1d.txt` (removed 2026-12-12; kept copy `search/solutions/s122_p33_exactA33u_1.txt`; see realization/cleanup/METHODS.md) (110 digits) are explicit Runge-Kutta methods with 122 stages and classical order 33 [N]; the
 construction 122 = 61 + 16 + 45 with a tight K = 16 first part (`k16T1`, `k16T2`) whose 41 equations have rank 11.
 The 123-stage tableaux were not checked.
 
@@ -211,11 +211,11 @@ Workstation folder `~/rk_chk33_b` (one process per core, 16 GB resident cap each
 (Julia), 347 MB (forest)). Commands (in that folder; `jl/` holds copies of `fp6.jl`, `game.jl`, `data/pr_s39_p18_first.txt`
 from the author's workstation folder and `data/pf16_all_line1.jsonl` from `realization/explicit33/data/`):
 
-    python3 -B forest_random.py methods/erk33_122_A33t_1d.txt 122 34 8191 160
-    python3 -B series_sys.py methods/erk33_122_A33t_1d.txt 122 34 13,14,15 170
-    python3 -B ode33.py methods/erk33_122_A33t_1d.txt 122 600 0 L,R,K          # also 900 0, 600 100, 600 90
-    python3 -B local_series.py methods/erk33_122_A33t_1d.txt 122 45 220
-    python3 -B fp_check.py methods/erk33_122_A33t_1d.txt 122 68 16 5 150 30
-    python3 -B fp_check.py methods/erk32_115_Z32s_231d.txt 115 61 15 3 150 30   # positive control
-    python3 -B zstages.py methods/erk33_122_A33t_1d.txt 122 k16T1.json 54,57,59 54,57,59,41,47,52,58,61,70,100 11
+    python3 -B forest_random.py methods/s122_p33_exactA33t_1.txt 122 34 8191 160
+    python3 -B series_sys.py methods/s122_p33_exactA33t_1.txt 122 34 13,14,15 170
+    python3 -B ode33.py methods/s122_p33_exactA33t_1.txt 122 600 0 L,R,K          # also 900 0, 600 100, 600 90
+    python3 -B local_series.py methods/s122_p33_exactA33t_1.txt 122 45 220
+    python3 -B fp_check.py methods/s122_p33_exactA33t_1.txt 122 68 16 5 150 30
+    python3 -B fp_check.py methods/s115_p32_exactZ32s_231.txt 115 61 15 3 150 30   # positive control
+    python3 -B zstages.py methods/s122_p33_exactA33t_1.txt 122 k16T1.json 54,57,59 54,57,59,41,47,52,58,61,70,100 11
     cd jl; julia -t1 --project=<jlenv_ns> rank16.jl data/pf16_all_line1.jsonl 1 jac_k16T1.txt; python3 svd_rank.py jac_k16T1.txt

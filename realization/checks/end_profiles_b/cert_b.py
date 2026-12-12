@@ -2,7 +2,7 @@
 # that lies within a known distance of a stored decimal tableau.
 #
 # Input: the stored tableau, a relative radius R such that every coefficient x of the exact tableau
-# satisfies |x - x_stored| <= R max(1, |x_stored|) (for s20_47_a.txt and erk23_60_a.txt:
+# satisfies |x - x_stored| <= R max(1, |x_stored|) (for s20_47_a.txt (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md) and erk23_60_a.txt (removed 2026-12-12; kept copy `search/solutions/s60_p23_cgpt.txt`; see realization/cleanup/METHODS.md):
 # R = 4.8e-80 resp. 4.9e-80, certified in realization/checks/orders20_23_exact/CHECK.md, Section 1;
 # we use 1e-78), and a list of (end, length L).
 #

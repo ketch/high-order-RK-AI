@@ -1,6 +1,6 @@
 # An explicit Runge–Kutta method of classical order 35 with 158 stages
 
-The construction uses a 102-stage predictor of dense order 19 and a 56-stage reflected adjoint of degree 14. The coefficients are real algebraic. Each stored decimal has certified error below \(10^{-149}\max(1,|x|)\) for its exact coefficient \(x\). [Tableau](../../search/solutions/s158_p35_dense19_1.txt) · [Constructor](method35.py) · [Verification log](verify.log)
+The construction uses a 102-stage predictor of dense order 19 and a 56-stage reflected adjoint of degree 14. The coefficients are real algebraic. Each stored decimal has certified error below \(10^{-149}\max(1,|x|)\) for its exact coefficient \(x\). [Tableau](../../search/solutions/s158_p35_dense19_1.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) · [Constructor](method35.py) · [Verification log](verify.log)
 
 ## The predictor
 

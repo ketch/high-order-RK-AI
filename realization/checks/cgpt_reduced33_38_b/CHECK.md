@@ -4,8 +4,8 @@ Checker B (independent numerical verification of the stored tableaux; another ch
 [N] numerical, [I] ball arithmetic (Arb), [X] exact rational arithmetic on the stored decimals, [Q] quoted,
 [H] heuristic. Details, reproduction and all numbers: `NOTES.md`; tables: `logs/summary.txt`.
 
-Files (in `search/solutions/`, uncommitted at the time of the check): `s209_p38_dense22_1.txt`, `s126_p33_reduced_1.txt`,
-`s134_p34_reduced_1.txt`, `s140_p35_reduced_1.txt`, `s148_p36_reduced_1.txt`, `s157_p37_reduced_1.txt`,
+Files (in `search/solutions/`, uncommitted at the time of the check): `s209_p38_dense22_1.txt`, `s126_p33_reduced_1.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md),
+`s134_p34_reduced_1.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md), `s140_p35_reduced_1.txt`, `s148_p36_reduced_1.txt`, `s157_p37_reduced_1.txt`,
 `s166_p38_reduced_1.txt`. Descriptions: `cgpt/order38/README.md`, `cgpt/reduced33-38/README.md` (read only; no cgpt
 code was run or imported).
 

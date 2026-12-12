@@ -17,11 +17,11 @@ def read(fn):
         elif w[0] == 'b':
             k = int(w[1]); assert k not in b; b[k] = F(w[2])
     return A, b, head
-T = 'cgpt/certify-records-28-32/tableaux/'
-cases = [('s88_p28_exactb28w_1', 'realization/moderate/explicit13/methods/erk28_88_a.txt', 88, 28),
-         ('s107_p31_exactj31P_94', 'realization/moderate/explicit13/methods/erk31_107_a.txt', 107, 31),
-         ('s115_p32_exactZ32s_120', 'realization/diag32/methods/erk32_115_Z32s_120d.txt', 115, 32),
-         ('s115_p32_exactZ32s_231', 'realization/diag32/methods/erk32_115_Z32s_231d.txt', 115, 32)]
+T = 'search/solutions/'
+cases = [('s88_p28_exactb28w_1', 'search/solutions/s88_p28_exactb28w_1.txt', 88, 28),
+         ('s107_p31_exactj31P_94', 'search/solutions/s107_p31_exactj31P_94.txt', 107, 31),
+         ('s115_p32_exactZ32s_120', 'search/solutions/s115_p32_exactZ32s_120.txt', 115, 32),
+         ('s115_p32_exactZ32s_231', 'search/solutions/s115_p32_exactZ32s_231.txt', 115, 32)]
 for new, old, s, p in cases:
     An, bn, hn = read(root/T/(new+'.txt')); Ao, bo, ho = read(root/old)
     assert set(An) == {(i, j) for i in range(2, s+1) for j in range(1, i)}, 'layout'

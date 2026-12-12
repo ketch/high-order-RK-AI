@@ -11,8 +11,8 @@ Phi(t) = prod_i (A Phi(u_i)) (entrywise; Phi(single vertex) = 1), gamma(t) = |t|
 d(t) = gamma(t) b.Phi(t) - 1; order p holds iff d(t) = 0 for all t with |t| <= p. Bush tree of order p+1:
 d = (p+1) b.c^p - 1 (componentwise power), the "normalized next bush" of the README.
 "new": the 150-digit exports `search/solutions/s122_p33_exactA33t_1.txt`, `..._exactA33t_2.txt`, `..._exactA33u_1.txt`,
-`s131_p34_exactB34a_1.txt`, `s131_p34_exactB34a_59.txt`. "old" (archived): `realization/explicit33/methods/erk33_122_A33t_1d.txt`,
-`_A33t_2d.txt`, `_A33u_1d.txt` (FINDINGS 203) and `realization/explicit34/methods/erk34_131_B34a_1d.txt`, `_B34a_59d.txt`
+`s131_p34_exactB34a_1.txt`, `s131_p34_exactB34a_59.txt`. "old" (archived): `realization/explicit33/methods/erk33_122_A33t_1d.txt` (removed 2026-12-12; kept copy `search/solutions/s122_p33_exactA33t_1.txt`; see realization/cleanup/METHODS.md),
+`_A33t_2d.txt`, `_A33u_1d.txt` (FINDINGS 203) and `search/solutions/s131_p34_exactB34a_1.txt`, `_B34a_59d.txt`
 (110 digits). The md5 sums of the copies run on the workstation equal those of the repository files.
 
 ## Programs (this folder)

@@ -41,7 +41,7 @@ For chain step j the multiplication predecessor is fⱼ₋₁. The seven equatio
 
 The exact 26-stage predictor checks 1,205 trees through order ten for dense output and at the marked stages. Apply [Theorem E](../../nonlinear/build/NOTES.md) with dense order n=10, e=9, five reused marks and a six-stage chain. The 26 predictor stages and 15+5+6 reflected stages give order 21 with 52 stages. The order-22 bush defect lies near 2.06e−8, with radius below 2e−98. The independent three-system series test on the exported decimals gives relative defects through order 21 below 2e−63 and order-22 defects of 1.8, 1.7 and 33.
 
-[Opening check](../../../cgpt/priority-work/opening5.log) · [Reduced system](../../../cgpt/priority-work/chain21.py) · [Reconstruction log](../../../cgpt/priority-work/join21.log) · [Tableau](../../../cgpt/priority-work/s52-p21.txt) · [Independent series tests](../../../cgpt/priority-work/series21.log)
+[Opening check](../../../cgpt/priority-work/opening5.log) · [Reduced system](../../../cgpt/priority-work/chain21.py) · [Reconstruction log](../../../cgpt/priority-work/join21.log) · [Tableau](../../../search/solutions/s52_p21_cgpt.txt) · [Independent series tests](../../../cgpt/priority-work/series21.log)
 
 ## Reproduction
 

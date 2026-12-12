@@ -14,8 +14,8 @@ The repair adds an argument that the programs do not contain. It changes no numb
 
 | | (A) | (B) |
 |---|---|---|
-| my enclosure against the authors' tableau (`s47-p20.txt`, `s60-p23.txt`) | 4.4e-85 | 4.9e-85 |
-| against the stored numerical method (`s20_47_a.txt`, `erk23_60_a.txt`) | 4.8e-80 | 4.9e-80 |
+| my enclosure against the authors' tableau (`search/solutions/s47_p20_cgpt.txt`, `search/solutions/s60_p23_cgpt.txt`) | 4.4e-85 | 4.9e-85 |
+| against the stored numerical method (`s20_47_a.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md), `erk23_60_a.txt` (removed 2026-12-12; kept copy `search/solutions/s60_p23_cgpt.txt`; see realization/cleanup/METHODS.md)) | 4.8e-80 | 4.9e-80 |
 | (p+1) b c^p - 1 [I] | 4.27410817687e-9 | -1.03832786923e-10 |
 
 Distances are largest differences divided by max(1, abs value).
@@ -141,14 +141,14 @@ The span test samples products of basis elements by random integer combinations.
 
 ## 8. Versions, files, what was not checked
 
-SHA-1 (first 12 digits). In `cgpt/certify-17-20-23/`: visible20.py ef4584289119, seed20.py 860b642999a1, front20.py 7f17346cb62e, gauges20.py b8ccda78c377, gauges20.json 2b94eb8936cf, build20.py f2bdfab16096, audit20.py 66d2d273e9a8, export20.py f664cad114d4, predictor23.py e7c5a86e243f, adjoint23.py cf942cb8d4b3, build23.py 9020ece46fa9, export23.py d9a2785e76b2, s47-p20.txt a546b4534052, s60-p23.txt ac971b46b38e, README.md 0d68aab66157. In `cgpt/priority-work/`: join21.py 321abab62101, opening5.py 7d1afd01e4ee, predict22.py 89fe4296c2af, trees16.py d1ecbca896c5. Data: s20_47_e2_1.json fe4076bf1eff, s20_47_e2_1.first.json 2f5840c6e9c4, s20_47_e2_B.seed 6974d389dcff, g23_1.json 8af31ad52c69, q10B_sc.jsonl c85da8a34546.
+SHA-1 (first 12 digits). In `cgpt/certify-17-20-23/`: visible20.py ef4584289119, seed20.py 860b642999a1, front20.py 7f17346cb62e, gauges20.py b8ccda78c377, gauges20.json 2b94eb8936cf, build20.py f2bdfab16096, audit20.py 66d2d273e9a8, export20.py f664cad114d4, predictor23.py e7c5a86e243f, adjoint23.py cf942cb8d4b3, build23.py 9020ece46fa9, export23.py d9a2785e76b2, search/solutions/s47_p20_cgpt.txt a546b4534052, search/solutions/s60_p23_cgpt.txt ac971b46b38e, README.md 0d68aab66157. In `cgpt/priority-work/`: join21.py 321abab62101, opening5.py 7d1afd01e4ee, predict22.py 89fe4296c2af, trees16.py d1ecbca896c5. Data: s20_47_e2_1.json fe4076bf1eff, s20_47_e2_1.first.json 2f5840c6e9c4, s20_47_e2_B.seed 6974d389dcff, g23_1.json 8af31ad52c69, q10B_sc.jsonl c85da8a34546.
 chain21.py, join16.py, rank16.py, seed22.py, predict22_audit.py, refine.py, halves.py, iv.py, build28.py have the SHA-1 values of C21 and C22 where these are listed there. All 75 files of the two `cgpt` folders were unchanged between the start and the end of the check.
 Compared with the versions checked in C21 and C22, join21.py, opening5.py and predict22.py only have new optional arguments; the defaults give the old programs. In trees16.py one function was split into two (for order 17); the parts used here are unchanged.
 
 *Needed by the proofs and not in the repository* (from a log of every file that the programs open):
 - not tracked, in `cgpt/certify-17-20-23/`: `visible20.py`, `seed20.py`, `front20.py`, `gauges20.json`, `build20.py`, `predictor23.py`, `build23.py`, and the text `README.md`;
 - tracked, but the committed version lacks the new arguments: `cgpt/priority-work/join21.py`, `opening5.py`, `predict22.py`;
-- for the export and the cross-checks: `audit20.py`, `export20.py`, `export23.py`, `s47-p20.txt`, `s60-p23.txt`; linked or useful: `gauges20.py` and the logs of orders 20 and 23. The text links to `cgpt/priority-work/README.md` and `order22-and-IIbeta.md`, which are not tracked; copies of the sections used are `../orders16_21_exact/PROOF.md` and `../order22_exact/PROOF.md`. `gauges20.py` needs `realization/moderate/explicit20b/first8s.py`, which is not tracked. The proof needs only the numbers in `gauges20.json`, which may be any rational numbers for which the tests pass.
+- for the export and the cross-checks: `audit20.py`, `export20.py`, `export23.py`, `search/solutions/s47_p20_cgpt.txt`, `search/solutions/s60_p23_cgpt.txt`; linked or useful: `gauges20.py` and the logs of orders 20 and 23. The text links to `cgpt/priority-work/README.md` and `order22-and-IIbeta.md`, which are not tracked; copies of the sections used are `../orders16_21_exact/PROOF.md` and `../order22_exact/PROOF.md`. `gauges20.py` needs `realization/moderate/explicit20b/first8s.py`, which is not tracked. The proof needs only the numbers in `gauges20.json`, which may be any rational numbers for which the tests pass.
 
 Not checked: order 17; the lower bounds 39 and 47; the 19-stage seed of order 12 beyond a rerun [Q, C22]; the proofs of Theorem E, of C21 and C22 beyond the steps named above [Q]; FLINT and sympy. My programs share the starting values, the fixed numbers, the exact opening and, for (B), the enclosure of the seed with the authors' programs. The parametrization of the seed in `pred20.py` follows the text; only its solution steps are different.
 

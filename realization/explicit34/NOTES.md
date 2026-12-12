@@ -19,17 +19,17 @@ T, E, P for the levels 11, 12, ..; last letter t or p (l2 = 0) or q, u (l2 = 1, 
 
 ## Summary (state 2026-12-12, 05:00 workstation time)
 
-1. **Order 34 with 131 stages [N]** (no order-34 method was stored before; `search/solutions/s143_p34_dense18_1.txt`,
+1. **Order 34 with 131 stages [N]** (no order-34 method was stored before; `search/solutions/s143_p34_dense18_1.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md),
    from another session, has 143). Recipe 131 = 69 + 17 + 45: first part K = 17 (`k17T1` = `pf17_8z.json` of E33, the
    tight K = 17 point from the 47-stage order-20 seed `s20_47_a`; X1 = 69, w1 = 7, I = 10), second part TEPt (e = 14,
    R0 = 45) with a chain of length 10 (never used before; `redup.jl` and `popup2.jl` handle it unchanged). Two tableaux
-   from two clusters of zeros (`methods/erk34_131_B34a_1d.txt`, `erk34_131_B34a_59d.txt`, 110 significant digits
+   from two clusters of zeros (`methods/erk34_131_B34a_1d.txt` (removed 2026-12-12; kept copy `search/solutions/s131_p34_exactB34a_1.txt`; see realization/cleanup/METHODS.md), `erk34_131_B34a_59d.txt` (removed 2026-12-12; kept copy `search/solutions/s131_p34_exactB34a_59.txt`; see realization/cleanup/METHODS.md), 110 significant digits
    written; see A-3 below for tiny entries):
 
 | file | forest test (seed 4711, 140 digits), forest scale: through 34 / at 35 | series test (160 digits), systems 1-3, series scale: through 34 / at 35 | d(t) (check A, Arb, sampled trees [I]): through 34 / order 35, smallest of 1002 trees | max a, max b |
 |---|---|---|---|---|
-| `erk34_131_B34a_1d.txt` | 1.3e-48 / 5.2e-13 | 6.2e-40, 3.8e-40, 3.6e-28 / 0.1, 1.4, 3.1e4 | 2.5e-24 (order 34) / 1.1e-17 | 2.3e30, 1.1e7 |
-| `erk34_131_B34a_59d.txt` | 5.3e-45 / 4.2e-14 | 7.4e-35, 6.2e-35, 3.4e-24 / 0.8, 2.3, 2.8e5 | 4.1e-20 (order 31) / 3.7e-16 | 9.0e28, 2.0e5 |
+| `search/solutions/s131_p34_exactB34a_1.txt` | 1.3e-48 / 5.2e-13 | 6.2e-40, 3.8e-40, 3.6e-28 / 0.1, 1.4, 3.1e4 | 2.5e-24 (order 34) / 1.1e-17 | 2.3e30, 1.1e7 |
+| `search/solutions/s131_p34_exactB34a_59.txt` | 5.3e-45 / 4.2e-14 | 7.4e-35, 6.2e-35, 3.4e-24 / 0.8, 2.3, 2.8e5 | 4.1e-20 (order 31) / 3.7e-16 | 9.0e28, 2.0e5 |
 
    - **Scale of the defects (A-1, A-4).** The figures 1e-45..1e-49 are on the forest scale. On the d(t) scale the
      largest defects found through order 34 are 2.5e-24 (zero 1) and 4.1e-20 (zero 59) [I for the sampled trees and
@@ -185,7 +185,7 @@ At order 33: 121 = 61+16+44 (`k16T1` + TEPu, e = 14, l2 = 1, w2 = 8; allowed sin
 - 22:30 the workstation became unreachable from the laptop (ssh "operation timed out"); the detached jobs are not
   affected.
 - 22:40 connection back. B34s started: `popup2.jl` TEPt, K = 17, marks of `k17S`, INIT = the 71 B34a zeros.
-  `follow_s.sh` (detached) stops B34s after 3 zeros and runs `postX.sh B34s 1 data/k17S.json data/s39_p18_first.txt
+  `follow_s.sh` (detached) stops B34s after 3 zeros and runs `postX.sh B34s 1 data/k17S.json search/solutions/s39_p18_realization_first.txt
   131 34 hpr.jl redup`. C34e3 (TEPEt, ESEL = 3; group 4 best 4e-3 after 45 min) stopped; in its place E33u = TEPu with
   K = 16 (`k16T1`), order 33 with 61+16+44 = 121 stages.
 - 00:00 (Dec 12): B34s no zero after 80 min (last group best 2e-2; B34a needed 65 min). E33u (TEPu, K = 16): no chain
@@ -249,9 +249,9 @@ Quoted from `../checks/explicit34_b/CHECK.md` Sec. 1, 3 [Q]; not rerun here.
   already refined to 2.4e-110.
 - `build_n.py` of `../moderate/explicit20b` regenerates the seed `s20_47_a` from committed data with 110 digits in a
   few seconds (same method: entries agree with the 80-digit file to 4.8e-80; forest defects through order 20 drop from
-  3.0e-68 to 1.4e-96): `../checks/explicit34_b/methods/s20_47_a_110d.txt`.
+  3.0e-68 to 1.4e-96): `../checks/explicit34_b/methods/s20_47_a_110d.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md).
 - Rebuilding the two 131-stage methods with this seed (same zeros, same first part, nothing else changed):
-  `../checks/explicit34_b/methods/erk34_131_B34a_1d_seed110.txt`, `erk34_131_B34a_59d_seed110.txt` [N]. Forest scale,
+  `search/solutions/s131_p34_exactB34a_1.txt`, `search/solutions/s131_p34_exactB34a_59.txt` [N]. Forest scale,
   through order 34: 9.5e-76 (zero 1) and 1.6e-72 (zero 59), about 1e-72..1e-76, against 1.3e-48 and 5.3e-45 for the
   stored files; order 35 still fails (5.2e-13, 4.2e-14). Series test (160 digits), systems 1-3, through 34: 6.1e-67,
   8.1e-67, 1.4e-55 and 2.2e-61, 3.1e-61, 7.1e-50. Relative defects |gamma(t) Phi(t) - 1| on check B's trees: 2.5e-56
@@ -267,7 +267,7 @@ Quoted from `../checks/explicit34_b/CHECK.md` Sec. 1, 3 [Q]; not rerun here.
 
 | file | what |
 |---|---|
-| `methods/erk34_131_B34a_1d.txt`, `erk34_131_B34a_59d.txt` | the two 131-stage tableaux of order 34 (110 significant digits written; copies in `search/solutions/s131_p34_B34a_1.txt`, `_59.txt`; exact nearby methods, 150 digits: `search/solutions/s131_p34_exactB34a_1.txt`, `_59.txt`, FINDINGS 219; rebuilt with a 110-digit seed: `../checks/explicit34_b/methods/`) |
+| `methods/erk34_131_B34a_1d.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md), `erk34_131_B34a_59d.txt` (removed 2026-12-12; kept copy `search/solutions/s131_p34_exactB34a_59.txt`; see realization/cleanup/METHODS.md) | the two 131-stage tableaux of order 34 (110 significant digits written; copies in `search/solutions/s131_p34_B34a_1.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md), `_59.txt`; exact nearby methods, 150 digits: `search/solutions/s131_p34_exactB34a_1.txt`, `_59.txt`, FINDINGS 219; rebuilt with a 110-digit seed: `../checks/explicit34_b/methods/` (removed 2026-12-12; see realization/cleanup/METHODS.md)) |
 | `data/k17T1.json`, `marks_k17T1.txt` | first part K = 17 (= `../explicit33` `pf17_8z.json`), its marks |
 | `data/B34a.zeros_final.jsonl`, `B34a_1.json`, `B34a_59.json` | all 71 second-part zeros of B34a; the two zeros in high precision |
 | `data/k17S.json`, `marks_k17S.txt`, `L17a_74784.jsonl` | the second K = 17 first part (seed `s39_p18`, 110 digits) and the `fpt.jl` point |
@@ -283,16 +283,16 @@ Workstation folder `rk_explicit34/w` (copy of `rk_explicit33/w`; other programs 
     python3 addx.py data/init34_I10.jsonl data/Z32s.zeros.jsonl data/A33t.zeros.jsonl data/A33a.zeros.jsonl data/A33u.zeros.jsonl
     python3 -B mkmarks.py data/marks_k17T1.txt data/k17T1.json:0
     INIT=data/init34_I10.jsonl ./jr.sh CORE 30000 logs/B34a_cCORE.log popup2.jl TEPt 5 17 data/marks_k17T1.txt CORE B34a 29500
-    ./postX.sh B34a 1 data/k17T1.json data/s47_p20_first.txt 131 34 hpr.jl redup     # s47_p20_first.txt = ../moderate/explicit20b/methods/s20_47_a.txt
+    ./postX.sh B34a 1 data/k17T1.json data/s47_p20_first.txt 131 34 hpr.jl redup     # s47_p20_first.txt = ../moderate/explicit20b/methods/s20_47_a.txt (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md)
     python3 -B tools/forest_random.py tmp/erk34_131_B34a_1d.txt 131 35 23 150
     RED=redoe ESEL=2 ./jr.sh CORE 30000 LOG popoe.jl TEPEq 5 16 data/marks_k16T1.txt CORE D34q2 29500
     RED=redue ESEL=1 ./jr.sh CORE 30000 LOG popupe.jl TEPEt 5 16 data/marks_k16T1.txt CORE C34e1 29500
     RED=redoe ./jr.sh CORE 30000 LOG popoe2.jl TEPu 5 17 data/marks_k17T1.txt CORE E34v 29500
     ./jr.sh CORE 1500 logs/L17a.log fpt.jl 18 17 11,12,12,13,13,13,14,14,14,14,15,15,15,15,15,16,16,16,16,16,16,17,17 6 data/pr_s39_p18_first.txt 9 4 1701 data/L17a.jsonl 1200 10
-    ./after_first.sh data/L17a.jsonl 74784 k17S data/s39_p18_first.txt
+    ./after_first.sh data/L17a.jsonl 74784 k17S ../../search/solutions/s39_p18_realization_first.txt
 
 Attributions: second parts after M. Moenius (doi:10.5281/zenodo.24887326), as in the earlier notes; the seed of order 20
-is `../moderate/explicit20b/methods/s20_47_a.txt`, the seed of order 18 `../moderate/explicit18two/methods/s39_p18_first.txt`.
+is `../moderate/explicit20b/methods/s20_47_a.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md), the seed of order 18 `search/solutions/s39_p18_realization_first.txt`.
 
 ## Open
 
@@ -317,6 +317,6 @@ is `../moderate/explicit20b/methods/s20_47_a.txt`, the seed of order 18 `../mode
 Stopped by their recorded PIDs: E34u, D34q2; all other searches earlier. Still running,
 ending by themselves: two B34s processes (ending about 07:00 and about 08:25),
 and `follow_s.sh`: if B34s finds 3 zeros before 07:00, it stops the first B34s process and runs
-`postX.sh B34s 1 data/k17S.json data/s39_p18_first.txt 131 34 hpr.jl redup` (results in
+`postX.sh B34s 1 data/k17S.json search/solutions/s39_p18_realization_first.txt 131 34 hpr.jl redup` (results in
 `rk_explicit34/w/logs/{B34s_1.*,series_erk34_131_B34s_1d.log,forest_erk34_131_B34s_1d.log}`, tableau in `tmp/`).
 The second B34s process is not stopped by it.

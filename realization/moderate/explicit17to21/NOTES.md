@@ -24,11 +24,11 @@ The first part and Theorem E of BUILD stay the same. The second part only has to
 
 | order | before | here | K, e | first part + I + R0 | file in `methods/` | max abs a, b | all trees (`forest_random.py`): through p; at p+1 | `series_test_own.py`: through p; at p+1 |
 |---|---|---|---|---|---|---|---|---|
-| 18 | 41 | **40** | 7, 8 | 18+5+17 | `s18_40_a.txt` | 9.8e8, 2459 | 2.0e-69; 0.03 | 1.8e-70; 2e-5 to 3.9 |
-| 19 | 45 | **44** | 8, 8 | 22+5+17 | `s19_44_a.txt` | 7.9e5, 8.9e4 | 2.2e-70; 4.9e-9 | 1.3e-67; 1.5e-7 to 2.1e-4 |
-| 20 | 49 | **48** | 8, 9 | 22+5+21 | `s20_48_a.txt` | 1.5e8, 1.0e4 | 6.5e-67; 25 | 1.9e-62; 2.4e5 or more |
-| 21 | 54 | **53** | 10, 8 | 30+6+17 | `s21_53_a.txt` | 8.6e5, 1089 | 9.7e-73; 4.2e-6 | 2.9e-69; 6e-9 to 0.01 |
-| 22 | 58 | **57** | 10, 9 | 30+6+21 | `s22_57_a.txt` | 5.2e9, 1.2e4 | 3.3e-66; 1.4e-9 | 7.7e-61; 7e-9 to 2e-4 |
+| 18 | 41 | **40** | 7, 8 | 18+5+17 | `s18_40_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 9.8e8, 2459 | 2.0e-69; 0.03 | 1.8e-70; 2e-5 to 3.9 |
+| 19 | 45 | **44** | 8, 8 | 22+5+17 | `s19_44_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 7.9e5, 8.9e4 | 2.2e-70; 4.9e-9 | 1.3e-67; 1.5e-7 to 2.1e-4 |
+| 20 | 49 | **48** | 8, 9 | 22+5+21 | `s20_48_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 1.5e8, 1.0e4 | 6.5e-67; 25 | 1.9e-62; 2.4e5 or more |
+| 21 | 54 | **53** | 10, 8 | 30+6+17 | `s21_53_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 8.6e5, 1089 | 9.7e-73; 4.2e-6 | 2.9e-69; 6e-9 to 0.01 |
+| 22 | 58 | **57** | 10, 9 | 30+6+21 | `s22_57_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 5.2e9, 1.2e4 | 3.3e-66; 1.4e-9 | 7.7e-61; 7e-9 to 2e-4 |
 
 The numbers are largest relative defects. 80 digits are stored. The solutions are not isolated examples: five more methods of order 18, three of order 21, three of order 20 and two of order 22 were built from other solutions and pass `forest_random.py` on the workstation. They are not stored here.
 
@@ -119,15 +119,15 @@ No job is running. (PIDs of all earlier jobs: `pids.txt` in the working copy on 
 
 The programs that are identical to those in `../explicit3` and `../../checks/tools` are not stored here again; copy them into this folder before running anything. Copied from `../explicit3` (`game.jl` changed: failures of the SVD are caught): `game.jl, gen.jl, genhp.jl, mix.jl, build*.py, first*.py, parts.py, real.py, refine.py, second.py, ...`. `build9.py` contains D. K. Zhang's block (see its header). `forest_random.py`, `series_test_own.py`: copies from `../../checks/tools`.
 *Used for the results:* `e8.jl` (equations), `e8r.jl` (two equations, search), `e8hp.jl` (high precision, functionals), `post8.sh`; `e9.jl`, `e9hp.jl`, `post9.sh` (e = 9); `build_ia.py` (tableau, all K), `marks_hp.py` (marks for K = 7, 8 with 135 digits, `data/marksK_i.json`), `count2.py`.
-*Earlier general programs:* `ia.jl`, `iahp.jl`, `chain.sh` (they found `methods/t18_41.txt`, a test with the known number 41), `iaw.jl`, `iawhp.jl`, `chainw.sh`, `chain8.sh`, `job8.sh`. `jl.sh`, `py.sh`: detached jobs on one core.
+*Earlier general programs:* `ia.jl`, `iahp.jl`, `chain.sh` (they found `methods/t18_41.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md), a test with the known number 41), `iaw.jl`, `iawhp.jl`, `chainw.sh`, `chain8.sh`, `job8.sh`. `jl.sh`, `py.sh`: detached jobs on one core.
 
     julia e8r.jl K SEED SECONDS out.jsonl; ./post8.sh CORE K out.jsonl TAG FIRSTLINE LASTLINE        # K = 7, 8, 10: orders 18, 19, 21
     julia e9.jl K SEED SECONDS out.jsonl;  ./post9.sh CORE K out.jsonl TAG FIRSTLINE LASTLINE        # K = 8, 9, 10: orders 20, 21, 22
     # the steps of post8.sh, post9.sh by hand
     julia e9hp.jl data/m8_3sel.jsonl 5 data/s20_48_m8c5_5.json data/marks8_7.json                    # K = 10: data/k10_B1.json or k10_B2.json; K = 9: -
-    python3 build_ia.py data/s20_48_m8c5_5.json - methods/s20_48_a.txt                               # K = 10: data/k10_B2.json:data/s19_p12_smallcoef.txt instead of -
+    python3 build_ia.py data/s20_48_m8c5_5.json - methods/s20_48_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)                               # K = 10: data/k10_B2.json:../../../search/solutions/s19_p12_realization_smallcoef.txt instead of -
     python3 forest_random.py methods/FILE STAGES ORDER;  python3 series_test_own.py methods/FILE STAGES ORDER
 
 Sources: `s18_40_a`: `data/e8_7_2.jsonl` line 1 (found by an earlier version of `e8.jl`), `data/s18_40_a.json`. `s19_44_a`: `data/r8_1sel.jsonl` line 1, `data/s19_44_r1_1.json`. `s21_53_a`: `data/r10_2sel.jsonl` line 3, `data/s21_53_r2s3_3.json`. `s20_48_a`: `data/m8_3sel.jsonl` line 5. `s22_57_a`: `data/m10_3sel.jsonl` line 6, `data/s22_57_m10c6_6.json`. Second parts of the files: the headers name the first part and its seed.
 
-**To commit:** `NOTES.md`, the programs, `methods/s*.txt`, the data files named above, `data/marks*.json`, `data/k10_B*.json`, and the test logs `logs/forest_s*`, `logs/series_s*`. Not `tmp/`, not logs of crashed runs (they contain paths). `methods/t18_41.txt` is only a test of the pipeline.
+**To commit:** `NOTES.md`, the programs, `methods/s*.txt`, the data files named above, `data/marks*.json`, `data/k10_B*.json`, and the test logs `logs/forest_s*`, `logs/series_s*`. Not `tmp/`, not logs of crashed runs (they contain paths). `methods/t18_41.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) is only a test of the pipeline.

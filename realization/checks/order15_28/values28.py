@@ -1,4 +1,4 @@
-"""Values printed in the notes, Section 9d, against the certified method (comparison only).   python3 values28.py tmp/author_NOTES_copy.md cert_s28_p15.txt"""
+"""Values printed in the notes, Section 9d, against the certified method (comparison only).   python3 values28.py tmp/author_NOTES_copy.md ../../../search/solutions/s28_p15_realization_first.txt"""
 import sys, re
 from fractions import Fraction as Fr
 from build28 import *

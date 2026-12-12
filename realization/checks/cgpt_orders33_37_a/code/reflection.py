@@ -1,7 +1,7 @@
 """Check A: numerical test of the reflection claim used for the 56-stage adjoint (cgpt/order33/README.md,
 "Reflected adjoint and full order"; proof quoted from cgpt/order27/README.md).
 
-Seed: realization/checks/order14_nonlinear/cert_s25_p14_small.txt (25 stages, order 14; its b has only 34 digits,
+Seed: search/solutions/s25_p14_realization_small.txt (25 stages, order 14; its b has only 34 digits,
 so agreement is expected to about 1e-30).  Reflected system: A* = P A^T P, C* = I - P C P, z* = P b.
 Claims tested:
   (i)  A* z* = C* z*                       (from b A = b (I - C))

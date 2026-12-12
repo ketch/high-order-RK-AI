@@ -6,7 +6,7 @@ Labels: [P] proved by hand (here or rederived here); [X] exact; [I] interval or 
 
 ## 1. Verdict
 
-**Correct.** There are explicit Runge-Kutta methods with 35 stages and real algebraic coefficients that satisfy the order conditions of all 1,011,311 rooted trees of orders 1 to 17. Their order is exactly 17. This holds for each of the four stored methods `first`, `a`, `b`, `c` of `one_more/order17c/methods/`: an exact method lies within 1.6e-107 of the decimals (difference divided by max(1, abs value)).
+**Correct.** There are explicit Runge-Kutta methods with 35 stages and real algebraic coefficients that satisfy the order conditions of all 1,011,311 rooted trees of orders 1 to 17. Their order is exactly 17. This holds for each of the four stored methods `first`, `a`, `b`, `c` of `one_more/order17c/methods/` (methods moved to `search/solutions/` on 2026-12-12; see realization/cleanup/METHODS.md): an exact method lies within 1.6e-107 of the decimals (difference divided by max(1, abs value)).
 
 The step that was only numerical before (b(tv) = 0 for all v in F_9) is proved correctly. No wrong statement was found. **Three things that the argument needs were not written down or not certified; they are true and are supplied in Section 5.** No number changes.
 
@@ -152,12 +152,12 @@ SHA-1 (first 12 digits), the same at the beginning and at the end of the check (
 
 ## 10. Files and commands
 
-Python 3 with numpy and sympy; every run took less than 30 seconds on one core. COPY: scratch copy of the files above. M: `../../one_more/order17c/methods`. NAME: first, a, b or c. `tmp/` is scratch, not to be committed.
+Python 3 with numpy and sympy; every run took less than 30 seconds on one core. COPY: scratch copy of the files above. M: `../../../search/solutions` (until 2026-12-12: `../../one_more/order17c/methods`, files `s35_p17_NAME.txt`). NAME: first, a, b or c. `tmp/` is scratch, not to be committed.
 
     python3 -B fixball_test.py
     python3 -B ident17.py
     python3 -B pivots17.py COPY NAME
-    python3 -B a17.py M/s35_p17_NAME.txt tmp/a17_NAME.pkl
-    python3 -B b17.py tmp/a17_NAME.pkl M/s35_p17_NAME.txt tmp/s35_NAME_300.txt
+    python3 -B a17.py M/s35_p17_realization_NAME.txt tmp/a17_NAME.pkl
+    python3 -B b17.py tmp/a17_NAME.pkl M/s35_p17_realization_NAME.txt tmp/s35_NAME_300.txt
     python3 -B t17.py tmp/s35_NAME_300.txt                       (spans17.py: defect spaces, all trees)
     python3 -B controls17.py tmp/a17_first.pkl

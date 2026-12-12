@@ -52,11 +52,11 @@ Before (c) and (d) a first candidate for order 29 turned out to be a false zero 
 
 | order | before | here | K, e | X1 + w marks, chain, R0 | file in `methods/` | `forest_random.py` through p; at p+1 | `series_test_own.py` through p |
 |---|---|---|---|---|---|---|---|
-| 29 | 106 (BUILD, modulo a prime) | **97** | 13, 13 | 42+5, 8, 42 | `erk29_97_a.txt` | 5e-67; 6e-12 | 8e-53 |
-| 29 | | 98 | 13, 13 | 43+5, 8, 42 | `erk29_98_a.txt` | 7e-68; 7e-14 | 3e-57 |
-| 30 | 111 (BUILD, modulo a prime) | **103** | 13, 14 | 42+5, 8, 48 | `erk30_103_a.txt` | 1.2e-66; 0.0035 | 2e-56 |
-| 28 | 99 (BUILD, modulo a prime) | **91** | 13, 12 | 42+5, 8, 36 | `erk28_91_a.txt` | 1.4e-61; 2.5e-10 | 7e-49 |
-| 27 | 88 (`cgpt/order27`, exact) | **86** | 13, 11 | 42+5, 8, 31 | `erk27_86_a.txt` | 5.8e-57; 3.7e-12 | 3.5e-47 |
+| 29 | 106 (BUILD, modulo a prime) | **97** | 13, 13 | 42+5, 8, 42 | `erk29_97_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 5e-67; 6e-12 | 8e-53 |
+| 29 | | 98 | 13, 13 | 43+5, 8, 42 | `erk29_98_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 7e-68; 7e-14 | 3e-57 |
+| 30 | 111 (BUILD, modulo a prime) | **103** | 13, 14 | 42+5, 8, 48 | `erk30_103_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 1.2e-66; 0.0035 | 2e-56 |
+| 28 | 99 (BUILD, modulo a prime) | **91** | 13, 12 | 42+5, 8, 36 | `erk28_91_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 1.4e-61; 2.5e-10 | 7e-49 |
+| 27 | 88 (`cgpt/order27`, exact) | **86** | 13, 11 | 42+5, 8, 31 | `erk27_86_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 5.8e-57; 3.7e-12 | 3.5e-47 |
 
 In all tests order p+1 fails. `summ.py` reads the logs.
 80 digits are stored. No existence proofs. Coefficients are large: up to 3.9e16, 1.7e12, 8.5e8, 6.1e9 at orders 27 to 30, weights up to 1.8e12. This explains the weaker agreement at orders 27 and 28; it was not optimized (`data/s27y.jsonl` and `s28x.jsonl` contain many other second parts).
@@ -124,21 +124,21 @@ It reproduces the gains at e = 8 and 9 of the other folder. **For e = 10 it only
 ## 8. Files and commands
 Programs run in this directory (Julia environment with ForwardDiff; Python with mpmath). `jl.sh`, `jq.sh`: detached jobs (one job; a queue from a file `q*.txt`). Output files must not exist; searches append.
 
-    python3 prof.py data/s25_p14_smallcoef.txt 25 data/pr_s25_p14_smallcoef.txt                   # profiles of a seed
+    python3 prof.py ../../../search/solutions/s25_p14_realization_smallcoef.txt 25 data/pr_s25_p14_smallcoef.txt                   # profiles of a seed
     julia fp.jl 12 10 8,9,9 3 data/pr_s19_p12_smallcoef.txt 5 1 100000 1 out.jsonl 60             # known case K = 10
     julia fp.jl 16 13 10,11,11,12,12,12 4 - 7 1 1000000 1 k13q16.jsonl 200                        # first part K = 13
     julia fphp.jl k13q16.jsonl 3 data/k13_A1.json                                                 # high precision
     python3 mkmarks.py data/marks13_A1.txt data/k13_A1.json:0 data/k13_A1.json:1
     julia sp.jl 14 13 13 9,10,10,11,11,11,12,12,12,12,13,13 4 data/marks13_A1.txt 1000000 1 s29b.jsonl 600
     julia sphp.jl s29b.jsonl 2 data/s29_2.json data/k13_A1.json 1
-    python3 build4.py data/s29_2.json data/k13_A1.json data/s31_p16_first.txt data/s25_p14_smallcoef.txt methods/erk29_97_a.txt 1
+    python3 build4.py data/s29_2.json data/k13_A1.json ../../../search/solutions/s31_p16_realization_first.txt ../../../search/solutions/s25_p14_realization_smallcoef.txt methods/erk29_97_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 1
     julia sp.jl 14 14 13 9,10,10,11,11,11,12,12,12,12,13,13,13,13,13,14,14 5 data/marks13_A1.txt 1000000 1 s30b.jsonl 900
     julia sphp.jl s30b.jsonl 1 data/s30_1.json data/k13_A1.json 0
-    python3 build4.py data/s30_1.json data/k13_A1.json data/s31_p16_first.txt data/s25_p14_smallcoef.txt methods/erk30_103_a.txt 0
+    python3 build4.py data/s30_1.json data/k13_A1.json ../../../search/solutions/s31_p16_realization_first.txt ../../../search/solutions/s25_p14_realization_smallcoef.txt methods/erk30_103_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 0
     julia sp.jl 12 12 13 8,9,9,10,10,10,11,11,11,11,12,12 4 data/marks13_A1.txt 1000000 1 s28x.jsonl 150; julia sphp.jl s28x.jsonl 2 data/s28_x2.json data/k13_A1.json 1
-    python3 build4.py data/s28_x2.json data/k13_A1.json data/s31_p16_first.txt data/s19_p12_smallcoef.txt methods/erk28_91_a.txt 1
+    python3 build4.py data/s28_x2.json data/k13_A1.json ../../../search/solutions/s31_p16_realization_first.txt ../../../search/solutions/s19_p12_realization_smallcoef.txt methods/erk28_91_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 1
     julia sp.jl 12 11 13 8,9,9,10,10,10,11,11 3 data/marks13_A1.txt 1000000 5 s27y.jsonl 60; julia sphp.jl s27y.jsonl 23 data/s27_y23.json data/k13_A1.json 0
-    python3 build4.py data/s27_y23.json data/k13_A1.json data/s31_p16_first.txt data/s19_p12_smallcoef.txt methods/erk27_86_a.txt 0
+    python3 build4.py data/s27_y23.json data/k13_A1.json ../../../search/solutions/s31_p16_realization_first.txt ../../../search/solutions/s19_p12_realization_smallcoef.txt methods/erk27_86_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 0
     bash test_both.sh erk30_103_a 103 30; python3 summ.py erk30_103_a 30
 
 `k13_A1.json` was computed before the last changes of `game.jl` and `fp.jl`: a new search gives other solutions. The methods can be rebuilt exactly from the json files in `data/` with `build4.py`.

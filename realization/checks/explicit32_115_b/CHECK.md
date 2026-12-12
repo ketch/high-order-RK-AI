@@ -1,7 +1,7 @@
 # Check B of the 115-stage methods of order 32 (2026-12-11)
 
 Checker B, reporting to the realization supervisor. Claim checked [N]: the tableaux
-`realization/diag32/methods/erk32_115_Z32s_231d.txt` and `erk32_115_Z32s_120d.txt` (110 digits) are explicit
+`realization/diag32/methods/erk32_115_Z32s_231d.txt` (removed 2026-12-12; kept copy `search/solutions/s115_p32_exactZ32s_231.txt`; see realization/cleanup/METHODS.md) and `erk32_115_Z32s_120d.txt` (removed 2026-12-12; kept copy `search/solutions/s115_p32_exactZ32s_120.txt`; see realization/cleanup/METHODS.md) (110 digits) are explicit
 Runge-Kutta methods with 115 stages and classical order 32 (`realization/diag32/NOTES.md` Sec. 2; previous record 118,
 FINDINGS 170).
 
@@ -23,8 +23,8 @@ The linear nonautonomous problem, whose error terms do not involve the large ent
 
 | file | md5 (repository = workstation copy tested) | a entries (nonzero) | nonzero b | max abs a | max abs b |
 |---|---|---|---|---|---|
-| erk32_115_Z32s_231d.txt | 843571d07c5f1a05717b8edac721f1ca | 5550 of 6555 | 102 of 115 | 6.4e27 | 1.84e9 |
-| erk32_115_Z32s_120d.txt | aad6c2244e67611cc3acd87ae29dc94d | 5548 of 6555 | 102 of 115 | 4.95e26 | 2.62e8 |
+| erk32_115_Z32s_231d.txt (removed 2026-12-12; kept copy `search/solutions/s115_p32_exactZ32s_231.txt`; see realization/cleanup/METHODS.md) | 843571d07c5f1a05717b8edac721f1ca | 5550 of 6555 | 102 of 115 | 6.4e27 | 1.84e9 |
+| erk32_115_Z32s_120d.txt (removed 2026-12-12; kept copy `search/solutions/s115_p32_exactZ32s_120.txt`; see realization/cleanup/METHODS.md) | aad6c2244e67611cc3acd87ae29dc94d | 5548 of 6555 | 102 of 115 | 4.95e26 | 2.62e8 |
 
 (`structure_check.py`, `structure.log`; md5 sums also printed by the runs on the workstation, `runode*_*.out`.)
 

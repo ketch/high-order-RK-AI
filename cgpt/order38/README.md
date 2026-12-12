@@ -1,6 +1,6 @@
 # A 209-stage explicit Runge–Kutta method of classical order 38
 
-The tableau has real algebraic coefficients. Its construction combines a 153-stage predictor of dense order 22 with a 56-stage adjoint of degree 14. [Tableau](../../search/solutions/s209_p38_dense22_1.txt) · [Exact specification](method38.py) · [Verification log](verify.log)
+The tableau has real algebraic coefficients. Its construction combines a 153-stage predictor of dense order 22 with a 56-stage adjoint of degree 14. [Tableau](../../search/solutions/s209_p38_dense22_1.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) · [Exact specification](method38.py) · [Verification log](verify.log)
 
 ## Predictor
 

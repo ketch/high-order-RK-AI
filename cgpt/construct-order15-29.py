@@ -9,7 +9,7 @@ import core,tab29,mpref,nl29
 mp.dps=145
 core.set_one(mp.mpf(1))
 tab29.TOL[0]=mp.mpf('1e-45')
-example=root/'realization/one_more/order15/methods/s29_p15_first.txt'
+example=root/'realization/one_more/order15/methods/s29_p15_first.txt'  # s29_p15_first.txt removed 2026-12-12; see realization/cleanup/METHODS.md
 z=[mp.mpf(x) for x in example.read_text().splitlines()[1].split(' = ')[1].split()]
 F=core.left_fun(z[:8]); y=z[1]
 opening=[mp.mpf(7)/20,mp.mpf(7)/10,mp.mpf(9)/20]

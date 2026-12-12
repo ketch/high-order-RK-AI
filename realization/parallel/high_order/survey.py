@@ -15,7 +15,7 @@ import sched as S
 
 PATTERNS = ['search/solutions/*.txt',
             'realization/moderate/*/methods/*.txt',
-            'realization/moderate/cert15/erk15_30_cert.txt',
+            'realization/moderate/cert15/erk15_30_cert.txt',  # erk15_30_cert.txt removed 2026-12-12; see realization/cleanup/METHODS.md
             'realization/one_more/*/methods/*.txt',
             'realization/explicit33/methods/*.txt',
             'realization/diag32/methods/*.txt',

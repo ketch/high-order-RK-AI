@@ -2,7 +2,7 @@
 import sys
 from halves import *
 from start import start
-X0, _, _ = start('../../one_more/order14_nonlinear2/methods/s25_p14_small.txt'); X = newton(system, [Q(v) for v in X0], 2, log=lambda s: None); f = lambda v: '%.12g' % (v.m/ONE)
+X0, _, _ = start('../../../search/solutions/s25_p14_realization_small.txt'); X = newton(system, [Q(v) for v in X0], 2, log=lambda s: None); f = lambda v: '%.12g' % (v.m/ONE)
 def run(**kw): Y = list(X); [Y.__setitem__(NAMES.index(k), Y[NAMES.index(k)]+Q(v)) for k, v in kw.items()]; return Y, build(Y)
 def b1of(Y): u, v = Y[12:14]; return Q(Fr(1, 2))+(1-2*u-2*v)/(12*u*v)
 h = Fr(1, 10); root = []

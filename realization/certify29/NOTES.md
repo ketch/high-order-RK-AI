@@ -5,10 +5,10 @@ Labels: [P] proved here by hand; [X] exact computation; [I] interval (ball) arit
 
 ## 0. Status
 
-1. **Order 29 with 94 stages [I + P + Q].** There is an explicit Runge-Kutta method with 94 stages and real algebraic coefficients that satisfies the order conditions of all rooted trees of orders 1 to 29; 30 b c^29 - 1 = -2.33945342165e-11 (radius 2.0e-23), so its order is exactly 29. The best exact method at order 29 so far had 100 stages (README, table of exact methods; `cgpt/exact-stage-gaps/`); 94 is the number of stages of the best numerical method, `../moderate/explicit12/methods/erk29_94_a.txt` (FINDINGS 140).
+1. **Order 29 with 94 stages [I + P + Q].** There is an explicit Runge-Kutta method with 94 stages and real algebraic coefficients that satisfies the order conditions of all rooted trees of orders 1 to 29; 30 b c^29 - 1 = -2.33945342165e-11 (radius 2.0e-23), so its order is exactly 29. The best exact method at order 29 so far had 100 stages (README, table of exact methods; `cgpt/exact-stage-gaps/`); 94 is the number of stages of the best numerical method, `search/solutions/s94_p29_certify29_c29s.txt` (FINDINGS 140).
 2. Two tableaux are certified, which differ only in the opening tableau (ChatGPT's `opening5.run(h, swap)` with swap = False or True; both pass the same exact checks, Section 5.4):
    - `c29` (swap = False, the convention of `certify28`): within 4.8e-80 (relative to max(1, |a_ij|)) of a numerical build of the same zero with the same opening (`numbuild.py`, 80 printed digits);
-   - `c29s` (swap = True): within **4.8e-80 of the stored method `erk29_94_a.txt`** (the build of `erk29_94_a.txt` chose swap = True because it gave the smaller max|a| of the second part, `../moderate/explicit9/build12.py`).
+   - `c29s` (swap = True): within **4.8e-80 of the stored method `erk29_94_a.txt` (removed 2026-12-12; kept copy `search/solutions/s94_p29_certify29_c29s.txt`; see realization/cleanup/METHODS.md)** (the build of `erk29_94_a.txt` (removed 2026-12-12; kept copy `search/solutions/s94_p29_certify29_c29s.txt`; see realization/cleanup/METHODS.md) chose swap = True because it gave the smaller max|a| of the second part, `../moderate/explicit9/build12.py`).
    The two runs give the same printed certified quantities (Krawczyk image and norm, Lemma-D minors, inequalities, 30 b c^29 - 1 to 12 digits) [corrected, check B: this holds for the certified quantities only; the numerical tree-span defects differ between the two logs]; the midpoints of their boxes agree to 1.7e-573 (box radius 1.8e-445) [I, `data/out29/box.json`, `data/out29s/box.json`].
 3. The proof is `../certify28/cert2.py`, copied unchanged: a Krawczyk test on the full Lemma-A system of the second part, **210 equations in 210 unknowns** (217 stage and chain conditions minus the 7 of Lemma D), 2000 bits, uniformly over the enclosed marks of the first part; then the join of Theorem E (BUILD = `../nonlinear/build/NOTES.md`, Section 3). The first part is the same 47-stage predictor as at 28/89 (`../certify28/data/pred28_exact.json`, ChatGPT's certificate `cgpt/certify-28-30/predict.py 29`, checked in `../checks/certify28_a/`), used unchanged.
 4. The letters E of the word TEt needed nothing new: the dependencies are exactly those of Lemma D (as `STRATEGY.md`, Section 5.1 found numerically), and all inequalities hold on the box (Section 4).
@@ -90,10 +90,10 @@ All on the workstation, one core per run, 2000 bits; logs in `logs/`.
 | tableau (47 + 47 = 94 stages): largest radius; max|a|; max|b| | 2.70e-276; 1.59e18; 1.37e10 |
 | (j+1) b c^j - 1, j = 0..28: every ball tested to contain 0 | yes, largest 1.4e-275 |
 | **30 b c^29 - 1** | **-2.33945342165e-11 +/- 2.01e-23** |
-| distance (relative to max(1,|a|)) to the 80-digit numerical build with the same opening: `c29` vs `num29_wppw0.txt` (`num29_wppw0.log`); `c29s` vs `erk29_94_a.txt` | 4.81e-80; 4.81e-80 |
+| distance (relative to max(1,|a|)) to the 80-digit numerical build with the same opening: `c29` vs `num29_wppw0.txt` (`num29_wppw0.log`); `c29s` vs `erk29_94_a.txt` (removed 2026-12-12; kept copy `search/solutions/s94_p29_certify29_c29s.txt`; see realization/cleanup/METHODS.md) | 4.81e-80; 4.81e-80 |
 | run time; peak memory (`c29`, `c29s`) | 115 s; 125 MB |
 
-`c29` compared with `erk29_94_a.txt` directly gives 8.3e3: the two have different opening tableaux (Section 0, item 2). `numbuild.py` with swap = True reproduces `erk29_94_a.txt` exactly at its 80 digits (`num29_wppw1.log`), and with swap = False gives the build matching `c29`.
+`c29` compared with `erk29_94_a.txt` (removed 2026-12-12; kept copy `search/solutions/s94_p29_certify29_c29s.txt`; see realization/cleanup/METHODS.md) directly gives 8.3e3: the two have different opening tableaux (Section 0, item 2). `numbuild.py` with swap = True reproduces `erk29_94_a.txt` (removed 2026-12-12; kept copy `search/solutions/s94_p29_certify29_c29s.txt`; see realization/cleanup/METHODS.md) exactly at its 80 digits (`num29_wppw1.log`), and with swap = False gives the build matching `c29`.
 
 ### 5.2 Tests of the tableaux [N] (midpoints, 150 digits)
 
@@ -120,7 +120,7 @@ All on the workstation, one core per run, 2000 bits; logs in `logs/`.
 3. Theorem E with n = 14, e = 13 (the first use of e = n - 1 with this first part; at 28/89 e = 12), g = 7, I = 8, mark stages [0, 31, 42..46].
 4. `make_opening.py`: the only change from `../certify28/` is the swap argument; the stored method's header says "node order wppw True".
 5. The inputs: `P29E_fit_1.json` is the stored zero; `pred28_exact.json` is the corrected first part of `../certify28/` (git blob as committed there).
-6. Independently: a second formulation of the second part (another program), and the tree and series tests on `data/out29/tableau.txt` and `data/out29s/tableau.txt`.
+6. Independently: a second formulation of the second part (another program), and the tree and series tests on `search/solutions/s94_p29_certify29_c29.txt` and `search/solutions/s94_p29_certify29_c29s.txt`.
 
 ## 7. Commands
 
@@ -132,9 +132,9 @@ All steps run with `sh run.sh REPO WORK STEP` (REPO: a copy of the repository; W
 | `t29` | `marks_from_json.py`, `cert2.py` | trial, marks of the stored zero as exact numbers, no join | 91 s |
 | `c29`, `c29s` | `cert2.py` | **the certificate**, join, tableau, 30 b c^29 - 1 | 115 s each |
 | `trees29`, `trees29s` | `../checks/tools/forest_random.py`, `series_test_own.py` | tree and series tests of the tableaux | 78 s + 8 s |
-| `num29` | `numbuild.py` | numerical builds (115 digits) with the opening node order fixed, compared with `out29/tableau.txt` and `erk29_94_a.txt` | 7 s each |
+| `num29` | `numbuild.py` | numerical builds (115 digits) with the opening node order fixed, compared with `search/solutions/s94_p29_certify29_c29.txt` and `erk29_94_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 7 s each |
 | `ctl29` | `cert2.py ... controls` | negative controls | 224 s |
 
 Order used: `open29`, `t29`, `c29`, `trees29`, `num29`; `open29s`, `c29s`, `trees29s`, `ctl29`. Peak memory of every run below 190 MB. These final runs repeat a first round with the same programs except `make_opening.py` before the swap argument was added; apart from the line "swap False" in `open29.log`, the logs of the two rounds agree except for times. `logs/workstation_pids.txt`: PIDs and cores of all runs (all finished).
 
-Files here: `cert2.py` (copy of `../certify28/cert2.py`, unchanged), `make_opening.py` (copy with the swap argument), `marks_from_json.py` (copy, unchanged), `numbuild.py` (new), `run.sh`; `logs/` (all logs of the final runs; paths shortened to REPO/ and WORK/); `data/`: `opening29.json`, `opening29s.json` (exact openings), `out29/box.json`, `out29s/box.json` (certified boxes: all coordinates, active ones as balls, fixed ones as exact decimals; the left-out monomials), `out29/tableau.txt`, `out29s/tableau.txt` (94 stages, midpoints of the certified enclosures, 150 digits), `out29_trial/box.json`. Not kept (regenerated in seconds by `num29`): `num29_wppw0.txt`, `num29_wppw1.txt`. The first part is read from `../certify28/data/pred28_exact.json`.
+Files here: `cert2.py` (copy of `../certify28/cert2.py`, unchanged), `make_opening.py` (copy with the swap argument), `marks_from_json.py` (copy, unchanged), `numbuild.py` (new), `run.sh`; `logs/` (all logs of the final runs; paths shortened to REPO/ and WORK/); `data/`: `opening29.json`, `opening29s.json` (exact openings), `out29/box.json`, `out29s/box.json` (certified boxes: all coordinates, active ones as balls, fixed ones as exact decimals; the left-out monomials), `search/solutions/s94_p29_certify29_c29.txt`, `search/solutions/s94_p29_certify29_c29s.txt` (94 stages, midpoints of the certified enclosures, 150 digits), `out29_trial/box.json`. Not kept (regenerated in seconds by `num29`): `num29_wppw0.txt`, `num29_wppw1.txt`. The first part is read from `../certify28/data/pred28_exact.json`.

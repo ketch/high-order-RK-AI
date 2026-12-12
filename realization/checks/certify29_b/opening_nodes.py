@@ -18,6 +18,6 @@ def tab_nodes(fn):
 d = mpf(json.load(open(R+'/moderate/explicit12/data/P29E_fit_1.json'))['d'])
 for of in ['opening29.json', 'opening29s.json']:
     c, sw = nodes(R+'/certify29/data/'+of)
-    for tf in ['certify29/data/out29/tableau.txt', 'certify29/data/out29s/tableau.txt', 'moderate/explicit12/methods/erk29_94_a.txt']:
+    for tf in ['../search/solutions/s94_p29_certify29_c29.txt', '../search/solutions/s94_p29_certify29_c29s.txt', '../search/solutions/s94_p29_certify29_c29s.txt']:
         cc = tab_nodes(R+'/'+tf); n = len(cc)
         print('%-16s (swap %s) vs %-42s: max |node difference| over the 15 opening stages %s' % (of, sw, tf, mpmath.nstr(max(abs(cc[n-1-i]-(1-d*c[i])) for i in range(15)), 3)))

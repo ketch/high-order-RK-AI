@@ -4,8 +4,8 @@
 
 | Stages | Dense predictor + adjoint | Normalized order-34 bush defect, certified interval | Certified scaled error of each stored coefficient |
 |---:|---:|---:|---:|
-| [127](../../search/solutions/s127_p33_dense17_1.txt) | 71 + 56 | \((-1.79,-1.77)\,10^{-11}\) | \(<10^{-103}\) |
-| [128, control](../../search/solutions/s128_p33_dense17_1.txt) | 72 + 56 | \((4.24,4.26)\,10^{-12}\) | \(<10^{-101}\) |
+| [127](../../search/solutions/s127_p33_dense17_1.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) | 71 + 56 | \((-1.79,-1.77)\,10^{-11}\) | \(<10^{-103}\) |
+| [128, control](../../search/solutions/s128_p33_dense17_1.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) | 72 + 56 | \((4.24,4.26)\,10^{-12}\) | \(<10^{-101}\) |
 
 [I] Each file gives 150-significant-digit decimal approximations, with one-based indices and all unlisted entries exactly zero. For each exact coefficient \(x\) and printed value \(x_0\), the last column bounds \(|x_0-x|/\max(1,|x|)\). The seed root boxes, rational moment equations and certified choice of minors specify the exact coefficients. [Constructor](method.py) · [Moment calculations](moments.py)
 

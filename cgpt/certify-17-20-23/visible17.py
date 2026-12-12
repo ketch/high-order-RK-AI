@@ -3,7 +3,7 @@ from adjoint23 import *
 from join16 import pair
 from itertools import permutations
 from iv import independent
-src17=here.parents[1]/'realization/one_more/order17c/methods'
+src17=here.parents[1]/'search/solutions'
 def opening(v,detail=False):
     x,xi,z,w,w3=v[:5];d=x/xi;k=xi*(xi-1)*(4*xi-5)/(6*xi*xi-15*xi+10)
     a=k*k*k*(6*k*k-15*k+10);Q=b.prod([0,0,1],b.lin(xi),b.lin(xi))
@@ -50,7 +50,7 @@ def calc(v,de,detail=False):
     if detail:return nod,P,t,Tp,R,m,ve,om,u
     return eq
 def load(name):
-    lines=(src17/('s35_p17_'+name+'.txt')).read_text().splitlines()
+    lines=(src17/('s35_p17_realization_'+name+'.txt')).read_text().splitlines()
     de=int(lines[1].split('de = ')[1].split(';')[0])-1
     return de,*[list(map(iv,lines[i].split(' = ')[-1].split())) for i in (1,2)]
 def certify17(name):

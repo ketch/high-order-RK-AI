@@ -32,7 +32,7 @@ def check():
     actual={(i,j):A[i][j] for i in range(31) for j in range(i)}
     actual.update({(i,None):v for i,v in enumerate(w)})
     ref={}
-    for line in (root/'realization/one_more/order16_31/methods/s31_p16_first.txt').read_text().splitlines():
+    for line in (root/'search/solutions/s31_p16_realization_first.txt').read_text().splitlines():
         v=line.split()
         if v and v[0] in ('a','b'):ref[int(v[1])-1,int(v[2])-1 if v[0]=='a' else None]=F(v[-1])
     worst=0

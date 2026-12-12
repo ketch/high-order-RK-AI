@@ -8,11 +8,11 @@ cd $R
 cc -shared -fPIC -O2 cgpt/exact33-34/matrix.c $(pkg-config --cflags --libs flint) -o $BALLC
 here=cgpt/certify-records-28-32; share=cgpt/exact33-34
 opening() { python3 -B $share/open.py "$2" "$w/erk${p}_${s}_$1-open.json"; }
-tail_() { for m in slice refine box join; do python3 -B $share/correct.py $w $1 $m; done; cmp $w/s${s}_p${p}_exact$1.txt $here/tableaux/s${s}_p${p}_exact$1.txt && echo "REGEN identical export $1"; }
+tail_() { for m in slice refine box join; do python3 -B $share/correct.py $w $1 $m; done; cmp $w/s${s}_p${p}_exact$1.txt search/solutions/s${s}_p${p}_exact$1.txt && echo "REGEN identical export $1"; }
 for p in 28 31; do
   if [ $p = 28 ]; then tag=b28w_1; s=88; else tag=j31P_94; s=107; fi
   for m in slice refine box output; do python3 -B $here/predictor.py $w $p $m; done
-  opening $tag realization/moderate/explicit13/methods/erk${p}_${s}_a.txt
+  opening $tag search/solutions/s${s}_p${p}_exact$tag.txt
   tail_ $tag
 done
 p=32; s=115
@@ -22,7 +22,7 @@ for m in slice refine box output; do python3 -B $share/predict.py $w k15_recover
 python3 -B $share/forward.py $w k15_recovered
 cp $w/k15_recovered-predictor.json $w/pred32-predictor.json
 for line in 120 231; do
-  opening Z32s_$line realization/diag32/methods/erk32_115_Z32s_${line}d.txt
+  opening Z32s_$line search/solutions/s115_p32_exactZ32s_$line.txt
   python3 -B $here/recover32.py $w $line second
   tail_ Z32s_$line
 done

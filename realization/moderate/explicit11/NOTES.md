@@ -85,7 +85,7 @@ PIDs (process groups) are in `pids.txt` of each folder. State of 2026-12-08, 15:
 Started by E7 and still running: Q32a, Q32b, g14e.
 **Reading.** `rk_explicit10`: `./look10.sh P29 R29 R30 R31 R28`; a method is `methods/erk<order>_<stages>_*` there. `rk_explicit11`: `./look11.sh fTt qTt sTt f29`; "lm" and "path" give solved/tried/seconds for every group. Zeros there are in `data/NAME.zeros.jsonl` (NAMEs `sTta, qTta, fTta, fTtb, f29T, f29E`) and are **not** built automatically (`postw.sh` has not been run yet):
 
-    RED=redf ./postw.sh CORE f29T "1 2 3" 95 data/k13_A1.json data/s31_p16_first.txt        # f29E: 94; RED=redu for qTta; Tt: 76 data/k11_C1b.json data/s19_p12_smallcoef.txt
+    RED=redf ./postw.sh CORE f29T "1 2 3" 95 data/k13_A1.json ../../../search/solutions/s31_p16_realization_first.txt        # f29E: 94; RED=redu for qTta; Tt: 76 data/k11_C1b.json ../../../search/solutions/s19_p12_realization_smallcoef.txt
     ./jl.sh CORE 14000 logs/LOG.log popf.jl TEt 5 13 data/marks13_A1.txt SEED NAME 13800     # same NAME: shared pool; popu.jl: redu.jl
     RED=redf julia conv.jl data/zTt.ser Tt 5 11 data/marks11_C1b.txt 0 OUT                    # known zeros in the new coordinates
 

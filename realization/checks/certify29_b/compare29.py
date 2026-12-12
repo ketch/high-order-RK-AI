@@ -1,6 +1,6 @@
 """Comparisons of the exported tableaux (checker B of realization/certify29). [N], mpmath, 150 digits.
 usage: python3 -B compare29.py REPO
- 1. distance, relative to max(1, |a_ij|), between out29s/tableau.txt, out29/tableau.txt and the stored method erk29_94_a.txt;
+ 1. distance, relative to max(1, |a_ij|), between ../../../search/solutions/s94_p29_certify29_c29s.txt, ../../../search/solutions/s94_p29_certify29_c29.txt and the stored method erk29_94_a.txt (removed 2026-12-12; kept copy `search/solutions/s94_p29_certify29_c29s.txt`; see realization/cleanup/METHODS.md);
  2. first part: rows 1..47 of each tableau equal a * A of pred28_exact.json (a = the coordinate 'a' of the author box), and the
     nodes c_32 = a, c_43..c_47 = a * (mark ratios), c_1 = 0: the mark stages [0, 31, 42..46] (0-based) of Theorem E;
  (which opening is inside which tableau: opening_nodes.py)"""
@@ -15,7 +15,7 @@ def load(fn):
         if t[0] == 'a': A[(int(t[1]), int(t[2]))] = mpf(t[3])
         else: b[int(t[1])] = mpf(t[2])
     s = max(b); return [[A.get((i+1, j+1), mpf(0)) for j in range(s)] for i in range(s)], [b.get(i+1, mpf(0)) for i in range(s)]
-T = {k: load(f) for k, f in [('c29s', R+'/certify29/data/out29s/tableau.txt'), ('c29', R+'/certify29/data/out29/tableau.txt'), ('erk', R+'/moderate/explicit12/methods/erk29_94_a.txt')]}
+T = {k: load(f) for k, f in [('c29s', R+'/../search/solutions/s94_p29_certify29_c29s.txt'), ('c29', R+'/../search/solutions/s94_p29_certify29_c29.txt'), ('erk', R+'/../search/solutions/s94_p29_certify29_c29s.txt')]}
 def dist(X, Y): return max([abs(p-q)/max(1, abs(q)) for r1, r2 in zip(X[0], Y[0]) for p, q in zip(r1, r2)]+[abs(p-q)/max(1, abs(q)) for p, q in zip(X[1], Y[1])])
 for a_, b_ in [('c29s', 'erk'), ('c29', 'erk'), ('c29', 'c29s')]: print('distance %s - %s: %s' % (a_, b_, mpmath.nstr(dist(T[a_], T[b_]), 3)))
 P = json.load(open(R+'/certify28/data/pred28_exact.json'))

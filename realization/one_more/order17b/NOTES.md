@@ -8,9 +8,9 @@ Nothing in this folder was checked by anyone else. Numerical methods; that exact
 
 | file in `methods/` | max abs a, max abs b | smallest nonzero weight | `forest_random.py`, seed 5: orders 1..17; 18 | `series_test_own.py`, three systems: orders 1..17; 18 |
 |---|---|---|---|---|
-| `s36_p17_b.txt` (best coefficients) | 2.5e4, 2.0e4 | 1.4e-2 | 3.4e-104; 3.5e-3 | 1.7e-90; 2.4e-4, 2.6e-4, 19 |
-| `s36_p17_a.txt` | 1.8e6, 1.8e3 | 1.9e-4 | 4.2e-103; 1.1e-3 | 6.6e-89; 1.5e-4, 1.9e-4, 11 |
-| `s36_p17_first.txt` | 1.3e5, 5.0e4 | 1.2e-7 | 1.6e-103; 9.6e-7 | 3.2e-89; 7.2e-5, 1.9e-4, 0.14 |
+| `s36_p17_b.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (best coefficients) | 2.5e4, 2.0e4 | 1.4e-2 | 3.4e-104; 3.5e-3 | 1.7e-90; 2.4e-4, 2.6e-4, 19 |
+| `s36_p17_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 1.8e6, 1.8e3 | 1.9e-4 | 4.2e-103; 1.1e-3 | 6.6e-89; 1.5e-4, 1.9e-4, 11 |
+| `s36_p17_first.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 1.3e5, 5.0e4 | 1.2e-7 | 1.6e-103; 9.6e-7 | 3.2e-89; 7.2e-5, 1.9e-4, 0.14 |
 
 Continues `../order17/NOTES.md` (below O17), whose notation is used: opening (10,0) with Z = {2,...,11}, live stages 12 to 15 (order 7, nodes w1..w4) and 16 to 19 (order 8, nodes w5..w8, functionals delta_w - sum_p t_p delta_wp), right end I alpha with 17 reflected stages, T_p: polynomial of degree 8 with T_p(0) = 0 and the values t_p at w1..w8, Pi0 = t(t-w1)...(t-w8), R^h: row of the right half with the functional B(.,h), J: integral from 0.
 
@@ -110,8 +110,8 @@ Copies: `o16.jl`, `o31.jl`, `lm.jl`, `t17.jl`, `half17.jl`, `left17.jl`, `opens.
     julia lin12.jl logs/openings.txt SEED 240 LIN                       (Julia 1.10 with ForwardDiff)
     julia nl12.jl logs/openings.txt logs/linear12.txt SEED 300 ZEROS
     julia build12.jl logs/openings.txt logs/zeros12.txt 3 OUT 110       (about 1 minute)
-    python3 ../../checks/tools/forest_random.py methods/s36_p17_b.txt 36 17 5 110
-    python3 ../../checks/tools/series_test_own.py methods/s36_p17_b.txt 36 17
+    python3 ../../checks/tools/forest_random.py methods/s36_p17_b.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 36 17 5 110
+    python3 ../../checks/tools/series_test_own.py methods/s36_p17_b.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 36 17
     julia lin35.jl SEED 800 LIN35;  julia cont35.jl LIN35 CURVES 60;  julia nl35.jl CURVES SEED 900 ZEROS35 1
 
 **To commit:** this file, all programs in this folder, `methods/s36_p17_*.txt`, `logs/`, `tmp/e8.jl`, `tmp/d35.jl`.

@@ -20,7 +20,7 @@ print('Order-24 bush defect:',ball.show(delta))
 write(here/'s60-p23.txt',A,b,23)
 
 from fractions import Fraction
-ref=here.parents[1]/'realization/moderate/explicit9/methods/erk23_60_a.txt'
+ref=here.parents[1]/'search/solutions/s60_p23_cgpt.txt'
 stored={}
 for line in ref.read_text().splitlines():
     fields=line.split()

@@ -85,7 +85,7 @@ def construct(name):
         row=expand(lam[i])
         row=[(v+sum(a*r[j] for a,r in zip(block[i],rho))-sum(x*r[j] for x,r in zip(rho[i],left)))/eta[i] for j,v in enumerate(row)]
         A.append(row+[a*e/eta[i] for a,e in zip(block[i],eta)])
-    ref=(src17/('s35_p17_'+name+'.txt')).read_text().splitlines()
+    ref=(src17/('s35_p17_realization_'+name+'.txt')).read_text().splitlines()
     largest=F(0)
     for l in ref:
         p=l.split()

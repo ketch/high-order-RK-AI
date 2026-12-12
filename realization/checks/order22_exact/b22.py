@@ -1,6 +1,6 @@
 """Order 22 with 56 stages: second part and join. Adapted from ../orders16_21_exact/b21.py. 24 equations in 24 unknowns (nothing eliminated), own stages, own join.
 Changes: the four normalized marks are the balls computed by p22.py, so every test is uniform in them; six marks, dense order 11, 30 predictor stages.
-Variable q: physical reversed time. usage: b22.py CHAIN.json OPENING.json PRED.pkl s56-p22.txt BITS OUT [controls]"""
+Variable q: physical reversed time. usage: b22.py CHAIN.json OPENING.json PRED.pkl search/solutions/s56_p22_cgpt.txt BITS OUT [controls]"""
 import sys, json, pickle
 from ball import *
 from ball import D as Dual

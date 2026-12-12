@@ -7,7 +7,7 @@ from common import *
 from opening import root_k
 work=Path(sys.argv[1]); number=int(sys.argv[2]); part=sys.argv[3]
 tag=f'Z32s_{number}'
-ref=root/f'realization/diag32/methods/erk32_115_{tag}d.txt'
+ref=root/f'search/solutions/s115_p32_exact{tag}.txt'
 setprec(2400)
 n=115; first=61
 table=[[R(0)]*i for i in range(n)]; b=[R(0)]*n

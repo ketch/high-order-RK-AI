@@ -15,7 +15,7 @@ case "$1" in
   for f in gauss3_tower_u_v gauss3_tower_planted; do
     python3 tests/run_alg_brute.py tests/inputs/$f.txt 7
   done > $L/tower_small_brute.log 2>&1
-  C=../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt
+  C=../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt  # s18_p11_exact_lob18_k156A.txt removed 2026-12-12; see realization/cleanup/METHODS.md
   { python3 spancheck.py $C 11 --dims; python3 spancheck.py $C 12; python3 spancheck.py $C 12 auto; } > $L/certify18.log 2>&1
   Z=inputs/zhang_dirk_s11_p10_tower.txt
   { python3 spancheck.py $Z 10 --dims; python3 spancheck.py $Z 11; python3 spancheck.py $Z 11 auto;
@@ -35,6 +35,7 @@ case "$1" in
     python3 spancheck.py $f $p --dims
     python3 spancheck.py $f $((p+1))
   done > $L/pipe_exact.log 2>&1
+  # the cgpt_* lines below are NOT RERUNNABLE since 2026-12-12: the inputs inputs/cgpt_s58_p21_nf.txt, cgpt_s56_p21_nf.txt, cgpt_s62_p22_nf.txt (non-record methods) were removed and cannot be regenerated; see realization/cleanup/METHODS.md
   python3 spancheck.py inputs/cgpt_s56_p21_nf.txt 21 --dims > $L/cgpt_s56_p21_exact_P21.log 2>&1
   ;;
 2)

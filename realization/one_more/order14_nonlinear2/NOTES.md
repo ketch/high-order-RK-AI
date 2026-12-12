@@ -3,7 +3,7 @@
 Date: 2026-12-08. Status: **methods were found.** Numerically certain (Section 1). The existence of exact methods is proved, and this note was checked, in `../../checks/order14_nonlinear/CHECK.md` (see the next line; FINDINGS 74).
 **Added by the supervisor:** the existence of exact methods near all three stored ones is proved in `../../checks/order14_nonlinear/CHECK.md`, which found no wrong statement here and lists some omissions.
 
-**Result [N].** *An explicit Runge-Kutta method with 25 stages and real coefficients satisfies all 53,272 order conditions of orders 1 to 14:* `methods/s25_p14_small.txt`, 110 digits, max |a_ij| = 478, max |b_i| = 78, nodes in [0, 1.0065]. D. K. Zhang states 26 stages. The lower bound is 24 [Q].
+**Result [N].** *An explicit Runge-Kutta method with 25 stages and real coefficients satisfies all 53,272 order conditions of orders 1 to 14:* `methods/s25_p14_small.txt` (removed 2026-12-12; kept copy `search/solutions/s25_p14_realization_small.txt`; see realization/cleanup/METHODS.md), 110 digits, max |a_ij| = 478, max |b_i| = 78, nodes in [0, 1.0065]. D. K. Zhang states 26 stages. The lower bound is 24 [Q].
 Two more stored methods: `s25_p14_smaller` (max |a_ij| = 3.1e5, max |b_i| = 2.43) and `s25_p14_first`, the first one found (8.2e7 and 3.5e6).
 
 Labels: [P] proved here; [X] exact computation; [M] exact modulo a prime, not a statement over Q; [N] numerical; [Q] quoted; [C] heuristic count.
@@ -106,7 +106,7 @@ max |a_ij|: 478, 8808, then 3.1e5 and larger. The two smallest belong to linear 
 ## 8. Existence proof: what is needed
 
 Krawczyk's test for the 9 equations of `linhp.py` and the 5 equations `five` (both regular), and the numbers that must not vanish (node differences between the two parts and inside each part except the equal pairs, eta_i, the 6 x 6 determinants in `joindata`, the pivots in `add`), as in `../../checks/one_more_order12_nonlinear/CHECK.md`. Steps 1 and 2 of Section 5 are needed only for finding the zero, not for the certificate; the linear system and the five equations can be taken together with 14 unknowns, and th comes from a linear equation.
-**Check first:** `s25_p14_small.txt` with an own tree program; then Section 4.
+**Check first:** `search/solutions/s25_p14_realization_small.txt` with an own tree program; then Section 4.
 For the lower bound: 24 stages are excluded only modulo primes and in cases (`../order14_enum`, `../order14_proof2`), so the minimum at order 14 is 24 or 25.
 
 ## 9. Files
@@ -117,7 +117,7 @@ Search: `real.py`, `find.py`, `mklin.py`, `grid5.py`, `typeA.py`. Modulo primes:
     python3 finish.py 29 0.175203467447114 1.13253239220258 1.21191559239933 0.638292839353281 0.756270199971258 115 OUT      (small)
     python3 finish.py 34 0.222825094793606 0.604686546015853 0.408647971900448 0.0709668639425179 0.937200108404804 115 OUT    (smaller)
     python3 finish.py 18 0.425121516259267 0.463567182516992 -0.330947367333755 -0.07814788606547 0.920046149665436 115 OUT    (first)
-    python3 ../../checks/one_more_order12_nonlinear/supervisor_alltrees.py methods/s25_p14_small.txt 25 14
+    python3 ../../checks/one_more_order12_nonlinear/supervisor_alltrees.py ../../../search/solutions/s25_p14_realization_small.txt 25 14
     python3 grid5.py 18 1 60 OUT 50                 (the search that found the first method, 15 s)
     python3 t2modp.py 47 data/M13_47.txt;  python3 rank6.py 47 data/M13_47.txt 2
     ./halves13 47 7 13 3 R13_47.txt 7 1 > R13_47.out;  ./match13 47 R13_47.out > M13_47.txt          (C++, workstation)

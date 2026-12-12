@@ -6,7 +6,7 @@ root=Path(__file__).resolve().parents[2]
 source=root/'realization/one_more/order12_opt'
 dest=Path(sys.argv[1])
 A=[[F(0)]*19 for _ in range(19)]
-for line in (source/'methods/s19_p12_smallcoef.txt').read_text().splitlines():
+for line in (source/'../../../search/solutions/s19_p12_realization_smallcoef.txt').read_text().splitlines():
     v=line.split()
     if v[0]=='a':A[int(v[1])-1][int(v[2])-1]=F(v[3])
 c=list(map(sum,A));d=1-c[14]

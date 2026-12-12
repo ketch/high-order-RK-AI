@@ -235,9 +235,9 @@ if __name__ == '__main__':
         for f in sorted(glob.glob('../points/cat*.txt')):
             p, s = map(int, re.search(r'cat(\d+)_(\d+)', f).groups()); mp.mp.dps = 95; A, b = load(f, s); go(f.split('/')[-1], MP('1e-50'), A, b, p, 0)
         Q, A, b = stepanov_mod(ROOT+'data/stepanov15_order10.txt'); KQ = Mod(Q); go('Stepanov', KQ, [[KQ.c(x) for x in r] for r in A], [KQ.c(x) for x in b], 10, 3)
-        Q, A, b = exact18_mod(ROOT+'analysis/certify18/s18_p11_exact_lob18_k156A.txt'); KQ = Mod(Q); go('(11,18) exact', KQ, [[KQ.c(x) for x in r] for r in A], [KQ.c(x) for x in b], 11, 3)
-        for f, s, p, dps, tol in (('search/solutions/s17_p11_zhang_rkresearch.txt', 17, 11, 40, '1e-20'), ('data/zhang16_order10_A1.txt', 16, 10, 70, '1e-40'), ('data/zhang16_order10_A2.txt', 16, 10, 70, '1e-40'),
+        Q, A, b = exact18_mod(ROOT+'analysis/certify18/s18_p11_exact_lob18_k156A.txt'); KQ = Mod(Q); go('(11,18) exact', KQ, [[KQ.c(x) for x in r] for r in A], [KQ.c(x) for x in b], 11, 3)  # s18_p11_exact_lob18_k156A.txt removed 2026-12-12; see realization/cleanup/METHODS.md
+        for f, s, p, dps, tol in (('search/solutions/s17_p11_zhang_rkresearch.txt', 17, 11, 40, '1e-20'), ('data/zhang16_order10_A1.txt', 16, 10, 70, '1e-40'), ('data/zhang16_order10_A2.txt', 16, 10, 70, '1e-40'),  # data/zhang16_order10_A1.txt, A2.txt removed 2026-12-12; see realization/cleanup/METHODS.md
                           ('search/solutions/s13_p9_typeA_fixed_mp1500.txt', 13, 9, 200, '1e-60'), ('search/solutions/s13_p9_reduced_seed2_57_mp150.txt', 13, 9, 150, '1e-60'),
-                          ('search/solutions/s20_p11_rad20_k10_hp130.txt', 20, 11, 130, '1e-60'), ('search/solutions/s21_p11_rad21_k23_hp130.txt', 21, 11, 130, '1e-60')):
+                          ('search/solutions/s20_p11_rad20_k10_hp130.txt', 20, 11, 130, '1e-60'), ('search/solutions/s21_p11_rad21_k23_hp130.txt', 21, 11, 130, '1e-60')):  # s20_p11_rad20_k10_hp130.txt, s21_p11_rad21_k23_hp130.txt removed 2026-12-12; see realization/cleanup/METHODS.md
             mp.mp.dps = dps; A, b = load(ROOT+f, s); go(f.split('/')[-1], MP(tol), A, b, p, 2)
     print('ALL ASSERTIONS PASSED', *sys.argv[1:])

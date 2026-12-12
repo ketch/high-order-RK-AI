@@ -101,10 +101,10 @@ f -> r f(C) 1; its moments are r(t^j) = sum_i r_i c_i^j. For I^al_xi, r(t^(j+1))
 
 Program `profiles.py` (uses the fixed-point linear algebra of `figures/structure/rkstruct.py`, 800 bits; ranks with a
 gap of at least 1e10 between accepted pivots and rejected numbers; the gaps are printed). Log `logs/profiles_3.log`.
-Files: ERK (12,19) `one_more/order12_opt/methods/s19_p12_{smallcoef,balanced}.txt`; (13,22)
-`one_more/order13_nonlinear/methods/s22_p13_first.txt`; (14,25) `one_more/order14_nonlinear2/methods/s25_p14_{small,first}.txt`;
-(15,28) `checks/order15_28/cert_s28_p15.txt`; (16,31) `one_more/order16_31/methods/s31_p16_first.txt`; (17,35)
-`one_more/order17c/methods/s35_p17_first.txt`. DIRK (14,20) `dirk/order14_nonlinear/methods/s20_p14_{first,second}.txt`;
+Files: ERK (12,19) `search/solutions/s19_p12_realization_{smallcoef,balanced}.txt`; (13,22)
+`search/solutions/s22_p13_realization_first.txt`; (14,25) `search/solutions/s25_p14_realization_{small,first}.txt`;
+(15,28) `search/solutions/s28_p15_realization_first.txt`; (16,31) `search/solutions/s31_p16_realization_first.txt`; (17,35)
+`search/solutions/s35_p17_realization_first.txt`. DIRK (14,20) `dirk/order14_nonlinear/methods/s20_p14_{first,second}.txt`;
 (15,23) `dirk/order15/methods/s23_p15_{first,second}.txt`; (16,26) `dirk/order16b/methods/s26_p16_{first,small}.txt`;
 (17,29) `dirk/order17/methods/s29_p17_first.txt`; (18,32) `dirk/order18b/methods/s32_p18_{first,second,small}.txt`;
 (19,36) `dirk/order20/methods/s36_p19_first.txt`. All DIRKs have type O at both ends (a_11 = c_1 = 0, a_nn = 0, c_n = 1);

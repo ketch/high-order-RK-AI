@@ -19,5 +19,5 @@ q=t*(t-1)*(t-Rational(1,2))*(t-k); print('opening II: q killed by f(1), N_6, N_7
 print('opening I: j(j+1)(j+2), j = 2..5:',[n*(n+1)*(n+2) for n in range(2,6)],' 60^2-24*120 =',60**2-24*120)
 P=expand(y**2*(j+1)*(j+2)-(1+k)*y*(j+1)*(j+4)+k*(j+3)*(j+4)); G=groebner([Poly(P,j).coeff_monomial(j**i) for i in range(3)],y,k,order='lex'); print('opening II: coefficients in j all 0 gives the ideal',G.exprs,'so k = 0')
 R='../../../'
-for f in ('cgpt/certify-17-20-23/s47-p20.txt','cgpt/priority-work/s52-p21.txt','cgpt/priority-work/s56-p22.txt','cgpt/certify-17-20-23/s60-p23.txt'):
+for f in ('search/solutions/s47_p20_cgpt.txt','search/solutions/s52_p21_cgpt.txt','search/solutions/s56_p22_cgpt.txt','search/solutions/s60_p23_cgpt.txt'):
     M,b,n=load(R+f); c=[1-mp.fsum(M[n-1-i]) for i in range(n)]; z=c[5]/c[4]; print(f,'right end: c_6/c_5 =',mp.nstr(z,12),' 216z^5-738z^4+723z^3+72z^2-346z+48 =',mp.nstr(216*z**5-738*z**4+723*z**3+72*z**2-346*z+48,3))

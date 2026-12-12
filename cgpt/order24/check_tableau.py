@@ -47,7 +47,7 @@ if mode=='real':
     coeff={f'a {i+1} {j+1}':y for i,row in enumerate(A) for j,y in enumerate(row)}
     coeff.update({f'b {i+1}':v for i,v in enumerate(b)})
     rounded={}
-    for line in (here/'s74-p24.txt').read_text().splitlines():
+    for line in (here/'s74-p24.txt').read_text().splitlines():  # s74-p24.txt removed 2026-12-12; see realization/cleanup/METHODS.md
         if line and not line.startswith('#'):
             key,value=line.rsplit(' ',1)
             rounded[key]=mp.mpf(value)

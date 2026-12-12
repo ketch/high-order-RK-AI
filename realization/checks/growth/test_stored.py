@@ -43,10 +43,10 @@ if __name__ == '__main__':
     S = R+'/search/solutions/'
     if what == 'hp':
         for f, s, p, dps, tol in (('s13_p9_reduced_seed2_57_mp150.txt', 13, 9, 150, '1e-60'), ('s13_p9_typeA_fixed_mp1500.txt', 13, 9, 300, '1e-100'),
-                  ('s17_p11_zhang_rkresearch.txt', 17, 11, 40, '1e-14'), ('s18_p11_exact_lob18_k156A.txt', 18, 11, 64, '1e-25'),
-                  ('s20_p11_rad20_k10_hp130.txt', 20, 11, 130, '1e-50'), ('s21_p11_rad21_k23_hp130.txt', 21, 11, 130, '1e-50')):
+                  ('s17_p11_zhang_rkresearch.txt', 17, 11, 40, '1e-14'), ('s18_p11_exact_lob18_k156A.txt', 18, 11, 64, '1e-25'),  # s18_p11_exact_lob18_k156A.txt removed 2026-12-12; see realization/cleanup/METHODS.md
+                  ('s20_p11_rad20_k10_hp130.txt', 20, 11, 130, '1e-50'), ('s21_p11_rad21_k23_hp130.txt', 21, 11, 130, '1e-50')):  # s20_p11_rad20_k10_hp130.txt, s21_p11_rad21_k23_hp130.txt removed 2026-12-12; see realization/cleanup/METHODS.md
             K = Real(dps, tol); analyze(K, *load_real(S+f, s, K), p, f)
-        for f, s, p, dps, tol in (('zhang16_order10_A1.txt', 16, 10, 67, '1e-20'), ('zhang16_order10_A2.txt', 16, 10, 67, '1e-20'),
+        for f, s, p, dps, tol in (('zhang16_order10_A1.txt', 16, 10, 67, '1e-20'), ('zhang16_order10_A2.txt', 16, 10, 67, '1e-20'),  # zhang16_order10_A1.txt, A2.txt removed 2026-12-12; see realization/cleanup/METHODS.md
                   ('stepanov15_order10.txt', 15, 10, 60, '1e-12'), ('khashin13_order9_refined_S1.txt', 13, 9, 60, '1e-12')):
             K = Real(dps, tol); analyze(K, *load_real(R+'/data/'+f, s, K), p, f)
     if what == 'float':                      # double precision; only results with a clear gap are counted

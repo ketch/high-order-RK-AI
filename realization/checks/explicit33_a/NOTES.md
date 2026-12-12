@@ -9,7 +9,7 @@ You need python-flint 0.9.0 and Python 3. Each tree run takes 1 to 15 minutes on
 `corejob.sh CORE jobsNN.txt` runs a job list on one core, using taskset and a 16 GB systemd scope. Logs go to `logs/`.
 Paths to the methods in the job lists are relative to a folder that holds copies of the method files in `methods/`.
 
-    python3 chk33.py ../../explicit33/methods/erk33_122_A33t_1d.txt --full 16 --rand 3000 --omin 15 --omax 34 \
+    python3 chk33.py ../../../search/solutions/s122_p33_exactA33t_1.txt --full 16 --rand 3000 --omin 15 --omax 34 \
         --seed 1401 --prec 1400 --nokappa --stageorders --out logs/main_t1d      # main run (jobs14.txt)
     python3 chk33.py FILE --full 17 --nokappa --stageorders --nostruct            # all trees through 17 (jobs14b.txt)
     python3 series33.py FILE --L 35 --prec 1400 --seed 1                           # series test (seeds 1-3)

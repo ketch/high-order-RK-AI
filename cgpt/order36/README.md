@@ -1,6 +1,6 @@
 # An explicit Runge–Kutta method of classical order 36
 
-The real algebraic tableau has 174 stages, with a 118-stage predictor of dense order 20 and a 56-stage adjoint of degree 14. [Tableau](../../search/solutions/s174_p36_dense20_1.txt) · [Exact construction](method36.py) · [Verification](verify.log)
+The real algebraic tableau has 174 stages, with a 118-stage predictor of dense order 20 and a 56-stage adjoint of degree 14. [Tableau](../../search/solutions/s174_p36_dense20_1.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) · [Exact construction](method36.py) · [Verification](verify.log)
 
 ## Dense order 20
 

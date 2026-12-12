@@ -3,7 +3,7 @@
 Written by ChatGPT (2026-12-08). This is the section "Order 17" of its note in `cgpt/certify-17-20-23/`, copied without changes except for the links. The programs are in that folder.
 Checked in [CHECK.md](CHECK.md), where Section 5 supplies three steps that are not written down or not certified here. Not peer reviewed.
 
-The proof covers the four methods `first`, `a`, `b`, `c` in `realization/one_more/order17c/methods/`. In all interval tests (Krawczyk's test) the free coordinates are fixed to rational numbers from the stored solution, so the coefficients are real algebraic numbers.
+The proof covers the four methods `first`, `a`, `b`, `c` in `realization/one_more/order17c/methods/` (methods moved to `search/solutions/` on 2026-12-12; see realization/cleanup/METHODS.md). In all interval tests (Krawczyk's test) the free coordinates are fixed to rational numbers from the stored solution, so the coefficients are real algebraic numbers.
 
 ## Order 17
 

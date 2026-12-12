@@ -2,13 +2,13 @@
 
 Date: 2026-12-08. Not checked by anyone else (except that both methods passed the supervisor's two numerical tests), not peer reviewed, not formalized.
 
-**Current status (2026-12-12):** the existence of a 28-stage method with real algebraic coefficients within 4e-111 of `methods/s28_p15_first.txt` is proved and checked (`../../checks/order15_28/CHECK.md`, FINDINGS 82), so order 15 needs 27 or 28 stages. 27 stages (Section 9f) were studied later in `../order15_27/`, `../order15_27b/` and `../order15_27c/`; still open (`../../../FUTURE_TASKS.md`, High). At order 16 (Section 9g) the bounds are now 30 and 31 (FINDINGS 151; 95, 137).
+**Current status (2026-12-12):** the existence of a 28-stage method with real algebraic coefficients within 4e-111 of `methods/s28_p15_first.txt` (removed 2026-12-12; kept copy `search/solutions/s28_p15_realization_first.txt`; see realization/cleanup/METHODS.md) is proved and checked (`../../checks/order15_28/CHECK.md`, FINDINGS 82), so order 15 needs 27 or 28 stages. 27 stages (Section 9f) were studied later in `../order15_27/`, `../order15_27b/` and `../order15_27c/`; still open (`../../../FUTURE_TASKS.md`, High). At order 16 (Section 9g) the bounds are now 30 and 31 (FINDINGS 151; 95, 137).
 
 Labels: [P] proved here; [X] exact computation; [M] exact modulo a prime; [N] numerical; [Q] quoted; [C] heuristic count.
 
-**Main result [N]: 28 stages** (`methods/s28_p15_first.txt`, Section 9). Found after the 29-stage method, which Sections 1 to 8 describe. Section 9 uses their notation and lemmas. The lower bound is 27 [Q], so the minimum would be 27 or 28.
+**Main result [N]: 28 stages** (`search/solutions/s28_p15_realization_first.txt`, Section 9). Found after the 29-stage method, which Sections 1 to 8 describe. Section 9 uses their notation and lemmas. The lower bound is 27 [Q], so the minimum would be 27 or 28.
 
-**Result [N].** *An explicit Runge-Kutta method with 29 stages satisfies all 141,083 order conditions of orders 1 to 15:* `methods/s29_p15_first.txt` (110 digits, max |a_ij| = 1.9e6, max |b_i| = 56, nodes in [0, 1.32]). Best before: 30 stages (this project), 31 (stated by D. K. Zhang). Lower bound 27 [Q, `../../growth/PROOF.md`].
+**Result [N].** *An explicit Runge-Kutta method with 29 stages satisfies all 141,083 order conditions of orders 1 to 15:* `methods/s29_p15_first.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) (110 digits, max |a_ij| = 1.9e6, max |b_i| = 56, nodes in [0, 1.32]). Best before: 30 stages (this project), 31 (stated by D. K. Zhang). Lower bound 27 [Q, `../../growth/PROOF.md`].
 **The existence proof is reduced to a certificate [P, unchecked]:** Sections 2 to 6 prove that a zero of 11 rational equations in 11 unknowns gives order 15 exactly, if a list of numbers is not 0 (Section 7). Independently, `cgpt/order15-29-stage-construction.md` (read only, not checked by me) reports a Krawczyk certificate for these 11 equations at another member of the family, and the same final argument as Section 6.
 
 ## 1. Tests of the method
@@ -116,7 +116,7 @@ Ranking by residuals normalized with sum |b t t| failed: that residual becomes s
 
 ## 9. 28 stages
 
-**Result [N].** *An explicit Runge-Kutta method with 28 stages satisfies all 141,083 order conditions of orders 1 to 15:* `methods/s28_p15_first.txt` (115 digits, max |a_ij| = 2.46e4, max |b_i| = 3.6e4, nodes in [0, 1.33], smallest difference of unequal nodes 4.7e-4).
+**Result [N].** *An explicit Runge-Kutta method with 28 stages satisfies all 141,083 order conditions of orders 1 to 15:* `methods/s28_p15_first.txt` (removed 2026-12-12; kept copy `search/solutions/s28_p15_realization_first.txt`; see realization/cleanup/METHODS.md) (115 digits, max |a_ij| = 2.46e4, max |b_i| = 3.6e4, nodes in [0, 1.33], smallest difference of unequal nodes 4.7e-4).
 
 | test | result |
 |---|---|
@@ -216,9 +216,9 @@ Dimensions: n >= 9 + d_8 + dh_7 = 9 + 12 + 9 = 30, and n >= 9 + d_7 + dh_8 = 9 +
 
     python3 nl29.py 102 60                                   (the search that found the method)
     python3 finish29.py FILE_WITH_NL_LINE LINE OUT 110       (30 s)
-    python3 ../../checks/order13_nonlinear/supervisor_alltrees.py methods/s29_p15_first.txt 29 15
+    python3 ../../checks/order13_nonlinear/supervisor_alltrees.py methods/s29_p15_first.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 29 15
     python3 s28.py 2 50 > ZFILE;  python3 lin28.py OUT.jsonl ZFILE                             (linear solutions; needs numba)
     python3 nl28.py logs/s28_linear_first.jsonl 0 5 100                                        (S = 0)
     python3 finish28.py logs/s28_linear_first.jsonl 0 logs/s28_zeros_first.txt 1 OUT 115      (10 s)
-    python3 ../../checks/order13_nonlinear/supervisor_alltrees.py methods/s28_p15_first.txt 28 15
-    python3 structure.py methods/s29_p15_first.txt 29 7;  python3 identities29.py
+    python3 ../../checks/order13_nonlinear/supervisor_alltrees.py ../../../search/solutions/s28_p15_realization_first.txt 28 15
+    python3 structure.py methods/s29_p15_first.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 29 7;  python3 identities29.py

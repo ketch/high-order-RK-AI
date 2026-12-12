@@ -55,7 +55,7 @@ def choose(M,n):
     return lin([F(11)**i for i in range(len(N))],N)
 
 def source(q):
-    cfg={14:(25,'order14_nonlinear/cert_s25_p14_small.txt',109),15:(28,'order15_28/cert_s28_p15.txt',129),12:(19,'one_more_order12_nonlinear/cert_s19_p12_small.txt',109)}
+    cfg={14:(25,'../../search/solutions/s25_p14_realization_small.txt',109),15:(28,'../../search/solutions/s28_p15_realization_first.txt',129),12:(19,'../../search/solutions/s19_p12_realization_small.txt',109)}
     s,name,exp=cfg[q]
     A=[[ball.Q(0) for _ in range(s)] for _ in range(s)]
     b=[ball.Q(0) for _ in range(s)]

@@ -3,7 +3,7 @@ Right half (variable s, stages 4 and 5 at s = 1): unknown nodes and all moments 
 Equations: the predecessor functionals f(J .), f((s-y) .) of every stage are combinations of the rows that may be used (39 right, 16 left; stage 12 of the left half has the functional int om(1-t) f(t), om = generator of the common kernel of the right rows of order >= 6 in P_6);
 K is killed by the right rows 11, 12, 13; six tree conditions of the joined tableau: b (u_i u_j) = k_i k_j/13, b (c u_i u_j) = k_i k_j/14, u_1 = A c^5, u_2 = A A c^4, k = 1/6, 1/30.
 64 equations; four depend on the others. They are found by a pivoted QR, left out, and evaluated on the enclosure.
-usage: seedown.py s25_p14_minerr.txt AUTHORS_SEED.json OUT.json BITS [controls]"""
+usage: seedown.py search/solutions/s25_p14_realization_minerr.txt AUTHORS_SEED.json OUT.json BITS [controls]"""
 import sys, os, json
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'orders20_23_exact'))
 from ballc import *

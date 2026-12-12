@@ -1,8 +1,8 @@
 """Small checks on the data around the join (checker B, own code, python-flint).
  1. In the first-part enclosure (pred28_exact.json): the row sums (nodes) of the mark stages are 0, 1 and the five mark ratios
     (first-part unit), so the mark stages are the stages at the marks 0, a, a r_1..a r_5 that the join uses.
- 2. The tableau enclosure of own30.py against the exported tableau out30/tableau.txt of cert2.py (150 digits) and against the stored
-    numerical method erk30_100_a.txt: largest distance relative to max(1, |entry|), and whether the 150-digit decimals lie in the
+ 2. The tableau enclosure of own30.py against the exported tableau ../../../search/solutions/s100_p30_certify30.txt of cert2.py (150 digits) and against the stored
+    numerical method erk30_100_a.txt (removed 2026-12-12; kept copy `search/solutions/s100_p30_certify30.txt`; see realization/cleanup/METHODS.md): largest distance relative to max(1, |entry|), and whether the 150-digit decimals lie in the
     balls widened by their printing error.
 usage: python3 -B compare30.py PRED.json OWN.json TABLEAU.txt STORED.txt
 """

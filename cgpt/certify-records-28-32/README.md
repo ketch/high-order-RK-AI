@@ -4,12 +4,12 @@
 
 | Order | Stages | Coefficients | Distance to numerical archive | Distance to new export | Next bush $(p+1)b^Tc^p-1$, approximate |
 |---:|---:|---|---:|---:|---:|
-| 28 | 88 | [b28w, line 1](tableaux/s88_p28_exactb28w_1.txt) | $<10^{-67}$ | $<10^{-131}$ | $-1.07045680415\times10^{-12}$ |
-| 29 | 94 | [Previously certified, swapped opening](../../realization/certify29/data/out29s/tableau.txt) | $<4.8\times10^{-80}$ | See [certificate](../../realization/certify29/NOTES.md) | $-2.33945342165\times10^{-11}$ |
-| 30 | 100 | [Previously certified](../../realization/certify30/data/out30/tableau.txt) | $<5\times10^{-80}$ | See [certificate](../../realization/certify30/NOTES.md) | $+5.18606580102\times10^{-12}$ |
-| 31 | 107 | [j31P, line 94](tableaux/s107_p31_exactj31P_94.txt) | $<10^{-66}$ | $<10^{-88}$ | $+7.07077372872\times10^{-11}$ |
-| 32 | 115 | [Z32s, line 120](tableaux/s115_p32_exactZ32s_120.txt) | $<10^{-58}$ | $<10^{-88}$ | $+1.60754986894\times10^{-13}$ |
-| 32 | 115 | [Z32s, line 231](tableaux/s115_p32_exactZ32s_231.txt) | $<10^{-45}$ | $<10^{-88}$ | $-1.43746704647\times10^{-14}$ |
+| 28 | 88 | [b28w, line 1](../../search/solutions/s88_p28_exactb28w_1.txt) | $<10^{-67}$ | $<10^{-131}$ | $-1.07045680415\times10^{-12}$ |
+| 29 | 94 | [Previously certified, swapped opening](../../search/solutions/s94_p29_certify29_c29s.txt) | $<4.8\times10^{-80}$ | See [certificate](../../realization/certify29/NOTES.md) | $-2.33945342165\times10^{-11}$ |
+| 30 | 100 | [Previously certified](../../search/solutions/s100_p30_certify30.txt) | $<5\times10^{-80}$ | See [certificate](../../realization/certify30/NOTES.md) | $+5.18606580102\times10^{-12}$ |
+| 31 | 107 | [j31P, line 94](../../search/solutions/s107_p31_exactj31P_94.txt) | $<10^{-66}$ | $<10^{-88}$ | $+7.07077372872\times10^{-11}$ |
+| 32 | 115 | [Z32s, line 120](../../search/solutions/s115_p32_exactZ32s_120.txt) | $<10^{-58}$ | $<10^{-88}$ | $+1.60754986894\times10^{-13}$ |
+| 32 | 115 | [Z32s, line 231](../../search/solutions/s115_p32_exactZ32s_231.txt) | $<10^{-45}$ | $<10^{-88}$ | $-1.43746704647\times10^{-14}$ |
 
 [P, I] The bush is evaluated with outward rounding at $c=A\mathbf1$. Its sign proves exact order in each case. The two order-32 signs distinguish the methods even up to a permutation of stages. The new exports give 150 significant digits of each midpoint. The exact coefficient specification consists of the isolated predictor and correction roots below, followed by the rational stage and join formulas. The existence claims concern a specific nearby member selected by the recorded rational gauges. The labels [P], [I], [X], [N] and [Q] denote proof, rigorous intervals, exact computation, numerical work and results quoted from the project.
 

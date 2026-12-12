@@ -6,7 +6,7 @@ No code in `cgpt/` was run or imported.
 
 ## Verdicts
 
-| file (`cgpt/certify-records-28-32/tableaux/`) | stages, explicit | order 1..p on the decimals | order p+1 | vs archive (scaled max diff) | verdict |
+| file (`search/solutions/`) | stages, explicit | order 1..p on the decimals | order p+1 | vs archive (scaled max diff) | verdict |
 |---|---|---|---|---|---|
 | s88_p28_exactb28w_1.txt | 88, strictly lower triangular [X] | pass; max d 1.4e-127 (own), 3.4e-134 (forest), 3.8e-135 (series) | fails; bush -1.070456804152e-12 | 6.2e-68 < 1e-67 [X]; same stages, same support above 1e-40 | **order exactly 28 [N]; consistent with the README** |
 | s107_p31_exactj31P_94.txt | 107, same | pass; 6.6e-89, 4.3e-107, 1.2e-94 | fails; 7.070773728717e-11 | 2.2e-67 < 1e-66 | **order exactly 31 [N]** |

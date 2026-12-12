@@ -149,6 +149,6 @@ if __name__=='__main__':
     mod_control()
     folder=ROOT/'realization/one_more'
     for s,q,path in [(19,6,folder/'order12/methods/cat_s19_p12.txt')]+[
-            (25,7,f) for f in sorted((folder/'order13_14_opt/methods').glob('s25_p14_*.txt'))]:
+            (25,7,f) for f in [ROOT/'search/solutions'/('s25_p14_realization_%s.txt'%n) for n in ('medium','minerr','smallcoef')]]:
         print("[N]",path.name)
         run(*read(path,s),q)

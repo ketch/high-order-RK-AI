@@ -1,5 +1,5 @@
 """Order 20: second part (15 + 5 + 5 stages), hypotheses of Theorem E, 47-stage tableau, all rooted trees. The zero of joint20.py, the predictor of pred20.py, the exact opening of dump.py.
-The functionals of 16'..20' are the stored ones plus a correction, as in join21.build. usage: second20.py JOINT.pkl FIRST.json CHAIN.json OPENING.json PRED.pkl s47-p20.txt STORED.txt BITS OUT.txt"""
+The functionals of 16'..20' are the stored ones plus a correction, as in join21.build. usage: second20.py JOINT.pkl FIRST.json CHAIN.json OPENING.json PRED.pkl search/solutions/s47_p20_cgpt.txt STORED.txt BITS OUT.txt"""
 import sys, pickle
 from joint20 import *
 from pred20 import act, pw

@@ -31,8 +31,8 @@ From the repository root, in a scratch copy (the scripts write only into a `mkte
 touched): `sh cgpt/order33/run.sh`, `sh cgpt/order33/run.sh 128`, `sh cgpt/order34/run.sh`, ... `sh cgpt/order37/run.sh`.
 With SymPy 1.12, change `limited.py 58` to `limited.py 600` in `cgpt/order36/run.sh` and `cgpt/order37/run.sh` of the copy.
 Then `python3 -I realization/checks/cgpt_orders33_37_a/code/arguments.py` and
-`python3 -I .../code/reflection.py realization/checks/order14_nonlinear/cert_s25_p14_small.txt`, and
-`python3 -I .../code/tableau_check.py search/solutions/s127_p33_dense17_1.txt 127 33 40 127` (likewise for the others;
+`python3 -I .../code/reflection.py search/solutions/s25_p14_realization_small.txt`, and
+`python3 -I .../code/tableau_check.py search/solutions/s127_p33_dense17_1.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 127 33 40 127` (likewise for the others;
 seed = number of stages).
 
 ## Open

@@ -16,7 +16,7 @@ esac
 run() {
     python3 -B cgpt/order14-24/interior/end_checks/limited.py 58 python3 -B "$@"
 }
-run "$seed/certify.py" "$seed/cert_s25_p14_small.txt" "$work/seed14.txt" 195
+run "$seed/certify.py" "$seed/../../../search/solutions/s25_p14_realization_small.txt" "$work/seed14.txt" 195
 run "$here/seed18.py" "$work/seed18.txt"
 run "$here/method.py" "$work" "$@" --output "$work/tableau.txt"
 cmp "$work/tableau.txt" "search/solutions/s${stages}_p33_dense17_1.txt"

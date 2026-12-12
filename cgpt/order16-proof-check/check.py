@@ -44,13 +44,13 @@ def exact():
 
 def controls():
     methods={
-        14:'realization/one_more/order14_nonlinear2/methods/s25_p14_first.txt',
-        15:'realization/checks/order15_28/cert_s28_p15.txt',
-        16:'realization/one_more/order16_31/methods/s31_p16_first.txt',
-        20:'cgpt/certify-17-20-23/s47-p20.txt',
-        21:'cgpt/priority-work/s52-p21.txt',
-        22:'cgpt/priority-work/s56-p22.txt',
-        23:'cgpt/certify-17-20-23/s60-p23.txt'}
+        14:'search/solutions/s25_p14_realization_first.txt',
+        15:'search/solutions/s28_p15_realization_first.txt',
+        16:'search/solutions/s31_p16_realization_first.txt',
+        20:'search/solutions/s47_p20_cgpt.txt',
+        21:'search/solutions/s52_p21_cgpt.txt',
+        22:'search/solutions/s56_p22_cgpt.txt',
+        23:'search/solutions/s60_p23_cgpt.txt'}
     print('Numerical controls: p n end d5 d6 d7 d8 dimU5(11) K-increment at cut 15 / penultimate')
     mp=dims.mp
     for order,path in methods.items():
@@ -94,8 +94,8 @@ def controls():
 def order12():
     mp=dims.mp
     print('Order-12 diagnostic: end, dim W, rank(ZW), opposite annihilator tail, rank(endpoint,W,CW,AW), witness max |Zw|')
-    for filename in ('s19_p12_smallcoef.txt','s19_p12_minerr.txt'):
-        A,b,n=dims.load(ROOT/'realization/one_more/order12_opt/methods'/filename)
+    for filename in ('s19_p12_realization_smallcoef.txt','s19_p12_realization_minerr.txt'):
+        A,b,n=dims.load(ROOT/'search/solutions'/filename)
         c=[mp.fsum(row) for row in A]
         records=[]
         for side in ('L','R'):

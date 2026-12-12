@@ -4,8 +4,8 @@ Both explicit tableaux have nearby real algebraic tableaux of the stated classic
 
 | Order | Stages | Stored tableau | Number compared | Maximum scaled error below | Next bush $(p+1)b^Tc^p-1$ (approx.) |
 |---:|---:|---|---:|---:|---:|
-| 18 | 39 | [s39_p18_first.txt](../../realization/moderate/explicit18two/methods/s39_p18_first.txt) | 780 | $1.26\times10^{-107}$ | $-3.79\times10^{-8}$ |
-| 19 | 43 | [s43_p19_first.txt](../../realization/moderate/explicit19two/methods/s43_p19_first.txt) | 946 | $6.96\times10^{-98}$ | $-1.75\times10^{-5}$ |
+| 18 | 39 | [search/solutions/s39_p18_realization_first.txt](../../search/solutions/s39_p18_realization_first.txt) | 780 | $1.26\times10^{-107}$ | $-3.79\times10^{-8}$ |
+| 19 | 43 | [search/solutions/s43_p19_realization_first.txt](../../search/solutions/s43_p19_realization_first.txt) | 946 | $6.96\times10^{-98}$ | $-1.75\times10^{-5}$ |
 
 Run the following commands from this directory, with Python assertions enabled. The complete runs are in [verify18.log](verify18.log) and [verify19.log](verify19.log).
 

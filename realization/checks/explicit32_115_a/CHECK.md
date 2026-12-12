@@ -2,8 +2,8 @@
 
 Date: 2026-12-11. Checker A, reporting to the realization supervisor.
 
-**Claim checked [N]** (`../../diag32/NOTES.md` Sec. 2): the tableaux `../../diag32/methods/erk32_115_Z32s_231d.txt` and
-`erk32_115_Z32s_120d.txt` (115 stages, about 110 digits) are explicit Runge-Kutta methods of classical order 32 (and not
+**Claim checked [N]** (`../../diag32/NOTES.md` Sec. 2): the tableaux `search/solutions/s115_p32_exactZ32s_231.txt` and
+`erk32_115_Z32s_120d.txt` (removed 2026-12-12; kept copy `search/solutions/s115_p32_exactZ32s_120.txt`; see realization/cleanup/METHODS.md) (115 stages, about 110 digits) are explicit Runge-Kutta methods of classical order 32 (and not
 33), to the precision of the stored digits. Previous record for order 32: 118 stages (FINDINGS 170).
 
 **Verdict: holds [N].** Both files define irreducible explicit 115-stage tableaux. All 53,272 rooted trees through order

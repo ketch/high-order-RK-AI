@@ -10,7 +10,7 @@ trap 'rm -rf "$work"' EXIT
 run() { python3 -B cgpt/order14-24/interior/end_checks/limited.py 58 python3 -B "$@"; }
 if [ "$#" -eq 0 ]; then set -- 33 34 35 36 37 38; fi
 case " $* " in
-    *" 33 "*) run realization/checks/order14_nonlinear/certify.py realization/checks/order14_nonlinear/cert_s25_p14_small.txt "$work/seed14.txt" 195 ;;
+    *" 33 "*) run realization/checks/order14_nonlinear/certify.py search/solutions/s25_p14_realization_small.txt "$work/seed14.txt" 195 ;;
 esac
 run cgpt/order33/seed18.py "$work/seed18.txt"
 run "$here/reflect.py" "$work"

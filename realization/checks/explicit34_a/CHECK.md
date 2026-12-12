@@ -4,8 +4,8 @@ Date: 2026-12-12. Checker A, reporting to the realization supervisor. Independen
 (no coordination). Reproduction, files and job details: `NOTES.md`.
 
 **Claim checked [N]** (`../../explicit34/NOTES.md`, Summary item 1, and the file headers): the tableaux
-`../../explicit34/methods/erk34_131_B34a_1d.txt` and `erk34_131_B34a_59d.txt` (110 significant digits; byte-identical
-copies `search/solutions/s131_p34_B34a_1.txt`, `_59.txt`) are explicit RK methods with 131 stages that satisfy all order
+`../../explicit34/methods/erk34_131_B34a_1d.txt` (removed 2026-12-12; kept copy `search/solutions/s131_p34_exactB34a_1.txt`; see realization/cleanup/METHODS.md) and `erk34_131_B34a_59d.txt` (removed 2026-12-12; kept copy `search/solutions/s131_p34_exactB34a_59.txt`; see realization/cleanup/METHODS.md) (110 significant digits; byte-identical
+copies `search/solutions/s131_p34_exactB34a_1.txt`, `_59.txt`) are explicit RK methods with 131 stages that satisfy all order
 conditions through order 34 "to about 1e-45..1e-49" and fail at order 35. Existence of an exact method nearby is not
 claimed.
 
@@ -117,7 +117,7 @@ order 21. The largest defects occur on deep trees with long chains, which have h
    - Order 35 is far outside this level. Its bush defect would need a relative coefficient error of about 6e-46
      (file 1) or 8e-47 (file 59) to vanish, since the bush defect changes by 2.3e-11 and 1.1e-9 under a 1e-40
      perturbation. The median over the order-35 trees is 7e-59 and 3e-62.
-3. **The seed [I].** The seed `realization/moderate/explicit20b/methods/s20_47_a.txt` (47 stages, 80 digits, max|a|
+3. **The seed [I].** The seed `realization/moderate/explicit20b/methods/s20_47_a.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md) (47 stages, 80 digits, max|a|
    4.7e11) was checked with `own_trees.jl`: all trees through order 14 and 300 per order up to 21. Its d(t) is 5.0e-77
    at order 1, at most 2.3e-63 through order 14 (exhaustive) and at most 8.8e-61 at orders 15-20. Order 21 fails
    (smallest 1.0e-9). So the seed is accurate only to about 1e-61..1e-77, far less than its 80 digits.
@@ -129,7 +129,7 @@ order 21. The largest defects occur on deep trees with long chains, which have h
 
 ## 4. Controls
 
-- **Positive control** (the 122-stage order-33 method `erk33_122_A33t_1d.txt`, FINDINGS 203):
+- **Positive control** (the 122-stage order-33 method `search/solutions/s122_p33_exactA33t_1.txt`, FINDINGS 203):
   - `own_trees.jl`: all trees through order 13 and 300 per order. Through order 33 at most 1.35e-53; order 34
     fails (smallest 7.1e-15).
   - `lvl_trees.jl`: through order 33 at most 3.9e-51; order 34 smallest 3.3e-15.

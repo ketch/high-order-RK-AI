@@ -6,7 +6,7 @@ No code of the notes is used; the stored tableaux give starting values only. `ba
 
 ## Verdict
 
-**Theorem 1 [P]+[X]+[I].** *There is an explicit Runge-Kutta method with 25 stages, real algebraic coefficients and classical order 14: all 53272 order conditions of orders 1 to 14 hold exactly. Its order is not 15. One such method lies within 1e-107 (every coefficient) of `methods/s25_p14_small.txt` (max |a_ij| = 478), one within 1e-104 of `s25_p14_smaller`, one within 1e-102 of `s25_p14_first`.*
+**Theorem 1 [P]+[X]+[I].** *There is an explicit Runge-Kutta method with 25 stages, real algebraic coefficients and classical order 14: all 53272 order conditions of orders 1 to 14 hold exactly. Its order is not 15. One such method lies within 1e-107 (every coefficient) of `methods/s25_p14_small.txt` (removed 2026-12-12; kept copy `search/solutions/s25_p14_realization_small.txt`; see realization/cleanup/METHODS.md) (max |a_ij| = 478), one within 1e-104 of `s25_p14_smaller`, one within 1e-102 of `s25_p14_first`.*
 
 **Theorem 2 [P]+[I].** *Near the method `small` the explicit 25-stage methods of order 14 form a manifold of dimension exactly 3.* Parameters: c_2/c_4, and the mixing of the stages (4,5) and of the stages (6,7), which have equal nodes and weight 0.
 
@@ -141,7 +141,7 @@ Every other regular system (kernels, sigma and g, dual basis, the 6 nodes on W) 
 At the exact zero the 18 equations hold, and Sections 2 to 5 give all order conditions as equalities. *Algebraic* [P]: the system is rational over Q and regular at the zero, so the zero is isolated and algebraic. This proves the first statement of Theorem 1.
 *Order 15 fails* [I]: 1000 trees of order 15 were evaluated; all 1000 residuals exclude 0.
 
-**Not part of the proof:** with the enclosures of the coefficients all 53272 residuals contain 0, with bounds <= 1.4e-281 (1000 bits). The supervisor's tree program on `cert_s25_p14_small.txt`: at most 2.7e-103 at order 14, 41 at order 15 [N].
+**Not part of the proof:** with the enclosures of the coefficients all 53272 residuals contain 0, with bounds <= 1.4e-281 (1000 bits). The supervisor's tree program on `search/solutions/s25_p14_realization_small.txt`: at most 2.7e-103 at order 14, 41 at order 15 [N].
 
 ## 7. The family (Theorem 2)
 
@@ -192,8 +192,8 @@ For `smaller` and `first` only "at least 3" is proved.
 ## 10. Files and commands (one core; 25 s or less each on the laptop, `tangent.py` 45 to 90 s on the workstation)
 
     python3 identities.py
-    python3 certify.py ../../one_more/order14_nonlinear2/methods/s25_p14_small.txt NEWFILE [DIGITS]
-    python3 certify.py ../../one_more/order14_nonlinear2/methods/s25_p14_small.txt control NAME
+    python3 certify.py ../../../search/solutions/s25_p14_realization_small.txt NEWFILE [DIGITS]
+    python3 certify.py ../../../search/solutions/s25_p14_realization_small.txt control NAME
           (NAME: shift moment const sixdep notes EQ1 ... EQ18, or the name of an unknown: theta x6 r3 w1 ...)
     python3 structure.py FILE;  python3 notes_check.py
     python3 tangent.py FILE240 [323]          (FILE240: NEWFILE of certify.py with DIGITS = 240)

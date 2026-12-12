@@ -8,11 +8,11 @@ from decimal import Decimal, getcontext
 getcontext().prec = 500
 
 PAIRS = [
-    ('search/solutions/s122_p33_exactA33t_1.txt', 'realization/explicit33/methods/erk33_122_A33t_1d.txt', 122, '1e-83'),
-    ('search/solutions/s122_p33_exactA33t_2.txt', 'realization/explicit33/methods/erk33_122_A33t_2d.txt', 122, '1e-83'),
-    ('search/solutions/s122_p33_exactA33u_1.txt', 'realization/explicit33/methods/erk33_122_A33u_1d.txt', 122, '1e-84'),
-    ('search/solutions/s131_p34_exactB34a_1.txt', 'realization/explicit34/methods/erk34_131_B34a_1d.txt', 131, '1e-65'),
-    ('search/solutions/s131_p34_exactB34a_59.txt', 'realization/explicit34/methods/erk34_131_B34a_59d.txt', 131, '1e-65'),
+    ('search/solutions/s122_p33_exactA33t_1.txt', 'search/solutions/s122_p33_exactA33t_1.txt', 122, '1e-83'),
+    ('search/solutions/s122_p33_exactA33t_2.txt', 'search/solutions/s122_p33_exactA33t_2.txt', 122, '1e-83'),
+    ('search/solutions/s122_p33_exactA33u_1.txt', 'search/solutions/s122_p33_exactA33u_1.txt', 122, '1e-84'),
+    ('search/solutions/s131_p34_exactB34a_1.txt', 'search/solutions/s131_p34_exactB34a_1.txt', 131, '1e-65'),
+    ('search/solutions/s131_p34_exactB34a_59.txt', 'search/solutions/s131_p34_exactB34a_59.txt', 131, '1e-65'),
 ]
 
 

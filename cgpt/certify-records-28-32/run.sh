@@ -17,7 +17,7 @@ check_tail() {
     run "$share/correct.py" "$w" "$tag" box
     run "$share/correct.py" "$w" "$tag" join
     out=s${s}_p${p}_exact${tag}.txt
-    cmp "$w/$out" "$here/tableaux/$out"
+    cmp "$w/$out" "search/solutions/$out"
     echo "Verified every coefficient in $out"
 }
 opening() {
@@ -31,7 +31,7 @@ for p do
             if [ "$p" = 28 ]; then tag=b28w_1; s=88; else tag=j31P_94; s=107; fi
             run "$here/predictor.py" "$w" "$p" box
             run "$here/predictor.py" "$w" "$p" output
-            opening "$tag" "realization/moderate/explicit13/methods/erk${p}_${s}_a.txt"
+            opening "$tag" "search/solutions/s${s}_p${p}_exact${tag}.txt"
             check_tail "$tag"
             ;;
         32)
@@ -44,7 +44,7 @@ for p do
             cp "$w/k15_recovered-predictor.json" "$w/pred32-predictor.json"
             for line in 120 231; do
                 tag=Z32s_$line
-                opening "$tag" "realization/diag32/methods/erk32_115_${tag}d.txt"
+                opening "$tag" "search/solutions/s115_p32_exact${tag}.txt"
                 run "$here/recover32.py" "$w" "$line" second
                 check_tail "$tag"
             done

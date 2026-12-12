@@ -12,26 +12,26 @@ t = sp.Symbol("t")
 K = sp.expand(t * sp.jacobi(8, 1, 1, 2*t-1) / 9)
 coeff = [int(K.coeff(t, i)) for i in range(10)]
 methods = {
-    12: "realization/one_more/order12_opt/methods/s19_p12_smallcoef.txt",
-    13: "realization/one_more/order13_nonlinear/methods/s22_p13_first.txt",
-    14: "realization/one_more/order14_nonlinear2/methods/s25_p14_first.txt",
-    15: "realization/checks/order15_28/cert_s28_p15.txt",
-    16: "realization/one_more/order16_31/methods/s31_p16_first.txt",
-    17: "realization/one_more/order17c/methods/s35_p17_first.txt",
-    18: "realization/moderate/explicit18two/methods/s39_p18_first.txt",
-    19: "realization/moderate/explicit19two/methods/s43_p19_first.txt",
-    20: "cgpt/certify-17-20-23/s47-p20.txt",
-    21: "cgpt/priority-work/s52-p21.txt",
-    22: "cgpt/priority-work/s56-p22.txt",
-    23: "cgpt/certify-17-20-23/s60-p23.txt",
-    24: "realization/moderate/explicit7/methods/erk24_65_a.txt",
-    25: "realization/moderate/explicit8/methods/erk25_71_a.txt",
-    26: "realization/moderate/explicit8/methods/erk26_76_a.txt",
-    27: "realization/moderate/explicit8/methods/erk27_83_a.txt",
-    28: "realization/moderate/explicit8/methods/erk28_89_a.txt",
-    29: "realization/moderate/explicit12/methods/erk29_94_a.txt",
-    30: "realization/moderate/explicit12/methods/erk30_101_a.txt",
-    31: "realization/moderate/explicit7/methods/erk31_109_a.txt",
+    12: "search/solutions/s19_p12_realization_smallcoef.txt",
+    13: "search/solutions/s22_p13_realization_first.txt",
+    14: "search/solutions/s25_p14_realization_first.txt",
+    15: "search/solutions/s28_p15_realization_first.txt",
+    16: "search/solutions/s31_p16_realization_first.txt",
+    17: "search/solutions/s35_p17_realization_first.txt",
+    18: "search/solutions/s39_p18_realization_first.txt",
+    19: "search/solutions/s43_p19_realization_first.txt",
+    20: "search/solutions/s47_p20_cgpt.txt",
+    21: "search/solutions/s52_p21_cgpt.txt",
+    22: "search/solutions/s56_p22_cgpt.txt",
+    23: "search/solutions/s60_p23_cgpt.txt",
+    24: "search/solutions/s65_p24_cgpt.txt",
+    25: "search/solutions/s71_p25_cgpt.txt",
+    26: "search/solutions/s76_p26_cgpt.txt",
+    27: "search/solutions/s83_p27_cgpt.txt",
+    28: "realization/moderate/explicit8/methods/erk28_89_a.txt",  # erk28_89_a.txt removed 2026-12-12; see realization/cleanup/METHODS.md
+    29: "search/solutions/s94_p29_certify29_c29s.txt",
+    30: "realization/moderate/explicit12/methods/erk30_101_a.txt",  # erk30_101_a.txt removed 2026-12-12; see realization/cleanup/METHODS.md
+    31: "realization/moderate/explicit7/methods/erk31_109_a.txt",  # erk31_109_a.txt removed 2026-12-12; see realization/cleanup/METHODS.md
 }
 
 

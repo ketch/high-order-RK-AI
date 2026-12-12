@@ -2,7 +2,7 @@
 
 Checker B, reporting to the realization supervisor; independent of checker A (no contact). Claims checked
 (`realization/explicit34/NOTES.md`, Summary items 1-2, Log, "Searches without a zero", Open): the tableaux
-`methods/erk34_131_B34a_1d.txt` and `erk34_131_B34a_59d.txt` (110 digits) are explicit Runge-Kutta methods with 131 stages
+`methods/erk34_131_B34a_1d.txt` (removed 2026-12-12; kept copy `search/solutions/s131_p34_exactB34a_1.txt`; see realization/cleanup/METHODS.md) and `erk34_131_B34a_59d.txt` (removed 2026-12-12; kept copy `search/solutions/s131_p34_exactB34a_59.txt`; see realization/cleanup/METHODS.md) (110 digits) are explicit Runge-Kutta methods with 131 stages
 and classical order 34 [N], built by the recipe 131 = 69 + 17 + 45; their accuracy is limited by the 80-digit seed
 `s20_47_a`; `hpr.jl` converges quadratically at both zeros; the searches below 131 found no zero and exclude nothing.
 Focus of this check: construction and precision. I did not edit the author's folder.
@@ -12,7 +12,7 @@ Labels: [X] exact (bitwise comparison of files, or exact statements about files 
 lines): order p = K + e + 3; total = X1 + K + R0; K = 17: front of the first part (dense order K+1); e = 14: front of the
 second part; X1: stages of the first part before its w1 marks; I = K - w1: chain length; R0: stages of the second part
 before the chain; w2, l2: dimensions u_e, u_(e-1) of the second part before the chain. "Seed": the 47-stage order-20
-method `s20_47_a` (`realization/moderate/explicit20b/methods/s20_47_a.txt`, 80 digits). gamma(t): density of the tree t;
+method `s20_47_a` (`realization/moderate/explicit20b/methods/s20_47_a.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md), 80 digits). gamma(t): density of the tree t;
 Phi(t): elementary weight. Defect measures: "forest" = the measure of the project tool `forest_random.py` (defect divided by
 the largest term |b_i v_i|); in my own tree test, "relative" = |gamma(t) Phi(t) - 1| and "scaled" = |Phi(t) - 1/gamma(t)| /
 max(max_j |b_j g_j(t)|, 1/gamma(t)), g(t) the stage vector of t.
@@ -105,7 +105,7 @@ Scratch copy of the author's programs (`*.jl`, `*.py`, `*.sh`, `tools/` of the w
 `hpr.jl`, `redup.jl`, `build12d.py` have the same md5 as there) with data copied from the repository only: the zeros
 (`B34a.zeros_final.jsonl`, renamed to `B34a.zeros.jsonl`), `k17T1.json`, `marks_k17T1.txt`, `pr_s47_p20_cb.txt` (from
 `explicit33/data`), `openings.json` (`moderate/explicit20to22/data`; same md5 as the workstation copy), and the seed
-`moderate/explicit20b/methods/s20_47_a.txt` (md5 77241ff7..., the same as the author's `data/s47_p20_first.txt`).
+`moderate/explicit20b/methods/s20_47_a.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md) (md5 77241ff7..., the same as the author's `data/s47_p20_first.txt`).
 `ws_scripts/rebuild.sh LINE data/s47_p20_first.txt TAG` runs `hpr.jl` (w = 0) and `build12d.py` as `postX.sh` does.
 
 | zero | `hpr.jl` residuals at iterations 1, 5, 9 | high-precision JSON vs repository | tableau data lines vs `methods/` | build log |
@@ -147,10 +147,10 @@ repository) was copied; `build_n_dig.py` = `build_n.py` with `mp.dps` and the nu
 environment (two-line change, `ws_scripts/`). Command: `build_n_dig.py data/s20_47_e2_1.json
 data/s20_47_e2_1.first.json:data/s20_47_e2_B.seed OUT` (as in `explicit20b/NOTES.md` Sec. 7).
 
-| run | relation to `s20_47_a.txt` | forest (seed 4711, 200 digits): orders 1-20 / 21 |
+| run | relation to `s20_47_a.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md) | forest (seed 4711, 200 digits): orders 1-20 / 21 |
 |---|---|---|
 | dps 112, 80 digits | identical file (positive control of the procedure) | 3.0e-68 / 0.18 (as `logs/forest_s47seed.log`) |
-| dps 112, 110 digits (`methods/s20_47_a_110d.txt`) | same method: entries agree to 4.8e-80; 3 extra entries of size <= 1e-104 (rounding noise of structural zeros) | **1.4e-96** / 0.18 |
+| dps 112, 110 digits (`methods/s20_47_a_110d.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md)) | same method: entries agree to 4.8e-80; 3 extra entries of size <= 1e-104 (rounding noise of structural zeros) | **1.4e-96** / 0.18 |
 | dps 130, 120 digits | another member of the seed family: the free split of the repeated-node stages of its second part is chosen differently at higher precision (rho entries 12-15 differ) | 3.2e-107 / 0.043 |
 | dps 150, 140 digits | another member (same reason) | 2.7e-111 / 0.020 |
 
@@ -160,10 +160,10 @@ changed (`ws_scripts/reseed.sh`); tests with the author's tools, own tree test i
 | tableau | forest (seed 4711, 160 digits): through 34 / at 35 | series (`series_test_dps.py`, 160 digits), systems 1-3: through 34 / at 35 |
 |---|---|---|
 | stored `erk34_131_B34a_1d` (author's logs) | 1.3e-48 / 5.2e-13 | 6.2e-40, 3.8e-40, 3.6e-28 / 0.1, 1.4, 3.1e4 |
-| zero 1, 110-digit seed (`methods/erk34_131_B34a_1d_seed110.txt`) | **9.5e-76** / 5.2e-13 | **6.1e-67, 8.1e-67, 1.4e-55** / 0.1, 1.4, 3.1e4 |
+| zero 1, 110-digit seed (`search/solutions/s131_p34_exactB34a_1.txt`) | **9.5e-76** / 5.2e-13 | **6.1e-67, 8.1e-67, 1.4e-55** / 0.1, 1.4, 3.1e4 |
 | zero 1, seed member dps 150 | 6.5e-75 / 5.2e-13 | - |
 | stored `erk34_131_B34a_59d` (author's logs) | 5.3e-45 / 4.2e-14 | 7.4e-35, 6.2e-35, 3.4e-24 / 0.8, 2.3, 2.8e5 |
-| zero 59, 110-digit seed (`methods/erk34_131_B34a_59d_seed110.txt`) | **1.6e-72** / 4.2e-14 | **2.2e-61, 3.1e-61, 7.1e-50** / 0.8, 2.3, 2.8e5 |
+| zero 59, 110-digit seed (`search/solutions/s131_p34_exactB34a_59.txt`) | **1.6e-72** / 4.2e-14 | **2.2e-61, 3.1e-61, 7.1e-50** / 0.8, 2.3, 2.8e5 |
 | zero 59, seed member dps 150 | 1.1e-72 / 4.2e-14 | - |
 
 The improved tableaux differ from the stored ones by at most 4.8e-42 (zero 1) and 1.9e-43 (zero 59) in absolute value
@@ -196,7 +196,7 @@ Float64). Logs `logs/newton_1.log`, `newton_59.log`.
 tree [tau^(n-1)] and the tall tree, and 60 random trees for each order 28-36 (random parent arrays with a random window,
 so the shapes range from tall to bushy; not a uniform sample); per tableau 488 trees through order 34. Positive controls:
 RK4 (orders 1-4 exact to the 84 written digits, order 5 fails; `controls/rk4.txt`) and the checked order-33 method
-`explicit33/methods/erk33_122_A33t_1d.txt` (through 33: relative 8.1e-53, scaled 3.2e-77; order 34 fails).
+`search/solutions/s122_p33_exactA33t_1.txt` (through 33: relative 8.1e-53, scaled 3.2e-77; order 34 fails).
 Summary (`summarize_trees.py`, `logs/tree_summary.log`):
 
 | tableau | through order 34: largest relative / scaled | order 35, largest relative: bush / tall / random |
@@ -227,8 +227,8 @@ check the chain-rank statements (`chkchain.jl`).
 | `bookkeeping.py` | structure and block bookkeeping (Sec. 2) |
 | `newton_check.jl` | Newton with the exact BigFloat Jacobian (Sec. 4); needs the author's `redup.jl`, `dd.jl` |
 | `ws_scripts/` | workstation scripts: `rebuild.sh` (Sec. 1), `seeds.sh`, `seeds2.sh`, `build_n_dig.py` (Sec. 3, seed), `reseed.sh` (Sec. 3, methods), `trees.sh`, `trees2.sh`, `cmp_tab.py` |
-| `methods/erk34_131_B34a_1d_seed110.txt`, `erk34_131_B34a_59d_seed110.txt` | the two methods rebuilt with the 110-digit seed (defects 9.5e-76, 1.6e-72) |
-| `methods/s20_47_a_110d.txt` | the seed `s20_47_a` with 110 digits (defects 1.4e-96) |
+| `search/solutions/s131_p34_exactB34a_1.txt`, `search/solutions/s131_p34_exactB34a_59.txt` | the two methods rebuilt with the 110-digit seed (defects 9.5e-76, 1.6e-72) |
+| `methods/s20_47_a_110d.txt` (removed 2026-12-12; kept copy `search/solutions/s47_p20_cgpt.txt`; see realization/cleanup/METHODS.md) | the seed `s20_47_a` with 110 digits (defects 1.4e-96) |
 | `controls/rk4.txt` | positive control of `treetest.jl` |
 | `logs/` | all logs named above |
 

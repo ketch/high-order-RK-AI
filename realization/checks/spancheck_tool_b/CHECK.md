@@ -134,7 +134,7 @@ or in the nested ring Q[y1]/(m1)[y2]/(m2)...; it also evaluates the tree that th
 
 | tableau | ring | own brute force [X] | tool [X] (its logs) | agree |
 |---|---|---|---|---|
-| certify18 (11,18), `analysis/certify18/s18_p11_exact_lob18_k156A.txt` | Q[x]/(m), deg 8 | all 3047 trees of order <= 11 hold; 3546 of the 4766 trees of order 12 fail; the residual of the first failing tree found is a unit of Q[x]/(m); the tool's tree [[*],[[*]],[[*],[[*]]]] fails; 447 s, 0.35 GB | order 11 holds, first failure 12 at that tree, unit residual (`logs/tool_ws/certify18.log`) | yes |
+| certify18 (11,18), `analysis/certify18/s18_p11_exact_lob18_k156A.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | Q[x]/(m), deg 8 | all 3047 trees of order <= 11 hold; 3546 of the 4766 trees of order 12 fail; the residual of the first failing tree found is a unit of Q[x]/(m); the tool's tree [[*],[[*]],[[*],[[*]]]] fails; 447 s, 0.35 GB | order 11 holds, first failure 12 at that tree, unit residual (`logs/tool_ws/certify18.log`) | yes |
 | Zhang's DIRK (10,11), tool's `inputs/zhang_dirk_s11_p10_tower.txt` | tower, degrees 3, 3, 2 | all 1205 trees of order <= 10 hold; all 1842 of order 11 fail; the tool's tree [[*],[*],[[*]],[[*]]] fails; 229 s, 0.09 GB | order 10 holds, first failure 11 at that tree (`logs/tool_ws/zhang_dirk_tower.log`) | yes |
 | Moenius's (9,13), tool's `inputs/moenius_s13_p9_tower.txt` | tower, degrees 8, 2 | all 486 trees of order <= 9 hold; all 719 of order 10 fail; the tool's tree [[*],[*],[*],[[*]]] fails; 304 s, 0.07 GB | order 9 holds, first failure 10 at that tree (`logs/tool_ws/moenius_tower.log`) | yes |
 

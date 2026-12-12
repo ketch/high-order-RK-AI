@@ -8,7 +8,7 @@ Labels: [P] proved by hand (here or rederived here); [X] exact; [I] interval or 
 
 **(A) Correct.** There is an explicit Runge-Kutta method with 76 stages and real algebraic coefficients that satisfies the order conditions of all rooted trees of orders 1 to 26. Its order is exactly 26.
 
-**(B) Correct.** The same for order 27 with 83 stages; the order is exactly 27. This includes a new existence proof for the 25-stage seed of order 14 (`s25_p14_minerr.txt`, type F2), which is also correct.
+**(B) Correct.** The same for order 27 with 83 stages; the order is exactly 27. This includes a new existence proof for the 25-stage seed of order 14 (`search/solutions/s25_p14_realization_minerr.txt`, type F2), which is also correct.
 
 No gap was found in the arguments, and no repair is needed. Section 7 lists three remarks on the text and the programs; no statement of the proofs depends on them.
 
@@ -170,9 +170,9 @@ No program of `cgpt/certify-26-27` is imported by them. They read the free const
 
 ## 9. Versions, files, what was not checked
 
-SHA-1 (first 12 digits) in `cgpt/certify-26-27/`: README.md 1909775b27fa, seed27.py ada72307bf66, identities.py 3c3a9ceeff95, predict27.py d91c5a34d9e6, linear.py ae0646f7d19f, make_open.py cf62932906ca, certificate.py dc9d39baa5bf, build.py 2f8dd8870537, verify.py eab8497e16f4, run.sh 39c7685f0658, s76-p26.txt ac60599dfb15, s83-p27.txt 585d50e41e87. `cgpt/certify-24/predictor25.pkl` 7189626669bf. In `../orders20_23_exact/`: ballc.c df9d4c8b7045, ballc.py 1e5e97ac7829, p23.py 90bf6566fa9c, adj23.py 29d1be737a47, opening.py 260b639b84a6, exact_opening.py 275eaa9742ad. In `../order14_nonlinear/`: ball.py 3feda91cc5eb, halves.py ac83f58f591b. `cgpt/priority-work/opening5.py` 7d1afd01e4ee.
+SHA-1 (first 12 digits) in `cgpt/certify-26-27/`: README.md 1909775b27fa, seed27.py ada72307bf66, identities.py 3c3a9ceeff95, predict27.py d91c5a34d9e6, linear.py ae0646f7d19f, make_open.py cf62932906ca, certificate.py dc9d39baa5bf, build.py 2f8dd8870537, verify.py eab8497e16f4, run.sh 39c7685f0658, s76-p26.txt (moved 2026-12-12 to `search/solutions/s76_p26_cgpt.txt`, with a header added; see realization/cleanup/METHODS.md) ac60599dfb15, s83-p27.txt (moved 2026-12-12 to `search/solutions/s83_p27_cgpt.txt`, with a header added; see realization/cleanup/METHODS.md) 585d50e41e87. `cgpt/certify-24/predictor25.pkl` 7189626669bf. In `../orders20_23_exact/`: ballc.c df9d4c8b7045, ballc.py 1e5e97ac7829, p23.py 90bf6566fa9c, adj23.py 29d1be737a47, opening.py 260b639b84a6, exact_opening.py 275eaa9742ad. In `../order14_nonlinear/`: ball.py 3feda91cc5eb, halves.py ac83f58f591b. `cgpt/priority-work/opening5.py` 7d1afd01e4ee.
 
-*Needed by the proofs and not in the repository at the time of the check:* the folder `cgpt/certify-26-27/`, **`realization/moderate/explicit7/data/s25_p14_minerr.txt`** and **`realization/moderate/explicit7/data/k12_B1.json`** (starting values and fixed numbers of (B)).
+*Needed by the proofs and not in the repository at the time of the check:* the folder `cgpt/certify-26-27/`, **`realization/moderate/explicit7/data/s25_p14_minerr.txt`** (removed 2026-12-12; kept copy `search/solutions/s25_p14_realization_minerr.txt`; see realization/cleanup/METHODS.md) and **`realization/moderate/explicit7/data/k12_B1.json`** (starting values and fixed numbers of (B)).
 
 Not checked:
 - the proofs of Theorem E, of Lemmas A, B in C14, and of C23, C25 beyond the steps named above [Q]; the left half of the seed is the one of C14, and I rechecked only the conditions that involve om and the certified numbers;

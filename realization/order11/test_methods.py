@@ -71,12 +71,12 @@ if sys.argv[1] == 'exact':
         if P % 4 == 3 and mp.libmp.isprime(P) and sqrt_mod(21, P): break
     K = Mod(P); taps('Cooper-Verner(8,11)', K, *cooper_verner(sqrt_mod(21, P), lambda n, d: K.conv(Fraction(n, d))), 8)
     P, A, b = stepanov_mod(ROOT+'data/stepanov15_order10.txt'); taps('Stepanov(10,15)', Mod(P), A, b, 10)
-    P, A, b = exact18_mod(ROOT+'analysis/certify18/s18_p11_exact_lob18_k156A.txt'); taps('(11,18)', Mod(P), A, b, 11)
+    P, A, b = exact18_mod(ROOT+'analysis/certify18/s18_p11_exact_lob18_k156A.txt'); taps('(11,18)', Mod(P), A, b, 11)  # s18_p11_exact_lob18_k156A.txt removed 2026-12-12; see realization/cleanup/METHODS.md
 elif sys.argv[1] == 'cat':
     for g in sorted(glob.glob('../checks/points/cat*.txt')):
         p, s = map(int, re.search(r'cat(\d+)_(\d+)', g).groups()); mp.mp.dps = 95; A, b = load(g, s); taps(g.split('/')[-1], MP('1e-50'), A, b, p)
 else:
     for g, s, p, dig in [('search/solutions/s17_p11_zhang_rkresearch.txt', 17, 11, 34), ('search/solutions/s13_p9_reduced_seed2_57_mp150.txt', 13, 9, 140), ('search/solutions/s13_p9_typeA_fixed_mp1500.txt', 13, 9, 200),
-                         ('data/zhang16_order10_A1.txt', 16, 10, 65), ('search/solutions/s20_p11_rad20_k10_hp130.txt', 20, 11, 125), ('search/solutions/s21_p11_rad21_k23_hp130.txt', 21, 11, 125)]:
+                         ('data/zhang16_order10_A1.txt', 16, 10, 65), ('search/solutions/s20_p11_rad20_k10_hp130.txt', 20, 11, 125), ('search/solutions/s21_p11_rad21_k23_hp130.txt', 21, 11, 125)]:  # data/zhang16_order10_A1.txt, s20_p11_rad20_k10_hp130.txt, s21_p11_rad21_k23_hp130.txt removed 2026-12-12; see realization/cleanup/METHODS.md
         mp.mp.dps = dig+15; A, b = load(ROOT+g, s); taps(g.split('/')[-1], MP(mp.mpf(10)**(-int(dig*.62))), A, b, p, 99 if dig > 100 else 0)
 print('ALL ASSERTIONS PASSED', sys.argv[1])

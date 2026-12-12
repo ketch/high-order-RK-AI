@@ -1,7 +1,8 @@
 # run from the root of the repository:  sh realization/checks/order17_32b/run_ends.sh
 D=realization/moderate
-python3 -B realization/checks/order17_32b/ends17.py cgpt/certify-17-20-23/s47-p20.txt cgpt/certify-17-20-23/s60-p23.txt cgpt/certify-24/s65-p24.txt cgpt/certify-24/s71-p25.txt cgpt/certify-26-27/s76-p26.txt \
- cgpt/certify-26-27/s83-p27.txt cgpt/priority-work/s52-p21.txt cgpt/priority-work/s56-p22.txt $D/explicit12/methods/erk29_94_a.txt $D/explicit12/methods/erk29_95_a.txt $D/explicit12/methods/erk30_100_a.txt \
- $D/explicit12/methods/erk30_101_a.txt $D/explicit13/methods/erk28_88_a.txt $D/explicit13/methods/erk31_107_a.txt $D/explicit20b/methods/s20_47_a.txt $D/explicit20to22/methods/s21_52_a.txt \
- $D/explicit20to22/methods/s21_52_b.txt $D/explicit20to22/methods/s22_56_a.txt $D/explicit6/methods/erk23_61_a.txt $D/explicit7/methods/erk24_65_a.txt $D/explicit8/methods/erk25_71_a.txt \
- $D/explicit8/methods/erk26_76_a.txt $D/explicit8/methods/erk27_83_a.txt $D/explicit8/methods/erk28_89_a.txt $D/explicit9/methods/erk23_60_a.txt
+# removed 2026-12-12 (non-record methods; see realization/cleanup/METHODS.md): erk29_95_a.txt, erk30_101_a.txt, erk23_61_a.txt, erk28_89_a.txt
+python3 -B realization/checks/order17_32b/ends17.py search/solutions/s47_p20_cgpt.txt search/solutions/s60_p23_cgpt.txt search/solutions/s65_p24_cgpt.txt search/solutions/s71_p25_cgpt.txt search/solutions/s76_p26_cgpt.txt \
+ search/solutions/s83_p27_cgpt.txt search/solutions/s52_p21_cgpt.txt search/solutions/s56_p22_cgpt.txt $D/../../search/solutions/s94_p29_certify29_c29s.txt $D/explicit12/methods/erk29_95_a.txt $D/../../search/solutions/s100_p30_certify30.txt \
+ $D/explicit12/methods/erk30_101_a.txt $D/../../search/solutions/s88_p28_exactb28w_1.txt $D/../../search/solutions/s107_p31_exactj31P_94.txt $D/../../search/solutions/s47_p20_cgpt.txt $D/../../search/solutions/s52_p21_realization_a.txt \
+ $D/../../search/solutions/s52_p21_realization_b.txt $D/../../search/solutions/s56_p22_realization_a.txt $D/explicit6/methods/erk23_61_a.txt $D/../../search/solutions/s65_p24_cgpt.txt $D/../../search/solutions/s71_p25_cgpt.txt \
+ $D/../../search/solutions/s76_p26_cgpt.txt $D/../../search/solutions/s83_p27_cgpt.txt $D/explicit8/methods/erk28_89_a.txt $D/../../search/solutions/s60_p23_cgpt.txt

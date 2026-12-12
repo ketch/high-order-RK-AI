@@ -1,4 +1,4 @@
-"""(a) the second method from the same zero (w and 1-X_4 exchanged); (b) comparison with explicit2/methods/erk15_30_b.txt;
+"""(a) the second method from the same zero (w and 1-X_4 exchanged); (b) comparison with explicit2/methods/erk15_30_b.txt (removed 2026-12-12; see realization/cleanup/METHODS.md);
 (c) the 49-stage method of order 20: numerical test of the hypotheses of Theorem F on the tableau"""
 from fractions import Fraction as Q
 import mpmath as mp
@@ -20,7 +20,7 @@ for ro in itertools.permutations(range(3)):
         except ArithmeticError as e:
             ok.append((ro, str(s1), str(e)))
 print("(a) w and 1-X_4 exchanged: the 20 equations hold; (roles, s1, max|a|):", ok)
-A, b = treetest.read("../../moderate/explicit2/methods/erk15_30_b.txt")
+A, b = treetest.read("../../moderate/explicit2/methods/erk15_30_b.txt")  # erk15_30_b.txt removed 2026-12-12; see realization/cleanup/METHODS.md
 c = [float(sum(r)) for r in A]
 want = dict(m1=z[2], m2=z[3], m3=z[4], w=y[1], one_minus_X4=1 - y[7])
 print("(b) nodes of erk15_30_b.txt nearest to", {k: (round(float(v), 10), min(abs(float(v) - x) for x in c)) for k, v in want.items()})
@@ -86,7 +86,7 @@ def front(phis, n1, j, one, bits=600):
     return r, mp.nstr(min(piv), 3), mp.nstr(rest, 3)
 
 
-c, val, sz, phis, one = stage_tests("../../moderate/explicit2/methods/erk20_49_a.txt", 26, 11)
+c, val, sz, phis, one = stage_tests("../../moderate/explicit2/methods/erk20_49_a.txt", 26, 11)  # erk20_49_a.txt removed 2026-12-12; see realization/cleanup/METHODS.md
 cf = [float(Q(x, one)) for x in c]
 print("(c) order 20, 49 stages: valuations of the stage errors (12: none through h^11):", val, " largest defect below them", sz)
 for i in range(26):

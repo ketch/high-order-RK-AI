@@ -245,7 +245,7 @@ python3 tests/zhang_replay.py                 # Zhang's four F_193 rows, plus th
 python3 convert/zhang_tower.py inputs/zhang_dirk_s11_p10_tower.txt      # needs mpmath (laptop)
 python3 convert/moenius_tower.py inputs/moenius_s13_p9_tower.txt
 python3 convert/cgpt_json.py ../../../../cgpt/order21/s58-p21-exact.json.gz "21904,0,-42784,0,25816,0,-5880,0,441" \
-    2.497106131498341986378449315465210517308540942346484867 ../../../../cgpt/order21/s58-p21.txt inputs/cgpt_s58_p21_nf.txt
+    2.497106131498341986378449315465210517308540942346484867 ../../../../cgpt/order21/s58-p21.txt inputs/cgpt_s58_p21_nf.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
 bash tests/ws_job1_bruteforce.sh; bash tests/ws_job2_cgpt21.sh; bash tests/ws_job3_pipe.sh; bash tests/ws_job4_misc.sh
 python3 tests/test_corrections.py SCRATCH_DIR    # the corrections of Section 6 (seconds)
 bash tests/ws_rerun_corrections.sh 1; bash tests/ws_rerun_corrections.sh 2; bash tests/ws_rerun_corrections.sh 3   # Section 6
@@ -274,7 +274,7 @@ approximation, the [M] mode with a root line, and the documentation. All were ap
 | R1: Lemma 1 under early exit | Lemma 1 and Theorem (a) now state that they concern grades that were processed completely (Section 1) |
 | R3: each step needed | Section 1, after the theorem: check A's examples (product with itself; polynomial part of the span test; grade order) |
 | B-3: integers above 4300 digits | `sys.set_int_max_str_digits(0)` in `spancheck.py`, `rings.py`, `tabio.py` (so also in the converters) |
-| B-4: [M] mode, reducible m, root line | warning printed whenever PRIME is used with a root line (the root line is not used modulo a prime; for a reducible m the lines and exit status may concern only other factors); also a note whenever m has fewer distinct roots mod P than the degree of its squarefree part (a factor without roots mod P is not checked; this note appears in exactly the 6 [M] runs of check B's reducible (x^2-6)(x^2-5) cases); README and Section 3. Not refused, since for an irreducible m (the usual case, e.g. the README's `cgpt_s58_p21_nf.txt ... auto` example, where all 8 roots exist mod P) the [M] run is meaningful. |
+| B-4: [M] mode, reducible m, root line | warning printed whenever PRIME is used with a root line (the root line is not used modulo a prime; for a reducible m the lines and exit status may concern only other factors); also a note whenever m has fewer distinct roots mod P than the degree of its squarefree part (a factor without roots mod P is not checked; this note appears in exactly the 6 [M] runs of check B's reducible (x^2-6)(x^2-5) cases); README and Section 3. Not refused, since for an irreducible m (the usual case, e.g. the README's `cgpt_s58_p21_nf.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) ... auto` example, where all 8 roots exist mod P) the [M] run is meaningful. |
 | B-6: `field ... 0` accepted | a zero last coefficient of the field line is an error |
 | B-7: underscores, non-ASCII digits | numbers must match an ASCII pattern (integer, p/q, decimal with exponent); indices ASCII digits; the expression tokenizer uses `re.ASCII`; variable names are checked; P, PRIME and `--root-mod` are ASCII integers |
 

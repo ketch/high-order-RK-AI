@@ -15,14 +15,14 @@ ROOT = Path(__file__).resolve().parents[3]   # repository root
 R = ROOT / "realization"
 
 ERK = {
-    "e12s": R / "one_more/order12_opt/methods/s19_p12_smallcoef.txt",
-    "e12b": R / "one_more/order12_opt/methods/s19_p12_balanced.txt",
-    "e13": R / "one_more/order13_nonlinear/methods/s22_p13_first.txt",
-    "e14s": R / "one_more/order14_nonlinear2/methods/s25_p14_small.txt",
-    "e14f": R / "one_more/order14_nonlinear2/methods/s25_p14_first.txt",
-    "e15": R / "checks/order15_28/cert_s28_p15.txt",
-    "e16": R / "one_more/order16_31/methods/s31_p16_first.txt",
-    "e17": R / "one_more/order17c/methods/s35_p17_first.txt",
+    "e12s": R / "../search/solutions/s19_p12_realization_smallcoef.txt",
+    "e12b": R / "../search/solutions/s19_p12_realization_balanced.txt",
+    "e13": R / "../search/solutions/s22_p13_realization_first.txt",
+    "e14s": R / "../search/solutions/s25_p14_realization_small.txt",
+    "e14f": R / "../search/solutions/s25_p14_realization_first.txt",
+    "e15": R / "../search/solutions/s28_p15_realization_first.txt",
+    "e16": R / "../search/solutions/s31_p16_realization_first.txt",
+    "e17": R / "../search/solutions/s35_p17_realization_first.txt",
 }
 DIRK = {
     "d14f": R / "dirk/order14_nonlinear/methods/s20_p14_first.txt",

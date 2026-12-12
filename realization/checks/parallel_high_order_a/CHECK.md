@@ -169,7 +169,7 @@ series order exactly p), and widths W and W-1 were tested at the given D (`rebui
 | 19 | 23 | 4* T / 2 | build lw4: W = 4, 3 infeasible [M] | 5 | - |
 | 20 | 30 | 3* T / 2 | build lw3 at D = 27: W = 3, 2 infeasible [M] | 4 | - |
 | 23 | 27 | 5* T / 2 | build lw5: W = 5, 4 infeasible [M] | 6 | - |
-| 29 | 69 | 2* T / 2 | build lw4: W = 2 (1 infeasible) [M]; `erk29_94_a.txt`: W(69) = 3, W(67) = 4 [X, tol 0 and 1e-40] | 4 | 3 |
+| 29 | 69 | 2* T / 2 | build lw4: W = 2 (1 infeasible) [M]; `search/solutions/s94_p29_certify29_c29s.txt`: W(69) = 3, W(67) = 4 [X, tol 0 and 1e-40] | 4 | 3 |
 | 30 | 40 | 5* T / 2 | order-32 build lw5 at D = 40: W = 5, 4 infeasible [M] | 6 | - |
 | 40 | 50 | 7* T / 3 | build lw5: W = 7, 6 infeasible [M] | 9 | - |
 | 52 | 72 | 7* T / 3 | build dp at D = 71: W = 7, 6 infeasible [M] | 10 | - |

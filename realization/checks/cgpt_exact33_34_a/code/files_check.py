@@ -15,9 +15,9 @@ def read(fn):
         else:
             k = int(w[1]); assert k not in b; b[k] = F(w[2])
     return A, b
-pairs = [('s122_p33_exactA33t_1', 'explicit33/methods/erk33_122_A33t_1d', 122), ('s122_p33_exactA33t_2', 'explicit33/methods/erk33_122_A33t_2d', 122),
-         ('s122_p33_exactA33u_1', 'explicit33/methods/erk33_122_A33u_1d', 122), ('s131_p34_exactB34a_1', 'explicit34/methods/erk34_131_B34a_1d', 131),
-         ('s131_p34_exactB34a_59', 'explicit34/methods/erk34_131_B34a_59d', 131)]
+pairs = [('s122_p33_exactA33t_1', '../search/solutions/s122_p33_exactA33t_1', 122), ('s122_p33_exactA33t_2', '../search/solutions/s122_p33_exactA33t_2', 122),
+         ('s122_p33_exactA33u_1', '../search/solutions/s122_p33_exactA33u_1', 122), ('s131_p34_exactB34a_1', '../search/solutions/s131_p34_exactB34a_1', 131),
+         ('s131_p34_exactB34a_59', '../search/solutions/s131_p34_exactB34a_59', 131)]
 for new, old, s in pairs:
     An, bn = read(root/'search/solutions'/(new+'.txt')); Ao, bo = read(root/'realization'/(old+'.txt'))
     assert set(An) == {(i, j) for i in range(2, s+1) for j in range(1, i)}, 'layout'

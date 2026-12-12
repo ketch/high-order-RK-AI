@@ -7,7 +7,7 @@ import seedball; sys.modules['ball'] = seedball
 from flint import arb, ctx
 copy, sj, out = os.path.abspath(sys.argv[1]), sys.argv[2], sys.argv[3]; src = copy+'/realization/one_more/order12_opt'
 A = [[F(0)]*19 for _ in range(19)]
-for l in open(src+'/methods/s19_p12_smallcoef.txt'):
+for l in open(src+'/../../../search/solutions/s19_p12_realization_smallcoef.txt'):
     w = l.split()
     if w[0] == 'a': A[int(w[1])-1][int(w[2])-1] = F(w[3])
 c = [sum(r) for r in A]; d = 1-c[14]; text = open(src+'/refine.py').read()

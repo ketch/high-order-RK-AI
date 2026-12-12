@@ -1,5 +1,5 @@
 """Claim (B): order 21 with 52 stages. Own program. 24 equations in 24 unknowns (nothing eliminated), own stages, own version of the join of Theorem E.
-Variable q: physical reversed time. usage: b21.py CHAIN.json OPENING.json PREDICTOR.json s52-p21.txt BITS OUT"""
+Variable q: physical reversed time. usage: b21.py CHAIN.json OPENING.json PREDICTOR.json search/solutions/s52_p21_cgpt.txt BITS OUT"""
 import sys, json
 from ball import *
 from ball import D as Dual

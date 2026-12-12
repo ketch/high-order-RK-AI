@@ -6,9 +6,9 @@ works independently; there was no coordination. Not peer reviewed, not formalize
 Checked: `cgpt/order33/` (README.md, method.py, moments.py, seed18.py, run.sh, verify127.log, verify128.log),
 `cgpt/order34/` ... `cgpt/order37/` (README.md, build.py / method35.py / method36.py / method37.py, run.sh, logs), the
 code they import (`cgpt/order27/construct.py`, `cgpt/order27/export.py`, `realization/moderate/explicit2/parts.py`
-(`join`), `realization/checks/order14_nonlinear/ball.py`), and the tableaux `search/solutions/s127_p33_dense17_1.txt`,
-`s128_p33_dense17_1.txt`, `s143_p34_dense18_1.txt`, `s158_p35_dense19_1.txt`, `s174_p36_dense20_1.txt`,
-`s191_p37_dense21_1.txt`. Nothing in `cgpt/` was edited; all runs used scratch copies on the workstation.
+(`join`), `realization/checks/order14_nonlinear/ball.py`), and the tableaux `search/solutions/s127_p33_dense17_1.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md),
+`s128_p33_dense17_1.txt`, `s143_p34_dense18_1.txt`, `s158_p35_dense19_1.txt`, `s174_p36_dense20_1.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md),
+`s191_p37_dense21_1.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md). Nothing in `cgpt/` was edited; all runs used scratch copies on the workstation.
 
 Labels: [P] proved (argument read and rederived here); [X] exact computation (own code, rational arithmetic);
 [I] interval/ball arithmetic (the authors' certificate, rerun here); [N] numerical; [Q] quoted (location given).

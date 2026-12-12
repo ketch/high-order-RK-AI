@@ -17,13 +17,13 @@ total = X1(K) + K + R0(e); X1(K), R0(e): stages before the marks, before the cha
 
 | order | before | here | K, e | X1, R0 | file in `methods/` | `forest_random.py` (seed 7, 110 digits) through p; at p+1 | `series_test_own.py` through p; at p+1 |
 |---|---|---|---|---|---|---|---|
-| 23 | 62 (E3) | **61** | 10, 10 | 26, 25 | `erk23_61_a.txt` | 3.1e-60; 4.2e-9 | 1.3e-59; 2e-8 to 3e-4 |
-| 25 | 73 (E5) | **72** | 11, 11 | 31, 30 | `erk25_72_a.txt` | 2.0e-59; 4.0e-5 | 3.6e-60; 8e-7 to 0.08 |
-| 26 | 78 (E5) | **77** | 11, 12 | 31, 35 | `erk26_77_a.txt` | 1.3e-69; 1.6e-9 | 2.0e-61; 2e-10 to 0.01 |
-| 27 | 85 (E5) | **84** | 12, 12 | 37, 35 | `erk27_84_a.txt` | 4.0e-62; 5.9e-13 | 5.4e-61; 1e-10 to 6e-5 |
-| 28 | 91 (E4) | **90** | 13, 12 | 42, 35 | `erk28_90_a.txt` | 1.3e-66; 3.3e-10 | 5.6e-60; 2e-9 to 0.07 |
-| 29 | 97 (E4) | **96** | 13, 13 | 42, 41 | `erk29_96_a.txt` | 1.3e-62; 6.2e-12 | 1.3e-55; 8e-9 to 5 |
-| 30 | 103 (E4) | **102** | 13, 14 | 42, 47 | `erk30_102_a.txt` | 2.5e-58; 0.08 | 1.4e-53; 0.02 to 1e8 |
+| 23 | 62 (E3) | **61** | 10, 10 | 26, 25 | `erk23_61_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 3.1e-60; 4.2e-9 | 1.3e-59; 2e-8 to 3e-4 |
+| 25 | 73 (E5) | **72** | 11, 11 | 31, 30 | `erk25_72_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 2.0e-59; 4.0e-5 | 3.6e-60; 8e-7 to 0.08 |
+| 26 | 78 (E5) | **77** | 11, 12 | 31, 35 | `erk26_77_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 1.3e-69; 1.6e-9 | 2.0e-61; 2e-10 to 0.01 |
+| 27 | 85 (E5) | **84** | 12, 12 | 37, 35 | `erk27_84_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 4.0e-62; 5.9e-13 | 5.4e-61; 1e-10 to 6e-5 |
+| 28 | 91 (E4) | **90** | 13, 12 | 42, 35 | `erk28_90_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 1.3e-66; 3.3e-10 | 5.6e-60; 2e-9 to 0.07 |
+| 29 | 97 (E4) | **96** | 13, 13 | 42, 41 | `erk29_96_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 1.3e-62; 6.2e-12 | 1.3e-55; 8e-9 to 5 |
+| 30 | 103 (E4) | **102** | 13, 14 | 42, 47 | `erk30_102_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | 2.5e-58; 0.08 | 1.4e-53; 0.02 to 1e8 |
 
 The numbers are largest relative defects; `series_test_own.py` uses three systems. 80 digits are stored. No existence proofs. max abs a, b: 2.8e12, 1.5e4 (23); 3.5e15, 1.3e8 (25); 7.3e12, 1.6e12 (26); 6.9e9, 1.8e8 (27); 5.7e9, 1.6e5 (28); 1.5e10, 1.3e7 (29); 1.3e17, 2.3e7 (30); not optimized.
 First parts: `k10_B1q.json` (23; `k10_B1.json` of E3 with the entries q and w added), `k11_C1b.json` (25, 26), `k12_B1.json` (27), `k13_A1.json` of E4 (28, 29, 30). Seeds of the second parts (reflected): order 12 with 19 stages (25 to 28), order 14 with 25 stages (29), order 16 with 31 stages (30; `seedcheck.py`: it can be used in reflected form).
@@ -128,9 +128,9 @@ X1 = 48: the same with the seed of 31 stages (15 quadratic conditions), or the 3
 | `logs/P31a.search.log`, then `.hp0`, `.build`, `logs/{series,forest}_erk31_110_P31a.log` | order 31 with 110; search at most 20,000 s | `methods/erk31_110_P31a.txt` exists: run `take.sh P31a 31 110 erk31_110_a` |
 | the same with `P32a`, `erk32_116` | order 32 with 116; 20,000 s | `take.sh P32a 32 116 erk32_116_a` |
 | `logs/k14_D1.tree.log`, `k14_D4.tree.log` | all trees through order 15 for the first parts K = 14; 14,000 s | "TEST first part" with defects near 1e-60: X1(14) = 49 is confirmed |
-| `logs/o23e.log`, `o23f.log` | order 23 with 60 (all openings; opening 5); 7,000 s | GOOD: candidate in `data/o23e.jsonl`; `post12.sh CORE o23e "1 2 3" 60 "data/k10_B1q.json data/k10_B2q.json" data/s19_p12_smallcoef.txt` |
+| `logs/o23e.log`, `o23f.log` | order 23 with 60 (all openings; opening 5); 7,000 s | GOOD: candidate in `data/o23e.jsonl`; `post12.sh CORE o23e "1 2 3" 60 "data/k10_B1q.json data/k10_B2q.json" search/solutions/s19_p12_realization_smallcoef.txt` |
 | `logs/o24e.log`, `o24f.log` | order 24 with 65; 7,000 s | the same with `o24e`, 65 |
-| `logs/g14a.log`, `g14b.log` | K = 14 with X1 = 48; 19,000 s | GOOD: candidate in `data/g14a.jsonl`; `postf.sh CORE data/g14a.jsonl LINE k14_E1 data/s31_p16_first.txt 0`, then second parts as for `P31a`: 109 and 115 stages |
+| `logs/g14a.log`, `g14b.log` | K = 14 with X1 = 48; 19,000 s | GOOD: candidate in `data/g14a.jsonl`; `postf.sh CORE data/g14a.jsonl LINE k14_E1 search/solutions/s31_p16_realization_first.txt 0`, then second parts as for `P31a`: 109 and 115 stages |
 
 Only a complete build and both tests decide. A zero marked "zero" or "-" is not admissible.
 
@@ -146,13 +146,13 @@ Programs run in this folder (Julia with ForwardDiff; Python with mpmath). Output
     julia fpq.jl 12 11 8,9,9,10,10,10,11,11 3 data/pr_s19_p12_smallcoef.txt 5 1 1 out.jsonl 3600                       # first part K = 11 (data/f11_c.jsonl, line 1)
     julia fpq.jl 14 12 9,10,10,11,11,11,11 4 data/pr_s25_p14_minerr.txt 6 2 2 out.jsonl 14000                          # K = 12 (data/f12b.jsonl; f12a.jsonl: smallcoef, seed 1)
     julia fpq.jl 16 14 10,11,11,12,12,12,13,13,13,13,13 5 data/pr_s32_p16_t1.txt 7 1 1 out.jsonl 14000                 # K = 14, X1 = 49 (data/f14d.jsonl); fpt.jl: the same, faster
-    julia fp6hp.jl data/f12b.jsonl 1 data/k12_B1.json; python3 fbuild.py data/k12_B1.json data/s25_p14_minerr.txt 0    # high precision; build and tree test (postf.sh does both)
+    julia fp6hp.jl data/f12b.jsonl 1 data/k12_B1.json; python3 fbuild.py data/k12_B1.json ../../../search/solutions/s25_p14_realization_minerr.txt 0    # high precision; build and tree test (postf.sh does both)
     python3 mkmarks.py data/marks12_B1.txt data/k12_B1.json:0
     GEO=0 R1=3e-3 julia sp11.jl 12 12 11 8,9,9,10,10,10,11,11,11,11 5 data/marks11_C1b.txt 100000000 22 out.jsonl 20000   # order 26; pipe2.sh: search, high precision, tableau, tests
     julia sp11hp.jl data/L26b.jsonl 1 data/L26b.json data/k11_C1b.json 0
-    python3 build4.py data/L26b.json data/k11_C1b.json data/s19_p12_smallcoef.txt data/s19_p12_smallcoef.txt methods/erk26_77_a.txt 0
+    python3 build4.py data/L26b.json data/k11_C1b.json ../../../search/solutions/s19_p12_realization_smallcoef.txt ../../../search/solutions/s19_p12_realization_smallcoef.txt methods/erk26_77_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 0
     julia sp12.jl all 10 10 8,9,9,9,9 5 marks.txt 1000000 1 out.jsonl 900; julia sp12hp.jl data/o23a.jsonl 1 data/o23a_1.json data/k10_B1q.json 0      # order 23
-    python3 build12.py data/o23a_1.json data/k10_B1q.json data/s19_p12_smallcoef.txt methods/erk23_61_a.txt 0
+    python3 build12.py data/o23a_1.json data/k10_B1q.json ../../../search/solutions/s19_p12_realization_smallcoef.txt methods/erk23_61_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md) 0
     python3 ../../checks/tools/forest_random.py methods/FILE STAGES ORDER 7 110; python3 ../../checks/tools/series_test_own.py methods/FILE STAGES ORDER; python3 summ6.py NAME
 
 **Sources of the stored methods** (all files in `data/`; the headers of the method files name the parts):
@@ -170,7 +170,7 @@ Programs run in this folder (Julia with ForwardDiff; Python with mpmath). Output
 METHOD2 = `s19_p12_smallcoef` at orders 25 to 28. `k11_C1.json`: `f11_c.jsonl` line 1; `k12_A1`, `k12_B1`: line 1 of `f12a`, `f12b`; `k14_D1`, `k14_D4`: lines 1 and 4 of `f14d`. All searches with `GEO=0 R1=3e-3`, except order 25.
 Attributions: second parts after M. Moenius (doi:10.5281/zenodo.24887326), reflected seeds after ChatGPT (`cgpt/order27`), openings from `../explicit20to22`; see `THIRD_PARTY.md`.
 
-**Before running anything** copy the unchanged programs into this folder: from `../explicit5` `game.jl, fp.jl, fp6.jl, sp.jl, sp5.jl, sp5hp.jl, sphp.jl, build4.py, fbuild.py, first.py, info.py, mkmarks.py, parts.py, real.py, second.py, count5.py, prof.py, jl.sh, py.sh, pipe2.sh, mine.sh, marks.txt` and the files `k1*.json, pr_*, s*_p1*.txt, marks13_A1.txt` of its `data/`; from `../explicit4/data` `s32_p16_first.txt`; from `../explicit20to22` `openings.py, data/openings.json`.
+**Before running anything** copy the unchanged programs into this folder: from `../explicit5` `game.jl, fp.jl, fp6.jl, sp.jl, sp5.jl, sp5hp.jl, sphp.jl, build4.py, fbuild.py, first.py, info.py, mkmarks.py, parts.py, real.py, second.py, count5.py, prof.py, jl.sh, py.sh, pipe2.sh, mine.sh, marks.txt` and the files `k1*.json, pr_*, s*_p1*.txt, marks13_A1.txt` of its `data/`; from `../explicit4/data` `s32_p16_first.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md); from `../explicit20to22` `openings.py, data/openings.json`.
 
 **To commit** (no copies of unchanged files):
 - `NOTES.md`, `methods/erk*.txt` (seven files)

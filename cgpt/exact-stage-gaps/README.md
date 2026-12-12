@@ -4,15 +4,15 @@ Each linked tableau has a certified realization over the real algebraic numbers.
 
 | Order | Predictor + adjoint | Certified tableau | Best numerical count found in project | Remaining difference |
 |---:|---:|---:|---:|---:|
-| 18 | 18 + 22 | [40](s40-p18.txt) | 40 | 0 |
-| 19 | 22 + 22 | [44](s44-p19.txt) | 44 | 0 |
-| 20 | 26 + 23 | [49](s49-p20.txt) | 48 | 1 |
-| 24 | 38 + 35 | [73](s73-p24.txt) | 66 | 7 |
-| 25 | 41 + 35 | [76](s76-p25.txt) | 72 | 4 |
-| 26 | 40 + 41 | [81](s81-p26.txt) | 78 | 3 |
-| 28 | 47 + 47 | [94](s94-p28.txt) | 91 | 3 |
-| 29 | 53 + 47 | [100](s100-p29.txt) | 97 | 3 |
-| 30 | 52 + 54 | [106](s106-p30.txt) | 103 | 3 |
+| 18 | 18 + 22 | [40](s40-p18.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) | 40 | 0 |
+| 19 | 22 + 22 | [44](s44-p19.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) | 44 | 0 |
+| 20 | 26 + 23 | [49](s49-p20.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) | 48 | 1 |
+| 24 | 38 + 35 | [73](s73-p24.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) | 66 | 7 |
+| 25 | 41 + 35 | [76](s76-p25.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) | 72 | 4 |
+| 26 | 40 + 41 | [81](s81-p26.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) | 78 | 3 |
+| 28 | 47 + 47 | [94](s94-p28.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) | 91 | 3 |
+| 29 | 53 + 47 | [100](s100-p29.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) | 97 | 3 |
+| 30 | 52 + 54 | [106](s106-p30.txt) (removed 2026-12-12; see realization/cleanup/METHODS.md) | 103 | 3 |
 
 The stage difference compares two upper bounds. The numerical benchmarks come from [orders 18–22](../../realization/moderate/explicit17to21/NOTES.md), [orders 24 and 26](../../realization/moderate/explicit5/NOTES.md), [order 25](../../realization/moderate/explicit6/NOTES.md), and [orders 28–30](../../realization/moderate/explicit4/NOTES.md). For comparison, the [88-stage order-27 certificate](../order27/README.md) already bounded orders 25–26, and the [116-stage order-31 certificate](../order31/README.md) bounded orders 28–30. At order 28 the new construction removes 22 of the 25 stages between that inherited bound and the numerical method. None of these comparisons establishes stage minimality.
 

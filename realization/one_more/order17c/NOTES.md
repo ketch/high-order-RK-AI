@@ -7,10 +7,10 @@ Numerical methods; the existence of exact methods nearby is proved in `../../che
 
 | file in `methods/` | max abs a, max abs b | smallest nonzero weight | `forest_random.py`, seed 5: orders 1..17; 18 | `series_test_own.py`, three systems: orders 1..17; 18 |
 |---|---|---|---|---|
-| `s35_p17_first.txt` | 9.6e8, 2.6e6 | 5.9e-7 | 6.5e-101; 5.5e-6 | 7.4e-91; 1.6e-7, 1.6e-8, 5.6e-4 |
-| `s35_p17_a.txt` | 6.3e10, 1.1e6 | 2.1e-8 | 4.3e-101; 3.5e-6 | 5.2e-91; 1.6e-7, 1.5e-8, 6.3e-4 |
-| `s35_p17_c.txt` | 6.8e8, 1.6e6 | 2.7e-5 | 1.3e-103; 9.5e-6 | 5.4e-88; 5.2e-5, 0.00019, 1.5 |
-| `s35_p17_b.txt` | 7.0e9, 1.7e7 | 2.7e-6 | 2.0e-105; 1.9e-7 | 6.6e-89; 1.1e-7, 6.0e-7, 0.077 |
+| `search/solutions/s35_p17_realization_first.txt` | 9.6e8, 2.6e6 | 5.9e-7 | 6.5e-101; 5.5e-6 | 7.4e-91; 1.6e-7, 1.6e-8, 5.6e-4 |
+| `search/solutions/s35_p17_realization_a.txt` | 6.3e10, 1.1e6 | 2.1e-8 | 4.3e-101; 3.5e-6 | 5.2e-91; 1.6e-7, 1.5e-8, 6.3e-4 |
+| `search/solutions/s35_p17_realization_c.txt` | 6.8e8, 1.6e6 | 2.7e-5 | 1.3e-103; 9.5e-6 | 5.4e-88; 5.2e-5, 0.00019, 1.5 |
+| `search/solutions/s35_p17_realization_b.txt` | 7.0e9, 1.7e7 | 2.7e-6 | 2.0e-105; 1.9e-7 | 6.6e-89; 1.1e-7, 6.0e-7, 0.077 |
 
 `first` and `a` belong to the same linear solution (line 1 of `logs/linear35.txt`) and differ in the hidden parameters; `b` and `c` come from two other linear solutions, found by a different route (Section 4). The supervisor tested `first` and `a` as well.
 
@@ -105,9 +105,9 @@ Rebuild the stored methods (each about 10 s; Julia 1.10 with ForwardDiff):
     julia build35.jl logs/zeros35.txt 2 OUT 110            (a)
     julia build35.jl logs/zeros35_grid.txt 2 OUT 110       (b)
     julia build35.jl logs/zeros35_grid.txt 1 OUT 110       (c)
-    python3 ../../checks/tools/forest_random.py methods/s35_p17_first.txt 35 17 5 110
-    python3 ../../checks/tools/series_test_own.py methods/s35_p17_first.txt 35 17
-    julia cond35.jl methods/s35_p17_first.txt
+    python3 ../../checks/tools/forest_random.py ../../../search/solutions/s35_p17_realization_first.txt 35 17 5 110
+    python3 ../../checks/tools/series_test_own.py ../../../search/solutions/s35_p17_realization_first.txt 35 17
+    julia cond35.jl ../../../search/solutions/s35_p17_realization_first.txt
 
 From the beginning:
 
@@ -116,4 +116,4 @@ From the beginning:
     julia zero35.jl LIN2 GRID ZEROS;  julia build35.jl ZEROS LINE OUT 110
     julia curve35.jl logs/zero6_start.txt 1 ZEROS 70                                             (the route to first and a)
 
-**To commit:** this file, all programs in this folder, `methods/s35_p17_first.txt`, `s35_p17_a.txt`, `s35_p17_b.txt`, `s35_p17_c.txt`, `logs/`. Not `tmp/`.
+**To commit:** this file, all programs in this folder, `search/solutions/s35_p17_realization_first.txt`, `search/solutions/s35_p17_realization_a.txt`, `search/solutions/s35_p17_realization_b.txt`, `search/solutions/s35_p17_realization_c.txt`, `logs/`. Not `tmp/`.

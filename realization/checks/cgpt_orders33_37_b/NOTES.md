@@ -72,7 +72,7 @@ All far above the unperturbed values. (In the 127 and 128 files the change shows
 the perturbed stage has weight b_i = 0 or |b_i| < 1e-747, and the change shows from order 5 or 7 on.)
 
 Positive controls of `own_trees.jl`: RK4 (orders 1-4 at the 188-digit rounding level of the input, all 9 order-5 trees
-fail); `realization/explicit33/methods/erk33_122_A33t_1d.txt` (FINDINGS 203): all trees through order 12 and 100
+fail); `search/solutions/s122_p33_exactA33t_1.txt` (FINDINGS 203): all trees through order 12 and 100
 random trees per order give max abs d 1.1e-53 through order 33 and min 7.1e-15 at order 34, consistent with
 `realization/checks/explicit33_a/` (4.3e-50 with another normalization) [Q].
 

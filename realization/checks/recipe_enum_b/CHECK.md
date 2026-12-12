@@ -47,21 +47,21 @@ modes agree on all 8 seeds run both ways. So for these seeds the thresholds of t
 | s32_p16 (`explicit4/data/s32_p16_first`) | 16 | 32 | 23 / 23 | 7 / 7 | 1, 3, 0, 0, 0 | 1, 3, 0, 0, 0 | span, exact |
 | s35_p17 (`order17c/.../s35_p17_first`) | 17 | 35 | 25 / 25 | 7 / 7 | 1, 1, 2, 0, 0 | 1, 1, 2, 0, 0 | span, exact |
 | s36_p17 (`order17b/.../s36_p17_first`) | 17 | 36 | 24 / 24 | 8 / 8 | 2, 2, 0, 0, 0 | 2, 2, 0, 0 | span, exact |
-| s39_p18 (`explicit18two/methods/s39_p18_first`) | 18 | 39 | 26 / 26 | 9 / 9 | 4, 0, 0, 0, 0 | 4, 0, 0, 0 | span, exact |
-| s43_p19 (`explicit19two/methods/s43_p19_first`) | 19 | 43 | 28 / 28 | 9 / 9 | 1, 3, 1, 0, 0 | 1, 3, 1, 0 | span, exact |
-| s47_p20 (`explicit20b/methods/s20_47_a`) | 20 | 47 | 30 / 30 | 10 / 10 | 5, 0, 0, 0, 0 | 5, 0, 0, 0 | span, exact |
-| s52_p21 (`explicit20to22/methods/s21_52_a`) | 21 | 52 | 31 / 31 | 11 / 11 | 6, 0, 0, 0, 0 | 6, 0, 0, 0 | span, exact |
-| s56_p22 (`explicit20to22/methods/s22_56_a`) | 22 | 56 | 32 / 32 | 12 / 12 | 5, 1, 0, 0, 0 | 5, 1, 0, 0 | span, exact (through 14) |
-| s60_p23 (`explicit9/methods/erk23_60_a`) | 23 | 60 | 36 / 36 | 12 / 12 | 5, 1, 0, 0, 0 | 5, 1, 0, 0 | span |
-| s65_p24 (`explicit7/methods/erk24_65_a`) | 24 | 65 | 41 / 41 | 12 / 12 | 5, 1, 0, 0, 0 | 5, 1, 0, 0 | span |
-| s71_p25 (`explicit8/methods/erk25_71_a`) | 25 | 71 | 42 / 42 | 13 / 13 | 7, 0, 0, 0, 0 | 7, 0, 0, 0 | span |
-| s76_p26 (`explicit8/methods/erk26_76_a`) | 26 | 76 | 47 / 47 | 13 / 13 | 6, 0, 0, 0, 0 | 6, 0, 0, 0 | span |
-| s83_p27 (`explicit8/methods/erk27_83_a`) | 27 | 83 | 48 / 48 | 14 / 14 | 6, 1, 0, 0, 0 | 6, 1, 0, 0 | span |
-| s88_p28 (`explicit13/methods/erk28_88_a`) | 28 | 88 | 53 / 53 | 14 / 14 | 6, 1, 0, 0, 0 | 6, 1, 0, 0 | span |
-| s94_p29 (`explicit12/methods/erk29_94_a`) | 29 | 94 | 54 / 54 | 15 / 15 | 6, 1, 1, 0 | 6, 1, 1, 0 | span |
-| s100_p30 (`explicit12/methods/erk30_100_a`) | 30 | 100 | 59 / 59 | 15 / 15 | 6, 1, 1, 0 | 6, 1, 1, 0 | span |
-| s107_p31 (`explicit13/methods/erk31_107_a`) | 31 | 107 | 61 / 61 | 16 / 16 (see below) | 4, 2, 2 | **7, 3, 0** (cut in the gap, 1e-45); 7, 1, 0 without 2 tiny-weight stages; cut 1e-30: 4, 3, 1, 3 | span |
-| s118_p32 (`explicit32/methods/erk32_118_a`) | 32 | 118 | 62 / 62 | 17 / 17 | 7, 3 | **8, 1, 0** (cut in the gap, 1e-60; also with 59 live stages, other seed); cut 1e-30: 7, 3, 4, 0 | span |
+| s39_p18 (`search/solutions/s39_p18_realization_first`) | 18 | 39 | 26 / 26 | 9 / 9 | 4, 0, 0, 0, 0 | 4, 0, 0, 0 | span, exact |
+| s43_p19 (`search/solutions/s43_p19_realization_first`) | 19 | 43 | 28 / 28 | 9 / 9 | 1, 3, 1, 0, 0 | 1, 3, 1, 0 | span, exact |
+| s47_p20 (`search/solutions/s47_p20_cgpt`) | 20 | 47 | 30 / 30 | 10 / 10 | 5, 0, 0, 0, 0 | 5, 0, 0, 0 | span, exact |
+| s52_p21 (`search/solutions/s52_p21_realization_a`) | 21 | 52 | 31 / 31 | 11 / 11 | 6, 0, 0, 0, 0 | 6, 0, 0, 0 | span, exact |
+| s56_p22 (`search/solutions/s56_p22_realization_a`) | 22 | 56 | 32 / 32 | 12 / 12 | 5, 1, 0, 0, 0 | 5, 1, 0, 0 | span, exact (through 14) |
+| s60_p23 (`search/solutions/s60_p23_cgpt`) | 23 | 60 | 36 / 36 | 12 / 12 | 5, 1, 0, 0, 0 | 5, 1, 0, 0 | span |
+| s65_p24 (`search/solutions/s65_p24_cgpt`) | 24 | 65 | 41 / 41 | 12 / 12 | 5, 1, 0, 0, 0 | 5, 1, 0, 0 | span |
+| s71_p25 (`search/solutions/s71_p25_cgpt`) | 25 | 71 | 42 / 42 | 13 / 13 | 7, 0, 0, 0, 0 | 7, 0, 0, 0 | span |
+| s76_p26 (`search/solutions/s76_p26_cgpt`) | 26 | 76 | 47 / 47 | 13 / 13 | 6, 0, 0, 0, 0 | 6, 0, 0, 0 | span |
+| s83_p27 (`search/solutions/s83_p27_cgpt`) | 27 | 83 | 48 / 48 | 14 / 14 | 6, 1, 0, 0, 0 | 6, 1, 0, 0 | span |
+| s88_p28 (`search/solutions/s88_p28_exactb28w_1`) | 28 | 88 | 53 / 53 | 14 / 14 | 6, 1, 0, 0, 0 | 6, 1, 0, 0 | span |
+| s94_p29 (`search/solutions/s94_p29_certify29_c29s`) | 29 | 94 | 54 / 54 | 15 / 15 | 6, 1, 1, 0 | 6, 1, 1, 0 | span |
+| s100_p30 (`search/solutions/s100_p30_certify30`) | 30 | 100 | 59 / 59 | 15 / 15 | 6, 1, 1, 0 | 6, 1, 1, 0 | span |
+| s107_p31 (`search/solutions/s107_p31_exactj31P_94`) | 31 | 107 | 61 / 61 | 16 / 16 (see below) | 4, 2, 2 | **7, 3, 0** (cut in the gap, 1e-45); 7, 1, 0 without 2 tiny-weight stages; cut 1e-30: 4, 3, 1, 3 | span |
+| s118_p32 (`explicit32/methods/erk32_118_a` (removed 2026-12-12; see realization/cleanup/METHODS.md)) | 32 | 118 | 62 / 62 | 17 / 17 | 7, 3 | **8, 1, 0** (cut in the gap, 1e-60; also with 59 live stages, other seed); cut 1e-30: 7, 3, 4, 0 | span |
 
 **Orders 31 and 32.** These two methods have very large coefficients (max|a| = 1.9e38 and 1.4e35; orders 29, 30: 1.6e18, 1.5e28),
 and the singular values of the stage-error spans spread over many decades. Logs `span2_erk3*` (cut 1e-30), `span3_*` (cut in
@@ -82,7 +82,7 @@ the visible gap; `live20`: only stages with |b| > 1e-20 max|b|, other random see
 
 ## 2. The K = 15 first part `k15_s39_1` (Section 9.4) [N]: holds
 
-`~/rk_recipes/w/data/k15_s39_1.json` (copied), seed `s39_p18_first.txt` (md5 identical to the repository file), built into a
+`~/rk_recipes/w/data/k15_s39_1.json` (copied), seed `search/solutions/s39_p18_realization_first.txt` (md5 identical to the repository file), built into a
 61-stage tableau (39 seed stages, endpoint, 15 stages, 6 marks; max|a| = 3.178e8, as the notes say). My test
 `tree_first_b.jl` (384-bit BigFloat, all 376,464 rooted trees through order 16, my own enumeration), log
 `logs/tree_k15_s39_1.log`:

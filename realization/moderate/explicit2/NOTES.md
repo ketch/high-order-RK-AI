@@ -11,15 +11,15 @@ Continues `../explicit/NOTES.md` (below OLD). Notation from there and from `../.
 
 | order | stages | Zhang [Q] | file in `methods/` | trees tested | largest defect | max abs a, max abs b |
 |---|---|---|---|---|---|---|
-| 15 | **30** | 31 | `erk15_30_b.txt` | all 141,083 through order 15 | 1.9e-67 | 5.9e4, 95 |
+| 15 | **30** | 31 | `erk15_30_b.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | all 141,083 through order 15 | 1.9e-67 | 5.9e4, 95 |
 | 16 | none | 34 | | | | (Section 6) |
-| 17 | **37** | 38 | `erk17_37_a.txt` | all 1,011,311 through order 17 | 2.8e-69 | 2.2e8, 870 |
-| 18 | **41** | 42 | `erk18_41_a.txt` | all 2,732,470 through order 18 | 9.5e-72 | 4.8e6, 3.7 |
-| 19 | **45** | 46 | `erk19_45_a.txt` | all 7,421,146 through order 19 | 8.6e-69 | 2.3e6, 38 |
-| 20 | **49** | 51 | `erk20_49_a.txt` | all 20,247,374 through order 20 | 3.6e-61 | 4.1e11, 2.1 |
-| 20 | 50 | 51 | `erk20_50_a.txt` | all 20,247,374 through order 20 | 5.0e-62 | 2.6e9, 23 |
+| 17 | **37** | 38 | `erk17_37_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | all 1,011,311 through order 17 | 2.8e-69 | 2.2e8, 870 |
+| 18 | **41** | 42 | `erk18_41_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | all 2,732,470 through order 18 | 9.5e-72 | 4.8e6, 3.7 |
+| 19 | **45** | 46 | `erk19_45_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | all 7,421,146 through order 19 | 8.6e-69 | 2.3e6, 38 |
+| 20 | **49** | 51 | `erk20_49_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | all 20,247,374 through order 20 | 3.6e-61 | 4.1e11, 2.1 |
+| 20 | 50 | 51 | `erk20_50_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) | all 20,247,374 through order 20 | 5.0e-62 | 2.6e9, 23 |
 
-`erk15_30_a.txt` is a first version at order 15 with coefficients up to 8.5e13; same tests.
+`erk15_30_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) is a first version at order 15 with coefficients up to 8.5e13; same tests.
 Defect: abs(gamma(t) b.Phi(t) - 1), with 300-bit arithmetic (`verify_trees.py`). Series test: `series_test.py`, a copy of `../../checks/moderate_dirk/series_test.py`; three random systems in dimension 3 with exponential and rational terms. Relative defects are at most 2e-68 through h^p, and between 1e-10 and 9e-3 at h^(p+1). So the order is exactly p. Control: at order 16 the tree test reports a defect of 520 for the method of order 15.
 The files are decimal approximations. **That exact methods exist nearby was not proved.** For more than 30 stages the user does not want this now; the method of order 15 has exactly 30 stages.
 No attempt was made to find methods that are useful in practice: several have large coefficients and nodes outside [0,1].
@@ -48,7 +48,7 @@ First parts: all trees through order K+1, for the dense output and for the marks
 ## 4. One mark of order K instead of K+1 (orders 15 and 20)
 
 OLD, Section 6, item 1: if e <= K-1, one mark may have order K only, provided the evaluation at t = 1 is one of the functionals <pi r .> on P_{e+1}. Here pi has the marks of order K+1 as zeros and r is in P_I, I = length of the chain. This shortens the chain by one.
-[N] It holds in both cases tried. `joinlin.py` solves the order conditions, which are linear in the scalings z, the coefficients of null rows and the weights of the first part: order 15, 522 equations, 66 unknowns, inconsistency 1e-132; order 20, 542 equations, 141 unknowns, 2e-121. The solution is unique. With stage errors O(h^(K+2)) in the second part, as in Theorem E, there is no solution at order 15 (inconsistency 2e-5); O(h^(K+1)) is needed. [Added by the supervisor: proved and checked as Theorem F in `../cert15/NOTES.md`. At order 15 the existence of an exact 30-stage method is proved there, with a better tableau, `../cert15/erk15_30_cert.txt`. For the 49 stages at order 20 the theorem has the right form, but no zero of the equations has been certified.]
+[N] It holds in both cases tried. `joinlin.py` solves the order conditions, which are linear in the scalings z, the coefficients of null rows and the weights of the first part: order 15, 522 equations, 66 unknowns, inconsistency 1e-132; order 20, 542 equations, 141 unknowns, 2e-121. The solution is unique. With stage errors O(h^(K+2)) in the second part, as in Theorem E, there is no solution at order 15 (inconsistency 2e-5); O(h^(K+1)) is needed. [Added by the supervisor: proved and checked as Theorem F in `../cert15/NOTES.md`. At order 15 the existence of an exact 30-stage method is proved there, with a better tableau, `../cert15/erk15_30_cert.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md). For the 49 stages at order 20 the theorem has the right form, but no zero of the equations has been certified.]
 
 ## 5. Order 20 with 49 stages
 
@@ -73,7 +73,7 @@ The two impossibility arguments above are short and were not checked by anyone e
 
 ## 7. How to continue
 
-1. Independent check of the files, mainly `erk20_49_a.txt` and `erk15_30_b.txt`.
+1. Independent check of the files, mainly `erk20_49_a.txt` and `erk15_30_b.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md).
 2. A proof of Section 4. With 30 stages at order 15, a certificate of existence may be wanted: the free parameters are x1, the nodes s1 of both parts and the seeds; the 9 equations of `res15` in 9 unknowns have a regular solution (Newton's method converges quadratically).
 3. Smaller coefficients: every construction has free parameters; only order 15 was scanned (90 choices, `scan15.py`).
 4. [H] The same step (one mark of order K) saves nothing at orders 17 to 19: e <= K-1 fails for (7,7) and (8,8), and (9,7) also has 45 stages. At order 18, (8,7), it would need 22 stages with five marks of order 9 and one of order 8.
@@ -83,18 +83,18 @@ The two impossibility arguments above are short and were not checked by anyone e
 Run on the workstation in a copy of this directory, with `../explicit/candidates` copied to `candidates/` and PYTHON set to an interpreter with mpmath, gmpy2, numpy, scipy, numba. `launch.sh CORE LOG script args` starts a job. Output files must not exist.
 
     refine17.py candidates/red7b_e7K7br0_51.jsonl 2 140
-    build17.py data/refined17_2.json data/seed6_free.jsonl 9 0.35 methods/erk17_37_a.txt
+    build17.py data/refined17_2.json data/seed6_free.jsonl 9 0.35 methods/erk17_37_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
     refine.py candidates/red7b_e7K8br0_51.jsonl 13 data/refined18_13.json 140
-    build.py data/refined18_13.json data/seed6_free.jsonl 9 methods/erk18_41_a.txt
+    build.py data/refined18_13.json data/seed6_free.jsonl 9 methods/erk18_41_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
     refine.py candidates/red7b_e8K8br0_41.jsonl 9 data/refined19_9.json 140
-    build.py data/refined19_9.json data/seed8_cv.jsonl 1 methods/erk19_45_a.txt
+    build.py data/refined19_9.json data/seed8_cv.jsonl 1 methods/erk19_45_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
     refine20.py data/cand20.jsonl data/refined20 140
-    build20.py data/refined20_2.json data/seed8_cv.jsonl 1 methods/erk20_50_a.txt
-    build49w.py data/cand49w_all1.jsonl 1 data/seed8_cv.jsonl 1 methods/erk20_49_a.txt
-    build15.py 1 data/seed4_free.jsonl 1 methods/erk15_30_a.txt
-    scan15.py 90 1 methods/erk15_30_b.txt
+    build20.py data/refined20_2.json data/seed8_cv.jsonl 1 methods/erk20_50_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
+    build49w.py data/cand49w_all1.jsonl 1 data/seed8_cv.jsonl 1 methods/erk20_49_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
+    build15.py 1 data/seed4_free.jsonl 1 methods/erk15_30_a.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
+    scan15.py 90 1 methods/erk15_30_b.txt (removed 2026-12-12; see realization/cleanup/METHODS.md)
     -I verify_trees.py methods/FILE STAGES ORDER      (order 20: about 18 minutes, 24 GB cap)
     series_test.py methods/FILE STAGES ORDER
 
 `real.py`, `red7b.py`, `rev2.py`, `marks.py`: copies from `../explicit`. `second.py`, `first.py`: equations and Newton's method. `parts.py`: stages, tests of the parts, Theorem E. `joinlin.py`: joining by linear algebra. `first9w.py`, `prefix.py`: first part of Section 5; the determinant equation in the header of `prefix.py` turned out to be empty (rank 6 for all nodes), so `Fast.p3s` there is meaningless. `build49.py`: only its functions are used. `contin49.py` (rank in Section 5, item 3) and `contin49w.py` (continuation; no path was completed). `search_free.py` (6,7), `diag16.py`: Section 6. `logs/`: output; logs of runs that crashed were deleted. `follow.sh`: recovers the output of a running job.
-The log of the tree test for `erk20_50_a.txt` is `logs/trees20_a_full.log`.
+The log of the tree test for `erk20_50_a.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md) is `logs/trees20_a_full.log`.
