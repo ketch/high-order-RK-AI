@@ -389,10 +389,10 @@ explicit methods of orders 20 to 23 have d_8 = 11 at the right end (CE, Section 
 the 16 stored files of orders 18-22: it omits the three record order-18 tableaux in `../order18b/methods/`,
 s36_p19_second and s43_p21_second. Check B (`stored_methods.py`, all 16 files) found that the claim holds for all 16
 (smallest d_9 = 12) and that its values agree with this log on the 10 files listed there [N] (B-4).
-Workstation folder `rk_dirk18_30` (open_k jobs with a 4 GB cap): logs `logs/*.log`, dumps `dumps/`,
-PIDs in `pids.txt`. Runs: k17, k19, c17 (PRE=11, stopped by PID after 15 min: PRE=11 rarely completes the random part);
-K17b, K19b, K23b (dumps of K9 ends without faithfulness; stopped by PID; K17: 523 degenerate ends, item 4);
-F17, F19 (K9 and faithful R_8, R_9; F19 stopped by PID); pats.sh (non-general order patterns, K9 and control) and gt.sh
+Workstation folder `rk_dirk18_30` (open_k jobs with a 4 GB cap): logs `logs/*.log`, dumps `dumps/`.
+Runs: k17, k19, c17 (PRE=11, stopped after 15 min: PRE=11 rarely completes the random part);
+K17b, K19b, K23b (dumps of K9 ends without faithfulness; stopped; K17: 523 degenerate ends, item 4);
+F17, F19 (K9 and faithful R_8, R_9; F19 stopped); pats.sh (non-general order patterns, K9 and control) and gt.sh
 (g_test at P = 17, 19, 23). Results of the last ones [M], all weak:
 - F17 (K9, faithful R_8(13..18), R_9(13..20), P = 17, 17 min): no end past stage 13 (K9 mod 17 has degree 7, B-8); F19
   was stopped after 15 min.
@@ -401,6 +401,6 @@ F17, F19 (K9 and faithful R_8, R_9; F19 stopped by PID); pats.sh (non-general or
   stage 14 so rarely (two nodes in F_P are needed) that the K9 result says nothing; see item 5. (At P = 17 K9 has degree
   7, and at P = 19 Q has the root 11; B-8.)
 - pats.sh: stopped during its first pattern (no output). The non-general order patterns were not tested.
-All jobs were stopped by their recorded PIDs at 22:44 (workstation time); none is running.
+All jobs were stopped; none is running.
 Not done: an exhaustive enumeration of ends (as in `../../one_more/order16_30b/`), a search for joined pairs of ends,
 any msolve computation (no finite polynomial system was reached).
