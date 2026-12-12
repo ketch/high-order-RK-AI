@@ -1,0 +1,9 @@
+# Gauss-Legendre 2 in the tower Q(u, v), u^2 = 2, v^2 = 3 (a field); a12 has an extra term that is 0 in the algebra
+var u  u^2 - 2
+var v  v^2 - 3
+a 1 1  1/4
+a 1 2  1/4 - v/6 + (u^2 - 2)*u*v
+a 2 1  1/4 + v/6
+a 2 2  1/4
+b 1    1/2
+b 2    1/2

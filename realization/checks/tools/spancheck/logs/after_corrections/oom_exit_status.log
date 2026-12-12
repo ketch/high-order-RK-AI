@@ -1,0 +1,12 @@
+# exit status under a virtual-memory cap (ulimit -v), cgpt_s58_p21_nf.txt P=21, core 20, timeout 30 s (124 = timeout: enough memory to run)
+MemoryError
+cap 16000 KB: exit 1
+Fatal Python error: init_import_site: Failed to import the site module
+cap 20000 KB: exit 1
+error: out of memory (MemoryError)
+cap 24000 KB: exit 2
+error: out of memory (MemoryError)
+cap 30000 KB: exit 2
+error: out of memory (MemoryError)
+cap 40000 KB: exit 2
+cap 60000 KB: exit 124

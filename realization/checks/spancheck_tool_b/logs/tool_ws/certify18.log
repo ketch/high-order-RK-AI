@@ -1,0 +1,18 @@
+../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt: s = 18, explicit, layout number field, entries in Q[x]/(m), deg m = 8
+[X] all rooted-tree conditions through order 11 hold over Q[x]/(g), deg g = 8, g = the squarefree part of m (so at every root of g, in particular at the root in [1.76792148322, 1.76792148322]) (151 candidates evaluated, 27 retained)
+    retained per grade 0..10: [1, 1, 2, 2, 3, 3, 4, 3, 3, 3, 2]
+time 1.13 s, peak memory 15 MB
+../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt: s = 18, explicit, layout number field, entries in Q[x]/(m), deg m = 8
+[X] first failure at order 12 over Q[x]/(g), deg g = 8, g = the squarefree part of m (the residual is a unit of Q[x]/(g): nonzero at every root of g, in particular at the root in [1.76792148322, 1.76792148322]): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = <element of Q[x]/(g): 8 nonzero coefficients, numerators up to 147 digits, denominator 155 digits> (about 3.629e-09) (155 candidates evaluated)
+time 1.18 s, peak memory 15 MB
+auto: using the prime 1000000021
+../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt: s = 18, explicit, layout number field, entries in Q[x]/(m), deg m = 8
+[M] first failure at order 12 over F_1000000021 (x -> 31418175): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 309228334 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 152279421): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 339086656 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 302972636): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 963563585 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 483497820): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 698128435 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 516502201): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 233690576 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 697027385): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 763437224 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 847720600): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 139618927 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 968581846): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 371901944 (155 candidates evaluated)
+time 0.05 s, peak memory 13 MB

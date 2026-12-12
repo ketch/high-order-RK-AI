@@ -1,0 +1,88 @@
+OK  ok_rk4_P4                                P=4    args=                             want=0    got=0 | [X] all rooted-tree conditions through order 4 hold over Q (8 candidates evaluated, 6 retained)
+OK  ok_rk4_P5                                P=5    args=                             want=1    got=1 | [X] first failure at order 5 over Q: tree [[*],[*]] (order 5, gamma 20), b.u(t) - 1/gamma(t) = 1/80 (9 candidates evaluated)
+OK  dup_a_same_value                         P=4    args=                             want=2    got=2 | error: duplicate entry a 2 1 at ADV/dup_a_same_value.txt line 8
+OK  dup_a_equal_value_other_spelling         P=4    args=                             want=2    got=2 | error: duplicate entry a 2 1 at ADV/dup_a_equal_value_other_spelling.txt line 8
+OK  dup_b                                    P=4    args=                             want=2    got=2 | error: duplicate entry b 4 at ADV/dup_b.txt line 8
+OK  dup_explicit_zero                        P=4    args=                             want=2    got=2 | error: duplicate entry a 1 2 at ADV/dup_explicit_zero.txt line 9
+OK  dup_field_entry                          P=2    args=                             want=2    got=2 | error: duplicate entry b 2 at ADV/dup_field_entry.txt line 8
+OK  second_field_line                        P=2    args=                             want=2    got=2 | error: second field line at ADV/second_field_line.txt line 2
+OK  second_root_line                         P=2    args=                             want=2    got=2 | error: second root line at ADV/second_root_line.txt line 8
+OK  missing_value                            P=4    args=                             want=2    got=2 | error: missing value at ADV/missing_value.txt line 8
+OK  extra_value_no_field                     P=4    args=                             want=2    got=2 | error: 2 values for one entry but no field line at ADV/extra_value_no_field.txt line 3
+OK  index_zero                               P=4    args=                             want=2    got=2 | error: bad index '0' at ADV/index_zero.txt line 8 (positive integer, ASCII digits)
+OK  index_negative                           P=4    args=                             want=2    got=2 | error: bad index '-1' at ADV/index_negative.txt line 8 (positive integer, ASCII digits)
+OK  index_fraction                           P=4    args=                             want=2    got=2 | error: bad index '1.5' at ADV/index_fraction.txt line 8 (positive integer, ASCII digits)
+OK  index_missing                            P=4    args=                             want=2    got=2 | error: bad index '1/3' at ADV/index_missing.txt line 3 (positive integer, ASCII digits)
+OK  uppercase_key                            P=4    args=                             want=2    got=2 | error: unexpected line at ADV/uppercase_key.txt line 8: 'A 2 1 1/2'
+OK  unknown_key                              P=4    args=                             want=2    got=2 | error: unexpected line at ADV/unknown_key.txt line 8: 'c 2 1/2'
+OK  divide_by_zero                           P=4    args=                             want=2    got=2 | error: cannot read '1/0' as an exact rational at ADV/divide_by_zero.txt line 3: Fraction(1, 0)
+OK  nan                                      P=4    args=                             want=2    got=2 | error: cannot read 'nan' as an exact rational at ADV/nan.txt line 3 (allowed: [+-]digits, [+-]digits/digits, or a decimal such as -1.5e-3;
+OK  inf                                      P=4    args=                             want=2    got=2 | error: cannot read 'inf' as an exact rational at ADV/inf.txt line 3 (allowed: [+-]digits, [+-]digits/digits, or a decimal such as -1.5e-3;
+OK  hex                                      P=4    args=                             want=2    got=2 | error: cannot read '0x1' as an exact rational at ADV/hex.txt line 3 (allowed: [+-]digits, [+-]digits/digits, or a decimal such as -1.5e-3;
+OK  double_slash                             P=4    args=                             want=2    got=2 | error: cannot read '1/2/3' as an exact rational at ADV/double_slash.txt line 3 (allowed: [+-]digits, [+-]digits/digits, or a decimal such 
+OK  two_dots                                 P=4    args=                             want=2    got=2 | error: cannot read '1.0.0' as an exact rational at ADV/two_dots.txt line 3 (allowed: [+-]digits, [+-]digits/digits, or a decimal such as -
+OK  underscore_digits                        P=4    args=                             want=None got=2 | error: cannot read '1_0/1_0' as an exact rational at ADV/underscore_digits.txt line 3 (allowed: [+-]digits, [+-]digits/digits, or a decima
+OK  unicode_digit                            P=4    args=                             want=None got=2 | error: cannot read '١' as an exact rational at ADV/unicode_digit.txt line 3 (allowed: [+-]digits, [+-]digits/digits, or a decimal such as 
+OK  plus_sign_and_exponent                   P=4    args=                             want=0    got=0 | [X] all rooted-tree conditions through order 4 hold over Q (8 candidates evaluated, 6 retained)
+OK  empty_file                               P=4    args=                             want=2    got=2 | error: ADV/empty_file.txt: no data
+OK  comments_only                            P=4    args=                             want=2    got=2 | error: ADV/comments_only.txt: no data
+OK  b_only_zero_A                            P=1    args=                             want=0    got=0 | [X] all rooted-tree conditions through order 1 hold over Q (1 candidates evaluated, 1 retained)
+OK  b_only_zero_A_P2                         P=2    args=                             want=1    got=1 | [X] first failure at order 2 over Q: tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = -1/2 (2 candidates evaluated)
+OK  rkjit_wrong_count                        P=4    args=                             want=2    got=2 | error: ADV/rkjit_wrong_count.txt: 9 numbers is not s(s+1)/2 for any s (rkjit layout: strict lower A, then b)
+OK  rkjit_nonnumber                          P=4    args=                             want=2    got=2 | error: cannot read 'x' as an exact rational at ADV/rkjit_nonnumber.txt line 6 (allowed: [+-]digits, [+-]digits/digits, or a decimal such a
+OK  rkjit_rk4                                P=4    args=                             want=0    got=0 | [X] all rooted-tree conditions through order 4 hold over Q (8 candidates evaluated, 6 retained)
+OK  mixed_rkjit_and_keyed                    P=4    args=                             want=2    got=2 | error: unexpected line at ADV/mixed_rkjit_and_keyed.txt line 8: '1/2'
+OK  field_degree0                            P=1    args=                             want=2    got=2 | error: field polynomial must have degree >= 1 at ADV/field_degree0.txt line 1
+OK  field_leading_zero                       P=1    args=                             want=2    got=2 | error: the last coefficient md of the field line must be nonzero at ADV/field_leading_zero.txt line 1
+OK  field_after_entries                      P=1    args=                             want=None got=2 | error: 2 values for one entry but no field line at ADV/field_after_entries.txt line 1
+OK  root_without_field                       P=4    args=                             want=2    got=2 | error: ADV/root_without_field.txt: root line without field line
+OK  root_lo_gt_hi                            P=2    args=                             want=2    got=2 | error: root interval needs lo < hi at ADV/root_lo_gt_hi.txt line 2
+OK  root_endpoint_is_root                    P=1    args=                             want=2    got=2 | error: root interval endpoint is a root of m
+OK  root_interval_degenerate                 P=1    args=                             want=2    got=2 | error: root interval needs lo < hi at ADV/root_interval_degenerate.txt line 2
+OK  root_interval_irrational_ok              P=2    args=                             want=0    got=0 | [X] all rooted-tree conditions through order 2 hold over Q[x]/(g), deg g = 2, g = the squarefree part of m (so at every root of g, in particular at the root in [1, 2]) (2 candidates evaluated, 2 retained)
+OK  field_missing_coeffs                     P=2    args=                             want=2    got=2 | error: missing value at ADV/field_missing_coeffs.txt line 8
+OK  var_unknown_symbol                       P=1    args=                             want=2    got=2 | error: unknown name 'w' at ADV/var_unknown_symbol.txt line 2
+OK  var_later_symbol                         P=1    args=                             want=2    got=2 | error: unknown name 'v' at ADV/var_later_symbol.txt line 1
+OK  var_divide_by_var                        P=1    args=                             want=2    got=2 | error: division only by a nonzero number at ADV/var_divide_by_var.txt line 2
+OK  var_unbalanced                           P=1    args=                             want=2    got=2 | error: missing ) at ADV/var_unbalanced.txt line 2
+OK  var_negative_power                       P=1    args=                             want=2    got=2 | error: exponent must be a nonnegative integer at ADV/var_negative_power.txt line 2
+OK  var_fraction_power                       P=1    args=                             want=2    got=2 | error: exponent must be a nonnegative integer at ADV/var_fraction_power.txt line 2
+OK  var_implicit_mult                        P=1    args=                             want=2    got=2 | error: trailing input 'u' at ADV/var_implicit_mult.txt line 2
+OK  var_redefined                            P=1    args=                             want=2    got=2 | error: ADV/var_redefined.txt: a variable is defined twice
+OK  var_constant_relation                    P=1    args=                             want=2    got=2 | error: relation for u has degree 0 in u at ADV/var_constant_relation.txt line 1
+OK  var_rel_not_in_own_var                   P=1    args=                             want=2    got=2 | error: relation for v has degree 0 in v at ADV/var_rel_not_in_own_var.txt line 2
+OK  P_zero                                   P=0    args=                             want=2    got=2 | error: P must be >= 1
+OK  P_negative                               P=-1   args=                             want=2    got=2 | error: P must be a nonnegative integer written with ASCII digits, got '-1'
+OK  P_not_integer                            P=4.5  args=                             want=2    got=2 | error: P must be a nonnegative integer written with ASCII digits, got '4.5'
+OK  P_text                                   P=four args=                             want=2    got=2 | error: P must be a nonnegative integer written with ASCII digits, got 'four'
+OK  nonexistent_file                         P=4    args=                             want=2    got=2 | error: [Errno 2] No such file or directory: '/nonexistent/x.txt'
+OK  prime_equal_P                            P=5    args=5                            want=2    got=2 | error: the prime must exceed the order P (1/k for k <= P is needed)
+OK  prime_below_P                            P=5    args=3                            want=2    got=2 | error: the prime must exceed the order P (1/k for k <= P is needed)
+OK  prime_just_above_P                       P=4    args=5                            want=0    got=0 | [M] all rooted-tree conditions through order 4 hold over F_5 (8 candidates evaluated, 6 retained)
+OK  prime_2_P1_euler                         P=1    args=2                            want=0    got=0 | [M] all rooted-tree conditions through order 1 hold over F_2 (1 candidates evaluated, 1 retained)
+OK  prime_one                                P=4    args=1                            want=2    got=2 | error: the prime must exceed the order P (1/k for k <= P is needed)
+OK  prime_zero                               P=4    args=0                            want=2    got=2 | error: the prime must exceed the order P (1/k for k <= P is needed)
+OK  prime_negative                           P=4    args=-7                           want=2    got=2 | error: PRIME must be a nonnegative integer written with ASCII digits, got '-7'
+OK  prime_text                               P=4    args=seven                        want=2    got=2 | error: PRIME must be a nonnegative integer written with ASCII digits, got 'seven'
+OK  carmichael_561                           P=4    args=561                          want=2    got=2 | error: 561 is not prime
+OK  carmichael_41041                         P=4    args=41041                        want=2    got=2 | error: 41041 is not prime
+OK  spsp2_2047                               P=4    args=2047                         want=2    got=2 | error: 2047 is not prime
+OK  spsp_2357_3215031751                     P=4    args=3215031751                   want=2    got=2 | error: 3215031751 is not prime
+OK  spsp_to_41_3317044064679887385961981     P=4    args=3317044064679887385961981    want=2    got=2 | error: 3317044064679887385961981 is not prime
+OK  composite_above_bound_M61xM89            P=4    args=1427247692705959880439315947 want=2    got=2 | error: 1427247692705959880439315947500961989719490561 is not prime
+OK  prime_above_bound_M89                    P=4    args=618970019642690137449562111  want=0    got=0 | [M] all rooted-tree conditions through order 4 hold over F_618970019642690137449562111 (8 candidates evaluated, 6 retained)
+OK  prime_M127                               P=4    args=1701411834604692317316873037 want=0    got=0 | [M] all rooted-tree conditions through order 4 hold over F_170141183460469231731687303715884105727 (8 candidates evaluated, 6 retained)
+OK  prime_not_integral_entry                 P=4    args=1000003                      want=2    got=2 | error: denominator of 1/1000003 is divisible by P = 1000003
+OK  field_no_root_mod_p                      P=2    args=1000003                      want=2    got=2 | error: m has no root modulo 1000003; choose another prime
+OK  root_mod_not_root                        P=2    args=1000033 --root-mod 5         want=2    got=2 | error: 5 is not a root of m modulo 1000033
+OK  root_mod_without_prime                   P=2    args=--root-mod 5                 want=2    got=2 | error: --root-mod r needs PRIME (it selects a root of m modulo PRIME); without PRIME it does not apply
+OK  perturb_out_of_range                     P=4    args=--perturb 9 9 1              want=2    got=2 | error: --perturb 9 9: indices must satisfy 1 <= i, j <= s = 4
+OK  perturb_bad_delta                        P=4    args=--perturb 2 1 abc            want=2    got=2 | error: cannot read 'abc' as an exact rational in --perturb (allowed: [+-]digits, [+-]digits/digits, or a decimal such as -1.5e-3; ASCII digits only)
+OK  perturb_missing_args                     P=4    args=--perturb 2 1                want=2    got=2 | error: --perturb needs three arguments: i j delta
+OK  perturb_zero_delta                       P=4    args=--perturb 2 1 0              want=0    got=0 | [X] all rooted-tree conditions through order 4 hold over Q (8 candidates evaluated, 6 retained)
+OK  perturb_number_field                     P=2    args=--perturb 2 1 1/1000         want=1    got=1 | [X] first failure at order 2 over Q[x]/(g), deg g = 2, g = the squarefree part of m (the residual is a unit of Q[x]/(g): nonzero at every root of g, in particular at the root in [1, 2]): tree [*] (order 2, gamma 2), b.u(t) - 1/gam
+OK  unknown_option                           P=4    args=--foo                        want=2    got=2 | divisor in a tower, an internal error, out of memory, ...). Exit status 1 is used for nothing else.
+OK  extra_positional                         P=4    args=1000003 17                   want=2    got=2 | divisor in a tower, an internal error, out of memory, ...). Exit status 1 is used for nothing else.
+OK  huge_exponent                            P=4    args=                             want=1    got=1 | [X] first failure at order 2 over Q: tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = 33333333333333333333... (5000 digits / 1 digits) (2 candidates evaluated)
+OK  upper_entry_is_implicit                  P=2    args=                             want=None got=1 | [X] first failure at order 2 over Q: tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = -1/2 (2 candidates evaluated)
+tests: 87, unexpected: 0

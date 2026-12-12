@@ -114,6 +114,18 @@ Zhang's approach, unless they have a good reason not to do so."
   (reduced). Julia: `~/.juliaup/bin/julia` with environment `~/rk_julia/jlenv_ns` on the workstation.
   Keep MINPACK as a cross-check, and occasionally as a second arm, since different solvers find
   different solutions.
+- **Exact order checks (user's approval, 2026-12-12): `realization/checks/tools/spancheck/spancheck.py`** (span closure, after
+  D. K. Zhang; proof, review and two independent checks in its `NOTES.md`; FINDINGS 220). Use it to check all rooted-tree
+  order conditions through order P of a tableau with exact entries: rationals (`a i j value` / `b i value` lines or the
+  rkjit layout), Q[x]/(m) with a `root lo hi` line that isolates the real root meant, or a tower of algebraic numbers
+  (`var` lines). Run `python3 spancheck.py FILE P`; it reports "all hold" or the first failing order with a failing tree,
+  labeled [X]. Examples: 92 stages, order 20 over Q in about a minute; ChatGPT's 58-stage order-21 tableau over a degree-8
+  field in under 3 minutes. With a third argument PRIME (or `auto`) it works modulo a prime, in seconds: such results are
+  [M] (evidence, not proof). The conditions checked are those of the autonomous form (c = A1; c is never read). Exit
+  status: 0 = every condition through order P holds, 1 = a condition fails (and nothing else), 2 = any error. Read the
+  printed result line as well as the exit status. Not for floating-point tableaux: the method rests on exact rank
+  decisions, so decimal input is checked as the rational numbers written, which says nothing about the exact method they
+  approximate; for those use residuals over all trees (`search/rkjit.py`, or high-precision evaluation).
 
 ## Storing new methods (user's instruction, 2026-12-03)
 

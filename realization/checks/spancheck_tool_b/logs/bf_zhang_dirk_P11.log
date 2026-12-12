@@ -1,0 +1,39 @@
+~/rk_spancheck/repo/realization/checks/tools/spancheck/inputs/zhang_dirk_s11_p10_tower.txt: s = 11, ring PolyMod
+tree [[*],[*],[[*]],[[*]]] (order 11): residual zero in the ring: False (0.2 s)
+order  1:     1 trees,     0 fail (0.2 s)
+order  2:     1 trees,     0 fail (0.2 s)
+order  3:     2 trees,     0 fail (0.2 s)
+order  4:     4 trees,     0 fail (0.3 s)
+order  5:     9 trees,     0 fail (0.7 s)
+order  6:    20 trees,     0 fail (1.7 s)
+order  7:    48 trees,     0 fail (4.0 s)
+order  8:   115 trees,     0 fail (10.5 s)
+order  9:   286 trees,     0 fail (29.1 s)
+order 10:   719 trees,     0 fail (81.5 s)
+order 11:  1842 trees,  1842 fail (228.9 s)
+first failing order 11: 1842 of 1842 trees fail; first failing tree [*,*,*,*,*,*,*,*,*,*], residual a unit: n/a
+all 1205 trees of order < 11 hold (residual 0 in the ring); 229.0 s
+Command exited with non-zero status 1
+	Command being timed: "python3 bf_file.py ~/rk_spancheck/repo/realization/checks/tools/spancheck/inputs/zhang_dirk_s11_p10_tower.txt 11 [[*],[*],[[*]],[[*]]]"
+	User time (seconds): 228.97
+	System time (seconds): 0.11
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:49.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 90320
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 21150
+	Voluntary context switches: 1
+	Involuntary context switches: 412
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

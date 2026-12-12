@@ -1,0 +1,58 @@
+== adv/bigint_4400_digits_unused_stage.txt 2
+adv/bigint_4400_digits_unused_stage.txt: s = 5, explicit, layout a/b, entries in Q
+[X] all rooted-tree conditions through order 2 hold over Q (2 candidates evaluated, 2 retained)
+time 0.00 s, peak memory 23 MB
+exit 0
+== adv/bigint_4400_digits_unused_stage.txt 3
+adv/bigint_4400_digits_unused_stage.txt: s = 5, explicit, layout a/b, entries in Q
+[X] all rooted-tree conditions through order 3 hold over Q (4 candidates evaluated, 4 retained)
+time 0.00 s, peak memory 23 MB
+exit 0
+== adv/bigint_4400_digits_unused_stage.txt 4
+adv/bigint_4400_digits_unused_stage.txt: s = 5, explicit, layout a/b, entries in Q
+[X] all rooted-tree conditions through order 4 hold over Q (8 candidates evaluated, 7 retained)
+time 0.01 s, peak memory 23 MB
+exit 0
+== adv/nf_huge_residual.txt 2
+adv/nf_huge_residual.txt: s = 3, lower triangular (DIRK), layout number field, entries in Q[x]/(m), deg m = 2
+[X] first failure at order 1 over Q[x]/(g), deg g = 2, g = the squarefree part of m (the residual is a unit of Q[x]/(g): nonzero at every root of g, in particular at the root in [1, 2]): tree * (order 1, gamma 1), b.u(t) - 1/gamma(t) = <element of Q[x]/(g): 1 nonzero coefficients, numerators up to 1
+time 0.00 s, peak memory 22 MB
+exit 1
+== adv/nf_huge_residual.txt 3
+adv/nf_huge_residual.txt: s = 3, lower triangular (DIRK), layout number field, entries in Q[x]/(m), deg m = 2
+[X] first failure at order 1 over Q[x]/(g), deg g = 2, g = the squarefree part of m (the residual is a unit of Q[x]/(g): nonzero at every root of g, in particular at the root in [1, 2]): tree * (order 1, gamma 1), b.u(t) - 1/gamma(t) = <element of Q[x]/(g): 1 nonzero coefficients, numerators up to 1
+time 0.00 s, peak memory 22 MB
+exit 1
+== adv/nf_huge_residual.txt 4
+adv/nf_huge_residual.txt: s = 3, lower triangular (DIRK), layout number field, entries in Q[x]/(m), deg m = 2
+[X] first failure at order 1 over Q[x]/(g), deg g = 2, g = the squarefree part of m (the residual is a unit of Q[x]/(g): nonzero at every root of g, in particular at the root in [1, 2]): tree * (order 1, gamma 1), b.u(t) - 1/gamma(t) = <element of Q[x]/(g): 1 nonzero coefficients, numerators up to 1
+time 0.00 s, peak memory 23 MB
+exit 1
+== adv/q_huge_intermediate.txt 2
+adv/q_huge_intermediate.txt: s = 5, explicit, layout a/b, entries in Q
+[X] first failure at order 1 over Q: tree * (order 1, gamma 1), b.u(t) - 1/gamma(t) = 1/100000000000000000... (1 digits / 5001 digits) (1 candidates evaluated)
+time 0.00 s, peak memory 23 MB
+exit 1
+== adv/q_huge_intermediate.txt 3
+adv/q_huge_intermediate.txt: s = 5, explicit, layout a/b, entries in Q
+[X] first failure at order 1 over Q: tree * (order 1, gamma 1), b.u(t) - 1/gamma(t) = 1/100000000000000000... (1 digits / 5001 digits) (1 candidates evaluated)
+time 0.00 s, peak memory 25 MB
+exit 1
+== adv/q_huge_intermediate.txt 4
+adv/q_huge_intermediate.txt: s = 5, explicit, layout a/b, entries in Q
+[X] first failure at order 1 over Q: tree * (order 1, gamma 1), b.u(t) - 1/gamma(t) = 1/100000000000000000... (1 digits / 5001 digits) (1 candidates evaluated)
+time 0.00 s, peak memory 23 MB
+exit 1
+== adv/tower_zerodiv_residual.txt 2
+adv/tower_zerodiv_residual.txt: s = 4, explicit, layout algebra, tower u, v, entries in the tower algebra over Q in u, v (degrees 2, 2)
+[X] all rooted-tree conditions through order 2 hold over the tower algebra (no zero divisor met: holds at every point of the tower, real or complex) (2 candidates evaluated, 2 retained)
+time 0.00 s, peak memory 22 MB
+exit 0
+== adv/tower_zerodiv_residual.txt 3
+adv/tower_zerodiv_residual.txt: s = 4, explicit, layout algebra, tower u, v, entries in the tower algebra over Q in u, v (degrees 2, 2)
+error: a nonzero element of the tower algebra is a zero divisor: the algebra is not a field (this program does not split tower algebras; convert to one variable)
+exit 2
+== adv/tower_zerodiv_residual.txt 4
+adv/tower_zerodiv_residual.txt: s = 4, explicit, layout algebra, tower u, v, entries in the tower algebra over Q in u, v (degrees 2, 2)
+error: a nonzero element of the tower algebra is a zero divisor: the algebra is not a field (this program does not split tower algebras; convert to one variable)
+exit 2

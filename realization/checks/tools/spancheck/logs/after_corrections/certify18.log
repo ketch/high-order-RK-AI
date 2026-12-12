@@ -1,0 +1,19 @@
+../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt: s = 18, explicit, layout number field, entries in Q[x]/(m), deg m = 8
+[X] all rooted-tree conditions through order 11 hold over Q[x]/(g), deg g = 8, g = the squarefree part of m (so at every root of g, in particular at the root in [1.76792148322, 1.76792148322]) (151 candidates evaluated, 27 retained)
+    retained per grade 0..10: [1, 1, 2, 2, 3, 3, 4, 3, 3, 3, 2]
+time 1.12 s, peak memory 15 MB
+../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt: s = 18, explicit, layout number field, entries in Q[x]/(m), deg m = 8
+[X] first failure at order 12 over Q[x]/(g), deg g = 8, g = the squarefree part of m (the residual is a unit of Q[x]/(g): nonzero at every root of g, in particular at the root in [1.76792148322, 1.76792148322]): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = <element of Q[x]/(g): 8 nonzero coefficients, numerators up to 147 digits, denominator 155 digits> (about 3.629e-09) (155 candidates evaluated)
+time 1.16 s, peak memory 15 MB
+auto: using the prime 1000000021
+../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt: s = 18, explicit, layout number field, entries in Q[x]/(m), deg m = 8
+warning: the root line is not used modulo a prime. Every root of m modulo 1000000021 is checked, and the program cannot tell which root mod 1000000021 corresponds to the real root in [1.76792148322, 1.76792148322]. If m is irreducible over Q this does not matter (a failure at any root proves the residual nonzero in Q(theta), so also at the real root). If m is reducible, the printed lines and the exit status may concern only factors of m other than the one that contains the real root (a factor without a root mod 1000000021 is not checked at all); the exact mode (no PRIME) follows the real root through every split.
+[M] first failure at order 12 over F_1000000021 (x -> 31418175): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 309228334 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 152279421): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 339086656 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 302972636): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 963563585 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 483497820): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 698128435 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 516502201): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 233690576 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 697027385): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 763437224 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 847720600): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 139618927 (155 candidates evaluated)
+[M] first failure at order 12 over F_1000000021 (x -> 968581846): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = 371901944 (155 candidates evaluated)
+time 0.05 s, peak memory 14 MB

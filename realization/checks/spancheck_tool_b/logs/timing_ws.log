@@ -1,0 +1,38 @@
+=== python3 spancheck.py ~/rk_spancheck/repo/analysis/certify18/s18_p11_exact_lob18_k156A.txt 11
+~/rk_spancheck/repo/analysis/certify18/s18_p11_exact_lob18_k156A.txt: s = 18, explicit, layout number field, entries in Q[x]/(m), deg m = 8
+[X] all rooted-tree conditions through order 11 hold over Q[x]/(g), deg g = 8, g = the squarefree part of m (so at every root of g, in particular at the root in [1.76792148322, 1.76792148322]) (151 candidates evaluated, 27 retained)
+time 1.13 s, peak memory 14 MB
+wall 1.17 s, user 1.16 s, max RSS 14556 KB
+=== python3 spancheck.py inputs/zhang_dirk_s11_p10_tower.txt 10
+inputs/zhang_dirk_s11_p10_tower.txt: s = 11, lower triangular (DIRK), layout algebra, tower k, r8, r9, entries in the tower algebra over Q in k, r8, r9 (degrees 3, 3, 2)
+[X] all rooted-tree conditions through order 10 hold over the tower algebra (no zero divisor met: holds at every point of the tower, real or complex) (71 candidates evaluated, 19 retained)
+time 0.75 s, peak memory 14 MB
+wall 0.82 s, user 0.80 s, max RSS 14556 KB
+=== python3 spancheck.py inputs/moenius_s13_p9_tower.txt 9
+inputs/moenius_s13_p9_tower.txt: s = 13, explicit, layout algebra, tower t, y, entries in the tower algebra over Q in t, y (degrees 8, 2)
+[X] all rooted-tree conditions through order 9 hold over the tower algebra (no zero divisor met: holds at every point of the tower, real or complex) (82 candidates evaluated, 20 retained)
+time 13.90 s, peak memory 18 MB
+wall 14.00 s, user 13.99 s, max RSS 18620 KB
+=== python3 spancheck.py ~/rk_spancheck/repo/realization/parallel/high_order/methods/s92_p20_d20_pipe_exact.txt 20
+~/rk_spancheck/repo/realization/parallel/high_order/methods/s92_p20_d20_pipe_exact.txt: s = 92, explicit, layout a/b, entries in Q
+[X] all rooted-tree conditions through order 20 hold over Q (2584 candidates evaluated, 110 retained)
+time 56.50 s, peak memory 21 MB
+wall 56.59 s, user 56.57 s, max RSS 21756 KB
+=== python3 spancheck.py inputs/cgpt_s58_p21_nf.txt 21 auto
+auto: using the prime 1000000009
+inputs/cgpt_s58_p21_nf.txt: s = 58, explicit, layout number field, entries in Q[x]/(m), deg m = 8
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 21090321) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 217806926) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 297246060) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 463856702) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 536143307) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 702753949) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 782193083) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 978909688) (1185 candidates evaluated, 77 retained)
+time 1.05 s, peak memory 32 MB
+wall 1.37 s, user 1.33 s, max RSS 32980 KB
+=== python3 spancheck.py inputs/cgpt_s58_p21_nf.txt 21
+inputs/cgpt_s58_p21_nf.txt: s = 58, explicit, layout number field, entries in Q[x]/(m), deg m = 8
+[X] all rooted-tree conditions through order 21 hold over Q[x]/(g), deg g = 8, g = the squarefree part of m (so at every root of g, in particular at the root in [2.49710613149834, 2.49710613149834]) (1185 candidates evaluated, 77 retained)
+time 157.96 s, peak memory 38 MB
+wall 158.24 s, user 158.17 s, max RSS 39260 KB

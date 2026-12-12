@@ -1,0 +1,18 @@
+inputs/moenius_s13_p9_tower.txt: s = 13, explicit, layout algebra, tower t, y, entries in the tower algebra over Q in t, y (degrees 8, 2)
+[X] all rooted-tree conditions through order 9 hold over the tower algebra (no zero divisor met: holds at every point of the tower, real or complex) (82 candidates evaluated, 20 retained)
+    retained per grade 0..8: [1, 1, 2, 2, 3, 3, 3, 3, 2]
+time 13.72 s, peak memory 18 MB
+inputs/moenius_s13_p9_tower.txt: s = 13, explicit, layout algebra, tower t, y, entries in the tower algebra over Q in t, y (degrees 8, 2)
+[X] first failure at order 10 over the tower algebra (the residual is a unit: nonzero at every point of the tower): tree [[*],[*],[*],[[*]]] (order 10, gamma 480), b.u(t) - 1/gamma(t) = <element of the tower algebra: 16 nonzero coordinates, numerators up to 136 digits, denominator 132 digits> (83 candidates evaluated)
+time 14.08 s, peak memory 18 MB
+auto: using the prime 1000000021
+inputs/moenius_s13_p9_tower.txt: s = 13, explicit, layout algebra, tower t, y, entries in the tower algebra over Q in t, y (degrees 8, 2)
+[M] first failure at order 10 over F_1000000021 (variables -> (475083618, 313068406)): tree [[*],[*],[*],[[*]]] (order 10, gamma 480), b.u(t) - 1/gamma(t) = 875002725 (83 candidates evaluated)
+[M] first failure at order 10 over F_1000000021 (variables -> (475083618, 570655696)): tree [[*],[*],[*],[[*]]] (order 10, gamma 480), b.u(t) - 1/gamma(t) = 984914153 (83 candidates evaluated)
+[M] first failure at order 10 over F_1000000021 (variables -> (930762202, 313068406)): tree [[*],[*],[*],[[*]]] (order 10, gamma 480), b.u(t) - 1/gamma(t) = 875002725 (83 candidates evaluated)
+[M] first failure at order 10 over F_1000000021 (variables -> (930762202, 570655696)): tree [[*],[*],[*],[[*]]] (order 10, gamma 480), b.u(t) - 1/gamma(t) = 984914153 (83 candidates evaluated)
+time 0.02 s, peak memory 15 MB
+inputs/moenius_s13_p9_tower.txt: s = 13, explicit, layout algebra, tower t, y, entries in the tower algebra over Q in t, y (degrees 8, 2)
+perturbed: a_13,12 += 1/1000
+[X] first failure at order 2 over the tower algebra (the residual is a unit: nonzero at every point of the tower): tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = <element of the tower algebra: 16 nonzero coordinates, numerators up to 172 digits, denominator 165 digits> (2 candidates evaluated)
+time 0.69 s, peak memory 17 MB

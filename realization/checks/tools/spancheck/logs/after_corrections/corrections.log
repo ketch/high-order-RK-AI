@@ -1,0 +1,32 @@
+missing file (A-C1, B-2)                                           exit 2 (want 2) OK | error: [Errno 2] No such file or directory: '<scratch>/corr_run2/missing.txt'
+--perturb index > s (A-C1, B-2)                                    exit 2 (want 2) OK | error: --perturb 9 9: indices must satisfy 1 <= i, j <= s = 4
+--perturb with two arguments (B-2)                                 exit 2 (want 2) OK | error: --perturb needs three arguments: i j delta
+--root-mod without a value (A-C1)                                  exit 2 (want 2) OK | error: --root-mod needs a value r
+--perturb 0 1 1 (A-C2)                                             exit 2 (want 2) OK | error: --perturb 0 1: indices must satisfy 1 <= i, j <= s = 4
+--perturb -1 1 1 (A-C2)                                            exit 2 (want 2) OK | error: --perturb i must be a nonnegative integer written with ASCII digits, got '-1'
+--perturb with a negative delta still works                        exit 1 (want 1) OK | [X] first failure at order 2 over Q: tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = -1/6000 (2 candidates evaluated)
+--root-mod, rational tableau (A-C4)                                exit 2 (want 2) OK | error: --root-mod applies only to a number-field file (field line or one var line), not to a rational tableau
+--root-mod without PRIME (A-C4, B-5)                               exit 2 (want 2) OK | error: --root-mod r needs PRIME (it selects a root of m modulo PRIME); without PRIME it does not apply
+--root-mod, tower (A-C4)                                           exit 2 (want 2) OK | error: --root-mod applies only to a number-field file (field line or one var line), not to a tower
+--root-mod not an integer                                          exit 2 (want 2) OK | error: --root-mod r must be an integer written with ASCII digits, got '1x'
+approximate residual at the root (A-C3)                            exit 1 (want 1) OK | [X] first failure at order 1 over Q[x]/(g), deg g = 2, g = the squarefree part of m (the residual is a unit of Q[x]/(g): nonzero at every ro
+SDIRK2 at order 3: -2/3 + sqrt2/2 = 4.044e-02 (B-1)                exit 1 (want 1) OK | [X] first failure at order 3 over Q[x]/(g), deg g = 2, g = the squarefree part of m (the residual is a unit of Q[x]/(g): nonzero at every ro
+float64-like 1.2345678901234567e-05 warns (A-C6)                   exit 1 (want 1) OK | warning: decimal entries with up to 17 significant digits (up to 16 after the decimal point), as written by floating-point or high-precision / [X] first failure at order 1 over Q: tree * (order 1, gamma 1), b.u(t) - 1/gamma(t) = -499962962963296296299/3000000000000000000000 (1 candi
+float64-like 0.1234567890123456 warns (A-C6)                       exit 1 (want 1) OK | warning: decimal entries with up to 16 significant digits (up to 16 after the decimal point), as written by floating-point or high-precision / [X] first failure at order 1 over Q: tree * (order 1, gamma 1), b.u(t) - 1/gamma(t) = -20254630150463/468750000000000 (1 candidates evaluate
+short decimal 0.5: no warning                                      exit 0 (want 0) OK | [X] all rooted-tree conditions through order 4 hold over Q (8 candidates evaluated, 6 retained)
+input integer of 4400 digits (B-3b)                                exit 0 (want 0) OK | [X] all rooted-tree conditions through order 4 hold over Q (8 candidates evaluated, 7 retained)
+residual of 5000 digits (B-3a)                                     exit 1 (want 1) OK | [X] first failure at order 2 over Q: tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = 33333333333333333333... (5000 digits / 1 digits) (2 
+PRIME with a root line: warning (B-4)                              exit 0 (want 0) OK | warning: the root line is not used modulo a prime. Every root of m modulo 1000000007 is checked, and the program cannot tell which root mod  / [M] all rooted-tree conditions through order 2 hold over F_1000000007 (x -> 59713600) (2 candidates evaluated, 2 retained) / [M] all rooted-tree conditions through order 2 hold over F_1000000007 (x -> 940286407) (2 candidates evaluated, 2 retained)
+PRIME, reducible m, a factor without roots mod P: note (B-4)       exit 0 (want 0) OK | [M] all rooted-tree conditions through order 1 hold over F_1000000007 (x -> 40352720) (1 candidates evaluated, 1 retained) / [M] all rooted-tree conditions through order 1 hold over F_1000000007 (x -> 959647287) (1 candidates evaluated, 1 retained)
+field line with md = 0 (B-6)                                       exit 2 (want 2) OK | error: the last coefficient md of the field line must be nonzero at <scratch>/corr_run2/f0.txt line 
+underscore in a number (B-7)                                       exit 2 (want 2) OK | error: cannot read '1_0/1_0' as an exact rational at <scratch>/corr_run2/us.txt line 3 (allowed: [+-
+Arabic-Indic digit (B-7)                                           exit 2 (want 2) OK | error: cannot read '١' as an exact rational at <scratch>/corr_run2/ar.txt line 3 (allowed: [+-]digit
+Arabic-Indic digit in an index (B-7)                               exit 2 (want 2) OK | error: bad index '٣' at <scratch>/corr_run2/ari.txt line 3 (positive integer, ASCII digits)
+underscore in an index (B-7)                                       exit 2 (want 2) OK | error: bad index '0_3' at <scratch>/corr_run2/us_i.txt line 3 (positive integer, ASCII digits)
+Arabic-Indic digit in an expression (B-7)                          exit 2 (want 2) OK | error: cannot parse 'u^2 - ٣' at position 6 at <scratch>/corr_run2/var_ar.txt line 1
+underscore number in an expression (B-7)                           exit 2 (want 2) OK | error: trailing input '_0' at <scratch>/corr_run2/var_us.txt line 1
+bad variable name                                                  exit 2 (want 2) OK | error: bad variable name '2u' (letters, digits, _; not starting with a digit) at <scratch>/corr_run2
+P written with an Arabic-Indic digit (B-7)                         exit 2 (want 2) OK | error: P must be a nonnegative integer written with ASCII digits, got '٤'
+P with an underscore (B-7)                                         exit 2 (want 2) OK | error: P must be a nonnegative integer written with ASCII digits, got '1_0'
+rkjit layout: count printed (A-C10)                                exit 0 (want 0) OK | [X] all rooted-tree conditions through order 4 hold over Q (8 candidates evaluated, 6 retained)
+all as expected: True

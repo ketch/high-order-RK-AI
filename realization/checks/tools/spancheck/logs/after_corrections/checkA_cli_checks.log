@@ -1,0 +1,121 @@
+== ../tools/spancheck/tests/inputs/rk4.txt 4
+../tools/spancheck/tests/inputs/rk4.txt: s = 4, explicit, layout a/b, entries in Q
+[X] all rooted-tree conditions through order 4 hold over Q (8 candidates evaluated, 6 retained)
+exit 0
+== ../tools/spancheck/tests/inputs/rk4.txt 5
+../tools/spancheck/tests/inputs/rk4.txt: s = 4, explicit, layout a/b, entries in Q
+[X] first failure at order 5 over Q: tree [[*],[*]] (order 5, gamma 20), b.u(t) - 1/gamma(t) = 1/80 (9 candidates evaluated)
+exit 1
+== inputs/does_not_exist.txt 4
+error: [Errno 2] No such file or directory: 'inputs/does_not_exist.txt'
+exit 2
+== ../tools/spancheck/tests/inputs/rk4.txt 4 --perturb 99 1 1
+../tools/spancheck/tests/inputs/rk4.txt: s = 4, explicit, layout a/b, entries in Q
+error: --perturb 99 1: indices must satisfy 1 <= i, j <= s = 4
+exit 2
+== ../tools/spancheck/tests/inputs/rk4.txt 4 --perturb 0 1 1
+../tools/spancheck/tests/inputs/rk4.txt: s = 4, explicit, layout a/b, entries in Q
+error: --perturb 0 1: indices must satisfy 1 <= i, j <= s = 4
+exit 2
+== ../tools/spancheck/tests/inputs/rk4.txt 4 --root-mod
+error: --root-mod needs a value r
+exit 2
+== ../tools/spancheck/tests/inputs/rk4.txt 4 1000003 --root-mod 5
+error: --root-mod applies only to a number-field file (field line or one var line), not to a rational tableau
+exit 2
+== inputs/parse1.txt 2
+error: cannot read '1_000' as an exact rational at inputs/parse1.txt line 9 (allowed: [+-]digits, [+-]digits/digits, or a decimal such as -1.5e-3; ASCII digits only)
+exit 2
+== inputs/nf_nonmonic_reduce.txt 2
+inputs/nf_nonmonic_reduce.txt: s = 1, explicit, layout number field, entries in Q[x]/(m), deg m = 2
+[X] first failure at order 2 over Q[x]/(g), deg g = 2, g = the squarefree part of m (the residual is a unit of Q[x]/(g): nonzero at every root of g): tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = <element of Q[x]/(g): 1 nonzero coefficients, numerators up
+exit 1
+== inputs/nf_nonsqfree.txt 2
+inputs/nf_nonsqfree.txt: s = 1, explicit, layout number field, entries in Q[x]/(m), deg m = 5
+note: m is not squarefree; working modulo its squarefree part (degree 3)
+split: modulus of degree 3 = (degree 2) x (degree 1); keeping the factor of degree 2 that has the root in [1.3, 1.5]
+[X] first failure at order 2 over Q[x]/(g), deg g = 2, g = a factor of m found by splitting: -2*x^0 + 1*x^2 (the residual is a unit of Q[x]/(g): nonzero at every root of g, in particular at the root in [1.3, 1.5]): tree [*] (order 2, gamma 2), b.u(t) - 1/gamma
+exit 1
+== inputs/nf_nonsqfree_r1.txt 2
+inputs/nf_nonsqfree_r1.txt: s = 1, explicit, layout number field, entries in Q[x]/(m), deg m = 5
+note: m is not squarefree; working modulo its squarefree part (degree 3)
+split: modulus of degree 3 = (degree 2) x (degree 1); keeping the factor of degree 1 that has the root in [0.9, 1.1]
+[X] first failure at order 1 over Q[x]/(g), deg g = 1, g = a factor of m found by splitting: -1*x^0 + 1*x^1 (the residual is a unit of Q[x]/(g): nonzero at every root of g, in particular at the root in [0.9, 1.1]): tree * (order 1, gamma 1), b.u(t) - 1/gamma(t
+exit 1
+== inputs/nf_nonsqfree_noroot.txt 2
+inputs/nf_nonsqfree_noroot.txt: s = 1, explicit, layout number field, entries in Q[x]/(m), deg m = 5
+note: m is not squarefree; working modulo its squarefree part (degree 3)
+split: modulus of degree 3 = (degree 2) x (degree 1); checking both factors
+[X] first failure at order 2 over Q[x]/(g), deg g = 2, g = a factor of m found by splitting: -2*x^0 + 1*x^2 (the residual is a unit of Q[x]/(g): nonzero at every root of g): tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = <element of Q[x]/(g): 1 nonzero coe
+[X] first failure at order 1 over Q[x]/(g), deg g = 1, g = a factor of m found by splitting: -1*x^0 + 1*x^1 (the residual is a unit of Q[x]/(g): nonzero at every root of g): tree * (order 1, gamma 1), b.u(t) - 1/gamma(t) = -1/2 (1 candidates evaluated)
+exit 1
+== inputs/nf_root_endpoint_ok.txt 2
+inputs/nf_root_endpoint_ok.txt: s = 1, explicit, layout number field, entries in Q[x]/(m), deg m = 2
+[X] first failure at order 2 over Q[x]/(g), deg g = 2, g = the squarefree part of m (the residual is a unit of Q[x]/(g): nonzero at every root of g, in particular at the root in [1, 2]): tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = <element of Q[x]/(g): 
+exit 1
+== inputs/nf_root_endpoint_root.txt 2
+inputs/nf_root_endpoint_root.txt: s = 1, explicit, layout number field, entries in Q[x]/(m), deg m = 2
+error: root interval endpoint is a root of m
+exit 2
+== inputs/nf_root_two.txt 2
+inputs/nf_root_two.txt: s = 1, explicit, layout number field, entries in Q[x]/(m), deg m = 2
+error: root interval [-2, 2] contains 2 roots of m, not exactly one
+exit 2
+== inputs/nf_field_after.txt 2
+error: field line must come before the entries at inputs/nf_field_after.txt line 2
+exit 2
+== inputs/nf_deg0.txt 2
+error: field polynomial must have degree >= 1 at inputs/nf_deg0.txt line 1
+exit 2
+== inputs/bad_index0.txt 2
+error: bad index '0' at inputs/bad_index0.txt line 1 (positive integer, ASCII digits)
+exit 2
+== inputs/bad_twovals.txt 2
+error: 2 values for one entry but no field line at inputs/bad_twovals.txt line 1
+exit 2
+== inputs/bad_dup.txt 2
+error: duplicate entry b 1 at inputs/bad_dup.txt line 4
+exit 2
+== inputs/bad_cline.txt 2
+error: unexpected line at inputs/bad_cline.txt line 4: 'c 2 0.5'
+exit 2
+== inputs/nf_approx_midpoint.txt 2
+inputs/nf_approx_midpoint.txt: s = 1, explicit, layout number field, entries in Q[x]/(m), deg m = 2
+[X] first failure at order 1 over Q[x]/(g), deg g = 2, g = the squarefree part of m (the residual is a unit of Q[x]/(g): nonzero at every root of g, in particular at the root in [1, 2]): tree * (order 1, gamma 1), b.u(t) - 1/gamma(t) = <element of Q[x]/(g): 2 
+exit 1
+== inputs/tower_gauss2_field.txt 2
+inputs/tower_gauss2_field.txt: s = 2, implicit, layout algebra, tower u, v, entries in the tower algebra over Q in u, v (degrees 2, 2)
+[X] all rooted-tree conditions through order 2 hold over the tower algebra (no zero divisor met: holds at every point of the tower, real or complex) (2 candidates evaluated, 2 retained)
+exit 0
+== inputs/tower_gauss2_zd.txt 2
+inputs/tower_gauss2_zd.txt: s = 2, implicit, layout algebra, tower u, v, entries in the tower algebra over Q in u, v (degrees 2, 2)
+error: a nonzero element of the tower algebra is a zero divisor: the algebra is not a field (this program does not split tower algebras; convert to one variable)
+exit 2
+== inputs/tower_nonfield_nozd.txt 2
+inputs/tower_nonfield_nozd.txt: s = 2, implicit, layout algebra, tower u, v, entries in the tower algebra over Q in u, v (degrees 2, 2)
+[X] all rooted-tree conditions through order 2 hold over the tower algebra (no zero divisor met: holds at every point of the tower, real or complex) (2 candidates evaluated, 2 retained)
+exit 0
+== inputs/tower_gauss2_field.txt 4
+inputs/tower_gauss2_field.txt: s = 2, implicit, layout algebra, tower u, v, entries in the tower algebra over Q in u, v (degrees 2, 2)
+[X] all rooted-tree conditions through order 4 hold over the tower algebra (no zero divisor met: holds at every point of the tower, real or complex) (6 candidates evaluated, 5 retained)
+exit 0
+== inputs/tower_gauss2_field.txt 5
+inputs/tower_gauss2_field.txt: s = 2, implicit, layout algebra, tower u, v, entries in the tower algebra over Q in u, v (degrees 2, 2)
+[X] first failure at order 5 over the tower algebra (the residual is a unit: nonzero at every point of the tower): tree [[*],[*]] (order 5, gamma 20), b.u(t) - 1/gamma(t) = <element of the tower algebra: 1 nonzero coordinates, numerators up to 1 digits, denomi
+exit 1
+== inputs/tower_nonfield_nozd.txt 5
+inputs/tower_nonfield_nozd.txt: s = 2, implicit, layout algebra, tower u, v, entries in the tower algebra over Q in u, v (degrees 2, 2)
+[X] first failure at order 5 over the tower algebra (the residual is a unit: nonzero at every point of the tower): tree [[*],[*]] (order 5, gamma 20), b.u(t) - 1/gamma(t) = <element of the tower algebra: 1 nonzero coordinates, numerators up to 1 digits, denomi
+exit 1
+== inputs/tower_gauss2_zd.txt 5 auto
+auto: using the prime 1000000007
+inputs/tower_gauss2_zd.txt: s = 2, implicit, layout algebra, tower u, v, entries in the tower algebra over Q in u, v (degrees 2, 2)
+[M] first failure at order 5 over F_1000000007 (variables -> (82062379, 82062379)): tree [[*],[*]] (order 5, gamma 20), b.u(t) - 1/gamma(t) = 698611116 (7 candidates evaluated)
+[M] first failure at order 2 over F_1000000007 (variables -> (82062379, 917937628)): tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = 180343731 (2 candidates evaluated)
+[M] first failure at order 2 over F_1000000007 (variables -> (917937628, 82062379)): tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = 819656276 (2 candidates evaluated)
+[M] first failure at order 5 over F_1000000007 (variables -> (917937628, 917937628)): tree [[*],[*]] (order 5, gamma 20), b.u(t) - 1/gamma(t) = 698611116 (7 candidates evaluated)
+exit 1
+== inputs/nf_approx_midpoint.txt 1
+inputs/nf_approx_midpoint.txt: s = 1, explicit, layout number field, entries in Q[x]/(m), deg m = 2
+[X] first failure at order 1 over Q[x]/(g), deg g = 2, g = the squarefree part of m (the residual is a unit of Q[x]/(g): nonzero at every root of g, in particular at the root in [1, 2]): tree * (order 1, gamma 1), b.u(t) - 1/gamma(t) = <element of Q[x]/(g): 2 
+exit 1

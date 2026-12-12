@@ -1,0 +1,20 @@
+inputs/zhang_dirk_s11_p10_tower.txt: s = 11, lower triangular (DIRK), layout algebra, tower k, r8, r9, entries in the tower algebra over Q in k, r8, r9 (degrees 3, 3, 2)
+[X] all rooted-tree conditions through order 10 hold over the tower algebra (no zero divisor met: holds at every point of the tower, real or complex) (71 candidates evaluated, 19 retained)
+    retained per grade 0..9: [1, 1, 1, 2, 2, 2, 3, 3, 2, 2]
+time 0.74 s, peak memory 15 MB
+inputs/zhang_dirk_s11_p10_tower.txt: s = 11, lower triangular (DIRK), layout algebra, tower k, r8, r9, entries in the tower algebra over Q in k, r8, r9 (degrees 3, 3, 2)
+[X] first failure at order 11 over the tower algebra (the residual is a unit: nonzero at every point of the tower): tree [[*],[*],[[*]],[[*]]] (order 11, gamma 1584), b.u(t) - 1/gamma(t) = <element of the tower algebra: 3 nonzero coordinates, numerators up to 32 digits, denominator 40 digits> (72 candidates evaluated)
+time 0.75 s, peak memory 15 MB
+auto: using the prime 1000000207
+inputs/zhang_dirk_s11_p10_tower.txt: s = 11, lower triangular (DIRK), layout algebra, tower k, r8, r9, entries in the tower algebra over Q in k, r8, r9 (degrees 3, 3, 2)
+[M] first failure at order 11 over F_1000000207 (variables -> (640088211, 341150303, 450196851)): tree [[*],[*],[[*]],[[*]]] (order 11, gamma 1584), b.u(t) - 1/gamma(t) = 82908243 (72 candidates evaluated)
+[M] first failure at order 11 over F_1000000207 (variables -> (640088211, 341150303, 646536309)): tree [[*],[*],[[*]],[[*]]] (order 11, gamma 1584), b.u(t) - 1/gamma(t) = 82908243 (72 candidates evaluated)
+[M] first failure at order 11 over F_1000000207 (variables -> (640088211, 450196851, 341150303)): tree [[*],[*],[[*]],[[*]]] (order 11, gamma 1584), b.u(t) - 1/gamma(t) = 82908243 (72 candidates evaluated)
+[M] first failure at order 11 over F_1000000207 (variables -> (640088211, 450196851, 646536309)): tree [[*],[*],[[*]],[[*]]] (order 11, gamma 1584), b.u(t) - 1/gamma(t) = 82908243 (72 candidates evaluated)
+[M] first failure at order 11 over F_1000000207 (variables -> (640088211, 646536309, 341150303)): tree [[*],[*],[[*]],[[*]]] (order 11, gamma 1584), b.u(t) - 1/gamma(t) = 82908243 (72 candidates evaluated)
+[M] first failure at order 11 over F_1000000207 (variables -> (640088211, 646536309, 450196851)): tree [[*],[*],[[*]],[[*]]] (order 11, gamma 1584), b.u(t) - 1/gamma(t) = 82908243 (72 candidates evaluated)
+time 0.02 s, peak memory 14 MB
+inputs/zhang_dirk_s11_p10_tower.txt: s = 11, lower triangular (DIRK), layout algebra, tower k, r8, r9, entries in the tower algebra over Q in k, r8, r9 (degrees 3, 3, 2)
+perturbed: a_7,3 += 1/1000
+[X] first failure at order 2 over the tower algebra (the residual is a unit: nonzero at every point of the tower): tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = <element of the tower algebra: 3 nonzero coordinates, numerators up to 48 digits, denominator 52 digits> (2 candidates evaluated)
+time 0.11 s, peak memory 14 MB

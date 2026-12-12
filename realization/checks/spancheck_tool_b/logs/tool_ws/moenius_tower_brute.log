@@ -1,0 +1,26 @@
+inputs/moenius_s13_p9_tower.txt: brute force over the tower (nested arithmetic): all 486 trees of order < 10 hold; first failing order 10 (719 failing trees of that order), 307 s
+spancheck: first failing order 10, tree [[*],[*],[*],[[*]]], 83 candidates, 14.1 s
+AGREE
+	Command being timed: "python3 tests/run_tower_brute.py inputs/moenius_s13_p9_tower.txt 10"
+	User time (seconds): 322.05
+	System time (seconds): 0.12
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:22.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 104624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24958
+	Voluntary context switches: 1
+	Involuntary context switches: 433
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

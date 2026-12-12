@@ -1,0 +1,37 @@
+tests/inputs/rk4.txt: s = 4, explicit, layout a/b, entries in Q
+[X] first failure at order 5 over Q: tree [[*],[*]] (order 5, gamma 20), b.u(t) - 1/gamma(t) = 1/80 (9 candidates evaluated)
+time 0.00 s, peak memory 23 MB
+../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt: s = 18, explicit, layout number field, entries in Q[x]/(m), deg m = 8
+[X] all rooted-tree conditions through order 11 hold over Q[x]/(g), deg g = 8, g = the squarefree part of m (so at every root of g, in particular at the root in [1.76792148322, 1.76792148322]) (151 candidates evaluated, 27 retained)
+time 1.04 s, peak memory 24 MB
+../../../../analysis/certify18/s18_p11_exact_lob18_k156A.txt: s = 18, explicit, layout number field, entries in Q[x]/(m), deg m = 8
+[X] first failure at order 12 over Q[x]/(g), deg g = 8, g = the squarefree part of m (the residual is a unit of Q[x]/(g): nonzero at every root of g, in particular at the root in [1.76792148322, 1.76792148322]): tree [[*],[[*]],[[*],[[*]]]] (order 12, gamma 10368), b.u(t) - 1/gamma(t) = <element of Q[x]/(g): 8 nonzero coefficien
+time 1.08 s, peak memory 24 MB
+inputs/zhang_dirk_s11_p10_tower.txt: s = 11, lower triangular (DIRK), layout algebra, tower k, r8, r9, entries in the tower algebra over Q in k, r8, r9 (degrees 3, 3, 2)
+[X] all rooted-tree conditions through order 10 hold over the tower algebra (no zero divisor met: holds at every point of the tower, real or complex) (71 candidates evaluated, 19 retained)
+time 0.64 s, peak memory 23 MB
+inputs/zhang_dirk_s11_p10_tower.txt: s = 11, lower triangular (DIRK), layout algebra, tower k, r8, r9, entries in the tower algebra over Q in k, r8, r9 (degrees 3, 3, 2)
+[X] first failure at order 11 over the tower algebra (the residual is a unit: nonzero at every point of the tower): tree [[*],[*],[[*]],[[*]]] (order 11, gamma 1584), b.u(t) - 1/gamma(t) = <element of the tower algebra: 3 nonzero coordinates, numerators up to 32 digits, denominator 40 digits> (72 candidates evaluated)
+time 0.64 s, peak memory 23 MB
+auto: using the prime 1000000009
+inputs/cgpt_s58_p21_nf.txt: s = 58, explicit, layout number field, entries in Q[x]/(m), deg m = 8
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 21090321) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 217806926) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 297246060) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 463856702) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 536143307) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 702753949) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 782193083) (1185 candidates evaluated, 77 retained)
+[M] all rooted-tree conditions through order 21 hold over F_1000000009 (x -> 978909688) (1185 candidates evaluated, 77 retained)
+time 0.59 s, peak memory 54 MB
+auto: using the prime 1000000009
+inputs/cgpt_s58_p21_nf.txt: s = 58, explicit, layout number field, entries in Q[x]/(m), deg m = 8
+[M] first failure at order 22 over F_1000000009 (x -> 21090321): tree [[*],[*],[*],[[*]],[[*]],[[*]],[[*]],[[*]]] (order 22, gamma 1368576), b.u(t) - 1/gamma(t) = 599657970 (1186 candidates evaluated)
+[M] first failure at order 22 over F_1000000009 (x -> 217806926): tree [[*],[*],[*],[[*]],[[*]],[[*]],[[*]],[[*]]] (order 22, gamma 1368576), b.u(t) - 1/gamma(t) = 302998142 (1186 candidates evaluated)
+[M] first failure at order 22 over F_1000000009 (x -> 297246060): tree [[*],[*],[*],[[*]],[[*]],[[*]],[[*]],[[*]]] (order 22, gamma 1368576), b.u(t) - 1/gamma(t) = 574314379 (1186 candidates evaluated)
+[M] first failure at order 22 over F_1000000009 (x -> 463856702): tree [[*],[*],[*],[[*]],[[*]],[[*]],[[*]],[[*]]] (order 22, gamma 1368576), b.u(t) - 1/gamma(t) = 786578046 (1186 candidates evaluated)
+[M] first failure at order 22 over F_1000000009 (x -> 536143307): tree [[*],[*],[*],[[*]],[[*]],[[*]],[[*]],[[*]]] (order 22, gamma 1368576), b.u(t) - 1/gamma(t) = 138215416 (1186 candidates evaluated)
+[M] first failure at order 22 over F_1000000009 (x -> 702753949): tree [[*],[*],[*],[[*]],[[*]],[[*]],[[*]],[[*]]] (order 22, gamma 1368576), b.u(t) - 1/gamma(t) = 945914399 (1186 candidates evaluated)
+[M] first failure at order 22 over F_1000000009 (x -> 782193083): tree [[*],[*],[*],[[*]],[[*]],[[*]],[[*]],[[*]]] (order 22, gamma 1368576), b.u(t) - 1/gamma(t) = 287613431 (1186 candidates evaluated)
+[M] first failure at order 22 over F_1000000009 (x -> 978909688): tree [[*],[*],[*],[[*]],[[*]],[[*]],[[*]],[[*]]] (order 22, gamma 1368576), b.u(t) - 1/gamma(t) = 114988145 (1186 candidates evaluated)
+time 0.60 s, peak memory 56 MB

@@ -1,0 +1,129 @@
+OK  kutta3_1o3_3o4                       P=5  rc=1  0.06s | fail@4 tree [[[*]]] (Q) bf: fail@4 (3 of 4 trees of order 4 fail) | Kutta order-3 family, c2=1/3, c3=3/4
+OK  kutta3_1o3_3o4                       P=3  rc=0  0.06s | pass(Q) bf=pass[4 trees] | Kutta order-3 family, c2=1/3, c3=3/4 [pass control at P = q-1]
+OK  kutta3_2o5_7o8                       P=5  rc=1  0.06s | fail@4 tree [[[*]]] (Q) bf: fail@4 (3 of 4 trees of order 4 fail) | Kutta order-3 family, c2=2/5, c3=7/8
+OK  kutta3_2o5_7o8                       P=3  rc=0  0.06s | pass(Q) bf=pass[4 trees] | Kutta order-3 family, c2=2/5, c3=7/8 [pass control at P = q-1]
+OK  rk4fam_1o3_3o5                       P=6  rc=1  0.06s | fail@5 tree [[*],[*]] (Q) bf: fail@5 (7 of 9 trees of order 5 fail) | 4-stage order-4 family, c2=1/3, c3=3/5, c4=1
+OK  rk4fam_1o3_3o5                       P=4  rc=0  0.06s | pass(Q) bf=pass[8 trees] | 4-stage order-4 family, c2=1/3, c3=3/5, c4=1 [pass control at P = q-1]
+OK  rk4fam_2o7_5o9                       P=6  rc=1  0.06s | fail@5 tree [[*],[*]] (Q) bf: fail@5 (9 of 9 trees of order 5 fail) | 4-stage order-4 family, c2=2/7, c3=5/9, c4=1
+OK  rk4fam_2o7_5o9                       P=4  rc=0  0.06s | pass(Q) bf=pass[8 trees] | 4-stage order-4 family, c2=2/7, c3=5/9, c4=1 [pass control at P = q-1]
+OK  dopri5                               P=7  rc=1  0.06s | fail@6 tree [*,[*],[*]] (Q) bf: fail@6 (11 of 20 trees of order 6 fail) | Dormand-Prince 5th-order weights
+OK  dopri5                               P=5  rc=0  0.06s | pass(Q) bf=pass[17 trees] | Dormand-Prince 5th-order weights [pass control at P = q-1]
+OK  dopri5_P5                            P=5  rc=0  0.06s | pass(Q) bf=pass[17 trees] | Dormand-Prince 5th-order weights, P = 5 (pass expected)
+OK  dopri5_emb4                          P=6  rc=1  0.07s | fail@5 tree [[*],[*]] (Q) bf: fail@5 (9 of 9 trees of order 5 fail) | Dormand-Prince embedded 4th-order weights (b_7 != 0)
+OK  dopri5_emb4                          P=4  rc=0  0.06s | pass(Q) bf=pass[8 trees] | Dormand-Prince embedded 4th-order weights (b_7 != 0) [pass control at P = q-1]
+OK  rkf45_b5                             P=7  rc=1  0.06s | fail@6 tree [[*],[[*]]] (Q) bf: fail@6 (20 of 20 trees of order 6 fail) | Fehlberg 4(5), fifth-order weights
+OK  rkf45_b5                             P=5  rc=0  0.06s | pass(Q) bf=pass[17 trees] | Fehlberg 4(5), fifth-order weights [pass control at P = q-1]
+OK  rkf45_b4                             P=6  rc=1  0.06s | fail@5 tree [[*],[*]] (Q) bf: fail@5 (9 of 9 trees of order 5 fail) | Fehlberg 4(5), fourth-order weights (b_6 = 0: unused last stage)
+OK  rkf45_b4                             P=4  rc=0  0.07s | pass(Q) bf=pass[8 trees] | Fehlberg 4(5), fourth-order weights (b_6 = 0: unused last stage) [pass control at P = q-1]
+OK  bs32_b3                              P=5  rc=1  0.06s | fail@4 tree [[[*]]] (Q) bf: fail@4 (2 of 4 trees of order 4 fail) | Bogacki-Shampine, third-order weights (b_4 = 0)
+OK  bs32_b3                              P=3  rc=0  0.07s | pass(Q) bf=pass[4 trees] | Bogacki-Shampine, third-order weights (b_4 = 0) [pass control at P = q-1]
+OK  bs32_b2                              P=5  rc=1  0.07s | fail@3 tree [[*]] (Q) bf: fail@3 (2 of 2 trees of order 3 fail) | Bogacki-Shampine, second-order weights
+OK  bs32_b2                              P=2  rc=0  0.06s | pass(Q) bf=pass[2 trees] | Bogacki-Shampine, second-order weights [pass control at P = q-1]
+OK  euler_extrap_k4                      P=6  rc=1  0.06s | fail@5 tree [[*],[*]] (Q) bf: fail@5 (9 of 9 trees of order 5 fail) | Aitken-Neville extrapolation of explicit Euler, n_j = 1..4, 7 stages (many repeated nodes)
+OK  euler_extrap_k4                      P=4  rc=0  0.06s | pass(Q) bf=pass[8 trees] | Aitken-Neville extrapolation of explicit Euler, n_j = 1..4, 7 stages (many repeated nodes) [pass control at P = q-1]
+OK  euler_extrap_k6                      P=8  rc=1  0.07s | fail@7 tree [[[*]],[[*]]] (Q) bf: fail@7 (48 of 48 trees of order 7 fail) | Aitken-Neville extrapolation of explicit Euler, n_j = 1..6, 16 stages (many repeated nodes)
+OK  euler_extrap_k6                      P=6  rc=0  0.06s | pass(Q) bf=pass[37 trees] | Aitken-Neville extrapolation of explicit Euler, n_j = 1..6, 16 stages (many repeated nodes) [pass control at P = q-1]
+OK  lobatto3c                            P=6  rc=1  0.06s | fail@5 tree [[*],[*]] (Q) bf: fail@5 (9 of 9 trees of order 5 fail) | Lobatto IIIC, 3 stages (fully implicit, rational)
+OK  lobatto3c                            P=4  rc=0  0.06s | pass(Q) bf=pass[8 trees] | Lobatto IIIC, 3 stages (fully implicit, rational) [pass control at P = q-1]
+OK  lobatto3b                            P=6  rc=1  0.06s | fail@5 tree [[*],[*]] (Q) bf: fail@5 (9 of 9 trees of order 5 fail) | Lobatto IIIB, 3 stages (last column zero)
+OK  lobatto3b                            P=4  rc=0  0.06s | pass(Q) bf=pass[8 trees] | Lobatto IIIB, 3 stages (last column zero) [pass control at P = q-1]
+OK  rk4_permuted                         P=6  rc=1  0.06s | fail@5 tree [[*],[*]] (Q) bf: fail@5 (9 of 9 trees of order 5 fail) | RK4 with stages permuted (entries above the diagonal; same method)
+OK  rk4_permuted                         P=4  rc=0  0.06s | pass(Q) bf=pass[8 trees] | RK4 with stages permuted (entries above the diagonal; same method) [pass control at P = q-1]
+OK  random_erk5_0                        P=5  rc=1  0.06s | fail@3 tree [[*]] (Q) bf: fail@3 (1 of 2 trees of order 3 fail) | random explicit 5 stages, b exact for polynomials of degree 2
+OK  random_erk5_0                        P=2  rc=0  0.06s | pass(Q) bf=pass[2 trees] | random explicit 5 stages, b exact for polynomials of degree 2 [pass control at P = q-1]
+OK  random_erk5_1                        P=5  rc=1  0.07s | fail@3 tree [[*]] (Q) bf: fail@3 (1 of 2 trees of order 3 fail) | random explicit 5 stages, b exact for polynomials of degree 2
+OK  random_erk5_1                        P=2  rc=0  0.07s | pass(Q) bf=pass[2 trees] | random explicit 5 stages, b exact for polynomials of degree 2 [pass control at P = q-1]
+OK  random_dirk4_0                       P=4  rc=1  0.07s | fail@2 tree [*] (Q) bf: fail@2 (1 of 1 trees of order 2 fail) | random DIRK 4 stages, sum b = 1
+OK  random_dirk4_0                       P=1  rc=0  0.06s | pass(Q) bf=pass[1 trees] | random DIRK 4 stages, sum b = 1 [pass control at P = q-1]
+OK  random_dirk4_1                       P=4  rc=1  0.07s | fail@2 tree [*] (Q) bf: fail@2 (1 of 1 trees of order 2 fail) | random DIRK 4 stages, sum b = 1
+OK  random_dirk4_1                       P=1  rc=0  0.07s | pass(Q) bf=pass[1 trees] | random DIRK 4 stages, sum b = 1 [pass control at P = q-1]
+OK  random_implicit3                     P=3  rc=1  0.07s | fail@1 tree * (Q) bf: fail@1 (1 of 1 trees of order 1 fail) | random fully implicit 3 stages (generic: fails at 1)
+OK  planted_extrap6_q3                   P=8  rc=1  0.06s | fail@3 tree [[*]] (Q) bf: fail@3 (2 of 2 trees of order 3 fail) | Euler extrapolation k=6 with b += w, w orthogonal to u(t) for |t| <= 2
+OK  planted_extrap6_q3                   P=2  rc=0  0.06s | pass(Q) bf=pass[2 trees] | Euler extrapolation k=6 with b += w, w orthogonal to u(t) for |t| <= 2 [pass control at P = q-1]
+OK  planted_extrap6_q5                   P=8  rc=1  0.06s | fail@5 tree [[*],[*]] (Q) bf: fail@5 (9 of 9 trees of order 5 fail) | Euler extrapolation k=6 with b += w, w orthogonal to u(t) for |t| <= 4
+OK  planted_extrap6_q5                   P=4  rc=0  0.06s | pass(Q) bf=pass[8 trees] | Euler extrapolation k=6 with b += w, w orthogonal to u(t) for |t| <= 4 [pass control at P = q-1]
+OK  planted_extrap6_q6                   P=8  rc=1  0.06s | fail@6 tree [[*],[[*]]] (Q) bf: fail@6 (20 of 20 trees of order 6 fail) | Euler extrapolation k=6 with b += w, w orthogonal to u(t) for |t| <= 5
+OK  planted_extrap6_q6                   P=5  rc=0  0.06s | pass(Q) bf=pass[17 trees] | Euler extrapolation k=6 with b += w, w orthogonal to u(t) for |t| <= 5 [pass control at P = q-1]
+OK  planted_dopri5_a32                   P=7  rc=1  0.06s | fail@3 tree [[*]] (Q) bf: fail@3 (1 of 2 trees of order 3 fail) | DP5 with a32 += 1/1000, a31 -= 1/1000 (c unchanged): fails at 3
+OK  planted_dopri5_a32                   P=2  rc=0  0.06s | pass(Q) bf=pass[2 trees] | DP5 with a32 += 1/1000, a31 -= 1/1000 (c unchanged): fails at 3 [pass control at P = q-1]
+OK  planted_dopri5_row4                  P=7  rc=1  0.06s | fail@4 tree [[[*]]] (Q) bf: fail@4 (2 of 4 trees of order 4 fail) | DP5 row 4 perturbed, A1 and A c unchanged: fails at 4
+OK  planted_dopri5_row4                  P=3  rc=0  0.06s | pass(Q) bf=pass[4 trees] | DP5 row 4 perturbed, A1 and A c unchanged: fails at 4 [pass control at P = q-1]
+OK  dopri5_toolperturb                   P=6  rc=1  0.07s | fail@2 tree [*] (Q) bf: fail@2 (1 of 1 trees of order 2 fail) | tool --perturb 3 2 1/1000
+OK  rk4_split_stages                     P=6  rc=1  0.06s | fail@5 tree [[*],[*]] (Q) bf: fail@5 (9 of 9 trees of order 5 fail) | RK4 with stage 1 duplicated as a zero row and stage 2 duplicated, weights split: order 4
+OK  rk4_split_stages                     P=4  rc=0  0.07s | pass(Q) bf=pass[8 trees] | RK4 with stage 1 duplicated as a zero row and stage 2 duplicated, weights split: order 4 [pass control at P = q-1]
+OK  rk4_two_unused                       P=6  rc=1  0.06s | fail@5 tree [[*],[*]] (Q) bf: fail@5 (9 of 9 trees of order 5 fail) | RK4 plus two stages with b = 0 (one depends on the other)
+OK  rk4_two_unused                       P=4  rc=0  0.07s | pass(Q) bf=pass[8 trees] | RK4 plus two stages with b = 0 (one depends on the other) [pass control at P = q-1]
+OK  zero_b                               P=3  rc=1  0.06s | fail@1 tree * (Q) bf: fail@1 (1 of 1 trees of order 1 fail) | RK4 A with b = 0: fails at 1
+OK  euler_P1                             P=1  rc=0  0.06s | pass(Q) bf=pass[1 trees] | explicit Euler, P = 1
+OK  euler_P9                             P=9  rc=1  0.06s | fail@2 tree [*] (Q) bf: fail@2 (1 of 1 trees of order 2 fail) | explicit Euler, P = 9: fails at 2
+OK  euler_P9                             P=1  rc=0  0.06s | pass(Q) bf=pass[1 trees] | explicit Euler, P = 9: fails at 2 [pass control at P = q-1]
+OK  one_stage_half                       P=4  rc=1  0.06s | fail@3 tree [[*]] (Q) bf: fail@3 (2 of 2 trees of order 3 fail) | implicit midpoint (1 stage): order 2
+OK  one_stage_half                       P=2  rc=0  0.06s | pass(Q) bf=pass[2 trees] | implicit midpoint (1 stage): order 2 [pass control at P = q-1]
+OK  one_stage_b_half                     P=3  rc=1  0.06s | fail@1 tree * (Q) bf: fail@1 (1 of 1 trees of order 1 fail) | b = 1/2: fails at 1
+OK  repeated_nodes                       P=5  rc=1  0.06s | fail@2 tree [*] (Q) bf: fail@2 (1 of 1 trees of order 2 fail) | c = (0, 1/2, 1/2, 1/2) (repeated nodes), RK4 weights
+OK  repeated_nodes                       P=1  rc=0  0.06s | pass(Q) bf=pass[1 trees] | c = (0, 1/2, 1/2, 1/2) (repeated nodes), RK4 weights [pass control at P = q-1]
+OK  sdirk2_sqrt2                         P=4  rc=1  0.06s | fail@3 tree [[*]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@3 (2 of 2 trees of order 3 fail) | 2-stage SDIRK, gamma = 1 - sqrt2/2, order 2
+OK  sdirk2_sqrt2                         P=2  rc=0  0.06s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[2 trees] | 2-stage SDIRK, gamma = 1 - sqrt2/2, order 2 [pass control at P = q-1]
+OK  sdirk2_sqrt2_negroot                 P=4  rc=1  0.06s | fail@3 tree [[*]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@3 (2 of 2 trees of order 3 fail) | same entries, root -sqrt2 selected (gamma = 1 + sqrt2/2)
+OK  sdirk2_sqrt2_negroot                 P=2  rc=0  0.07s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[2 trees] | same entries, root -sqrt2 selected (gamma = 1 + sqrt2/2) [pass control at P = q-1]
+OK  sdirk2_sqrt2_noroot                  P=4  rc=1  0.07s | fail@3 tree [[*]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@3 (2 of 2 trees of order 3 fail) | same, no root line
+OK  sdirk2_sqrt2_noroot                  P=2  rc=0  0.06s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[2 trees] | same, no root line [pass control at P = q-1]
+OK  kutta3_sqrt2                         P=5  rc=1  0.06s | fail@4 tree [[[*]]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@4 (4 of 4 trees of order 4 fail) | Kutta order-3 family, c2 = sqrt2/3, c3 = 1/2 + sqrt2/5
+OK  kutta3_sqrt2                         P=3  rc=0  0.06s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[4 trees] | Kutta order-3 family, c2 = sqrt2/3, c3 = 1/2 + sqrt2/5 [pass control at P = q-1]
+OK  kutta3_sqrt2_highdeg                 P=5  rc=1  0.06s | fail@4 tree [[[*]]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@4 (4 of 4 trees of order 4 fail) | same, every entry written as e + 3 m(x) (coefficient lists longer than deg m)
+OK  kutta3_sqrt2_highdeg                 P=3  rc=0  0.06s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[4 trees] | same, every entry written as e + 3 m(x) (coefficient lists longer than deg m) [pass control at P = q-1]
+OK  rk4fam_sqrt2                         P=6  rc=1  0.06s | fail@5 tree [[*],[*]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@5 (9 of 9 trees of order 5 fail) | 4-stage order-4 family, c2 = sqrt2/4, c3 = 1/2 + sqrt2/7
+OK  rk4fam_sqrt2                         P=4  rc=0  0.06s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[8 trees] | 4-stage order-4 family, c2 = sqrt2/4, c3 = 1/2 + sqrt2/7 [pass control at P = q-1]
+OK  rk4fam_sqrt2_nonmonic                P=6  rc=1  0.06s | fail@5 tree [[*],[*]] (x^2-2) bf: fail@5 (9 of 9 trees of order 5 fail) | same as rk4fam_sqrt2, field line -4 0 2
+OK  rk4fam_sqrt2_nonmonic                P=4  rc=0  0.07s | pass(x^2-2) bf=pass[8 trees] | same as rk4fam_sqrt2, field line -4 0 2 [pass control at P = q-1]
+OK  planted_rk4fam_sqrt2_q3              P=6  rc=1  0.07s | fail@3 tree [[*]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@3 (2 of 2 trees of order 3 fail) | rk4fam_sqrt2 with b += w, w orthogonal to 1 and c: fails at 3
+OK  planted_rk4fam_sqrt2_q3              P=2  rc=0  0.06s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[2 trees] | rk4fam_sqrt2 with b += w, w orthogonal to 1 and c: fails at 3 [pass control at P = q-1]
+OK  random_dirk4_sqrt2                   P=5  rc=1  0.06s | fail@3 tree [[*]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@3 (1 of 2 trees of order 3 fail) | random DIRK over Q(sqrt2), b exact for polynomials of degree 2
+OK  random_dirk4_sqrt2                   P=2  rc=0  0.06s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[2 trees] | random DIRK over Q(sqrt2), b exact for polynomials of degree 2 [pass control at P = q-1]
+OK  kutta3_cbrt2                         P=5  rc=1  0.06s | fail@4 tree [[[*]]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@4 (4 of 4 trees of order 4 fail) | Kutta order-3 family, c2 = cbrt2/3, c3 = cbrt4/2
+OK  kutta3_cbrt2                         P=3  rc=0  0.07s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[4 trees] | Kutta order-3 family, c2 = cbrt2/3, c3 = cbrt4/2 [pass control at P = q-1]
+OK  rk4fam_cbrt2                         P=6  rc=1  0.06s | fail@5 tree [[*],[*]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@5 (9 of 9 trees of order 5 fail) | 4-stage order-4 family, c2 = cbrt2/4, c3 = cbrt4/3
+OK  rk4fam_cbrt2                         P=4  rc=0  0.06s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[8 trees] | 4-stage order-4 family, c2 = cbrt2/4, c3 = cbrt4/3 [pass control at P = q-1]
+OK  planted_rk4fam_cbrt2_a32             P=6  rc=1  0.07s | fail@3 tree [[*]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@3 (1 of 2 trees of order 3 fail) | rk4fam_cbrt2 with a32 += cbrt2/1000, a31 -= cbrt2/1000: fails at 3
+OK  planted_rk4fam_cbrt2_a32             P=2  rc=0  0.06s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[2 trees] | rk4fam_cbrt2 with a32 += cbrt2/1000, a31 -= cbrt2/1000: fails at 3 [pass control at P = q-1]
+OK  planted_rk4fam_cbrt2_b               P=6  rc=1  0.06s | fail@3 tree [[*]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@3 (2 of 2 trees of order 3 fail) | rk4fam_cbrt2, b += w orthogonal to 1, c
+OK  planted_rk4fam_cbrt2_b               P=2  rc=0  0.07s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[2 trees] | rk4fam_cbrt2, b += w orthogonal to 1, c [pass control at P = q-1]
+OK  random_dirk3_cbrt2                   P=5  rc=1  0.06s | fail@3 tree [[*]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@3 (1 of 2 trees of order 3 fail) | random DIRK over Q(cbrt2), b exact for degree 2
+OK  random_dirk3_cbrt2                   P=2  rc=0  0.06s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[2 trees] | random DIRK over Q(cbrt2), b exact for degree 2 [pass control at P = q-1]
+OK  reducible_sqrt2_x3_root_sqrt2        P=5  rc=1  0.06s | fail@4 tree [[[*]]] (x^2-2 (sqrt2)) bf: fail@4 (4 of 4 trees of order 4 fail) | m = (x^2-2)(x-3), root sqrt2 selected
+OK  reducible_sqrt2_x3_root_sqrt2        P=3  rc=0  0.06s | pass(x^2-2 (sqrt2)) bf=pass[4 trees] | m = (x^2-2)(x-3), root sqrt2 selected [pass control at P = q-1]
+OK  reducible_sqrt2_x3_root_negsqrt2     P=5  rc=1  0.06s | fail@4 tree [[[*]]] (x^2-2 (-sqrt2)) bf: fail@4 (4 of 4 trees of order 4 fail) | m = (x^2-2)(x-3), root -sqrt2 selected
+OK  reducible_sqrt2_x3_root_negsqrt2     P=3  rc=0  0.06s | pass(x^2-2 (-sqrt2)) bf=pass[4 trees] | m = (x^2-2)(x-3), root -sqrt2 selected [pass control at P = q-1]
+OK  reducible_sqrt2_x3_root_3            P=5  rc=1  0.06s | fail@3 tree [[*]] (x-3) bf: fail@3 (1 of 2 trees of order 3 fail) | m = (x^2-2)(x-3), root 3 selected
+OK  reducible_sqrt2_x3_root_3            P=2  rc=0  0.07s | pass(x-3) bf=pass[2 trees] | m = (x^2-2)(x-3), root 3 selected [pass control at P = q-1]
+OK  reducible_sqrt2_x3_noroot            P=5  rc=1  0.06s | fail@4 tree [[[*]]] (x^2-2 (sqrt2)) bf: fail@4 (4 of 4 trees of order 4 fail); fail@3 tree [[*]] (x-3) bf: fail@3 (1 of 2 trees of order 3 fail) | m = (x^2-2)(x-3), no root line (every factor)
+OK  reducible_sqrt2_x3_noroot            P=2  rc=0  0.06s | pass(x^2-2 (sqrt2)) bf=pass[2 trees]; pass(x-3) bf=pass[2 trees] | m = (x^2-2)(x-3), no root line (every factor) [pass control at P = q-1]
+OK  reducible_sqrt2_cbrt2_root_sqrt2     P=6  rc=1  0.06s | fail@5 tree [[*],[*]] (x^2-2) bf: fail@5 (9 of 9 trees of order 5 fail) | m = (x^2-2)(x^3-2), root sqrt2: order 4 expected
+OK  reducible_sqrt2_cbrt2_root_sqrt2     P=4  rc=0  0.06s | pass(x^2-2) bf=pass[8 trees] | m = (x^2-2)(x^3-2), root sqrt2: order 4 expected [pass control at P = q-1]
+OK  reducible_sqrt2_cbrt2_root_cbrt2     P=6  rc=1  0.06s | fail@4 tree [[[*]]] (x^3-2) bf: fail@4 (4 of 4 trees of order 4 fail) | m = (x^2-2)(x^3-2), root cbrt2: order 3 expected
+OK  reducible_sqrt2_cbrt2_root_cbrt2     P=3  rc=0  0.06s | pass(x^3-2) bf=pass[4 trees] | m = (x^2-2)(x^3-2), root cbrt2: order 3 expected [pass control at P = q-1]
+OK  reducible_sqrt2_cbrt2_noroot         P=6  rc=1  0.06s | fail@4 tree [[[*]]] (x^3-2) bf: fail@4 (4 of 4 trees of order 4 fail); fail@5 tree [[*],[*]] (x^2-2) bf: fail@5 (9 of 9 trees of order 5 fail) | m = (x^2-2)(x^3-2), no root line
+OK  reducible_sqrt2_cbrt2_noroot         P=3  rc=0  0.07s | pass(x^3-2) bf=pass[4 trees]; pass(x^2-2) bf=pass[4 trees] | m = (x^2-2)(x^3-2), no root line [pass control at P = q-1]
+OK  tower_rk4fam                         P=6  rc=1  0.07s | fail@5 tree [[*],[*]] (tower) bf: fail@5 (9 of 9 trees of order 5 fail) | tower u^2-2, v^3-2; c2 = u/4, c3 = v^2/3: order 4
+OK  tower_rk4fam                         P=4  rc=0  0.06s | pass(tower) bf=pass[8 trees] | tower u^2-2, v^3-2; c2 = u/4, c3 = v^2/3: order 4 [pass control at P = q-1]
+OK  tower_rk4fam_planted                 P=6  rc=1  0.06s | fail@3 tree [[*]] (tower) bf: fail@3 (2 of 2 trees of order 3 fail) | same with b += w orthogonal to 1, c: fails at 3
+OK  tower_rk4fam_planted                 P=2  rc=0  0.06s | pass(tower) bf=pass[2 trees] | same with b += w orthogonal to 1, c: fails at 3 [pass control at P = q-1]
+OK  radau2a3_sqrt6                       P=7  rc=1  0.06s | fail@6 tree [[*],[[*]]] ([Fraction(-6, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@6 (20 of 20 trees of order 6 fail) | Radau IIA 3 stages (collocation), order 5
+OK  radau2a3_sqrt6                       P=5  rc=0  0.06s | pass([Fraction(-6, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[17 trees] | Radau IIA 3 stages (collocation), order 5 [pass control at P = q-1]
+OK  lobatto3a4_sqrt5                     P=8  rc=1  0.06s | fail@7 tree [[[*]],[[*]]] ([Fraction(-5, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@7 (48 of 48 trees of order 7 fail) | Lobatto IIIA 4 stages (collocation), order 6
+OK  lobatto3a4_sqrt5                     P=6  rc=0  0.06s | pass([Fraction(-5, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[37 trees] | Lobatto IIIA 4 stages (collocation), order 6 [pass control at P = q-1]
+OK  colloc4_cbrt2_order5                 P=7  rc=1  0.07s | fail@6 tree [[*],[[*]]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@6 (20 of 20 trees of order 6 fail) | collocation, 4 nodes in Q(cbrt2), last node from the orthogonality condition: order 5 expected
+OK  colloc4_cbrt2_order5                 P=5  rc=0  0.06s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[17 trees] | collocation, 4 nodes in Q(cbrt2), last node from the orthogonality condition: order 5 expected [pass control at P = q-1]
+OK  colloc4_cbrt2_order4                 P=6  rc=1  0.06s | fail@5 tree [[*],[*]] ([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf: fail@5 (9 of 9 trees of order 5 fail) | collocation, 4 nodes in Q(cbrt2) without orthogonality: order 4 expected
+OK  colloc4_cbrt2_order4                 P=4  rc=0  0.06s | pass([Fraction(-2, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]) bf=pass[8 trees] | collocation, 4 nodes in Q(cbrt2) without orthogonality: order 4 expected [pass control at P = q-1]
+OK  reducible_radau_lobatto_root_sqrt6   P=8  rc=1  0.07s | fail@6 tree [[*],[[*]]] (x^2-6) bf: fail@6 (20 of 20 trees of order 6 fail) | m = (x^2-6)(x^2-5): Radau IIA 3 (padded) at sqrt6, root sqrt6 selected: order 5
+OK  reducible_radau_lobatto_root_sqrt6   P=5  rc=0  0.06s | pass(x^2-6) bf=pass[17 trees] | m = (x^2-6)(x^2-5): Radau IIA 3 (padded) at sqrt6, root sqrt6 selected: order 5 [pass control at P = q-1]
+OK  reducible_radau_lobatto_root_sqrt5   P=8  rc=1  0.07s | fail@7 tree [[[*]],[[*]]] (x^2-5) bf: fail@7 (48 of 48 trees of order 7 fail) | same ring, root sqrt5 selected: Lobatto IIIA 4, order 6
+OK  reducible_radau_lobatto_root_sqrt5   P=6  rc=0  0.06s | pass(x^2-5) bf=pass[37 trees] | same ring, root sqrt5 selected: Lobatto IIIA 4, order 6 [pass control at P = q-1]
+OK  reducible_radau_lobatto_noroot       P=8  rc=1  0.06s | fail@7 tree [[[*]],[[*]]] (x^2-5) bf: fail@7 (48 of 48 trees of order 7 fail); fail@6 tree [[*],[[*]]] (x^2-6) bf: fail@6 (20 of 20 trees of order 6 fail) | same ring, no root line
+OK  reducible_radau_lobatto_noroot       P=5  rc=0  0.07s | pass(x^2-5) bf=pass[17 trees]; pass(x^2-6) bf=pass[17 trees] | same ring, no root line [pass control at P = q-1]
+OK  euler_extrap_k8                      P=9  rc=1  0.08s | fail@9 tree [[*],[*],[*],[*]] (Q) bf: fail@9 (262 of 286 trees of order 9 fail) | Euler extrapolation k=8, 29 stages
+OK  euler_extrap_k8                      P=8  rc=0  0.08s | pass(Q) bf=pass[200 trees] | Euler extrapolation k=8, 29 stages [pass control at P = q-1]
+OK  planted_extrap8_q8                   P=9  rc=1  0.07s | fail@8 tree [[*],[*],[[*]]] (Q) bf: fail@8 (115 of 115 trees of order 8 fail) | Euler extrapolation k=8, b += w orthogonal to u(t), |t| <= 7
+OK  planted_extrap8_q8                   P=7  rc=0  0.07s | pass(Q) bf=pass[85 trees] | Euler extrapolation k=8, b += w orthogonal to u(t), |t| <= 7 [pass control at P = q-1]
+cases: 128, with problems: 0
