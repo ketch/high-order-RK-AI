@@ -50,7 +50,7 @@ as zero in stored tableaux with 61-110 digits (the depth with threshold 0 is als
    p = 12..20 are stored, with order verified over Q (every rooted tree through order p) for p = 12..17 and 20 [X]
    (p = 12..15 by `verify_file.py` and by check B; p = 16, 17 by check B's reduction modulo primes with a proved height
    bound; p = 20 by the span-closure verifier of `../../checks/zhang_review_b/`), and modulo primes (all trees modulo
-   5 and 4 primes, check B) for p = 18, 19 [M]. Their width at depth p is larger than that of
+   5 and 4 primes, check B) for p = 18, 19 [M], and exactly over Q for p = 18, 19 by the span-closure verifier (supervisor, 2026-12-12) [X]. Their width at depth p is larger than that of
    GBS (5-9 against 4-6): the stages form a diamond-shaped profile with about p^2/4 stages and a peak of about p/2.
 4. **Pareto table (Section 4).** At D = p the best width is still GBS-type (about p/4) against a counting bound of
    2-3. From p = 14 on the pipeline methods beat the GBS family at D = p + 2..40: by one processor at D = p + 2..8
@@ -520,7 +520,7 @@ byte-for-byte identical.
 | `s92_p20_d20_pipe_exact.txt` | 20 | 92 | 20 | 9 (6), 8 (5), 7 (5), 6 (5), 5 (5) | 3 | 1.9e+20, 1.4e+14 |
 
 Only `s41_p14_d14` improves on the GBS family in width (3 processors at D = 17, GBS 4); the others are new points in
-(order, depth, stages) at depth p: **S_dep(p) <= 32, 37, 41, 51, 57, 65 at p = 12..17 [X], 71, 83 at p = 18, 19 [M],
+(order, depth, stages) at depth p: **S_dep(p) <= 32, 37, 41, 51, 57, 65 at p = 12..17 [X], 71, 83 at p = 18, 19 [X, span-closure verifier, 2026-12-12],
 92 at p = 20 [X]** (depth and stage count [X] for all; the label is that of the order check: [X] for p <= 17 (B) and
 p = 20 (zhang_review_b), [M] for p = 18, 19 (B: all trees modulo 5 and 4 primes)).
 

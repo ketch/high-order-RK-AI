@@ -1,7 +1,7 @@
 # explicit Runge-Kutta method, 83 stages, constructed for classical order 19; exact rational coefficients
 # depth-oriented pipeline construction (realization/parallel/high_order/pipe.py; FINDINGS 55 construction with least-level choices), dense order n = 9, e = 8, generations [(1, 1), (2, 2), (3, 3), (4, 8)], fewest-layer width 8
 # command: NLBITS=9689 python3 exact.py 19 0 methods/s83_p19_d19_pipe_exact.txt (before pruning) 100 9 gens=1,1;2,2;3,3;4,8 8 seqs/seq_p19.json; seed used 95
-# depth 19 (levels of the dependency graph); order check: power-series test of these exact coefficients modulo three primes passes (check_exact.py); the 100-digit testers of realization/checks/tools on a 120-digit rounding give defects <= 1.3e-51 through order 19 and violate order 20; not checked tree by tree over Q
+# depth 19 (levels of the dependency graph); order check: power-series test of these exact coefficients modulo three primes passes (check_exact.py); the 100-digit testers of realization/checks/tools on a 120-digit rounding give defects <= 1.3e-51 through order 19 and violate order 20; not checked tree by tree over Q Update 2026-12-12 (supervisor): every rooted tree through the order holds exactly over Q [X], span-closure verifier `realization/checks/zhang_review_b/code/spancheck.py` (s71: 23.7 s, s83: 32.6 s; a perturbed a_52 by 1e-40 fails at order 9 as control); log `realization/parallel/high_order/logs/spancheck_p18_p19.log`.
 # layout: a i j value, b i value (1-based)
 # dead stages removed by prune.py from a 86-stage tableau: [5, 9, 14] (b_i = 0 and no stage depends on them; equivalent method)
 a 2 1 1/4
