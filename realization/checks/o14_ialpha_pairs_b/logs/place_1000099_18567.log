@@ -1,0 +1,24 @@
+F: degree 422; prime p = 1000099
+[M] F(D0) = 0 at D0 = 18567; F'(D0) = 483541 (nonzero: simple root); lc(F) mod p = 913770
+[M] Res_c(P,Q)(D0,T): degree 39 in T (bound 39); 10 extra evaluation points agree
+[M] cross-check: C(D0,T) (check B's curve) divides Res(D0,T): True
+[M] F_p-roots T of Res(D0,T): 5
+  T = 0: excluded by a guard or non-unit (guard T)
+  T = 1: excluded by a guard or non-unit (guard T-1)
+  T = 57201: source point: c = 292908, gcd(P,Q) degree 1, P lead unit True, P const unit True; s = 976348, beta = 630422; tau = 0
+  tau = 0; t = 174872; w = b/t = 601871; Y = 240903
+  simple node w: joint 12 moments pass; local D_lam g + s'g on double eigenline True; opposite scalar identity pass
+    I-alpha: 51 of 51 relations nonzero (units), 0 zero; Hankel minors ['677496', '24320', '455952']
+    I-beta : 7 of 7 relations nonzero (units), 0 zero
+    II-alpha: 7 of 7 relations nonzero (units), 0 zero; Hankel det 929536
+    moments m1..m6 = ['167439', '494112', '349519', '340567', '773001', '815739']
+  simple node Y: joint 12 moments pass; local D_lam g + s'g on double eigenline True; opposite scalar identity fail
+    I-alpha: 51 of 51 relations nonzero (units), 0 zero; Hankel minors ['807293', '399025', '841837']
+    I-beta : 7 of 7 relations nonzero (units), 0 zero
+    II-alpha: 7 of 7 relations nonzero (units), 0 zero; Hankel det 310612
+    moments m1..m6 = ['370656', '579741', '277849', '58904', '195250', '747119']
+  self-control (source functional B(Jf,.)): I-alpha (0, 51, 51) Hankel ['0', '0', '0']; I-beta (7, 0, 7); II-alpha (7, 0, 7)
+  T = 89321: source point: c = 612428, gcd(P,Q) degree 1, P lead unit True, P const unit True; s = 1375, beta = 184349; tau = 384960
+  T = 950828: source point: c = 205104, gcd(P,Q) degree 1, P lead unit True, P const unit True; s = 558282, beta = 646164; tau = 687634
+[M] F_p-points above D0 that pass the source equations and have tau = 0: [57201]
+[M] cross-check: t*(D0) from the round-5 certificate = 57201 (C18 U17 = 761974)

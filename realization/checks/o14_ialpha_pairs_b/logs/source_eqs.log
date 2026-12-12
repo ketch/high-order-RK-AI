@@ -1,0 +1,15 @@
+row 2: free symbols ['D', 'T', 'beta', 'c', 'n1', 'n2', 's']
+row 3: free symbols ['D', 'T', 'beta', 'n1', 'n2', 's']
+row 4: free symbols ['D', 'T', 'beta', 'n2', 's']
+row 5: free symbols ['D', 'T', 'beta', 's']
+row 6: free symbols ['D', 'T', 'beta', 's']
+s = -2*(3*D*T - 5*D - 5*T + 7)/(D - 1)
+beta = -6*(T - 1)*(2*D**2 - 7*D + 7)/(D - 1)
+n2 = 2*(D + T - 1)/(D*T)
+n1 = -2*(T - 1)*(6*D**2*T - 3*D**2 - 6*D*T + 5*D - 2*T)/(D**2*T**2)
+denominator of P: D**2*T**2*(D - 1)
+denominator of Q: D**2*T**2*(D - 1)
+deg_c P = 6  deg_c Q = 7
+content of P in Q[D,T]: 4 ; content of Q: 4
+P coefficient degrees in (D,T): [4, 4, 4, 4, 4, 4, 4] [3, 3, 3, 3, 3, 3, 3]
+Q coefficient degrees in (D,T): [4, 4, 4, 4, 4, 4, 4, 4] [3, 3, 3, 3, 3, 3, 3, 3]

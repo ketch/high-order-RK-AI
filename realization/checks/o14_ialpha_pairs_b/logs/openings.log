@@ -1,0 +1,35 @@
+I-alpha  v2..v6 = [2*lam*(d + 1), 6*lam, 12*lam, 20*lam, 30*lam]
+II-alpha v2..v6 = [-2*k*lam*(k - 1)*(2*k - 1)*(3*k**2 - 3*k - 1), -3*k**2*lam*(k - 1)*(6*k**2 - 9*k + 1), -12*k**3*lam*(k - 1)*(2*k - 3), -10*k**3*lam*(k - 1)*(3*k - 5), -30*k**3*lam*(k - 2)*(k - 1)]
+[X] alpha: v_j = lam j F(t^(j-1)), j = 2..6; v1 does not occur in the alpha equations (free)
+[X] I-beta: 5x5 minors of the 5x6 system in (v2..v6, lam): [(2*x - 1)*(2*x**2 - 2*x - 1)/60, x*(6*x**2 - 10*x + 1)/60, x**2*(4*x - 7)/30, x**2*(x - 2)/6, x**2*(2*x - 5)/12, -x**2*(2*x**2 - 6*x + 5)/60]
+[X] I-beta: gcd of the 5x5 minors over Q[x] = 1
+I-beta kernel (v2..v6) = [(2*x - 1)*(2*x**2 - 2*x - 1)/60, x*(6*x**2 - 10*x + 1)/60, x**2*(4*x - 7)/30, x**2*(x - 2)/6, x**2*(2*x - 5)/12]  lam = -x**2*(2*x**2 - 6*x + 5)/60
+[X] Ia: degree 2: 3 independent relations (complete space)
+[X] Ia: degree 3: 13 independent relations (complete space)
+[X] Ia: degree 4: 35 independent relations (complete space)
+[X] Ia: degree 5: 75 independent relations (complete space)
+[X] IIa: degree 2: 0 independent relations (complete space)
+[X] IIa: degree 3: 1 independent relations (complete space)
+[X] IIa: degree 4: 6 independent relations (complete space)
+[X] IIa: degree 5: 20 independent relations (complete space)
+[X] Ib: degree 2: 0 independent relations (complete space)
+[X] Ib: degree 3: 1 independent relations (complete space)
+[X] Ib: degree 4: 6 independent relations (complete space)
+[X] Ib: degree 5: 20 independent relations (complete space)
+[X] every relation vanishes identically on mu c^j v_j(params) (lam = 0 included by homogeneity)
+compare Ia degree 2: mine rank 3, author's rank 3, joint rank 3 EQUAL SPANS
+compare Ia degree 3: mine rank 13, author's rank 13, joint rank 13 EQUAL SPANS
+compare Ia degree 4: mine rank 35, author's rank 35, joint rank 35 EQUAL SPANS
+[X] all 51 of the author's Ia relations vanish on my Ia family
+compare Ib degree 2: mine rank 0, author's rank 0, joint rank 0 EQUAL SPANS
+compare Ib degree 3: mine rank 1, author's rank 1, joint rank 1 EQUAL SPANS
+compare Ib degree 4: mine rank 6, author's rank 6, joint rank 6 EQUAL SPANS
+[X] all 7 of the author's Ib relations vanish on my Ib family
+compare IIa degree 2: mine rank 0, author's rank 0, joint rank 0 EQUAL SPANS
+compare IIa degree 3: mine rank 1, author's rank 1, joint rank 1 EQUAL SPANS
+compare IIa degree 4: mine rank 6, author's rank 6, joint rank 6 EQUAL SPANS
+[X] all 7 of the author's IIa relations vanish on my IIa family
+[X] README Section 3 table, Ib: cubic vanishes on my family: True; quartic: True
+[X] README Section 3 table, IIa: cubic vanishes on my family: True; quartic: True
+[X] II-alpha: Hankel determinant of m_j/j (j = 2..6) vanishes on the family: True
+[X] I-alpha: the three 2x2 Hankel minors of m_j/(j(j-1)) (j = 3..6) vanish on the family: True

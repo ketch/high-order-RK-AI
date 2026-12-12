@@ -13,13 +13,11 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
 - **Order 14 with 24 stages** (lower bound 24, best method 25; FINDINGS 60, 74). Excluding 24 stages for linear problems
   raises the lower bound for all explicit methods to 25 and settles order 14. Case split: `cgpt/order14-24/README.md`
   (ChatGPT, rounds 1-6). Excluded: branch 1, over Q (FINDINGS 208); the three A2 subcases, over characteristic 0 given
-  quoted inputs (FINDINGS 215; common quartic/common quartic checked once); the B-B pairs I-alpha/II-beta (FINDINGS 213)
-  and the five pairs involving I-beta or II-alpha (FINDINGS 229). Open: the B-B pair II-beta/II-beta (ChatGPT's round-6
+  quoted inputs (FINDINGS 215; common quartic/common quartic checked once); the B-B pairs I-alpha/II-beta (FINDINGS 213),
+  the five pairs involving I-beta or II-alpha (FINDINGS 229), and I-alpha/I-alpha, I-alpha/I-beta, I-alpha/II-alpha
+  (FINDINGS 230). Open: the B-B pair II-beta/II-beta (ChatGPT's round-6
   pilot runs: `realization/one_more/order14_24_round6_runs/`); branch 2, which ChatGPT claims to exclude (checks
-  running: `realization/checks/o14_branch2_{a,b}/`); the B-B pairs I-alpha/I-alpha, I-alpha/I-beta, I-alpha/II-alpha,
-  quoted by the README as closed but shown only empty modulo one prime in an older model and never checked
-  (`realization/one_more/order14_proof7/NOTES.md`; a likely cheap fix: test round 5's 422-point I-alpha orbit at its
-  degree-one place against the I-alpha, I-beta and II-alpha openings); the A2 one-end reduction to ordinary II-beta F2
+  running: `realization/checks/o14_branch2_{a,b}/`); the A2 one-end reduction to ordinary II-beta F2
   (`cgpt/order14-24/interior/end_checks/`, never checked); in branch 1, README Section 8 beyond {0,1}; the gamma family
   P4 of the lower-bound framework ([M] at two primes). The reduction (README Sections 1-10) was checked twice on
   2026-12-12 (`realization/checks/o14_casesplit_{a,b}/`): the case list is complete given these inputs (check A's rerun of
@@ -93,5 +91,4 @@ removed on 2026-12-11.
 | msolve `-g 1` on `elim_s7_p7.ms` (no D(1)) and the linear control `elim_s7_p7_lin.ms` | `realization/effective_order/lower7/`, workstation `~/rk_eff7/` | OOM-killed at 32 GB after 39 min CPU and at 16 GB (exit 143; found by check `realization/checks/eff_lower7_a/`, 2026-12-11) | S_eff(7) >= 8 |
 | msolve `-g 1` on the (5,5) beta-eliminated effective-order system with 5 random slices (positive control) | `realization/checks/eff_lower7_b/`, workstation `~/rk_chk_lower7_b/` | OOM-killed at 8 GB after 88 min (2026-12-11) | shows whether the formulation is feasible at all; reformulate first |
 | msolve `-g 1` on `s7p7d1.ms` (g-form, 7 stages, effective order 7, D(1), 19 g-unknowns) | `realization/effective_order/eff2/`, workstation `~/rk_effective/eff2/gen/eff2/ms/` | OOM-killed at 32 GB after 35 min CPU (2026-12-11 05:48, found by checker `effective_order2_b`); the (6,6) 3-slice control reached 27.9 GB | S_eff(7) >= 8 modulo a prime; needs both controls to finish non-empty first |
-| msolve f5216f9 `-g 2` on the direct B-B pair systems I-beta/I-beta, I-beta/II-alpha, II-alpha/II-alpha, chart 0/0, modulo 1,000,003 (order 14, 24 stages) | `realization/one_more/order14_24_round5_runs/`, workstation `~/rk_o14_round5_runs/msolve/` | killed at 30 GB resident after 25-40 min (2026-12-12) | would decide these pairs modulo a prime |
 | msolve, unreduced (7,6) RKN system | `realization/rkn/`, workstation `~/rk_rkn/` | killed at 16 GB (2026-12-11) | S_RKN(7) = 7; the 20 reduced systems may make it unnecessary |

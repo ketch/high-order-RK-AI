@@ -1,0 +1,15 @@
+I-alpha  v_j: {2: 2*lam*(d + 1), 3: 6*lam, 4: 12*lam, 5: 20*lam, 6: 30*lam}
+II-alpha v_j: {2: -2*k*lam*(k - 1)*(2*k - 1)*(3*k**2 - 3*k - 1), 3: -3*k**2*lam*(k - 1)*(6*k**2 - 9*k + 1), 4: -12*k**3*lam*(k - 1)*(2*k - 3), 5: -10*k**3*lam*(k - 1)*(3*k - 5), 6: -30*k**3*lam*(k - 2)*(k - 1)}
+I-beta: 60 J^2 q = 2*t**6 - 6*t**5 + 5*t**4
+[X] I-beta: L = LP(x) v_2 + LD(x) lam, LP = x**2*(2*x**2 - 6*x + 5)/60 , LD = (2*x - 1)*(2*x**2 - 2*x - 1)/60 , gcd = 1
+I-alpha : relations (degree, index sum, #terms): [(2, 8, 2), (2, 9, 2), (2, 10, 2), (3, 10, 2), (3, 11, 2), (3, 11, 2), (3, 12, 2), (3, 12, 2), (3, 12, 2), (3, 13, 2), (3, 13, 2), (3, 14, 2), (3, 14, 2), (3, 15, 2), (3, 15, 2), (3, 16, 2), (4, 12, 2), (4, 13, 2), (4, 13, 2), (4, 14, 2), (4, 14, 2), (4, 14, 2), (4, 14, 2), (4, 15, 2), (4, 15, 2), (4, 15, 2), (4, 15, 2), (4, 16, 2), (4, 16, 2), (4, 16, 2), (4, 16, 2), (4, 16, 2), (4, 17, 2), (4, 17, 2), (4, 17, 2), (4, 17, 2), (4, 17, 2), (4, 18, 2), (4, 18, 2), (4, 18, 2), (4, 18, 2), (4, 18, 2), (4, 19, 2), (4, 19, 2), (4, 19, 2), (4, 20, 2), (4, 20, 2), (4, 20, 2), (4, 21, 2), (4, 21, 2), (4, 22, 2)]
+I-beta : relations (degree, index sum, #terms): [(3, 12, 5), (4, 14, 5), (4, 15, 5), (4, 16, 5), (4, 17, 5), (4, 18, 6), (4, 18, 6)]
+II-alpha : relations (degree, index sum, #terms): [(3, 12, 5), (4, 14, 5), (4, 15, 5), (4, 16, 5), (4, 17, 5), (4, 18, 6), (4, 18, 6)]
+[X] every relation vanishes on the normalized and on the physically scaled family
+[X] README Section 3 identity for Ib of degree 3 vanishes on the family: True
+[X] README Section 3 identity for Ib of degree 4 vanishes on the family: True
+[X] README Section 3 identity for IIa of degree 3 vanishes on the family: True
+[X] README Section 3 identity for IIa of degree 4 vanishes on the family: True
+[X] II-alpha table cubic = 43200 * Hankel determinant of m_j / j (j = 2..6): True
+[X] I-alpha Hankel minors of m_j/(j(j-1)), j = 3..6, vanish on the family
+written data/opening_relations.json

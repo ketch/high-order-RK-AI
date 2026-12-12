@@ -1,0 +1,86 @@
+p = 1000003  D0 = 522782
+deg F = 422  deg F mod p = 422  F(D0) = 0  F'(D0) = 297810
+C(D0,T): degree 18 of 18  leading coefficient 792954
+gcd(C(D0,.), C_T(D0,.)) degree 0
+F_p-roots of C(D0,.): [50292, 620925]
+control: random T = 547341 not on C: degree of the gcd of the residual polynomials divided by c = 0
+control: random T = 434288 not on C: degree of the gcd of the residual polynomials divided by c = 0
+control: random T = 845878 not on C: degree of the gcd of the residual polynomials divided by c = 0
+
+=== T = 50292 ===
+s = 823251  beta = 325495  d = 545976  n1 = 136801
+formal-degree-8 c-coefficients of the residual rows t^1..t^6: [214135, 558303, 886951, 395682, 212132, 988634]
+gcd of the residual coefficient polynomials divided by c: [332125, 1]
+c = 667878  y = 450867  z = 180392  source identity (D_y+1)(D_z f + s f) = beta f: holds
+source self-control: m_j(f)/c^j = j(j-1) (j=3..6), I-alpha minors of the source moments all 0
+four-row rank 4; pivots [0, 1, 2, 3] ; det H = 388158 ; S maps the plane into itself: [True, True]
+t = tr(S+I) = 828861  b = tr(L(S+I)) = 789143  tau = 0
+eigenvalues: w = b/t = 710653  Y = tr L - w = 556011 (distinct; w*Y = det L)
+  spectral disjointness (1 - 450867 - 710653) = 838487
+  spectral disjointness (1 - 180392 - 710653) = 108959
+  spectral disjointness (1 - 450867 - 556011) = 993129
+  spectral disjointness (1 - 180392 - 556011) = 263601
+both eigenlines verified directly: D_mu g in Ann(f, u, Jf, Ju)
+--- assignment: simple node w = 710653 (double 556011)
+  g = [1, 90316, 812566, 455039, 648377, 483609]
+  moments m_1..m_6 = [309167, 236007, 630633, 447891, 39724, 595342]
+  twelve joint moments all zero: True  opposite scalar identity: pass
+  I-alpha: Hankel minors [651961, 405922, 534494] -> state possible: False
+  I-beta: direct test gcd degree 0 (quadratic degree 2); README identities [455480, 747867] -> possible: False
+  II-alpha: Hankel det 642149; README identities [753580, 623867] -> possible: False
+  5 m_4 = 239449
+  deletion control (no opening tests): plane, joint moments, scalar identity pass: True
+--- assignment: simple node Y = 556011 (double 710653)
+  g = [1, 910423, 585324, 471758, 523963, 895298]
+  moments m_1..m_6 = [710358, 356261, 580443, 415914, 805382, 887724]
+  twelve joint moments all zero: True  opposite scalar identity: fail (e-coordinate 828861)
+  I-alpha: Hankel minors [263846, 73706, 267516] -> state possible: False
+  I-beta: direct test gcd degree 0 (quadratic degree 2); README identities [704952, 839524] -> possible: False
+  II-alpha: Hankel det 761717; README identities [75682, 826819] -> possible: False
+  5 m_4 = 79564
+divisors used on this point (name: residue):
+    guard D : 522782
+    guard T : 50292
+    guard D-1 : 522781
+    guard T-1 : 50291
+    guard D-T : 472490
+    moment matrix pivot col 0 : 208334
+    moment matrix pivot col 1 : 407779
+    moment matrix pivot col 2 : 328785
+    moment matrix pivot col 3 : 652056
+    moment matrix pivot col 4 : 497492
+    moment matrix pivot col 5 : 757526
+    rows 5,6 in (s,beta) pivot col 0 : 366707
+    rows 5,6 in (s,beta) pivot col 1 : 718804
+    row 4 coefficient of d : 163256
+    row 3 coefficient of n1 : 40814
+    guard d : 545976
+    scale c : 667878
+    four-row kernel pivot col 0 : 371888
+    four-row kernel pivot col 1 : 103717
+    four-row kernel pivot col 2 : 261485
+    four-row kernel pivot col 3 : 698436
+    det H : 388158
+    trace t : 828861
+    w - Y : 154642
+    eigen w eigen normalization : 856454
+    eigen w t-coefficient of eigenline : 954463
+    eigen Y eigen normalization : 856454
+    eigen Y t-coefficient of eigenline : 863012
+    g,e coordinates pivot col 0 : 1
+    g,e coordinates pivot col 1 : 820107
+
+=== T = 620925 ===
+s = 355641  beta = 383192  d = 985216  n1 = 825547
+formal-degree-8 c-coefficients of the residual rows t^1..t^6: [512854, 473362, 34427, 379507, 379021, 476016]
+gcd of the residual coefficient polynomials divided by c: [487327, 1]
+c = 512676  y = 19420  z = 609700  source identity (D_y+1)(D_z f + s f) = beta f: holds
+source self-control: m_j(f)/c^j = j(j-1) (j=3..6), I-alpha minors of the source moments all 0
+four-row rank 4; pivots [0, 1, 2, 3] ; det H = 679013 ; S maps the plane into itself: [True, True]
+t = tr(S+I) = 498758  b = tr(L(S+I)) = 250084  tau = 682753
+tau nonzero: this sheet fails the reflected trace
+
+F_p-roots of C(D0,.) with tau = 0: [50292]
+planted controls: 5 random points of each of I-alpha, I-beta, II-alpha accepted by their own test and rejected by the other two
+random moment vectors: 5 of 5 rejected by all three tests
+ALL CHECKS PASSED

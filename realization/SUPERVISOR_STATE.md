@@ -17,7 +17,7 @@ Updated 2026-12-12 07:44 +03.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 230
+## Next FINDINGS number: 231
 
 ## Records (explicit, classical order; all exact from order 28 to 38)
 88, 94, 100, 107, 115, 122, 131, 140, 148, 157, 166 at orders 28-38 (FINDINGS 190, 191, 219, 221, 224); orders 39, 40: Orders 39, 40:
@@ -32,9 +32,7 @@ Updated 2026-12-12 07:44 +03.
   have the result checked, and report.
 
 - **Order 14/24, overnight 2026-12-12/13 (workstation unreachable until the user returns):**
-  - Three I-alpha B-B pairs excluded by `realization/one_more/order14_24_ialpha_pairs/` (uncommitted); checks
-    `realization/checks/o14_ialpha_pairs_{a,b}/` running (laptop-only parts tonight). When both pass: FINDINGS entry,
-    FUTURE_TASKS, commit.
+  - Three I-alpha B-B pairs: FINDINGS 230, committed.
   - Branch 2: check A holds (`realization/checks/o14_branch2_a/`, uncommitted); check B (`o14_branch2_b/`) stopped for the night,
     all agreeing so far; open: the degree-1,266 simple factor (`simple.jl`, may have finished on the workstation in
     `rk_o14b2_b`), exact d_I (`exact_deg.jl`); next steps in its NOTES.md. Resume it (or a fresh agent) in the

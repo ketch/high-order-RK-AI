@@ -1,0 +1,16 @@
+F: degree 422; prime p = 1000037
+[M] A = F_p[D]/(F): F squarefree mod p, full degree; C18*U17 is unit
+[M] source in A: guards D, T, D-1, T-1, D-T, d units; gcd(P,Q) linear; P leading coefficient unit True; identity (D_y+1)(D_z f + s f) = beta f holds; four-row rank 4 with unit pivots; plane membership of S; tau = 0 in A: True
+  tau = 0; t = unit; w = b/t = unit; Y = unit
+  simple node w: joint 12 moments pass; local D_lam g + s'g on double eigenline True; opposite scalar identity pass
+    I-alpha: 51 of 51 relations nonzero (units), 0 zero; Hankel minors ['unit', 'unit', 'unit']
+    I-beta : 7 of 7 relations nonzero (units), 0 zero
+    II-alpha: 7 of 7 relations nonzero (units), 0 zero; Hankel det unit
+    moments m1..m6 = (algebra elements)
+  simple node Y: joint 12 moments pass; local D_lam g + s'g on double eigenline True; opposite scalar identity fail
+    I-alpha: 51 of 51 relations nonzero (units), 0 zero; Hankel minors ['unit', 'unit', 'unit']
+    I-beta : 7 of 7 relations nonzero (units), 0 zero
+    II-alpha: 7 of 7 relations nonzero (units), 0 zero; Hankel det unit
+    moments m1..m6 = (algebra elements)
+  self-control (source functional B(Jf,.)): I-alpha (0, 51, 51) Hankel ['gcd-degree 422', 'gcd-degree 422', 'gcd-degree 422']; I-beta (7, 0, 7); II-alpha (7, 0, 7)
+time 2.1 s

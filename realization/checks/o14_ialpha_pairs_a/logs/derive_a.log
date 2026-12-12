@@ -1,0 +1,16 @@
+[X] K(1)=K'(0)=1, B(K,t^j)=0 j=1..6, kappa=1/56, B(K',g)=kappa g'(0) on V_6, B symmetric
+[X] moment matrix m_j(t^i) = i!j!/(i+j+2)!, det = -1/638735746723312038248448000000
+[X] moment rows r_j/c^j: rows 3..6 free of c; rows 5,6 free of d,n1; row 4 free of n1
+    row 3 = ( 1 ) x bb/README recurrence row 3
+    row 4 = ( 1 ) x bb/README recurrence row 4
+    row 5 = ( 1 ) x bb/README recurrence row 5
+    row 6 = ( 1 ) x bb/README recurrence row 6
+[X] formal c-degree of the residual coefficient of t^k, k=1..6: [8, 8, 8, 8, 8, 8]
+    leading c-coefficient of the t^6 coefficient: -818113776480*D*T
+    leading c-coefficient of the t^1 coefficient: 1089728640*D*T
+[X] alpha openings: I-alpha v_2=2lam(1+d), v_j=lam j(j-1) (j=3..6); II-alpha v_j=lam j(k^{j-1}-a)
+[X] I-beta: v_{j+1} = x v_j + j lam (j=2..5), 60 N(J^2 q) = 2v_6 - 6v_5 + 5v_4
+[X] necessity on the physical families m_j = mu c'^j v_j: I-alpha 3 Hankel minors of m_j/(j(j-1));
+    II-alpha 3x3 Hankel det of m_j/j; README degree-3,4 identities for I-beta and II-alpha;
+    direct I-beta system (recurrence rows in (X,H) and the J^2 q row) all vanish identically
+ALL DERIVATIONS OK

@@ -1,0 +1,49 @@
+Running as unit: run-rd398d47840b34447a731e71024052ac6.scope; invocation ID: c88a607abe2c4d18abcbdfda64fd1d5f
+p = 998244353, D0 = 54952035
+[M] deg F = 422; lc(F) mod p = 233430396; F(D0) = 0; F'(D0) = 77221945
+[M] t* = 37858608; C(D0,t*) = 0; C_T = 681228909; U(D0,t*) = 118010738; C_18 = 101023164, U_17 = 896067208
+[M] s = 289840779, beta = 2371360, n_0..n_2 = 212877631, 381487600, 481679236; opening parameter d = n_2/2 - 1 = 240839617
+[M] deg P = 6 (constant 785366722), deg Q = 7, deg gcd = 1
+[M] scale c = 235186143
+[M] source identity (D_y + I)(D_z f + s f) = beta f holds; f_1, u_1 nonzero; f, u independent
+[M] four-row rank 4, det H = 644475186 (unit), membership holds; tau = 0; t = tr(S+I) = 54099105
+[M] eigenvalues w = b/t = 440406021, Y = tr L - w = 930313280 (distinct)
+[M] eigenvectors normalized at coordinate t^1 (w) and t^1 (Y); g_1 = 1, 1
+
+--- controls on the opening tests (each planted moment vector also passed through the inverse moment map and back)
+[M] planted Ia openings (5): accepted by the Ia test: True
+[M] planted Ib openings (5): accepted by the Ib test: True
+[M] planted IIa openings (5): accepted by the IIa test: True
+[M] planted IIb openings (5): accepted by the IIb test: True
+[M] random moment vectors (5) rejected by each test: {'Ia': 5, 'Ib': 5, 'IIa': 5, 'IIb': 5}
+    planted Ia: fails Ia False, Ib True, IIa True, IIb True
+    planted Ib: fails Ia True, Ib False, IIa True, IIb True
+    planted IIa: fails Ia True, Ib True, IIa False, IIb True
+    planted IIb: fails Ia True, Ib True, IIa True, IIb False
+
+--- source self-control: the source functional B(Jf, .) itself must pass the I-alpha test
+[M] source moments: I-alpha minors [0, 0, 0], I-alpha relations nonzero 0/51
+    (information) source moments against Ib, IIa, IIb: fails True, True, True
+
+--- both reflected eigenline assignments
+[w=b/t simple] simple node 440406021, double node 930313280
+   D_mu g + s' g on the other eigenline: True; twelve joint moments vanish: True; opposite scalar identity: True
+   moments m_1..m_6 = [565931283, 621851649, 495010582, 246033204, 391435935, 528581292]
+   I-alpha: Hankel minors [79980249, 346181369, 432622819] -> fails True (relations nonzero 51/51)
+   I-beta: README cubic 855514468 -> fails True (relations nonzero 7/7); direct test: deg quadratic 2, deg gcd 0
+   II-alpha: README cubic 656338240, Hankel det 192269661 -> fails True (relations nonzero 7/7)
+   II-beta (reproduction of round 5): deg r = 3, X^3 coeff 366930333, deg q = 5, deg gcd = 0 -> fails True
+[other simple] simple node 930313280, double node 440406021
+   D_mu g + s' g on the other eigenline: True; twelve joint moments vanish: True; opposite scalar identity: False
+   moments m_1..m_6 = [382811475, 41352617, 69213200, 888450903, 241130535, 8654233]
+   I-alpha: Hankel minors [466755526, 410641499, 24454469] -> fails True (relations nonzero 51/51)
+   I-beta: README cubic 179237332 -> fails True (relations nonzero 7/7); direct test: deg quadratic 2, deg gcd 0
+   II-alpha: README cubic 263573105, Hankel det 74296740 -> fails True (relations nonzero 7/7)
+   II-beta (reproduction of round 5): deg r = 3, X^3 coeff 817843549, deg q = 5, deg gcd = 0 -> fails True
+
+--- summary
+[M] opposite Ia: both assignments fail: True
+[M] opposite Ib: both assignments fail: True
+[M] opposite IIa: both assignments fail: True
+[M] opposite IIb: both assignments fail: True
+[M] w = b/t assignment: all tests other than the openings pass (deletion control): True

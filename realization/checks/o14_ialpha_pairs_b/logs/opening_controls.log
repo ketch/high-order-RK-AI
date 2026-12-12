@@ -1,0 +1,16 @@
+prime 1000033 ; relation counts (deg<=4): {'Ia': 51, 'Ib': 7, 'IIa': 7}
+planted Ia: nonzero relation counts per test {'Ia': 0, 'Ib': 7, 'IIa': 7}
+planted Ib: nonzero relation counts per test {'Ia': 51, 'Ib': 0, 'IIa': 7}
+planted IIa: nonzero relation counts per test {'Ia': 51, 'Ib': 7, 'IIa': 0}
+planted IIb: nonzero relation counts per test {'Ia': 51, 'Ib': 7, 'IIa': 7}
+[M] 20 planted openings per state (I-alpha, I-beta, II-alpha, II-beta): accepted by own test, rejected by the other tests; unexpected outcomes: 0
+[M] 50 random vectors rejected by all three tests; example counts {'Ia': 51, 'Ib': 7, 'IIa': 7}
+[M] Ia: 3 degenerate parameter values (incl. lam = 0 / zero vector where listed) accepted
+[M] IIa: 5 degenerate parameter values (incl. lam = 0 / zero vector where listed) accepted
+[M] Ib: 9 degenerate parameter values (incl. lam = 0 / zero vector where listed) accepted
+[M] Ia: Jacobian rank of the degree<=4 relations at 5 planted points: [2] (codimension 2)
+[M] Ib: Jacobian rank of the degree<=4 relations at 5 planted points: [2] (codimension 2)
+[M] IIa: Jacobian rank of the degree<=4 relations at 5 planted points: [2] (codimension 2)
+[M] Ia: degree-5 part of the ideal of degree<=4 relations has rank 75; with all degree-5 relations 75 (degree 5 adds nothing)
+[M] Ib: degree-5 part of the ideal of degree<=4 relations has rank 20; with all degree-5 relations 20 (degree 5 adds nothing)
+[M] IIa: degree-5 part of the ideal of degree<=4 relations has rank 20; with all degree-5 relations 20 (degree 5 adds nothing)
