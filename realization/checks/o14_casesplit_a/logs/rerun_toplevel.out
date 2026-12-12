@@ -1,0 +1,810 @@
+K is orthogonal to t,...,t^6; K_1 = K(1) = 1
+Ib degree 2 relations kept 0
+Ib degree 3 relations kept 1
+Ib degree 4 relations kept 2
+IIa degree 2 relations kept 0
+IIa degree 3 relations kept 1
+IIa degree 4 relations kept 2
+I-alpha
+degree 5: 210 x 126, rank modulo 1009 = 126
+I-beta
+degree 9: 2982 x 715, rank modulo 1009 = 715
+II-alpha
+degree 9: 2982 x 715, rank modulo 1009 = 715
+IIa degree 2 relations kept 0
+IIa degree 3 relations kept 1
+IIa degree 4 relations kept 2
+mixed II-beta: bidegree 12 10 quotient dimensions [1, 5, 15, 35, 55, 75, 95, 115, 135, 155, 175, 195, 215] matrix 3030 2365
+projected rank 2365 of 2365
+uncompressed homogeneous matrix: full column rank 20020
+IIa degree 2 relations kept 0
+IIa degree 3 relations kept 1
+IIa degree 4 relations kept 2
+Ib degree 2 relations kept 0
+Ib degree 3 relations kept 1
+Ib degree 4 relations kept 2
+IIa degree 2 relations kept 0
+IIa degree 3 relations kept 1
+IIa degree 4 relations kept 2
+IIb drop t^7: p = 19 f = [1, 2, 4, 17, 15] u,v,w = (9, 2, 9) right parameters = (6, 4, 2) residual = 10
+Ib drop t^7: p = 29 f = [1, 4, 11, 16, 5] u,v,w = (27, 21, 17) right parameters = (13, 0, 25) residual = 6
+IIa drop t^7: p = 31 f = [1, 10, 5, 0, 13] u,v,w = (25, 26, 5) right parameters = (22, 28) residual = 22
+Ia drop t^7: p = 41 f = [1, 35, 13, 20, 24] u,v,w = (20, 9, 11) right parameters = (38,) residual = 10
+[M] order 12, 19 stages, F_127, word failures by length: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4076]
+ left d_(q-2)..d_q = [3, 5, 7] tight = True
+   tested paired basis moments 70 T_q at middle cuts [(9, 5), (10, 4)]
+ right d_(q-2)..d_q = [3, 5, 7] tight = True
+   tested paired basis moments 70 T_q at middle cuts [(9, 5), (10, 4)]
+[N] cat_s19_p12.txt
+ left d_(q-2)..d_q = [3, 5, 7] tight = True
+   tested paired basis moments 70 T_q at middle cuts [(9, 5), (10, 4)]
+ right d_(q-2)..d_q = [3, 5, 7] tight = True
+   tested paired basis moments 70 T_q at middle cuts [(9, 5), (10, 4)]
+[N] s25_p14_realization_medium.txt
+ left d_(q-2)..d_q = [5, 8, 10] tight = True
+   tested paired basis moments 108 T_q at middle cuts [(12, 6), (13, 5)]
+   T_7(15) dimension 3
+ right d_(q-2)..d_q = [5, 7, 9] tight = True
+   tested paired basis moments 102 T_q at middle cuts [(12, 5), (13, 4)]
+   T_7(15) dimension 2
+   I-alpha right stage-9 geometric moments verified, all four nonzero
+   right type-A tail has degree five; second-level rank 6 T_5(10) dimension 1
+   right F2 tests verified on the stored end: h, (t-G)h, J^2 h
+[N] s25_p14_realization_minerr.txt
+ left d_(q-2)..d_q = [5, 8, 10] tight = True
+   tested paired basis moments 108 T_q at middle cuts [(12, 6), (13, 5)]
+   T_7(15) dimension 3
+ right d_(q-2)..d_q = [5, 7, 9] tight = True
+   tested paired basis moments 102 T_q at middle cuts [(12, 5), (13, 4)]
+   T_7(15) dimension 2
+   I-alpha right stage-9 geometric moments verified, all four nonzero
+   right type-A tail has degree five; second-level rank 6 T_5(10) dimension 1
+   right F2 tests verified on the stored end: h, (t-G)h, J^2 h
+[N] s25_p14_realization_smallcoef.txt
+ left d_(q-2)..d_q = [5, 8, 10] tight = True
+   tested paired basis moments 108 T_q at middle cuts [(12, 6), (13, 5)]
+   T_7(15) dimension 3
+ right d_(q-2)..d_q = [5, 7, 9] tight = True
+   tested paired basis moments 102 T_q at middle cuts [(12, 5), (13, 4)]
+   T_7(15) dimension 2
+   I-alpha right stage-9 geometric moments verified, all four nonzero
+   right type-A tail has degree five; second-level rank 6 T_5(10) dimension 1
+   right F2 tests verified on the stored end: h, (t-G)h, J^2 h
+w!=0 (1, 2) partner rank gcd 1
+w!=0 (1, 3) partner rank gcd z**5 - 5/2*z**4 + 25/11*z**3 - 10/11*z**2 + 5/33*z - 1/132
+   factor 2*z - 1 ranks 4 5 survives coupling
+   factor 66*z**4 - 132*z**3 + 84*z**2 - 18*z + 1 ranks 4 5 survives coupling
+w!=0 (1, 4) partner rank gcd z**10 - 35/6*z**9 + 2135/143*z**8 - 3150/143*z**7 + 26635/1287*z**6 - 22141/1716*z**5 + 25445/4719*z**4 - 21070/14157*z**3 + 1225/4719*z**2 - 245/9438*z + 49/42471
+   factor 169884*z**10 - 990990*z**9 + 2536380*z**8 - 3742200*z**7 + 3515820*z**6 - 2191959*z**5 + 916020*z**4 - 252840*z**3 + 44100*z**2 - 4410*z + 196 ranks 4 5 survives coupling
+w!=0 (1, 5) partner rank gcd z**15 - 10*z**14 + 6610/143*z**13 - 18730/143*z**12 + 109130/429*z**11 - 153853/429*z**10 + 7752535/20449*z**9 - 6257595/20449*z**8 + 3889140/20449*z**7 - 1861940/20449*z**6 + 2044700/61347*z**5 - 562660/61347*z**4 + 413840/224939*z**3 - 57260/224939*z**2 + 4900/224939*z - 196/224939
+   factor z - 1 ranks 4 4 excluded by coupling
+   factor 674817*z**12 - 4723719*z**11 + 14996982*z**10 - 28549950*z**9 + 36296975*z**8 - 32473012*z**7 + 20973744*z**6 - 9863392*z**5 + 3357200*z**4 - 808500*z**3 + 131208*z**2 - 12936*z + 588 ranks 4 5 survives coupling
+w!=0 (2, 3) partner rank gcd 1
+w!=0 (2, 4) partner rank gcd z**5 - 35/13*z**4 + 35/13*z**3 - 175/143*z**2 + 35/143*z - 7/429
+   factor 429*z**5 - 1155*z**4 + 1155*z**3 - 525*z**2 + 105*z - 7 ranks 4 5 survives coupling
+w!=0 (2, 5) partner rank gcd z**10 - 80/13*z**9 + 1520/91*z**8 - 3760/143*z**7 + 49340/1859*z**6 - 99952/5577*z**5 + 15220/1859*z**4 - 4640/1859*z**3 + 9940/20449*z**2 - 1120/20449*z + 56/20449
+   factor 429429*z**10 - 2642640*z**9 + 7172880*z**8 - 11291280*z**7 + 11397540*z**6 - 7696304*z**5 + 3515820*z**4 - 1071840*z**3 + 208740*z**2 - 23520*z + 1176 ranks 4 5 survives coupling
+w!=0 (3, 4) partner rank gcd 1
+w!=0 (3, 5) partner rank gcd z**5 - 20/7*z**4 + 40/13*z**3 - 20/13*z**2 + 50/143*z - 4/143
+   factor 1001*z**5 - 2860*z**4 + 3080*z**3 - 1540*z**2 + 350*z - 28 ranks 4 5 survives coupling
+w!=0 (4, 5) partner rank gcd 1
+w=0 (1, 2) partner rank gcd 0
+   consecutive powers at zero force B(Jf,g)=0 by hand
+w=0 (1, 3) partner rank gcd 1
+w=0 (1, 4) partner rank gcd z + 165
+   factor z + 165 ranks 4 5 survives coupling
+w=0 (1, 5) partner rank gcd z + 165
+   factor z + 165 ranks 4 5 survives coupling
+w=0 (2, 3) partner rank gcd 0
+   consecutive powers at zero force B(Jf,g)=0 by hand
+w=0 (2, 4) partner rank gcd 1
+w=0 (2, 5) partner rank gcd z + 110
+   factor z + 110 ranks 4 5 survives coupling
+w=0 (3, 4) partner rank gcd 0
+   consecutive powers at zero force B(Jf,g)=0 by hand
+w=0 (3, 5) partner rank gcd 1
+w=0 (4, 5) partner rank gcd 0
+   consecutive powers at zero force B(Jf,g)=0 by hand
+w!=0 1 2
+   omit bilinear row 1 p,z,partner = 17 1 [8, 8, 15, 9, 1]
+w!=0 1 3
+   omit bilinear row 1 p,z,partner = 17 1 [16, 12, 6, 15, 1]
+w!=0 1 4
+   omit bilinear row 1 p,z,partner = 17 1 [7, 10, 15, 16, 1]
+w!=0 1 5
+   omit bilinear row 1 p,z,partner = 17 2 [6, 0, 9, 7, 1]
+w!=0 2 3
+   omit bilinear row 1 p,z,partner = 17 1 [11, 6, 4, 4, 1]
+w!=0 2 4
+   omit bilinear row 1 p,z,partner = 17 1 [15, 4, 9, 6, 1]
+w!=0 2 5
+   omit bilinear row 1 p,z,partner = 17 1 [5, 3, 8, 10, 1]
+w!=0 3 4
+   omit bilinear row 1 p,z,partner = 17 1 [5, 2, 6, 5, 1]
+w!=0 3 5
+   omit bilinear row 1 p,z,partner = 17 1 [1, 8, 15, 8, 1]
+w!=0 4 5
+   omit bilinear row 1 p,z,partner = 17 1 [6, 4, 10, 1, 1]
+w=0 1 2
+   all rows already hold: p,z,partner = 17 1 [8, 8, 15, 9, 1]
+w=0 1 3
+   omit bilinear row 1 p,z,partner = 17 1 [11, 6, 4, 4, 1]
+w=0 1 4
+   omit bilinear row 1 p,z,partner = 17 1 [8, 1, 7, 1, 1]
+w=0 1 5
+   omit bilinear row 1 p,z,partner = 17 1 [2, 11, 14, 13, 1]
+w=0 2 3
+   all rows already hold: p,z,partner = 17 1 [11, 6, 4, 4, 1]
+w=0 2 4
+   omit bilinear row 1 p,z,partner = 17 1 [5, 2, 6, 5, 1]
+w=0 2 5
+   omit bilinear row 1 p,z,partner = 17 1 [14, 12, 13, 8, 1]
+w=0 3 4
+   all rows already hold: p,z,partner = 17 1 [5, 2, 6, 5, 1]
+w=0 3 5
+   omit bilinear row 1 p,z,partner = 17 1 [6, 4, 10, 1, 1]
+w=0 4 5
+   all rows already hold: p,z,partner = 17 1 [6, 4, 10, 1, 1]
+w!=0 (1, 2) partner rank gcd 1
+w!=0 (1, 3) partner rank gcd z**5 - 5/2*z**4 + 25/11*z**3 - 10/11*z**2 + 5/33*z - 1/132
+[X] finite prefix exclusion False 1 3 factor degree 1 simple root mod 1009 505 using right end
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3, 4], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6, 7], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 3, 4, 5], 1, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 6, 7, 8], 4, (None, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+[X] finite prefix exclusion False 1 3 factor degree 4 simple root mod 1009 403 using right end
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+w!=0 (1, 4) partner rank gcd z**10 - 35/6*z**9 + 2135/143*z**8 - 3150/143*z**7 + 26635/1287*z**6 - 22141/1716*z**5 + 25445/4719*z**4 - 21070/14157*z**3 + 1225/4719*z**2 - 245/9438*z + 49/42471
+[X] finite prefix exclusion False 1 4 factor degree 10 simple root mod 1013 614 using right end
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+w!=0 (1, 5) partner rank gcd z**15 - 10*z**14 + 6610/143*z**13 - 18730/143*z**12 + 109130/429*z**11 - 153853/429*z**10 + 7752535/20449*z**9 - 6257595/20449*z**8 + 3889140/20449*z**7 - 1861940/20449*z**6 + 2044700/61347*z**5 - 562660/61347*z**4 + 413840/224939*z**3 - 57260/224939*z**2 + 4900/224939*z - 196/224939
+[X] finite prefix exclusion False 1 5 factor degree 12 simple root mod 1009 500 using left end
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (8, 5, 5) rank 324 deletion control ([0, 1, 2, 3, 6, 7, 8], 7, (None, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+w!=0 (2, 3) partner rank gcd 1
+w!=0 (2, 4) partner rank gcd z**5 - 35/13*z**4 + 35/13*z**3 - 175/143*z**2 + 35/143*z - 7/429
+[X] finite prefix exclusion False 2 4 factor degree 5 simple root mod 1009 152 using right end
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+w!=0 (2, 5) partner rank gcd z**10 - 80/13*z**9 + 1520/91*z**8 - 3760/143*z**7 + 49340/1859*z**6 - 99952/5577*z**5 + 15220/1859*z**4 - 4640/1859*z**3 + 9940/20449*z**2 - 1120/20449*z + 56/20449
+[X] finite prefix exclusion False 2 5 factor degree 10 simple root mod 1009 287 using right end
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+w!=0 (3, 4) partner rank gcd 1
+w!=0 (3, 5) partner rank gcd z**5 - 20/7*z**4 + 40/13*z**3 - 20/13*z**2 + 50/143*z - 4/143
+[X] finite prefix exclusion False 3 5 factor degree 5 simple root mod 1009 577 using right end
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+w!=0 (4, 5) partner rank gcd 1
+w=0 (1, 2) partner rank gcd 0
+w=0 (1, 3) partner rank gcd 1
+w=0 (1, 4) partner rank gcd z + 165
+[X] finite prefix exclusion True 1 4 factor degree 1 simple root mod 1009 844 using right end
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+w=0 (1, 5) partner rank gcd z + 165
+[X] finite prefix exclusion True 1 5 factor degree 1 simple root mod 1009 844 using right end
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+w=0 (2, 3) partner rank gcd 0
+w=0 (2, 4) partner rank gcd 1
+w=0 (2, 5) partner rank gcd z + 110
+[X] finite prefix exclusion True 2 5 factor degree 1 simple root mod 1009 899 using right end
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+w=0 (3, 4) partner rank gcd 0
+w=0 (3, 5) partner rank gcd 1
+w=0 (4, 5) partner rank gcd 0
+[X] B--B rational block control, input nodes 0,0,1; output 2,2,3
+   off-diagonal block [[-1/4, -1/2, 1], [-1/4, -1/4, 1], [1/9, 1/3, -1/2]]
+[X] rational A2 middle pair at w=0, all eight moments zero; ranks without/with K [(3, 4), (4, 4)]
+[X] B--B boundary scalar identity admits a plane with simple node zero; inverse moment determinant -1/638735746723312038248448000000
+[X] nine B--B cross equations and six local coefficient rows checked on test polynomials
+[M] at 17 the kernel recovers nodes 0,13 and reflected 6,9; both assignments pass nine cross moments and fail the opposite scalar identity
+[M] planted Ia p 41 altered coefficient K_7 = 439
+degree 5: 210 x 126, rank modulo 41 = 125
+[M] unaltered I-beta control at the witness prime 29
+Ib degree 2 relations kept 0
+Ib degree 3 relations kept 1
+Ib degree 4 relations kept 2
+degree 9: 2982 x 715, rank modulo 29 = 655
+[M] planted Ib p 29 altered coefficient K_7 = 435
+Ib degree 2 relations kept 0
+Ib degree 3 relations kept 1
+Ib degree 4 relations kept 2
+degree 9: 2982 x 715, rank modulo 29 = 655
+[M] planted IIa p 31 altered coefficient K_7 = 451
+IIa degree 2 relations kept 0
+IIa degree 3 relations kept 1
+IIa degree 4 relations kept 2
+degree 9: 2982 x 715, rank modulo 31 = 713
+[M] planted IIb p 19 altered coefficient K_7 = 439
+IIa degree 2 relations kept 0
+IIa degree 3 relations kept 1
+IIa degree 4 relations kept 2
+mixed II-beta: bidegree 12 10 quotient dimensions [1, 5, 15, 35, 55, 75, 95, 115, 135, 155, 175, 195, 215] matrix 3030 2365
+projected rank 2363 of 2365
+[X] K in rank-five span, shape resultant [(2*r - 1, 1), (7*r - 1, 1), (r - 1, 2), (8*r - 1, 2), (9*r - 1, 3), (10*r - 1, 4), (2*r + 1, 5), (11*r - 1, 5), (r + 1, 15)]
+[X] binomial augmented-minor gcd v**2
+[X] rank-five shape 7 f [1, -14, 56, -84, 42] A1 allowed exponents [1] A2 kernel for w != 1 is monomial of degree 1
+[X] rank-five shape 8 f [1, -16, 72, -120, 66] A1 allowed exponents [1, 2] A2 kernel for w != 1 is monomial of degree 2
+[X] rank-five shape 9 f [1, -18, 90, -165, 99] A1 allowed exponents [2, 3] A2 kernel for w != 1 is monomial of degree 3
+[X] rank-five shape 10 f [1, -20, 110, -220, 143] A1 allowed exponents [3, 4] A2 kernel for w != 1 is monomial of degree 4
+[X] rank-five shape 11 f [1, -22, 132, -286, 1001/5] A1 allowed exponents [4, 5] A2 kernel for w != 1 is monomial of degree 5
+[X] central endpoints, valuation pair 1 1 integer identity verified, multiplier 4459 cofactor bidegrees [(4, 5), (5, 5), (5, 5), (5, 5), (5, 5), (5, 5)] omit mass-product normalization, rational root (1, 9)
+[X,M] reduced endpoint system (0, 1, 4) omit equation 1 root modulo 17 (14, 4) nonzero mass and leading-coefficient product 9
+[X] central endpoints, valuation pair 1 2 integer identity verified, multiplier 8918 cofactor bidegrees [(4, 4), (4, 4), (4, 4), (4, 4), (4, 4), (4, 4)] omit mass-product normalization, rational root (0, 10)
+[X,M] reduced endpoint system (0, 1, 2) omit equation 0 root modulo 17 (4, 2) nonzero mass and leading-coefficient product 4
+[X] central endpoints, valuation pair 2 2 integer identity verified, multiplier 637 cofactor bidegrees [(3, 3), (3, 4), (3, 4), (3, 4), (3, 4), (3, 4)] omit mass-product normalization, rational root (1, 10)
+[X,M] reduced endpoint system (0, 1, 2) omit equation 1 root modulo 17 (5, 9) nonzero mass and leading-coefficient product 9
+  right Ia F4 left order 1 shape norm gcd factors [(b - 12, 2), (b + 3, 2), (b + 1, 4), (b - 11, 8), (b + 2, 10), (b - 10, 12), (b - 9, 12)]
+[X] deleting residual equation 2 leaves a root of degree at most 5
+Ib degree 2 relations kept 0
+Ib degree 3 relations kept 1
+Ib degree 4 relations kept 2
+  right Ib F4 left order 1 shape norm gcd factors [(b - 12, 3), (b + 3, 3), (b, 4), (b + 1, 8), (b - 11, 12), (b + 2, 14), (b - 10, 18), (b - 9, 18)]
+[X] deleting residual equation 0 leaves a root of degree at most 52
+IIa degree 2 relations kept 0
+IIa degree 3 relations kept 1
+IIa degree 4 relations kept 2
+  right IIa F4 left order 1 shape norm gcd factors [(b - 12, 3), (b + 3, 3), (b, 4), (b + 1, 8), (b - 11, 12), (b + 2, 14), (b - 10, 18), (b - 9, 18)]
+[X] deleting residual equation 0 leaves a root of degree at most 52
+  right Ia F4 left order 2 shape norm gcd factors [(b + 1, 1), (b - 12, 2), (b + 2, 2), (b - 11, 4), (b - 10, 6)]
+[X] deleting residual equation 2 leaves a root of degree at most 2
+Ib degree 2 relations kept 0
+Ib degree 3 relations kept 1
+Ib degree 4 relations kept 2
+  right Ib F4 left order 2 shape norm gcd factors [(b, 1), (b + 1, 2), (b - 12, 3), (b + 2, 3), (b - 11, 6), (b - 10, 9)]
+[X] deleting residual equation 0 leaves a root of degree at most 27
+IIa degree 2 relations kept 0
+IIa degree 3 relations kept 1
+IIa degree 4 relations kept 2
+  right IIa F4 left order 2 shape norm gcd factors [(b, 1), (b + 1, 2), (b - 12, 3), (b + 2, 3), (b - 11, 6), (b - 10, 9)]
+[X] deleting residual equation 0 leaves a root of degree at most 27
+IIa degree 2 relations kept 0
+IIa degree 3 relations kept 1
+IIa degree 4 relations kept 2
+  II-beta F4 1 pair 0 1 degree 960 stripped degree 356
+  modular gcd degree 356
+  II-beta F4 1 pair 0 2 degree 1320 stripped degree 377
+  modular gcd degree 0
+  possible integer boundary parameters [(-3, 18), (-2, 90), (-1, 54), (0, 28), (1, 6), (9, 144), (10, 144), (11, 96), (12, 24)]
+[M] delete second residual norm, root of first in its finite splitting field (positive degree)
+IIa degree 2 relations kept 0
+IIa degree 3 relations kept 1
+IIa degree 4 relations kept 2
+  II-beta F4 2 pair 0 1 degree 360 stripped degree 180
+  modular gcd degree 180
+  II-beta F4 2 pair 0 2 degree 495 stripped degree 195
+  modular gcd degree 0
+  possible integer boundary parameters [(-2, 18), (-1, 10), (0, 6), (1, 2), (10, 72), (11, 48), (12, 24)]
+[M] delete second residual norm, root of first 468
+  I-alpha F2 1 pair 0 1 residual gcd degree 76
+  I-alpha F2 1 pair 0 2 residual gcd degree 0
+  possible boundary factors [(-3, 6), (-2, 26), (-1, 10), (0, 8), (9, 36), (10, 36), (11, 24), (12, 6)]
+[M] delete second residual norm, root of first in its finite splitting field (positive degree)
+  I-alpha F2 2 pair 0 1 residual gcd degree 39
+  I-alpha F2 2 pair 0 2 residual gcd degree 0
+  possible boundary factors [(-2, 6), (-1, 2), (0, 2), (10, 18), (11, 12), (12, 6)]
+[M] delete second residual norm, root of first in its finite splitting field (positive degree)
+Ib degree 2 relations kept 0
+Ib degree 3 relations kept 1
+Ib degree 4 relations kept 2
+  Ib F2 1 pair 0 1 residual gcd degree 359
+  Ib F2 1 pair 0 2 residual gcd degree 0
+  possible boundary factors [(-3, 6), (-2, 58), (-1, 54), (0, 27), (1, 6), (9, 144), (10, 132), (11, 96), (12, 24)]
+[M] delete second residual norm, root of first 405
+Ib degree 2 relations kept 0
+Ib degree 3 relations kept 1
+Ib degree 4 relations kept 2
+  Ib F2 2 pair 0 1 residual gcd degree 180
+  Ib F2 2 pair 0 2 residual gcd degree 0
+  possible boundary factors [(-2, 6), (-1, 10), (0, 6), (1, 2), (10, 69), (11, 48), (12, 24)]
+[M] delete second residual norm, root of first in its finite splitting field (positive degree)
+IIa degree 2 relations kept 0
+IIa degree 3 relations kept 1
+IIa degree 4 relations kept 2
+  IIa F2 1 pair 0 1 residual gcd degree 357
+  IIa F2 1 pair 0 2 residual gcd degree 0
+  possible boundary factors [(-3, 6), (-2, 58), (-1, 54), (0, 27), (1, 6), (9, 144), (10, 132), (11, 96), (12, 24)]
+[M] delete second residual norm, root of first in its finite splitting field (positive degree)
+IIa degree 2 relations kept 0
+IIa degree 3 relations kept 1
+IIa degree 4 relations kept 2
+  IIa F2 2 pair 0 1 residual gcd degree 180
+  IIa F2 2 pair 0 2 residual gcd degree 0
+  possible boundary factors [(-2, 6), (-1, 10), (0, 6), (1, 2), (10, 69), (11, 48), (12, 24)]
+[M] delete second residual norm, root of first 7
+[X] I-beta two-dimensional higher-valuation tail: minor gcd x**2*(x - 1)**2
+  shape 1 radial False double [(1, 'b - 5'), (1, 'b - 6'), (1, 'b - 7')]
+  shape 1 radial False ratio [(1, 'b - 4'), (5, '73*b**5 - 6064*b**4 + 77997*b**3 - 138074*b**2 - 2100400*b + 8047008')]
+  shape 1 radial False derivative [(6, '14723*b**6 + 371636*b**5 - 22991473*b**4 + 355552694*b**3 - 2511138616*b**2 + 8492976416*b - 11138156928')]
+  shape 1 radial True double [(1, 'b - 6'), (1, 'b - 7')]
+  shape 1 radial True ratio [(1, 'b - 6'), (2, '2*b**2 + 47*b - 327')]
+  shape 1 radial True derivative [(3, '17*b**3 - 199*b**2 + 96*b + 3312')]
+[X] I-beta F2 first norm residual shape degrees [15]
+[X] II-beta F2 with opening node a root, ordered-root norm degrees [1, 1, 1, 5, 42]
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter b - 5 node factor degree 10 place 1019 5 368 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter b - 6 node factor degree 10 place 1009 6 723 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter b - 7 node factor degree 8 place 1009 7 680 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter b - 4 node factor degree 10 place 1019 4 652 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter 73*b**5 - 6064*b**4 + 77997*b**3 - 138074*b**2 - 2100400*b + 8047008 node factor degree 50 place 1009 355 232 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter 14723*b**6 + 371636*b**5 - 22991473*b**4 + 355552694*b**3 - 2511138616*b**2 + 8492976416*b - 11138156928 node factor degree 60 place 1009 531 8 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter 2*b**2 + 47*b - 327 node factor degree 20 place 1013 176 349 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter 17*b**3 - 199*b**2 + 96*b + 3312 node factor degree 30 place 1019 582 105 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter 181*b**3 - 3797*b**2 + 26652*b - 62496 node factor degree 30 place 1013 489 288 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter 17*b**3 - 148*b**2 - 251*b + 3226 node factor degree 30 place 1013 278 752 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter 3851141773*b**12 - 268590521020*b**11 + 8779803374126*b**10 - 181024206056776*b**9 + 2669408122342889*b**8 - 29987910261708484*b**7 + 262696696723137268*b**6 - 1783793333898301536*b**5 + 9148569322425429312*b**4 - 33991380411024264192*b**3 + 85809202449697050624*b**2 - 131158049624170168320*b + 91410808010226794496 node factor degree 120 place 1009 637 985 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter 22859269975*b**15 - 1909768592930*b**14 + 74037268582641*b**13 - 1767574289363486*b**12 + 29088958946244832*b**11 - 350102832246072096*b**10 + 3191740996300471296*b**9 - 22531940489434563072*b**8 + 124877088228188528640*b**7 - 547290205971203801088*b**6 + 1896974754688915144704*b**5 - 5147904614824311128064*b**4 + 10647541661316868472832*b**3 - 15867893403958445604864*b**2 + 15184454783548344238080*b - 6984792752695699046400 node factor degree 150 place 1009 748 979 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter 49337750975898806801824788559991*b**42 - 11863346247157946993836007883254584*b**41 + 1377598281105655722016782910664186716*b**40 - 102894376650622426649503853770824694328*b**39 + 5553932567902617719232375616712674981626*b**38 - 230729305308572188043295376113334688010744*b**37 + 7670415270425020492376998006565159820959284*b**36 - 209415094551478848584012147244199475075109608*b**35 + 4780016108893578729473714967338230245325134167*b**34 - 92347443338345591591322855284924216072116180112*b**33 + 1522149785474092249810604246650024133830076580920*b**32 - 21493045389122052867853320271584600734826137155616*b**31 + 259942803862980471731505007799497329244307205776368*b**30 - 2676860463157082961979048991731685111462252974258560*b**29 + 23101539392774041781775538957438520417212918337285376*b**28 - 160794225251058302515582374816872735536928606066763776*b**27 + 807837577166904360108566363793995735453637932889567232*b**26 - 1508685428098503337153668780874635612818444602959953920*b**25 - 23096698867966609270170526082024345385072009764968333312*b**24 + 345748420465703879944655772227553577733918483949172555776*b**23 - 2917736586085181716819999512301956078005887384854960537600*b**22 + 18020319363433441085353141653569688294343191243308943802368*b**21 - 83375149350340460540813188748975338608871206952351788171264*b**20 + 256635179437995528792452039650186094286331185473835447091200*b**19 - 120547381268750326469961750594035535129142061403932373024768*b**18 - 4810216533187879760106316177287833574906121994147255348625408*b**17 + 39995493561619490696967796590515223826071158444875837643685888*b**16 - 210468692351169963189201599131808685152475635043361488786948096*b**15 + 849929152969833398291377933369410208094744703209174554707492864*b**14 - 2766055616033567097677660589713775144188607077224148318640144384*b**13 + 7319942192275159216542462013535151087689663124924664421604655104*b**12 - 15489702720653192952809248660967384153853893815090326247758102528*b**11 + 24741759796409503462954884563169810849855999868844342578690129920*b**10 - 24257203381649164040976498907833491170294787340086133810656182272*b**9 - 5946631418374656312864714721541370820275402569070128895092588544*b**8 + 82848468934229378874986222878459275583858384956241909850799341568*b**7 - 195496515519855713505549994265156940496162756542062685502008459264*b**6 + 291703670212805907926429948854667991675408855789672680004847140864*b**5 - 308266542758138753888119061252859695908849732312585025294438498304*b**4 + 231471951542537944726701250755164272480290170879325362941235036160*b**3 - 117527166168515965740046614810580162961919928173260510710883942400*b**2 + 35830079308544298886081830090085926638571056574894129247420416000*b - 4826809470336441022262305948549796464422911813353804859965440000 node factor degree 420 place 1009 951 597 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter b - 8 node factor degree 6 place 1009 8 293 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter 47*b**3 - 829*b**2 + 4768*b - 8864 node factor degree 30 place 1009 317 175 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter 181897*b**10 - 11030288*b**9 + 355720572*b**8 - 7702240904*b**7 + 119385413830*b**6 - 1353874052184*b**5 + 11180379123180*b**4 - 65149268918328*b**3 + 251737803795897*b**2 - 574270802110296*b + 582037640887824 node factor degree 100 place 1009 932 620 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter b + 5 node factor degree 10 place 1013 1008 73 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter b + 4 node factor degree 10 place 1019 1015 787 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter b + 3 node factor degree 5 place 1009 1006 128 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter b + 1 node factor degree 2 place 1009 1008 792 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter b node factor degree 4 place 1009 0 503 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter b - 1 node factor degree 6 place 1009 1 944 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 1 parameter b - 2 node factor degree 8 place 1009 2 990 unexcluded []
+  shape 2 radial False double [(1, 'b - 6'), (1, 'b - 7')]
+  shape 2 radial False ratio [(1, 'b - 6'), (2, '2*b**2 + 47*b - 327')]
+  shape 2 radial False derivative [(3, '17*b**3 - 199*b**2 + 96*b + 3312')]
+[X] valuation two cofactor chart, possible base values 2416173592940358451200000000*(b - 12)**4*(b - 11)**8*(b - 10)**7*(b - 9)**2*(12800000*b**14 - 470400000*b**13 + 5929280000*b**12 - 9871232000*b**11 - 598803966100*b**10 + 7459557019273*b**9 - 21555690648028*b**8 - 283233692796122*b**7 + 2878685654848232*b**6 - 8444002371242247*b**5 - 17723930989883200*b**4 + 155905141154952000*b**3 - 96229229784660000*b**2 - 718190468503200000*b + 390004729329600000)
+IIa degree 2 relations kept 0
+IIa degree 3 relations kept 1
+IIa degree 4 relations kept 2
+[X] left II-beta F4, additional shape-factor degrees [3]
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter b - 6 node factor degree 5 place 1009 6 433 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter b - 7 node factor degree 5 place 1009 7 881 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 3, 7], 1, (None, None))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 4, 5], 1, (None, None))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter 2*b**2 + 47*b - 327 node factor degree 10 place 1013 307 187 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter 17*b**3 - 199*b**2 + 96*b + 3312 node factor degree 15 place 1013 960 836 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter b - 8 node factor degree 4 place 1009 8 456 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter 2*b**2 - 17*b + 41 node factor degree 10 place 1019 371 440 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter 17*b**3 - 400*b**2 + 3097*b - 7862 node factor degree 15 place 1021 846 666 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter b + 5 node factor degree 5 place 1009 1004 558 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter b + 4 node factor degree 5 place 1009 1005 31 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter b + 3 node factor degree 5 place 1009 1006 204 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter b + 1 node factor degree 1 place 1009 1008 361 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter b node factor degree 2 place 1031 0 662 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter b - 1 node factor degree 3 place 1009 1 468 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter b - 2 node factor degree 4 place 1009 2 554 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter b - 9 node factor degree 3 place 1009 9 542 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter 17*b**3 - 148*b**2 - 251*b + 3226 node factor degree 15 place 1013 959 373 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter 47*b**3 - 829*b**2 + 4768*b - 8864 node factor degree 15 place 1013 282 888 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter 181897*b**10 - 11030288*b**9 + 355720572*b**8 - 7702240904*b**7 + 119385413830*b**6 - 1353874052184*b**5 + 11180379123180*b**4 - 65149268918328*b**3 + 251737803795897*b**2 - 574270802110296*b + 582037640887824 node factor degree 50 place 1013 224 914 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter 12800000*b**14 - 470400000*b**13 + 5929280000*b**12 - 9871232000*b**11 - 598803966100*b**10 + 7459557019273*b**9 - 21555690648028*b**8 - 283233692796122*b**7 + 2878685654848232*b**6 - 8444002371242247*b**5 - 17723930989883200*b**4 + 155905141154952000*b**3 - 96229229784660000*b**2 - 718190468503200000*b + 390004729329600000 node factor degree 14 place 1009 715 514 unexcluded []
+    Ia F2 multidegree (7,) rank 8 deletion control ([0, 1, 3], 1, (None,))
+    Ia F4 multidegree (7,) rank 8 deletion control ([0, 1, 2, 3], 1, (None,))
+    Ib F2 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 6], 4, (None, 0))
+    Ib F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4, 5, 6], 4, (None, 0))
+    IIa F2 multidegree (7, 4) rank 40 deletion control ([0, 3, 4, 5], 4, (None, 0))
+    IIa F4 multidegree (7, 4) rank 40 deletion control ([0, 1, 2, 3, 4], 1, (None, 0))
+    IIb F2 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 7, 8], 7, (0, 0, 0))
+    IIb F4 multidegree (7, 4, 4) rank 200 deletion control ([0, 1, 2, 3, 4, 5, 6, 7], 4, (None, 0, 0))
+  candidate 2 parameter 12800000*b**14 - 470400000*b**13 + 5929280000*b**12 - 9871232000*b**11 - 598803966100*b**10 + 7459557019273*b**9 - 21555690648028*b**8 - 283233692796122*b**7 + 2878685654848232*b**6 - 8444002371242247*b**5 - 17723930989883200*b**4 + 155905141154952000*b**3 - 96229229784660000*b**2 - 718190468503200000*b + 390004729329600000 node factor degree 56 place 1009 715 773 unexcluded []
+[X] finite orbit degrees by valuation {1: [10, 10, 8, 10, 50, 60, 20, 30, 30, 30, 120, 150, 420, 6, 30, 100, 10, 10, 5, 2, 4, 6, 8], 2: [5, 5, 10, 15, 4, 10, 15, 5, 5, 5, 1, 2, 3, 4, 3, 15, 15, 50, 14, 56]}
+[X] total finite endpoint orbits excluded 43
+D E (3, 6, 9) (3, 5, 4) resultant [((4, 4), 3), ((21, 21), 1)]
+[X] Sylvester weight bounds: inner Y degree 18 outer c degree 228 outer b-minus-c weight 30 final b degree at most 5418
+[X] exponent at least 540 for b minus 9
+[X] exponent at least 1258 for b minus 10
+[X] exponent at least 746 for b minus 11
+[X] exponent at least 266 for b minus 12
+[X] residual shape polynomial degree at most 2608
+[X] primitive degree-(21,21) curve cannot divide second condition: modulus, shape, opening node 1009 2 761 first resultant zero, gcd of second resultant with cubic is 1
+[M] omit the single stage-nine determinant: b,c,Y,X 2 761 843 960 satisfy P21, D, E, divided cubic
+[M] intermediate projection degrees in Y,c and curve degree in c: 18 228 21
+[M] degree of the projected shape equation modulo 65521: 5418
+   multiplicity 1, squarefree layer degree 438
+   multiplicity 2, squarefree layer degree 86
+   multiplicity 4, squarefree layer degree 3
+   multiplicity 6, squarefree layer degree 22
+   multiplicity 10, squarefree layer degree 12
+   multiplicity 13, squarefree layer degree 13
+   multiplicity 26, squarefree layer degree 3
+   multiplicity 54, squarefree layer degree 1 b=8
+   multiplicity 66, squarefree layer degree 5
+   multiplicity 160, squarefree layer degree 1 b=4
+   multiplicity 248, squarefree layer degree 1 b=5
+   multiplicity 384, squarefree layer degree 1 b=12
+   multiplicity 490, squarefree layer degree 1 b=6
+   multiplicity 548, squarefree layer degree 1 b=9
+   multiplicity 801, squarefree layer degree 1 b=11
+   multiplicity 1282, squarefree layer degree 1 b=10

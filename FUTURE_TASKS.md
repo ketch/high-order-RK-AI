@@ -22,8 +22,8 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   degree-one place against the I-alpha, I-beta and II-alpha openings); the A2 one-end reduction to ordinary II-beta F2
   (`cgpt/order14-24/interior/end_checks/`, never checked); in branch 1, README Section 8 beyond {0,1}; the gamma family
   P4 of the lower-bound framework ([M] at two primes). The reduction (README Sections 1-10) was checked twice on
-  2026-12-12 (`realization/checks/o14_casesplit_{a,b}/`): the case list is complete given these inputs; check A's rerun
-  of ChatGPT's Section 1-9 programs is not yet compared.
+  2026-12-12 (`realization/checks/o14_casesplit_{a,b}/`): the case list is complete given these inputs (check A's rerun of
+  ChatGPT's Section 1-9 programs reproduces its log).
 - **Order 15 with 27 stages** (lower bound 27, best method 28). A 27-stage tableau of linear order 15 exists modulo 31 but
   none of 32 lifts modulo 31^2 (`realization/one_more/order15_27c/`, unchecked); no real tableau found numerically. Next:
   decide between an exclusion proof (as at order 14) and a search for real 27-stage linear tableaux.

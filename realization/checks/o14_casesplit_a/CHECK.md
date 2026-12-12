@@ -19,8 +19,7 @@ of its ten B-B state pairs (I-alpha/I-alpha, I-alpha/I-beta, I-alpha/II-alpha) a
 closed systems that are empty modulo one prime, not checked by anyone** (Section 4 below), and that the A2 step
 "both ends lie on the regular or common-quartic component of ordinary II-beta F2" (Section 10.3, `interior/`) is
 not part of Sections 6-9 and, as far as I can find, has not been checked by anyone (FINDINGS 215 quotes it).
-**Caveat:** the rerun of the author's Section 1-9 programs was launched but its output could not be collected (the
-workstation became unreachable; §6). The parts that rest only on the archived log are listed in §6.
+The author's Section 1-9 programs, rerun on a copy, reproduce the archived log line for line (§6).
 
 **The changed parts of Sections 1-5 are correct.** The checked 541-line version is not kept anywhere (not in git;
 no copy on the laptop or the workstation); the earliest later copy (556 lines, 2026-12-09 22:14, on the workstation)
@@ -123,7 +122,7 @@ component (FINDINGS 208).
 | 8.6 | genuine F2: G differs from both central nodes, G != 0; m = 2 gives V in t^2 P | P | correct | e_11 is a common invariant line outside W (W meets {x_10 = 0} only in the line of e_12) |
 | 8.7 | valuation two, all states and flags (five bullets) | P, Q, X | correct | quoted state rows match `order14_proof/NOTES.md` §4 "Levels" (N_9 = sN_7 + zs, M_5(9) = <N_7, θN_7, N_9>); I-beta gcd x^2(x-1)^2 [X] own (`sec8_ib_val2.py`, with n_2 = 1, n_3..6 = 0 at x = 0 and n_j ∝ j(j-1) at x = 1); II-alpha span argument re-derived; II-beta tF' not in S_F and V = <F,(t-1)F'> re-derived |
 | 8.8 | opposite stage-nine row: N = B(J^2f,.) in F4 (a'_11,10 = 0), N = B((t-z)Jf,.) in genuine F2; rank condition <= 3 | P | correct | adjointness B(Jf,g) = B(f,Jg) |
-| 8.9a | opposite end in F4, states I-alpha, I-beta, II-alpha: the resultants with P_m leave only integer b | X | correct | own code (`sec8_ia_f4.py`, `sec8_beta_f4.py`; Section 3 identities with a positive control on both parametrizations): gcds in b, m = 1: b^4 (b+1)^8 (b+2)^14 (b+3)^3 (b-9)^18 ... for I-beta and II-alpha, (b+1)^4 (b+2)^10 (b+3)^2 (b-9)^12 ... for I-alpha; m = 2 likewise; **identical to the factor lists in `checks.log`**. Also opposite genuine F2, I-alpha, m = 2 (`sec8_ia_f2.py`: z removed by 2x2 minors, c by the fourth rank row B(J^4 f, t^2(t-c)^2) = 0, k against P_2): the first minor alone keeps a degree-39 factor, the gcd of the three is b^2 (b+1)^2 (b+2)^6 (b-10)^18 (b-11)^12 (b-12)^6, as in the log; m = 1 exceeds the laptop limit (not run) |
+| 8.9a | opposite end in F4, states I-alpha, I-beta, II-alpha: the resultants with P_m leave only integer b | X | correct | own code (`sec8_ia_f4.py`, `sec8_beta_f4.py`; Section 3 identities with a positive control on both parametrizations): gcds in b, m = 1: b^4 (b+1)^8 (b+2)^14 (b+3)^3 (b-9)^18 ... for I-beta and II-alpha, (b+1)^4 (b+2)^10 (b+3)^2 (b-9)^12 ... for I-alpha; m = 2 likewise; **identical to the factor lists in `checks.log`**. Also opposite genuine F2, I-alpha, m = 2 (`sec8_ia_f2.py`: z removed by 2x2 minors, c by the fourth rank row B(J^4 f, t^2(t-c)^2) = 0, k against P_2): the first minor alone keeps a degree-39 factor, the gcd of the three is b^2 (b+1)^2 (b+2)^6 (b-10)^18 (b-11)^12 (b-12)^6, as in the log; m = 1 (workstation): integer factors only, see §6 |
 | 8.9b | integer b sent to the finite-orbit test | X | correct | own factorization of P_m(b0,k), -5 <= b0 <= 2 (`sec8_bint.py`): b0 = -2 leaves only k in {0,1} for m = 1, 2; the other orbit degrees (m=1: 10,10,5,2,4,6,8; m=2: 5,5,5,1,2,3,4) equal those in the log |
 | 8.9c | II-beta F4 opposite, F2 opposite eliminations, F2 valuation-one eliminations at the endpoint end, quartic component, 43 orbits | R | rerun, see §6 | logic of each elimination reviewed at the level of necessity (every equation used is a consequence of the stated identities); the elimination code itself not rewritten |
 | 8.10 | resultant degree bound d r + e p - p r <= d e | P | correct | equals de - (d-p)(e-r) |
@@ -178,28 +177,32 @@ The checked version is not available; Sections 1-9 are identical in the 2026-12-
 
 ## 6. Reruns (author's programs on a copy)
 
-**Not collected.** The rerun of all Section 1-9 programs (`code/rerun_toplevel.sh`: `check.py` through
-`ii_shape.py`, the top-level part of `run_all.sh`; one core, memory cap 16 GB) was launched on the workstation in
-the workstation folder `rk_chk_o14cs_a/` (copy of the sources, SHA-256 list `src_manifest.sha256` there) and had passed
-`check.py` (1.1 s, 48 MiB) when the workstation became unreachable from the laptop (port 22 timed out for over an
-hour while the VPN gateway answered). Its output is in `rk_chk_o14cs_a/logs/toplevel.out` (stdout, to be compared
-with lines 1-800 of `cgpt/order14-24/checks.log`) and `toplevel.err` (per-script time and peak memory). Until that
-comparison is made, every [R] in this file means "the archived `checks.log` was read, and the step was checked
-against it by the own computations listed in §3 where stated"; the 80 Section 6 opening certificates, the II-beta
-opposite eliminations, the F2 valuation-one eliminations at the endpoint end, the quartic component and the 43
-finite-orbit exclusions rest on the archived log only.
+**[R] All Section 1-9 programs reproduce the archived log.** `code/rerun_toplevel.sh` ran `check.py` through
+`ii_shape.py` (the top-level part of `run_all.sh`; not `interior/`, round 4 or round 5, which belong to the case
+checks) on a copy on the workstation, one core, memory cap 16 GB. Output `logs/rerun_toplevel.out` (810 lines) is
+identical to lines 1-810 of `cgpt/order14-24/checks.log` except three lines naming the stored 25-stage tableaux, which
+were renamed in the repository cleanup (`s25_p14_medium.txt` is now `s25_p14_realization_medium.txt`, etc.).
+Total 249 s, largest peak resident memory 349 MiB (`mixed_beta.py`); per-script figures in `logs/rerun_toplevel.err`;
+SHA-256 of the sources run in `logs/src_manifest.sha256`. A first attempt stopped at `boundary_pencil.py` because the
+workstation's SymPy 1.12 lacks `Matrix.to_DM`; the rerun used SymPy 1.14 (the laptop's version) in a private virtual
+environment. This covers in particular the 80 Section 6 opening certificates, the 43 finite-orbit exclusions of
+Section 8, the II-beta opposite eliminations, the F2 valuation-one eliminations and the quartic component. A rerun
+shows that the programs do what the log says; the review of what they compute is in §3.
 
-Independent reproductions of logged results by own code (all agree exactly with `checks.log`): the Section 6 table
+Independent reproductions of logged results by own code (all agree with `checks.log`): the Section 6 table
 and orbit degrees; the Section 7 shape resultant factors and partner kernels (log lines 287-293); the {0,1} pair
 (log lines 294-299: rational zeros (1,9), (0,10), (1,10) without uT-1, consistent with my lex bases); the opposite
-F4 factor lists for I-alpha, I-beta, II-alpha at m = 1, 2 and the I-alpha F2 list at m = 2 (log lines 300-375); the
-I-beta valuation-two gcd (line 378); the integer orbit degrees (lines 539-593, 673-727).
+F4 factor lists for I-alpha, I-beta, II-alpha at m = 1, 2 and the I-alpha F2 list at m = 2 (log lines 300-375), all
+identical; the I-alpha F2 elimination at m = 1 (workstation, 99 s, 195 MiB, `logs/sec8_ia_f2_m1.log`): gcd
+b^5 (b+1)^10 (b+2)^26 (b+3)^6 (b-9)^36 (b-10)^36 (b-11)^24 (b-12)^6, only integer factors as in the log (the log's
+pairing of equations differs, so the multiplicity of b differs: 8 there); the I-beta valuation-two gcd (line 378);
+the integer orbit degrees (lines 539-593, 673-727).
 
 ## 7. Not done
 
-- I did not rewrite the author's elimination code for Section 8 (opposite-state norms, F2 valuation-one
-  eliminations, quartic component, 43 orbits) or the 80 Section 6 certificates; these are [R] reruns plus a review of
-  the necessity of each equation.
+- I did not rewrite the author's elimination code for the II-beta opposite eliminations, the F2 valuation-one
+  eliminations at the endpoint end, the quartic component, the 43 orbits or the 80 Section 6 certificates; these are
+  [R] reruns plus a review of the necessity of each equation.
 - The A2 one-end chart exclusions (`interior/end_checks/`) and the three I-alpha B-B pairs are outside Sections 6-9;
   I only established their status.
 - The degree-5418 finite system of Section 8 (not needed: branch 1 is FINDINGS 208).
@@ -213,7 +216,7 @@ I-beta valuation-two gcd (line 378); the integer orbit degrees (lines 539-593, 6
 | `code/sec7_rank.py` | §7 binomial case, five-row determinant, Groebner basis of the augmented minors, five shapes, partner kernels | 7 s, laptop |
 | `code/sec8_curve.py` | §8 endpoint relation, P_m, {0,1} pair | 55 s, laptop |
 | `code/sec8_bint.py` | P_m(b0,k) at integer b0, -5 <= b0 <= 2 | 20 s, laptop |
-| `code/sec8_ia_f4.py M`, `code/sec8_beta_f4.py M {Ib,IIa}`, `code/sec8_ia_f2.py M` | opposite-state eliminations (F4: I-alpha, I-beta, II-alpha; F2: I-alpha) | 14-44 s, up to 0.24 GB, laptop; `sec8_ia_f2.py 1` needs more than a minute (not run) |
+| `code/sec8_ia_f4.py M`, `code/sec8_beta_f4.py M {Ib,IIa}`, `code/sec8_ia_f2.py M` | opposite-state eliminations (F4: I-alpha, I-beta, II-alpha; F2: I-alpha) | 14-44 s, up to 0.24 GB, laptop; `sec8_ia_f2.py 1` on the workstation (99 s, 195 MiB) |
 | `code/sec8_ib_val2.py` | §8 I-beta valuation-two gcd | 1 s |
 | `code/sec9_ident.py` | §9 identities | 2 s |
 | `code/rerun_toplevel.sh` | reruns the top-level part of `run_all.sh` (Sections 1-9 programs) script by script with time and memory | workstation |
