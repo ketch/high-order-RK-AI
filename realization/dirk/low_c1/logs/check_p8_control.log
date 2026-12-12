@@ -1,0 +1,15 @@
+== s8_p8_control_c1zero
+order 1 trees 1 max |gamma b.Phi-1| = 1.0e-41
+order 2 trees 1 max |gamma b.Phi-1| = 1.2e-40
+order 3 trees 2 max |gamma b.Phi-1| = 2.2e-40
+order 4 trees 4 max |gamma b.Phi-1| = 2.7e-40
+order 5 trees 9 max |gamma b.Phi-1| = 3.2e-40
+order 6 trees 20 max |gamma b.Phi-1| = 3.5e-40
+order 7 trees 48 max |gamma b.Phi-1| = 3.9e-40
+order 8 trees 115 max |gamma b.Phi-1| = 9.1e-40
+order 9 trees 286 max |gamma b.Phi-1| = 2.6e-01
+max|a| 2.1588 max|b| 0.4011
+system 1 relative defects at orders 1..9: 1.0e-41 1.2e-40 1.3e-40 1.0e-40 4.7e-41 1.6e-40 2.2e-40 3.2e-40 8.0e-5
+system 2 relative defects at orders 1..9: 1.0e-41 1.2e-40 5.7e-41 2.2e-41 4.8e-41 1.0e-40 1.3e-40 1.9e-40 0.00041
+system 3 relative defects at orders 1..9: 1.0e-41 1.2e-40 1.8e-40 3.0e-40 1.5e-39 3.9e-39 2.0e-40 1.7e-39 0.11
+stages 8 implicit 6 max|a| 2.159 max|b| 0.4011

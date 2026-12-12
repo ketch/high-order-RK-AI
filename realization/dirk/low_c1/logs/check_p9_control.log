@@ -1,0 +1,17 @@
+== s10_p9_control_c1zero
+order 1 trees 1 max |gamma b.Phi-1| = 1.4e-30
+order 2 trees 1 max |gamma b.Phi-1| = 1.1e-30
+order 3 trees 2 max |gamma b.Phi-1| = 4.2e-30
+order 4 trees 4 max |gamma b.Phi-1| = 7.4e-30
+order 5 trees 9 max |gamma b.Phi-1| = 1.3e-29
+order 6 trees 20 max |gamma b.Phi-1| = 2.4e-29
+order 7 trees 48 max |gamma b.Phi-1| = 5.2e-29
+order 8 trees 115 max |gamma b.Phi-1| = 1.3e-28
+order 9 trees 286 max |gamma b.Phi-1| = 3.6e-28
+order 10 trees 719 max |gamma b.Phi-1| = 2.8e-01
+max|a| 4.2586 max|b| 0.5007
+nodes ['0.000000', '0.488662', '0.554477', '0.141082', '0.428297', '0.743122', '0.521933', '0.952418', '0.716009', '1.000000']
+system 1 relative defects at orders 1..10: 1.4e-30 1.1e-30 2.8e-30 3.6e-30 4.9e-30 5.4e-30 6.9e-30 8.1e-30 9.6e-30 6.0e-5
+system 2 relative defects at orders 1..10: 1.4e-30 1.1e-30 2.6e-30 3.9e-30 5.7e-30 6.9e-30 8.4e-30 9.9e-30 1.1e-29 4.4e-6
+system 3 relative defects at orders 1..10: 1.4e-30 1.1e-30 3.8e-30 3.3e-30 9.7e-30 3.2e-29 5.6e-30 1.7e-29 3.0e-28 0.00055
+stages 10 implicit 8 max|a| 4.259 max|b| 0.5007

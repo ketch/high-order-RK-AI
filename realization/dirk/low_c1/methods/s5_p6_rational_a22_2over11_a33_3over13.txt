@@ -1,0 +1,26 @@
+# Copied 2026-12-12 unchanged (below the next line) from realization/checks/dirk_low_c1_a/methods/s5_p6_rational_a22_2over11_a33_3over13.txt
+# (check A of this note; found there as an order-6 positive control, exact over Q). Original header follows.
+# DIRK, 5 stages, order 6 (classical, all 37 rooted trees exact; order 7 fails), exact rational, a_11 = a_55 = 0.
+# Source: check A of realization/dirk/low_c1 (positive control): Singular slimgb over Q of the order conditions with
+# a_11 = 0, a_55 = 0, a_22 = 2/11, a_33 = 3/13 has a unique solution (sing/ctrl_p6s5_a11zero_a55zero_fixv2_Q_slimgb.sing).
+# Residual: 0 (exact, verify_rational_p6.py). Layout: a i j value (lower triangle incl. diagonal), b i value; c = A 1.
+a 1 1 0
+a 2 1 2/11
+a 2 2 2/11
+a 3 1 127483/596232
+a 3 2 -13915/596232
+a 3 3 3/13
+a 4 1 156031561/1031012352
+a 4 2 4516845905/7755005952
+a 4 3 -3242616013/14863761408
+a 4 4 31/192
+a 5 1 -2713629/11227509800
+a 5 2 272715225761/86009484104
+a 5 3 -8882519973327/2782803078025
+a 5 4 3073851260928/3009399759925
+a 5 5 0
+b 1 165821/1794000
+b 2 138342809/96201840
+b 3 -56162893059/46836809000
+b 4 1434451968/2484444625
+b 5 187751/2057160

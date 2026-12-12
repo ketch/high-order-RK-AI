@@ -1,0 +1,51 @@
+file ../../dirk/low_c1/ms/p4s3_inv11.ms
+  characteristic line: 65521  variables: 10  polynomials: 9  max |coefficient|: 24  (< 2^31: True )
+  own: trees through order 4 = 8 , extras ['inv11']
+  variables agree with own (plus extra auxiliaries): True ['t']
+  duplicates in file: 0
+  own - file: 0   file - own: 0
+  RESULT: IDENTICAL SETS
+file ../../dirk/low_c1/ms/p5s4_inv11.ms
+  characteristic line: 65521  variables: 15  polynomials: 18  max |coefficient|: 120  (< 2^31: True )
+  own: trees through order 5 = 17 , extras ['inv11']
+  variables agree with own (plus extra auxiliaries): True ['t']
+  duplicates in file: 0
+  own - file: 0   file - own: 0
+  RESULT: IDENTICAL SETS
+file ../../dirk/low_c1/ms/p5s4_inv11_invb1.ms
+  characteristic line: 65521  variables: 16  polynomials: 19  max |coefficient|: 120  (< 2^31: True )
+  own: trees through order 5 = 17 , extras ['inv11', 'invb1']
+  variables agree with own (plus extra auxiliaries): True ['t', 'u']
+  duplicates in file: 0
+  own - file: 0   file - own: 0
+  RESULT: IDENTICAL SETS
+file ../../dirk/low_c1/ms/p5s4_inv11_inva44.ms
+  characteristic line: 65521  variables: 16  polynomials: 19  max |coefficient|: 120  (< 2^31: True )
+  own: trees through order 5 = 17 , extras ['inv11', 'inva44']
+  variables agree with own (plus extra auxiliaries): True ['t', 'v']
+  duplicates in file: 0
+  own - file: 0   file - own: 0
+  RESULT: IDENTICAL SETS
+file ../../dirk/low_c1/ms/p5s4_inv11_invc4m1.ms
+  characteristic line: 65521  variables: 16  polynomials: 19  max |coefficient|: 120  (< 2^31: True )
+  own: trees through order 5 = 17 , extras ['inv11', 'invc4m1']
+  variables agree with own (plus extra auxiliaries): True ['t', 'v']
+  duplicates in file: 0
+  own - file: 0   file - own: 0
+  RESULT: IDENTICAL SETS
+file ../../dirk/low_c1/ms/p5s4_inv11_c2c3zero.ms
+  characteristic line: 65521  variables: 15  polynomials: 19  max |coefficient|: 120  (< 2^31: True )
+  own: trees through order 5 = 17 , extras ['inv11', 'c2c3zero']
+  variables agree with own (plus extra auxiliaries): True ['t']
+  duplicates in file: 0
+  own - file: 0   file - own: 0
+  RESULT: IDENTICAL SETS
+( python3 my_ms.py compare 4 3 $M/p4s3_inv11.ms inv11; python3 my_ms.py  5 4 )  0.62s user 0.03s system 18% cpu 3.462 total
+file ../../dirk/low_c1/ms/p6s5_inv11.ms
+  characteristic line: 65521  variables: 21  polynomials: 38  max |coefficient|: 720  (< 2^31: True )
+  own: trees through order 6 = 37 , extras ['inv11']
+  variables agree with own (plus extra auxiliaries): True ['t']
+  duplicates in file: 0
+  own - file: 0   file - own: 0
+  RESULT: IDENTICAL SETS
+timeout 60 python3 my_ms.py compare 6 5 $M/p6s5_inv11.ms inv11  13.98s user 0.05s system 99% cpu 14.064 total

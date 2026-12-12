@@ -1,0 +1,78 @@
+file ../../dirk/low_c1/methods/s4_p5_a11_3over10.txt, s = 4, p = 5
+[stored] max |b.Phi - 1/gamma| over orders <= 5: 5.04e-51;  order 6: 0.00167
+   per order: 1:0.0, 2:3.0e-51, 3:3.6e-51, 4:4.3e-51, 5:5.0e-51, 6:0.0017 ; max |gamma*b.Phi - 1| at order 6: 0.193
+   zero rows: []  nodes c_i = 0: []  zero diagonal entries a_ii: [4]
+   c = ['0.3', '0.155051', '0.644949', '1.0']
+   min |c_i| = 0.1551 ; min row max-norm = 0.238
+   a_11 = 0.3  b_1 = 0.0  a_ss = 0.0  c_s - 1 = 1.0e-50  b_s = 0.11111111111111111111
+[neg. control: b_1 + 1e-20] max |b.Phi - 1/gamma| over orders <= 5: 1.0e-20;  order 6: 0.00167
+   per order: 1:1.0e-20, 2:3.0e-21, 3:9.0e-22, 4:2.7e-22, 5:8.1e-23, 6:0.0017 ; max |gamma*b.Phi - 1| at order 6: 0.193
+[neg. control: a_21 + 1e-20] max |b.Phi - 1/gamma| over orders <= 5: 4.31e-21;  order 6: 0.00167
+   per order: 1:0.0, 2:3.8e-21, 3:4.3e-21, 4:2.6e-21, 5:1.5e-21, 6:0.0017 ; max |gamma*b.Phi - 1| at order 6: 0.193
+VERDICT: order exactly p (to the stated tolerances)
+
+file ../../dirk/low_c1/methods/s7_p7_a11_1over4.txt, s = 7, p = 7
+[stored] max |b.Phi - 1/gamma| over orders <= 7: 6.0e-61;  order 8: 9.67e-5
+   per order: 1:6.0e-61, 2:5.5e-61, 3:4.3e-61, 4:3.2e-61, 5:2.1e-61, 6:1.5e-61, 7:1.1e-61, 8:9.7e-5 ; max |gamma*b.Phi - 1| at order 8: 0.179
+   zero rows: []  nodes c_i = 0: []  zero diagonal entries a_ii: [7]
+   c = ['0.25', '0.105592', '0.586491', '0.424395', '0.0340508', '0.786022', '1.0']
+   min |c_i| = 0.03405 ; min row max-norm = 0.1442
+   a_11 = 0.25  b_1 = 0.0  a_ss = 0.0  c_s - 1 = -7.0e-61  b_s = 0.0625
+[neg. control: b_1 + 1e-20] max |b.Phi - 1/gamma| over orders <= 7: 1.0e-20;  order 8: 9.67e-5
+   per order: 1:1.0e-20, 2:2.5e-21, 3:6.2e-22, 4:1.6e-22, 5:3.9e-23, 6:9.8e-24, 7:2.4e-24, 8:9.7e-5 ; max |gamma*b.Phi - 1| at order 8: 0.179
+[neg. control: a_21 + 1e-20] max |b.Phi - 1/gamma| over orders <= 7: 2.33e-21;  order 8: 9.67e-5
+   per order: 1:6.0e-61, 2:2.0e-21, 3:2.3e-21, 4:1.4e-21, 5:8.5e-22, 6:6.0e-22, 7:4.7e-22, 8:9.7e-5 ; max |gamma*b.Phi - 1| at order 8: 0.179
+VERDICT: order exactly p (to the stated tolerances)
+
+file ../../dirk/low_c1/methods/s4_p5_control_c1zero.txt, s = 4, p = 5
+[stored] max |b.Phi - 1/gamma| over orders <= 5: 7.3e-51;  order 6: 0.00216
+   per order: 1:0.0, 2:7.3e-51, 3:6.5e-51, 4:5.1e-51, 5:3.9e-51, 6:0.0022 ; max |gamma*b.Phi - 1| at order 6: 0.207
+   zero rows: [1]  nodes c_i = 0: [1]  zero diagonal entries a_ii: [1]
+   c = ['0.0', '0.392899', '0.684883', '0.800938']
+   min |c_i| = 0.0 ; min row max-norm = 0.0
+   a_11 = 0.0  b_1 = 0.11878505  a_ss = 0.19906213  c_s - 1 = -0.1991  b_s = 0.66663299580380920196
+[neg. control: b_1 + 1e-20] max |b.Phi - 1/gamma| over orders <= 5: 1.0e-20;  order 6: 0.00216
+   per order: 1:1.0e-20, 2:7.3e-51, 3:6.5e-51, 4:5.1e-51, 5:3.9e-51, 6:0.0022 ; max |gamma*b.Phi - 1| at order 6: 0.207
+[neg. control: a_21 + 1e-20] max |b.Phi - 1/gamma| over orders <= 5: 6.2e-21;  order 6: 0.00216
+   per order: 1:0.0, 2:6.2e-21, 3:4.9e-21, 4:3.0e-21, 5:2.2e-21, 6:0.0022 ; max |gamma*b.Phi - 1| at order 6: 0.207
+VERDICT: order exactly p (to the stated tolerances)
+
+file ../../dirk/low_c1/methods/s7_p7_control_c1zero.txt, s = 7, p = 7
+[stored] max |b.Phi - 1/gamma| over orders <= 7: 1.13e-59;  order 8: 7.22e-5
+   per order: 1:6.0e-61, 2:7.7e-60, 3:1.1e-59, 4:1.1e-59, 5:1.1e-59, 6:9.1e-60, 7:7.6e-60, 8:7.2e-5 ; max |gamma*b.Phi - 1| at order 8: 0.238
+   zero rows: [1]  nodes c_i = 0: [1]  zero diagonal entries a_ii: [1]
+   c = ['0.0', '0.465721', '0.169763', '0.704008', '1.06357', '0.888886', '0.699029']
+   min |c_i| = 0.0 ; min row max-norm = 0.0
+   a_11 = 0.0  b_1 = 0.049873122  a_ss = 0.30097091  c_s - 1 = -0.301  b_s = 0.89849456658250950879
+[neg. control: b_1 + 1e-20] max |b.Phi - 1/gamma| over orders <= 7: 1.0e-20;  order 8: 7.22e-5
+   per order: 1:1.0e-20, 2:7.7e-60, 3:1.1e-59, 4:1.1e-59, 5:1.1e-59, 6:9.1e-60, 7:7.6e-60, 8:7.2e-5 ; max |gamma*b.Phi - 1| at order 8: 0.238
+[neg. control: a_21 + 1e-20] max |b.Phi - 1/gamma| over orders <= 7: 2.86e-21;  order 8: 7.22e-5
+   per order: 1:6.0e-61, 2:2.9e-21, 3:2.7e-21, 4:1.9e-21, 5:1.2e-21, 6:9.9e-22, 7:8.1e-22, 8:7.2e-5 ; max |gamma*b.Phi - 1| at order 8: 0.238
+VERDICT: order exactly p (to the stated tolerances)
+
+file ../../dirk/low_c1/methods/s8_p8_control_c1zero.txt, s = 8, p = 8
+[stored] max |b.Phi - 1/gamma| over orders <= 8: 5.75e-41;  order 9: 0.000146
+   per order: 1:1.0e-41, 2:5.8e-41, 3:3.6e-41, 4:1.9e-41, 5:2.4e-41, 6:3.8e-41, 7:4.9e-41, 8:5.7e-41, 9:0.00015 ; max |gamma*b.Phi - 1| at order 9: 0.256
+   zero rows: [1]  nodes c_i = 0: [1]  zero diagonal entries a_ii: [1, 8]
+   c = ['0.0', '0.141722', '0.732765', '0.282964', '0.0331472', '0.625988', '0.857436', '1.0']
+   min |c_i| = 0.0 ; min row max-norm = 0.0
+   a_11 = 0.0  b_1 = -0.05899656  a_ss = 0.0  c_s - 1 = -1.0e-40  b_s = 0.037966820722996582885
+[neg. control: b_1 + 1e-20] max |b.Phi - 1/gamma| over orders <= 8: 1.0e-20;  order 9: 0.000146
+   per order: 1:1.0e-20, 2:5.8e-41, 3:3.6e-41, 4:1.9e-41, 5:2.4e-41, 6:3.8e-41, 7:4.9e-41, 8:5.7e-41, 9:0.00015 ; max |gamma*b.Phi - 1| at order 9: 0.256
+[neg. control: a_21 + 1e-20] max |b.Phi - 1/gamma| over orders <= 8: 8.92e-23;  order 9: 0.000146
+   per order: 1:1.0e-41, 2:5.8e-41, 3:3.6e-41, 4:1.9e-41, 5:4.5e-41, 6:3.8e-41, 7:7.0e-23, 8:8.9e-23, 9:0.00015 ; max |gamma*b.Phi - 1| at order 9: 0.256
+VERDICT: order exactly p (to the stated tolerances)
+
+file ../../dirk/low_c1/methods/s10_p9_control_c1zero.txt, s = 10, p = 9
+[stored] max |b.Phi - 1/gamma| over orders <= 9: 1.4e-30;  order 10: 6.91e-6
+   per order: 1:1.4e-30, 2:5.5e-31, 3:9.2e-31, 4:9.0e-31, 5:8.2e-31, 6:7.8e-31, 7:7.7e-31, 8:8.0e-31, 9:8.5e-31, 10:6.9e-6 ; max |gamma*b.Phi - 1| at order 10: 0.279
+   zero rows: [1]  nodes c_i = 0: [1]  zero diagonal entries a_ii: [1, 10]
+   c = ['0.0', '0.488662', '0.554477', '0.141082', '0.428297', '0.743122', '0.521933', '0.952418', '0.716009', '1.0']
+   min |c_i| = 0.0 ; min row max-norm = 0.0
+   a_11 = 0.0  b_1 = 0.040372865  a_ss = 0.0  c_s - 1 = -1.0e-30  b_s = -0.012008074024861314141
+[neg. control: b_1 + 1e-20] max |b.Phi - 1/gamma| over orders <= 9: 1.0e-20;  order 10: 6.91e-6
+   per order: 1:1.0e-20, 2:5.5e-31, 3:9.2e-31, 4:9.0e-31, 5:8.2e-31, 6:7.8e-31, 7:7.7e-31, 8:8.0e-31, 9:8.5e-31, 10:6.9e-6 ; max |gamma*b.Phi - 1| at order 10: 0.279
+[neg. control: a_21 + 1e-20] max |b.Phi - 1/gamma| over orders <= 9: 4.06e-21;  order 10: 6.91e-6
+   per order: 1:1.4e-30, 2:4.1e-21, 3:4.0e-21, 4:2.9e-21, 5:1.9e-21, 6:1.5e-21, 7:1.2e-21, 8:1.1e-21, 9:9.5e-22, 10:6.9e-6 ; max |gamma*b.Phi - 1| at order 10: 0.279
+VERDICT: order exactly p (to the stated tolerances)
+
