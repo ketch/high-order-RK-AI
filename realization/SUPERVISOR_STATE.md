@@ -33,7 +33,7 @@ Updated 2026-12-12 07:44 +03.
 
 ## Committed today (latest)
 - FINDINGS 227: 147-stage order-36 method (ChatGPT, `cgpt/order36-gap/`), checks A and B; README, stage_bounds,
-  figures. Open: `s148_p36_reduced_1.txt` is no longer a record (storing rule): asked the user.
+  figures. User decided to keep `s148_p36_reduced_1.txt` (no longer a record).
 - seff7_repeated + checks, FINDINGS 226 (both effective-order-7 searches).
 - 9c47e2b: per-pair bound note + both checks (no FINDINGS entry; user may want one).
 - 3d9c2a3: method dedup (METHODS.md Section 8). Open: figures/structure scripts still cite removed/moved files
