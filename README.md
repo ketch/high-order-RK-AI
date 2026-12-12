@@ -18,7 +18,7 @@ Explicit methods. The minimum is known up to order 13. Exact methods have exact 
 | explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 30 | 33 | 36 | 39 | 42 | 46 | 48 | 51 | 54 | 58 | 60 | 63 | 66 | 70 | 72 | 75 | 78 | 82 | 85 | 89 | 92 | 96 | 99 |
-| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31 | 35 | 39 | 43 | 47 | 52 | 56 | 60 | 65 | 71 | 76 | 83 | 88\* | 94\* | 100\* | 107\* | 115\* | 122ᶜ | 131ᶜ | 140ᶜ | 148ᶜ | 157ᶜ | 166ᶜ |
+| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31 | 35 | 39 | 43 | 47 | 52 | 56 | 60 | 65 | 71 | 76 | 83 | 88\* | 94 | 100 | 107\* | 115\* | 122ᶜ | 131ᶜ | 140ᶜ | 148ᶜ | 157ᶜ | 166ᶜ |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -33,9 +33,9 @@ Explicit methods. The minimum is known up to order 13. Exact methods have exact 
 
 Where the best explicit method is numerical, exact methods (real algebraic coefficients) need a few more stages:
 
-| exact, order | 28 | 29 | 30 | 31 |
-|---|---|---|---|---|
-| method with | 89 | 94 | 100 | 116 |
+| exact, order | 28 | 31 |
+|---|---|---|
+| method with | 89 | 116 |
 
 The existence proofs at orders 16 to 27 and the method of order 31 were constructed by ChatGPT for this project; the method of order 31 is in `cgpt/order31/`, and ChatGPT's earlier exact methods of orders 29 and 30 (100 and 106 stages) are in `cgpt/exact-stage-gaps/`. The existence of the 89-stage method of order 28 was proved in `realization/certify28/` with ChatGPT's certificate of its first part (FINDINGS 174), and those of the 94-stage method of order 29 and the 100-stage method of order 30 in `realization/certify29/` and `realization/certify30/` with the same first part (FINDINGS 191, 190).
 
