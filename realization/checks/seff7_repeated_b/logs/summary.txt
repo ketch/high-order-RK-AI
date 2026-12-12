@@ -1,0 +1,52 @@
+# analyze.py logs/search/*.log.gz (threshold 1e-6), then threshold 1e-5 (first lines only)
+C23d      pair (2,3) starts  1241 cand  38 cpu  2099 | best 8.35e-14 con 5.2e-14 gapo 4.74e-02 (2,4)* maxAb 35.6 | res<1e-06:  152 [(1,2)*:44 (1,3)*:35 (7,8):18 (2,4)*:8 (5,6):7]
+            interior best 8.35e-14 (gapo 4.74e-02 (2,4)* maxAb 35.6); gap>=3e-3 best 8.35e-14 (gapo 4.74e-02 (2,4)* maxAb 35.6)
+C23f      pair (2,3) starts  1218 cand  30 cpu  2102 | best 1.11e-13 con 5.5e-15 gapo 1.35e-02 (4,5) maxAb 4.8 | res<1e-06:  164 [(1,3)*:48 (1,2)*:46 (7,8):17 (4,5):10 (1,5):6]
+            interior best 1.11e-13 (gapo 1.35e-02 (4,5) maxAb 4.8); gap>=3e-3 best 1.11e-13 (gapo 1.35e-02 (4,5) maxAb 4.8)
+C28f      pair (2,8) starts  1215 cand   7 cpu  2099 | best 1.96e-13 con 1.1e-16 gapo 1.41e-02 (4,5) maxAb 1.6 | res<1e-06:   72 [(1,2)*:29 (1,8)*:12 (6,7):7 (1,3):4 (1,4):4]
+            interior best 1.96e-13 (gapo 1.41e-02 (4,5) maxAb 1.6); gap>=3e-3 best 1.96e-13 (gapo 1.41e-02 (4,5) maxAb 1.6)
+C34d      pair (3,4) starts  1243 cand   9 cpu  2099 | best 1.49e-13 con 1.2e-14 gapo 1.90e-02 (1,5) maxAb 11.1 | res<1e-06:  200 [(1,2):131 (7,8):18 (5,6):8 (6,7):6 (3,5)*:6]
+            interior best 1.49e-13 (gapo 1.90e-02 (1,5) maxAb 11.1); gap>=3e-3 best 1.49e-13 (gapo 1.90e-02 (1,5) maxAb 11.1)
+C34f      pair (3,4) starts  1212 cand  10 cpu  2099 | best 1.15e-13 con 1.5e-14 gapo 2.31e-02 (1,2) maxAb 2.3 | res<1e-06:  242 [(1,2):159 (7,8):32 (6,7):6 (3,6)*:6 (5,6):4]
+            interior best 1.15e-13 (gapo 2.31e-02 (1,2) maxAb 2.3); gap>=3e-3 best 1.15e-13 (gapo 2.31e-02 (1,2) maxAb 2.3)
+C45d      pair (4,5) starts  1212 cand  17 cpu  2100 | best 1.35e-13 con 2.3e-14 gapo 5.80e-02 (5,7)* maxAb 1.6 | res<1e-06:  215 [(1,2):144 (7,8):22 (6,7):9 (1,3):8 (5,6)*:4]
+            interior best 1.35e-13 (gapo 5.80e-02 (5,7)* maxAb 1.6); gap>=3e-3 best 1.35e-13 (gapo 5.80e-02 (5,7)* maxAb 1.6)
+C45f      pair (4,5) starts  1206 cand  15 cpu  2100 | best 3.24e-13 con 4.9e-15 gapo 1.10e-02 (2,4)* maxAb 13.4 | res<1e-06:  265 [(1,2):175 (7,8):15 (1,3):10 (2,4)*:8 (3,4)*:7]
+            interior best 3.24e-13 (gapo 1.10e-02 (2,4)* maxAb 13.4); gap>=3e-3 best 3.24e-13 (gapo 1.10e-02 (2,4)* maxAb 13.4)
+C48f      pair (4,8) starts  1195 cand   3 cpu  2100 | best 1.30e-13 con 2.0e-15 gapo 9.99e-03 (5,6) maxAb 2.6 | res<1e-06:   96 [(1,2):69 (6,7):7 (2,3):5 (4,7)*:3 (5,7):2]
+            interior best 1.30e-13 (gapo 9.99e-03 (5,6) maxAb 2.6); gap>=3e-3 best 1.30e-13 (gapo 9.99e-03 (5,6) maxAb 2.6)
+S23d      pair (2,3) starts  2576 cand   0 cpu  2699 | best 2.44e-04 con 1.1e-03 gapo 5.84e-02 (5,6) maxAb 100.0 | res<1e-06:    0 []
+            interior best 3.52e-04 (gapo 5.58e-02 (1,2)* maxAb 22.0); gap>=3e-3 best 2.44e-04 (gapo 5.84e-02 (5,6) maxAb 100.0)
+S23f      pair (2,3) starts  2053 cand   0 cpu  2699 | best 1.62e-04 con 5.2e-04 gapo 3.68e-02 (1,3)* maxAb 100.0 | res<1e-06:    0 []
+            interior best 2.64e-04 (gapo 9.04e-02 (1,2)* maxAb 1.3); gap>=3e-3 best 1.62e-04 (gapo 3.68e-02 (1,3)* maxAb 100.0)
+S27f      pair (2,7) starts  2064 cand   0 cpu  2699 | best 1.89e-05 con 4.8e-08 gapo 1.15e-03 (1,2)* maxAb 100.0 | res<1e-06:    0 []
+            interior best 5.10e-05 (gapo 3.44e-03 (1,7)* maxAb 90.5); gap>=3e-3 best 3.64e-05 (gapo 3.29e-03 (1,7)* maxAb 100.0)
+S34d      pair (3,4) starts  2593 cand   0 cpu  2699 | best 1.66e-07 con 8.1e-12 gapo 1.10e-03 (1,2) maxAb 100.0 | res<1e-06:   23 [(1,2):22 (6,7):1]
+            interior best 2.13e-07 (gapo 1.20e-03 (1,2) maxAb 90.3); gap>=3e-3 best 1.58e-06 (gapo 3.17e-03 (1,2) maxAb 31.4)
+S34f      pair (3,4) starts  2064 cand   0 cpu  2699 | best 9.26e-08 con 4.1e-12 gapo 1.18e-03 (1,2) maxAb 100.0 | res<1e-06:  124 [(1,2):92 (6,7):30 (4,5)*:2]
+            interior best 3.11e-07 (gapo 1.18e-03 (6,7) maxAb 53.8); gap>=3e-3 best 4.12e-07 (gapo 4.22e-03 (6,7) maxAb 100.0)
+S45d      pair (4,5) starts  2624 cand   0 cpu  2699 | best 1.92e-06 con 1.5e-10 gapo 1.19e-03 (1,2) maxAb 95.8 | res<1e-06:    0 []
+            interior best 2.15e-06 (gapo 1.05e-03 (1,2) maxAb 78.1); gap>=3e-3 best 3.51e-06 (gapo 4.47e-03 (1,2) maxAb 66.0)
+S45f      pair (4,5) starts  2069 cand   0 cpu  2698 | best 2.68e-07 con 2.7e-12 gapo 1.00e-03 (1,2) maxAb 98.0 | res<1e-06:   29 [(1,2):24 (6,7):5]
+            interior best 6.27e-07 (gapo 1.45e-03 (1,2) maxAb 65.6); gap>=3e-3 best 4.34e-06 (gapo 3.94e-03 (1,2) maxAb 47.5)
+S47f      pair (4,7) starts  2057 cand   0 cpu  2699 | best 3.08e-06 con 2.4e-10 gapo 1.00e-03 (1,2) maxAb 45.6 | res<1e-06:    0 []
+            interior best 1.21e-05 (gapo 3.83e-03 (1,2) maxAb 85.9); gap>=3e-3 best 4.27e-06 (gapo 6.73e-03 (1,2) maxAb 100.0)
+
+S23d      pair (2,3) starts  2576 cand   0 cpu  2699 | best 2.44e-04 con 1.1e-03 gapo 5.84e-02 (5,6) maxAb 100.0 | res<1e-05:    0 []
+S23f      pair (2,3) starts  2053 cand   0 cpu  2699 | best 1.62e-04 con 5.2e-04 gapo 3.68e-02 (1,3)* maxAb 100.0 | res<1e-05:    0 []
+S27f      pair (2,7) starts  2064 cand   0 cpu  2699 | best 1.89e-05 con 4.8e-08 gapo 1.15e-03 (1,2)* maxAb 100.0 | res<1e-05:    0 []
+S34d      pair (3,4) starts  2593 cand   0 cpu  2699 | best 1.66e-07 con 8.1e-12 gapo 1.10e-03 (1,2) maxAb 100.0 | res<1e-05:  238 [(1,2):211 (6,7):20 (5,6):5 (3,5)*:2]
+S34f      pair (3,4) starts  2064 cand   0 cpu  2699 | best 9.26e-08 con 4.1e-12 gapo 1.18e-03 (1,2) maxAb 100.0 | res<1e-05:  229 [(1,2):183 (6,7):37 (4,5)*:4 (3,5)*:3 (3,6)*:1]
+S45d      pair (4,5) starts  2624 cand   0 cpu  2699 | best 1.92e-06 con 1.5e-10 gapo 1.19e-03 (1,2) maxAb 95.8 | res<1e-05:  201 [(1,2):167 (3,4)*:11 (6,7):7 (5,6)*:5 (3,6):4]
+S45f      pair (4,5) starts  2069 cand   0 cpu  2698 | best 2.68e-07 con 2.7e-12 gapo 1.00e-03 (1,2) maxAb 98.0 | res<1e-05:  203 [(1,2):160 (6,7):18 (3,5)*:7 (3,6):6 (3,4)*:6]
+S47f      pair (4,7) starts  2057 cand   0 cpu  2699 | best 3.08e-06 con 2.4e-10 gapo 1.00e-03 (1,2) maxAb 45.6 | res<1e-05:   28 [(1,2):23 (3,4)*:3 (3,7)*:2]
+
+# rrefsum.py logs/C*.sol.rref (first refinement, mu = ||r||^2)
+C23d.sol.rref          refined  38  genuine  32 slow   1 spurious   5 error 0 | max res 3.3e-63 max con 3.0e-67 min sd 8.46e-04 min rd 3.76e-03 min other gap 1.00e-03 max D(1) 2.3e-62 clo {4: 8, 5: 1, 3: 23} maxAb 1.2-99.0 reducible 0
+C23f.sol.rref          refined  30  genuine  17 slow   1 spurious  12 error 0 | max res 8.1e-63 max con 4.0e-71 min sd 7.74e-05 min rd 1.30e-04 min other gap 1.00e-03 max D(1) 6.7e-63 clo {3: 10, 4: 7} maxAb 1.2-99.5 reducible 0
+C28f.sol.rref          refined   7  genuine   4 slow   3 spurious   0 error 0 | max res 2.8e-69 max con 1.7e-77 min sd 5.00e-01 min rd 7.30e-01 min other gap 1.11e-02 max D(1) 4.2e-70 clo {4: 4} maxAb 1.6-50.8 reducible 0
+C34d.sol.rref          refined   9  genuine   6 slow   1 spurious   2 error 0 | max res 2.8e-63 max con 1.3e-77 min sd 2.64e-02 min rd 1.50e-01 min other gap 1.80e-03 max D(1) 3.5e-64 clo {4: 5, 3: 1} maxAb 7.3-100.0 reducible 0
+C34f.sol.rref          refined  10  genuine   7 slow   3 spurious   0 error 0 | max res 3.1e-65 max con 2.2e-77 min sd 1.17e-02 min rd 6.36e-01 min other gap 1.00e-03 max D(1) 1.3e-66 clo {4: 6, 3: 1} maxAb 2.3-100.0 reducible 0
+C45d.sol.rref          refined  17  genuine   2 slow   1 spurious  14 error 0 | max res 5.3e-65 max con 1.3e-77 min sd 2.08e-01 min rd 9.37e-01 min other gap 1.64e-02 max D(1) 6.2e-65 clo {4: 2} maxAb 1.6-11.1 reducible 0
+C45f.sol.rref          refined  15  genuine   1 slow   1 spurious  13 error 0 | max res 7.6e-74 max con 4.3e-78 min sd 5.24e-02 min rd 1.16e+00 min other gap 8.74e-03 max D(1) 1.0e-74 clo {4: 1} maxAb 69.2-69.2 reducible 0
+C48f.sol.rref          refined   3  genuine   2 slow   0 spurious   1 error 0 | max res 6.7e-69 max con 3.5e-77 min sd 7.63e-02 min rd 2.11e+00 min other gap 9.99e-03 max D(1) 1.1e-70 clo {3: 1, 4: 1} maxAb 2.1-2.6 reducible 0
