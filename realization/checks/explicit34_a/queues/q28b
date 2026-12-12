@@ -1,0 +1,4 @@
+pBseries250_e1 DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_1_pertB.txt 131 34
+pBseries250_e59 DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_59_pertB.txt 131 34
+pBforest_e1 python3 code/forest_random.py tab/e34_1_pertB.txt 131 34 3434 200
+pBforest_e59 python3 code/forest_random.py tab/e34_59_pertB.txt 131 34 3434 200

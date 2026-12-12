@@ -1,0 +1,15 @@
+Running as unit: run-rbb58388d370c48fa8f01dd08827093bb.scope; invocation ID: c2d1df92e11a49d88316d6aac084662d
+layout (15, 6, [6, 2, 3, 1, 2, 1, 2, 2, 3, 1, 2, 3, 8, 2], 17) unknowns 65 (scalings: 14), groups [3, 11, 14, 19, 22, 32, 36, 39, 42], I 9
+equations 42 error of double precision 0.00014782513531145285
+derivatives 0.00016462328419147715
+group 1, equations 3: singular values 7e+00 3e+00 5e-01
+group 1, equations 3: singular values 2e+00 2e+00 9e-04
+group 2, equations 11: singular values 2e+02 3e+01 1e+01 6e+00 2e+00 2e+00 3e-01 3e-01 2e-02 1e-02 6e-03
+group 2, equations 11: singular values 1e+03 1e+01 9e+00 4e+00 3e+00 4e-01 3e-01 2e-01 5e-02 3e-02 7e-03
+┌ Warning: Assignment to `v` in soft scope is ambiguous because a global variable by the same name exists: `v` will be treated as a new local. Disambiguate by using `local v` to suppress this warning or `global v` to assign to the existing global variable.
+└ @ ~/rk_explicit34/w/to2.jl:8
+┌ Warning: Assignment to `r` in soft scope is ambiguous because a global variable by the same name exists: `r` will be treated as a new local. Disambiguate by using `local r` to suppress this warning or `global r` to assign to the existing global variable.
+└ @ ~/rk_explicit34/w/to2.jl:11
+┌ Warning: Assignment to `s` in soft scope is ambiguous because a global variable by the same name exists: `s` will be treated as a new local. Disambiguate by using `local s` to suppress this warning or `global s` to assign to the existing global variable.
+└ @ ~/rk_explicit34/w/to2.jl:12
+solved/tries [(1718, 15498), (339, 22144), (0, 5085), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0)]

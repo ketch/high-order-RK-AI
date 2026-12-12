@@ -1,0 +1,20 @@
+Running as unit: run-rcc8a9d06fb8b4985a73f99c61d8cf52c.scope; invocation ID: eb38bfc87e6046d898dc2964400f62e0
+┌ Warning: Assignment to `J` in soft scope is ambiguous because a global variable by the same name exists: `J` will be treated as a new local. Disambiguate by using `local J` to suppress this warning or `global J` to assign to the existing global variable.
+└ @ ~/rk_explicit34/w/chkchain.jl:16
+word TEPu K 16 I 9 e 14 m 5 chain equations 6, chain unknowns 10
+error MethodError: no method matching svdvals!(::Matrix{BigFloat})
+
+Closest candidates are:
+  svdvals!(!Matched::Bidiagonal{var"#s999", V} where {var"#s999"<:Union{Float32, Float64}, V<:AbstractVector{var"#s999"}})
+   @ LinearAlgebra ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/bidiag.jl:236
+  svdvals!(!Matched::Union{Hermitian{T, S}, Hermitian{Complex{T}, S}, Symmetric{T, S}} where {T<:Real, S})
+   @ LinearAlgebra ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/symmetric.jl:622
+  svdvals!(!Matched::StridedMatrix{
+error MethodError: no method matching svdvals!(::Matrix{BigFloat})
+
+Closest candidates are:
+  svdvals!(!Matched::Bidiagonal{var"#s999", V} where {var"#s999"<:Union{Float32, Float64}, V<:AbstractVector{var"#s999"}})
+   @ LinearAlgebra ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/bidiag.jl:236
+  svdvals!(!Matched::Union{Hermitian{T, S}, Hermitian{Complex{T}, S}, Symmetric{T, S}} where {T<:Real, S})
+   @ LinearAlgebra ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/symmetric.jl:622
+  svdvals!(!Matched::StridedMatrix{

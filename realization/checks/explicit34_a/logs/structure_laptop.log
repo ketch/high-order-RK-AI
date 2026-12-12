@@ -1,0 +1,29 @@
+== ../../explicit34/methods/erk34_131_B34a_1d.txt
+header lines 9; stages s = 131; a entries listed 8196 (of 8515 strictly lower); b entries 131
+entries on/above diagonal or out of range: 0 => explicit
+listed exact zeros: a 0, b 0
+significant digits of nonzero entries: min 106 max 110; digits after the point: min 77 max 426
+max|a| = 2.2876e+30  max|b| = 1.1437e+07  sum b - 1 = 1.328e-86
+smallest nonzero |entries|: ['1.983e-317', '5.407e-317', '2.571e-316']
+stages whose increment is never used (column of A and b zero): []
+stages not needed for the output (backward closure from b): []
+zero rows of A (c_i = 0, stage = y_n) beyond row 1: []
+identical rows of A (equal stages): []
+c = A1: min -0.270216 max 1.706513; c_s = 1.000000000000; distinct c (to 1e-30): 116 rounded to 1e-12
+== ../../explicit34/methods/erk34_131_B34a_59d.txt
+header lines 9; stages s = 131; a entries listed 8191 (of 8515 strictly lower); b entries 131
+entries on/above diagonal or out of range: 0 => explicit
+listed exact zeros: a 0, b 0
+significant digits of nonzero entries: min 107 max 110; digits after the point: min 80 max 425
+max|a| = 8.9954e+28  max|b| = 2.0018e+05  sum b - 1 = -4.772e-86
+smallest nonzero |entries|: ['1.289e-316', '9.144e-316', '2.558e-315']
+stages whose increment is never used (column of A and b zero): []
+stages not needed for the output (backward closure from b): []
+zero rows of A (c_i = 0, stage = y_n) beyond row 1: []
+identical rows of A (equal stages): []
+c = A1: min -0.529728 max 1.377915; c_s = 1.000000000000; distinct c (to 1e-30): 116 rounded to 1e-12
+== comparison ../../explicit34/methods/erk34_131_B34a_1d.txt vs ../../explicit34/methods/erk34_131_B34a_59d.txt: same s True; entries with identical text 0 of 8327; max |difference| 2.2497e+30
+zero pattern of A identical: True (zeros 0, 0); listed pattern identical: False
+rows that differ: 130, first [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+max|diff| in rows 2..20 of A: 8.444e-02
+max |c1 - c2| = 4.442e-01; number of stages with |c1-c2| > 1e-6: 129

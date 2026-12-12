@@ -1,0 +1,12 @@
+forest_e1 python3 code/forest_random.py tab/e34_1.txt 131 34 3434 200
+forest_e59 python3 code/forest_random.py tab/e34_59.txt 131 34 3434 200
+series250_e1 DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_1.txt 131 34
+series250_e59 DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_59.txt 131 34
+series400_e1 DPS=400 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_1.txt 131 34
+series400_e59 DPS=400 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_59.txt 131 34
+pseries250_e1 DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_1_pert.txt 131 34
+pseries250_e59 DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_59_pert.txt 131 34
+series250_ctrl122 DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/ctrl122.txt 122 33
+pforest_e1 python3 code/forest_random.py tab/e34_1_pert.txt 131 34 3434 200
+pforest_e59 python3 code/forest_random.py tab/e34_59_pert.txt 131 34 3434 200
+forest_ctrl122 python3 code/forest_random.py tab/ctrl122.txt 122 33 3434 200

@@ -1,0 +1,23 @@
+tableau: 131 stages, 8191 nonzero a, 131 nonzero b, max|a| 9.0e+28, max|b| 2.0e+5, sum b - 1 = -4.77e-86
+seed: 47 stages; rows 1-47 of the tableau = a * seed rows, a = 0.4836868286: largest relative deviation 4.56e-110
+first part: X1 = 69 (seed 47 + endpoint + 21 stages of orders [12, 13, 13, 14, 14, 14, 15, 15, 15, 15, 16, 16, 16, 16, 16, 17, 17, 17, 17, 17, 17]), w1 = 7 marks, K = 17, I = K - w1 = 10 (zero: I = 10)
+nodes of stages 48-69 = a * (1, first-part nodes): largest deviation 3.43e-68; stages 70-76 = a * marks: 8.66e-69
+marks of the zero = a * first-part marks: largest deviation 1.19e-130
+second part: 55 stages after the first part = R0 45 (15 opening + 30 stages of orders [8, 9, 10, 11, 12, 13, 14]) + chain 10
+total 131 = X1 69 + K 17 + R0 45 = 131; order K + e + 3 = 34
+stages whose b and column of A vanish (would be removable): []
+pairs of equal nodes (|dc| < 1e-60): 14 [(35, 33), (118, 119), (10, 9), (20, 19), (43, 44), (16, 17), (30, 32), (36, 34), (70, 69), (13, 14), (127, 128), (42, 41), (47, 48), (117, 120)]
+   stages 35, 33: max row difference 1.9e+5
+   stages 118, 119: max row difference 2.25e+11
+   stages 10, 9: max row difference 1.1
+   stages 20, 19: max row difference 8.19
+   stages 43, 44: max row difference 3.25e+4
+   stages 16, 17: max row difference 0.0659
+   stages 30, 32: max row difference 1.98e+3
+   stages 36, 34: max row difference 182.0
+   stages 70, 69: max row difference 9.08e+5
+   stages 13, 14: max row difference 5.81
+   stages 127, 128: max row difference 4.39e+13
+   stages 42, 41: max row difference 8.95e+4
+   stages 47, 48: max row difference 3.4e+6
+   stages 117, 120: max row difference 2.68e+14

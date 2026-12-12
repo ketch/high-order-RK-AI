@@ -1,0 +1,26 @@
+Running as unit: run-r31dcffdc05f941b9b854b914a5fe42cc.scope; invocation ID: 0b8d254015334b48ae18c19fcb7793d9
+2026-12-12T05:01:19 start lvl_rk4: ~/.juliaup/bin/julia --project=~/rk_chk_e34a/env -t1 code/lvl_trees.jl tab/rk4.txt 4 10 50 1
+2026-12-12T05:01:22 end lvl_rk4 exit 0
+2026-12-12T05:01:22 start lvl_e1: DUMP=dumps/lvl_e1.txt ~/.juliaup/bin/julia --project=~/rk_chk_e34a/env -t1 code/lvl_trees.jl tab/e34_1.txt 34 14 300 5101
+2026-12-12T05:08:39 end lvl_e1 exit 0
+2026-12-12T05:08:39 start lvl_e59: DUMP=dumps/lvl_e59.txt ~/.juliaup/bin/julia --project=~/rk_chk_e34a/env -t1 code/lvl_trees.jl tab/e34_59.txt 34 14 300 5159
+2026-12-12T05:14:08 end lvl_e59 exit 0
+2026-12-12T05:14:08 start lvl_e1_b2400: DUMP=dumps/lvl_e1_b2400.txt ~/.juliaup/bin/julia --project=~/rk_chk_e34a/env -t1 code/lvl_trees.jl tab/e34_1.txt 34 6 300 5101 2400
+2026-12-12T05:18:19 end lvl_e1_b2400 exit 0
+2026-12-12T05:18:19 start lvl_e1_pert80: PERTREL=1e-80 DUMP=dumps/lvl_e1_pert80.txt ~/.juliaup/bin/julia --project=~/rk_chk_e34a/env -t1 code/lvl_trees.jl tab/e34_1.txt 34 6 300 5101
+2026-12-12T05:20:56 end lvl_e1_pert80 exit 0
+2026-12-12T05:20:56 start lvl_e1_pert100: PERTREL=1e-100 DUMP=dumps/lvl_e1_pert100.txt ~/.juliaup/bin/julia --project=~/rk_chk_e34a/env -t1 code/lvl_trees.jl tab/e34_1.txt 34 6 300 5101
+2026-12-12T05:23:33 end lvl_e1_pert100 exit 0
+2026-12-12T05:23:33 start lvl_e1_zero60: ZEROBELOW=1e-60 DUMP=dumps/lvl_e1_zero60.txt ~/.juliaup/bin/julia --project=~/rk_chk_e34a/env -t1 code/lvl_trees.jl tab/e34_1.txt 34 6 300 5101
+2026-12-12T05:25:46 end lvl_e1_zero60 exit 0
+2026-12-12T05:25:46 start lvl_e59_pert80: PERTREL=1e-80 DUMP=dumps/lvl_e59_pert80.txt ~/.juliaup/bin/julia --project=~/rk_chk_e34a/env -t1 code/lvl_trees.jl tab/e34_59.txt 34 6 300 5159
+2026-12-12T05:28:24 end lvl_e59_pert80 exit 0
+2026-12-12T05:28:24 start lvl_e59_pert100: PERTREL=1e-100 DUMP=dumps/lvl_e59_pert100.txt ~/.juliaup/bin/julia --project=~/rk_chk_e34a/env -t1 code/lvl_trees.jl tab/e34_59.txt 34 6 300 5159
+2026-12-12T05:31:00 end lvl_e59_pert100 exit 0
+2026-12-12T05:31:00 start lvl_e59_zero60: ZEROBELOW=1e-60 DUMP=dumps/lvl_e59_zero60.txt ~/.juliaup/bin/julia --project=~/rk_chk_e34a/env -t1 code/lvl_trees.jl tab/e34_59.txt 34 6 300 5159
+2026-12-12T05:33:14 end lvl_e59_zero60 exit 0
+2026-12-12T05:33:14 start lvl_ctrl122: DUMP=dumps/lvl_ctrl122.txt ~/.juliaup/bin/julia --project=~/rk_chk_e34a/env -t1 code/lvl_trees.jl tab/ctrl122.txt 33 12 300 5122
+2026-12-12T05:35:05 end lvl_ctrl122 exit 0
+2026-12-12T05:35:05 start lvl_e1p: ~/.juliaup/bin/julia --project=~/rk_chk_e34a/env -t1 code/lvl_trees.jl tab/e34_1_pert.txt 34 10 100 5101
+2026-12-12T05:36:04 end lvl_e1p exit 0
+2026-12-12T05:36:04 queue done

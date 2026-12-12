@@ -4,9 +4,13 @@
 # second part: linearized correction after M. Moenius, doi:10.5281/zenodo.24887326; opening 5 (type IIa) of realization/moderate/explicit20to22; B34a_59.json
 # hidden parameters ['0.554549', '0.335228', '0.592591', '-0.198733', '0.463471'], node order wppw False
 # source: realization/explicit34 (NOTES.md); recipe 131 = 69 + 17 + 45: first part K = 17 (k17T1 = pf17_8z of realization/explicit33, tight, seed s20_47_a of realization/moderate/explicit20b, 80 digits), second part TEPt (e = 14), chain I = 10
-# zero 59 of B34a (second cluster), high precision data/B34a_59.json (hpr.jl: residual 1.3e-14, 9.8e-61, 1.3e-104 at iterations 1, 5, 9)
+# zero 59 of B34a (second cluster), high precision data/B34a_59.json (hpr.jl: residual 1.3e-14, 9.8e-61, 1.3e-104 at iterations 1, 5, 9; hpr.jl is a chord iteration with linear convergence, ratio about 1e-11; Newton with the exact Jacobian converges quadratically and the zero is regular, rank 20 of 20: check B, realization/checks/explicit34_b)
 # tests [N]: forest_random.py seed 4711, 140 digits: through order 34 at most 5.3e-45, at order 35 4.2e-14; series_test_dps.py (160 digits), systems 1-3: through 34 at most 7.4e-35, 6.2e-35, 3.4e-24, at 35 0.8, 2.3, 2.8e5; forest_random.py seed 23, 150 digits: through 34 at most 3.6e-45, at 35 3.3e-14
-# accuracy is limited by the 80-digit seed s20_47_a (its own forest defects 1e-68 to 1e-70 at orders 2-20); 110 digits are written. Existence of an exact method near these decimals is not proved.
+# accuracy is limited by the 80-digit seed s20_47_a [N] (its own forest defects 2.5e-74 to 3.0e-68 at orders 2-20; that the coefficient size explains the magnification is not supported [H]); 110 significant digits are written; about 1045 entries below 1e-60 (down to about 1e-316) are numerically zero
+# defect scales: the forest_random.py figures above divide by the largest term; on the scale d(t) = gamma(t) b.Phi(t) - 1 the largest defect found through order 34 is 4.1e-20 (order 31), and at order 35 the smallest is 3.7e-16 (check A, realization/checks/explicit34_a, Arb on sampled trees)
+# embedding: stages 1-47 = the seed s20_47_a with rows scaled by the join factor a = 0.48368683; stage 48 has node a; stages 49-69 = k17T1; stages 70-76 = the w1 = 7 marks; stages 77-131 = second part (R0 = 45, then the chain, I = 10)
+# checked twice (realization/checks/explicit34_a, explicit34_b), corrections applied 2026-12-12; a version rebuilt with a 110-digit seed (defects about 1e-72..1e-76, forest scale) is in realization/checks/explicit34_b/methods/
+# exact nearby method (classical order exactly 34, 150 digits): search/solutions/s131_p34_exactB34a_59.txt (FINDINGS 219)
 a 2 1 0.47879689553494701279645612719539179503334544863213611043127025167630808184676888728182975262283931089565773116
 a 3 1 0.22685419242515675549824946283375448955644658689836367989292050297708913510689895654082316250999597903236482764
 a 3 2 0.086551466595742293415171157719651834221543021891276937337950680262253415991646136933305374132084506344962787632

@@ -1,0 +1,26 @@
+Running as unit: run-r44639fe1ed0f4088bddaac646d3c2f9a.scope; invocation ID: a695af3d05004a778a5b03a0591d9f29
+2026-12-12T05:01:19 start forest_e1: python3 code/forest_random.py tab/e34_1.txt 131 34 3434 200
+2026-12-12T05:06:16 end forest_e1 exit 0
+2026-12-12T05:06:16 start forest_e59: python3 code/forest_random.py tab/e34_59.txt 131 34 3434 200
+2026-12-12T05:11:03 end forest_e59 exit 0
+2026-12-12T05:11:03 start series250_e1: DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_1.txt 131 34
+2026-12-12T05:11:24 end series250_e1 exit 0
+2026-12-12T05:11:24 start series250_e59: DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_59.txt 131 34
+2026-12-12T05:11:44 end series250_e59 exit 0
+2026-12-12T05:11:44 start series400_e1: DPS=400 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_1.txt 131 34
+2026-12-12T05:12:12 end series400_e1 exit 0
+2026-12-12T05:12:12 start series400_e59: DPS=400 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_59.txt 131 34
+2026-12-12T05:12:40 end series400_e59 exit 0
+2026-12-12T05:12:40 start pseries250_e1: DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_1_pert.txt 131 34
+2026-12-12T05:13:00 end pseries250_e1 exit 0
+2026-12-12T05:13:00 start pseries250_e59: DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_59_pert.txt 131 34
+2026-12-12T05:13:19 end pseries250_e59 exit 0
+2026-12-12T05:13:19 start series250_ctrl122: DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/ctrl122.txt 122 33
+2026-12-12T05:13:35 end series250_ctrl122 exit 0
+2026-12-12T05:13:35 start pforest_e1: python3 code/forest_random.py tab/e34_1_pert.txt 131 34 3434 200
+2026-12-12T05:17:39 end pforest_e1 exit 0
+2026-12-12T05:17:39 start pforest_e59: python3 code/forest_random.py tab/e34_59_pert.txt 131 34 3434 200
+2026-12-12T05:21:43 end pforest_e59 exit 0
+2026-12-12T05:21:43 start forest_ctrl122: python3 code/forest_random.py tab/ctrl122.txt 122 33 3434 200
+2026-12-12T05:24:57 end forest_ctrl122 exit 0
+2026-12-12T05:24:57 queue done

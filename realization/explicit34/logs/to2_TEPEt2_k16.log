@@ -1,0 +1,15 @@
+Running as unit: run-rc7c38fe5b17f464aa8cafb051d558920.scope; invocation ID: b17abc0486964562a0c94e2326481444
+layout (15, 6, [6, 2, 3, 1, 2, 1, 2, 2, 3, 1, 2, 3, 3, 3, 2, 4], 16) unknowns 66 (scalings: 16), groups [3, 6, 11, 15, 16, 17, 21, 23], I 9
+equations 23 error of double precision 0.0013566931681495674
+derivatives 0.0008819139516131607
+group 1, equations 3: singular values 5e+00 3e-01 5e-02
+group 1, equations 3: singular values 1e+01 4e-01 1e-01
+group 2, equations 6: singular values 2e+04 1e+02 5e+00 1e+00 1e+00 5e-01
+group 2, equations 6: singular values 3e+02 1e+02 8e+00 1e+00 2e-01 6e-02
+┌ Warning: Assignment to `v` in soft scope is ambiguous because a global variable by the same name exists: `v` will be treated as a new local. Disambiguate by using `local v` to suppress this warning or `global v` to assign to the existing global variable.
+└ @ ~/rk_explicit34/w/to2.jl:8
+┌ Warning: Assignment to `r` in soft scope is ambiguous because a global variable by the same name exists: `r` will be treated as a new local. Disambiguate by using `local r` to suppress this warning or `global r` to assign to the existing global variable.
+└ @ ~/rk_explicit34/w/to2.jl:11
+┌ Warning: Assignment to `s` in soft scope is ambiguous because a global variable by the same name exists: `s` will be treated as a new local. Disambiguate by using `local s` to suppress this warning or `global s` to assign to the existing global variable.
+└ @ ~/rk_explicit34/w/to2.jl:12
+solved/tries [(1260, 30810), (47, 18325), (0, 705), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0)]

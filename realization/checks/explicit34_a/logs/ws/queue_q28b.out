@@ -1,0 +1,10 @@
+Running as unit: run-r4ef171d0f7a44de9803e910046ecf5db.scope; invocation ID: 54e7ea6a6cae4a03b7d16457eb634b8b
+2026-12-12T05:24:59 start pBseries250_e1: DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_1_pertB.txt 131 34
+2026-12-12T05:25:18 end pBseries250_e1 exit 0
+2026-12-12T05:25:18 start pBseries250_e59: DPS=250 SYSTEMS=7,8,9 python3 code/series_test_dps_sys.py tab/e34_59_pertB.txt 131 34
+2026-12-12T05:25:37 end pBseries250_e59 exit 0
+2026-12-12T05:25:37 start pBforest_e1: python3 code/forest_random.py tab/e34_1_pertB.txt 131 34 3434 200
+2026-12-12T05:29:40 end pBforest_e1 exit 0
+2026-12-12T05:29:40 start pBforest_e59: python3 code/forest_random.py tab/e34_59_pertB.txt 131 34 3434 200
+2026-12-12T05:33:42 end pBforest_e59 exit 0
+2026-12-12T05:33:42 queue done

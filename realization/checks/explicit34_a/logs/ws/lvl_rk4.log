@@ -1,0 +1,23 @@
+lvl_trees.jl  file tab/rk4.txt  P 4  exhaustive through 10  samples 50  seed 1  bits 1200
+stages 4, nonzero a entries 3, nonzero b entries 4
+EX order  1 trees      1 (A000081 ok)  max|d| 0.00e+00  min|d| 0.00e+00  (1 s)
+EX order  2 trees      1 (A000081 ok)  max|d| 0.00e+00  min|d| 0.00e+00  (1 s)
+EX order  3 trees      2 (A000081 ok)  max|d| 0.00e+00  min|d| 0.00e+00  (1 s)
+EX order  4 trees      4 (A000081 ok)  max|d| 0.00e+00  min|d| 0.00e+00  (1 s)
+EX order  5 trees      9 (A000081 ok)  max|d| 1.00e+00  min|d| 4.17e-02  (1 s)
+EX order  6 trees     20 (A000081 ok)  max|d| 1.00e+00  min|d| 0.00e+00  (1 s)
+EX order  7 trees     48 (A000081 ok)  max|d| 1.62e+00  min|d| 1.56e-02  (1 s)
+EX order  8 trees    115 (A000081 ok)  max|d| 2.00e+00  min|d| 0.00e+00  (1 s)
+EX order  9 trees    286 (A000081 ok)  max|d| 2.38e+00  min|d| 1.56e-02  (1 s)
+EX order 10 trees    719 (A000081 ok)  max|d| 4.62e+00  min|d| 3.91e-03  (1 s)
+RS order  1 tested   52 distinct    1  max|d| 0.00e+00  min|d| 0.00e+00  bush d 0.000000000000e+00  tall d 0.00e+00  (0 s)
+RS order  2 tested   52 distinct    1  max|d| 0.00e+00  min|d| 0.00e+00  bush d 0.000000000000e+00  tall d 0.00e+00  (1 s)
+RS order  3 tested   52 distinct    2  max|d| 0.00e+00  min|d| 0.00e+00  bush d 0.000000000000e+00  tall d 0.00e+00  (1 s)
+RS order  4 tested   52 distinct    4  max|d| 0.00e+00  min|d| 0.00e+00  bush d 0.000000000000e+00  tall d 0.00e+00  (1 s)
+RS order  5 tested   52 distinct    9  max|d| 1.00e+00  min|d| 4.17e-02  bush d 4.166666666667e-02  tall d -1.00e+00  (1 s)
+RS order  6 tested   52 distinct   19  max|d| 1.00e+00  min|d| 0.00e+00  bush d 1.250000000000e-01  tall d -1.00e+00  (1 s)
+RS order  7 tested   52 distinct   33  max|d| 1.00e+00  min|d| 1.56e-02  bush d 2.395833333333e-01  tall d -1.00e+00  (1 s)
+RS order  8 tested   52 distinct   46  max|d| 1.00e+00  min|d| 0.00e+00  bush d 3.750000000000e-01  tall d -1.00e+00  (1 s)
+RS order  9 tested   52 distinct   48  max|d| 2.38e+00  min|d| 1.25e-01  bush d 5.234375000000e-01  tall d -1.00e+00  (1 s)
+RS order 10 tested   52 distinct   49  max|d| 2.75e+00  min|d| 4.17e-02  bush d 6.796875000000e-01  tall d -1.00e+00  (1 s)
+done

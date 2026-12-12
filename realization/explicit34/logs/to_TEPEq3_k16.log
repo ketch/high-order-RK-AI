@@ -1,0 +1,18 @@
+Running as unit: run-r551c771279bf4c3fbea58ec9a10d015a.scope; invocation ID: 9744121332e24447b7f2e5848bc2e58b
+ERROR: LoadError: DomainError with 1.457537566570481 - 0.6393398538310798im:
+dropped node complex
+Stacktrace:
+ [1] edrop(M0::Matrix{Float64}, M1::Matrix{Float64}, yl::Float64, nl::var"#nl#137"{Matrix{Float64}, Int64})
+   @ Main ~/rk_explicit34/w/redoe.jl:196
+ [2] lower(q::RK{Float64}, v::Vector{Float64}; L::Nothing)
+   @ Main ~/rk_explicit34/w/redoe.jl:108
+ [3] lower
+   @ ~/rk_explicit34/w/redoe.jl:93 [inlined]
+ [4] eqs(q::RK{Float64}, v::Vector{Float64}; detail::Bool, nmax::Int64)
+   @ Main ~/rk_explicit34/w/redoe.jl:159
+ [5] eqs(q::RK{Float64}, v::Vector{Float64})
+   @ Main ~/rk_explicit34/w/redoe.jl:159
+ [6] top-level scope
+   @ ~/rk_explicit34/w/to.jl:2
+in expression starting at ~/rk_explicit34/w/to.jl:2
+layout (15, 6, [6, 2, 3, 1, 2, 1, 2, 2, 3, 1, 2, 3, 8, 2], 17) unknowns 65 (scalings: 14), groups [3, 11, 14, 19, 22, 32, 36, 39, 42], I 9

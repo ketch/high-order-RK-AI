@@ -1,0 +1,25 @@
+Running as unit: run-rf865e8a9be3147f8b71ba21cbd6685af.scope; invocation ID: ad3163e0ac364ed3b4d8d0c731bc1124
+layout (15, 6, [6, 2, 3, 1, 2, 1, 2, 2, 3, 1, 2, 3, 8, 2], 17) unknowns 65 (scalings: 14), groups [3, 11, 14, 19, 22, 32, 36, 39, 42], I 9
+equations 42 error of double precision 4.756881388536188e-7
+derivatives 0.00017455736424119362
+group 1, equations 3: singular values 2e+01 1e+01 6e-01
+┌ Warning: Assignment to `v` in soft scope is ambiguous because a global variable by the same name exists: `v` will be treated as a new local. Disambiguate by using `local v` to suppress this warning or `global v` to assign to the existing global variable.
+└ @ ~/rk_explicit34/w/to2.jl:8
+┌ Warning: Assignment to `r` in soft scope is ambiguous because a global variable by the same name exists: `r` will be treated as a new local. Disambiguate by using `local r` to suppress this warning or `global r` to assign to the existing global variable.
+└ @ ~/rk_explicit34/w/to2.jl:11
+┌ Warning: Assignment to `s` in soft scope is ambiguous because a global variable by the same name exists: `s` will be treated as a new local. Disambiguate by using `local s` to suppress this warning or `global s` to assign to the existing global variable.
+└ @ ~/rk_explicit34/w/to2.jl:12
+ERROR: LoadError: DomainError with 0.5518505889123805 + 0.2556303251008233im:
+dropped node complex
+Stacktrace:
+ [1] edrop(M0::Matrix{Float64}, M1::Matrix{Float64}, yl::Float64, nl::var"#nl#137"{Matrix{Float64}, Int64})
+   @ Main ~/rk_explicit34/w/redoe.jl:196
+ [2] lower(q::RK{Float64}, v::Vector{Float64}; L::Nothing)
+   @ Main ~/rk_explicit34/w/redoe.jl:108
+ [3] lower
+   @ ~/rk_explicit34/w/redoe.jl:93 [inlined]
+ [4] initg(q::RK{Float64}, v::Vector{Float64}, g::Int64, rng::MersenneTwister)
+   @ Main ~/rk_explicit34/w/redoe.jl:190
+ [5] top-level scope
+   @ ~/rk_explicit34/w/to2.jl:11
+in expression starting at ~/rk_explicit34/w/to2.jl:7
