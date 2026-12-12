@@ -1,0 +1,181 @@
+written WORK/repo/cgpt/exact33-34_ctl
+=== NONE=1 python3 -B WORK/repo/cgpt/exact33-34_ctl/predict.py WORK/ctlwork k16T1 box
+k16T1 initial residual 7.28e-133
+Radius, inverse defect norm, center displacement: 1e-190 3.09e-149 4.53e-398
+CONTROL RUN PASSED (box not written)
+exit status 0
+=== CTL_EQ=0 python3 -B WORK/repo/cgpt/exact33-34_ctl/predict.py WORK/ctlwork k16T1 box
+k16T1 initial residual 7.28e-133
+CONTROL: 1e-40 added to equation 0
+Radius, inverse defect norm, center displacement: 1e-190 3.09e-149 2.37e-31
+AssertionError
+exit status 0
+=== CTL_EQ=57 python3 -B WORK/repo/cgpt/exact33-34_ctl/predict.py WORK/ctlwork k16T1 box
+k16T1 initial residual 7.28e-133
+CONTROL: 1e-40 added to equation 57
+Radius, inverse defect norm, center displacement: 1e-190 3.09e-149 2.17e-28
+AssertionError
+exit status 0
+=== CTL_EQ=111 python3 -B WORK/repo/cgpt/exact33-34_ctl/predict.py WORK/ctlwork k16T1 box
+k16T1 initial residual 7.28e-133
+CONTROL: 1e-40 added to equation 111
+Radius, inverse defect norm, center displacement: 1e-190 3.09e-149 3.20e-30
+AssertionError
+exit status 0
+=== CTL_CENTER=0 python3 -B WORK/repo/cgpt/exact33-34_ctl/predict.py WORK/ctlwork k16T1 box
+k16T1 initial residual 7.28e-133
+CONTROL: center coordinate 0 shifted by 1e-185
+Radius, inverse defect norm, center displacement: 1e-190 3.09e-149 1.00e-185
+AssertionError
+exit status 0
+=== CTL_CENTER=50 python3 -B WORK/repo/cgpt/exact33-34_ctl/predict.py WORK/ctlwork k16T1 box
+k16T1 initial residual 7.28e-133
+CONTROL: center coordinate 50 shifted by 1e-185
+Radius, inverse defect norm, center displacement: 1e-190 3.09e-149 1.00e-185
+AssertionError
+exit status 0
+=== CTL_RADIUS=1e-150 python3 -B WORK/repo/cgpt/exact33-34_ctl/predict.py WORK/ctlwork k16T1 box
+k16T1 initial residual 7.28e-133
+Radius, inverse defect norm, center displacement: 1e-150 3.09e-109 4.53e-398
+CONTROL RUN PASSED (box not written)
+exit status 0
+=== NONE=1 python3 -B WORK/repo/cgpt/exact33-34_ctl/predict.py WORK/ctlwork k17T1 box
+k17T1 initial residual 4.34e-137
+Radius, inverse defect norm, center displacement: 1e-190 7.93e-149 1.71e-397
+CONTROL RUN PASSED (box not written)
+exit status 0
+=== CTL_EQ=111 python3 -B WORK/repo/cgpt/exact33-34_ctl/predict.py WORK/ctlwork k17T1 box
+k17T1 initial residual 4.34e-137
+CONTROL: 1e-40 added to equation 111
+Radius, inverse defect norm, center displacement: 1e-190 7.93e-149 3.02e-30
+AssertionError
+exit status 0
+=== NONE=1 python3 -B WORK/repo/cgpt/exact33-34_ctl/correct.py WORK/ctlwork A33t_1 box
+Radius, inverse defect norm, center displacement: 1e-190 4.52e-128 4.24e-291
+CONTROL RUN PASSED (box not written)
+exit status 0
+=== CTL_EQ=0 python3 -B WORK/repo/cgpt/exact33-34_ctl/correct.py WORK/ctlwork A33t_1 box
+CONTROL: 1e-40 added to equation 0
+Radius, inverse defect norm, center displacement: 1e-190 4.52e-128 3.26e-35
+AssertionError
+exit status 0
+=== CTL_EQ=150 python3 -B WORK/repo/cgpt/exact33-34_ctl/correct.py WORK/ctlwork A33t_1 box
+CONTROL: 1e-40 added to equation 150
+Radius, inverse defect norm, center displacement: 1e-190 4.52e-128 1.86e-33
+AssertionError
+exit status 0
+=== CTL_EQ=270 python3 -B WORK/repo/cgpt/exact33-34_ctl/correct.py WORK/ctlwork A33t_1 box
+CONTROL: 1e-40 added to equation 270
+Radius, inverse defect norm, center displacement: 1e-190 4.52e-128 5.33e-21
+AssertionError
+exit status 0
+=== CTL_CENTER=5 python3 -B WORK/repo/cgpt/exact33-34_ctl/correct.py WORK/ctlwork A33t_1 box
+CONTROL: center coordinate 5 shifted by 1e-185
+Radius, inverse defect norm, center displacement: 1e-190 4.52e-128 1.00e-185
+AssertionError
+exit status 0
+=== CTL_RADIUS=1e-150 python3 -B WORK/repo/cgpt/exact33-34_ctl/correct.py WORK/ctlwork A33t_1 box
+Radius, inverse defect norm, center displacement: 1e-150 4.52e-88 4.24e-291
+CONTROL RUN PASSED (box not written)
+exit status 0
+=== NONE=1 python3 -B WORK/repo/cgpt/exact33-34_ctl/correct.py WORK/ctlwork B34a_59 box
+Radius, inverse defect norm, center displacement: 1e-190 1.83e-127 1.01e-290
+CONTROL RUN PASSED (box not written)
+exit status 0
+=== CTL_EQ=0 python3 -B WORK/repo/cgpt/exact33-34_ctl/correct.py WORK/ctlwork B34a_59 box
+CONTROL: 1e-40 added to equation 0
+Radius, inverse defect norm, center displacement: 1e-190 1.83e-127 9.91e-37
+AssertionError
+exit status 0
+=== CTL_EQ=150 python3 -B WORK/repo/cgpt/exact33-34_ctl/correct.py WORK/ctlwork B34a_59 box
+CONTROL: 1e-40 added to equation 150
+Radius, inverse defect norm, center displacement: 1e-190 1.83e-127 4.49e-32
+AssertionError
+exit status 0
+=== CTL_EQ=270 python3 -B WORK/repo/cgpt/exact33-34_ctl/correct.py WORK/ctlwork B34a_59 box
+CONTROL: 1e-40 added to equation 270
+Radius, inverse defect norm, center displacement: 1e-190 1.83e-127 5.43e-24
+AssertionError
+exit status 0
+=== CTL_CENTER=5 python3 -B WORK/repo/cgpt/exact33-34_ctl/correct.py WORK/ctlwork B34a_59 box
+CONTROL: center coordinate 5 shifted by 1e-185
+Radius, inverse defect norm, center displacement: 1e-190 1.83e-127 1.00e-185
+AssertionError
+exit status 0
+=== CTL_RADIUS=1e-150 python3 -B WORK/repo/cgpt/exact33-34_ctl/correct.py WORK/ctlwork B34a_59 box
+Radius, inverse defect norm, center displacement: 1e-150 1.83e-87 1.01e-290
+CONTROL RUN PASSED (box not written)
+exit status 0
+=== exact_opening.py (realization/checks/orders20_23_exact, unchanged, full program) on the six openings
+--- WORK/keep/erk33_122_A33t_1-open.json
+arguments ["['0.554549', '0.335228', '0.592591', '-0.198733', '0.463471']", 'wpwp', 'True']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+stages 15 ; strictly lower triangular: True ; A z = C z: True ; pairs of equal nodes: [(5, 4), (7, 6), (14, 12), (15, 13)]
+rows (order): [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]
+words tested: 1023; all rows of order >= length exact: True
+control: on the 1024 words of length 10 the row of order 9 has no common functional value (it is not of order 10): True
+s^2 a in <s a, a, u, s u, J u>: rank 5 consistent in all coefficients: True ; s b - 2 J b = L0 u + L1 s u + L2 J u: True ; discriminant of g equals disc: True
+U(7): kernel dimension 2; the listed polynomials are killed: True, their rank: 2
+U(8): kernel dimension 5; the listed polynomials are killed: True, their rank: 5
+U(9): kernel dimension 8; the listed polynomials are killed: True, their rank: 8
+order 23: G = <J^2u, J^2b, Ju, Jb, sJu> has dimension 5; sJb in G: True; J(U(8)) in G: True
+--- WORK/keep/erk33_122_A33t_2-open.json
+arguments ["['0.554549', '0.335228', '0.592591', '-0.198733', '0.463471']", 'wpwp', 'True']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+stages 15 ; strictly lower triangular: True ; A z = C z: True ; pairs of equal nodes: [(5, 4), (7, 6), (14, 12), (15, 13)]
+rows (order): [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]
+words tested: 1023; all rows of order >= length exact: True
+control: on the 1024 words of length 10 the row of order 9 has no common functional value (it is not of order 10): True
+s^2 a in <s a, a, u, s u, J u>: rank 5 consistent in all coefficients: True ; s b - 2 J b = L0 u + L1 s u + L2 J u: True ; discriminant of g equals disc: True
+U(7): kernel dimension 2; the listed polynomials are killed: True, their rank: 2
+U(8): kernel dimension 5; the listed polynomials are killed: True, their rank: 5
+U(9): kernel dimension 8; the listed polynomials are killed: True, their rank: 8
+order 23: G = <J^2u, J^2b, Ju, Jb, sJu> has dimension 5; sJb in G: True; J(U(8)) in G: True
+--- WORK/keep/erk33_122_A33u_1-open.json
+arguments ["['0.554549', '0.335228', '0.592591', '-0.198733', '0.463471']", 'wppw', 'False']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+stages 15 ; strictly lower triangular: True ; A z = C z: True ; pairs of equal nodes: [(5, 4), (7, 6), (14, 13), (15, 12)]
+rows (order): [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]
+words tested: 1023; all rows of order >= length exact: True
+control: on the 1024 words of length 10 the row of order 9 has no common functional value (it is not of order 10): True
+s^2 a in <s a, a, u, s u, J u>: rank 5 consistent in all coefficients: True ; s b - 2 J b = L0 u + L1 s u + L2 J u: True ; discriminant of g equals disc: True
+U(7): kernel dimension 2; the listed polynomials are killed: True, their rank: 2
+U(8): kernel dimension 5; the listed polynomials are killed: True, their rank: 5
+U(9): kernel dimension 8; the listed polynomials are killed: True, their rank: 8
+order 23: G = <J^2u, J^2b, Ju, Jb, sJu> has dimension 5; sJb in G: True; J(U(8)) in G: True
+--- WORK/keep/erk34_131_B34a_1-open.json
+arguments ["['0.700313', '1.061698', '0.352162', '0.310428', '0.236823']", 'wppw', 'False']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+stages 15 ; strictly lower triangular: True ; A z = C z: True ; pairs of equal nodes: [(5, 4), (7, 6), (14, 13), (15, 12)]
+rows (order): [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]
+words tested: 1023; all rows of order >= length exact: True
+control: on the 1024 words of length 10 the row of order 9 has no common functional value (it is not of order 10): True
+s^2 a in <s a, a, u, s u, J u>: rank 5 consistent in all coefficients: True ; s b - 2 J b = L0 u + L1 s u + L2 J u: True ; discriminant of g equals disc: True
+U(7): kernel dimension 2; the listed polynomials are killed: True, their rank: 2
+U(8): kernel dimension 5; the listed polynomials are killed: True, their rank: 5
+U(9): kernel dimension 8; the listed polynomials are killed: True, their rank: 8
+order 23: G = <J^2u, J^2b, Ju, Jb, sJu> has dimension 5; sJb in G: True; J(U(8)) in G: True
+--- WORK/keep/erk34_131_B34a_59-open.json
+arguments ["['0.554549', '0.335228', '0.592591', '-0.198733', '0.463471']", 'wppw', 'False']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+stages 15 ; strictly lower triangular: True ; A z = C z: True ; pairs of equal nodes: [(5, 4), (7, 6), (14, 13), (15, 12)]
+rows (order): [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]
+words tested: 1023; all rows of order >= length exact: True
+control: on the 1024 words of length 10 the row of order 9 has no common functional value (it is not of order 10): True
+s^2 a in <s a, a, u, s u, J u>: rank 5 consistent in all coefficients: True ; s b - 2 J b = L0 u + L1 s u + L2 J u: True ; discriminant of g equals disc: True
+U(7): kernel dimension 2; the listed polynomials are killed: True, their rank: 2
+U(8): kernel dimension 5; the listed polynomials are killed: True, their rank: 5
+U(9): kernel dimension 8; the listed polynomials are killed: True, their rank: 8
+order 23: G = <J^2u, J^2b, Ju, Jb, sJu> has dimension 5; sJb in G: True; J(U(8)) in G: True
+--- WORK/keep/op20.json
+arguments ["['0.538449', '0.771502', '0.366337', '0.105871', '-0.194187']", 'wpwp', 'False']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+stages 15 ; strictly lower triangular: True ; A z = C z: True ; pairs of equal nodes: [(5, 4), (7, 6), (14, 12), (15, 13)]
+rows (order): [99, 4, 3, 2, 1, 0, 4, 5, 5, 6, 6, 7, 7, 8, 8, 8, 9]
+words tested: 1023; all rows of order >= length exact: True
+control: on the 1024 words of length 10 the row of order 9 has no common functional value (it is not of order 10): True
+s^2 a in <s a, a, u, s u, J u>: rank 5 consistent in all coefficients: True ; s b - 2 J b = L0 u + L1 s u + L2 J u: True ; discriminant of g equals disc: True
+U(7): kernel dimension 2; the listed polynomials are killed: True, their rank: 2
+U(8): kernel dimension 5; the listed polynomials are killed: True, their rank: 5
+U(9): kernel dimension 8; the listed polynomials are killed: True, their rank: 8
+order 23: G = <J^2u, J^2b, Ju, Jb, sJu> has dimension 5; sJb in G: True; J(U(8)) in G: True

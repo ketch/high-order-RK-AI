@@ -1,0 +1,82 @@
+== s122_p33_exactA33t_1.txt vs erk33_122_A33t_1d.txt
+  new: stages 122, entries 7503, a on/above diagonal or out of range: 0, b listed 122
+  old: stages 122, entries 6456, a on/above diagonal or out of range: 0, b listed 122
+  same listed positions: False ; same line order: False
+  exact zeros: new 985, old 13, same set: False
+  max |new-old|/max(1,|old|) = 6.828e-84 at ('a', 99, 69)  (README claims < 1e-83: True)
+  nonzero entries: new 6518, old 6443; listed in old only: 0, in new only: 1047
+  nonzero in old, zero in new: 31; max |old| there 1.48e-92
+  nonzero in new, zero or unlisted in old: 106; max |new| there 1.65e-174
+  entries with |x| >= 1e-40: new 6364, old 6364, same positions: True
+  sign disagreements among those: 0
+  max |c_new - c_old| = 9.292e-69; c_s new = 1.000000
+  new nonzero entries below 1e-60: 154; largest 1.65e-174
+  significant digits printed: new min 150 max 150; old min 107 max 110
+  sum(b) - 1 on the decimals: new -1.096e-139, old 2.415e-86
+== s122_p33_exactA33t_2.txt vs erk33_122_A33t_2d.txt
+  new: stages 122, entries 7503, a on/above diagonal or out of range: 0, b listed 122
+  old: stages 122, entries 6455, a on/above diagonal or out of range: 0, b listed 122
+  same listed positions: False ; same line order: False
+  exact zeros: new 977, old 13, same set: False
+  max |new-old|/max(1,|old|) = 1.942e-84 at ('a', 73, 42)  (README claims < 1e-83: True)
+  nonzero entries: new 6526, old 6442; listed in old only: 0, in new only: 1048
+  nonzero in old, zero in new: 30; max |old| there 1.78e-92
+  nonzero in new, zero or unlisted in old: 114; max |new| there 1.65e-174
+  entries with |x| >= 1e-40: new 6364, old 6364, same positions: True
+  sign disagreements among those: 0
+  max |c_new - c_old| = 7.372e-69; c_s new = 1.000000
+  new nonzero entries below 1e-60: 162; largest 1.65e-174
+  significant digits printed: new min 150 max 150; old min 107 max 110
+  sum(b) - 1 on the decimals: new 8.303e-139, old -6.119e-86
+== s122_p33_exactA33u_1.txt vs erk33_122_A33u_1d.txt
+  new: stages 122, entries 7503, a on/above diagonal or out of range: 0, b listed 122
+  old: stages 122, entries 6456, a on/above diagonal or out of range: 0, b listed 122
+  same listed positions: False ; same line order: False
+  exact zeros: new 983, old 13, same set: False
+  max |new-old|/max(1,|old|) = 1.293e-85 at ('a', 114, 66)  (README claims < 1e-84: True)
+  nonzero entries: new 6520, old 6443; listed in old only: 0, in new only: 1047
+  nonzero in old, zero in new: 32; max |old| there 3.33e-90
+  nonzero in new, zero or unlisted in old: 109; max |new| there 2.00e-173
+  entries with |x| >= 1e-40: new 6364, old 6364, same positions: True
+  sign disagreements among those: 0
+  max |c_new - c_old| = 1.868e-71; c_s new = 1.000000
+  new nonzero entries below 1e-60: 156; largest 2.00e-173
+  significant digits printed: new min 150 max 150; old min 106 max 110
+  sum(b) - 1 on the decimals: new -3.054e-142, old -6.714e-86
+== s131_p34_exactB34a_1.txt vs erk34_131_B34a_1d.txt
+  new: stages 131, entries 8646, a on/above diagonal or out of range: 0, b listed 131
+  old: stages 131, entries 8327, a on/above diagonal or out of range: 0, b listed 131
+  same listed positions: False ; same line order: False
+  exact zeros: new 1313, old 0, same set: False
+  max |new-old|/max(1,|old|) = 1.874e-66 at ('a', 61, 22)  (README claims < 1e-65: True)
+  nonzero entries: new 7333, old 8327; listed in old only: 0, in new only: 319
+  nonzero in old, zero in new: 996; max |old| there 1.31e-72
+  nonzero in new, zero or unlisted in old: 2; max |new| there 6.18e-294
+  entries with |x| >= 1e-40: new 7279, old 7279, same positions: True
+  sign disagreements among those: 0
+  max |c_new - c_old| = 2.587e-47; c_s new = 1.000000
+  new nonzero entries below 1e-60: 54; largest 2.92e-252
+  significant digits printed: new min 150 max 150; old min 106 max 110
+  sum(b) - 1 on the decimals: new 2.564e-143, old 1.328e-86
+== s131_p34_exactB34a_59.txt vs erk34_131_B34a_59d.txt
+  new: stages 131, entries 8646, a on/above diagonal or out of range: 0, b listed 131
+  old: stages 131, entries 8322, a on/above diagonal or out of range: 0, b listed 131
+  same listed positions: False ; same line order: False
+  exact zeros: new 1313, old 0, same set: False
+  max |new-old|/max(1,|old|) = 1.874e-66 at ('a', 61, 22)  (README claims < 1e-65: True)
+  nonzero entries: new 7333, old 8322; listed in old only: 0, in new only: 324
+  nonzero in old, zero in new: 992; max |old| there 5.14e-74
+  nonzero in new, zero or unlisted in old: 3; max |new| there 1.44e-294
+  entries with |x| >= 1e-40: new 7279, old 7279, same positions: True
+  sign disagreements among those: 0
+  max |c_new - c_old| = 1.017e-48; c_s new = 1.000000
+  new nonzero entries below 1e-60: 54; largest 5.65e-251
+  significant digits printed: new min 150 max 150; old min 107 max 110
+  sum(b) - 1 on the decimals: new -7.276e-145, old -4.772e-86
+== a_21 (new, archived)
+  s122_p33_exactA33t_1.txt         0.101391375492  0.101391375492
+  s122_p33_exactA33t_2.txt         0.101394470242  0.101394470242
+  s122_p33_exactA33u_1.txt         0.102836433359  0.102836433359
+  s131_p34_exactB34a_1.txt         0.480572317919  0.480572317919
+  s131_p34_exactB34a_59.txt        0.478796895535  0.478796895535
+  pairwise min |difference| of new a_21: 3.095e-06

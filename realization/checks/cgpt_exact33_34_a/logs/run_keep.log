@@ -1,0 +1,380 @@
+  Newton: max|F| 2.42e-112, max|step| 1.87e-111
+  Newton: max|F| 6.90e-223, max|step| 2.79e-221
+  Krawczyk: box radius 1.00e-230; image radius <= 3.75e-455; norm of 1-YF' <= 3.75e-225; max|Y F(x0)| <= 3.53e-441: PASSED
+  Newton: max|F| 4.88e-117, max|step| 8.45e-111
+  Newton: max|F| 9.17e-225, max|step| 1.05e-215
+  Krawczyk: box radius 1.00e-155; image radius <= 4.22e-274; norm of 1-YF' <= 4.22e-119; max|Y F(x0)| <= 7.73e-429: PASSED
+Defect ranks at least 5 and 13 and reflected degree-eight rank 9 verified.
+All 780 coefficients; maximum scaled distance 1.2556075630791782e-107
+Next bush [-3.79e-8 +- 2.02e-211]
+case resources: 2.0s, 19.6 MiB maximum sampled resident set
+   k = [0.1493090176191356050449069 +/- 5.73e-27]; residual of s b - 2 J b = L0 u + L1 s u + L2 J u (exact by exact_opening.py): 1.14e-1191
+   stored q lies in U6 to 2.93e-133
+   det of J on U(7) after T: 2.38e-119 , trace 1.95e-118
+   40 equations, start: max|F| 2.77e-116 ; number 40 40
+   Newton: max|F| 2.77e-116  max|step| 3.09e-115
+   Newton: max|F| 6.24e-232  max|step| 5.24e-230
+   Newton: max|F| 1.60e-461  max|step| 9.68e-459
+   Newton: max|F| 1.09e-919  max|step| 8.09e-917
+   Newton: max|F| 8.74e-1192  max|step| 2.33e-1192
+   Krawczyk n=40: radius 1.00e-87, max|K-x0| <= 2.06e-158, norm(1-YF') <= 2.06e-71 : PASSED
+   Krawczyk n=40: radius 1.00e-400, max|K-x0| <= 2.06e-784, norm(1-YF') <= 2.06e-384 : PASSED
+     s     [0.529064442308953707582249122164 +/- 2.55e-31]
+     alpha [-2.96719375812611690906387981642 +/- 9.73e-31]
+     x1    [0.386172056684149077813480434490 +/- 4.48e-31]
+     x2    [0.629840349690769951243805611045 +/- 4.03e-31]
+     x3    [0.426616984891026779972462429637 +/- 3.36e-31]
+     h1    [-0.167187618033988652912507268444 +/- 1.39e-31]
+     h2    [0.318749588575468255459000156854 +/- 3.87e-31]
+     t1    [1.28186202670568067603955570419 +/- 4.57e-30]
+     t2    [-0.745780488999261949055064441104 +/- 9.54e-32]
+     sg    [-1.29377723832232082604183833666 +/- 8.64e-31]
+     n1    [0.522880402485179930209768108511 +/- 1.23e-32]
+     n2    [0.386172056684149077813480434490 +/- 4.48e-31]
+     f1    [-0.286948703299910415838285241177 +/- 2.75e-31]
+     f2    [0.940742435299505122787345828951 +/- 3.76e-31]
+     f3    [-1.37368653595878594776233931193 +/- 1.74e-30]
+     g1    [8.45327314634247422419217068432 +/- 4.50e-30]
+     g2    [-5.66461341193308804418151793954 +/- 4.88e-31]
+     d     [0.627271296506368374321106407225 +/- 3.47e-31]
+     a     [0.709040590432840511685163907527 +/- 1.82e-31]
+     c2    [0.406694008597522838586121612234 +/- 1.23e-31]
+     c3    [0.132104908868540625313681673225 +/- 3.37e-31]
+     c4    [0.316688457089642990466420806149 +/- 2.04e-31]
+     c5    [0.140035437377006407909017502763 +/- 8.66e-32]
+     y1    [0.540365761789414222719558327259 +/- 4.04e-31]
+     y2    [0.613351474685247870980785848710 +/- 4.93e-31]
+     b1    [1.54303704158435699420601170753 +/- 4.02e-30]
+     rh    [26.7233770727020678933749177996 +/- 3.01e-29]
+     th    [-52.3097799917643941447858242554 +/- 4.74e-29]
+     al    [36.2451563604560723611667558331 +/- 2.46e-29]
+     be    [-6.77997595480917643140185642967 +/- 3.60e-30]
+     X     [1.04068581424852819642232788770 +/- 3.07e-30]
+     k1    [0.0611317198495023217370201593076 +/- 3.90e-32]
+     k3    [0.166998396967958460051740428849 +/- 1.57e-32]
+     k4    [0.0344382885116048616064565433817 +/- 1.00e-32]
+     z21   [0.0652313596866902172230994888793 +/- 2.83e-32]
+     z31   [-0.372438494576052670492403041832 +/- 1.58e-31]
+     z32   [0.137745578337480780334800548346 +/- 4.09e-31]
+     z41   [2.93110272701736245901271696360 +/- 1.97e-30]
+     z42   [-0.544900433558409043053894497056 +/- 1.37e-31]
+     z43   [-0.0841589373775938164753764564084 +/- 2.10e-32]
+   nonzero: H1(g) = [-0.00018975614 +/- 3.39e-12]
+   nonzero: H2(f) = I_x1(f) = [3.6393469e-6 +/- 2.56e-14]
+   T is not 0 on U(8)
+case resources: 0.8s, 22.4 MiB maximum sampled resident set
+   k = [0.1493090176191356050449069 +/- 5.73e-27]; residual of s b - 2 J b = L0 u + L1 s u + L2 J u (exact by exact_opening.py): 1.14e-1191
+   stored q lies in U6 to 2.93e-133
+   det of J on U(7) after T: 2.38e-119 , trace 1.95e-118
+   distance of the functionals of S6, S7, T, H1, H2 from the stored representatives: 2.19e-100 2.16e-96 2.39e-96 7.28e-97 1.96e-96
+   equations 16 residuals at the stored decimals <= 2.46e-118
+   fixed parameters: c2 c3 c4 c7 a76 th
+   Newton: max|F| 2.46e-118  max|step| 1.13e-111
+   Newton: max|F| 1.99e-225  max|step| 4.39e-223
+   Newton: max|F| 2.38e-448  max|step| 4.05e-445
+   Newton: max|F| 3.40e-776  max|step| 3.91e-780
+   Newton: max|F| 3.40e-776  max|step| 2.48e-779
+   Krawczyk n=16: radius 1.00e-72, max|K-x0| <= 2.02e-123, norm(1-YF') <= 2.02e-51 : PASSED
+   Krawczyk n=16: radius 1.00e-300, max|K-x0| <= 2.02e-579, norm(1-YF') <= 2.02e-279 : PASSED
+   largest distance of the seed from the stored decimals 2.59e-112 ; b = 0 exactly at stages [2, 3, 4] ; smallest other |b| 2.10e-5
+   [I] the five forward actions at the live stages, largest |residual|: 1.89e-570 8.35e-571 4.63e-571 1.33e-572 4.14e-571
+   [I] the six backward actions, all 13 columns: 2.23e-571 1.00e-571 6.55e-572 4.82e-572 1.87e-573 1.12e-573
+   profile t at the live stages: 0 -0.013995 -0.0017446 -0.44286 -0.0046569 -0.0010853 0.0074409 -0.00074268 -0.0017243 -0.0010587
+   entry of the multiplication row of T at S7 (0 by proof): [+/- 2.04e-780]
+   nine independent rows of order >= 8 (regular solve): dense order 9; stages 22
+   r t^2 for T, H1, H2: [+/- 9.16e-573] [+/- 3.32e-573] [+/- 1.44e-572] ; sum |r| t^2: 0.000286 6.69e-5 7.77e-5
+   nodes not certified different: [(10, 9), (14, 13), (17, 16), (20, 19)] ; smallest other distance 0.00618 ; max|a| 75.3 ; largest radius 1.75e-563
+   [N] seed, all rooted trees by spans:
+     order  1: dim S_0 = 1, largest defect 4.74e-1204, gap of the rank decisions 2^0 / 2^-999999
+     order  2: dim S_1 = 1, largest defect 1.13e-585, gap of the rank decisions 2^0 / 2^-999999
+     order  3: dim S_2 = 2, largest defect 2.34e-583, gap of the rank decisions 2^-1 / 2^-999999
+     order  4: dim S_3 = 3, largest defect 6.95e-582, gap of the rank decisions 2^0 / 2^-1924
+     order  5: dim S_4 = 5, largest defect 1.77e-580, gap of the rank decisions 2^-6 / 2^-1919
+     order  6: dim S_5 = 7, largest defect 1.63e-580, gap of the rank decisions 2^-9 / 2^-1915
+     order  7: dim S_6 = 9, largest defect 3.73e-579, gap of the rank decisions 2^-12 / 2^-1915
+     order  8: dim S_7 = 11, largest defect 9.19e-579, gap of the rank decisions 2^-7 / 2^-1916
+     order  9: dim S_8 = 12, largest defect 2.51e-577, gap of the rank decisions 2^-8 / 2^-1915
+     order 10: dim S_9 = 13, largest defect 0.831, gap of the rank decisions 2^-7 / 2^-999999
+   [N] predictor, forests with 0 vertices: dense rows 4.99e-563, marks 5.79e-572
+   [N] predictor, forests with 1 vertices: dense rows 1.46e-563, marks 1.61e-572
+   [N] predictor, forests with 2 vertices: dense rows 4.37e-564, marks 4.61e-573
+   [N] predictor, forests with 3 vertices: dense rows 1.35e-564, marks 1.37e-573
+   [N] predictor, forests with 4 vertices: dense rows 2.46e-564, marks 2.39e-573
+   [N] predictor, forests with 5 vertices: dense rows 6.51e-564, marks 7.94e-573
+   [N] predictor, forests with 6 vertices: dense rows 7.69e-564, marks 8.91e-573
+   [N] predictor, forests with 7 vertices: dense rows 1.90e-563, marks 3.10e-572
+   [N] predictor, forests with 8 vertices: dense rows 2.64e-563, marks 3.22e-572
+   [N] predictor, forests with 9 vertices: dense rows 8.42e+10, marks 75.3
+case resources: 1.0s, 22.5 MiB maximum sampled resident set
+Exact opening kernel in degree 7 has dimension 2
+Exact opening kernel in degree 8 has dimension 5
+Exact opening kernel in degree 9 has dimension 8
+All 1023 words through length nine covered; all declared rows and the additional degree-nine row verified.
+case resources: 13.5s, 53.1 MiB maximum sampled resident set
+   k = [0.1493090176191356050449069 +/- 5.73e-27]; residual of s b - 2 J b = L0 u + L1 s u + L2 J u (exact by exact_opening.py): 1.14e-1191
+   stored q lies in U6 to 2.93e-133
+   det of J on U(7) after T: 2.38e-119 , trace 1.95e-118
+   the matrix f_i(U_j), i, j = 1..4, is regular (certified solve); nodes y1, y2, y4, X = 0.540365761789 0.613351474685 0.927612397949 1.04068581425
+   ten rows of order >= 9 are independent on P_9 (regular solve): admissible at e = 9; second part: 25 stages
+    functional of order 8: distance from the stored one 7.97e-118
+    functional of order 9: distance from the stored one 4.84e-115
+    functional of order 9: distance from the stored one 2.38e-115
+    entry of the multiplication row of stage 18 at stage 16 (0 by proof): [+/- 8.90e-778]; next entry [-0.016908 +/- 3.34e-7]
+    functional of order 9: distance from the stored one 1.19e-117
+    functional of order 9: distance from the stored one 2.04e-117
+   [N] largest residual of the overdetermined systems 3.03e-761
+   stages with equal nodes: [(5, 4), (7, 6), (14, 12), (15, 13), (18, 16)] ; smallest other distance (physical) 0.00542
+   [N] 200 random words: (H1), (H2) defect 7.68e-771; coefficient rows 1.15e-759; control (i = I, length e+1) 9.27e-10
+   (H3): all 25 entries of rho nonzero, smallest 1.17e-8; smallest distance node - mark 0.0131; smallest distance of two marks 0.0287
+   stages: 22 + 25 = 47, strictly lower triangular; largest radius 1.44e-549
+   largest distance, relative to max(1, |a|): from s47-p20.txt 4.38e-85; from the stored numerical method 4.78e-80
+   21 b c^20 - 1 = [4.27410817687e-9 +/- 1.52e-21]: nonzero, the order is exactly 20; max|a|, |b|: 4.69e+11, 1.24e+3
+All seed entries have absolute export error below 1e-290.
+case resources: 1.3s, 23.1 MiB maximum sampled resident set
+k16T1 initial residual 7.28e-133
+Radius, inverse defect norm, center displacement: 1e-190 3.09e-149 4.53e-398
+Control: the first equation shifted by 1e-30 excludes zero on this box.
+case resources: 1.2s, 71.2 MiB maximum sampled resident set
+k16T1 initial residual 7.28e-133
+case resources: 0.3s, 53.7 MiB maximum sampled resident set
+Certified predictor: 68 stages, dense order 17 maximum tableau radius 3.99e-148
+case resources: 0.6s, 56.6 MiB maximum sampled resident set
+Exact opening kernel in degree 7 has dimension 2
+Exact opening kernel in degree 8 has dimension 5
+Exact opening kernel in degree 9 has dimension 8
+All 1023 words through length nine covered; all declared rows and the additional degree-nine row verified.
+case resources: 13.9s, 54.5 MiB maximum sampled resident set
+arguments ["['0.554549', '0.335228', '0.592591', '-0.198733', '0.463471']", 'wpwp', 'True']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+Exact restriction, multiplication and integration inclusions into grade 7 passed.
+Exact restriction, multiplication and integration inclusions into grade 8 passed.
+Exact restriction, multiplication and integration inclusions into grade 9 passed.
+case resources: 0.4s, 51.3 MiB maximum sampled resident set
+order 33: second part with 30 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14], e = 14, I = 9, 9 marks (0, a, a*ratios); predictor marks known to radius 9.88e-338
+Residuals at archive: stages 3.11e-124 chain 3.13e-131
+Difference in stored vs certified scaled marks 9.91e-126
+Radius, inverse defect norm, center displacement: 1e-190 4.52e-128 4.24e-291
+Control: the first equation shifted by 1e-30 excludes zero on this box.
+case resources: 6.0s, 268.9 MiB maximum sampled resident set
+order 33: second part with 30 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14], e = 14, I = 9, 9 marks (0, a, a*ratios); predictor marks known to radius 9.88e-338
+Residuals at archive: stages 3.11e-124 chain 3.13e-131
+Difference in stored vs certified scaled marks 9.91e-126
+   Lemma D at new stage 2 (order 9): 1 multiplication equation(s) left out (monomials [4]); the minor of the coefficients of J g, g in U(7), is regular (value [-0.154678 +/- 1.36e-7])
+   Lemma D at new stage 5 (order 10): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(8), is regular (value [0.142857 +/- 1.43e-7])
+   Lemma D at new stage 9 (order 11): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(9), is regular (value [-0.147963 +/- 1.34e-8])
+   Lemma D at new stage 13 (order 12): 2 multiplication equation(s) left out (monomials [6, 8]); the minor of the coefficients of J g, g in U(10), is regular
+   Lemma D at new stage 14 (order 12): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(10), is regular (value 0.125000)
+   Lemma D at new stage 18 (order 13): 2 multiplication equation(s) left out (monomials [6, 9]); the minor of the coefficients of J g, g in U(11), is regular
+   Lemma D at new stage 19 (order 13): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(11), is regular (value [-0.131007 +/- 2.29e-7])
+   Lemma D at new stage 24 (order 14): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(12), is regular (value [0.142857 +/- 1.43e-7])
+second part: 54 stages; 15 independent rows of order >= 14 on P_14; overdetermined combinations consistent (all balls contain 0, <= 3.25e-232)
+   pairs of equal nodes (all in the opening): [(5, 4), (7, 6), (14, 12), (15, 13)]; smallest distance of other nodes (physical) 1.28e-5; smallest |z| of the new stages 1.18e-6
+   (H3): smallest |rho| 1.14e-14, smallest distance node - mark 0.00263, smallest distance of two marks 0.0111
+[1 s] tableau: 122 stages (68 + 54), strictly lower triangular; largest radius 3.99e-117; max|a| 5.57e+34, max|b| 2.71e+11
+   (j+1) b c^j - 1, j = 0..32: every ball contains 0 (tested; largest 1.83e-123)
+   34 b c^33 - 1 = [4.65465792160e-13 +/- 4.85e-26]: nonzero
+   written WORK/keep/erk33_122_A33t_1/tableau.txt
+   largest distance to WORK/repo/realization/explicit33/methods/erk33_122_A33t_1d.txt relative to max(1,|a|): 6.83e-84
+Largest scaled distance: 6.83e-84
+Largest scaled distance to the new export: 4.94e-134
+Uniform decimal exponents (archive, export): 83 133
+case resources: 2.5s, 71.8 MiB maximum sampled resident set
+Verified every byte of s122_p33_exactA33t_1.txt
+arguments ["['0.554549', '0.335228', '0.592591', '-0.198733', '0.463471']", 'wpwp', 'True']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+Exact restriction, multiplication and integration inclusions into grade 7 passed.
+Exact restriction, multiplication and integration inclusions into grade 8 passed.
+Exact restriction, multiplication and integration inclusions into grade 9 passed.
+case resources: 0.4s, 51.3 MiB maximum sampled resident set
+order 33: second part with 30 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14], e = 14, I = 9, 9 marks (0, a, a*ratios); predictor marks known to radius 9.88e-338
+Residuals at archive: stages 3.07e-124 chain 3.12e-131
+Difference in stored vs certified scaled marks 9.91e-126
+Radius, inverse defect norm, center displacement: 1e-190 4.31e-128 4.14e-291
+Control: the first equation shifted by 1e-30 excludes zero on this box.
+case resources: 5.9s, 250.5 MiB maximum sampled resident set
+order 33: second part with 30 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14], e = 14, I = 9, 9 marks (0, a, a*ratios); predictor marks known to radius 9.88e-338
+Residuals at archive: stages 3.07e-124 chain 3.12e-131
+Difference in stored vs certified scaled marks 9.91e-126
+   Lemma D at new stage 2 (order 9): 1 multiplication equation(s) left out (monomials [4]); the minor of the coefficients of J g, g in U(7), is regular (value [-0.154686 +/- 3.47e-7])
+   Lemma D at new stage 5 (order 10): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(8), is regular (value [0.142857 +/- 1.43e-7])
+   Lemma D at new stage 9 (order 11): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(9), is regular (value [-0.147962 +/- 2.32e-7])
+   Lemma D at new stage 13 (order 12): 2 multiplication equation(s) left out (monomials [6, 8]); the minor of the coefficients of J g, g in U(10), is regular
+   Lemma D at new stage 14 (order 12): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(10), is regular (value 0.125000)
+   Lemma D at new stage 18 (order 13): 2 multiplication equation(s) left out (monomials [6, 9]); the minor of the coefficients of J g, g in U(11), is regular
+   Lemma D at new stage 19 (order 13): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(11), is regular (value [-0.130892 +/- 4.11e-7])
+   Lemma D at new stage 24 (order 14): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(12), is regular (value [0.142857 +/- 1.43e-7])
+second part: 54 stages; 15 independent rows of order >= 14 on P_14; overdetermined combinations consistent (all balls contain 0, <= 3.12e-232)
+   pairs of equal nodes (all in the opening): [(5, 4), (7, 6), (14, 12), (15, 13)]; smallest distance of other nodes (physical) 1.29e-5; smallest |z| of the new stages 1.18e-6
+   (H3): smallest |rho| 1.02e-14, smallest distance node - mark 0.00439, smallest distance of two marks 0.0111
+[1 s] tableau: 122 stages (68 + 54), strictly lower triangular; largest radius 1.98e-117; max|a| 5.47e+34, max|b| 1.33e+11
+   (j+1) b c^j - 1, j = 0..32: every ball contains 0 (tested; largest 1.33e-123)
+   34 b c^33 - 1 = [4.62491613518e-13 +/- 2.55e-25]: nonzero
+   written WORK/keep/erk33_122_A33t_2/tableau.txt
+   largest distance to WORK/repo/realization/explicit33/methods/erk33_122_A33t_2d.txt relative to max(1,|a|): 1.94e-84
+Largest scaled distance: 1.94e-84
+Largest scaled distance to the new export: 3.95e-134
+Uniform decimal exponents (archive, export): 83 133
+case resources: 2.5s, 71.7 MiB maximum sampled resident set
+Verified every byte of s122_p33_exactA33t_2.txt
+k16T2 initial residual 2.34e-130
+Radius, inverse defect norm, center displacement: 1e-190 1.66e-149 5.00e-399
+Control: the first equation shifted by 1e-30 excludes zero on this box.
+case resources: 1.2s, 70.9 MiB maximum sampled resident set
+k16T2 initial residual 2.34e-130
+case resources: 0.3s, 53.7 MiB maximum sampled resident set
+Certified predictor: 68 stages, dense order 17 maximum tableau radius 1.49e-150
+case resources: 0.6s, 56.4 MiB maximum sampled resident set
+Exact opening kernel in degree 7 has dimension 2
+Exact opening kernel in degree 8 has dimension 5
+Exact opening kernel in degree 9 has dimension 8
+All 1023 words through length nine covered; all declared rows and the additional degree-nine row verified.
+case resources: 14.1s, 54.4 MiB maximum sampled resident set
+arguments ["['0.554549', '0.335228', '0.592591', '-0.198733', '0.463471']", 'wppw', 'False']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+Exact restriction, multiplication and integration inclusions into grade 7 passed.
+Exact restriction, multiplication and integration inclusions into grade 8 passed.
+Exact restriction, multiplication and integration inclusions into grade 9 passed.
+case resources: 0.4s, 51.4 MiB maximum sampled resident set
+order 33: second part with 30 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14], e = 14, I = 9, 9 marks (0, a, a*ratios); predictor marks known to radius 5.30e-338
+Residuals at archive: stages 2.53e-124 chain 1.17e-131
+Difference in stored vs certified scaled marks 5.03e-124
+Radius, inverse defect norm, center displacement: 1e-190 8.59e-130 7.07e-293
+Control: the first equation shifted by 1e-30 excludes zero on this box.
+case resources: 6.4s, 269.1 MiB maximum sampled resident set
+order 33: second part with 30 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14], e = 14, I = 9, 9 marks (0, a, a*ratios); predictor marks known to radius 5.30e-338
+Residuals at archive: stages 2.53e-124 chain 1.17e-131
+Difference in stored vs certified scaled marks 5.03e-124
+   Lemma D at new stage 2 (order 9): 1 multiplication equation(s) left out (monomials [4]); the minor of the coefficients of J g, g in U(7), is regular (value [-0.154313 +/- 9.14e-8])
+   Lemma D at new stage 5 (order 10): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(8), is regular (value [0.142857 +/- 1.43e-7])
+   Lemma D at new stage 9 (order 11): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(9), is regular (value [-0.146571 +/- 8.50e-8])
+   Lemma D at new stage 13 (order 12): 2 multiplication equation(s) left out (monomials [6, 8]); the minor of the coefficients of J g, g in U(10), is regular
+   Lemma D at new stage 14 (order 12): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(10), is regular (value 0.125000)
+   Lemma D at new stage 18 (order 13): 2 multiplication equation(s) left out (monomials [6, 9]); the minor of the coefficients of J g, g in U(11), is regular
+   Lemma D at new stage 19 (order 13): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(11), is regular (value [-0.131427 +/- 3.17e-7])
+   Lemma D at new stage 24 (order 14): 1 multiplication equation(s) left out (monomials [9]); the minor of the coefficients of J g, g in U(12), is regular (value [0.111111 +/- 1.12e-7])
+second part: 54 stages; 15 independent rows of order >= 14 on P_14; overdetermined combinations consistent (all balls contain 0, <= 1.23e-236)
+   pairs of equal nodes (all in the opening): [(5, 4), (7, 6), (14, 13), (15, 12)]; smallest distance of other nodes (physical) 8.33e-5; smallest |z| of the new stages 9.93e-7
+   (H3): smallest |rho| 5.98e-15, smallest distance node - mark 0.000587, smallest distance of two marks 0.0146
+[1 s] tableau: 122 stages (68 + 54), strictly lower triangular; largest radius 1.47e-119; max|a| 1.40e+34, max|b| 1.79e+8
+   (j+1) b c^j - 1, j = 0..32: every ball contains 0 (tested; largest 9.49e-124)
+   34 b c^33 - 1 = [-1.02749634395e-13 +/- 9.89e-27]: nonzero
+   written WORK/keep/erk33_122_A33u_1/tableau.txt
+   largest distance to WORK/repo/realization/explicit33/methods/erk33_122_A33u_1d.txt relative to max(1,|a|): 1.29e-85
+Largest scaled distance: 1.29e-85
+Largest scaled distance to the new export: 1.15e-133
+Uniform decimal exponents (archive, export): 84 132
+case resources: 2.5s, 70.7 MiB maximum sampled resident set
+Verified every byte of s122_p33_exactA33u_1.txt
+k17T1 initial residual 4.34e-137
+Radius, inverse defect norm, center displacement: 1e-190 7.93e-149 1.71e-397
+Control: the first equation shifted by 1e-30 excludes zero on this box.
+case resources: 1.3s, 70.5 MiB maximum sampled resident set
+k17T1 initial residual 4.34e-137
+case resources: 0.3s, 53.9 MiB maximum sampled resident set
+Certified predictor: 76 stages, dense order 18 maximum tableau radius 1.15e-263
+case resources: 0.8s, 56.9 MiB maximum sampled resident set
+Exact opening kernel in degree 7 has dimension 2
+Exact opening kernel in degree 8 has dimension 5
+Exact opening kernel in degree 9 has dimension 8
+All 1023 words through length nine covered; all declared rows and the additional degree-nine row verified.
+case resources: 13.2s, 53.5 MiB maximum sampled resident set
+arguments ["['0.700313', '1.061698', '0.352162', '0.310428', '0.236823']", 'wppw', 'False']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+Exact restriction, multiplication and integration inclusions into grade 7 passed.
+Exact restriction, multiplication and integration inclusions into grade 8 passed.
+Exact restriction, multiplication and integration inclusions into grade 9 passed.
+case resources: 0.4s, 51.3 MiB maximum sampled resident set
+order 34: second part with 30 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14], e = 14, I = 10, 9 marks (0, a, a*ratios); predictor marks known to radius 2.54e-337
+Residuals at archive: stages 1.10e-124 chain 8.67e-131
+Difference in stored vs certified scaled marks 5.25e-131
+Radius, inverse defect norm, center displacement: 1e-190 4.14e-129 6.79e-292
+Control: the first equation shifted by 1e-30 excludes zero on this box.
+case resources: 6.5s, 261.1 MiB maximum sampled resident set
+order 34: second part with 30 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14], e = 14, I = 10, 9 marks (0, a, a*ratios); predictor marks known to radius 2.54e-337
+Residuals at archive: stages 1.10e-124 chain 8.67e-131
+Difference in stored vs certified scaled marks 5.25e-131
+   Lemma D at new stage 2 (order 9): 1 multiplication equation(s) left out (monomials [4]); the minor of the coefficients of J g, g in U(7), is regular (value [-0.168869 +/- 1.05e-7])
+   Lemma D at new stage 5 (order 10): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(8), is regular (value [0.142857 +/- 1.43e-7])
+   Lemma D at new stage 9 (order 11): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(9), is regular (value 0.125000)
+   Lemma D at new stage 13 (order 12): 2 multiplication equation(s) left out (monomials [5, 8]); the minor of the coefficients of J g, g in U(10), is regular
+   Lemma D at new stage 14 (order 12): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(10), is regular (value [-0.138428 +/- 3.68e-7])
+   Lemma D at new stage 18 (order 13): 2 multiplication equation(s) left out (monomials [7, 10]); the minor of the coefficients of J g, g in U(11), is regular
+   Lemma D at new stage 19 (order 13): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(11), is regular (value [0.142857 +/- 1.43e-7])
+   Lemma D at new stage 24 (order 14): 1 multiplication equation(s) left out (monomials [10]); the minor of the coefficients of J g, g in U(12), is regular (value [-0.147684 +/- 4.74e-7])
+second part: 55 stages; 15 independent rows of order >= 14 on P_14; overdetermined combinations consistent (all balls contain 0, <= 4.13e-236)
+   pairs of equal nodes (all in the opening): [(5, 4), (7, 6), (14, 13), (15, 12)]; smallest distance of other nodes (physical) 0.000327; smallest |z| of the new stages 1.16e-6
+   (H3): smallest |rho| 2.03e-13, smallest distance node - mark 0.00704, smallest distance of two marks 0.0182
+[2 s] tableau: 131 stages (76 + 55), strictly lower triangular; largest radius 2.23e-218; max|a| 2.29e+30, max|b| 1.14e+7
+   (j+1) b c^j - 1, j = 0..33: every ball contains 0 (tested; largest 1.00e-218)
+   35 b c^34 - 1 = [1.43385671718e-16 +/- 2.73e-28]: nonzero
+   written WORK/keep/erk34_131_B34a_1/tableau.txt
+   largest distance to WORK/repo/realization/explicit34/methods/erk34_131_B34a_1d.txt relative to max(1,|a|): 1.87e-66
+Largest scaled distance: 1.87e-66
+Largest scaled distance to the new export: 4.91e-150
+Uniform decimal exponents (archive, export): 65 149
+case resources: 2.8s, 74.1 MiB maximum sampled resident set
+Verified every byte of s131_p34_exactB34a_1.txt
+Exact opening kernel in degree 7 has dimension 2
+Exact opening kernel in degree 8 has dimension 5
+Exact opening kernel in degree 9 has dimension 8
+All 1023 words through length nine covered; all declared rows and the additional degree-nine row verified.
+case resources: 14.1s, 54.5 MiB maximum sampled resident set
+arguments ["['0.554549', '0.335228', '0.592591', '-0.198733', '0.463471']", 'wppw', 'False']
+quintic irreducible over Q: True ; norm of disc a square in Q: False (not a square => a field)
+Exact restriction, multiplication and integration inclusions into grade 7 passed.
+Exact restriction, multiplication and integration inclusions into grade 8 passed.
+Exact restriction, multiplication and integration inclusions into grade 9 passed.
+case resources: 0.5s, 51.4 MiB maximum sampled resident set
+order 34: second part with 30 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14], e = 14, I = 10, 9 marks (0, a, a*ratios); predictor marks known to radius 2.54e-337
+Residuals at archive: stages 2.98e-125 chain 7.64e-130
+Difference in stored vs certified scaled marks 8.34e-131
+Radius, inverse defect norm, center displacement: 1e-190 1.83e-127 1.01e-290
+Control: the first equation shifted by 1e-30 excludes zero on this box.
+case resources: 6.8s, 169.0 MiB maximum sampled resident set
+order 34: second part with 30 new stages of orders [8, 9, 9, 9, 10, 10, 10, 10, 11, 11, 11, 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14], e = 14, I = 10, 9 marks (0, a, a*ratios); predictor marks known to radius 2.54e-337
+Residuals at archive: stages 2.98e-125 chain 7.64e-130
+Difference in stored vs certified scaled marks 8.34e-131
+   Lemma D at new stage 2 (order 9): 1 multiplication equation(s) left out (monomials [4]); the minor of the coefficients of J g, g in U(7), is regular (value [-0.212459 +/- 3.18e-7])
+   Lemma D at new stage 5 (order 10): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(8), is regular (value [0.142857 +/- 1.43e-7])
+   Lemma D at new stage 9 (order 11): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(9), is regular (value 0.125000)
+   Lemma D at new stage 13 (order 12): 2 multiplication equation(s) left out (monomials [5, 8]); the minor of the coefficients of J g, g in U(10), is regular
+   Lemma D at new stage 14 (order 12): 1 multiplication equation(s) left out (monomials [8]); the minor of the coefficients of J g, g in U(10), is regular (value [-0.146224 +/- 2.95e-7])
+   Lemma D at new stage 18 (order 13): 2 multiplication equation(s) left out (monomials [7, 10]); the minor of the coefficients of J g, g in U(11), is regular
+   Lemma D at new stage 19 (order 13): 1 multiplication equation(s) left out (monomials [7]); the minor of the coefficients of J g, g in U(11), is regular (value [0.142857 +/- 1.43e-7])
+   Lemma D at new stage 24 (order 14): 1 multiplication equation(s) left out (monomials [10]); the minor of the coefficients of J g, g in U(12), is regular (value [-0.136178 +/- 3.76e-7])
+second part: 55 stages; 15 independent rows of order >= 14 on P_14; overdetermined combinations consistent (all balls contain 0, <= 6.30e-234)
+   pairs of equal nodes (all in the opening): [(5, 4), (7, 6), (14, 13), (15, 12)]; smallest distance of other nodes (physical) 0.00108; smallest |z| of the new stages 1.70e-7
+   (H3): smallest |rho| 7.94e-16, smallest distance node - mark 0.00947, smallest distance of two marks 0.0181
+[2 s] tableau: 131 stages (76 + 55), strictly lower triangular; largest radius 3.03e-218; max|a| 9.00e+28, max|b| 2.00e+5
+   (j+1) b c^j - 1, j = 0..33: every ball contains 0 (tested; largest 1.18e-215)
+   35 b c^34 - 1 = [-9.13883261618e-16 +/- 1.04e-28]: nonzero
+   written WORK/keep/erk34_131_B34a_59/tableau.txt
+   largest distance to WORK/repo/realization/explicit34/methods/erk34_131_B34a_59d.txt relative to max(1,|a|): 1.87e-66
+Largest scaled distance: 1.87e-66
+Largest scaled distance to the new export: 4.98e-150
+Uniform decimal exponents (archive, export): 65 149
+case resources: 2.8s, 74.0 MiB maximum sampled resident set
+Verified every byte of s131_p34_exactB34a_59.txt
+	Command being timed: "sh WORK/run_keep.sh"
+	User time (seconds): 124.74
+	System time (seconds): 2.81
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:09.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 275472
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 650671
+	Voluntary context switches: 1478
+	Involuntary context switches: 1494
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 47920
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

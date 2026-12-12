@@ -1,0 +1,43 @@
+Main checks on the new 150-digit exports [own: Arb balls, 1000 bits]
+file | own EX max|d| (all trees 1..nex) | own RS max|d| 1..p | own max radius | own p+1 min|d| | bush d at p+1 (own) | README bush | forest 1..p / p+1 | series200 1..p / p+1 min
+A33t_1 | 6.5e-120 (1..15) | 1.8e-92 | 2.7e-235 | 6.9e-15 | [4.654657921600e-13, 4.654657921600e-13] | +4.65465792e-13 | 3.0e-110 / 3.7e-10 | 1.1e-98 / 8.1e+01
+    structure: stages s = 122; header lines 3; a entries listed 7381; b entries listed 122 | entries on or above the diagonal or out of range: 0  => strictly lower triangular (explicit) | listed zeros: a 972, b 13 | nonzero entries below 1e-100 in absolute value: a 108, b 46; e.g. a(27, 26) = -5.4387070435429944485772...; magnitudes in [0.000e+00, 1.649e-174] | stages whose increment is never used (all a_{k,i} and b_i zero): Int64[] | stages unused if entries below 1e-100 are set to zero: Int64[] | max |a| = 5.5746e+34  max |b| = 2.7087e+11
+A33t_2 | 1.2e-119 (1..15) | 1.4e-92 | 2.1e-235 | 7.8e-15 | [4.624916135183e-13, 4.624916135183e-13] | +4.62491614e-13 | 3.9e-110 / 9.0e-10 | 9.2e-99 / 7.9e+01
+    structure: stages s = 122; header lines 3; a entries listed 7381; b entries listed 122 | entries on or above the diagonal or out of range: 0  => strictly lower triangular (explicit) | listed zeros: a 964, b 13 | nonzero entries below 1e-100 in absolute value: a 116, b 46; e.g. a(27, 26) = -5.4388730481639644779556...; magnitudes in [0.000e+00, 1.649e-174] | stages whose increment is never used (all a_{k,i} and b_i zero): Int64[] | stages unused if entries below 1e-100 are set to zero: Int64[] | max |a| = 5.4705e+34  max |b| = 1.3298e+11
+A33u_1 | 1.4e-119 (1..15) | 3.6e-92 | 4.7e-234 | 3.4e-15 | [-1.027496343950e-13, -1.027496343950e-13] | -1.02749634e-13 | 6.7e-111 / 1.8e-11 | 6.7e-99 / 3.9e+01
+    structure: stages s = 122; header lines 3; a entries listed 7381; b entries listed 122 | entries on or above the diagonal or out of range: 0  => strictly lower triangular (explicit) | listed zeros: a 970, b 13 | nonzero entries below 1e-100 in absolute value: a 110, b 46; e.g. a(27, 26) = -5.5162209973692037320858...; magnitudes in [0.000e+00, 2.002e-173] | stages whose increment is never used (all a_{k,i} and b_i zero): Int64[] | stages unused if entries below 1e-100 are set to zero: Int64[] | max |a| = 1.4049e+34  max |b| = 1.7892e+08
+B34a_1 | 6.1e-120 (1..15) | 2.0e-94 | 1.1e-232 | 1.1e-17 | [1.433856717177e-16, 1.433856717177e-16] | +1.43385672e-16 | 1.5e-115 / 8.0e-13 | 1.9e-103 / 3.0e+00
+    structure: stages s = 131; header lines 3; a entries listed 8515; b entries listed 131 | entries on or above the diagonal or out of range: 0  => strictly lower triangular (explicit) | listed zeros: a 1296, b 17 | nonzero entries below 1e-100 in absolute value: a 4, b 50; e.g. a(100, 98) = -1.0085670035791592675067...; magnitudes in [0.000e+00, 1.223e-286] | stages whose increment is never used (all a_{k,i} and b_i zero): Int64[] | stages unused if entries below 1e-100 are set to zero: Int64[] | max |a| = 2.2876e+30  max |b| = 1.1437e+07
+B34a_59 | 2.2e-118 (1..15) | 4.3e-88 | 9.9e-233 | 3.7e-16 | [-9.138832616181e-16, -9.138832616181e-16] | -9.13883262e-16 | 1.5e-113 / 1.3e-13 | 2.6e-97 / 7.8e+00
+    structure: stages s = 131; header lines 3; a entries listed 8515; b entries listed 131 | entries on or above the diagonal or out of range: 0  => strictly lower triangular (explicit) | listed zeros: a 1296, b 17 | nonzero entries below 1e-100 in absolute value: a 4, b 50; e.g. a(100, 98) = -1.3105196511978739797110...; magnitudes in [0.000e+00, 1.438e-294] | stages whose increment is never used (all a_{k,i} and b_i zero): Int64[] | stages unused if entries below 1e-100 are set to zero: Int64[] | max |a| = 8.9954e+28  max |b| = 2.0018e+05
+
+Archived 110-digit tableaux, same programs
+file | own EX max|d| | own RS max|d| 1..p | own p+1 min|d| | bush p+1 | forest 1..p / p+1 | series200 1..p / p+1 min
+A33t_1 | 7.4e-81 (1..13) | 3.3e-53 | 6.9e-15 | [4.654657921600e-13, 4.654657921600e-13] | 1.0e-70 / 3.7e-10 | 6.2e-59 / 8.1e+01
+A33t_2 | 1.9e-80 (1..13) | 3.0e-53 | 7.8e-15 | [4.624916135183e-13, 4.624916135183e-13] | 1.7e-70 / 9.0e-10 | 4.6e-59 / 7.9e+01
+A33u_1 | 6.2e-81 (1..13) | 1.0e-51 | 3.4e-15 | [-1.027496343950e-13, -1.027496343950e-13] | 2.4e-70 / 1.8e-11 | 1.8e-58 / 3.9e+01
+B34a_1 | 1.6e-80 (1..13) | 6.6e-27 | 1.1e-17 | [1.433856717177e-16, 1.433856717177e-16] | 3.0e-49 / 8.0e-13 | 2.3e-36 / 3.0e+00
+B34a_59 | 7.9e-79 (1..13) | 2.2e-21 | 3.7e-16 | [-9.138832616181e-16, -9.138832616181e-16] | 1.5e-45 / 1.3e-13 | 9.3e-31 / 7.8e+00
+
+Per-order own RS max|d| (orders 1..p), new vs archived, every 4th order
+A33t_1 2:1e-122/7e-83 6:2e-121/1e-81 10:5e-121/3e-81 14:1e-120/6e-81 18:1e-118/1e-79 22:7e-104/1e-60 26:3e-100/5e-58 30:4e-97/1e-55
+A33t_2 2:7e-123/2e-82 6:1e-121/3e-81 10:3e-121/9e-81 14:6e-121/2e-80 18:1e-118/3e-79 22:6e-104/9e-61 26:2e-100/4e-58 30:4e-97/8e-56
+A33u_1 2:6e-123/6e-83 6:9e-122/9e-82 10:3e-121/3e-81 14:5e-121/6e-81 18:4e-119/1e-78 22:1e-103/3e-63 26:5e-100/1e-59 30:2e-96/4e-56
+B34a_1 2:6e-124/6e-84 6:1e-122/1e-82 10:3e-122/3e-82 14:2e-121/2e-81 18:7e-120/4e-58 22:1e-104/4e-37 26:5e-103/2e-33 30:3e-98/2e-28 34:1e-94/7e-27
+B34a_59 2:5e-122/1e-82 6:6e-121/2e-81 10:2e-120/7e-81 14:3e-119/3e-79 18:9e-117/9e-57 22:2e-98/1e-31 26:3e-96/9e-29 30:4e-93/5e-23 34:4e-88/2e-21
+
+Stated error bound as balls (x +/- E max(1,|x|)): orders p-1, p max|d| (radius-dominated) | order p+1 min|d| | bush p+1
+A33t_1 E=1e-133 | 4.4e-70 2.0e-63 | 7.1e-15 | [4.654657921600e-13, 4.654657921600e-13] | tested at p+1: 202
+A33t_2 E=1e-133 | 2.6e-70 1.1e-63 | 7.8e-15 | [4.624916135183e-13, 4.624916135183e-13] | tested at p+1: 202
+A33u_1 E=1e-132 | 1.9e-67 3.7e-62 | 4.4e-16 | [-1.027496343950e-13, -1.027496343950e-13] | tested at p+1: 202
+B34a_1 E=1e-149 | 2.5e-84 1.0e-80 | 1.2e-16 | [1.433856717177e-16, 1.433856717177e-16] | tested at p+1: 202
+B34a_59 E=1e-149 | 1.1e-83 7.5e-79 | 3.7e-16 | [-9.138832616181e-16, -9.138832616181e-16] | tested at p+1: 202
+
+Negative controls (one entry + 1e-60): own RS max|d| 1..p | own EX max|d| 1..nex | forest 1..p | series200 1..p
+A33t_1 a(100,75) | 6.8e-30 (first order above 1e-90: 2) | 4.6e-57 | 2.4e-46 | 2.0e-34
+A33t_2 a(100,75) | 7.9e-30 (first order above 1e-90: 2) | 5.7e-57 | 4.2e-47 | 2.4e-34
+A33u_1 a(101,71) | 2.1e-28 (first order above 1e-90: 2) | 6.5e-58 | 5.5e-46 | 7.3e-33
+B34a_1 a(94,77) | 3.7e-30 (first order above 1e-90: 2) | 1.3e-59 | 6.2e-51 | 1.2e-38
+B34a_59 a(99,77) | 4.7e-27 (first order above 1e-90: 2) | 1.2e-56 | 1.0e-52 | 2.2e-37
+
+Control RK4: EX max|d| orders 1..4 2.0e-188; order 5 min|d| 4.2e-02

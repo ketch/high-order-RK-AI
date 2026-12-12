@@ -1,0 +1,21 @@
+file tab/new_A33u_1.txt  claimed order 33  exhaustive through 6  samples/order 200  seed 4243  input relerr 1e-132  prec 1000 bits
+stages s = 122; header lines 3; a entries listed 7381; b entries listed 122
+entries on or above the diagonal or out of range: 0  => strictly lower triangular (explicit)
+row 1 entries: 0
+b indices listed: min 1 max 122
+listed zeros: a 970, b 13
+nonzero entries below 1e-100 in absolute value: a 110, b 46; e.g. a(27, 26) = -5.5162209973692037320858...; magnitudes in [0.000e+00, 2.002e-173]
+stages whose increment is never used (all a_{k,i} and b_i zero): Int64[]
+stages unused if entries below 1e-100 are set to zero: Int64[]
+max |a| = 1.4049e+34  max |b| = 1.7892e+08
+nodes c = A1: min -0.745444 max 2.457632; c_s = 1.000000000000000; b.1 - 1 = [+/- 4.41e-124]
+EX order  1 trees      1  max|d| <= 4.41e-124  max radius 4.41e-124  min|d| >= 0.00e+00  (0 s)
+EX order  2 trees      1  max|d| <= 8.93e-104  max radius 8.93e-104  min|d| >= 0.00e+00  (1 s)
+EX order  3 trees      2  max|d| <= 1.92e-100  max radius 1.92e-100  min|d| >= 0.00e+00  (1 s)
+EX order  4 trees      4  max|d| <= 5.43e-98  max radius 5.43e-98  min|d| >= 0.00e+00  (1 s)
+EX order  5 trees      9  max|d| <= 2.94e-96  max radius 2.94e-96  min|d| >= 0.00e+00  (1 s)
+EX order  6 trees     20  max|d| <= 3.66e-95  max radius 3.66e-95  min|d| >= 0.00e+00  (1 s)
+RS order 32 tested  202 distinct  202 of 2809934352700  max|d| <= 1.93e-67  max radius 1.93e-67  min|d| >= 0.00e+00  bush d in [-4.163277386034e-101, 4.163277386034e-101]  (3 s)
+RS order 33 tested  202 distinct  202 of 7929819784355  max|d| <= 3.66e-62  max radius 3.66e-62  min|d| >= 0.00e+00  bush d in [-4.423969103736e-101, 4.423969103736e-101]  (5 s)
+RS order 34 tested  202 distinct  202 of 22409533673568  max|d| <= 2.66e+17  max radius 8.34e-63  min|d| >= 4.42e-16  bush d in [-1.027496343950e-13, -1.027496343950e-13]  (8 s)
+done

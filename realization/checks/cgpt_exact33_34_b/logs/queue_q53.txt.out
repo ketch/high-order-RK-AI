@@ -1,0 +1,38 @@
+Running as unit: run-rba19a34ee80c4464929a9d310f685640.scope; invocation ID: a456308475ca4102a28d64d0864ecc86
+2026-12-12T05:01:25 start own_new_A33u_1: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3334_b/env -t1 code/own_trees.jl tab/new_A33u_1.txt 33 15 200 20261213
+2026-12-12T05:05:19 end own_new_A33u_1 exit 0
+2026-12-12T05:05:19 start forest_new_A33t_1: python3 code/forest_random.py tab/new_A33t_1.txt 122 33 31337 200
+2026-12-12T05:08:55 end forest_new_A33t_1 exit 0
+2026-12-12T05:08:55 start forest_old_A33t_1: python3 code/forest_random.py tab/old_A33t_1.txt 122 33 31337 200
+2026-12-12T05:12:21 end forest_old_A33t_1 exit 0
+2026-12-12T05:12:21 start forest_old_A33t_2: python3 code/forest_random.py tab/old_A33t_2.txt 122 33 31337 200
+2026-12-12T05:15:36 end forest_old_A33t_2 exit 0
+2026-12-12T05:15:36 start forest_old_A33u_1: python3 code/forest_random.py tab/old_A33u_1.txt 122 33 31337 200
+2026-12-12T05:18:49 end forest_old_A33u_1 exit 0
+2026-12-12T05:18:49 start forest_old_B34a_1: python3 code/forest_random.py tab/old_B34a_1.txt 131 34 31337 200
+2026-12-12T05:22:50 end forest_old_B34a_1 exit 0
+2026-12-12T05:22:50 start forest_old_B34a_59: python3 code/forest_random.py tab/old_B34a_59.txt 131 34 31337 200
+2026-12-12T05:26:51 end forest_old_B34a_59 exit 0
+2026-12-12T05:26:51 start own_old_A33u_1: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3334_b/env -t1 code/own_trees.jl tab/old_A33u_1.txt 33 13 200 20261213
+2026-12-12T05:28:30 end own_old_A33u_1 exit 0
+2026-12-12T05:28:30 start pown_A33t_1: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3334_b/env -t1 code/own_trees.jl pert/new_A33t_1_pert.txt 33 8 50 99
+2026-12-12T05:28:57 end pown_A33t_1 exit 0
+2026-12-12T05:28:57 start pown_A33u_1: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3334_b/env -t1 code/own_trees.jl pert/new_A33u_1_pert.txt 33 8 50 99
+2026-12-12T05:29:24 end pown_A33u_1 exit 0
+2026-12-12T05:29:24 start pown_B34a_59: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3334_b/env -t1 code/own_trees.jl pert/new_B34a_59_pert.txt 34 8 50 99
+2026-12-12T05:29:54 end pown_B34a_59 exit 0
+2026-12-12T05:29:54 start claim_A33t_1: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3334_b/env -t1 code/own_trees.jl tab/new_A33t_1.txt 33 6 200 4243 1e-133 32
+2026-12-12T05:30:07 end claim_A33t_1 exit 0
+2026-12-12T05:30:07 start series200_old_A33t_2: python3 code/series_test_dps200_sys456.py tab/old_A33t_2.txt 122 33
+2026-12-12T05:30:22 end series200_old_A33t_2 exit 0
+2026-12-12T05:30:22 start series200_new_A33u_1: python3 code/series_test_dps200_sys456.py tab/new_A33u_1.txt 122 33
+2026-12-12T05:30:37 end series200_new_A33u_1 exit 0
+2026-12-12T05:30:37 start pseries200_A33u_1: python3 code/series_test_dps200_sys456.py pert/new_A33u_1_pert.txt 122 33
+2026-12-12T05:30:51 end pseries200_A33u_1 exit 0
+2026-12-12T05:30:51 start claim_B34a_1: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3334_b/env -t1 code/own_trees.jl tab/new_B34a_1.txt 34 6 200 4243 1e-149 33
+2026-12-12T05:31:05 end claim_B34a_1 exit 0
+2026-12-12T05:31:05 start series200_old_B34a_59: python3 code/series_test_dps200_sys456.py tab/old_B34a_59.txt 131 34
+2026-12-12T05:31:23 end series200_old_B34a_59 exit 0
+2026-12-12T05:31:23 start own_rk4: ~/.juliaup/bin/julia --project=~/rk_chk_cgpt3334_b/env -t1 code/own_trees.jl tab/rk4.txt 4 8 50 7
+2026-12-12T05:31:29 end own_rk4 exit 0
+2026-12-12T05:31:29 queue done
