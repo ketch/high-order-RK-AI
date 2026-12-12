@@ -1,0 +1,38 @@
+table inverse pairing equals our six-moment inverse: true
+control: random a = 77034: deg gcd(C,tau) = 0, identity holds: true, H(a) = 339060, local identity true, table agreement (true, true, true)
+control: random a = 421992: deg gcd(C,tau) = 0, identity holds: true, H(a) = 286106, local identity true, table agreement (true, true, true)
+control: random a = 498541: deg gcd(C,tau) = 0, identity holds: true, H(a) = 167633, local identity true, table agreement (true, true, true)
+
+=== IIa residue fibre p = 1000033, a = 180004
+  H(a0) mod p: 0
+  P constant coefficient unit: true
+  P leading coefficient unit (degree 6 at every node): true
+  T equals table t/u: true
+  c equals table U/V: true
+  deg C: 54
+  deg gcd(C, U(a0,.)): 53
+  deg gcd(C, tau): 1
+  identity tau*U == H*C_D in the fibre algebra: true
+  local identity (D_y+1)(D_z f + s f) = beta f: true
+  membership S g in plane: true
+  moments proportional to table: true
+  pivot columns: (5, 6)
+  scale gcd linear at every node: true
+  squarefree: true
+  the unique trace zero: D = 48245 (gcd D + 951788)
+  C / gcd(C, U(a0,.)) = D + 951788  (the node where U(a0,.) does not vanish)
+  scale c at that node: 388280
+  at the point: deg P = 6, gcd(P,Q) = c + 611753
+  local identity true, membership true, tau = 0, tr(S) = 887785
+  eigenvalues: simple-node candidate w = tr(LS)/tr(S) = 504608, other = 402324, distinct true
+  Ib opening test: finds 5/5 planted openings true; rejects 5/5 random moment vectors true
+  IIa opening test: finds 5/5 planted openings true; rejects 5/5 random moment vectors true
+  II-beta opening test: finds 5/5 planted openings true
+  assignment simple node w: eigenvector ok true, D_mu g in plane true, twelve joint moments true, opposite scalar rows true
+     I-beta opening survives: false (candidate degree 0); II-alpha opening survives: false (candidate degree 0)
+     II-beta (own test): (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false); r,q: (deg_r = 3, X3_coeff_nonzero = true, deg_q = 5, deg_gcd_rq = 0)
+  assignment simple node other: eigenvector ok true, D_mu g in plane true, twelve joint moments true, opposite scalar rows false
+     I-beta opening survives: false (candidate degree 0); II-alpha opening survives: false (candidate degree 0)
+     II-beta (own test): (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false); r,q: (deg_r = 3, X3_coeff_nonzero = true, deg_q = 5, deg_gcd_rq = 0)
+  R_9 place (p, a) = (2003, 1546): node D = 1438 multiplicity in C 1, common scale gcd at the node c; remaining degree 53 squarefree, coprime to G; local identity true, membership true, trace zeros 0
+  R_12 place (p, a) = (2003, 1494): node D = 1712 multiplicity in C 2, common scale gcd at the node c^2; remaining degree 52 squarefree, coprime to G; local identity true, membership true, trace zeros 0

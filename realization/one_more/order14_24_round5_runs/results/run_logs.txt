@@ -1,0 +1,264 @@
+##### Ia_crt_control
+primes 20 modulus bits 598
+primes 40 modulus bits 1196
+primes 60 modulus bits 1794
+primes 80 modulus bits 2392
+primes 100 modulus bits 2990
+reconstructed 120 primes, bits 1621 scale bits 1060
+skipped 1/2
+skipped 3/1
+exact fibre range 0 6 good 4 geometric zeros 72
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; sh $D crt $W Ia 300 && sh $D verify $W Ia 0 6"
+	User time (seconds): 32.42
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.83
+	Maximum resident set size (kbytes): 81396
+	Exit status: 0
+##### Ia_negative_control
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  nonzero exact identity residual
+Aborted (core dumped)
+Command exited with non-zero status 134
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; $W/exact $W/Ia ~/rk_o14_round5_runs/controls/Ia.identity.corrupt 0 6"
+	User time (seconds): 0.14
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.26
+	Maximum resident set size (kbytes): 11484
+	Exit status: 134
+##### Ia_verify_0_1200
+skipped 1/2
+skipped 3/1
+skipped 5/3
+skipped 11/7
+exact fibre range 0 1200 good 1196 geometric zeros 21528
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; sh $D verify $W Ia 0 1200"
+	User time (seconds): 492.96
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:13.00
+	Maximum resident set size (kbytes): 13528
+	Exit status: 0
+##### residues_Ib_IIa
+skipped 2
+[M] Ib inverse coordinate degrees 2501 2409 matching fibres 14998
+[M] Ib degree 1 multiplicity 2 reserved for jets/boundary
+[M] Ib 2 zero scale or affine pivot denominator
+[M] Ib degree 2 multiplicity 2 reserved for jets/boundary
+[M] Ib 6 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 9 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 10 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 10 zero scale or affine pivot denominator
+[M] Ib degree 28 multiplicity 2 reserved for jets/boundary
+[M] Ib 47 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 112 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 150 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 569 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 1432 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+skipped 2
+[M] IIa inverse coordinate degrees 2433 2341 matching fibres 14998
+[M] IIa degree 1 multiplicity 2 reserved for jets/boundary
+[M] IIa degree 1 multiplicity 2 reserved for jets/boundary
+[M] IIa degree 1 multiplicity 2 reserved for jets/boundary
+[M] IIa degree 1 multiplicity 4 reserved for jets/boundary
+[M] IIa 2 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 2 zero scale or affine pivot denominator
+[M] IIa degree 2 multiplicity 3 reserved for jets/boundary
+[M] IIa 3 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 3 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 5 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa degree 6 multiplicity 2 reserved for jets/boundary
+[M] IIa 8 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 10 zero scale or affine pivot denominator
+[M] IIa 22 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 636 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 787 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 835 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; sh $D residues $W Ib && sh $D residues $W IIa"
+	User time (seconds): 33.81
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:34.06
+	Maximum resident set size (kbytes): 110360
+	Exit status: 0
+##### iib_control
+663202d2a9b6a5315ecaea1eb32bf8cff58e8cec9f5fa5a02cab24598849c598  ~/rk_o14_round5_runs/iib/control-3-5-p1000003
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; sh $D iib-lines $W 3 5 1000003 > ~/rk_o14_round5_runs/iib/control-3-5-p1000003 && sha256sum ~/rk_o14_round5_runs/iib/control-3-5-p1000003 && sh $D iib-lines $W 3 7 1000000007 > ~/rk_o14_round5_runs/iib/smoke-3-7-p1000000007"
+	User time (seconds): 64.74
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:05.14
+	Maximum resident set size (kbytes): 147560
+	Exit status: 0
+##### Ib_crt300_then_primes_700_900
+primes 20 modulus bits 598
+primes 40 modulus bits 1196
+primes 60 modulus bits 1794
+primes 80 modulus bits 2392
+primes 100 modulus bits 2990
+primes 120 modulus bits 3588
+primes 140 modulus bits 4186
+primes 160 modulus bits 4784
+primes 180 modulus bits 5382
+primes 200 modulus bits 5980
+primes 220 modulus bits 6578
+primes 240 modulus bits 7176
+primes 260 modulus bits 7774
+primes 280 modulus bits 8372
+primes 300 modulus bits 8970
+Traceback (most recent call last):
+  File "~/rk_o14_round5_runs/src/order14-24/bb/round5/reconstruct.py", line 99, in <module>
+    if not args.prime_range:raise RuntimeError('no reconstruction within the specified prime count')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: no reconstruction within the specified prime count
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; sh $D crt $W Ib 300; sh $D primes $W Ib 700 900"
+	User time (seconds): 1384.34
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 23:08.57
+	Maximum resident set size (kbytes): 465052
+	Exit status: 0
+##### Ib_crt_1300
+primes 20 modulus bits 598
+primes 40 modulus bits 1196
+primes 60 modulus bits 1794
+primes 80 modulus bits 2392
+primes 100 modulus bits 2990
+primes 120 modulus bits 3588
+primes 140 modulus bits 4186
+primes 160 modulus bits 4784
+primes 180 modulus bits 5382
+primes 200 modulus bits 5980
+primes 220 modulus bits 6578
+primes 240 modulus bits 7176
+primes 260 modulus bits 7774
+primes 280 modulus bits 8372
+primes 300 modulus bits 8970
+primes 320 modulus bits 9568
+primes 340 modulus bits 10166
+primes 360 modulus bits 10764
+primes 380 modulus bits 11361
+primes 400 modulus bits 11959
+primes 420 modulus bits 12557
+primes 440 modulus bits 13155
+primes 460 modulus bits 13753
+primes 480 modulus bits 14351
+primes 500 modulus bits 14949
+primes 520 modulus bits 15547
+primes 540 modulus bits 16145
+primes 560 modulus bits 16743
+primes 580 modulus bits 17341
+primes 600 modulus bits 17939
+primes 620 modulus bits 18537
+primes 640 modulus bits 19135
+primes 660 modulus bits 19733
+primes 680 modulus bits 20331
+primes 700 modulus bits 20929
+primes 720 modulus bits 21527
+primes 740 modulus bits 22125
+primes 760 modulus bits 22722
+primes 780 modulus bits 23320
+primes 800 modulus bits 23918
+primes 820 modulus bits 24516
+primes 840 modulus bits 25114
+primes 860 modulus bits 25712
+primes 880 modulus bits 26310
+primes 900 modulus bits 26908
+primes 920 modulus bits 27506
+primes 940 modulus bits 28104
+primes 960 modulus bits 28702
+primes 980 modulus bits 29300
+primes 1000 modulus bits 29898
+primes 1020 modulus bits 30496
+primes 1040 modulus bits 31094
+primes 1060 modulus bits 31692
+primes 1080 modulus bits 32290
+primes 1100 modulus bits 32888
+primes 1120 modulus bits 33486
+primes 1140 modulus bits 34084
+primes 1160 modulus bits 34681
+primes 1180 modulus bits 35279
+primes 1200 modulus bits 35877
+primes 1220 modulus bits 36475
+primes 1240 modulus bits 37073
+primes 1260 modulus bits 37671
+primes 1280 modulus bits 38269
+primes 1300 modulus bits 38867
+Traceback (most recent call last):
+  File "~/rk_o14_round5_runs/src/order14-24/bb/round5/reconstruct.py", line 99, in <module>
+    if not args.prime_range:raise RuntimeError('no reconstruction within the specified prime count')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: no reconstruction within the specified prime count
+Command exited with non-zero status 1
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; sh $D crt $W Ib 1300"
+	User time (seconds): 2420.38
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 40:23.73
+	Maximum resident set size (kbytes): 1688296
+	Exit status: 1
+##### Ia_crtfull_control
+consecutive cached primes 121
+primes 60 modulus bits 1794 coefficient 10 not reconstructible 0 s
+primes 80 modulus bits 2392 coefficient 45 not reconstructible 0 s
+primes 100 modulus bits 2990 coefficient 168 not reconstructible 1 s
+primes 120 modulus bits 3588 ok 1 s
+content removed bits 1 den bits 1060 den bits after H 1057 max |z| bits 1621 fresh-prime checks 1 failed []
+[proposal] written mine/Ia.identity.gz primes used 120
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; ulimit -v 31457280; python3 crt_full.py work/cache Ia mine/Ia.identity.gz 120 60 20 1"
+	User time (seconds): 1.49
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.58
+	Maximum resident set size (kbytes): 75800
+	Exit status: 0
+##### Ib_crtfull
+consecutive cached primes 1330
+primes 600 modulus bits 17939 ok 244 s
+content removed bits 1 den bits 4762 den bits after H 4761 max |z| bits 7611 fresh-prime checks 10 failed []
+[proposal] written mine/Ib.identity.gz primes used 600
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; ulimit -v 31457280; python3 crt_full.py work/cache Ib mine/Ib.identity.gz 1320 600 100 10"
+	User time (seconds): 275.59
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:39.15
+	Maximum resident set size (kbytes): 728264
+	Exit status: 0
+##### IIa_crtfull
+consecutive cached primes 1000
+primes 600 modulus bits 17939 ok 246 s
+content removed bits 1 den bits 5484 den bits after H 5482 max |z| bits 8015 fresh-prime checks 10 failed []
+[proposal] written mine/IIa.identity.gz primes used 600
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; ulimit -v 31457280; python3 crt_full.py work/cache IIa mine/IIa.identity.gz 990 600 100 10"
+	User time (seconds): 278.93
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:42.33
+	Maximum resident set size (kbytes): 710472
+	Exit status: 0
+##### Ib_pilot_0_8
+skipped 2/1
+skipped 1/2
+pilot fibre range 0 8 good 6 geometric zeros 324
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; sh $D pilot $W Ib 0 8"
+	User time (seconds): 168.56
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:48.61
+	Maximum resident set size (kbytes): 39036
+	Exit status: 0
+##### Ib_pilot_3800_3804
+pilot fibre range 3800 3804 good 4 geometric zeros 216
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; sh $D pilot $W Ib 3800 3804"
+	User time (seconds): 691.01
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:31.12
+	Maximum resident set size (kbytes): 74620
+	Exit status: 0
+##### iib_fit_1024
+INCOMPLETE: proposed degrees disagree on the held-out fibres
+Command exited with non-zero status 1
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; sh $D iib-fit $W --prime 1000000007 --count 1024 --out ~/rk_o14_round5_runs/iib/iib-fit-1024.json ~/rk_o14_round5_runs/iib/lines-3-370 ~/rk_o14_round5_runs/iib/lines-370-735 ~/rk_o14_round5_runs/iib/lines-735-1100"
+	User time (seconds): 0.28
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.30
+	Maximum resident set size (kbytes): 38468
+	Exit status: 1
+##### iib_fit_2048
+INCOMPLETE: proposed degrees disagree on the held-out fibres
+Command exited with non-zero status 1
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; sh $D iib-fit $W --prime 1000000007 --count 2048 --out ~/rk_o14_round5_runs/iib/iib-fit-2048.json ~/rk_o14_round5_runs/iib/lines-3-370 ~/rk_o14_round5_runs/iib/lines-370-735 ~/rk_o14_round5_runs/iib/lines-735-1100 ~/rk_o14_round5_runs/iib/lines-1100-1435 ~/rk_o14_round5_runs/iib/lines-1435-1770 ~/rk_o14_round5_runs/iib/lines-1770-2105"
+	User time (seconds): 0.46
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.49
+	Maximum resident set size (kbytes): 40544
+	Exit status: 1
+##### msolve_trials
+la,lb,lc,lD,lT,ls,lbeta,ly,lz,ln0,lJ1,ln1,ln2,ln3,ln4,ln5,ln6,lf1,lf2,lf3,lf4,lf5,lf6,lu1,lu2,lu3,lu4,lu5,lu6,ra,rb,rc,rD,rT,rs,rbeta,ry,rz,rn0,rJ1,rn1,rn2,rn3,rn4,rn5,rn6,rf1,rf2,rf3,rf4,rf5,rf6,ru1,
+Ib-Ib-0-0-1000003 exit 143 seconds 2381
+la,lb,lc,lD,lT,ls,lbeta,ly,lz,ln0,lJ1,ln1,ln2,ln3,ln4,ln5,ln6,lf1,lf2,lf3,lf4,lf5,lf6,lu1,lu2,lu3,lu4,lu5,lu6,ra,rb,rc,rD,rT,rs,rbeta,ry,rz,rn0,rJ1,rn1,rn2,rn3,rn4,rn5,rn6,rf1,rf2,rf3,rf4,rf5,rf6,ru1,
+Ib-IIa-0-0-1000003 exit 143 seconds 2077
+la,lb,lc,lD,lT,ls,lbeta,ly,lz,ln0,lJ1,ln1,ln2,ln3,ln4,ln5,ln6,lf1,lf2,lf3,lf4,lf5,lf6,lu1,lu2,lu3,lu4,lu5,lu6,ra,rb,rc,rD,rT,rs,rbeta,ry,rz,rn0,rJ1,rn1,rn2,rn3,rn4,rn5,rn6,rf1,rf2,rf3,rf4,rf5,rf6,ru1,
+IIa-IIa-0-0-1000003 exit 143 seconds 1529
+Command exited with non-zero status 1
+	Command being timed: "sh -c . ~/rk_o14_round5_runs/env.sh; while kill -0 2131503 2>/dev/null; do sleep 20; done; ./msolve_trial.sh Ib Ib 0 0 3600; ./msolve_trial.sh Ib IIa 0 0 3600; ./msolve_trial.sh IIa IIa 0 0 3600"
+	User time (seconds): 0.93
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:49:28
+	Maximum resident set size (kbytes): 48352
+	Exit status: 1

@@ -17,7 +17,7 @@ Updated 2026-12-12 07:44 +03.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 229
+## Next FINDINGS number: 230
 
 ## Records (explicit, classical order; all exact from order 28 to 38)
 88, 94, 100, 107, 115, 122, 131, 140, 148, 157, 166 at orders 28-38 (FINDINGS 190, 191, 219, 221, 224); orders 39, 40: Orders 39, 40:
@@ -31,12 +31,12 @@ Updated 2026-12-12 07:44 +03.
   `~/rk_o14_round5_runs/verify/*.out` (need Ib >= 3,864, IIa >= 3,796; run extra ranges if short), update NOTES,
   have the result checked, and report.
 
-- **ChatGPT round 6, order 14/24** (`cgpt/order14-24/bb/round6/`): smaller pole bound (2,823 Ib / 2,755 IIa fibres
-  suffice); conditionally excludes the five B-B pairs other than II-beta/II-beta. Checks A/B started 18:05:
-  `realization/checks/cgpt_o14_round6_{a,b}/` (they count the fibres when the queue ends). II-beta pilot runner:
+- **Order 14/24 checks:** branch 2 (`realization/checks/o14_branch2_{a,b}/`) and the case split
+  (`realization/checks/o14_casesplit_{a,b}/`), started 2026-12-12 20:45. II-beta pilot runner:
   `realization/one_more/order14_24_round6_runs/`.
 
 ## Committed today (latest)
+- FINDINGS 229: order 14/24, five B-B pairs excluded (round 6), checks A and B; round-5 run notes.
 - FINDINGS 228: 187-stage order-41 method (ChatGPT, `cgpt/order41/`), checks A and B; README, stage_bounds, figures
   extended to order 41.
 - FINDINGS 227: 147-stage order-36 method (ChatGPT, `cgpt/order36-gap/`), checks A and B; README, stage_bounds,

@@ -1,0 +1,54 @@
+H: 2342 coefficients, degree 2341, leading coefficient nonzero 1, content 4, max coefficient bits 7748
+candidate factor 0 (degree 1): exact multiplicity in H 4
+candidate factor 1 (degree 2): exact multiplicity in H 3
+candidate factor 2 (degree 9): exact multiplicity in H 2
+candidate factor 3 (degree 12): exact multiplicity in H 1
+quotient F: degree 2301, content 4
+gcd(F, F') degree 0 (0 = squarefree over Q)
+gcd(F, candidate 0) degree 0
+gcd(F, candidate 1) degree 0
+gcd(F, candidate 2) degree 0
+gcd(F, candidate 3) degree 0
+p = 3000017: 5 factors, degrees 2247 1 2 23 28 -> possible proper rational factor degrees remaining 30
+p = 3000029: 6 factors, degrees 1602 7 10 77 90 515 -> possible proper rational factor degrees remaining 0
+p = 3000047: 4 factors, degrees 2292 1 3 5 -> possible proper rational factor degrees remaining 0
+p = 3000061: 9 factors, degrees 1801 1 1 1 2 10 13 49 423 -> possible proper rational factor degrees remaining 0
+p = 3000073: 6 factors, degrees 1745 1 2 9 224 320 -> possible proper rational factor degrees remaining 0
+p = 3000077: 8 factors, degrees 1885 1 2 2 5 11 114 281 -> possible proper rational factor degrees remaining 0
+p = 3000089: 7 factors, degrees 1154 3 15 57 126 270 676 -> possible proper rational factor degrees remaining 0
+p = 3000103: 5 factors, degrees 2220 1 3 20 57 -> possible proper rational factor degrees remaining 0
+p = 3000131: 9 factors, degrees 962 3 3 5 35 43 146 326 778 -> possible proper rational factor degrees remaining 0
+p = 3000133: 5 factors, degrees 2076 1 1 54 169 -> possible proper rational factor degrees remaining 0
+p = 3000161: 7 factors, degrees 1346 1 2 12 142 353 445 -> possible proper rational factor degrees remaining 0
+p = 3000181: 9 factors, degrees 2028 1 3 7 10 13 31 55 153 -> possible proper rational factor degrees remaining 0
+p = 3000199: 7 factors, degrees 824 3 6 57 409 421 581 -> possible proper rational factor degrees remaining 0
+p = 3000223: 10 factors, degrees 1103 2 2 12 55 71 83 105 279 589 -> possible proper rational factor degrees remaining 0
+p = 3000229: 3 factors, degrees 1913 148 240 -> possible proper rational factor degrees remaining 0
+p = 3000251: 6 factors, degrees 2240 1 1 2 15 42 -> possible proper rational factor degrees remaining 0
+p = 3000289: 4 factors, degrees 2037 1 1 262 -> possible proper rational factor degrees remaining 0
+p = 3000299: 6 factors, degrees 2205 1 3 6 20 66 -> possible proper rational factor degrees remaining 0
+p = 3000301: 9 factors, degrees 1404 1 1 1 7 20 40 342 485 -> possible proper rational factor degrees remaining 0
+p = 3000317: 6 factors, degrees 2211 1 1 5 34 49 -> possible proper rational factor degrees remaining 0
+p = 3000331: 7 factors, degrees 1177 1 1 1 24 27 1070 -> possible proper rational factor degrees remaining 0
+p = 3000343: 11 factors, degrees 727 2 7 24 34 42 122 141 209 355 638 -> possible proper rational factor degrees remaining 0
+p = 3000359: 9 factors, degrees 1810 1 2 4 7 47 71 110 249 -> possible proper rational factor degrees remaining 0
+p = 3000377: 7 factors, degrees 1462 3 4 5 9 155 663 -> possible proper rational factor degrees remaining 0
+p = 3000379: 10 factors, degrees 1000 1 2 12 37 91 116 231 382 429 -> possible proper rational factor degrees remaining 0
+p = 3000409: 12 factors, degrees 952 4 5 6 9 47 73 77 85 177 384 482 -> possible proper rational factor degrees remaining 0
+p = 3000463: 11 factors, degrees 1362 1 2 2 2 19 19 86 103 180 525 -> possible proper rational factor degrees remaining 0
+p = 3000469: 9 factors, degrees 937 1 8 19 61 144 303 323 505 -> possible proper rational factor degrees remaining 0
+p = 3000479: 8 factors, degrees 1214 1 5 20 81 129 235 616 -> possible proper rational factor degrees remaining 0
+p = 3000523: 9 factors, degrees 1581 1 1 1 6 7 59 275 370 -> possible proper rational factor degrees remaining 0
+primes used 30 (skipped 0); possible proper factor degrees remaining 0
+mod 1000033: deg F 2301, F(180004) = 0, F'(180004) = 709989
+  candidate 0 at 180004: 180003
+  candidate 1 at 180004: 524879
+  candidate 2 at 180004: 938378
+  candidate 3 at 180004: 572162
+  H(180004) = 0 (mod p), deg H mod p 2341
+  roots of F in F_p: 180004 881605
+FLINT fmpz_poly_factor(H): content 4, 5 factors: (deg 12, mult 1) (deg 2301, mult 1) (deg 9, mult 2) (deg 2, mult 3) (deg 1, mult 4)
+  factor deg 12: 13  -137600 -320000 -310903 891159 502530 -685989 -1671201 2700432 734292 -5216400 5320080 -2332800 388800
+  factor deg 9: 10  35200 -175360 375247 -421379 225818 3763 -77607 44778 -11844 1512
+  factor deg 2: 3  10 -15 6
+  factor deg 1: 2  -1 1

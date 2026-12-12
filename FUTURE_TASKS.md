@@ -12,17 +12,13 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
 - **(User, 2026-12-10) The next lower bound of the form "at least g more stages per order beyond some order".** Now: about 3 per order (6q - 18, growth10 + growth11: the increments of d_k average at least 3 per degree from degree 9/13 on). d_(k+2) >= d_k + 7 holds for k >= 37 (`realization/growth13/`, FINDINGS 173; before: k >= 42 from the count of `superlinear/step_two`, not 55 as this entry first said). Target: d_(k+2) >= d_k + 7 from a small degree K0, i.e. exclude (2,4), (3,3), (3,2) and (4,2) (the average 3.5 per degree needs all but (4,2)); about 3.5 stages per order. Needed lemmas (growth13/NOTES.md Section 3): a bound on rows with two alpha and four beta while no row acts as 0; bounds on rows with three alpha; the analog of growth10 Lemmas 4 and 5 for b = 3. `count13.make` takes hypothetical rules, so the gain of a candidate lemma can be computed first. First test with the measurements of the previous item (searches modulo small primes for ends with these increments at k = 10..20), then a proof in the style of growth10-growth12.
 - **Order 14 with 24 stages** (lower bound 24, best method 25; FINDINGS 60, 74). Excluding 24 stages for linear problems
   raises the lower bound for all explicit methods to 25 and settles order 14. Case split: `cgpt/order14-24/README.md`
-  (ChatGPT, rounds 1-5). Excluded: branch 1, over Q (FINDINGS 208, `realization/one_more/order14_24_branches/`); the
-  three A2 subcases, over characteristic 0 given quoted inputs (FINDINGS 215; common quartic/common quartic checked
-  once); the B-B pair I-alpha/II-beta (FINDINGS 213). Open: six B-B pairs (I-beta/I-beta, I-beta/II-alpha,
-  I-beta/II-beta, II-alpha/II-alpha, II-alpha/II-beta, II-beta/II-beta; modular samples only), and branch 2, which
-  ChatGPT claims to exclude (unchecked). Workstation runs of ChatGPT's round-5 computations,
-  `realization/one_more/order14_24_round5_runs/NOTES.md` (unchecked): the identities for the sources `Ib` and `IIa`
-  (I-beta, II-alpha) were reconstructed from 600 primes and hold exactly on the first 1,786 and 26 fibres [X]; the
-  exact checks up to the pole bounds (3,864 and 3,796 fibres) are running (started 2026-12-12, about 250 core-hours);
-  the II-beta/II-beta interpolation from sampled lines is incomplete at 2,048 lines (degrees of about 2,070 or more
-  [M]) and was stopped as not feasible in that run's budget; direct msolve runs on three pair systems were killed at
-  their 30 GB caps.
+  (ChatGPT, rounds 1-6). Excluded: branch 1, over Q (FINDINGS 208); the three A2 subcases, over characteristic 0 given
+  quoted inputs (FINDINGS 215; common quartic/common quartic checked once); the B-B pairs I-alpha/II-beta (FINDINGS 213)
+  and the five pairs involving I-beta or II-alpha (FINDINGS 229). Open: the B-B pair II-beta/II-beta (ChatGPT's round-6
+  pilot runs: `realization/one_more/order14_24_round6_runs/`); branch 2, which ChatGPT claims to exclude (checks
+  running: `realization/checks/o14_branch2_{a,b}/`); the reduction itself, Sections 1-10 of the README (Sections 1-5
+  checked once on 2026-12-09, `realization/checks/order14_24_a/`; checks running: `realization/checks/o14_casesplit_{a,b}/`);
+  and the quoted inputs listed in FINDINGS 213, 215 and 229.
 - **Order 15 with 27 stages** (lower bound 27, best method 28). A 27-stage tableau of linear order 15 exists modulo 31 but
   none of 32 lifts modulo 31^2 (`realization/one_more/order15_27c/`, unchecked); no real tableau found numerically. Next:
   decide between an exclusion proof (as at order 14) and a search for real 27-stage linear tableaux.

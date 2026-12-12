@@ -1,0 +1,64 @@
+local degrees 45 85 trace multiplier 1050
+Ib extreme factors (2*k - 1)*(2*k**2 - 2*k - 1) 5*k**2*(2*k - 5) surface bound 12
+IIa extreme factors -2*(2*k - 1)*(3*k**2 - 3*k - 1) -30*k**2*(k - 2) surface bound 12
+IIb extreme factors -(2*k - 1)*(3*k**2 - 3*k - 1) -5*k**2*(k - 2) surface bound 12
+IIb graph bound 9*G*H + 2*H**2 <= 87 trace bound 91350
+Ib exact H division, degree 1 power 2
+Ib exact H division, degree 30 power 2
+Ib exact H division, degree 12 power 1
+Ib quotient degree 2335
+Ib 1000003 degrees [6, 9, 10, 47, 112, 150, 569, 1432] roots [] remaining 238 [0, 6, 9, 10]
+Ib 1000033 degrees [1, 1, 1, 2, 4, 7, 20, 74, 185, 2040] roots [717269, 197150, 432582] remaining 36 [0, 6, 9, 10]
+Ib 1000039 degrees [1, 1, 5, 5, 55, 209, 366, 379, 1314] roots [717956, 926322] remaining 8 [0, 6, 10, 216]
+Ib 1000099 degrees [1, 16, 260, 284, 686, 1088] roots [838157] remaining 0 [0, 2335]
+Ib main
+  p,a 1000033 717269 regular D degree 54 common scale linear, trace zeros 1
+  D,c 923649 499181 both assignments fail Ib, IIa and IIb, scalar passes True False
+Ib zero scale base degree 30 power 2
+  D 1876 multiplicity 1 common scale polynomial t
+  p,a 2003 69 regular D degree 53 common scale linear, trace zeros 0
+Ib zero scale base degree 12 power 1
+  D 1841 multiplicity 2 common scale polynomial t**2
+  p,a 2027 386 regular D degree 52 common scale linear, trace zeros 0
+IIa exact H division, degree 1 power 4
+IIa exact H division, degree 2 power 3
+IIa exact H division, degree 9 power 2
+IIa exact H division, degree 12 power 1
+IIa quotient degree 2301
+IIa 1000003 degrees [2, 3, 3, 5, 8, 22, 636, 787, 835] roots [] remaining 254 [0, 2, 3, 5]
+IIa 1000033 degrees [1, 1, 3, 13, 21, 25, 27, 64, 105, 163, 269, 1609] roots [180004, 881605] remaining 108 [0, 2, 3, 5]
+IIa 1000037 degrees [1, 3, 5, 18, 18, 68, 706, 1482] roots [611033] remaining 22 [0, 3, 5, 18]
+IIa 1000039 degrees [3, 4, 35, 85, 123, 130, 276, 410, 417, 818] roots [] remaining 2 [0, 3, 2298, 2301]
+IIa 1000081 degrees [13, 37, 129, 142, 623, 672, 685] roots [] remaining 0 [0, 2301]
+IIa main
+  p,a 1000033 180004 regular D degree 54 common scale linear, trace zeros 1
+  D,c 48245 388280 both assignments fail Ib, IIa and IIb, scalar passes True False
+IIa zero scale base degree 9 power 2
+  D 1438 multiplicity 1 common scale polynomial t
+  p,a 2003 1546 regular D degree 53 common scale linear, trace zeros 0
+IIa zero scale base degree 12 power 1
+  D 292 multiplicity 2 common scale polynomial t**2
+  p,a 2003 510 regular D degree 52 common scale linear, trace zeros 0
+	Command being timed: "sh check.sh ~/rk_o14_round6_a/w main"
+	User time (seconds): 38.58
+	System time (seconds): 0.33
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 97192
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 82015
+	Voluntary context switches: 32
+	Involuntary context switches: 274
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
