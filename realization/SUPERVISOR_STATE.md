@@ -24,10 +24,12 @@ Updated 2026-12-12 07:44 +03.
 172 and 180 (ChatGPT, FINDINGS 225, exact, committed 421d44f).
 
 ## Running agents and what to do when they report
-- Nothing runs. **ChatGPT round 5, order 14 / 24 stages** (`realization/one_more/order14_24_round5_runs/`, untracked
-  like the rest of the order-14/24 work): all jobs ended 2026-12-12 14:06. Ib identity exact on 1,786 fibres (46% of
-  the pole bound), IIa on 26; no failure. Finishing needs ~250-270 core-hours (continue from `verify/Ib.next`).
-  Asked the user whether to continue or write a round-6 prompt for ChatGPT.
+- **ChatGPT round 5, order 14 / 24 stages** (`realization/one_more/order14_24_round5_runs/`, untracked like the rest
+  of the order-14/24 work): user said 2026-12-12 to finish the Ib and IIa exact checks on all free cores. Restarted
+  14:20 with 62 workers (Ib indices 1790-3880, IIa 30-3810; ~250 core-hours, so roughly 4-6 hours). A laptop
+  watcher exits on `verify/FAIL` or when both queues end. Then: count accepted fibres per source from
+  `~/rk_o14_round5_runs/verify/*.out` (need Ib >= 3,864, IIa >= 3,796; run extra ranges if short), update NOTES,
+  have the result checked, and report.
 
 ## Committed today (latest)
 - seff7_repeated + checks, FINDINGS 226 (both effective-order-7 searches).
