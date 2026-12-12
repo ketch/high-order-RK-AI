@@ -17,9 +17,9 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   once); the B-B pair I-alpha/II-beta (FINDINGS 213). Open: six B-B pairs (I-beta/I-beta, I-beta/II-alpha,
   I-beta/II-beta, II-alpha/II-alpha, II-alpha/II-beta, II-beta/II-beta; modular samples only), and branch 2, which
   ChatGPT claims to exclude (unchecked). Workstation runs of ChatGPT's round-5 computations,
-  `realization/one_more/order14_24_round5_runs/NOTES.md` (interim, 2026-12-12 morning; unchecked): the identities for the
-  sources `Ib` and `IIa` (I-beta, II-alpha) were reconstructed from 600 primes and hold exactly on the first 177 and
-  26 fibres [X], but full verification needs about 3,870 fibres for `Ib` alone, estimated at 150-250 core-hours [H];
+  `realization/one_more/order14_24_round5_runs/NOTES.md` (unchecked): the identities for the sources `Ib` and `IIa`
+  (I-beta, II-alpha) were reconstructed from 600 primes and hold exactly on the first 1,786 and 26 fibres [X]; the
+  exact checks up to the pole bounds (3,864 and 3,796 fibres) are running (started 2026-12-12, about 250 core-hours);
   the II-beta/II-beta interpolation from sampled lines is incomplete at 2,048 lines (degrees of about 2,070 or more
   [M]) and was stopped as not feasible in that run's budget; direct msolve runs on three pair systems were killed at
   their 30 GB caps.
@@ -92,4 +92,5 @@ removed on 2026-12-11.
 | msolve `-g 1` on `elim_s7_p7.ms` (no D(1)) and the linear control `elim_s7_p7_lin.ms` | `realization/effective_order/lower7/`, workstation `~/rk_eff7/` | OOM-killed at 32 GB after 39 min CPU and at 16 GB (exit 143; found by check `realization/checks/eff_lower7_a/`, 2026-12-11) | S_eff(7) >= 8 |
 | msolve `-g 1` on the (5,5) beta-eliminated effective-order system with 5 random slices (positive control) | `realization/checks/eff_lower7_b/`, workstation `~/rk_chk_lower7_b/` | OOM-killed at 8 GB after 88 min (2026-12-11) | shows whether the formulation is feasible at all; reformulate first |
 | msolve `-g 1` on `s7p7d1.ms` (g-form, 7 stages, effective order 7, D(1), 19 g-unknowns) | `realization/effective_order/eff2/`, workstation `~/rk_effective/eff2/gen/eff2/ms/` | OOM-killed at 32 GB after 35 min CPU (2026-12-11 05:48, found by checker `effective_order2_b`); the (6,6) 3-slice control reached 27.9 GB | S_eff(7) >= 8 modulo a prime; needs both controls to finish non-empty first |
+| msolve f5216f9 `-g 2` on the direct B-B pair systems I-beta/I-beta, I-beta/II-alpha, II-alpha/II-alpha, chart 0/0, modulo 1,000,003 (order 14, 24 stages) | `realization/one_more/order14_24_round5_runs/`, workstation `~/rk_o14_round5_runs/msolve/` | killed at 30 GB resident after 25-40 min (2026-12-12) | would decide these pairs modulo a prime |
 | msolve, unreduced (7,6) RKN system | `realization/rkn/`, workstation `~/rk_rkn/` | killed at 16 GB (2026-12-11) | S_RKN(7) = 7; the 20 reduced systems may make it unnecessary |
