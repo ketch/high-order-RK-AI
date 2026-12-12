@@ -31,6 +31,14 @@ Updated 2026-12-12 07:44 +03.
   `~/rk_o14_round5_runs/verify/*.out` (need Ib >= 3,864, IIa >= 3,796; run extra ranges if short), update NOTES,
   have the result checked, and report.
 
+- **ChatGPT: 187-stage order-41 method** (`cgpt/order41/`, `search/solutions/s187_p41_exact_1.txt`; first exact
+  order-41 method, lower bound 110). Checks A/B started 18:05: `realization/checks/cgpt_order41_187_{a,b}/`. When both
+  pass: FINDINGS, README/stage_bounds row 41 (table and figures extend to 41), commit.
+- **ChatGPT round 6, order 14/24** (`cgpt/order14-24/bb/round6/`): smaller pole bound (2,823 Ib / 2,755 IIa fibres
+  suffice); conditionally excludes the five B-B pairs other than II-beta/II-beta. Checks A/B started 18:05:
+  `realization/checks/cgpt_o14_round6_{a,b}/` (they count the fibres when the queue ends). II-beta pilot runner:
+  `realization/one_more/order14_24_round6_runs/`.
+
 ## Committed today (latest)
 - FINDINGS 227: 147-stage order-36 method (ChatGPT, `cgpt/order36-gap/`), checks A and B; README, stage_bounds,
   figures. User decided to keep `s148_p36_reduced_1.txt` (no longer a record).
