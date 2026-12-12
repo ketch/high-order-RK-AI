@@ -35,8 +35,10 @@ Updated 2026-12-12 07:44 +03.
   - Three I-alpha B-B pairs excluded by `realization/one_more/order14_24_ialpha_pairs/` (uncommitted); checks
     `realization/checks/o14_ialpha_pairs_{a,b}/` running (laptop-only parts tonight). When both pass: FINDINGS entry,
     FUTURE_TASKS, commit.
-  - Branch 2: check A holds (`realization/checks/o14_branch2_a/`, uncommitted); check B continued by a fresh agent
-    (`o14_branch2_b/`, workstation folder `rk_o14b2_b`). When it passes: FINDINGS entry, commit both.
+  - Branch 2: check A holds (`realization/checks/o14_branch2_a/`, uncommitted); check B (`o14_branch2_b/`) stopped for the night,
+    all agreeing so far; open: the degree-1,266 simple factor (`simple.jl`, may have finished on the workstation in
+    `rk_o14b2_b`), exact d_I (`exact_deg.jl`); next steps in its NOTES.md. Resume it (or a fresh agent) in the
+    morning; when it passes: FINDINGS entry, commit both.
   - Round-7 prompt for ChatGPT committed (`realization/prompts/chatgpt_2026-12-12_order14_24_round7.md`, data in
     /tmp/rk7 on the laptop); the user sends it.
   - User asked not to be updated until they say they are back.
