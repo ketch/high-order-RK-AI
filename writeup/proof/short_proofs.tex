@@ -315,7 +315,7 @@ $\K^s$ form a space of dimension $s-d$, each cut with $k+\ell\le p-1$ gives
 \end{align}
 \end{subequations}
 
-\paragraph{Generalized tableaux.}
+\subsection{Generalized tableaux}
 
 \begin{definition}
 A \emph{generalized tableau} of order $p$ with $n$ stages is $(A,C,\eta,b)$, where $A$ is a strictly lower triangular
@@ -389,6 +389,30 @@ $(T^{-1}AT,C,T^{-1}\eta,bT)$, column $j$ of $T^{-1}AT$ and entry $j$ of
 $bT$ are zero. Again we can delete stage $j$, a contradiction.
 \end{proof}
 
+\begin{corollary}\label{cor:common-eigenvectors}
+For any $\lambda\in\K$, a column $x$ and a row $u$ satisfy
+\[
+\begin{aligned}
+ Ax=0,\quad Cx=\lambda x,\quad bx=0 &\quad\Longrightarrow\quad x=0,\\
+ uA=0,\quad uC=\lambda u,\quad u\eta=0 &\quad\Longrightarrow\quad u=0.
+\end{aligned}
+\]
+\end{corollary}
+\begin{proof}
+Under the first set of hypotheses, $wx$ is a multiple of $x$ for every
+word $w$, so $bwx=0$. Similarly, under the second, $uw$ is a multiple
+of $u$, so $uw\eta=0$. Both conclusions follow from \cref{lem:min}.
+\end{proof}
+
+In an irreducible explicit method the second stage is a forward Euler
+step with $a_{21}\ne0$. Likewise, for a minimal generalized tableau with
+$n\ge2$, $a_{21}=0$ would force every nonempty word column to vanish in
+its first two entries, contradicting \cref{lem:min}. Thus
+\begin{equation}\label{eq:second-stage}
+  c_2\eta_2=a_{21}\eta_1\ne0,\qquad
+  (\mu_2\eta)_2=-\tfrac12 c_2^2\eta_2\ne0.
+\end{equation}
+
 \section{Counting dimensions: orders 5, 6 and 7}\label{sec:count}
 
 
@@ -457,15 +481,20 @@ where $[b\widehat\mu_1\neq 0]$ is $1$ if $b\widehat\mu_1\ne0$ and $0$ otherwise.
 \end{lemma}
 \begin{proof}
 We have already seen that $F_1=0$. The rows $b,bA,bC$ have row polynomials $1,1-t,t$. The only linear relation among these polynomials, up to scaling, is $(1-t)+t-1=0$, giving $\hF_1=\spn\{b\widehat\mu_1\}$.
-Suppose $F_j=F_{j+1}=:U$. Then $U$ is invariant under $A$ and $C$, and it contains $2AC\eta-C^2\eta$. Put $z=C\eta$, so that
-$Cz-2Az\in U$. Let $C^+$ be the diagonal matrix that inverts the nonzero $c_i$ and is zero where $c_i=0$. It is a polynomial in $C$, so it maps $U$ to
-itself, and $C^+Cz=z$. Therefore $z-2C^+Az\in U$. Since $C^+A$ is nilpotent, iterating gives $z\in U$. But $b$ is orthogonal to $F_j$, while $bz=bC\eta=\frac12$.
 
-For the rows, suppose $\hF_j=\hF_{j+1}=:V$. Then $V$ is invariant under right multiplication by $A$ and $C$. With $z=b(I-C)$ we have
+Suppose $F_j=F_{j+1}$. Then $F_j$ is invariant under $A$ and $C$.
+Since $b$ annihilates $F_j$ by \eqref{eq:pair}, so does every row $bw$.
+Thus $F_j=0$ by \cref{lem:min}. But $F_{j+1}$ contains $\mu_2\eta$,
+whose second entry is nonzero by \eqref{eq:second-stage}.
+
+Similarly, if $\hF_j=\hF_{j+1}$, then $\hF_j$ is invariant under right
+multiplication by $A$ and $C$. Its rows annihilate $\eta$, hence every
+$w\eta$, so $\hF_j=0$ by \cref{lem:min}. But with $z=b(I-C)$ we have
 \[
- z(I-C)-2zA=2b\widehat\mu_2-2b\widehat\mu_1\in\hF_2\subseteq V .
+ z(I-C)-2zA=2b\widehat\mu_2-2b\widehat\mu_1\in\hF_2\subseteq\hF_{j+1}.
 \]
-Let $B$ be the diagonal matrix obtained by inverting the nonzero entries of $I-C$ and leaving its zero entries unchanged. Right multiplication by $B$, a polynomial in $C$, preserves $V$. Since $z(I-C)B=z$, we get $z-2zAB\in V$. Iterating and using nilpotence of $AB$ gives $z\in V$, contradicting $V\eta=0$ and $z\eta=1/2$.
+Since $z\eta=1/2$, there is a last index $i$ with $z_i\ne0$.
+At this index $(zA)_i=0$ and $z_i(1-c_i)\ne0$, again a contradiction.
 \end{proof}
 
 When $D(1)$ holds (i.e. $b\widehat\mu_1=0$), the last coordinate vector supplies an additional column for the dimension count.
@@ -483,7 +512,7 @@ When $D(1)$ holds (i.e. $b\widehat\mu_1=0$), the last coordinate vector supplies
 This holds for $v=b$, whose polynomial is $1$. Appending $A$ gives zero on both sides since $Ax=0$ and $(J^*\omega)(1)=0$.
 Appending $C$ preserves both sides since $Cx=x$ and $(t\omega)(1)=\omega(1)$.
 The identity extends by linearity to row expressions. In particular, every row in $\hF_q$ annihilates $x$, and it also annihilates $E_q$ by \eqref{eq:pair}.
-Moreover, $bx\ne0$, since otherwise all word rows would annihilate $x$, contradicting \cref{lem:min}.
+Moreover, $bx\ne0$ by \cref{cor:common-eigenvectors} with $\lambda=1$.
 
 It remains to show that $x\notin E_q$. Suppose for contradiction that $x\in E_q$, and let $P$ be its polynomial. Since $c_1=0$ and $Cx=x$, $x_1=0$ and $P(0)=0$. If $q=0$, this already gives $P=0$ and $bx=\ang P=0$. For $q\ge1$, write $P=tQ$ with $Q\in\PP_{q-1}$. By \eqref{eq:pair}, $\ang{t^aP}=bC^ax=bx$ for
 $0\le a\le q$. Subtracting consecutive equations gives $\ang{t(1-t)\,Q\,t^a}=0$ for $a\le q-1$. So $Q=0$ and $bx=\ang P=0$, a contradiction.
@@ -602,7 +631,9 @@ In \cref{lem:opening,lem:six} we regard the rows acting on these columns as func
 These rows need not be combinations of the rows $bw$. The two kinds meet at
 orders 8 to 10, where a combination of rows $bw$ happens to live on the first stages.
 
-The simplest case of the next lemma is familiar. For a minimal generalized tableau with $\eta=\one$, $F_2$ is spanned by $Ac-\frac12c^2$, whose entry at stage 2 is $-\frac12c_2^2$. Taking $r=2$ in the lemma shows that this entry is not zero.
+By \eqref{eq:second-stage}, the column $\mu_2\eta$ spanning $F_2$
+has a nonzero second entry. Thus columns in $F_2$ can take any value at
+stage~2. The next lemma generalizes this observation to stages $2,\ldots,r$.
 
 \begin{lemma}\label{lem:prefix}
 Let $1\le r\le n$. A row $u$ supported only on stages $2,\dots,r$ that is orthogonal to $F_r$ is identically zero.
@@ -610,11 +641,23 @@ Consequently $x\mapsto(x_2,\ldots,x_r)$ maps $F_r$ onto $\K^{r-1}$. For $r<n$, t
 stage $r+1$.
 \end{lemma}
 \begin{proof}
-Every column $w\eta$ with $|w|\ge1$ vanishes at stage 1, while $\eta_1\ne0$. These columns together with $\eta$ span $\K^n$ by \cref{lem:min}, so the positive-length columns span exactly $\{x:x_1=0\}$, and their restrictions to stages $2,\dots,r$ span $\K^{r-1}$. $(*)$
+First suppose a row $u$ on $H$ annihilates $F_2$ and satisfies
+$uA=0$ and $uC=\lambda u$ on $H$. Extend $u$ to a full row by choosing
+its first entry so that $u\eta=0$, which is possible since $\eta_1\ne0$.
+Since $C\eta\in H$ and $2AC\eta-C^2\eta\in F_2$, we have
+\[
+  0=2uAC\eta=uC^2\eta=\lambda\,uC\eta.
+\]
+If $\lambda=0$, then $uC\eta=0$ as well, since $uC$ vanishes on $H$
+and $c_1=0$. Thus $uA\eta=uC\eta=0$. The identities $uA=0$ and
+$uC=\lambda u$ now hold on both $H$ and $\eta$, hence on all of $\K^n$.
+By \cref{cor:common-eigenvectors}, $u=0$.
 
-Now induct on $r$; for $r=1$ there is nothing to prove. The rows $uA$ and $u(C-c_r)$, at stages $2,\dots,r-1$, are orthogonal to $F_{r-1}$, so they are zero there. Since $C$ is diagonal and $u$ has no entry at
-stage 1, $uC=c_ru$ holds at all stages; $uA$ may still have an entry at stage 1. As $2AC\eta-C^2\eta\in F_2$ and $C\eta$ vanishes at stage 1, $0=2uAC\eta=uC^2\eta=c_r\,uC\eta$. If $c_r=0$, then $uC=0$. So $uC\eta=0$ in any case, and
-$uA\eta=uC\eta=0$. Any column $w\eta$ with $|w|\ge2$ is $Aw'\eta$ or $Cw'\eta$ with $|w'|\ge1$, where $w'\eta$ vanishes at stage 1, so $uAw'\eta=0$ and $uCw'\eta=c_r\,uw'\eta$. By induction on the length, $u$ annihilates every column $w\eta$ with $|w|\ge1$, and $u=0$ by $(*)$. The consequences follow.
+Now induct on $r$, starting with the trivial case $r=1$. For $r\ge2$,
+the rows $uA$ and $u(C-c_rI)$ on $H$ are supported on stages $2,\dots,r-1$
+and annihilate $F_{r-1}$. Both are zero by induction. Since $u$ annihilates
+$F_2\subseteq F_r$, the preceding argument gives $u=0$.
+The remaining assertions follow by duality.
 \end{proof}
 
 The next lemma is the heart of the matter. It says that if  $\dim F_4$ is as small as possible, the method must start like the classical four-stage methods of order four: stages
@@ -647,17 +690,23 @@ Comparing the entries of the second equation at stage $j$ shows that
 \end{equation}
 Write $a_k=\nu_k(u_3)$ for $k=1,2,3$.
 
-\emph{Step 1: neither $a_1=a_2=0$ nor $a_2=a_3=0$.} Two consecutive zeros would produce a column that starts too late, and nilpotency then makes it vanish. In detail, for $1\le i\le3$ subtract from $C^i\eta$ the column in $F_3$ that agrees with it on stages $2,3$. The result $y_i$ has polynomial $t^i$, vanishes on
+\emph{Step 1: neither $a_1=a_2=0$ nor $a_2=a_3=0$.} For $1\le i\le3$ subtract from $C^i\eta$ the column in $F_3$ that agrees with it on stages $2,3$. The result $y_i$ has polynomial $t^i$, vanishes on
 stages $1,2,3$, and $u_3y_i=i!\,a_i$. If $a_i=a_{i+1}=0$, then $y_i$ and $y_{i+1}$ also vanish at stage $4$. The columns
 \[
   Cy_i-y_{i+1}\qquad\text{and}\qquad Cy_{i+1}-(i+2)Ay_{i+1}
 \]
 have polynomial zero, so they are in $F_4$, and they vanish on stages $1,\dots,4$. As $\dim F_4=3$, a column in $F_4$ is determined by its entries at stages $2,3,4$ (\cref{lem:prefix}). So both
-columns are zero. The equality $y_{i+1}=Cy_i$ gives $(y_{i+1})_j=0$ whenever $c_j=0$, and the second then gives $y_{i+1}=(i+2)C^+Ay_{i+1}$. Since $C^+A$ is nilpotent, $y_{i+1}=0$. But its polynomial is
-$t^{i+1}$, contradicting \cref{lem:sep}.
+columns are zero.
+
+Since $y_{i+1}$ has polynomial $t^{i+1}$, it is nonzero by \cref{lem:sep}.
+Let $j$ be the index of its first nonzero entry. Since $y_{i+1}=Cy_i$,
+we have $c_j\ne0$. Thus $(Cy_{i+1})_j\ne0$, whereas strict lower
+triangularity gives $(Ay_{i+1})_j=0$, contradicting
+$Cy_{i+1}=(i+2)Ay_{i+1}$.
 
 \emph{Step 2: $\alpha_3\ne0$ and $\alpha_4\ne0$.} If $\alpha_3=0$, then $a_2=a_3=0$. Suppose $\alpha_4=0$. Then $\nu_2,\nu_3,\nu_4$ of $u_4$ vanish, and \eqref{eq:nu} with $j=4$, $k=2,3$ gives $\beta_4a_2=\beta_4a_3=0$, so $\beta_4=0$.
-Hence $u_4A=0$ and $u_4C=c_5u_4$, and $k=1$ gives $c_5\,u_4C\eta=0$. As in the proof of \cref{lem:prefix}, $u_4$ annihilates every column $w\eta$ with $|w|\ge1$ and must be zero, a contradiction.
+Hence $u_4A=0$ and $u_4C=c_5u_4$ on $H$. Since $u_4$ annihilates $F_2$,
+the first paragraph of the proof of \cref{lem:prefix} gives $u_4=0$, a contradiction.
 
 \emph{Step 3: $c_4=c_5$.} Put $\theta=\beta_4/\alpha_4$ and $\theta'=\beta_3/\alpha_3$. Inserting the first equation of \eqref{eq:nu} in the second, for $j=4$ (with $k+1$ in place of $k$) and for $j=3$, we get for $k=1,2$
 \begin{equation}\label{eq:two}
@@ -681,6 +730,29 @@ Let $g$ denote the polynomial of $x$. Since $x_1=g(0)\eta_1=0$ and $\eta_1\ne0$,
 vanishes at stages $2,3$ is zero.
 \end{proof}
 
+The next corollary gives the orthogonality relations used at orders
+eight, nine, and ten.
+
+\begin{corollary}\label{cor:five-stage-orthogonality}
+Under the hypotheses of \cref{lem:opening}, let $v\in\hE_k$ be supported
+on the first five stages, with row polynomial $\omega$. If $k+4\le p-1$, then
+\[
+  \ang{\omega(t)\,t(t-\xi)\,r(t)}=0\qquad\text{for all }r\in\PP_2.
+\]
+\end{corollary}
+\begin{proof}
+Since $\dim E_3=4+\dim F_3=6$ by \cref{lem:sep}, some nonzero
+$x\in E_3$ vanishes on the first five stages. By \cref{cor:g} we can
+scale $x$ so that its polynomial is $(\vartheta^2)'$, where
+$\vartheta=t(t-\xi)$. The columns $x,Cx,Ax\in E_4$ all vanish on the
+first five stages, so $v$ annihilates them. Their polynomials are
+\[
+  2\vartheta\vartheta',\qquad 2t\vartheta\vartheta',\qquad \vartheta^2.
+\]
+These span $\vartheta\PP_2$ since $2t-\xi$, $t(2t-\xi)$ and $t(t-\xi)$
+are linearly independent for $\xi\ne0$. The result follows from \eqref{eq:pair}.
+\end{proof}
+
 \section{Order 8}\label{sec:eight}
 
 Butcher excluded ten-stage explicit methods of order eight using only the
@@ -699,40 +771,73 @@ The space $\hE_3$ has dimension $4+2=6$. So it contains a row $v\ne0$ that vanis
 \[
    \omega=(\sigma^2)',\quad\sigma=(1-t)(t-\xi'),\qquad\text{that is,}\quad \omega=-4\,(1-t)\,(t-\xi')\Big(t-\frac{1+\xi'}2\Big).
 \]
-The row $v$ lives on stages $1,\dots,5$ and is orthogonal to $F_4$, since $3+4=7$. By \cref{lem:prefix}, $v=\kappa u_4$ at stages $2,\dots,5$ for some $\kappa\in\K$. So \eqref{eq:pair} and \cref{lem:opening} give
+Since $v\in\hE_3$ is supported on the first five stages,
+\cref{cor:five-stage-orthogonality} gives the monic cubic orthogonal to
+$\PP_2$ for the weight $t(1-t)$:
 \[
-   \ang{\omega P}=v\,P(C)\eta=\kappa P(\xi)\qquad\text{for }\deg P\le4,\ P(0)=0 .
-\]
-Take $P=t(t-\xi)r$ with $r\in\PP_2$. The cubic $(t-\xi)(t-\xi')\big(t-\frac{1+\xi'}2\big)$ is orthogonal to $\PP_2$ for the weight $t(1-t)$, so it is
-\[
-   \pi_3=\Big(t-\frac12\Big)\Big(t^2-t+\frac17\Big).
+   (t-\xi)(t-\xi')\Big(t-\frac{1+\xi'}2\Big)
+   =\pi_3(t)=\Big(t-\frac12\Big)\Big(t^2-t+\frac17\Big).
 \]
 The same paired abscissae \(c_4=c_5\) and \(c_6=c_7\) and the same
 orthogonal cubic occur in Case~0 of Butcher's proof
 \cite[\S3]{Butcher1985}. Here the dimension bounds and reflection force
 both pairs before the cubic is introduced.
-Hence $\xi'$ and $\frac{1+\xi'}2$ are roots of $\pi_3$, and they are different because $\xi'\ne1$. Over a splitting field the two roots of $t^2-t+1/7$ have sum $1$ and product $\frac17$.
-\begin{itemize}
-\item If $\xi'=\frac12$, $\frac{1+\xi'}{2}=\frac34$, and $\pi_3(\frac34)=-\frac{5}{448}\ne0$.
-\item If $\frac{1+\xi'}2=\frac12$, then $\xi'=0$, and $\pi_3(0)\ne0$.
-\item Otherwise $\xi'+\frac{1+\xi'}2=1$, so $\xi'=\frac13$, and the product is $\frac13\cdot\frac23=\frac29\ne\frac17$.\qedhere
-\end{itemize}
+
+Applying the same argument to the reflected tableau replaces
+$(\xi,\xi')$ by $(1-\xi',1-\xi)$. Substituting $1-t$ for $t$ and using
+$\pi_3(1-t)=-\pi_3(t)$ gives a second factorization,
+\[
+   \pi_3(t)=(t-\xi)(t-\xi')\Big(t-\frac{\xi}{2}\Big).
+\]
+Cancelling the common factors gives $\xi=1+\xi'$. The sum of the roots
+is therefore $\xi+\xi'+\xi/2=3/2+5\xi'/2$. But the coefficient of $t^2$
+in $\pi_3$ is $-3/2$, so $\xi'=0$, contradicting $\pi_3(0)\ne0$.
 \end{proof}
 
 \section{Order 9}\label{sec:nine}
+
+The row $u_4$ in \cref{lem:opening} represents evaluation at $\xi$.
+We will use the following consequence of the product rule to show why
+the next row cannot represent differentiation at $\xi$.
+
+\begin{lemma}[Evaluation and differentiation]\label{lem:differentiation}
+Let $D$ be diagonal, $z$ a column, and $u,v$ rows such that
+$uD=\xi u$ with $\xi\ne0$. Suppose that for every $P\in t^2\PP_2$,
+\[
+   uP(D)z=P(\xi),\qquad vP(D)z=\kappa P'(\xi).
+\]
+If $v(D-\chi I)=\rho u$, then $\kappa=\rho=0$.
+\end{lemma}
+\begin{proof}
+For $P\in t^2\PP_1$, applying the row identity to $P(D)z$ gives
+\[
+   \kappa\big(P(\xi)+(\xi-\chi)P'(\xi)\big)=\rho P(\xi).
+\]
+Taking $P=t^2(t-\xi)$ gives $\kappa(\xi-\chi)=0$, and taking $P=t^2$
+then gives $\rho=\kappa$. If $\kappa\ne0$, we have
+$v(D-\xi I)=\kappa u\ne0$ but $v(D-\xi I)^2=0$.
+This would give a Jordan chain of length two for the diagonal matrix $D$.
+\end{proof}
 
 \begin{lemma}[Six stages]\label{lem:six}
 In the situation of \cref{lem:opening}, a row on stages $2,\dots,6$ that is orthogonal to $F_5$ is zero. So $\dim F_5\ge5$.
 \end{lemma}
 \begin{proof}
-Let $v$ be such a row. On $H$ the rows $vA$ and $v(C-c_6)$ live on stages $2,\dots,5$ and are orthogonal to $F_4$, so $vA=\kappa u_4$ and $v(C-c_6)=\rho u_4$. With $n_k=vC^k\eta$ and \cref{lem:opening}, for $1\le k\le4$,
+Let $v$ be such a row. On $H$ the rows $vA$ and $v(C-c_6I)$ are supported
+on stages $2,\dots,5$ and annihilate $F_4$. Thus
 \[
-   n_{k+1}=(k+1)\,\kappa\,\xi^k,\qquad n_{k+1}-c_6\,n_k=\rho\,\xi^k .
+   vA=\kappa u_4,\qquad v(C-c_6I)=\rho u_4.
 \]
-For $k=2$ and $k=3$ these give $3\kappa \xi-2\kappa c_6=\rho \xi$ and $4\kappa \xi-3\kappa c_6=\rho \xi$. Subtracting, $\kappa(\xi-c_6)=0$.
-
-If $\kappa\ne0$, then $c_6=\xi=c_5$ and $\rho=\kappa$. But the entry of $v(C-c_6)=\rho u_4$ at stage $5$ is $v_5(c_5-c_6)=0$, while $u_4$ is not zero there, a contradiction. So $\kappa=0$, and then $\rho=0$. Thus $vA=0$, $vC=c_6v$ and
-$c_6n_1=n_2=0$. As in \cref{lem:prefix}, $v$ annihilates every column $w\eta$ with $|w|\ge1$, so $v=0$. Hence $F_5$ takes all values on the five stages $2,\dots,6$.
+For $P\in t^2\PP_2$, we have $P'(0)=0$ and $JP'=P$. Hence
+$P(C)\eta-AP'(C)\eta\in F_4$, so \cref{lem:opening} gives
+\[
+   vP(C)\eta=vAP'(C)\eta=\kappa P'(\xi).
+\]
+Since $u_4C=\xi u_4$ and $u_4P(C)\eta=P(\xi)$,
+\cref{lem:differentiation} gives $\kappa=\rho=0$.
+Thus $vA=0$ and $vC=c_6v$ on $H$. Since $v$ annihilates $F_2$,
+the first paragraph of the proof of \cref{lem:prefix} gives $v=0$.
+Hence $F_5$ takes all values on the five stages $2,\dots,6$.
 \end{proof}
 
 Zhang \cite{Zhang} proved the thirteen-stage bound for classical order nine over ordered fields. The argument below uses only the caterpillar conditions and also applies over $\mathbb C$ and other fields of characteristic zero.
@@ -790,13 +895,17 @@ Let $\pi_3,\pi_4$ be the monic orthogonal polynomials of degrees $3$ and $4$ for
 and they have no common root. We use the following fact. \emph{If two monic quartics are orthogonal to $\PP_2$ for the weight $t(1-t)$ and both vanish at $\xi$, they are equal.} Indeed they are
 $\pi_4+\lambda\pi_3$ and $\pi_4+\lambda'\pi_3$; if $\lambda\ne\lambda'$, then $\pi_3(\xi)=0$ and so $\pi_4(\xi)=0$.
 
-\emph{Case $a_{76}=0$.} Then $vA$ is supported on stages $1,\dots,5$ and annihilates $F_4$. Its entries at stages $2,\dots,5$ therefore agree with those of $\kappa u_4$ for some $\kappa\in\K$. Hence $\ang{\omega JP}=-\ang{\sigma^2P}=\kappa P(\xi)$ for $\deg P\le4$, $P(0)=0$. With $P=t(t-\xi)r$, $r\in\PP_2$, we find that
+\emph{Case $a_{76}=0$.} The row $vA\in\hE_4$ is supported on the first
+five stages and has row polynomial $J^*\omega=-\sigma^2$.
+By \cref{cor:five-stage-orthogonality},
 \[
    (t-1)(t-\xi')^2(t-\xi)\qquad\text{and, by reflection,}\qquad t\,(t-\xi)^2(t-\xi')
 \]
 are orthogonal to $\PP_2$ for the weight $t(1-t)$. By the fact above they are equal. So $(t-1)(t-\xi')=t(t-\xi)$, which means $\xi'=0$ and $\xi=1$. But then the quartic is $t^2(1-t)^2$, and $\ang{t(1-t)\cdot t^2(1-t)^2}=\frac1{140}\ne0$, a contradiction.
 
-\emph{Case $c_6=c_7=z$.} Then $v(C-z)$ lives on stages $1,\dots,5$ and is orthogonal to $F_4$, so $v(C-z)$ agrees with $\rho u_4$ at stages $2,\dots,5$ for some $\rho\in\K$. Thus for $\deg P\le4$ with $P(0)=0$, $\ang{(t-z)\omega P}=\rho P(\xi)$. As before,
+\emph{Case $c_6=c_7=z$.} The row $v(C-zI)\in\hE_4$ is supported on
+the first five stages and has row polynomial $(t-z)\omega$.
+Again by \cref{cor:five-stage-orthogonality},
 \[
   (t-\xi)(t-\xi')(t-z)\Big(t-\frac{1+\xi'}2\Big)\qquad\text{and, by reflection,}\qquad (t-\xi)(t-\xi')(t-z)\Big(t-\frac \xi2\Big)
 \]
@@ -893,8 +1002,10 @@ Since $C$ is diagonal, it follows that
    X=(C-\alpha)x\ \text{ vanishes on stages }1,\dots,7,\qquad V=v(C-\beta)\ \text{ vanishes on stages }8,\dots,14 .
 \]
 
-\paragraph{Step 3: orthogonality.} The row $V(C-\alpha)$ lives on stages $1,\dots,5$, so it annihilates $x$, $Cx$ and $Ax$. The row belongs to $\hE_5$ and the three columns belong to $E_4$, so \eqref{eq:pair} applies since $5+4=9$. The polynomials of these columns are $2\vartheta\vartheta'$, $2t\vartheta\vartheta'$ and $\vartheta^2$, that is, $\vartheta$ times $2(2t-\xi)$, $2t(2t-\xi)$ and $t(t-\xi)$.
-The last three span $\PP_2$, because $\xi\ne0$. Hence
+\paragraph{Step 3: orthogonality.}
+The row $V(C-\alpha I)\in\hE_5$ is supported on the first five stages
+and has row polynomial $(t-\alpha)(t-\beta)(\sigma^2)'$.
+Since $5+4=9$, \cref{cor:five-stage-orthogonality} gives
 \[
    \ang{(t-\alpha)(t-\beta)\,(\sigma^2)'\,\vartheta\,r}=0\qquad\text{for all }r\in\PP_2 .
 \]
@@ -903,11 +1014,19 @@ Put $M=(t-\alpha)(t-\beta)(t-\xi)(t-\xi')$. Since $\sigma\vartheta=t(1-t)(t-\xi)
    M\cdot\Big(t-\frac{1+\xi'}2\Big)\quad\text{and}\quad M\cdot\Big(t-\frac \xi2\Big)\quad\text{are orthogonal to $\PP_2$ for the weight }t(1-t).
 \end{equation}
 
-\paragraph{Step 4: one more relation.} $VA$ lives on stages $1,\dots,6$ and $Ax$ on stages $7,\dots,14$, so $VA^2x=0$. Similarly $vA^2X=0$. Integrating by parts, these two equations are
+\paragraph{Step 4: one more relation.}
+The identity $tJ-Jt=J^2$ from Step~2 gives
 \[
-   \ang{\sigma^2\big(J\vartheta^2+(t-\beta)\vartheta^2\big)}=0,\qquad \ang{\sigma^2\big((t-\alpha)\vartheta^2-J\vartheta^2\big)}=0 ,
+  tJ^2-J^2t=(tJ-Jt)J+J(tJ-Jt)=2J^3.
 \]
-and their difference is
+Since $3+3+3=9$, \eqref{eq:pair} gives $v(CA^2-A^2C)x=2vA^3x$.
+Now $VA$ is supported on stages $1,\dots,6$ and $Ax$ on stages
+$7,\dots,14$, so $VA^2x=0$. Similarly $vA^2X=0$. Substituting
+$V=v(C-\beta I)$ and $X=(C-\alpha I)x$ gives
+\[
+  (\beta-\alpha)vA^2x=v(CA^2-A^2C)x=2vA^3x.
+\]
+As in \eqref{eq:square}, $vA^2x=-N$, and Step~2 gives $vA^3x=-E$. Thus
 \begin{equation}\label{eq:ba}
    (\beta-\alpha)\,N=2E .
 \end{equation}
@@ -916,14 +1035,19 @@ and their difference is
 \begin{center}
 \emph{$\alpha,\beta,\xi,\xi'$ are the four interior nodes of the six-point Lobatto formula.}
 \end{center}
-Under $t\mapsto y=2t-1$, the four nodes map to the roots $\pm r_1,\pm r_2$ of $21y^4-14y^2+1$, where $r_{1,2}^2=(7\pm2\sqrt7)/21$. It remains to see that \eqref{eq:ba} is false for every assignment of these nodes. This could be checked numerically in each case, but there is a better argument. The field $\mathbb Q(r_1,r_2)$ has degree $8$ over $\mathbb Q$: neither
-$r_1^2$ nor $r_2^2$ is a square in $\mathbb Q(\sqrt7)$, since their norm $\frac1{21}$ is not a square in $\mathbb Q$, and their product $\frac1{21}$ is not a square in $\mathbb Q(\sqrt7)$, since neither $21$ nor $7\cdot21$ is a square in $\mathbb Q$. So every permutation of the four nodes that respects the symmetry $t\mapsto1-t$ is given by a field automorphism. Choose one, $\tau$, that exchanges $\alpha$ and $\beta$ and either fixes $\xi$ and $\xi'$ (if $\beta=1-\alpha$) or exchanges them
-(otherwise). The number $N$ depends symmetrically on $\xi$ and $\xi'$, so $\tau(N)=N$. Adding \eqref{eq:ba} and its image under $\tau$,
+Under $y=2t-1$ these nodes map to the roots of $21y^4-14y^2+1$.
+Its reciprocal polynomial $y^4-14y^2+21$ is Eisenstein at $7$, so the
+quartic is irreducible over $\mathbb Q$. Its Galois group therefore acts
+transitively on the four nodes. Choose an automorphism $\tau$ of the
+splitting field that sends $\beta$ to the smallest node. Then
+$\tau(\beta)<\tau(\alpha)$, yet applying $\tau$ to \eqref{eq:ba} gives
 \[
-   0=(\beta-\alpha)N+(\alpha-\beta)N=2E+2\tau(E).
+  \big(\tau(\beta)-\tau(\alpha)\big)\tau(N)=2\tau(E).
 \]
-But $\tau(E)$ is $E$ itself or $E$ with $\xi$ and $\xi'$ exchanged, so both terms are positive by Step 1. This is a contradiction. (In other words, if \eqref{eq:ba} held for one assignment of the nodes, it would also hold with $\alpha$ and $\beta$ exchanged, and possibly $\xi$ and $\xi'$. But then the left side has the opposite sign,
-while the right side is still positive.)
+Both $N$ and $E$ are polynomials in $\xi,\xi'$ with rational coefficients.
+Thus $\tau(N)$ and $\tau(E)$ are the same integrals evaluated at the real
+nodes $\tau(\xi),\tau(\xi')$, and both are positive by Step~1.
+This contradicts the displayed equality.
 
 \paragraph{Step 6: the exceptional case $\xi=1+\xi'$.} Put $\xi'=m$ and $q=m^2$. The two quintics coincide. In the variable $y=2t-1$ their roots are $2m-1$, $2m+1$, $m$ and the two numbers $2\alpha-1$, $2\beta-1$; let $y^2-sy+r$ be the quadratic with the last two as roots. Orthogonality to $1,y,y^2$ for the weight $1-y^2$ on $[-1,1]$ gives
 \begin{align*}
@@ -977,7 +1101,7 @@ To keep the notation of the earlier proofs, we transpose and reverse the stages:
 \end{equation}
 By \cref{lem:growth}, $\dim F_4\ge4$. \emph{Suppose $\dim F_4=4$.} Then $\dim F_j=j$ for $1\le j\le4$.
 
-\emph{(a) For $1\le r\le4$, a row $u$ on stages $1,\dots,r$ that is orthogonal to $F_r$ is zero.} By induction (or triangularity if $r=1$), $uA=0$ and $uD=d_ru$. So $0=u(Az-Dz)=-d_r\,uz$. If $d_r=0$, then $u=0$ by \eqref{eq:noend}. If $uz=0$, then $u\,w(A,D)z=0$ for every word $w$, including the empty word, and $u=0$. Consequently, for $1\le j\le3$ there is a unique row
+\emph{(a) For $1\le r\le4$, a row $u$ on stages $1,\dots,r$ that is orthogonal to $F_r$ is zero.} By induction (or triangularity if $r=1$), $uA=0$ and $uD=d_ru$. So $0=u(Az-Dz)=-d_r\,uz$. If $d_r=0$, then $u=0$ by \eqref{eq:noend}. If $uz=0$, then \cref{cor:common-eigenvectors} applied to the original column $\Pi u^T$ with eigenvalue $1-d_r$ gives $u=0$. Consequently, for $1\le j\le3$ there is a unique row
 $u_j\ne0$ (up to a factor) on stages $1,\dots,j+1$ orthogonal to $F_j$, its entry at stage $j+1$ is not zero, and a column in $F_j$ is determined by its entries at stages $1,\dots,j$.
 
 \emph{(b) Relations.} As in \eqref{eq:ab}--\eqref{eq:nu}, for $j=2,3$ we have $u_jA=\alpha_ju_{j-1}$ and $u_j(D-d_{j+1})=\beta_ju_{j-1}$, and $d_j=d_{j+1}$ implies $\beta_j=0$. With $\nu_k(u)=uD^kz/k!$, \eqref{eq:nu} holds for $0\le k\le j-1$. Let $a_k=\nu_k(u_2)$, $k=0,1,2$.
@@ -990,8 +1114,13 @@ $y_{i+1}=0$ although its polynomial is $t^{i+1}$. This contradicts \cref{lem:sep
 \emph{(e) $d_3=d_4=:d\ne0$, and $u_3P(D)z=P(d)$ for $\deg P\le3$ after scaling.} Equations \eqref{eq:two} hold for $k=0,1$, with $d_4$ and $d_3$ in place of $c_5$ and $c_4$. Steps 3 and 4 of \cref{lem:opening} apply without change and give $d_3=d_4$, $\beta_3=0$, $u_3D=d\,u_3$ and $d\ne0$.
 Finally $u_3z\ne0$, since $u_3Dz=\alpha_3a_0$ and $a_0\neq 0$.
 
-\emph{(f) A row $v$ on stages $1,\dots,5$ that is orthogonal to $F_4$ is zero.} We have $vA=\kappa u_3$ and $v(D-d_5)=\rho u_3$. With $n_k=vD^kz$, $n_{k+1}=(k+1)\kappa d^k$ and $n_{k+1}-d_5n_k=\rho d^k$ for $0\le k\le3$. For $k=1,2$ these give $2\kappa d-\kappa d_5=\rho d$ and
-$3\kappa d-2\kappa d_5=\rho d$, so $\kappa(d-d_5)=0$. If $\kappa\ne0$, then $d_5=d=d_4$ and $\rho=\kappa$, but the entry of $v(D-d_5)=\rho u_3$ at stage $4$ is $v_4(d_4-d_5)=0$, a contradiction. So $\kappa=\rho=0$, that is $vA=0$ and $vD=d_5v$, and $v=0$ as in (a), since $Az-Dz\in F_1\subseteq F_4$.
+\emph{(f) A row $v$ on stages $1,\dots,5$ that is orthogonal to $F_4$ is zero.}
+As in \cref{lem:six}, we have $vA=\kappa u_3$ and $v(D-d_5I)=\rho u_3$.
+For $P\in t^2\PP_2$, the column $P(D)z-AP'(D)z$ belongs to $F_4$,
+so $vP(D)z=\kappa P'(d)$ by (e). Since $u_3D=d\,u_3$ and $u_3z=1$
+after scaling, $u_3P(D)z=P(d)$ for every polynomial $P$.
+Thus \cref{lem:differentiation} gives $\kappa=\rho=0$, and $v=0$
+as in (a) since $v$ annihilates $Az-Dz$.
 
 By (f), $F_4$ takes all values on the five stages $1,\dots,5$. So $\dim F_4\ge5$, contradicting the assumption.
 \end{proof}
@@ -1039,8 +1168,12 @@ To have one notation, we call the stages $2,\dots,n$ in (i) and (ii), and all st
 
 We use four facts.
 \begin{enumerate}[label=(\alph*)]
-\item \emph{If $y\in F_k$ with $k\le p-1$ satisfies $Ay=0$ and $Dy=\lambda y$, then $y=0$.} In (i), $bwy$ is a multiple of $by$ for every word $w$, and $by=0$ by \eqref{eq:pair}, so $y=0$ by \cref{lem:min}. In (ii) and (iii), $y$ is a row in $\hF_k$ of the original tableau. It annihilates $\eta$, and hence all columns $w\eta$, so $y=0$ by \cref{lem:min}.
-\item \emph{If a row $u$ is orthogonal to $F_2$ and satisfies $uA=0$ and $uD=\lambda u$, then $u=0$.} In (i) and (ii), \eqref{eq:resid} gives $0=2uADz=uD^2z=\lambda\,uDz$. If $\lambda=0$, then $uD=0$, also at stage $1$, because $D$ is diagonal and $u_1=0$. So $uDz=0$ in any case, and $uAz=uDz=0$ because $u\delta=0$. By induction on the length, $u$ annihilates all columns $w(A,D)z$ with $|w|\ge1$, so $u=0$. In (iii), this is part (a) of the proof of \cref{lem:typezero}: $0=u\delta=-\lambda\,uz$, and $\lambda=0$ gives $u=0$ by \eqref{eq:noend}, while $uz=0$ implies that $u$ annihilates all columns $w(A,D)z$.
+\item \emph{If $y\in F_k$ with $k\le p-1$ satisfies $Ay=0$ and $Dy=\lambda y$, then $y=0$.} In (i), $by=0$ by \eqref{eq:pair}, so the column assertion of
+\cref{cor:common-eigenvectors} applies. In (ii) and (iii), the corresponding
+row $y^T\Pi$ in the original coordinates belongs to $\hF_k$, so it annihilates
+$\eta$. The row assertion of \cref{cor:common-eigenvectors} applies with
+eigenvalue $1-\lambda$.
+\item \emph{If a row $u$ is orthogonal to $F_2$ and satisfies $uA=0$ and $uD=\lambda u$, then $u=0$.} In (i) and (ii), \eqref{eq:resid} gives $0=2uADz=uD^2z=\lambda\,uDz$. If $\lambda=0$, then $uD=0$, also at stage $1$, because $D$ is diagonal and $u_1=0$. So $uDz=0$ in any case, and $uAz=uDz=0$ because $u\delta=0$. By induction on the length, $u$ annihilates all columns $w(A,D)z$ with $|w|\ge1$, so $u=0$. In (iii), the argument in part (a) of the proof of \cref{lem:typezero} applies since $u\delta=0$.
 \item \emph{The zero column does not have the polynomial $t^l$ in $E_k$, for $0\le l\le k\le p-1$.} Pairing it with $b$ in (i), and with $\eta$ in (ii) and (iii), would give $0=\ang{t^l}=\frac1{l+1}$.
 \item \emph{If $5\le k\le p-5$, the rows orthogonal to $F_{k+1}$ form a space of dimension at least three.} In (i), the rows $b,bC,bC^2,bC^3$ are orthogonal to $F_{k+1}$, since $3+(k+1)\le p-1$. They are linearly independent by \cref{lem:sep}, and at most one combination of them, up to a factor, vanishes at all stages $\ge2$. In (ii) and (iii) use $\eta,C\eta,C^2\eta,C^3\eta$ in the same way.
 \end{enumerate}
@@ -1087,7 +1220,7 @@ Here a row \emph{ends} at a stage if its last nonzero entry is there. These rows
 \foreach \i/\e/\t in {1/5/{$\int_0^\xi\!\int_0^t P$},2/6/{$\int_0^\xi P$},3/7/{$P(\xi)$},4/8/{$P'(\xi)$, impossible}}
   {\draw[very thick] (0.8,-\i)--(\e+0.15,-\i); \node[left,font=\small] at (0.6,-\i) {$r_\i$}; \node[right,font=\small] at (\e+0.3,-\i) {\t};}
 \end{tikzpicture}
-\caption{The four rows in the proof of \cref{lem:two}, with their action on $P(D)z$ for polynomials $P$ of degree at most $k$ with $P(0)=0$, up to factors. The stages $m+2$ and $m+3$ turn out to have the same node $\xi$, and $m+4$ would have it too.}
+\caption{The four rows in the proof of \cref{lem:two}, with their action on $P(D)z$ up to scaling. The first three formulas hold for $P\in t\PP_{k-1}$. The fourth shows the derivative forced by $r_4A=\lambda r_3$ for $P\in t^2\PP_{k-2}$ when $\lambda\ne0$. The stages $m+2$ and $m+3$ turn out to have the same node $\xi$, and $m+4$ would have it too.}
 \label{fig:rows}
 \end{figure}
 
@@ -1141,27 +1274,34 @@ For $j\ge2$ the last two formulas follow from $\nu_j(r_2)=\nu_{j-1}(r_1)$ and $\
 \[
    r_4A=\lambda\,r_3,\qquad r_4(D-\chi)=\beta\,r_3+\gamma\,r_2+\varepsilon\,r_1 .
 \]
-By \eqref{eq:shift} and \eqref{eq:three}, $\nu_j(r_4)=\lambda\,\xi^{j-1}/(j-1)!$ for $2\le j\le k+1$. So for $2\le j\le k$ the second equation gives
+By \eqref{eq:three}, for $P\in t\PP_{k-1}$ the first three rows act as
 \[
-   (j+1)\,\lambda\,\frac{\xi^j}{j!}-\chi\,\lambda\,\frac{\xi^{j-1}}{(j-1)!}
-   =\beta\,\frac{\xi^j}{j!}+\gamma\,\frac{\xi^{j+1}}{(j+1)!}+\varepsilon\,\frac{\xi^{j+2}}{(j+2)!} .
+  r_1P(D)z=\int_0^\xi(\xi-t)P(t)\,dt,\qquad
+  r_2P(D)z=\int_0^\xi P(t)\,dt,\qquad r_3P(D)z=P(\xi).
 \]
-Multiplying by $(j+2)!/\xi^{j-1}$, we get
-\begin{equation}\label{eq:cubic}
-   \big(\lambda\,\xi\,(j+1)-\lambda\,\chi\,j-\beta\,\xi\big)(j+1)(j+2)=\gamma\,\xi^2\,(j+2)+\varepsilon\,\xi^3\qquad\text{for }j=2,3,4,5 .
-\end{equation}
-Both sides are polynomials in $j$ of degree at most three, so they are identical. If $\lambda=0$, it follows that $\beta=\gamma=\varepsilon=0$, and $r_4=0$ by (b), a contradiction. If $\lambda\ne0$, the coefficient of $j^3$ gives $\chi=\xi$. Then the first factor is the constant $(\lambda-\beta)\,\xi$, so $\beta=\lambda$ and $\gamma=\varepsilon=0$. Hence
+For $P\in t^2\PP_{k-1}$, the column $P(D)z-AP'(D)z$ lies in $F_{k+1}$
+by \eqref{eq:resid}. Thus the first row identity in Step~5 gives
 \[
-   r_4(D-\xi)=\lambda\,r_3 .
+   r_4P(D)z=r_4AP'(D)z=\lambda P'(\xi).
 \]
-Since $d_{m+3}=\xi$, the left side is zero at stage $m+3$, but $r_3$ is not zero there. This contradiction proves the lemma.
+Applying the second identity to $P(D)z$ for $P\in t^2\PP_{k-2}$ now gives
+\[
+  \lambda\big(P(\xi)+(\xi-\chi)P'(\xi)\big)
+  =\beta P(\xi)+\int_0^\xi\big(\gamma+\varepsilon(\xi-t)\big)P(t)\,dt.
+\]
+To eliminate both evaluation and differentiation, take
+$P=t^2(t-\xi)^2Q$ with $Q\in\PP_1$. This is where we use $k\ge5$.
+Substituting $t=\xi s$ and dividing by $\xi^5\ne0$ gives
+\[
+  \int_0^1 s^2(1-s)^2\big(\gamma+\varepsilon\xi(1-s)\big)Q(\xi s)\,ds=0
+  \qquad(Q\in\PP_1).
+\]
+Since $Q(\xi s)$ ranges over $\PP_1$, nondegeneracy of the weighted
+polynomial pairing gives $\gamma=\varepsilon=0$.
+We are left with $r_4(D-\chi I)=\beta r_3$. Since $r_3D=\xi r_3$,
+\cref{lem:differentiation} gives $\lambda=\beta=0$. Thus $r_4A=0$
+and $r_4D=\chi r_4$, contradicting (b) since $r_4$ is nonzero.
 \end{proof}
-
-To interpret the contradiction in Step~5, rescale the hypothetical fourth row by $1/\lambda$. Then $r_4(D-\xi I)=r_3$ and $\nu_j(r_4)=\xi^{j-1}/(j-1)!$ for $2\le j\le k+1$. Applying the row identity to $Dz$ gives
-\[
-  2\nu_2(r_4)-\xi\nu_1(r_4)=\nu_1(r_3)=\xi .
-\]
-Since $\nu_2(r_4)=\xi\ne0$, we get $\nu_1(r_4)=1$. Thus $r_4 P(D)z=P'(\xi)$ for every $P$ of degree at most $k+1$ with $P(0)=0$. The identity $r_4(D-\xi I)=r_3$ expresses the product rule $\big((t-\xi)P\big)'(\xi)=P(\xi)$. Together with $r_3(D-\xi I)=0$ and $r_3\ne0$, it would give a Jordan chain of length two for the diagonal matrix $D$.
 
 \subsection*{The count}
 
@@ -1200,7 +1340,7 @@ leads to the paired abscissae and the orthogonal cubic that Butcher identified
 in his ten-stage analysis. By carrying the shift through that analysis,
 Butcher proved $s\ge p+3$ for every $p\ge8$ \cite{Butcher1985}.
 
-\paragraph{Where the special form of a tableau enters.} The diagonal form of $C$ is used in four ways: to make a change of coordinates that commutes with $C$ (\cref{lem:min} and situation (ii) in \cref{sec:higher}); through the matrix $C^+$ (\cref{lem:growth}, Step 1 of \cref{lem:opening,lem:two}, and \cref{lem:typezero}); in \cref{lem:prefix} and after it, where a row whose first entry is zero retains that property when multiplied by $C$; and in \eqref{eq:diag} and \cref{lem:six,lem:typezero,lem:two}, where equal nodes force a coefficient to vanish. If $C$ is only required to be lower triangular, polynomials modulo $t^p$, with
+\paragraph{Where the special form of a tableau enters.} The diagonal form of $C$ is used in four ways: to make a change of coordinates that commutes with $C$ (\cref{lem:min} and situation (ii) in \cref{sec:higher}); to identify nonzero entries in \cref{lem:growth}, Step~1 of \cref{lem:opening,lem:two}, and part~(c) of the proof of \cref{lem:typezero}; in \cref{lem:prefix} and after it, where a row whose first entry is zero retains that property when multiplied by $C$; and to exclude Jordan chains of length two in \cref{lem:differentiation} and related identities such as \eqref{eq:diag}. If $C$ is only required to be lower triangular, polynomials modulo $t^p$, with
 $A=J$ and $C$ multiplication by $t$, satisfy all conditions of order $p$ in dimension $p$. So none of the bounds above $p$ can be proved from triangularity alone.
 
 \paragraph{Why the next stage escapes.} With one more stage the count leaves one spare dimension. At order $8$ with $11$ stages the row $v$ reaches stage $6$, where it is no longer determined by $u_4$. At order $9$ with $13$ stages the row and the column of \cref{fig:nine} overlap in three stages instead of two, so $vA^2x$ need not vanish. At order $10$ with $15$ stages $\dim F_4=3$ is no longer forced at both ends, and Stepanov's method has $\dim F_4=4$ at one end.
