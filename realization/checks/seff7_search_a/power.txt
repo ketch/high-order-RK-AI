@@ -1,0 +1,13 @@
+| setting | (7,7) runs | (7,7) starts | 95% upper bound of (7,7) rate | control | genuine / starts | control rate (95% CI) | expected genuine at control rate (95% CI) | excluded factor |
+|---|---|---|---|---|---|---|---|---|
+| real d1, delta 1e-3, R 100, unif nodes, isc 0.5 | A1-A4 | 58818 | 5.1e-05 | K12+K6 | 75 / 3826 | 1.96% (1.54-2.45%) | 1153 (909-1442) | 303 |
+| real d1, delta 1e-3, R 100, normal isc 1 | D1 | 14463 | 2.1e-04 | K13 | 30 / 1584 | 1.89% (1.28-2.69%) | 274 (185-389) | 62 |
+| real d1, delta 1e-3, R 100, normal isc 0.5 | M1 | 1374 | 2.2e-03 | K4 | 10 / 777 | 1.29% (0.62-2.35%) | 18 (9-32) | 3 |
+| real d1, delta 3e-3, R 300, unif, isc 1 | E1 | 14431 | 2.1e-04 | K14 | 10 / 1563 | 0.64% (0.31-1.17%) | 92 (44-169) | 15 |
+| real d1, delta 1e-2, R 100, unif, isc 0.5 | B1+M3 | 16143 | 1.9e-04 | (none matched; K5 has normal starts) | - | - | - | - |
+| real d1, no barrier, normal isc 0.5 | M4 | 1388 | 2.2e-03 | K3 | 15 / 822 | 1.82% (1.02-2.99%) | 25 (14-42) | 5 |
+| real full, delta 1e-3, R 100, unif, isc 0.5 | C1 | 12739 | 2.4e-04 | K15+K7 | 21 / 2152 | 0.98% (0.61-1.49%) | 124 (77-190) | 26 |
+| real full, delta 1e-3, R 100, normal isc 0.5 | M2 | 1156 | 2.6e-03 | K2 | 8 / 693 | 1.15% (0.50-2.26%) | 13 (6-26) | 2 |
+| complex d1, delta 1e-3, R 100, normal isc 0.5 | X1_1..8 | 16646 | 1.8e-04 | K10 | 14 / 188 | 7.45% (4.13-12.18%) | 1240 (688-2027) | 230 |
+| complex full, delta 1e-3, R 100, normal isc 0.5 | X2_6, X2_7 | 4054 | 7.4e-04 | K16 | 5 / 579 | 0.86% (0.28-2.00%) | 35 (11-81) | 4 |
+| complex d1, delta 1e-3, R 100, unif, isc 0.5 | X3_1, X3_2 | 3976 | 7.5e-04 | K17 | 37 / 775 | 4.77% (3.38-6.52%) | 190 (135-259) | 45 |

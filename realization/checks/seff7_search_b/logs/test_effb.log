@@ -1,0 +1,27 @@
+tree counts by order: [1, 1, 2, 4, 9, 20, 48] (expected 1 1 2 4 9 20 48)
+gamma(tall_7) = 5040, gamma(bush_7) = 7: ok
+concatenation test 1: |a1.a2 - alpha(concat)| = 2.91e-11 (other order: 4.43e+04)
+concatenation test 2: |a1.a2 - alpha(concat)| = 1.82e-12 (other order: 2.32e+04)
+concatenation test 3: |a1.a2 - alpha(concat)| = 1.08e-11 (other order: 5.80e+03)
+e.e = 2^|t| e: ok
+RK4: max |alpha - e| order <= 4: 1.1e-16, order 5: 1.2e-02
+s8_p7_eff_p7s8A_1.txt
+  s=8  res with stored beta 2.11e-142 | own beta solve (from 0) 2.49e-143 after 39 GN steps | classical order 4 | gap 5.011e-03 | D(1) defect 1.2e-141 | max|A,b| 5.82
+s6_p6_eff_p6test_2.txt
+  s=6  res with stored beta 3.81e+00 | own beta solve (from 0) 2.19e+00 after 39 GN steps | classical order 3 | gap 1.030e-02 | D(1) defect 9.6e-127 | max|A,b| 2.56
+K12.sol.line30.ref
+  s=8  res with stored beta 2.01e-76 | own beta solve (from 0) 1.21e-76 after 39 GN steps | classical order 4 | gap 1.001e-03 | D(1) defect 3.1e-73 | max|A,b| 40.17
+K3.sol.line26.ref
+  s=8  res with stored beta 3.07e-76 | own beta solve (from 0) 1.08e-76 after 39 GN steps | classical order 4 | gap 6.954e-02 | D(1) defect 2.0e-76 | max|A,b| 147.18
+K14.sol.line12.ref
+  s=8  res with stored beta 8.14e-65 | own beta solve (from 0) 7.39e-65 after 39 GN steps | classical order 4 | gap 1.580e-02 | D(1) defect 1.6e-67 | max|A,b| 8.16
+K13.sol.line10.ref
+  s=8  res with stored beta 2.37e-70 | own beta solve (from 0) 4.80e-71 after 39 GN steps | classical order 4 | gap 2.053e-02 | D(1) defect 5.9e-72 | max|A,b| 16.06
+K13.sol.line12.ref
+  s=8  res with stored beta 3.68e-73 | own beta solve (from 0) 3.68e-73 after 39 GN steps | classical order 3 | gap 1.146e-02 | D(1) defect 2.7e-74 | max|A,b| 2.28
+K14.sol.line10.ref
+  s=8  res with stored beta 2.21e-76 | own beta solve (from 0) 3.90e-77 after 39 GN steps | classical order 4 | gap 2.605e-02 | D(1) defect 4.4e-77 | max|A,b| 14.37
+K87d1.sol.1.txt
+  s=8  res with stored beta 4.78e-01 | own beta solve (from 0) 9.30e-72 after 39 GN steps | classical order 4 | gap 5.599e-02 | D(1) defect 3.4e-72 | max|A,b| 31.47
+K87cd1_far.sol.1.txt
+  s=8  res with stored beta 1.07e+00 | own beta solve (from 0) 5.88e-01 after 39 GN steps | classical order 1 | gap 3.617e-02 | D(1) defect 1.4e-01 | max|A,b| 0.73
