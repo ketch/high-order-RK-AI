@@ -27,7 +27,7 @@ def right_shape(D):
     return v,J(v)
 def table(p):
     s={18:39,19:43}[p]
-    lines=(root/f'realization/moderate/explicit{p}two/methods/s{s}_p{p}_first.txt').read_text().splitlines()
+    lines=(root/f'search/solutions/s{s}_p{p}_realization_first.txt').read_text().splitlines()
     u=list(map(iv,lines[2].split(' = ')[-1].split()))
     hidden=[list(map(iv,part.split(' = ')[-1].split())) for part in lines[3].split(';')]
     A=[[] for _ in range(s)];w=[]

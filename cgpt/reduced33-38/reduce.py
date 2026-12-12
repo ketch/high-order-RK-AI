@@ -54,7 +54,7 @@ def adjoint(marks,d,e,seq,short=False):
     return S,rho,coefficient_rows(S,e)
 
 
-def build(p, folder, e, direct, tight, block=None, adj=None, prepare=False):
+def build(p, folder, e, direct, tight, block=None, adj=None, prepare=False, pencil36=False):
     if direct:
         ball.P=3400
         ball.ONE=1<<ball.P
@@ -76,12 +76,31 @@ def build(p, folder, e, direct, tight, block=None, adj=None, prepare=False):
     seq=[11]+[12]*2+[13]*3+[14]*4
     if e>=16:seq += [15]*(5 if tight else 6)
     if e>=17:seq += [16]*7
+    if pencil36:
+        assert (p,e,tight)==(36,17,True)
+        seq.pop()  # six generic degree-16 rows; seven variable-node preparations
     if e>=18:seq += [17]*8
     if p==33:seq=[9]+[10]*2+[11]*3+[12]*4+[13]*5
     if adj and not prepare:
         S,r,H = read_adjoint(adj)
     else:
-        S,r,H = adjoint(marks,d,e,seq,short=(p==33 or (tight and e in (15,16))))
+        if pencil36:
+            # Preparations depend on earlier algebraic roots. Carry extra bits
+            # through those enclosures, then round outward for the join.
+            join_bits=ball.P
+            ball.P=5000
+            ball.ONE=1<<ball.P
+        S,r,H = adjoint(marks,d,e,seq,short=(pencil36 or p==33 or (tight and e in (15,16))))
+        if pencil36:
+            factor=1<<(ball.P-join_bits)
+            def rounded(v):
+                center,rem=divmod(v.m,factor)
+                return ball.B(center,(rem+v.r+factor-1)//factor)
+            S.A=[[rounded(v) for v in row] for row in S.A]
+            S.c,S.z,r=([rounded(v) for v in row] for row in (S.c,S.z,r))
+            H=[[rounded(v) for v in row] for row in H]
+            ball.P=join_bits
+            ball.ONE=1<<ball.P
         if prepare:
             save_adjoint(adj, (S,r,H))
             print('Certified adjoint with',S.n,'stages',flush=True)
@@ -122,4 +141,4 @@ if __name__=='__main__':
         p=int(sys.argv[1]); e=int(sys.argv[3]) if len(sys.argv)>3 else min(17,p-19)
         block=next((Path(arg[6:]) for arg in sys.argv[5:] if arg.startswith('block=')),None)
         adj=next((Path(arg[4:]) for arg in sys.argv[5:] if arg.startswith('adj=')),None)
-        build(p,Path(sys.argv[4]) if len(sys.argv)>4 else ROOT/'search/solutions',e,'direct' in sys.argv[5:], 'tight' in sys.argv[5:], block, adj, 'prepare' in sys.argv[5:])
+        build(p,Path(sys.argv[4]) if len(sys.argv)>4 else ROOT/'search/solutions',e,'direct' in sys.argv[5:], 'tight' in sys.argv[5:], block, adj, 'prepare' in sys.argv[5:], 'pencil36' in sys.argv[5:])

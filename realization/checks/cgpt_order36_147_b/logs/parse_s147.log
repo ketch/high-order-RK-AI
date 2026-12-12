@@ -1,0 +1,16 @@
+header:
+  # Classical order 36, 147 explicit stages. cgpt/reduced33-38/reduce.py
+  # Certified scaled decimal error < 1e-65; next bush in (-731062271549426401/1000000000000000000000000,-731062271549426399/1000000000000000000000000).
+stages s = 147 (expected 147): True
+a entries listed 9612 ; b entries listed 147 ; entries on/above diagonal or out of range: 0
+row 1 entries: 0 ; b indices listed 1..s: True
+strictly lower entries not listed (exact zeros): 1119
+listed zeros: a 204 , b 26
+nonzero entries below 1e-100: a 237, b 47; largest 7.61e-165
+  examples: ['a(7, 2)=-8.9473684210526315789', 'a(8, 2)=-8.9473684210526315789', 'a(9, 8)=-8.9473684210526315789', 'a(10, 2)=-8.9473684210526315789']
+stages never used (all nonzero entries): []
+stages never used (entries >= 1e-100 only): []
+significant digits of nonzero entries: min 150 max 150
+max |a| = 4.1924e+33 at (132, 30); max |b| = 7.8348e+23 at 87
+c = A1: min -0.971382 max 1.577709; c_s - 1 = 1.108e-125; sum b - 1 = -5.947e-127
+distinct c values (rounded to 1e-12): 137 (float rounding, for orientation)

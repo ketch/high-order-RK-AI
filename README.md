@@ -18,14 +18,14 @@ Explicit methods. The minimum is known up to order 13. Exact methods have exact 
 | explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 30 | 33 | 36 | 39 | 42 | 46 | 48 | 51 | 54 | 58 | 60 | 63 | 66 | 70 | 72 | 75 | 78 | 82 | 85 | 89 | 92 | 96 | 99 | 103 | 106 |
-| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31 | 35 | 39 | 43 | 47 | 52 | 56 | 60 | 65 | 71 | 76 | 83 | 88 | 94 | 100 | 107 | 115 | 122ᶜ | 131ᶜ | 140ᶜ | 148ᶜ | 157ᶜ | 166ᶜ | 172ᶜ | 180ᶜ |
+| method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31 | 35 | 39 | 43 | 47 | 52 | 56 | 60 | 65 | 71 | 76 | 83 | 88 | 94 | 100 | 107 | 115 | 122ᶜ | 131ᶜ | 140ᶜ | 147ᶜ | 157ᶜ | 166ᶜ | 172ᶜ | 180ᶜ |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | stages needed, at least | 15 | 18 | 20 | 23 | 25 | 28 | 30 | 33 | 35 | 38 | 40 |
 | method with | 15ᶻ | 18ᶻ | 20 | 23 | 26 | 29 | 32\* | 36\* | 39\* | 43\* | 47\* |
 
-ᶜ At orders 33 and 34: methods of this project found numerically (FINDINGS 203, 219), whose existence with real algebraic coefficients was proved by ChatGPT (FINDINGS 219, `cgpt/exact33-34/`); at orders 35 to 38: exact methods constructed by ChatGPT (FINDINGS 221, `cgpt/reduced33-38/`); at orders 39 and 40: exact methods constructed by ChatGPT (FINDINGS 225, `cgpt/order39-40/`). At orders 28 to 32 the methods were found numerically by this project and their existence proved by interval arithmetic (FINDINGS 190, 191, 224).
+ᶜ At orders 33 and 34: methods of this project found numerically (FINDINGS 203, 219), whose existence with real algebraic coefficients was proved by ChatGPT (FINDINGS 219, `cgpt/exact33-34/`); at orders 35 to 38: exact methods constructed by ChatGPT (FINDINGS 221, `cgpt/reduced33-38/`; at order 36 one stage fewer, FINDINGS 227, `cgpt/order36-gap/`); at orders 39 and 40: exact methods constructed by ChatGPT (FINDINGS 225, `cgpt/order39-40/`). At orders 28 to 32 the methods were found numerically by this project and their existence proved by interval arithmetic (FINDINGS 190, 191, 224).
 
 \* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods of this project, existence is proved by hand together with interval arithmetic.
 

@@ -1,0 +1,10 @@
+[X] 148 (previous, fixed nodes): dim U_16 before the generic degree-16 rows 13; before preparation m = 7..1: [6, 5, 4, 3, 2, 1, 0]
+    options 2m, space left by the k integration equations 2m-k: [(14, 8), (12, 7), (10, 6), (8, 5), (6, 4), (4, 3), (2, 2)]
+    dim U_17 after the base row 7 (= I = 7 chain stages close it); adjoint stages 40+22+7+1+7 = 77
+[X] 147 (pencil36): dim U_16 before the generic degree-16 rows 13; before preparation m = 7..1: [7, 6, 5, 4, 3, 2, 1]
+    options 2m, space left by the k integration equations 2m-k: [(14, 7), (12, 6), (10, 5), (8, 4), (6, 3), (4, 2), (2, 1)]
+    dim U_17 after the base row 7 (= I = 7 chain stages close it); adjoint stages 40+21+7+1+7 = 76
+[X] Theorem E: n = 17, e = 17, g = 11 marks, I = n+1-g = 7, order n+e+2 = 36, 2n+3 = 37 >= p+1 = 37, e <= n: True
+[X] stages 71 + 76 = 147
+[X] outward rounding: 66040 cases (random and exhaustive small grid, negative centers included), all enclosed
+[X] tableau: 147 stages (b_1..b_147 all present), 9612 listed a_ij, all strictly lower triangular, max row index 147; zero b entries: 26

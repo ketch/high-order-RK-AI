@@ -1,0 +1,26 @@
+file tab/rk4.txt  claimed order 4  exhaustive through 8  samples/order 50  seed 7  input relerr 0  prec 1500 bits
+stages s = 4; header lines 1; a entries listed 3; b entries listed 4
+entries on or above the diagonal or out of range: 0  => strictly lower triangular (explicit)
+row 1 entries: 0
+b indices listed: min 1 max 4
+listed zeros: a 0, b 0
+nonzero entries below 1e-100 in absolute value: a 0, b 0
+stages whose increment is never used (all a_{k,i} and b_i zero): Int64[]
+stages unused if entries below 1e-100 are set to zero: Int64[]
+max |a| = 1.0000e+00  max |b| = 3.3333e-01
+ball mode: decimals as given
+nodes c = A1: min 0.000000 max 1.000000; c_s = 1.000000000000000; b.1 - 1 = [+/- 2.96e-453]
+EX order  1 trees      1  max|d| <= 0.00e+00  max radius 0.00e+00  min|d| >= 0.00e+00  excl0 0  (1 s)
+EX order  2 trees      1  max|d| <= 0.00e+00  max radius 0.00e+00  min|d| >= 0.00e+00  excl0 0  (2 s)
+EX order  3 trees      2  max|d| <= 5.00e-189  max radius 0.00e+00  min|d| >= 5.00e-189  excl0 2  (2 s)
+EX order  4 trees      4  max|d| <= 2.00e-188  max radius 0.00e+00  min|d| >= 5.00e-189  excl0 4  (2 s)
+EX order  5 trees      9  max|d| <= 1.00e+00  max radius 0.00e+00  min|d| >= 4.17e-02  excl0 9  (2 s)
+EX order  6 trees     20  max|d| <= 1.00e+00  max radius 0.00e+00  min|d| >= 2.00e-188  excl0 20  (2 s)
+EX order  7 trees     48  max|d| <= 1.62e+00  max radius 0.00e+00  min|d| >= 1.56e-02  excl0 48  (2 s)
+EX order  8 trees    115  max|d| <= 2.00e+00  max radius 0.00e+00  min|d| >= 2.00e-188  excl0 115  (2 s)
+RS order  1 tested   52 distinct    1 of 1  max|d| <= 0.00e+00  max radius 0.00e+00  min|d| >= 0.00e+00  excl0 0  bush d in [-0.000000000000e+00, 0.000000000000e+00]  (1 s)
+RS order  2 tested   52 distinct    1 of 1  max|d| <= 0.00e+00  max radius 0.00e+00  min|d| >= 0.00e+00  excl0 0  bush d in [-0.000000000000e+00, 0.000000000000e+00]  (1 s)
+RS order  3 tested   52 distinct    2 of 2  max|d| <= 5.00e-189  max radius 0.00e+00  min|d| >= 5.00e-189  excl0 52  bush d in [5.000000000000e-189, 5.000000000000e-189]  (1 s)
+RS order  4 tested   52 distinct    4 of 4  max|d| <= 2.00e-188  max radius 0.00e+00  min|d| >= 5.00e-189  excl0 52  bush d in [1.000000000000e-188, 1.000000000000e-188]  (1 s)
+RS order  5 tested   52 distinct    9 of 9  max|d| <= 1.00e+00  max radius 0.00e+00  min|d| >= 4.17e-02  excl0 52  bush d in [4.166666666667e-02, 4.166666666667e-02]  (1 s)
+done

@@ -3,7 +3,7 @@
 Notation: $s_{\min}(p)$ is the smallest number of stages $s$ for which an explicit
 Runge–Kutta method of order $p$ exists. (This is OEIS A187102.)
 
-Compiled 2026-12-02, last updated 2026-12-12 (the latest item cited is FINDINGS 225). Item (†) is supported only by a secondary source; the primary
+Compiled 2026-12-02, last updated 2026-12-12 (the latest item cited is FINDINGS 227). Item (†) is supported only by a secondary source; the primary
 source could not be accessed.
 
 | order $p$ | lower bound | best known upper bound | status | source of upper bound |
@@ -38,7 +38,7 @@ source could not be accessed.
 | 33 | 82¶ | **122** | open | this project, 2026-12-11: found numerically (FINDINGS 203); existence of methods with real algebraic coefficients near the three stored tableaux proved by ChatGPT with interval arithmetic, checked (FINDINGS 219), not peer reviewed. Before that, exact: 127 (FINDINGS 218). Before that: 186, the rational construction of FINDINGS 55; 155 and 130 (the latter modulo a prime only) from the constructions of `realization/nonlinear/build/`. Not peer reviewed |
 | 34 | 85¶ | **131** | open | this project, 2026-12-12: found numerically (`realization/explicit34/`); existence of methods with real algebraic coefficients near the two stored tableaux proved by ChatGPT with interval arithmetic, checked (FINDINGS 219), not peer reviewed. Before that, exact: 143 (FINDINGS 218), 167 from the construction of FINDINGS 55 |
 | 35 | 89¶ | **140** | open | ChatGPT for this project, 2026-12-12: real algebraic coefficients, existence proved with interval arithmetic, checked (FINDINGS 221), not peer reviewed. Before that: 158 (FINDINGS 218), 183 |
-| 36 | 92¶ | **148** | open | ChatGPT for this project, 2026-12-12 (as order 35; FINDINGS 221). Before that: 174 (FINDINGS 218), 189 |
+| 36 | 92¶ | **147** | open | ChatGPT for this project, 2026-12-12: real algebraic coefficients, existence proved with interval arithmetic, checked twice (FINDINGS 227), not peer reviewed. Before that: 148 (FINDINGS 221), 174 (FINDINGS 218), 189 |
 | 37 | 96¶ | **157** | open | ChatGPT for this project, 2026-12-12 (as order 35; FINDINGS 221). Before that: 191 (FINDINGS 218), 196 |
 | 38 | 99¶ | **166** | open | ChatGPT for this project, 2026-12-12 (as order 35; FINDINGS 221; also a 209-stage method). Before that: 202 from the construction of FINDINGS 55 |
 | 39 | 103¶ | **172** | open | ChatGPT for this project, 2026-12-12: real algebraic coefficients, existence proved with interval arithmetic, checked twice (FINDINGS 225), not peer reviewed. The first method of this order known to us |

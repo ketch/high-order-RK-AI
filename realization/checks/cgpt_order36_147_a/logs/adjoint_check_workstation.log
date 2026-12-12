@@ -1,0 +1,33 @@
+adjoint stages 76 bits 2600 coefficient rows 18
+marks (g = 11): [0.0, 0.8947368421052632, 0.07780320366132723, 0.2334096109839817, 0.3890160183066362, 0.505720823798627, 0.6613272311212814, 0.816933638443936, 0.4473684210526316, 0.3112128146453089, 0.7391304347826086]
+(L) max |At zt - Ct zt| / max(1,|At zt|) = 1.592e-175
+(H3) min |rho_s| = 6.183e-12, min distance of 1 - d ct_s to a mark = 1.639e-04
+nodes ct: min -0.627945 max 2.08566; abscissas 1 - d ct in [-0.918809, 1.57771]
+  all words of length 1 done (2 words, 0 s)
+  all words of length 2 done (6 words, 0 s)
+  all words of length 3 done (14 words, 1 s)
+  all words of length 4 done (30 words, 1 s)
+  all words of length 5 done (62 words, 2 s)
+  all words of length 6 done (126 words, 5 s)
+  all words of length 7 done (254 words, 10 s)
+  all words of length 8 done (510 words, 19 s)
+  all words of length 9 done (1022 words, 38 s)
+  all words of length 10 done (2046 words, 75 s)
+  all words of length 11 done (4094 words, 148 s)
+  300 random words of length 12 done (203 s)
+  300 random words of length 13 done (262 s)
+  300 random words of length 14 done (325 s)
+  300 random words of length 15 done (391 s)
+  300 random words of length 16 done (459 s)
+  300 random words of length 17 done (530 s)
+  300 random words of length 18 done (573 s)
+  100 random words of length 19 done (587 s)
+words tested: 6294
+  Adm                          largest scaled defect 1.933e-173
+  H1                           largest scaled defect 5.808e-173
+  H2                           largest scaled defect 1.654e-172
+  control Adm |w|=e+1          largest scaled defect 5.085e-07
+  control H1 |w|=e+1, i=I      largest scaled defect 1.332e-09
+  control H2 |w|=e+2, i=0      largest scaled defect 3.357e-12
+587.62 s 102976 kB
+EXIT 0

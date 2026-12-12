@@ -17,7 +17,7 @@ Updated 2026-12-12 07:44 +03.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 227
+## Next FINDINGS number: 228
 
 ## Records (explicit, classical order; all exact from order 28 to 38)
 88, 94, 100, 107, 115, 122, 131, 140, 148, 157, 166 at orders 28-38 (FINDINGS 190, 191, 219, 221, 224); orders 39, 40: Orders 39, 40:
@@ -31,12 +31,9 @@ Updated 2026-12-12 07:44 +03.
   `~/rk_o14_round5_runs/verify/*.out` (need Ib >= 3,864, IIa >= 3,796; run extra ranges if short), update NOTES,
   have the result checked, and report.
 
-- **ChatGPT: 147-stage order-36 method** (`cgpt/order36-gap/`, tableau `search/solutions/s147_p36_reduced_1.txt`,
-  record so far 148). Checks A (arguments, reproduction) and B (own numerics) started 2026-12-12 16:35, folders
-  `realization/checks/cgpt_order36_147_{a,b}/`. When both pass: FINDINGS entry, README/stage_bounds row 36, figures,
-  commit (cgpt/order36-gap/ too; cgpt/reduced33-38/reduce.py and certify-18-19/common.py carry ChatGPT's changes).
-
 ## Committed today (latest)
+- FINDINGS 227: 147-stage order-36 method (ChatGPT, `cgpt/order36-gap/`), checks A and B; README, stage_bounds,
+  figures. Open: `s148_p36_reduced_1.txt` is no longer a record (storing rule): asked the user.
 - seff7_repeated + checks, FINDINGS 226 (both effective-order-7 searches).
 - 9c47e2b: per-pair bound note + both checks (no FINDINGS entry; user may want one).
 - 3d9c2a3: method dedup (METHODS.md Section 8). Open: figures/structure scripts still cite removed/moved files
