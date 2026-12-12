@@ -1,0 +1,9 @@
+main: own EX max|d| (1..15) | EX excl0 | own RS max|d| (1..p) | RS excl0 (1..p) | own p+1 min|d| | p+1 excl0/tested | bush p+1 | max|a| | forest 1..p / p+1 | series350 (sys 11-13) 1..p / p+1 min | series500 (sys 14-16) 1..p / p+1 min
+s187 | p=41 | 8.5e-184 | 141083 | 3.6e-125 | 8282 | 7.3e-08 | 202/202 | -2.569629315832e-02 | 3.2562e+68 | 3.3e-207 / 9.4e-21 | 8.6e-134 / 5.4e+51 | 4.6e-133 / 5.8e+48
+c180 | p=40 | 1.5e-154 | 141083 | 2.0e-87 | 8080 | 3.3e-12 | 202/202 | 2.784301504827e-08 | 5.1999e+89 | 5.0e-136 / 0.0076 | 1.4e-96 / 1.9e+67 | -
+
+negative controls (one entry + 1e-60): own RS max|d| 1..p | own EX max|d| 1..10 | first RS order with |d| > 1e-40 | forest max 1..p | series350 max 1..p
+s187 | 1.6e+08 | 5.1e-57 | 23 | 2.4e-77 | 6.6e-01
+
+stated-error balls: relerr | orders 1..p: enclosures excluding 0 / tested, max radius | order p+1: excl0/tested, min|d| | bush p+1 enclosure
+s187 2e-190 | 0 / 4382, 9.3e-16 | 102/102, 7.7e-07 | [-2.569629315832e-02, -2.569629315832e-02]

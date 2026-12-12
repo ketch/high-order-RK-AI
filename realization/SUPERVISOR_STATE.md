@@ -17,7 +17,7 @@ Updated 2026-12-12 07:44 +03.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 228
+## Next FINDINGS number: 229
 
 ## Records (explicit, classical order; all exact from order 28 to 38)
 88, 94, 100, 107, 115, 122, 131, 140, 148, 157, 166 at orders 28-38 (FINDINGS 190, 191, 219, 221, 224); orders 39, 40: Orders 39, 40:
@@ -31,15 +31,14 @@ Updated 2026-12-12 07:44 +03.
   `~/rk_o14_round5_runs/verify/*.out` (need Ib >= 3,864, IIa >= 3,796; run extra ranges if short), update NOTES,
   have the result checked, and report.
 
-- **ChatGPT: 187-stage order-41 method** (`cgpt/order41/`, `search/solutions/s187_p41_exact_1.txt`; first exact
-  order-41 method, lower bound 110). Checks A/B started 18:05: `realization/checks/cgpt_order41_187_{a,b}/`. When both
-  pass: FINDINGS, README/stage_bounds row 41 (table and figures extend to 41), commit.
 - **ChatGPT round 6, order 14/24** (`cgpt/order14-24/bb/round6/`): smaller pole bound (2,823 Ib / 2,755 IIa fibres
   suffice); conditionally excludes the five B-B pairs other than II-beta/II-beta. Checks A/B started 18:05:
   `realization/checks/cgpt_o14_round6_{a,b}/` (they count the fibres when the queue ends). II-beta pilot runner:
   `realization/one_more/order14_24_round6_runs/`.
 
 ## Committed today (latest)
+- FINDINGS 228: 187-stage order-41 method (ChatGPT, `cgpt/order41/`), checks A and B; README, stage_bounds, figures
+  extended to order 41.
 - FINDINGS 227: 147-stage order-36 method (ChatGPT, `cgpt/order36-gap/`), checks A and B; README, stage_bounds,
   figures. User decided to keep `s148_p36_reduced_1.txt` (no longer a record).
 - seff7_repeated + checks, FINDINGS 226 (both effective-order-7 searches).

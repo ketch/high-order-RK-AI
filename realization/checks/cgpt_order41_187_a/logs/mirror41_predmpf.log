@@ -1,0 +1,63 @@
+# MIRROR_NUM=fmpq MIRROR_PRED_MPF=1 python3 -I code/mirror41.py cgpt/order41/chart.json 400 --generic 8 (laptop, python-flint 0.9.0, mpmath 1.3.0, sympy 1.14.0)
+[    0.0s] seed functionals only, dim U_j (j = 10..19): {10: 0, 11: 1, 12: 3, 13: 5, 14: 7, 15: 9, 16: 11, 17: 13, 18: 15, 19: 17}
+[    0.5s]    layer 1 [12, 13, 14, 15] ['88/101', '78/101', '12/101', '80/101'] constraints 17 (mult 1) on 16 solution space 8 rank 8
+[    0.5s]    layer 2 [13, 14, 15] ['68/101', '14/101', '59/101'] constraints 10 (mult 1) on 16 solution space 10 rank 6
+[    0.5s]    layer 3 [14, 15] ['10/101', '70/101'] constraints 5 (mult 1) on 16 solution space 12 rank 4
+[    0.5s]    layer 4 [15] ['28/101'] constraints 2 (mult 1) on 16 solution space 14 rank 2
+[    0.5s]    layer 5 [15, 16] ['46/101', '21/101'] constraints 5 (mult 0) on 17 solution space 12 rank 5
+[    0.5s]    layer 6 [15, 16, 17] ['6/101', '37/101', '35/101'] constraints 13 (mult 0) on 18 solution space 8 rank 10
+[    0.5s]    layer 7 [16, 17, 18] ['7/101', '57/101', '58/101'] constraints 20 (mult 0) on 19 solution space 7 rank 12
+[    0.5s]    layer 8 [16, 17, 18, 18] ['84/101', '17/101', '44/101', '45/101'] constraints 25 (mult 0) on 20 solution space 6 rank 14
+[    0.5s]    layer 9 [17, 18, 18] ['81/101', '65/101', '85/101'] constraints 16 (mult 1) on 20 solution space 7 rank 13
+[    0.5s]    layer 10 [18, 18] ['38/101', '18/101'] constraints 12 (mult 4) on 20 solution space 8 rank 12
+[    0.5s] [X] opening (Random(37)): 27 stages, every integration and multiplication predecessor in the span of the previous functionals, later multiplication predecessors equal the previous functional; dim U_j, j = 11..19: {11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 2, 18: 8, 19: 17}
+[    0.5s]    degrees in execution order: [12, 13, 14, 15, 13, 14, 15, 14, 15, 15, 15, 16, 15, 16, 17, 16, 17, 18, 16, 17, 18, 18, 17, 18, 18, 18, 18] counts by degree: {12: 1, 13: 2, 14: 3, 15: 6, 16: 4, 17: 4, 18: 7}
+[    0.5s]    abscissae of the 27 stages: ['10/101', '12/101', '14/101', '17/101', '18/101', '21/101', '28/101', '35/101', '37/101', '38/101', '44/101', '45/101', '46/101', '57/101', '58/101', '59/101', '6/101', '65/101', '68/101', '7/101', '70/101', '78/101', '80/101', '81/101', '84/101', '85/101', '88/101']
+[    1.0s]    generic seed 1001: all checks pass, dims {11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 2, 18: 8, 19: 17}
+[    1.5s]    generic seed 1002: all checks pass, dims {11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 2, 18: 8, 19: 17}
+[    1.9s]    generic seed 1003: all checks pass, dims {11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 2, 18: 8, 19: 17}
+[    2.4s]    generic seed 1004: all checks pass, dims {11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 2, 18: 8, 19: 17}
+[    2.9s]    generic seed 1005: all checks pass, dims {11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 2, 18: 8, 19: 17}
+[    3.4s]    generic seed 1006: all checks pass, dims {11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 2, 18: 8, 19: 17}
+[    3.9s]    generic seed 1007: all checks pass, dims {11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 2, 18: 8, 19: 17}
+[    4.3s]    generic seed 1008: all checks pass, dims {11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 2, 18: 8, 19: 17}
+[    6.3s]    predictor rational preparation m=9: dim U_18 = 8, dim U_17 = 2; 16 conditions of rank 14 on 17 options; solution space 3; node 628/1031
+[   10.1s]    predictor rational preparation m=8: dim U_18 = 7, dim U_17 = 1; 14 conditions of rank 13 on 15 options; solution space 2; node 571/1031
+[   10.3s]    (predictor continues in mpmath with 400 digits)
+[   10.3s]    predictor square preparation m=7: dim U_18 = 6, dim U_17 = 0, 12 conditions on 12 unknowns, nonsingular; node 0.49854510184287099903
+[   10.3s]    predictor square preparation m=6: dim U_18 = 5, dim U_17 = 0, 10 conditions on 10 unknowns, nonsingular; node 0.44325897187196896217
+[   10.4s]    predictor square preparation m=5: dim U_18 = 4, dim U_17 = 0, 8 conditions on 8 unknowns, nonsingular; node 0.38797284190106692532
+[   10.4s]    predictor square preparation m=4: dim U_18 = 3, dim U_17 = 0, 6 conditions on 6 unknowns, nonsingular; node 0.33268671193016488846
+[   10.5s]    predictor square preparation m=3: dim U_18 = 2, dim U_17 = 0, 4 conditions on 4 unknowns, nonsingular; node 0.2774005819592628516
+[   10.5s]    predictor square preparation m=2: dim U_18 = 1, dim U_17 = 0, 2 conditions on 2 unknowns, nonsingular; node 0.22211445198836081474
+[   10.6s]    predictor square preparation m=1: dim U_18 = 0, dim U_17 = 0, 0 conditions on 0 unknowns, nonsingular; node 0.16682832201745877789
+[   10.6s]    evaluation 1 at y = 0.047619047619047619048: dim U_19 before = 8; integral over [0,y] available (mpmath)
+[   10.7s]    evaluation 2 at y = 0.14285714285714285714: dim U_19 before = 7; integral over [0,y] available (mpmath)
+[   10.7s]    evaluation 3 at y = 0.23809523809523809524: dim U_19 before = 6; integral over [0,y] available (mpmath)
+[   10.7s]    evaluation 4 at y = 0.33333333333333333333: dim U_19 before = 5; integral over [0,y] available (mpmath)
+[   10.7s]    evaluation 5 at y = 0.42857142857142857143: dim U_19 before = 4; integral over [0,y] available (mpmath)
+[   10.8s]    evaluation 6 at y = 0.52380952380952380952: dim U_19 before = 3; integral over [0,y] available (mpmath)
+[   10.8s]    evaluation 7 at y = 0.61904761904761904762: dim U_19 before = 2; integral over [0,y] available (mpmath)
+[   10.8s]    evaluation 8 at y = 0.71428571428571428571: dim U_19 before = 1; integral over [0,y] available (mpmath)
+[   10.9s]    evaluation 9 at y = 0.80952380952380952381: dim U_19 before = 0; integral over [0,y] available (mpmath)
+[   10.9s]    evaluation 10 at y = 0.9047619047619047619: dim U_19 before = 0; integral over [0,y] available (mpmath)
+[   10.9s] [X] predictor: 48 + 27 + 9 + 10 = 94 stages; all functionals on P_19 available after the evaluations
+[   12.9s]    correction rational preparation m=8: dim U_18 = 8, dim U_17 = 2; 16 conditions of rank 14 on 16 options; solution space 2; node 571/1031
+[   16.3s]    correction rational preparation m=7: dim U_18 = 7, dim U_17 = 1; 14 conditions of rank 13 on 14 options; solution space 1; node 514/1031
+[   20.0s]    correction pencil m=6: {'degree': 6, 'squarefree': True, 'n_real': 6, 'real_roots': ['4.64834112e-5', '0.1782178218', '0.3762376238', '0.4985451018', '0.5538312318', '1.001525903'], 'isolating_interval_width': '4.8e-41', 'nearest_other': '0.1782', 'root': '0.000046483411195557897621469048600886', 'dist_center': '8.86e-34', 'sigma_min, next': ('6.0e-416', '6.38e-22'), 'coef_Fm': '-0.00686256', 'mult_resid': '1.49e-409', 'int_resid': '1.23e-410'}
+[   20.1s]    correction pencil m=5: {'degree': 5, 'n_real': 5, 'real_roots': ['0.00016926942', '0.1750354628', '0.5370259326', '0.6498369378', '1.001413551'], 'n_complex': 0, 'deriv': '1.4576e-90', 'nearest_other': '0.1128', 'root': '0.53702593259244758731196592747779', 'dist_center': '2.22e-29', 'sigma_min, next': ('5.28e-416', '1.53e-20'), 'coef_Fm': '-0.0722489', 'mult_resid': '7.65e-409', 'int_resid': '1.05e-410'}
+[   20.2s]    correction pencil m=4: {'degree': 4, 'n_real': 4, 'real_roots': ['-0.0003813623808', '-0.1258366198', '0.8853752356', '0.912546535'], 'n_complex': 0, 'deriv': '3.1461e-71', 'nearest_other': '0.02717', 'root': '0.88537523560082535999065765265842', 'dist_center': '4.16e-29', 'sigma_min, next': ('1.89e-417', '4.37e-20'), 'coef_Fm': '0.057507', 'mult_resid': '3.42e-410', 'int_resid': '7.05e-412'}
+[   20.2s]    correction pencil m=3: {'degree': 3, 'n_real': 3, 'real_roots': ['-0.000526285659', '0.5109955197', '0.9968004394'], 'n_complex': 0, 'deriv': '-6.6331e-51', 'nearest_other': '0.4858', 'root': '0.51099551969381218339038379459037', 'dist_center': '9.63e-30', 'sigma_min, next': ('4.92e-417', '2.69e-17'), 'coef_Fm': '-0.170718', 'mult_resid': '3.68e-411', 'int_resid': '1.06e-412'}
+[   20.2s]    correction pencil m=2: {'degree': 2, 'n_real': 2, 'real_roots': ['-0.01526010218', '1.003199694'], 'n_complex': 0, 'deriv': '2.3128e-31', 'nearest_other': '1.018', 'root': '1.0031996942796670301887486544416', 'dist_center': '4.42e-28', 'sigma_min, next': ('2.05e-417', '4.44e-15'), 'coef_Fm': '0.308598', 'mult_resid': '4.07e-411', 'int_resid': '1.35e-412'}
+[   20.2s]    correction pencil m=1: {'degree': 1, 'n_real': 1, 'real_roots': ['-2.371157956'], 'n_complex': 0, 'deriv': '7.2323e-18', 'nearest_other': None, 'root': '-2.3711579564418110776494342808916', 'dist_center': '1.08e-28', 'sigma_min, next': ('0.0', None), 'coef_Fm': '1.0', 'mult_resid': '1.12e-412', 'int_resid': '1.52e-414'}
+[   20.3s]    chain 1 at x = 0.130435: dim U_19 before = 8; F_1 available
+[   20.3s]    chain 2 at x = 0.217391: dim U_19 before = 7; F_2 available
+[   20.3s]    chain 3 at x = 0.347826: dim U_19 before = 6; F_3 available
+[   20.3s]    chain 4 at x = 0.521739: dim U_19 before = 5; F_4 available
+[   20.4s]    chain 5 at x = 0.652174: dim U_19 before = 4; F_5 available
+[   20.4s]    chain 6 at x = 0.782609: dim U_19 before = 3; F_6 available
+[   20.4s]    chain 7 at x = 0.913043: dim U_19 before = 2; F_7 available
+[   20.4s]    chain 8 at x = 0.434783: dim U_19 before = 1; F_8 available
+[   20.5s]    chain 9 at x = 0.695652: dim U_19 before = 0; F_9 available
+[   20.5s] [X/N] correction: 48 + 27 + 8 + 1 + 9 = 93 stages; total 187
+[   20.5s] mpf phase: smallest kept pivot 7.7858e-26 ; largest rejected pivot 0.0 ; largest relative membership residual 1.4716e-391

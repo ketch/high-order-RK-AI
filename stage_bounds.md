@@ -3,7 +3,7 @@
 Notation: $s_{\min}(p)$ is the smallest number of stages $s$ for which an explicit
 Runge–Kutta method of order $p$ exists. (This is OEIS A187102.)
 
-Compiled 2026-12-02, last updated 2026-12-12 (the latest item cited is FINDINGS 227). Item (†) is supported only by a secondary source; the primary
+Compiled 2026-12-02, last updated 2026-12-12 (the latest item cited is FINDINGS 228). Item (†) is supported only by a secondary source; the primary
 source could not be accessed.
 
 | order $p$ | lower bound | best known upper bound | status | source of upper bound |
@@ -43,6 +43,7 @@ source could not be accessed.
 | 38 | 99¶ | **166** | open | ChatGPT for this project, 2026-12-12 (as order 35; FINDINGS 221; also a 209-stage method). Before that: 202 from the construction of FINDINGS 55 |
 | 39 | 103¶ | **172** | open | ChatGPT for this project, 2026-12-12: real algebraic coefficients, existence proved with interval arithmetic, checked twice (FINDINGS 225), not peer reviewed. The first method of this order known to us |
 | 40 | 106¶ | **180** | open | ChatGPT for this project, 2026-12-12 (as order 39; FINDINGS 225). The first method of this order known to us |
+| 41 | 110¶ | **187** | open | ChatGPT for this project, 2026-12-12: real algebraic coefficients, existence proved with interval arithmetic, checked twice (FINDINGS 228), not peer reviewed. The first method of this order known to us |
 | general $p$ | $6q-18$ for $p=2q\ge18$, $6q-14$ ($q$ even) or $6q-15$ ($q$ odd) for $p=2q+1\ge19$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes

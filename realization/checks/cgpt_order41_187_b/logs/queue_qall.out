@@ -1,0 +1,28 @@
+Running as unit: run-r8c0cfe0499b34c99ba9d494800a2dc2c.scope; invocation ID: 97033d0f04bd4659ac44e7d038389d45
+2026-12-12T18:01:18 start own_s187: env PREC=2000 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt41_b/env -t1 code/own_trees.jl tab/s187_p41_exact_1.txt 41 15 200 20261241
+2026-12-12T18:22:29 end own_s187 exit 0
+2026-12-12T18:22:29 start claim_s187: env PREC=2000 SHOWEXCL=1 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt41_b/env -t1 code/own_trees.jl tab/s187_p41_exact_1.txt 41 8 100 4141 2e-190 1
+2026-12-12T18:24:03 end claim_s187 exit 0
+2026-12-12T18:24:03 start series350_s187: python3 code/series_test_args.py tab/s187_p41_exact_1.txt 187 41 350 11,12,13
+2026-12-12T18:24:54 end series350_s187 exit 0
+2026-12-12T18:24:54 start series500_s187: python3 code/series_test_args.py tab/s187_p41_exact_1.txt 187 41 500 14,15,16
+2026-12-12T18:26:03 end series500_s187 exit 0
+2026-12-12T18:26:03 start forest_s187: python3 code/forest_random.py tab/s187_p41_exact_1.txt 187 41 4141 500
+2026-12-12T18:53:02 end forest_s187 exit 0
+2026-12-12T18:53:02 start pown_s187: env PREC=2000 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt41_b/env -t1 code/own_trees.jl pert/s187_pert.txt 41 10 30 778
+2026-12-12T18:54:44 end pown_s187 exit 0
+2026-12-12T18:54:44 start pseries350_s187: python3 code/series_test_args.py pert/s187_pert.txt 187 41 350 11,12,13
+2026-12-12T18:55:35 end pseries350_s187 exit 0
+2026-12-12T18:55:35 start own_rk4: env PREC=1500 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt41_b/env -t1 code/own_trees.jl tab/rk4.txt 4 8 50 7
+2026-12-12T18:55:40 end own_rk4 exit 0
+2026-12-12T18:55:40 start series350_c180: python3 code/series_test_args.py tab/s180_p40_exact_1.txt 180 40 350 11,12,13
+2026-12-12T18:56:27 end series350_c180 exit 0
+2026-12-12T18:56:27 start series300_c180: python3 code/series_test_args.py tab/s180_p40_exact_1.txt 180 40 300 4,5,6
+2026-12-12T18:57:09 end series300_c180 exit 0
+2026-12-12T18:57:09 start pforest_s187: python3 code/forest_random.py pert/s187_pert.txt 187 41 4141 500
+2026-12-12T19:24:09 end pforest_s187 exit 0
+2026-12-12T19:24:09 start own_c180: env PREC=2000 ~/.juliaup/bin/julia --project=~/rk_chk_cgpt41_b/env -t1 code/own_trees.jl tab/s180_p40_exact_1.txt 40 15 200 20261241
+2026-12-12T19:39:06 end own_c180 exit 0
+2026-12-12T19:39:06 start forest_c180: python3 code/forest_random.py tab/s180_p40_exact_1.txt 180 40 4141 500
+2026-12-12T20:02:43 end forest_c180 exit 0
+2026-12-12T20:02:43 queue done
