@@ -1,0 +1,16 @@
+prime 2147483647 accepted nodes 1799 range 2 1800
+Norm QL: numerator degree 910, denominator degree 750, checked on 1799 nodes (138 beyond interpolation), mismatches 0
+Norm QR: numerator degree 910, denominator degree 750, checked on 1799 nodes (138 beyond interpolation), mismatches 0
+Norm Y: numerator degree 125, denominator degree 125, checked on 1799 nodes (1548 beyond interpolation), mismatches 0
+Norm Z: numerator degree 125, denominator degree 125, checked on 1799 nodes (1548 beyond interpolation), mismatches 0
+D_h degree 125  D_k degree 125
+N_L = Norm(Q_L / normalizing powers) * D_h^a D_k^b is a polynomial of degree 910
+N_R = Norm(Q_R / normalizing powers) * D_h^a D_k^b is a polynomial of degree 910
+[M] reflection identity N_R(w) = c N_L(1-w): True
+gcd degree 18
+[M] gcd(N_L, N_R) = (2w-1)^10 (66w^4-132w^3+84w^2-18w+1)^2 up to a unit: True
+[M] A^10 B^2 divides N_L: True ; quotient coprime to A*B: True
+B squarefree mod p: True ; gcd(A,B) = 1: True
+ord_0 N_L 244 ord_1 N_L 0 N_L(0), N_L(1) nonzero: False True
+ord_0 D_h, D_k: 0 0  ord_1: 0 0
+N_L factor degrees (deg:mult): [(1, 1), (1, 1), (1, 1), (1, 2), (1, 2), (1, 4), (1, 6), (1, 6), (1, 10), (1, 10), (1, 10), (1, 10), (1, 244), (2, 1), (2, 2), (2, 2), (2, 10), (4, 1), (4, 6), (6, 1), (14, 1), (24, 1), (38, 1), (38, 1), (121, 1), (304, 1)]

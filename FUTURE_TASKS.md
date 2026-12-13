@@ -13,7 +13,7 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
 - **Order 14 with 24 stages** (lower bound 24, best method 25; FINDINGS 60, 74). Excluding 24 stages for linear problems
   raises the lower bound for all explicit methods to 25 and settles order 14. Case split: `cgpt/order14-24/README.md`
   (ChatGPT, rounds 1-6). Excluded: branch 1, over Q (FINDINGS 208); the three A2 subcases, over characteristic 0 given
-  quoted inputs (FINDINGS 215; common quartic/common quartic checked once); the B-B pairs I-alpha/II-beta (FINDINGS 213),
+  quoted inputs (FINDINGS 215, 233); the B-B pairs I-alpha/II-beta (FINDINGS 213),
   the five pairs involving I-beta or II-alpha (FINDINGS 229), I-alpha/I-alpha, I-alpha/I-beta, I-alpha/II-alpha
   (FINDINGS 230); branch 2, given quoted inputs (FINDINGS 231). Open: the B-B pair II-beta/II-beta (ChatGPT's round-6
   pilot runs: `realization/one_more/order14_24_round6_runs/`); the A2 one-end reduction to ordinary II-beta F2
