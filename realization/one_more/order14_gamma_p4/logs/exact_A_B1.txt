@@ -1,0 +1,20 @@
+[    0.0s] R1 = Q(y)(Y), degree 24
+[    0.0s] cases ['A', 'B1']
+[    0.0s] A': quadratic in w of degree 2
+[    0.3s] A': J(t-w)b in U_7(12): True
+[  129.4s] A' ring degree 48 | testA False | testB [False, False] ['independent x1', 'independent x1'] | testP False | control testP(U') True
+[  131.4s] B1: gcd of the minors has degree 3
+[  131.4s] B1: mu = infinity is a solution: False
+[  552.9s]   splitting mu: 3 = 1 + 2
+[  553.2s] B1 ring degree 24 | testA False | testB [False] ['independent x2'] | testP False | control testP(U') True
+[  744.6s] B1 ring degree 48 | testA False | testB [False, False] ['independent x1', 'independent x1'] | testP False | control testP(U') True
+[  746.8s] B2: content of the cofactor vector has degree 0
+[  748.7s] B2: cofactor degree 3 ; gcd of the minors has degree 8
+[  748.8s] B2: nu = infinity: solution space of dimension 1
+[  748.9s] B2: nu = infinity is not a solution
+
+SUMMARY (number of points over the algebraic closure, all 24 pairs (y, Y))
+48 ("A'", 'A', 'False', 'B', '[False, False]', 'P', 'False', 'B-branch', 'independent x1,independent x1')
+48 ('B1', 'A', 'False', 'B', '[False, False]', 'P', 'False', 'B-branch', 'independent x1,independent x1')
+24 ('B1', 'A', 'False', 'B', '[False]', 'P', 'False', 'B-branch', 'independent x2')
+done

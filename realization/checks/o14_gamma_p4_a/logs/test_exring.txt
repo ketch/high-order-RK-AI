@@ -1,0 +1,14 @@
+test 1 (rank, rref, kernel in Q[x]/((x-1)(x-2)(x-3)(x+1)), 60 random matrices): 38 needed a split; failures so far 0
+test 2 [[y - 1]]                    components [(1, [1, 1]), (1, [2])]  ranks per point {'(1, 1)': [0], '(1, -1)': [1], '(2, -2)': [1], '(2, 2)': [1]}  ok
+test 2 [[y - s, 0], [0, s - 1]]     components [(1, [1, 1]), (1, [1, 1])]  ranks per point {'(1, 1)': [0], '(1, -1)': [1], '(2, 2)': [1], '(2, -2)': [2]}  ok
+test 2 [[s*y + 1, y], [y, s]]       components [(1, [2]), (1, [2])]  ranks per point {'(1, -1)': [2], '(1, 1)': [2], '(2, -2)': [2], '(2, 2)': [2]}  ok
+test 2 [[y + 2, s - 2, y - s]]      components [(1, [1, 1]), (1, [2])]  ranks per point {'(2, -2)': [1], '(2, 2)': [1], '(1, -1)': [1], '(1, 1)': [1]}  ok
+test 3: isunit(s y + 1) in B[y]/(y^2-2), B = Q[s]/(s(s-1)): False (conservative: it is a unit)
+        inv raises ZeroDivisor at level B factor [0, 1]
+        rank of [[s y + 1]] after splitting: [(1, [(2, 1)]), (1, [(2, 1)])]
+test 4: gcd degrees per point {3: 1, 1: 1, 2: 0} expected {1: 1, 2: 0, 3: 1} components [2, 1]
+test 5 (tower Q[s]/(s^2-2)[y]/((y-s)(y^2-3)), 40 random matrices): 31 needed a split; failures so far 0
+test 6: testA per point {1: True, 2: False} (expected {1: True, 2: False})
+test 7: Q[x]/(x^2), rank of [[x]] by components (degree, rank): [(1, 0), (1, 0)] (one point counted twice: precondition)
+failures: 0
+done

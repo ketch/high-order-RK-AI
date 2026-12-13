@@ -1,0 +1,11 @@
+L: degree 24, T24 irreducible; f4(y) = 0, K/t(Y) = 0; P4 conditions hold; K annihilates V_6; w* exists and is proportional to K/(t-(1-Y)); K/t(1-Y) = 0
+PX: P(Y2) = K/(t-Y2) at a root Y2 of K/t (checked in Q[Y2]/(K/t))
+T24 = th^24 - 6*th^23 - 378*th^22 + 406*th^21 + 59202*th^20 + 183594*th^19 - 4070389*th^18 - 28329642*th^17 + 72133614*th^16 + 1303758568*th^15 + 3154629072*th^14 - 14531600772*th^13 - 92727580691*th^12 - 106350706728*th^11 + 445195837524*th^10 + 1376036022866*th^9 + 179515254159*th^8 - 3802779796068*th^7 - 3233638288039*th^6 + 4307949605472*th^5 + 4441329171612*th^4 - 3386475034852*th^3 - 1245227010291*th^2 + 2311103412222*th - 1172748996311
+setup: 0.8 s
+A': K in <b, tb, t^2b, Jb, tJb, J^2b> (rank 6); e3 != 0, so w = infinity does not occur
+A': G has degree 2 over L; squarefree part degree 2; factors over L: degrees [2] multiplicities [1]
+A' factor 1: degree 2 over L (48 points; norm irreducible, shift 0); J(t-w)b in U7: 1; testA ["fails", 4]; testB ["fails", "Res != 0 at try 1"]; testP ["fails", "Res != 0 at try 1"]; control testP(U') ["FITS", "deg gcd(K/t, minors) = 1"]
+   (167 s)
+A': 48 points in all
+A done in 167.4 s
+points in the cases run: 48

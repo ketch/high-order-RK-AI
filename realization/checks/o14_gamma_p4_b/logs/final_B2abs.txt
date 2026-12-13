@@ -1,0 +1,38 @@
+L: degree 24, T24 irreducible; f4(y) = 0, K/t(Y) = 0; P4 conditions hold; K annihilates V_6; w* exists and is proportional to K/(t-(1-Y)); K/t(1-Y) = 0
+PX: P(Y2) = K/(t-Y2) at a root Y2 of K/t (checked in Q[Y2]/(K/t))
+T24 = th^24 - 6*th^23 - 378*th^22 + 406*th^21 + 59202*th^20 + 183594*th^19 - 4070389*th^18 - 28329642*th^17 + 72133614*th^16 + 1303758568*th^15 + 3154629072*th^14 - 14531600772*th^13 - 92727580691*th^12 - 106350706728*th^11 + 445195837524*th^10 + 1376036022866*th^9 + 179515254159*th^8 - 3802779796068*th^7 - 3233638288039*th^6 + 4307949605472*th^5 + 4441329171612*th^4 - 3386475034852*th^3 - 1245227010291*th^2 + 2311103412222*th - 1172748996311
+setup: 0.8 s
+B2: content of the cofactor vector has degree 0 in nu; degrees of the entries [3, 3, 3, 3, 3, 3]
+points in the cases run: 0
+B2: at nu = infinity U' has dim 2 and dim(U'+tU'+JU') = 6
+  *** subst: Warning: increasing stack size to 128000000.
+  *** subst: Warning: increasing stack size to 256000000.
+  *** subst: Warning: increasing stack size to 512000000.
+  *** subst: Warning: increasing stack size to 1024000000.
+  *** subst: Warning: increasing stack size to 2048000000.
+  *** subst: Warning: increasing stack size to 4096000000.
+Command terminated by signal 15
+	Command being timed: "./venv/bin/python run.py setup B2abs"
+	User time (seconds): 2532.68
+	System time (seconds): 4.56
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 42:17.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3632676
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2047239
+	Voluntary context switches: 4
+	Involuntary context switches: 3240
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+stopped B2abs (1178683) by hand

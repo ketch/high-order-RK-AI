@@ -1,0 +1,9 @@
+lex Groebner basis (k > y) of the six equations:
+   (1/70, [(y, 3), (70*k + 24*y**5 - 96*y**4 + 119*y**3 - 21*y**2 - 35*y, 1)])
+   (1/8, [(y, 5), (8*y**4 - 48*y**3 + 109*y**2 - 105*y + 35, 1)])
+after saturation by y (eliminate t from <eqs, t*y-1>):
+   (1/7, [(7*k + 8*y**3 - 36*y**2 + 49*y - 21, 1)])
+   (1/8, [(8*y**4 - 48*y**3 + 109*y**2 - 105*y + 35, 1)])
+quartic in ideal-check: every eliminated generator reduces to 0 mod (quartic, k - kf): True
+six equations vanish at k = kf modulo the quartic: True
+[N5]'s form 70k = -24y^5+96y^4-119y^3+21y^2+35y agrees modulo the quartic: True

@@ -1,0 +1,58 @@
+points per case and branches of testB (over the 24 pairs):
+    48 ("A'", ('independent', 'independent'))
+    72 ('B1 count',)
+    72 ('B1', ('independent', 'independent'))
+   144 ('B2 count',)
+    24 ('B2 multiplicities', (1, 1, 1, 1, 2, 2))
+   144 ('B2', ('independent', 'independent'))
+decisions (relative singular values; nz = must be nonzero: minimum shown; z = must be zero: maximum shown):
+  z   A': J(t-w)b in U_7                                                     n=   48  1.57e-102
+  z   A': K in Q_2(b)                                                        n=   24  1.58e-81
+  z   A': K in U_7                                                           n=   48  3.99e-93
+  nz  A': U_7 rank 5                                                         n=   48  3.29e-10
+  nz  A': rank Q_2(b) = 6                                                    n=   24  3.63e-11
+  z   A': two finite roots w                                                 n=   24  0.0
+  nz  B1: S/w* has dimension 2                                               n=   24  2.11e-5
+  z   B1: U' = <w*, u2>                                                      n=   72  1.19e-101
+  nz  B1: non-candidate rejected (sigma_6)                                   n=   24  2.53e-10
+  nz  B1: rank of U'+tU'+JU' is 5 (sigma_5)                                  n=   72  1.64e-8
+  z   B1: rank of U'+tU'+JU' is 5 (sigma_6)                                  n=   72  3.54e-96
+  z   B1: w* in S                                                            n=   24  1.32e-95
+  z   B2: U' = <w*, u2>                                                      n=  144  4.73e-102
+  nz  B2: cofactor vector nonzero at roots of one cofactor (content 1)       n=   72  4.76e-8
+  nz  B2: non-candidate rejected (sigma_6)                                   n=   24  1.54e-35
+  nz  B2: nu = infinity is not a candidate (sigma_6)                         n=   24  7.33e-16
+  nz  B2: rank of U'+tU'+JU' is 5 (sigma_5)                                  n=  144  3.63e-32
+  z   B2: rank of U'+tU'+JU' is 5 (sigma_6)                                  n=  144  1.05e-95
+  z   K orthogonal to V_6                                                    n=   24  2.86e-100
+  z   K(1-Y) = 0                                                             n=   24  1.1e-98
+  z   K(Y)                                                                   n=   24  1.1e-98
+  z   P4 conditions int_0^y                                                  n=   24  8.24e-100
+  z   U orthogonal to U'+tU'+JU'                                             n=  264  7.15e-88
+  z   U' = U_7^perp                                                          n=  264  1.59e-92
+  z   control: testP(U') fits                                                n=  264  5.75e-94
+  z   interpolation check                                                    n= 2352  1.17e-89
+  nz  k not 0, 1, cubic                                                      n=   24  0.0696
+  nz  nullspace dim 1: gap                                                   n=  552  6.87e-9
+  z   nullspace dim 1: zero                                                  n=  552  2.18e-96
+  nz  nullspace dim 2: gap                                                   n=  480  1.55e-31
+  z   nullspace dim 2: zero                                                  n=  480  7.12e-93
+  nz  nullspace dim 3: gap                                                   n=   24  2.52e-7
+  z   nullspace dim 3: zero                                                  n=   24  0.0
+  nz  nullspace dim 5: gap                                                   n=  216  1.17e-28
+  z   nullspace dim 5: zero                                                  n=  216  1.93e-123
+  nz  testA fails (margin)                                                   n=  264  7.68e-8
+  nz  testA: U' not inside t^2P                                              n=  264  0.00173
+  nz  testB fails, branch independent (margin)                               n=  528  1.58e-12
+  nz  testB: kernel is a line                                                n=  528  6.87e-9
+  z   testB: number of roots (incl. infinity) is 2                           n=  264  0.0
+  z   testB: q(y) = 0                                                        n=  528  2.18e-96
+  nz  testB: quadratic not identically 0                                     n=  264  1.37e-5
+  nz  testB: u_s, u_p independent                                            n=  528  0.00146
+  nz  testB: u_s, u_p nonzero                                                n=  528  0.00858
+  z   testB: vector in U_7(12)                                               n= 9768  7.44e-84
+  nz  testP fails (margin)                                                   n=  264  5.2e-7
+  z   w* orthogonal to Q_2(b)                                                n=   24  3.05e-88
+  z   w* parallel to K/(t-(1-Y))                                             n=   24  8.03e-91
+  z   w* residual                                                            n=   24  5.81e-93
+all decisions consistent with threshold 1e-50; time 76 s
