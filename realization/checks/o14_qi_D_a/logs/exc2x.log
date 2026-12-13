@@ -1,0 +1,45 @@
+[ex4_F2_c1] mode flag, field degree 3: all B_i = 0, some A_i != 0: only q (lam = oo) satisfies the flag; q_5 = 0 => excluded (f_5 = 0)
+[ex4_F2_c2] mode flag, field degree 12: lam determined; no repeated scale (gcd(Phi, Phi') = 1)
+[ex4_F2_c3] mode flag, field degree 3: lam determined; f_1 f_5 = 0
+[ex4_F2_c4] mode flag, field degree 1: all B_i = 0, some A_i != 0: only q (lam = oo) satisfies the flag; q_5 = 0 => excluded (f_5 = 0)
+[ex4_F2_p1] mode pencil, field degree 1: pencil point; tail degree 5; Disc degree 55; candidate gcd degree 2; rank-loss part 0, f_1 f_5 part 1; remaining 0; q_5 = 0 => excluded
+[ex4_F4_c1] mode flag, field degree 1: all B_i = 0, some A_i != 0: only q (lam = oo) satisfies the flag; q_5 = 0 => excluded (f_5 = 0)
+[ex4_F4_c2] mode flag, field degree 2: lam determined; no repeated scale (gcd(Phi, Phi') = 1)
+[ex5_F2_c1] mode flag, field degree 3: all B_i = 0, some A_i != 0: only q (lam = oo) satisfies the flag; q_5 = 0 => excluded (f_5 = 0)
+[ex5_F2_c2] mode flag, field degree 12: lam determined; no repeated scale (gcd(Phi, Phi') = 1)
+[ex5_F2_c3] mode flag, field degree 3: lam determined; f_1 f_5 = 0
+[ex5_F2_c4] mode flag, field degree 1: all B_i = 0, some A_i != 0: only q (lam = oo) satisfies the flag; q_5 = 0 => excluded (f_5 = 0)
+[ex5_F2_p1] mode pencil, field degree 1: pencil point; tail degree 5; Disc degree 55; candidate gcd degree 2; rank-loss part 0, f_1 f_5 part 1; remaining 0; q_5 = 0 => excluded
+[ex5_F4_c1] mode flag, field degree 1: all B_i = 0, some A_i != 0: only q (lam = oo) satisfies the flag; q_5 = 0 => excluded (f_5 = 0)
+[ex5_F4_c2] mode flag, field degree 2: lam determined; no repeated scale (gcd(Phi, Phi') = 1)
+[ex6_F2_c1] mode flag, field degree 8: all B_i = 0, some A_i != 0: only q (lam = oo) satisfies the flag; q_5 = 0 => excluded (f_5 = 0)
+[ex6_F2_c2] mode flag, field degree 28: lam determined; no repeated scale (gcd(Phi, Phi') = 1)
+[ex6_F2_c3] mode flag, field degree 8: lam determined; f_1 f_5 = 0
+[ex6_F2_p1] mode pencil, field degree 2: pencil point; tail degree 5; Disc degree 55; candidate gcd degree 2; rank-loss part 0, f_1 f_5 part 1; remaining 0; q_5 = 0 => excluded
+[ex6_F4_c1] mode flag, field degree 6: lam determined; no repeated scale (gcd(Phi, Phi') = 1)
+[ex7_F2_c1] mode flag, field degree 8: all B_i = 0, some A_i != 0: only q (lam = oo) satisfies the flag; q_5 = 0 => excluded (f_5 = 0)
+[ex7_F2_c2] mode flag, field degree 28: lam determined; no repeated scale (gcd(Phi, Phi') = 1)
+[ex7_F2_c3] mode flag, field degree 8: lam determined; f_1 f_5 = 0
+[ex7_F2_p1] mode pencil, field degree 2: pencil point; tail degree 5; Disc degree 55; candidate gcd degree 2; rank-loss part 0, f_1 f_5 part 1; remaining 0; q_5 = 0 => excluded
+[ex7_F4_c1] mode flag, field degree 6: lam determined; no repeated scale (gcd(Phi, Phi') = 1)
+[ex8_F2_c1] mode flag, field degree 2: all B_i = 0, some A_i != 0: only q (lam = oo) satisfies the flag; q_5 = 0 => excluded (f_5 = 0)
+[ex8_F2_c2] mode flag, field degree 7: lam determined; no repeated scale (gcd(Phi, Phi') = 1)
+[ex8_F2_c3] mode flag, field degree 1: lam determined; f_1 f_5 = 0
+[ex8_F4_c1] mode flag, field degree 1: lam determined; no repeated scale (gcd(Phi, Phi') = 1)
+[ex9_F2_c1] mode flag, field degree 2: all B_i = 0, some A_i != 0: only q (lam = oo) satisfies the flag; q_5 = 0 => excluded (f_5 = 0)
+[ex9_F2_c2] mode flag, field degree 7: lam determined; no repeated scale (gcd(Phi, Phi') = 1)
+[ex9_F2_c3] mode flag, field degree 1: lam determined; f_1 f_5 = 0
+[ex9_F2_c4] mode flag, field degree 1: lam determined; f_1 f_5 = 0
+[ex9_F4_c1] mode flag, field degree 1: lam determined; f_1 f_5 = 0
+[ex9_F4_c2] mode flag, field degree 1: lam determined; no repeated scale (gcd(Phi, Phi') = 1)
+ERROR: LoadError: no primitive element found
+Stacktrace:
+ [1] error(s::String)
+   @ Base ./error.jl:35
+ [2] field_of(P1::QQMPolyRingElem, P2::QQMPolyRingElem)
+   @ Main ~/rk_o14_qi_D_a/code/jl/exc2x.jl:71
+ [3] main()
+   @ Main ~/rk_o14_qi_D_a/code/jl/exc2x.jl:93
+ [4] top-level scope
+   @ ~/rk_o14_qi_D_a/code/jl/exc2x.jl:125
+in expression starting at ~/rk_o14_qi_D_a/code/jl/exc2x.jl:125

@@ -1,0 +1,12 @@
+ERROR: LoadError: Defining polynomial must be irreducible
+Stacktrace:
+ [1] error(s::String)
+   @ Base ./error.jl:35
+ [2] #finite_field#590
+   @ ~/.julia/packages/Nemo/Jzg0i/src/flint/fq_default.jl:942 [inlined]
+ [3] finite_field(f::FqPolyRingElem, s::String)
+   @ Nemo ~/.julia/packages/Nemo/Jzg0i/src/flint/fq_default.jl:941
+ [4] top-level scope
+   @ ~/rk_o14_qi_D_a/code/jl/test_ff.jl:6
+in expression starting at ~/rk_o14_qi_D_a/code/jl/test_ff.jl:6
+false

@@ -1,0 +1,11 @@
+E = 18*k^3*x^2 - 36*k^3*x + 18*k^3 - 12*k^2*x^3 - 15*k^2*x^2 + 65*k^2*x - 37*k^2 + 24*k*x^3 - 25*k*x^2 - 21*k*x + 20*k - 12*x^3 + 23*x^2 - 10*x; irreducible: true
+q_* = QQMPolyRingElem[-k*x, k*x + k + x, -k - x - 1, 1]
+(ii) all 3x3 minors of [h, q, q_*] divisible by E: true
+f_1 = x * k * z; f_5 = 1
+T: degrees (k,x,z) = (12, 10, 5)
+  factor degrees (10, 8, 3) multiplicity 1
+  factor degrees (0, 1, 0) multiplicity 2  x
+  factor degrees (1, 0, 0) multiplicity 2  k
+  factor degrees (0, 0, 1) multiplicity 2  z
+M_j degrees (k,x,z): [(5, 5, 5), (5, 5, 5), (5, 5, 5), (5, 5, 5), (5, 5, 5), (5, 5, 5), (6, 6, 6)]
+common factor of the M_j: 1

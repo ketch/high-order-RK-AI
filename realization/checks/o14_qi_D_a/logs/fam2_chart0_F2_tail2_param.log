@@ -1,0 +1,27 @@
+[chart0_F2_tail2_param] fibre = -C0/C1 with C0 = 0, C1 = 1; removed content 1
+  shape degrees [4, 3, 3, 3, 3]
+  common content of the seven M_j: (1//5324) * (x - 6) * x^2 * (11*x^2 - 132*x + 288)^3 * (4*x^3 - 95*x^2 + 852*x - 2880)
+  scale discriminant degree 208
+  factor x - 12 multiplicity 2: rank loss (L | all M_j) = false, L | f_1 f_5 = false
+     p = 100003 x0 = 12: repeated_zero
+     p = 100019 x0 = 12: repeated_zero
+     p = 100043 x0 = 12: repeated_zero
+     p = 100049 x0 = 12: repeated_zero
+     p = 100057 x0 = 12: repeated_zero
+     p = 100069 x0 = 12: repeated_zero
+     => NOT SETTLED
+  factor x - 6 multiplicity 10: rank loss (L | all M_j) = true, L | f_1 f_5 = true
+  factor x multiplicity 40: rank loss (L | all M_j) = true, L | f_1 f_5 = true
+  factor x^2 - 38*x + 264 multiplicity 10: rank loss (L | all M_j) = false, L | f_1 f_5 = true
+     p = 100003 x0 = 8969: repeated_infinity
+     p = 100019 x0 = 33657: repeated_infinity
+     p = 100043 x0 = 89046: repeated_infinity
+     p = 100057 x0 = 86537: repeated_infinity
+     p = 100069 x0 = 99540: repeated_infinity
+     p = 100103 x0 = 6753: repeated_infinity
+     => NOT SETTLED
+  factor 11*x^2 - 132*x + 288 multiplicity 32: rank loss (L | all M_j) = true, L | f_1 f_5 = true
+  factor 4*x^3 - 95*x^2 + 852*x - 2880 multiplicity 10: rank loss (L | all M_j) = true, L | f_1 f_5 = false
+  factor of degree 42 multiplicity 1: rank loss (L | all M_j) = false, L | f_1 f_5 = false
+     p = 100003 x0 = 57631: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+     => EXCLUDED

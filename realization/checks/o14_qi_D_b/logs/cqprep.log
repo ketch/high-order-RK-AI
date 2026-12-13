@@ -1,0 +1,7 @@
+[X] q* in the opening plane <h, q> on C3 (all 3x3 minors divisible by C3): true
+[X] h = (t - 1/2) q* identically: true
+[X] tail T = det[Q((t-z) q*), J^2 q*] factors as: (1//907200) * x^2 * k^2 * (k^4*x^3*z - 2*k^4*x^3 - 2*k^4*x^2*z^2 - 8*k^4*x^2*z + 11*k^4*x^2 + 11*k^4*x*z^2 - 8*k^4*x*z - 2*k^4*x - 2*k^4*z^2 + k^4*z + k^3*x^4*z - 2*k^3*x^4 + 15*k^3*x^3*z - 7*k^3*x^3 + k^3*x^2*z^3 - 4*k^3*x^2*z^2 - k^3*x^2*z - 7*k^3*x^2 - 7*k^3*x*z^3 - 4*k^3*x*z^2 + 15*k^3*x*z - 2*k^3*x + k^3*z^3 + k^3*z - 2*k^2*x^4*z^2 - 8*k^2*x^4*z + 11*k^2*x^4 + k^2*x^3*z^3 - 4*k^2*x^3*z^2 - k^2*x^3*z - 7*k^2*x^3 + 5*k^2*x^2*z^3 + 3*k^2*x^2*z^2 - k^2*x^2*z + 11*k^2*x^2 + 5*k^2*x*z^3 - 4*k^2*x*z^2 - 8*k^2*x*z + k^2*z^3 - 2*k^2*z^2 + 11*k*x^4*z^2 - 8*k*x^4*z - 2*k*x^4 - 7*k*x^3*z^3 - 4*k*x^3*z^2 + 15*k*x^3*z - 2*k*x^3 + 5*k*x^2*z^3 - 4*k*x^2*z^2 - 8*k*x^2*z - 7*k*x*z^3 + 11*k*x*z^2 - 2*x^4*z^2 + x^4*z + x^3*z^3 + x^3*z + x^2*z^3 - 2*x^2*z^2) * z^2
+    Tt = T / (k^a x^b z^c): degrees (k,x,z) = (4, 4, 3)
+    minors: degrees (k,x,z) = [6, 6, 6]; integral: true
+    formal degrees: S (k,x,z) = (66, 66, 66); Tt z-degree 3; E (k,x) = (462, 462); F degree <= 2772
+    log2 bounds: |S| <= 282.1, |E| <= 1330.9, |coeff F| <= 7462.1

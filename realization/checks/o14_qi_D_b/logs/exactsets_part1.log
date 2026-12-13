@@ -1,0 +1,45 @@
+=== exc_chart4_F2
+set 1 (TAILFAC 398848*b^3-840960*b^2+525150*b-104625): mode flag, base field degree 1
+   pair 1: points 3: Dict{String, Any}("deg" => 3, "f1f5=0" => 3, "G" => 0)
+set 2 (TAILFAC 521656692804411195392*b^12+6926421235792): mode flag, base field degree 1
+   pair 1: points 12: Dict{String, Any}("rank<6" => 0, "deg" => 12, "f1f5=0" => 0, "G" => 0)
+set 3 (TAILFAC 677888*b^3-1461600*b^2+916650*b-178875): mode flag, base field degree 1
+   pair 1: points 3: Dict{String, Any}("deg" => 3, "f1f5=0" => 3, "G" => 0)
+set 4 (TAILFAC 32*b-39): mode flag, base field degree 1
+   pair 1: points 1: Dict{String, Any}("deg" => 1, "f1f5=0" => 1, "G" => 0)
+set 5 (PENCFAC 64*b+165): mode pencil, base field degree 1
+   tail degree 5 in lambda (formal 5)
+   finite lambda: Dict{String, Any}("rank<6" => 0, "deg" => 4, "f1f5=0" => 1, "G" => 0)
+=== exc_chart4_F4
+set 1 (CONSFAC 32*b-39): mode flag, base field degree 1
+   pair 1: points 1: Dict{String, Any}("deg" => 1, "f1f5=0" => 1, "G" => 0)
+set 2 (CONSFAC 1504*b^2+1950*b-1125): mode flag, base field degree 1
+   pair 1: points 2: Dict{String, Any}("rank<6" => 0, "deg" => 2, "f1f5=0" => 0, "G" => 0)
+=== exc_chart5_F2
+set 1 (TAILFAC 104625*b^3-525150*b^2+840960*b-398848): mode flag, base field degree 1
+   pair 1: points 3: Dict{String, Any}("deg" => 3, "f1f5=0" => 3, "G" => 0)
+set 2 (TAILFAC 58993973136474609375*b^12-11168164627918): mode flag, base field degree 1
+   pair 1: points 12: Dict{String, Any}("rank<6" => 0, "deg" => 12, "f1f5=0" => 0, "G" => 0)
+set 3 (TAILFAC 178875*b^3-916650*b^2+1461600*b-677888): mode flag, base field degree 1
+   pair 1: points 3: Dict{String, Any}("deg" => 3, "f1f5=0" => 3, "G" => 0)
+set 4 (TAILFAC 39*b-32): mode flag, base field degree 1
+   pair 1: points 1: Dict{String, Any}("deg" => 1, "f1f5=0" => 1, "G" => 0)
+set 5 (PENCFAC 165*b+64): mode pencil, base field degree 1
+   tail degree 5 in lambda (formal 5)
+   finite lambda: Dict{String, Any}("rank<6" => 0, "deg" => 4, "f1f5=0" => 1, "G" => 0)
+=== exc_chart5_F4
+set 1 (CONSFAC 39*b-32): mode flag, base field degree 1
+   pair 1: points 1: Dict{String, Any}("deg" => 1, "f1f5=0" => 1, "G" => 0)
+set 2 (CONSFAC 1125*b^2-1950*b-1504): mode flag, base field degree 1
+   pair 1: points 2: Dict{String, Any}("rank<6" => 0, "deg" => 2, "f1f5=0" => 0, "G" => 0)
+=== exc_chart6_F2
+set 1 (TAILFAC b^4+(4912695724/3873645747*a-1088241592/): mode flag, base field degree 2
+   pair 1: points 4: Dict{String, Any}("deg" => 4, "f1f5=0" => 4, "G" => 0)
+
+[2080741] signal 15: Terminated
+in expression starting at ~/rk_o14_qi_D_b/exactsets.jl:138
+__gmpn_submul_1_zen at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libgmp.so.10 (unknown line)
+unknown function (ip: 0x98e0060d6515ea7c)
+unknown function (ip: (nil))
+Allocations: 9295979 (Pool: 9290797; Big: 5182); GC: 368
+set 2 (TAILFAC b^14+(140906877135349141311091/221815042): mode flag, base field degree 2

@@ -1,0 +1,39 @@
+form 1: ratio to central.json form 1: Any[27720]
+form 2: ratio to central.json form 2: Any[360360]
+form 3: ratio to central.json form 3: Any[21621600]
+form 4: ratio to central.json form 4: Any[360360]
+form 5: ratio to central.json form 5: Any[21621600]
+form 6: ratio to central.json form 6: Any[21621600]
+form 7: ratio to central.json form 7: Any[151351200]
+form 8: ratio to central.json form 8: Any[302702400]
+matrices built in 1.0 s
+[X] every row S of M(w,h) has w-degree <= #(w-dependent forms in S): true; sum of the bounds = 175
+[X] planted control: exponents [3, 2, 2, 1, 0, 0] (sum 8), chain dims [4, 3, 1] (sum 8)
+kernel chain at w = 0:
+    kernel dimension 9
+    kernel dimension 8
+    kernel dimension 6
+    kernel dimension 4
+    kernel dimension 2
+    kernel dimension 1
+[X] w = 0: kernel dimensions [9, 8, 6, 4, 2, 1], guaranteed order of det M(w,h) for every h: 30
+kernel chain at w = 1:
+    kernel dimension 7
+    kernel dimension 6
+    kernel dimension 4
+    kernel dimension 2
+    kernel dimension 1
+[X] w = 1: kernel dimensions [7, 6, 4, 2, 1], guaranteed order of det M(w,h) for every h: 20
+[X] h = [1, 3, -4, 7, 13]: det M(w,h) has degree 175 (bound 175; 5 extra nodes consistent: true); order 30 at w = 0, 20 at w = 1; quotient degree 125, quotient(0) != 0: true, quotient(1) != 0: true
+    factorization of the quotient over Q: [(125, 1)]
+[X] h = [2, -5, 1, 3, 4]: det M(w,h) has degree 175 (bound 175; 5 extra nodes consistent: true); order 30 at w = 0, 20 at w = 1; quotient degree 125, quotient(0) != 0: true, quotient(1) != 0: true
+    factorization of the quotient over Q: [(125, 1)]
+[X] h = [1, 0, 0, 0, 0]: det M(w,h) has degree -1 (bound 175; 5 extra nodes consistent: true); order 0 at w = 0, 0 at w = 1; quotient degree -1, quotient(0) != 0: false, quotient(1) != 0: false
+    (identically zero: this hyperplane contains a constant section)
+[X] gcd of the two quotients (h = [1,3,-4,7,13], [2,-5,1,3,4]): degree 0
+[X] f-side, w = 0: kernel dimensions [7, 6, 4, 2, 1], guaranteed order 20
+[X] f-side, w = 1: kernel dimensions [9, 8, 6, 4, 2, 1], guaranteed order 30
+[X] f-side h = [1, 3, -4, 7, 13]: degree 175 (extra nodes ok: true), orders 20 at 0, 30 at 1, quotient degree 125; equals the g-side determinant at 1-w up to a constant: true
+[X] f-side h = [2, -5, 1, 3, 4]: degree 175 (extra nodes ok: true), orders 20 at 0, 30 at 1, quotient degree 125; equals the g-side determinant at 1-w up to a constant: true
+[X] gcd of the two f-side quotients: degree 0
+total time 44.1 s

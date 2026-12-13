@@ -1,0 +1,47 @@
+[pt_chart1_F4_left] base field degree 1, mode point
+  lam = 4800; f_1 f_5 = -5//2
+  deg Phi = 6, Phi(0) = -10440, gcd(Phi, Phi') degree 0
+  => no repeated scale: excluded (exact)
+[pt_chart2_F4_left] base field degree 1, mode point
+  lam = -567//120320; f_1 f_5 = -7//75
+  deg Phi = 6, Phi(0) = -36848//54675, gcd(Phi, Phi') degree 0
+  => no repeated scale: excluded (exact)
+[pt_chart1_half] base field degree 1, mode point
+  all B_i = 0; all A_i = 0: false; only the projective point q (lam = oo) can satisfy the flag; q_5 = 0
+[pt_chart3_cubic_x2] base field degree 3, mode point
+  lam = 8963712//77*th^2 - 3242328//77*th + 284948//77; f_1 f_5 = -1//4*th^2 + 25//12*th - 1//4
+  rank below six => excluded
+[pt_chart3_cubic_half] base field degree 3, mode pencil
+  flag minors identically zero in lam: true; degrees [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1]
+  q_5 = 0 (lam = infinity gives the quartic q)
+  tail determinant degree in lam: identically zero
+  Disc degree 0
+  => no finite lam with a repeated scale
+[pencil_chart3_d2] base field degree 2, mode pencil
+  flag minors identically zero in lam: true; degrees [-1, -1, -1, -1, -1, -1]
+  q_5 = 0 (lam = infinity gives the quartic q)
+  tail determinant degree in lam: 5
+  Disc degree 55, gcd with tail degree 2
+  exact degenerate part: rank-loss gcd degree 0, f_1 f_5 gcd degree 1; remaining part degree 0
+  => EXCLUDED (every root is exactly degenerate)
+[pencil_chart3_d3] base field degree 3, mode pencil
+  flag minors identically zero in lam: true; degrees [-1, -1, -1, -1, -1, -1]
+  q_5 = 0 (lam = infinity gives the quartic q)
+  tail determinant degree in lam: identically zero
+  Disc degree 50
+  exact degenerate part: rank-loss gcd degree 5, f_1 f_5 gcd degree 1; remaining part degree 0
+  => EXCLUDED (every root is exactly degenerate)
+[pencil_chart2_cubic] base field degree 3, mode pencil
+  flag minors identically zero in lam: true; degrees [-1, -1, -1, -1, -1, -1]
+  q_5 = 0 (lam = infinity gives the quartic q)
+  tail determinant degree in lam: identically zero
+  Disc degree 50
+  exact degenerate part: rank-loss gcd degree 5, f_1 f_5 gcd degree 1; remaining part degree 0
+  => EXCLUDED (every root is exactly degenerate)
+[pencil_chart3_d10] base field degree 10, mode pencil
+  flag minors identically zero in lam: true; degrees [-1, -1, -1, -1, -1, -1]
+  q_5 = 0 (lam = infinity gives the quartic q)
+  tail determinant degree in lam: identically zero
+  Disc degree 50
+  exact degenerate part: rank-loss gcd degree 5, f_1 f_5 gcd degree 1; remaining part degree 0
+  => EXCLUDED (every root is exactly degenerate)
