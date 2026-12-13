@@ -1,0 +1,9 @@
+l = 10009, roots of mu mod l: [2210, 6164, 9828]
+root 2210: direct substitution mod z^10 mod l: W 0, Dz 0, Ez 0, R1z 0
+root 6164: direct substitution mod z^10 mod l: W 0, Dz 0, Ez 0, R1z 0
+root 9828: direct substitution mod z^10 mod l: W 0, Dz 0, Ez 0, R1z 0
+python3 $C/series_ctrl.py . series_N10.txt  0.20s user 0.02s system 90% cpu 0.241 total
+l = 10009, roots of mu mod l: [2210, 6164, 9828]
+root 2210: direct substitution mod z^10 mod l: W order 9, Dz order 9, Ez order 9, R1z 0
+root 6164: direct substitution mod z^10 mod l: W order 9, Dz order 9, Ez order 9, R1z 0
+root 9828: direct substitution mod z^10 mod l: W order 9, Dz order 9, Ez order 9, R1z 0

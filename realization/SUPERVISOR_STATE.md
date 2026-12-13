@@ -17,20 +17,21 @@ Updated 2026-12-13 evening.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 248
+## Next FINDINGS number: 250
 
 ## Records (explicit, classical order; all exact from order 28 to 41)
 88, 94, 100, 107, 115, 122, 131, 140, 147, 157, 166, 172, 180, 187 at orders 28-41 (FINDINGS 190, 191, 219, 221, 224,
 225, 227, 228).
 
 ## Running agents and what to do when they report
-- **Nothing runs** (2026-12-13, late evening). Weekly usage was reset on 2026-12-13.
+- **Running:** second check of Q19, `realization/checks/o14_qi_Q19_b/` (exact characteristic-zero lower bounds for
+  branch 2's 1,261 local orders and the degree-48 rank-loss orbit). When it reports: review, FINDINGS 250, commit.
 - **Order 14 / 24 stages:** every case excluded and checked twice (FINDINGS 208-240, 243); quoted inputs Q1-Q24 of
-  `realization/checks/o14_quoted_inputs/INVENTORY.md` checked twice (FINDINGS 241, 242, 244-247) except Q18 (one full
-  check, one partial), Q19 (one check), Q23 (new proof checked once). Proposed to the user: one follow-up round on
-  these three. Corrections for ChatGPT collected in FINDINGS 239-247 (not yet sent).
+  `realization/checks/o14_quoted_inputs/INVENTORY.md` checked twice (FINDINGS 241, 242, 244-249) except Q19 (one
+  check; second running). Corrections for ChatGPT collected in FINDINGS 239-249 (not yet sent).
 
 ## Committed today (latest)
+- FINDINGS 248-249: Q18 and Q23 now checked twice.
 - FINDINGS 241-247: quoted inputs of the order-14 proof (tasks A-E of the inventory); FINDINGS 243: Section 8 sub-case exact.
 - FINDINGS 240: round 10, II-beta/II-beta excluded (deg tau = 14,757), deg c <= 72 exact; checked twice.
 - FINDINGS 239: gamma Gb excluded in characteristic zero, checked twice.

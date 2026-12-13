@@ -1,0 +1,17 @@
+mode z: 5 generators, 45 target polynomials, 225 cofactor entries (1549215 terms), read in 0.1 s
+identities: 45 of 45 hold; 101385900 term products; 0.4 s
+RESULT: ALL IDENTITIES HOLD
+mode zstab: 5 generators, 1 target polynomials, 5 cofactor entries (78298 terms), read in 0.0 s
+identities: 1 of 1 hold; 5722063 term products; 0.0 s
+RESULT: ALL IDENTITIES HOLD
+PERTURBED: last term of target 45 changed by +1
+mode z: 5 generators, 45 target polynomials, 225 cofactor entries (1549215 terms), read in 0.1 s
+identity FAILS for target 45
+identities: 44 of 45 hold; 101385900 term products; 0.4 s
+RESULT: FAIL
+PERTURBED: last term of target 1 changed by +1
+mode zstab: 5 generators, 1 target polynomials, 5 cofactor entries (78298 terms), read in 0.0 s
+identity FAILS for target 1
+identities: 0 of 1 hold; 5722063 term products; 0.0 s
+RESULT: FAIL
+END

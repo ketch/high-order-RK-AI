@@ -14,11 +14,10 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   raises the lower bound for all explicit methods to 25 and settles order 14. Case split: `cgpt/order14-24/README.md`
   (ChatGPT, rounds 1-10; reduction checked twice, `realization/checks/o14_casesplit_{a,b}/`). Every case is excluded and
   checked twice (FINDINGS 208, 213, 215, 229-240, 243), and the quoted inputs listed in
-  `realization/checks/o14_quoted_inputs/INVENTORY.md` are checked twice (FINDINGS 241, 242, 244-247), except three:
-  Q18 (branch-2 one-end exclusions: one full check, one partial, FINDINGS 244), Q19 (exact lower bounds behind the
-  1,261 local orders of branch 2 and the degree-48 rank-loss orbit: one check) and Q23 (the new independent proof of
-  dim Q[x]/I' <= 510 for branch 1, FINDINGS 245: one check). Next: close these three; send ChatGPT the corrections
-  collected in FINDINGS 239-247 (e.g. the row-1 coefficient in round 10's `recurrence.md`); then one write-up.
+  `realization/checks/o14_quoted_inputs/INVENTORY.md` are checked twice (FINDINGS 241, 242, 244-249), except one:
+  Q19 (exact lower bounds behind the 1,261 local orders of branch 2 and the degree-48 rank-loss orbit: one check; a
+  second check, `realization/checks/o14_qi_Q19_b/`, is running). Next: close Q19; send ChatGPT the corrections
+  collected in FINDINGS 239-249 (e.g. the row-1 coefficient in round 10's `recurrence.md`); then one write-up.
 - **Order 15 with 27 stages** (lower bound 27, best method 28). A 27-stage tableau of linear order 15 exists modulo 31 but
   none of 32 lifts modulo 31^2 (`realization/one_more/order15_27c/`, unchecked); no real tableau found numerically. Next:
   decide between an exclusion proof (as at order 14) and a search for real 27-stage linear tableaux.

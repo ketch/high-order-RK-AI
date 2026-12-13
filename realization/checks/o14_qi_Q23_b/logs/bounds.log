@@ -1,0 +1,14 @@
+terms: W 253, D 154, E 34, R1 14631
+W  deg_Y  0 deg_c 21 deg_b 21  total  42  max|coef| 2^81.8
+D  deg_Y  3 deg_c  6 deg_b  9  total  18  max|coef| 2^32.5
+E  deg_Y  3 deg_c  5 deg_b  4  total  11  max|coef| 2^15.3
+R1 deg_Y 18 deg_c 40 deg_b 44  total  96  max|coef| 2^175.0
+lc_Y(D) equals lcD.txt: True
+deg_c r <= 228 (best w_Y = 0 among multiples of 1/2 in [-3,3])
+deg_b r <= 258 (best w_Y = -1)
+deg_b u_b <= 5418 (best weights (Y,c,b) = ('-1', '-1', '1'))
+   with (-1,-1,1): 5418
+deg_c u_c <= 10206 (best weights (Y,c,b) = ('0', '1', '0'))
+   with (0,1,0): 10206 = 258*21 + 21*228
+log2 ||W||_1 = 85.694835, log2 ||D||_1 = 36.012551, log2 ||R1||_1 = 181.839810
+H = ||W||_1^258 (||D||_1^18 ||R1||_1^3)^21: bit length 47178, log2 H = 47177.9199
