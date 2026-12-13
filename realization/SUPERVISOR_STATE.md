@@ -17,7 +17,7 @@ Updated 2026-12-12 07:44 +03.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 231
+## Next FINDINGS number: 232
 
 ## Records (explicit, classical order; all exact from order 28 to 38)
 88, 94, 100, 107, 115, 122, 131, 140, 148, 157, 166 at orders 28-38 (FINDINGS 190, 191, 219, 221, 224); orders 39, 40: Orders 39, 40:
@@ -32,12 +32,12 @@ Updated 2026-12-12 07:44 +03.
   have the result checked, and report.
 
 - **Order 14/24 (2026-12-13):** ChatGPT works on round 7 (II-beta/II-beta). Running checks, folders under
-  `realization/checks/`: `o14_branch2_b` (finishing; then FINDINGS for branch 2 with `o14_branch2_a`),
-  `o14_a2_quartic_b2` (second check of FINDINGS 215 (c)), `o14_a2_endcharts_{a,b}` (A2 one-end reduction),
+  `realization/checks/`: `o14_a2_quartic_b2` (second check of FINDINGS 215 (c)), `o14_a2_endcharts_{a,b}` (A2 one-end reduction),
   `o14_section8_b` (second check of README Section 8), `o14_bb_inputs_{a,b}` (B-B quoted inputs, exact.cpp for
   Ib/IIa); and `realization/one_more/order14_gamma_p4/` (exact treatment of the gamma family P4).
 
 ## Committed today (latest)
+- FINDINGS 231: order 14/24 branch 2, checks A and B.
 - FINDINGS 229: order 14/24, five B-B pairs excluded (round 6), checks A and B; round-5 run notes.
 - FINDINGS 228: 187-stage order-41 method (ChatGPT, `cgpt/order41/`), checks A and B; README, stage_bounds, figures
   extended to order 41.

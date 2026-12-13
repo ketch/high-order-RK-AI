@@ -1,0 +1,81 @@
+control: moving degree of (1:x) = 48 (expect 48), of (1:k) = 29 (expect 29)
+hyperplane degrees d_I (mod 65537):
+  d_12 = 72
+  d_13 = 91
+  d_23 = 72
+  d_14 = 91
+  d_24 = 76
+  d_34 = 70
+  d_15 = 86
+  d_25 = 72
+  d_35 = 70
+  d_45 = 59
+  d_123 = 99
+  d_124 = 103
+  d_134 = 105
+  d_234 = 86
+  d_125 = 99
+  d_135 = 105
+  d_235 = 86
+  d_145 = 101
+  d_245 = 86
+  d_345 = 80
+  d_1234 = 113
+  d_1235 = 113
+  d_1245 = 113
+  d_1345 = 115
+  d_2345 = 96
+  d_12345 = 123
+global m_I (nonzero, |I|<5):
+  m_1 = 59   e = 0
+  m_2 = 45   e = 0
+  m_3 = 56   e = 0
+  m_4 = 49   e = 0
+  m_5 = 44   e = 0
+  m_12 = 13   e = 10
+  m_15 = 1   e = 0
+  m_45 = 7   e = 9
+  m_123 = 4   e = 20
+  m_125 = 4   e = 10
+  m_145 = 4   e = 10
+  m_345 = 8   e = 18
+  m_1234 = 10   e = 28
+  m_1235 = 10   e = 20
+  m_1245 = 10   e = 20
+  m_1345 = 8   e = 20
+  m_2345 = 27   e = 27
+global flag charge sum m_I e_I = 2066
+
+per-fibre accounting (orders summed over the places of each base):
+  base 2*a - 1                  T =   243  flag charge =   243  additional =     0   [per factor: deg 1: ordH=288 ordR1=0 ordR5=9 ordJ=0]
+  base 2*a - 3                  T =   195  flag charge =   139  additional =    56   [per factor: deg 1: ordH=3700 ordR1=66 ordR5=65 ordJ=56]
+  base 3*a - 5                  T =   210  flag charge =   130  additional =    80   [per factor: deg 1: ordH=370 ordR1=11 ordR5=10 ordJ=0]
+  base 6*a - 5                  T =     0  flag charge =     0  additional =     0   [per factor: deg 1: ordH=1680 ordR1=28 ordR5=28 ordJ=28]
+  base a                        T =   728  flag charge =   480  additional =   248   [per factor: deg 1: ordH=8048 ordR1=166 ordR5=124 ordJ=112]
+  base a - 1                    T =   146  flag charge =     0  additional =   146   [per factor: deg 1: ordH=5686 ordR1=92 ordR5=96 ordJ=92]
+  base a - 2                    T =   304  flag charge =   210  additional =    94   [per factor: deg 1: ordH=424 ordR1=12 ordR5=0 ordJ=0]
+  base 3*a^2 - 3*a - 1          T =   486  flag charge =   486  additional =     0   [per factor: deg 1: ordH=288 ordR1=0 ordR5=9 ordJ=0; deg 1: ordH=288 ordR1=0 ordR5=9 ordJ=0]
+  base 6*a^2 - 15*a + 10        T =   270  flag charge =    38  additional =   232   [per factor: deg 1: ordH=2655 ordR1=43 ordR5=49 ordJ=41; deg 1: ordH=2655 ordR1=43 ordR5=49 ordJ=41]
+  base 6*a^2 - 9*a + 1          T =   320  flag charge =   304  additional =    16   [per factor: deg 2: ordH=240 ordR1=4 ordR5=8 ordJ=0]
+  base 9*a^2 - 23*a + 15        T =     0  flag charge =     0  additional =     0   [per factor: deg 2: ordH=3360 ordR1=56 ordR5=56 ordJ=56]
+  base 18*a^3 - 39*a^2 + 25*a - 3 T =   120  flag charge =     0  additional =   120   [per factor: deg 1: ordH=1360 ordR1=22 ordR5=22 ordJ=22; deg 1: ordH=1360 ordR1=22 ordR5=22 ordJ=22; deg 1: ordH=1360 ordR1=22 ordR5=22 ordJ=22]
+  base 108*a^8 - 1053*a^6 + 567*a^5 + 4761*a^4 - 9180*a^3 + 6243*a^2 - 1515*a + 125 T =    40  flag charge =     0  additional =    40   [per factor: deg 1: ordH=10 ordR1=0 ordR5=1 ordJ=0; deg 7: ordH=10 ordR1=0 ordR5=1 ordJ=0]
+  base 60912*a^8 - 532224*a^7 + 2011644*a^6 - 4273104*a^5 + 5541752*a^4 - 4453415*a^3 + 2140265*a^2 - 554250*a + 58500 T =     0  flag charge =     0  additional =     0   [per factor: deg 8: ordH=10 ordR1=1 ordR5=0 ordJ=0]
+  base 81648*a^10 - 800064*a^9 + 3484864*a^8 - 8828140*a^7 + 14281361*a^6 - 15227473*a^5 + 10633872*a^4 - 4651690*a^3 + 1150308*a^2 - 129875*a + 5225 T =   200  flag charge =     0  additional =   200   [per factor: deg 10: ordH=260 ordR1=4 ordR5=4 ordJ=4]
+  base 22009688064*a^16 - 350637196032*a^15 + 2597992683264*a^14 - 11862821107872*a^13 + 37287418208976*a^12 - 85350181443168*a^11 + 146774121101288*a^10 - 192826846784450*a^9 + 194875631481045*a^8 - 151357850834484*a^7 + 89601082110818*a^6 - 39779813041828*a^5 + 12907168340415*a^4 - 2942256483616*a^3 + 442714516860*a^2 - 39289817520*a + 1558656000 T =     0  flag charge =     0  additional =     0   [per factor: deg 1: ordH=10 ordR1=1 ordR5=0 ordJ=0; deg 3: ordH=10 ordR1=1 ordR5=0 ordJ=0; deg 3: ordH=10 ordR1=1 ordR5=0 ordJ=0; deg 4: ordH=10 ordR1=1 ordR5=0 ordJ=0; deg 5: ordH=10 ordR1=1 ordR5=0 ordJ=0]
+  base oo                       T =    65  flag charge =    36  additional =    29   [per factor: deg 1: ordH=4910 ordR1=79 ordR5=100 ordJ=79]
+total over bases: T = 3327, flag = 2066, additional = 1261
+R1, R5 after removing all bases: degrees 0, 0 (0 means every zero of v1, v5 lies over a listed base)
+H after removing all bases: degree 2208; squarefree layers:
+  multiplicity 10: degree 48 -> T contribution 480
+  multiplicity 1: degree 1728 -> T contribution 1728
+budget: 45*123 = 5535;  bases T + rest of H = 5535
+  layer multiplicity 10, irreducible factor of degree 1: rank loss at a root x (v1,v5 nonzero: true, simple on C: true)
+  layer multiplicity 10, irreducible factor of degree 1: rank loss at a root x (v1,v5 nonzero: true, simple on C: true)
+  layer multiplicity 10, irreducible factor of degree 2: rank loss at a root x (v1,v5 nonzero: true, simple on C: true)
+  layer multiplicity 10, irreducible factor of degree 3: rank loss at a root x (v1,v5 nonzero: true, simple on C: true)
+  layer multiplicity 10, irreducible factor of degree 41: rank loss at a root x (v1,v5 nonzero: true, simple on C: true)
+	User time (seconds): 19.74
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.40
+	Maximum resident set size (kbytes): 598200
+	Exit status: 0

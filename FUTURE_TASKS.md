@@ -14,10 +14,9 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   raises the lower bound for all explicit methods to 25 and settles order 14. Case split: `cgpt/order14-24/README.md`
   (ChatGPT, rounds 1-6). Excluded: branch 1, over Q (FINDINGS 208); the three A2 subcases, over characteristic 0 given
   quoted inputs (FINDINGS 215; common quartic/common quartic checked once); the B-B pairs I-alpha/II-beta (FINDINGS 213),
-  the five pairs involving I-beta or II-alpha (FINDINGS 229), and I-alpha/I-alpha, I-alpha/I-beta, I-alpha/II-alpha
-  (FINDINGS 230). Open: the B-B pair II-beta/II-beta (ChatGPT's round-6
-  pilot runs: `realization/one_more/order14_24_round6_runs/`); branch 2, which ChatGPT claims to exclude (checks
-  running: `realization/checks/o14_branch2_{a,b}/`); the A2 one-end reduction to ordinary II-beta F2
+  the five pairs involving I-beta or II-alpha (FINDINGS 229), I-alpha/I-alpha, I-alpha/I-beta, I-alpha/II-alpha
+  (FINDINGS 230); branch 2, given quoted inputs (FINDINGS 231). Open: the B-B pair II-beta/II-beta (ChatGPT's round-6
+  pilot runs: `realization/one_more/order14_24_round6_runs/`); the A2 one-end reduction to ordinary II-beta F2
   (`cgpt/order14-24/interior/end_checks/`, never checked); in branch 1, README Section 8 beyond {0,1}; the gamma family
   P4 of the lower-bound framework ([M] at two primes). The reduction (README Sections 1-10) was checked twice on
   2026-12-12 (`realization/checks/o14_casesplit_{a,b}/`): the case list is complete given these inputs (check A's rerun of

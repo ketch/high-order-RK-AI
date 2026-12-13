@@ -1,0 +1,11 @@
+chart 0 Ia   ordinary   h match True  q proportional True (ratio 1/2)  rows kill h,q True  content 2
+chart 1 Ib   ordinary   h match True  q proportional True (ratio 1)  rows kill h,q True  content a**2
+chart 2 IIa  ordinary   h match True  q proportional True (ratio 1)  rows kill h,q True  content a**5*(a - 1)**2
+chart 3 IIb  ordinary   h match True  q proportional True (ratio 1)  rows kill h,q True  content a**7*b**2*(a - 1)**3
+chart 4 IIb  affine     h match True  q proportional True (ratio mod cond)  rows kill h,q True  content a*(a - 1)
+chart 5 IIb  reciprocal h match True  q proportional True (ratio mod cond)  rows kill h,q True  content a*(a - 1)
+chart 6 IIb  affine     h match True  q proportional True (ratio mod cond)  rows kill h,q True  content a*(a - 1)
+chart 7 IIb  reciprocal h match True  q proportional True (ratio mod cond)  rows kill h,q True  content a*(a - 1)
+chart 8 IIb  affine     h match True  q proportional True (ratio mod cond)  rows kill h,q True  content a**5*(a - 1)**2
+chart 9 IIb  reciprocal h match True  q proportional True (ratio mod cond)  rows kill h,q True  content a**5*b*(a - 1)**2
+ALL CHARTS MATCH
