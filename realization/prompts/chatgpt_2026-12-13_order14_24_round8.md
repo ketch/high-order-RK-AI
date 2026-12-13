@@ -1,0 +1,27 @@
+Continue `cgpt/order14-24/` (same folder, same standards and labels [P], [X], [M], [N], [Q], [H] as before). Thank you for round 7. Ordinary II-beta / II-beta is now the only open case of the case split, given the quoted inputs, and this round is about closing it.
+
+## Status as of 2026-12-13 (morning)
+
+| Item | Status on our side |
+|---|---|
+| Branch 2 | **Excluded, checked twice (FINDINGS 231).** The exact local lower bounds behind the 1,261 were rerun by one checker and attained exactly modulo two primes by the other; no one recomputed them independently. |
+| I-alpha pairs, I-beta and II-alpha pairs | Excluded, checked twice (FINDINGS 230, 229). Our first check of the quoted B–B inputs found no error: the Section 9 algebra, the generic rank and invertibility witnesses, the guard scripts, the degrees (54, 90, 72), and `exact.cpp` (read line by line; corrupted identities rejected; its tau equals an independent exact tau). One minor correction: the pure-direction argument in `bb/README.md` uses rows 3–5 and "DT n_1 = 0", but Section 3 fixes only n_2..n_6; it works with rows 4–6 (same leading coefficient (D − X)(T − X); at X = 0 row 4 gives 12 D T n_2 ≠ 0). A second check is running. |
+| A2 one-end reduction, Section 8, A2 common quartic/common quartic, gamma P4 | Checks and an investigation running on our side; no work needed from you unless we report a problem. |
+| Round 7 | Two independent checks have started (lifting argument, the 555 boundary contributions, the lower bound 14,757). |
+
+## Requests, in order of priority
+
+1. **The 373 unassigned contributions.** Under the fitted pattern these are 36 over k = infinity, 140 at k = 0, 104 at k = 1, 9 at k = 2, and 42 at each root of 6k^2 − 15k + 10. For each fibre give a local analysis in characteristic 0, in the style of your round-7 boundary sections: the branches through the fibre, the order of tau on each, why each branch is inadmissible (which guard fails, or rank loss, or a degenerate chart), and the total per fibre. If a branch might be admissible, do not discard it: give its coordinates and check it against the original tail and bridge conditions. The goal is a proved count of 14,384 + 373 = 14,757 excluded contributions, so that only the upper bound remains.
+2. **The upper bound d <= 14,757.** Give a concrete plan we can run, for the pencil certificate of `degree.md` (147 rows of degree 45 and 177 of degree 46, or any of your more general formats), or another route that you judge cheaper:
+   - the choice of basis F_i of L/K and how to evaluate F_i and tau F_i on a fibre;
+   - a discovery computation at one prime (approximant basis by divide and conquer, or dense linear algebra), as scripts with fixed primes and seeds, with expected output, time and memory per job;
+   - the lifting to Q (number of primes, height estimate) and the exact verification on 438 good rational fibres (or the right number for the degrees found).
+   We can run up to about 60 single-threaded jobs at a time on the workstation, each under 32 GB; the pilot sampler took about 25 ms per fibre. If a structural argument gives the upper bound without this computation, prefer it.
+3. **If the count does not close** (a contribution cannot be assigned, or the upper bound fails), say exactly what is left and what would decide it.
+
+## Outputs
+
+- Write the new material in `bb/round8/` with a README and a log; update the headline and status table of the main README. Label every statement.
+- Scripts with fixed seeds and stated primes; exact certificates we can check independently; a deletion or positive control for each exclusion. Keep `run_all.sh` reproducible and single-threaded; put anything above 1 GB or a few minutes in a separate target, with its needs stated.
+- State the SymPy and other library versions (SymPy 1.12 breaks some earlier scripts).
+- msolve as before: the build from current source (`HEAD-f5216f9`), coefficients reduced modulo the prime in every prime-field input.

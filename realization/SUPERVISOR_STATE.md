@@ -34,7 +34,9 @@ Updated 2026-12-12 07:44 +03.
 - **Order 14/24 (2026-12-13):** ChatGPT works on round 7 (II-beta/II-beta). Running checks, folders under
   `realization/checks/`: `o14_a2_quartic_b2` (second check of FINDINGS 215 (c)), `o14_a2_endcharts_{a,b}` (A2 one-end reduction),
   `o14_section8_b` (second check of README Section 8), `o14_bb_inputs_{a,b}` (B-B quoted inputs, exact.cpp for
-  Ib/IIa); and `realization/one_more/order14_gamma_p4/` (exact treatment of the gamma family P4).
+  Ib/IIa; check A done, no error); `cgpt_o14_round7_{a,b}` (ChatGPT round 7); and
+  `realization/one_more/order14_gamma_p4/` (exact treatment of the gamma family P4). Round-8 prompt written
+  (`realization/prompts/chatgpt_2026-12-13_order14_24_round8.md`): the 373 unassigned contributions and the upper bound.
 
 ## Committed today (latest)
 - FINDINGS 231: order 14/24 branch 2, checks A and B.
