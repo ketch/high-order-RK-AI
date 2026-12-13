@@ -1,0 +1,20 @@
+set 1 (TAILFAC b^4+(4912695724/3873645747*a-1088241592/): mode flag, order ab, degrees (2, 4), lc unit: true
+   residue point (degrees 2, 1) pair 1: degenerate (Any[("0", "division vanishes identically in w")], Any[])
+   residue point (degrees 2, 1) pair 1: degenerate (Any[("0", "division vanishes identically in w")], Any[])
+   residue point (degrees 2, 2) pair 1: degenerate (Any[("0", "division vanishes identically in w")], Any[])
+set 2 (TAILFAC b^14+(140906877135349141311091/221815042): mode flag, order ab, degrees (2, 14), lc unit: true
+   residue point (degrees 2, 14) pair 1: excluded (1,)
+set 3 (TAILFAC b^4+(440594612/151759575*a-28278484/1011): mode flag, order ab, degrees (2, 4), lc unit: true
+   residue point (degrees 2, 1) pair 1: candidates (Any[("c=oo", "w=oo", nothing)],)
+   residue point (degrees 2, 3) pair 1: candidates (Any[("c=oo", "w=oo", nothing)],)
+set 4 (PENCFAC b+(2074/729*a-931/243)): mode pencil, order ab, degrees (2, 1), lc unit: true
+   residue point (degrees 2, 1) lambda 1188924008682544181*al + 2834410671601341421: excluded (2,)
+   residue point (degrees 2, 1) lambda 1139864718648355536*al + 776593998834628931: candidates (Any[("c=oo", "w=oo", nothing)],)
+   residue point (degrees 2, 1) lambda of degree 2: excluded (2,)
+RESULT exc_chart6_F2 p=4611686018427388039: residue shapes tested 9, excluded 3, unresolved 6
+   unresolved: (1, "pair 1", (:degenerate, Any[("0", "division vanishes identically in w")], Any[]))
+   unresolved: (1, "pair 1", (:degenerate, Any[("0", "division vanishes identically in w")], Any[]))
+   unresolved: (1, "pair 1", (:degenerate, Any[("0", "division vanishes identically in w")], Any[]))
+   unresolved: (3, "pair 1", (:candidates, Any[("c=oo", "w=oo", nothing)]))
+   unresolved: (3, "pair 1", (:candidates, Any[("c=oo", "w=oo", nothing)]))
+   unresolved: (4, "lambda 1139864718648355536*al + 776593998834628931", (:candidates, Any[("c=oo", "w=oo", nothing)]))

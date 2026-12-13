@@ -1,0 +1,47 @@
+LIB "primdec.lib";
+LIB "elim.lib";
+ring r = 0,(b),dp;
+option(redSB);
+short = 0;
+int i; int j; int k; int m;
+poly A(0..5); poly B(0..5);
+A(0) = (4018612500)*b^1+(-155925000); B(0) = (-32148900000)*b^2+(1493690625)*b^1+(-11900000);
+A(1) = (-574087500)*b^1+(22275000); B(1) = (4592700000)*b^2+(-213384375)*b^1+(1700000);
+A(2) = (114817500)*b^1+(-4455000); B(2) = (-918540000)*b^2+(42676875)*b^1+(-340000);
+A(3) = (-160744500)*b^1+(6237000); B(3) = (1285956000)*b^2+(-59747625)*b^1+(476000);
+A(4) = (78075900)*b^1+(-3029400); B(4) = (-624607200)*b^2+(29020275)*b^1+(-231200);
+A(5) = (918540)*b^2+(-35640)*b^1; B(5) = (-7348320)*b^3+(341415)*b^2+(-2720)*b^1;
+poly h(1..5); poly q(1..5);
+h(1) = 0; q(1) = (125);
+h(2) = (-4860); q(2) = (-9720)*b^1+(-255);
+h(3) = (20412); q(3) = (18144)*b^1+(221);
+h(4) = (-27216); q(4) = (-9072)*b^1+(-68);
+h(5) = (11664); q(5) = 0;
+proc shape(poly AA, poly BB) { poly ff(1..5); poly cf = 0; int jj; for (jj=1;jj<=5;jj++) { ff(jj) = BB*h(jj) - AA*q(jj); cf = gcd(cf, ff(jj)); } if (cf != 0) { for (jj=1;jj<=5;jj++) { ff(jj) = ff(jj)/cf; } } list LL = cf, ff(1), ff(2), ff(3), ff(4), ff(5); return(LL); }
+proc tail(list S) { matrix M[7][7]; int jj; for (jj=1;jj<=5;jj++) { M[jj,1] = S[jj+1]; M[jj+1,2] = S[jj+1]; M[jj+2,3] = S[jj+1]; M[jj+1,4] = S[jj+1]/(jj+1); M[jj+2,5] = S[jj+1]/(jj+1); M[jj+2,6] = S[jj+1]/((jj+1)*(jj+2)); M[jj+2,7] = q(jj)/((jj+1)*(jj+2)); } return(det(M)); }
+proc pr(string tag, poly p) { print("@" + tag + " " + string(p)); }
+proc prf(string tag, list F) { int ii; for (ii=1;ii<=size(F[1]);ii++) { print("@" + tag + " " + string(F[2][ii]) + " :: " + string(F[1][ii])); } }
+ideal C; poly g = 0;
+for (i=0;i<6;i++) { for (j=i+1;j<6;j++) { C = C, A(i)*B(j)-A(j)*B(i); } }
+C = simplify(C, 2); for (i=1;i<=ncols(C);i++) { g = gcd(g, C[i]); }
+pr("CONS", g);
+list S; poly G0; list FT;
+if (g == 0) {
+  G0 = gcd(A(0), B(0)); pr("G0", G0); prf("G0FAC", factorize(G0, 2));
+  S = shape(A(0)/G0, B(0)/G0); pr("FCONTENT", S[1]); for (j=1;j<=5;j++) { pr("FSTAR " + string(j), S[j+1]); }
+  FT = factorize(tail(S), 2); prf("TAILFAC", FT);
+} else {
+  list FG = factorize(g, 2); prf("CONSFAC", FG);
+  for (m=1;m<=size(FG[1]);m++) { ideal Cm = std(FG[1][m]);
+    for (k=0;k<6;k++) { if (reduce(B(k), Cm) != 0) { break; } }
+    if (k < 6) { S = shape(A(k), B(k)); pr("CURVE " + string(m) + " PAIR " + string(k) + " CONTENT", S[1]); 
+      for (j=1;j<=5;j++) { pr("CURVE " + string(m) + " FSTAR " + string(j), S[j+1]); } }
+    else { pr("CURVE " + string(m) + " ALLB0", FG[1][m]); } }
+  ideal R; for (i=1;i<=ncols(C);i++) { R[i] = C[i] / g; }
+  ideal Rs = std(R); print("@RESIDSTD " + string(Rs));
+}
+ideal PP; for (i=0;i<6;i++) { PP = PP, A(i), B(i); } PP = simplify(PP,2);
+poly gP = 0; for (i=1;i<=ncols(PP);i++) { gP = gcd(gP, PP[i]); } pr("PENCGCD", gP); prf("PENCFAC", factorize(gP, 2));
+ideal PQ = sat(PP, gP); PQ = std(PQ); print("@PENCPTDIM " + string(dim(PQ)));
+print("@PENCPTSTD " + string(PQ));
+quit;

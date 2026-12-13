@@ -1,0 +1,8 @@
+LIB "primdec.lib";
+ring r = 0,(b),dp;
+short = 0; option(redSB);
+poly A = (4018612500)*b^1+(-155925000); poly B = (-32148900000)*b^2+(1493690625)*b^1+(-11900000);
+poly G0 = gcd(A, B); ideal I = A/G0, B/G0; ideal S = std(I);
+print("@DIM " + string(dim(S)));
+print("@STD " + string(S));
+quit;

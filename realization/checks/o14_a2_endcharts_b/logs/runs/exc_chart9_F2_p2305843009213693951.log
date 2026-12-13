@@ -1,0 +1,15 @@
+set 1 (TAILFAC 544*b^2-68283*b+1469664): mode flag, order ab, degrees (1, 2), lc unit: true
+   residue point (degrees 1, 2) pair 1: degenerate (Any[("0", "division vanishes identically in w")], Any[])
+set 2 (TAILFAC 12950668*b^7-8666675055*b^6+179231312403): mode flag, order ab, degrees (1, 7), lc unit: true
+   residue point (degrees 1, 1) pair 1: excluded (2,)
+   residue point (degrees 1, 2) pair 1: excluded (4,)
+   residue point (degrees 1, 2) pair 1: excluded (4,)
+   residue point (degrees 1, 2) pair 1: excluded (3,)
+set 3 (TAILFAC b): mode flag, order ab, degrees (1, 1), lc unit: true
+   residue point (degrees 1, 1) pair 6: candidates (Any[("c=oo", "w=oo", nothing)],)
+set 4 (TAILFAC 22*b-567): mode flag, order ab, degrees (1, 1), lc unit: true
+   residue point (degrees 1, 1) pair 1: candidates (Any[("c=oo", "w=oo", nothing)],)
+RESULT exc_chart9_F2 p=2305843009213693951: residue shapes tested 7, excluded 4, unresolved 3
+   unresolved: (1, "pair 1", (:degenerate, Any[("0", "division vanishes identically in w")], Any[]))
+   unresolved: (3, "pair 6", (:candidates, Any[("c=oo", "w=oo", nothing)]))
+   unresolved: (4, "pair 1", (:candidates, Any[("c=oo", "w=oo", nothing)]))

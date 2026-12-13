@@ -1,0 +1,42 @@
+chart 0 Ia   ordinary   h equal True, q proportional True (json/mine 2), rows kill h,q True, content 2
+chart 1 Ib   ordinary   h equal True, q proportional True (json/mine 1), rows kill h,q True, content a**2
+chart 2 IIa  ordinary   h equal True, q proportional True (json/mine 1), rows kill h,q True, content a**5*(a - 1)**2
+chart 3 IIb  ordinary   h equal True, q proportional True (json/mine 1), rows kill h,q True, content a**7*b**2*(a - 1)**3
+chart 4 IIb  affine     h equal True, q proportional True (json/mine mod chart polynomial), rows kill h,q True, content a*(a - 1)
+chart 5 IIb  reciprocal h equal True, q proportional True (json/mine mod chart polynomial), rows kill h,q True, content a*(a - 1)
+chart 6 IIb  affine     h equal True, q proportional True (json/mine mod chart polynomial), rows kill h,q True, content a*(a - 1)
+chart 7 IIb  reciprocal h equal True, q proportional True (json/mine mod chart polynomial), rows kill h,q True, content a*(a - 1)
+chart 8 IIb  affine     h equal True, q proportional True (json/mine mod chart polynomial), rows kill h,q True, content a**5*(a - 1)**2
+chart 9 IIb  reciprocal h equal True, q proportional True (json/mine mod chart polynomial), rows kill h,q True, content a**5*b*(a - 1)**2
+F2
+   zero:node_identity           21 json generators, 21 of mine, matched 21, mine used 21
+   zero:opening                 6 json generators, 6 of mine, matched 6, mine used 6
+   zero:scale                   1 json generators, 1 of mine, matched 1, mine used 1
+   zero:second_integral         1 json generators, 1 of mine, matched 1, mine used 1
+   nonzero:independent_four     35 json generators, 35 of mine, matched 35, mine used 35
+   nonzero:linear_term          1 json generators, 1 of mine, matched 1, mine used 1
+   nonzero:node_differs_from_one 1 json generators, 1 of mine, matched 1, mine used 1
+   nonzero:nonzero_node         1 json generators, 1 of mine, matched 1, mine used 1
+   nonzero:quartic_line         5 json generators, 5 of mine, matched 5, mine used 5
+   nonzero:quintic_term         1 json generators, 1 of mine, matched 1, mine used 1
+   nonzero:rank_six             7 json generators, 7 of mine, matched 7, mine used 7
+   nonzero:scale                1 json generators, 1 of mine, matched 1, mine used 1
+   output:physical_quintic      5 json generators, 5 of mine, matched 5, mine used 5
+F4
+   zero:node_identity           21 json generators, 21 of mine, matched 21, mine used 21
+   zero:opening                 10 json generators, 10 of mine, matched 10, mine used 10
+   zero:scale                   1 json generators, 1 of mine, matched 1, mine used 1
+   zero:second_integral         1 json generators, 1 of mine, matched 1, mine used 1
+   nonzero:independent_four     35 json generators, 35 of mine, matched 35, mine used 35
+   nonzero:linear_term          1 json generators, 1 of mine, matched 1, mine used 1
+   nonzero:node_differs_from_one 1 json generators, 1 of mine, matched 1, mine used 1
+   nonzero:nonzero_node         1 json generators, 1 of mine, matched 1, mine used 1
+   nonzero:quartic_line         5 json generators, 5 of mine, matched 5, mine used 5
+   nonzero:quintic_term         1 json generators, 1 of mine, matched 1, mine used 1
+   nonzero:rank_six             7 json generators, 7 of mine, matched 7, mine used 7
+   nonzero:scale                1 json generators, 1 of mine, matched 1, mine used 1
+   output:physical_quintic      5 json generators, 5 of mine, matched 5, mine used 5
+joint
+   zero:central_block           8 json generators, 8 of mine, matched 8, mine used 8
+   nonzero:coupling             1 json generators, 1 of mine, matched 1, mine used 1
+ALL MATCH

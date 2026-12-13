@@ -1,0 +1,8 @@
+LIB "primdec.lib";
+ring r = 0,(a,b),dp;
+short = 0; option(redSB);
+poly A = (-2)*a^2; poly B = (-216)*a^4+(-216)*a^3+(36)*a^2*b^1;
+poly G0 = gcd(A, B); ideal I = A/G0, B/G0; ideal S = std(I);
+print("@DIM " + string(dim(S)));
+list M = minAssGTZ(I); int k; for (k=1;k<=size(M);k++) { print("@ZERO " + string(M[k])); }
+quit;

@@ -1,0 +1,283 @@
+=== chart 0 F2
+  CONS     0
+  G0       a^2
+  G0FAC    mult 2  bidegree (1, 0)  a
+  FCONTENT 1
+  TAILFAC  mult 1  bidegree (2, 1)  -6*a^2-6*a+b
+  TAILFAC  mult 1  bidegree (7, 4)  6912*a^7+20736*a^6-3168*a^5*b+264*a^4*b^2+20736*a^5-6336*a^4*b+792*a^3*b^2-38*a^2*b^3+6912...
+  TAILFAC  mult 2  bidegree (1, 0)  a
+  PENCGCD  a^2
+  PENCFAC  mult 2  bidegree (1, 0)  a
+  PENCPTDIM -1
+  PENCPT   1 1
+  shape degrees [(1, 0), (0, 1), (2, 1), (2, 1), (2, 1)]
+=== chart 0 F4
+  CONS     a*b
+  CONSFAC  mult 1  bidegree (1, 0)  a
+  CONSFAC  mult 1  bidegree (0, 1)  b
+  curve 1: pair 6, content b
+  curve 2: pair 3, content a
+  RESID    1 b,a
+  PENCGCD  1
+  PENCFAC  mult 1  bidegree (0, 0)  1
+  PENCPTDIM 0
+  PENCPT   1 b,a
+=== chart 1 F2
+  CONS     0
+  G0       2*a^7-9*a^6+12*a^5-5*a^4
+  G0FAC    mult 1  bidegree (1, 0)  2*a-5
+  G0FAC    mult 2  bidegree (1, 0)  a-1
+  G0FAC    mult 4  bidegree (1, 0)  a
+  FCONTENT 1
+  TAILFAC  mult 1  bidegree (8, 2)  48*a^8*b^2-260*a^7*b^2-92*a^7*b+476*a^6*b^2+380*a^6*b-310*a^5*b^2-8*a^6-596*a^5*b+28*a^4*b...
+  TAILFAC  mult 1  bidegree (27, 7)  18432*a^27*b^7-1234944*a^27*b^6-407040*a^26*b^7+55296*a^27*b^5+22520832*a^26*b^6+4081280*a...
+  TAILFAC  mult 2  bidegree (4, 1)  24*a^4*b-50*a^3*b+2*a^3+29*a^2*b-5*a^2+4*a-1
+  TAILFAC  mult 4  bidegree (1, 0)  a-1
+  TAILFAC  mult 6  bidegree (1, 0)  a
+  PENCGCD  a^3-2*a^2+a
+  PENCFAC  mult 1  bidegree (1, 0)  a
+  PENCFAC  mult 2  bidegree (1, 0)  a-1
+  PENCPTDIM 0
+  PENCPT   1 b,a-1/2
+  shape degrees [(8, 1), (8, 2), (8, 2), (8, 2), (8, 2)]
+=== chart 1 F4
+  CONS     16*a^7*b-62*a^6*b-2*a^6+87*a^5*b+9*a^5-52*a^4*b-16*a^4+11*a^3*b+14*a^3-6*a^2+a
+  CONSFAC  mult 1  bidegree (1, 0)  a
+  CONSFAC  mult 1  bidegree (1, 0)  2*a-1
+  CONSFAC  mult 1  bidegree (3, 1)  8*a^3*b-11*a^2*b-a^2+2*a-1
+  CONSFAC  mult 2  bidegree (1, 0)  a-1
+  curve 1: pair 9, content 1
+  curve 2: pair 0, content a^5-2*a^4+a^3
+  curve 3: pair 0, content a^5-2*a^4+a^3
+  curve 4: pair 6, content a
+  RESID    1 b,a-1
+  PENCGCD  1
+  PENCFAC  mult 1  bidegree (0, 0)  1
+  PENCPTDIM 0
+  PENCPT   1 b,a-1
+=== chart 2 F2
+  CONS     0
+  G0       6*a^10-45*a^9+139*a^8-227*a^7+207*a^6-100*a^5+20*a^4
+  G0FAC    mult 1  bidegree (1, 0)  a-2
+  G0FAC    mult 1  bidegree (2, 0)  6*a^2-15*a+10
+  G0FAC    mult 3  bidegree (1, 0)  a-1
+  G0FAC    mult 4  bidegree (1, 0)  a
+  FCONTENT 1
+  TAILFAC  mult 1  bidegree (14, 2)  1296*a^14-10368*a^13+30888*a^12-28080*a^11-68355*a^10+432*a^9*b+248472*a^9-2736*a^8*b-3616...
+  TAILFAC  mult 1  bidegree (48, 7)  470184984576*a^48+2977838235648*a^47-399944572157952*a^46+8384739172909056*a^45-9941548975...
+  TAILFAC  mult 2  bidegree (2, 0)  6*a^2-15*a+10
+  TAILFAC  mult 2  bidegree (6, 1)  108*a^6-360*a^5+411*a^4-177*a^3+46*a^2+18*a*b-53*a-15*b+25
+  TAILFAC  mult 6  bidegree (1, 0)  a
+  TAILFAC  mult 8  bidegree (1, 0)  a-1
+  PENCGCD  6*a^5-27*a^4+46*a^3-35*a^2+10*a
+  PENCFAC  mult 1  bidegree (1, 0)  a
+  PENCFAC  mult 1  bidegree (2, 0)  6*a^2-15*a+10
+  PENCFAC  mult 2  bidegree (1, 0)  a-1
+  PENCPTDIM 0
+  PENCPT   1 137781*b^3-181035*b^2-18750*b-5500,61236/41725*b^2+a-4887/3338*b-1767/1669
+  shape degrees [(14, 1), (14, 2), (14, 2), (14, 2), (14, 2)]
+=== chart 2 F4
+  CONS     216*a^13-2052*a^12+8550*a^11-20295*a^10+29589*a^9+36*a^8*b-25974*a^8-258*a^7*b+11037*a^7+786*a^6*b+1...
+  CONSFAC  mult 1  bidegree (1, 0)  a
+  CONSFAC  mult 1  bidegree (2, 0)  6*a^2-15*a+10
+  CONSFAC  mult 1  bidegree (7, 1)  36*a^7-144*a^6+195*a^5-72*a^4-51*a^3+6*a^2*b+39*a^2-10*a*b+3*b-3
+  CONSFAC  mult 3  bidegree (1, 0)  a-1
+  curve 1: pair 9, content 1
+  curve 2: pair 6, content a
+  curve 3: pair 0, content 6*a^8-33*a^7+73*a^6-81*a^5+45*a^4-10*a^3
+  curve 4: pair 6, content a
+  RESID    1 b,a-1
+  RESID    2 b-1,6*a^2-15*a+10
+  PENCGCD  1
+  PENCFAC  mult 1  bidegree (0, 0)  1
+  PENCPTDIM 0
+  PENCPT   1 b,a-1
+  PENCPT   2 b-1,6*a^2-15*a+10
+=== chart 3 F2
+  CONS     0
+  G0       54*a^7*b^5-90*a^6*b^6+36*a^5*b^7-288*a^7*b^4+93*a^6*b^5+321*a^5*b^6-168*a^4*b^7+414*a^7*b^3+831*a^6*...
+  G0FAC    mult 1  bidegree (2, 2)  -3*a^2*b+3*a*b^2+10*a^2+5*a*b-8*b^2-20*a+10*b
+  G0FAC    mult 1  bidegree (3, 3)  -18*a^3*b^2+12*a^2*b^3+36*a^3*b+15*a^2*b^2-24*a*b^3-18*a^3-65*a^2*b+25*a*b^2+12*b^3+37*a^2...
+  G0FAC    mult 2  bidegree (1, 0)  a
+  G0FAC    mult 2  bidegree (0, 1)  b
+  FCONTENT 1
+  TAILFAC  mult 1  bidegree (14, 8)  104976*a^14*b^4-279936*a^13*b^5+279936*a^12*b^6-124416*a^11*b^7+20736*a^10*b^8-384912*a^14...
+  TAILFAC  mult 1  bidegree (48, 29)  124937789194027008*a^48*b^15-1006443301840773120*a^47*b^16+3644018851492454400*a^46*b^17-7...
+  TAILFAC  mult 2  bidegree (0, 1)  b
+  TAILFAC  mult 2  bidegree (12, 7)  -34992*a^12*b^3+64152*a^11*b^4-36936*a^10*b^5+5184*a^9*b^6+864*a^8*b^7+93312*a^12*b^2+1827...
+  TAILFAC  mult 5  bidegree (1, 0)  a
+  PENCGCD  18*a^3*b^2-12*a^2*b^3-36*a^3*b-15*a^2*b^2+24*a*b^3+18*a^3+65*a^2*b-25*a*b^2-12*b^3-37*a^2-21*a*b+23*...
+  PENCFAC  mult 1  bidegree (3, 3)  -18*a^3*b^2+12*a^2*b^3+36*a^3*b+15*a^2*b^2-24*a*b^3-18*a^3-65*a^2*b+25*a*b^2+12*b^3+37*a^2...
+  PENCPTDIM 0
+  PENCPT   1 b,a-1
+  PENCPT   2 b,6*a-5
+  PENCPT   3 8*b^2-22*b+17,6*a+4*b-13
+  PENCPT   4 49392*b^10-353976*b^9+1111460*b^8-1998118*b^7+2253004*b^6-1642463*b^5+772525*b^4-228480*b^3+40402*b^2-3845*b+150,327148429282416*b^9-2309555840275320*b^8+7109...
+  PENCPT   5 b-1,a
+  PENCPT   6 34*b^3-135*b^2+163*b-63,68*b^2+33*a-185*b+81
+  shape degrees [(14, 8), (14, 8), (14, 8), (14, 8), (14, 8)]
+=== chart 3 F4
+  CONS     5832*a^11*b^4-9720*a^10*b^5+5184*a^9*b^6-864*a^8*b^7-21384*a^11*b^3-13932*a^10*b^4+61020*a^9*b^5-367...
+  CONSFAC  mult 1  bidegree (11, 7)  -5832*a^11*b^4+9720*a^10*b^5-5184*a^9*b^6+864*a^8*b^7+21384*a^11*b^3+13932*a^10*b^4-61020*...
+  curve 1: pair 0, content a*b
+  RESID    1 b,a-1
+  RESID    2 b,6*a-5
+  RESID    3 b,a
+  RESID    4 6*b^2-15*b+10,a-b
+  RESID    5 b-2,2*a-3
+  RESID    6 b-1,a
+  RESID    7 b-1,a-1
+  RESID    8 2*b-1,18*a^3-39*a^2+25*a-3
+  RESID    9 4*b-5,a
+  RESID    10 3*b^2-7*b+5,3*a+b-5
+  PENCGCD  1
+  PENCFAC  mult 1  bidegree (0, 0)  1
+  PENCPTDIM 0
+  PENCPT   1 b,a-1
+  PENCPT   2 b,6*a-5
+  PENCPT   3 b,a
+  PENCPT   4 6*b^2-15*b+10,a-b
+  PENCPT   5 b-2,2*a-3
+  PENCPT   6 b-1,a-1
+  PENCPT   7 4*b-5,a
+  PENCPT   8 3*b^2-7*b+5,3*a+b-5
+  PENCPT   9 2*b-1,18*a^3-39*a^2+25*a-3
+=== chart 4 F2
+  CONS     0
+  G0       65536*b^2+104640*b-165825
+  G0FAC    mult 1  bidegree (0, 1)  64*b+165
+  G0FAC    mult 1  bidegree (0, 1)  1024*b-1005
+  FCONTENT 1
+  TAILFAC  mult 1  bidegree (0, 3)  398848*b^3-840960*b^2+525150*b-104625
+  TAILFAC  mult 1  bidegree (0, 12)  521656692804411195392*b^12+6926421235792934338560*b^11-67739262021936768614400*b^10+242996...
+  TAILFAC  mult 2  bidegree (0, 3)  677888*b^3-1461600*b^2+916650*b-178875
+  TAILFAC  mult 5  bidegree (0, 1)  32*b-39
+  PENCGCD  64*b+165
+  PENCFAC  mult 1  bidegree (0, 1)  64*b+165
+  PENCPTDIM -1
+  PENCPTSTD 1
+=== chart 4 F4
+  CONS     48128*b^3+3744*b^2-112050*b+43875
+  CONSFAC  mult 1  bidegree (0, 1)  32*b-39
+  CONSFAC  mult 1  bidegree (0, 2)  1504*b^2+1950*b-1125
+  curve 1: 1 ALLB0 32*b-39
+  curve 2: pair 0, content 1
+  RESIDSTD 1
+  PENCGCD  1
+  PENCFAC  mult 1  bidegree (0, 0)  1
+  PENCPTDIM -1
+  PENCPTSTD 1
+=== chart 5 F2
+  CONS     0
+  G0       165825*b^2-104640*b-65536
+  G0FAC    mult 1  bidegree (0, 1)  165*b+64
+  G0FAC    mult 1  bidegree (0, 1)  1005*b-1024
+  FCONTENT 1
+  TAILFAC  mult 1  bidegree (0, 3)  104625*b^3-525150*b^2+840960*b-398848
+  TAILFAC  mult 1  bidegree (0, 12)  58993973136474609375*b^12-1116816462791894531250*b^11+9497329216012968750000*b^10-47828281...
+  TAILFAC  mult 2  bidegree (0, 3)  178875*b^3-916650*b^2+1461600*b-677888
+  TAILFAC  mult 5  bidegree (0, 1)  39*b-32
+  PENCGCD  165*b+64
+  PENCFAC  mult 1  bidegree (0, 1)  165*b+64
+  PENCPTDIM -1
+  PENCPTSTD 1
+=== chart 5 F4
+  CONS     43875*b^3-112050*b^2+3744*b+48128
+  CONSFAC  mult 1  bidegree (0, 1)  39*b-32
+  CONSFAC  mult 1  bidegree (0, 2)  1125*b^2-1950*b-1504
+  curve 1: 1 ALLB0 39*b-32
+  curve 2: pair 0, content 1
+  RESIDSTD 1
+  PENCGCD  1
+  PENCFAC  mult 1  bidegree (0, 0)  1
+  PENCPTDIM -1
+  PENCPTSTD 1
+=== chart 6 F2
+  CONS     0
+  G0       23914845*b^2+(261081873*a-349412616)*b+(-69475811*a+72308337)
+  G0FAC    mult 1  bidegree (1, 1)  b+(2074/729*a-931/243)
+  G0FAC    mult 1  bidegree (1, 1)  b+(29423/3645*a-13097/1215)
+  FCONTENT 1
+  TAILFAC  mult 1  bidegree (1, 4)  b^4+(4912695724/3873645747*a-1088241592/1291215249)*b^3+(13504599012712/8471663248689*a-52...
+  TAILFAC  mult 1  bidegree (1, 14)  b^14+(140906877135349141311091/22181504290143676788528*a-1567404417123327522268/4621146727...
+  TAILFAC  mult 2  bidegree (1, 4)  b^4+(440594612/151759575*a-28278484/10117305)*b^3+(29708053718/13275927621*a-12502109948/4...
+  PENCGCD  729*b+(2074*a-2793)
+  PENCFAC  mult 1  bidegree (1, 1)  b+(2074/729*a-931/243)
+  PENCPTDIM -1
+  PENCPTSTD 1
+=== chart 6 F4
+  CONS     5292572608355895*b^3+(24398218026735948*a-31441010605149816)*b^2+(263480135984028*a-1788515841584376...
+  CONSFAC  mult 1  bidegree (1, 3)  b^3+(188928196/40983165*a-81154744/13661055)*b^2+(13386177716/268890545565*a-30288672824/8...
+  curve 1: pair 0, content 1
+  RESIDSTD 1
+  PENCGCD  1
+  PENCFAC  mult 1  bidegree (0, 0)  1
+  PENCPTDIM -1
+  PENCPTSTD 1
+=== chart 7 F2
+  CONS     0
+  G0       163711575*b^2+(-2031205275*a+2461631775)*b+(625282299*a-947168620)
+  G0FAC    mult 1  bidegree (1, 1)  b+(-6222/685*a+4513/411)
+  G0FAC    mult 1  bidegree (1, 1)  b+(-88269/26555*a+64622/15933)
+  FCONTENT 1
+  TAILFAC  mult 1  bidegree (1, 4)  b^4+(-24245186880864/268162608895*a+18594118551118/160897565337)*b^3+(-375489698645073/268...
+  TAILFAC  mult 1  bidegree (1, 14)  b^14+(-515197727060568401541133999933953/1706388384368468182912441486178*a+394133606479310...
+  TAILFAC  mult 2  bidegree (1, 4)  b^4+(-4967547052821/53028767135*a+3818348714804/31817260281)*b^3+(-29198636942253/21211506...
+  PENCGCD  2055*b+(-18666*a+22565)
+  PENCFAC  mult 1  bidegree (1, 1)  b+(-6222/685*a+4513/411)
+  PENCPTDIM -1
+  PENCPTSTD 1
+=== chart 7 F4
+  CONS     1799241930000*b^3+(-108207126239400*a+135813901729500)*b^2+(10099779007320*a-75152026934100)*b+(3956...
+  CONSFAC  mult 1  bidegree (1, 3)  b^3+(-20038356711/333192950*a+10060289017/133277180)*b^2+(9351647229/1665964750*a-83502252...
+  curve 1: pair 0, content 1
+  RESIDSTD 1
+  PENCGCD  1
+  PENCFAC  mult 1  bidegree (0, 0)  1
+  PENCPTDIM -1
+  PENCPTSTD 1
+=== chart 8 F2
+  CONS     0
+  G0       1
+  G0FAC    mult 1  bidegree (0, 0)  1
+  FCONTENT 1
+  TAILFAC  mult 1  bidegree (0, 2)  1469664*b^2-68283*b+544
+  TAILFAC  mult 1  bidegree (0, 7)  21873223156083457536*b^7-3673264492757181168*b^6+250868706016694220*b^5-8897532679871388*b...
+  TAILFAC  mult 2  bidegree (0, 1)  567*b-22
+  PENCGCD  1
+  PENCFAC  mult 1  bidegree (0, 0)  1
+  PENCPTDIM -1
+  PENCPTSTD 1
+=== chart 8 F4
+  CONS     567*b-17
+  CONSFAC  mult 1  bidegree (0, 1)  567*b-17
+  curve 1: pair 0, content 1
+  RESIDSTD 1
+  PENCGCD  1
+  PENCFAC  mult 1  bidegree (0, 0)  1
+  PENCPTDIM -1
+  PENCPTSTD 1
+=== chart 9 F2
+  CONS     0
+  G0       b
+  G0FAC    mult 1  bidegree (0, 1)  b
+  FCONTENT 1
+  TAILFAC  mult 1  bidegree (0, 2)  544*b^2-68283*b+1469664
+  TAILFAC  mult 1  bidegree (0, 7)  12950668*b^7-8666675055*b^6+1792313124039*b^5-173203350415452*b^4+8897532679871388*b^3-250...
+  TAILFAC  mult 2  bidegree (0, 1)  b
+  TAILFAC  mult 2  bidegree (0, 1)  22*b-567
+  PENCGCD  1
+  PENCFAC  mult 1  bidegree (0, 0)  1
+  PENCPTDIM -1
+  PENCPTSTD 1
+=== chart 9 F4
+  CONS     17*b^2-567*b
+  CONSFAC  mult 1  bidegree (0, 1)  b
+  CONSFAC  mult 1  bidegree (0, 1)  17*b-567
+  curve 1: pair 6, content 1
+  curve 2: pair 0, content b
+  RESIDSTD 1
+  PENCGCD  1
+  PENCFAC  mult 1  bidegree (0, 0)  1
+  PENCPTDIM -1
+  PENCPTSTD 1

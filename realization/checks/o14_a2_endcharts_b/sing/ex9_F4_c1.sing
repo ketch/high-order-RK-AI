@@ -1,0 +1,44 @@
+ring r = 0,(c,w,y,l,a,b),dp;
+option(redSB);
+int j; int k;
+ideal I = (6)*a^1+(-5), (1)*b^1;
+I = std(I); print("@DIMI " + string(dim(I) - 4));
+poly h(1..5); poly q(1..5);
+h(1) = reduce(0, I); q(1) = reduce((125/11664)*b^1, I);
+h(2) = reduce((-5/12), I); q(2) = reduce((-85/3888)*b^1+(-5/6), I);
+h(3) = reduce((7/4), I); q(3) = reduce((221/11664)*b^1+(14/9), I);
+h(4) = reduce((-7/3), I); q(4) = reduce((-17/2916)*b^1+(-7/9), I);
+h(5) = reduce((1), I); q(5) = reduce(0, I);
+poly f(1..5);
+poly Ak; poly Bk; int found = 0;
+if (found == 0) { Ak = reduce((4375/559872)*b^1, I); Bk = reduce((-393125/1632586752)*b^2+(-4375/2519424)*b^1, I); if (Bk != 0) { found = 1; } }
+if (found == 0) { Ak = reduce((-4375/209952)*b^1, I); Bk = reduce((10625/22674816)*b^2+(4375/419904)*b^1, I); if (Bk != 0) { found = 2; } }
+if (found == 0) { Ak = reduce((625/46656)*b^1, I); Bk = reduce((-10625/45349632)*b^2+(-625/69984)*b^1, I); if (Bk != 0) { found = 3; } }
+if (found == 0) { Ak = reduce((6125/139968)*b^1, I); Bk = reduce((-252875/408146688)*b^2+(-42875/1259712)*b^1, I); if (Bk != 0) { found = 4; } }
+if (found == 0) { Ak = reduce((-875/23328)*b^1, I); Bk = reduce((27625/68024448)*b^2+(875/26244)*b^1, I); if (Bk != 0) { found = 5; } }
+if (found == 0) { Ak = reduce((875/34992)*b^1, I); Bk = reduce((-2125/11337408)*b^2+(-875/34992)*b^1, I); if (Bk != 0) { found = 6; } }
+if (found == 0) { Ak = reduce((-2975/52488)*b^1+(-1225/1296), I); Bk = reduce((7225/12754584)*b^2+(20825/419904)*b^1+(1225/972), I); if (Bk != 0) { found = 7; } }
+if (found == 0) { Ak = reduce((2465/46656)*b^1+(35/36), I); Bk = reduce((-18785/45349632)*b^2+(-3485/69984)*b^1+(-35/27), I); if (Bk != 0) { found = 8; } }
+if (found == 0) { Ak = reduce((-85/1944)*b^1+(-35/36), I); Bk = reduce((1445/5668704)*b^2+(85/1944)*b^1+(35/27), I); if (Bk != 0) { found = 9; } }
+if (found == 0) { Ak = reduce((833/34992)*b^1+(49/54), I); Bk = reduce((-3757/34012224)*b^2+(-833/34992)*b^1+(-98/81), I); if (Bk != 0) { found = 10; } }
+print("@PAIR " + string(found));
+if (found == 0) { for (j=1;j<=5;j++) { f(j) = q(j); } } else { for (j=1;j<=5;j++) { f(j) = reduce(Bk*h(j) - Ak*q(j), I); } }
+matrix Q[7][6]; for (j=1;j<=5;j++) { Q[j,1] = f(j); Q[j+1,2] = f(j); Q[j+2,3] = f(j); Q[j+1,4] = f(j)/(j+1); Q[j+2,5] = f(j)/(j+1); Q[j+2,6] = f(j)/((j+1)*(j+2)); }
+poly M(1..7); matrix S[6][6]; int ii; int rr;
+for (k=1;k<=7;k++) { rr = 0; for (ii=1;ii<=7;ii++) { if (ii != k) { rr++; for (j=1;j<=6;j++) { S[rr,j] = Q[ii,j]; } } } M(k) = reduce((-1)^(k-1) * det(S), I); }
+int allzero = 1; for (k=1;k<=7;k++) { if (M(k) != 0) { allzero = 0; } } print("@RANKLOSS_IDENTICALLY " + string(allzero));
+poly Phi = 0; list KC = list(1,-27,225,-825,1485,-1287,429); for (k=1;k<=7;k++) { Phi = Phi + KC[k]*M(k)*c^(k-1); }
+matrix N[7][5]; poly g1; poly g2; poly g3;
+for (ii=1;ii<=7;ii++) { if (ii>=2 && ii<=6) { g1 = f(ii-1); } else { g1 = 0; } if (ii>=3) { g2 = f(ii-2); } else { g2 = 0; } if (ii>=3 && ii<=7) { g3 = f(ii-2)/(ii-1); } else { g3 = 0; } poly e0; if (ii<=5) { e0 = f(ii); } else { e0 = 0; } poly e1; if (ii>=2 && ii<=6) { e1 = f(ii-1)/ii; } else { e1 = 0; } N[ii,1] = c*g1 - w*e0; N[ii,2] = c*g2 - w*g1; N[ii,3] = c*g3 - w*e1; if (ii>=3) { N[ii,4] = f(ii-2)/((ii-1)*ii); } N[ii,5] = KC[ii]*c^(ii-1); kill e0; kill e1; }
+ideal NM = minor(N, 5);
+poly Dp = 0; poly uk;
+uk = (-336)*M(1)*c^0+(7560)*M(2)*c^1+(-50400)*M(3)*c^2+(138600)*M(4)*c^3+(-166320)*M(5)*c^4+(72072)*M(6)*c^5; Dp = Dp + uk*(1-w)^0;
+uk = (7560)*M(1)*c^0+(-166320)*M(2)*c^1+(1083600)*M(3)*c^2+(-2910600)*M(4)*c^3+(3409560)*M(5)*c^4+(-1441440)*M(6)*c^5; Dp = Dp + uk*(1-w)^1;
+uk = (-50400)*M(1)*c^0+(1083600)*M(2)*c^1+(-6904800)*M(3)*c^2+(18156600)*M(4)*c^3+(-20845440)*M(5)*c^4+(8648640)*M(6)*c^5; Dp = Dp + uk*(1-w)^2;
+uk = (138600)*M(1)*c^0+(-2910600)*M(2)*c^1+(18156600)*M(3)*c^2+(-46846800)*M(4)*c^3+(52889760)*M(5)*c^4+(-21621600)*M(6)*c^5; Dp = Dp + uk*(1-w)^3;
+uk = (-166320)*M(1)*c^0+(3409560)*M(2)*c^1+(-20845440)*M(3)*c^2+(52889760)*M(4)*c^3+(-58877280)*M(5)*c^4+(23783760)*M(6)*c^5; Dp = Dp + uk*(1-w)^4;
+uk = (72072)*M(1)*c^0+(-1441440)*M(2)*c^1+(8648640)*M(3)*c^2+(-21621600)*M(4)*c^3+(23783760)*M(5)*c^4+(-9513504)*M(6)*c^5; Dp = Dp + uk*(1-w)^5;
+ideal J = I, Phi, NM, Dp, y*c*w*(1-w)*f(1)*f(5) - 1;
+option(prot); J = std(J); option(noprot);
+print("@RESULT " + string(J));
+quit;

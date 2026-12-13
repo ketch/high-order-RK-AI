@@ -1,0 +1,41 @@
+// ** redefining blowup0 (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining blowup0 (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining elimRing (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining elimRing (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining elim (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining elim (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining elim2 (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining elim2 (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining elim1 (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining elim1 (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining nselect (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining nselect (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining sat (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining sat (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining sat_with_exp (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining sat_with_exp (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining select (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining select (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining select1 (LIB "elim.lib";) sing/dec0_F4.sing:2
+// ** redefining select1 (LIB "elim.lib";) sing/dec0_F4.sing:2
+@CONS a*b
+@CONSFAC 1 :: a
+@CONSFAC 1 :: b
+@CURVE 1 PAIR 6 CONTENT b
+@CURVE 1 FSTAR 1 360*a
+@CURVE 1 FSTAR 2 -180*b
+@CURVE 1 FSTAR 3 -480*a^2-480*a+360*b
+@CURVE 1 FSTAR 4 360*a^2+360*a-270*b
+@CURVE 1 FSTAR 5 -72*a^2-72*a+72*b
+// ** redefining Cm ( ideal Cm = std(FG[1][m]);) sing/dec0_F4.sing:41
+@CURVE 2 PAIR 3 CONTENT a
+@CURVE 2 FSTAR 1 -720*a
+@CURVE 2 FSTAR 2 360*b
+@CURVE 2 FSTAR 3 1440*a^2+1440*a-1080*b
+@CURVE 2 FSTAR 4 -1440*a^2-1440*a+1080*b
+@CURVE 2 FSTAR 5 432*a^2+432*a-360*b
+@RESID 1 b,a
+@PENCGCD 1
+@PENCFAC 1 :: 1
+@PENCPTDIM 0
+@PENCPT 1 b,a

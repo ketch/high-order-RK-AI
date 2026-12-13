@@ -1,0 +1,25 @@
+set 1 (TAILFAC 398848*b^3-840960*b^2+525150*b-104625): mode flag, order ab, degrees (1, 3), lc unit: true
+   residue point (degrees 1, 1) pair 1: degenerate (Any[("0", "division vanishes identically in w")], Any[])
+   residue point (degrees 1, 1) pair 1: degenerate (Any[("0", "division vanishes identically in w")], Any[])
+   residue point (degrees 1, 1) pair 1: degenerate (Any[("0", "division vanishes identically in w")], Any[])
+set 2 (TAILFAC 521656692804411195392*b^12+6926421235792): mode flag, order ab, degrees (1, 12), lc unit: true
+   residue point (degrees 1, 1) pair 1: excluded (3,)
+   residue point (degrees 1, 2) pair 1: excluded (4,)
+   residue point (degrees 1, 2) pair 1: excluded (2,)
+   residue point (degrees 1, 2) pair 1: excluded (2,)
+   residue point (degrees 1, 5) pair 1: excluded (2,)
+set 3 (TAILFAC 677888*b^3-1461600*b^2+916650*b-178875): mode flag, order ab, degrees (1, 3), lc unit: true
+   residue point (degrees 1, 3) pair 1: candidates (Any[("c=oo", "w=oo", nothing)],)
+set 4 (TAILFAC 32*b-39): mode flag, order ab, degrees (1, 1), lc unit: true
+   residue point (degrees 1, 1) pair 1: degenerate (["rank below six"],)
+set 5 (PENCFAC 64*b+165): mode pencil, order ab, degrees (1, 1), lc unit: true
+   residue point (degrees 1, 1) lambda 1224792255065481334: excluded (4,)
+   residue point (degrees 1, 1) lambda 1124489451650683610: candidates (Any[("c=oo", "w=oo", nothing)],)
+   residue point (degrees 1, 1) lambda of degree 2: excluded (2,)
+RESULT exc_chart4_F2 p=2305843009213693951: residue shapes tested 13, excluded 7, unresolved 6
+   unresolved: (1, "pair 1", (:degenerate, Any[("0", "division vanishes identically in w")], Any[]))
+   unresolved: (1, "pair 1", (:degenerate, Any[("0", "division vanishes identically in w")], Any[]))
+   unresolved: (1, "pair 1", (:degenerate, Any[("0", "division vanishes identically in w")], Any[]))
+   unresolved: (3, "pair 1", (:candidates, Any[("c=oo", "w=oo", nothing)]))
+   unresolved: (4, "pair 1", (:degenerate, ["rank below six"]))
+   unresolved: (5, "lambda 1124489451650683610", (:candidates, Any[("c=oo", "w=oo", nothing)]))

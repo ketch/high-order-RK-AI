@@ -1,0 +1,28 @@
+set 1 (pencil base degree 2): mode pencil, order ba, degrees (2, 1), lc unit: true
+   residue point (degrees 1, 1) lambda 1221487537345801361: excluded (4,)
+   residue point (degrees 1, 1) lambda 853739909971703134: excluded (1,)
+   residue point (degrees 1, 1) lambda 203201760078175930: excluded (1,)
+   residue point (degrees 1, 1) lambda 82301958380642839: candidates (Any[("c=oo", "w=oo", nothing)],)
+   residue point (degrees 1, 1) lambda 2223541050833035317: candidates (Any[("c=oo", "w=oo", nothing)],)
+   residue point (degrees 1, 1) lambda of degree 3: excluded (4,)
+set 2 (pencil base degree 10): mode pencil, order ba, degrees (10, 1), lc unit: true
+set 3 (pencil base degree 3): mode pencil, order ba, degrees (3, 1), lc unit: true
+set 4 (pair-0 zero 6*b^2-15*b+10): mode flag, order ba, degrees (2, 1), lc unit: true
+set 5 (pair-0 zero b-2): mode flag, order ba, degrees (1, 1), lc unit: true
+set 6 (pair-0 zero 2*b-1): mode flag, order ba, degrees (1, 3), lc unit: true
+set 7 (pair-0 zero 3*b^2-7*b+5): mode flag, order ba, degrees (2, 1), lc unit: true
+RESULT pts_chart3_F2 p=2305843009213693951: residue shapes tested 6, excluded 4, unresolved 14
+   unresolved: (1, "lambda 82301958380642839", (:candidates, Any[("c=oo", "w=oo", nothing)]))
+   unresolved: (1, "lambda 2223541050833035317", (:candidates, Any[("c=oo", "w=oo", nothing)]))
+   unresolved: (2, "tail vanishes identically in lambda (free pencil)")
+   unresolved: (2, "tail vanishes identically in lambda (free pencil)")
+   unresolved: (2, "tail vanishes identically in lambda (free pencil)")
+   unresolved: (3, "tail vanishes identically in lambda (free pencil)")
+   unresolved: (3, "tail vanishes identically in lambda (free pencil)")
+   unresolved: (4, "all flag shapes vanish at a residue point")
+   unresolved: (4, "all flag shapes vanish at a residue point")
+   unresolved: (5, "all flag shapes vanish at a residue point")
+   unresolved: (6, "all flag shapes vanish at a residue point")
+   unresolved: (6, "all flag shapes vanish at a residue point")
+   unresolved: (7, "all flag shapes vanish at a residue point")
+   unresolved: (7, "all flag shapes vanish at a residue point")

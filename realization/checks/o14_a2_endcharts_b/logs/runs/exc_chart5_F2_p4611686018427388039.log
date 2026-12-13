@@ -1,0 +1,24 @@
+set 1 (TAILFAC 104625*b^3-525150*b^2+840960*b-398848): mode flag, order ab, degrees (1, 3), lc unit: true
+   residue point (degrees 1, 1) pair 1: degenerate (Any[("0", "division vanishes identically in w")], Any[])
+   residue point (degrees 1, 2) pair 1: degenerate (Any[("0", "division vanishes identically in w")], Any[])
+set 2 (TAILFAC 58993973136474609375*b^12-11168164627918): mode flag, order ab, degrees (1, 12), lc unit: true
+   residue point (degrees 1, 2) pair 1: excluded (3,)
+   residue point (degrees 1, 5) pair 1: excluded (2,)
+   residue point (degrees 1, 5) pair 1: excluded (2,)
+set 3 (TAILFAC 178875*b^3-916650*b^2+1461600*b-677888): mode flag, order ab, degrees (1, 3), lc unit: true
+   residue point (degrees 1, 1) pair 1: candidates (Any[("c=oo", "w=oo", nothing)],)
+   residue point (degrees 1, 2) pair 1: candidates (Any[("c=oo", "w=oo", nothing)],)
+set 4 (TAILFAC 39*b-32): mode flag, order ab, degrees (1, 1), lc unit: true
+   residue point (degrees 1, 1) pair 1: degenerate (["rank below six"],)
+set 5 (PENCFAC 165*b+64): mode pencil, order ab, degrees (1, 1), lc unit: true
+   residue point (degrees 1, 1) lambda 4256190995870033173: excluded (4,)
+   residue point (degrees 1, 1) lambda 2742465503567757994: excluded (3,)
+   residue point (degrees 1, 1) lambda 1894650154347054482: candidates (Any[("c=oo", "w=oo", nothing)],)
+   residue point (degrees 1, 1) lambda 839663365596962336: excluded (3,)
+RESULT exc_chart5_F2 p=4611686018427388039: residue shapes tested 12, excluded 6, unresolved 6
+   unresolved: (1, "pair 1", (:degenerate, Any[("0", "division vanishes identically in w")], Any[]))
+   unresolved: (1, "pair 1", (:degenerate, Any[("0", "division vanishes identically in w")], Any[]))
+   unresolved: (3, "pair 1", (:candidates, Any[("c=oo", "w=oo", nothing)]))
+   unresolved: (3, "pair 1", (:candidates, Any[("c=oo", "w=oo", nothing)]))
+   unresolved: (4, "pair 1", (:degenerate, ["rank below six"]))
+   unresolved: (5, "lambda 1894650154347054482", (:candidates, Any[("c=oo", "w=oo", nothing)]))
