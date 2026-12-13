@@ -1,0 +1,20 @@
+q 73 state IIb type B 65 type A 0
+    65  LEMMA 1: q(1-x') = 0: True
+    65  LEMMA 2 at x~ (kernel a line, u_p != 0): condition of the lemma holds: True
+    65  LEMMA 2 at x~: kernel dim 1, basis kinds ind
+    65  Z x = 0 for the two columns of E_5 vanishing on 1..9: True
+    65  block: Z=0 True, A^2=0 True, [C,A]=0 True, A!=0 True, rank 1, all nodes equal False
+    65  dim U, U_7 = 2, 5
+    65  ends/p4lib testB recognizes (some True): True
+    65  ends/p4lib testB verdicts ['False', 'True']
+    65  gb/check.py logic: not excluded: Lemma 2 (i) holds at a root
+    65  ker pi has dim 2 and contains K: True
+    65  neg: other root: Lemma 2 condition holds: False
+    65  neg: q(1-z') != 0 (simple node): False
+    65  pi: rank on U_7 3, rank on U 2
+    65  q identically 0: False
+    65  roots of q: 2 distinct; double root: False
+    65  row model: rho_f exists, unique; rho_K ~ e_1; rho_{Jf}, rho_{tf} correct
+   257  strengthened (i): holds for every relation at x~: True
+    65  type B halves, state IIb
+problems: 0

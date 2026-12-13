@@ -1,0 +1,37 @@
+q 107 state Ia type B 96 type A 1
+    96  LEMMA 1: q(1-x') = 0: True
+    89  LEMMA 2 at x~ (kernel a line, u_p != 0): condition of the lemma holds: True
+    89  LEMMA 2 at x~: kernel dim 1, basis kinds ind
+     7  LEMMA 2 at x~: kernel dim 1, basis kinds up=0
+    96  Z x = 0 for the two columns of E_5 vanishing on 1..9: True
+    96  block: Z=0 True, A^2=0 True, [C,A]=0 True, A!=0 True, rank 1, all nodes equal False
+    96  dim U, U_7 = 2, 5
+     6  ends/p4lib testB recognizes (some True): False
+    90  ends/p4lib testB recognizes (some True): True
+     6  ends/p4lib testB verdicts ['EXAMINE u=0 (up)', 'False']
+     1  ends/p4lib testB verdicts ['EXAMINE u=0 (up)', 'True']
+    86  ends/p4lib testB verdicts ['False', 'True']
+     3  ends/p4lib testB verdicts ['True', 'True']
+    89  gb/check.py logic: not excluded: Lemma 2 (i) holds at a root
+     7  gb/check.py logic: not excluded: no cofactor column with independent u_s, u_p (check.py raises)
+    96  ker pi has dim 2 and contains K: True
+    92  neg: other root: Lemma 2 condition holds: False
+     4  neg: other root: Lemma 2 condition holds: True
+    96  neg: q(1-z') != 0 (simple node): False
+    96  pi: rank on U_7 3, rank on U 2
+    96  q identically 0: False
+    96  roots of q: 2 distinct; double root: False
+    96  row model: rho_f exists, unique; rho_K ~ e_1; rho_{Jf}, rho_{tf} correct
+   381  strengthened (i): holds for every relation at x~: True
+    96  type B halves, state Ia
+     1  typeA (U_5(11) != 0; block Z=0 True, A^2=0 True, [C,A]=0 True, rank 1): ends/p4lib testB verdicts ['False', 'True']
+     1  typeA (U_5(11) != 0; block Z=0 True, A^2=0 True, [C,A]=0 True, rank 1): gb logic not excluded: Lemma 2 (i) holds at a root
+    27  u_p = 0 -> (t-x~) u_s ~ K: True
+problems: 7
+   ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0'])
+   ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+   ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+   ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+   ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+   ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+   ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])

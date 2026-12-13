@@ -1,0 +1,27 @@
+q 71 state IIa type B 64 type A 0
+    64  LEMMA 1: q(1-x') = 0: True
+    62  LEMMA 2 at x~ (kernel a line, u_p != 0): condition of the lemma holds: True
+    62  LEMMA 2 at x~: kernel dim 1, basis kinds ind
+     2  LEMMA 2 at x~: kernel dim 1, basis kinds up=0
+    64  Z x = 0 for the two columns of E_5 vanishing on 1..9: True
+    64  block: Z=0 True, A^2=0 True, [C,A]=0 True, A!=0 True, rank 1, all nodes equal False
+    64  dim U, U_7 = 2, 5
+     2  ends/p4lib testB recognizes (some True): False
+    62  ends/p4lib testB recognizes (some True): True
+     2  ends/p4lib testB verdicts ['EXAMINE u=0 (up)', 'False']
+    62  ends/p4lib testB verdicts ['False', 'True']
+    62  gb/check.py logic: not excluded: Lemma 2 (i) holds at a root
+     2  gb/check.py logic: not excluded: no cofactor column with independent u_s, u_p (check.py raises)
+    64  ker pi has dim 2 and contains K: True
+    64  neg: other root: Lemma 2 condition holds: False
+    64  neg: q(1-z') != 0 (simple node): False
+    64  pi: rank on U_7 3, rank on U 2
+    64  q identically 0: False
+    64  roots of q: 2 distinct; double root: False
+    64  row model: rho_f exists, unique; rho_K ~ e_1; rho_{Jf}, rho_{tf} correct
+   253  strengthened (i): holds for every relation at x~: True
+    64  type B halves, state IIa
+     8  u_p = 0 -> (t-x~) u_s ~ K: True
+problems: 2
+   ('EXAMINE at x~ (info)', 'IIa', 71, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+   ('EXAMINE at x~ (info)', 'IIa', 71, 1, ['up=0', 'up=0', 'up=0', 'up=0'])

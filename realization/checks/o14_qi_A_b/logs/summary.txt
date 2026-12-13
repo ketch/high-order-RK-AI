@@ -1,0 +1,101 @@
+files 84, primes [19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107]
+   4285  LEMMA 1: q(1-x') = 0: True
+   4236  LEMMA 2 at x~ (kernel a line, u_p != 0): condition of the lemma holds: True
+   4236  LEMMA 2 at x~: kernel dim 1, basis kinds ind
+     49  LEMMA 2 at x~: kernel dim 1, basis kinds up=0
+   4285  Z x = 0 for the two columns of E_5 vanishing on 1..9: True
+   4285  block: Z=0 True, A^2=0 True, [C,A]=0 True, A!=0 True, rank 1, all nodes equal False
+   4285  dim U, U_7 = 2, 5
+     48  ends/p4lib testB recognizes (some True): False
+   4237  ends/p4lib testB recognizes (some True): True
+     48  ends/p4lib testB verdicts ['EXAMINE u=0 (up)', 'False']
+      1  ends/p4lib testB verdicts ['EXAMINE u=0 (up)', 'True']
+   4185  ends/p4lib testB verdicts ['False', 'True']
+     51  ends/p4lib testB verdicts ['True', 'True']
+   4236  gb/check.py logic: not excluded: Lemma 2 (i) holds at a root
+     49  gb/check.py logic: not excluded: no cofactor column with independent u_s, u_p (check.py raises)
+   4285  ker pi has dim 2 and contains K: True
+   4233  neg: other root: Lemma 2 condition holds: False
+     52  neg: other root: Lemma 2 condition holds: True
+   4285  neg: q(1-z') != 0 (simple node): False
+   4285  pi: rank on U_7 3, rank on U 2
+   4285  q identically 0: False
+   4285  roots of q: 2 distinct; double root: False
+   4285  row model: rho_f exists, unique; rho_K ~ e_1; rho_{Jf}, rho_{tf} correct
+  16869  strengthened (i): holds for every relation at x~: True
+   1072  type B halves, state IIa
+   1006  type B halves, state IIb
+   1140  type B halves, state Ia
+   1067  type B halves, state Ib
+      2  typeA (U_5(11) != 0; block Z=0 False, A^2=0 True, [C,A]=0 False, rank 1): ends/p4lib testB verdicts ['False', 'False']
+      2  typeA (U_5(11) != 0; block Z=0 False, A^2=0 True, [C,A]=0 False, rank 1): gb logic excluded
+     83  typeA (U_5(11) != 0; block Z=0 True, A^2=0 True, [C,A]=0 True, rank 1): ends/p4lib testB verdicts ['False', 'True']
+     83  typeA (U_5(11) != 0; block Z=0 True, A^2=0 True, [C,A]=0 True, rank 1): gb logic not excluded: Lemma 2 (i) holds at a root
+    192  u_p = 0 -> (t-x~) u_s ~ K: True
+problem / info lines: 66
+  controls_101_IIa.txt: problems: 1
+  controls_101_IIa.txt: ('EXAMINE at x~ (info)', 'IIa', 101, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_101_IIb.txt: problems: 1
+  controls_101_IIb.txt: ('EXAMINE at x~ (info)', 'IIb', 101, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_IIa.txt: problems: 3
+  controls_107_IIa.txt: ('EXAMINE at x~ (info)', 'IIa', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_IIa.txt: ('EXAMINE at x~ (info)', 'IIa', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_IIa.txt: ('EXAMINE at x~ (info)', 'IIa', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_IIb.txt: problems: 7
+  controls_107_IIb.txt: ('EXAMINE at x~ (info)', 'IIb', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_IIb.txt: ('EXAMINE at x~ (info)', 'IIb', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_IIb.txt: ('EXAMINE at x~ (info)', 'IIb', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_IIb.txt: ('EXAMINE at x~ (info)', 'IIb', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_IIb.txt: ('EXAMINE at x~ (info)', 'IIb', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_IIb.txt: ('EXAMINE at x~ (info)', 'IIb', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_IIb.txt: ('EXAMINE at x~ (info)', 'IIb', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_Ia.txt: problems: 7
+  controls_107_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0'])
+  controls_107_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_Ib.txt: problems: 2
+  controls_107_Ib.txt: ('EXAMINE at x~ (info)', 'Ib', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_107_Ib.txt: ('EXAMINE at x~ (info)', 'Ib', 107, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_53_IIa.txt: problems: 2
+  controls_53_IIa.txt: ('EXAMINE at x~ (info)', 'IIa', 53, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_53_IIa.txt: ('EXAMINE at x~ (info)', 'IIa', 53, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_53_IIb.txt: problems: 1
+  controls_53_IIb.txt: ('EXAMINE at x~ (info)', 'IIb', 53, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_53_Ia.txt: problems: 9
+  controls_53_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 53, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_53_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 53, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_53_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 53, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_53_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 53, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_53_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 53, 1, ['up=0', 'up=0', 'up=0'])
+  controls_53_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 53, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_53_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 53, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_53_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 53, 1, ['up=0', 'up=0', 'up=0'])
+  controls_53_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 53, 1, ['up=0', 'up=0', 'up=0'])
+  controls_53_Ib.txt: problems: 2
+  controls_53_Ib.txt: ('EXAMINE at x~ (info)', 'Ib', 53, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_53_Ib.txt: ('EXAMINE at x~ (info)', 'Ib', 53, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_71_IIa.txt: problems: 2
+  controls_71_IIa.txt: ('EXAMINE at x~ (info)', 'IIa', 71, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_71_IIa.txt: ('EXAMINE at x~ (info)', 'IIa', 71, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_71_IIb.txt: problems: 1
+  controls_71_IIb.txt: ('EXAMINE at x~ (info)', 'IIb', 71, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_71_Ia.txt: problems: 3
+  controls_71_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 71, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_71_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 71, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_71_Ia.txt: ('EXAMINE at x~ (info)', 'Ia', 71, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_71_Ib.txt: problems: 1
+  controls_71_Ib.txt: ('EXAMINE at x~ (info)', 'Ib', 71, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_89_IIa.txt: problems: 5
+  controls_89_IIa.txt: ('EXAMINE at x~ (info)', 'IIa', 89, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_89_IIa.txt: ('EXAMINE at x~ (info)', 'IIa', 89, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_89_IIa.txt: ('EXAMINE at x~ (info)', 'IIa', 89, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_89_IIa.txt: ('EXAMINE at x~ (info)', 'IIa', 89, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_89_IIa.txt: ('EXAMINE at x~ (info)', 'IIa', 89, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_89_IIb.txt: problems: 1
+  controls_89_IIb.txt: ('EXAMINE at x~ (info)', 'IIb', 89, 1, ['up=0', 'up=0', 'up=0', 'up=0'])
+  controls_89_Ib.txt: problems: 1
+  controls_89_Ib.txt: ('EXAMINE at x~ (info)', 'Ib', 89, 1, ['up=0', 'up=0', 'up=0', 'up=0'])

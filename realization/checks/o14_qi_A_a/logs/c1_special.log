@@ -1,0 +1,22 @@
+K: B(V6,K)=0, K'(0)=1, roots of K/t symmetric about 1/2: True
+det Q_2(q) [I] = 0
+  relation (coefficients of q,tq,t^2q,Jq,tJq,J^2q): [0, -1/6, 1/6, 1/2, -1, 1]
+det Q_2(q) [II] = -k**2*(18*k**3 - 39*k**2 + 25*k - 3)/691200
+II at the cubic: relation vector (mod cubic) found; q-coefficient poly a0+a1 t+a2 t^2, Jq coeff b0+b1 t, J^2q coeff g
+  a0 = 0
+  a1, a2 = k**2/10800 - k/10800 + 1/57600 -7*k**2/86400 + 37*k/518400 - 1/86400
+  a2 invertible mod cubic: True
+  cubic irreducible over Q: True
+   b0 (be*(-a2)) nonzero mod cubic: True
+   a1 (eta*(-a2)) nonzero mod cubic: True
+   al*eta+be numerator: b1*a1/a2 - b0 nonzero mod cubic: True
+I relation: a0 = 0  eta = 1  al = 6  be = -3  ga = -6  al*eta+be = 3
+II: gcd of 5x5 minors of [a,b,Ja,ta,tb] = 1
+I: gcd of 5x5 minors of [a,b,Ja,ta,tb] = y*(y - 1)
+D: gcd of 5x5 minors of [a,b,Ja,ta,tb] = y*(y - 1)
+g3a I: gcd of the six 5x5 minors = w*(w - 1)
+g3a II: gcd of the six 5x5 minors = 1
+   Groebner basis (lex w>k):
+      (-18036*k**4*w - 1530*k**4 + 35388*k**3*w + 3315*k**3 - 17955*k**2*w - 2125*k**2 - 544*k*w + 255*k + 425*w**2 - 510*w)/425
+      k**2*(18*k**3 - 39*k**2 + 25*k - 3)/18
+g3a D: gcd of the six 5x5 minors = w*(w - 1)

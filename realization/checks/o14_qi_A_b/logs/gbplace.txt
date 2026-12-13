@@ -1,0 +1,7 @@
+d, p, s at the place: 655784 728870 839180   s^2-4p != 0: True  p != 0: True
+rank of U + tU + JU + <K> = 5
+q(y) = [623229, 463124, 768207]  (as signed residues: [-376810, 463124, -231832] )
+roots of q in F_p: []
+testB (ends/p4lib logic): ['field too small']
+testB (gb/check.py logic): not excluded: Q not squarefree or not split (check.py asserts squarefree)
+q irreducible over F_p: test at the root y of q in F_p[y]/(q) = F_{p^2} (the other root is its Frobenius conjugate, so the verdict is the same there): ('independent', 'Lemma 2 (i) FAILS (rank 5)')

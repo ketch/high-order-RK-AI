@@ -1,0 +1,30 @@
+q 89 state IIb type B 73 type A 3
+    73  LEMMA 1: q(1-x') = 0: True
+    72  LEMMA 2 at x~ (kernel a line, u_p != 0): condition of the lemma holds: True
+    72  LEMMA 2 at x~: kernel dim 1, basis kinds ind
+     1  LEMMA 2 at x~: kernel dim 1, basis kinds up=0
+    73  Z x = 0 for the two columns of E_5 vanishing on 1..9: True
+    73  block: Z=0 True, A^2=0 True, [C,A]=0 True, A!=0 True, rank 1, all nodes equal False
+    73  dim U, U_7 = 2, 5
+     1  ends/p4lib testB recognizes (some True): False
+    72  ends/p4lib testB recognizes (some True): True
+     1  ends/p4lib testB verdicts ['EXAMINE u=0 (up)', 'False']
+    71  ends/p4lib testB verdicts ['False', 'True']
+     1  ends/p4lib testB verdicts ['True', 'True']
+    72  gb/check.py logic: not excluded: Lemma 2 (i) holds at a root
+     1  gb/check.py logic: not excluded: no cofactor column with independent u_s, u_p (check.py raises)
+    73  ker pi has dim 2 and contains K: True
+    72  neg: other root: Lemma 2 condition holds: False
+     1  neg: other root: Lemma 2 condition holds: True
+    73  neg: q(1-z') != 0 (simple node): False
+    73  pi: rank on U_7 3, rank on U 2
+    73  q identically 0: False
+    73  roots of q: 2 distinct; double root: False
+    73  row model: rho_f exists, unique; rho_K ~ e_1; rho_{Jf}, rho_{tf} correct
+   289  strengthened (i): holds for every relation at x~: True
+    73  type B halves, state IIb
+     3  typeA (U_5(11) != 0; block Z=0 True, A^2=0 True, [C,A]=0 True, rank 1): ends/p4lib testB verdicts ['False', 'True']
+     3  typeA (U_5(11) != 0; block Z=0 True, A^2=0 True, [C,A]=0 True, rank 1): gb logic not excluded: Lemma 2 (i) holds at a root
+     4  u_p = 0 -> (t-x~) u_s ~ K: True
+problems: 1
+   ('EXAMINE at x~ (info)', 'IIb', 89, 1, ['up=0', 'up=0', 'up=0', 'up=0'])

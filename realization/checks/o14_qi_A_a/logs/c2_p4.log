@@ -1,0 +1,15 @@
+int_0^y g = y**3*(-6*k*y**2 + 15*k*y - 10*k + 4*y**3 - 9*y**2 + 5*y)/120
+int_0^y g = -y**3*(-6*k*y**2 + 15*k*y - 10*k + 4*y**3 - 9*y**2 + 5*y)/120
+int_0^y g = y**4*(-14*k*y**2 + 42*k*y - 35*k + 8*y**3 - 21*y**2 + 14*y)/1680
+int_0^y g = y**4*(-70*k*y**2 + 168*k*y - 105*k + 48*y**3 - 105*y**2 + 56*y)/1680
+int_0^y g = -y**4*(-28*k*y**2 + 63*k*y - 35*k + 20*y**3 - 42*y**2 + 21*y)/840
+Groebner basis (lex k > y):
+   35*k + 24*y**4 - 104*y**3 + 147*y**2 - 70*y
+   y*(8*y**4 - 48*y**3 + 109*y**2 - 105*y + 35)
+quartic irreducible: True
+N5 form minus P4-notes form, mod quartic: 0
+Res_y(quartic, cubic(k)(k(y))) = -311377634349442662400
+Res_y(quartic, k(k(y))) = 43904
+Res_y(quartic, k-1(k(y))) = 608384
+Res_y(quartic, k-1/2(k(y))) = 4014080
+real roots of quartic: 2

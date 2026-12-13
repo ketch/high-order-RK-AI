@@ -1,0 +1,22 @@
+q 47 state Ib type B 44 type A 1
+    44  LEMMA 1: q(1-x') = 0: True
+    44  LEMMA 2 at x~ (kernel a line, u_p != 0): condition of the lemma holds: True
+    44  LEMMA 2 at x~: kernel dim 1, basis kinds ind
+    44  Z x = 0 for the two columns of E_5 vanishing on 1..9: True
+    44  block: Z=0 True, A^2=0 True, [C,A]=0 True, A!=0 True, rank 1, all nodes equal False
+    44  dim U, U_7 = 2, 5
+    44  ends/p4lib testB recognizes (some True): True
+    44  ends/p4lib testB verdicts ['False', 'True']
+    44  gb/check.py logic: not excluded: Lemma 2 (i) holds at a root
+    44  ker pi has dim 2 and contains K: True
+    44  neg: other root: Lemma 2 condition holds: False
+    44  neg: q(1-z') != 0 (simple node): False
+    44  pi: rank on U_7 3, rank on U 2
+    44  q identically 0: False
+    44  roots of q: 2 distinct; double root: False
+    44  row model: rho_f exists, unique; rho_K ~ e_1; rho_{Jf}, rho_{tf} correct
+   170  strengthened (i): holds for every relation at x~: True
+    44  type B halves, state Ib
+     1  typeA (U_5(11) != 0; block Z=0 True, A^2=0 True, [C,A]=0 True, rank 1): ends/p4lib testB verdicts ['False', 'True']
+     1  typeA (U_5(11) != 0; block Z=0 True, A^2=0 True, [C,A]=0 True, rank 1): gb logic not excluded: Lemma 2 (i) holds at a root
+problems: 0

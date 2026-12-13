@@ -1,0 +1,10 @@
+int(1-t)q, int q, q(1): 0 0 0
+kernel of the three functionals on V_4 is the line of q: c3*t*(t - 1)*(5*t**2 - 5*t + 1)/5
+det Q_2(q_D) = 0
+v0 = Jq = t**2*(t - 1)**2*(2*t - 1)/2
+A2: gcd of 4x4 minors (rank 4 for all w iff constant): 1
+A1: rank of the first three: 3
+A1: Groebner basis in (a,b): [a + b - 1, b*(b - 1)]
+type B (b), all (s,p): Groebner basis = [-p + s**2 - 2*s + 1, p*(s - 2), p*(p - 1)]
+type B (b) with la != ka: Groebner basis = [2*s + z - 3, s**2 - 2*s + 1, p]
+type B (b), p = 0 (s != 0): Groebner basis = [1]
