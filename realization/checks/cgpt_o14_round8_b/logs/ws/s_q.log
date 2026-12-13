@@ -1,0 +1,39 @@
+base q, S = 300, base field degree 2
+fibre degree 324  (sheets at X = infinity: 0)
+  norm factor of degree 2 with multiplicity 98
+  norm factor of degree 452 with multiplicity 1
+  multiplicity of X* = k* (= a): 98
+point: X*=a, multiplicity 98, X* = a
+=== tree at X*=a (multiplicity 98)
+  pruned:  1/1d20m1  (field degree above 8): sheets per base root 20 / base degree
+  edge  1/2d6m1 S1=150 cols=248
+  pruned:  1/2d40m1  (field degree above 8): sheets per base root 80 / base degree
+  edge  1/2d2m2 S1=150 cols=248
+  edge  1/2d2m2 S1=150 cols=248
+  edge  1/2d2m2 S1=150 cols=248
+  edge  1/2d2m5 S1=150 cols=248
+  edge  1/2d2m10 S1=150 cols=248
+  pruned:  1/2d2m10 1/1d20m1  (field degree above 8): sheets per base root 40 / base degree
+  edge  1/2d2m5 1/1d2m5 S1=145 cols=124
+  pruned:  1/2d2m5 1/1d2m5 1/1d10m1  (field degree above 8): sheets per base root 20 / base degree
+  edge  1/2d2m2 1/1d4m1 S1=148 cols=124
+  edge  1/2d2m2 1/1d4m1 S1=148 cols=124
+  edge  1/2d2m2 1/1d4m1 S1=148 cols=124
+  leaf: 1/2d2m2 1/1d4m1  e=2  branches(per base root)=2  S=148
+  leaf: 1/2d2m2 1/1d4m1  e=2  branches(per base root)=2  S=148
+  leaf: 1/2d2m2 1/1d4m1  e=2  branches(per base root)=2  S=148
+  leaf: 1/2d6m1  e=2  branches(per base root)=3  S=150
+  sheets accounted: 98 of 98, time 547.6
+=== series stage, relative precisions [20, 40, 80]
+leaf 1/2d2m2 1/1d4m1 | e=2 branches=2 | prec 20 | X-X* order 1 | vD=0 vT=0 vc=2 vtau=fail (tau abs.prec -, det H order -) | E=0:false (prec inverting a series that is zero to its precision) Q(c)=0 to 15 | simple D,c roots: true,true | s0=10 be0=-14 T0=-4900//3940607*b4^3 - 1141595//23643642*b4^2 + 511028//3940607*b4 + 276755263//171953760 | 23.3s
+leaf 1/2d2m2 1/1d4m1 | e=2 branches=2 | prec 40 | X-X* order 1 | vD=0 vT=0 vc=2 vtau=4 (tau abs.prec 19, det H order 16) | E=0:true (prec 35) Q(c)=0 to 35 | simple D,c roots: true,true | s0=10 be0=-14 T0=-4900//3940607*b4^3 - 1141595//23643642*b4^2 + 511028//3940607*b4 + 276755263//171953760 | 108.0s
+   numcheck failed: aberth: no convergence
+leaf 1/2d2m2 1/1d4m1 | e=2 branches=2 | prec 20 | X-X* order 1 | vD=0 vT=0 vc=2 vtau=fail (tau abs.prec -, det H order -) | E=0:false (prec inverting a series that is zero to its precision) Q(c)=0 to 15 | simple D,c roots: true,true | s0=8 be0=-10 T0=4403200//356117223*b4^3 - 360320//4624899*b4^2 + 31265632//118705741*b4 + 1724046796//1780586115 | 13.9s
+leaf 1/2d2m2 1/1d4m1 | e=2 branches=2 | prec 40 | X-X* order 1 | vD=0 vT=0 vc=2 vtau=5 (tau abs.prec 19, det H order 17) | E=0:true (prec 35) Q(c)=0 to 35 | simple D,c roots: true,true | s0=8 be0=-10 T0=4403200//356117223*b4^3 - 360320//4624899*b4^2 + 31265632//118705741*b4 + 1724046796//1780586115 | 72.5s
+   numcheck failed: aberth: no convergence
+leaf 1/2d2m2 1/1d4m1 | e=2 branches=2 | prec 20 | X-X* order 1 | vD=0 vT=0 vc=2 vtau=fail (tau abs.prec -, det H order -) | E=0:false (prec inverting a series that is zero to its precision) Q(c)=0 to 15 | simple D,c roots: true,true | s0=9 be0=-12 T0=448000//797596803*b4^3 - 1621600//88621867*b4^2 + 5395040//88621867*b4 + 135436651//177243734 | 16.2s
+leaf 1/2d2m2 1/1d4m1 | e=2 branches=2 | prec 40 | X-X* order 1 | vD=0 vT=0 vc=2 vtau=6 (tau abs.prec 19, det H order 15) | E=0:true (prec 35) Q(c)=0 to 35 | simple D,c roots: true,true | s0=9 be0=-12 T0=448000//797596803*b4^3 - 1621600//88621867*b4^2 + 5395040//88621867*b4 + 135436651//177243734 | 85.7s
+   numcheck failed: aberth: no convergence
+leaf 1/2d6m1 | e=2 branches=3 | prec 20 | X-X* order 1 | vD=0 vT=0 vc=2 vtau=zero(>=4) (tau abs.prec 4, det H order 16) | E=0:true (prec 18) Q(c)=0 to 18 | simple D,c roots: true,true | s0=3 be0=ord 2 T0=8743992668925952//292813006631146875*b6^5 + 9469649453601152//58562601326229375*b6^4 + 30072676473019264//58562601326229375*b6^3 + 8088749165543264//11712520265245875*b6^2 + 506096856404096//780834684349725*b6 + 156556147784014//156166936869945 | 57.0s
+leaf 1/2d6m1 | e=2 branches=3 | prec 40 | X-X* order 1 | vD=0 vT=0 vc=2 vtau=4 (tau abs.prec 24, det H order 16) | E=0:true (prec 38) Q(c)=0 to 38 | simple D,c roots: true,true | s0=3 be0=ord 2 T0=8743992668925952//292813006631146875*b6^5 + 9469649453601152//58562601326229375*b6^4 + 30072676473019264//58562601326229375*b6^3 + 8088749165543264//11712520265245875*b6^2 + 506096856404096//780834684349725*b6 + 156556147784014//156166936869945 | 331.4s
+   numcheck failed: aberth: no convergence

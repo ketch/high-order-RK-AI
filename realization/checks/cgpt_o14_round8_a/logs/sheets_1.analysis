@@ -1,0 +1,9 @@
+== fibre 1, eps = 2^-20 exp(0.37i), dps 1500, step 2^-100: 324 sheets; worst selection residual 1e-1015, worst row residual 1e-1023, worst membership 1e-1009
+    per-sheet (e_D, e_T, e_c, e_tau) to 0.1: (-1.5, 0.0, 1.5, 3.0) x4, (-0.0, -0.0, 1.0, -0.0) x8, (-0.0, 0.0, 1.0, 2.0) x8, (0.0, 0.0, 1.0, 3.0) x8, (0.0, 0.0, 1.5, 5.5) x8
+  X->1+0i (mult 100)                       c->0      sheets  36  sums: D   -6.000  T    0.000  c   42.000  tau  96.0000   (D/c selection margin 10^999)
+    per-sheet (e_D, e_T, e_c, e_tau) to 0.1: (-2.0, 0.0, 2.0, -0.0) x1, (0.0, 0.0, 2.0, 4.0) x2
+  X->inf                                   c->0      sheets   3  sums: D   -2.000  T    0.000  c    6.000  tau   8.0000   (D/c selection margin 10^1471)
+    per-sheet (e_D, e_T, e_c, e_tau) to 0.1: (0.0, 0.0, -0.0, -0.1) x1, (0.0, 0.0, -0.0, -0.0) x166
+  simple point                             c finite  sheets 167  sums: D    0.000  T    0.000  c   -0.000  tau  -0.1000   (D/c selection margin 10^1485)
+  sum of e_tau over sheets with c -> 0 or infinity: 104.0000
+  sheets with c finite nonzero: 285; groups among them with positive e_tau sum: 0.0000

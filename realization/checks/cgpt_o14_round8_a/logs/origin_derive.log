@@ -1,0 +1,49 @@
+input.py moments / README moments: 1/120  all equal: True
+j=1: lowest k-power 2 (claimed 2), a_j(0,Y) = -Y**2 + Y + 1, matches README: True
+j=2: lowest k-power 3 (claimed 3), a_j(0,Y) = -Y*(Y - 1), matches README: True
+j=3: lowest k-power 4 (claimed 4), a_j(0,Y) = -Y**2, matches README: True
+j=4: lowest k-power 5 (claimed 5), a_j(0,Y) = -2*Y**2*(5*Y - 9), matches README: True
+j=5: lowest k-power 5 (claimed 5), a_j(0,Y) = -10*Y**2*(Y - 2), matches README: True
+j=6: lowest k-power 5 (claimed 5), a_j(0,Y) = -10*Y**2*(Y - 2), matches README: True
+row 1: denominator 5*r**2
+row 2: denominator 5*r**2
+row 3: denominator 1
+row 4: denominator 1
+row 5: denominator 1
+row 6: denominator 1
+row 6 central: 10*Y**2*(Y - 2)*(beta + 7*s - 56)
+row 5 central: 10*Y**2*(Y - 2)*(beta + 6*s - 42)
+s, beta from rows 5,6: [{beta: -42, s: 14}]
+row 1 central equals README equation (H = -3003 a_6/r^2): True
+row 2 central equals README equation (H = -3003 a_6/r^2): True
+row 3 central equals README equation (H = -3003 a_6/r^2): True
+row 4 central equals README equation (H = -3003 a_6/r^2): True
+resultant: 9216*Y**12*(11*Y**2 - 21*Y + 9)**2*(6875*Y**16 - 81750*Y**15 + 261500*Y**14 + 637920*Y**13 - 6176671*Y**12 + 12589780*Y**11 + 10183376*Y**10 - 86942762*Y**9 + 146676652*Y**8 - 74585150*Y**7 - 66198872
+factor list degrees/mults: [(1, 12), (2, 2), (16, 1)] content 9216
+phi16 irreducible over Q: True  phi16(2) = 21751  phi16(1) = -13628
+delta at X = kY: -k*(4*Y**3*k**2 - 6*Y**2*k**2 - 9*Y**2*k + 15*Y*k + 5*Y - 10)
+high pivot det (per dt), lowest z-power 0 leading coefficient: 400*Y**5*(Y - 2)**2*(3*Y*d - 5*Y - 3*d)
+compare with (12 d a_2 - 20 a_3) * a_5 * a_6 / r^2 : -r**2
+	Command being timed: "python3 origin_derive.py w/iib"
+	User time (seconds): 3.67
+	System time (seconds): 0.08
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 80548
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 16062
+	Voluntary context switches: 1
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

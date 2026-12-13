@@ -1,0 +1,11 @@
+== fibre inf, eps = 2^-20 exp(0.37i), dps 1500, step 2^-100: 324 sheets; worst selection residual 1e-763, worst row residual 1e-746, worst membership 1e-744
+    per-sheet (e_D, e_T, e_c, e_tau) to 0.1: (-1.0, 0.0, 1.0, -0.0) x2, (-0.0, -0.0, 1.0, 2.0) x4
+  X->1+0i (mult 6)                         c->0      sheets   6  sums: D   -2.000  T   -0.000  c    5.999  tau   7.9989   (D/c selection margin 10^1480)
+    per-sheet (e_D, e_T, e_c, e_tau) to 0.1: (-1.0, -0.0, 0.0, 0.0) x16, (-0.3, 0.0, -0.0, -0.0) x3, (-0.0, -0.0, 0.0, -0.0) x35
+  X->inf                                   c finite  sheets  54  sums: D  -16.988  T    0.047  c    0.019  tau   0.0645   (D/c selection margin 10^1253)
+    per-sheet (e_D, e_T, e_c, e_tau) to 0.1: (-1.0, -1.0, 1.0, -0.0) x6, (-1.0, -0.0, 0.5, 0.0) x6, (-1.0, -0.0, 0.7, -0.7) x6, (-0.1, 0.0, 0.2, 0.5) x2, (-0.1, 0.1, 0.2, 0.9) x1, (0.0, -0.6, 0.3, 0.5) x1, (-0.0, -0.2, 0.1, -5.7) x1, (-0.0, -0.2, 0.1, -3.1) x1, (0.0, -0.2, 0.2, 0.3) x2, (0.0, -0.1, 0.2, -0.6) x1, (0.0, -0.1, 0.2, -0.4) x1, (-0.0, -0.1, 0.2, 0.4) x3, (-0.0, -0.0, 0.2, 0.3) x3, (0.0, 0.0, 0.2, 0.4) x10, (-0.0, -0.0, 0.2, 0.5) x3, (-0.0, -0.0, 0.3, 0.7) x18, (-0.0, -0.0, 0.3, 0.9) x5, (-0.0, -0.0, 0.4, 1.6) x1, (-0.0, 0.2, 0.1, 0.6) x2, (0.1, 0.1, 0.2, 0.4) x2, (0.1, 0.2, 0.1, -2.4) x1, (0.3, -0.0, 0.1, 0.2) x1
+  X->inf                                   c->0      sheets  77  sums: D  -18.012  T   -7.219  c   26.981  tau  14.8834   (D/c selection margin 10^739)
+    per-sheet (e_D, e_T, e_c, e_tau) to 0.1: (-0.3, 2.0, -0.3, -2.0) x3
+  X->inf                                   c->inf    sheets   3  sums: D   -1.000  T    6.000  c   -1.000  tau  -6.0000   (D/c selection margin 10^1482)
+  sum of e_tau over sheets with c -> 0 or infinity: 16.8824
+  sheets with c finite nonzero: 238; groups among them with positive e_tau sum: 0.0645

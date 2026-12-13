@@ -1,0 +1,75 @@
+base 1, S = 421, base field degree 1
+fibre degree 321  (sheets at X = infinity: 3)
+  irreducible factor of degree 1 with multiplicity 100 root 1
+  irreducible factor of degree 1 with multiplicity 54 root 0
+  irreducible factor of degree 167 with multiplicity 1
+point: X*=root of deg 1 factor, field deg 1, multiplicity 100, X* = 1
+point: X*=root of deg 1 factor, field deg 1, multiplicity 54, X* = 0
+point: X*=infinity, multiplicity 3
+=== tree at X*=root of deg 1 factor, field deg 1 (multiplicity 100)
+  edge  1/1d1m8 S1=200 cols=300
+  edge  1/1d2m4 S1=200 cols=300
+  edge  1/1d2m4 S1=200 cols=300
+  edge  1/1d2m8 S1=200 cols=300
+  edge  1/1d2m10 S1=200 cols=300
+  edge  1/1d4m2 S1=200 cols=300
+  pruned:  1/1d32m1  (field degree above 8): sheets per base root 32 / base degree
+  edge  1/1d4m2 1/1d4m2 S1=198 cols=150
+  edge  1/1d4m2 1/1d4m2 1/1d4m2 S1=196 cols=100
+  edge  1/1d4m2 1/1d4m2 1/1d4m2 1/1d8m1 S1=194 cols=67
+  edge  1/1d2m10 1/1d2m10 S1=190 cols=150
+  edge  1/1d2m10 1/1d2m10 1/1d8m1 S1=183 cols=100
+  edge  1/1d2m10 1/1d2m10 1/2d2m1 S1=200 cols=77
+  edge  1/1d2m10 1/1d2m10 1/2d2m2 S1=200 cols=77
+  edge  1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 S1=198 cols=58
+  edge  1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 S1=196 cols=46
+  edge  1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1 S1=200 cols=25
+  pruned:  1/1d2m8 1/1d16m1  (field degree above 8): sheets per base root 16 / base degree
+  edge  1/1d2m4 1/1d4m2 S1=196 cols=150
+  edge  1/1d2m4 1/1d4m2 1/1d8m1 S1=194 cols=100
+  edge  1/1d2m4 1/1d4m2 S1=196 cols=150
+  edge  1/1d2m4 1/1d4m2 1/1d8m1 S1=194 cols=100
+  edge  1/1d1m8 1/1d8m1 S1=192 cols=150
+  leaf: 1/1d4m2 1/1d4m2 1/1d4m2 1/1d8m1  e=1  branches(per base root)=8  S=194
+  leaf: 1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1  e=4  branches(per base root)=2  S=200
+  leaf: 1/1d2m10 1/1d2m10 1/2d2m1  e=2  branches(per base root)=2  S=200
+  leaf: 1/1d2m10 1/1d2m10 1/1d8m1  e=1  branches(per base root)=8  S=183
+  leaf: 1/1d2m4 1/1d4m2 1/1d8m1  e=1  branches(per base root)=8  S=194
+  leaf: 1/1d2m4 1/1d4m2 1/1d8m1  e=1  branches(per base root)=8  S=194
+  leaf: 1/1d1m8 1/1d8m1  e=1  branches(per base root)=8  S=192
+  sheets accounted: 100 of 100, time 333.9
+=== tree at X*=root of deg 1 factor, field deg 1 (multiplicity 54)
+  edge  1/1d1m54 S1=200 cols=254
+  pruned:  1/1d1m54 1/1d54m1  (field degree above 8): sheets per base root 54 / base degree
+  sheets accounted: 54 of 54, time 9.9
+=== tree at X*=infinity (multiplicity 3)
+  edge  2/1d1m1 S1=200 cols=103
+  edge  2/1d1m2 S1=200 cols=103
+  edge  2/1d1m2 1/1d2m1 S1=198 cols=69
+  leaf: 2/1d1m2 1/1d2m1  e=1  branches(per base root)=2  S=198
+  leaf: 2/1d1m1  e=1  branches(per base root)=1  S=200
+  sheets accounted: 3 of 3, time 4.4
+=== series stage, relative precisions [20, 40, 80]
+leaf 1/1d4m2 1/1d4m2 1/1d4m2 1/1d8m1 | e=1 branches=8 | prec 20 | X-X* order 1 | vD=0 vT=0 vc=1 vtau=2 (tau abs.prec 11, det H order 11) | E=0:true (prec 18) Q(c)=0 to 18 | simple D,c roots: true,true | s0=4 be0=ord 2 T0=1 | 57.4s
+   numcheck failed: aberth: no convergence
+leaf  1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1 e=4 d=2: 0 source solutions found at precision 20 (expected 1)
+leaf  1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1 e=4 d=2: 0 source solutions found at precision 40 (expected 1)
+leaf 1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1 | e=4 branches=2 | prec 80 | X-X* order 4 | vD=0 vT=0 vc=6 vtau=zero(>=15) (tau abs.prec 15, det H order 64) | E=0:true (prec 57) Q(c)=0 to 57 | simple D,c roots: true,true | s0=6 be0=-6 T0=1 | 50.6s
+leaf  1/1d2m10 1/1d2m10 1/2d2m1 e=2 d=2: 0 source solutions found at precision 20 (expected 1)
+leaf 1/1d2m10 1/1d2m10 1/2d2m1 | e=2 branches=2 | prec 40 | X-X* order 2 | vD=-3 vT=0 vc=3 vtau=fail (tau abs.prec -, det H order -) | E=0:false (prec inverting a series that is zero to its precision) Q(c)=0 to 30 | simple D,c roots: true,true | s0=4 be0=ord 1 T0=1 | 9.5s
+leaf 1/1d2m10 1/1d2m10 1/2d2m1 | e=2 branches=2 | prec 80 | X-X* order 2 | vD=-3 vT=0 vc=3 vtau=6 (tau abs.prec 40, det H order 35) | E=0:true (prec 73) Q(c)=0 to 70 | simple D,c roots: true,true | s0=4 be0=ord 1 T0=1 | 63.9s
+   numcheck failed: aberth: no convergence
+leaf 1/1d2m10 1/1d2m10 1/1d8m1 | e=1 branches=8 | prec 20 | X-X* order 1 | vD=0 vT=0 vc=0 vtau=0 (tau abs.prec 7, det H order 4) | E=0:true (prec 14) Q(c)=0 to 14 | simple D,c roots: true,true | s0=6 be0=-6 T0=1 | 15.8s
+   numcheck failed: aberth: no convergence
+leaf 1/1d2m4 1/1d4m2 1/1d8m1 | e=1 branches=8 | prec 20 | X-X* order 1 | vD=0 vT=0 vc=1 vtau=0 (tau abs.prec 5, det H order 12) | E=0:true (prec 15) Q(c)=0 to 15 | simple D,c roots: true,true | s0=11 be0=-21 T0=1 | 31.5s
+   numcheck failed: aberth: no convergence
+leaf 1/1d2m4 1/1d4m2 1/1d8m1 | e=1 branches=8 | prec 20 | X-X* order 1 | vD=0 vT=0 vc=1 vtau=3 (tau abs.prec 8, det H order 11) | E=0:true (prec 15) Q(c)=0 to 15 | simple D,c roots: true,true | s0=10 be0=-18 T0=1 | 21.3s
+   numcheck failed: aberth: no convergence
+leaf 1/1d1m8 1/1d8m1 | e=1 branches=8 | prec 20 | X-X* order 1 | vD=0 vT=0 vc=0 vtau=0 (tau abs.prec 5, det H order 4) | E=0:true (prec 14) Q(c)=0 to 14 | simple D,c roots: true,true | s0=7 be0=-9 T0=1 | 65.1s
+   numcheck failed: aberth: no convergence
+leaf 2/1d1m2 1/1d2m1 | e=1 branches=2 | prec 20 | X^-1 order 2 | vD=0 vT=0 vc=2 vtau=fail (tau abs.prec -, det H order -) | E=0:false (prec four-row rank below 4 to precision) Q(c)=0 to 1 | simple D,c roots: true,true | s0=10 be0=-14 T0=1 | 1.9s
+leaf 2/1d1m2 1/1d2m1 | e=1 branches=2 | prec 40 | X^-1 order 2 | vD=0 vT=0 vc=2 vtau=4 (tau abs.prec 13, det H order 0) | E=0:true (prec 21) Q(c)=0 to 21 | simple D,c roots: true,true | s0=10 be0=-14 T0=1 | 10.8s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=0.0 vT=0.001 vc=2.002 vtau=4.003 | Newton move rel 5.576659440680297e-65 | selection residual 9.099193798342292e-262 vs next 5.786356969849201e-7
+leaf  2/1d1m1 e=1 d=1: 0 source solutions found at precision 20 (expected 1)
+leaf 2/1d1m1 | e=1 branches=1 | prec 40 | X^-1 order 2 | vD=-2 vT=0 vc=2 vtau=0 (tau abs.prec 15, det H order 0) | E=0:true (prec 20) Q(c)=0 to 18 | simple D,c roots: true,true | s0=3 be0=ord 10 T0=1 | 4.8s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=-2.0 vT=0.0 vc=1.999 vtau=-0.002 | Newton move rel 1.9168839499277628e-92 | selection residual 4.777386180941521e-264 vs next 5.77920419332538e-7

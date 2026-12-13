@@ -1,0 +1,117 @@
+base 2, S = 421, base field degree 1
+fibre degree 324  (sheets at X = infinity: 0)
+  irreducible factor of degree 1 with multiplicity 19 root 4
+  irreducible factor of degree 1 with multiplicity 38 root 0
+  irreducible factor of degree 267 with multiplicity 1
+point: X*=root of deg 1 factor, field deg 1, multiplicity 19, X* = 4
+point: X*=root of deg 1 factor, field deg 1, multiplicity 38, X* = 0
+=== tree at X*=root of deg 1 factor, field deg 1 (multiplicity 19)
+  edge  1/1d1m3 S1=100 cols=119
+  edge  1/1d1m16 S1=100 cols=119
+  edge  1/1d1m16 1/1d1m4 S1=84 cols=60
+  edge  1/1d1m16 1/1d1m2 S1=84 cols=60
+  edge  1/1d1m16 1/1d1m4 S1=84 cols=60
+  edge  1/1d1m16 1/1d1m4 S1=84 cols=60
+  edge  1/1d1m16 1/1d2m1 S1=84 cols=60
+  edge  1/1d1m16 1/1d1m4 1/1d4m1 S1=80 cols=40
+  edge  1/1d1m16 1/1d1m4 1/1d1m2 S1=80 cols=40
+  edge  1/1d1m16 1/1d1m4 1/1d2m1 S1=80 cols=40
+  edge  1/1d1m16 1/1d1m4 1/1d1m2 1/1d2m1 S1=78 cols=30
+  edge  1/1d1m16 1/1d1m2 1/1d1m2 S1=82 cols=40
+  edge  1/1d1m16 1/1d1m2 1/1d1m2 1/1d2m1 S1=80 cols=30
+  edge  1/1d1m16 1/1d1m4 1/2d2m1 S1=100 cols=35
+  edge  1/1d1m3 1/3d1m1 S1=100 cols=40
+  leaf: 1/1d1m16 1/1d2m1  e=1  branches(per base root)=2  S=84
+  leaf: 1/1d1m16 1/1d1m4 1/1d4m1  e=1  branches(per base root)=4  S=80
+  leaf: 1/1d1m16 1/1d1m4 1/1d2m1  e=1  branches(per base root)=2  S=80
+  leaf: 1/1d1m16 1/1d1m4 1/1d1m2 1/1d2m1  e=1  branches(per base root)=2  S=78
+  leaf: 1/1d1m16 1/1d1m2 1/1d1m2 1/1d2m1  e=1  branches(per base root)=2  S=80
+  leaf: 1/1d1m16 1/1d1m4 1/2d2m1  e=2  branches(per base root)=2  S=100
+  leaf: 1/1d1m3 1/3d1m1  e=3  branches(per base root)=1  S=100
+  sheets accounted: 19 of 19, time 6.9
+=== tree at X*=root of deg 1 factor, field deg 1 (multiplicity 38)
+  edge  5/3d1m1 S1=100 cols=46
+  edge  3/2d2m1 S1=100 cols=61
+  edge  1/1d1m1 S1=100 cols=138
+  edge  1/1d1m6 S1=100 cols=138
+  edge  1/1d1m2 S1=100 cols=138
+  edge  1/1d1m1 S1=100 cols=138
+  edge  1/1d1m1 S1=100 cols=138
+  edge  1/1d4m5 S1=100 cols=138
+  edge  1/1d4m5 2/5d4m1 S1=100 cols=43
+  edge  1/1d1m2 1/1d2m1 S1=98 cols=69
+  edge  1/1d1m6 1/1d1m1 S1=98 cols=69
+  edge  1/1d1m6 1/5d1m1 S1=100 cols=50
+  leaf: 1/1d4m5 2/5d4m1  e=5  branches(per base root)=4  S=100
+  leaf: 1/1d1m1  e=1  branches(per base root)=1  S=100
+  leaf: 1/1d1m1  e=1  branches(per base root)=1  S=100
+  leaf: 1/1d1m2 1/1d2m1  e=1  branches(per base root)=2  S=98
+  leaf: 1/1d1m6 1/5d1m1  e=5  branches(per base root)=1  S=100
+  leaf: 1/1d1m6 1/1d1m1  e=1  branches(per base root)=1  S=98
+  leaf: 1/1d1m1  e=1  branches(per base root)=1  S=100
+  leaf: 3/2d2m1  e=2  branches(per base root)=2  S=100
+  leaf: 5/3d1m1  e=3  branches(per base root)=1  S=100
+  sheets accounted: 38 of 38, time 23.7
+=== series stage, relative precisions [20, 40, 80]
+leaf 1/1d1m16 1/1d2m1 | e=1 branches=2 | prec 20 | X-X* order 1 | vD=1 vT=1 vc=-1 vtau=0 (tau abs.prec 15, det H order -6) | E=0:true (prec 14) Q(c)=0 to 15 | simple D,c roots: true,true | s0=10 be0=-20 T0=ord 1 | 15.4s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=1.0 vT=0.999 vc=-0.999 vtau=0.001 | Newton move rel 1.9911182418922568e-52 | selection residual 1.323102284667022e-76 vs next 0.001939574155174477
+leaf 1/1d1m16 1/1d1m4 1/1d4m1 | e=1 branches=4 | prec 20 | X-X* order 1 | vD=2 vT=1 vc=-1 vtau=0 (tau abs.prec 17, det H order -7) | E=0:true (prec 14) Q(c)=0 to 15 | simple D,c roots: true,true | s0=10 be0=-20 T0=ord 1 | 12.8s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=1.998 vT=1.001 vc=-0.999 vtau=0.001 | Newton move rel 7.662772242985055e-50 | selection residual 1.1993052514682552e-55 vs next 0.0029290752932842903
+leaf 1/1d1m16 1/1d1m4 1/1d2m1 | e=1 branches=2 | prec 20 | X-X* order 1 | vD=0 vT=1 vc=-1 vtau=0 (tau abs.prec 14, det H order -5) | E=0:true (prec 13) Q(c)=0 to 14 | simple D,c roots: true,true | s0=6 be0=56 T0=ord 1 | 4.0s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=0.001 vT=0.999 vc=-0.999 vtau=-0.001 | Newton move rel 1.619964581902878e-53 | selection residual 5.96701901061539e-61 vs next 2.473175775195537e-7
+leaf 1/1d1m16 1/1d1m4 1/1d1m2 1/1d2m1 | e=1 branches=2 | prec 20 | X-X* order 1 | vD=1 vT=1 vc=-1 vtau=0 (tau abs.prec 12, det H order -6) | E=0:true (prec 12) Q(c)=0 to 13 | simple D,c roots: true,true | s0=10 be0=-20 T0=ord 1 | 3.7s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=0.999 vT=0.999 vc=-0.999 vtau=-0.036 | Newton move rel 4.155721226140438e-54 | selection residual 6.807456518079103e-51 vs next 3.459373071780129e-8
+leaf 1/1d1m16 1/1d1m2 1/1d1m2 1/1d2m1 | e=1 branches=2 | prec 20 | X-X* order 1 | vD=1 vT=3 vc=-1 vtau=0 (tau abs.prec 15, det H order -7) | E=0:true (prec 12) Q(c)=0 to 13 | simple D,c roots: true,true | s0=10 be0=-20 T0=ord 3 | 7.7s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=1.001 vT=2.995 vc=-0.999 vtau=-0.001 | Newton move rel 7.673401127024221e-50 | selection residual 3.6001696754395296e-60 vs next 0.004192819903007715
+leaf 1/1d1m16 1/1d1m4 1/2d2m1 | e=2 branches=2 | prec 20 | X-X* order 2 | vD=2 vT=2 vc=-1 vtau=0 (tau abs.prec 13, det H order -7) | E=0:true (prec 12) Q(c)=0 to 14 | simple D,c roots: true,true | s0=10 be0=-20 T0=ord 2 | 6.0s
+   numcheck failed: MethodError: no method matching iterate(::Nothing)
+
+Closest candidates are:
+  iterate(!Matched::ExponentialBackOff)
+   @ Base error.jl:260
+  iterate(!Matched::ExponentialBackOff, !Matched::Any)
+   @ Base error.jl:260
+  iterate(!Matched::Base.ANSIIterator)
+   @ Base show.jl:73
+  ...
+
+leaf 1/1d1m3 1/3d1m1 | e=3 branches=1 | prec 20 | X-X* order 3 | vD=0 vT=4 vc=-1 vtau=1 (tau abs.prec 13, det H order -6) | E=0:true (prec 11) Q(c)=0 to 12 | simple D,c roots: true,true | s0=6 be0=56 T0=ord 4 | 1.6s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=-1.421 vT=2.541 vc=0.18 vtau=2.689 | Newton move rel 0.06377494574910915 | selection residual 0.00037159661246984255 vs next 0.00037159661246984255
+leaf 1/1d4m5 2/5d4m1 | e=5 branches=4 | prec 20 | X-X* order 5 | vD=5 vT=5 vc=-3 vtau=0 (tau abs.prec 11, det H order -7) | E=0:true (prec 10) Q(c)=0 to 15 | simple D,c roots: true,true | s0=12 be0=-30 T0=ord 5 | 38.8s
+   numcheck failed: MethodError: no method matching iterate(::Nothing)
+
+Closest candidates are:
+  iterate(!Matched::ExponentialBackOff)
+   @ Base error.jl:260
+  iterate(!Matched::ExponentialBackOff, !Matched::Any)
+   @ Base error.jl:260
+  iterate(!Matched::Base.ANSIIterator)
+   @ Base show.jl:73
+  ...
+
+leaf 1/1d1m1 | e=1 branches=1 | prec 20 | X-X* order 1 | vD=1 vT=3 vc=-1 vtau=0 (tau abs.prec 14, det H order -4) | E=0:true (prec 14) Q(c)=0 to 15 | simple D,c roots: true,true | s0=12 be0=-30 T0=ord 3 | 4.9s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=1.001 vT=2.994 vc=-0.999 vtau=0.003 | Newton move rel 7.255425262737086e-51 | selection residual 1.7449015089028734e-162 vs next 0.0013070660774989727
+leaf 1/1d1m1 | e=1 branches=1 | prec 20 | X-X* order 1 | vD=1 vT=1 vc=-1 vtau=0 (tau abs.prec 15, det H order -4) | E=0:true (prec 16) Q(c)=0 to 17 | simple D,c roots: true,true | s0=12 be0=-30 T0=ord 1 | 5.8s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=1.0 vT=0.999 vc=-0.999 vtau=-0.001 | Newton move rel 1.2864151806194406e-53 | selection residual 1.3673856539311987e-162 vs next 0.0005715685918235362
+leaf 1/1d1m2 1/1d2m1 | e=1 branches=2 | prec 20 | X-X* order 1 | vD=2 vT=1 vc=-1 vtau=0 (tau abs.prec 16, det H order -4) | E=0:true (prec 16) Q(c)=0 to 17 | simple D,c roots: true,true | s0=12 be0=-30 T0=ord 1 | 7.0s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=1.998 vT=1.0 vc=-0.999 vtau=0.002 | Newton move rel 1.062118454741179e-46 | selection residual 3.9421962527920283e-146 vs next 0.0001424152413142992
+leaf 1/1d1m6 1/5d1m1 | e=5 branches=1 | prec 20 | X-X* order 5 | vD=0 vT=5 vc=-3 vtau=0 (tau abs.prec 5, det H order -1) | E=0:true (prec 9) Q(c)=0 to 12 | simple D,c roots: true,true | s0=7 be0=25//2 T0=ord 5 | 1.8s
+   numcheck failed: MethodError: no method matching iterate(::Nothing)
+
+Closest candidates are:
+  iterate(!Matched::ExponentialBackOff)
+   @ Base error.jl:260
+  iterate(!Matched::ExponentialBackOff, !Matched::Any)
+   @ Base error.jl:260
+  iterate(!Matched::Base.ANSIIterator)
+   @ Base show.jl:73
+  ...
+
+leaf 1/1d1m6 1/1d1m1 | e=1 branches=1 | prec 20 | X-X* order 1 | vD=0 vT=1 vc=-1 vtau=0 (tau abs.prec 13, det H order -2) | E=0:true (prec 15) Q(c)=0 to 16 | simple D,c roots: true,true | s0=7 be0=25//2 T0=ord 1 | 1.5s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=0.0 vT=0.999 vc=-0.999 vtau=0.001 | Newton move rel 4.0699164350309875e-59 | selection residual 4.104531040409402e-176 vs next 0.0016628652276220205
+leaf 1/1d1m1 | e=1 branches=1 | prec 20 | X-X* order 1 | vD=1 vT=1 vc=-1 vtau=0 (tau abs.prec 15, det H order -4) | E=0:true (prec 16) Q(c)=0 to 17 | simple D,c roots: true,true | s0=12 be0=-30 T0=ord 1 | 2.9s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=1.0 vT=1.0 vc=-0.999 vtau=-0.0 | Newton move rel 5.988841707071217e-57 | selection residual 4.145047740607943e-190 vs next 0.0010366335812413358
+leaf 3/2d2m1 | e=2 branches=2 | prec 20 | X-X* order 3 | vD=3 vT=2 vc=-2 vtau=2 (tau abs.prec 15, det H order -6) | E=0:true (prec 14) Q(c)=0 to 17 | simple D,c roots: true,true | s0=12 be0=-30 T0=ord 2 | 4.2s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=2.983 vT=2.005 vc=-2.003 vtau=1.938 | Newton move rel 1.527541482181287e-23 | selection residual 1.069628724176388e-87 vs next 0.01960204145709574
+leaf 5/3d1m1 | e=3 branches=1 | prec 20 | X-X* order 5 | vD=3 vT=5 vc=-3 vtau=4 (tau abs.prec 10, det H order -6) | E=0:true (prec 10) Q(c)=0 to 13 | simple D,c roots: true,true | s0=12 be0=-30 T0=ord 5 | 3.7s
+   numcheck [N] (slopes of log10|.| per decade of t): vD=2.794 vT=5.444 vc=-3.39 vtau=4.174 | Newton move rel 2.764636453037089 | selection residual 2.941589148733493e-161 vs next 0.005943401232771886

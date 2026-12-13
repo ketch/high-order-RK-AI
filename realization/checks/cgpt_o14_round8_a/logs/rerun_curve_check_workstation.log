@@ -1,0 +1,104 @@
+=== target curve
+bits E P Q bound 24 44 71 4252
+input sha256 2ccc3c903899df6eda96e8aa7ccb7d7f0b6bd462338f18d0ee7961b7e210b89c
+primes 10 M 309 max 308 content 1 time 9.90
+primes 20 M 618 max 617 content 1 time 19.83
+primes 30 M 927 max 926 content 1 time 29.80
+primes 40 M 1236 max 1235 content 1 time 39.80
+primes 50 M 1545 max 1437 content 304 time 49.87
+primes 60 M 1854 max 1437 content 304 time 59.98
+primes 70 M 2163 max 1437 content 304 time 70.12
+primes 80 M 2472 max 1437 content 304 time 80.32
+primes 85 M 2627 max 1437 content 304 time 85.43
+primes 10 M 2936 max 1437 content 304 time 10.42
+primes 20 M 3245 max 1437 content 304 time 20.70
+primes 30 M 3554 max 1437 content 304 time 30.98
+primes 40 M 3863 max 1437 content 304 time 41.27
+primes 50 M 4172 max 1437 content 304 time 51.61
+primes 60 M 4481 max 1437 content 304 time 61.95
+primes 70 M 4790 max 1437 content 304 time 72.31
+primes 75 M 4944 max 1437 content 304 time 77.52
+	Command being timed: "sh run_all.sh WORKDIR/w curve"
+	User time (seconds): 163.42
+	System time (seconds): 0.23
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:43.67
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 71920
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 40070
+	Voluntary context switches: 21
+	Involuntary context switches: 489
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 149904
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== target check
+curve sha256 46ae311dc052f89b0499d3aa33aab39afdb5536f01253f70f6f2c28577628643
+#1 e3 two 5/3d1m1(235298/126660105) D 3 ord D,T,c 3,5,-3 len 20 h -6 num -20 mod -2 tau 4 count 4
+#2 e2 two 3/2d2m1 D 3 ord D,T,c 3,2,-2 len 23 h -6 num -22 mod 0 tau 2 count 4
+sum 8 sec 1.07297
+#1 e3 twoX 1/1d1m3(55/18) 1/3d1m1(850860751/71493648845138437500) D 1 ord D,T,c 0,4,-1 len 22 h -6 num -23 mod -3 tau 1 count 1
+sum 1 sec 0.961103
+#1 e1 one -2/1d1m2(1/2) 1/1d2m1 D 3 ord D,T,c 0,0,2 len 23 h -2 num -4 mod 14 tau 4 count 8
+sum 8 sec 0.646993
+#1 e1 oneX 1/1d2m4 1/1d4m2 1/1d8m1 D 3 ord D,T,c 0,0,1 len 9 h 10 num 40 mod 46 tau 0 count 0
+#2 e2 oneX 1/1d2m10 1/1d2m10 1/2d2m1 D 1 ord D,T,c -3,0,3 len 19 h 31 num 130 mod 133 tau 6 count 12
+#3 e4 oneX 1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1 D 3 ord D,T,c 0,0,6 len 23 h 56 num 246 mod 250 tau 22 count 44
+#4 e1 oneX 1/1d2m4 1/1d4m2 1/1d8m1 D 3 ord D,T,c 0,0,1 len 9 h 9 num 39 mod 45 tau 3 count 24
+#5 e1 oneX 1/1d4m2 1/1d4m2 1/1d4m2 1/1d8m1 D 1 ord D,T,c 0,0,1 len 12 h 9 num 38 mod 48 tau 2 count 16
+sum 96 sec 6.3214
+#1 e3 inf -1/1d1m78(3/2) 1/1d1m42(-1/6) 1/1d4m6 1/3d8m1 D 3 ord D,T,c 0,0,1 len 9 h -27 num -106 mod -97 tau 2 count 16
+#2 e6 inf -1/1d1m78(3/2) 1/1d6m6 1/6d6m1 D 3 ord D,T,c 0,0,1 len 6 h -67 num -266 mod -260 tau 2 count 12
+sum 28 sec 2.6085
+#1 e2 infX 1/2d1m2(-1/3) 1/1d2m1 D 3 ord D,T,c 0,0,2 len 22 h -2 num -4 mod 13 tau 4 count 8
+sum 8 sec 0.563441
+#1 e6 zero 1/1d1m42(2) 1/1d6m6 1/6d6m1 D 3 ord D,T,c 6,6,-5 len 13 h 17 num 70 mod 83 tau 2 count 12
+#2 e3 zero 1/1d2m6 2/3d4m1 D 1 ord D,T,c 0,3,-2 len 25 h 12 num 50 mod 68 tau 2 count 8
+sum 20 sec 3.12796
+#1 e3 zeroX 1/1d1m42(-29/40) 2/3d2m1 D 3 ord D,T,c 3,2,-2 len 16 h 0 num 2 mod 17 tau 2 count 4
+#2 e5 zeroX 1/1d1m42(-29/40) 3/5d1m1(23372351687953125/2757847049944) D 3 ord D,T,c 3,5,-3 len 7 h 4 num 20 mod 25 tau 4 count 4
+#3 e2 zeroX 1/1d1m24(-8/25) 1/1d4m6 1/2d12m1 D 3 ord D,T,c 2,2,-1 len 5 h 3 num 14 mod 19 tau 2 count 24
+#4 e2 zeroX 1/1d1m24(-1/2) 1/1d4m6 1/2d12m1 D 3 ord D,T,c 2,2,-1 len 5 h 2 num 10 mod 15 tau 2 count 24
+sum 56 sec 14.9242
+#1 e2 q 1/2d2m2 1/1d4m1 D 3 ord D,T,c 0,0,2 len 10 h 16 num 68 mod 73 tau 4 count 16
+#2 e2 q 1/2d2m2 1/1d4m1 D 3 ord D,T,c 0,0,2 len 10 h 15 num 66 mod 69 tau 6 count 24
+#3 e2 q 1/2d2m2 1/1d4m1 D 3 ord D,T,c 0,0,2 len 10 h 17 num 73 mod 78 tau 5 count 20
+#4 e2 q 1/2d6m1 D 1 ord D,T,c 0,0,2 len 13 h 16 num 68 mod 79 tau 4 count 24
+sum 84 sec 25.5157
+p 1000003 16 simple initial points x 2 signs, order 2, count 64, perturbed row rejected
+round-seven finite boundary supports disjoint
+10 slots, training bits 30, common denominator bits 7, 2 extensions, 2 held out
+no stable reconstruction at coefficient 9
+common denominator 77 recovered, corrupted residue rejected
+	Command being timed: "sh run_all.sh WORKDIR/w check"
+	User time (seconds): 55.94
+	System time (seconds): 0.61
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:56.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 149796
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 183635
+	Voluntary context switches: 50
+	Involuntary context switches: 246
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

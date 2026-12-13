@@ -1,0 +1,54 @@
+base 1, S = 421, base field degree 1
+fibre degree 321  (sheets at X = infinity: 3)
+  irreducible factor of degree 1 with multiplicity 100 root 1
+  irreducible factor of degree 1 with multiplicity 54 root 0
+  irreducible factor of degree 167 with multiplicity 1
+point: X*=root of deg 1 factor, field deg 1, multiplicity 100, X* = 1
+point: X*=root of deg 1 factor, field deg 1, multiplicity 54, X* = 0
+point: X*=infinity, multiplicity 3
+=== tree at X*=root of deg 1 factor, field deg 1 (multiplicity 100)
+  edge  1/1d1m8 S1=300 cols=325
+  edge  1/1d2m4 S1=300 cols=325
+  edge  1/1d2m4 S1=300 cols=325
+  edge  1/1d2m8 S1=300 cols=325
+  edge  1/1d2m10 S1=300 cols=325
+  edge  1/1d4m2 S1=300 cols=325
+  pruned:  1/1d32m1  (field degree above 8): sheets per base root 32 / base degree
+  edge  1/1d4m2 1/1d4m2 S1=298 cols=200
+  edge  1/1d4m2 1/1d4m2 1/1d4m2 S1=296 cols=134
+  edge  1/1d4m2 1/1d4m2 1/1d4m2 1/1d8m1 S1=294 cols=100
+  edge  1/1d2m10 1/1d2m10 S1=290 cols=200
+  edge  1/1d2m10 1/1d2m10 1/1d8m1 S1=283 cols=134
+  edge  1/1d2m10 1/1d2m10 1/2d2m1 S1=300 cols=106
+  edge  1/1d2m10 1/1d2m10 1/2d2m2 S1=300 cols=106
+  edge  1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 S1=298 cols=83
+  edge  1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 S1=296 cols=66
+  edge  1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1 S1=300 cols=34
+  pruned:  1/1d2m8 1/1d16m1  (field degree above 8): sheets per base root 16 / base degree
+  edge  1/1d2m4 1/1d4m2 S1=296 cols=200
+  edge  1/1d2m4 1/1d4m2 1/1d8m1 S1=294 cols=134
+  edge  1/1d2m4 1/1d4m2 S1=296 cols=200
+  edge  1/1d2m4 1/1d4m2 1/1d8m1 S1=294 cols=134
+  edge  1/1d1m8 1/1d8m1 S1=292 cols=200
+  leaf: 1/1d4m2 1/1d4m2 1/1d4m2 1/1d8m1  e=1  branches(per base root)=8  S=294
+  leaf: 1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1  e=4  branches(per base root)=2  S=300
+  leaf: 1/1d2m10 1/1d2m10 1/2d2m1  e=2  branches(per base root)=2  S=300
+  leaf: 1/1d2m10 1/1d2m10 1/1d8m1  e=1  branches(per base root)=8  S=283
+  leaf: 1/1d2m4 1/1d4m2 1/1d8m1  e=1  branches(per base root)=8  S=294
+  leaf: 1/1d2m4 1/1d4m2 1/1d8m1  e=1  branches(per base root)=8  S=294
+  leaf: 1/1d1m8 1/1d8m1  e=1  branches(per base root)=8  S=292
+  sheets accounted: 100 of 100, time 989.6
+=== tree at X*=root of deg 1 factor, field deg 1 (multiplicity 54)
+  edge  1/1d1m54 S1=300 cols=325
+  pruned:  1/1d1m54 1/1d54m1  (field degree above 8): sheets per base root 54 / base degree
+  sheets accounted: 54 of 54, time 32.7
+=== tree at X*=infinity (multiplicity 3)
+  edge  2/1d1m1 S1=300 cols=153
+  edge  2/1d1m2 S1=300 cols=153
+  edge  2/1d1m2 1/1d2m1 S1=298 cols=102
+  leaf: 2/1d1m2 1/1d2m1  e=1  branches(per base root)=2  S=298
+  leaf: 2/1d1m1  e=1  branches(per base root)=1  S=300
+  sheets accounted: 3 of 3, time 16.6
+=== series stage, relative precisions [160, 240]
+leaf 1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1 | e=4 branches=2 | prec 160 | X-X* order 4 | vD=0 vT=0 vc=6 vtau=22 (tau abs.prec 95, det H order 64) | E=0:true (prec 137) Q(c)=0 to 137 | simple D,c roots: true,true | s0=6 be0=-6 T0=1 | 538.0s
+   numcheck failed: aberth: no convergence

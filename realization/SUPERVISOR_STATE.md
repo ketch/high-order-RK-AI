@@ -17,7 +17,7 @@ Updated 2026-12-12 07:44 +03.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 237
+## Next FINDINGS number: 238
 
 ## Records (explicit, classical order; all exact from order 28 to 38)
 88, 94, 100, 107, 115, 122, 131, 140, 148, 157, 166 at orders 28-38 (FINDINGS 190, 191, 219, 221, 224); orders 39, 40: Orders 39, 40:
@@ -41,6 +41,7 @@ Updated 2026-12-12 07:44 +03.
   Also running: `o14_bb_inputs_b`.
 
 ## Committed today (latest)
+- FINDINGS 237: round 8 (lower bound 14,757 independent of fits), checked twice.
 - FINDINGS 236: B-B quoted inputs checked twice; cuts I/Q check A committed (check B running).
 - FINDINGS 235: gamma P4 excluded exactly over Q, checked twice.
 - FINDINGS 234: A2 one-end reduction checked twice.
