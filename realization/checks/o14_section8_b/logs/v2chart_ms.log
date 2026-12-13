@@ -1,0 +1,83 @@
+Initial seed for pseudo-random number generator is 1797140649
+Warning: elim order not available for rational parametrizations
+Computing Groebner basis
+
+--------------- INPUT DATA ---------------
+#variables                      11
+#equations                      14
+#invalid equations               0
+field characteristic    1073741827
+homogeneous input?               0
+signature-based F4              -1
+monomial order             ELIM(10)
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       1
+generate pbm files               0
+------------------------------------------
+
+Groebner basis w.r.t. DRL first, elimination order from it.
+
+signature-based F4 hands over to F4 (gap round)
+
+
+---------------- TIMINGS ----------------
+overall(elapsed)       12.39 sec
+overall(cpu)           12.39 sec
+select                  0.23 sec   1.9%
+symbolic prep.          1.20 sec   9.7%
+update                  0.11 sec   0.9%
+convert                 0.16 sec   1.3%
+linear algebra         10.63 sec  85.8%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                   158
+#terms in basis                7853
+#pairs reduced                21809
+#GM criterion              10069469
+#redundant elements            4335
+#rows reduced                 44004
+#zero reductions              17437
+max. matrix data              73890 x 100307 (0.140%)
+max. symbolic hash table size  2^17
+max. basis hash table size     2^17
+-----------------------------------------
+
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.03 sec
+overall(cpu)            0.03 sec
+select                  0.00 sec   3.8%
+symbolic prep.          0.00 sec  11.0%
+update                  0.00 sec   7.2%
+convert                 0.00 sec   3.5%
+linear algebra          0.02 sec  72.5%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                    72
+#terms in basis                3510
+#pairs reduced                 1095
+#GM criterion                 39660
+#redundant elements             214
+#rows reduced                  2262
+#zero reductions                967
+max. matrix data               3886 x 3536 (0.619%)
+max. symbolic hash table size  2^12
+max. basis hash table size     2^16
+-----------------------------------------
+
+
+
+------------------------------------------------------------------------------------
+msolve computation time      12.42 sec (elapsed) / 12.42 sec (cpu)
+msolve output time            0.00 sec (elapsed) /  0.00 sec (cpu)
+msolve overall time          12.42 sec (elapsed) / 12.42 sec (cpu)
+------------------------------------------------------------------------------------

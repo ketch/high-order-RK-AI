@@ -1,0 +1,64 @@
+shapes1 | F double | degrees [1, 1, 1]
+    1 b - 5
+    2 b - 6
+    3 b - 7
+shapes1 | F ratio | degrees [1, 5]
+    1 b - 4
+    1 73*b**5 - 6064*b**4 + 77997*b**3 - 138074*b**2 - 2100400*b + 8047008
+shapes1 | F' ratio | degrees [6]
+    1 14723*b**6 + 371636*b**5 - 22991473*b**4 + 355552694*b**3 - 2511138616*b**2 + 8492976416*b - 11138156928
+shapes1 | F' double | degrees [1, 1, 1]
+    1 b - 6
+    2 b - 7
+    3 b - 8
+shapes1 | tF'-F double | degrees [1, 1]
+    1 b - 6
+    2 b - 7
+shapes1 | tF'-F ratio | degrees [1, 2]
+    1 b - 6
+    1 2*b**2 + 47*b - 327
+shapes1 | (tF'-F)' ratio | degrees [3]
+    1 17*b**3 - 199*b**2 + 96*b + 3312
+shapes1 | F,JF common root | degrees [1, 1, 1]
+    1 b - 4
+    2 b - 5
+    3 b - 6
+shapes1 time 0.2 s
+shapes2 | F double | degrees [1, 1]
+    1 b - 6
+    2 b - 7
+shapes2 | F ratio | degrees [1, 2]
+    1 b - 6
+    1 2*b**2 + 47*b - 327
+shapes2 | F' ratio | degrees [3]
+    1 17*b**3 - 199*b**2 + 96*b + 3312
+shapes2 | F' double | degrees [1, 1]
+    1 b - 7
+    2 b - 8
+shapes2 time 0.1 s
+tworoot1 | two-root shift 0 | degrees [3, 3, 10, 1, 3, 1]
+    1 17*b**3 - 148*b**2 - 251*b + 3226
+    1 47*b**3 - 829*b**2 + 4768*b - 8864
+    1 181897*b**10 - 11030288*b**9 + 355720572*b**8 - 7702240904*b**7 + 119385413830*b**6 - 1353874052184*b**5 + 11180379123180*b**4 - 65149268918328*b**3 + 251737803795897*b**2 - 574270802110296*b + 582037640887824
+    2 b - 6
+    2 17*b**3 - 199*b**2 + 96*b + 3312
+    6 b - 7
+tworoot1 time 0.3 s
+tworoot2 | two-root shift 0 | degrees [2, 3, 3, 1]
+    1 2*b**2 - 17*b + 41
+    1 17*b**3 - 400*b**2 + 3097*b - 7862
+    1 17*b**3 - 199*b**2 + 96*b + 3312
+    2 b - 7
+tworoot2 time 0.1 s
+tworoot2s | two-root shift 1 | degrees [3, 3, 10, 1, 3, 1, 1]
+    1 17*b**3 - 148*b**2 - 251*b + 3226
+    1 47*b**3 - 829*b**2 + 4768*b - 8864
+    1 181897*b**10 - 11030288*b**9 + 355720572*b**8 - 7702240904*b**7 + 119385413830*b**6 - 1353874052184*b**5 + 11180379123180*b**4 - 65149268918328*b**3 + 251737803795897*b**2 - 574270802110296*b + 582037640887824
+    2 b - 6
+    2 17*b**3 - 199*b**2 + 96*b + 3312
+    6 b - 9
+    6 b - 7
+tworoot2s time 0.2 s
+alphaI | I-alpha F2 | degrees [3]
+    1 181*b**3 - 3797*b**2 + 26652*b - 62496
+alphaI time 0.1 s

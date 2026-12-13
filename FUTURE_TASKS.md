@@ -17,7 +17,7 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   the five pairs involving I-beta or II-alpha (FINDINGS 229), I-alpha/I-alpha, I-alpha/I-beta, I-alpha/II-alpha
   (FINDINGS 230); branch 2, given quoted inputs (FINDINGS 231). Open: the B-B pair II-beta/II-beta (ChatGPT's round-6
   pilot runs: `realization/one_more/order14_24_round6_runs/`); the A2 one-end reduction to ordinary II-beta F2
-  (`cgpt/order14-24/interior/end_checks/`, never checked); in branch 1, README Section 8 beyond {0,1}; the gamma family
+  (`cgpt/order14-24/interior/end_checks/`, never checked); in branch 1, README Section 8, valuation two, II-beta F4 with a_{11,10} = 0 (second check only modulo three primes; `realization/checks/o14_section8_b/`; the rest of Section 8 is checked twice); the gamma family
   P4 of the lower-bound framework ([M] at two primes). The reduction (README Sections 1-10) was checked twice on
   2026-12-12 (`realization/checks/o14_casesplit_{a,b}/`): the case list is complete given these inputs (check A's rerun of
   ChatGPT's Section 1-9 programs reproduces its log).

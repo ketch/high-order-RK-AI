@@ -1,0 +1,53 @@
+[M] order 12, 19 stages, F_127, word failures by length: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4076]
+ left d_(q-2)..d_q = [3, 5, 7] tight = True
+   tested paired basis moments 70 T_q at middle cuts [(9, 5), (10, 4)]
+ right d_(q-2)..d_q = [3, 5, 7] tight = True
+   tested paired basis moments 70 T_q at middle cuts [(9, 5), (10, 4)]
+[N] cat_s19_p12.txt
+ left d_(q-2)..d_q = [3, 5, 7] tight = True
+   tested paired basis moments 70 T_q at middle cuts [(9, 5), (10, 4)]
+ right d_(q-2)..d_q = [3, 5, 7] tight = True
+   tested paired basis moments 70 T_q at middle cuts [(9, 5), (10, 4)]
+[N] s25_p14_realization_medium.txt
+ left d_(q-2)..d_q = [5, 8, 10] tight = True
+   tested paired basis moments 108 T_q at middle cuts [(12, 6), (13, 5)]
+   T_7(15) dimension 3
+ right d_(q-2)..d_q = [5, 7, 9] tight = True
+   tested paired basis moments 102 T_q at middle cuts [(12, 5), (13, 4)]
+   T_7(15) dimension 2
+   I-alpha right stage-9 geometric moments verified, all four nonzero
+   right type-A tail has degree five; second-level rank 6 T_5(10) dimension 1
+   right F2 tests verified on the stored end: h, (t-G)h, J^2 h
+[N] s25_p14_realization_minerr.txt
+ left d_(q-2)..d_q = [5, 8, 10] tight = True
+   tested paired basis moments 108 T_q at middle cuts [(12, 6), (13, 5)]
+   T_7(15) dimension 3
+ right d_(q-2)..d_q = [5, 7, 9] tight = True
+   tested paired basis moments 102 T_q at middle cuts [(12, 5), (13, 4)]
+   T_7(15) dimension 2
+   I-alpha right stage-9 geometric moments verified, all four nonzero
+   right type-A tail has degree five; second-level rank 6 T_5(10) dimension 1
+   right F2 tests verified on the stored end: h, (t-G)h, J^2 h
+[N] s25_p14_realization_smallcoef.txt
+ left d_(q-2)..d_q = [5, 8, 10] tight = True
+   tested paired basis moments 108 T_q at middle cuts [(12, 6), (13, 5)]
+   T_7(15) dimension 3
+ right d_(q-2)..d_q = [5, 7, 9] tight = True
+   tested paired basis moments 102 T_q at middle cuts [(12, 5), (13, 4)]
+   T_7(15) dimension 2
+   I-alpha right stage-9 geometric moments verified, all four nonzero
+   right type-A tail has degree five; second-level rank 6 T_5(10) dimension 1
+   right F2 tests verified on the stored end: h, (t-G)h, J^2 h
+### TIME wall=1.09 s maxrss=82752 KB: tableaux
+rc=0
+[N] s25_p14_realization_medium.txt reduced I-alpha F2 curve at the actual repeated node, residual 1.617e-105
+[N] s25_p14_realization_medium.txt stage-eleven shifted moments proportional to the stage-nine row, residual 2.232e-112
+[N] s25_p14_realization_medium.txt right I-alpha coordinates recover the actual quintic; F2 minors, second-integral determinant and rank six verified; scale residual 1.549e-111 derivative -9.174125e-7
+[N] s25_p14_realization_minerr.txt reduced I-alpha F2 curve at the actual repeated node, residual 3.324e-102
+[N] s25_p14_realization_minerr.txt stage-eleven shifted moments proportional to the stage-nine row, residual 4.841e-110
+[N] s25_p14_realization_minerr.txt right I-alpha coordinates recover the actual quintic; F2 minors, second-integral determinant and rank six verified; scale residual 2.006e-109 derivative -9.174125e-7
+[N] s25_p14_realization_smallcoef.txt reduced I-alpha F2 curve at the actual repeated node, residual 2.34e-105
+[N] s25_p14_realization_smallcoef.txt stage-eleven shifted moments proportional to the stage-nine row, residual 9.671e-115
+[N] s25_p14_realization_smallcoef.txt right I-alpha coordinates recover the actual quintic; F2 minors, second-integral determinant and rank six verified; scale residual 6.363e-115 derivative 4.8230835e-9
+### TIME wall=0.45 s maxrss=62732 KB: stored
+rc=0

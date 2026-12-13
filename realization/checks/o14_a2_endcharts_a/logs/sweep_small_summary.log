@@ -1,0 +1,16 @@
+primes: 7 23 .. 47
+st   fl  primes   shapes    scale  one-end  partner outcomes
+IIa  F2       7      323      356       10  {'division residual': 8, 'passes': 1, 'central moment': 1}
+IIa  F4       7      205      200        0  {}
+IIb  F2       7      777      757       29  {'division residual': 24, 'passes': 5}
+IIb  F4       7      226      241        5  {'outer coefficient of partner': 1, 'division residual': 4}
+Ia   F2       7      206      214        3  {'division residual': 3}
+Ia   F4       7      237      241        5  {'division residual': 5}
+Ib   F2       7      184      180        3  {'division residual': 3}
+Ib   F4       7      454      433        8  {'division residual': 8}
+[M] p=23 passes the partner test: ('IIa', 'F2', 'ord', None, 3, 18, 21, 3, 15, [20, 0, 10, 20, 14], [15, 14, 14, 19, 8])
+[M] p=23 passes the partner test: ('IIb', 'F2', 'ord', None, 3, 16, 16, 3, 15, [8, 0, 4, 8, 1], [5, 20, 20, 14, 18])
+[M] p=41 passes the partner test: ('IIb', 'F2', 'ord', None, 13, 30, 19, 36, 40, [31, 32, 15, 5, 1], [20, 40, 20, 12, 14])
+[M] p=41 passes the partner test: ('IIb', 'F2', 'ord', None, 26, 10, 38, 14, 40, [31, 32, 15, 5, 1], [20, 40, 20, 12, 14])
+[M] p=41 passes the partner test: ('IIb', 'F2', 'ord', None, 28, 35, 25, 40, 30, [29, 33, 24, 21, 1], [2, 17, 20, 15, 17])
+[M] p=47 passes the partner test: ('IIb', 'F2', 'ord', None, 5, 30, 6, 31, 41, [37, 26, 0, 29, 1], [41, 6, 34, 17, 2])

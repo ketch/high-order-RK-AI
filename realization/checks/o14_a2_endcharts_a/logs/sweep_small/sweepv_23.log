@@ -1,0 +1,20 @@
+[M] p=23 Ia F4 one-end counts {'shapes': 21, 'pencils': 0, 'scale': 16, 'onesided': 0} partner outcomes {}
+[M] p=23 Ia F2 one-end counts {'shapes': 18, 'pencils': 0, 'scale': 16, 'onesided': 0} partner outcomes {}
+[M] one-end solution Ib F4 ord None a b lambda c w 9 7 18 9 2 f_phys [3, 22, 19, 6, 1] division residual
+[M] p=23 Ib F4 one-end counts {'shapes': 38, 'pencils': 0, 'scale': 36, 'onesided': 1} partner outcomes {'division residual': 1}
+[M] p=23 Ib F2 one-end counts {'shapes': 9, 'pencils': 22, 'scale': 9, 'onesided': 0} partner outcomes {}
+[M] p=23 IIa F4 one-end counts {'shapes': 17, 'pencils': 0, 'scale': 19, 'onesided': 0} partner outcomes {}
+[M] one-end solution IIa F2 ord None a b lambda c w 3 18 2 2 7 f_phys [4, 11, 14, 9, 14] division residual
+[M] one-end solution IIa F2 ord None a b lambda c w 3 18 5 2 17 f_phys [10, 2, 2, 0, 14] division residual
+[M] one-end solution IIa F2 ord None a b lambda c w 3 18 21 3 15 f_phys [20, 0, 10, 20, 14] passes
+[M] p=23 IIa F2 one-end counts {'shapes': 41, 'pencils': 45, 'scale': 80, 'onesided': 3} partner outcomes {'division residual': 2, 'passes': 1}
+[M] one-end solution IIb F4 ord None a b lambda c w 2 2 22 20 20 f_phys [21, 20, 10, 8, 1] outer coefficient of partner
+[M] one-end solution IIb F4 ord None a b lambda c w 17 21 15 4 13 f_phys [19, 19, 2, 15, 1] division residual
+[M] p=23 IIb F4 one-end counts {'shapes': 18, 'pencils': 0, 'scale': 18, 'onesided': 2} partner outcomes {'outer coefficient of partner': 1, 'division residual': 1}
+[M] one-end solution IIb F2 ord None a b lambda c w 3 16 11 2 7 f_phys [20, 9, 1, 22, 1] division residual
+[M] one-end solution IIb F2 ord None a b lambda c w 3 16 13 2 17 f_phys [4, 10, 10, 0, 1] division residual
+[M] one-end solution IIb F2 ord None a b lambda c w 3 16 16 3 15 f_phys [8, 0, 4, 8, 1] passes
+[M] one-end solution IIb F2 ord None a b lambda c w 8 13 20 19 22 f_phys [16, 22, 19, 7, 1] division residual
+[M] p=23 IIb F2 one-end counts {'shapes': 62, 'pencils': 20, 'scale': 107, 'onesided': 4} partner outcomes {'division residual': 3, 'passes': 1}
+[M] p=23 passes the partner test: ('IIa', 'F2', 'ord', None, 3, 18, 21, 3, 15, [20, 0, 10, 20, 14], [15, 14, 14, 19, 8])
+[M] p=23 passes the partner test: ('IIb', 'F2', 'ord', None, 3, 16, 16, 3, 15, [8, 0, 4, 8, 1], [5, 20, 20, 14, 18])

@@ -1,0 +1,14 @@
+primes: 41 101 .. 317
+st   fl  primes   shapes    scale  one-end  partner outcomes
+IIa  F2      41    16295    16737       84  {'division residual': 83, 'central moment': 1}
+IIa  F4      41     8179     8028       44  {'division residual': 43, 'central moment': 1}
+IIb  F2      41    32507    33136      175  {'division residual': 173, 'central moment': 1, 'passes': 1}
+IIb  F4      41     8213     8301       25  {'division residual': 25}
+Ia   F2      41     8179     8144       25  {'division residual': 25}
+Ia   F4      41     8381     8374       50  {'division residual': 49, 'passes': 1}
+Ib   F2      41     8101     8205       41  {'division residual': 41}
+Ib   F4      41    16644    16534       78  {'division residual': 76, 'passes': 2}
+[M] p=107 passes the partner test: ('Ia', 'F4', 'ord', None, 53, 0, 6, 67, 23, [19, 0, 68, 98, 43], [37, 1, 95, 24, 7])
+[M] p=163 passes the partner test: ('Ib', 'F4', 'ord', None, 19, 105, 94, 93, 77, [122, 62, 128, 4, 1], [150, 40, 151, 75, 47])
+[M] p=167 passes the partner test: ('Ib', 'F4', 'ord', None, 101, 103, 24, 113, 82, [25, 146, 33, 68, 1], [113, 78, 17, 86, 3])
+[M] p=179 passes the partner test: ('IIb', 'F2', 'ord', None, 93, 8, 2, 54, 160, [104, 168, 177, 26, 1], [79, 70, 165, 10, 134])
