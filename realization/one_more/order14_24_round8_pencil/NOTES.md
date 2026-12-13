@@ -167,3 +167,7 @@ checks of pencil.md items 1-4 (not implemented; their cost is unknown), disk ban
 - On the workstation only (`~/rk_o14_round8_pencil/`, 0.6 GB): `src/` with `MANIFEST.sha256`; `work/`
   (FLINT-only build; `rows`, `rows-1000033`, `content1`, `content2`); `work_cblas/` (CBLAS build; the 1,024
   probe files `probe-P`; `residue-2097169`); `primes-1024`; `hlogs/` (one log per prime); `logs/`; `synth/`.
+
+## 2026-12-13: ChatGPT's round-9 height test (supervisor run)
+
+`cgpt/order14-24/bb/round9/height.py` (unchanged copy) on the 1,024 probe files of the calibration, 8 primes held out: the `control` target passes (asymmetric 2,000/15,000-bit fractions recovered, corruptions rejected). For all six probed rows, dividing by none or by any of the three nonzero probe entries reconstructs only the trivial ratio of the dividing entry to itself; no other ratio reconstructs [M]. So rescaling each row by one of its probe entries does not bring the heights within reach of 1,016 primes. Output: `results/round9_height_test.txt`.
