@@ -35,8 +35,10 @@ Updated 2026-12-12 07:44 +03.
   `realization/checks/`: `o14_a2_quartic_b2` (second check of FINDINGS 215 (c)), `o14_a2_endcharts_{a,b}` (A2 one-end reduction),
   `o14_section8_b` (second check of README Section 8), `o14_bb_inputs_{a,b}` (B-B quoted inputs, exact.cpp for
   Ib/IIa; check A done, no error); `cgpt_o14_round7_{a,b}` (ChatGPT round 7); and
-  `realization/one_more/order14_gamma_p4/` (exact treatment of the gamma family P4). Round-8 prompt written
-  (`realization/prompts/chatgpt_2026-12-13_order14_24_round8.md`): the 373 unassigned contributions and the upper bound.
+  `realization/one_more/order14_gamma_p4/` (exact treatment of the gamma family P4). ChatGPT round 8 done
+  (all 373 assigned; upper bound open): checks `cgpt_o14_round8_{a,b}`, height calibration of the pencil relations
+  `realization/one_more/order14_24_round8_pencil/` (calibration only; full batch needs the user's go-ahead).
+  Also running: `o14_a2_endcharts_b2` (three A2 end-chart curves), `o14_bb_inputs_b`.
 
 ## Committed today (latest)
 - FINDINGS 233: second check of A2 common quartic/common quartic.
