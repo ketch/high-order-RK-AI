@@ -1,0 +1,6 @@
+rank content r = (k - 1) * X^2 * k^5
+content of the cubic: (1//4) * X^6 * (4*X^3 - 6*X^2*k - 9*X^2 + 15*X*k + 5*X - 10*k) * k^6
+(a) all four coefficients of E vanish: Groebner basis of the guarded ideal has 6 elements (3.9 s)
+(a) all four coefficients of E vanish: every remaining point has q = 0 (rank-deficient opening): true Bool[1, 1, 1, 1]
+lex basis (elements free of y, w): ["k^5 - 14//3*k^4 + 305//36*k^3 - 29//4*k^2 + 295//108*k - 5//18", "X*k^2 - 5//2*X*k + 5//3*X - 1//2*k^2 + 5//4*k - 5//6", "X^2 - 2*X*k - 9*k^4 + 33*k^3 - 167//4*k^2 + 85//4*k - 5//2"]
+controls: k vanishes on all remaining points: false (expected false); (18k^3-39k^2+25k-3)(6k^2-15k+10) vanishes there: true (expected true)

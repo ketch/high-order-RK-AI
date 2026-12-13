@@ -1,0 +1,25 @@
+[X] (k,X)-total degree bounds: E 13, P 18, Q 29; D-degrees P 3, Q 6
+[P] hence deg R <= 300 (D-degree <= 57), deg H <= 3*300 + 57*13 = 1641
+--- divisor k
+  orders of n_1..n_6: [0, 1, 2, 2, 2, 2]
+  E_0 divisible: true; E_1, E_3 divisible: false, false
+  all coefficients of t divisible: true
+  D^0 coefficients of t, s0, b0, u divisible: Bool[1, 1, 1, 1]
+--- divisor X
+  orders of n_1..n_6: [0, 1, 2, 2, 2, 2]
+  E_0 divisible: true; E_1, E_3 divisible: false, false
+  all coefficients of t divisible: true
+  D^0 coefficients of t, s0, b0, u divisible: Bool[1, 1, 1, 1]
+--- divisor delta (pure direction; e = -X^2 delta/120): true
+  n_j = n_1 X^(j-1) mod delta, n_1 X nonzero mod delta
+  cofactors = u (X, 2, 0, 1) mod delta
+  E, t, s0, b0, u vanish to order two at D = X mod delta; second Taylor coefficients of E and u nonzero; lc(E) unit
+  identity Q = 54 D X u c P (separate root: t = Xu, s0 = 2u, b0 = 0, D free): true
+  identity Q = 54 D X u c P (D = X: t = Xu, b0 = 2u - s, s free): true
+--- L11, L22, L25, L3
+  leading coefficient of E is nonzero on all seven divisors
+  L11: zero node, simple (E_1 nonzero mod L11)
+  L22: E and t share the node -r0/r1 of the linear pseudo-remainder over its function field; u nonzero there
+  L25: values of E, t, s0, b0, u at the common node divisible by L25: Bool[1, 1, 1, 1, 1]
+  L3: n_6 = 0, and the leading scale coefficients P_6, Q_7 are multiples of n_6
+[X] all polynomial facts used by the seven forced lower bounds hold

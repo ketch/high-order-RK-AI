@@ -1,0 +1,39 @@
+case quad: e = 0, p = 0
+E: content in D = 1; degrees (a, D) = (3, 3)
+cofactor content: 1; degrees of (t, s0, b0, u) in (a, D): [(3, 2), (3, 2), (2, 3), (3, 2)]
+degrees (a, D, c): E (3, 3, 0), P (4, 3, 6), Q (7, 6, 7)
+formal bounds: R degrees (a, D) <= (70, 57); Lambda degree <= 381
+evaluated Lambda at 390 nodes in 819.2 s
+interpolated component of degree 331; check at 8 extra nodes: true
+interpolated component of degree 331; check at 8 extra nodes: true
+norm formula check at a = 3 (Lam = 9 Norm): true
+Lambda (or its norm): degree 662, zero: false
+  factor degree 2 multiplicity 3  : 32805*x^2 - 30509*x + 79665
+  factor degree 6 multiplicity 7
+  factor degree 12 multiplicity 7
+  factor degree 14 multiplicity 19
+  factor degree 264 multiplicity 1
+written work/pencil_quad_factors.txt
+	Command being timed: "~/.juliaup/bin/julia --project=~/rk_o14_qi_B1_b/env code/pencil.jl quad"
+	User time (seconds): 840.68
+	System time (seconds): 0.53
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 14:01.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 848424
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 179067
+	Voluntary context switches: 14
+	Involuntary context switches: 1735
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5096
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,29 @@
+rank content r = (k - 1) * X^2 * k^5
+content of the five 4x4 minors: (1//4) * X^6 * (4*X^3 - 6*X^2*k - 9*X^2 + 15*X*k + 5*X - 10*k) * k^6
+(c) D = 0: five-row system has an affine-rank solution: Groebner basis of the guarded ideal has 15 elements (4.8 s)
+(c) D = 0: five-row system has an affine-rank solution: every remaining point has q = 0 (rank-deficient opening): false Bool[0, 0, 0, 0]
+lex basis without y, w: 3 elements; degrees in (k, X): [(26, 0), (25, 1), (25, 2)]
+  univariate in k: factors [(3, 1), (21, 1), (2, 1)]
+	Command being timed: "taskset -c 34 ~/.juliaup/bin/julia --project=~/rk_cgpt_o14_r10_b/env code/ordinary_rank_own.jl zeroD"
+	User time (seconds): 9.78
+	System time (seconds): 0.39
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 715580
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 126895
+	Voluntary context switches: 474
+	Involuntary context switches: 1948
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

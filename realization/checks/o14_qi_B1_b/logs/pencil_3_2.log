@@ -1,0 +1,38 @@
+case 3/2: e = 0, p = 0
+E: content in D = 1; degrees (a, D) = (3, 3)
+cofactor content: 1; degrees of (t, s0, b0, u) in (a, D): [(3, 2), (3, 2), (2, 3), (3, 2)]
+degrees (a, D, c): E (3, 3, 0), P (4, 3, 6), Q (7, 6, 7)
+formal bounds: R degrees (a, D) <= (70, 57); Lambda degree <= 381
+evaluated Lambda at 390 nodes in 12.0 s
+interpolated component of degree 331; check at 8 extra nodes: true
+Lambda (or its norm): degree 331, zero: false
+  factor degree 1 multiplicity 3  : 1024*x - 1005
+  factor degree 1 multiplicity 46  : 32*x - 39
+  factor degree 2 multiplicity 7  : 45056*x^2 - 70080*x + 11925
+  factor degree 4 multiplicity 7
+  factor degree 6 multiplicity 19
+  factor degree 126 multiplicity 1
+written work/pencil_3_2_factors.txt
+	Command being timed: "~/.juliaup/bin/julia --project=~/rk_o14_qi_B1_b/env code/pencil.jl 3/2"
+	User time (seconds): 16.87
+	System time (seconds): 0.31
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.19
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 622688
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 110787
+	Voluntary context switches: 17
+	Involuntary context switches: 28
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 96
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

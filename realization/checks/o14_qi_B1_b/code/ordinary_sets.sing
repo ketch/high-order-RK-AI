@@ -1,0 +1,16 @@
+// Finite exceptional sets on the ordinary II-beta chart, exact over Q (Singular). Usage: Singular -q ordinary_sets.sing CASE
+// CASE: Ecoef | rank1 | rank2 | zeroD | zeroT. Guards removed by saturation: k(k-1) X delta (opening and pure
+// direction), the opening-rank ideal Jrc (3x3 minors of the first four columns of [F; N; NJ]) and the exceptional
+// shapes ideal (n_1..n_6). Prints the minimal associated primes of what remains, with their k- and X-eliminants.
+LIB "elim.lib"; LIB "primdec.lib";
+string CASE = system("getenv", "CASE");
+ring r = 0, (k, X, D), dp;
+option(redSB);
+execute(read("work/defs.sing"));
+poly n0 = 0;   // unused placeholder
+list nn = n1, n2, n3, n4, n5, n6;
+matrix OP[3][4];
+int j;
+for (j = 1; j <= 4; j++) {
+  OP[1, j] = F(j);
+}

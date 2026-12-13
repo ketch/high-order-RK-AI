@@ -1,0 +1,29 @@
+rank content r = (k - 1) * X^2 * k^5
+common content of the 16 minors: X^4 * k^4
+(b) all 3x3 minors of rows 3..6 vanish: Groebner basis of the guarded ideal has 11 elements (4.2 s)
+(b) all 3x3 minors of rows 3..6 vanish: every remaining point has q = 0 (rank-deficient opening): true Bool[1, 1, 1, 1]
+lex basis (elements free of y, w): ["k^5 - 14//3*k^4 + 305//36*k^3 - 29//4*k^2 + 295//108*k - 5//18", "X*k^2 - 5//2*X*k + 5//3*X - 1//2*k^2 + 5//4*k - 5//6", "X^2 - 2*X*k - 9*k^4 + 33*k^3 - 167//4*k^2 + 85//4*k - 5//2", "D^2 - D*X - 162//17*D*k^4 + 36*D*k^3 - 1725//34*D*k^2 + 1031//34*D*k - 125//17*D + X*k + 7263//578*k^4 - 3285//68*k^3 + 79641//1156*k^2 - 49065//1156*k + 5505//578"]
+remaining points all have D(D - X) = 0: false
+	Command being timed: "taskset -c 33 ~/.juliaup/bin/julia --project=~/rk_cgpt_o14_r10_b/env code/ordinary_rank_own.jl rank2"
+	User time (seconds): 8.40
+	System time (seconds): 0.37
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.77
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 716508
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 127312
+	Voluntary context switches: 489
+	Involuntary context switches: 1961
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

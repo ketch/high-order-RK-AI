@@ -1,0 +1,28 @@
+LIB "elim.lib"; LIB "primdec.lib";
+ring r = 0, (k, X, D), dp;
+execute(read("work/defs.sing"));
+matrix OP[3][4] = F1, F2, F3, F4, n1, n2, n3, n4, n2/2, n3/3, n4/4, n5/5;
+ideal Jrc = minor(OP, 3);
+ideal Nid = n1, n2, n3, n4, n5, n6;
+proc sat1(ideal I, poly g) { def S = sat(I, ideal(g)); if (typeof(S) == "list") { return(S[1]); } return(S); }
+proc inid(ideal J, ideal P) { ideal Ps = std(P); int i; for (i = 1; i <= ncols(J); i++) { if (reduce(J[i], Ps) != 0) { return(0); } } return(1); }
+proc report(ideal I, string name) {
+  ideal G = std(I);
+  print(name + ": dim " + string(dim(G)) + ", vdim " + string(vdim(G)));
+  if (dim(G) < 0) { print("  empty"); return(); }
+  list L = minAssGTZ(I);
+  int i;
+  for (i = 1; i <= size(L); i++) {
+    ideal P = std(L[i]);
+    poly ek = eliminate(P, X*D)[1];
+    poly eX = eliminate(P, k*D)[1];
+    print("  prime " + string(i) + ": dim " + string(dim(P)) + ", vdim " + string(vdim(P)) + ", k-eliminant degree " + string(deg(ek)) + ", X-eliminant degree " + string(deg(eX)) + ", Jrc vanishes: " + string(inid(Jrc, P)) + ", (n) vanishes: " + string(inid(Nid, P)));
+    if (deg(ek) <= 4) { print("    k-eliminant: " + string(ek)); }
+    if (deg(eX) <= 4) { print("    X-eliminant: " + string(eX)); }
+  }
+}
+poly gd = k*(k-1)*X*dl;
+ideal I = 6*n2*n2 - 5*n3*n1, 8*n2*n3 - 6*n4*n1, 10*n2*n4 - 7*n5*n1, 12*n2*n5 - 8*n6*n1;
+I = sat1(I, gd*n1*n2*n3*n4*n5*n6);
+report(I, "rank one: 2j n2 n_{j-1} = (j+2) n_j n1, j=3..6 (saturated by guards and n_1...n_6)");
+quit;

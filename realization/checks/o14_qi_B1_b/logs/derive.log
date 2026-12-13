@@ -1,0 +1,22 @@
+K'(0) = 1  K(1) = 1  B(K,t^j), j=1..6: [0, 0, 0, 0, 0, 0]  kappa = 1/56
+pairing spot check B(t^2+t^5, t^3) integral vs formula: 47/2520 47/2520
+degree of Eid in t: 6  constant term: 0
+det of the six-moment matrix (i!j!/(i+j+2)!): -1/638735746723312038248448000000
+theta = m_0(f) in terms of m_1..m_6: [54, -675, 3300, -7425, 7722, -3003]
+Jf(1): [1512, -25200, 138600, -332640, 360360, -144144]  f_1: [-3024, 75600, -554400, 1663200, -2162160, 1009008]
+row 1: m_1(Eid) / README row_1 = c
+row 2: m_2(Eid) / README row_2 = c**2
+row 3: m_3(Eid) / README row_3 = c**3
+row 4: m_4(Eid) / README row_4 = c**4
+row 5: m_5(Eid) / README row_5 = c**5
+row 6: m_6(Eid) / README row_6 = c**6
+e = A(J^2 q) = -X**2*(-4*X**3 + 6*X**2*k + 9*X**2 - 15*X*k - 5*X + 10*k)/120
+e / (X^2 delta) = -1/120
+content of (n_1..n_6) = k*(k - 1)
+n_{i+1} - X n_i - (-e) F_i == 0 for i=1..5: True
+N(J^2 q) == 0: True
+Res_X(e/X^2, p) = -k**10*(k - 1)**3*(2*k - 3)*(9*k**2 - 23*k + 15)/34992000000
+e/X^2 and p at the claimed points:
+   (3/2, 2) 0 0
+   (5/6, 0) 0 0
+  p(k, 5-3k) mod 9k^2-23k+15 = 0   e(k,5-3k) mod = 0

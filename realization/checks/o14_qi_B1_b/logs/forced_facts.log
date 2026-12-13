@@ -1,0 +1,63 @@
+== leading coefficient of E in D is not divisible by any forced divisor (unit at its generic point)
+  k      divides lc(E)? false
+  X      divides lc(E)? false
+  delta  divides lc(E)? false
+  L11    divides lc(E)? false
+  L22    divides lc(E)? false
+  L25    divides lc(E)? false
+  L3     divides lc(E)? false
+== coordinate divisor k
+  v(n_j) >= (0,1,2,2,2,2): yes; n_1 not divisible: yes
+  every coefficient of t divisible by k: yes
+  constant terms in D of t, s0, b0, u divisible: yes
+  E mod k: E_0 divisible yes, E_1 not divisible yes, E_3 not divisible yes  (one simple zero node, two nonzero nodes)
+== coordinate divisor X
+  v(n_j) >= (0,1,2,2,2,2): yes; n_1 not divisible: yes
+  every coefficient of t divisible by X: yes
+  constant terms in D of t, s0, b0, u divisible: yes
+  E mod X: E_0 divisible yes, E_1 not divisible yes, E_3 not divisible yes  (one simple zero node, two nonzero nodes)
+== pure divisor delta
+  delta == den*k - num: true
+  n_j = n_1 X^(j-1) mod delta: yes; n_1 X not divisible by delta: yes
+  t = X u, s0 = 2u, b0 = 0 mod delta: yes yes yes
+  (D - X)^2 divides t, s0, b0, u mod delta: yes
+  E mod delta divisible by (D - X)^2: yes; quotient degree in D: 1; quotient at D = X nonzero: yes
+  Q = 54 D X u c P mod delta: yes
+  normalized identity Q = 54 D X u c P at D = X, n geometric, t = Xu, b0 = 2u - s: yes
+  row 3 at D = X: ratio to the claimed form 1
+  row 4 at D = X: ratio to the claimed form X
+  row 5 at D = X: ratio to the claimed form X^2
+  row 6 at D = X: ratio to the claimed form X^3
+== L11: L11 divides E(0) yes; E_1 not divisible yes
+== L22: divides Res_D(E, t): yes
+== L25: linear pseudoremainder of E by u: leading coefficient divisible by L25? false
+     t   at D = -a0/a1 (cleared) divisible by L25: yes
+     s0  at D = -a0/a1 (cleared) divisible by L25: yes
+     b0  at D = -a0/a1 (cleared) divisible by L25: yes
+     u   at D = -a0/a1 (cleared) divisible by L25: yes
+     E   at D = -a0/a1 (cleared) divisible by L25: yes
+== L3: L3 divides n_6: yes; then P_6 and Q_7 divisible: yes
+degree count: 82+82+3*50+11*7+22*7+25*19+3*3 = 1029; 1641 - that = 612
+	Command being timed: "~/.juliaup/bin/julia --project=~/rk_o14_qi_B1_b/env code/forced_facts.jl"
+	User time (seconds): 5.41
+	System time (seconds): 0.42
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 875480
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 170399
+	Voluntary context switches: 7
+	Involuntary context switches: 13
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

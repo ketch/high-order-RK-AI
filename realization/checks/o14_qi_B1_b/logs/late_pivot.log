@@ -1,0 +1,45 @@
+Res_D(E, u): total degree 59
+  factor: degrees (k, X) = (18, 14), total 26, multiplicity 1
+  factor: degrees (k, X) = (1, 0), total 1, multiplicity 1  [guard]
+  factor: degrees (k, X) = (0, 1), total 1, multiplicity 1  [guard]
+  factor: degrees (k, X) = (18, 14), total 25, multiplicity 1
+  factor: degrees (k, X) = (1, 3), total 3, multiplicity 2  [guard]
+== factor of degrees (18, 14)
+  pseudoremainder leading coefficient divisible by the factor: false
+  E, u vanish at the node mod factor: true true
+  four coefficient minors vanish at the node mod factor: Bool[1, 1, 1, 1]
+  4x4 augmented minors (all 3x3 of rows 3..6) vanish at the node mod factor: false
+  place p=1009 k0=4 X0=635: node D0=312, pivots nonzero Bool[0, 0, 0, 0] (all pivots vanish)
+  place p=1009 k0=6 X0=695: node D0=687, pivots nonzero Bool[0, 0, 0, 0] (all pivots vanish)
+  place p=1009 k0=6 X0=596: node D0=319, pivots nonzero Bool[0, 0, 0, 0] (all pivots vanish)
+== factor of degrees (18, 14)
+  pseudoremainder leading coefficient divisible by the factor: false
+  E, u vanish at the node mod factor: true true
+  four coefficient minors vanish at the node mod factor: Bool[1, 0, 0, 0]
+  4x4 augmented minors (all 3x3 of rows 3..6) vanish at the node mod factor: false
+  place p=1009 k0=2 X0=0: residue gcd(E,u) degree 2
+  place p=1009 k0=6 X0=52: node D0=889, pivots nonzero Bool[0, 1, 1, 1], pivot used 2, unused row residual zero true, D0*T0 != 0 true, deg P 6, deg Q 7, deg gcd_c 0
+  place p=1009 k0=10 X0=990: node D0=1000, pivots nonzero Bool[0, 1, 1, 1], pivot used 2, unused row residual zero true, D0*T0 != 0 true, deg P 6, deg Q 7, deg gcd_c 0
+	Command being timed: "~/.juliaup/bin/julia --project=~/rk_o14_qi_B1_b/env code/late_pivot.jl"
+	User time (seconds): 7.13
+	System time (seconds): 0.29
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 573912
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 96955
+	Voluntary context switches: 7
+	Involuntary context switches: 17
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

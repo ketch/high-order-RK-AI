@@ -1,0 +1,39 @@
+content of raw moments: k * (k - 1)
+content of raw cofactors (rows 4,5,6): k^5 * X^5
+D-content of u*row3: (1//6) * k * X * (6*k*X^2 - 15*k*X + 10*k - 4*X^3 + 9*X^2 - 5*X)
+moments n_j: total (k,X) degrees [7, 7, 7, 7, 7, 7]
+t   total (k,X) degree 11, degrees in (k,X,D,c) [7, 7, 2, 0]
+s0  total (k,X) degree 11, degrees in (k,X,D,c) [7, 7, 2, 0]
+b0  total (k,X) degree 11, degrees in (k,X,D,c) [7, 7, 3, 0]
+u   total (k,X) degree 11, degrees in (k,X,D,c) [7, 7, 2, 0]
+E   total (k,X) degree 13, degrees in (k,X,D,c) [9, 7, 3, 0]
+P   total (k,X) degree 18, degrees in (k,X,D,c) [11, 11, 3, 6]
+Q   total (k,X) degree 29, degrees in (k,X,D,c) [18, 18, 6, 7]
+det(rows 3..6 augmented) / E: remainder zero = true, quotient = (1//6) * k^6 * X^6 * (6*k*X^2 - 15*k*X + 10*k - 4*X^3 + 9*X^2 - 5*X)
+e == -X^2 delta/120: true
+n_6 = (1//24) * (3*k^2*X - 10*k^2 - 3*k*X^2 - 5*k*X + 20*k + 8*X^2 - 10*X) * k^2 * X^2
+E(D=0) = (-1//28800) * k * X * (3888*k^8*X^3 - 9396*k^8*X^2 + 4104*k^8*X + 2160*k^8 - 4536*k^7*X^4 - 11556*k^7*X^3 + 47448*k^7*X^2 - 21276*k^7*X - 15120*k^7 + 864*k^6*X^5 + 20376*k^6*X^4 + 6864*k^6*X^3 - 112329*k^6*X^2 + 57090*k^6*X + 41340*k^6 + 288*k^5*X^6 - 1056*k^5*X^5 - 49614*k^5*X^4 + 26813*k^5*X^3 + 164109*k^5*X^2 - 107293*k^5*X - 55080*k^5 - 3072*k^4*X^6 + 372*k^4*X^5 + 87550*k^4*X^4 - 97899*k^4*X^3 - 133227*k^4*X^2 + 130225*k^4*X + 35700*k^4 + 9864*k^3*X^6 - 13126*k^3*X^5 - 86313*k^3*X^4 + 146985*k^3*X^3 + 25245*k^3*X^2 - 83950*k^3*X - 9000*k^3 - 13392*k^2*X^6 + 32212*k^2*X^5 + 22608*k^2*X^4 - 91335*k^2*X^3 + 31825*k^2*X^2 + 21000*k^2*X + 7648*k*X^6 - 24368*k*X^5 + 16590*k*X^4 + 13000*k*X^3 - 13250*k*X^2 - 1280*X^6 + 4800*X^5 - 6000*X^4 + 2500*X^3)
+lc_D(E) = (1//14400) * (972*k^9*X^3 - 3240*k^9*X^2 + 3564*k^9*X - 1296*k^9 - 1296*k^8*X^4 - 864*k^8*X^3 + 13824*k^8*X^2 - 20880*k^8*X + 9468*k^8 + 432*k^7*X^5 + 5148*k^7*X^4 - 11313*k^7*X^3 - 15690*k^7*X^2 + 49347*k^7*X - 29544*k^7 - 2196*k^6*X^5 - 5832*k^6*X^4 + 36441*k^6*X^3 - 20370*k^6*X^2 - 53679*k^6*X + 50007*k^6 + 72*k^5*X^6 + 5616*k^5*X^5 - 8043*k^5*X^4 - 41373*k^5*X^3 + 72960*k^5*X^2 + 12447*k^5*X - 48060*k^5 - 972*k^4*X^6 - 7059*k^4*X^5 + 31683*k^4*X^4 + 904*k^4*X^3 - 73157*k^4*X^2 + 29340*k^4*X + 24675*k^4 + 3228*k^3*X^6 - 165*k^3*X^5 - 33519*k^3*X^4 + 38140*k^3*X^3 + 22200*k^3*X^2 - 27300*k^3*X - 5250*k^3 - 4308*k^2*X^6 + 9465*k^2*X^5 + 8208*k^2*X^4 - 26895*k^2*X^3 + 7125*k^2*X^2 + 7125*k^2*X + 2320*k*X^6 - 7400*k*X^5 + 5385*k*X^4 + 3100*k*X^3 - 3500*k*X^2 - 320*X^6 + 1200*X^5 - 1500*X^4 + 625*X^3)
+	Command being timed: "~/.juliaup/bin/julia --project=~/rk_o14_qi_B1_b/env code/inspect_source.jl"
+	User time (seconds): 3.91
+	System time (seconds): 0.24
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 543636
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 85040
+	Voluntary context switches: 7
+	Involuntary context switches: 21
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,36 @@
+[X] (k, x) = (3//2, 2): e = p = 0 (exceptional pencil)
+E: D-degree 3, a-degree 3
+cofactor content (in a): 1
+a-degree bound for r: 381
+r(a): degree 331
+rational polynomial (norm for the quadratic field): degree 331
+[X] pivot-0 projection, rational factors (degree, multiplicity): [(126, 1), (6, 19), (4, 7), (2, 7), (1, 46), (1, 3)]
+   factor degree 126 multiplicity 1: guard loci none
+   factor degree 6 multiplicity 19: guard loci T=0,u=0,D=T,T=x
+   factor degree 4 multiplicity 7: guard loci T=0
+   factor degree 2 multiplicity 7: guard loci D=0
+   factor degree 1 multiplicity 3: guard loci none
+   factor degree 1 multiplicity 46: guard loci D=0,T=0,u=0,D=T,T=x
+	Command being timed: "taskset -c 34 ~/.juliaup/bin/julia --project=~/rk_cgpt_o14_r10_b/env code/exceptional_own.jl 3/2"
+	User time (seconds): 9.84
+	System time (seconds): 0.49
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 899208
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 183313
+	Voluntary context switches: 138
+	Involuntary context switches: 1882
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 96
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

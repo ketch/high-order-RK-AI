@@ -1,0 +1,51 @@
+line k = 2 X + 3
+  k      total degree 1, degree on line 1, factor degrees on line [(1, 1)]
+  X      total degree 1, degree on line 1, factor degrees on line [(1, 1)]
+  delta  total degree 3, degree on line 3, factor degrees on line [(3, 1)]
+  L11    total degree 11, degree on line 11, factor degrees on line [(11, 1)]
+  L22    total degree 22, degree on line 22, factor degrees on line [(22, 1)]
+  L25    total degree 25, degree on line 25, factor degrees on line [(25, 1)]
+  L3     total degree 3, degree on line 3, factor degrees on line [(3, 1)]
+degree of prod L_i^e_i on the line: 1029
+nodes read: 1720 (distinct: 1720)
+interpolated G from 613 nodes in 2.3 s; degree 612
+check at the other 1107 nodes: mismatches = 0
+=> H|line = prod L_i|line^e_i * G exactly over Q (agreement at 1720 nodes, both sides of degree <= 1641)
+  gcd(G, k|line) degree 0
+  gcd(G, X|line) degree 0
+  gcd(G, delta|line) degree 0
+  gcd(G, L11|line) degree 0
+  gcd(G, L22|line) degree 0
+  gcd(G, L25|line) degree 0
+  gcd(G, L3|line) degree 0
+gcd(G, G') degree: 0
+primitive G: degree 612, max coefficient digits 444
+  p = 1000033: factor degrees [1, 1, 45, 76, 118, 130, 241]; remaining possible factor degrees 94
+  p = 1000037: factor degrees [2, 3, 6, 10, 11, 16, 17, 123, 206, 218]; remaining possible factor degrees 54
+  p = 1000039: factor degrees [1, 1, 1, 2, 3, 5, 8, 16, 57, 97, 421]; remaining possible factor degrees 22
+  p = 1000081: factor degrees [2, 6, 39, 52, 513]; remaining possible factor degrees 4
+  p = 1000099: factor degrees [8, 27, 34, 36, 68, 71, 125, 243]; remaining possible factor degrees 2
+G IRREDUCIBLE over Q (degree-pattern certificate, 5 primes)
+	Command being timed: "~/.juliaup/bin/julia --project=~/rk_o14_qi_B1_b/env code/hline_combine.jl 2 3 work/hl1_a.txt work/hl1_b.txt work/hl1_c.txt work/hl1_d.txt"
+	User time (seconds): 8.15
+	System time (seconds): 0.31
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 636196
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 107654
+	Voluntary context switches: 7
+	Involuntary context switches: 18
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

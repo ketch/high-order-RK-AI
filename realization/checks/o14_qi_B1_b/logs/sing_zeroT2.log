@@ -1,0 +1,171 @@
+// ** redefining sat1 (;return();) code/sing_zeroT2.sing:1
+// ** redefining sat2 (;return();) code/sing_zeroT2.sing:1
+// ** redefining minSat (;return();) code/sing_zeroT2.sing:1
+// ** redefining quotMin (;return();) code/sing_zeroT2.sing:1
+// ** redefining factor (;return();) code/sing_zeroT2.sing:1
+// ** redefining idealsEqual (;return();) code/sing_zeroT2.sing:1
+// ** redefining idealsEqual (;return();) code/sing_zeroT2.sing:1
+// ** redefining specialIdealsEqual (;return();) code/sing_zeroT2.sing:1
+// ** redefining stdIdealsEqual (;return();) code/sing_zeroT2.sing:1
+// ** redefining primaryTest (;return();) code/sing_zeroT2.sing:1
+// ** redefining primaryTest (;return();) code/sing_zeroT2.sing:1
+// ** redefining gcdTest (;return();) code/sing_zeroT2.sing:1
+// ** redefining gcdTest (;return();) code/sing_zeroT2.sing:1
+// ** redefining splitPrimary (;return();) code/sing_zeroT2.sing:1
+// ** redefining splitCharp (;return();) code/sing_zeroT2.sing:1
+// ** redefining zero_decomp (;return();) code/sing_zeroT2.sing:1
+// ** redefining zero_decomp (;return();) code/sing_zeroT2.sing:1
+// ** redefining extF (;return();) code/sing_zeroT2.sing:1
+// ** redefining zeroSp (;return();) code/sing_zeroT2.sing:1
+// ** redefining zeroSepClos (;return();) code/sing_zeroT2.sing:1
+// ** redefining insepDecomp_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining clearSB (;return();) code/sing_zeroT2.sing:1
+// ** redefining clearSBNeu (;return();) code/sing_zeroT2.sing:1
+// ** redefining teilt (;return();) code/sing_zeroT2.sing:1
+// ** redefining independSet (;return();) code/sing_zeroT2.sing:1
+// ** redefining maxIndependSet (;return();) code/sing_zeroT2.sing:1
+// ** redefining prepareQuotientring (;return();) code/sing_zeroT2.sing:1
+// ** redefining cleanPrimary (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssPrimesoldE (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssPrimesold (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssPrimesold_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining primT (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssPrimesE (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssPrimes (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssPrimes_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining union (;return();) code/sing_zeroT2.sing:1
+// ** redefining equidim (;return();) code/sing_zeroT2.sing:1
+// ** redefining equidim (;return();) code/sing_zeroT2.sing:1
+// ** redefining equidimMax (;return();) code/sing_zeroT2.sing:1
+// ** redefining equidimMax (;return();) code/sing_zeroT2.sing:1
+// ** redefining islp (;return();) code/sing_zeroT2.sing:1
+// ** redefining algeDecoE (;return();) code/sing_zeroT2.sing:1
+// ** redefining algeDeco (;return();) code/sing_zeroT2.sing:1
+// ** redefining algeDeco_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining prepare_absprimdec (;return();) code/sing_zeroT2.sing:1
+// ** redefining decompE (;return();) code/sing_zeroT2.sing:1
+// ** redefining decomp (;return();) code/sing_zeroT2.sing:1
+// ** redefining decomp_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining powerCoeffs (;return();) code/sing_zeroT2.sing:1
+// ** redefining sep (;return();) code/sing_zeroT2.sing:1
+// ** redefining sep (;return();) code/sing_zeroT2.sing:1
+// ** redefining zeroRad (;return();) code/sing_zeroT2.sing:1
+// ** redefining zeroRad (;return();) code/sing_zeroT2.sing:1
+// ** redefining algeRad (;return();) code/sing_zeroT2.sing:1
+// ** redefining radicalEHV (;return();) code/sing_zeroT2.sing:1
+// ** redefining radicalEHV (;return();) code/sing_zeroT2.sing:1
+// ** redefining Ann (;return();) code/sing_zeroT2.sing:1
+// ** redefining Ann (;return();) code/sing_zeroT2.sing:1
+// ** redefining int_ass_primary_e (;return();) code/sing_zeroT2.sing:1
+// ** redefining AnnExt_R (;return();) code/sing_zeroT2.sing:1
+// ** redefining analyze (;return();) code/sing_zeroT2.sing:1
+// ** redefining simplifyIdeal (;return();) code/sing_zeroT2.sing:1
+// ** redefining ini_mod (;return();) code/sing_zeroT2.sing:1
+// ** redefining min_ass_prim_charsets_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining min_ass_prim_charsets0_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining min_ass_prim_charsets1_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining prim_dec_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining pseudo_prim_dec_charsets_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining pseudo_prim_dec_special_charsets_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining pseudo_prim_dec_i_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining extraction (;return();) code/sing_zeroT2.sing:1
+// ** redefining minsat (;return();) code/sing_zeroT2.sing:1
+// ** redefining minsat_ppd (;return();) code/sing_zeroT2.sing:1
+// ** redefining minquot (;return();) code/sing_zeroT2.sing:1
+// ** redefining special_ideals_equal (;return();) code/sing_zeroT2.sing:1
+// ** redefining convList (;return();) code/sing_zeroT2.sing:1
+// ** redefining reconvList (;return();) code/sing_zeroT2.sing:1
+// ** redefining primdecGTZE (;return();) code/sing_zeroT2.sing:1
+// ** redefining primdecGTZE (;return();) code/sing_zeroT2.sing:1
+// ** redefining primdecGTZ (;return();) code/sing_zeroT2.sing:1
+// ** redefining primdecGTZ (;return();) code/sing_zeroT2.sing:1
+// ** redefining primdecGTZ_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining absPrimdecGTZE (;return();) code/sing_zeroT2.sing:1
+// ** redefining absPrimdecGTZE (;return();) code/sing_zeroT2.sing:1
+// ** redefining absPrimdecGTZ (;return();) code/sing_zeroT2.sing:1
+// ** redefining absPrimdecGTZ (;return();) code/sing_zeroT2.sing:1
+// ** redefining absPrimdecGTZ_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining primdecSYE (;return();) code/sing_zeroT2.sing:1
+// ** redefining primdecSYE (;return();) code/sing_zeroT2.sing:1
+// ** redefining primdecSY (;return();) code/sing_zeroT2.sing:1
+// ** redefining primdecSY (;return();) code/sing_zeroT2.sing:1
+// ** redefining primdecSY_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssGTZE (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssGTZE (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssGTZ (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssGTZ (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssGTZ_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssCharE (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssCharE (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssChar (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssChar (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssChar_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssChar_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining equiRadical (;return();) code/sing_zeroT2.sing:1
+// ** redefining equiRadical (;return();) code/sing_zeroT2.sing:1
+// ** redefining radical (;return();) code/sing_zeroT2.sing:1
+// ** redefining radical (;return();) code/sing_zeroT2.sing:1
+// ** redefining radicalKL (;return();) code/sing_zeroT2.sing:1
+// ** redefining radicalSL (;return();) code/sing_zeroT2.sing:1
+// ** redefining radicalReduction (;return();) code/sing_zeroT2.sing:1
+// ** redefining radicalSLIteration (;return();) code/sing_zeroT2.sing:1
+// ** redefining newMaxIndependSetDp (;return();) code/sing_zeroT2.sing:1
+// ** redefining newMaxIndependSetDp (;return();) code/sing_zeroT2.sing:1
+// ** redefining prepareAss (;return();) code/sing_zeroT2.sing:1
+// ** redefining prepareAss (;return();) code/sing_zeroT2.sing:1
+// ** redefining equidimMaxEHV (;return();) code/sing_zeroT2.sing:1
+// ** redefining equidimMaxEHV (;return();) code/sing_zeroT2.sing:1
+// ** redefining testPrimaryE (;return();) code/sing_zeroT2.sing:1
+// ** redefining testPrimaryE (;return();) code/sing_zeroT2.sing:1
+// ** redefining testPrimary (;return();) code/sing_zeroT2.sing:1
+// ** redefining testPrimary (;return();) code/sing_zeroT2.sing:1
+// ** redefining testPrimary_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining zerodec (;return();) code/sing_zeroT2.sing:1
+// ** redefining zerodec (;return();) code/sing_zeroT2.sing:1
+// ** redefining newDecompStepE (;return();) code/sing_zeroT2.sing:1
+// ** redefining newDecompStep (;return();) code/sing_zeroT2.sing:1
+// ** redefining newDecompStep_i (;return();) code/sing_zeroT2.sing:1
+// ** redefining newReduction (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssE (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssSL (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAssSLIteration (;return();) code/sing_zeroT2.sing:1
+// ** redefining newMaxIndependSetLp (;return();) code/sing_zeroT2.sing:1
+// ** redefining newZero_decomp (;return();) code/sing_zeroT2.sing:1
+// ** redefining check_variables (;return();) code/sing_zeroT2.sing:1
+// ** redefining prep_decomp (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAss (;return();) code/sing_zeroT2.sing:1
+// ** redefining minAss (;return();) code/sing_zeroT2.sing:1
+// ** redefining primdec (;return();) code/sing_zeroT2.sing:1
+// ** redefining primdec (;return();) code/sing_zeroT2.sing:1
+saturated: dim 0, vdim 66
+k-factor degree 2 (multiplicity 1): vdim 8, Jrc vanishes 1, (n) vanishes 0
+   6k2-15k+10
+// ** redefining Pf (  ideal Pf = std(Iz + fl[1][ii]);) code/sing_zeroT2.sing:47
+k-factor degree 3 (multiplicity 1): vdim 6, Jrc vanishes 1, (n) vanishes 0
+   18k3-39k2+25k-3
+// ** redefining Pf (  ideal Pf = std(Iz + fl[1][ii]);) code/sing_zeroT2.sing:47
+k-factor degree 52 (multiplicity 1): vdim 52, Jrc vanishes 0, (n) vanishes 0
+   lex GB written: 3 generators, leading monomials 819884389788022210560*k^52,261835419075571111807900488100315588159372422169778991865840969441265968663336217427290453683794492720088886496792962936473405321017629048650298497156345882717845096176797723215278159315036815943129641975267069332056080853991115905106520230593302246256427689850150972012918850686844705787180424852322351805208747268497565274502620689857150818520714826131246427822568251396070892587953147832159599097747265602324980577319695939066892195982694604458300253246039875527640000000000*X,153541220286005300841635626057049811984523843195365928742659712343916292755783625183304776065875507949734486633241555804662316092432804633459525883842935483223826010288557430092208397551546568045352096250711880633803829257915553490815015000488207443776356407649199284567352551309030655684000*D
+	Command being timed: "~/rk_proofcheck/sing/bin/Singular -q code/sing_zeroT2.sing"
+	User time (seconds): 2703.49
+	System time (seconds): 2.25
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 45:05.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 259244
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 834489
+	Voluntary context switches: 1
+	Involuntary context switches: 5612
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
