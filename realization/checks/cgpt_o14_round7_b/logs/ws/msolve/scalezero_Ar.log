@@ -1,0 +1,85 @@
+Running as unit: run-rec59ef4120e2453ea9d8045f3b60df81.scope; invocation ID: d8afb5bcb39c458da9d4aa60c35e0d3f
+Initial seed for pseudo-random number generator is 1797142792
+
+--------------- INPUT DATA ---------------
+#variables                       6
+#equations                       6
+#invalid equations               0
+field characteristic       1000003
+homogeneous input?               0
+signature-based F4              -1
+monomial order                 DRL
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       1
+generate pbm files               0
+------------------------------------------
+
+signature-based F4 hands over to F4 (gap round)
+
+
+---------------- TIMINGS ----------------
+overall(elapsed)        3.49 sec
+overall(cpu)            3.49 sec
+select                  0.02 sec   0.5%
+symbolic prep.          2.13 sec  61.2%
+update                  0.01 sec   0.2%
+convert                 0.18 sec   5.3%
+linear algebra          1.03 sec  29.7%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                   134
+#terms in basis               19727
+#pairs reduced                 2698
+#GM criterion                293367
+#redundant elements             636
+#rows reduced                  5538
+#zero reductions               1935
+max. matrix data             732803 x 824127 (0.025%)
+max. symbolic hash table size  2^20
+max. basis hash table size     2^17
+-----------------------------------------
+
+Positive dimensional Grobner basis
+
+---------------- TIMINGS ----------------
+rational param(elapsed)         3.49 sec
+rational param(cpu)             3.49 sec
+-----------------------------------------
+The ideal has positive dimension
+
+
+------------------------------------------------------------------------------------
+msolve computation time       3.49 sec (elapsed) /  3.49 sec (cpu)
+msolve output time            0.00 sec (elapsed) /  0.00 sec (cpu)
+msolve overall time           3.49 sec (elapsed) /  3.49 sec (cpu)
+------------------------------------------------------------------------------------
+	Command being timed: "~/rk_msolve/inst/bin/msolve -v 1 -t 1 -f scalezero_Ar.ms -o scalezero_Ar.out"
+	User time (seconds): 2.80
+	System time (seconds): 0.75
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1319140
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 338030
+	Voluntary context switches: 1
+	Involuntary context switches: 26
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

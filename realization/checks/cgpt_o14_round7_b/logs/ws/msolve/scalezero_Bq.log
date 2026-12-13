@@ -1,0 +1,99 @@
+Running as unit: run-r40c62e3441fb4c5394ca47add3f25aa4.scope; invocation ID: 8579388db3ed442fa5bf9622d69a121b
+Initial seed for pseudo-random number generator is 1797142690
+
+--------------- INPUT DATA ---------------
+#variables                       6
+#equations                       6
+#invalid equations               0
+field characteristic       1000003
+homogeneous input?               0
+signature-based F4              -1
+monomial order                 DRL
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       1
+generate pbm files               0
+------------------------------------------
+
+signature-based F4 hands over to F4 (gap round)
+
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.72 sec
+overall(cpu)            0.72 sec
+select                  0.01 sec   0.8%
+symbolic prep.          0.44 sec  61.1%
+update                  0.00 sec   0.4%
+convert                 0.05 sec   6.3%
+linear algebra          0.19 sec  25.7%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                   109
+#terms in basis                8829
+#pairs reduced                 1747
+#GM criterion                109409
+#redundant elements             363
+#rows reduced                  3611
+#zero reductions               1282
+max. matrix data             288896 x 337216 (0.029%)
+max. symbolic hash table size  2^19
+max. basis hash table size     2^16
+-----------------------------------------
+
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.00 sec
+overall(cpu)            0.00 sec
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+degree of ideal                  80
+#dense rows                      52
+#normal forms                     0
+total density                   100.0%
+density of the free part        100.0%
+deg. elim. pol.                  80
+deg. sqfr. elim. pol.            80
+-----------------------------------------
+
+
+---------------- TIMINGS ----------------
+rational param(elapsed)         0.73 sec
+rational param(cpu)             0.72 sec
+-----------------------------------------
+
+
+------------------------------------------------------------------------------------
+msolve computation time       0.73 sec (elapsed) /  0.73 sec (cpu)
+msolve output time            0.00 sec (elapsed) /  0.00 sec (cpu)
+msolve overall time           0.73 sec (elapsed) /  0.73 sec (cpu)
+------------------------------------------------------------------------------------
+	Command being timed: "~/rk_msolve/inst/bin/msolve -v 1 -t 1 -f scalezero_Bq.ms -o scalezero_Bq.out"
+	User time (seconds): 0.58
+	System time (seconds): 0.15
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 277876
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 71971
+	Voluntary context switches: 1
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

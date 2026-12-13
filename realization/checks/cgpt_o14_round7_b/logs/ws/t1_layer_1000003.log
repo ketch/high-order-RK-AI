@@ -1,0 +1,69 @@
+p = 1000003, deg h = 13829, monic true
+[X] h squarefree (gcd(h, h') = 1): true
+--- the whole algebra F_p[k]/h, deg 13829
+  local identity E coefficients t^0..t^7: ["zero", "zero", "zero", "zero", "zero", "zero", "zero", "zero"]
+  [X] source equations hold: true
+  tau: zero; reflected plane membership: true; pivot columns (5, 6)
+  guard k                           unit
+  guard k-1                         unit
+  guard X                           unit
+  guard delta                       unit
+  guard D                           unit
+  guard T                           unit
+  guard c                           unit
+  guard D-T                         unit
+  guard D-X                         unit
+  guard T-X                         unit
+  guard n_6                         unit
+  guard L a (lam)                   unit
+  guard L b (n_1 scale)             unit
+  guard affine pivot rows 4-6       unit
+  guard f_1                         unit
+  guard u_1                         unit
+  guard kernel pivot minor          unit
+  guard det H (derivative pairing)  unit
+  guard tr S                        unit
+  [X] 7x7 Jacobian determinant: unit  (223.9 s)
+  eigenvalue w = tr(LS)/tr(S) is a root of the characteristic polynomial of L: true
+  distinct eigenvalues (w - other): unit
+  assignment w = tr(LS)/tr(S): eigenvector equations true, eigenvector (M21, -M11) vanishes on no factor; normalizer M21 unit
+     II-beta generators: r cubic with X^3 coefficient unit; norm of q mod r unit  => [X] no common root on any factor: II-beta opening excluded
+     deletion control: D_mu g in plane true; twelve joint moments all zero; opposite scalar rows hold true
+  assignment other eigenvalue: eigenvector equations true, eigenvector (M21, -M11) vanishes on no factor; normalizer M21 unit
+     II-beta generators: r cubic with X^3 coefficient unit; norm of q mod r unit  => [X] no common root on any factor: II-beta opening excluded
+     deletion control: D_mu g in plane true; twelve joint moments all zero; opposite scalar rows hold false
+whole-algebra check finished, 317.6 s
+negative control (X + 1): nonzero E coefficients 6 -> rejected
+negative control (D + 1): nonzero E coefficients 6 -> rejected
+negative control (c + 1): nonzero E coefficients 6 -> rejected
+
+F_p-rational roots of h: 1
+root k = 171228: X = 318017, D = 256663, c = 628558; E = 0 true, tau = 0
+   assignment w: own II-beta test (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false); r,q: (deg_r = 3, X3_coeff_nonzero = true, deg_q = 5, deg_gcd_rq = 0)
+   assignment other: own II-beta test (survives = false, deg_case_a = 0, deg_case_b = 0, caseb_survives = false, minors_all_zero = false); r,q: (deg_r = 3, X3_coeff_nonzero = true, deg_q = 5, deg_gcd_rq = 0)
+positive control: 5 planted II-beta openings have norm(q mod r) = 0 and survive our full test: true
+dual-number unit test: true
+total 352.4 s
+	Command being timed: "~/.juliaup/bin/julia --project=env --startup-file=no code/t1_layer.jl data/points-1000003.txt 10"
+	User time (seconds): 357.32
+	System time (seconds): 4.09
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:01.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 986400
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1782354
+	Voluntary context switches: 8
+	Involuntary context switches: 761
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

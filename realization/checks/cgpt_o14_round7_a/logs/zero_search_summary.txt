@@ -1,0 +1,23 @@
+A D=T                                    centers    2  tau orders [3.0]  k-k* orders [1.0]  follow errors 0
+      real parts of k: [-0.447789, 1.73302]
+A D=T X=1-k                              centers    3  tau orders [2.0, 3.0]  k-k* orders [1.0]  follow errors 0
+      real parts of k: [0.163304, 0.214769, 0.268348]
+A generic                                centers   60  tau orders [1.99, 2.0, 2.01]  k-k* orders [1.0]  follow errors 0
+A s=0                                    centers    1  tau orders [2.0]  k-k* orders [1.0]  follow errors 0
+      real parts of k: [1.309513]
+A s=0 X=1-k                              centers    3  tau orders [2.0]  k-k* orders [1.0]  follow errors 0
+      real parts of k: [-0.18233, 0.147817]
+B n1=0                                   centers   21  tau orders [2.0]  k-k* orders [2.0]  follow errors 0
+B n1=0 n2=0                              centers   15  tau orders [2.0]  k-k* orders [3.0]  follow errors 0
+B n1=0 n2=0 D=T X=1-k                    centers    1  tau orders [0.0]  k-k* orders [3.0]  follow errors 0
+      real parts of k: [-0.263763]
+B n1=0 n2=0 T=X                          centers    2  tau orders []  k-k* orders []  follow errors 0
+      real parts of k: [0.5]
+B n1=0 n2=0 s=0                          centers    2  tau orders [2.0]  k-k* orders [3.0]  follow errors 0
+      real parts of k: [1.263763]
+B n1=0 n2=0 s=0 X=1-k                    centers    4  tau orders [2.0]  k-k* orders [3.0]  follow errors 0
+      real parts of k: [-0.263763, 0.5]
+chart guard zero: DmX                    centers    1  tau orders []  k-k* orders []  follow errors 0
+      real parts of k: [0.5]
+chart guard zero: k,D,u,delta,opening,n6 centers    1  tau orders []  k-k* orders []  follow errors 0
+      real parts of k: [0.0]

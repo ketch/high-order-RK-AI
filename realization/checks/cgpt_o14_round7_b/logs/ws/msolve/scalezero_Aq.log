@@ -1,0 +1,186 @@
+Running as unit: run-r3e51736448fb4eb489cad32f2647c0c7.scope; invocation ID: 54188b9df47e4cfebb9db318d6fb0a1a
+Initial seed for pseudo-random number generator is 1797142684
+
+--------------- INPUT DATA ---------------
+#variables                       6
+#equations                       6
+#invalid equations               0
+field characteristic       1000003
+homogeneous input?               0
+signature-based F4              -1
+monomial order                 DRL
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       1
+generate pbm files               0
+------------------------------------------
+
+signature-based F4 hands over to F4 (gap round)
+
+
+---------------- TIMINGS ----------------
+overall(elapsed)        3.27 sec
+overall(cpu)            3.27 sec
+select                  0.02 sec   0.5%
+symbolic prep.          2.01 sec  61.5%
+update                  0.01 sec   0.2%
+convert                 0.17 sec   5.3%
+linear algebra          0.96 sec  29.4%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                   126
+#terms in basis               16254
+#pairs reduced                 2760
+#GM criterion                362325
+#redundant elements             729
+#rows reduced                  5652
+#zero reductions               1911
+max. matrix data             709352 x 799145 (0.026%)
+max. symbolic hash table size  2^20
+max. basis hash table size     2^17
+-----------------------------------------
+
+Only the first 1 parametrizations of the radical ideal are correct
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.00 sec
+overall(cpu)            0.00 sec
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+degree of ideal                 128
+#dense rows                      56
+#normal forms                     0
+total density                   100.0%
+density of the free part        100.0%
+deg. elim. pol.                 122
+deg. sqfr. elim. pol.           122
+-----------------------------------------
+
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.00 sec
+overall(cpu)            0.00 sec
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+degree of ideal                 128
+#dense rows                      56
+#normal forms                     0
+total density                   100.0%
+density of the free part        100.0%
+deg. elim. pol.                 122
+deg. sqfr. elim. pol.           122
+-----------------------------------------
+
+
+---------------- TIMINGS ----------------
+rational param(elapsed)         3.28 sec
+rational param(cpu)             3.28 sec
+-----------------------------------------
+
+Changing variable order for possibly more generic staircase:
+k, T, s, D, X, z
+
+--------------- INPUT DATA ---------------
+#variables                       6
+#equations                       6
+#invalid equations               0
+field characteristic       1000003
+homogeneous input?               0
+signature-based F4              -1
+monomial order                 DRL
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       1
+generate pbm files               0
+------------------------------------------
+
+signature-based F4 hands over to F4 (gap round)
+
+
+---------------- TIMINGS ----------------
+overall(elapsed)        2.51 sec
+overall(cpu)            2.51 sec
+select                  0.02 sec   0.7%
+symbolic prep.          1.36 sec  54.1%
+update                  0.01 sec   0.2%
+convert                 0.12 sec   4.8%
+linear algebra          0.92 sec  36.8%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                   126
+#terms in basis               16254
+#pairs reduced                 2991
+#GM criterion                413337
+#redundant elements             787
+#rows reduced                  6114
+#zero reductions               2084
+max. matrix data             486277 x 571140 (0.044%)
+max. symbolic hash table size  2^20
+max. basis hash table size     2^17
+-----------------------------------------
+
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.00 sec
+overall(cpu)            0.00 sec
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+degree of ideal                 128
+#dense rows                      56
+#normal forms                     0
+total density                   100.0%
+density of the free part        100.0%
+deg. elim. pol.                 128
+deg. sqfr. elim. pol.           128
+-----------------------------------------
+
+
+---------------- TIMINGS ----------------
+rational param(elapsed)         2.51 sec
+rational param(cpu)             2.51 sec
+-----------------------------------------
+
+
+------------------------------------------------------------------------------------
+msolve computation time       5.80 sec (elapsed) /  5.80 sec (cpu)
+msolve output time            0.00 sec (elapsed) /  0.00 sec (cpu)
+msolve overall time           5.80 sec (elapsed) /  5.80 sec (cpu)
+------------------------------------------------------------------------------------
+	Command being timed: "~/rk_msolve/inst/bin/msolve -v 1 -t 1 -f scalezero_Aq.ms -o scalezero_Aq.out"
+	User time (seconds): 4.88
+	System time (seconds): 0.97
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1284424
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 452855
+	Voluntary context switches: 1
+	Involuntary context switches: 29
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,149 @@
+Running as unit: run-r7d45a39b537e4143933ddc6b21621631.scope; invocation ID: 4e8b941fdda341c7bc24692291afca6b
+Initial seed for pseudo-random number generator is 1797142554
+
+--------------- INPUT DATA ---------------
+#variables                       6
+#equations                       6
+#invalid equations               0
+field characteristic       1000003
+homogeneous input?               0
+signature-based F4              -1
+monomial order                 DRL
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       2
+generate pbm files               0
+------------------------------------------
+input in echelon form        6 x 160        36.98%        6 new       0 zero
+
+Legend for F4 information
+--------------------------------------------------------
+deg       current degree of pairs (signatures) selected in this round
+sel       number of pairs (signatures) selected in this round
+pairs     total number of pairs (pending signatures) in pair list
+mat       matrix dimensions (# rows x # columns)
+density   density of the matrix
+new data  # new elements for basis in this round
+          # zero reductions during linear algebra
+time(rd)  time of the current F4 round in seconds given
+          for real and cpu time
+--------------------------------------------------------
+
+deg     sel   pairs        mat          density            new data         time(rd) in sec (real|cpu)
+------------------------------------------------------------------------------------------------------
+  9       5      15      11 x 280        32.27%        4 new       0 zero         0.00 | 0.00         
+ 10      19      37      40 x 491        19.48%        9 new       0 zero         0.00 | 0.00         
+ 11      54     131     103 x 818        16.65%       17 new       0 zero         0.00 | 0.00         
+ 12     107     515     215 x 1173       14.44%       23 new       0 zero         0.00 | 0.00         
+ 13     279    1461     336 x 1576       13.90%       41 new       0 zero         0.00 | 0.00         
+
+signature-based F4 hands over to F4 (gap round)
+
+  9       3       5       5 x 112        54.82%        3 new       0 zero         0.00 | 0.00         
+  9       4       6      11 x 280        30.23%        4 new       0 zero         0.00 | 0.00         
+ 10       8       9      38 x 437        21.32%        7 new       1 zero         0.00 | 0.00         
+ 10       7      15      35 x 577        24.98%        6 new       1 zero         0.00 | 0.00         
+  9       1      18       7 x 297        51.90%        1 new       0 zero         0.00 | 0.00         
+ 10       5      18      75 x 783        18.13%        4 new       1 zero         0.00 | 0.00         
+ 10       2      24      66 x 697        20.99%        2 new       0 zero         0.00 | 0.00         
+ 11      25      27     198 x 1298       13.83%       19 new       6 zero         0.00 | 0.00         
+ 10       4      42      92 x 839        21.99%        4 new       0 zero         0.00 | 0.00         
+ 11      40      48     310 x 1564       14.21%       33 new       7 zero         0.00 | 0.00         
+ 11      43     101     396 x 1961       13.71%       37 new       6 zero         0.00 | 0.00         
+ 11      51     167     436 x 1891       16.93%       39 new      12 zero         0.01 | 0.01         
+ 11      49     233     428 x 1612       22.69%       39 new      10 zero         0.01 | 0.01         
+ 11     121     283     611 x 2043       22.10%       70 new      51 zero         0.03 | 0.03         
+ 11     195     322     726 x 2026       27.16%       33 new     162 zero         0.04 | 0.04         
+ 11     132     180     689 x 2154       26.55%       10 new     122 zero         0.03 | 0.03         
+ 11      30      73     454 x 1892       30.47%        3 new      27 zero         0.01 | 0.01         
+ 11       8      55     479 x 1825       26.95%        0 new       8 zero         0.00 | 0.00         
+ 12      46      47     886 x 2699       19.32%        0 new      46 zero         0.02 | 0.02         
+ 20       1       1    9311 x 15208       2.45%        1 new       0 zero         0.06 | 0.06         
+ 12       5       5     319 x 1631       32.98%        5 new       0 zero         0.00 | 0.00         
+ 12      25      25     341 x 1643       33.95%       15 new      10 zero         0.01 | 0.01         
+ 11      50      73     353 x 1637       33.29%       33 new      17 zero         0.01 | 0.01         
+ 11     154     185     474 x 1493       36.36%       65 new      89 zero         0.04 | 0.04         
+ 11     312     330     624 x 1396       38.20%      116 new     196 zero         0.06 | 0.06         
+  6     201     564     414 x 446        36.64%       49 new     152 zero         0.01 | 0.01         
+  7     191     539     472 x 465        35.09%        0 new     191 zero         0.01 | 0.01         
+  8       4     348     527 x 705        21.46%        0 new       4 zero         0.00 | 0.00         
+  9      50     344    1470 x 1793        8.67%       39 new      11 zero         0.01 | 0.01         
+  7     195     489     566 x 691        31.32%      111 new      84 zero         0.02 | 0.02         
+  6     548     874     937 x 649        28.07%       56 new     492 zero         0.02 | 0.02         
+  5      70     563     298 x 443        40.50%       14 new      56 zero         0.00 | 0.00         
+  5      60     546     289 x 430        41.27%       10 new      50 zero         0.00 | 0.00         
+  5      17     525     255 x 427        41.55%        2 new      15 zero         0.00 | 0.00         
+  5      10     506     248 x 425        41.71%        0 new      10 zero         0.00 | 0.00         
+  6     199     496     745 x 738        23.95%        0 new     199 zero         0.01 | 0.01         
+  7       3     297     408 x 594        29.17%        0 new       3 zero         0.00 | 0.00         
+ 10     279     294    5023 x 4975        3.78%        0 new     279 zero         0.15 | 0.15         
+ 11      15      15    4921 x 5141        3.10%        0 new      15 zero         0.02 | 0.02         
+------------------------------------------------------------------------------------------------------
+reduce final basis      159 x 346        51.15%      159 new       0 zero         0.00 | 0.00         
+------------------------------------------------------------------------------------------------------
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.59 sec
+overall(cpu)            0.59 sec
+select                  0.02 sec   3.2%
+symbolic prep.          0.09 sec  14.7%
+update                  0.01 sec   1.0%
+convert                 0.01 sec   1.7%
+linear algebra          0.46 sec  77.8%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                   159
+#terms in basis               27382
+#pairs reduced                 3163
+#GM criterion                345867
+#redundant elements             677
+#rows reduced                  6491
+#zero reductions               2333
+max. matrix data               9311 x 15208 (2.449%)
+max. symbolic hash table size  2^14
+max. basis hash table size     2^16
+-----------------------------------------
+
+Positive dimensional Grobner basis
+
+---------------- TIMINGS ----------------
+rational param(elapsed)         0.60 sec
+rational param(cpu)             0.60 sec
+-----------------------------------------
+The ideal has positive dimension
+
+
+------------------------------------------------------------------------------------
+msolve computation time       0.60 sec (elapsed) /  0.60 sec (cpu)
+msolve output time            0.00 sec (elapsed) /  0.00 sec (cpu)
+msolve overall time           0.60 sec (elapsed) /  0.60 sec (cpu)
+------------------------------------------------------------------------------------
+	Command being timed: "~/rk_msolve/inst/bin/msolve -v 2 -t 1 -f scalezero_A.ms -o scalezero_A.out"
+	User time (seconds): 0.57
+	System time (seconds): 0.02
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.60
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 37736
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10754
+	Voluntary context switches: 4
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

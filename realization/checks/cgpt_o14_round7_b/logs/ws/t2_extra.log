@@ -1,0 +1,29 @@
+group zero0: saturation factors: k unit, k-1 unit, X unit, D unit, T unit, n_lead unit, n_6 unit, affine pivot unit, delta unit, X-k unit
+group zero1: saturation factors: k unit, k-1 unit, X unit, D unit, T unit, n_lead unit, n_6 unit, affine pivot unit, delta unit, X-k unit
+  k-support of group zero1 equals the msolve case-B eliminating polynomial: true
+group zero2: saturation factors: k unit, k-1 unit, X unit, D unit, T unit, n_lead unit, n_6 unit, affine pivot unit, delta unit, X-k unit
+group third: saturation factors: k unit, k-1 unit, X unit, D unit, T unit, n_lead unit, n_6 unit, affine pivot unit, delta unit, X-k MIXED
+  T - X vanishes on a factor of degree 2
+  on that factor: T - X along the arc has valuation 3, leading coefficient unit
+cubic [-1, 7, -7, 10] modulo p: squarefree true
+cubic [-1, 7, -7, 10]: saturation factors: k unit, k-1 unit, X unit, D unit, T unit, n_lead unit, n_6 unit, affine pivot unit, delta unit, X-k unit
+=== cubic [-1, 7, -7, 10] modulo p: 3 branches
+  rho_1..rho_6 at c = 0: ["zero", "zero", "zero", "zero", "zero", "zero"]
+  guards and case data at c = 0: k unit, k-1 unit, X unit, delta unit, D unit, T unit, D-T zero, D-X unit, T-X unit, n_1 unit, n_2 unit, n_3 unit, n_6 unit, L a unit, L b unit, affine pivot rows 4-6 unit, s unit, beta+2s-6 zero, beta+3s-12 unit, beta+4s-20 zero
+  6x6 Jacobian of rho at c = 0 in (k, X, D, T, s, beta): unit
+  arc: 15 Newton steps; rows vanish to absolute precision 16; first coefficients of (k, X, D, T, s, beta): ["c0", "c0", "c0", "c0", "c0", "c0"]
+  coordinates first vary at order c^1
+  local identity residual zero to precision: true (min abs prec 17)
+  [M] unscaled tau: valuation 2, leading coefficient unit, relative precision 7
+  time 1.7 s
+cubic [1, -3, -9, 6] modulo p: squarefree true
+cubic [1, -3, -9, 6]: saturation factors: k unit, k-1 unit, X unit, D unit, T unit, n_lead unit, n_6 unit, affine pivot unit, delta unit, X-k unit
+=== cubic [1, -3, -9, 6] modulo p: 3 branches
+  rho_1..rho_6 at c = 0: ["zero", "zero", "zero", "zero", "zero", "zero"]
+  guards and case data at c = 0: k unit, k-1 unit, X unit, delta unit, D unit, T unit, D-T zero, D-X unit, T-X unit, n_1 unit, n_2 unit, n_3 unit, n_6 unit, L a unit, L b unit, affine pivot rows 4-6 unit, s unit, beta+2s-6 zero, beta+3s-12 unit, beta+4s-20 unit
+  6x6 Jacobian of rho at c = 0 in (k, X, D, T, s, beta): unit
+  arc: 15 Newton steps; rows vanish to absolute precision 16; first coefficients of (k, X, D, T, s, beta): ["c0", "c0", "c0", "c0", "c0", "c0"]
+  coordinates first vary at order c^1
+  local identity residual zero to precision: true (min abs prec 17)
+  [M] unscaled tau: valuation 3, leading coefficient unit, relative precision 5
+  time 0.5 s

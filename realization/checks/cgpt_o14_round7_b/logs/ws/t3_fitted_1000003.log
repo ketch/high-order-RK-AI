@@ -1,0 +1,48 @@
+p = 1000003: array 325 x 14758; maximal base degree e = 14757; deg row 0 = 14721 => order at k = infinity of the zero section e - deg N_0 = 36
+gcd of all 325 rows: 1
+gcd(row 0, row 324) = k^28
+Dividing row 0 by the simple layer and the boundary supports:
+  simple layer h                     degree 13829 x multiplicity 1 = 13829  exact (no further common factor)
+  sextic (s = 0 group, 12 branches x 2) degree 6 x multiplicity 4 = 24  exact (no further common factor)
+  10k^3-7k^2+7k-1 (3 x 2)            degree 3 x multiplicity 2 = 6  exact (no further common factor)
+  6k^3-9k^2-3k+1 (3 x 3)             degree 3 x multiplicity 3 = 9  exact (no further common factor)
+  (2k-1)(3k^2-3k-1) (24 x 2)         degree 3 x multiplicity 16 = 48  exact (no further common factor)
+  6k^2-7k-6 (inf, 3,5)               degree 2 x multiplicity 1 = 2  exact (no further common factor)
+  22k^3-23k^2-11k-13 (inf, 4,5)      degree 3 x multiplicity 2 = 6  exact (no further common factor)
+  18k^2-17k-17 (inf, 4,6)            degree 2 x multiplicity 8 = 16  exact (no further common factor)
+  3k-5 (inf 3,6: 8; X=0: 24)         degree 1 x multiplicity 32 = 32  exact (no further common factor)
+  2k-3 (X=0: 24; X=2: 8)             degree 1 x multiplicity 32 = 32  exact (no further common factor)
+  fixed boundary degree removed: 175
+  residue support zero0 squared      degree 110 x multiplicity 2 = 220  exact (no further common factor)
+  residue support zero1 squared      degree 80 x multiplicity 2 = 160  exact (no further common factor)
+remaining degree 337
+squarefree decomposition of the remainder (multiplicity => total degree): [9 => 1, 42 => 2, 104 => 1, 140 => 1]
+  multiplicity of k             140
+  multiplicity of k-1           104
+  multiplicity of k-2           9
+  multiplicity of 6k^2-15k+10   42
+after removing k^140 (k-1)^104 (k-2)^9 (6k^2-15k+10)^42: degree 0
+total: deg h 13829 + fixed 175 + double layer 380 + 337 = 14721; plus 36 at infinity = 14757
+	Command being timed: "~/.juliaup/bin/julia --project=env --startup-file=no code/t3_fitted.jl 1000003 data/char-1000003.bin data/points-1000003.txt data/boundary.txt"
+	User time (seconds): 5.70
+	System time (seconds): 0.38
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 629132
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 125484
+	Voluntary context switches: 7
+	Involuntary context switches: 15
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,37 @@
+[X] rho_1 = m_1(E)/c^1 is a polynomial in c of degree 7
+[X] rho_2 = m_2(E)/c^2 is a polynomial in c of degree 6
+[X] rho_3 = m_3(E)/c^3 is a polynomial in c of degree 0
+[X] rho_4 = m_4(E)/c^4 is a polynomial in c of degree 0
+[X] rho_5 = m_5(E)/c^5 is a polynomial in c of degree 0
+[X] rho_6 = m_6(E)/c^6 is a polynomial in c of degree 0
+[X] rho_1 / (j D r_(j-1) - (j+1) r_j - beta n_j) = 1
+[X] rho_2 / (j D r_(j-1) - (j+1) r_j - beta n_j) = 1
+[X] rho_3 / (j D r_(j-1) - (j+1) r_j - beta n_j) = 1
+[X] rho_4 / (j D r_(j-1) - (j+1) r_j - beta n_j) = 1
+[X] rho_5 / (j D r_(j-1) - (j+1) r_j - beta n_j) = 1
+[X] rho_6 / (j D r_(j-1) - (j+1) r_j - beta n_j) = 1
+[X] m_0(u) = c^0 r_0: True
+[X] m_1(u) = c^1 r_1: True
+[X] m_2(u) = c^2 r_2: True
+[X] m_3(u) = c^3 r_3: True
+[X] m_4(u) = c^4 r_4: True
+[X] m_5(u) = c^5 r_5: True
+[X] m_6(u) = c^6 r_6: True
+theta at c = 0: 0 ; r_0 at c = 0: 0
+rho_1 at c = 0: -n1*(beta + 2*s - 6)
+rho_2 at c = 0: 2*D*n1*s - 6*D*n1 - 6*T*n1 - beta*n2 - 3*n2*s + 12*n2
+rho_3 at c = 0: 6*D*T*n1 + 3*D*n2*s - 12*D*n2 - 12*T*n2 - beta*n3 - 4*n3*s + 20*n3
+rho_4 at c = 0: 12*D*T*n2 + 4*D*n3*s - 20*D*n3 - 20*T*n3 - beta*n4 - 5*n4*s + 30*n4
+rho_5 at c = 0: 20*D*T*n3 + 5*D*n4*s - 30*D*n4 - 30*T*n4 - beta*n5 - 6*n5*s + 42*n5
+rho_6 at c = 0: 30*D*T*n4 + 6*D*n5*s - 42*D*n5 - 42*T*n5 - beta*n6 - 7*n6*s + 56*n6
+d rho_j/dc at c=0 with n1 = 0: [0, 0, 0, 0, 0, 0]
+[X] B(a, t^k) = k B(Ja, t^(k-1)), k = 1..7, for a in span(t..t^7)
+kappa = 1/56
+[X] for g = t^j: H(g,f) = j(j-1) c^(j-2) n_(j-2) (j>=2), H(t,f) = Jf(1) - f_1/56; T(g,f) = j^2 c^(j-1) n_(j-1)
+[X] valuations: Jf(1) and f_1 are O(c): True True
+[X] the same identities hold for u with r_j; Ju(1), u_1 at c=0: 0 0
+[X] B(f, t^k) = k c^(k-1) n_(k-1), B(u, t^k) = k c^(k-1) r_(k-1)
+theta = -3003*c**6*n6 + 7722*c**5*n5 - 7425*c**4*n4 + 3300*c**3*n3 - 675*c**2*n2 + 54*c*n1
+f_1 = 1009008*c**6*n6 - 2162160*c**5*n5 + 1663200*c**4*n4 - 554400*c**3*n3 + 75600*c**2*n2 - 3024*c*n1
+Jf(1) = -144144*c**6*n6 + 360360*c**5*n5 - 332640*c**4*n4 + 138600*c**3*n3 - 25200*c**2*n2 + 1512*c*n1
+d^2 rho_j/dc^2 at c=0 with n1 = n2 = 0: [0, 0, 0, 0, 0, 0]

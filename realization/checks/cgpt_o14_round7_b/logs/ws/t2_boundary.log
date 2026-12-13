@@ -1,0 +1,100 @@
+group zero0: deg h = 110, squarefree true
+  k-support: degree 110; the parameter separates the 110 points (h squarefree)
+=== group zero0: 110 branches
+  rho_1..rho_6 at c = 0: ["zero", "zero", "zero", "zero", "zero", "zero"]
+  guards and case data at c = 0: k unit, k-1 unit, X unit, delta unit, D unit, T unit, D-T unit, D-X unit, T-X unit, n_1 unit, n_2 unit, n_3 unit, n_6 unit, L a unit, L b unit, affine pivot rows 4-6 unit, s unit, beta+2s-6 zero, beta+3s-12 unit, beta+4s-20 unit
+  6x6 Jacobian of rho at c = 0 in (k, X, D, T, s, beta): unit
+  arc: 23 Newton steps; rows vanish to absolute precision 24; first coefficients of (k, X, D, T, s, beta): ["c0", "c0", "c0", "c0", "c0", "c0"]
+  coordinates first vary at order c^1
+  local identity residual zero to precision: true (min abs prec 25)
+  [M] unscaled tau: valuation 2, leading coefficient unit, relative precision 16
+  scaled (b = [1, 2, 3, 4, 5, 6]): pivot columns [3, 4, 5, 6], kernel true, membership true, det Hhat(0) unit; tauhat valuation 0, leading unit
+  consistency tau - c^2 tauhat zero to precision true (abs prec 18)
+  time 10.6 s
+group zero1: deg h = 80, squarefree true
+  k-support: degree 80; the parameter separates the 80 points (h squarefree)
+=== group zero1: 80 branches
+  rho_1..rho_6 at c = 0: ["zero", "zero", "zero", "zero", "zero", "zero"]
+  guards and case data at c = 0: k unit, k-1 unit, X unit, delta unit, D unit, T unit, D-T unit, D-X unit, T-X unit, n_1 zero, n_2 unit, n_3 unit, n_6 unit, L a unit, L b zero, affine pivot rows 4-6 unit, s unit, beta+2s-6 unit, beta+3s-12 zero, beta+4s-20 unit
+  6x6 Jacobian of rho at c = 0 in (k, X, D, T, s, beta): unit
+  arc: 22 Newton steps; rows vanish to absolute precision 24; first coefficients of (k, X, D, T, s, beta): ["c0", "c0", "c0", "c0", "c0", "c0"]
+  coordinates first vary at order c^2
+  local identity residual zero to precision: true (min abs prec 25)
+  [M] unscaled tau: valuation 2, leading coefficient unit, relative precision 18
+  scaled (b = [3, 2, 3, 4, 5, 6]): pivot columns [3, 4, 5, 6], kernel true, membership true, det Hhat(0) unit; tauhat valuation 0, leading unit
+  consistency tau - c^2 tauhat zero to precision true (abs prec 20)
+  time 4.7 s
+group zero2: deg h = 12, squarefree true
+  k-support: degree 6; the parameter separates the 12 points (h squarefree)
+=== group zero2: 12 branches
+  rho_1..rho_6 at c = 0: ["zero", "zero", "zero", "zero", "zero", "zero"]
+  guards and case data at c = 0: k unit, k-1 unit, X unit, delta unit, D unit, T unit, D-T unit, D-X unit, T-X unit, n_1 unit, n_2 unit, n_3 unit, n_6 unit, L a unit, L b unit, affine pivot rows 4-6 unit, s zero, beta+2s-6 zero, beta+3s-12 unit, beta+4s-20 unit
+  6x6 Jacobian of rho at c = 0 in (k, X, D, T, s, beta): unit
+  arc: 23 Newton steps; rows vanish to absolute precision 24; first coefficients of (k, X, D, T, s, beta): ["c0", "c0", "c0", "c0", "0", "c0"]
+  coordinates first vary at order c^1
+  local identity residual zero to precision: true (min abs prec 25)
+  [M] unscaled tau: valuation 2, leading coefficient unit, relative precision 16
+  scaled (b = [1, 2, 3, 4, 5, 6]): pivot columns [3, 4, 5, 6], kernel true, membership true, det Hhat(0) unit; tauhat valuation 0, leading unit
+  consistency tau - c^2 tauhat zero to precision true (abs prec 18)
+  time 1.9 s
+group third: deg h = 24, squarefree true
+  k-support: degree 3; the parameter separates the 24 points (h squarefree)
+=== group third: 24 branches
+  rho_1..rho_6 at c = 0: ["zero", "zero", "zero", "zero", "zero", "zero"]
+  guards and case data at c = 0: k unit, k-1 unit, X unit, delta unit, D unit, T unit, D-T unit, D-X unit, T-X MIXED, n_1 zero, n_2 zero, n_3 unit, n_6 unit, L a unit, L b zero, affine pivot rows 4-6 unit, s MIXED, beta+2s-6 unit, beta+3s-12 unit, beta+4s-20 zero
+  6x6 Jacobian of rho at c = 0 in (k, X, D, T, s, beta): unit
+  arc: 21 Newton steps; rows vanish to absolute precision 24; first coefficients of (k, X, D, T, s, beta): ["c0", "c0", "c0", "c0", "c0", "c0"]
+  coordinates first vary at order c^3
+  local identity residual zero to precision: true (min abs prec 25)
+  [M] unscaled tau: valuation 2, leading coefficient unit, relative precision 19
+  scaled (b = [4, 5, 3, 4, 5, 6]): pivot columns [3, 4, 5, 6], kernel true, membership true, det Hhat(0) unit; tauhat valuation 0, leading unit
+  consistency tau - c^2 tauhat zero to precision true (abs prec 21)
+  time 2.0 s
+k-support of group zero2 equals the sextic: true
+k-support of group third equals (2k-1)(3k^2-3k-1): true
+  common k-values: (2k-1)(3k^2-3k-1) / group third degree 3
+  common k-values: group zero2 / sextic degree 6
+pairwise gcds of k-supports checked (lines above list any common factor)
+=== rational cubic [-1, 7, -7, 10], s = 7: 3 branches
+  rho_1..rho_6 at c = 0: ["zero", "zero", "zero", "zero", "zero", "zero"]
+  guards and case data at c = 0: k unit, k-1 unit, X unit, delta unit, D unit, T unit, D-T zero, D-X unit, T-X unit, n_1 unit, n_2 unit, n_3 unit, n_6 unit, L a unit, L b unit, affine pivot rows 4-6 unit, s unit, beta+2s-6 zero, beta+3s-12 unit, beta+4s-20 zero
+  6x6 Jacobian of rho at c = 0 in (k, X, D, T, s, beta): unit
+  arc: 13 Newton steps; rows vanish to absolute precision 14; first coefficients of (k, X, D, T, s, beta): ["c0", "c0", "c0", "c0", "c0", "c0"]
+  coordinates first vary at order c^1
+  local identity residual zero to precision: true (min abs prec 15)
+  [M] unscaled tau: valuation 2, leading coefficient unit, relative precision 5
+  scaled computation (b = [1, 2, 3, 4, 5, 6]): det Hhat not a unit at c = 0 (val 1)
+  time 3.9 s
+=== rational cubic [1, -3, -9, 6], s = 9: 3 branches
+  rho_1..rho_6 at c = 0: ["zero", "zero", "zero", "zero", "zero", "zero"]
+  guards and case data at c = 0: k unit, k-1 unit, X unit, delta unit, D unit, T unit, D-T zero, D-X unit, T-X unit, n_1 unit, n_2 unit, n_3 unit, n_6 unit, L a unit, L b unit, affine pivot rows 4-6 unit, s unit, beta+2s-6 zero, beta+3s-12 unit, beta+4s-20 unit
+  6x6 Jacobian of rho at c = 0 in (k, X, D, T, s, beta): unit
+  arc: 13 Newton steps; rows vanish to absolute precision 14; first coefficients of (k, X, D, T, s, beta): ["c0", "c0", "c0", "c0", "c0", "c0"]
+  coordinates first vary at order c^1
+  local identity residual zero to precision: true (min abs prec 15)
+  [M] unscaled tau: valuation 3, leading coefficient unit, relative precision 3
+  scaled computation (b = [1, 2, 3, 4, 5, 6]): det Hhat not a unit at c = 0 (val 1)
+  time 0.9 s
+	Command being timed: "~/.juliaup/bin/julia --project=env --startup-file=no code/t2_boundary.jl data/boundary.txt 24 all 14"
+	User time (seconds): 32.09
+	System time (seconds): 0.51
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 841928
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 175222
+	Voluntary context switches: 8
+	Involuntary context switches: 51
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

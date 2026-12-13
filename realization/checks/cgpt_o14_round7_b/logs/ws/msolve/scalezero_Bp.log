@@ -1,0 +1,76 @@
+Running as unit: run-rda3a134b1a574b63a821b80cb6ec967f.scope; invocation ID: 63cc0bb85f3b40a7bdfb911cfb2ff1c5
+Initial seed for pseudo-random number generator is 1797142596
+
+--------------- INPUT DATA ---------------
+#variables                       6
+#equations                       6
+#invalid equations               0
+field characteristic       1000003
+homogeneous input?               0
+signature-based F4              -1
+monomial order                 DRL
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       1
+generate pbm files               0
+------------------------------------------
+
+signature-based F4 hands over to F4 (gap round)
+
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.67 sec
+overall(cpu)            0.67 sec
+select                  0.01 sec   0.8%
+symbolic prep.          0.41 sec  60.9%
+update                  0.00 sec   0.4%
+convert                 0.04 sec   6.2%
+linear algebra          0.18 sec  26.5%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                   109
+#terms in basis                8829
+#pairs reduced                 1775
+#GM criterion                113665
+#redundant elements             372
+#rows reduced                  3667
+#zero reductions               1301
+max. matrix data             261741 x 306816 (0.032%)
+max. symbolic hash table size  2^19
+max. basis hash table size     2^16
+-----------------------------------------
+
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.00 sec
+overall(cpu)            0.00 sec
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+degree of ideal                  80
+#dense rows                      52
+#normal forms                     0
+total density                   100.0%
+density of the free part        100.0%
+deg. elim. pol.                  80
+deg. sqfr. elim. pol.            80
+-----------------------------------------
+
+
+---------------- TIMINGS ----------------
+rational param(elapsed)         0.67 sec
+rational param(cpu)             0.67 sec
+-----------------------------------------
+
+
+------------------------------------------------------------------------------------
+msolve computation time       0.67 sec (elapsed) /  0.67 sec (cpu)
+msolve output time            0.00 sec (elapsed) /  0.00 sec (cpu)
+msolve overall time           0.67 sec (elapsed) /  0.67 sec (cpu)
+------------------------------------------------------------------------------------
