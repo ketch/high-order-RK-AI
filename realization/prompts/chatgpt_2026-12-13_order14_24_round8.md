@@ -32,3 +32,9 @@ Check B confirmed the 13,829-point layer on the whole algebra F_p[k]/h with its 
 
 - [X] The scale-zero system has a positive-dimensional component that round 7 does not mention: over each root of 6k^2 - 15k + 10, with X = T = k, s = 3 and beta = 0, the c = 0 rows vanish for every D, and n_1, n_6 are nonzero there. These are exactly the fibres carrying 42 unassigned zeros each [H: likely their source].
 - [M] Two of the 24 points of the group n_1 = n_2 = 0 have X = k, with X - k of order 3 along their arcs. X - k is not among the guards of round 7; please say whether it matters.
+
+## Addendum 2 (from our check A of round 7)
+
+Check A confirms all round-7 claims (every order of tau on the boundary branches also measured by Newton continuation at 80-300 digits; the 39,998 raw samples behind the lower bound rechecked). Points for the write-up:
+- The lifting paragraph does not say why the lifted points lie on the moving component S (needed for them to count towards d). Your boundary section's argument closes it: the first-pivot forced orders are exact, so a smooth solution germ with parameter k lies over the degree-612 curve. Please state it there.
+- At the two n_1 = n_2 = 0 centres with k = 1/2, s = 2, T = X holds in characteristic 0, not only modulo the prime as the README says; T - X has order exactly 3 on both arcs and tau order 2, so the argument stands.
