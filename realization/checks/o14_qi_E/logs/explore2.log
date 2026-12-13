@@ -1,0 +1,35 @@
+Y-degrees D,E,R1: 3 3 18
+Res_Y(E,R1) mod p: 0.63 s, terms 14880 degs(c,b) 196 172
+   gcd with W: total degree 0
+   u_b = Res_c(W,r2) mod p: 7.77 s, deg_b 3612
+   u_c = Res_b(W,r2) mod p: 2.22 s, deg_c 5874
+Res_Y(D,R1) mod p: 1.08 s, terms 33004 degs(c,b) 228 258
+   gcd with W: total degree 0
+   u_b = Res_c(W,r2) mod p: 15.37 s, deg_b 5418
+   u_c = Res_b(W,r2) mod p: 3.58 s, deg_c 7396
+GB of <W, LD, LE, LR1> mod p: FpMPolyRingElem[c^2*b^2 + 459903099*c*b^3 + 346942711*b^4 + 148040168*c^3 + 1004080563*c^2*b + 868650840*c*b^2 + 895034197*b^3 + 443515800*c^2 + 518557640*c*b + 581217858*b^2 + 50852853*c + 558371613*b + 707999785, c^3*b + 2110205*c*b^3 + 211481792*b^4 + 703436719*c^3 + 675127109*c^2*b + 763559186*c*b^2 + 802732735*b^3 + 26861354*c^2 + 830940080*c*b + 755179682*b^2 + 929036698*c + 450729701*b + 390758207, c^4 + 803906330*c*b^3 + 393110516*b^4 + 180736863*c^3 + 517306882*c^2*b + 285849448*c*b^2 + 796308464*b^3 + 655981990*c^2 + 56378691*c*b + 985811226*b^2 + 668895626*c + 127013967*b + 695512984, b^5 + 750634171*c*b^3 + 414995516*b^4 + 358207495*c^3 + 680662479*c^2*b + 98310501*c*b^2 + 162310939*b^3 + 760798298*c^2 + 180522094*c*b + 925477476*b^2 + 244916429*c + 507927736*b + 550078619, c*b^4 + 68821944*c*b^3 + 277788360*b^4 + 146919231*c^3 + 297787497*c^2*b + 137226938*c*b^2 + 757029242*b^3 + 157257790*c^2 + 537716298*c*b + 446792842*b^2 + 694516794*c + 85297207*b + 632726576]  (0.71 s)
+GB of <W, LD, LE> mod p: number 5 LMs FpMPolyRingElem[c^2*b^2, c^3*b, c^4, b^5, c*b^4]  (0.0 s)
+GB of <F mod p>: 96 elements, 1.46 s, standard monomials 510
+	Command being timed: "taskset -c 59 ~/.juliaup/bin/julia --project=~/rk_o14_qi_E/env explore2.jl 1073741789"
+	User time (seconds): 36.54
+	System time (seconds): 0.50
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.04
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 818096
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 197163
+	Voluntary context switches: 8
+	Involuntary context switches: 58
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

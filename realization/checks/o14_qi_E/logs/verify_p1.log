@@ -1,0 +1,26 @@
+Y-chart: 96 elements; F*T == G: true (9.4 s); cofactor terms 29438146; monomials outside <LM(G)>: 510
+z-chart N=10: 45 elements; Fz*Tz == Gz: true; monomials outside <LM(Gz)>: 120
+z^10 in <W, Dz, Ez, R1z, z^11>: true
+	Command being timed: "taskset -c 61 ~/.juliaup/bin/julia --project=~/rk_o14_qi_E/env verify_modp.jl 1073741789 ../lift"
+	User time (seconds): 83.84
+	System time (seconds): 25.93
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:49.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3160964
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 9440967
+	Voluntary context switches: 8
+	Involuntary context switches: 157
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

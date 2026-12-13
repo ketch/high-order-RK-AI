@@ -1,0 +1,35 @@
+e(5) = 0, e(6) = 0
+factors of e over Q (degree, multiplicity): [(1, 1), (1, 1), (3, 1), (10, 1), (12, 1), (22, 1), (48, 1)]  unit 1
+factors of the 5x5 middle determinant: unit 1; [("b - 9", 2, 1, 0), ("b - 10", 1, 1, 0), ("b^10 + 100*b^9*k - 95*b^9 + 4650*b^8*k^2 - 8700*b^", 1, 10, 10), ("k", 6, 1, 1)]
+P1: total degree 10, deg_k 10, lc_k 37102665600, terms 66
+author's P1 equals mine up to the scalar 1: true
+factor 1 (deg 1): Res_b(a,P1) has degree 10; factors (deg, mult) [(0, 7), (0, 3), (0, 2), (0, 1), (10, 1)]
+factor 2 (deg 1): Res_b(a,P1) has degree 10; factors (deg, mult) [(0, 7), (0, 3), (0, 2), (10, 1)]
+factor 3 (deg 3): Res_b(a,P1) has degree 30; factors (deg, mult) [(0, 21), (0, 10), (0, 4), (30, 1)]
+factor 4 (deg 10): Res_b(a,P1) has degree 100; factors (deg, mult) [(0, 70), (0, 32), (0, 12), (0, 3), (0, 2), (100, 1)]
+factor 5 (deg 12): Res_b(a,P1) has degree 120; factors (deg, mult) [(0, 84), (0, 35), (0, 24), (120, 1)]
+factor 6 (deg 22): Res_b(a,P1) has degree 220; factors (deg, mult) [(0, 119), (0, 75), (0, 44), (0, 4), (0, 1), (220, 1)]
+factor 7 (deg 48): Res_b(a,P1) has degree 480; factors (deg, mult) [(0, 296), (0, 165), (0, 26), (0, 8), (0, 6), (480, 1)]
+	Command being timed: "taskset -c 61 ~/.juliaup/bin/julia --project=~/rk_o14_qi_E/env orbits_setup.jl"
+	User time (seconds): 9.00
+	System time (seconds): 0.26
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.26
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 586136
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 95720
+	Voluntary context switches: 8
+	Involuntary context switches: 19
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

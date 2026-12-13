@@ -1,0 +1,58 @@
+deg_c r <= 318//1   (weights Y, c, b = (-2//1, 1, 0))
+deg_c r <= 270//1   (weights Y, c, b = (-1//1, 1, 0))
+deg_c r <= 246//1   (weights Y, c, b = (-1//2, 1, 0))
+deg_c r <= 228//1   (weights Y, c, b = (0//1, 1, 0))
+deg_c r <= 246//1   (weights Y, c, b = (1//2, 1, 0))
+deg_c r <= 264//1   (weights Y, c, b = (1//1, 1, 0))
+deg_b r <= 300//1   (weights Y, c, b = (-2//1, 0, 1))
+deg_b r <= 258//1   (weights Y, c, b = (-1//1, 0, 1))
+deg_b r <= 276//1   (weights Y, c, b = (-1//2, 0, 1))
+deg_b r <= 294//1   (weights Y, c, b = (0//1, 0, 1))
+deg_b r <= 321//1   (weights Y, c, b = (1//2, 0, 1))
+deg_b r <= 348//1   (weights Y, c, b = (1//1, 0, 1))
+deg_b u_b <= 5418//1   (weights (-1//1, -1//1, 1//1))
+deg_c u_c <= 10206//1   (u_c = det Syl_b(W, r; 21, 258), weights (0//1, 1//1, 0//1))
+lex basis: 2 elements, leading monomials QQMPolyRingElem[b^12, c]
+bad-point polynomial in b: degree 12, irreducible over Q: true
+exact checks at (b, c) = (beta, c0): W = true, lc_Y D = true, lc_Y E = true, lc_Y R1 = true
+Jacobian of (W, lc_Y D) in (b, c) at the bad point nonzero: true
+mod z^11: W = 0: true, Dz = 0: true, Ez = 0: true, R1z = 0: false
+orders in z of the residuals: W infinity (mod z^11), Dz infinity (mod z^11), Ez infinity (mod z^11), R1z 10
+so dim_Q Q[z,c,b]/(W,Dz,Ez,R1z,z^11) >= 11 * 12 = 132 if all four vanish
+c0 = 0, 0.3 s
+c0 = 1000, 31.7 s
+c0 = 2000, 63.0 s
+c0 = 3000, 94.3 s
+c0 = 4000, 125.6 s
+c0 = 5000, 156.9 s
+c0 = 6000, 188.0 s
+c0 = 7000, 219.2 s
+c0 = 8000, 250.4 s
+c0 = 9000, 281.6 s
+c0 = 10000, 312.9 s
+own u_c mod p: degree 7396, coefficient of c^7396 = 117090861
+FLINT u_c equals own u_c up to sign: true
+total 356.6 s
+	Command being timed: "taskset -c 61 bash -c ~/.juliaup/bin/julia --project=~/rk_o14_qi_E/env weights.jl && ~/.juliaup/bin/julia --project=~/rk_o14_qi_E/env branch_Q.jl 11 && ~/.juliaup/bin/julia --project=~/rk_o14_qi_E/env uc_modp.jl 1073741789"
+	User time (seconds): 392.85
+	System time (seconds): 1.53
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:34.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 770584
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 505998
+	Voluntary context switches: 25
+	Involuntary context switches: 530
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 104
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

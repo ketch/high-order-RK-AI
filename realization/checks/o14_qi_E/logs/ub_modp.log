@@ -1,0 +1,38 @@
+b0 = 0, 0.3 s
+b0 = 500, 12.9 s
+b0 = 1000, 25.4 s
+b0 = 1500, 37.9 s
+b0 = 2000, 50.5 s
+b0 = 2500, 63.0 s
+b0 = 3000, 75.5 s
+b0 = 3500, 88.1 s
+b0 = 4000, 100.6 s
+b0 = 4500, 113.1 s
+b0 = 5000, 125.6 s
+u_b mod p: coefficient of b^5418 = 254935937 (nonzero: true)
+FLINT u_b equals own u_b up to sign: true
+lc_c(W) = coefficient of c^21 in W, degree 21; gcd(lc_c(W), u_b) mod p has degree 21
+total 162.6 s
+	Command being timed: "taskset -c 59 ~/.juliaup/bin/julia --project=~/rk_o14_qi_E/env ub_modp.jl 1073741789"
+	User time (seconds): 164.36
+	System time (seconds): 0.37
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:44.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 569484
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 129033
+	Voluntary context switches: 8
+	Involuntary context switches: 126
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

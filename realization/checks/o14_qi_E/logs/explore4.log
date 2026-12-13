@@ -1,0 +1,38 @@
+N = 1: dim 12  GB size 6  (0.98 s)
+N = 2: dim 24  GB size 11  (0.02 s)
+N = 3: dim 36  GB size 16  (0.03 s)
+N = 4: dim 48  GB size 19  (0.05 s)
+N = 6: dim 72  GB size 28  (0.06 s)
+N = 8: dim 96  GB size 36  (0.21 s)
+N = 12: dim 120  GB size 45  (0.58 s)
+N = 16: dim 120  GB size 45  (0.32 s)
+N = 24: dim 120  GB size 45  (0.32 s)
+N = 32: dim 120  GB size 45  (0.69 s)
+N = 48: dim 120  GB size 45  (2.32 s)
+N = 64: dim 120  GB size 45  (11.47 s)
+┌ Info: Possible overflow of exponent vector detected.
+└ Restarting with at least 32 bits per exponent.
+whole z-chart: dim 630 (0.93 s)
+	Command being timed: "taskset -c 59 ~/.juliaup/bin/julia --project=~/rk_o14_qi_E/env explore4.jl 1073741789"
+	User time (seconds): 20.58
+	System time (seconds): 0.71
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 858988
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 260884
+	Voluntary context switches: 8
+	Involuntary context switches: 37
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

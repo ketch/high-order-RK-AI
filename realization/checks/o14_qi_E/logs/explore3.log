@@ -1,0 +1,32 @@
+LD: [("b - 12", 1), ("b - 11", 1), ("b - 10", 1), ("c^6*b^6 - 57*c^6*b^5 + 1351*c^6*b^4 + 36*c^5*b^5 - 17043*c^6*b^3 - 1692*c^5*b^4 ", 1)]
+LE: [("c^4*b^4 - 42*c^4*b^3 + 659*c^4*b^2 + 24*c^3*b^3 - 4578*c^4*b - 720*c^3*b^2 + 118", 1)]
+LR1: [("b - 12", 4), ("c", 2), ("b - 11", 4), ("c^4*b^4 - 42*c^4*b^3 + 659*c^4*b^2 + 24*c^3*b^3 - 4578*c^4*b - 720*c^3*b^2 + 118", 2), ("19", 1), ("b - 10", 4), ("c^6*b^6 - 57*c^6*b^5 + 1351*c^6*b^4 + 36*c^5*b^5 - 17043*c^6*b^3 - 1692*c^5*b^4 ", 4)]
+W: [("c^21*b^21 - 216*c^21*b^20 + 22205*c^21*b^19 + 132*c^20*b^20 - 1444914*c^21*b^18 ", 1)]
+lex GB of <W,LD,LE> over QQ: 2 elements
+  b^12 - 771905//9623*b^11 + 57369035//19246*b^10 - 641620607//9623*b^9 + 9432176266//9623*b^8 - 93618828029//9623*b^7 + 1234961614927//19246*b^6 - 2475972762939//9623*b^5 + 3818971010214//9623*b^4 + 15018437106396//9623*b^3 - 97823253246768//9623*b^2 + 219197648121408//9623*b - 187379740419840//9623
+  c - 39068641384315477347516610996578197//1728845115695007052095292573472477184000*b^11 + 46041500898826266010255753867151471//27013204932734485188988946460507456000*b^10 - 204679170136903372991150425259232488681//3457690231390014104190585146944954368000*b^9 + 4229329792600301952184285469453416112923
+same with LR1 added: equal = true
+univariate: (1//19246) * (19246*b^12 - 1543810*b^11 + 57369035*b^10 - 1283241214*b^9 + 18864352532*b^8 - 187237656058*b^7 + 1234961614927*b^6 - 4951945525878*b^5 + 7637942020428*b^4 + 30036874212792*b^3 - 195646506493536*b^2 + 438395296242816*b - 374759480839680)
+	Command being timed: "taskset -c 59 ~/.juliaup/bin/julia --project=~/rk_o14_qi_E/env explore3.jl"
+	User time (seconds): 4.93
+	System time (seconds): 0.35
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 688676
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 115600
+	Voluntary context switches: 8
+	Involuntary context switches: 15
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,38 @@
+lc_c(W) factors: [("x - 12", 3), ("x - 11", 6), ("x - 10", 7), ("x - 9", 4), ("x - 8", 1)]
+Z-degrees (Y, c): W (0, 21) D (3, 6) E (3, 5) R1 (18, 40)
+(Y,w) chart, + w^1: dim -1
+(Y,w) chart, + w^2: dim -1
+(Y,w) chart, + w^4: dim -1
+(Y,w) chart, + w^8: dim -1
+(Y,w) chart, + w^16: dim -1
+(Y,w) chart, + w^32: dim -1
+(Y,w) chart, + w^64: dim -1
+(z,w) chart, + z^1, w^1: dim 9
+(z,w) chart, + z^2, w^2: dim 25
+(z,w) chart, + z^4, w^4: dim 73
+(z,w) chart, + z^8, w^8: dim 180
+(z,w) chart, + z^16, w^16: dim 369
+(z,w) chart, + z^32, w^32: dim 665
+	Command being timed: "taskset -c 59 ~/.juliaup/bin/julia --project=~/rk_o14_qi_E/env explore7.jl 1073741789"
+	User time (seconds): 11.71
+	System time (seconds): 0.51
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 785792
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 160516
+	Voluntary context switches: 8
+	Involuntary context switches: 26
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
