@@ -25,3 +25,10 @@ Continue `cgpt/order14-24/` (same folder, same standards and labels [P], [X], [M
 - Scripts with fixed seeds and stated primes; exact certificates we can check independently; a deletion or positive control for each exclusion. Keep `run_all.sh` reproducible and single-threaded; put anything above 1 GB or a few minutes in a separate target, with its needs stated.
 - State the SymPy and other library versions (SymPy 1.12 breaks some earlier scripts).
 - msolve as before: the build from current source (`HEAD-f5216f9`), coefficients reduced modulo the prime in every prime-field input.
+
+## Addendum (2026-12-13, from our check B of round 7)
+
+Check B confirmed the 13,829-point layer on the whole algebra F_p[k]/h with its own code, the scale-zero totals 419 and 467 (including msolve recomputations showing the residue systems contain exactly the proposed points), and the fitted remainder k^140 (k-1)^104 (k-2)^9 (6k^2-15k+10)^42 at 1,000,003 (times Q^2, Q squarefree of degree 190, at 1,000,033) [M]. It did not reproduce the infinite-scale arcs, branch counts and orders (the 88). Two observations that may help with request 1:
+
+- [X] The scale-zero system has a positive-dimensional component that round 7 does not mention: over each root of 6k^2 - 15k + 10, with X = T = k, s = 3 and beta = 0, the c = 0 rows vanish for every D, and n_1, n_6 are nonzero there. These are exactly the fibres carrying 42 unassigned zeros each [H: likely their source].
+- [M] Two of the 24 points of the group n_1 = n_2 = 0 have X = k, with X - k of order 3 along their arcs. X - k is not among the guards of round 7; please say whether it matters.
