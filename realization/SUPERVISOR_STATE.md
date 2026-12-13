@@ -31,15 +31,11 @@ Updated 2026-12-12 07:44 +03.
   `~/rk_o14_round5_runs/verify/*.out` (need Ib >= 3,864, IIa >= 3,796; run extra ranges if short), update NOTES,
   have the result checked, and report.
 
-- **Order 14/24, overnight 2026-12-12/13 (workstation unreachable until the user returns):**
-  - Three I-alpha B-B pairs: FINDINGS 230, committed.
-  - Branch 2: check A holds (`realization/checks/o14_branch2_a/`, uncommitted); check B (`o14_branch2_b/`) stopped for the night,
-    all agreeing so far; open: the degree-1,266 simple factor (`simple.jl`, may have finished on the workstation in
-    `rk_o14b2_b`), exact d_I (`exact_deg.jl`); next steps in its NOTES.md. Resume it (or a fresh agent) in the
-    morning; when it passes: FINDINGS entry, commit both.
-  - Round-7 prompt for ChatGPT committed (`realization/prompts/chatgpt_2026-12-12_order14_24_round7.md`, data in
-    /tmp/rk7 on the laptop); the user sends it.
-  - User asked not to be updated until they say they are back.
+- **Order 14/24 (2026-12-13):** ChatGPT works on round 7 (II-beta/II-beta). Running checks, folders under
+  `realization/checks/`: `o14_branch2_b` (finishing; then FINDINGS for branch 2 with `o14_branch2_a`),
+  `o14_a2_quartic_b2` (second check of FINDINGS 215 (c)), `o14_a2_endcharts_{a,b}` (A2 one-end reduction),
+  `o14_section8_b` (second check of README Section 8), `o14_bb_inputs_{a,b}` (B-B quoted inputs, exact.cpp for
+  Ib/IIa); and `realization/one_more/order14_gamma_p4/` (exact treatment of the gamma family P4).
 
 ## Committed today (latest)
 - FINDINGS 229: order 14/24, five B-B pairs excluded (round 6), checks A and B; round-5 run notes.
