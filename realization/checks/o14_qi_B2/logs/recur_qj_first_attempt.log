@@ -1,0 +1,54 @@
+ERROR: LoadError: CHECK FAILED: direct Jacobian determinant of the original rows = const * det A(z)
+Stacktrace:
+ [1] error(s::String)
+   @ Base ./error.jl:35
+ [2] check
+   @ ~/rk_o14_qi_B2/code/recur.jl:18 [inlined]
+ [3] systemA(pr::@NamedTuple{K::AbsSimpleNumField, kq::AbsSimpleNumFieldElem, Xq::AbsSimpleNumFieldElem, r::AbsSimpleNumFieldElem, S::AbsSimpleNumFieldElem, L::Vector{AbsSimpleNumFieldElem}, L0::AbsSimpleNumFieldElem, dirs::Vector{Vector{AbsSimpleNumFieldElem}}, U::Vector{Vector{AbsSimpleNumFieldElem}}, P::AbstractAlgebra.Generic.Poly{AbsSimpleNumFieldElem}, Py::AbstractAlgebra.Generic.Poly{AbsSimpleNumFieldElem}, Ky::AbstractAlgebra.Generic.PolyRing{AbsSimpleNumFieldElem}, tag::String})
+   @ Main ~/rk_o14_qi_B2/code/recur.jl:103
+ [4] top-level scope
+   @ ~/rk_o14_qi_B2/code/recur.jl:301
+in expression starting at ~/rk_o14_qi_B2/code/recur.jl:291
+== profile q over a number field of degree 2
+  ok: L_1 = 1
+  ok: recurrence j L_(j-1) = (j-S) L_j, j = 2..6
+  ok: q: first-order xi-variation of N vanishes after r -> k*(1 + rho xi)
+  ok: m_1 = 0
+  ok: m_1 = 0
+  ok: deg P = 6
+  ok: P squarefree
+  ok: the roots of P used are nonzero (y = 0 removed when L_0 = 0)
+  ok: G* + S(1-S) = y P'(y)
+  y-root field degree 10: det A(z) has degree 5
+  ok: deg det A = 5
+  ok: z = 0 is a root
+  ok: z = 0 is a simple root (discarded)
+  ok: the other 4 roots are simple
+  ok: no root z = -1
+  ok: five-row minor omitting lambda is a unit at the 4 roots
+  ok: q: five-row minor omitting mu is a unit at the 4 roots
+RESULT Aq: branches (all conjugates) = 40
+  ok: C: rows 3..6 solve for (l, B, directions) / w^2
+  ok: C: direction coefficient 1 nonzero
+  ok: C: direction coefficient 2 nonzero
+  ok: C: J* != 0
+  ok: C: S + 2 != 0
+  ok: C: y P'(y) unit at the roots
+  ok: C: J* + y P'(y) unit at the roots (w finite, 1 + w unit)
+RESULT Cq: branches (all conjugates) = 20
+== profile j over a number field of degree 3
+  ok: L_1 = 1
+  ok: recurrence j L_(j-1) = (j-S) L_j, j = 2..6
+  ok: m_1 = 0
+  ok: m_1 = 0
+  ok: deg P = 6
+  ok: P squarefree
+  ok: the roots of P used are nonzero (y = 0 removed when L_0 = 0)
+  ok: G* + S(1-S) = y P'(y)
+  y-root field degree 18: det A(z) has degree 5
+  ok: deg det A = 5
+  ok: z = 0 is a root
+  ok: z = 0 is a simple root (discarded)
+  ok: the other 4 roots are simple
+  ok: no root z = -1
+  ok: five-row minor omitting lambda is a unit at the 4 roots

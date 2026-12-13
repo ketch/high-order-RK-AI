@@ -1,0 +1,17 @@
+== profile j over a number field of degree 3
+  ok: L_1 = 1
+  ok: recurrence j L_(j-1) = (j-S) L_j, j = 2..6
+  ok: m_1 = 0
+  ok: m_1 = 0
+  ok: deg P = 6
+  ok: P squarefree
+  ok: the roots of P used are nonzero (y = 0 removed when L_0 = 0)
+w0 = QQFieldElem[54, -675, 3300, -7425, 7722, -3003]  (A = [54, -675, 3300, -7425, 7722, -3003])
+direct det: degree 5, z | gd: true
+variant md: -2: degree 5; gcd degree with direct 1; proportional false
+   roots: g/z squarefree true, degree 4
+variant (1+z) A1 y - 2: degree 5; gcd degree with direct 5; proportional true
+   roots: g/z squarefree true, degree 4
+variant (1+z) S - 2: degree 5; gcd degree with direct 1; proportional false
+   roots: g/z squarefree true, degree 4
+direct/z: degree 4 squarefree true root -1: false

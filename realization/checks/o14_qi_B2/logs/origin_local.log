@@ -1,0 +1,57 @@
+initial system (rows 1..6, leading coefficients):
+  I_1 = 5 * (30030*Y^3*d*s*G - 240240*Y^3*d*G - 60060*Y^3*t*G - 60060*Y^2*d*s*G + 480480*Y^2*d*G + 120120*Y^2*t*G + 2*Y^2*s + Y^2*b - 6*Y^2 - 2*Y*s - Y*b + 6*Y - 2*s - b + 6)
+  I_2 = 5 * (60060*Y^3*d*t*G - 120120*Y^2*d*t*G - 2*Y^2*d*s + 6*Y^2*d + 6*Y^2*t + 3*Y^2*s + Y^2*b - 12*Y^2 + 2*Y*d*s - 6*Y*d - 6*Y*t - 3*Y*s - Y*b + 12*Y + 2*d*s - 6*d - 6*t)
+  I_3 = -5 * (6*Y^2*d*t + 3*Y^2*d*s - 12*Y^2*d - 12*Y^2*t - 4*Y^2*s - Y^2*b + 20*Y^2 - 6*Y*d*t - 3*Y*d*s + 12*Y*d + 12*Y*t - 6*d*t)
+  I_4 = 10 * (25*Y^2*s + 5*Y^2*b - 150*Y^2 - 6*Y*d*t - 2*Y*d*s + 10*Y*d + 10*Y*t - 45*Y*s - 9*Y*b + 270*Y + 6*d*t) * Y
+  I_5 = 50 * (Y - 2) * Y^2 * (6*s + b - 42)
+  I_6 = 50 * (Y - 2) * (7*s + b - 56) * Y^2
+  ok: s = 14, beta = -42 solve I_5 = I_6 = 0 (the other factors Y, Y - 2 are excluded below)
+  ok: I_3 linear in t, I_1 linear in G
+  ok: I_3 has a nonzero t-coefficient
+cleared I_2, I_4: degrees in d 4, 2; in Y 9, 5
+resultant computed
+resultant in d: degree 38, factors [(1, 2), (1, 16), (2, 2), (16, 1)]
+phi16 = 6875*Y^16 - 81750*Y^15 + 261500*Y^14 + 637920*Y^13 - 6176671*Y^12 + 12589780*Y^11 + 10183376*Y^10 - 86942762*Y^9 + 146676652*Y^8 - 74585150*Y^7 - 66198872*Y^6 + 90276588*Y^5 - 11120535*Y^4 - 22545864*Y^3 + 5295780*Y^2 + 1637334*Y + 72171
+  ok: phi16 squarefree (irreducible over Q)
+  ok: gcd over Q(Y0) of the two cleared equations is linear in d (one d per Y0)
+  ok: t-coefficient of I_3 nonzero at the centre
+  ok: G-coefficient of I_1 nonzero at the centre
+  ok: the initial system vanishes at (Y0, d0, t0, 14, -42, G0)
+  ok: Y != 0 at the centre
+  ok: Y - 2 != 0 at the centre
+  ok: Y - 1 != 0 at the centre
+  ok: d != 0 at the centre
+  ok: t != 0 at the centre
+  ok: d - t != 0 at the centre
+  ok: d - Y != 0 at the centre
+  ok: t - Y != 0 at the centre
+  ok: G != 0 at the centre
+kappa^2 = 1/G0: 1 field(s) of absolute degree [32]
+  ok: field degree 32: 6x6 Jacobian of the scaled rows at z = 0 invertible
+    N=24 iteration 1: min order of the residual 1 (1.0 s)
+    N=24 iteration 2: min order of the residual 2 (19.6 s)
+    N=24 iteration 3: min order of the residual 3 (55.7 s)
+    N=24 iteration 4: min order of the residual 4 (100.8 s)
+    N=24 iteration 5: min order of the residual 5 (148.3 s)
+    N=24 iteration 6: min order of the residual 6 (197.4 s)
+    N=24 iteration 7: min order of the residual 7 (247.7 s)
+    N=24 iteration 8: min order of the residual 8 (298.0 s)
+    N=24 iteration 9: min order of the residual 9 (348.1 s)
+    N=24 iteration 10: min order of the residual 10 (398.1 s)
+    N=24 iteration 11: min order of the residual 11 (448.0 s)
+    N=24 iteration 12: min order of the residual 12 (498.2 s)
+    N=24 iteration 13: min order of the residual 13 (548.3 s)
+    N=24 iteration 14: min order of the residual 14 (598.2 s)
+    N=24 iteration 15: min order of the residual 15 (647.6 s)
+    N=24 iteration 16: min order of the residual 16 (697.0 s)
+    N=24 iteration 17: min order of the residual 17 (746.0 s)
+    N=24 iteration 18: min order of the residual 18 (793.9 s)
+    N=24 iteration 19: min order of the residual 19 (842.2 s)
+    N=24 iteration 20: min order of the residual 20 (890.5 s)
+    N=24 iteration 21: min order of the residual 21 (938.6 s)
+    N=24 iteration 22: min order of the residual 22 (986.7 s)
+    N=24 iteration 23: min order of the residual 23 (1034.9 s)
+    N=24 iteration 24: min order of the residual 24 (1083.0 s)
+RESULT [origin-local] field degree 32 | N 24 | identity ok true | orders k 3 X 3 D 3 T 3 c -2 s-14 3 | E3 9 n6 15 u 12 delta 3 | v(h) 36 | v(tau) 2 | v(detH) 15 | 1389.0 s
+  places 32 (each embedding of L is one place: k has order 3 and c k = z, so the parametrization is primitive), contribution 64
+TOTAL contribution of the origin group: 64 (round 8: 64); time 1427.8 s

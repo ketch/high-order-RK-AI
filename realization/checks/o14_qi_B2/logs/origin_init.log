@@ -1,0 +1,18 @@
+n_1: order 6 leading -5 * (Y^2 - Y - 1)
+n_2: order 9 leading -5 * Y * (Y - 1)
+n_3: order 12 leading -5 * Y^2
+n_4: order 15 leading -10 * Y^2 * (5*Y - 9)
+n_5: order 15 leading -50 * (Y - 2) * Y^2
+n_6: order 15 leading -50 * (Y - 2) * Y^2
+row 1: order 6 (known to 16) leading coefficient: 5 * (30030*Y^3*d*s*g^6 - 240240*Y^3*d*g^6 - 60060*Y^3*t*g^6 - 60060*Y^2*d*s*g^6 + 480480*Y^2*d*g^6 + 120120*Y^2*t*g^6 + 2*Y^2*s + Y^2*b - 6*Y^2 - 2*Y*s - Y*b + 6*Y - 2*s - b + 6)
+        next: 8108100*Y^3*d*t*g^7 - 16216200*Y^2*d*t*g^7 - 270*Y^2*d*s*g + 810*Y^2*d*g + 540*Y^2*t*g + 270*Y*d*s*g - 810*Y*d*g - 540*Y*t*g + 270*d*s*g - 810*d*g - 540*t*g
+row 2: order 9 (known to 19) leading coefficient: 5 * (60060*Y^3*d*t*g^6 - 120120*Y^2*d*t*g^6 - 2*Y^2*d*s + 6*Y^2*d + 6*Y^2*t + 3*Y^2*s + Y^2*b - 12*Y^2 + 2*Y*d*s - 6*Y*d - 6*Y*t - 3*Y*s - Y*b + 12*Y + 2*d*s - 6*d - 6*t)
+        next: -540*Y^2*d*t*g + 540*Y*d*t*g + 540*d*t*g
+row 3: order 12 (known to 22) leading coefficient: -5 * (6*Y^2*d*t + 3*Y^2*d*s - 12*Y^2*d - 12*Y^2*t - 4*Y^2*s - Y^2*b + 20*Y^2 - 6*Y*d*t - 3*Y*d*s + 12*Y*d + 12*Y*t - 6*d*t)
+        next: 0
+row 4: order 15 (known to 25) leading coefficient: 10 * (25*Y^2*s + 5*Y^2*b - 150*Y^2 - 6*Y*d*t - 2*Y*d*s + 10*Y*d + 10*Y*t - 45*Y*s - 9*Y*b + 270*Y + 6*d*t) * Y
+        next: 0
+row 5: order 15 (known to 25) leading coefficient: 50 * (Y - 2) * Y^2 * (6*s + b - 42)
+        next: 0
+row 6: order 15 (known to 25) leading coefficient: 50 * (Y - 2) * (7*s + b - 56) * Y^2
+        next: 0

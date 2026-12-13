@@ -1,0 +1,82 @@
+== profile q over a number field of degree 2
+  ok: L_1 = 1
+  ok: recurrence j L_(j-1) = (j-S) L_j, j = 2..6
+  ok: q: first-order xi-variation of N vanishes after r -> k*(1 + rho xi)
+  ok: m_1 = 0
+  ok: m_1 = 0
+  ok: deg P = 6
+  ok: P squarefree
+  ok: the roots of P used are nonzero (y = 0 removed when L_0 = 0)
+  ok: G* + S(1-S) = y P'(y)
+  [recurrence.md row 1] y-root field degree 10
+  [recurrence.md row 1] det A(z) has degree 5; proportional to the direct determinant of the original rows: false
+  ok: deg det A = 5
+  ok: z = 0 is a root
+  ok: z = 0 is a simple root (discarded)
+  ok: the other 4 roots are simple
+  ok: no root z = -1
+  ok: five-row minor omitting lambda is a unit at the 4 roots
+  ok: q: five-row minor omitting mu is a unit at the 4 roots
+  [corrected row 1] y-root field degree 10
+  [corrected row 1] det A(z) has degree 5; proportional to the direct determinant of the original rows: true
+  ok: deg det A = 5
+  ok: z = 0 is a root
+  ok: z = 0 is a simple root (discarded)
+  ok: the other 4 roots are simple
+  ok: no root z = -1
+  ok: five-row minor omitting lambda is a unit at the 4 roots
+  ok: q: five-row minor omitting mu is a unit at the 4 roots
+  ok: the corrected system is the first-order system of the original rows (direct Jacobian)
+RESULT Aq: branches (all conjugates) = 40
+  ok: C: rows 3..6 solve for (l, B, directions) / w^2
+  ok: C: direction coefficient 1 nonzero
+  ok: C: direction coefficient 2 nonzero
+  ok: C: J* != 0
+  ok: C: S + 2 != 0
+  ok: C: y P'(y) unit at the roots
+  ok: C: J* + y P'(y) unit at the roots (w finite, 1 + w unit)
+RESULT Cq: branches (all conjugates) = 20
+== profile j over a number field of degree 3
+  ok: L_1 = 1
+  ok: recurrence j L_(j-1) = (j-S) L_j, j = 2..6
+  ok: m_1 = 0
+  ok: m_1 = 0
+  ok: deg P = 6
+  ok: P squarefree
+  ok: the roots of P used are nonzero (y = 0 removed when L_0 = 0)
+  ok: G* + S(1-S) = y P'(y)
+  [recurrence.md row 1] y-root field degree 18
+  [recurrence.md row 1] det A(z) has degree 5; proportional to the direct determinant of the original rows: false
+  ok: deg det A = 5
+  ok: z = 0 is a root
+  ok: z = 0 is a simple root (discarded)
+  ok: the other 4 roots are simple
+  ok: no root z = -1
+  ok: five-row minor omitting lambda is a unit at the 4 roots
+  [corrected row 1] y-root field degree 18
+  [corrected row 1] det A(z) has degree 5; proportional to the direct determinant of the original rows: true
+  ok: deg det A = 5
+  ok: z = 0 is a root
+  ok: z = 0 is a simple root (discarded)
+  ok: the other 4 roots are simple
+  ok: no root z = -1
+  ok: five-row minor omitting lambda is a unit at the 4 roots
+  ok: the corrected system is the first-order system of the original rows (direct Jacobian)
+RESULT Aj: branches (all conjugates) = 72
+  B: det(a) = (1003379876984//4552605729*kj^2 - 6055086450316//13657817187*kj + 9728229423652//40973451561)*a^2 + (61969417001624//25798099131*kj^2 - 374089910786140//77394297393*kj + 601195201361476//232182892179)*a + 6605283222023824//187957579383*kj^2 - 39869513769991592//563872738149*kj + 64067777123930648//1691618214447
+  ok: deg det B = 2
+  ok: squarefree
+  ok: nonzero constant term (a != 0)
+  ok: direct Jacobian determinant of the original rows 3..6 = const * det B(a)
+  ok: rows 3..5 solve for (l, B, mu) at the root a
+  ok: y P'(y) is a unit at the roots of P
+RESULT Bj: branches (all conjugates) = 36
+  ok: C: rows 3..6 solve for (l, B, directions) / w^2
+  ok: C: direction coefficient 1 nonzero
+  ok: C: direction coefficient 2 nonzero
+  ok: C: J* != 0
+  ok: C: S + 2 != 0
+  ok: C: y P'(y) unit at the roots
+  ok: C: J* + y P'(y) unit at the roots (w finite, 1 + w unit)
+RESULT Cj: branches (all conjugates) = 18
+SUMMARY q, j: Aq 40 (40), Cq 20 (20), Aj 72 (72), Bj 36 (36), Cj 18 (18)

@@ -1,0 +1,23 @@
+== profile pure over Q(X)
+  ok: L_1 = 1
+  ok: recurrence j L_(j-1) = (j-S) L_j, j = 2..6
+  ok: m_1 = 0
+  ok: deg P = 6
+  ok: P squarefree
+  ok: the roots of P used are nonzero (y = 0 removed when L_0 = 0)
+  ok: pure: L_j = 1 (S = 0)
+  ok: pure B: second differences linear in a
+  pure B: resultant numerator degree 23; factors: [(2, 1), (2, 4), (4, 1), (9, 1)]
+  direct minors: degrees in a 1, 1
+  direct: resultant numerator degree 113; factors: [(1, 20), (1, 4), (1, 16), (1, 32), (2, 4), (2, 1), (3, 6), (4, 1), (9, 1)]
+  factor of degree 2 (multiplicity 1): valid (a != 0, guards units), simple root: true, divides B15: true
+  factor of degree 2 (multiplicity 4): excluded (guard or a = 0 / a undetermined): 6*x^2 - 15*x + 10, divides B15: false
+  factor of degree 4 (multiplicity 1): valid (a != 0, guards units), simple root: true, divides B15: true
+  factor of degree 9 (multiplicity 1): valid (a != 0, guards units), simple root: true, divides B15: true
+  ok: pure: P squarefree with nonzero roots; y P'(y) unit
+RESULT Bpure: branches (all conjugates) = 90
+  pure C: augmented determinant numerator degree 12; factors: [(2, 2), (8, 1)]
+  factor of degree 2 (multiplicity 2): excluded: 6*x^2 - 15*x + 10, divides C8: false
+  factor of degree 8 (multiplicity 1): valid (lambda, J* units, J* + yP' unit), divides C8: true
+RESULT Cpure: branches (all conjugates) = 48
+SUMMARY pure: Bpure 90 (90), Cpure 48 (48)

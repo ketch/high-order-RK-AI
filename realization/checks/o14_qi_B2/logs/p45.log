@@ -1,0 +1,22 @@
+[p45] base 22*x^3 - 23*x^2 - 11*x - 13  (base field degree 3)  X* = -1//7 + (11//7) k* = 11//7*a - 1//7  S = 150
+chart change done: max k-degree 612; 9.3 s
+Taylor table done; 284.6 s
+fibre degree 324 (sheets at X = infinity: 0)
+multiplicity of X* in the fibre: 9
+  edge  1/1d3m1 S1=141 cols=150
+  edge  1/1d3m1 S1=141 cols=150
+  edge  1/1d3m2 S1=141 cols=150
+  edge  1/1d3m5 S1=141 cols=150
+  edge  1/1d3m5 2/5d3m1 S1=200 cols=37
+  edge  1/1d3m2 1/1d3m2 S1=139 cols=75
+  edge  1/1d3m2 1/1d3m2 1/2d3m1 S1=200 cols=45
+  leaf: 1/1d3m5 2/5d3m1  e=5  absdeg=3  places(all conjugates)=3  S=200  rational edge roots W/t: *,*
+  leaf: 1/1d3m2 1/1d3m2 1/2d3m1  e=2  absdeg=3  places(all conjugates)=3  S=200  rational edge roots W/t: *,*,*
+  leaf: 1/1d3m1  e=1  absdeg=3  places(all conjugates)=3  S=141  rational edge roots W/t: *
+  leaf: 1/1d3m1  e=1  absdeg=3  places(all conjugates)=3  S=141  rational edge roots W/t: *
+  sheets accounted (per base root): 9 of 9; tree time 477.3 s
+RESULT [p45] leaf: 1/1d3m5 2/5d3m1 (roots *,*) | e=5 absdeg=3 places=3 | prec 20 | ord(k-k*) 5 | vals X E3 n6 D u T c s beta delta: 0 0 5 5 0 5 -2 0 0 0 | v(h) -41 | v(tau) 2 | v(detH) -17 | identity ok true | okD true okc true | contribution 6 | 45.4 s
+RESULT [p45] leaf: 1/1d3m2 1/1d3m2 1/2d3m1 (roots *,*,*) | e=2 absdeg=3 places=3 | prec 20 | ord(k-k*) 2 | vals X E3 n6 D u T c s beta delta: 0 0 2 5 0 2 -2 0 0 0 | v(h) -40 | v(tau) 0 | v(detH) -14 | identity ok true | okD true okc true | contribution 0 | 44.4 s
+RESULT [p45] leaf: 1/1d3m1 (roots *) | e=1 absdeg=3 places=3 | prec 20 | ord(k-k*) 1 | vals X E3 n6 D u T c s beta delta: 0 0 1 1 0 1 -1 0 0 0 | v(h) -17 | v(tau) 0 | v(detH) -7 | identity ok true | okD true okc true | contribution 0 | 95.9 s
+RESULT [p45] leaf: 1/1d3m1 (roots *) | e=1 absdeg=3 places=3 | prec 20 | ord(k-k*) 1 | vals X E3 n6 D u T c s beta delta: 0 0 1 1 0 4 -1 0 0 0 | v(h) -20 | v(tau) 0 | v(detH) -7 | identity ok true | okD true okc true | contribution 0 | 95.5 s
+[p45] finished, total time 759.4 s
