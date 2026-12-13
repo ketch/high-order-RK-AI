@@ -17,24 +17,21 @@ Updated 2026-12-13 evening.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 241
+## Next FINDINGS number: 248
 
 ## Records (explicit, classical order; all exact from order 28 to 41)
 88, 94, 100, 107, 115, 122, 131, 140, 147, 157, 166, 172, 180, 187 at orders 28-41 (FINDINGS 190, 191, 219, 221, 224,
 225, 227, 228).
 
 ## Running agents and what to do when they report
-- **Running (2026-12-13 evening):** exact check of the Section 8 sub-case (`realization/checks/o14_section8_v2f4_exact/`);
-  checks of the quoted inputs listed in `realization/checks/o14_quoted_inputs/INVENTORY.md` (items Q1-Q24), in
-  `realization/checks/o14_qi_{A_a,A_b,B1_a,B1_b,B2,C_a,C_b,D_a,D_b,E}/`. When all report: review, write FINDINGS
-  entries for the items that are then checked twice, list what remains. Weekly usage reset on 2026-12-13.
-- **Order 14 / 24 stages:** every case of ChatGPT's split is excluded and checked twice, given quoted inputs (FINDINGS
-  208, 213, 215, 229-235, 238-240; reduction checked in `realization/checks/o14_casesplit_{a,b}/`), except README
-  Section 8 sub-case (valuation two, II-beta F4, a_{11,10} = 0), whose second check is only [M]. Next (ask the user):
-  an exact second check of that sub-case; review of the quoted inputs; a write-up. Remarks for ChatGPT from the round-10
-  and Gb checks are listed in FINDINGS 239 and 240 (not yet sent).
+- **Nothing runs** (2026-12-13, late evening). Weekly usage was reset on 2026-12-13.
+- **Order 14 / 24 stages:** every case excluded and checked twice (FINDINGS 208-240, 243); quoted inputs Q1-Q24 of
+  `realization/checks/o14_quoted_inputs/INVENTORY.md` checked twice (FINDINGS 241, 242, 244-247) except Q18 (one full
+  check, one partial), Q19 (one check), Q23 (new proof checked once). Proposed to the user: one follow-up round on
+  these three. Corrections for ChatGPT collected in FINDINGS 239-247 (not yet sent).
 
 ## Committed today (latest)
+- FINDINGS 241-247: quoted inputs of the order-14 proof (tasks A-E of the inventory); FINDINGS 243: Section 8 sub-case exact.
 - FINDINGS 240: round 10, II-beta/II-beta excluded (deg tau = 14,757), deg c <= 72 exact; checked twice.
 - FINDINGS 239: gamma Gb excluded in characteristic zero, checked twice.
 - FINDINGS 238: cuts I and Q checked twice. Round-10 prompt and follow-up sent to ChatGPT; waiting.
