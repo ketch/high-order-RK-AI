@@ -17,7 +17,7 @@ Updated 2026-12-13 evening.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 252
+## Next FINDINGS number: 253
 
 ## Records (explicit, classical order; all exact from order 28 to 41)
 88, 94, 100, 107, 115, 122, 131, 140, 147, 157, 166, 172, 180, 187 at orders 28-41 (FINDINGS 190, 191, 219, 221, 224,
@@ -25,12 +25,13 @@ Updated 2026-12-13 evening.
 
 ## Running agents and what to do when they report
 - **Nothing runs** (2026-12-13, night).
-- **Order 14 / 24 stages:** every case excluded and checked twice (FINDINGS 208-240, 243); quoted inputs Q1-Q24 of
-  `realization/checks/o14_quoted_inputs/INVENTORY.md` checked twice (FINDINGS 241, 242, 244-249, 251) except the
-  fixed-fibre exclusion of branch 2 at the bases of degrees 8, 8, 10, 16 (one check). Corrections for ChatGPT
-  collected in FINDINGS 239-251 (not yet sent).
+- **Order 14 / 24 stages:** every case excluded and checked twice (FINDINGS 208-240, 243); all quoted inputs Q1-Q24 of
+  `realization/checks/o14_quoted_inputs/INVENTORY.md` checked twice (FINDINGS 241, 242, 244-249, 251, 252).
+  Corrections for ChatGPT collected in FINDINGS 239-252 (not yet sent). Next: ask the user about sending them and
+  about the write-up.
 
 ## Committed today (latest)
+- FINDINGS 252: fixed-fibre exclusion checked twice; all order-14 quoted inputs now checked twice.
 - FINDINGS 251: Q19 lower bounds (480, 1,261) proved independently; fixed-fibre part at four bases still once.
 - FINDINGS 250: learned from github.com/Shonanu/rk79-structure (not ours): D(1) at (7,9) in Lean, exact (7,9) methods with b_2 != 0.
 - FINDINGS 248-249: Q18 and Q23 now checked twice.

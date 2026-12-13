@@ -14,11 +14,9 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   raises the lower bound for all explicit methods to 25 and settles order 14. Case split: `cgpt/order14-24/README.md`
   (ChatGPT, rounds 1-10; reduction checked twice, `realization/checks/o14_casesplit_{a,b}/`). Every case is excluded and
   checked twice (FINDINGS 208, 213, 215, 229-240, 243), and the quoted inputs listed in
-  `realization/checks/o14_quoted_inputs/INVENTORY.md` are checked twice (FINDINGS 241, 242, 244-249, 251), except one
-  part of Q19: the fixed-fibre exclusion of branch 2 at the four bases of degrees 8, 8, 10, 16 (only one check, a
-  rerun; FINDINGS 251 says what a second check needs: a faster gcd over number fields of degree 8-16). Next: close that
-  part; send ChatGPT the corrections collected in FINDINGS 239-251 (e.g. the row-1 coefficient in round 10's
-  `recurrence.md`); then one write-up.
+  `realization/checks/o14_quoted_inputs/INVENTORY.md` are all checked twice (FINDINGS 241, 242, 244-249, 251, 252).
+  Next: send ChatGPT the corrections collected in FINDINGS 239-252 (e.g. the row-1 coefficient in round 10's
+  `recurrence.md`, the scope of the fixed-fibre paragraph); then one write-up.
 - **Order 15 with 27 stages** (lower bound 27, best method 28). A 27-stage tableau of linear order 15 exists modulo 31 but
   none of 32 lifts modulo 31^2 (`realization/one_more/order15_27c/`, unchecked); no real tableau found numerically. Next:
   decide between an exclusion proof (as at order 14) and a search for real 27-stage linear tableaux.

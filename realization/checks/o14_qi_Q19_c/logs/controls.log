@@ -1,0 +1,16 @@
+[X] Disc_6(a_0..a_5, 0) = (-1) * a_5^2 * Disc_5(a_0..a_5): true
+[X] Disc_6(a_0..a_4, 0, 0) = 0 identically: true
+[X] planted repeated roots (nonzero, quintic case, at c = 0) give Disc_6 = 0, random sextics agree with gcd(f, f'): true
+[X] end polynomial K: B(K, t^j) = 0 for j = 1..6, K(1) = 1, K'(0) = 1: true
+[X] universal minors agree with direct 7x6 determinants at 10 random rational shapes (and annihilate the columns): true
+  lc(W) at k = 1/2 has numerator primes > 7: [17, 173]
+[X] place (17, 9): degree drop of W at the place -> rejected: true
+[X] place (173, 87): degree drop of W at the place -> rejected: true
+[X] planted W * (removed v5 factor) at (1009, 505): detected: gcd degree 3
+[X] planted W * (removed v5 factor) at (1000003, 500002): detected: gcd degree 3
+  D(1/2, x): degree 480; D_* = D / (v1^10 v5^5): degree 360
+  factor degrees of D_*(1/2, x): [(1, 27), (2, 27), (279, 1)] (0.1 s)
+  planted factor P of degree 279: coprime to m_0, m_6, v_1, v_5 (so rank six, full scale degree six, nonzero constant scale coefficient, and Disc_6 = 0: a repeated nonzero scale at every root)
+[X] planted W * P at (1009, 505): detected: gcd degree 279; interpolated D gives gcd degree 279
+[X] planted W * P at (1013, 507): detected: gcd degree 279; interpolated D gives gcd degree 279
+[X] planted W * P at (1000003, 500002): detected: gcd degree 279; interpolated D gives gcd degree 279

@@ -1,0 +1,12 @@
+[setup] universal minors: [10, 6, 3, 3, 3, 3, 4] terms; Disc_6: 246 terms; 0.0 s
+
+[base] index 0 degree 1 L = 2*α - 1
+  deg_x C(alpha,x) = 29 (0 roots at x = oo)
+  SKIPPING removal of v5 (control)
+  exact factor for rank: degree 9 after 8 good primes (489-bit modulus); max coefficient height 13 bits
+  [X] removed factor of degree 9 (rank), verified: g | W, g | all seven cofactors, g * (W/g) = W
+  surviving shape polynomial W: degree 20; exact part 2.0 s
+  place (1009, 505): PASS [gcd one]; deg Wbar 20, squarefree degree 20, gcd with interpolated D: degree 0 (deg D(x) = 480); distinct guarded rank-six residue roots 20
+  place (1013, 507): PASS [gcd one]; deg Wbar 20, squarefree degree 20, gcd with interpolated D: degree 0 (deg D(x) = 480); distinct guarded rank-six residue roots 20
+  place (1000003, 500002): PASS [gcd one]; deg Wbar 20, squarefree degree 20, gcd with interpolated D: degree 0 (deg D(x) = 480); distinct guarded rank-six residue roots 20
+[result] index 0: EXCLUDED (surviving degree 20, passing places 3 of 3); 2.6 s

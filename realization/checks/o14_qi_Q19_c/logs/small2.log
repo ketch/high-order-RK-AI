@@ -1,0 +1,51 @@
+[setup] universal minors: [10, 6, 3, 3, 3, 3, 4] terms; Disc_6: 246 terms; 0.0 s
+
+[base] index 6 degree 1 L = α - 2
+  deg_x C(alpha,x) = 29 (0 roots at x = oo)
+  exact factor for x: degree 1 after 8 good primes (489-bit modulus); max coefficient height 1 bits
+  [X] removed factor of degree 1 (x), verified: g | W, g | x, g * (W/g) = W
+  exact factor for x: degree 1 after 8 good primes (489-bit modulus); max coefficient height 1 bits
+  [X] removed factor of degree 1 (x), verified: g | W, g | x, g * (W/g) = W
+  exact factor for x: degree 1 after 8 good primes (489-bit modulus); max coefficient height 1 bits
+  [X] removed factor of degree 1 (x), verified: g | W, g | x, g * (W/g) = W
+  exact factor for v1: degree 1 after 8 good primes (489-bit modulus); max coefficient height 3 bits
+  [X] removed factor of degree 1 (v1), verified: g | W, g | v1, g * (W/g) = W
+  exact factor for v1: degree 1 after 8 good primes (489-bit modulus); max coefficient height 3 bits
+  [X] removed factor of degree 1 (v1), verified: g | W, g | v1, g * (W/g) = W
+  surviving shape polynomial W: degree 24; exact part 1.9 s
+  place (1009, 2): PASS [gcd one]; deg Wbar 24, squarefree degree 24, gcd with interpolated D: degree 0 (deg D(x) = 480); distinct guarded rank-six residue roots 24
+  place (1013, 2): PASS [gcd one]; deg Wbar 24, squarefree degree 24, gcd with interpolated D: degree 0 (deg D(x) = 480); distinct guarded rank-six residue roots 24
+  place (1000003, 2): PASS [gcd one]; deg Wbar 24, squarefree degree 24, gcd with interpolated D: degree 0 (deg D(x) = 480); distinct guarded rank-six residue roots 24
+[result] index 6: EXCLUDED (surviving degree 24, passing places 3 of 3); 2.5 s
+
+[base] index 7 degree 2 L = 3*α^2 - 3*α - 1
+  deg_x C(alpha,x) = 29 (0 roots at x = oo)
+  exact factor for v5: degree 3 after 8 good primes (489-bit modulus); max coefficient height 4 bits
+  [X] removed factor of degree 3 (v5), verified: g | W, g | v5, g * (W/g) = W
+  exact factor for v5: degree 3 after 8 good primes (489-bit modulus); max coefficient height 4 bits
+  [X] removed factor of degree 3 (v5), verified: g | W, g | v5, g * (W/g) = W
+  exact factor for v5: degree 3 after 8 good primes (489-bit modulus); max coefficient height 4 bits
+  [X] removed factor of degree 3 (v5), verified: g | W, g | v5, g * (W/g) = W
+  surviving shape polynomial W: degree 20; exact part 0.0 s
+  place (1009, 109): PASS [gcd one]; deg Wbar 20, squarefree degree 20, gcd with interpolated D: degree 0 (deg D(x) = 480); distinct guarded rank-six residue roots 20
+  place (1013, 121): PASS [gcd one]; deg Wbar 20, squarefree degree 20, gcd with interpolated D: degree 0 (deg D(x) = 480); distinct guarded rank-six residue roots 20
+  place (1000003, 250324): PASS [gcd one]; deg Wbar 20, squarefree degree 20, gcd with interpolated D: degree 0 (deg D(x) = 480); distinct guarded rank-six residue roots 20
+[result] index 7: EXCLUDED (surviving degree 20, passing places 3 of 3); 0.2 s
+
+[base] index 8 degree 2 L = 6*α^2 - 15*α + 10
+  deg_x C(alpha,x) = 24 (5 roots at x = oo)
+  exact factor for x: degree 1 after 8 good primes (489-bit modulus); max coefficient height 1 bits
+  [X] removed factor of degree 1 (x), verified: g | W, g | x, g * (W/g) = W
+  exact factor for v1: degree 5 after 8 good primes (489-bit modulus); max coefficient height 10 bits
+  [X] removed factor of degree 5 (v1), verified: g | W, g | v1, g * (W/g) = W
+  exact factor for v1: degree 5 after 8 good primes (489-bit modulus); max coefficient height 10 bits
+  [X] removed factor of degree 5 (v1), verified: g | W, g | v1, g * (W/g) = W
+  exact factor for v1: degree 5 after 8 good primes (489-bit modulus); max coefficient height 10 bits
+  [X] removed factor of degree 5 (v1), verified: g | W, g | v1, g * (W/g) = W
+  exact factor for v1: degree 4 after 8 good primes (489-bit modulus); max coefficient height 9 bits
+  [X] removed factor of degree 4 (v1), verified: g | W, g | v1, g * (W/g) = W
+  surviving shape polynomial W: degree 4; exact part 0.0 s
+  place (1009, 180): PASS [gcd one]; deg Wbar 4, squarefree degree 4, gcd with interpolated D: degree 0 (deg D(x) = 400); distinct guarded rank-six residue roots 4
+  place (1013, 38): PASS [gcd one]; deg Wbar 4, squarefree degree 4, gcd with interpolated D: degree 0 (deg D(x) = 400); distinct guarded rank-six residue roots 4
+  place (1000037, 741661): PASS [gcd one]; deg Wbar 4, squarefree degree 4, gcd with interpolated D: degree 0 (deg D(x) = 400); distinct guarded rank-six residue roots 4
+[result] index 8: EXCLUDED (surviving degree 4, passing places 3 of 3); 0.2 s
