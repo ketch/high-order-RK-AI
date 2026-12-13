@@ -24,7 +24,10 @@ Updated 2026-12-13 evening.
 225, 227, 228).
 
 ## Running agents and what to do when they report
-- **Nothing runs** (2026-12-13 evening). Weekly plan usage was at 98% or more; the user will use a weekly reset at 100%.
+- **Running (2026-12-13 evening):** exact check of the Section 8 sub-case (`realization/checks/o14_section8_v2f4_exact/`);
+  checks of the quoted inputs listed in `realization/checks/o14_quoted_inputs/INVENTORY.md` (items Q1-Q24), in
+  `realization/checks/o14_qi_{A_a,A_b,B1_a,B1_b,B2,C_a,C_b,D_a,D_b,E}/`. When all report: review, write FINDINGS
+  entries for the items that are then checked twice, list what remains. Weekly usage reset on 2026-12-13.
 - **Order 14 / 24 stages:** every case of ChatGPT's split is excluded and checked twice, given quoted inputs (FINDINGS
   208, 213, 215, 229-235, 238-240; reduction checked in `realization/checks/o14_casesplit_{a,b}/`), except README
   Section 8 sub-case (valuation two, II-beta F4, a_{11,10} = 0), whose second check is only [M]. Next (ask the user):
