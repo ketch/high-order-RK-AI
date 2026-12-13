@@ -1,0 +1,34 @@
+base 3/2: field degree 1, Bcap 300, Pcap 300
+  centre deg 1 mult 14: 3 leaves, 163.4 s
+  centre deg 1 mult 3: 2 leaves, 171.1 s
+  centre: simple factor of degree 12: V(r) nonzero, v1 v5 D != 0 -> order 0, charge 0
+geometric roots accounted: 29 (expected 29)
+  leaf: weight 1 e 1 w 4 w' [2, 1, 0, 2, 2] ord D 70 ord D_* 40 b(w') 30 extra 10 prec 127 cofactor orders [6, 7, 8, 9, 10, 8, 8]   [x-centre deg 1 mult 14 | slope 1/1, deg 1 mult 2 | slope 1/1, deg 1 mult 2 | slope 1/1, deg 1 mult 1]
+  leaf: weight 1 e 1 w 4 w' [2, 1, 0, 3, 3] ord D 90 ord D_* 55 b(w') 39 extra 16 prec 127 cofactor orders [9, 9, 10, 11, 12, 9, 9]   [x-centre deg 1 mult 14 | slope 1/1, deg 1 mult 2 | slope 1/1, deg 1 mult 2 | slope 1/1, deg 1 mult 1]
+  leaf: weight 12 e 1 w 4 w' [0, 0, 0, 0, 0] ord D 0 ord D_* 0 b(w') 0 extra 0 prec 29 cofactor orders [0, 0, 0, 0, 0, 0, 0]   [x-centre deg 1 mult 14 | slope 1/1, deg 12 mult 1]
+  leaf: weight 1 e 1 w 0 w' [2, 1, 0, 2, 2] ord D 70 ord D_* 40 b(w') 30 extra 10 prec 129 cofactor orders [6, 7, 8, 9, 10, 8, 8]   [x-centre deg 1 mult 3 | slope 1/1, deg 1 mult 1]
+  leaf: weight 2 e 1 w 0 w' [2, 1, 0, 1, 1] ord D 55 ord D_* 30 b(w') 20 extra 10 prec 65 cofactor orders [4, 5, 6, 7, 8, 7, 7]   [x-centre deg 1 mult 3 | slope 1/1, deg 2 mult 1]
+RESULT base 3/2: sum ord D_* >= 195, flag charge 139, additional >= 56 (all orders exact at working precision); time 171.9 s
+	Command being timed: "~/.juliaup/bin/julia --project=env run_base.jl regular_polys.txt 3/2 300 300"
+	User time (seconds): 174.44
+	System time (seconds): 2.18
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:56.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 827528
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 907487
+	Voluntary context switches: 119
+	Involuntary context switches: 255
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

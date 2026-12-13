@@ -1,0 +1,32 @@
+base 3*k^2-3*k-1: field degree 2, Bcap 300, Pcap 300
+  centre: simple factor of degree 20: V(r) nonzero, v1 v5 D != 0 -> order 0, charge 0
+  centre deg 1 mult 3: 2 leaves, 103.8 s
+  centre deg 2 mult 3: 1 leaves, 210.5 s
+geometric roots accounted: 58 (expected 58)
+  leaf: weight 2 e 1 w 0 w' [0, 1, 1, 1, 1] ord D 32 ord D_* 27 b(w') 27 extra 0 prec 33 cofactor orders [4, 4, 4, 3, 3, 3, 3]; point: outer coordinate zero   [x-centre deg 1 mult 3 | slope 1/1, deg 1 mult 1]
+  leaf: weight 4 e 1 w 0 w' [0, 1, 1, 1, 1] ord D 32 ord D_* 27 b(w') 27 extra 0 prec 33 cofactor orders [4, 4, 4, 3, 3, 3, 3]; point: outer coordinate zero   [x-centre deg 1 mult 3 | slope 1/1, deg 2 mult 1]
+  leaf: weight 12 e 1 w 0 w' [0, 1, 1, 1, 1] ord D 32 ord D_* 27 b(w') 27 extra 0 prec 33 cofactor orders [4, 4, 4, 3, 3, 3, 3]; point: outer coordinate zero   [x-centre deg 2 mult 3 | slope 1/1, deg 3 mult 1]
+RESULT base 3*k^2-3*k-1: sum ord D_* >= 486, flag charge 486, additional >= 0 (all orders exact at working precision); time 210.6 s
+	Command being timed: "~/.juliaup/bin/julia --project=env run_base.jl regular_polys.txt 3*k^2-3*k-1 300 300"
+	User time (seconds): 216.21
+	System time (seconds): 0.47
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:36.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 843804
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 171572
+	Voluntary context switches: 41
+	Involuntary context switches: 377
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

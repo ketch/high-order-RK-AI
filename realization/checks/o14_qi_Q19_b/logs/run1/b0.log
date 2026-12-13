@@ -1,0 +1,40 @@
+base 0: field degree 1, Bcap 300, Pcap 300
+  centre deg 1 mult 13: 7 leaves, 67.0 s
+  centre deg 1 mult 16: 5 leaves, 159.3 s
+geometric roots accounted: 29 (expected 29)
+  leaf: weight 1 e 1 w 4 w' [2, 1, 0, 2, 2] ord D 70 ord D_* 40 b(w') 30 extra 10 prec 126 cofactor orders [6, 7, 8, 9, 10, 8, 8]   [x-centre deg 1 mult 13 | slope 1/1, deg 1 mult 3 | slope 1/1, deg 1 mult 1]
+  leaf: weight 2 e 1 w 4 w' [2, 1, 0, 1, 1] ord D 55 ord D_* 30 b(w') 20 extra 10 prec 62 cofactor orders [4, 5, 6, 7, 8, 7, 7]   [x-centre deg 1 mult 13 | slope 1/1, deg 1 mult 3 | slope 1/1, deg 2 mult 1]
+  leaf: weight 1 e 1 w 4 w' [2, 2, 1, 0, 2] ord D 70 ord D_* 40 b(w') 30 extra 10 prec 126 cofactor orders [6, 7, 8, 8, 9, 10, 8]   [x-centre deg 1 mult 13 | slope 1/1, deg 1 mult 3 | slope 1/1, deg 1 mult 1]
+  leaf: weight 2 e 1 w 4 w' [2, 1, 1, 0, 1] ord D 55 ord D_* 30 b(w') 20 extra 10 prec 62 cofactor orders [4, 5, 6, 7, 7, 8, 7]   [x-centre deg 1 mult 13 | slope 1/1, deg 1 mult 3 | slope 1/1, deg 2 mult 1]
+  leaf: weight 1 e 1 w 4 w' [2, 2, 2, 1, 0] ord D 76 ord D_* 56 b(w') 48 extra 8 prec 126 cofactor orders [6, 7, 8, 8, 8, 9, 10]   [x-centre deg 1 mult 13 | slope 1/1, deg 1 mult 3 | slope 1/1, deg 1 mult 1]
+  leaf: weight 2 e 1 w 4 w' [2, 1, 1, 1, 0] ord D 58 ord D_* 38 b(w') 28 extra 10 prec 62 cofactor orders [4, 5, 6, 7, 7, 7, 8]   [x-centre deg 1 mult 13 | slope 1/1, deg 1 mult 3 | slope 1/1, deg 2 mult 1]
+  leaf: weight 4 e 1 w 4 w' [1, 0, 0, 0, 0] ord D 10 ord D_* 0 b(w') 0 extra 0 prec 29 cofactor orders [0, 1, 2, 2, 2, 2, 2]   [x-centre deg 1 mult 13 | slope 1/1, deg 4 mult 1]
+  leaf: weight 1 e 2 w 4 w' [4, 2, 0, 0, 0] ord D 80 ord D_* 40 b(w') 20 extra 20 prec 125 cofactor orders [4, 6, 8, 10, 12, 12, 12]   [x-centre deg 1 mult 16 | slope 1/2, deg 1 mult 1]
+  leaf: weight 2 e 1 w 4 w' [2, 1, 1, 1, 0] ord D 58 ord D_* 38 b(w') 28 extra 10 prec 61 cofactor orders [4, 5, 6, 7, 7, 7, 8]   [x-centre deg 1 mult 16 | slope 1/1, deg 2 mult 1]
+  leaf: weight 2 e 1 w 4 w' [2, 1, 0, 1, 1] ord D 55 ord D_* 30 b(w') 20 extra 10 prec 61 cofactor orders [4, 5, 6, 7, 8, 7, 7]   [x-centre deg 1 mult 16 | slope 1/1, deg 2 mult 1]
+  leaf: weight 2 e 1 w 4 w' [2, 1, 1, 0, 1] ord D 55 ord D_* 30 b(w') 20 extra 10 prec 61 cofactor orders [4, 5, 6, 7, 7, 8, 7]   [x-centre deg 1 mult 16 | slope 1/1, deg 2 mult 1]
+  leaf: weight 8 e 1 w 4 w' [2, 1, 0, 0, 0] ord D 40 ord D_* 20 b(w') 10 extra 10 prec 61 cofactor orders [2, 3, 4, 5, 6, 6, 6]   [x-centre deg 1 mult 16 | slope 1/1, deg 8 mult 1]
+RESULT base 0: sum ord D_* >= 728, flag charge 480, additional >= 248 (all orders exact at working precision); time 159.4 s
+	Command being timed: "~/.juliaup/bin/julia --project=env run_base.jl regular_polys.txt 0 300 300"
+	User time (seconds): 163.51
+	System time (seconds): 0.49
+	Percent of CPU this job got: 95%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:51.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 849196
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 169443
+	Voluntary context switches: 8
+	Involuntary context switches: 389
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

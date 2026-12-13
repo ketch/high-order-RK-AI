@@ -1,0 +1,30 @@
+base 5/6: field degree 1, Bcap 300, Pcap 300
+  centre: simple factor of degree 1: V(r) nonzero, v1 v5 D != 0 -> order 0, charge 0
+  centre deg 1 mult 7: 1 leaves, 60.5 s
+  centre: simple factor of degree 21: V(r) nonzero, v1 v5 D != 0 -> order 0, charge 0
+geometric roots accounted: 29 (expected 29)
+  leaf: weight 7 e 1 w 4 w' [0, 0, 0, 0, 0] ord D 0 ord D_* 0 b(w') 0 extra 0 prec 30 cofactor orders [0, 0, 0, 0, 0, 0, 0]   [x-centre deg 1 mult 7 | slope 1/1, deg 1 mult 7 | slope 1/1, deg 7 mult 1]
+RESULT base 5/6: sum ord D_* >= 0, flag charge 0, additional >= 0 (all orders exact at working precision); time 63.3 s
+	Command being timed: "~/.juliaup/bin/julia --project=env run_base.jl regular_polys.txt 5/6 300 300"
+	User time (seconds): 67.58
+	System time (seconds): 0.43
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08.02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 734344
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 147029
+	Voluntary context switches: 9
+	Involuntary context switches: 99
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

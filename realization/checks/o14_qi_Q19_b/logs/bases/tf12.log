@@ -1,0 +1,28 @@
+base 108*k^8-1053*k^6+567*k^5+4761*k^4-9180*k^3+6243*k^2-1515*k+125: field degree 8 (targeted: centres with v_1 v_5 = 0)
+gcd(C, v_1) degree 0, gcd(C, v_5) degree 1  (4.3 s)
+  centre deg 1 mult 1: 1 leaves, roots 8 (expected 8), 27.4 s
+  leaf: weight 8 e 1 w 0 w' [0, 0, 0, 0, 1] ord D 10 ord D_* 5 b(w') 0 extra 5 prec 32 cofactor orders [1, 1, 1, 1, 1, 1, 1]; point: outer coordinate zero   [x-centre deg 1 mult 1]
+RESULT (targeted) base 108*k^8-1053*k^6+567*k^5+4761*k^4-9180*k^3+6243*k^2-1515*k+125: over the centres with v_1 v_5 = 0: sum ord D_* >= 40, flag charge 0, additional >= 40 (all orders exact at working precision); time 27.6 s
+	Command being timed: "~/.juliaup/bin/julia --project=env targeted.jl regular_polys.txt 108*k^8-1053*k^6+567*k^5+4761*k^4-9180*k^3+6243*k^2-1515*k+125 300 300"
+	User time (seconds): 33.48
+	System time (seconds): 0.39
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 705700
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 138831
+	Voluntary context switches: 38
+	Involuntary context switches: 92
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,14 @@
+base 1: field degree 1, Bcap 300, Pcap 300
+  centre deg 1 mult 14: 3 leaves, 48.2 s
+  centre deg 1 mult 7: 3 leaves, 62.5 s
+  centre: simple factor of degree 7: V(r) nonzero, v1 v5 D != 0 -> order 0, charge 0
+  centre x = oo mult 1: 1 leaves
+geometric roots accounted: 29 (expected 29)
+  leaf: weight 2 e 1 w 4 w' [0, 0, 0, 0, 0] ord D 30 ord D_* 30 b(w') 0 extra 30 prec 61 cofactor orders [6, 3, 3, 3, 3, 3, 3]; point: rank loss (all cofactors vanish)   [x-centre deg 1 mult 14 | slope 1/1, deg 2 mult 1]
+  leaf: weight 8 e 1 w 4 w' [0, 0, 0, 0, 0] ord D 2 ord D_* 2 b(w') 0 extra 2 prec 30 cofactor orders [2, 2, 0, 0, 0, 0, 0]; point: repeated scale only at c = 0   [x-centre deg 1 mult 14 | slope 1/1, deg 4 mult 2 | slope 1/1, deg 2 mult 1]
+  leaf: weight 4 e 1 w 4 w' [0, 0, 0, 0, 0] ord D 0 ord D_* 0 b(w') 0 extra 0 prec 29 cofactor orders [0, 0, 0, 0, 0, 0, 0]; point: no repeated scale   [x-centre deg 1 mult 14 | slope 1/1, deg 4 mult 1]
+  leaf: weight 2 e 1 w 6 w' [0, 0, 0, 0, 0] ord D 30 ord D_* 30 b(w') 0 extra 30 prec 31 cofactor orders [3, 3, 4, 3, 3, 3, 3]; point: rank loss (all cofactors vanish)   [x-centre deg 1 mult 7 | slope 1/1, deg 1 mult 7 | slope 1/1, deg 1 mult 4 | slope 1/1, deg 1 mult 4 | slope 1/1, deg 1 mult 2 | slope 1/1, deg 2 mult 1]
+  leaf: weight 2 e 1 w 6 w' [0, 0, 0, 0, 0] ord D 0 ord D_* 0 b(w') 0 extra 0 prec 30 cofactor orders [0, 0, 0, 0, 0, 0, 0]; point: no repeated scale   [x-centre deg 1 mult 7 | slope 1/1, deg 1 mult 7 | slope 1/1, deg 1 mult 4 | slope 1/1, deg 1 mult 4 | slope 1/1, deg 2 mult 1]
+  leaf: weight 3 e 1 w 4 w' [0, 0, 0, 0, 0] ord D 0 ord D_* 0 b(w') 0 extra 0 prec 30 cofactor orders [0, 0, 0, 0, 0, 0, 0]; point: no repeated scale   [x-centre deg 1 mult 7 | slope 1/1, deg 1 mult 7 | slope 1/1, deg 3 mult 1]
+  leaf: weight 1 e 1 w 0 w' [0, 0, 0, 0, 4] ord D 30 ord D_* 10 b(w') 0 extra 10 prec 32 cofactor orders [4, 4, 4, 4, 4, 4, 2]; point: outer coordinate zero   [x = oo mult 1]
+RESULT base 1: sum ord D_* >= 146, flag charge 0, additional >= 146 (all orders exact at working precision); time 63.5 s
