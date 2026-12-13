@@ -1,0 +1,52 @@
+// CHECK B, gamma Gb, step 2 (Singular, exact over Q): eliminate s, p, c from
+//   rank(g, tg, Jg, mJq, tb) <= 4 on powers 2..7   (step 1)
+//   rank(g, tg, Jg, mJq, b, K(ct)/c) <= 5 on powers 1..7   (all six lie in U_7, dim 5)
+// with p != 0 and the guards k(k-1)(18k^3-39k^2+25k-3) != 0. Writes the eliminant to step2_elim.txt.
+// No formula of ChatGPT is used here.
+LIB "elim.lib";
+ring r = 0, (t, s, p, c, k), dp;
+proc Jt(poly f)
+{
+  matrix C = coeffs(f, t); poly g = 0; int i;
+  for (i = 1; i <= nrows(C); i++) { g = g + C[i,1] * t^i / i; }
+  return(g);
+}
+proc rowv(poly f, int lo, int hi)
+{
+  matrix C = coeffs(f, t); matrix R[1][hi-lo+1]; int i;
+  for (i = 0; i < nrows(C); i++)
+  {
+    if (i < lo || i > hi) { if (C[i+1,1] != 0) { ERROR("power " + string(i) + " outside range"); } }
+    else { R[1, i-lo+1] = C[i+1,1]; }
+  }
+  return(R);
+}
+proc stack(list L, int lo, int hi)
+{
+  matrix M[size(L)][hi-lo+1]; int i, j; matrix R;
+  for (i = 1; i <= size(L); i++) { R = rowv(L[i], lo, hi); for (j = 1; j <= hi-lo+1; j++) { M[i,j] = R[1,j]; } }
+  return(M);
+}
+poly q = t*(t-1)*(t-1/2)*(t-k);
+poly m = t^2 - s*t + p;
+poly g = Jt(Jt(q)); poly b = m*q; poly Jq = Jt(q);
+// physical K = t - 27t^2 + 225t^3 - 825t^4 + 1485t^5 - 1287t^6 + 429t^7, in the unit variable K(ct)/c
+list Kl = 1, -27, 225, -825, 1485, -1287, 429;
+poly Kc = 0; int i;
+for (i = 0; i <= 6; i++) { Kc = Kc + Kl[i+1] * c^i * t^(i+1); }
+matrix M1 = stack(list(g, t*g, Jt(g), m*Jq, t*b), 2, 7);
+matrix M2 = stack(list(g, t*g, Jt(g), m*Jq, b, Kc), 1, 7);
+ideal I1 = minor(M1, 5); ideal I2 = minor(M2, 6);
+ring r2 = 0, (s, p, c, k), dp; option(redSB);
+ideal I1 = imap(r, I1); ideal I2 = imap(r, I2);
+poly guard = k*(k-1)*(18k3-39k2+25k-3);
+int t0 = timer;
+ideal I = std(sat(I1 + I2, p*guard));
+"saturated: dim", dim(I), "vdim", vdim(I), "seconds", timer - t0;
+ideal E = eliminate(I, s*p*c);
+"eliminant: size", size(E);
+int j; for (j = 1; j <= size(E); j++) { "generator", j, "degree in k", deg(E[j]); }
+write(":w step2_elim.txt", E[1]);
+// also: I is zero-dimensional; is c determined by k (a shape-lemma basis in lex)?
+"DONE", timer - t0;
+quit;

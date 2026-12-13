@@ -1,0 +1,40 @@
+gcd of the 5x5 minors of the five rows (rank 5 except at its roots): 1
+number of nonzero E_j: 7  degrees in (k, c): [(13, 6), (13, 6), (13, 6), (13, 6), (13, 6), (13, 6), (13, 5)]
+number of nonzero resultants Res_c(E_0, E_j): 6
+gcd of resultants: degree 78  factorization (degree, multiplicity): [(1, 12), (66, 1)]  content 212859343125
+small factors: ['x']
+R irreducible over Q (FLINT factor gives a single factor of degree 66 with multiplicity 1); leading coeff 1614434351156554556342418705000000000000000000  max coefficient bits 217
+R mod 1000003 : degrees of irreducible factors [2, 3, 61]
+R mod 1000033 : degrees of irreducible factors [2, 3, 61]
+R mod 1000037 : degrees of irreducible factors [66]
+R mod 1000039 : degrees of irreducible factors [1, 3, 16, 46]
+R mod 1000081 : degrees of irreducible factors [1, 2, 7, 9, 10, 16, 21]
+R mod 1000099 : degrees of irreducible factors [1, 5, 6, 13, 41]
+R mod 1000117 : degrees of irreducible factors [1, 5, 60]
+R mod 1000121 : degrees of irreducible factors [2, 2, 19, 21, 22]
+R mod 1000133 : degrees of irreducible factors [3, 4, 8, 10, 15, 26]
+R mod 1000151 : degrees of irreducible factors [17, 19, 30]
+elapsed 0.07
+	Command being timed: "~/rk_relaxed/venv/bin/python -B elim.py R66.txt"
+	User time (seconds): 0.11
+	System time (seconds): 0.01
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 28076
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2993
+	Voluntary context switches: 1
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

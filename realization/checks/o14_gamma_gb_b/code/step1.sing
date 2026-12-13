@@ -1,0 +1,78 @@
+// CHECK B, gamma Gb, step 1 (Singular, exact over Q).
+// Gb left end in the unit variable: q = t(t-1)(t-1/2)(t-k), m = t^2 - s t + p, U = <J^2 q, m q>.
+// U_7 = U_7(12) has dimension 5 and contains U + tU + JU + <K>; K has a nonzero linear term,
+// so U_7 cap t^2 P has dimension 4 and contains g, tg, Jg, mJq (= Jb + m'g - 2Jg), tb, and for p = 0 also b, Jb.
+// (a) p = 0 is impossible (after the guards k(k-1)(18k^3-39k^2+25k-3) != 0);
+// (b) for p != 0 the saturated ideal contains d p - P and d s - S (ChatGPT's formulas), and its structure.
+LIB "elim.lib";
+ring r = 0, (t, s, p, k), dp;
+option(redSB);
+proc Jt(poly f)
+{
+  matrix C = coeffs(f, t); poly g = 0; int i;
+  for (i = 1; i <= nrows(C); i++) { g = g + C[i,1] * t^i / i; }
+  return(g);
+}
+// coefficient row of f on the powers lo..hi of t; asserts that f has no other powers
+proc rowv(poly f, int lo, int hi)
+{
+  matrix C = coeffs(f, t); matrix R[1][hi-lo+1]; int i;
+  for (i = 0; i < nrows(C); i++)
+  {
+    if (i < lo || i > hi) { if (C[i+1,1] != 0) { ERROR("power " + string(i) + " outside range"); } }
+    else { R[1, i-lo+1] = C[i+1,1]; }
+  }
+  return(R);
+}
+proc stack(list L, int lo, int hi)
+{
+  matrix M[size(L)][hi-lo+1]; int i, j; matrix R;
+  for (i = 1; i <= size(L); i++) { R = rowv(L[i], lo, hi); for (j = 1; j <= hi-lo+1; j++) { M[i,j] = R[1,j]; } }
+  return(M);
+}
+poly q = t*(t-1)*(t-1/2)*(t-k);
+poly m = t^2 - s*t + p;
+poly g = Jt(Jt(q)); poly b = m*q; poly Jq = Jt(q);
+// identity J(mq) = m Jq - m' J^2 q + 2 J^3 q
+poly chk = Jt(b) - (m*Jq - diff(m,t)*g + 2*Jt(g));
+"identity Jb = mJq - m'g + 2Jg:", chk == 0;
+poly guard = k*(k-1)*(18k3-39k2+25k-3);
+// ---- (b) p != 0: rows g, tg, Jg, mJq, tb on powers 2..7, rank <= 4
+matrix M1 = stack(list(g, t*g, Jt(g), m*Jq, t*b), 2, 7);
+ideal I1 = minor(M1, 5);
+"number of 5x5 minors (nonzero):", size(I1);
+// ---- (a) p = 0: all seven rows g, tg, Jg, mJq, b, tb, Jb on powers 2..7, rank <= 4
+poly m0 = subst(m, p, 0); poly b0 = m0*q;
+matrix M0 = stack(list(g, t*g, Jt(g), m0*Jq, b0, t*b0, Jt(b0)), 2, 7);
+ideal I0 = minor(M0, 5), p;
+ring r2 = 0, (s, p, k), dp; option(redSB);
+ideal I1 = imap(r, I1); ideal I0 = imap(r, I0); poly guard = imap(r, guard);
+ideal G0 = std(sat(I0, guard));
+"p = 0, saturated by the guards:"; G0;
+// control: without the cubic guard, and without any guard
+ideal C0 = std(sat(I0, k*(k-1)));
+"control p = 0, saturated only by k(k-1): dim", dim(C0), "vdim", vdim(C0); C0;
+ideal C1 = std(I0);
+"control p = 0, no saturation: dim", dim(C1);
+// ---- (b) continued
+ideal I = std(sat(I1, p*guard));
+"p != 0: dim", dim(I), "mult", mult(I);
+poly d = 36k4-432k3+801k2-315k+31;
+poly P = -2k*(306k3-669k2+361k-39);
+poly S = ((11682k3-135441k2+206868k+24123)*P + (198594k3-353550k2+123619k+105261)*d)/83669;
+"d p - P in ideal:", reduce(d*p - P, I) == 0;
+"d s - S in ideal:", reduce(d*s - S, I) == 0;
+// the ideal of the curve (p, s) = (P/d, S/d) with d != 0
+ideal Cv = std(sat(ideal(d*p - P, d*s - S), d));
+"curve ideal contained in I (so I = curve ideal off d=0):", size(reduce(I, Cv)) == 0;
+"I contained in curve ideal:", size(reduce(Cv, I)) == 0;
+"gcd(d,P):", gcd(d, P);
+// d and P without common root, so d != 0 on the variety of I
+"1 in (d,P):", reduce(1, std(ideal(d, P))) == 0;
+// does the p != 0 branch need the cubic guard? (ChatGPT: "the special cubic exclusion matters")
+ideal Inc = std(sat(I1, p*k*(k-1)));
+"p != 0 without the cubic guard: dim", dim(Inc), "; d p - P in it:", reduce(d*p - P, Inc) == 0;
+ideal Icub = std(Inc + ideal(18k3-39k2+25k-3));
+"  component over the cubic: dim", dim(Icub);
+"DONE";
+quit;

@@ -1,0 +1,44 @@
+roots of R in F_l (root, multiplicity): [(794614, 1)]
+794614 is the only root of R in F_l and it is simple: Hensel lift k0 in Z_l
+at the place: d, k, k-1, cubic are units; p = 728870  s = 839180  s^2-4p = 693432
+E_j(kbar, c) degrees in c: [6, 6, 6, 6, 6, 6, 5]  gcd: x + 771688
+forced residue c = 228351 (gcd of all E_j at the place is linear)
+rank U = 2  rank of the 7 generators of U_7 = 5  with K: 5
+U_7 pivots (powers of t): [1, 2, 3, 4, 5]
+rank of the pairing of U_7 with V_6: 4
+test A: rank(U', v, tv) = 4 (a type-A right end needs <= 3)
+test B: quadratic (in coordinates of a basis of U_7) = 768207*x^2 + 463124*x + 623229  leading coefficient nonzero: True
+  proportional to the quadratic of check.py
+  factorization mod l: [(2, 1)]
+  discriminant is a non-square in F_l (roots in F_{l^2})
+  root y: rank of the five vectors 4 (kernel a line); u_s, u_p independent: True ; rank(u_p, J u_s, K, J u_p, t u_p) = 5 (Lemma 2 (i) needs <= 4)
+  root y: rank of the five vectors 4 (kernel a line); u_s, u_p independent: True ; rank(u_p, J u_s, K, J u_p, t u_p) = 5 (Lemma 2 (i) needs <= 4)
+test P: K/t mod l factors with degrees [2, 2, 2]  leading coefficient 429 is a unit
+  rank(U, K/(t-Y)) over all six roots Y (degree of the field of Y, rank): [(2, 3), (2, 3), (2, 3), (2, 3), (2, 3), (2, 3)] (a right P4 end needs 2)
+control A: 20 planted planes <Jv,(t-w)v> give rank 3
+control P: for each of the six roots Y0, the planted plane <K/(t-Y0), random> gives rank 2 at Y0
+control B: planted configurations with dim U_7 = 5 and a one-dimensional kernel: 60 of 60 ; in all of them y is a root of the quadratic and rank(u_p, J u_s, K, J u_p, t u_p) <= 4
+elapsed 1.11
+	Command being timed: "~/rk_relaxed/venv/bin/python -B place.py R66.txt"
+	User time (seconds): 1.15
+	System time (seconds): 0.01
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 28100
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3245
+	Voluntary context switches: 1
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

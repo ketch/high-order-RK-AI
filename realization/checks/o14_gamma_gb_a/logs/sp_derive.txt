@@ -1,0 +1,24 @@
+gcd of 3x3 minors of W: 1
+D = -k**2*(lam + 2*mu)*(18*k**3*lam**2 + 378*k**3*lam*mu + 1908*k**3*mu**2 - 39*k**2*lam**2 - 819*k**2*lam*mu - 4158*k**2*mu**2 + 25*k*lam**2 + 525*k*lam*mu + 2394*k*mu**2 - 3*lam**2 - 63*lam*mu - 270*mu**2)/3483648000
+factors of D: [(lam + 2*mu, 1), (18*k**3*lam**2 + 378*k**3*lam*mu + 1908*k**3*mu**2 - 39*k**2*lam**2 - 819*k**2*lam*mu - 4158*k**2*mu**2 + 25*k*lam**2 + 525*k*lam*mu + 2394*k*mu**2 - 3*lam**2 - 63*lam*mu - 270*mu**2, 1)]
+elapsed 0.62
+lam=-2mu, dropped row 0 : den = (36*k**4 - 432*k**3 + 801*k**2 - 315*k + 31)/435456000
+lam=-2mu: p = P/d, s = S/d from every nonzero 5x5 minor; gcd of the minors: (36*k**4 - 432*k**3 + 801*k**2 - 315*k + 31)/435456000
+quadratic roots, dropped row 0 : p numerator prem quad = 0 | minor prem quad = (360*L*k**7 - 1500*L*k**6 + 2294*L*k**5 - 1441*L*k**4 + 154*L*k**3 + 175*L*k**2 - 46*L*k + 3*L + 3240*k**7 - 14268*k**6 + 22366*k**5 - 13785*k**4 + 1096*k**3 + 1905*k**2 - 536*k + 39)/48384000
+quadratic roots, dropped row 1 : p numerator prem quad = 0 | minor prem quad = -k*(7128*L*k**6 - 31860*L*k**5 + 51570*L*k**4 - 37623*L*k**3 + 12108*L*k**2 - 1592*L*k + 69*L + 58320*k**6 - 277560*k**5 + 452412*k**4 - 313914*k**3 + 100224*k**2 - 15552*k + 918)/580608000
+quadratic roots, dropped row 2 : p numerator prem quad = 0 | minor prem quad = k**2*(216*L*k**5 - 1008*L*k**4 + 1560*L*k**3 - 981*L*k**2 + 215*L*k - 15*L + 1656*k**5 - 8364*k**4 + 12898*k**3 - 7119*k**2 + 1259*k - 69)/12096000
+quadratic roots, dropped row 3 : p numerator prem quad = 0 | minor prem quad = -k**2*(1404*L*k**5 - 7596*L*k**4 + 12519*L*k**3 - 8080*L*k**2 + 1734*L*k - 117*L + 10152*k**5 - 61848*k**4 + 104274*k**3 - 61224*k**2 + 11700*k - 702)/58060800
+quadratic roots, dropped row 4 : p numerator prem quad = 0 | minor prem quad = k**2*(162*L*k**5 - 1863*L*k**4 + 3735*L*k**3 - 2634*L*k**2 + 577*L*k - 39*L + 324*k**5 - 12906*k**4 + 28764*k**3 - 18774*k**2 + 3768*k - 234)/14515200
+quadratic roots, dropped row 5 : p numerator prem quad = 0 | minor prem quad = k**2*(972*L*k**6 - 2808*L*k**5 + 7479*L*k**4 - 11823*L*k**3 + 8038*L*k**2 - 1743*L*k + 117*L + 9288*k**6 - 25344*k**5 + 58578*k**4 - 91458*k**3 + 56340*k**2 - 11250*k + 702)/33177600
+elapsed 1.55
+factor d: (1, [(36*k**4 - 432*k**3 + 801*k**2 - 315*k + 31, 1)])
+(i) d = 0: [W,A1,A2] minors all divisible by d; a minor with A3 coprime to d: ((0, 1, 2, 3, 5), 0)
+(ii) gcd over the minors of Res_L(quad, minor): 2*(12*k**3 - 32*k**2 + 51*k - 7)*(18*k**3 - 39*k**2 + 25*k - 3)
+elapsed 1.75
+(ii) c3 = 0: a minor of [W,A1,A2,A3] using A3, nonzero at all common points: ((0, 1, 2, 3, 5), 0)
+elapsed 1.83
+p = 0: common factor of all minors: 1
+p = 0: gcd of resultants in s (and s-free minors): k**3*(18*k**3 - 39*k**2 + 25*k - 3)/18
+p = 0: coefficients of e0 in s: [k*(12*k**3 - 32*k**2 + 51*k - 7)/290304000, -k*(10*k**3 - 15*k**2 + 23*k - 3)/96768000, k**2*(2*k + 3)*(3*k + 1)/290304000]
+elapsed 2.26
+quadratic branch: the numerator of p is divisible by quad up to a power of cubic(k): p = 0 there (if the minor is nonzero)

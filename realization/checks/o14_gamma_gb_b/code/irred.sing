@@ -1,0 +1,8 @@
+// Irreducibility of the eliminant over Q with Singular's factorize (second software).
+ring r = 0, (k), dp;
+execute("poly R = " + read("step2b_elim.txt") + ";");
+"degree", deg(R);
+list L = factorize(R);
+"number of factors (with the unit):", size(L[1]); L[2];
+int i; for (i = 1; i <= size(L[1]); i++) { "factor", i, "degree", deg(L[1][i]), "multiplicity", L[2][i]; }
+quit;
