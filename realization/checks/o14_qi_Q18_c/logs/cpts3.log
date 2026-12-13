@@ -1,0 +1,17 @@
+C_ab bidegree (11, 7); h = QQMPolyRingElem[1//2*a*b, -3//2*a*b - 1//2*a - 1//2*b, a*b + 3//2*a + 3//2*b + 1//2, -a - b - 3//2, 1]
+
+=== k = -1/2 ===
+C_ab(-1/2, b): degree 7 (b-degree of C_ab: 7)
+ factor 76*B^3 - 65*B^2 - 65*B + 36, multiplicity 1
+   p = 100003 b0 = 21710: no_repeated_scale
+   => EXCLUDED
+ factor 450*B^4 - 2297*B^3 + 697*B^2 + 1975*B + 156, multiplicity 1
+   p = 100003 b0 = 27685: no_repeated_scale
+   => EXCLUDED
+
+=== 18k^3 - 39k^2 + 25k - 3 = 0 ===
+C_ab(kappa, b): degree 7; divisible by (b - 1/2)^2 (b - r)^2: true
+S: degree 3; gcd(S, (b - 1/2)(b - r)) degree 0; gcd(S, S') degree 0
+   p = 100019 k0 = 20203: residue root of S of degree 3 mult 1: no_repeated_scale
+   => all residue roots of S excluded at this place
+=> cubic simple points EXCLUDED

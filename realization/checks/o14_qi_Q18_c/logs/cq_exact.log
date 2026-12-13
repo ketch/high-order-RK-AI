@@ -1,0 +1,101 @@
+T3 degrees (k,x,z) = (10, 8, 3)
+
+=== Part A: points where the tail vanishes identically in z ===
+base 2*tt - 3, x = 2
+  E(kappa, x0) = 0: true
+  T3(kappa, x0, z) identically zero: true
+  exact Disc* degree 45 (interpolated at 56 points, checked at 5 more)
+  exact gcd(Disc*, M_1..M_7) degree 0; gcd(Disc*, f_1 f_5) degree 0
+  p = 100003 k0 = 50003: residue z-factor degree 1 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  p = 100003 k0 = 50003: residue z-factor degree 7 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  p = 100003 k0 = 50003: residue z-factor degree 18 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  p = 100003 k0 = 50003: residue z-factor degree 19 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  => EXCLUDED at this place
+base 9*tt^2 - 23*tt + 15, x = 5 - 3k
+  E(kappa, x0) = 0: true
+  T3(kappa, x0, z) identically zero: true
+  exact Disc* degree 45 (interpolated at 56 points, checked at 5 more)
+  exact gcd(Disc*, M_1..M_7) degree 0; gcd(Disc*, f_1 f_5) degree 0
+  p = 100043 k0 = 40055: residue z-factor degree 1 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  p = 100043 k0 = 40055: residue z-factor degree 1 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  p = 100043 k0 = 40055: residue z-factor degree 8 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  p = 100043 k0 = 40055: residue z-factor degree 9 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  p = 100043 k0 = 40055: residue z-factor degree 9 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  p = 100043 k0 = 40055: residue z-factor degree 17 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  => EXCLUDED at this place
+base 18*tt^3 - 39*tt^2 + 25*tt - 3, x = 1/2
+  E(kappa, x0) = 0: true
+  T3(kappa, x0, z) identically zero: true
+  exact Disc* degree 40 (interpolated at 56 points, checked at 5 more)
+  exact gcd(Disc*, M_1..M_7) degree 0; gcd(Disc*, f_1 f_5) degree 0
+  p = 100019 k0 = 20203: residue z-factor degree 2 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  p = 100019 k0 = 20203: residue z-factor degree 6 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  p = 100019 k0 = 20203: residue z-factor degree 8 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  p = 100019 k0 = 20203: residue z-factor degree 9 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  p = 100019 k0 = 20203: residue z-factor degree 15 mult 1: all_excluded [(:excluded, [[6, 0, 0], [6, 0, 0], [8, 0, 3], [8, 0, 3], [6, 3, 0], [6, 3, 0], [8, 4, 3], [8, 4, 3]])]
+  => EXCLUDED at this place
+
+=== Part B: rank-loss points over L_42 and 18k^2-37k+20 ===
+factor #9: degree 42, multiplicity 10
+  Res_z(T3, M_1) in K[x]: degree 55 (96.4 s); gcd with E(kappa, x): degree 1
+  x = 0 is a root of E(kappa, x): false
+  x0 in K (x0 = 0: false): E(kappa, x0) = 0: true; deg T3 = 3, deg gcd(T3, M_1..M_7) = 1
+    exact rank-loss point: all M_j = 0, T3 = 0, f != 0: true; f_1 f_5 != 0: true; multiplicity of z0 in T3(kappa, x0, z): 1
+  exact rank-loss points over kappa with x0, z0 in K: 1
+  p = 100003 k0 = 8375: x-factor degree 1 mult 1, z-factor degree 1 mult 1: rank_loss simple true, exact rank-loss points reducing here 1
+  p = 100003 k0 = 8375: x-factor degree 1 mult 1, z-factor degree 2 mult 1: no_repeated_scale
+  p = 100003 k0 = 8375: x-factor degree 1 mult 1, z-factor degree 1 mult 1: no_repeated_scale
+  p = 100003 k0 = 8375: x-factor degree 1 mult 1, z-factor degree 2 mult 1: no_repeated_scale
+  p = 100003 k0 = 8375: x-factor degree 1 mult 1, z-factor degree 1 mult 1: no_repeated_scale
+  p = 100003 k0 = 8375: x-factor degree 1 mult 1, z-factor degree 2 mult 1: no_repeated_scale
+  => EXCLUDED at this place (every residue point: no repeated scale, all openings fail, or the reduction of an exact rank-loss point, simple)
+  p = 100043 k0 = 8342: x-factor degree 1 mult 1, z-factor degree 1 mult 1: no_repeated_scale
+  p = 100043 k0 = 8342: x-factor degree 1 mult 1, z-factor degree 2 mult 1: no_repeated_scale
+  p = 100043 k0 = 8342: x-factor degree 1 mult 1, z-factor degree 3 mult 1: no_repeated_scale
+  p = 100043 k0 = 8342: x-factor degree 1 mult 1, z-factor degree 1 mult 1: no_repeated_scale
+  p = 100043 k0 = 8342: x-factor degree 1 mult 1, z-factor degree 1 mult 1: rank_loss simple true, exact rank-loss points reducing here 1
+  p = 100043 k0 = 8342: x-factor degree 1 mult 1, z-factor degree 1 mult 1: no_repeated_scale
+  => EXCLUDED at this place (every residue point: no repeated scale, all openings fail, or the reduction of an exact rank-loss point, simple)
+  => places settling factor #9: 2
+factor #5: degree 2, multiplicity 50
+  Res_z(T3, M_1) in K[x]: degree 55 (0.7 s); gcd with E(kappa, x): degree 1
+  x = 0 is a root of E(kappa, x): true (simple: true)
+  x0 in K (x0 = 0: true): E(kappa, x0) = 0: true; deg T3 = 3, deg gcd(T3, M_1..M_7) = 1
+    exact rank-loss point: all M_j = 0, T3 = 0, f != 0: true; f_1 f_5 != 0: false; multiplicity of z0 in T3(kappa, x0, z): 1
+  exact rank-loss points over kappa with x0, z0 in K: 1
+  p = 100043 k0 = 84188: x-factor x (simple): the reduction of the exact simple root x = 0, every point over it has f_1 = k x z = 0: excluded
+  p = 100043 k0 = 84188: x-factor degree 1 mult 1, z-factor degree 1 mult 1: no_repeated_scale
+  p = 100043 k0 = 84188: x-factor degree 1 mult 1, z-factor degree 2 mult 1: no_repeated_scale
+  p = 100043 k0 = 84188: x-factor degree 1 mult 1, z-factor degree 1 mult 1: no_repeated_scale
+  p = 100043 k0 = 84188: x-factor degree 1 mult 1, z-factor degree 1 mult 1: no_repeated_scale
+  p = 100043 k0 = 84188: x-factor degree 1 mult 1, z-factor degree 1 mult 1: no_repeated_scale
+  => EXCLUDED at this place (every residue point: no repeated scale, all openings fail, or the reduction of an exact rank-loss point, simple)
+  p = 100049 k0 = 75585: x-factor x (simple): the reduction of the exact simple root x = 0, every point over it has f_1 = k x z = 0: excluded
+  p = 100049 k0 = 75585: x-factor degree 2 mult 1, z-factor degree 1 mult 1: no_repeated_scale
+  p = 100049 k0 = 75585: x-factor degree 2 mult 1, z-factor degree 1 mult 1: no_repeated_scale
+  p = 100049 k0 = 75585: x-factor degree 2 mult 1, z-factor degree 1 mult 1: no_repeated_scale
+  => EXCLUDED at this place (every residue point: no repeated scale, all openings fail, or the reduction of an exact rank-loss point, simple)
+  => places settling factor #5: 2
+	Command being timed: "systemd-run --user --scope -q -p MemoryMax=16G -p MemorySwapMax=0 taskset -c N ~/.juliaup/bin/julia --project=~/rk_o14_qi_Q18_c/env cq_exact.jl ~/rk_o14_qi_Q18_c/data/charts/chart3_F2.json ~/rk_o14_qi_Q18_c/data/cq_factors.txt"
+	User time (seconds): 135.45
+	System time (seconds): 1.80
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:17.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2281940
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 700599
+	Voluntary context switches: 81
+	Involuntary context switches: 1996
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
