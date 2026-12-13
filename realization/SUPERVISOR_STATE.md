@@ -17,7 +17,7 @@ Updated 2026-12-12 07:44 +03.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 234
+## Next FINDINGS number: 235
 
 ## Records (explicit, classical order; all exact from order 28 to 38)
 88, 94, 100, 107, 115, 122, 131, 140, 148, 157, 166 at orders 28-38 (FINDINGS 190, 191, 219, 221, 224); orders 39, 40: Orders 39, 40:
@@ -38,9 +38,10 @@ Updated 2026-12-12 07:44 +03.
   `realization/one_more/order14_gamma_p4/` (exact treatment of the gamma family P4). ChatGPT round 8 done
   (all 373 assigned; upper bound open): checks `cgpt_o14_round8_{a,b}`, height calibration of the pencil relations
   `realization/one_more/order14_24_round8_pencil/` (calibration done: heights above about 10,700 bits, no stabilization by 1,024 primes; user: wait for ChatGPT round 9 before the full lift). Round-9 prompt: `realization/prompts/chatgpt_2026-12-13_order14_24_round9.md`. Gamma P4: excluded exactly by `realization/one_more/order14_gamma_p4/` (uncommitted), checks `o14_gamma_p4_{a,b}` running.
-  Also running: `o14_a2_endcharts_b2` (three A2 end-chart curves), `o14_bb_inputs_b`.
+  Also running: `o14_bb_inputs_b`.
 
 ## Committed today (latest)
+- FINDINGS 234: A2 one-end reduction checked twice.
 - FINDINGS 233: second check of A2 common quartic/common quartic.
 - FINDINGS 232: II-beta/II-beta partial count (round 7), checks A and B.
 - FINDINGS 231: order 14/24 branch 2, checks A and B.
