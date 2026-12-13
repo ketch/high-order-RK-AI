@@ -1,0 +1,9 @@
+[X] I-beta a = 1: v_j / (j(j-1)) for j = 2..6 : [-1/2, -1/2, -1/2, -1/2, -1/2]
+[X] I-beta a = 1: row_j = j(j-1) Q(j) for j = 4, 5, 6 : True
+[X] I-beta a = 1: leading coefficient of Q in j : (D - 1)*(T - 1)
+[X] I-beta: L(P), L(W) : (a**2*(2*a**2 - 6*a + 5), (2*a - 1)*(2*a**2 - 2*a - 1), 1)
+[X] pure direction: row_j = X^(j-3) q(j) for j = 3..6 : True
+[X] pure direction: leading coefficient of q in j : (D - X)*(T - X)
+[X] II-alpha: content of the five moments : a*(a - 1)
+[X] II-alpha on 6a^2-15a+10 = 0: row_j = j X^(j-1) q(j) for j = 3..6 (X = a) : True
+[X] II-alpha: degree of q in j : 2

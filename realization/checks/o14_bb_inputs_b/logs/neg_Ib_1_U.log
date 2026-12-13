@@ -1,0 +1,35 @@
+C: 4168 terms, a-degree 90, D-degree 54
+identity read (3.0 s): deg H = 2409, max deg U_j = 2501, corrupt = 'U'
+   [time] C0 and source: 1.19 s
+   [time] subresultant (degrees 81, 81): 0.7 s
+   [time] unit certificates: 0.17 s
+   [time] scale check and f: 6.3 s
+   [time] v and local identity: 3.78 s
+   [time] trace: 313.5 s
+   [time] identity: 18.58 s
+   [size] max bits of numerators: taun 3786015, denominator 3653400; f[2] 65224
+index 1 a0 -2/1: FAIL IDENTITY RESIDUAL NONZERO 419.4 s
+SUMMARY state Ib corrupt 'U': fibres 1, identity verified 0, residual nonzero 1, not accepted 0 ()
+	Command being timed: "~/.juliaup/bin/julia --project=~/rk_o14_bb_inputs_b/env ~/rk_o14_bb_inputs_b/code/verify_fibre.jl Ib ~/rk_o14_bb_inputs_b/data/Ib ~/rk_o14_bb_inputs_b/data/Ib.identity 1 U"
+	User time (seconds): 424.47
+	System time (seconds): 4.67
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:09.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2675164
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1951491
+	Voluntary context switches: 91
+	Involuntary context switches: 902
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

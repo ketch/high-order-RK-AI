@@ -1,0 +1,88 @@
+=== Ia
+C: bidegree (36, 18) in (first, second) variable; 532 terms
+content of C in the first variable (gcd over Q[a]): 1
+[X] FLINT factorization of C over Q: [(54, [36, 18], 1)] unit 1; 0.5 s
+specializations used: 260 of 261 tried; chi squarefree at 260 of them [M]
+[M] primitive relation G(a, X) = sum_k G_k(a) X^k for c over Q(a): deg_X = 18, deg_a = 18 (deg of leading coefficient G_18 = 18, of G_0 = 17); hold-out points agree: true; max numerator+denominator degree in the fit 35 of 240 points
+	Command being timed: "taskset -c N ~/.juliaup/bin/julia --project=~/rk_chk_o14r6_b/env ~/rk_o14_bb_inputs_a/code/item2_degrees.jl ~/rk_o14_round5_runs/work/Ia 1000000007 240 20 factor"
+	User time (seconds): 6.41
+	System time (seconds): 0.34
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.76
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 608380
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 107331
+	Voluntary context switches: 71
+	Involuntary context switches: 1879
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== Ib
+C: bidegree (90, 54) in (first, second) variable; 4168 terms
+content of C in the first variable (gcd over Q[a]): 1
+[X] FLINT factorization of C over Q: [(126, [90, 54], 1)] unit 1; 1.3 s
+specializations used: 260 of 261 tried; chi squarefree at 260 of them [M]
+[M] primitive relation G(a, X) = sum_k G_k(a) X^k for c over Q(a): deg_X = 54, deg_a = 72 (deg of leading coefficient G_54 = 72, of G_0 = 69); hold-out points agree: true; max numerator+denominator degree in the fit 142 of 240 points
+	Command being timed: "taskset -c N ~/.juliaup/bin/julia --project=~/rk_chk_o14r6_b/env ~/rk_o14_bb_inputs_a/code/item2_degrees.jl ~/rk_o14_round5_runs/work/Ib 1000000007 240 20 factor"
+	User time (seconds): 18.13
+	System time (seconds): 1.21
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 992524
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 412454
+	Voluntary context switches: 71
+	Involuntary context switches: 1917
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== IIa
+C: bidegree (90, 54) in (first, second) variable; 4168 terms
+content of C in the first variable (gcd over Q[a]): 1
+[X] FLINT factorization of C over Q: [(126, [90, 54], 1)] unit 1; 1.3 s
+specializations used: 260 of 261 tried; chi squarefree at 260 of them [M]
+[M] primitive relation G(a, X) = sum_k G_k(a) X^k for c over Q(a): deg_X = 54, deg_a = 72 (deg of leading coefficient G_54 = 72, of G_0 = 68); hold-out points agree: true; max numerator+denominator degree in the fit 142 of 240 points
+	Command being timed: "taskset -c N ~/.juliaup/bin/julia --project=~/rk_chk_o14r6_b/env ~/rk_o14_bb_inputs_a/code/item2_degrees.jl ~/rk_o14_round5_runs/work/IIa 1000000007 240 20 factor"
+	User time (seconds): 18.08
+	System time (seconds): 1.06
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 990096
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 363761
+	Voluntary context switches: 70
+	Involuntary context switches: 1895
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== item2 done

@@ -1,0 +1,157 @@
+=== regular_b Ib
+[X] Ib restored vertical 2*a - 5 scale degrees 5 6 univariate D degree 81
+[X] Ib proper opposite cut; irreducible (90, 54) shape/scale place 1009 3 28 559 membership nonzero False trace nonzero True
+	Command being timed: "taskset -c N python3 -u ../bb/regular_b.py Ib"
+	User time (seconds): 2.98
+	System time (seconds): 0.05
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 65920
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 14151
+	Voluntary context switches: 1
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== singular_b Ib
+[X] Ib singular pencil base/relative degrees 4 1 rank two, parameter witness 1009 973 432 2 1 homogeneous scale gcd one
+[X] Ib singular pencils requiring a scale test 1
+	Command being timed: "taskset -c N python3 -u ../bb/singular_b.py Ib"
+	User time (seconds): 0.29
+	System time (seconds): 0.04
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 56828
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 11511
+	Voluntary context switches: 1
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== scales Ib
+[X] Ib D orbit 2 1 exception False ('opposite scalar', 1009, 763, 117, [(1, 1), (2, 1), (3, 1)], 'root retained on deleting trace')
+[X] Ib T orbit 5 1 exception False ('opposite scalar', 1013, 998, 845, [(6, 1)], 'root retained on deleting trace')
+	Command being timed: "taskset -c N python3 -u ../bb/scales.py Ib"
+	User time (seconds): 0.33
+	System time (seconds): 0.04
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 56772
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 11552
+	Voluntary context switches: 1
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== verticals Ib
+[X] Ib vertical 5/2 only off-guard node factor has degree 33; ('trace nonzero, deleting trace retains local scale', 1009, 0, 187, 1)
+	Command being timed: "taskset -c N python3 -u ../bb/verticals.py Ib"
+	User time (seconds): 0.25
+	System time (seconds): 0.04
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 55760
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 11327
+	Voluntary context switches: 1
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== pencil_lines Ib
+[X] Ib singular line relative scale-resultant degree 18 rational free-parameter factors [(72, 1)]
+[X] Ib singular line orbit degree 72 place 1009 k 139 D 251 free parameter 770 ('trace nonzero, deleting trace retains local scale', 1009, 139, 770, 1)
+	Command being timed: "taskset -c N python3 -u ../bb/pencil_lines.py Ib"
+	User time (seconds): 3.11
+	System time (seconds): 0.05
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 61892
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 13180
+	Voluntary context switches: 1
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== round4_degrees
+[X] Ib opening/scale projection has a unique mixed irreducible factor (72,54); total resultant (219,54)
+[X] cleared trace agrees after multiplying by det(H)^4 and delta^3; pivot columns [1, 2, 3, 4]
+[P,X] Ib trace nonzero with basis f,D_z f at 1009 3 28 559 degree bounds for f,z and the extended trace 1062 522 68796
+	Command being timed: "taskset -c N python3 -u ../bb/round4_degrees.py Ib"
+	User time (seconds): 4.78
+	System time (seconds): 0.05
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 70016
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 14554
+	Voluntary context switches: 1
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== chain done

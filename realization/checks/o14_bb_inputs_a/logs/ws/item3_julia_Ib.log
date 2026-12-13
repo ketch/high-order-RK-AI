@@ -1,0 +1,52 @@
+table inverse pairing equals our six-moment inverse: true
+identity read: 2410 H coefficients, U rows of 2502 entries, 2.7 s
+
+=== Ib a0 = -2: deg C(a0,.) = 54, squarefree true
+  c equals table U/V: true; T equals table t/u: true; moments proportional to table: true
+  local identity (D_y+1)(D_z f + s f) = beta f: true
+  pivot columns (5, 6), membership true
+  identity tau*U == H*C_D in Q[D]/C(a0,D): true; tau a unit: true; 181.3 s
+
+=== Ib a0 = -1//2: deg C(a0,.) = 54, squarefree true
+  c equals table U/V: true; T equals table t/u: true; moments proportional to table: true
+  local identity (D_y+1)(D_z f + s f) = beta f: true
+  pivot columns (5, 6), membership true
+  identity tau*U == H*C_D in Q[D]/C(a0,D): true; tau a unit: true; 194.3 s
+
+=== Ib a0 = 3: deg C(a0,.) = 54, squarefree true
+  c equals table U/V: true; T equals table t/u: true; moments proportional to table: true
+  local identity (D_y+1)(D_z f + s f) = beta f: true
+  pivot columns (5, 6), membership true
+  identity tau*U == H*C_D in Q[D]/C(a0,D): true; tau a unit: true; 178.5 s
+
+=== Ib a0 = -3: deg C(a0,.) = 54, squarefree true
+  c equals table U/V: true; T equals table t/u: true; moments proportional to table: true
+  local identity (D_y+1)(D_z f + s f) = beta f: true
+  pivot columns (5, 6), membership true
+  identity tau*U == H*C_D in Q[D]/C(a0,D): true; tau a unit: true; 352.7 s
+
+=== Ib a0 = 2: deg C(a0,.) = 54, squarefree false
+	Command being timed: "taskset -c N ~/.juliaup/bin/julia --project=~/rk_chk_o14r6_b/env ~/rk_o14_bb_inputs_a/code/tau_julia.jl ~/rk_o14_bb_inputs_a/code/b6 Ib ~/rk_o14_round5_runs/work/Ib ~/rk_o14_round5_runs/work/Ib.identity ~/rk_o14_bb_inputs_a/w/item3/julia_tau_Ib.txt -2 -1/2 3 -3 2"
+	User time (seconds): 910.86
+	System time (seconds): 1.30
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 15:12.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1756732
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 464062
+	Voluntary context switches: 68
+	Involuntary context switches: 741
+	Swaps: 0
+	File system inputs: 936
+	File system outputs: 2456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== julia done

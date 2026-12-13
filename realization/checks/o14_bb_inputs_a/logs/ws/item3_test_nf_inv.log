@@ -1,0 +1,7 @@
+pol [6  -6 2 9 -3 -3 1] elem [2  -1 1]: invertible_check 0 (expected 0) OK
+pol [6  -6 2 9 -3 -3 1] elem [3  -2 0 1]: invertible_check 0 (expected 0) OK
+pol [6  -6 2 9 -3 -3 1] elem [2  -3 1]: invertible_check 0 (expected 0) OK
+pol [6  -6 2 9 -3 -3 1] elem [2  5 1]: invertible_check 1 (expected 1), a*inv(a) = 1 OK
+pol [6  -6 2 9 -3 -3 1] elem [3  1 1 1]: invertible_check 1 (expected 1), a*inv(a) = 1 OK
+pol [9  -2 0 0 0 -1 0 0 0 1] elem [5  -2 0 0 0 1]: invertible_check 0 (expected 0) OK
+pol [9  -2 0 0 0 -1 0 0 0 1] elem [5  3 0 0 0 1]: invertible_check 1 (expected 1), a*inv(a) = 1 OK

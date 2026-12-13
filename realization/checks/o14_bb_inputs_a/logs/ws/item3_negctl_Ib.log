@@ -1,0 +1,173 @@
++ python3 ~/rk_o14_bb_inputs_a/code/corrupt.py ~/rk_o14_round5_runs/work/Ib.identity Ib.U0.identity 1 100 1
+changed line 1 token 100 of 2502 old -851313290253339157589831893023778090329 new -851313290253339157589831893023778090329
++ python3 ~/rk_o14_bb_inputs_a/code/corrupt.py ~/rk_o14_round5_runs/work/Ib.identity Ib.H.identity 0 50 1
+changed line 0 token 50 of 2410 old -255160252733965448937222106189293721887 new -255160252733965448937222106189293721887
++ python3 ~/rk_o14_bb_inputs_a/code/corrupt.py ~/rk_o14_round5_runs/work/Ib.identity Ib.U53.identity 54 lastnz -1
+changed line 54 token 2483 of 2502 old -153907380461316531350344158326366354421 new -153907380461316531350344158326366354421
++ python3 ~/rk_o14_bb_inputs_a/code/corrupt.py ~/rk_o14_round5_runs/work/Ib Ib.n3.table 8419 2 1
+changed line 8419 token 2 of 4 old 46080000 new 46080001
++ for run in 'orig ~/rk_o14_round5_runs/work/Ib ~/rk_o14_round5_runs/work/Ib.identity' 'U0 ~/rk_o14_round5_runs/work/Ib Ib.U0.identity' 'H ~/rk_o14_round5_runs/work/Ib Ib.H.identity' 'U53 ~/rk_o14_round5_runs/work/Ib Ib.U53.identity' 'n3table Ib.n3.table ~/rk_o14_round5_runs/work/Ib.identity'
++ set -- orig ~/rk_o14_round5_runs/work/Ib ~/rk_o14_round5_runs/work/Ib.identity
++ echo '=== orig'
+=== orig
++ /usr/bin/time -v taskset -c N ./exact ~/rk_o14_round5_runs/work/Ib ~/rk_o14_round5_runs/work/Ib.identity 1 2
+exact fibre range 1 2 good 1 geometric zeros 54
+	Command being timed: "taskset -c N ./exact ~/rk_o14_round5_runs/work/Ib ~/rk_o14_round5_runs/work/Ib.identity 1 2"
+	User time (seconds): 21.10
+	System time (seconds): 0.18
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 141996
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 65690
+	Voluntary context switches: 1
+	Involuntary context switches: 30
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
++ echo '=== exit status 0'
+=== exit status 0
++ for run in 'orig ~/rk_o14_round5_runs/work/Ib ~/rk_o14_round5_runs/work/Ib.identity' 'U0 ~/rk_o14_round5_runs/work/Ib Ib.U0.identity' 'H ~/rk_o14_round5_runs/work/Ib Ib.H.identity' 'U53 ~/rk_o14_round5_runs/work/Ib Ib.U53.identity' 'n3table Ib.n3.table ~/rk_o14_round5_runs/work/Ib.identity'
++ set -- U0 ~/rk_o14_round5_runs/work/Ib Ib.U0.identity
++ echo '=== U0'
+=== U0
++ /usr/bin/time -v taskset -c N ./exact ~/rk_o14_round5_runs/work/Ib Ib.U0.identity 1 2
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  nonzero exact identity residual
+Command terminated by signal 6
+	Command being timed: "taskset -c N ./exact ~/rk_o14_round5_runs/work/Ib Ib.U0.identity 1 2"
+	User time (seconds): 21.11
+	System time (seconds): 0.17
+	Percent of CPU this job got: 95%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 141028
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 65686
+	Voluntary context switches: 3
+	Involuntary context switches: 31
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
++ echo '=== exit status 134'
+=== exit status 134
++ for run in 'orig ~/rk_o14_round5_runs/work/Ib ~/rk_o14_round5_runs/work/Ib.identity' 'U0 ~/rk_o14_round5_runs/work/Ib Ib.U0.identity' 'H ~/rk_o14_round5_runs/work/Ib Ib.H.identity' 'U53 ~/rk_o14_round5_runs/work/Ib Ib.U53.identity' 'n3table Ib.n3.table ~/rk_o14_round5_runs/work/Ib.identity'
++ set -- H ~/rk_o14_round5_runs/work/Ib Ib.H.identity
++ echo '=== H'
+=== H
++ /usr/bin/time -v taskset -c N ./exact ~/rk_o14_round5_runs/work/Ib Ib.H.identity 1 2
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  nonzero exact identity residual
+Command terminated by signal 6
+	Command being timed: "taskset -c N ./exact ~/rk_o14_round5_runs/work/Ib Ib.H.identity 1 2"
+	User time (seconds): 21.14
+	System time (seconds): 0.19
+	Percent of CPU this job got: 95%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 141976
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 65688
+	Voluntary context switches: 3
+	Involuntary context switches: 31
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
++ echo '=== exit status 134'
+=== exit status 134
++ for run in 'orig ~/rk_o14_round5_runs/work/Ib ~/rk_o14_round5_runs/work/Ib.identity' 'U0 ~/rk_o14_round5_runs/work/Ib Ib.U0.identity' 'H ~/rk_o14_round5_runs/work/Ib Ib.H.identity' 'U53 ~/rk_o14_round5_runs/work/Ib Ib.U53.identity' 'n3table Ib.n3.table ~/rk_o14_round5_runs/work/Ib.identity'
++ set -- U53 ~/rk_o14_round5_runs/work/Ib Ib.U53.identity
++ echo '=== U53'
+=== U53
++ /usr/bin/time -v taskset -c N ./exact ~/rk_o14_round5_runs/work/Ib Ib.U53.identity 1 2
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  nonzero exact identity residual
+Command terminated by signal 6
+	Command being timed: "taskset -c N ./exact ~/rk_o14_round5_runs/work/Ib Ib.U53.identity 1 2"
+	User time (seconds): 21.12
+	System time (seconds): 0.17
+	Percent of CPU this job got: 95%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 141992
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 65690
+	Voluntary context switches: 3
+	Involuntary context switches: 31
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
++ echo '=== exit status 134'
+=== exit status 134
++ for run in 'orig ~/rk_o14_round5_runs/work/Ib ~/rk_o14_round5_runs/work/Ib.identity' 'U0 ~/rk_o14_round5_runs/work/Ib Ib.U0.identity' 'H ~/rk_o14_round5_runs/work/Ib Ib.H.identity' 'U53 ~/rk_o14_round5_runs/work/Ib Ib.U53.identity' 'n3table Ib.n3.table ~/rk_o14_round5_runs/work/Ib.identity'
++ set -- n3table Ib.n3.table ~/rk_o14_round5_runs/work/Ib.identity
++ echo '=== n3table'
+=== n3table
++ /usr/bin/time -v taskset -c N ./exact Ib.n3.table ~/rk_o14_round5_runs/work/Ib.identity 1 2
+skipped -2/1
+exact fibre range 1 2 good 0 geometric zeros 0
+	Command being timed: "taskset -c N ./exact Ib.n3.table ~/rk_o14_round5_runs/work/Ib.identity 1 2"
+	User time (seconds): 65.62
+	System time (seconds): 0.19
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:05.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 155332
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 68972
+	Voluntary context switches: 1
+	Involuntary context switches: 87
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
++ echo '=== exit status 0'
+=== exit status 0
++ rm -f Ib.U0.identity Ib.H.identity Ib.U53.identity
++ echo '=== negctl done'
+=== negctl done

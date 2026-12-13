@@ -1,0 +1,86 @@
+python 3.12.3 sympy 1.14.0 python-flint 0.9.0 numpy 1.26.4
+=== end_checks/hankel_faces.py
+[X] stage-nine Hankel boundary 6*a^2 - 15*a + 10
+[X] regular base and relative degrees 8 1
+[X] both scale tests [(1009, 242, []), (1009, 242, [])]
+[X] quartic base and relative degrees 2 1
+[X] free node slice stage-nine Hankel base and z degrees 2 3 place 1009 269 960 A2 []
+[X] quartic base and relative degrees 2 1
+[X] free node slice stage-nine Hankel base and z degrees 2 1 place 1009 327 414 A2 []
+[X] free node slice stage-nine Hankel base and z degrees 2 1 place 1009 327 327 A2 []
+[X] stage-nine Hankel boundary 6*a^2 - 4*a*b - 11*a + 5*b + 5
+[X] regular base and relative degrees 3 1
+[X] both scale tests [(1013, 877, []), (1013, 877, [])]
+[X] quartic base and relative degrees 1 1
+[X] free node slice stage-nine Hankel base and z degrees 1 3 place 1013 508 673 A2 []
+[X] quartic base and relative degrees 2 1
+[X] free node slice stage-nine Hankel base and z degrees 2 3 place 1013 878 264 A2 []
+[X] quartic base and relative degrees 4 1
+[X] free node slice stage-nine Hankel base and z degrees 4 3 place 1009 955 809 A2 []
+[X] stage-nine Hankel boundary 6*a*b^2 - 15*a*b + 10*a - 4*b^3 + 9*b^2 - 5*b
+[X] regular base and relative degrees 23 1
+[X] both scale tests [(1009, 77, []), (1009, 77, [])]
+[X] regular base and relative degrees 24 1
+[X] both scale tests [(1013, 617, []), (1013, 617, [])]
+[X] quartic base and relative degrees 1 1
+[X] free node slice stage-nine Hankel base and z degrees 1 3 place 1013 2 673 A2 []
+[X] quartic base and relative degrees 2 1
+[X] free node slice stage-nine Hankel base and z degrees 2 1 place 1009 629 629 A2 []
+[X] quartic base and relative degrees 2 1
+[X] free node slice stage-nine Hankel base and z degrees 2 3 place 1013 943 642 A2 []
+time 1.60 s, max RSS 104280 KB
+=== end_checks/evaluation_normal.py
+[X] single-evaluation normal: simple degree-six place 1019 84 all five possible opposite roots excluded by rank, last minor (0, 2, 5, 6, 7)
+time 0.43 s, max RSS 68356 KB
+=== end_checks/one_variable_prefix.py
+[M] true regular shape, stage-ten node 566 recovers the cubic roots 1 2 339 and the physical opening scale 1; linear-test pivots 840 232
+[M] adding one to moment 1 gives unit univariate prefix gcd
+time 0.44 s, max RSS 70124 KB
+=== end_checks/flag_cubic.py
+[M] genuine regular prefix, degree of flag polynomial 3 common node factor t**3 + 121*t**2 - 274*t + 224
+[M] common-quartic opening and cubic tail at 1009, roots 5 828 725 recover the unique double node; perturbing the third moment gives unit gcd
+[X] residual A2 orbit at w=2/3, place 1013 688 flag against degree-12 prefix gives unit gcd; common-quartic degrees 4,3, unit gcd
+[M] single-equation deletion flag/prefix retained-degree 3 witness factor t**3 + 247*t**2 - 432*t - 368
+[M] single-equation deletion flag/prefix retained-degree 12 witness factor t + 412
+[M] single-equation deletion quartic/tail retained-degree 4 witness factor t**2 + 494*t + 187
+[M] single-equation deletion quartic/tail retained-degree 3 witness factor t**3 - 185*t**2 - 175*t + 361
+[P,X] common-quartic resultant multidegrees (4,7,4) give at most 2085 central pairs on the specified side
+[N] s25_p14_realization_medium.txt right-end double-node cubic, residual 2.175e-117
+[N] s25_p14_realization_minerr.txt right-end double-node cubic, residual 8.197e-115
+[N] s25_p14_realization_smallcoef.txt right-end double-node cubic, residual 6.107e-120
+time 1.03 s, max RSS 105372 KB
+=== end_checks/distinguished.py
+[X] distinguished shape: flag/tail bidegrees (8, 4) (10, 8) projected factor degrees [1, 10, 32, 1, 2, 1, 2, 3, 1]
+[X] whole distinguished fibre 10 (1009, 358, [(791, [])]) (1009, 358, [(791, [])])
+[X] whole distinguished fibre 32 (1009, 103, [(851, [])]) (1009, 103, [(851, [])])
+[X] vertical shape degree 1 place 1013 965 673 outcomes [[], []]
+time 0.73 s, max RSS 95104 KB
+=== end_checks/three_atoms.py
+[X] three-atom projection degrees (15, 15) [1, 23, 2, 4, 2, 2, 1, 2, 1]
+[X] vertical shape degree 1 place 1019 748 987 outcomes [[]]
+[X] three-atom opening and third root degrees 23 1
+[X] vertical shape degree 3 place 1013 508 673 outcomes [[]]
+[X] three-atom opening and third root degrees 1 3
+[X] vertical shape degree 3 place 1013 878 264 outcomes [[]]
+[X] three-atom opening and third root degrees 2 3
+time 1.25 s, max RSS 98020 KB
+=== end_checks/prefix_invariant.py
+[X] transverse Hankel example, three simple support nodes; valuations 1,3,24
+[M] the reduced invariant vanishes at the genuine opening-control moments and detects the changed moment
+[X] reduced degree-69 prefix polynomial is irreducible on the recorded rational line
+time 1.51 s, max RSS 69324 KB
+=== last_pair/a2_round3.py
+[X] universal Sylvester determinant = f5^5 times the four-by-four Gram determinant
+[M] central deletion control at 19 3 (prefix gcd degree, quartic determinant) [(0, 15), (1, 4)]
+[M] central deletion control at 19 11 (prefix gcd degree, quartic determinant) [(2, 0), (0, 12)]
+[X] residual degree-40 place, nonzero quartic determinant and prefix resultant 836 152
+[X] residual degree-40 place, nonzero quartic determinant and prefix resultant 897 220
+[X] 25 commuting coordinate operators on a 70-dimensional fibre; guarded image rank 40 at 1013 676
+[X] quartic zero controls include a repeated root
+time 1.44 s, max RSS 107144 KB
+=== recorded factor files
+distinguished.jsonl identical to archived
+free-node-slices.jsonl: 0 lines not in archived
+prefix-invariant.jsonl identical to archived
+rank-three.jsonl identical to archived
+ALL DONE

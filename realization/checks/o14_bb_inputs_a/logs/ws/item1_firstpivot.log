@@ -1,0 +1,94 @@
+=== round3_components
+[X] first-pivot norm good chart witness 1009 2 2 full cubic, unit leading scale terms; projected gcd one
+[P,X] generic-line degrees (X,D,c), P (18, 3, 6) Q (29, 6, 7) scale resultant (X,D) (300, 57) node norm X-degree at most 1641
+[P] factor the node norm over Q(m,b), then retained cubic gcds, then scale gcds of degree at most six
+0.37 s 55716 kB
+=== round3_first_pivot
+[X] opening divisors in order k, X, pure, zero D, zero T, zero cofactors, zero n6 [1, 1, 3, 11, 22, 25, 3]
+integer resultant evaluations: 1642
+degree bound 1641, predicted divisor degree 1029, quotient bound 612
+[X] exact degree-1641 line norm, boundary orders [82, 82, 50, 7, 7, 19, 3] remaining irreducible factor of degree 612 with multiplicity one
+[X] degree-612 orbit, unique residue node and scale; reflected trace unit ('trace nonzero, deleting trace retains local scale', 1009, 7, 463, 1)
+[P,X] ordinary II-beta/II-beta has finitely many physical bridge candidates
+6.20 s 74788 kB
+=== round3_scale
+[P,X] I-alpha generic scale is rational in the bridge nodes; numerator and denominator bidegrees (58, 41) (58, 41) ; place 1009 2 802 scale 320
+1.79 s 60724 kB
+=== late_pivots
+[X] one later-pivot curve: generic linear common node, all four affine pivots vanish over its exact function field
+[X] shape curve (18, 14) full cubic, linear common node and disjoint scales at 1009 6 52 889
+[M] deleting either scale equation leaves a nonzero geometric scale
+[P,X] both later-pivot shape curves have at most finitely many admissible physical candidates
+0.59 s 58760 kB
+=== node_collisions
+[X] D=1 curve (9, 7)
+[X] shape curve (9, 7) full cubic, linear common node and disjoint scales at 1009 2 452 1
+[M] deleting either scale equation leaves a nonzero geometric scale
+[X] T=1 curve (18, 14)
+[X] shape curve (18, 14) full cubic, linear common node and disjoint scales at 1009 6 444 459
+[M] deleting either scale equation leaves a nonzero geometric scale
+[X] T=1 curve (18, 14)
+[X] shape curve (18, 14) full cubic, linear common node and disjoint scales at 1009 6 52 889
+[M] deleting either scale equation leaves a nonzero geometric scale
+[X] D=k curve (10, 6)
+[X] shape curve (10, 6) full cubic, linear common node and disjoint scales at 1009 5 458 5
+[M] deleting either scale equation leaves a nonzero geometric scale
+[X] T=k curve (18, 14)
+[X] shape curve (18, 14) full cubic, linear common node and disjoint scales at 1009 6 52 889
+[M] deleting either scale equation leaves a nonzero geometric scale
+[X] T=k curve (18, 13)
+[X] shape curve (18, 13) full cubic, linear common node and disjoint scales at 1009 2 738 909
+[M] deleting either scale equation leaves a nonzero geometric scale
+[P,X] six opening-node coincidence components are finite over characteristic zero
+0.52 s 56728 kB
+=== opening_lines
+[X] opening line X=k prime, opening, all retained nodes 1009 (3, 3) [614, 975] full scale degrees and gcd one at every node
+[M] at each retained node, deleting either scale equation leaves a nonzero geometric scale
+[X] opening line X=1 prime, opening, all retained nodes 1009 (7, 1) [151, 739, 1001] full scale degrees and gcd one at every node
+[M] at each retained node, deleting either scale equation leaves a nonzero geometric scale
+[X] opening line X=1/2 prime, opening, all retained nodes 1009 (2, 505) [106, 404, 476] full scale degrees and gcd one at every node
+[M] at each retained node, deleting either scale equation leaves a nonzero geometric scale
+[X] opening line k=1/2 prime, opening, all retained nodes 1009 (505, 8) [45, 518, 701] full scale degrees and gcd one at every node
+[M] at each retained node, deleting either scale equation leaves a nonzero geometric scale
+0.39 s 56652 kB
+=== round3_fibres Ib
+[X] Ib source slice 3 node degree, multiplicity 54 1 place and scale verdict (1009, 28, ('trace nonzero, deleting trace retains local scale', 1009, 0, 28, 1))
+[X] full source slice excluded Ib 3
+0.30 s 55780 kB
+=== round3_node_sections Ib
+[X] Ib D=1 entire nonboundary section; node orbits and scale certificates [(57, 1, (1019, 406, ('trace nonzero, deleting trace retains local scale', 1019, 406, 0, 1)))]
+[X] Ib D=1/2 entire nonboundary section; node orbits and scale certificates [(87, 1, (1013, 126, ('trace nonzero, deleting trace retains local scale', 1013, 126, 0, 1)))]
+2.90 s 65944 kB
+=== round3_simple_nodes Ib
+[X] Ib T= 1 base degree and multiplicity 132 1 one residual node; place and scale verdict ('trace nonzero, deleting trace retains local scale', 1013, 786, 12, 1)
+[X] Ib T= 1 base 7*a^4 - 36*a^3 + 67*a^2 - 52*a + 13 empty exact guarded node gcd
+[X] Ib full simple-node section excluded at T= 1
+[X] Ib T= 1/2 base degree and multiplicity 177 1 one residual node; place and scale verdict ('trace nonzero, deleting trace retains local scale', 1013, 380, 323, 1)
+[X] Ib T= 1/2 base 2*a - 1 empty exact guarded node gcd
+[X] Ib T= 1/2 base 7*a^4 - 36*a^3 + 67*a^2 - 52*a + 13 empty exact guarded node gcd
+[X] Ib full simple-node section excluded at T= 1/2
+4.36 s 75172 kB
+=== round3_fibres IIa
+[X] IIa source slice 3 node degree, multiplicity 54 1 place and scale verdict (1009, 33, ('trace nonzero, deleting trace retains local scale', 1009, 0, 33, 1))
+[X] full source slice excluded IIa 3
+0.30 s 55792 kB
+=== round3_node_sections IIa
+[X] IIa D=1 entire nonboundary section; node orbits and scale certificates [(57, 1, (1009, 182, ('trace nonzero, deleting trace retains local scale', 1009, 182, 0, 1)))]
+[X] IIa D=1/2 entire nonboundary section; node orbits and scale certificates [(87, 1, (1021, 53, ('trace nonzero, deleting trace retains local scale', 1021, 53, 0, 1)))]
+[X] IIa D=k violates a first-pivot or distinct-node guard on the whole section
+3.02 s 67044 kB
+=== round3_simple_nodes IIa
+[X] IIa T= 1 base degree and multiplicity 131 1 one residual node; place and scale verdict ('trace nonzero, deleting trace retains local scale', 1013, 141, 164, 1)
+[X] IIa T= 1 base 378*a^4 - 1593*a^3 + 2292*a^2 - 1189*a + 88 empty exact guarded node gcd
+[X] IIa full simple-node section excluded at T= 1
+[X] IIa T= 1/2 base degree and multiplicity 177 1 one residual node; place and scale verdict ('trace nonzero, deleting trace retains local scale', 1009, 384, 804, 1)
+[X] IIa T= 1/2 base 2*a - 1 empty exact guarded node gcd
+[X] IIa T= 1/2 base 378*a^4 - 1593*a^3 + 2292*a^2 - 1189*a + 88 empty exact guarded node gcd
+[X] IIa full simple-node section excluded at T= 1/2
+[X] degree-19 node orbit violates the exact bridge guard
+[X] IIa T= a base degree and multiplicity 37 1 one residual node; place and scale verdict ('trace nonzero, deleting trace retains local scale', 1013, 307, 661, 1)
+[X] IIa T= a base 2*a - 1 empty exact guarded node gcd
+[X] IIa T= a base 378*a^4 - 1593*a^3 + 2292*a^2 - 1189*a + 88 empty exact guarded node gcd
+[X] IIa full simple-node section excluded at T= a
+6.13 s 78244 kB
+=== chain done

@@ -1,0 +1,97 @@
+=== Ib p = 1000000007 D0 = 123457: deg P = 6, deg Q = 7; deg_a numerator / denominator of Res_c(P,Q) = 117 / 78; deg_a C(a,D0) = 90
+  C(a,D0) divides the numerator exactly 1 time(s); gcd(C(a,D0), cofactor) degree 0
+  numerator cofactor factor degree 1 multiplicity 2: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 1 multiplicity 1: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 1 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 2 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 1 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 1 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 1 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 1 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 1 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 1 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 3 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+=== Ib p = 1000000007 D0 = 98765431: deg P = 6, deg Q = 7; deg_a numerator / denominator of Res_c(P,Q) = 117 / 78; deg_a C(a,D0) = 90
+  C(a,D0) divides the numerator exactly 1 time(s); gcd(C(a,D0), cofactor) degree 0
+  numerator cofactor factor degree 1 multiplicity 2: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 1 multiplicity 1: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 1 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 2 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 1 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 1 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 1 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 2 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 4 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+pure-a part (gcd of the numerator cofactors at the first two D0): Tuple{Int64, Int64, Bool}[(1, 2, 1), (1, 1, 1), (1, 12, 1), (2, 6, 1)] (degree, multiplicity, divides a(a-1)q v)
+	Command being timed: "taskset -c N ~/.juliaup/bin/julia --project=~/rk_chk_o14r6_b/env ~/rk_o14_bb_inputs_a/code/vertical_factors.jl ~/rk_o14_bb_inputs_a/code/b6 Ib ~/rk_o14_round5_runs/work/Ib 1000000007 123457 98765431"
+	User time (seconds): 5.90
+	System time (seconds): 0.28
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.19
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 565892
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 92293
+	Voluntary context switches: 71
+	Involuntary context switches: 1873
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== IIa p = 1000000007 D0 = 123457: deg P = 6, deg Q = 7; deg_a numerator / denominator of Res_c(P,Q) = 117 / 78; deg_a C(a,D0) = 90
+  C(a,D0) divides the numerator exactly 1 time(s); gcd(C(a,D0), cofactor) degree 0
+  numerator cofactor factor degree 1 multiplicity 2: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 1 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 1 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 1 multiplicity 1: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 1 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 1 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 1 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 2 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 2 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 3 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+=== IIa p = 1000000007 D0 = 98765431: deg P = 6, deg Q = 7; deg_a numerator / denominator of Res_c(P,Q) = 117 / 78; deg_a C(a,D0) = 90
+  C(a,D0) divides the numerator exactly 1 time(s); gcd(C(a,D0), cofactor) degree 0
+  numerator cofactor factor degree 1 multiplicity 2: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 1 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 1 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 1 multiplicity 1: divides a(a-1)q v num(T) den(T): true
+  numerator cofactor factor degree 1 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 1 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 2 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 2 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 2 multiplicity 12: divides a(a-1)q v num(T) den(T): true
+  denominator factor degree 2 multiplicity 6: divides a(a-1)q v num(T) den(T): true
+pure-a part (gcd of the numerator cofactors at the first two D0): Tuple{Int64, Int64, Bool}[(1, 2, 1), (1, 6, 1), (1, 6, 1), (1, 1, 1), (1, 12, 1)] (degree, multiplicity, divides a(a-1)q v)
+	Command being timed: "taskset -c N ~/.juliaup/bin/julia --project=~/rk_chk_o14r6_b/env ~/rk_o14_bb_inputs_a/code/vertical_factors.jl ~/rk_o14_bb_inputs_a/code/b6 IIa ~/rk_o14_round5_runs/work/IIa 1000000007 123457 98765431"
+	User time (seconds): 5.90
+	System time (seconds): 0.29
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 566652
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 92078
+	Voluntary context switches: 71
+	Involuntary context switches: 1877
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== done

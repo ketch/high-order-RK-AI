@@ -1,0 +1,14 @@
+K = 429*t**7 - 1287*t**6 + 1485*t**5 - 825*t**4 + 225*t**3 - 27*t**2 + t  kappa = 1/56  K(1) = 1
+K' coefficients: [1, -54, 675, -3300, 7425, -7722, 3003]
+[X] integration-by-parts identities (I), (II), B(D_lam f,g), B(f,D_mu g), J D_z f, B(p',Jh)=B(p,h): True
+[X] four-entry formula (1-lam-mu)(E-h) + h = 0: True
+[X] det[1/(1-l_i-m_j)] = (l1 - l2)*(m1 - m2)/((l1 + m1 - 1)*(l1 + m2 - 1)*(l2 + m1 - 1)*(l2 + m2 - 1))
+I-beta high moments: [(2*a - 1)*(2*a**2 - 2*a - 1), a*(6*a**2 - 10*a + 1), 2*a**2*(4*a - 7), 10*a**2*(a - 2), 5*a**2*(2*a - 5)]
+[X] I-beta modulo 2a^2-6a+5: n_{j+1} - a n_j = 0 (j = 2..5): True
+[X] I-beta at a = 1: n_j proportional to j(j-1): True
+[X] I-beta at a = 0: high tuple [1, 0, 0, 0, 0]
+[X] II-alpha modulo 6a^2-15a+10: n_j = j a^(j-1): True
+[X] pure direction, rows 4,5,6 = X^(j-4) Q(j); Q(j) has j^2 coefficient (D - X)*(T - X) : True
+    at X = 0 row 4 = 12*D*T
+[X] shape j(j-1): rows 4,5,6 = j(j-1) Q(j), j^2 coefficient (D - 1)*(T - 1) : True
+[X] II-alpha shape j a^(j-1): rows 3..6 = j a^(j-3) Q(j) with the same Q (so Q = 0 at 4,5,6 forces row 3 with n_1 = 1): True

@@ -1,0 +1,13 @@
+C: 4168 terms, a-degree 90, D-degree 54
+identity read (2.9 s): deg H = 2409, max deg U_j = 2501, corrupt = ''
+index 0 a0 2/1: not accepted (C(a0,.) not squarefree mod p (unchecked over Q)) 1.5 s
+index 1 a0 -2/1: FAIL IDENTITY RESIDUAL NONZERO 387.6 s
+index 2 a0 1/2: not accepted (C(a0,.) not squarefree mod p (unchecked over Q)) 0.0 s
+index 3 a0 -1/2: FAIL IDENTITY RESIDUAL NONZERO 384.1 s
+
+[741675] signal 15: Terminated
+in expression starting at ~/rk_o14_bb_inputs_b/code/verify_fibre.jl:146
+__gmpn_mul_basecase_zen at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libgmp.so.10 (unknown line)
+unknown function (ip: 0x65f9ed3b297b8d6c)
+unknown function (ip: (nil))
+Allocations: 12390042 (Pool: 12289375; Big: 100667); GC: 1967

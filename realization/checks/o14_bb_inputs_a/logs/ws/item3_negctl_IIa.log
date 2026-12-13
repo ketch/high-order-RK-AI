@@ -1,0 +1,173 @@
++ python3 ~/rk_o14_bb_inputs_a/code/corrupt.py ~/rk_o14_round5_runs/work/IIa.identity IIa.U0.identity 1 100 1
+changed line 1 token 100 of 2434 old 2105412702368195295191768202058120970463 new 2105412702368195295191768202058120970463
++ python3 ~/rk_o14_bb_inputs_a/code/corrupt.py ~/rk_o14_round5_runs/work/IIa.identity IIa.H.identity 0 50 1
+changed line 0 token 50 of 2342 old 5784914462224118821228590847500287505224 new 5784914462224118821228590847500287505224
++ python3 ~/rk_o14_bb_inputs_a/code/corrupt.py ~/rk_o14_round5_runs/work/IIa.identity IIa.U53.identity 54 lastnz -1
+changed line 54 token 2415 of 2434 old 3222027609814516287641662056090999889461 new 3222027609814516287641662056090999889461
++ python3 ~/rk_o14_bb_inputs_a/code/corrupt.py ~/rk_o14_round5_runs/work/IIa IIa.n3.table 8419 2 1
+changed line 8419 token 2 of 4 old -100776960000 new -100776959999
++ for run in 'orig ~/rk_o14_round5_runs/work/IIa ~/rk_o14_round5_runs/work/IIa.identity' 'U0 ~/rk_o14_round5_runs/work/IIa IIa.U0.identity' 'H ~/rk_o14_round5_runs/work/IIa IIa.H.identity' 'U53 ~/rk_o14_round5_runs/work/IIa IIa.U53.identity' 'n3table IIa.n3.table ~/rk_o14_round5_runs/work/IIa.identity'
++ set -- orig ~/rk_o14_round5_runs/work/IIa ~/rk_o14_round5_runs/work/IIa.identity
++ echo '=== orig'
+=== orig
++ /usr/bin/time -v taskset -c N ./exact ~/rk_o14_round5_runs/work/IIa ~/rk_o14_round5_runs/work/IIa.identity 1 2
+exact fibre range 1 2 good 1 geometric zeros 54
+	Command being timed: "taskset -c N ./exact ~/rk_o14_round5_runs/work/IIa ~/rk_o14_round5_runs/work/IIa.identity 1 2"
+	User time (seconds): 36.72
+	System time (seconds): 0.20
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 150500
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 68610
+	Voluntary context switches: 1
+	Involuntary context switches: 47
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
++ echo '=== exit status 0'
+=== exit status 0
++ for run in 'orig ~/rk_o14_round5_runs/work/IIa ~/rk_o14_round5_runs/work/IIa.identity' 'U0 ~/rk_o14_round5_runs/work/IIa IIa.U0.identity' 'H ~/rk_o14_round5_runs/work/IIa IIa.H.identity' 'U53 ~/rk_o14_round5_runs/work/IIa IIa.U53.identity' 'n3table IIa.n3.table ~/rk_o14_round5_runs/work/IIa.identity'
++ set -- U0 ~/rk_o14_round5_runs/work/IIa IIa.U0.identity
++ echo '=== U0'
+=== U0
++ /usr/bin/time -v taskset -c N ./exact ~/rk_o14_round5_runs/work/IIa IIa.U0.identity 1 2
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  nonzero exact identity residual
+Command terminated by signal 6
+	Command being timed: "taskset -c N ./exact ~/rk_o14_round5_runs/work/IIa IIa.U0.identity 1 2"
+	User time (seconds): 36.79
+	System time (seconds): 0.20
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 149532
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 68606
+	Voluntary context switches: 3
+	Involuntary context switches: 52
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
++ echo '=== exit status 134'
+=== exit status 134
++ for run in 'orig ~/rk_o14_round5_runs/work/IIa ~/rk_o14_round5_runs/work/IIa.identity' 'U0 ~/rk_o14_round5_runs/work/IIa IIa.U0.identity' 'H ~/rk_o14_round5_runs/work/IIa IIa.H.identity' 'U53 ~/rk_o14_round5_runs/work/IIa IIa.U53.identity' 'n3table IIa.n3.table ~/rk_o14_round5_runs/work/IIa.identity'
++ set -- H ~/rk_o14_round5_runs/work/IIa IIa.H.identity
++ echo '=== H'
+=== H
++ /usr/bin/time -v taskset -c N ./exact ~/rk_o14_round5_runs/work/IIa IIa.H.identity 1 2
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  nonzero exact identity residual
+Command terminated by signal 6
+	Command being timed: "taskset -c N ./exact ~/rk_o14_round5_runs/work/IIa IIa.H.identity 1 2"
+	User time (seconds): 36.83
+	System time (seconds): 0.18
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 150468
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 68604
+	Voluntary context switches: 3
+	Involuntary context switches: 48
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
++ echo '=== exit status 134'
+=== exit status 134
++ for run in 'orig ~/rk_o14_round5_runs/work/IIa ~/rk_o14_round5_runs/work/IIa.identity' 'U0 ~/rk_o14_round5_runs/work/IIa IIa.U0.identity' 'H ~/rk_o14_round5_runs/work/IIa IIa.H.identity' 'U53 ~/rk_o14_round5_runs/work/IIa IIa.U53.identity' 'n3table IIa.n3.table ~/rk_o14_round5_runs/work/IIa.identity'
++ set -- U53 ~/rk_o14_round5_runs/work/IIa IIa.U53.identity
++ echo '=== U53'
+=== U53
++ /usr/bin/time -v taskset -c N ./exact ~/rk_o14_round5_runs/work/IIa IIa.U53.identity 1 2
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  nonzero exact identity residual
+Command terminated by signal 6
+	Command being timed: "taskset -c N ./exact ~/rk_o14_round5_runs/work/IIa IIa.U53.identity 1 2"
+	User time (seconds): 36.80
+	System time (seconds): 0.19
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 150472
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 68603
+	Voluntary context switches: 3
+	Involuntary context switches: 47
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
++ echo '=== exit status 134'
+=== exit status 134
++ for run in 'orig ~/rk_o14_round5_runs/work/IIa ~/rk_o14_round5_runs/work/IIa.identity' 'U0 ~/rk_o14_round5_runs/work/IIa IIa.U0.identity' 'H ~/rk_o14_round5_runs/work/IIa IIa.H.identity' 'U53 ~/rk_o14_round5_runs/work/IIa IIa.U53.identity' 'n3table IIa.n3.table ~/rk_o14_round5_runs/work/IIa.identity'
++ set -- n3table IIa.n3.table ~/rk_o14_round5_runs/work/IIa.identity
++ echo '=== n3table'
+=== n3table
++ /usr/bin/time -v taskset -c N ./exact IIa.n3.table ~/rk_o14_round5_runs/work/IIa.identity 1 2
+skipped -2/1
+exact fibre range 1 2 good 0 geometric zeros 0
+	Command being timed: "taskset -c N ./exact IIa.n3.table ~/rk_o14_round5_runs/work/IIa.identity 1 2"
+	User time (seconds): 121.65
+	System time (seconds): 0.20
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:01.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 169036
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 73330
+	Voluntary context switches: 1
+	Involuntary context switches: 131
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
++ echo '=== exit status 0'
+=== exit status 0
++ rm -f IIa.U0.identity IIa.H.identity IIa.U53.identity
++ echo '=== negctl done'
+=== negctl done

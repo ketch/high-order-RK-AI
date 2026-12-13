@@ -1,0 +1,76 @@
+C: 4168 terms, a-degree 90, D-degree 54
+identity read (3.1 s): deg H = 2409, max deg U_j = 2501, corrupt = ''
+   [time] C0 and source: 1.36 s
+   [time] subresultant (degrees 81, 81): 0.91 s
+   [time] unit certificates: 0.21 s
+   [time] scale check and f: 7.77 s
+   [size] content removed: f -220482 bits, v -41604 bits
+   [time] v and local identity: 22.14 s
+   [time] trace: 829.59 s
+   [time] identity: 42.28 s
+   [size] max bits of numerators: taun 12959328, denominator 1223646; f[2] 223283
+index 3869 a0 -57/7: ACCEPTED, identity holds exactly (tau unit on the whole fibre: true) 938.9 s
+   [time] C0 and source: 0.1 s
+   [time] subresultant (degrees 81, 81): 0.11 s
+   [time] unit certificates: 0.02 s
+   [time] scale check and f: 7.93 s
+   [size] content removed: f -220219 bits, v -41576 bits
+   [time] v and local identity: 22.11 s
+   [time] trace: 807.6 s
+   [time] identity: 41.74 s
+   [size] max bits of numerators: taun 12947804, denominator 1225032; f[2] 223047
+index 3868 a0 57/7: ACCEPTED, identity holds exactly (tau unit on the whole fibre: true) 916.0 s
+   [time] C0 and source: 0.16 s
+   [time] subresultant (degrees 81, 81): 0.1 s
+   [time] unit certificates: 0.01 s
+   [time] scale check and f: 5.97 s
+   [size] content removed: f -165056 bits, v -31153 bits
+   [time] v and local identity: 17.12 s
+   [time] trace: 584.96 s
+   [time] identity: 30.95 s
+   [size] max bits of numerators: taun 9675452, denominator 916383; f[2] 166748
+index 2000 a0 41/12: ACCEPTED, identity holds exactly (tau unit on the whole fibre: true) 665.2 s
+   [time] C0 and source: 0.19 s
+   [time] subresultant (degrees 81, 81): 0.1 s
+   [time] unit certificates: 0.01 s
+   [time] scale check and f: 5.69 s
+   [size] content removed: f -168470 bits, v -31801 bits
+   [time] v and local identity: 17.13 s
+   [time] trace: 574.04 s
+   [time] identity: 30.3 s
+   [size] max bits of numerators: taun 9874921, denominator 935717; f[2] 170161
+index 1000 a0 29/10: ACCEPTED, identity holds exactly (tau unit on the whole fibre: true) 655.9 s
+   [time] C0 and source: 0.21 s
+   [time] subresultant (degrees 81, 81): 0.09 s
+   [time] unit certificates: 0.01 s
+   [time] scale check and f: 5.53 s
+   [size] content removed: f -142042 bits, v -26809 bits
+   [time] v and local identity: 16.25 s
+   [time] trace: 510.12 s
+   [time] identity: 28.3 s
+   [size] max bits of numerators: taun 8350588, denominator 793284; f[2] 143813
+index 500 a0 20/17: ACCEPTED, identity holds exactly (tau unit on the whole fibre: true) 582.8 s
+SUMMARY state Ib corrupt '': fibres 5, identity verified 5, residual nonzero 0, not accepted 0 ()
+	Command being timed: "~/.juliaup/bin/julia --project=~/rk_o14_bb_inputs_b/env ~/rk_o14_bb_inputs_b/code/verify_fibre.jl Ib ~/rk_o14_bb_inputs_b/data/Ib ~/rk_o14_bb_inputs_b/data/Ib.identity 3869,3868,2000,1000,500"
+	User time (seconds): 3663.09
+	System time (seconds): 105.61
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:02:49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8492412
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 46206335
+	Voluntary context switches: 230
+	Involuntary context switches: 6287
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,12 @@
+opening guard (quoted exclusions, bb/README): (a - 1) * a * (2*a^2 - 6*a + 5)
+rank <= 2: D-degrees of the four 3x3 minors [2, 2, 3, 2]
+common content in a of the minors: a^4
+gcd of the pairwise D-resultants: (1//28) * (a - 1)^4 * a^18 * (2*a^2 - 6*a + 5)^2 * (7*a^4 - 36*a^3 + 67*a^2 - 52*a + 13)
+bases off the opening guard: degrees [4]
+   base degree 4: common D-gcd degree 1
+   rank of the coefficient part 2, augmented 2
+   scale resultant in w: degree 32; after removing T = 0 and clearing factors, squarefree part of degree 18
+   roots with S11 = 0 (scale gcd not linear or degree drop): 0
+   roots with c = 0: 0
+   P(c) = Q(c) = 0 on all roots: true
+   local identity: true; pivot [1, 2, 3, 4]: 18 roots usable, tau = 0 at 0 of them

@@ -1,0 +1,159 @@
+=== regular_b IIa
+[X] IIa restored vertical a - 2 scale degrees 5 6 univariate D degree 81
+[X] IIa proper opposite cut; irreducible (90, 54) shape/scale place 1009 3 33 440 membership nonzero False trace nonzero True
+	Command being timed: "taskset -c N python3 -u ../bb/regular_b.py IIa"
+	User time (seconds): 3.07
+	System time (seconds): 0.05
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 66980
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 14320
+	Voluntary context switches: 1
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== singular_b IIa
+[X] IIa singular pencil base/relative degrees 4 1 rank two, parameter witness 1009 213 189 2 1 homogeneous scale gcd one
+[X] IIa singular pencils requiring a scale test 1
+	Command being timed: "taskset -c N python3 -u ../bb/singular_b.py IIa"
+	User time (seconds): 0.28
+	System time (seconds): 0.05
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 56672
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 11526
+	Voluntary context switches: 1
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== scales IIa
+[X] IIa D rank-deficient opening removed, base degree 2
+[X] IIa D orbit 2 1 exception False ('opposite scalar', 1013, 711, 100, [(2, 1), (4, 1)], 'root retained on deleting trace')
+[X] IIa T orbit 5 1 exception False ('opposite scalar', 1013, 977, 528, [(2, 1), (4, 1)], 'root retained on deleting trace')
+[X] IIa T rank-deficient opening removed, base degree 2
+	Command being timed: "taskset -c N python3 -u ../bb/scales.py IIa"
+	User time (seconds): 0.35
+	System time (seconds): 0.04
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 56828
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 11575
+	Voluntary context switches: 1
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== verticals IIa
+[X] IIa vertical 2 only off-guard node factor has degree 33; ('trace nonzero, deleting trace retains local scale', 1009, 0, 943, 1)
+	Command being timed: "taskset -c N python3 -u ../bb/verticals.py IIa"
+	User time (seconds): 0.25
+	System time (seconds): 0.04
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 55672
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 11323
+	Voluntary context switches: 1
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== pencil_lines IIa
+[X] IIa singular line relative scale-resultant degree 18 rational free-parameter factors [(72, 1)]
+[X] IIa singular line orbit degree 72 place 1009 k 213 D 189 free parameter 291 ('trace nonzero, deleting trace retains local scale', 1009, 213, 291, 1)
+	Command being timed: "taskset -c N python3 -u ../bb/pencil_lines.py IIa"
+	User time (seconds): 2.62
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 61860
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 13241
+	Voluntary context switches: 1
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== round4_degrees
+[X] IIa opening/scale projection has a unique mixed irreducible factor (72,54); total resultant (219,54)
+[X] cleared trace agrees after multiplying by det(H)^4 and delta^3; pivot columns [1, 2, 3, 4]
+[P,X] IIa trace nonzero with basis f,D_z f at 1009 3 33 440 degree bounds for f,z and the extended trace 1062 522 68796
+	Command being timed: "taskset -c N python3 -u ../bb/round4_degrees.py IIa"
+	User time (seconds): 4.93
+	System time (seconds): 0.05
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 70980
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 14777
+	Voluntary context switches: 1
+	Involuntary context switches: 9
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== chain done
