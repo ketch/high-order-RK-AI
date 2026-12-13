@@ -1,0 +1,7 @@
+ChatGPT recorded line (S_1..S_7 = S0 + a S1): [69, 99, 68, 4, 36, 106, 10] [68, 81, 7, 3, 7, 30, 83]
+[X] recorded line: deg Res(F,B) = 201, deg Res(D,E) = 24, deg J4 = 4; Res(F,B) divisible by Res(D,E)^3 J4^15: True; deg I = 69  (20.2 s)
+    J4 on the line squarefree: True ; Res(D,E) on the line squarefree: False ; gcd(J4, Res(D,E)) degree: 4
+    multiplicity of J4 in Res(F,B): 24; of Res(D,E): 3; of J4 in I: 0; of Res(D,E) in I: 0
+[X] ChatGPT factor / my I on the recorded line is a nonzero constant: True ; constant = 1
+[X] factorization of my I on this line over Q: degrees and multiplicities [(69, 1)]
+python3 i_lines.py cgpt  24.26s user 0.12s system 99% cpu 24.388 total

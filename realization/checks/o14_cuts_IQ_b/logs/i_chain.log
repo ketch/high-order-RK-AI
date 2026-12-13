@@ -1,0 +1,12 @@
+[X] K_i = (Hk e)_i equals H(t^(1+i) e(t)): True
+[X] Hk p = 0 identically (p is the signed cofactor vector): True
+[X] (1) P_G(c) = -sum_s adj([Hk;v_c])[3,s] K_s: True
+[X] (2) P_G(t) - p_3 e(t) = sum_s w_s(t) K_s: True
+[X] (3a) D - cE = 2 p_3 S(J^2 h) + sum_s K_s 2 S(J^2(t(t-c/2)w_s)): True
+[X] (3b) U - cV = 2 p_3 H(J h) + sum_s K_s 2 H(J(t(t-c/2)w_s)): True
+[X] (4a) D V - E U = (D - cE) V - E (U - cV): True
+[X] (4b) B - E^3 P_G(c) is divisible by D - cE: True
+[X] degrees in G: p_j [3, 3, 3, 3] ; D, E, U, V [3, 3, 4, 4] ; F 7 ; total degrees in S of D, E, U, V: [4, 4, 4, 4]
+[X] chart moments: N_{j+1} - x N_j = v F7_j (j = 1..5) and N(t^(1+i)(t-1)(t-k)(t-x)) = 0 (i = 0, 1, 2): True True
+[X] alpha in physical units: F7_j(c=1) = Y^j - alpha c^j with alpha = (Y/c)^3 (6 (Y/c)^2 - 15 Y/c + 10)
+time 2.1 s

@@ -1,0 +1,11 @@
+ring r=32003,(G,c,s,pp,u,l),(dp(5),dp(1));
+option(redSB);
+ideal I=16*G*c*l*pp - 64*G*c*l*s + 98*G*c*l + 18*G*c*pp - 73*G*c*s + 109*G*c - 64*G*l*pp + 98*G*l*s - 58*G*l - 73*G*pp + 109*G*s - 103*G - 64*c*l*pp + 98*c*l*s - 58*c*l - 73*c*pp + 109*c*s - 103*c + 98*l*pp - 58*l*s + 61*l + 109*pp - 103*s + 98,
+64*G*c*l*pp - 98*G*c*l*s + 58*G*c*l + 73*G*c*pp - 109*G*c*s + 103*G*c - 98*G*l*pp + 58*G*l*s - 61*G*l - 109*G*pp + 103*G*s - 98*G - 98*c*l*pp + 58*c*l*s - 61*c*l - 109*c*pp + 103*c*s - 98*c + 58*l*pp - 61*l*s + 84*l + 103*pp - 98*s + 9,
+98*G*c*l*pp - 58*G*c*l*s + 61*G*c*l + 109*G*c*pp - 103*G*c*s + 98*G*c - 58*G*l*pp + 61*G*l*s - 84*G*l - 103*G*pp + 98*G*s - 9*G - 58*c*l*pp + 61*c*l*s - 84*c*l - 103*c*pp + 98*c*s - 9*c + 61*l*pp - 84*l*s + 49*l + 98*pp - 9*s + 33,
+6860*c^2*l*pp - 2030*c^2*l*s + 1281*c^2*l + 7630*c^2*pp - 3605*c^2*s + 2058*c^2 - 6090*c*l*pp + 3843*c*l*s - 3528*c*l - 10815*c*pp + 6174*c*s - 378*c + 2562*l*pp - 2352*l*s + 980*l + 4116*pp - 252*s + 660,
+-1920*G*c^2*l*pp + 1960*G*c^2*l*s - 870*G*c^2*l - 2190*G*c^2*pp + 2180*G*c^2*s - 1545*G*c^2 + 5880*G*c*l*pp - 2610*G*c*l*s + 2196*G*c*l + 6540*G*c*pp - 4635*G*c*s + 3528*G*c - 1740*G*l*pp + 1464*G*l*s - 1680*G*l - 3090*G*pp + 2352*G*s - 180*G + 2940*c^2*l*pp - 1160*c^2*l*s + 915*c^2*l + 3270*c^2*pp - 2060*c^2*s + 1470*c^2 - 3480*c*l*pp + 2745*c*l*s - 3024*c*l - 6180*c*pp + 4410*c*s - 324*c + 1830*l*pp - 2016*l*s + 980*l + 2940*pp - 216*s + 660,
+c*u - 1;
+ideal E=eliminate(I,G*c*s*pp*u);
+"eliminant:"; E;
+quit;

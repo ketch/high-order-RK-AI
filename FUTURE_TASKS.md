@@ -15,7 +15,7 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   (ChatGPT, rounds 1-6). Excluded: branch 1, over Q (FINDINGS 208); the three A2 subcases, over characteristic 0 given
   quoted inputs (FINDINGS 215, 233); the B-B pairs I-alpha/II-beta (FINDINGS 213),
   the five pairs involving I-beta or II-alpha (FINDINGS 229), I-alpha/I-alpha, I-alpha/I-beta, I-alpha/II-alpha
-  (FINDINGS 230); branch 2, given quoted inputs (FINDINGS 231); the A2 one-end reduction is checked twice (FINDINGS 234); still quoted everywhere: the necessity of the round-4 cuts I and Q. Open: the B-B pair II-beta/II-beta (ChatGPT's round-6
+  (FINDINGS 230); branch 2, given quoted inputs (FINDINGS 231); the A2 one-end reduction is checked twice (FINDINGS 234); the necessity of the round-4 cuts I and Q is checked twice (FINDINGS 238). Open: the B-B pair II-beta/II-beta (ChatGPT's round-6
   pilot runs: `realization/one_more/order14_24_round6_runs/`); in branch 1, README Section 8, valuation two, II-beta F4 with a_{11,10} = 0 (second check only modulo three primes; `realization/checks/o14_section8_b/`; the rest of Section 8 is checked twice); the gamma family Gb of the lower-bound framework (its tests [M]; P4 now exact, FINDINGS 235). The reduction (README Sections 1-10) was checked twice on
   2026-12-12 (`realization/checks/o14_casesplit_{a,b}/`): the case list is complete given these inputs (check A's rerun of
   ChatGPT's Section 1-9 programs reproduces its log).

@@ -1,0 +1,6 @@
+[M] p = 1009, k = 2: x values on the F2 flag with the tail, f_1 f_5 != 0 and rank six: [339]
+  x = 339, lambda = 629, G = 566 (unique: True); F4(G) = f(G)/G = 946 (0 would mean common quartic);
+    H proportional to the chart stage-nine moments N: True; Sigma values [0, 0, 0, 0, 0]; P_G(c), D - cE, U - cV at (G, 1): 0 0 0
+    mod p: Res(F,B) = 0, Res(D,E) = 151, J4 = 481  => I = 0 mod p: True
+    negative (S_1 + 1): Res(F,B) = 262, Res(D,E) J4 = 994 => I != 0 mod p: True
+timeout 60 python3 i_controls.py end 1009 2  1.51s user 0.04s system 98% cpu 1.567 total

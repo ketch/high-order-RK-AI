@@ -1,0 +1,15 @@
+[X] L(G) = mu((F4(x)-F4(G))/(x-G)) equals the README formula: True
+[X] m_i = S(J^2 t^(i+1)) = S_{i+3}/((i+2)(i+3)): True
+[X] f = (t-G) q* + F4(G) t: True
+[X] S(J^2 q*) = L(G) and S(J^2 f) = mu(F4) with m_i = S(J^2 t^(i+1)): True True
+[X] row 0 of M v = e_r(G) L - F4(G) mu(s_r) + kappa_r mu(F4) with polynomial kappa_r = 0: True
+[X] row 1 of M v = e_r(G) L - F4(G) mu(s_r) + kappa_r mu(F4) with polynomial kappa_r = 1: True
+[X] row 2 of M v = e_r(G) L - F4(G) mu(s_r) + kappa_r mu(F4) with polynomial kappa_r = G: True
+[X] row 3 of M v = e_r(G) L - F4(G) mu(s_r) + kappa_r mu(F4) with polynomial kappa_r = G**2*a4: True
+[X] CERTIFICATE det M = A*L(G) + B*F4(G) + C*mu(F4) in Q[a0..a4, m0..m4, G]: True ; numbers of terms of A, B, C: 40 39 29
+    (Cramer: adj(M) (M v) = det(M) v and the last entry of v is 1)
+[X] Res_{4,3}(F4, L) = a4^5 det M after m_i -> a4 m_i (i<4), a4 m4 -> -sum_{i<4} a_i m_i: True
+control 0: G = -2; planted point (F4(G) = L(G) = mu(F4) = 0): det M = 0 [X]; L(G) != 0: det M = True; mu(F4) != 0: det M = True
+control 1: G = -27; planted point (F4(G) = L(G) = mu(F4) = 0): det M = 0 [X]; L(G) != 0: det M = True; mu(F4) != 0: det M = True
+control 2: G = -13/3; planted point (F4(G) = L(G) = mu(F4) = 0): det M = 0 [X]; L(G) != 0: det M = True; mu(F4) != 0: det M = True
+time 2.6 s
