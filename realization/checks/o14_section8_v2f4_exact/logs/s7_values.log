@@ -1,0 +1,17 @@
+=== b = 6: P_2(b,k) factors (k != 0): [1001*k**5 - 2145*k**4 + 1650*k**3 - 550*k**2 + 75*k - 3]
+   gcd(u(b,k), Q) = 1 (1 means u != 0 at every root)
+   rho_2, rho_3 vanish identically (factor b - 6): gamma is not restricted by them
+   rho_1 mod Q(k) identically zero in c: True
+=== b = 7: P_2(b,k) factors (k != 0): [2002*k**5 - 3575*k**4 + 2200*k**3 - 550*k**2 + 50*k - 1]
+   gcd(u(b,k), Q) = 1 (1 means u != 0 at every root)
+   gcd_gamma(r_2, r_3) = 4*(10*gamma**2 - 15*gamma + 6)**2
+   factor 10*gamma**2 - 15*gamma + 6 : gcd(Res_gamma(G, rho_1(b,k,gamma k)), Q(k)) = 2002*k**5 - 3575*k**4 + 2200*k**3 - 550*k**2 + 50*k - 1 -> common solution(s)
+=== b = 8: P_2(b,k) factors (k != 0): [1001*k**4 - 1430*k**3 + 660*k**2 - 110*k + 5]
+   gcd(u(b,k), Q) = 1 (1 means u != 0 at every root)
+   gcd_gamma(r_2, r_3) = 288*(gamma - 2)*(gamma - 1)**4
+   factor gamma - 2 : gcd(Res_gamma(G, rho_1(b,k,gamma k)), Q(k)) = 1001*k**4 - 1430*k**3 + 660*k**2 - 110*k + 5 -> common solution(s)
+   factor gamma - 1 : gcd(Res_gamma(G, rho_1(b,k,gamma k)), Q(k)) = 1001*k**4 - 1430*k**3 + 660*k**2 - 110*k + 5 -> common solution(s)
+=== b = root of the cubic 17b^3 - 199b^2 + 96b + 3312
+   Res_b(cubic, P_2) factors (k): [(15, 1)]
+   gcd over Q[b] of r_2, r_3 (as polynomials in gamma, b): 1
+   gcd over Q(beta) of r_2, r_3 has degree 1 in gamma
