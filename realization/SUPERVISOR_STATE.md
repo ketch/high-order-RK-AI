@@ -19,26 +19,23 @@ Updated 2026-12-12 07:44 +03.
 
 ## Next FINDINGS number: 239
 
-## Records (explicit, classical order; all exact from order 28 to 38)
-88, 94, 100, 107, 115, 122, 131, 140, 148, 157, 166 at orders 28-38 (FINDINGS 190, 191, 219, 221, 224); orders 39, 40: Orders 39, 40:
-172 and 180 (ChatGPT, FINDINGS 225, exact, committed 421d44f).
+## Records (explicit, classical order; all exact from order 28 to 41)
+88, 94, 100, 107, 115, 122, 131, 140, 147, 157, 166, 172, 180, 187 at orders 28-41 (FINDINGS 190, 191, 219, 221, 224,
+225, 227, 228).
 
 ## Running agents and what to do when they report
-- **ChatGPT round 5, order 14 / 24 stages** (`realization/one_more/order14_24_round5_runs/`, untracked like the rest
-  of the order-14/24 work): user said 2026-12-12 to finish the Ib and IIa exact checks on all free cores. Restarted
-  14:13 with 62 workers (Ib indices 1790-3880, IIa 30-3810; ~250 core-hours, so roughly 4-6 hours). A laptop
-  watcher exits on `verify/FAIL` or when both queues end. Then: count accepted fibres per source from
-  `~/rk_o14_round5_runs/verify/*.out` (need Ib >= 3,864, IIa >= 3,796; run extra ranges if short), update NOTES,
-  have the result checked, and report.
-
-- **Order 14/24 (2026-12-13):** ChatGPT works on round 7 (II-beta/II-beta). Running checks, folders under
-  `realization/checks/`: `o14_a2_quartic_b2` (second check of FINDINGS 215 (c)), `o14_a2_endcharts_{a,b}` (A2 one-end reduction),
-  `o14_section8_b` (second check of README Section 8), `o14_bb_inputs_{a,b}` (B-B quoted inputs, exact.cpp for
-  Ib/IIa; check A done, no error); `cgpt_o14_round7_{a,b}` (ChatGPT round 7); and
-  `realization/one_more/order14_gamma_p4/` (exact treatment of the gamma family P4). ChatGPT round 8 done
-  (all 373 assigned; upper bound open): checks `cgpt_o14_round8_{a,b}`, height calibration of the pencil relations
-  `realization/one_more/order14_24_round8_pencil/` (calibration done: heights above about 10,700 bits, no stabilization by 1,024 primes; user: wait for ChatGPT round 9 before the full lift). Round-9 prompt: `realization/prompts/chatgpt_2026-12-13_order14_24_round9.md`. Gamma P4: excluded exactly by `realization/one_more/order14_gamma_p4/` (uncommitted), checks `o14_gamma_p4_{a,b}` running.
-  Also running: `o14_bb_inputs_b`.
+- **Nothing runs** (2026-12-13 afternoon). Weekly plan usage was at 97%; the user will use a weekly reset at 100%.
+- **Order 14 / 24 stages:** every case of ChatGPT's split except the B-B pair II-beta/II-beta is excluded and checked
+  twice, given quoted inputs (FINDINGS 208, 213, 215, 229-231, 233-236, 238; reduction checked in
+  `realization/checks/o14_casesplit_{a,b}/`). Weaker points: README Section 8 sub-case (valuation two, II-beta F4,
+  a_{11,10} = 0) only [M] in the second check; gamma family Gb tests [M]; deg c <= 72 rests on ChatGPT's exact
+  computation rerun once; some hand steps quoted. II-beta/II-beta: 14,757 <= deg tau (FINDINGS 232, 237) and
+  deg tau <= 76,200 (ChatGPT round 9, `cgpt/order14-24/bb/round9/`, NOT checked). Pencil lift impractical (heights
+  > 10,700 bits; round-9 height test negative; `realization/one_more/order14_24_round8_pencil/`).
+- **Waiting for ChatGPT round 10** (prompt `realization/prompts/chatgpt_2026-12-13_order14_24_round10.md` and
+  `..._round10_followup.md`, both sent): close the pole count (upper bound 14,757). When it arrives: read
+  `cgpt/order14-24/bb/round10/`, report to the user, propose two checks (of round 9 and round 10 together); mind the
+  user's plan usage.
 
 ## Committed today (latest)
 - FINDINGS 238: cuts I and Q checked twice. Round-10 prompt and follow-up sent to ChatGPT; waiting.
