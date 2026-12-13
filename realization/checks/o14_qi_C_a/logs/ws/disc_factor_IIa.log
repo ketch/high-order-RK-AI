@@ -1,0 +1,49 @@
+Running as unit: run-r38f7483486ba4806b0ad91363222b217.scope; invocation ID: f9e4c003ceb8466c9e25ce9d29c7d93b
+IIa: Res_D(C, C_D) degree 9305, content 9795655343910289927414127374378322199685019953635854586761351172195852580100362377980500388588279971445028006578182045892155747542163241408019025711432713390103059758886272808308874246217454939865994286058529858105283617941511386720126852986837428252263569606147418585542078099133237733418553550838741223079845633165292723371033903214050613794359420380624667361731522175807190200641144445940691196877698042182643825980456771489467943560527573247932885970357830138307556626259633729273079998428821134906306355844853012506774649454088327765847381141709217072558166061913490443744435572233574470226057761441583594551417388908134094969851617158308870492295694678566419320678603816960000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+primitive part degree 9305
+factored in 28.1 s; unit -1
+product of the factors equals the primitive part: true
+number of factors 17; sum of degree*multiplicity 9305
+  degree 1 multiplicity 26  = 2*a - 1
+  degree 1 multiplicity 162  = 3*a - 5
+  degree 1 multiplicity 162  = 2*a - 3
+  degree 1 multiplicity 285  = a - 2
+  degree 1 multiplicity 1098  = a - 1
+  degree 1 multiplicity 1391  = a
+  degree 2 multiplicity 24  = 3*a^2 - 3*a - 1
+  degree 2 multiplicity 90  = 42*a^2 - 79*a + 39
+  degree 2 multiplicity 520  = 6*a^2 - 15*a + 10
+  degree 4 multiplicity 6  = 6*a^4 - 15*a^3 - 38*a^2 + 129*a - 90
+  degree 4 multiplicity 24  = 126*a^4 - 555*a^3 + 882*a^2 - 571*a + 110
+  degree 4 multiplicity 306  = 378*a^4 - 1593*a^3 + 2292*a^2 - 1189*a + 88
+  degree 5 multiplicity 60  = 108*a^5 - 504*a^4 + 1023*a^3 - 1077*a^2 + 553*a - 87
+  degree 12 multiplicity 3
+  degree 70 multiplicity 1
+  degree 1041 multiplicity 2
+  degree 1081 multiplicity 1
+factor of degree 70 (multiplicity 1): proper factor degrees left after 3 primes: none -> irreducible
+factor of degree 1041 (multiplicity 2): proper factor degrees left after 7 primes: none -> irreducible
+factor of degree 1081 (multiplicity 1): proper factor degrees left after 5 primes: none -> irreducible
+	Command being timed: "~/.juliaup/bin/julia --project=env code/disc_factor.jl IIa w/disc/disc_IIa.txt data/disc_factors_IIa.txt"
+	User time (seconds): 36.51
+	System time (seconds): 0.72
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 874512
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 305197
+	Voluntary context switches: 54
+	Involuntary context switches: 72
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 4144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

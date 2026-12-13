@@ -1,0 +1,15 @@
+K = 429*t**7 - 1287*t**6 + 1485*t**5 - 825*t**4 + 225*t**3 - 27*t**2 + t
+K(1) = 1  K'(0) = 1  kappa = B(K,1) = 1/56
+m_j(D_z f) = j(1-z) m_{j-1}(f) - (j+2) m_j(f) for j = 1..6, and the j = 0 formula: verified
+rows j = 2..6 equal c^j [ j(j-1)DT n_{j-2} + j(Ds-(j+1)(D+T)) n_{j-1} + ((j+1)(j+2-s)-beta) n_j ]: verified
+row 1 equals c( D[cT Jf(1) + (s-2)theta + (1-cT) kappa f_1] - 2T theta - [2(s-3)+beta] n_1 ): verified (by the same substitution)
+theta weights on m_1..m_6: [54, -675, 3300, -7425, 7722, -3003]
+Jf(1) weights on m_1..m_6: [1512, -25200, 138600, -332640, 360360, -144144]
+f_1 weights on m_1..m_6  : [-3024, 75600, -554400, 1663200, -2162160, 1009008]
+rows 5, 6 = j(j-1) Q(j); row 4 = 12 (Q(4) + 2 d D T): verified
+leading coefficient of Q in j: (D - 1)*(T - 1)
+(D,T) = (0,1): Q = 0 forces s = 4, beta = 0; row 3 = -24*d -> d = 0
+(D,T) = (1,0): Q = -beta + 4*j - 3*s + 4 (coefficient of j is 4)
+case {D: 1} : Q affine in j with j-coefficient -4*(T - 1) ; Q = 0 identically, then row 4 = 24*T*d
+case {T: 1} : Q affine in j with j-coefficient (D - 1)*(s - 4) ; Q = 0 identically, then row 4 = 24*D*d
+I-alpha guard argument verified: D T (D-1)(T-1)(D-T) != 0 given d != 0, D != T

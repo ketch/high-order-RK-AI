@@ -1,0 +1,38 @@
+PASS K(1) = 1 and K'(0) = 1
+PASS B(K, t^j) = 0 for j = 1..6
+PASS kappa = B(K,1) = 1/56
+PASS E(0) = 0 and deg E <= 6
+PASS m_j(t^i) = i! j!/(i+j+2)!
+PASS moment matrix invertible
+theta = m_0(f) in terms of m_1..m_6: [54, -675, 3300, -7425, 7722, -3003]
+PASS theta weights 54,-675,3300,-7425,7722,-3003 (bb/README)
+PASS row 2: m_2(E) equals the stated recurrence (physical form)
+PASS row 3: m_3(E) equals the stated recurrence (physical form)
+PASS row 4: m_4(E) equals the stated recurrence (physical form)
+PASS row 5: m_5(E) equals the stated recurrence (physical form)
+PASS row 6: m_6(E) equals the stated recurrence (physical form)
+PASS row 1: m_1(E) equals the stated row 1 (times c, physical form)
+PASS row 3 divisible by c^3 with c-free quotient
+PASS row 4 divisible by c^4 with c-free quotient
+PASS row 5 divisible by c^5 with c-free quotient
+PASS row 6 divisible by c^6 with c-free quotient
+PASS rows 5, 6 have a unique solution (s, beta)
+s    = -2*(3*D*T - 5*D - 5*T + 7)/(D - 1)
+beta = -6*(T - 1)*(2*D**2 - 7*D + 7)/(D - 1)
+PASS row 4 linear in d
+n_2  = 2*(D + T - 1)/(D*T)
+PASS row 3 linear in n_1
+n_1  = -2*(T - 1)*(6*D**2*T - 3*D**2 - 6*D*T + 5*D - 2*T)/(D**2*T**2)
+theta = -2*(T - 1)*(36*D**4*T**2 - 54*D**4*T + 21*D**4 - 72*D**3*T**2 + 141*D**3*T - 68*D**3 - 60*D**2*T + 55*D**2 + 38*D*T**2 - 43*D*T + 6*T**2)/(D**3*T**3*(D - 1))
+PASS row 2 equals c^2 * (stated row 2 with theta = sum w_k c^k n_k)
+PASS row 1 divisible by c
+denominator of P: D**3*T**3*(D - 1)
+denominator of Q: D**2*T**2*(D - 1)
+deg_c P, Q = 6 7
+LC_c P = -45045*D**3*T**3*(D - 1)
+LC_c Q = -1216215*D**3*T**3*(D - 1)
+P(0) = (T - 1)*(36*D**4*T**2 - 54*D**4*T + 21*D**4 - 72*D**3*T**2 + 141*D**3*T - 68*D**3 - 60*D**2*T + 55*D**2 + 38*D*T**2 - 43*D*T + 6*T**2)
+Q(0) = -(T - 1)*(6*D**2*T - 3*D**2 - 6*D*T + 5*D - 2*T)*(6*D**2*T - 6*D**2 - 15*D*T + 14*D + 11*T - 10)
+content_c P = 1
+content_c Q = 1
+ALL CHECKS PASSED

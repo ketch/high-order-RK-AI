@@ -1,0 +1,50 @@
+Running as unit: run-r0c48e3d2af8f4d84a03389cb23a5e14d.scope; invocation ID: ec31a50b298841b1a57b30e8e811e246
+Ib: T = t/u with t factors (-1//24) * (4*a^4*D + 8*a^4 + 4*a^3*D^2 - 12*a^3*D - 50*a^3 - 36*a^2*D^2 + 42*a^2*D + 103*a^2 + 84*a*D^2 - 106*a*D - 70*a - 61*D^2 + 90*D) * a; u bidegree (5,2)
+clearing factors of the scale rows: (1//16) * (4*a^4*D + 8*a^4 + 4*a^3*D^2 - 12*a^3*D - 50*a^3 - 36*a^2*D^2 + 42*a^2*D + 103*a^2 + 84*a*D^2 - 106*a*D - 70*a - 61*D^2 + 90*D)^2 * D^2 * a^2 ; (1//384) * (4*a^4*D + 8*a^4 + 4*a^3*D^2 - 12*a^3*D - 50*a^3 - 36*a^2*D^2 + 42*a^2*D + 103*a^2 + 84*a*D^2 - 106*a*D - 70*a - 61*D^2 + 90*D)^2 * (24*a^5*D - 36*a^5 - 24*a^4*D^2 - 100*a^4*D + 184*a^4 + 128*a^3*D^2 + 96*a^3*D - 340*a^3 - 240*a^2*D^2 + 90*a^2*D + 251*a^2 + 174*a*D^2 - 158*a*D - 50*a - 29*D^2 + 30*D) * D^2 * a^2
+scale resultant: factor bidegree (4,2) multiplicity 14, divides the guard a(a-1)(opening)(vertical) D t u: true
+scale resultant: factor bidegree (0,1) multiplicity 14, divides the guard a(a-1)(opening)(vertical) D t u: true
+scale resultant: factor bidegree (1,0) multiplicity 28, divides the guard a(a-1)(opening)(vertical) D t u: true
+scale resultant: factor bidegree (1,0) multiplicity 1, divides the guard a(a-1)(opening)(vertical) D t u: true
+scale resultant: the curve C with multiplicity 1 (equal to the input curve up to a constant: true)
+scale resultant: factor bidegree (1,0) multiplicity 12, divides the guard a(a-1)(opening)(vertical) D t u: true
+scale resultant: factor bidegree (2,0) multiplicity 6, divides the guard a(a-1)(opening)(vertical) D t u: true
+factor classes: 17; total degree 9305
+degree 1 x 26: candidates [("D=0", 0), ("t=0", 0), ("u=0", 0)]; repeated-root count at candidates E - N = 0; residue gcd(C, C_D) degree at (p,a) = (50021,25011): 6 -> NOT ALL COVERED; every candidate violates D t u != 0
+degree 1 x 162: candidates [("D=0", 1), ("t=0", 1), ("u=0", 0)]; repeated-root count at candidates E - N = 11; residue gcd(C, C_D) degree at (p,a) = (50021,12507): 11 -> all repeated roots are candidates; every candidate violates D t u != 0
+degree 1 x 162: candidates [("D=0", 1), ("t=0", 1), ("u=0", 0)]; repeated-root count at candidates E - N = 11; residue gcd(C, C_D) degree at (p,a) = (50021,2): 11 -> all repeated roots are candidates; every candidate violates D t u != 0
+degree 1 x 285: divides the opening/vertical guard 2*a - 5 [excluded by quoted arguments]
+degree 1 x 1114: divides the opening/vertical guard a - 1 [excluded by quoted arguments]
+degree 1 x 1391: divides the opening/vertical guard a [excluded by quoted arguments]
+degree 2 x 24: candidates [("D=0", 0), ("t=0", 0), ("u=0", 0)]; repeated-root count at candidates E - N = 0; residue gcd(C, C_D) degree at (p,a) = (50051,24655): 6 -> NOT ALL COVERED; every candidate violates D t u != 0
+degree 2 x 90: candidates [("D=0", 1), ("t=0", 0), ("u=0", 0)]; repeated-root count at candidates E - N = 5; residue gcd(C, C_D) degree at (p,a) = (50021,26999): 5 -> all repeated roots are candidates; every candidate violates D t u != 0
+degree 2 x 516: divides the opening/vertical guard 2*a^2 - 6*a + 5 [excluded by quoted arguments]
+degree 4 x 6: candidates [("D=0", 0), ("t=0", 1), ("u=0", 0)]; repeated-root count at candidates E - N = 1; residue gcd(C, C_D) degree at (p,a) = (50023,1360): 1 -> all repeated roots are candidates; every candidate violates D t u != 0
+degree 4 x 24: candidates [("D=0", 0), ("t=0", 1), ("u=0", 0)]; repeated-root count at candidates E - N = 4; residue gcd(C, C_D) degree at (p,a) = (50021,40456): 4 -> all repeated roots are candidates; every candidate violates D t u != 0
+degree 4 x 306: candidates [("D=0", 0), ("t=0", 1), ("u=0", 1)]; repeated-root count at candidates E - N = 17; residue gcd(C, C_D) degree at (p,a) = (50033,38540): 17 -> all repeated roots are candidates; every candidate violates D t u != 0
+degree 5 x 60: candidates [("D=0", 0), ("t=0", 1), ("u=0", 0)]; repeated-root count at candidates E - N = 5; residue gcd(C, C_D) degree at (p,a) = (50033,42574): 5 -> all repeated roots are candidates; every candidate violates D t u != 0
+degree 12 x 3: candidates [("D=0", 0), ("t=0", 0), ("u=0", 0)]; repeated-root count at candidates E - N = 0; residue gcd(C, C_D) degree at (p,a) = (50023,16427): 1 -> NOT ALL COVERED; every candidate violates D t u != 0
+degree 70 x 1: divides the leading coefficient of C in D; place (p,a) = (50021,41552): C has degree 53 and is squarefree there -> no affine critical node
+done
+	Command being timed: "~/.juliaup/bin/julia --project=env code/bwd_crit.jl Ib data/C_Ib.txt data/disc_factors_Ib.txt 50000"
+	User time (seconds): 20.87
+	System time (seconds): 0.58
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 897980
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 209805
+	Voluntary context switches: 7
+	Involuntary context switches: 108
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

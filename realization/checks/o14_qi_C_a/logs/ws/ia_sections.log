@@ -1,0 +1,45 @@
+Running as unit: run-r00ed28038bb34668a9951c42cb27ad49.scope; invocation ID: e5641565507e41b3846366fcb57636ed
+clearing factors: T^3 * D^3 * (D - 1) ; T^3 * D^3 * (D - 1)^2
+== section D=2: C restricted has degree 18
+  factor degree 18 mult 1: c-powers removed (0,0); place (p,D,T) = (200003,2,76681): scale gcd degree 1, traces Any[(1, :ok, 22306)]
+== section D+T=0: C restricted has degree 54
+  factor degree 1 mult 18: on the guard (boundary) X
+  factor degree 36 mult 1: c-powers removed (0,0); place (p,D,T) = (200003,16923,183080): scale gcd degree 1, traces Any[(1, :ok, 108364)]
+== section T=2D: C restricted has degree 54
+  factor degree 1 mult 18: on the guard (boundary) X
+  factor degree 36 mult 1: c-powers removed (0,0); place (p,D,T) = (200003,88425,176850): scale gcd degree 1, traces Any[(1, :ok, 151392)]
+== section D=2T: C restricted has degree 54
+  factor degree 1 mult 18: on the guard (boundary) X
+  factor degree 36 mult 1: c-powers removed (0,0); place (p,D,T) = (200017,47539,123778): scale gcd degree 1, traces Any[(1, :ok, 51447)]
+== section D+T=1: C restricted has degree 54
+  factor degree 1 mult 3: on the guard (boundary) 2*X - 1
+  factor degree 2 mult 3 = 3*X^2 - 3*X - 2: exact over Q[X]/L: c-powers removed (3,3), remaining scale degrees (3,4), gcd degree 0 -> no nonzero common scale
+  factor degree 45 mult 1: c-powers removed (0,0); place (p,D,T) = (200003,177697,22307): scale gcd degree 1, traces Any[(1, :ok, 111809)]
+T-degrees of the scale rows: 3, 4
+Res_T(P,Q) in (D,c): bidegree (34,24), 0.5 s
+factors: [((1, 0), 2), ((1, 0), 1), ((0, 1), 2), ((1, 0), 9), ((0, 4), 1), ((18, 18), 1), ((1, 0), 4)]
+mixed factors: [((18, 18), 1)]
+source point (p,D,T,c) = (1000003,3,647656,156122): factor values [(1, 0, "unit"), (1, 0, "unit"), (0, 1, "unit"), (1, 0, "unit"), (0, 4, "unit"), (18, 18, "ZERO"), (1, 0, "unit")]
+	Command being timed: "~/.juliaup/bin/julia --project=env code/ia_sections.jl data/C_ia.txt 200000"
+	User time (seconds): 12.09
+	System time (seconds): 0.31
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 627660
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 108006
+	Voluntary context switches: 9
+	Involuntary context switches: 40
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

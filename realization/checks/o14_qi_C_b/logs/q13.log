@@ -1,0 +1,14 @@
+PASS n_j = a j(j-1) for j = 3..6
+PASS n_2 = 2a(1+d)
+PASS row j / (j(j-1)) = Q(j) for j = 5, 6 on n_j = j(j-1)
+PASS row 4 = 12 Q(4) + 12 D T (n_2 - 2)
+PASS leading coefficient of Q in j is (1-D)(1-T)
+PASS (D,T) = (0,1): Q == 0 iff s = 4, beta = 0
+PASS (D,T) = (0,1): row 3 forces n_2 = 2
+PASS (D,T) = (1,0): Q == 0 has no solution (linear coefficient 4)
+    Q(j) at (1,0) = -beta + 4*j - 3*s + 4
+PASS {D: 1}: Q has degree <= 1 in j
+PASS {D: 1}: Q(4) = 2 Q(5) - Q(6) (so Q(5) = Q(6) = 0 imply Q(4) = 0)
+PASS {T: 1}: Q has degree <= 1 in j
+PASS {T: 1}: Q(4) = 2 Q(5) - Q(6) (so Q(5) = Q(6) = 0 imply Q(4) = 0)
+ALL CHECKS PASSED

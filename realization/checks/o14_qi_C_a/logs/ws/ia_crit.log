@@ -1,0 +1,87 @@
+Running as unit: run-r92aa93eb9a6c42f4918b236d0215f0a0.scope; invocation ID: b486497798ae4a2591d093d7e6636982
+C: deg_T 18, deg_D 36
+C_T: Res_T(C, C_T) degree 1260 computed in 7.5 s; max coefficient bits 3442
+  removed D^336 (D-1)^224; remaining degree 700
+  factored in 1.1 s; unit/content 1
+  base factor degree 0 multiplicity 10  = 7
+  base factor degree 0 multiplicity 17  = 11
+  base factor degree 0 multiplicity 21  = 13
+  base factor degree 0 multiplicity 42  = 2
+  base factor degree 0 multiplicity 61  = 5
+  base factor degree 0 multiplicity 177  = 3
+  base factor degree 1 multiplicity 10  = 2*x - 1
+  base factor degree 1 multiplicity 12  = x - 3
+  base factor degree 1 multiplicity 18  = 7*x - 11
+  base factor degree 1 multiplicity 48  = 3*x - 5
+  base factor degree 2 multiplicity 3  = 2*x^2 + 3*x + 2
+  base factor degree 2 multiplicity 8  = 3*x^2 - 3*x - 2
+  base factor degree 36 multiplicity 1
+  base factor degree 162 multiplicity 1
+  base factor degree 196 multiplicity 2
+C_D: Res_T(C, C_D) degree 1259 computed in 7.0 s; max coefficient bits 3510
+  removed D^336 (D-1)^220; remaining degree 703
+  factored in 0.1 s; unit/content 1
+  base factor degree 0 multiplicity 15  = 7
+  base factor degree 0 multiplicity 19  = 11
+  base factor degree 0 multiplicity 25  = 13
+  base factor degree 0 multiplicity 38  = 2
+  base factor degree 0 multiplicity 63  = 5
+  base factor degree 0 multiplicity 183  = 3
+  base factor degree 1 multiplicity 10  = 2*x - 1
+  base factor degree 1 multiplicity 15  = x - 3
+  base factor degree 1 multiplicity 20  = 7*x - 11
+  base factor degree 1 multiplicity 48  = 3*x - 5
+  base factor degree 2 multiplicity 3  = 2*x^2 + 3*x + 2
+  base factor degree 2 multiplicity 8  = 3*x^2 - 3*x - 2
+  base factor degree 196 multiplicity 1
+  base factor degree 196 multiplicity 2
+common large factor of degree 196
+leading coefficient C_18(D): degree 36, factors [(0, 6), (36, 1)]
+C_T small base 2*x - 1 (multiplicity 10): deg C(D,.) = 18, common-node gcd degree 2, after removing guard-violating nodes 0
+C_T small base x - 3 (multiplicity 12): deg C(D,.) = 18, common-node gcd degree 2, after removing guard-violating nodes 0
+C_T small base 7*x - 11 (multiplicity 18): deg C(D,.) = 18, common-node gcd degree 3, after removing guard-violating nodes 0
+C_T small base 3*x - 5 (multiplicity 48): deg C(D,.) = 18, common-node gcd degree 5, after removing guard-violating nodes 0
+C_T small base 2*x^2 + 3*x + 2 (multiplicity 3): deg C(D,.) = 18, common-node gcd degree 1, after removing guard-violating nodes 0
+C_T small base 3*x^2 - 3*x - 2 (multiplicity 8): deg C(D,.) = 18, common-node gcd degree 2, after removing guard-violating nodes 2
+   remaining guarded nodes: T^2 + (2*r - 2)*T - r + 5//3; all satisfy D+T=1: true
+C_D small base 2*x - 1 (multiplicity 10): deg C(D,.) = 18, common-node gcd degree 2, after removing guard-violating nodes 0
+C_D small base x - 3 (multiplicity 15): deg C(D,.) = 18, common-node gcd degree 3, after removing guard-violating nodes 0
+C_D small base 7*x - 11 (multiplicity 20): deg C(D,.) = 18, common-node gcd degree 4, after removing guard-violating nodes 0
+C_D small base 3*x - 5 (multiplicity 48): deg C(D,.) = 18, common-node gcd degree 5, after removing guard-violating nodes 0
+C_D small base 2*x^2 + 3*x + 2 (multiplicity 3): deg C(D,.) = 18, common-node gcd degree 1, after removing guard-violating nodes 0
+C_D small base 3*x^2 - 3*x - 2 (multiplicity 8): deg C(D,.) = 18, common-node gcd degree 2, after removing guard-violating nodes 2
+   remaining guarded nodes: T^2 + (2*r - 2)*T - r + 5//3; all satisfy D+T=1: true
+C_D base degree 196: place (p,D,T) = (100019,86535,69588): unique residue node; scale gcd degree 1, traces Any[(1, :ok, 18176)]
+C_D base degree 196: place (p,D,T) = (100049,84311,38462): unique residue node; scale gcd degree 1, traces Any[(1, :ok, 61856)]
+C_D base degree 196: place (p,D,T) = (100003,59369,36982): unique residue node; scale gcd degree 2, traces Any[(2, :ok, 39919*w + 93350), (2, :ok, 60084*w + 93350)]
+C_D base degree 196: place (p,D,T) = (100019,34985,91548): unique residue node; scale gcd degree 2, traces Any[(1, :ok, 70791), (1, :ok, 23524)]
+C_T degree-36 factor (leading coefficient of C vanishes): place (p,D) = (100003,1827), deg C = 17, gcd(C, C_T) degree 0 -> no affine critical node
+C_T degree-36 factor (leading coefficient of C vanishes): place (p,D) = (100019,39319), deg C = 17, gcd(C, C_T) degree 0 -> no affine critical node
+C_T base degree 162: place (p,D,T) = (100043,87494,64786): unique residue node; scale gcd degree 1, traces Any[(1, :ok, 39311)]
+C_T base degree 162: place (p,D,T) = (100057,31336,7124): unique residue node; scale gcd degree 1, traces Any[(1, :ok, 84292)]
+C_T base degree 196: place (p,D,T) = (100003,59369,36982): unique residue node; scale gcd degree 2, traces Any[(2, :ok, 39919*w + 93350), (2, :ok, 60084*w + 93350)]
+C_T base degree 196: place (p,D,T) = (100019,34985,91548): unique residue node; scale gcd degree 2, traces Any[(1, :ok, 70791), (1, :ok, 23524)]
+done
+	Command being timed: "~/.juliaup/bin/julia --project=env code/ia_crit.jl data/C_ia.txt 100000"
+	User time (seconds): 28.51
+	System time (seconds): 0.68
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 993624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 284030
+	Voluntary context switches: 7
+	Involuntary context switches: 69
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

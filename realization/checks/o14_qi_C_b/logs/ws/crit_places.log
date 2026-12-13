@@ -1,0 +1,53 @@
+[X] R_D factor 2*x + (-1) (mult 10): gcd_T(C, C_D) over Q[D]/(g) has degree 2; guard roots removed ['T-D', 'T-D']; on D+T=1: []; remaining degree 0: every common node violates a guard
+[X] R_D factor x + (-3) (mult 15): gcd_T(C, C_D) over Q[D]/(g) has degree 3; guard roots removed ['T', 'T', 'T']; on D+T=1: []; remaining degree 0: every common node violates a guard
+[X] R_D factor 7*x + (-11) (mult 20): gcd_T(C, C_D) over Q[D]/(g) has degree 4; guard roots removed ['T', 'T', 'T', 'T']; on D+T=1: []; remaining degree 0: every common node violates a guard
+[X] R_D factor 3*x + (-5) (mult 48): gcd_T(C, C_D) over Q[D]/(g) has degree 5; guard roots removed ['T', 'T', 'T', 'T', 'T']; on D+T=1: []; remaining degree 0: every common node violates a guard
+[X] R_D factor 2*x^2 + 3*x + 2 (mult 3): gcd_T(C, C_D) over Q[D]/(g) has degree 1; guard roots removed ['T-1']; on D+T=1: []; remaining degree 0: every common node violates a guard
+[X] R_D factor 3*x^2 + (-3)*x + (-2) (mult 8): gcd_T(C, C_D) over Q[D]/(g) has degree 2; guard roots removed []; on D+T=1: ['T+D-1', 'T+D-1']; remaining degree 0: every guarded common node lies on D+T=1
+R_D factor of degree 196 (mult 1):
+   place p=100019 D0=86535: C full degree 18, unique residue node T0=69588; scale gcd degree 1 (factors [(1, 1)]); c0=47344 tau nonzero tau=18176
+   place p=100049 D0=84311: C full degree 18, unique residue node T0=38462; scale gcd degree 1 (factors [(1, 1)]); c0=16983 tau nonzero tau=61856
+R_D factor of degree 196 (mult 2):
+   place p=100003 D0=50685: C full degree 18, unique residue node T0=14967; scale gcd degree 2 (factors [(1, 1), (1, 1)]); c0=52089 tau nonzero tau=68; c0=6171 tau nonzero tau=94828
+   place p=100019 D0=81552: C full degree 18, unique residue node T0=81497; scale gcd degree 2 (factors [(1, 1), (1, 1)]); c0=67847 tau nonzero tau=36536; c0=5099 tau nonzero tau=8369
+[X] R_T factor 2*x + (-1) (mult 10): gcd_T(C, C_T) over Q[D]/(g) has degree 2; guard roots removed ['T-D', 'T-D']; on D+T=1: []; remaining degree 0: every common node violates a guard
+[X] R_T factor x + (-3) (mult 12): gcd_T(C, C_T) over Q[D]/(g) has degree 2; guard roots removed ['T', 'T']; on D+T=1: []; remaining degree 0: every common node violates a guard
+[X] R_T factor 7*x + (-11) (mult 18): gcd_T(C, C_T) over Q[D]/(g) has degree 3; guard roots removed ['T', 'T', 'T']; on D+T=1: []; remaining degree 0: every common node violates a guard
+[X] R_T factor 3*x + (-5) (mult 48): gcd_T(C, C_T) over Q[D]/(g) has degree 5; guard roots removed ['T', 'T', 'T', 'T', 'T']; on D+T=1: []; remaining degree 0: every common node violates a guard
+[X] R_T factor 2*x^2 + 3*x + 2 (mult 3): gcd_T(C, C_T) over Q[D]/(g) has degree 1; guard roots removed ['T-1']; on D+T=1: []; remaining degree 0: every common node violates a guard
+[X] R_T factor 3*x^2 + (-3)*x + (-2) (mult 8): gcd_T(C, C_T) over Q[D]/(g) has degree 2; guard roots removed []; on D+T=1: ['T+D-1', 'T+D-1']; remaining degree 0: every guarded common node lies on D+T=1
+R_T factor of degree 36 (mult 1) = lc_T(C) up to a constant:
+   place p=100003 D0=1827: lc_T(C)=0, C has residue degree 17, gcd(C, C_T) = 1 -> no affine critical point [X at the place, P lifting]
+   place p=100019 D0=39319: lc_T(C)=0, C has residue degree 17, gcd(C, C_T) = 1 -> no affine critical point [X at the place, P lifting]
+R_T factor of degree 162 (mult 1):
+   place p=100043 D0=87494: C full degree 18, unique residue node T0=64786; scale gcd degree 1 (factors [(1, 1)]); c0=54504 tau nonzero tau=39311
+   place p=100057 D0=31336: C full degree 18, unique residue node T0=7124; scale gcd degree 1 (factors [(1, 1)]); c0=14627 tau nonzero tau=84292
+R_T factor of degree 196 (mult 2):
+   place p=100003 D0=50685: C full degree 18, unique residue node T0=14967; scale gcd degree 2 (factors [(1, 1), (1, 1)]); c0=52089 tau nonzero tau=68; c0=6171 tau nonzero tau=94828
+   place p=100019 D0=81552: C full degree 18, unique residue node T0=81497; scale gcd degree 2 (factors [(1, 1), (1, 1)]); c0=67847 tau nonzero tau=36536; c0=5099 tau nonzero tau=8369
+failures: []
+RESULT: ALL EXCLUDED
+time 2.8s
+	Command being timed: "~/rk_o14proof2/venv/bin/python code/places.py . critical"
+	User time (seconds): 3.11
+	System time (seconds): 0.04
+	Percent of CPU this job got: 96%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 67240
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 13000
+	Voluntary context switches: 22
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 80
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

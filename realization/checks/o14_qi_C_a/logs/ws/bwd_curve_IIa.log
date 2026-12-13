@@ -1,0 +1,42 @@
+Running as unit: run-re63b6646d04f4d5e94817c97daf5e9c4.scope; invocation ID: 65a10726a67b4538808d1e58f43c2359
+IIa: cofactors (t, s0, b0, e) bidegrees [(15, 2), (15, 2), (15, 3), (15, 2)]
+T = t/u: primitive numerator bidegree (5, 2), denominator bidegree (5, 2)
+  numerator factors [((4, 2), 1), ((1, 0), 1)]
+  denominator factors [((5, 2), 1)]
+moments n_1..n_6 after removing the common content: bidegrees [(8, 3), (8, 3), (8, 3), (8, 3), (8, 3), (8, 3)], max (8, 3)
+scale rows: P coefficient bidegrees [(14, 6), (14, 6), (14, 6), (14, 6), (14, 6), (14, 6), (14, 6)]
+            Q coefficient bidegrees [(19, 9), (19, 9), (19, 9), (19, 9), (19, 9), (19, 9), (19, 9), (19, 9)]
+Res_c(P,Q): bidegree (212, 96) in 17.1 s
+  factor bidegree (1, 0) multiplicity 1  = a - 2
+  factor bidegree (4, 2) multiplicity 14  (13 terms)
+  factor bidegree (2, 0) multiplicity 6  = 6*a^2 - 15*a + 10
+  factor bidegree (0, 1) multiplicity 14  = D
+  factor bidegree (1, 0) multiplicity 28  = a
+  factor bidegree (90, 54) multiplicity 1  (4168 terms)
+  factor bidegree (1, 0) multiplicity 25  = a - 1
+C: 4168 terms, max coefficient bits 257
+own C equals the table's first form up to a rational factor: true
+total 22.7 s
+	Command being timed: "~/.juliaup/bin/julia --project=env code/bwd_curve.jl IIa ~/rk_o14_round5_runs/work/IIa data"
+	User time (seconds): 24.39
+	System time (seconds): 0.62
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 784184
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 223241
+	Voluntary context switches: 7
+	Involuntary context switches: 74
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 664
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

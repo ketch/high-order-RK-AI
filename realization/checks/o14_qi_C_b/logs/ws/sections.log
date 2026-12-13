@@ -1,0 +1,46 @@
+section D = 2: C restricted has degree 18; factors [(18, 1)]
+   factor of degree 18 ^1: place p=100003 x0=69590 (D0=2, T0=69590); scale gcd degree 1 (factors [(1, 1)]); c0=5278 tau nonzero tau=22021
+   factor of degree 18 ^1: place p=100049 x0=72137 (D0=2, T0=72137); scale gcd degree 1 (factors [(1, 1)]); c0=51547 tau nonzero tau=90659
+section D + T = 0: C restricted has degree 54; factors [(1, 18), (36, 1)]
+   factor x ^18: on a guard (D, T in {0,1} or D = T)
+   factor of degree 36 ^1: place p=100003 x0=24370 (D0=24370, T0=75633); scale gcd degree 1 (factors [(1, 1)]); c0=39149 tau nonzero tau=26382
+   factor of degree 36 ^1: place p=100057 x0=99810 (D0=99810, T0=247); scale gcd degree 1 (factors [(1, 1)]); c0=80632 tau nonzero tau=6231
+section T = 2D: C restricted has degree 54; factors [(1, 18), (36, 1)]
+   factor x ^18: on a guard (D, T in {0,1} or D = T)
+   factor of degree 36 ^1: place p=100003 x0=34564 (D0=34564, T0=69128); scale gcd degree 1 (factors [(1, 1)]); c0=42942 tau nonzero tau=95259
+   factor of degree 36 ^1: place p=100043 x0=96879 (D0=96879, T0=93715); scale gcd degree 1 (factors [(1, 1)]); c0=957 tau nonzero tau=42396
+section D = 2T: C restricted has degree 54; factors [(1, 18), (36, 1)]
+   factor x ^18: on a guard (D, T in {0,1} or D = T)
+   factor of degree 36 ^1: place p=100003 x0=97686 (D0=95369, T0=97686); scale gcd degree 1 (factors [(1, 1)]); c0=12394 tau nonzero tau=46176
+   factor of degree 36 ^1: place p=100019 x0=66968 (D0=33917, T0=66968); scale gcd degree 1 (factors [(1, 1)]); c0=2451 tau nonzero tau=84191
+section D + T = 1: C restricted has degree 54; factors [(45, 1), (1, 3), (2, 3)]
+   factor of degree 45 ^1: place p=100003 x0=99958 (D0=99958, T0=46); scale gcd degree 1 (factors [(1, 1)]); c0=62342 tau nonzero tau=56632
+   factor of degree 45 ^1: place p=100019 x0=87831 (D0=87831, T0=12189); scale gcd degree 1 (factors [(1, 1)]); c0=35374 tau nonzero tau=49507
+   factor 2*x + (-1) ^3: on a guard (D, T in {0,1} or D = T)
+   [X] factor 3*x^2 + (-3)*x + (-2) ^3: over Q[x]/(h) P = c^3 P1, Q = c^3 Q1 with deg P1 = 3, deg Q1 = 4; gcd(P1, Q1) has degree 0 -> no nonzero common scale (excluded since c != 0)
+failures: []
+RESULT: ALL EXCLUDED
+time 0.0s
+	Command being timed: "~/rk_o14proof2/venv/bin/python code/places.py . sections"
+	User time (seconds): 0.30
+	System time (seconds): 0.05
+	Percent of CPU this job got: 75%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 64076
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 12415
+	Voluntary context switches: 24
+	Involuntary context switches: 0
+	Swaps: 0
+	File system inputs: 536
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

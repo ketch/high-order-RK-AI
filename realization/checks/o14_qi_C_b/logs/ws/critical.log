@@ -1,0 +1,58 @@
+lc_T(C) = coeff of T^18: degree 36  factors: [(36, 1)]
+R_D = Res_T(C, C_D): degree 1259, height 3510 bits, time 39.4s
+   removed D^336 (D-1)^220
+   factored in 0.1s; constant 125590025318225581597788015769980739160423019338477642901061572751920725434599583736537128951653515034014265544202673286807021078112125298149281753391027450561523437500000000000000000000000000000000000000
+   factor 2*x + (-1)  multiplicity 10
+   factor x + (-3)  multiplicity 15
+   factor 7*x + (-11)  multiplicity 20
+   factor 3*x + (-5)  multiplicity 48
+   factor 2*x^2 + 3*x + 2  multiplicity 3
+   factor 3*x^2 + (-3)*x + (-2)  multiplicity 8
+   factor degree 196, height 650 bits  multiplicity 1
+   factor degree 196, height 837 bits  multiplicity 2
+   total degree accounted 703 = 703
+R_T = Res_T(C, C_T): degree 1260, height 3442 bits, time 35.4s
+   removed D^336 (D-1)^224
+   factored in 0.1s; constant 1898272752722407620122930623050175292880298926923490490524672004698928906107029673557062447214301530804732689258579067249920991035375614166259765625000000000000000000000000000000000000000000
+   factor 2*x + (-1)  multiplicity 10
+   factor x + (-3)  multiplicity 12
+   factor 7*x + (-11)  multiplicity 18
+   factor 3*x + (-5)  multiplicity 48
+   factor 2*x^2 + 3*x + 2  multiplicity 3
+   factor 3*x^2 + (-3)*x + (-2)  multiplicity 8
+   factor degree 36, height 89 bits  multiplicity 1
+   factor degree 162, height 547 bits  multiplicity 1
+   factor degree 196, height 837 bits  multiplicity 2
+   total degree accounted 700 = 700
+common factor of degree 1: multiplicity 10 in R_D, 10 in R_T
+common factor of degree 1: multiplicity 15 in R_D, 12 in R_T
+common factor of degree 1: multiplicity 20 in R_D, 18 in R_T
+common factor of degree 1: multiplicity 48 in R_D, 48 in R_T
+common factor of degree 2: multiplicity 3 in R_D, 3 in R_T
+common factor of degree 2: multiplicity 8 in R_D, 8 in R_T
+common factor of degree 196: multiplicity 2 in R_D, 2 in R_T
+factor of R_T of degree 36 (multiplicity 1) divides lc_T(C)
+total time 75.4s
+	Command being timed: "~/rk_o14proof2/venv/bin/python code/critical.py ."
+	User time (seconds): 75.26
+	System time (seconds): 0.23
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:15.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 55868
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 113241
+	Voluntary context switches: 1
+	Involuntary context switches: 139
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 336
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

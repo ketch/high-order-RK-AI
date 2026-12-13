@@ -1,0 +1,34 @@
+raw V: degrees (44, 33), raw U: degrees (44, 33)  (0.8s)
+common content of U, V: 3887124130871559703125 [('D - 1', 3), ('T - 1', 5), ('T', 16), ('D', 17)]
+content supported on D T (D-1) (T-1) = 0: True
+U, V after content removal: bidegrees (24, 12) and (24, 12)
+V^6 P(U/V): bidegree (148, 75); exactly divisible by C: True  (1.1s)
+V^7 Q(U/V): bidegree (172, 87); exactly divisible by C: True  (1.5s)
+V divisible by C: False
+residue control at p = 100003: U/V equals the common scale at 101 of 101 random points of C
+Res_T(P, Q) factors involving both c and D: degrees (c, D, T) and multiplicity: [((18, 18, 0), 1)]
+other factors: [('D - 1', 1), ('3*D - 5', 1), ('1001*c^4 - 1716*c^3 + 990*c^2 - 220*c + 15', 1), ('c', 2), ('D', 4)]
+time 1.6s
+	Command being timed: "~/rk_o14proof2/venv/bin/python code/scale.py ."
+	User time (seconds): 1.86
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 86756
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 32049
+	Voluntary context switches: 1
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

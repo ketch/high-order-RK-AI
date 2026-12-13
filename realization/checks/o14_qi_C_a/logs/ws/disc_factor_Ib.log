@@ -1,0 +1,49 @@
+Running as unit: run-r66f8b6434fb54b2fbe513760f4146091.scope; invocation ID: 977a7655a59b4957bdb11a722ac29e3f
+Ib: Res_D(C, C_D) degree 9305, content 224429351223249397763930309916889407363673544610468044936223326610323495154305786168557260304145992227323299866045526124953887097075922959742683596768833798017894124290947814477547893226322558008558728329158137990754149885679647442257390557916956206568714727035852969110783256586064258890217522743330608943695594529500110821139659019503919669370072887431774540943046364600484465118603559576341411257999904977242498720782211952563119713608557506897112423088734979997371583559342887496324869740877877606796663412146530882995325343539974666718799532958500156463831982356804273884798160367586132455267137391221579671477528535097446712555076343148602104768091490598659751374856242175465779193062000893191645440599433570935190964115193844999156457213034354619092251944507033291350175125074359876567325481106125900383908958439046446970247429691939134733514014311949401385223275702578763309979693119411890743700914218735932439407165969361503815790632573433129380828217036634012780994159345928870704881322732464347678140006400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+primitive part degree 9305
+factored in 23.2 s; unit 1
+product of the factors equals the primitive part: true
+number of factors 17; sum of degree*multiplicity 9305
+  degree 1 multiplicity 26  = 2*a - 1
+  degree 1 multiplicity 162  = 4*a - 7
+  degree 1 multiplicity 162  = a - 2
+  degree 1 multiplicity 285  = 2*a - 5
+  degree 1 multiplicity 1114  = a - 1
+  degree 1 multiplicity 1391  = a
+  degree 2 multiplicity 24  = 2*a^2 - 2*a - 1
+  degree 2 multiplicity 90  = 14*a^2 - 30*a + 19
+  degree 2 multiplicity 516  = 2*a^2 - 6*a + 5
+  degree 4 multiplicity 6  = 2*a^4 - 9*a^3 - 3*a^2 + 46*a - 45
+  degree 4 multiplicity 24  = 42*a^4 - 209*a^3 + 377*a^2 - 274*a + 55
+  degree 4 multiplicity 306  = 7*a^4 - 36*a^3 + 67*a^2 - 52*a + 13
+  degree 5 multiplicity 60  = 12*a^5 - 68*a^4 + 172*a^3 - 225*a^2 + 140*a - 22
+  degree 12 multiplicity 3
+  degree 70 multiplicity 1
+  degree 1033 multiplicity 2
+  degree 1089 multiplicity 1
+factor of degree 70 (multiplicity 1): proper factor degrees left after 4 primes: none -> irreducible
+factor of degree 1033 (multiplicity 2): proper factor degrees left after 4 primes: none -> irreducible
+factor of degree 1089 (multiplicity 1): proper factor degrees left after 3 primes: none -> irreducible
+	Command being timed: "~/.juliaup/bin/julia --project=env code/disc_factor.jl Ib w/disc/disc_Ib.txt data/disc_factors_Ib.txt"
+	User time (seconds): 29.57
+	System time (seconds): 0.70
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 843784
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 293047
+	Voluntary context switches: 49
+	Involuntary context switches: 100
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3904
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
