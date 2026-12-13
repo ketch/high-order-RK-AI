@@ -1,0 +1,270 @@
+### build (FLINT-only default Linux build)
+moments [(4, 4), (4, 4), (4, 4), (4, 4), (4, 4), (4, 4)]
+guards [(1, 0), (0, 1), (1, 3), (8, 6), (16, 12), (18, 14), (2, 2)]
+3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0] sympy 1.14.0 numpy 2.3.5
+3.6.0
+	User time (seconds): 14.70
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.08
+	Maximum resident set size (kbytes): 195164
+	Exit status: 0
+
+### pencil target (two layers at 1,000,003, then three layers at 1,000,003), FLINT-only build
+1 samples, degree:rows 0:324 1:324 null45=29484 null46=30132 lower=0 cpu=0.14
+5 samples, degree:rows 2:324 3:324 null45=28188 null46=28836 lower=648 cpu=0.80
+10 samples, degree:rows 5:648 null45=26568 null46=27216 lower=1620 cpu=1.91
+15 samples, degree:rows 7:324 8:324 null45=24948 null46=25596 lower=2268 cpu=3.34
+20 samples, degree:rows 10:648 null45=23328 null46=23976 lower=3240 cpu=5.10
+25 samples, degree:rows 12:324 13:324 null45=21708 null46=22356 lower=3888 cpu=7.17
+30 samples, degree:rows 15:648 null45=20088 null46=20736 lower=4860 cpu=9.58
+35 samples, degree:rows 17:324 18:324 null45=18468 null46=19116 lower=5508 cpu=12.29
+40 samples, degree:rows 20:648 null45=16848 null46=17496 lower=6480 cpu=15.34
+45 samples, degree:rows 22:324 23:324 null45=15228 null46=15876 lower=7128 cpu=18.71
+50 samples, degree:rows 25:648 null45=13608 null46=14256 lower=8100 cpu=22.40
+55 samples, degree:rows 27:324 28:324 null45=11988 null46=12636 lower=8748 cpu=26.41
+60 samples, degree:rows 30:648 null45=10368 null46=11016 lower=9720 cpu=30.75
+65 samples, degree:rows 32:324 33:324 null45=8748 null46=9396 lower=10368 cpu=35.41
+70 samples, degree:rows 35:648 null45=7128 null46=7776 lower=11340 cpu=40.40
+75 samples, degree:rows 37:324 38:324 null45=5508 null46=6156 lower=11988 cpu=45.70
+80 samples, degree:rows 40:648 null45=3888 null46=4536 lower=12960 cpu=51.33
+85 samples, degree:rows 42:324 43:324 null45=2268 null46=2916 lower=13608 cpu=57.28
+90 samples, degree:rows 45:648 null45=648 null46=1296 lower=14580 cpu=63.56
+95 samples, degree:rows 47:324 48:324 null45=0 null46=0 lower=15228 cpu=70.14
+100 samples, degree:rows 50:648 null45=0 null46=0 lower=16200 cpu=77.07
+105 samples, degree:rows 52:324 53:324 null45=0 null46=0 lower=16848 cpu=84.31
+110 samples, degree:rows 53:31 54:293 56:293 57:31 null45=0 null46=0 lower=17465 cpu=91.93
+112 samples, degree:rows 53:31 54:293 58:293 59:31 null45=0 null46=0 lower=17465 cpu=95.14
+training controls pass, first relation rows on four held-out fibres: pass
+canonical rows pass training controls
+1 samples, degree:rows 0:648 1:324 null45=44388 null46=45360 lower=0 cpu=0.29
+5 samples, degree:rows 1:324 2:648 null45=43092 null46=44064 lower=972 cpu=1.75
+10 samples, degree:rows 3:648 4:324 null45=41472 null46=42444 lower=1944 cpu=4.06
+15 samples, degree:rows 5:972 null45=39852 null46=40824 lower=3240 cpu=7.08
+20 samples, degree:rows 6:324 7:648 null45=38232 null46=39204 lower=4212 cpu=10.68
+25 samples, degree:rows 8:648 9:324 null45=36612 null46=37584 lower=5184 cpu=14.87
+30 samples, degree:rows 10:972 null45=34992 null46=35964 lower=6480 cpu=19.75
+35 samples, degree:rows 11:324 12:648 null45=33372 null46=34344 lower=7452 cpu=25.23
+40 samples, degree:rows 13:648 14:324 null45=31752 null46=32724 lower=8424 cpu=31.31
+45 samples, degree:rows 15:972 null45=30132 null46=31104 lower=9720 cpu=38.08
+50 samples, degree:rows 16:324 17:648 null45=28512 null46=29484 lower=10692 cpu=45.45
+55 samples, degree:rows 18:648 19:324 null45=26892 null46=27864 lower=11664 cpu=53.42
+60 samples, degree:rows 20:972 null45=25272 null46=26244 lower=12960 cpu=62.06
+65 samples, degree:rows 21:324 22:648 null45=23652 null46=24624 lower=13932 cpu=71.32
+70 samples, degree:rows 23:648 24:324 null45=22032 null46=23004 lower=14904 cpu=81.17
+75 samples, degree:rows 25:972 null45=20412 null46=21384 lower=16200 cpu=91.70
+80 samples, degree:rows 26:324 27:648 null45=18792 null46=19764 lower=17172 cpu=102.84
+85 samples, degree:rows 28:648 29:324 null45=17172 null46=18144 lower=18144 cpu=114.58
+90 samples, degree:rows 30:972 null45=15552 null46=16524 lower=19440 cpu=127.02
+95 samples, degree:rows 31:324 32:648 null45=13932 null46=14904 lower=20412 cpu=140.10
+100 samples, degree:rows 33:648 34:324 null45=12312 null46=13284 lower=21384 cpu=153.85
+105 samples, degree:rows 35:972 null45=10692 null46=11664 lower=22680 cpu=168.46
+110 samples, degree:rows 36:324 37:648 null45=9072 null46=10044 lower=23652 cpu=183.42
+115 samples, degree:rows 38:648 39:324 null45=7452 null46=8424 lower=24624 cpu=199.19
+120 samples, degree:rows 40:972 null45=5832 null46=6804 lower=25920 cpu=215.48
+125 samples, degree:rows 41:324 42:648 null45=4212 null46=5184 lower=26892 cpu=232.99
+130 samples, degree:rows 43:648 44:324 null45=2592 null46=3564 lower=27864 cpu=250.85
+135 samples, degree:rows 45:972 null45=972 null46=1944 lower=29160 cpu=269.63
+140 samples, degree:rows 46:324 47:648 null45=0 null46=324 lower=30132 cpu=288.90
+145 samples, degree:rows 48:648 49:324 null45=0 null46=0 lower=31104 cpu=308.91
+150 samples, degree:rows 50:972 null45=0 null46=0 lower=32400 cpu=329.55
+155 samples, degree:rows 50:38 51:610 53:286 54:38 null45=0 null46=0 lower=33010 cpu=350.99
+160 samples, degree:rows 50:38 51:610 58:286 59:38 null45=0 null46=0 lower=33010 cpu=374.25
+163 samples, degree:rows 50:38 51:610 61:286 62:38 null45=0 null46=0 lower=33010 cpu=389.17
+training controls pass, first relation rows on four held-out fibres: pass
+	User time (seconds): 488.18
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:08.86
+	Maximum resident set size (kbytes): 494320
+	Exit status: 0
+
+### prime 1000033 target, FLINT-only build
+1 samples, degree:rows 0:324 1:324 null45=29484 null46=30132 lower=0 cpu=0.14
+5 samples, degree:rows 2:324 3:324 null45=28188 null46=28836 lower=648 cpu=0.80
+10 samples, degree:rows 5:648 null45=26568 null46=27216 lower=1620 cpu=1.92
+15 samples, degree:rows 7:324 8:324 null45=24948 null46=25596 lower=2268 cpu=3.35
+20 samples, degree:rows 10:648 null45=23328 null46=23976 lower=3240 cpu=5.11
+25 samples, degree:rows 12:324 13:324 null45=21708 null46=22356 lower=3888 cpu=7.19
+30 samples, degree:rows 15:648 null45=20088 null46=20736 lower=4860 cpu=9.60
+35 samples, degree:rows 17:324 18:324 null45=18468 null46=19116 lower=5508 cpu=12.33
+40 samples, degree:rows 20:648 null45=16848 null46=17496 lower=6480 cpu=15.39
+45 samples, degree:rows 22:324 23:324 null45=15228 null46=15876 lower=7128 cpu=18.77
+50 samples, degree:rows 25:648 null45=13608 null46=14256 lower=8100 cpu=22.48
+55 samples, degree:rows 27:324 28:324 null45=11988 null46=12636 lower=8748 cpu=26.50
+60 samples, degree:rows 30:648 null45=10368 null46=11016 lower=9720 cpu=30.86
+65 samples, degree:rows 32:324 33:324 null45=8748 null46=9396 lower=10368 cpu=35.54
+70 samples, degree:rows 35:648 null45=7128 null46=7776 lower=11340 cpu=40.56
+75 samples, degree:rows 37:324 38:324 null45=5508 null46=6156 lower=11988 cpu=45.88
+80 samples, degree:rows 40:648 null45=3888 null46=4536 lower=12960 cpu=51.54
+85 samples, degree:rows 42:324 43:324 null45=2268 null46=2916 lower=13608 cpu=57.50
+90 samples, degree:rows 45:648 null45=648 null46=1296 lower=14580 cpu=63.80
+95 samples, degree:rows 47:324 48:324 null45=0 null46=0 lower=15228 cpu=70.42
+100 samples, degree:rows 50:648 null45=0 null46=0 lower=16200 cpu=77.37
+105 samples, degree:rows 52:324 53:324 null45=0 null46=0 lower=16848 cpu=84.63
+110 samples, degree:rows 53:31 54:293 56:293 57:31 null45=0 null46=0 lower=17465 cpu=92.28
+112 samples, degree:rows 53:31 54:293 58:293 59:31 null45=0 null46=0 lower=17465 cpu=95.51
+training controls pass, first relation rows on four held-out fibres: pass
+canonical rows pass training controls
+	User time (seconds): 98.18
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:38.44
+	Maximum resident set size (kbytes): 215580
+	Exit status: 0
+
+### build with CBLAS_FLAGS=-lblas (system OpenBLAS 0.3.26), two-layer runs at both primes
+	User time (seconds): 15.05
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.45
+	Maximum resident set size (kbytes): 194380
+	Exit status: 0
+110 samples, degree:rows 53:31 54:293 56:293 57:31 null45=0 null46=0 lower=17465 cpu=22.48
+112 samples, degree:rows 53:31 54:293 58:293 59:31 null45=0 null46=0 lower=17465 cpu=23.16
+training controls pass, first relation rows on four held-out fibres: pass
+canonical rows pass training controls
+	User time (seconds): 24.66
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.90
+	Maximum resident set size (kbytes): 226156
+	Exit status: 0
+110 samples, degree:rows 53:31 54:293 56:293 57:31 null45=0 null46=0 lower=17465 cpu=22.49
+112 samples, degree:rows 53:31 54:293 58:293 59:31 null45=0 null46=0 lower=17465 cpu=23.16
+training controls pass, first relation rows on four held-out fibres: pass
+canonical rows pass training controls
+	User time (seconds): 24.68
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.91
+	Maximum resident set size (kbytes): 226340
+	Exit status: 0
+cmp FLINT-only rows vs CBLAS rows:
+1000003 identical
+1000033 identical
+cbcc8c797419784446cf5b46bdd73ec38259fea3ddf61115c3b069b94150414e  rows
+ea518824fe0baa1438ccc00dc9bd626c671742cf7ca0f1df83b7053379b37148  rows-1000033
+
+### content 1000003 and 1000033 (detprobe), then content.py
+finite 2352 infinity 356
+exponent 1 degree 13 k^13+164273*k^12+917974*k^11+313265*k^10+723259*k^9+476738*k^8+912375*k^7+233966*k^6+356201*k^5+817570*k^4+794477*k^3+933196*k^2+950477*k+313479
+exponent 4 degree 4 k^4+449995*k^3+775018*k^2+499984*k+500009
+exponent 5 degree 3 k^3+136363*k^2+500001*k+772729
+exponent 6 degree 51 k^51+481065*k^50+932778*k^49+497063*k^48+105715*k^47+89392*k^46+413755*k^45+834659*k^44+594769*k^43+158628*k^42+985373*k^41+732657*k^40+599693*k^39+390420*k^38+6872*k^37+804720*k^36+508189*k^35+123567*k^34+169877*k^33+727617*k^32+246591*k^31+366115*k^30+995585*k^29+782371*k^28+538328*k^27+159515*k^26+510170*k^25+877717*k^24+934764*k^23+331780*k^22+284301*k^21+686485*k^20+296387*k^19+739310*k^18+196960*k^17+910765*k^16+842165*k^15+811466*k^14+999693*k^13+572372*k^12+768260*k^11+994708*k^10+619012*k^9+699873*k^8+553846*k^7+306118*k^6+816901*k^5+450067*k^4+675675*k^3+27365*k^2+876848*k+3546
+exponent 10 degree 1 k+666667
+exponent 30 degree 3 k^3+166665*k^2+277780*k+166667
+exponent 54 degree 1 k+1000001
+exponent 58 degree 2 k^2+499999*k+333336
+exponent 72 degree 1 k+833335
+exponent 204 degree 1 k+1000002
+exponent 240 degree 2 k^2+888889*k+333336
+exponent 250 degree 1 k+500000
+exponent 726 degree 1 k
+finite 2352 infinity 356
+exponent 1 degree 13 k^13+693764*k^12+269832*k^11+197087*k^10+65610*k^9+555660*k^8+653537*k^7+267066*k^6+667011*k^5+939606*k^4+877998*k^3+153005*k^2+466861*k+392396
+exponent 4 degree 4 k^4+950025*k^3+525033*k^2+499999*k+500024
+exponent 5 degree 3 k^3+45455*k^2+500016*k+590928
+exponent 6 degree 51 k^51+103806*k^50+490931*k^49+118331*k^48+241121*k^47+611489*k^46+548992*k^45+462037*k^44+271371*k^43+466537*k^42+60337*k^41+720111*k^40+669825*k^39+173032*k^38+611039*k^37+369125*k^36+151053*k^35+753180*k^34+81899*k^33+483209*k^32+308980*k^31+251490*k^30+426167*k^29+900411*k^28+916653*k^27+564150*k^26+488973*k^25+876180*k^24+479189*k^23+247599*k^22+757852*k^21+687785*k^20+560732*k^19+342762*k^18+530343*k^17+619057*k^16+37945*k^15+864093*k^14+446578*k^13+491831*k^12+844749*k^11+815252*k^10+714438*k^9+546247*k^8+268398*k^7+791959*k^6+270357*k^5+929265*k^4+121581*k^3+634764*k^2+596884*k+291762
+exponent 10 degree 1 k+666687
+exponent 30 degree 3 k^3+166670*k^2+944477*k+166672
+exponent 54 degree 1 k+1000031
+exponent 58 degree 2 k^2+500014*k+333346
+exponent 72 degree 1 k+833360
+exponent 204 degree 1 k+1000032
+exponent 240 degree 2 k^2+222227*k+333346
+exponent 250 degree 1 k+500015
+exponent 726 degree 1 k
+1 unrecovered degree 13
+4 (40*k**4 - 254*k**3 + 627*k**2 - 700*k + 300)/40
+5 (22*k**3 - 23*k**2 - 11*k - 13)/22
+6 unrecovered degree 51
+10 (3*k - 5)/3
+30 (18*k**3 - 39*k**2 + 25*k - 3)/18
+54 k - 2
+58 (6*k**2 - 15*k + 10)/6
+72 (6*k - 5)/6
+204 k - 1
+240 (9*k**2 - 23*k + 15)/9
+250 (2*k - 3)/2
+726 k
+	User time (seconds): 17.87
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.92
+	Maximum resident set size (kbytes): 45352
+	Exit status: 0
+	User time (seconds): 17.97
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.04
+	Maximum resident set size (kbytes): 45236
+	Exit status: 0
+
+### height probes
+-- first 5 primes
+training primes 4 bits 85 withheld 1
+consistent nonzero probes, index / numerator bits / denominator bits []
+all consistent, including zero 6 of 24
+-- first 256 primes
+training primes 248 bits 5209 withheld 8
+consistent nonzero probes, index / numerator bits / denominator bits []
+all consistent, including zero 6 of 24
+-- first 512 primes
+training primes 504 bits 10586 withheld 8
+consistent nonzero probes, index / numerator bits / denominator bits []
+all consistent, including zero 6 of 24
+-- first 1024 primes
+training primes 1016 bits 21342 withheld 8
+consistent nonzero probes, index / numerator bits / denominator bits []
+all consistent, including zero 6 of 24
+-- primes 513-1024 only
+training primes 504 bits 10588 withheld 8
+consistent nonzero probes, index / numerator bits / denominator bits []
+all consistent, including zero 6 of 24
+
+### per-prime height jobs (CBLAS build, /usr/bin/time -v)
+jobs ok 1024 not ok 0 []
+user s: min 25.2 median 26.7 max 28.4 sum 27375
+wall s: min 25.9 median 27.5 max 36.7 sum 28888
+peak RSS MiB: min 220.4 median 221.0 max 221.5 sum 226319
+
+### packed mode, prime 2097169 (CBLAS build), then lift8 control
+training controls pass, first relation rows on four held-out fibres: pass
+canonical rows pass training controls
+residue-2097169: 46110392 bytes
+10 slots, training bits 30, common denominator bits 7, 2 extensions, 2 held out
+no stable reconstruction at coefficient 9
+common denominator 77 recovered, corrupted residue rejected
+	User time (seconds): 25.55
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.26
+	Maximum resident set size (kbytes): 226364
+	Exit status: 0
+
+### CRT / rational reconstruction timing (bench_crt.cpp)
+n 1024 modulus bits 21510: CRT 8.58e-05 s per slot, rational reconstruction 0.000379 s per slot (131 of 200 found)
+n 6250 modulus bits 131443: CRT 0.00106 s per slot, rational reconstruction 0.00565 s per slot (24 of 40 found)
+n 25000 modulus bits 527975: CRT 0.0067 s per slot, rational reconstruction 0.0393 s per slot (6 of 8 found)
+	User time (seconds): 1.03
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.05
+	Maximum resident set size (kbytes): 22224
+	Exit status: 0
+
+### synthetic controls for height.py probe (synthetic_probe.py: real primes and signatures, 24 known fractions)
+-- numerator 7000 bits, denominator 7000 bits, first 512 primes
+training primes 504 bits 10586 withheld 8
+consistent nonzero probes, index / numerator bits / denominator bits [] ...]
+all consistent, including zero 0 of 24
+-- numerator 7000 bits, denominator 7000 bits, first 1024 primes
+training primes 1016 bits 21342 withheld 8
+consistent nonzero probes, index / numerator bits / denominator bits [(0, 7000, 7000), (1, 7000, 7000), (2, 70 ...]
+all consistent, including zero 24 of 24
+-- numerator 11000 bits, denominator 11000 bits, first 512 primes
+training primes 504 bits 10586 withheld 8
+consistent nonzero probes, index / numerator bits / denominator bits [] ...]
+all consistent, including zero 0 of 24
+-- numerator 11000 bits, denominator 11000 bits, first 1024 primes
+training primes 1016 bits 21342 withheld 8
+consistent nonzero probes, index / numerator bits / denominator bits [] ...]
+all consistent, including zero 0 of 24
+-- numerator 2000 bits, denominator 15000 bits, first 512 primes
+training primes 504 bits 10586 withheld 8
+consistent nonzero probes, index / numerator bits / denominator bits [] ...]
+all consistent, including zero 0 of 24
+-- numerator 2000 bits, denominator 15000 bits, first 1024 primes
+training primes 1016 bits 21342 withheld 8
+consistent nonzero probes, index / numerator bits / denominator bits [] ...]
+all consistent, including zero 0 of 24
+
+### probes that are zero at every one of the 1,024 primes: indices 0 4 8 12 16 20 = (row, power of k, column) (0,1,1) (19,1,1) (30,1,1) (31,1,1) (160,1,1) (323,1,1); all 1,024 leading-position signatures equal
+
+### cross-check at height prime 2097169: FLINT-only pencil2 + lift8 pack vs CBLAS packed residue
+112 samples, degree:rows 53:31 54:293 58:293 59:31 null45=0 null46=0 lower=17465 cpu=95.26
+training controls pass, first relation rows on four held-out fibres: pass
+canonical rows pass training controls
+RESIDUES_IDENTICAL (cmp of the two 46,110,392-byte residue files)
+User time 98.70 s, peak RSS 215344 kB

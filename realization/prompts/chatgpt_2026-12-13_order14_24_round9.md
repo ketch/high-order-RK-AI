@@ -27,3 +27,9 @@ Continue `cgpt/order14-24/` (same folder, same standards and labels [P], [X], [M
 - Scripts with fixed seeds and stated primes; exact certificates we can check independently; controls. Keep `run_all.sh` reproducible and single-threaded; put anything above 1 GB or a few minutes in a separate target, with its needs stated (we can run up to about 60 single-threaded jobs on the workstation, each under 32 GB).
 - State library versions (SymPy 1.12 breaks some earlier scripts).
 - msolve as before: the build from current source (`HEAD-f5216f9`), coefficients reduced modulo the prime in every prime-field input.
+
+## Addendum: height calibration results (2026-12-13)
+
+Step 1 of `pencil.md` reproduces `bb/round8/checks.log` exactly (two- and three-layer histograms, both primes, detprobe and the content table; the degree-13 and degree-51 groups are still unresolved). On Linux the CBLAS build (one thread) gives byte-identical exports and is about 4x faster than FLINT-only.
+
+Height calibration: with 256, 512 and 1,024 primes (training bits 5,209, 10,586, 21,342) only the 6 identically zero probes reconstruct; **none of the 18 nonzero probes stabilizes**. No bad prime was found (all 1,024 leading-position signatures agree; primes 513-1,024 alone also fail). So each nonzero probe has a numerator or denominator above about 10,700 bits [H]. A synthetic test shows the balanced reconstruction misses very unbalanced fractions (2,000-bit numerators over 15,000-bit denominators are not recovered from 1,024 primes). Costs per prime: 27 s, 221 MiB; packed residues 46 MB per prime. Estimated discovery for b = 65,536 bits: 6,250 primes, 46 core-hours, 288 GB; b = 262,144: 25,000 primes, 185 core-hours, 1.15 TB (near our disk limit). The exact checks (446 fibres, determinant content) are not included. This makes request 1 (a route without lifting full rows) more important; if the pencil stays, please suggest a lower-height normalization of the rows.
