@@ -12,13 +12,12 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
 - **(User, 2026-12-10) The next lower bound of the form "at least g more stages per order beyond some order".** Now: about 3 per order (6q - 18, growth10 + growth11: the increments of d_k average at least 3 per degree from degree 9/13 on). d_(k+2) >= d_k + 7 holds for k >= 37 (`realization/growth13/`, FINDINGS 173; before: k >= 42 from the count of `superlinear/step_two`, not 55 as this entry first said). Target: d_(k+2) >= d_k + 7 from a small degree K0, i.e. exclude (2,4), (3,3), (3,2) and (4,2) (the average 3.5 per degree needs all but (4,2)); about 3.5 stages per order. Needed lemmas (growth13/NOTES.md Section 3): a bound on rows with two alpha and four beta while no row acts as 0; bounds on rows with three alpha; the analog of growth10 Lemmas 4 and 5 for b = 3. `count13.make` takes hypothetical rules, so the gain of a candidate lemma can be computed first. First test with the measurements of the previous item (searches modulo small primes for ends with these increments at k = 10..20), then a proof in the style of growth10-growth12.
 - **Order 14 with 24 stages** (lower bound 24, best method 25; FINDINGS 60, 74). Excluding 24 stages for linear problems
   raises the lower bound for all explicit methods to 25 and settles order 14. Case split: `cgpt/order14-24/README.md`
-  (ChatGPT, rounds 1-6). Excluded: branch 1, over Q (FINDINGS 208); the three A2 subcases, over characteristic 0 given
-  quoted inputs (FINDINGS 215, 233); the B-B pairs I-alpha/II-beta (FINDINGS 213),
-  the five pairs involving I-beta or II-alpha (FINDINGS 229), I-alpha/I-alpha, I-alpha/I-beta, I-alpha/II-alpha
-  (FINDINGS 230); branch 2, given quoted inputs (FINDINGS 231); the A2 one-end reduction is checked twice (FINDINGS 234); the necessity of the round-4 cuts I and Q is checked twice (FINDINGS 238). Open: the B-B pair II-beta/II-beta (ChatGPT's round-6
-  pilot runs: `realization/one_more/order14_24_round6_runs/`); in branch 1, README Section 8, valuation two, II-beta F4 with a_{11,10} = 0 (second check only modulo three primes; `realization/checks/o14_section8_b/`; the rest of Section 8 is checked twice); the gamma family Gb of the lower-bound framework (its tests [M]; P4 now exact, FINDINGS 235). The reduction (README Sections 1-10) was checked twice on
-  2026-12-12 (`realization/checks/o14_casesplit_{a,b}/`): the case list is complete given these inputs (check A's rerun of
-  ChatGPT's Section 1-9 programs reproduces its log).
+  (ChatGPT, rounds 1-10; reduction checked twice, `realization/checks/o14_casesplit_{a,b}/`). Every case is excluded,
+  given quoted inputs and each checked twice (FINDINGS 208, 213, 215, 229-235, 238-240), except one: README Section 8,
+  valuation two, II-beta F4 with a_{11,10} = 0, whose second check holds only modulo three primes
+  (`realization/checks/o14_section8_b/`). Next: an exact second check of that sub-case; then a review of the quoted
+  inputs (first-pivot proof, later-pivot elimination, round-4 coverage, the lower-bound framework of
+  `realization/one_more/order14_proof5/`) and a single write-up of the proof.
 - **Order 15 with 27 stages** (lower bound 27, best method 28). A 27-stage tableau of linear order 15 exists modulo 31 but
   none of 32 lifts modulo 31^2 (`realization/one_more/order15_27c/`, unchecked); no real tableau found numerically. Next:
   decide between an exclusion proof (as at order 14) and a search for real 27-stage linear tableaux.

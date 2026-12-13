@@ -1,0 +1,32 @@
+[q] base 6*x^2 - 15*x + 10  (base field degree 2)  X* = a  S = 300
+fibre degree 324 (sheets at X = infinity: 0)
+multiplicity of X* in the fibre: 98
+  pruned:  1/1d20m1  (field degree above 8): sheets per base root 20 / base degree
+  edge  1/2d6m1 S1=200 cols=298
+  pruned:  1/2d40m1  (field degree above 8): sheets per base root 80 / base degree
+  edge  1/2d2m2 S1=200 cols=298
+  edge  1/2d2m2 S1=200 cols=298
+  edge  1/2d2m2 S1=200 cols=298
+  edge  1/2d2m5 S1=200 cols=298
+  edge  1/2d2m10 S1=200 cols=298
+  pruned:  1/2d2m10 1/1d20m1  (field degree above 8): sheets per base root 40 / base degree
+  edge  1/2d2m5 1/1d2m5 S1=195 cols=149
+  pruned:  1/2d2m5 1/1d2m5 1/1d10m1  (field degree above 8): sheets per base root 20 / base degree
+  edge  1/2d2m2 1/1d4m1 S1=198 cols=149
+  edge  1/2d2m2 1/1d4m1 S1=198 cols=149
+  edge  1/2d2m2 1/1d4m1 S1=198 cols=149
+  leaf: 1/2d2m2 1/1d4m1  e=2  absdeg=4  S=198
+  leaf: 1/2d2m2 1/1d4m1  e=2  absdeg=4  S=198
+  leaf: 1/2d2m2 1/1d4m1  e=2  absdeg=4  S=198
+  leaf: 1/2d6m1  e=2  absdeg=6  S=200
+  sheets accounted (per base root): 98 of 98; tree time 649.7 s
+  leaf  1/2d2m2 1/1d4m1: evaluation failed at precision 20: inverting a series that is zero to its precision
+RESULT [q] leaf: 1/2d2m2 1/1d4m1 | e=2 absdeg=4 | prec 40 | vals X E3 n6 D u T c s beta delta: 0 2 0 0 2 0 2 0 0 0 | v(h) 24 | v(tau) 4 | identity ok true | 91.6 s
+  leaf  1/2d2m2 1/1d4m1: evaluation failed at precision 20: inverting a series that is zero to its precision
+RESULT [q] leaf: 1/2d2m2 1/1d4m1 | e=2 absdeg=4 | prec 40 | vals X E3 n6 D u T c s beta delta: 0 2 0 0 2 0 2 0 0 0 | v(h) 24 | v(tau) 5 | identity ok true | 65.3 s
+  leaf  1/2d2m2 1/1d4m1: evaluation failed at precision 20: inverting a series that is zero to its precision
+RESULT [q] leaf: 1/2d2m2 1/1d4m1 | e=2 absdeg=4 | prec 40 | vals X E3 n6 D u T c s beta delta: 0 2 0 0 2 0 2 0 0 0 | v(h) 23 | v(tau) 6 | identity ok true | 78.2 s
+RESULT [q] leaf: 1/2d6m1 | e=2 absdeg=6 | prec 20 | vals X E3 n6 D u T c s beta delta: 0 2 0 0 0 0 2 0 2 0 | v(h) 24 | v(tau) >=4 | identity ok true | 63.4 s
+
+[1817865] signal 15: Terminated
+in expression starting at ~/rk_cgpt_o14_r10_b/code/branch10.jl:175

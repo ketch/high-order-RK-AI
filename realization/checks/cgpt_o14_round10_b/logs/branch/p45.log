@@ -1,0 +1,10 @@
+ERROR: LoadError: X* is not on the fibre
+Stacktrace:
+ [1] error(s::String)
+   @ Base ./error.jl:35
+ [2] top-level scope
+   @ ~/rk_cgpt_o14_r10_b/code/branch10.jl:67
+in expression starting at ~/rk_cgpt_o14_r10_b/code/branch10.jl:67
+[p45] base 22*x^3 - 23*x^2 - 11*x - 13  (base field degree 3)  X* = 7077085128725065//4503599627370496*a - 2573485501354569//18014398509481984  S = 150
+fibre degree 324 (sheets at X = infinity: 0)
+multiplicity of X* in the fibre: 0

@@ -1,0 +1,49 @@
+[oneX] base x - 1  (base field degree 1)  X* = 1  S = 421
+fibre degree 321 (sheets at X = infinity: 3)
+multiplicity of X* in the fibre: 100
+  edge  1/1d1m8 S1=200 cols=300
+  edge  1/1d2m4 S1=200 cols=300
+  edge  1/1d2m4 S1=200 cols=300
+  edge  1/1d2m8 S1=200 cols=300
+  edge  1/1d2m10 S1=200 cols=300
+  edge  1/1d4m2 S1=200 cols=300
+  pruned:  1/1d32m1  (field degree above 16): sheets per base root 32 / base degree
+  edge  1/1d4m2 1/1d4m2 S1=198 cols=150
+  edge  1/1d4m2 1/1d4m2 1/1d4m2 S1=196 cols=100
+  edge  1/1d4m2 1/1d4m2 1/1d4m2 1/1d8m1 S1=194 cols=67
+  edge  1/1d2m10 1/1d2m10 S1=190 cols=150
+  edge  1/1d2m10 1/1d2m10 1/1d8m1 S1=183 cols=100
+  edge  1/1d2m10 1/1d2m10 1/2d2m1 S1=200 cols=77
+  edge  1/1d2m10 1/1d2m10 1/2d2m2 S1=200 cols=77
+  edge  1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 S1=198 cols=58
+  edge  1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 S1=196 cols=46
+  edge  1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1 S1=200 cols=25
+  edge  1/1d2m8 1/1d16m1 S1=192 cols=150
+  edge  1/1d2m4 1/1d4m2 S1=196 cols=150
+  edge  1/1d2m4 1/1d4m2 1/1d8m1 S1=194 cols=100
+  edge  1/1d2m4 1/1d4m2 S1=196 cols=150
+  edge  1/1d2m4 1/1d4m2 1/1d8m1 S1=194 cols=100
+  edge  1/1d1m8 1/1d8m1 S1=192 cols=150
+  leaf: 1/1d4m2 1/1d4m2 1/1d4m2 1/1d8m1  e=1  absdeg=8  S=194
+  leaf: 1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1  e=4  absdeg=2  S=200
+  leaf: 1/1d2m10 1/1d2m10 1/2d2m1  e=2  absdeg=2  S=200
+  leaf: 1/1d2m10 1/1d2m10 1/1d8m1  e=1  absdeg=8  S=183
+  leaf: 1/1d2m8 1/1d16m1  e=1  absdeg=16  S=192
+  leaf: 1/1d2m4 1/1d4m2 1/1d8m1  e=1  absdeg=8  S=194
+  leaf: 1/1d2m4 1/1d4m2 1/1d8m1  e=1  absdeg=8  S=194
+  leaf: 1/1d1m8 1/1d8m1  e=1  absdeg=8  S=192
+  sheets accounted (per base root): 100 of 100; tree time 339.2 s
+RESULT [oneX] leaf: 1/1d4m2 1/1d4m2 1/1d4m2 1/1d8m1 | e=1 absdeg=8 | prec 20 | vals X E3 n6 D u T c s beta delta: 0 2 0 0 0 0 1 0 2 0 | v(h) 17 | v(tau) 2 | identity ok true | 55.9 s
+  leaf  1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1: 0 source solutions at precision 20
+  leaf  1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1: 0 source solutions at precision 40
+RESULT [oneX] leaf: 1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1 | e=4 absdeg=2 | prec 80 | vals X E3 n6 D u T c s beta delta: 0 14 0 0 8 0 6 0 0 0 | v(h) 83 | v(tau) >=15 | identity ok true | 47.3 s
+RESULT [oneX] leaf: 1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1 | e=4 absdeg=2 | NOT DETERMINED at precisions [20, 40, 80]
+  leaf  1/1d2m10 1/1d2m10 1/2d2m1: 0 source solutions at precision 20
+  leaf  1/1d2m10 1/1d2m10 1/2d2m1: evaluation failed at precision 40: inverting a series that is zero to its precision
+RESULT [oneX] leaf: 1/1d2m10 1/1d2m10 1/2d2m1 | e=2 absdeg=2 | prec 80 | vals X E3 n6 D u T c s beta delta: 0 7 0 -3 -6 0 3 0 1 0 | v(h) 51 | v(tau) 6 | identity ok true | 58.1 s
+RESULT [oneX] leaf: 1/1d2m10 1/1d2m10 1/1d8m1 | e=1 absdeg=8 | prec 20 | vals X E3 n6 D u T c s beta delta: 0 4 0 0 2 0 0 0 0 0 | v(h) 6 | v(tau) 0 | identity ok true | 15.6 s
+RESULT [oneX] leaf: 1/1d2m8 1/1d16m1 | e=1 absdeg=16 | prec 20 | vals X E3 n6 D u T c s beta delta: 0 2 0 0 3 0 0 -1 -1 0 | v(h) 2 | v(tau) 0 | identity ok true | 169.1 s
+RESULT [oneX] leaf: 1/1d2m4 1/1d4m2 1/1d8m1 | e=1 absdeg=8 | prec 20 | vals X E3 n6 D u T c s beta delta: 0 2 0 0 2 0 1 0 0 0 | v(h) 16 | v(tau) 0 | identity ok true | 30.3 s
+RESULT [oneX] leaf: 1/1d2m4 1/1d4m2 1/1d8m1 | e=1 absdeg=8 | prec 20 | vals X E3 n6 D u T c s beta delta: 0 2 0 0 2 0 1 0 0 0 | v(h) 15 | v(tau) 3 | identity ok true | 21.1 s
+RESULT [oneX] leaf: 1/1d1m8 1/1d8m1 | e=1 absdeg=8 | prec 20 | vals X E3 n6 D u T c s beta delta: 0 2 0 0 2 0 0 0 0 0 | v(h) 6 | v(tau) 0 | identity ok true | 62.0 s
+[oneX] finished, total time 815.6 s

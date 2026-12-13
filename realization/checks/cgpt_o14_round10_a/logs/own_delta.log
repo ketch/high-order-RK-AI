@@ -1,0 +1,8 @@
+n_j = X^(j-1) n_1 on delta = 0, j = 2..6: ok
+T_num - X u and s_num - 2 u vanish on delta = 0: ok
+u has the double root D = X on delta = 0: ok; u on delta=0 factors as X**5*(D - X)**2*(X - 2)**3*(X - 1)*(4*X - 5)**4*(3*X**2 - 7*X + 5)**3/(864*(6*X**2 - 15*X + 10)**7)
+beta numerator on delta = 0 (not needed to vanish identically): 0
+n_1 on delta = 0: -X**2*(X - 2)*(X - 1)**2*(4*X - 5)**3*(3*X**2 - 7*X + 5)/(12*(6*X**2 - 15*X + 10)**4)
+row 3 mod e: -beta X^2 n1, so beta = O(e) when X n1 is a unit
+row 2 gives n_0 = n_1/X + O(e) when D X is a unit
+M_1..M_6 = O(e): ok (M_0 = A.M follows)

@@ -1,0 +1,14 @@
+[one] base x - 1  (base field degree 1)  X* = inf  S = 421
+fibre degree 321 (sheets at X = infinity: 3)
+multiplicity of X* in the fibre: 3
+  edge  2/1d1m1 S1=200 cols=103
+  edge  2/1d1m2 S1=200 cols=103
+  edge  2/1d1m2 1/1d2m1 S1=198 cols=69
+  leaf: 2/1d1m2 1/1d2m1  e=1  absdeg=2  S=198
+  leaf: 2/1d1m1  e=1  absdeg=1  S=200
+  sheets accounted (per base root): 3 of 3; tree time 4.4 s
+  leaf  2/1d1m2 1/1d2m1: evaluation failed at precision 20: four-row rank below 4 to precision
+RESULT [one] leaf: 2/1d1m2 1/1d2m1 | e=1 absdeg=2 | prec 40 | vals X E3 n6 D u T c s beta delta: -2 -12 -8 0 -14 0 2 0 0 -6 | v(h) -26 | v(tau) 4 | identity ok true | 8.9 s
+  leaf  2/1d1m1: 0 source solutions at precision 20
+RESULT [one] leaf: 2/1d1m1 | e=1 absdeg=1 | prec 40 | vals X E3 n6 D u T c s beta delta: -2 -12 -8 -2 -18 0 2 0 10 -6 | v(h) -18 | v(tau) 0 | identity ok true | 3.6 s
+[one] finished, total time 26.2 s
