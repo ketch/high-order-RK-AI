@@ -1,0 +1,73 @@
+--- cgpt_o14_round10_b/code/branch10.jl
++++ o14_iib_uorders/code/branch10u.jl
+@@ -7,6 +7,12 @@
+ # reflected trace tau (our round-5..8 definition, tau_ps in branchseries.jl, from the stage functions f, u).
+ # Tree and series code: check B of round 8 (puiseux.jl, branchseries.jl, ps.jl), unchanged.
+ #
++# o14_iib_uorders (2026-12-14): branch10.jl of cgpt_o14_round10_b with three additions, marked "uorders":
++#   REQU=1    a precision counts as sufficient only if u is determined too (round 10_b stopped once h and tau were);
++#   ALLPREC=1 run every precision in SERIES (to compare the results at two precisions);
++#   a "UDETAIL" line per precision: order, absolute precision and leading coefficient of u (exact, in the leaf
++#   field), the same for the Cramer numerators t, sg, bb, and the checks t - T u, sg - s u, bb - beta u = 0 to
++#   their precision (T, s, beta come from solve_Tsb, a computation separate from the polynomial u).
+ # usage: branch10.jl NAME BASE XSTAR S [ONLY]
+ #   BASE  = "inf" or ascending integer coefficients "c0,c1,..." of an irreducible polynomial in k
+ #   XSTAR = "inf" or "p0,p1,..." ascending rational coefficients of X* as a polynomial in the base root a
+@@ -197,7 +203,7 @@
+                 println("  leaf ", lf.desc, ": ", length(found), " source solutions at precision $prec"); continue
+             end
+             f = found[1]
+-            local tau, h, nprim, E3v, uv, dl, Eok
++            local tau, h, nprim, E3v, uv, dl, Eok, sp   # uorders: sp added
+             try
+                 nprim = [evalp(npoly[j], k, X, one(R)) for j in 1:6]
+                 E3v = evalp(E3poly, k, X, one(R))
+@@ -211,11 +217,47 @@
+                 println("  leaf ", lf.desc, ": evaluation failed at precision $prec: ", sprint(showerror, err)); continue
+             end
+             ok = Eok && h !== nothing && !isempty(h.c) && !isempty(tau.c)
++            # uorders: details of u and consistency with T, s, beta
++            get(ENV, "REQU", "0") == "1" && (ok = ok && !isempty(uv.c))
++            try
++                tv = evalp(B.t, k, X, f.D); sgv = evalp(B.sg, k, X, f.D); bbv = evalp(B.bb, k, X, f.D)
++                rT = tv - f.T * uv; rs = sgv - f.s * uv; rb = bbv - f.be * uv
++                lead(x) = isempty(x.c) ? "none" : string(x.c[1])
++                println("UDETAIL [$name] leaf:", lf.desc, " | prec $prec | u: v ", lv(uv), " absprec ", absprec(uv),
++                        " lead ", lead(uv), " | t: v ", lv(tv), " absprec ", absprec(tv), " | sg: v ", lv(sgv), " | bb: v ", lv(bbv),
++                        " | t-Tu, sg-su, bb-beta*u zero to absprec: ", join([(isempty(x.c) ? string(absprec(x)) : "NONZERO v=$(x.v)") for x in (rT, rs, rb)], ", "),
++                        " | identity E zero to absprec: ", minimum(absprec(x) for x in sp.E))
++            catch err
++                println("  leaf ", lf.desc, ": UDETAIL failed at precision $prec: ", sprint(showerror, err))
++            end
++            # uorders: certified u. D comes from Newton iterations (ps_roots); certify how far it agrees with a true
++            # root D* of the node cubic f(D) = B.E(k, X, D) by the Newton polygon of g(y) = f(D + y) = sum g_j y^j:
++            # if v(g_0) >= A0, v(g_1) = w and v(g_j) + (j-1)(A0 - w) > w for j = 2, 3, then exactly one root y* has
++            # v(y*) >= d0 = A0 - w, so D* = D + O(v^d0). Then u is evaluated at D truncated to absolute precision d0
++            # (tracked arithmetic), which gives u(k, X, D*) correctly to the reported absolute precision.
++            try
++                Ec = [evalp(coefD(B.E, i), k, X, one(R)) for i in 0:3]
++                g = [sum(binomial(i, j) * Ec[i+1] * f.D^(i - j) for i in j:3) for j in 0:3]
++                lowv(x) = isempty(x.c) ? absprec(x) : x.v      # a lower bound for the order
++                A0 = lowv(g[1])
++                isempty(g[2].c) && error("g_1 undetermined")
++                w = g[2].v; d0 = A0 - w
++                hens = all(lowv(g[j+1]) + (j - 1) * d0 > w for j in 2:3)
++                Dc = trunc_abs(f.D, d0)
++                uc = evalp(upoly, k, X, Dc)
++                same = !isempty(uc.c) && !isempty(uv.c) && uc.v == uv.v && uc.c[1] == uv.c[1]
++                println("UCERT [$name] leaf:", lf.desc, " | prec $prec | v(g0) >= $A0, v(g1) = $w, v(g2) >= $(lowv(g[3])), v(g3) >= $(lowv(g[4])) | Hensel condition $hens | D* = D + O(v^$d0), v(D) ",
++                        lv(f.D), " absprec(D) ", absprec(f.D), " | u(D*): v ", lv(uc), " absprec ", absprec(uc),
++                        " lead ", isempty(uc.c) ? "none" : string(uc.c[1]), " | same order and leading coefficient as u(D): $same")
++            catch err
++                println("  leaf ", lf.desc, ": UCERT failed at precision $prec: ", sprint(showerror, err))
++            end
++            flush(stdout)
+             println("RESULT [$name] leaf:", lf.desc, " | e=$E absdeg=$(degree(lf.L)) | prec $prec | vals X E3 n6 D u T c s beta delta: ",
+                     join([lv(X), lv(E3v), lv(nprim[6]), lv(f.D), lv(uv), lv(f.T), lv(f.c), lv(f.s), lv(f.be), lv(dl)], " "),
+                     " | v(h) ", lv(h), " | v(tau) ", lv(tau), " | identity ok $Eok | ", round(time() - t1, digits = 1), " s")
+             flush(stdout)
+-            ok && (done = true; break)
++            ok && (done = true; get(ENV, "ALLPREC", "0") == "1" || break)
+         end
+         done || println("RESULT [$name] leaf:", lf.desc, " | e=$E absdeg=$(degree(lf.L)) | NOT DETERMINED at precisions $PRECS")
+     end

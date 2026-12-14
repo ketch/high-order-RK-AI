@@ -29,7 +29,7 @@ Explicit methods. The minimum is known up to order 14. Exact methods have exact 
 
 \* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods of this project, existence is proved by hand together with interval arithmetic.
 
-ᵈ No method with 24 stages has order 14, even for linear problems: a computer-assisted proof built on ChatGPT's case split (`cgpt/order14-24/`), checked twice except for two numbers (FINDINGS 265; write-up in `writeup/order14/`, a draft).
+ᵈ No method with 24 stages has order 14, even for linear problems: a computer-assisted proof built on ChatGPT's case split (`cgpt/order14-24/`), checked twice (FINDINGS 265, 266; write-up in `writeup/order14/`, a draft).
 
 ᶻ Methods by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)).  ᵃ S. Khashin (2009, numerical) and M. Moenius (2026, exact coefficients).  ᵇ M. Stepanov (2025).
 

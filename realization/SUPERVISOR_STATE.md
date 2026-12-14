@@ -17,7 +17,7 @@ Updated 2026-12-13 evening.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 266
+## Next FINDINGS number: 267
 
 ## Records (explicit, classical order; all exact from order 28 to 41)
 88, 94, 100, 107, 115, 122, 131, 140, 147, 157, 166, 172, 180, 187 at orders 28-41 (FINDINGS 190, 191, 219, 221, 224,
@@ -27,9 +27,10 @@ Updated 2026-12-13 evening.
 - **Order-14 write-up (2026-12-14, user: "write it with the simplifications").** LaTeX note `writeup/order14/`
   (about 64 pages, compiles clean; draft committed with its drafting records, no PDFs or build folders). ChatGPT's
   folder `cgpt/order14-24/` (cited as \cite{ChatGPTo14}) is public at the user's request. All shortenings checked
-  twice (FINDINGS 253-256); finding 5 of the review: 257-262 done. Only gap left: the orders of υ at the Newton
-  records zeroX12 and inf4 of lem:iib-special have one exact team computation (FINDINGS 262; round10_b gave lower
-  bounds). Optional third computation of these two numbers.
+  twice (FINDINGS 253-256); finding 5 of the review: 257-262 done; the orders of υ at zeroX12 and inf4 computed a
+  second time (FINDINGS 266), so every step is checked twice. The inf4 repeat at precision 160 may still be running in
+  the workstation folder `~/rk_o14_uorders/` (its PID in `pids.txt`); when it ends, append its lines to
+  `realization/checks/o14_iib_uorders/logs/inf.log` (home path as `~/`).
 - **ChatGPT's order 50 / 266 stages:** checked twice, FINDINGS 263 (upper bound 266 for p = 42..50). The exact
   tableau of check A (checkpoint 1.47 GB, expansion 3.1 GB) is in check A's workstation folder `out_v2/`; it may be
   deleted (regenerable in about 1.5 h).
