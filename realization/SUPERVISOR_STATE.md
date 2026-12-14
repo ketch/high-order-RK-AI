@@ -27,11 +27,10 @@ Updated 2026-12-13 evening.
 - **Order-14 write-up (2026-12-14, user: "write it with the simplifications").** LaTeX note `writeup/order14/`
   (63 pages, compiles clean; not yet committed). All ChatGPT shortenings checked twice (FINDINGS 253-256), A2
   endpoint orders checked twice exactly (257). Referee review done (`drafting/review/REVIEW.md`, 30 findings, none
-  breaks the proof). Running: revision agent applying the findings (`drafting/revision1/`), and second exact checks
-  for the four steps of finding 5 (`realization/checks/o14_sec8_second`, `o14_aac_charges_second`,
-  `o14_iib_special_second`). When they report: FINDINGS 258+, resolve the sec8 TODO for finding 5, compile,
-  commit the note (sections, macros, bib, drafting notes; not PDFs/build dirs). Open question to the user: add
-  `cgpt/order14-24/` to the public repository? (the note cites it as \cite{ChatGPTo14}).
+  breaks the proof). Revision 1 applied. Second exact checks of finding 5: sec8 (259) and aac charges (258) done;
+  running: `realization/checks/o14_iib_special_second`. When it reports: FINDINGS 260, resolve the sec8 TODO for finding 5, compile,
+  commit the note (sections, macros, bib, drafting notes; not PDFs/build dirs). `cgpt/order14-24/` (cited as
+  \cite{ChatGPTo14}) is in the public repository at the user's request (2026-12-14).
 - **Order 14 / 24 stages:** every case excluded and checked twice (FINDINGS 208-240, 243); all quoted inputs Q1-Q24 of
   `realization/checks/o14_quoted_inputs/INVENTORY.md` checked twice (FINDINGS 241, 242, 244-249, 251, 252).
   Corrections for ChatGPT collected in FINDINGS 239-252 (not yet sent; ask the user).
