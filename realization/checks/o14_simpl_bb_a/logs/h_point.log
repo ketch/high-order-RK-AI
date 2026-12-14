@@ -1,0 +1,13 @@
+Ia: point (D,T,c) = (140893,969474,102744) mod 1000003: guards nonzero, h = 97927
+Ia: point (D,T,c) = (800877,903166,70948) mod 1000003: guards nonzero, h = 723240
+Ia: point (D,T,c) = (800877,584460,519690) mod 1000003: guards nonzero, h = 350964
+Ia points tested 3
+Ib: point (a,D,c) = (140893,733113,57155) mod 1000003: guards nonzero, h = 402850
+Ib: point (a,D,c) = (140893,655880,790209) mod 1000003: guards nonzero, h = 706412
+Ib: point (a,D,c) = (140893,175539,774728) mod 1000003: guards nonzero, h = 188106
+Ib points tested 3
+timeout 55 python3 h_point.py Ib 1  4.22s user 0.04s system 99% cpu 4.286 total
+IIa: point (a,D,c) = (140893,970613,499867) mod 1000003: guards nonzero, h = 467455
+IIa: point (a,D,c) = (140893,844233,553983) mod 1000003: guards nonzero, h = 304889
+IIa: point (a,D,c) = (140893,130983,69225) mod 1000003: guards nonzero, h = 820498
+IIa points tested 3
