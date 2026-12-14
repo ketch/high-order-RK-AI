@@ -1,0 +1,32 @@
+[    0.0s] mode arb 8192 zero-weight convention gen
+[    2.5s] exact predecessor identities over Q [X] for [40, 103, 151] stages (lower, upper, correction); the others are preparations, evaluations, chain stages
+[    4.0s] all predecessor identities, degree and valuation conditions hold in arb 8192
+[    4.0s] bridge rows: lower marks [0, 45, 46, 47, 48] with v >= 15 as evaluation rows; slots 1..14 as dense coefficient rows
+[    4.1s] lower predictor assembled; dense order 14 rows from [0, 33, 36, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+[    5.6s] upper predictor assembled (166 stages)
+[    5.9s] marks reused (v >= 30): [0, 159, 160, 161, 162, 163, 164, 165] ; new evaluations: 15
+[    8.9s] chain: bottom 160 and stages 161 .. 167 (one-based) realize psi_0..psi_7, psi_7 = eta [X]
+[    9.4s] H3: rho structurally zero exactly at (one-based) [2, 159] nodes ['3/55', '8/113'] ; pi(1 - d c) = 0 at [2, 159]
+[   21.0s] assembled 348 stages; strictly lower triangular; c = A1 equals the designed nodes
+[   21.3s] bush conditions k = 0..59 hold arb 8192
+[   21.3s] 61 b.c^60 - 1 = [-235500660411473681324571.0 +/- 0.0264] ; certified nonzero: True
+[   22.3s] decimal file: all 60726 entries certified within 1e-650 max(1,|v|) of the exact tableau [I]
+[   22.3s] largest |a|: [5.2835424e+131 +/- 8.86e+121]  largest |b|: [2.4596531e+123 +/- 2.76e+115]
+       22.40 real        22.31 user         0.06 sys
+           246153216  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               17798  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   1  signals received
+                   1  voluntary context switches
+                1089  involuntary context switches
+            17230271  instructions retired
+             7492151  cycles elapsed
+             1049216  peak memory footprint

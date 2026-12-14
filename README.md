@@ -43,7 +43,7 @@ For large p the smallest number of stages of explicit methods grows like p^(3/2)
 
 ![Lower and upper bounds on the number of stages of explicit Runge–Kutta methods up to order 100; the top axis gives the number of order conditions (rooted trees with at most p vertices)](figures/stage_bounds_large.svg)
 
-Explicit methods up to order 100. Dashed: the bounds given by formulas. Solid: the best bounds known to us at each order. At orders 42 to 50 the solid upper bound is 266, from a method of order 50 with rational coefficients constructed by ChatGPT (FINDINGS 263, `cgpt/order50/`); from order 51 on it is the number of stages of the construction.
+Explicit methods up to order 100. Dashed: the bounds given by formulas. Solid: the best bounds known to us at each order. At orders 42 to 50 the solid upper bound is 266 and at orders 51 to 60 it is 348, from methods of orders 50 and 60 with rational coefficients constructed by ChatGPT (FINDINGS 263, 264, `cgpt/order50/`, `cgpt/order60/`); from order 61 on it is the number of stages of the construction.
 
 ## Where things are
 

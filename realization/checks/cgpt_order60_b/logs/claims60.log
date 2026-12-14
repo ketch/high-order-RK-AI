@@ -1,0 +1,54 @@
+lower: stages 49 ; seed rows incl. origin: 15, nodes ['0', '3/11', '5/8', '5/4', '5/4', '1/2', '4/11', '3/13', '7/9', '7/13', '1/7', '3/4', '10/11', '1/6', '1/4']
+  first 11 stages: rank over Q on P_5 / P_6 of rows of degree >= 5 / >= 6: 6 2
+  first 41 stages: rank over Q on P_13 (degree >= 13, v >= 7): 6
+  kinds 41..48: ['prep', 'prep', 'prep', 'prep', 'eval', 'eval', 'eval', 'eval'] nodes ['27/181', '28/181', '29/181', '30/181', '1/31', '2/31', '3/31', '4/31']
+  all 49: rank mod p on P_13 of rows of degree >= 13 = 14 (14 = full: dense order 14)
+  stages with v >= 15: [(0, '0', 33), (45, '1/31', 15), (46, '2/31', 15), (47, '3/31', 15), (48, '4/31', 15)]
+upper: stages 166 ; 49..60 are six layers; rank over Q on P_28 (degree >= 28, v >= 15) after 152 rows: 16
+  kinds 152..165: ['prep', 'prep', 'prep', 'prep', 'prep', 'prep', 'prep', 'eval', 'eval', 'eval', 'eval', 'eval', 'eval', 'eval'] nodes ['171/181', '172/181', '173/181', '174/181', '175/181', '176/181', '177/181', '1/37', '2/37', '3/37', '4/37', '5/37', '6/37', '7/37']
+  all 166: rank mod p on P_28 of rows of degree >= 28 = 29 (29 = full: dense order 29)
+  stages with v >= 30: [(0, '0', 33), (159, '1/37', 30), (160, '2/37', 30), (161, '3/37', 30), (162, '4/37', 30), (163, '5/37', 30), (164, '6/37', 30), (165, '7/37', 30)]
+  smallest valuation bound of the upper stages 49..165: 15
+correction: stages 167 ; after the 152-row prefix: rank over Q on P_28 of rows of degree >= 28 = 23 (codimension 6 )
+  kinds 152..166: ['prep', 'prep', 'prep', 'prep', 'prep', 'prep', 'prep', 'bottom', 'chain', 'chain', 'chain', 'chain', 'chain', 'chain', 'chain']
+  nodes 152..166: ['26/113', '23/113', '20/113', '17/113', '14/113', '11/113', '8/113', '5/113', '7/89', '10/89', '13/89', '16/89', '19/89', '22/89', '25/89']
+  degrees 159..166: [29, 30, 30, 30, 30, 30, 30, 30]
+  all 167: rank mod p on P_29 of rows of degree >= 29 = 30 (30 = full)
+pool (23): ['0', '1/37', '2/37', '3/37', '4/37', '5/37', '6/37', '7/37', '1306/1375', '2641/2825', '3/83', '5/83', '7/83', '9/83', '11/83', '13/83', '15/83', '17/83', '19/83', '21/83', '23/83', '25/83', '27/83']
+certificate lower {'stage': 41, 'x': '27/181', 'k': 13, 'q': 7, 'rank': 10, 'free': 3, 'residual_rows': 6}
+certificate lower {'stage': 42, 'x': '28/181', 'k': 13, 'q': 5, 'rank': 11, 'free': 2, 'residual_rows': 4}
+certificate lower {'stage': 43, 'x': '29/181', 'k': 13, 'q': 3, 'rank': 12, 'free': 1, 'residual_rows': 2}
+certificate lower {'stage': 44, 'x': '30/181', 'k': 13, 'q': 1, 'rank': 13, 'free': 0, 'residual_rows': 0}
+certificate upper {'stage': 152, 'x': '171/181', 'k': 28, 'q': 13, 'rank': 22, 'free': 6, 'residual_rows': 12}
+certificate upper {'stage': 153, 'x': '172/181', 'k': 28, 'q': 11, 'rank': 23, 'free': 5, 'residual_rows': 10}
+certificate upper {'stage': 154, 'x': '173/181', 'k': 28, 'q': 9, 'rank': 24, 'free': 4, 'residual_rows': 8}
+certificate upper {'stage': 155, 'x': '174/181', 'k': 28, 'q': 7, 'rank': 25, 'free': 3, 'residual_rows': 6}
+certificate upper {'stage': 156, 'x': '175/181', 'k': 28, 'q': 5, 'rank': 26, 'free': 2, 'residual_rows': 4}
+certificate upper {'stage': 157, 'x': '176/181', 'k': 28, 'q': 3, 'rank': 27, 'free': 1, 'residual_rows': 2}
+certificate upper {'stage': 158, 'x': '177/181', 'k': 28, 'q': 1, 'rank': 28, 'free': 0, 'residual_rows': 0}
+certificate correction {'stage': 152, 'x': '26/113', 'k': 29, 'q': 14, 'rank': 23, 'free': 6, 'residual_rows': 12}
+certificate correction {'stage': 153, 'x': '23/113', 'k': 29, 'q': 12, 'rank': 24, 'free': 5, 'residual_rows': 10}
+certificate correction {'stage': 154, 'x': '20/113', 'k': 29, 'q': 10, 'rank': 25, 'free': 4, 'residual_rows': 8}
+certificate correction {'stage': 155, 'x': '17/113', 'k': 29, 'q': 8, 'rank': 26, 'free': 3, 'residual_rows': 6}
+certificate correction {'stage': 156, 'x': '14/113', 'k': 29, 'q': 6, 'rank': 27, 'free': 2, 'residual_rows': 4}
+certificate correction {'stage': 157, 'x': '11/113', 'k': 29, 'q': 4, 'rank': 28, 'free': 1, 'residual_rows': 2}
+certificate correction {'stage': 158, 'x': '8/113', 'k': 29, 'q': 2, 'rank': 29, 'free': 0, 'residual_rows': 0}
+certificate correction {'stage': 159, 'x': '5/113', 'k': 29, 'q': 1, 'rank': 29, 'free': 0, 'residual_rows': 0}
+        0.41 real         0.37 user         0.01 sys
+            70729728  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                7005  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   1  signals received
+                   1  voluntary context switches
+                  13  involuntary context switches
+            17242977  instructions retired
+             6966013  cycles elapsed
+             1049216  peak memory footprint

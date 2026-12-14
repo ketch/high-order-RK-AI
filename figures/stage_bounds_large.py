@@ -16,8 +16,9 @@ for row in (here / "lower_bounds.txt").read_text().splitlines():
 assert sorted(low) == list(range(1, PMAX + 1))
 assert all(low[p] == lower[p] for p in lower)
 
-# Exact methods above the orders of the README table (stage_bounds.md): order 50 with 266 stages (FINDINGS 263).
-BEYOND = {50: 266}
+# Exact methods above the orders of the README table (stage_bounds.md): order 50 with 266 stages (FINDINGS 263)
+# and order 60 with 348 stages (FINDINGS 264).
+BEYOND = {50: 266, 60: 348}
 assert min(BEYOND) > max(proved) and all(s < construction(p) for p, s in BEYOND.items())
 
 # Best upper bound: known exact methods, then the count of the construction for every order.
@@ -61,4 +62,4 @@ ax.spines[["top", "right"]].set_visible(False)
 ax.tick_params(length=0)
 fig.tight_layout()
 fig.savefig(here / "stage_bounds_large.svg", metadata={"Date": None, "Creator": None})
-print({p: (low[p], round(lower_formula[p], 1), up[p], round(upper_formula[p], 1)) for p in (30, 42, 50, 51, 100)})
+print({p: (low[p], round(lower_formula[p], 1), up[p], round(upper_formula[p], 1)) for p in (30, 42, 50, 51, 60, 61, 100)})

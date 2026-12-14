@@ -1,0 +1,31 @@
+[    0.0s] mode mod 2147483629 zero-weight convention gen
+[    2.5s] exact predecessor identities over Q [X] for [40, 103, 151] stages (lower, upper, correction); the others are preparations, evaluations, chain stages
+[    2.5s] all predecessor identities, degree and valuation conditions hold in mod 2147483629
+[    2.5s] bridge rows: lower marks [0, 45, 46, 47, 48] with v >= 15 as evaluation rows; slots 1..14 as dense coefficient rows
+[    2.5s] lower predictor assembled; dense order 14 rows from [0, 33, 36, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+[    2.6s] upper predictor assembled (166 stages)
+[    2.6s] marks reused (v >= 30): [0, 159, 160, 161, 162, 163, 164, 165] ; new evaluations: 15
+[    2.7s] chain: bottom 160 and stages 161 .. 167 (one-based) realize psi_0..psi_7, psi_7 = eta [X]
+[    2.7s] H3: rho structurally zero exactly at (one-based) [2, 159] nodes ['3/55', '8/113'] ; pi(1 - d c) = 0 at [2, 159]
+[    3.3s] assembled 348 stages; strictly lower triangular; c = A1 equals the designed nodes
+[    3.3s] bush conditions k = 0..59 hold mod 2147483629
+[    3.3s] 61 b.c^60 - 1 = 317523072 ; certified nonzero: True
+[    3.3s] wrote tab_mod_2147483629.txt
+        3.38 real         3.34 user         0.02 sys
+            91504640  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                8034  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                  21  involuntary context switches
+         42930318133  instructions retired
+         12199980566  cycles elapsed
+            79709440  peak memory footprint

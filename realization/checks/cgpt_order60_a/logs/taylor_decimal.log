@@ -1,0 +1,19 @@
+tableau search/solutions/s348_p60_rational_1.txt stages 348 prec 6144 perturb []
+S1: max scaled error over h^1..h^60: [5.08e-185 +/- 3.73e-188]; h^61: [5.4619e+310 +/- 3.54e+305]; first degree with error >= 1e-60: 61  (24s)
+       24.12 real        24.04 user         0.06 sys
+           327647232  maximum resident set size
+exit 0
+tableau search/solutions/s348_p60_rational_1.txt stages 348 prec 6144 perturb []
+S2: max scaled error over h^1..h^60: [4.38e-184 +/- 9.28e-188]; h^61: [2.5863e+313 +/- 1.11e+308]; first degree with error >= 1e-60: 61  (20s)
+       19.92 real        19.85 user         0.05 sys
+           271613952  maximum resident set size
+exit 0
+tableau search/solutions/s348_p60_rational_1.txt stages 348 prec 6144 perturb []
+S3: max scaled error over h^1..h^60: [5.07e-194 +/- 6.05e-198]; h^61: [9.1320e+304 +/- 1.88e+299]; first degree with error >= 1e-60: 61  (20s)
+       19.70 real        19.63 user         0.05 sys
+           276529152  maximum resident set size
+exit 0
+=== control: a_300,150 += 1e-10
+tableau search/solutions/s348_p60_rational_1.txt stages 348 prec 6144 perturb [(300, 150, '1/10000000000')]
+S1: max scaled error over h^1..h^60: [2.27e+1804 +/- 1.78e+1801]; h^61: [4.3319e+1807 +/- 3.50e+1802]; first degree with error >= 1e-60: 2  (24s)
+exit 0

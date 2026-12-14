@@ -1,0 +1,18 @@
+../../../nonlinear/build/methods/order8_s11.txt: s = 11, explicit, layout a/b, entries in Q
+[X] all rooted-tree conditions through order 8 hold over Q (58 candidates evaluated, 17 retained)
+time 0.00 s, peak memory 23 MB
+exit 0
+../../../nonlinear/build/methods/order8_s11.txt: s = 11, explicit, layout a/b, entries in Q
+[X] first failure at order 9 over Q: tree [[*],[*],[*],[*]] (order 9, gamma 144), b.u(t) - 1/gamma(t) = 59/19595520 (59 candidates evaluated)
+time 0.00 s, peak memory 22 MB
+exit 1
+../../../nonlinear/build/methods/order8_s11.txt: s = 11, explicit, layout a/b, entries in Q
+[M] all rooted-tree conditions through order 8 hold over F_1000000009 (58 candidates evaluated, 17 retained)
+time 0.00 s, peak memory 22 MB
+exit 0
+../../../nonlinear/build/methods/order8_s11.txt: s = 11, explicit, layout a/b, entries in Q
+perturbed: a_5,2 += 1/1000
+perturbed: a_5,3 += -1/1000
+[M] first failure at order 3 over F_1000000009: tree [[*]] (order 3, gamma 6), b.u(t) - 1/gamma(t) = 405591573 (3 candidates evaluated)
+time 0.00 s, peak memory 23 MB
+exit 1

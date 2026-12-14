@@ -1,0 +1,30 @@
+=== prime 1000000009
+[     0.0s] lower predictor realized: 49 stages; dense rows from stages [0, 33, 36, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+[     0.2s] upper predictor realized: 166 stages, marks ['0', '1/37', '2/37', '3/37', '4/37', '5/37', '6/37', '7/37'] ; dense rows from stages [0, 123, 129, 130, 135, 136, 137, 141, 142, 143, 144, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164]
+[     0.4s] correction realized: 167 stages; chain [160, 161, 162, 163, 164, 165, 166] ; dense rows from stages [0, 122, 128, 129, 134, 135, 136, 140, 141, 142, 143, 146, 147, 148, 149, 150, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165]
+[     0.4s] construction done: {'inverses': 39, 'inverse_sizes': (39, 30), 'zero_checks': 6449, 'zero_failures': 0, 'identity_checks': 1898}
+[     1.0s] endpoint (hat): H3 zero entries of rho (one-based correction stages): [2, 159]
+[hat] row sums = nodes mod p; bush (k+1) b.c^k = 1 mod p for k <= 59: True; 61 b.c^60 - 1 = 820410817 mod p; 62 b.c^61 - 1 = 273608207 mod p
+[     1.5s] endpoint (N): H3 zero entries of rho (one-based correction stages): [2, 159]
+[N] row sums = nodes mod p; bush (k+1) b.c^k = 1 mod p for k <= 59: True; 61 b.c^60 - 1 = 820410817 mod p; 62 b.c^61 - 1 = 273608207 mod p
+[     1.6s] done {'inverses': 39, 'inverse_sizes': (39, 30), 'zero_checks': 6453, 'zero_failures': 0, 'identity_checks': 1898}
+=== prime 998244353
+[     0.0s] lower predictor realized: 49 stages; dense rows from stages [0, 33, 36, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+[     0.2s] upper predictor realized: 166 stages, marks ['0', '1/37', '2/37', '3/37', '4/37', '5/37', '6/37', '7/37'] ; dense rows from stages [0, 123, 129, 130, 135, 136, 137, 141, 142, 143, 144, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164]
+[     0.4s] correction realized: 167 stages; chain [160, 161, 162, 163, 164, 165, 166] ; dense rows from stages [0, 122, 128, 129, 134, 135, 136, 140, 141, 142, 143, 146, 147, 148, 149, 150, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165]
+[     0.4s] construction done: {'inverses': 39, 'inverse_sizes': (39, 30), 'zero_checks': 6449, 'zero_failures': 0, 'identity_checks': 1898}
+[     1.0s] endpoint (hat): H3 zero entries of rho (one-based correction stages): [2, 159]
+[hat] row sums = nodes mod p; bush (k+1) b.c^k = 1 mod p for k <= 59: True; 61 b.c^60 - 1 = 738754103 mod p; 62 b.c^61 - 1 = 783946701 mod p
+[     1.6s] endpoint (N): H3 zero entries of rho (one-based correction stages): [2, 159]
+[N] row sums = nodes mod p; bush (k+1) b.c^k = 1 mod p for k <= 59: True; 61 b.c^60 - 1 = 738754103 mod p; 62 b.c^61 - 1 = 783946701 mod p
+[     1.6s] done {'inverses': 39, 'inverse_sizes': (39, 30), 'zero_checks': 6453, 'zero_failures': 0, 'identity_checks': 1898}
+=== prime 2305843009213693951
+[     0.0s] lower predictor realized: 49 stages; dense rows from stages [0, 33, 36, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+[     0.2s] upper predictor realized: 166 stages, marks ['0', '1/37', '2/37', '3/37', '4/37', '5/37', '6/37', '7/37'] ; dense rows from stages [0, 123, 129, 130, 135, 136, 137, 141, 142, 143, 144, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164]
+[     0.6s] correction realized: 167 stages; chain [160, 161, 162, 163, 164, 165, 166] ; dense rows from stages [0, 122, 128, 129, 134, 135, 136, 140, 141, 142, 143, 146, 147, 148, 149, 150, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165]
+[     0.6s] construction done: {'inverses': 39, 'inverse_sizes': (39, 30), 'zero_checks': 6449, 'zero_failures': 0, 'identity_checks': 1898}
+[     1.5s] endpoint (hat): H3 zero entries of rho (one-based correction stages): [2, 159]
+[hat] row sums = nodes mod p; bush (k+1) b.c^k = 1 mod p for k <= 59: True; 61 b.c^60 - 1 = 581394973649192009 mod p; 62 b.c^61 - 1 = 1629954453161933739 mod p
+[     2.5s] endpoint (N): H3 zero entries of rho (one-based correction stages): [2, 159]
+[N] row sums = nodes mod p; bush (k+1) b.c^k = 1 mod p for k <= 59: True; 61 b.c^60 - 1 = 581394973649192009 mod p; 62 b.c^61 - 1 = 1629954453161933739 mod p
+[     2.5s] done {'inverses': 39, 'inverse_sizes': (39, 30), 'zero_checks': 6453, 'zero_failures': 0, 'identity_checks': 1898}

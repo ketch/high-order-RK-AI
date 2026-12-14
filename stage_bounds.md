@@ -46,6 +46,8 @@ source could not be accessed.
 | 41 | 110¶ | **187** | open | ChatGPT for this project, 2026-12-12: real algebraic coefficients, existence proved with interval arithmetic, checked twice (FINDINGS 228), not peer reviewed. The first method of this order known to us |
 | 42–49 | 113–140¶ | **266** | open | ChatGPT for this project, 2026-12-14 (as order 50; FINDINGS 263). Before that: 268 to 340, the construction of FINDINGS 55 |
 | 50 | 143¶ | **266** | open | ChatGPT for this project, 2026-12-14: rational coefficients, built with the lemmas of `realization/nonlinear/build/NOTES.md`, checked twice (FINDINGS 263), not peer reviewed. Before that: 348, the construction of FINDINGS 55 |
+| 51–59 | 147–175¶ | **348** | open | ChatGPT for this project, 2026-12-14 (as order 60; FINDINGS 264). Before that: 362 to 433, the construction of FINDINGS 55 |
+| 60 | 178¶ | **348** | open | ChatGPT for this project, 2026-12-14: rational coefficients, built with the lemmas of `realization/nonlinear/build/NOTES.md`, checked twice (FINDINGS 264), not peer reviewed. Before that: 449, the construction of FINDINGS 55 |
 | general $p$ | $6q-18$ for $p=2q\ge18$, $6q-14$ ($q$ even) or $6q-15$ ($q$ odd) for $p=2q+1\ge19$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes

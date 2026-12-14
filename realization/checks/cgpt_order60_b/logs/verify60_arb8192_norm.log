@@ -1,0 +1,23 @@
+[    0.0s] mode arb 8192 zero-weight convention norm
+[    2.5s] exact predecessor identities over Q [X] for [40, 103, 151] stages (lower, upper, correction); the others are preparations, evaluations, chain stages
+[    4.0s] all predecessor identities, degree and valuation conditions hold in arb 8192
+[    4.0s] bridge rows: lower marks [0, 45, 46, 47, 48] with v >= 15 as evaluation rows; slots 1..14 as dense coefficient rows
+[    4.1s] lower predictor assembled; dense order 14 rows from [0, 33, 36, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+[    5.6s] upper predictor assembled (166 stages)
+[    5.9s] marks reused (v >= 30): [0, 159, 160, 161, 162, 163, 164, 165] ; new evaluations: 15
+[    9.0s] chain: bottom 160 and stages 161 .. 167 (one-based) realize psi_0..psi_7, psi_7 = eta [X]
+[    9.5s] H3: rho structurally zero exactly at (one-based) [2, 159] nodes ['3/55', '8/113'] ; pi(1 - d c) = 0 at [2, 159]
+[   20.9s] assembled 348 stages; strictly lower triangular; c = A1 equals the designed nodes
+[   21.2s] bush conditions k = 0..59 hold arb 8192
+[   21.2s] 61 b.c^60 - 1 = [-235500660411473681324571.0 +/- 0.0264] ; certified nonzero: True
+[   22.2s] DECIMAL MISMATCH: 651 of 60726 entries; rows (349 = b): [190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229]
+[   22.2s]    a 190 1 exact [-1.4154059e+150 +/- 1.41e+142] decimal [-1.1198942e+76 +/- 2.59e+68]
+[   22.2s]    a 190 46 exact [2.1835222e+152 +/- 2.02e+144] decimal [1.7276414e+78 +/- 2.92e+70]
+[   22.2s]    a 190 47 exact [4.8051081e+153 +/- 3.64e+145] decimal [3.8018864e+79 +/- 2.25e+71]
+[   22.2s]    a 190 48 exact [-7.5523357e+154 +/- 2.38e+146] decimal [-5.9755415e+80 +/- 9.8e+69]
+[   22.2s]    a 190 49 exact [1.5636684e+155 +/- 4.49e+147] decimal [1.2372020e+81 +/- 3.79e+73]
+[   22.2s]    a 190 50 exact [-3.5029664e+158 +/- 2.16e+149] decimal [-2.7716089e+84 +/- 2.33e+76]
+[   22.2s]    a 190 51 exact [1.0553227e+161 +/- 3.59e+153] decimal [8.3498994e+86 +/- 2.97e+78]
+[   22.2s]    a 190 52 exact [-3.5087584e+163 +/- 4.66e+155] decimal [-2.7761916e+89 +/- 2.09e+81]
+[   22.2s]    a 190 53 exact [-3.6246328e+164 +/- 1.47e+156] decimal [-2.8678735e+90 +/- 1.93e+82]
+[   22.2s]    a 190 54 exact [-3.1640515e+165 +/- 2.90e+157] decimal [-2.5034535e+91 +/- 1.08e+83]

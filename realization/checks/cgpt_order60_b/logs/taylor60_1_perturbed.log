@@ -1,0 +1,25 @@
+perturbed a(200,100) += 1, a(200,1) -= 1 (row sum kept)
+[   0.3s] loaded
+  m = 58: scaled error [4.7436e+2141 +/- 1.55e+2136]
+  m = 59: scaled error [9.3773e+2142 +/- 3.94e+2137]
+  m = 60: scaled error [9.4110e+2143 +/- 2.84e+2138]
+  m = 61: scaled error [7.3516e+2253 +/- 4.55e+2248]
+[  23.9s] seed 1: max scaled error for m <= 60: [9.4110e+2143 +/- 2.84e+2138]; first m with error > 1e-30: 3
+       23.99 real        23.89 user         0.07 sys
+           361480192  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               24637  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   1  signals received
+                   1  voluntary context switches
+                  78  involuntary context switches
+            17207826  instructions retired
+             6953886  cycles elapsed
+             1032768  peak memory footprint

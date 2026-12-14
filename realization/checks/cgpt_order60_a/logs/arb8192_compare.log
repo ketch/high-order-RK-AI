@@ -1,0 +1,19 @@
+[     0.2s] lower predictor realized: 49 stages; dense rows from stages [0, 33, 36, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+[     2.6s] upper predictor realized: 166 stages, marks ['0', '1/37', '2/37', '3/37', '4/37', '5/37', '6/37', '7/37'] ; dense rows from stages [0, 123, 129, 130, 135, 136, 137, 141, 142, 143, 144, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164]
+[     6.6s] correction realized: 167 stages; chain [160, 161, 162, 163, 164, 165, 166] ; dense rows from stages [0, 122, 128, 129, 134, 135, 136, 140, 141, 142, 143, 146, 147, 148, 149, 150, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165]
+[     6.6s] construction done: {'inverses': 39, 'inverse_sizes': (39, 30), 'zero_checks': 6449, 'zero_failures': 0, 'identity_checks': 1898}
+[    19.5s] endpoint (hat): H3 zero entries of rho (one-based correction stages): [2, 159]
+[hat] row sums enclose nodes: True; bush k <= 59 enclose 0; 61 b.c^60 - 1 = [-235500660411473681324571.0 +/- 0.0264]
+[hat] max |a| <= [5.2835424e+131 +/- 8.86e+121], max |b| <= [2.4596531e+123 +/- 2.76e+115]
+[hat] compared 60726 decimals: 0 with |exact - decimal| / max(1,|decimal|) not certified < 1e-650; largest bound among the others [4.9829e-680 +/- 8.81e-686]; largest enclosure radius [5.9822e-1413 +/- 1.03e-1418]
+[    33.2s] endpoint (N): H3 zero entries of rho (one-based correction stages): [2, 159]
+[N] row sums enclose nodes: True; bush k <= 59 enclose 0; 61 b.c^60 - 1 = [-235500660411473681324571.0 +/- 0.0264]
+[N] max |a| <= [1.4382534e+205 +/- 3.37e+197], max |b| <= [2.4596531e+123 +/- 2.76e+115]
+[N] mismatch at ('a', 190, 1): [1.2639e+74 +/- 2.54e+69]
+[N] mismatch at ('a', 190, 46): [1.2639e+74 +/- 2.54e+69]
+[N] mismatch at ('a', 190, 47): [1.2639e+74 +/- 2.54e+69]
+[N] compared 60726 decimals: 651 with |exact - decimal| / max(1,|decimal|) not certified < 1e-650; largest bound among the others [4.9829e-680 +/- 8.81e-686]; largest enclosure radius [1.7840e-1412 +/- 5.93e-1418]
+[    34.0s] done {'inverses': 39, 'inverse_sizes': (39, 30), 'zero_checks': 6453, 'zero_failures': 0, 'identity_checks': 1898}
+       34.04 real        33.95 user         0.06 sys
+           243318784  maximum resident set size
+                   0  swaps

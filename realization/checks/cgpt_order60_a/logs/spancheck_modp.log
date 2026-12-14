@@ -1,0 +1,47 @@
+=== order 60, claimed (unit-diagonal) normalization, mod 1000000009
+OUT/t_hat_mod1000000009.txt: s = 348, explicit, layout a/b, entries in Q
+[M] all rooted-tree conditions through order 60 hold over F_1000000009 (37926 candidates evaluated, 406 retained)
+time 32.90 s, peak memory 75 MB
+exit 0
+=== order 60, claimed (unit-diagonal) normalization, mod 998244353
+OUT/t_hat_mod998244353.txt: s = 348, explicit, layout a/b, entries in Q
+[M] all rooted-tree conditions through order 60 hold over F_998244353 (37926 candidates evaluated, 406 retained)
+time 33.42 s, peak memory 70 MB
+exit 0
+=== order 60, claimed (unit-diagonal) normalization, mod 2305843009213693951
+exit 124
+=== order 60, claimed (unit-diagonal) normalization, mod 1000000007
+OUT/t_hat_mod1000000007.txt: s = 348, explicit, layout a/b, entries in Q
+[M] all rooted-tree conditions through order 60 hold over F_1000000007 (37926 candidates evaluated, 406 retained)
+time 33.47 s, peak memory 72 MB
+exit 0
+=== order 60, normalization N (zt = 1), mod 1000000009
+OUT/t_N_mod1000000009.txt: s = 348, explicit, layout a/b, entries in Q
+[M] all rooted-tree conditions through order 60 hold over F_1000000009 (37926 candidates evaluated, 406 retained)
+time 33.80 s, peak memory 70 MB
+exit 0
+=== order 61, claimed normalization, mod 1000000009
+OUT/t_hat_mod1000000009.txt: s = 348, explicit, layout a/b, entries in Q
+[M] first failure at order 61 over F_1000000009: tree [[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[*],[[*]],[[*]],[[*]],[[*]]] (order 61, gamma 1326339588096), b.u(t) - 1/gamma(t) = 143473358 (37927 candidates evaluated)
+time 33.59 s, peak memory 70 MB
+exit 1
+=== negative control: a_300,150 += 1, order 60, mod 1000000009
+OUT/t_hat_mod1000000009.txt: s = 348, explicit, layout a/b, entries in Q
+perturbed: a_300,150 += 1
+[M] first failure at order 2 over F_1000000009: tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = 179292000 (2 candidates evaluated)
+time 0.04 s, peak memory 70 MB
+exit 1
+=== negative control keeping the row sum: a_300,150 += 1, a_300,151 -= 1
+OUT/t_hat_mod1000000009.txt: s = 348, explicit, layout a/b, entries in Q
+perturbed: a_300,150 += 1
+perturbed: a_300,151 += -1
+[M] first failure at order 3 over F_1000000009: tree [[*]] (order 3, gamma 6), b.u(t) - 1/gamma(t) = 496247010 (3 candidates evaluated)
+time 0.04 s, peak memory 70 MB
+exit 1
+=== negative control keeping the row sum: a_348,340 += 1, a_348,20 -= 1
+OUT/t_hat_mod1000000009.txt: s = 348, explicit, layout a/b, entries in Q
+perturbed: a_348,340 += 1
+perturbed: a_348,20 += -1
+[M] first failure at order 3 over F_1000000009: tree [[*]] (order 3, gamma 6), b.u(t) - 1/gamma(t) = 543488269 (3 candidates evaluated)
+time 0.05 s, peak memory 70 MB
+exit 1
