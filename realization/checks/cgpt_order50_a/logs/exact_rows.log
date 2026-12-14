@@ -1,0 +1,35 @@
+Running as unit: run-r08bff7201467441c83da1ed5675b979a.scope; invocation ID: 50820d429e21416fb1ffe672d092f068
+[    92.9s] loaded
+[   102.3s] coefficients of b: max bits 134642
+[   205.6s] b expanded
+[   205.6s] coefficients of row 139 : max bits 9055
+[   269.0s] row 139 expanded
+[   279.3s] coefficients of row 266 : max bits 136005
+[   386.7s] row 266 expanded
+row b : entries 266 ; max bits (num+den) of an entry 111914 ; total bits 14727709 ; all entries within 1e-400 of the decimals: True
+row 139 : entries 138 ; max bits (num+den) of an entry 619297 ; total bits 55969113 ; all entries within 1e-400 of the decimals: True
+row 266 : entries 265 ; max bits (num+den) of an entry 727229 ; total bits 80842333 ; all entries within 1e-400 of the decimals: True
+[   387.0s] done
+	Command being timed: "taskset -c N ~/rk_cgpt_order50_a/venv/bin/python exact_rows.py ~/rk_cgpt_order50_a/out_v2/checkpoint.pkl ~/rk_cgpt_order50_a/out_v2/correction_z.pkl ~/rk_cgpt_order50_a/data/s266_p50_rational_1.txt 0,127"
+	User time (seconds): 386.11
+	System time (seconds): 1.08
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:27.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1692156
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 419592
+	Voluntary context switches: 1
+	Involuntary context switches: 552
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 96
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

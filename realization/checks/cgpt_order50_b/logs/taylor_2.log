@@ -1,0 +1,29 @@
+[   0.2s] loaded
+  m = 48: scaled error [2.0238e-165 +/- 4.37e-170]
+  m = 49: scaled error [4.9229e-165 +/- 3.72e-170]
+  m = 50: scaled error [3.9705e-165 +/- 3.17e-170]
+  m = 51: scaled error [3.1075e+238 +/- 4.35e+233]
+[  13.6s] seed 2: max scaled error for m <= 50: [4.9229e-165 +/- 3.72e-170]; first m with error > 1e-30: 51
+	Command being timed: "venv/bin/python code/taylor.py s266_p50_rational_1.txt 2"
+	User time (seconds): 13.51
+	System time (seconds): 0.12
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 165308
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 37728
+	Voluntary context switches: 19
+	Involuntary context switches: 17
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

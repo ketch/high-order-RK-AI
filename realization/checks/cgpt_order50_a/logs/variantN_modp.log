@@ -1,0 +1,290 @@
+Running as unit: run-rcbfa2554564c42739eaefea601f636c5.scope; invocation ID: 31b2371fd1594aa9824e34928fb75697
+=== prime 1000000009: assembly modulo P
+[     1.0s] checkpoint loaded
+[   125.1s] data converted
+[   125.4s] coefficients done
+[   125.5s] assembled
+row sums equal the nodes mod P: True
+bush (k+1) b.c^k - 1 mod P, k = 0..49 all zero: True ; k = 50: 387158414 ; k = 51: 644942816
+[   125.5s] written ~/rk_cgpt_order50_a/out_v2/s266_p50_mod1000000009.txt
+[   125.5s] done
+	Command being timed: "taskset -c N ~/rk_cgpt_order50_a/venv/bin/python ring_assemble.py ~/rk_cgpt_order50_a/out_v2/checkpoint.pkl modp 1000000009 ~/rk_cgpt_order50_a/out_v2/s266_p50_mod1000000009.txt"
+	User time (seconds): 124.76
+	System time (seconds): 0.96
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:05.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1468780
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 373274
+	Voluntary context switches: 1
+	Involuntary context switches: 186
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== spancheck order 50 mod 1000000009
+~/rk_cgpt_order50_a/out_v2/s266_p50_mod1000000009.txt: s = 266, explicit, layout a/b, entries in Q
+[M] all rooted-tree conditions through order 50 hold over F_1000000009 (22483 candidates evaluated, 314 retained)
+time 20.85 s, peak memory 42 MB
+	Command being timed: "taskset -c N python3 spancheck.py ~/rk_cgpt_order50_a/out_v2/s266_p50_mod1000000009.txt 50 1000000009"
+	User time (seconds): 21.09
+	System time (seconds): 0.02
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 43196
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10821
+	Voluntary context switches: 1
+	Involuntary context switches: 31
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+=== prime 998244353: assembly modulo P
+[     1.0s] checkpoint loaded
+[   125.3s] data converted
+[   125.6s] coefficients done
+[   125.7s] assembled
+row sums equal the nodes mod P: True
+bush (k+1) b.c^k - 1 mod P, k = 0..49 all zero: True ; k = 50: 665954816 ; k = 51: 91570728
+[   125.7s] written ~/rk_cgpt_order50_a/out_v2/s266_p50_mod998244353.txt
+[   125.7s] done
+	Command being timed: "taskset -c N ~/rk_cgpt_order50_a/venv/bin/python ring_assemble.py ~/rk_cgpt_order50_a/out_v2/checkpoint.pkl modp 998244353 ~/rk_cgpt_order50_a/out_v2/s266_p50_mod998244353.txt"
+	User time (seconds): 124.95
+	System time (seconds): 0.93
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:05.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1468796
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 364131
+	Voluntary context switches: 1
+	Involuntary context switches: 190
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== spancheck order 50 mod 998244353
+~/rk_cgpt_order50_a/out_v2/s266_p50_mod998244353.txt: s = 266, explicit, layout a/b, entries in Q
+[M] all rooted-tree conditions through order 50 hold over F_998244353 (22483 candidates evaluated, 314 retained)
+time 20.94 s, peak memory 40 MB
+	Command being timed: "taskset -c N python3 spancheck.py ~/rk_cgpt_order50_a/out_v2/s266_p50_mod998244353.txt 50 998244353"
+	User time (seconds): 21.17
+	System time (seconds): 0.02
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 41116
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10310
+	Voluntary context switches: 1
+	Involuntary context switches: 30
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+=== prime 2305843009213693951: assembly modulo P
+[     1.0s] checkpoint loaded
+[   126.8s] data converted
+[   127.2s] coefficients done
+[   127.4s] assembled
+row sums equal the nodes mod P: True
+bush (k+1) b.c^k - 1 mod P, k = 0..49 all zero: True ; k = 50: 731964371718157976 ; k = 51: 83493968991759210
+[   127.4s] written ~/rk_cgpt_order50_a/out_v2/s266_p50_mod2305843009213693951.txt
+[   127.4s] done
+	Command being timed: "taskset -c N ~/rk_cgpt_order50_a/venv/bin/python ring_assemble.py ~/rk_cgpt_order50_a/out_v2/checkpoint.pkl modp 2305843009213693951 ~/rk_cgpt_order50_a/out_v2/s266_p50_mod2305843009213693951.txt"
+	User time (seconds): 126.62
+	System time (seconds): 0.98
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:07.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1469836
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 372701
+	Voluntary context switches: 1
+	Involuntary context switches: 172
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1696
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== spancheck order 50 mod 2305843009213693951
+~/rk_cgpt_order50_a/out_v2/s266_p50_mod2305843009213693951.txt: s = 266, explicit, layout a/b, entries in Q
+[M] all rooted-tree conditions through order 50 hold over F_2305843009213693951 (22483 candidates evaluated, 314 retained)
+time 36.83 s, peak memory 41 MB
+	Command being timed: "taskset -c N python3 spancheck.py ~/rk_cgpt_order50_a/out_v2/s266_p50_mod2305843009213693951.txt 50 2305843009213693951"
+	User time (seconds): 37.06
+	System time (seconds): 0.02
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 42136
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10878
+	Voluntary context switches: 1
+	Involuntary context switches: 54
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+=== prime 1000000007: assembly modulo P
+[     1.0s] checkpoint loaded
+[   124.9s] data converted
+[   125.2s] coefficients done
+[   125.3s] assembled
+row sums equal the nodes mod P: True
+bush (k+1) b.c^k - 1 mod P, k = 0..49 all zero: True ; k = 50: 945801787 ; k = 51: 555032588
+[   125.3s] written ~/rk_cgpt_order50_a/out_v2/s266_p50_mod1000000007.txt
+[   125.3s] done
+	Command being timed: "taskset -c N ~/rk_cgpt_order50_a/venv/bin/python ring_assemble.py ~/rk_cgpt_order50_a/out_v2/checkpoint.pkl modp 1000000007 ~/rk_cgpt_order50_a/out_v2/s266_p50_mod1000000007.txt"
+	User time (seconds): 124.53
+	System time (seconds): 0.95
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:05.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1468748
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 373273
+	Voluntary context switches: 1
+	Involuntary context switches: 170
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+=== spancheck order 50 mod 1000000007
+~/rk_cgpt_order50_a/out_v2/s266_p50_mod1000000007.txt: s = 266, explicit, layout a/b, entries in Q
+[M] all rooted-tree conditions through order 50 hold over F_1000000007 (22483 candidates evaluated, 314 retained)
+time 20.97 s, peak memory 40 MB
+	Command being timed: "taskset -c N python3 spancheck.py ~/rk_cgpt_order50_a/out_v2/s266_p50_mod1000000007.txt 50 1000000007"
+	User time (seconds): 21.20
+	System time (seconds): 0.02
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 41124
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10309
+	Voluntary context switches: 1
+	Involuntary context switches: 29
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+=== spancheck order 51 mod 1000000009
+~/rk_cgpt_order50_a/out_v2/s266_p50_mod1000000009.txt: s = 266, explicit, layout a/b, entries in Q
+[M] first failure at order 51 over F_1000000009: tree [[*],[*],[*],[*],[[*]],[[*]],[[*]],[[*]],[[*]],[[*]],[[*]],[[*]],[[*]],[[*]],[[*]],[[*]],[[*]],[[*]]] (order 51, gamma 63945157902336), b.u(t) - 1/gamma(t) = 652281322 (22484 candidates evaluated)
+time 20.86 s, peak memory 40 MB
+Command exited with non-zero status 1
+	Command being timed: "taskset -c N python3 spancheck.py ~/rk_cgpt_order50_a/out_v2/s266_p50_mod1000000009.txt 51 1000000009"
+	User time (seconds): 21.08
+	System time (seconds): 0.03
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 41096
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10333
+	Voluntary context switches: 1
+	Involuntary context switches: 30
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+=== negative control: a_200,100 += 1 (residue), order 50 mod 1000000009
+~/rk_cgpt_order50_a/out_v2/s266_p50_mod1000000009.txt: s = 266, explicit, layout a/b, entries in Q
+perturbed: a_200,100 += 1
+[M] first failure at order 2 over F_1000000009: tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = 302345442 (2 candidates evaluated)
+time 0.04 s, peak memory 40 MB
+exit 1
+=== negative control keeping row sum 200: a_200,100 += 1, a_200,101 -= 1, order 50 mod 1000000009
+~/rk_cgpt_order50_a/out_v2/s266_p50_mod1000000009.txt: s = 266, explicit, layout a/b, entries in Q
+perturbed: a_200,100 += 1
+perturbed: a_200,101 += -1
+[M] first failure at order 3 over F_1000000009: tree [[*]] (order 3, gamma 6), b.u(t) - 1/gamma(t) = 102470740 (3 candidates evaluated)
+time 0.05 s, peak memory 40 MB
+exit 1
+=== negative control keeping row sum 266: a_266,250 += 1, a_266,10 -= 1, order 50 mod 1000000009
+~/rk_cgpt_order50_a/out_v2/s266_p50_mod1000000009.txt: s = 266, explicit, layout a/b, entries in Q
+perturbed: a_266,250 += 1
+perturbed: a_266,10 += -1
+[M] first failure at order 3 over F_1000000009: tree [[*]] (order 3, gamma 6), b.u(t) - 1/gamma(t) = 845771745 (3 candidates evaluated)
+time 0.05 s, peak memory 40 MB
+exit 1

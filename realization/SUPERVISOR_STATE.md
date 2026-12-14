@@ -17,7 +17,7 @@ Updated 2026-12-13 evening.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 263
+## Next FINDINGS number: 264
 
 ## Records (explicit, classical order; all exact from order 28 to 41)
 88, 94, 100, 107, 115, 122, 131, 140, 147, 157, 166, 172, 180, 187 at orders 28-41 (FINDINGS 190, 191, 219, 221, 224,
@@ -30,10 +30,14 @@ Updated 2026-12-13 evening.
   twice (FINDINGS 253-256); finding 5 of the review: 257-262 done. Only gap left: the orders of υ at the Newton
   records zeroX12 and inf4 of lem:iib-special have one exact team computation (FINDINGS 262; round10_b gave lower
   bounds). Optional third computation of these two numbers.
-- **ChatGPT's order 50 / 266 stages (rational; `cgpt/order50/`, 2026-12-14).** Checks running:
-  `realization/checks/cgpt_order50_a` (own rebuild + spancheck) and `cgpt_order50_b` (rational reconstruction + own
-  verifier). If both pass: FINDINGS item, upper bound 266 for p = 42..50 in stage_bounds.md, README and figures
-  (`figures/stage_bounds.py` `proved`), keep `search/solutions/s266_p50_rational_1.txt` (13 MB, ChatGPT's file).
+- **ChatGPT's order 50 / 266 stages:** checked twice, FINDINGS 263 (upper bound 266 for p = 42..50). The exact
+  tableau of check A (checkpoint 1.47 GB, expansion 3.1 GB) is in check A's workstation folder `out_v2/`; it may be
+  deleted (regenerable in about 1.5 h).
+- **ChatGPT's order 60 / 348 stages (rational; `cgpt/order60/`, 2026-12-14).** Check B running
+  (`realization/checks/cgpt_order60_b`, same agent as order-50 check B). Check A (route A, `cgpt_order60_a`, the
+  agent of order-50 check A) to be started when the workstation is reachable. If both pass: FINDINGS item, upper
+  bound 348 for p = 51..60 (`BEYOND` in `figures/stage_bounds_large.py`, stage_bounds.md, README), keep
+  `search/solutions/s348_p60_rational_1.txt` (35 MB) and commit `cgpt/order60/`.
 - **Order 14 / 24 stages:** every case excluded and checked twice (FINDINGS 208-240, 243); all quoted inputs Q1-Q24 of
   `realization/checks/o14_quoted_inputs/INVENTORY.md` checked twice (FINDINGS 241, 242, 244-249, 251, 252).
   Corrections for ChatGPT collected in FINDINGS 239-252 (not yet sent; ask the user).

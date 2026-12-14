@@ -1,0 +1,28 @@
+[    0.0s] loaded tab_mod_2147483629.txt stages 266 prime 2147483629
+[    0.0s] perturbed a(200,100) += 1, a(200,1) -= 1 (row sum kept)
+[    0.0s] grade 0: 1 candidates, 1 retained, rank 1
+[    0.0s] grade 1: 1 candidates, 1 retained, rank 2
+[    0.0s] RESULT: first failing order 3 modulo 2147483629; failing tree [[*]]; residual 1294153144; rank 2, 4 candidates
+	Command being timed: "venv/bin/python code/spanclose.py tab_mod_2147483629.txt 50 2147483629 perturb"
+	User time (seconds): 0.11
+	System time (seconds): 0.02
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 42468
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 9
+	Minor (reclaiming a frame) page faults: 6405
+	Voluntary context switches: 35
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

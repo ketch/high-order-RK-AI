@@ -1,0 +1,10 @@
+predictor stages 124 ; seed stages incl. origin 8
+after 33 rows: rank on P_10 of rows of degree >= 10 = 11 (11 means dense order 11 by Lemma B)
+after 32 rows: rank on P_10 = 10
+before stage 115 (first 114 rows), valuation >= 12: rank on P_22 of rows of degree >= 22 = 21 ; on P_23 of rows of degree >= 23 = 15
+all 124 rows: rank on P_23 of rows of degree >= 23 = 24 (24 means dense order 24)
+stages with valuation bound >= 25 (zero-based, node, degree, v): [(0, '0', 32, 33), (119, '978/997', 24, 25), (120, '693/997', 24, 25), (121, '22/997', 24, 25), (122, '987/997', 24, 25), (123, '379/997', 24, 25)]
+correction stages 128
+correction rows 120..125 (one-based) degrees: [24, 25, 25, 25, 25, 25]
+correction: rank on P_24 of rows of degree >= 24, rows 1..125 and 1..128: 22 25
+pool nodes: ['0', '978/997', '693/997', '22/997', '987/997', '379/997', '1306/1375', '3466/24925', '4341/4985', '14644/24925', '4272/4985', '18071/24925', '3351/24925', '24752/24775', '4932/4955', '24568/24775', '4/83', '7/83', '10/83', '13/83']

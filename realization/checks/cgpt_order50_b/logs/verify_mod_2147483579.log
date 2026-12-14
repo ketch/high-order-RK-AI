@@ -1,0 +1,32 @@
+[   13.0s] predecessor identities hold over Q [X]
+[   13.0s] zero-weight convention: gen
+[   13.1s] predictor assembled mod 2147483579
+[   13.2s] correction assembled mod 2147483579
+[   15.2s] H3: rho structurally zero exactly at (one-based) [2, 113, 114, 115, 116, 117, 118, 126, 127, 128] ; pool nodes at [2, 113, 114, 115, 116, 117, 118, 126, 127, 128]
+[   15.9s] assembled 266 stages, mod 2147483579 ; c = A1 equals the designed nodes
+[   15.9s] bush conditions k = 0..49 hold mod 2147483579
+[   15.9s] 51 b.c^50 - 1 = 776751197 ; certified nonzero: True
+[   15.9s] wrote tab_mod_2147483579.txt
+	Command being timed: "venv/bin/python code/verify_gen.py predictor.json correction.json mod 2147483579 tab_mod_2147483579.txt gen"
+	User time (seconds): 15.89
+	System time (seconds): 0.07
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 80836
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 23980
+	Voluntary context switches: 22
+	Involuntary context switches: 25
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,34 @@
+row 2: max digits of a denominator 2, of a numerator 1, common denominator 2 digits
+row 3: max digits of a denominator 4, of a numerator 4, common denominator 4 digits
+row 4: max digits of a denominator 3, of a numerator 4, common denominator 3 digits
+row 5: max digits of a denominator 2, of a numerator 2, common denominator 2 digits
+row 6: max digits of a denominator 10, of a numerator 9, common denominator 11 digits
+row 7: max digits of a denominator 12, of a numerator 12, common denominator 16 digits
+row 8: max digits of a denominator 11, of a numerator 11, common denominator 19 digits
+row 9: max digits of a denominator 32, of a numerator 30, common denominator 37 digits
+row 10: max digits of a denominator 30, of a numerator 30, common denominator 36 digits
+row 11: max digits of a denominator 41, of a numerator 39, common denominator 49 digits
+row 12: max digits of a denominator 66, of a numerator 65, common denominator 80 digits
+row 13: max digits of a denominator 62, of a numerator 60, common denominator 78 digits
+row 14: max digits of a denominator 124, of a numerator 123, common denominator 144 digits
+row 15: max digits of a denominator 118, of a numerator 117, common denominator 142 digits
+row 16: max digits of a denominator 124, of a numerator 123, common denominator 147 digits
+row 17: max digits of a denominator 279, of a numerator 279, common denominator 321 digits
+row 18: max digits of a denominator 288, of a numerator 287, common denominator 327 digits
+row 19: max digits of a denominator 282, of a numerator 281, common denominator 327 digits
+row 20: max digits of a denominator 445, of a numerator 443, common denominator 501 digits
+row 21: max digits of a denominator 442, of a numerator 440, common denominator 503 digits
+row 22: max digits of a denominator 442, of a numerator 442, common denominator 498 digits
+row 23: max digits of a denominator 769, of a numerator 769, common denominator 850 digits
+row 24: max digits of a denominator 770, of a numerator 769, common denominator 852 digits
+row 25: max digits of a denominator 1714, of a numerator 1713, common denominator 1807 digits
+row 26: max digits of a denominator 1718, of a numerator 1718, common denominator 1808 digits
+row 27: max digits of a denominator 1717, of a numerator 1719, common denominator 1811 digits
+Traceback (most recent call last):
+  File "~/rk_cgpt_order50_b/code/heights.py", line 24, in <module>
+    print(f'row {i + 1}: max digits of a denominator {max(len(str(q)) for q in dens)}, '
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/rk_cgpt_order50_b/code/heights.py", line 24, in <genexpr>
+    print(f'row {i + 1}: max digits of a denominator {max(len(str(q)) for q in dens)}, '
+                                                              ^^^^^^
+ValueError: Exceeds the limit (4300 digits) for integer string conversion; use sys.set_int_max_str_digits() to increase the limit

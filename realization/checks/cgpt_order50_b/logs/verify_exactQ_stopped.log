@@ -1,0 +1,28 @@
+[    0.8s] stages: predictor 124 correction 128
+[   12.6s] predictor predecessor identities: all hold [X]
+[   13.1s] correction predecessor identities: all hold [X]
+[   13.1s] predictor marks (zero-based, v >= 25): [0, 119, 120, 121, 122, 123] nodes ['0', '978/997', '693/997', '22/997', '987/997', '379/997']
+Command terminated by signal 15
+	Command being timed: "venv/bin/python code/verify.py predictor.json correction.json s266_p50_rational_1.txt exact266"
+	User time (seconds): 1143.03
+	System time (seconds): 0.22
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 19:03.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 262032
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 69523
+	Voluntary context switches: 1
+	Involuntary context switches: 12716
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,15 @@
+Predictor: 33 rows for dense order 11, 114 before the last five preparations, 124 for dense order 24, six reusable marks.
+case resources: 42.6s, 250.5 MiB maximum sampled resident set
+Correction: degree-24 rank 25, terminal row 125, three following rows. Exact zero entries (one based): [2, 113, 114, 115, 116, 117, 118, 126, 127, 128]
+138 + 128 = 266 stages; all 50 bush conditions enclose zero.
+51 b^T c^50 - 1 = [824587400310513074295653962682.99 +/- 2.67e-3]
+Largest |a| and |b| (approx.): 1.394702e+84, 5.490434e+86
+Certified every exported coefficient with scaled error < 1e-410.
+case resources: 11.7s, 283.3 MiB maximum sampled resident set
+Reproduced every byte of s266_p50_rational_1.txt
+Printed tableau, quadratic system 17, max scaled error through 50 [2.999e-154 +/- 2.97e-158], order 51 [1.9610e+248 +/- 4.89e+243]
+case resources: 4.0s, 91.5 MiB maximum sampled resident set
+Printed tableau, quadratic system 43, max scaled error through 50 [3.347e-156 +/- 3.05e-160], order 51 [4.4729e+249 +/- 2.91e+244]
+case resources: 4.0s, 89.9 MiB maximum sampled resident set
+Printed tableau, quadratic system 101, max scaled error through 50 [2.576e-148 +/- 4.60e-153], order 51 [1.3783e+253 +/- 3.17e+247]
+case resources: 4.0s, 92.2 MiB maximum sampled resident set

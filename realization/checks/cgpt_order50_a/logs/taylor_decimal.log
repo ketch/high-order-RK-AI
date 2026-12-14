@@ -1,0 +1,55 @@
+Running as unit: run-rd7d77b44e1ac419882ae83a998a83c3b.scope; invocation ID: f4a9910927ad4b5ca3249b83189633b3
+tableau ~/rk_cgpt_order50_a/data/s266_p50_rational_1.txt stages 266 prec 4096 perturb []
+S1: max scaled error over h^1..h^50: [2.02e-167 +/- 1.44e-170]; h^51: [4.5253e+237 +/- 2.82e+232]; first degree with error >= 1e-60: 51  (13s)
+S2: max scaled error over h^1..h^50: [8.97e-169 +/- 1.46e-172]; h^51: [3.0978e+236 +/- 8.87e+230]; first degree with error >= 1e-60: 51  (23s)
+S3: max scaled error over h^1..h^50: [1.20e-171 +/- 1.97e-174]; h^51: [2.4847e+234 +/- 9.14e+228]; first degree with error >= 1e-60: 51  (33s)
+	Command being timed: "taskset -c N ~/rk_cgpt_order50_a/venv/bin/python taylor.py ~/rk_cgpt_order50_a/data/s266_p50_rational_1.txt 4096 51"
+	User time (seconds): 33.32
+	System time (seconds): 0.11
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 152664
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 38537
+	Voluntary context switches: 1
+	Involuntary context switches: 46
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+tableau ~/rk_cgpt_order50_a/data/s266_p50_rational_1.txt stages 266 prec 4096 perturb [(200, 100, '1/10000000000')]
+S1: max scaled error over h^1..h^50: [1.53e+676 +/- 4.41e+671]; h^51: [3.8967e+679 +/- 3.26e+674]; first degree with error >= 1e-60: 2  (13s)
+S2: max scaled error over h^1..h^50: [2.40e+1269 +/- 4.63e+1266]; h^51: [4.7863e+1320 +/- 9.38e+1314]; first degree with error >= 1e-60: 2  (23s)
+S3: max scaled error over h^1..h^50: [1.58e+1264 +/- 4.82e+1261]; h^51: [1.7409e+1316 +/- 7.31e+1310]; first degree with error >= 1e-60: 2  (44s)
+	Command being timed: "taskset -c N ~/rk_cgpt_order50_a/venv/bin/python taylor.py ~/rk_cgpt_order50_a/data/s266_p50_rational_1.txt 4096 51 --perturb 200 100 1/10000000000"
+	User time (seconds): 33.56
+	System time (seconds): 0.12
+	Percent of CPU this job got: 76%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:44.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 152764
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 38561
+	Voluntary context switches: 1
+	Involuntary context switches: 1219
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
