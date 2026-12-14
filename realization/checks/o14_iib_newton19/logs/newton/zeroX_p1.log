@@ -1,0 +1,44 @@
+v_t(p_0) = 132; t-precision 312; TRUNC 322
+fibre multiplicity of X* at k*: 132
+zeroX: local polynomial built, y-degree kept 192, 32.7 s
+DEPTH0 index 1 edge 1/1 factor degree 1 mult 6 sheets 6 factor 2*z - 1
+NODE [1] depth 0 path 1/1d1m6 field degree 1 L 66 tail 0 t 36.3 s
+NODE [1.1] depth 1 path 1/1d1m6 1/1d1m6 field degree 1 L 66 tail 60 t 36.4 s
+NODE [1.1.1] depth 2 path 1/1d1m6 1/1d1m6 1/1d1m6 field degree 1 L 66 tail 120 t 36.5 s
+NODE [1.1.1.1] depth 3 path 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 field degree 1 L 66 tail 180 t 36.5 s
+NODE [1.1.1.1.1] depth 4 path 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 field degree 1 L 66 tail 240 t 36.6 s
+NODE [1.1.1.1.1.1] depth 5 path 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 field degree 1 L 66 tail 300 t 36.6 s
+NODE [1.1.1.1.1.1.1] depth 6 path 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d6m1 field degree 6 L 66 tail 360 t 37.5 s
+zeroX: 1 branches (over their fields), 43.4 s
+SKIPPED zeroX path 1/1d3m6 [2 not in ONLYPREFIX] field degree 3 sheets 18 (not followed)
+SKIPPED zeroX path 1/1d3m6 [3 not in ONLYPREFIX] field degree 3 sheets 18 (not followed)
+SKIPPED zeroX path 1/1d1m24 [4 not in ONLYPREFIX] field degree 1 sheets 24 (not followed)
+SKIPPED zeroX path 1/1d1m24 [5 not in ONLYPREFIX] field degree 1 sheets 24 (not followed)
+SKIPPED zeroX path 1/1d1m42 [6 not in ONLYPREFIX] field degree 1 sheets 42 (not followed)
+zeroX: skipped sheets 126
+analysis precision TRUNC = 100
+BRANCH zeroX 1 places 6 e 1 path 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d6m1 [1.1.1.1.1.1.1] :: vals 0 3 3 0 10 0 0 -1 -1 7 h 26 tau 0 detH 9 rows true (12.0 s)
+zeroX: sheets accounted 6; time 55.4 s
+	Command being timed: "taskset -c CPU ~/.juliaup/bin/julia --project=env code/newton.jl data/C.txt Xmajor zeroX 0,1 5/4"
+	User time (seconds): 56.76
+	System time (seconds): 5.34
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:02.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3697148
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2097620
+	Voluntary context switches: 8
+	Involuntary context switches: 100
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -135,9 +135,12 @@ has degree $264$; it agrees with every entry it recomputed, and with values quot
 gives the same sums.
 \findings{261} (\repo{realization/checks/o14_iib_special_third}) recomputed, with other software, the transverse
 centers, the moment charts and the four arcs, the number $264$ by a different route (a blow-up of the surface
-$\Delta=0$, on which the rows hold identically), and the place counts of the recurrence families; all agree. So every
-entry of \cref{tab:iib-special} has two exact computations with our own programs, except $19$ Newton records (those named
-zeroX1--13, inf1 and inf4--8 in \cite[\repo{bb/round10/checks.log}]{ChatGPTo14}), which have one (\findings{240}, \findings{246}). The savings at the
+$\Delta=0$, on which the rows hold identically), and the place counts of the recurrence families; all agree. The $19$ Newton records
+that remained (those named zeroX1--13, inf1 and inf4--8 in \cite[\repo{bb/round10/checks.log}]{ChatGPTo14}) were
+computed a second time in \findings{262} (\repo{realization/checks/o14_iib_newton19}), with the programs of
+\findings{260}; all agree. So every entry of \cref{tab:iib-special} has two exact computations with our own
+programs, except the orders of $\upsilon$ at the records zeroX12 and inf4: \findings{240} gives only the lower
+bounds $\ge12$ and $\ge-56$ there, and \findings{262} the exact values $12$ and $-54$ of the table. The savings at the
 recurrence places rest on the argument of \cite[\repo{bb/round10/recurrence.md}]{ChatGPTo14}, checked twice by hand.
 \end{proof}
 

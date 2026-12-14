@@ -1,0 +1,37 @@
+v_t(p_0) = 3; t-precision 63; TRUNC 73
+fibre multiplicity of X* at k*: 6
+infX: local polynomial built, y-degree kept 66, 2.3 s
+DEPTH0 index 1 edge 1/2 factor degree 1 mult 1 sheets 2 factor 18*z + 1
+NODE depth 0 path 1/2d1m1 field degree 1 L 66 tail 60 t 4.5 s
+DEPTH0 index 2 edge 1/2 factor degree 1 mult 2 sheets 4 factor 3*z + 1
+NODE depth 0 path 1/2d1m2 field degree 1 L 62 tail 56 t 5.0 s
+NODE depth 1 path 1/2d1m2 1/1d2m1 field degree 2 L 62 tail 116 t 5.4 s
+infX: 2 branches (over their fields), 6.7 s
+infX: skipped sheets 0
+analysis precision TRUNC = 60
+BRANCH infX 1 places 1 e 2 path 1/2d1m1 :: vals 0 -16 -8 -2 -18 0 2 0 10 -2 h -18 tau 0 detH -6 rows true (6.0 s)
+BRANCH infX 2 places 2 e 2 path 1/2d1m2 1/1d2m1 :: vals 0 -16 -8 0 -14 0 2 0 0 -2 h -26 tau 4 detH -6 rows true (23.4 s)
+infX: sheets accounted 6; time 36.0 s
+	Command being timed: "taskset -c CPU ~/.juliaup/bin/julia --project=env code/newton.jl data/C.txt Xmajor infX inf 1"
+	User time (seconds): 42.98
+	System time (seconds): 1.08
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:44.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1497240
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 370654
+	Voluntary context switches: 33
+	Involuntary context switches: 100
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

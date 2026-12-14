@@ -1,0 +1,34 @@
+v_t(p_0) = 132; t-precision 382; TRUNC 392
+fibre multiplicity of X* = inf at k*: 133
+inf: local polynomial built, y-degree kept 325, 0.5 s
+inf: 0 branches (over their fields), 1.5 s
+SKIPPED inf path 1/1d17m1 [1 not in ONLYPREFIX] field degree 17 sheets 17 (not followed)
+SKIPPED inf path 1/1d35m1 [2 not in ONLYPREFIX] field degree 35 sheets 35 (not followed)
+SKIPPED inf path 1/1d1m78 [3 not in ONLYPREFIX] field degree 1 sheets 78 (not followed)
+SKIPPED inf path 2/3d1m1 [4 not in ONLYPREFIX] field degree 1 sheets 3 (not followed)
+inf: skipped sheets 133
+analysis precision TRUNC = 140
+inf: sheets accounted 0; time 1.6 s
+	Command being timed: "taskset -c CPU ~/.juliaup/bin/julia --project=env code/newton.jl data/C.txt Xmajor inf inf inf"
+	User time (seconds): 7.04
+	System time (seconds): 0.31
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 666020
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 125185
+	Voluntary context switches: 27
+	Involuntary context switches: 18
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -76,9 +76,9 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
     calibrate on a known design first.
 
 ## Order-14 write-up: last gap
-- Second exact computation of the 19 Newton records zeroX1-13, inf1, inf4-8 of lem:iib-special (IIβ source curve;
-  FINDINGS 260, 261), on the workstation with MemoryMax (the zeroX run crashed at a 24 GB `ulimit -v` cap). Then
-  update `writeup/order14/sections/sec7_iib.tex` (end of the proof) and `sec8_verification.tex` (status, TODO).
+- The orders of υ at the Newton records zeroX12 and inf4 of lem:iib-special (IIβ source curve) have one exact team
+  computation (FINDINGS 262; `cgpt_o14_round10_b` gave only lower bounds). A second exact computation would close it;
+  then update the end of the proof in `writeup/order14/sections/sec7_iib.tex` and the status in `sec8_verification.tex`.
 
 ## Jobs to rerun with a higher memory cap
 Add an entry whenever a job fails at its memory cap (use the resident-memory cap `systemd-run` `MemoryMax`, not

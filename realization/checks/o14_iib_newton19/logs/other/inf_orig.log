@@ -1,0 +1,34 @@
+v_t(p_0) = 132; t-precision 382; TRUNC 392
+fibre multiplicity of X* = inf at k*: 133
+inf: local polynomial built, y-degree kept 325, 0.5 s
+
+[PID] signal 15: Terminated
+in expression starting at ~/rk_o14_iib_newton19/code_orig/newton.jl:255
+__gmpn_mul_basecase_zen at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libgmp.so.10 (unknown line)
+unknown function (ip: 0xe3064b1297f335fe)
+unknown function (ip: (nil))
+Allocations: 124095615 (Pool: 123668827; Big: 426788); GC: 40792
+Command terminated by signal 15
+	Command being timed: "taskset -c CPU ~/.juliaup/bin/julia --project=env code_orig/newton.jl data/C.txt Xmajor inf inf inf"
+	User time (seconds): 9363.55
+	System time (seconds): 7.62
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:36:11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9296936
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2695938
+	Voluntary context switches: 51
+	Involuntary context switches: 6394
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

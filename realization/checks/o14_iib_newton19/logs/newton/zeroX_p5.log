@@ -1,0 +1,40 @@
+v_t(p_0) = 132; t-precision 312; TRUNC 322
+fibre multiplicity of X* at k*: 132
+zeroX: local polynomial built, y-degree kept 192, 33.9 s
+DEPTH0 index 1 edge 1/1 factor degree 1 mult 24 sheets 24 factor 8*z + 5
+NODE [5] depth 0 path 1/1d1m24 field degree 1 L 84 tail 0 t 37.7 s
+NODE [5.1] depth 1 path 1/1d1m24 1/1d4m6 field degree 4 L 84 tail 60 t 38.5 s
+NODE [5.1.1] depth 2 path 1/1d1m24 1/1d4m6 1/2d3m1 field degree 12 L 84 tail 198 t 70.2 s
+zeroX: 1 branches (over their fields), 1802.6 s
+SKIPPED zeroX path 1/1d1m6 [1 not in ONLYPREFIX] field degree 1 sheets 6 (not followed)
+SKIPPED zeroX path 1/1d3m6 [2 not in ONLYPREFIX] field degree 3 sheets 18 (not followed)
+SKIPPED zeroX path 1/1d3m6 [3 not in ONLYPREFIX] field degree 3 sheets 18 (not followed)
+SKIPPED zeroX path 1/1d1m24 [4 not in ONLYPREFIX] field degree 1 sheets 24 (not followed)
+SKIPPED zeroX path 1/1d1m42 [6 not in ONLYPREFIX] field degree 1 sheets 42 (not followed)
+zeroX: skipped sheets 108
+analysis precision TRUNC = 100
+BRANCH zeroX 1 places 12 e 2 path 1/1d1m24 1/1d4m6 1/2d3m1 [5.1.1] :: vals 0 6 6 2 8 2 -1 0 0 2 h 11 tau 2 detH 4 rows true (4513.0 s)
+zeroX: sheets accounted 24; time 6315.6 s
+	Command being timed: "taskset -c CPU ~/.juliaup/bin/julia --project=env code/newton.jl data/C.txt Xmajor zeroX 0,1 5/4"
+	User time (seconds): 6315.08
+	System time (seconds): 7.12
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:45:22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5598304
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 2622124
+	Voluntary context switches: 242
+	Involuntary context switches: 7106
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

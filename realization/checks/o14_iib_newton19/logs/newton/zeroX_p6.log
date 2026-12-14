@@ -1,0 +1,56 @@
+v_t(p_0) = 132; t-precision 312; TRUNC 322
+fibre multiplicity of X* at k*: 132
+zeroX: local polynomial built, y-degree kept 192, 33.7 s
+DEPTH0 index 1 edge 1/1 factor degree 1 mult 42 sheets 42 factor 32*z + 29
+NODE [6] depth 0 path 1/1d1m42 field degree 1 L 192 tail 60 t 37.5 s
+NODE [6.1] depth 1 path 1/1d1m42 1/1d1m1 field degree 1 L 192 tail 214 t 38.7 s
+NODE [6.2] depth 1 path 1/1d1m42 1/1d2m1 field degree 2 L 192 tail 214 t 46.5 s
+NODE [6.3] depth 1 path 1/1d1m42 1/1d1m2 field degree 1 L 26 tail 0 t 65.6 s
+NODE [6.3.1] depth 2 path 1/1d1m42 1/1d1m2 1/1d2m1 field degree 2 L 26 tail 24 t 65.6 s
+NODE [6.4] depth 1 path 1/1d1m42 1/1d4m5 field degree 4 L 140 tail 110 t 71.5 s
+NODE [6.4.1] depth 2 path 1/1d1m42 1/1d4m5 2/5d1m1 field degree 4 L 140 tail 820 t 101.3 s
+NODE [6.5] depth 1 path 1/1d1m42 1/1d1m6 field degree 1 L 146 tail 122 t 1222.9 s
+NODE [6.5.1] depth 2 path 1/1d1m42 1/1d1m6 1/1d1m1 field degree 1 L 146 tail 266 t 1224.9 s
+NODE [6.5.2] depth 2 path 1/1d1m42 1/1d1m6 1/5d1m1 field degree 1 L 146 tail 750 t 1228.4 s
+NODE [6.6] depth 1 path 1/1d1m42 2/3d2m1 field degree 2 L 192 tail 481 t 1331.4 s
+NODE [6.7] depth 1 path 1/1d1m42 3/5d1m1 field degree 1 L 192 tail 750 t 1533.7 s
+zeroX: 8 branches (over their fields), 1891.1 s
+SKIPPED zeroX path 1/1d1m6 [1 not in ONLYPREFIX] field degree 1 sheets 6 (not followed)
+SKIPPED zeroX path 1/1d3m6 [2 not in ONLYPREFIX] field degree 3 sheets 18 (not followed)
+SKIPPED zeroX path 1/1d3m6 [3 not in ONLYPREFIX] field degree 3 sheets 18 (not followed)
+SKIPPED zeroX path 1/1d1m24 [4 not in ONLYPREFIX] field degree 1 sheets 24 (not followed)
+SKIPPED zeroX path 1/1d1m24 [5 not in ONLYPREFIX] field degree 1 sheets 24 (not followed)
+zeroX: skipped sheets 90
+analysis precision TRUNC = 100
+BRANCH zeroX 1 places 1 e 1 path 1/1d1m42 1/1d1m1 [6.1] :: vals 0 3 4 1 4 3 -1 0 0 1 h -3 tau 0 detH 0 rows true (3.5 s)
+BRANCH zeroX 2 places 2 e 1 path 1/1d1m42 1/1d2m1 [6.2] :: vals 0 3 4 1 4 1 -1 0 0 1 h -1 tau 0 detH 0 rows true (6.3 s)
+BRANCH zeroX 3 places 2 e 1 path 1/1d1m42 1/1d1m2 1/1d2m1 [6.3.1] :: vals 0 3 4 2 4 1 -1 0 0 1 h -3 tau 0 detH 0 rows true (2.9 s)
+BRANCH zeroX 4 places 4 e 5 path 1/1d1m42 1/1d4m5 2/5d1m1 [6.4.1] :: vals 0 15 20 5 20 5 -3 0 0 5 h 25 tau 0 detH 9 rows true (527.9 s)
+BRANCH zeroX 5 places 1 e 1 path 1/1d1m42 1/1d1m6 1/1d1m1 [6.5.1] :: vals 0 3 4 0 3 1 -1 0 0 1 h 2 tau 0 detH 2 rows true (0.4 s)
+BRANCH zeroX 6 places 1 e 5 path 1/1d1m42 1/1d1m6 1/5d1m1 [6.5.2] :: vals 0 15 20 0 15 5 -3 0 0 5 h 36 tau 0 detH 15 rows true (23.7 s)
+BRANCH zeroX 7 places 2 e 3 path 1/1d1m42 2/3d2m1 [6.6] :: vals 0 9 11 3 12 2 -2 0 0 3 h 10 tau 2 detH 4 rows true (107.7 s)
+BRANCH zeroX 8 places 1 e 5 path 1/1d1m42 3/5d1m1 [6.7] :: vals 0 15 18 3 20 5 -3 0 0 5 h 25 tau 4 detH 10 rows true (52.4 s)
+zeroX: sheets accounted 42; time 2615.9 s
+	Command being timed: "taskset -c CPU ~/.juliaup/bin/julia --project=env code/newton.jl data/C.txt Xmajor zeroX 0,1 5/4"
+	User time (seconds): 2614.78
+	System time (seconds): 8.04
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 43:42.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7247568
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3175051
+	Voluntary context switches: 8
+	Involuntary context switches: 3843
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 88
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

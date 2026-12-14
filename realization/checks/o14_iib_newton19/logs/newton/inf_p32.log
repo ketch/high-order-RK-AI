@@ -1,0 +1,57 @@
+v_t(p_0) = 132; t-precision 382; TRUNC 392
+fibre multiplicity of X* = inf at k*: 133
+inf: local polynomial built, y-degree kept 325, 0.6 s
+DEPTH0 index 1 edge 1/1 factor degree 1 mult 78 sheets 78 factor 3*z - 2
+NODE [3] depth 0 path 1/1d1m78 field degree 1 L 325 tail 1000193 t 52.1 s
+NODE [3.2] depth 1 path 1/1d1m78 1/1d1m42 field degree 1 L 298 tail 386 t 89.1 s
+NODE [3.2.1] depth 2 path 1/1d1m78 1/1d1m42 1/1d4m6 field degree 4 L 298 tail 642 t 192.7 s
+NODE [3.2.1.1] depth 3 path 1/1d1m78 1/1d1m42 1/1d4m6 1/3d2m1 field degree 8 L 298 tail 2218 t 435.0 s
+NODE [3.2.2] depth 2 path 1/1d1m78 1/1d1m42 1/1d1m18 field degree 1 L 202 tail 354 t 1105.7 s
+NODE [3.2.2.1] depth 3 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 field degree 1 L 142 tail 298 t 1119.9 s
+NODE [3.2.2.1.1] depth 4 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 1/1d3m2 field degree 3 L 142 tail 434 t 1138.0 s
+NODE [3.2.2.1.1.1] depth 5 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 1/1d3m2 1/2d1m1 field degree 3 L 142 tail 1008 t 1216.7 s
+NODE [3.2.2.2] depth 3 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 field degree 1 L 202 tail 538 t 1308.6 s
+NODE [3.2.2.2.1] depth 4 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 2/3d2m1 field degree 2 L 202 tail 2006 t 1319.3 s
+NODE [3.2.2.3] depth 3 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 field degree 1 L 142 tail 298 t 1353.6 s
+NODE [3.2.2.3.1] depth 4 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 1/1d1m6 field degree 1 L 142 tail 434 t 1360.1 s
+NODE [3.2.2.3.1.1] depth 5 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 1/1d1m6 1/1d1m6 field degree 1 L 142 tail 570 t 1364.6 s
+NODE [3.2.2.3.1.1.1] depth 6 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 field degree 1 L 142 tail 706 t 1367.4 s
+NODE [3.2.2.3.1.1.1.1] depth 7 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 field degree 1 L 142 tail 842 t 1369.4 s
+NODE [3.2.2.3.1.1.1.1.1] depth 8 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 field degree 1 L 142 tail 978 t 1371.0 s
+NODE [3.2.2.3.1.1.1.1.1.1] depth 9 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d6m1 field degree 6 L 142 tail 1114 t 1375.7 s
+inf: 4 branches (over their fields), 1390.4 s
+SKIPPED inf path 1/1d17m1 [1 not in ONLYPREFIX] field degree 17 sheets 17 (not followed)
+SKIPPED inf path 1/1d35m1 [2 not in ONLYPREFIX] field degree 35 sheets 35 (not followed)
+SKIPPED inf path 1/1d1m78 1/1d6m6 [3.1 not in ONLYPREFIX] field degree 6 sheets 36 (not followed)
+SKIPPED inf path 2/3d1m1 [4 not in ONLYPREFIX] field degree 1 sheets 3 (not followed)
+inf: skipped sheets 91
+branch precision BRTRUNC = 130
+analysis precision TRUNC = 100
+BRANCH inf 1 places 8 e 3 path 1/1d1m78 1/1d1m42 1/1d4m6 1/3d2m1 [3.2.1.1] :: vals -3 -27 -21 0 -24 0 1 0 0 -3 h -90 tau 2 detH -29 rows true (2383.0 s)
+BRANCH inf 2 places 3 e 2 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 1/1d3m2 1/2d1m1 [3.2.2.1.1.1] :: vals -2 -16 -14 -2 -16 0 1 0 0 0 h -46 tau 0 detH -14 rows true (443.3 s)
+BRANCH inf 3 places 2 e 3 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 2/3d2m1 [3.2.2.2.1] :: vals -3 -24 -21 -3 -24 0 2 0 0 0 h -63 tau -2 detH -19 rows true (85.1 s)
+BRANCH inf 4 places 6 e 1 path 1/1d1m78 1/1d1m42 1/1d1m18 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d1m6 1/1d6m1 [3.2.2.3.1.1.1.1.1.1] :: vals -1 -8 -7 -1 -1 -1 1 -1 -1 6 h -4 tau 0 detH -1 rows true (169.4 s)
+inf: sheets accounted 42; time 4473.1 s
+	Command being timed: "taskset -c CPU ~/.juliaup/bin/julia --project=env code_v3/newton.jl data/C.txt Xmajor inf inf inf"
+	User time (seconds): 4475.80
+	System time (seconds): 6.96
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:14:42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7890000
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2382464
+	Voluntary context switches: 8
+	Involuntary context switches: 5763
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
