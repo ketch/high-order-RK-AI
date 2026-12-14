@@ -1,0 +1,44 @@
+Newton lines parsed: 77 duplicate (chart,index): []
+lines with positive count: 28 sum 397
+lines with negative count: 6 sum -54
+positive-count lines with v(c) = 0: []
+  zero   3 m= 4 e=3 (vD,vT,vc)=(0,3,-2) vtau= 2 count=  8  -> round8
+  zero   7 m= 6 e=6 (vD,vT,vc)=(6,6,-5) vtau= 2 count= 12  -> round8
+  zeroX  4 m=12 e=2 (vD,vT,vc)=(2,2,-1) vtau= 2 count= 24  -> round8
+  zeroX  5 m=12 e=2 (vD,vT,vc)=(2,2,-1) vtau= 2 count= 24  -> round8
+  zeroX 12 m= 2 e=3 (vD,vT,vc)=(3,2,-2) vtau= 2 count=  4  -> round8
+  zeroX 13 m= 1 e=5 (vD,vT,vc)=(3,5,-3) vtau= 4 count=  4  -> round8
+  one    3 m= 2 e=1 (vD,vT,vc)=(0,0,2) vtau= 4 count=  8  -> round8
+  oneX   2 m= 8 e=1 (vD,vT,vc)=(0,0,1) vtau= 2 count= 16  -> round8
+  oneX   3 m= 8 e=1 (vD,vT,vc)=(0,0,1) vtau= 3 count= 24  -> round8
+  oneX   8 m= 2 e=2 (vD,vT,vc)=(-3,0,3) vtau= 6 count= 12  -> round8
+  oneX   9 m= 2 e=4 (vD,vT,vc)=(0,0,6) vtau=22 count= 44  -> round8
+  two    1 m= 1 e=3 (vD,vT,vc)=(3,5,-3) vtau= 4 count=  4  -> round8
+  two    2 m= 2 e=2 (vD,vT,vc)=(3,2,-2) vtau= 2 count=  4  -> round8
+  twoX   1 m= 1 e=3 (vD,vT,vc)=(0,4,-1) vtau= 1 count=  1  -> round8
+  inf    4 m= 6 e=6 (vD,vT,vc)=(0,0,1) vtau= 2 count= 12  -> round8
+  inf    5 m= 8 e=3 (vD,vT,vc)=(0,0,1) vtau= 2 count= 16  -> round8
+  infX   2 m= 2 e=2 (vD,vT,vc)=(0,0,2) vtau= 4 count=  8  -> round8
+  b      1 m=12 e=2 (vD,vT,vc)=(2,2,-1) vtau= 2 count= 24  -> round7
+  bX     2 m= 2 e=3 (vD,vT,vc)=(3,3,-1) vtau= 4 count=  8  -> round7
+  g      1 m=12 e=2 (vD,vT,vc)=(2,2,-1) vtau= 2 count= 24  -> round7
+  p35    4 m= 2 e=5 (vD,vT,vc)=(5,5,-2) vtau= 1 count=  2  -> round7
+  p36    1 m= 2 e=3 (vD,vT,vc)=(3,3,-1) vtau= 4 count=  8  -> round7
+  p45    2 m= 3 e=5 (vD,vT,vc)=(5,5,-2) vtau= 2 count=  6  -> round7
+  p46    1 m= 4 e=3 (vD,vT,vc)=(3,3,-1) vtau= 4 count= 16  -> round7
+  q      2 m= 4 e=2 (vD,vT,vc)=(0,0,2) vtau= 4 count= 16  -> round8
+  q      4 m= 4 e=2 (vD,vT,vc)=(0,0,2) vtau= 6 count= 24  -> round8
+  q      5 m= 4 e=2 (vD,vT,vc)=(0,0,2) vtau= 5 count= 20  -> round8
+  q      7 m= 6 e=2 (vD,vT,vc)=(0,0,2) vtau= 4 count= 24  -> round8
+unmatched Newton lines: []
+round-8 rows not found: []  round-7 rows not found: []
+round-8 part: 309  round-7 part: 88  total: 397
+round-8 table total incl. origin: 373
+Newton positive, zero scale: 224  infinite scale: 173
+zero-scale total 467 + 224 = 691 ; infinite-scale total 173 + 64 = 237
+grouping A (new):  13829 + (419+48) + 64 + 397 = 14757
+grouping B (README table): 13829 + 691 + 237 = 14757
+grouping C (round 10): 13829 + 555 + 373 = 14757
+upper bound 108 + 3*4883 = 14757
+negative control: perturbed count rejected
+ALL OK

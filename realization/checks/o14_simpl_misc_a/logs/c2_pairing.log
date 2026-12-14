@@ -1,0 +1,36 @@
+PASS B(t^i,t^j) = i!j!/(i+j+1)!, 0 <= i,j <= 7
+PASS K'(0) = 1
+PASS K(1) = 1
+PASS B(K, t^1) = 0
+PASS B(K, t^2) = 0
+PASS B(K, t^3) = 0
+PASS B(K, t^4) = 0
+PASS B(K, t^5) = 0
+PASS B(K, t^6) = 0
+PASS kappa = B(K,1) = 1/56
+PASS B symmetric
+PASS B(a',d) = B(a,d')  (a(0)=d(0)=0)
+PASS B(Ja,d) = B(a,Jd)
+PASS B(a,td) = B(a,d) - B(ta,d)
+PASS B(K',g) = kappa g'(0) for g in V_6
+PASS B(D_lam a, d) = B(ta',d) - lam H(a,d)
+PASS B(a, D_mu d) = B(a,td') - mu H(a,d)
+PASS B(ta',d) + B(a,td') = B(a',d) - B(a,d)
+PASS T(a,d) + T'(a,d) = H(a,d) + kappa a'(0)d'(0) - B(a,d)
+PASS B(ta',g) = B(a',g) - B(a,tg') - B(a,g)
+PASS B(ta',Jg) = B(a,(1-t)g - Jg)
+PASS B(a,(1-t)g - Jg) = B(ta,g) - B(Ja,g)  (so it vanishes by the mutual moments)
+PASS B(a',Jg) = B(a,g) when a(0) = 0
+PASS B(ta',Jg) = B(a,(1-t)g - Jg) also with a(0) != 0
+PASS degree bookkeeping: deg a' <= 5, a'(0)=0 => a' in V_5; deg t a' <= 6, (t a')(0) = 0 => t a' in V_6
+PASS lowest degree 2: solutions [{alpha: 2, beta: 0, c2: 1, c3: 0, c4: 0, c5: 0, c6: 0}]
+PASS lowest degree 3: solutions [{alpha: 3, beta: 0, c3: 1, c4: 0, c5: 0, c6: 0}]
+PASS lowest degree 4: solutions [{alpha: 4, beta: 0, c4: 1, c5: 0, c6: 0}]
+PASS lowest degree 5: solutions [{alpha: 5, beta: 0, c5: 1, c6: 0}]
+PASS lowest degree 6: solutions [{alpha: 6, beta: 0, c6: 1}]
+remark m=2: rank of U+JU = 3, with K adjoined = 4 (independence modulo K needs 4 and 5)
+remark m=3: rank of U+JU = 3, with K adjoined = 4 (independence modulo K needs 4 and 5)
+remark m=4: rank of U+JU = 3, with K adjoined = 4 (independence modulo K needs 4 and 5)
+remark m=5: rank of U+JU = 3, with K adjoined = 4 (independence modulo K needs 4 and 5)
+remark m=6: rank of U+JU = 3, with K adjoined = 4 (independence modulo K needs 4 and 5)
+ALL OK

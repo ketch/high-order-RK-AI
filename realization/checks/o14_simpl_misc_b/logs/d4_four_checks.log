@@ -1,0 +1,10 @@
+v0 = Jq = t**2*(t - 1)**2*(2*t - 1)/2
+(1) rank of V+JV+tV: all 6x6 minors zero: True ; gcd of 5x5 minors = y*(y - 1)
+(2) A2: gcd of 4x4 minors = 1 ; lowest t-power coefficients: [0, 0, 0, 0] [0, 0, 0, 0]
+(3) A1: Groebner basis of the 4x4 minors in (a, b): [a + b - 1, b**2 - b] ; solutions: [{a: 0, b: 1}, {a: 1, b: 0}]
+(4) dim(U+tU+JU) = 4 ; killed by {"f'(0)": True, "f'(1)": True, "f''(1)": True} ; rank of the three functionals on V_7 = 3
+    on K: f'(0) = 1 , f'(1) = 28 , f''(1) = 504
+(5) dim<v0,tv0,Jv0> = 3 ; killed by {'f(1)': True, "f'(1)": True, "f'(0)": True} ; rank of the three on V_6 = 3
+(6) sigma identity: True
+(7) solution of the moment equations j = 2, 3, 4: {p: -120*(u - 1), q: 60*(u - 1), tt: 13 - 12*u}
+    q = -60(1-u): nonzero for u != 1

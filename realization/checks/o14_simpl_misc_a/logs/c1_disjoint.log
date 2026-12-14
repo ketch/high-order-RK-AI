@@ -1,0 +1,12 @@
+group0 (110) deg h = 110  gcd(h, (k-1)q) mod p has degree 0
+group1 (80) deg h = 80  gcd(h, (k-1)q) mod p has degree 0
+group2 (12) deg h = 12  (k-1)q(k) unit in F_p[y]/h: True
+third (24) deg h = 24  (k-1)q(k) unit in F_p[y]/h: True
+sextic (group2)  f(1) = 79  Res(f, q) = 84934656
+cubic 10k^3-7k^2+7k-1  f(1) = 9  Res(f, q) = 65536
+cubic 6k^3-9k^2-3k+1  f(1) = -5  Res(f, q) = 9216
+(2k-1)(3k^2-3k-1)  f(1) = -1  Res(f, q) = 1296
+group2: sextic(k) == 0 in F_p[y]/h: True
+third: (2k-1)(3k^2-3k-1) == 0 in F_p[y]/h: True
+control: k = 1 in F_p[y]/(y^2-2) gives unit? False (expect False)
+ALL OK

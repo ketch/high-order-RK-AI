@@ -1,0 +1,33 @@
+--- pairing: B(f, g) = int_0^1 f(t) g(1-t) dt (the README pairing)
+  ok   K kills V_6: B(K, t^j) = 0, j = 1..6
+  ok   K'(0) = 1
+  ok   kappa = 1/56
+  ok   symmetry B(f, g) = B(g, f)
+  ok   B(a', g) = B(a, g')
+  ok   B(Ja, g) = B(a, Jg)
+  ok   B(K', g) = kappa g'(0)
+  ok   B(ta, g) = B(a, (1-t) g)
+  ok   B(ta', g) = B(a', g) - B(a, tg') - B(a, g)
+  ok   B(ta', Jg) = B(a, (1-t) g - Jg)
+  ok   B(D_lam a, g) = B(ta', g) - lam H(a, g)
+  ok   B(a, D_mu g) = B(a, tg') - mu H(a, g)
+  ok   four-entry identity
+  ok   B(tK', g) = kappa g'(0)
+--- pairing: NEGATIVE CONTROL: int_0^1 f(t) g(t) dt
+  FAIL K kills V_6: B(K, t^j) = 0, j = 1..6
+  ok   K'(0) = 1
+  ok   kappa = 1/56
+  ok   symmetry B(f, g) = B(g, f)
+  FAIL B(a', g) = B(a, g')
+  FAIL B(Ja, g) = B(a, Jg)
+  FAIL B(K', g) = kappa g'(0)
+  FAIL B(ta, g) = B(a, (1-t) g)
+  FAIL B(ta', g) = B(a', g) - B(a, tg') - B(a, g)
+  FAIL B(ta', Jg) = B(a, (1-t) g - Jg)
+  FAIL B(D_lam a, g) = B(ta', g) - lam H(a, g)
+  FAIL B(a, D_mu g) = B(a, tg') - mu H(a, g)
+  FAIL four-entry identity
+  FAIL B(tK', g) = kappa g'(0)
+lowest-power step: coefficient of t^(m-1) is -beta*m*a_m for m = [2, 3, 4, 5, 6] (so beta = 0)
+then (j - alpha) a_j = 0 for all j: a has one nonzero coefficient (characteristic 0)
+ALL IDENTITIES HOLD
