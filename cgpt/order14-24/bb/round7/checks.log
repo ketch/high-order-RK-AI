@@ -1,0 +1,49 @@
+Round 7. Python 3, SymPy 1.14.0, Node.js 26.13.1. Single-threaded.
+
+sh run_all.sh archives /tmp/rk5
+[X] late U entries supply three missing factors in the scale
+[X] synthetic disjoint completed range passes, adjacent partial file rejected
+[X] A1 report reproduced twice from recorded charges, total 1261, input unchanged
+[X] Ib archive H scale bits 4761 with U witnesses 4762
+[X] IIa archive H scale bits 5482 with U witnesses 5484
+
+sh run_all.sh quick
+p=1000003 group 0 degree 110 units and local rows pass, order 2
+p=1000003 group 1 degree 80 units and local rows pass, order 2
+p=1000003 group 2 degree 12 units and local rows pass, order 2
+perturbed node rejected
+rational cubic [-1,7,-7,10], s=7, determinant order 1, numerator order 4, trace order 2
+rational cubic [1,-3,-9,6], s=9, determinant order 1, numerator order 5, trace order 3
+208 zero-scale branches contribute 419.
+p=1000003 group n1=n2=0 degree 24, order 2. T=X at 2 centres, separated at cubic order.
+infinite scale 3,5 {"O":6,"I":[2,3],"N":18,"checks":[5,5,5,5,5,4,0,0],"k":5,"d":4,"num":17,"tau":1}
+infinite scale 4,5 {"O":4,"I":[1,2],"N":15,"checks":[0,5,5,5,5,4,0,0],"k":5,"d":3,"num":14,"tau":2}
+infinite scale 4,6 {"O":4,"I":[1,2],"N":13,"checks":[0,3,3,3,0,2,0,0],"k":3,"d":2,"num":12,"tau":4}
+infinite scale 3,6 {"O":5,"I":[3,4],"N":21,"checks":[8,3,3,3,0,2,0,0],"k":3,"d":4,"num":20,"tau":4}
+X=0, k=5/3, 4 choices of d, 3 of w, trace order 2
+X=0, k=3/2, 4 choices of d, 3 of w, trace order 2
+k=3/2, X=2 {"O":3,"I":[2,3],"N":29,"checks":[3,3,3,3,3,0,2,0,0],"k":3,"d":6,"num":28,"tau":4}
+467 at scale zero and 88 at infinite scale. Boundary total 555.
+[X] late U entries supply three missing factors in the scale
+[X] synthetic disjoint completed range passes, adjacent partial file rejected
+[X] A1 report reproduced twice from recorded charges, total 1261, input unchanged
+
+sh run_all.sh compare /tmp/rk7
+[X] p=1000003, gcd(rows 0,324)=k^28, rows 203 and 64 witness primitivity and degree
+[Q] 39998 distinct comparisons from the pilot log, minimum needed for lower bound 29514
+[M] p=1000003, base degree 14757, 36 at infinity, h degree 13829 exactly once
+[M] exact product match with both residue supports of degrees 110 and 80
+[M] fixed boundary factors degree 175, double layer degree 380, residual finite degree 337; perturbation rejected
+[X] p=1000033, gcd(rows 0,324)=k^28, rows 203 and 64 witness primitivity and degree
+[Q] 39998 distinct comparisons from the pilot log, minimum needed for lower bound 29514
+[M] p=1000033, base degree 14757, 36 at infinity, h degree 13829 exactly once
+[M] remaining square is supported on 190 distinct roots (no transport of the two large residue lists)
+[M] fixed boundary factors degree 175, double layer degree 380, residual finite degree 337; perturbation rejected
+
+First pilot. Direct round-six fit.py replay with the four build libraries.
+checking proposed layer 13829
+[(13829, 'simple, both assignments fail the IIb opening')]
+
+sh run_all.sh replay /tmp/ord146-clean /tmp/rk7 1000033
+checking proposed layer 13829
+[(13829, 'simple, both assignments fail the IIb opening')]

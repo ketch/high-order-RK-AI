@@ -1,0 +1,255 @@
+Round 5 — single-thread certificate and pilot outputs
+
+# sh run_all.sh round5
+ld: warning: ignoring duplicate libraries: '-lgmp'
+[X] prime 1009 squarefree factor degrees [1, 1, 1, 1, 3, 4, 7, 12, 18, 52, 127, 195] possible proper rational degrees remaining 357
+[X] prime 1013 squarefree factor degrees [1, 2, 144, 275] possible proper rational degrees remaining 14
+[X] prime 1019 squarefree factor degrees [1, 1, 1, 6, 32, 32, 349] possible proper rational degrees remaining 6
+[X] prime 1021 squarefree factor degrees [3, 419] possible proper rational degrees remaining 2
+[X] prime 1031 squarefree factor degrees [1, 49, 127, 245] possible proper rational degrees remaining 0
+[P,X] coefficientwise product H and degree-422 irreducibility checked.
+case resources: 0.5s, 65.0 MiB maximum sampled resident set
+[X] (T-t)U=0 on the degree-422 base, with nonzero denominator of t; 18 integer divisibilities.
+case resources: 0.6s, 21.5 MiB maximum sampled resident set
+[X] base degree 2 full T degree 18
+[X] guard-saturated fibre 2 jet order 0 remainder zero True
+[X] base degree 6 full T degree 18
+[X] guard-saturated fibre 6 jet order 0 remainder zero True
+[X] guard-saturated fibre 6 jet order 1 remainder zero True
+case resources: 39.3s, 127.8 MiB maximum sampled resident set
+[M] orbit 1 source scalar rows, rank four, invertible H, plane membership, twelve joint moments pass; opposite scalar rows True False ; both II-beta cubic/minor gcd degrees 0
+[M] delete AE-BG from the cubic/minor pair: D,T,c 522782 50292 667878 simple node 710653 X 958052 cubic 0 deleted minor 172801
+[M] orbit 2 source scalar rows, rank four, invertible H, plane membership, twelve joint moments pass; opposite scalar rows True False ; both II-beta cubic/minor gcd degrees 0
+[M] orbit 4 source scalar rows, rank four, invertible H, plane membership, twelve joint moments pass; opposite scalar rows True False ; both II-beta cubic/minor gcd degrees 0
+[M] orbit 81 source scalar rows, rank four, invertible H, plane membership, twelve joint moments pass; opposite scalar rows True False ; both II-beta cubic/minor gcd degrees 0
+[M] orbit 128 source scalar rows, rank four, invertible H, plane membership, twelve joint moments pass; opposite scalar rows True False ; both II-beta cubic/minor gcd degrees 0
+[M] orbit 206 source scalar rows, rank four, invertible H, plane membership, twelve joint moments pass; opposite scalar rows True False ; both II-beta cubic/minor gcd degrees 0
+case resources: 0.8s, 78.9 MiB maximum sampled resident set
+[X] section 4 degree 612 at 1009 189 294 ('trace nonzero, deleting trace retains local scale', 1009, 189, 294, 1)
+[X] section 4 base degree 3 pivot 0 (1013, 510, 3)
+[X] section 4 base degree 22 pivot 0 (1009, 344, 2)
+[X] section 4 base degree 11 pivot 0 (1013, 861, 2)
+[X] section 4 base degree 25 pivot 0 (1013, 675, 2)
+[X] section 4 base degree 25 pivot 1 (1013, 675, 1)
+[P,X] full ordinary II-beta section excluded, intercept 4
+case resources: 5.7s, 153.4 MiB maximum sampled resident set
+[X] section 5 degree 612 at 1013 434 763 ('trace nonzero, deleting trace retains local scale', 1013, 434, 763, 1)
+[X] section 5 base degree 3 pivot 0 (1009, 476, 3)
+[X] section 5 base degree 11 pivot 0 (1009, 335, 2)
+[X] section 5 base degree 22 pivot 0 (1009, 927, 2)
+[X] section 5 base degree 25 pivot 0 (1009, 734, 2)
+[X] section 5 base degree 25 pivot 1 (1009, 734, 1)
+[P,X] full ordinary II-beta section excluded, intercept 5
+case resources: 5.7s, 149.7 MiB maximum sampled resident set
+
+# sh run_all.sh round5-exact
+ld: warning: ignoring duplicate libraries: '-lgmp'
+skipped 1/2
+skipped 3/1
+exact fibre range 0 20 good 18 geometric zeros 324
+case resources: 2.1s, 16.8 MiB maximum sampled resident set
+skipped 5/3
+exact fibre range 20 40 good 19 geometric zeros 342
+case resources: 2.5s, 17.8 MiB maximum sampled resident set
+exact fibre range 40 60 good 20 geometric zeros 360
+case resources: 2.7s, 17.1 MiB maximum sampled resident set
+exact fibre range 60 80 good 20 geometric zeros 360
+case resources: 3.1s, 18.2 MiB maximum sampled resident set
+exact fibre range 80 100 good 20 geometric zeros 360
+case resources: 3.1s, 19.3 MiB maximum sampled resident set
+exact fibre range 100 120 good 20 geometric zeros 360
+case resources: 3.5s, 20.5 MiB maximum sampled resident set
+exact fibre range 120 140 good 20 geometric zeros 360
+case resources: 3.6s, 21.0 MiB maximum sampled resident set
+skipped 11/7
+exact fibre range 140 160 good 19 geometric zeros 342
+case resources: 3.5s, 20.6 MiB maximum sampled resident set
+exact fibre range 160 180 good 20 geometric zeros 360
+case resources: 3.9s, 21.5 MiB maximum sampled resident set
+exact fibre range 180 200 good 20 geometric zeros 360
+case resources: 3.5s, 20.0 MiB maximum sampled resident set
+exact fibre range 200 220 good 20 geometric zeros 360
+case resources: 3.7s, 23.0 MiB maximum sampled resident set
+exact fibre range 220 240 good 20 geometric zeros 360
+case resources: 3.8s, 21.3 MiB maximum sampled resident set
+exact fibre range 240 260 good 20 geometric zeros 360
+case resources: 3.9s, 22.3 MiB maximum sampled resident set
+exact fibre range 260 280 good 20 geometric zeros 360
+case resources: 3.9s, 21.3 MiB maximum sampled resident set
+exact fibre range 280 300 good 20 geometric zeros 360
+case resources: 4.3s, 21.9 MiB maximum sampled resident set
+exact fibre range 300 320 good 20 geometric zeros 360
+case resources: 4.4s, 24.6 MiB maximum sampled resident set
+exact fibre range 320 340 good 20 geometric zeros 360
+case resources: 4.2s, 22.4 MiB maximum sampled resident set
+exact fibre range 340 360 good 20 geometric zeros 360
+case resources: 4.2s, 23.8 MiB maximum sampled resident set
+exact fibre range 360 380 good 20 geometric zeros 360
+case resources: 4.5s, 24.0 MiB maximum sampled resident set
+exact fibre range 380 400 good 20 geometric zeros 360
+case resources: 4.4s, 23.3 MiB maximum sampled resident set
+exact fibre range 400 420 good 20 geometric zeros 360
+case resources: 4.5s, 22.7 MiB maximum sampled resident set
+exact fibre range 420 440 good 20 geometric zeros 360
+case resources: 4.4s, 20.8 MiB maximum sampled resident set
+exact fibre range 440 460 good 20 geometric zeros 360
+case resources: 4.5s, 21.8 MiB maximum sampled resident set
+exact fibre range 460 480 good 20 geometric zeros 360
+case resources: 4.7s, 24.0 MiB maximum sampled resident set
+exact fibre range 480 500 good 20 geometric zeros 360
+case resources: 4.8s, 24.9 MiB maximum sampled resident set
+exact fibre range 500 520 good 20 geometric zeros 360
+case resources: 4.7s, 22.2 MiB maximum sampled resident set
+exact fibre range 520 540 good 20 geometric zeros 360
+case resources: 4.2s, 20.9 MiB maximum sampled resident set
+exact fibre range 540 560 good 20 geometric zeros 360
+case resources: 4.6s, 21.2 MiB maximum sampled resident set
+exact fibre range 560 580 good 20 geometric zeros 360
+case resources: 4.7s, 22.2 MiB maximum sampled resident set
+exact fibre range 580 600 good 20 geometric zeros 360
+case resources: 4.9s, 23.2 MiB maximum sampled resident set
+exact fibre range 600 620 good 20 geometric zeros 360
+case resources: 4.6s, 21.4 MiB maximum sampled resident set
+exact fibre range 620 640 good 20 geometric zeros 360
+case resources: 4.6s, 21.7 MiB maximum sampled resident set
+exact fibre range 640 660 good 20 geometric zeros 360
+case resources: 4.7s, 25.4 MiB maximum sampled resident set
+exact fibre range 660 680 good 20 geometric zeros 360
+case resources: 4.8s, 22.8 MiB maximum sampled resident set
+exact fibre range 680 700 good 20 geometric zeros 360
+case resources: 4.9s, 25.2 MiB maximum sampled resident set
+exact fibre range 700 720 good 20 geometric zeros 360
+case resources: 5.1s, 23.8 MiB maximum sampled resident set
+exact fibre range 720 740 good 20 geometric zeros 360
+case resources: 4.8s, 23.6 MiB maximum sampled resident set
+exact fibre range 740 760 good 20 geometric zeros 360
+case resources: 4.9s, 24.2 MiB maximum sampled resident set
+exact fibre range 760 780 good 20 geometric zeros 360
+case resources: 5.0s, 24.1 MiB maximum sampled resident set
+exact fibre range 780 800 good 20 geometric zeros 360
+case resources: 5.1s, 24.7 MiB maximum sampled resident set
+exact fibre range 800 820 good 20 geometric zeros 360
+case resources: 4.7s, 20.8 MiB maximum sampled resident set
+exact fibre range 820 840 good 20 geometric zeros 360
+case resources: 5.0s, 24.7 MiB maximum sampled resident set
+exact fibre range 840 860 good 20 geometric zeros 360
+case resources: 4.9s, 25.2 MiB maximum sampled resident set
+exact fibre range 860 880 good 20 geometric zeros 360
+case resources: 4.7s, 22.8 MiB maximum sampled resident set
+exact fibre range 880 900 good 20 geometric zeros 360
+case resources: 5.0s, 24.4 MiB maximum sampled resident set
+exact fibre range 900 920 good 20 geometric zeros 360
+case resources: 5.0s, 24.2 MiB maximum sampled resident set
+exact fibre range 920 940 good 20 geometric zeros 360
+case resources: 5.0s, 24.0 MiB maximum sampled resident set
+exact fibre range 940 960 good 20 geometric zeros 360
+case resources: 5.3s, 24.1 MiB maximum sampled resident set
+exact fibre range 960 980 good 20 geometric zeros 360
+case resources: 5.0s, 24.2 MiB maximum sampled resident set
+exact fibre range 980 1000 good 20 geometric zeros 360
+case resources: 4.9s, 22.0 MiB maximum sampled resident set
+exact fibre range 1000 1020 good 20 geometric zeros 360
+case resources: 5.1s, 22.8 MiB maximum sampled resident set
+exact fibre range 1020 1040 good 20 geometric zeros 360
+case resources: 5.2s, 21.6 MiB maximum sampled resident set
+exact fibre range 1040 1060 good 20 geometric zeros 360
+case resources: 5.3s, 21.0 MiB maximum sampled resident set
+exact fibre range 1060 1080 good 20 geometric zeros 360
+case resources: 5.4s, 21.7 MiB maximum sampled resident set
+exact fibre range 1080 1100 good 20 geometric zeros 360
+case resources: 5.3s, 23.5 MiB maximum sampled resident set
+exact fibre range 1100 1120 good 20 geometric zeros 360
+case resources: 5.2s, 23.8 MiB maximum sampled resident set
+exact fibre range 1120 1140 good 20 geometric zeros 360
+case resources: 5.1s, 21.9 MiB maximum sampled resident set
+exact fibre range 1140 1160 good 20 geometric zeros 360
+case resources: 5.2s, 21.1 MiB maximum sampled resident set
+exact fibre range 1160 1180 good 20 geometric zeros 360
+case resources: 5.3s, 21.8 MiB maximum sampled resident set
+exact fibre range 1180 1200 good 20 geometric zeros 360
+case resources: 5.3s, 21.2 MiB maximum sampled resident set
+
+# aggregate exact count
+[X] distinct accepted fibres 1196 zeros 21528 pole bound 20898
+
+# sh run_all.sh round5-residues
+ld: warning: ignoring duplicate libraries: '-lgmp'
+skipped 2
+[M] Ib inverse coordinate degrees 2501 2409 matching fibres 14998
+[M] Ib degree 1 multiplicity 2 reserved for jets/boundary
+[M] Ib 2 zero scale or affine pivot denominator
+[M] Ib degree 2 multiplicity 2 reserved for jets/boundary
+[M] Ib 6 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 9 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 10 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 10 zero scale or affine pivot denominator
+[M] Ib degree 28 multiplicity 2 reserved for jets/boundary
+[M] Ib 47 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 112 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 150 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 569 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] Ib 1432 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+case resources: 1.8s, 102.5 MiB maximum sampled resident set
+skipped 2
+[M] IIa inverse coordinate degrees 2433 2341 matching fibres 14998
+[M] IIa degree 1 multiplicity 2 reserved for jets/boundary
+[M] IIa degree 1 multiplicity 2 reserved for jets/boundary
+[M] IIa degree 1 multiplicity 2 reserved for jets/boundary
+[M] IIa degree 1 multiplicity 4 reserved for jets/boundary
+[M] IIa 2 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 2 zero scale or affine pivot denominator
+[M] IIa degree 2 multiplicity 3 reserved for jets/boundary
+[M] IIa 3 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 3 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 5 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa degree 6 multiplicity 2 reserved for jets/boundary
+[M] IIa 8 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 10 zero scale or affine pivot denominator
+[M] IIa 22 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 636 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 787 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+[M] IIa 835 both lines: Ib and IIa cubics nonzero, IIb gcd one; opposite scalar rows True False
+case resources: 1.6s, 99.4 MiB maximum sampled resident set
+[M] II-beta inverse on two fibres of degree 612 at 1000003, SHA-256 663202d2a9b6a5315ecaea1eb32bf8cff58e8cec9f5fa5a02cab24598849c598
+
+# I-alpha reconstruction from independent primes
+primes 20 modulus bits 598
+primes 40 modulus bits 1196
+primes 60 modulus bits 1794
+primes 80 modulus bits 2392
+primes 100 modulus bits 2990
+reconstructed 120 primes, bits 1621 scale bits 1060
+[X] regenerated integer certificate equal coefficientwise, SHA-256 of text e39d6929cbdc1a7bc8b26b5142817e46d75a3b4cd4d07134c9bee56a53a7e950
+
+# single-prime reconstruction pilots, Ib then IIa
+prime 1000000007 usable True
+case resources: 4.1s, 80.1 MiB maximum sampled resident set
+prime 1000000007 usable True
+case resources: 3.9s, 83.5 MiB maximum sampled resident set
+
+# exact input pilot at a=-2, Ib
+pilot fibre range 1 2 good 1 geometric zeros 54
+case resources: 8.7s, 60.0 MiB maximum sampled resident set
+
+# exact input pilot at a=-2, IIa
+pilot fibre range 1 2 good 1 geometric zeros 54
+case resources: 15.4s, 119.8 MiB maximum sampled resident set
+
+# additional exact Ib fibre 2560
+[N] RuntimeError: case budget reached at 55.0s, 190.7 MiB
+
+# lifted ordinary msolve circuit exports at 1000003
+[X] prime-field circuit export Ib Ib charts 1 lifted variables 105 rows 78
+[X] prime-field circuit export Ib IIa charts 1 lifted variables 105 rows 78
+[X] prime-field circuit export Ib IIb charts 4 lifted variables 105 rows 78
+[X] prime-field circuit export IIa IIa charts 1 lifted variables 105 rows 78
+[X] prime-field circuit export IIa IIb charts 4 lifted variables 105 rows 78
+[X] prime-field circuit export IIb IIb charts 16 lifted variables 105 rows 78
+
+# msolve HEAD-f5216f9, seed 131, -t 1 -g 2, smoke run
+Ib-Ib-0-0-1000003 INCOMPLETE (time limit) seconds 3.0
+
+# Archived files (SHA-256)
+b9b86b68de30943653d742023d7fdffd3a3bec13afdb660cab7bebdc7eb7f82b  ia-inverse.txt.gz
+d7446d4fd9ad6536336b18ea8dcc8576b913b30da6bc3ce7a1ed49fdd1bed912  ia-roots-mod.json
+decb1e351f26d8f0f3fbba7e80e5db340f01876f61a3c3b75db421ce45f9531e  ia-eliminant.txt

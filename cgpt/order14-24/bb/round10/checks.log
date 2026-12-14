@@ -1,0 +1,307 @@
+[X] Round 10. Verified components, single thread, p=1000003.
+3.13.9 (v3.13.9:8183fa5e3f7, Oct 14 2025, 10:27:13) [Clang 16.0.0 (clang-1600.0.26.6)] sympy 1.14.0 numpy 2.3.4
+curveq 46ae311dc052f89b0499d3aa33aab39afdb5536f01253f70f6f2c28577628643
+iib 2ccc3c903899df6eda96e8aa7ccb7d7f0b6bd462338f18d0ee7961b7e210b89c
+3.6.0
+exact weight bounds including origin
+q and j recurrences, first variations and cofactor orders
+pure divisibility identities
+ct guards and dimension 18
+cn guards and dimension 9
+simple pure incidence 15
+simple pure incidence 8
+C q 20
+A degree 5 [True, False]
+A q 40
+C j 18
+A degree 5 [True, False]
+A j 72
+B j 36
+B p 90
+C p 48
+finite projections and scale-zero guards 32
+ed transverse 1462 k etale
+uc transverse 1226 k etale
+ns transverse 423 k etale
+di transverse 418 k etale
+ti transverse 1032 k etale
+dz centres 21 finite scales 6
+tz centres 52 finite scales 6
+af 54 simple 2 1 2
+onef 54 simple 2 1 2
+bXf 126 simple 3 3 1
+r0f 132 simple 3 3 1
+r1f 132 simple 3 3 1
+xxi 70 simple -7 -7 -4
+xxf 212 simple -7 -7 -4
+kif 185 simple -9 -7 -4
+kxi 17 simple -13 -11 -7
+kxf 35 simple -13 -11 -7
+rejected shifted X
+4883 distinct simple pairing zeros, numerator order 1, pole degree 14649
+Ib 97 slices degree 219 fixed 147 residual 72
+IIa 97 slices degree 219 fixed 147 residual 72
+arc 9 1 T 1 n6 1 m -4 value -15 pair 5 num 18 mod 23 tau -2 count -18 cert -47 elapsed 6.13258
+arc 9 5 T 5 n6 2 m -4 value -18 pair 3 num 12 mod 19 tau 0 count 0 cert -54 elapsed 2.28071
+arc 18 6 T 6 n6 0 m -5 value -21 pair 5 num 18 mod 27 tau -2 count -36 cert -65 elapsed 24.4072
+s=11 value 18 pair 6 num 24 mod 50 tau 0 count 0 cert 54
+run zero 24 1 4
+zero 1 2 1 zero 1/1d2m6 1/1d2m6 1/1d2m1 D 1 ord D,T,c 0,1,0 len 22 vals 1 3 5 0 3 1 0 0 0 1 value 22 pair 8 num 32 mod 52 tau 0 count 0 cert 66
+zero 2 2 5 zero 1/1d2m6 1/1d2m6 1/5d2m1 D 1 ord D,T,c 0,5,-2 len 18 vals 5 15 25 0 15 5 -2 0 0 5 value 90 pair 28 num 112 mod 124 tau 0 count 0 cert 270
+zero 3 4 3 zero 1/1d2m6 2/3d4m1 D 1 ord D,T,c 0,3,-2 len 24 vals 3 9 15 0 9 3 -2 0 0 3 value 44 pair 12 num 50 mod 67 tau 2 count 8 cert 132
+zero 4 6 2 zero 1/1d2m6 1/2d6m1 D 1 ord D,T,c 0,2,-1 len 23 vals 2 6 10 0 6 2 -1 0 0 2 value 33 pair 11 num 42 mod 61 tau -2 count -12 cert 97
+done zero 7 2.29642
+run zero 25 6 7
+zero 6 6 1 zero 1/1d1m42(2) 1/1d1m6(3/5) 1/1d1m6(43/15) 1/1d6m1 D 3 ord D,T,c 1,1,-1 len 21 vals 1 4 7 1 8 1 -1 0 0 4 value 15 pair 3 num 12 mod 31 tau 0 count 0 cert 45
+zero 7 6 6 zero 1/1d1m42(2) 1/1d6m6 1/6d6m1 D 3 ord D,T,c 6,6,-5 len 13 vals 6 24 36 6 36 6 -5 0 0 12 value 75 pair 17 num 70 mod 83 tau 2 count 12 cert 225
+done zero 7 3.4556
+run zeroX 25 1 3
+zeroX 1 6 1 zeroX 1/1d1m6(2/5) 1/1d1m6(-12/5) 1/1d1m6(-82/15) 1/1d1m6(-258/41) 1/1d1m6(-7538/1075) 1/1d1m6(-140954/18845) 1/1d6m1 D 3 ord D,T,c 0,0,0 len 12 vals 0 3 3 0 10 0 0 -1 -1 7 value 26 pair 9 num 36 mod 41 tau 0 count 0 cert 78
+zeroX 2 6 3 zeroX 1/1d3m6 2/3d6m1 D 3 ord D,T,c 0,3,-1 len 14 vals 0 9 9 0 9 3 -1 0 0 3 value 27 pair 9 num 34 mod 45 tau -2 count -12 cert 79
+zeroX 3 9 2 zeroX 1/1d3m6 1/2d9m1 D 3 ord D,T,c 0,2,-1 len 19 vals 0 6 6 0 6 2 -1 0 0 2 value 14 pair 4 num 16 mod 32 tau 0 count 0 cert 42
+done zeroX 13 5.53404
+run zeroX 13 4 5
+zeroX 4 12 2 zeroX 1/1d1m24(-8/25) 1/1d4m6 1/2d12m1 D 3 ord D,T,c 2,2,-1 len 5 vals 0 6 6 2 8 2 -1 0 0 2 value 11 pair 3 num 14 mod 19 tau 2 count 24 cert 33
+zeroX 5 12 2 zeroX 1/1d1m24(-1/2) 1/1d4m6 1/2d12m1 D 3 ord D,T,c 2,2,-1 len 5 vals 0 6 6 2 8 2 -1 0 0 2 value 11 pair 2 num 10 mod 15 tau 2 count 24 cert 33
+done zeroX 13 8.01966
+run zeroX 27 6 13
+zeroX 6 1 1 zeroX 1/1d1m42(-29/40) 1/1d1m1 D 3 ord D,T,c 1,3,-1 len 21 vals 0 3 4 1 4 3 -1 0 0 1 value -3 pair -2 num -8 mod 13 tau 0 count 0 cert -9
+zeroX 7 2 1 zeroX 1/1d1m42(-29/40) 1/1d2m1 D 3 ord D,T,c 1,1,-1 len 23 vals 0 3 4 1 4 1 -1 0 0 1 value -1 pair -2 num -8 mod 11 tau 0 count 0 cert -3
+zeroX 8 2 1 zeroX 1/1d1m42(-29/40) 1/1d1m2(-27993/1160) 1/1d2m1 D 3 ord D,T,c 2,1,-1 len 22 vals 0 3 4 2 4 1 -1 0 0 1 value -3 pair -2 num -8 mod 13 tau 0 count 0 cert -9
+zeroX 9 4 5 zeroX 1/1d1m42(-29/40) 1/1d4m5 2/5d4m1 D 3 ord D,T,c 5,5,-3 len 7 vals 0 15 20 5 20 5 -3 0 0 5 value 25 pair 3 num 12 mod 17 tau 0 count 0 cert 75
+zeroX 10 1 1 zeroX 1/1d1m42(-29/40) 1/1d1m6(-1749/1160) 1/1d1m1 D 1 ord D,T,c 0,1,-1 len 24 vals 0 3 4 0 3 1 -1 0 0 1 value 2 pair 0 num 0 mod 20 tau 0 count 0 cert 6
+zeroX 11 1 5 zeroX 1/1d1m42(-29/40) 1/1d1m6(-1749/1160) 1/5d1m1 D 1 ord D,T,c 0,5,-3 len 12 vals 0 15 20 0 15 5 -3 0 0 5 value 36 pair 9 num 36 mod 39 tau 0 count 0 cert 108
+zeroX 12 2 3 zeroX 1/1d1m42(-29/40) 2/3d2m1 D 3 ord D,T,c 3,2,-2 len 16 vals 0 9 11 3 12 2 -2 0 0 3 value 10 pair 0 num 2 mod 17 tau 2 count 4 cert 30
+zeroX 13 1 5 zeroX 1/1d1m42(-29/40) 3/5d1m1 D 3 ord D,T,c 3,5,-3 len 7 vals 0 15 18 3 20 5 -3 0 0 5 value 25 pair 4 num 20 mod 25 tau 4 count 4 cert 75
+done zeroX 13 4.09367
+run z1 21 1 1
+z1 1 6 1 z1 1/1d1m6(-1) 2/1d1m6(10) 1/1d1m6(-3) 1/1d1m6(-11) 1/1d6m1 D 3 ord D,T,c 0,0,0 len 11 vals 0 0 2 0 7 0 0 -1 -1 6 value 20 pair 7 num 28 mod 32 tau 0 count 0 cert 60
+done z1 1 1.03845
+run z2 20 1 1
+z2 1 3 2 z2 1/1d3m2 1/2d3m1 D 3 ord D,T,c 0,2,-1 len 19 vals 0 0 4 0 0 2 -1 0 0 0 value 2 pair 0 num 0 mod 16 tau 0 count 0 cert 6
+done z2 1 1.67352
+run z3 25 1 1
+z3 1 2 3 z3 2/3d2m1 D 3 ord D,T,c 0,3,-1 len 23 vals 0 0 6 0 0 3 -1 0 0 0 value 9 pair 3 num 10 mod 30 tau -2 count -4 cert 25
+done z3 1 1.9444
+run one 26 2 3
+one 2 1 1 one -2/1d1m1 D 1 ord D,T,c -2,0,2 len 24 vals -2 -12 -8 -2 -18 0 2 0 10 -6 value -18 pair -2 num -8 mod 8 tau 0 count 0 cert -54
+one 3 2 1 one -2/1d1m2(1/2) 1/1d2m1 D 3 ord D,T,c 0,0,2 len 23 vals -2 -12 -8 0 -14 0 2 0 0 -6 value -26 pair -2 num -4 mod 14 tau 4 count 8 cert -78
+done one 3 0.910484
+run oneX 13 1 3
+oneX 1 32 1 oneX 1/1d32m1 D 1 ord D,T,c 0,0,0 len 11 vals 0 2 0 0 0 0 0 0 2 0 value 6 pair 2 num 8 mod 17 tau 0 count 0 cert 18
+oneX 2 8 1 oneX 1/1d4m2 1/1d4m2 1/1d4m2 1/1d8m1 D 1 ord D,T,c 0,0,1 len 9 vals 0 2 0 0 0 0 1 0 2 0 value 17 pair 9 num 38 mod 45 tau 2 count 16 cert 51
+oneX 3 8 1 oneX 1/1d2m4 1/1d4m2 1/1d8m1 D 3 ord D,T,c 0,0,1 len 6 vals 0 2 0 0 2 0 1 0 0 0 value 15 pair 9 num 39 mod 42 tau 3 count 24 cert 45
+done oneX 9 8.8739
+run oneX 18 4 4
+oneX 4 8 1 oneX 1/1d2m4 1/1d4m2 1/1d8m1 D 3 ord D,T,c 0,0,1 len 11 vals 0 2 0 0 2 0 1 0 0 0 value 16 pair 10 num 40 mod 48 tau 0 count 0 cert 48
+done oneX 9 1.67774
+run oneX 14 5 6
+oneX 5 8 1 oneX 1/1d1m8(1/2) 1/1d8m1 D 3 ord D,T,c 0,0,0 len 8 vals 0 2 0 0 2 0 0 0 0 0 value 6 pair 2 num 8 mod 12 tau 0 count 0 cert 18
+oneX 6 16 1 oneX 1/1d2m8 1/1d16m1 D 3 ord D,T,c 0,0,0 len 7 vals 0 2 0 0 3 0 0 -1 -1 0 value 2 pair 1 num 4 mod 8 tau 0 count 0 cert 6
+done oneX 9 3.58639
+run oneX 18 7 7
+oneX 7 8 1 oneX 1/1d2m10 1/1d2m10 1/1d8m1 D 3 ord D,T,c 0,0,0 len 12 vals 0 4 0 0 2 0 0 0 0 0 value 6 pair 2 num 8 mod 16 tau 0 count 0 cert 18
+done oneX 9 1.15673
+run oneX 29 8 8
+oneX 8 2 2 oneX 1/1d2m10 1/1d2m10 1/2d2m1 D 1 ord D,T,c -3,0,3 len 19 vals 0 7 0 -3 -6 0 3 0 1 0 value 51 pair 31 num 130 mod 133 tau 6 count 12 cert 153
+done oneX 9 0.983165
+run oneX 58 9 9
+oneX 9 2 4 oneX 1/1d2m10 1/1d2m10 1/2d2m2 1/1d2m2 1/1d2m2 1/2d2m1 D 3 ord D,T,c 0,0,6 len 23 vals 0 14 0 0 8 0 6 0 0 0 value 83 pair 56 num 246 mod 250 tau 22 count 44 cert 249
+done oneX 9 1.44715
+run two 25 1 9
+two 1 1 3 two 5/3d1m1 D 3 ord D,T,c 3,5,-3 len 20 vals 5 0 13 3 5 5 -3 0 0 0 value -5 pair -6 num -20 mod -2 tau 4 count 4 cert -15
+two 2 2 2 two 3/2d2m1 D 3 ord D,T,c 3,2,-2 len 23 vals 3 0 8 3 3 2 -2 0 0 0 value -8 pair -6 num -22 mod 0 tau 2 count 4 cert -24
+two 3 1 1 two 1/1d1m1 D 3 ord D,T,c 1,3,-1 len 22 vals 1 0 3 1 1 3 -1 0 0 0 value -9 pair -4 num -16 mod 6 tau 0 count 0 cert -27
+two 4 1 1 two 1/1d1m1 D 3 ord D,T,c 1,1,-1 len 24 vals 1 0 3 1 1 1 -1 0 0 0 value -7 pair -4 num -16 mod 4 tau 0 count 0 cert -21
+two 5 1 1 two 1/1d1m1 D 3 ord D,T,c 1,1,-1 len 24 vals 1 0 3 1 1 1 -1 0 0 0 value -7 pair -4 num -16 mod 4 tau 0 count 0 cert -21
+two 6 2 1 two 1/1d1m2(-2/13) 1/1d2m1 D 3 ord D,T,c 2,1,-1 len 23 vals 1 0 3 2 1 1 -1 0 0 0 value -9 pair -4 num -16 mod 6 tau 0 count 0 cert -27
+two 7 4 5 two 1/1d4m5 2/5d4m1 D 3 ord D,T,c 5,5,-3 len 20 vals 5 0 15 5 5 5 -3 0 0 0 value -5 pair -7 num -28 mod -10 tau 0 count 0 cert -15
+two 8 1 1 two 1/1d1m6(-1/2) 1/1d1m1 D 1 ord D,T,c 0,1,-1 len 24 vals 1 0 3 0 0 1 -1 0 0 0 value -4 pair -2 num -8 mod 12 tau 0 count 0 cert -12
+two 9 1 5 two 1/1d1m6(-1/2) 1/5d1m1 D 1 ord D,T,c 0,5,-3 len 22 vals 5 0 15 0 0 5 -3 0 0 0 value 6 pair -1 num -4 mod 9 tau 0 count 0 cert 18
+done two 9 4.28304
+run twoX 28 1 7
+twoX 1 1 3 twoX 1/1d1m3(55/18) 1/3d1m1 D 1 ord D,T,c 0,4,-1 len 24 vals 0 0 3 0 0 4 -1 0 0 0 value -13 pair -6 num -23 mod -1 tau 1 count 1 cert -39
+twoX 2 2 1 twoX 1/1d1m16(5/2) 1/1d2m1 D 3 ord D,T,c 1,1,-1 len 25 vals 0 0 2 1 2 1 -1 0 0 0 value -15 pair -6 num -24 mod -1 tau 0 count 0 cert -45
+twoX 3 2 1 twoX 1/1d1m16(5/2) 1/1d1m2(51/40) 1/1d1m2(875/816) 1/1d2m1 D 3 ord D,T,c 1,3,-1 len 23 vals 0 0 2 1 2 3 -1 0 0 0 value -17 pair -7 num -28 mod -5 tau 0 count 0 cert -51
+twoX 4 2 2 twoX 1/1d1m16(5/2) 1/1d1m4(159/160) 1/2d2m1 D 3 ord D,T,c 2,2,-1 len 22 vals 0 0 4 2 4 2 -1 0 0 0 value -15 pair -7 num -28 mod -8 tau 0 count 0 cert -45
+twoX 5 2 1 twoX 1/1d1m16(5/2) 1/1d1m4(9/10) 1/1d2m1 D 1 ord D,T,c 0,1,-1 len 26 vals 0 0 2 0 0 1 -1 0 0 0 value -12 pair -5 num -20 mod 2 tau 0 count 0 cert -36
+twoX 6 2 1 twoX 1/1d1m16(5/2) 1/1d1m4(9/10) 1/1d1m2(17/36) 1/1d2m1 D 3 ord D,T,c 1,1,-1 len 24 vals 0 0 2 1 3 1 -1 0 0 0 value -14 pair -6 num -24 mod -3 tau 0 count 0 cert -42
+twoX 7 4 1 twoX 1/1d1m16(5/2) 1/1d1m4(16/15) 1/1d4m1 D 3 ord D,T,c 2,1,-1 len 25 vals 0 0 2 2 2 1 -1 0 0 0 value -17 pair -7 num -28 mod -3 tau 0 count 0 cert -51
+done twoX 7 4.36036
+run inf 30 1 1
+inf 1 1 3 inf -2/3d1m1 D 3 ord D,T,c -1,6,-1 len 25 vals -2 -33 -18 -1 -31 6 -1 0 -1 -7 value -125 pair -40 num -166 mod -145 tau -6 count -6 cert -381
+done inf 8 0.955449
+run inf 20 4 6
+inf 4 6 6 inf -1/1d1m78(3/2) 1/1d6m6 1/6d6m1 D 3 ord D,T,c 0,0,1 len 8 vals -6 -60 -42 0 -54 0 1 0 0 -12 value -213 pair -67 num -266 mod -258 tau 2 count 12 cert -639
+inf 5 8 3 inf -1/1d1m78(3/2) 1/1d1m42(-1/6) 1/1d4m6 1/3d8m1 D 3 ord D,T,c 0,0,1 len 11 vals -3 -27 -21 0 -24 0 1 0 0 -3 value -90 pair -27 num -106 mod -95 tau 2 count 16 cert -270
+inf 6 3 2 inf -1/1d1m78(3/2) 1/1d1m42(-1/6) 1/1d1m18(5/9) 1/1d1m6(29/54) 1/1d3m2 1/2d3m1 D 3 ord D,T,c -2,0,1 len 10 vals -2 -16 -14 -2 -16 0 1 0 0 0 value -46 pair -12 num -48 mod -41 tau 0 count 0 cert -138
+done inf 8 2.45172
+run inf 32 7 8
+inf 7 2 3 inf -1/1d1m78(3/2) 1/1d1m42(-1/6) 1/1d1m18(5/9) 1/1d1m6(41/66) 2/3d2m1 D 3 ord D,T,c -3,0,2 len 15 vals -3 -24 -21 -3 -24 0 2 0 0 0 value -63 pair -15 num -62 mod -50 tau -2 count -4 cert -191
+inf 8 6 1 inf -1/1d1m78(3/2) 1/1d1m42(-1/6) 1/1d1m18(5/9) 1/1d1m6(1/2) 1/1d1m6(5/54) 1/1d1m6(-103/10) 1/1d1m6(13259/5562) 1/1d1m6(46067/26518) 1/1d1m6(1261133/829206) 1/1d6m1 D 3 ord D,T,c -1,-1,1 len 18 vals -1 -8 -7 -1 -1 -1 1 -1 -1 6 value -4 pair 1 num 4 mod 15 tau 0 count 0 cert -12
+done inf 8 2.04409
+run infX 25 1 2
+infX 1 1 2 infX 1/2d1m1 D 1 ord D,T,c -2,0,2 len 21 vals 0 -16 -8 -2 -18 0 2 0 10 -2 value -18 pair -2 num -8 mod 5 tau 0 count 0 cert -54
+infX 2 2 2 infX 1/2d1m2(-1/3) 1/1d2m1 D 3 ord D,T,c 0,0,2 len 22 vals 0 -16 -8 0 -14 0 2 0 0 -2 value -26 pair -2 num -4 mod 13 tau 4 count 8 cert -78
+done infX 2 0.783796
+run b 15 1 1
+b 1 12 2 b 1/1d4m6 1/2d12m1 D 3 ord D,T,c 2,2,-1 len 13 vals 2 0 4 2 2 2 -1 0 0 0 value -1 pair -1 num -2 mod 11 tau 2 count 24 cert -3
+done b 1 15.1934
+run bX 20 2 2
+bX 2 2 3 bX 1/1d1m6(33/16) 1/1d1m6(-45/176) 1/1d1m6(-399) 1/3d2m1 D 3 ord D,T,c 3,3,-1 len 5 vals 0 9 3 3 12 3 -1 0 0 3 value -3 pair 0 num 4 mod 9 tau 4 count 8 cert -9
+done bX 2 1.01206
+run g 15 1 1
+g 1 12 2 g 1/1d4m6 1/2d12m1 D 3 ord D,T,c 2,2,-1 len 13 vals 2 0 4 2 2 2 -1 0 0 0 value -1 pair -2 num -6 mod 7 tau 2 count 24 cert -3
+done g 1 4.30607
+run p35 26 1 4
+p35 1 2 1 p35 1/1d2m1 D 1 ord D,T,c 1,4,-1 len 21 vals 0 0 1 1 1 4 -1 0 0 0 value -20 pair -8 num -32 mod -11 tau 0 count 0 cert -60
+p35 2 2 2 p35 1/1d2m2 1/1d2m2 1/2d2m1 D 1 ord D,T,c 5,2,-2 len 21 vals 0 0 2 5 2 2 -2 0 0 0 value -40 pair -16 num -64 mod -44 tau 0 count 0 cert -120
+p35 3 2 1 p35 1/1d2m1 D 1 ord D,T,c 1,1,-1 len 24 vals 0 0 1 1 1 1 -1 0 0 0 value -17 pair -7 num -28 mod -7 tau 0 count 0 cert -51
+p35 4 2 5 p35 1/1d2m5 3/5d2m1 D 1 ord D,T,c 5,5,-2 len 16 vals 0 0 5 5 5 5 -2 0 0 0 value -38 pair -16 num -63 mod -52 tau 1 count 2 cert -114
+done p35 4 5.94075
+run p36 29 1 1
+p36 1 2 3 p36 1/1d1m6(2) 1/1d1m6(-23/9) 2/3d2m1 D 3 ord D,T,c 3,3,-1 len 18 vals 0 0 0 3 8 3 -1 0 0 0 value -21 pair -8 num -28 mod -10 tau 4 count 8 cert -63
+done p36 1 1.94351
+run p45 23 1 4
+p45 1 3 2 p45 1/1d3m2 1/1d3m2 1/2d3m1 D 1 ord D,T,c 5,2,-2 len 18 vals 0 0 2 5 0 2 -2 0 0 0 value -40 pair -14 num -56 mod -41 tau 0 count 0 cert -120
+p45 2 3 5 p45 1/1d3m5 2/5d3m1 D 1 ord D,T,c 5,5,-2 len 18 vals 0 0 5 5 0 5 -2 0 0 0 value -41 pair -17 num -66 mod -52 tau 2 count 6 cert -123
+p45 3 3 1 p45 1/1d3m1 D 1 ord D,T,c 1,4,-1 len 19 vals 0 0 1 1 0 4 -1 0 0 0 value -20 pair -7 num -28 mod -9 tau 0 count 0 cert -60
+p45 4 3 1 p45 1/1d3m1 D 1 ord D,T,c 1,1,-1 len 22 vals 0 0 1 1 0 1 -1 0 0 0 value -17 pair -7 num -28 mod -12 tau 0 count 0 cert -51
+done p45 4 11.7934
+run p46 21 1 1
+p46 1 4 3 p46 1/1d2m6 2/3d4m1 D 1 ord D,T,c 3,3,-1 len 18 vals 0 0 0 3 0 3 -1 0 0 0 value -24 pair -10 num -36 mod -18 tau 4 count 16 cert -72
+done p46 1 6.40593
+run v 17 1 1
+v 1 12 1 v 2/1d12m1 D 3 ord D,T,c 0,2,-1 len 17 vals 2 0 4 0 0 2 -1 0 0 0 value 2 pair 0 num 0 mod 14 tau 0 count 0 cert 6
+done v 1 4.94677
+run z 23 1 1
+z 1 8 2 z 3/2d8m1 D 3 ord D,T,c 0,3,-1 len 21 vals 3 0 6 0 0 3 -1 0 0 0 value 9 pair 3 num 10 mod 28 tau -2 count -16 cert 25
+done z 1 13.2976
+run q 17 2 2
+q 2 4 2 q 1/2d2m2 1/1d4m1 D 3 ord D,T,c 0,0,2 len 10 vals 0 2 0 0 2 0 2 0 0 0 value 24 pair 16 num 68 mod 73 tau 4 count 16 cert 72
+done q 8 12.5064
+run q 17 4 5
+q 4 4 2 q 1/2d2m2 1/1d4m1 D 3 ord D,T,c 0,0,2 len 10 vals 0 2 0 0 2 0 2 0 0 0 value 23 pair 15 num 66 mod 69 tau 6 count 24 cert 69
+q 5 4 2 q 1/2d2m2 1/1d4m1 D 3 ord D,T,c 0,0,2 len 10 vals 0 2 0 0 2 0 2 0 0 0 value 24 pair 17 num 73 mod 78 tau 5 count 20 cert 72
+done q 8 12.8813
+run q 17 6 7
+q 6 10 2 q 1/2d2m5 1/1d2m5 1/1d10m1 D 3 ord D,T,c 0,0,0 len 11 vals 0 2 0 0 2 0 0 0 0 0 value 6 pair 2 num 8 mod 15 tau 0 count 0 cert 18
+q 7 6 2 q 1/2d6m1 D 1 ord D,T,c 0,0,2 len 13 vals 0 2 0 0 0 0 2 0 2 0 value 24 pair 16 num 68 mod 79 tau 4 count 24 cert 72
+done q 8 17.9043
+run q 6 1 1
+q 1 20 1 q 1/1d20m1 D 3 ord D,T,c 0,0,0 len 3 vals 0 1 0 0 1 0 0 0 0 0 value 3 credit bound cert 9
+done q 8 46.5667
+3.13.9 (v3.13.9:8183fa5e3f7, Oct 14 2025, 10:27:13) [Clang 16.0.0 (clang-1600.0.26.6)] sympy 1.14.0 numpy 2.3.4
+curveq 46ae311dc052f89b0499d3aa33aab39afdb5536f01253f70f6f2c28577628643
+iib 2ccc3c903899df6eda96e8aa7ccb7d7f0b6bd462338f18d0ee7961b7e210b89c
+3.6.0
+group X E3 n6 D u T c delta h_bound poles
+zero1 2 6 10 0 6 2 0 2 44 0
+zero2 10 30 50 0 30 10 -4 10 180 0
+zero3 12 36 60 0 36 12 -8 12 176 0
+zero4 12 36 60 0 36 12 -6 12 198 12
+zero6 6 24 42 6 48 6 -6 24 90 0
+zero7 36 144 216 36 216 36 -30 72 450 0
+zeroX1 0 18 18 0 60 0 0 42 156 0
+zeroX2 0 54 54 0 54 18 -6 18 162 12
+zeroX3 0 54 54 0 54 18 -9 18 126 0
+zeroX4 0 72 72 24 96 24 -12 24 132 0
+zeroX5 0 72 72 24 96 24 -12 24 132 0
+zeroX6 0 3 4 1 4 3 -1 1 -3 0
+zeroX7 0 6 8 2 8 2 -2 2 -2 0
+zeroX8 0 6 8 4 8 2 -2 2 -6 0
+zeroX9 0 60 80 20 80 20 -12 20 100 0
+zeroX10 0 3 4 0 3 1 -1 1 2 0
+zeroX11 0 15 20 0 15 5 -3 5 36 0
+zeroX12 0 18 22 6 24 4 -4 6 20 0
+zeroX13 0 15 18 3 20 5 -3 5 25 0
+z11 0 0 12 0 42 0 0 36 120 0
+z21 0 0 12 0 0 6 -3 0 6 0
+z31 0 0 12 0 0 6 -2 0 18 4
+one2 -2 -12 -8 -2 -18 0 2 -6 -18 0
+one3 -4 -24 -16 0 -28 0 4 -12 -52 0
+oneX1 0 64 0 0 0 0 0 0 192 0
+oneX2 0 16 0 0 0 0 8 0 136 0
+oneX3 0 16 0 0 16 0 8 0 120 0
+oneX4 0 16 0 0 16 0 8 0 128 0
+oneX5 0 16 0 0 16 0 0 0 48 0
+oneX6 0 32 0 0 48 0 0 0 32 0
+oneX7 0 32 0 0 16 0 0 0 48 0
+oneX8 0 14 0 -6 -12 0 6 0 102 0
+oneX9 0 28 0 0 16 0 12 0 166 0
+two1 5 0 13 3 5 5 -3 0 -5 0
+two2 6 0 16 6 6 4 -4 0 -16 0
+two3 1 0 3 1 1 3 -1 0 -9 0
+two4 1 0 3 1 1 1 -1 0 -7 0
+two5 1 0 3 1 1 1 -1 0 -7 0
+two6 2 0 6 4 2 2 -2 0 -18 0
+two7 20 0 60 20 20 20 -12 0 -20 0
+two8 1 0 3 0 0 1 -1 0 -4 0
+two9 5 0 15 0 0 5 -3 0 6 0
+twoX1 0 0 3 0 0 4 -1 0 -13 0
+twoX2 0 0 4 2 4 2 -2 0 -30 0
+twoX3 0 0 4 2 4 6 -2 0 -34 0
+twoX4 0 0 8 4 8 4 -2 0 -30 0
+twoX5 0 0 4 0 0 2 -2 0 -24 0
+twoX6 0 0 4 2 6 2 -2 0 -28 0
+twoX7 0 0 8 8 8 4 -4 0 -68 0
+inf1 -2 -33 -18 -1 -31 6 -1 -7 -125 6
+inf4 -36 -360 -252 0 -324 0 6 -72 -1278 0
+inf5 -24 -216 -168 0 -192 0 8 -24 -720 0
+inf6 -6 -48 -42 -6 -48 0 3 0 -138 0
+inf7 -6 -48 -42 -6 -48 0 4 0 -126 4
+inf8 -6 -48 -42 -6 -6 -6 6 36 -24 0
+infX1 0 -16 -8 -2 -18 0 2 -2 -18 0
+infX2 0 -32 -16 0 -28 0 4 -4 -52 0
+b1 24 0 48 24 24 24 -12 0 -12 0
+bX2 0 18 6 6 24 6 -2 6 -6 0
+g1 24 0 48 24 24 24 -12 0 -12 0
+p351 0 0 2 2 2 8 -2 0 -40 0
+p352 0 0 4 10 4 4 -4 0 -80 0
+p353 0 0 2 2 2 2 -2 0 -34 0
+p354 0 0 10 10 10 10 -4 0 -76 0
+p361 0 0 0 6 16 6 -2 0 -42 0
+p451 0 0 6 15 0 6 -6 0 -120 0
+p452 0 0 15 15 0 15 -6 0 -123 0
+p453 0 0 3 3 0 12 -3 0 -60 0
+p454 0 0 3 3 0 3 -3 0 -51 0
+p461 0 0 0 12 0 12 -4 0 -96 0
+v1 24 0 48 0 0 24 -12 0 24 0
+z1 24 0 48 0 0 24 -8 0 72 16
+q2 0 8 0 0 8 0 8 0 96 0
+q4 0 8 0 0 8 0 8 0 92 0
+q5 0 8 0 0 8 0 8 0 96 0
+q6 0 20 0 0 20 0 0 0 60 0
+q7 0 12 0 0 0 0 12 0 144 0
+q1 0 20 0 0 20 0 0 0 60 0
+Newton totals 130 163 696 283 547 462 -135 251 168 54
+origin 96 288 480 96 384 96 -64 96 1152 0
+a1 108 216 216 0 108 0 0 0 1296 0
+bXr 0 1170 390 0 1170 0 0 390 2340 0
+xx -282 -1692 -1128 0 -1974 0 0 -846 -6768 0
+ki 0 -1665 -740 0 -1295 0 0 -185 -4440 0
+kx -52 -624 -364 0 -572 0 0 -156 -2184 0
+xx+kx correction 0 0 0 -87 -174 0 0 0 174 0
+ed+uc+ns 0 1462 423 0 1226 0 0 0 0 0
+di 0 418 0 -418 -836 0 0 0 836 0
+ti 0 0 0 0 1032 -1032 0 0 -1032 0
+dz 0 0 0 126 0 0 0 0 0 0
+tz 0 0 0 0 0 312 0 0 0 0
+Aq 0 80 0 0 0 0 0 0 240 0
+Cq 0 40 0 0 60 0 0 0 40 0
+Aj 0 72 0 0 0 0 0 0 216 0
+Bj 0 36 0 0 36 0 0 0 108 0
+Cj 0 36 0 0 54 0 0 0 36 0
+Bpure 0 0 0 0 90 0 0 90 270 0
+Cpure 0 0 0 0 144 0 0 96 96 0
+arc1 0 0 9 0 0 9 -9 0 -135 18
+arc5 0 0 18 0 0 45 -9 0 -162 0
+arc6 0 0 0 0 0 108 -18 0 -378 36
+arc0 0 0 0 0 0 0 3 0 54 0
+zero-scale 0 0 0 0 0 0 122 0 1098 0
+zero-scale 0 0 0 0 0 0 80 0 880 0
+zero-scale 0 0 0 0 0 0 24 0 360 0
+zero-scale 0 0 0 0 0 0 6 0 60 0
+other pure 0 0 0 0 0 0 0 264 792 0
+sum 0 0 0 0 0 0 0 0 -4883 108 degree <= 14757
+raw h degree 18552 adjusted determinant degree 4883
