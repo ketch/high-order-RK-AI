@@ -17,7 +17,7 @@ Updated 2026-12-13 evening.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 261
+## Next FINDINGS number: 262
 
 ## Records (explicit, classical order; all exact from order 28 to 41)
 88, 94, 100, 107, 115, 122, 131, 140, 147, 157, 166, 172, 180, 187 at orders 28-41 (FINDINGS 190, 191, 219, 221, 224,
@@ -27,11 +27,10 @@ Updated 2026-12-13 evening.
 - **Order-14 write-up (2026-12-14, user: "write it with the simplifications").** LaTeX note `writeup/order14/`
   (about 64 pages, compiles clean; draft committed with its drafting records, no PDFs or build folders). ChatGPT's
   folder `cgpt/order14-24/` (cited as \cite{ChatGPTo14}) is public at the user's request. All shortenings checked
-  twice (FINDINGS 253-256); finding 5 of the review: 257-259 done; 260 (IIβ special places) left transverse
-  centres, moment charts, the four arcs, the count 264, 19 Newton records and five recurrence counts with one exact
-  team computation. Running: `realization/checks/o14_iib_special_third` (workstation was unreachable at launch).
-  When it reports: FINDINGS 261, update the end of the proof of lem:iib-special (sec7), the sec8 status paragraph
-  and its TODO, appA's IIβ row; compile; commit.
+  twice (FINDINGS 253-256); finding 5 of the review: 257-261 done. Only gap left: 19 Newton records of
+  lem:iib-special (zeroX1-13, inf1, inf4-8) have one exact team computation (FINDINGS 240, 246); a second needs the
+  workstation (zeroX: more than a 24 GB ulimit -v; use MemoryMax). The workstation was unreachable on 2026-12-14.
+  When done: FINDINGS item, update the end of the proof of lem:iib-special, sec8's status paragraph and its TODO.
 - **Order 14 / 24 stages:** every case excluded and checked twice (FINDINGS 208-240, 243); all quoted inputs Q1-Q24 of
   `realization/checks/o14_quoted_inputs/INVENTORY.md` checked twice (FINDINGS 241, 242, 244-249, 251, 252).
   Corrections for ChatGPT collected in FINDINGS 239-252 (not yet sent; ask the user).
