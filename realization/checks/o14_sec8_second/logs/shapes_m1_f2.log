@@ -1,0 +1,99 @@
+== F2, I-alpha ==
+cubic C(t) = (t fbar - 2 J fbar)/t^3, leading coeff (b - 12)*(b - 11)*(b - 10)*(b - 9)/180
+  strip Res_t(C(t),C(rt)): removed [('r - 1', 3)]; kept total degree 21
+RESULT F2 I-alpha: factors (degree, multiplicity, factor):
+    (1, 2, 'b - 12', ' (fbar_5 = 0)')
+    (1, 4, 'b - 11', ' (fbar_5 = 0)')
+    (1, 6, 'b - 10', ' (fbar_5 = 0)')
+    (1, 12, 'b - 9', ' (fbar_5 = 0)')
+    (3, 2, '181*b^3 - 3797*b^2 + 26652*b - 62496', '')
+time so far 0.1 s
+== F2, I-beta ==
+remainder of M mod (t-xi)^2 equals dM(xi)*(t-xi): True
+  strip Y: removed [('x', 1)]; kept total degree 11
+  strip Q(X): removed [('x', 2)]; kept total degree 12
+  strip M'(xi): removed [('x', 2)]; kept total degree 13
+  strip Res_X(Q,Y): removed []; kept total degree 52
+RESULT F2 I-beta: factors (degree, multiplicity, factor):
+    (1, 3, 'b - 4', '')
+    (1, 9, 'b - 5', '')
+    (1, 10, 'b - 7', '')
+    (1, 12, 'b - 12', ' (fbar_5 = 0)')
+    (1, 20, 'b - 6', '')
+    (1, 30, 'b - 11', ' (fbar_5 = 0)')
+    (1, 42, 'b - 10', ' (fbar_5 = 0)')
+    (1, 56, 'b - 9', ' (fbar_5 = 0)')
+    (15, 1, 'deg 15', '')
+time so far 0.5 s
+== F2, II-beta with fbar(xi) = 0 ==
+  strip Y: removed [('z - X', 1), ('x - X', 1), ('x - z', 1), ('X', 2), ('z', 2), ('x', 2)]; kept total degree 13
+  strip Res_W: removed []; kept total degree 38
+  strip Res_V: removed []; kept total degree 154
+RESULT F2 II-beta, fbar(xi) = 0: factors (degree, multiplicity, factor):
+    (1, 2, 'b - 4', '')
+    (1, 6, 'b - 6', '')
+    (1, 12, 'b - 7', '')
+    (1, 64, 'b - 12', ' (fbar_5 = 0)')
+    (1, 76, 'b - 11', ' (fbar_5 = 0)')
+    (1, 88, 'b - 10', ' (fbar_5 = 0)')
+    (1, 100, 'b - 9', ' (fbar_5 = 0)')
+    (5, 2, 'deg 5', '')
+    (42, 1, 'deg 42', '')
+time so far 1.1 s
+== P_21 ==
+content of the cubic: x**3*(b - 9)
+D(t) has t-degree 3 ; t^3 coefficient (b - 12)*(b - 11)*(b - 10)*(b**6*x**6 - 57*b**5*x**6 + 36*b**5*x**5 + 1351*b**4*x**6 - 1692*b**4*x**5 + 492*b**4*x**4 - 17043*b**3*x**6 + 31716*b**3*x**5 - 18216*b**3*x**4 + 3240*b**3*x**3 + 120688*b**2*x**6 - 296388*b**2*x**5 + 252228*b**2*x**4 - 88560*b**2*x**3 + 10800*b**2*x**2 - 454860*b*x**6 + 1380888*b*x**5 - 1547784*b*x**4 + 804600*b*x**3 - 193680*b*x**2 + 17280*b*x + 712800*x**6 - 2566080*x**5 + 3551040*x**4 - 2430000*x**3 + 868320*x**2 - 155520*x + 11520)/16588800
+Res_zeta(D, E) = 4608 *
+   factor degrees (beta, xi): (21, 21) mult 1 
+   factor degrees (beta, xi): (4, 4) mult 3 b^4*x^4 - 42*b^3*x^4 + 20*b^3*x^3 + 659*b^2*x^4 - 600*b^2*x^3 + 120*b^2*x^2 - 4578*b*x^4 + 5980*b*x^3 - 2280*b*x^2 + 240*b*x + 11880*x^4 - 19800*x^3 + 10800*x^2 - 2160*x + 120
+P21: degrees (21, 21, 0, 0, 0) total degree 42 terms 253
+quartic factor equals fbar(xi)/xi up to sign: True multiplicity 3
+time so far 1.7 s
+== F2, II-alpha ==
+coefficient rows of degree 1 (must vanish): [0, 0, 0, 0]
+  strip E: removed []; kept total degree 11
+  strip theta: removed [('z', 1), ('x - z', 1)]; kept total degree 11
+  strip minor 2345: removed []; kept total degree 11
+  strip minor 2346: removed []; kept total degree 12
+  strip Res_z(E,theta): removed [('x', 12)]; kept total degree 27
+  degrees A (15, 12, 0, 0, 0) t=2
+  strip Res_z(E,m1): removed [('x', 6)]; kept total degree 35
+  strip Res_z(E,m2): removed [('x', 3)]; kept total degree 41
+  degrees B1 B2 (19, 16, 0, 0, 0) (22, 19, 0, 0, 0) t=2
+  N1 done, degree (276, 0, 0, 0, 0) t=3
+RESULT F2 II-alpha (minor 2345): factors (degree, multiplicity, factor):
+    (1, 2, 'b - 5', '')
+    (1, 4, 'b - 6', '')
+    (1, 6, 'b - 12', ' (fbar_5 = 0)')
+    (1, 29, 'b - 11', ' (fbar_5 = 0)')
+    (1, 50, 'b - 10', ' (fbar_5 = 0)')
+    (1, 92, 'b - 9', ' (fbar_5 = 0)')
+    (3, 1, '17*b^3 - 148*b^2 - 251*b + 3226', '')
+    (3, 1, '431*b^3 - 7936*b^2 + 47835*b - 93798', '')
+    (3, 2, '17*b^3 - 199*b^2 + 96*b + 3312', '')
+    (12, 1, 'deg 12', '')
+    (69, 1, 'deg 69', '')
+  N2 done, degree (321, 0, 0, 0, 0) t=4
+RESULT F2 II-alpha (minor 2346): factors (degree, multiplicity, factor):
+    (1, 2, 'b - 5', '')
+    (1, 4, 'b - 6', '')
+    (1, 18, 'b - 12', ' (fbar_5 = 0)')
+    (1, 36, 'b - 11', ' (fbar_5 = 0)')
+    (1, 57, 'b - 10', ' (fbar_5 = 0)')
+    (1, 101, 'b - 9', ' (fbar_5 = 0)')
+    (3, 1, '17*b^3 - 148*b^2 - 251*b + 3226', '')
+    (3, 2, '17*b^3 - 199*b^2 + 96*b + 3312', '')
+    (5, 1, 'deg 5', '')
+    (12, 1, 'deg 12', '')
+    (77, 1, 'deg 77', '')
+RESULT F2 II-alpha gcd: factors (degree, multiplicity, factor):
+    (1, 2, 'b - 5', '')
+    (1, 4, 'b - 6', '')
+    (1, 6, 'b - 12', ' (fbar_5 = 0)')
+    (1, 29, 'b - 11', ' (fbar_5 = 0)')
+    (1, 50, 'b - 10', ' (fbar_5 = 0)')
+    (1, 92, 'b - 9', ' (fbar_5 = 0)')
+    (3, 1, '17*b^3 - 148*b^2 - 251*b + 3226', '')
+    (3, 2, '17*b^3 - 199*b^2 + 96*b + 3312', '')
+    (12, 1, 'deg 12', '')
+time so far 3.5 s
