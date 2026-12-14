@@ -1,0 +1,8 @@
+v_t(p_0) = 132; t-precision 172; TRUNC 182
+fibre multiplicity of X* at k*: 132
+bX: local polynomial built, y-degree kept 172, 30.9 s
+bX: 1 branches (over their fields), 46.2 s
+SKIPPED bX path 1/1d126m1 field degree 126 (not followed)
+analysis precision TRUNC = 30
+BRANCH bX 1 places 2 e 3 path 1/1d1m6 1/1d1m6 1/1d1m6 1/3d2m1 :: ERROR AssertionError: inverse of a series with unknown leading term AT  | Stacktrace: |  [1] inv(x::LS{AbsSimpleNumFieldElem}) |    @ Main ~/rk_o14_iib_special_second/code/series.jl:79 |  [2] tauLS(Kf::AbsSimpleNumField, nser::Vector{LS{AbsSimpleNumFieldElem}}, cser::LS{AbsSimpleNumFieldElem}, Tser::LS{AbsSimpleNumFieldElem}, sser::LS{AbsSimpleNumFieldElem}) |    @ Main ~/rk_o14_iib_special_second/code/trace.jl:145 |  [3] analyse_branch(L::AbsSimpleNumField, kS::LS{AbsSimpleNumFieldElem}, XS::LS{AbsSimpleNumFieldElem}) |    @ Main ~/rk_o14_iib_special_second/code/newton.jl:251 |  [4] main() |    @ Main ~/rk_o14_iib_special_second/code/newton.jl:174 |  [5] top-level scope |    @ ~/rk_o14_iib_special_second/code/newton.jl:255 (6.0 s)
+bX: sheets accounted 6; time 52.3 s

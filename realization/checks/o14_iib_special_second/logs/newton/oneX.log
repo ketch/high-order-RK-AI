@@ -1,0 +1,15 @@
+v_t(p_0) = 100; t-precision 220; TRUNC 230
+fibre multiplicity of X* at k*: 100
+oneX: local polynomial built, y-degree kept 160, 21.5 s
+oneX: 8 branches (over their fields), 752.2 s
+SKIPPED oneX path 1/1d32m1 field degree 32 (not followed)
+analysis precision TRUNC = 40
+BRANCH oneX 1 places 8 e 1 path 1/1d4m2 1/1d1m2 1/1d1m2 1/1d2m1 :: vals 0 2 0 0 0 0 1 0 2 0 h 17 tau 2 detH 7 rows true (63.9 s)
+BRANCH oneX 2 places 8 e 1 path 1/1d2m4 1/1d2m2 1/1d2m1 :: vals 0 2 0 0 2 0 1 0 0 0 h 15 tau 3 detH 7 rows true (46.7 s)
+BRANCH oneX 3 places 8 e 1 path 1/1d2m4 1/1d2m2 1/1d2m1 :: vals 0 2 0 0 2 0 1 0 0 0 h 16 tau 0 detH 8 rows true (61.5 s)
+BRANCH oneX 4 places 8 e 1 path 1/1d1m8 1/1d8m1 :: vals 0 2 0 0 2 0 0 0 0 0 h 6 tau 0 detH 2 rows true (185.3 s)
+BRANCH oneX 5 places 16 e 1 path 1/1d2m8 1/1d8m1 :: vals 0 2 0 0 3 0 0 -1 -1 0 h 2 tau 0 detH 1 rows true (239.3 s)
+BRANCH oneX 6 places 8 e 1 path 1/1d2m10 1/1d1m10 1/1d4m1 :: vals 0 4 0 0 2 0 0 0 0 0 h 6 tau 0 detH 2 rows true (43.1 s)
+BRANCH oneX 7 places 2 e 2 path 1/1d2m10 1/1d1m10 1/2d1m1 :: ERROR AssertionError: inverse of a series with unknown leading term AT  | Stacktrace: |  [1] inv(x::LS{AbsSimpleNumFieldElem}) |    @ Main ~/rk_o14_iib_special_second/code/series.jl:79 |  [2] tauLS(Kf::AbsSimpleNumField, nser::Vector{LS{AbsSimpleNumFieldElem}}, cser::LS{AbsSimpleNumFieldElem}, Tser::LS{AbsSimpleNumFieldElem}, sser::LS{AbsSimpleNumFieldElem}) |    @ Main ~/rk_o14_iib_special_second/code/trace.jl:145 |  [3] analyse_branch(L::AbsSimpleNumField, kS::LS{AbsSimpleNumFieldElem}, XS::LS{AbsSimpleNumFieldElem}) |    @ Main ~/rk_o14_iib_special_second/code/newton.jl:251 |  [4] main() |    @ Main ~/rk_o14_iib_special_second/code/newton.jl:174 |  [5] top-level scope |    @ ~/rk_o14_iib_special_second/code/newton.jl:255 (2.1 s)
+BRANCH oneX 8 places 2 e 4 path 1/1d2m10 1/1d1m10 1/2d1m2 1/1d1m2 1/1d1m2 1/2d1m1 :: no unique (D, c): 2 candidates among 3 D-roots (1.1 s)
+oneX: sheets accounted 68; time 1395.2 s

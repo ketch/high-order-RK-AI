@@ -1,0 +1,106 @@
+MATCH b1: places 12 e 2 vals 2 0 4 2 2 2 -1 0 0 0 h -1 tau 2  <- our branch 1 (1/1d4m6 1/2d3m1)
+MATCH bX2: places 2 e 3 vals 0 9 3 3 12 3 -1 0 0 3 h -3 tau 4  <- our branch 1 (1/1d1m6 1/1d1m6 1/1d1m6 1/3d2m1)
+   our extra branch bX 1 (bX.log): places 2 e 3 path 1/1d1m6 1/1d1m6 1/1d1m6 1/3d2m1 :: ERROR AssertionError: inverse of a series with unknown leading term AT  | Stacktrace: |  [1] inv(x::LS{AbsSimpleNumFieldElem}) |    @ Main ~/rk_o14_iib_special_
+MATCH g1: places 12 e 2 vals 2 0 4 2 2 2 -1 0 0 0 h -1 tau 2  <- our branch 1 (1/1d4m6 1/2d3m1)
+NO MATCH inf1: places 1 e 3 vals -2 -33 -18 -1 -31 6 -1 0 -1 -7 h -125 tau -6
+NO MATCH inf4: places 6 e 6 vals -6 -60 -42 0 -54 0 1 0 0 -12 h -213 tau 2
+NO MATCH inf5: places 8 e 3 vals -3 -27 -21 0 -24 0 1 0 0 -3 h -90 tau 2
+NO MATCH inf6: places 3 e 2 vals -2 -16 -14 -2 -16 0 1 0 0 0 h -46 tau 0
+NO MATCH inf7: places 2 e 3 vals -3 -24 -21 -3 -24 0 2 0 0 0 h -63 tau -2
+NO MATCH inf8: places 6 e 1 vals -1 -8 -7 -1 -1 -1 1 -1 -1 6 h -4 tau 0
+MATCH infX1: places 1 e 2 vals 0 -16 -8 -2 -18 0 2 0 10 -2 h -18 tau 0  <- our branch 1 (1/2d1m1)
+MATCH infX2: places 2 e 2 vals 0 -16 -8 0 -14 0 2 0 0 -2 h -26 tau 4  <- our branch 2 (1/2d1m2 1/1d2m1)
+MATCH one2: places 1 e 1 vals -2 -12 -8 -2 -18 0 2 0 10 -6 h -18 tau 0  <- our branch 1 (2/1d1m1)
+MATCH one3: places 2 e 1 vals -2 -12 -8 0 -14 0 2 0 0 -6 h -26 tau 4  <- our branch 2 (2/1d1m2 1/1d2m1)
+MATCH oneX1: places 32 e 1 vals 0 2 0 0 0 0 0 0 2 0 h 6 tau 0  <- our branch 1 (1/1d32m1)
+MATCH oneX2: places 8 e 1 vals 0 2 0 0 0 0 1 0 2 0 h 17 tau 2  <- our branch 1 (1/1d4m2 1/1d1m2 1/1d1m2 1/1d2m1)
+MATCH oneX3: places 8 e 1 vals 0 2 0 0 2 0 1 0 0 0 h 15 tau 3  <- our branch 2 (1/1d2m4 1/1d2m2 1/1d2m1)
+MATCH oneX4: places 8 e 1 vals 0 2 0 0 2 0 1 0 0 0 h 16 tau 0  <- our branch 3 (1/1d2m4 1/1d2m2 1/1d2m1)
+MATCH oneX5: places 8 e 1 vals 0 2 0 0 2 0 0 0 0 0 h 6 tau 0  <- our branch 4 (1/1d1m8 1/1d8m1)
+MATCH oneX6: places 16 e 1 vals 0 2 0 0 3 0 0 -1 -1 0 h 2 tau 0  <- our branch 5 (1/1d2m8 1/1d8m1)
+MATCH oneX7: places 8 e 1 vals 0 4 0 0 2 0 0 0 0 0 h 6 tau 0  <- our branch 6 (1/1d2m10 1/1d1m10 1/1d4m1)
+MATCH oneX8: places 2 e 2 vals 0 7 0 -3 -6 0 3 0 1 0 h 51 tau 6  <- our branch 1 (1/1d2m10 1/1d1m10 1/2d1m1)
+MATCH oneX9: places 2 e 4 vals 0 14 0 0 8 0 6 0 0 0 h 83 tau 22  <- our branch 2 (1/1d2m10 1/1d1m10 1/2d1m2 1/1d1m2 1/1d1m2 1/2d1m1)
+   our extra branch oneX 7 (oneX.log): places 2 e 2 path 1/1d2m10 1/1d1m10 1/2d1m1 :: ERROR AssertionError: inverse of a series with unknown leading term AT  | Stacktrace: |  [1] inv(x::LS{AbsSimpleNumFieldElem}) |    @ Main ~/rk_o14_iib_special_
+   our extra branch oneX 8 (oneX.log): places 2 e 4 path 1/1d2m10 1/1d1m10 1/2d1m2 1/1d1m2 1/1d1m2 1/2d1m1 :: no unique (D, c): 2 candidates among 3 D-roots (1.1 s)
+   our extra branch oneX 1 (oneX_a40.log): places 8 e 1 path 1/1d4m2 1/1d1m2 1/1d1m2 1/1d2m1 :: vals 0 2 0 0 0 0 1 0 2 0 h 17 tau 2 detH 7 rows true (63.9 s)
+   our extra branch oneX 2 (oneX_a40.log): places 8 e 1 path 1/1d2m4 1/1d2m2 1/1d2m1 :: vals 0 2 0 0 2 0 1 0 0 0 h 15 tau 3 detH 7 rows true (46.7 s)
+   our extra branch oneX 3 (oneX_a40.log): places 8 e 1 path 1/1d2m4 1/1d2m2 1/1d2m1 :: vals 0 2 0 0 2 0 1 0 0 0 h 16 tau 0 detH 8 rows true (61.5 s)
+   our extra branch oneX 4 (oneX_a40.log): places 8 e 1 path 1/1d1m8 1/1d8m1 :: vals 0 2 0 0 2 0 0 0 0 0 h 6 tau 0 detH 2 rows true (185.3 s)
+   our extra branch oneX 5 (oneX_a40.log): places 16 e 1 path 1/1d2m8 1/1d8m1 :: vals 0 2 0 0 3 0 0 -1 -1 0 h 2 tau 0 detH 1 rows true (239.3 s)
+   our extra branch oneX 6 (oneX_a40.log): places 8 e 1 path 1/1d2m10 1/1d1m10 1/1d4m1 :: vals 0 4 0 0 2 0 0 0 0 0 h 6 tau 0 detH 2 rows true (43.1 s)
+   our extra branch oneX 7 (oneX_a40.log): places 2 e 2 path 1/1d2m10 1/1d1m10 1/2d1m1 :: ERROR AssertionError: inverse of a series with unknown leading term AT  | Stacktrace: |  [1] inv(x::LS{AbsSimpleNumFieldElem}) |    @ Main ~/rk_o14_iib_special_
+   our extra branch oneX 8 (oneX_a40.log): places 2 e 4 path 1/1d2m10 1/1d1m10 1/2d1m2 1/1d1m2 1/1d1m2 1/2d1m1 :: no unique (D, c): 2 candidates among 3 D-roots (1.1 s)
+MATCH p351: places 2 e 1 vals 0 0 1 1 1 4 -1 0 0 0 h -20 tau 0  <- our branch 2 (1/1d1m1)
+MATCH p352: places 2 e 2 vals 0 0 2 5 2 2 -2 0 0 0 h -40 tau 0  <- our branch 3 (1/1d1m2 1/1d1m2 1/2d1m1)
+MATCH p353: places 2 e 1 vals 0 0 1 1 1 1 -1 0 0 0 h -17 tau 0  <- our branch 1 (1/1d1m1)
+MATCH p354: places 2 e 5 vals 0 0 5 5 5 5 -2 0 0 0 h -38 tau 1  <- our branch 4 (1/1d1m5 3/5d1m1)
+MATCH p361: places 2 e 3 vals 0 0 0 3 8 3 -1 0 0 0 h -21 tau 4  <- our branch 1 (1/1d1m6 1/1d1m6 2/3d2m1)
+MATCH p451: places 3 e 2 vals 0 0 2 5 0 2 -2 0 0 0 h -40 tau 0  <- our branch 3 (1/1d1m2 1/1d1m2 1/2d1m1)
+MATCH p452: places 3 e 5 vals 0 0 5 5 0 5 -2 0 0 0 h -41 tau 2  <- our branch 4 (1/1d1m5 2/5d1m1)
+MATCH p453: places 3 e 1 vals 0 0 1 1 0 4 -1 0 0 0 h -20 tau 0  <- our branch 1 (1/1d1m1)
+MATCH p454: places 3 e 1 vals 0 0 1 1 0 1 -1 0 0 0 h -17 tau 0  <- our branch 2 (1/1d1m1)
+MATCH p461: places 4 e 3 vals 0 0 0 3 0 3 -1 0 0 0 h -24 tau 4  <- our branch 1 (1/1d1m6 2/3d2m1)
+MATCH q2: places 4 e 2 vals 0 2 0 0 2 0 2 0 0 0 h 24 tau 4  <- our branch 4 (1/2d1m2 1/1d2m1)
+MATCH (our v(tau) only a lower bound >= 0: tau regular, p = 0) q4: places 4 e 2 vals 0 2 0 0 2 0 2 0 0 0 h 23 tau 6  <- our branch 2 (1/2d1m2 1/1d2m1)
+MATCH (our v(tau) only a lower bound >= 0: tau regular, p = 0) q5: places 4 e 2 vals 0 2 0 0 2 0 2 0 0 0 h 24 tau 5  <- our branch 3 (1/2d1m2 1/1d2m1)
+MATCH q6: places 10 e 2 vals 0 2 0 0 2 0 0 0 0 0 h 6 tau 0  <- our branch 5 (1/2d1m5 1/1d1m5 1/1d5m1)
+MATCH q7: places 6 e 2 vals 0 2 0 0 0 0 2 0 2 0 h 24 tau 4  <- our branch 1 (1/2d3m1)
+MATCH q1: places 20 e 1 vals 0 1 0 0 1 0 0 0 0 0 h 3 tau None  <- our branch 1 (1/1d10m1)
+MATCH (our v(tau) only a lower bound >= 0: tau regular, p = 0) two1: places 1 e 3 vals 5 0 13 3 5 5 -3 0 0 0 h -5 tau 4  <- our branch 1 (5/3d1m1)
+MATCH two2: places 2 e 2 vals 3 0 8 3 3 2 -2 0 0 0 h -8 tau 2  <- our branch 2 (3/2d2m1)
+MATCH two3: places 1 e 1 vals 1 0 3 1 1 3 -1 0 0 0 h -9 tau 0  <- our branch 5 (1/1d1m1)
+MATCH two4: places 1 e 1 vals 1 0 3 1 1 1 -1 0 0 0 h -7 tau 0  <- our branch 3 (1/1d1m1)
+MATCH two5: places 1 e 1 vals 1 0 3 1 1 1 -1 0 0 0 h -7 tau 0  <- our branch 4 (1/1d1m1)
+MATCH two6: places 2 e 1 vals 1 0 3 2 1 1 -1 0 0 0 h -9 tau 0  <- our branch 6 (1/1d1m2 1/1d2m1)
+MATCH two7: places 4 e 5 vals 5 0 15 5 5 5 -3 0 0 0 h -5 tau 0  <- our branch 7 (1/1d4m5 2/5d1m1)
+MATCH two8: places 1 e 1 vals 1 0 3 0 0 1 -1 0 0 0 h -4 tau 0  <- our branch 8 (1/1d1m6 1/1d1m1)
+MATCH two9: places 1 e 5 vals 5 0 15 0 0 5 -3 0 0 0 h 6 tau 0  <- our branch 9 (1/1d1m6 1/5d1m1)
+   our extra branch two 9 (two.log): places 1 e 5 path 1/1d1m6 1/5d1m1 :: ERROR AssertionError: no pivot with known leading term AT  | Stacktrace: |  [1] detLS(M::Matrix{LS{QQFieldElem}}) |    @ Main ~/rk_o14_iib_special_second/code/s
+   our extra branch two 1 (twohi.log): places 1 e 3 path 5/3d1m1 :: vals 5 0 13 3 5 5 -3 0 0 0 h -5 tau 4 detH 0 rows true (4.9 s)
+   our extra branch two 2 (twohi.log): places 2 e 2 path 3/2d2m1 :: vals 3 0 8 3 3 2 -2 0 0 0 h -8 tau 2 detH -2 rows true (69.8 s)
+   our extra branch two 3 (twohi.log): places 1 e 1 path 1/1d1m1 :: vals 1 0 3 1 1 1 -1 0 0 0 h -7 tau 0 detH -2 rows true (93.4 s)
+   our extra branch two 4 (twohi.log): places 1 e 1 path 1/1d1m1 :: vals 1 0 3 1 1 1 -1 0 0 0 h -7 tau 0 detH -2 rows true (130.5 s)
+   our extra branch two 5 (twohi.log): places 1 e 1 path 1/1d1m1 :: vals 1 0 3 1 1 3 -1 0 0 0 h -9 tau 0 detH -2 rows true (144.3 s)
+   our extra branch two 6 (twohi.log): places 2 e 1 path 1/1d1m2 1/1d2m1 :: vals 1 0 3 2 1 1 -1 0 0 0 h -9 tau 0 detH -2 rows true (222.5 s)
+   our extra branch two 7 (twohi.log): places 4 e 5 path 1/1d4m5 2/5d1m1 :: vals 5 0 15 5 5 5 -3 0 0 0 h -5 tau 0 detH -1 rows true (974.8 s)
+   our extra branch two 8 (twohi.log): places 1 e 1 path 1/1d1m6 1/1d1m1 :: vals 1 0 3 0 0 1 -1 0 0 0 h -4 tau 0 detH 0 rows true (47.2 s)
+MATCH twoX1: places 1 e 3 vals 0 0 3 0 0 4 -1 0 0 0 h -13 tau 1  <- our branch 1 (1/1d1m3 1/3d1m1)
+MATCH twoX2: places 2 e 1 vals 0 0 2 1 2 1 -1 0 0 0 h -15 tau 0  <- our branch 2 (1/1d1m16 1/1d2m1)
+MATCH twoX3: places 2 e 1 vals 0 0 2 1 2 3 -1 0 0 0 h -17 tau 0  <- our branch 3 (1/1d1m16 1/1d1m2 1/1d1m2 1/1d2m1)
+MATCH twoX4: places 2 e 2 vals 0 0 4 2 4 2 -1 0 0 0 h -15 tau 0  <- our branch 4 (1/1d1m16 1/1d1m4 1/2d2m1)
+MATCH twoX5: places 2 e 1 vals 0 0 2 0 0 1 -1 0 0 0 h -12 tau 0  <- our branch 5 (1/1d1m16 1/1d1m4 1/1d2m1)
+MATCH twoX6: places 2 e 1 vals 0 0 2 1 3 1 -1 0 0 0 h -14 tau 0  <- our branch 6 (1/1d1m16 1/1d1m4 1/1d1m2 1/1d2m1)
+MATCH twoX7: places 4 e 1 vals 0 0 2 2 2 1 -1 0 0 0 h -17 tau 0  <- our branch 7 (1/1d1m16 1/1d1m4 1/1d4m1)
+MATCH v1: places 12 e 1 vals 2 0 4 0 0 2 -1 0 0 0 h 2 tau 0  <- our branch 1 (2/1d3m1)
+MATCH z1: places 8 e 2 vals 3 0 6 0 0 3 -1 0 0 0 h 9 tau -2  <- our branch 1 (3/2d2m1)
+MATCH z11: places 6 e 1 vals 0 0 2 0 7 0 0 -1 -1 6 h 20 tau 0  <- our branch 1 (1/1d1m6 2/1d1m6 1/1d1m6 1/1d1m6 1/1d6m1)
+MATCH z21: places 3 e 2 vals 0 0 4 0 0 2 -1 0 0 0 h 2 tau 0  <- our branch 1 (1/1d3m2 1/2d1m1)
+MATCH z31: places 2 e 3 vals 0 0 6 0 0 3 -1 0 0 0 h 9 tau -2  <- our branch 1 (2/3d2m1)
+MATCH zero1: places 2 e 1 vals 1 3 5 0 3 1 0 0 0 1 h 22 tau 0  <- our branch 2 (1/1d2m6 1/1d1m6 1/1d1m1)
+MATCH zero2: places 2 e 5 vals 5 15 25 0 15 5 -2 0 0 5 h 90 tau 0  <- our branch 3 (1/1d2m6 1/1d1m6 1/5d1m1)
+MATCH zero3: places 4 e 3 vals 3 9 15 0 9 3 -2 0 0 3 h 44 tau 2  <- our branch 4 (1/1d2m6 2/3d2m1)
+MATCH zero4: places 6 e 2 vals 2 6 10 0 6 2 -1 0 0 2 h 33 tau -2  <- our branch 1 (1/1d2m6 1/2d3m1)
+MATCH (our v(tau) only a lower bound >= 0: tau regular, p = 0) zero6: places 6 e 1 vals 1 4 7 1 8 1 -1 0 0 4 h 15 tau 0  <- our branch 5 (1/1d1m42 1/1d1m6 1/1d1m6 1/1d6m1)
+MATCH zero7: places 6 e 6 vals 6 24 36 6 36 6 -5 0 0 12 h 75 tau 2  <- our branch 6 (1/1d1m42 1/1d6m6 1/6d1m1)
+   our extra branch zero 3 (zero_a60.log): places 2 e 5 path 1/1d2m6 1/1d1m6 1/5d1m1 :: vals 5 15 25 0 15 5 -2 0 0 5 h ?>=79 tau 0 detH 32 rows true (2.7 s)
+   our extra branch zero 6 (zero_a60.log): places 6 e 6 path 1/1d1m42 1/1d6m6 1/6d1m1 :: vals 6 24 36 6 36 6 -5 0 0 12 h ?>=74 tau 2 detH 27 rows true (17.3 s)
+   our extra branch zero 1 (zero.log): places 6 e 2 path 1/1d2m6 1/2d3m1 :: vals 2 6 10 0 6 2 -1 0 0 2 h 33 tau -2 detH 13 rows true (509.3 s)
+   our extra branch zero 2 (zero.log): places 2 e 1 path 1/1d2m6 1/1d1m6 1/1d1m1 :: vals 1 3 5 0 3 1 0 0 0 1 h 22 tau 0 detH 8 rows true (30.3 s)
+   our extra branch zero 4 (zero.log): places 4 e 3 path 1/1d2m6 2/3d2m1 :: vals 3 9 15 0 9 3 -2 0 0 3 h 44 tau 2 detH 16 rows true (259.3 s)
+   our extra branch zero 5 (zero.log): places 6 e 1 path 1/1d1m42 1/1d1m6 1/1d1m6 1/1d6m1 :: vals 1 4 7 1 8 1 -1 0 0 4 h 15 tau ?>=0 detH 5 rows true (1.0 s)
+NO MATCH zeroX1: places 6 e 1 vals 0 3 3 0 10 0 0 -1 -1 7 h 26 tau 0
+NO MATCH zeroX2: places 6 e 3 vals 0 9 9 0 9 3 -1 0 0 3 h 27 tau -2
+NO MATCH zeroX3: places 9 e 2 vals 0 6 6 0 6 2 -1 0 0 2 h 14 tau 0
+NO MATCH zeroX4: places 12 e 2 vals 0 6 6 2 8 2 -1 0 0 2 h 11 tau 2
+NO MATCH zeroX5: places 12 e 2 vals 0 6 6 2 8 2 -1 0 0 2 h 11 tau 2
+NO MATCH zeroX6: places 1 e 1 vals 0 3 4 1 4 3 -1 0 0 1 h -3 tau 0
+NO MATCH zeroX7: places 2 e 1 vals 0 3 4 1 4 1 -1 0 0 1 h -1 tau 0
+NO MATCH zeroX8: places 2 e 1 vals 0 3 4 2 4 1 -1 0 0 1 h -3 tau 0
+NO MATCH zeroX9: places 4 e 5 vals 0 15 20 5 20 5 -3 0 0 5 h 25 tau 0
+NO MATCH zeroX10: places 1 e 1 vals 0 3 4 0 3 1 -1 0 0 1 h 2 tau 0
+NO MATCH zeroX11: places 1 e 5 vals 0 15 20 0 15 5 -3 0 0 5 h 36 tau 0
+NO MATCH zeroX12: places 2 e 3 vals 0 9 11 3 12 2 -2 0 0 3 h 10 tau 2
+NO MATCH zeroX13: places 1 e 5 vals 0 15 18 3 20 5 -3 0 0 5 h 25 tau 4
+
+59 of 78 ChatGPT Newton records matched by our exact branches

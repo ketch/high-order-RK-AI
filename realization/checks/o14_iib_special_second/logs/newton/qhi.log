@@ -1,0 +1,66 @@
+v_t(p_0) = 54; t-precision 154; TRUNC 164
+fibre multiplicity of X* at k*: 98
+qhi: local polynomial built, y-degree kept 158, 162.8 s
+terminate called after throwing an instance of 'std::bad_alloc'
+  what():  std::bad_alloc
+
+[704827] signal 6 (-6): Aborted
+in expression starting at none:0
+pthread_kill at /lib/x86_64-linux-gnu/libc.so.6 (unknown line)
+gsignal at /lib/x86_64-linux-gnu/libc.so.6 (unknown line)
+abort at /lib/x86_64-linux-gnu/libc.so.6 (unknown line)
+unknown function (ip: 0x7373814a5ff4)
+unknown function (ip: 0x7373814bb0d9)
+_ZSt9terminatev at /lib/x86_64-linux-gnu/libstdc++.so.6 (unknown line)
+__cxa_throw at /lib/x86_64-linux-gnu/libstdc++.so.6 (unknown line)
+unknown function (ip: 0x7373814a5ac7)
+unknown function (ip: 0x73737bf86d5e)
+_ZN4llvm17PMTopLevelManager17findAnalysisUsageEPNS_4PassE at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+_ZN4llvm17PMTopLevelManager12schedulePassEPNS_4PassE at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+_ZN4llvm16TargetPassConfig7addPassEPNS_4PassE at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+unknown function (ip: 0x73737e7bc3ec)
+_ZN4llvm16TargetPassConfig16addMachinePassesEv at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+_ZN4llvm17LLVMTargetMachine17addPassesToEmitMCERNS_6legacy15PassManagerBaseERPNS_9MCContextERNS_17raw_pwrite_streamEb at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+_ZN4llvm3orc14SimpleCompilerclERNS_6ModuleE at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+unknown function (ip: 0x7373808f0eee)
+_ZN4llvm3orc14IRCompileLayer4emitESt10unique_ptrINS0_29MaterializationResponsibilityESt14default_deleteIS3_EENS0_16ThreadSafeModuleE at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+_ZN4llvm3orc16IRTransformLayer4emitESt10unique_ptrINS0_29MaterializationResponsibilityESt14default_deleteIS3_EENS0_16ThreadSafeModuleE at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+unknown function (ip: 0x7373808f320c)
+_ZN4llvm3orc31BasicIRLayerMaterializationUnit11materializeESt10unique_ptrINS0_29MaterializationResponsibilityESt14default_deleteIS3_EE at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+_ZN4llvm3orc19MaterializationTask3runEv at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+unknown function (ip: 0x73737de22d7c)
+_ZN4llvm3orc16ExecutionSession22dispatchOutstandingMUsEv at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+_ZN4llvm3orc16ExecutionSession17OL_completeLookupESt10unique_ptrINS0_21InProgressLookupStateESt14default_deleteIS3_EESt10shared_ptrINS0_23AsynchronousSymbolQueryEESt8functionIFvRKNS_8DenseMapIPNS0_8JITDylibENS_8DenseSetINS0_15SymbolStringPtrENS_12DenseMapInfoISF_vEEEENSG_ISD_vEENS_6detail12DenseMapPairISD_SI_EEEEEE at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+unknown function (ip: 0x73737de42a6c)
+_ZN4llvm3orc16ExecutionSession19OL_applyQueryPhase1ESt10unique_ptrINS0_21InProgressLookupStateESt14default_deleteIS3_EENS_5ErrorE at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+_ZN4llvm3orc16ExecutionSession6lookupENS0_10LookupKindERKSt6vectorISt4pairIPNS0_8JITDylibENS0_19JITDylibLookupFlagsEESaIS8_EENS0_15SymbolLookupSetENS0_11SymbolStateENS_15unique_functionIFvNS_8ExpectedINS_8DenseMapINS0_15SymbolStringPtrENS_18JITEvaluatedSymbolENS_12DenseMapInfoISI_vEENS_6detail12DenseMapPairISI_SJ_EEEEEEEEESt8functionIFvRKNSH_IS6_NS_8DenseSetISI_SL_EENSK_IS6_vEENSN_IS6_SV_EEEEEE at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+_ZN4llvm3orc16ExecutionSession6lookupERKSt6vectorISt4pairIPNS0_8JITDylibENS0_19JITDylibLookupFlagsEESaIS7_EENS0_15SymbolLookupSetENS0_10LookupKindENS0_11SymbolStateESt8functionIFvRKNS_8DenseMapIS5_NS_8DenseSetINS0_15SymbolStringPtrENS_12DenseMapInfoISI_vEEEENSJ_IS5_vEENS_6detail12DenseMapPairIS5_SL_EEEEEE at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libLLVM-15jl.so (unknown line)
+unknown function (ip: 0x7373808f921e)
+unknown function (ip: 0x7373808fe04d)
+unknown function (ip: 0x7373808ff2ce)
+jl_generate_fptr_impl at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libjulia-codegen.so.1.10 (unknown line)
+jl_compile_method_internal at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2483 [inlined]
+jl_compile_method_internal at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2370
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2889 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+display_error at ./client.jl:112
+jfptr_display_error_83070.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+jl_apply at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia.h:1979 [inlined]
+jl_f__call_latest at /cache/build/linux-amdci7-3/julialang/julia-ci/src/builtins.c:812
+#invokelatest#2 at ./essentials.jl:892 [inlined]
+invokelatest at ./essentials.jl:889 [inlined]
+exec_options at ./client.jl:319
+_start at ./client.jl:550
+jfptr__start_83280.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+jl_apply at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia.h:1979 [inlined]
+true_main at /cache/build/linux-amdci7-3/julialang/julia-ci/src/jlapi.c:596
+jl_repl_entrypoint at /cache/build/linux-amdci7-3/julialang/julia-ci/src/jlapi.c:745
+main at /cache/build/linux-amdci7-3/julialang/julia-ci/cli/loader_exe.c:58
+unknown function (ip: 0x73738182a1c9)
+__libc_start_main at /lib/x86_64-linux-gnu/libc.so.6 (unknown line)
+unknown function (ip: 0x4010b8)
+Allocations: 79221967 (Pool: 79211079; Big: 10888); GC: 31637

@@ -1,0 +1,43 @@
+af exact: orders of n_j [2, 2, 2, 2, 2, 2], m = 2; v(E3) >= 2, v(n6) >= 2, v(Delta) >= 0, v(u) >= 1, v(X) = 1, v(k) = 0
+af modular: 54 simple places (germ parameter t); m exact true; E3 order exact true; n6 order exact true; Delta order exact true; u lower bound attained true; y unit true; v(D) = 0; b = 6m = 12
+   time 0.9 s
+onef exact: orders of n_j [2, 2, 2, 2, 2, 2], m = 2; v(E3) >= 2, v(n6) >= 2, v(Delta) >= 0, v(u) >= 1, v(X) = 1, v(k) = 0
+onef modular: 54 simple places (germ parameter t); m exact true; E3 order exact true; n6 order exact true; Delta order exact true; u lower bound attained true; y unit true; v(D) = 0; b = 6m = 12
+   time 0.1 s
+bXf exact: orders of n_j [1, 1, 1, 1, 1, 1], m = 1; v(E3) >= 3, v(n6) >= 1, v(Delta) >= 1, v(u) >= 3, v(X) = 0, v(k) = 0
+bXf modular: 126 simple places (germ parameter t); m exact true; E3 order exact true; n6 order exact true; Delta order exact true; u lower bound attained true; y unit true; v(D) = 0; b = 6m = 6
+   time 0.2 s
+xxf exact: orders of n_j [-4, -4, -4, -4, -4, -4], m = -4; v(E3) >= -6, v(n6) >= -4, v(Delta) >= -3, v(u) >= -7, v(X) = -1, v(k) = 0
+xxf modular: 212 simple places (germ parameter t); m exact true; E3 order exact true; n6 order exact true; Delta order exact true; u lower bound attained true; y unit true; v(D) = 0; b = 6m = -24
+   time 0.4 s
+xxi exact: orders of n_j [-4, -4, -4, -4, -4, -4], m = -4; v(E3) >= -6, v(n6) >= -4, v(Delta) >= -3, v(u) >= -9, v(X) = -1, v(k) = 0
+xxi modular: 70 simple places (germ parameter t); m exact true; E3 order exact true; n6 order exact true; Delta order exact true; u lower bound attained true; y unit true; v(D) = -1; b = 6m+2 = -22
+   time 0.0 s
+kif exact: orders of n_j [-4, -4, -4, -4, -4, -4], m = -4; v(E3) >= -9, v(n6) >= -4, v(Delta) >= -1, v(u) >= -7, v(X) = 0, v(k) = -1
+kif modular: 185 simple places (germ parameter t); m exact true; E3 order exact true; n6 order exact true; Delta order exact true; u lower bound attained true; y unit true; v(D) = 0; b = 6m = -24
+   time 0.3 s
+kxf exact: orders of n_j [-7, -7, -7, -7, -7, -7], m = -7; v(E3) >= -12, v(n6) >= -7, v(Delta) >= -3, v(u) >= -11, v(X) = -1, v(k) = -1
+kxf modular: 35 simple places (germ parameter t); m exact true; E3 order exact true; n6 order exact true; Delta order exact true; u lower bound attained true; y unit true; v(D) = 0; b = 6m = -42
+   time 0.0 s
+kxi exact: orders of n_j [-7, -7, -7, -7, -7, -7], m = -7; v(E3) >= -12, v(n6) >= -7, v(Delta) >= -3, v(u) >= -13, v(X) = -1, v(k) = -1
+kxi modular: 17 simple places (germ parameter t); m exact true; E3 order exact true; n6 order exact true; Delta order exact true; u lower bound attained true; y unit true; v(D) = -1; b = 6m+2 = -40
+   time 0.0 s
+   r0f with k* = 922958 mod p: AssertionError: r0f rows do not vanish
+r0f exact: orders of n_j [1, 1, 1, 1, 1, 1], m = 1; v(E3) >= 3, v(n6) >= 1, v(Delta) >= 1, v(u) >= 3, v(X) = 0, v(k) = 0
+r0f modular: 132 simple places (germ parameter t); m exact true; E3 order exact true; n6 order exact true; Delta order exact true; u lower bound attained true; y unit true; v(D) = 0; b = 6m = 6
+   k* = 188159 mod p; time 0.8 s
+r1f exact: orders of n_j [1, 1, 1, 1, 1, 1], m = 1; v(E3) >= 3, v(n6) >= 1, v(Delta) >= 1, v(u) >= 3, v(X) = 0, v(k) = 0
+r1f modular: 132 simple places (germ parameter t); m exact true; E3 order exact true; n6 order exact true; Delta order exact true; u lower bound attained true; y unit true; v(D) = 0; b = 6m = 6
+   k* = 922958 mod p; time 0.3 s
+
+SUMMARY name N orders(X E3 n6 D u T c Delta) b
+af 54  1 2 2 0 1 0 0 0  12
+onef 54  1 2 2 0 1 0 0 0  12
+bXf 126  0 3 1 0 3 0 0 1  6
+xxf 212  -1 -6 -4 0 -7 0 0 -3  -24
+xxi 70  -1 -6 -4 -1 -9 0 0 -3  -22
+kif 185  0 -9 -4 0 -7 0 0 -1  -24
+kxf 35  -1 -12 -7 0 -11 0 0 -3  -42
+kxi 17  -1 -12 -7 -1 -13 0 0 -3  -40
+r0f 132  0 3 1 0 3 0 0 1  6
+r1f 132  0 3 1 0 3 0 0 1  6

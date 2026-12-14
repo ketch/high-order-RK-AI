@@ -1,0 +1,70 @@
+v_t(p_0) = 54; t-precision 154; TRUNC 164
+fibre multiplicity of X* at k*: 98
+qCq: local polynomial built, y-degree kept 158, 155.6 s
+
+[1151966] signal 15: Terminated
+in expression starting at ~/rk_o14_iib_special_second/code/newton.jl:255
+__gmpn_hgcd2 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libgmp.so.10 (unknown line)
+__gmpn_gcd at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libgmp.so.10 (unknown line)
+__gmpz_gcd at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/bin/../lib/julia/libgmp.so.10 (unknown line)
+fmpz_gcd3 at /workspace/srcdir/flint-3.6.0/src/fmpz/gcd.c:243
+_fmpz_vec_content_chained at /workspace/srcdir/flint-3.6.0/src/fmpz_vec/content_chained.c:46
+_fmpq_poly_add_can at /workspace/srcdir/flint-3.6.0/src/fmpq_poly/add.c:84
+fmpq_poly_add_can at /workspace/srcdir/flint-3.6.0/src/fmpq_poly/add.c:138
+add! at ~/.julia/packages/Nemo/WpCnY/src/antic/nf_elem.jl:685
++ at ~/.julia/packages/Nemo/WpCnY/src/antic/nf_elem.jl:267 [inlined]
+* at ~/rk_o14_iib_special_second/code/series.jl:72
+evalP at ~/rk_o14_iib_special_second/code/puiseux_own.jl:219
+simple_root_ls at ~/rk_o14_iib_special_second/code/puiseux_own.jl:235
+unknown function (ip: 0x7b87be976319)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+#branches#161 at ~/rk_o14_iib_special_second/code/puiseux_own.jl:197
+branches at ~/rk_o14_iib_special_second/code/puiseux_own.jl:163
+unknown function (ip: 0x7b87be9722e9)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+#branches#161 at ~/rk_o14_iib_special_second/code/puiseux_own.jl:200
+unknown function (ip: 0x7b87be95277d)
+unknown function (ip: 0x7b87be94de09)
+unknown function (ip: 0x7b87be94ddcd)
+branches at ~/rk_o14_iib_special_second/code/puiseux_own.jl:163
+unknown function (ip: 0x7b87be94dcc0)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+main at ~/rk_o14_iib_special_second/code/newton.jl:150
+unknown function (ip: 0x7b87be930eb2)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+jl_apply at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia.h:1979 [inlined]
+do_call at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:126
+eval_value at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:223
+eval_stmt_value at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:174 [inlined]
+eval_body at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:617
+jl_interpret_toplevel_thunk at /cache/build/linux-amdci7-3/julialang/julia-ci/src/interpreter.c:775
+jl_toplevel_eval_flex at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:934
+jl_toplevel_eval_flex at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:877
+ijl_toplevel_eval_in at /cache/build/linux-amdci7-3/julialang/julia-ci/src/toplevel.c:985
+eval at ./boot.jl:385 [inlined]
+include_string at ./loading.jl:2162
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+_include at ./loading.jl:2222
+include at ./Base.jl:495
+jfptr_include_46667.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+exec_options at ./client.jl:316
+_start at ./client.jl:550
+jfptr__start_83280.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:2897 [inlined]
+ijl_apply_generic at /cache/build/linux-amdci7-3/julialang/julia-ci/src/gf.c:3081
+jl_apply at /cache/build/linux-amdci7-3/julialang/julia-ci/src/julia.h:1979 [inlined]
+true_main at /cache/build/linux-amdci7-3/julialang/julia-ci/src/jlapi.c:596
+jl_repl_entrypoint at /cache/build/linux-amdci7-3/julialang/julia-ci/src/jlapi.c:745
+main at /cache/build/linux-amdci7-3/julialang/julia-ci/cli/loader_exe.c:58
+unknown function (ip: 0x7b87c5e2a1c9)
+__libc_start_main at /lib/x86_64-linux-gnu/libc.so.6 (unknown line)
+unknown function (ip: 0x4010b8)
+unknown function (ip: (nil))
+Allocations: 112561637 (Pool: 112549052; Big: 12585); GC: 4155

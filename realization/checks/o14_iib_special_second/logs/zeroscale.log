@@ -1,0 +1,10 @@
+[X] d/dc rows at c = 0 divisible by n_1: true
+[X] with n_1 = n_2 = 0 the first and second c-derivatives of the rows at c = 0 vanish identically: true
+[X] with n_1 = 0 the first c-derivative vanishes identically: true
+zero0: points 110; rows vanish true; Jacobian unit true; n_j unit [1, 1, 1, 1, 1, 1]; n_j zero [0, 0, 0, 0, 0, 0]; guards units Pair{String, Bool}["D" => 1, "D-T" => 1, "Delta" => 1, "E3" => 1, "T" => 1, "X" => 1, "k" => 1, "k-1" => 1, "u" => 1]
+zero1: points 80; rows vanish true; Jacobian unit true; n_j unit [0, 1, 1, 1, 1, 1]; n_j zero [1, 0, 0, 0, 0, 0]; guards units Pair{String, Bool}["D" => 1, "D-T" => 1, "Delta" => 1, "E3" => 1, "T" => 1, "X" => 1, "k" => 1, "k-1" => 1, "u" => 1]
+zero2: points 12; rows vanish true; Jacobian unit true; n_j unit [1, 1, 1, 1, 1, 1]; n_j zero [0, 0, 0, 0, 0, 0]; guards units Pair{String, Bool}["D" => 1, "D-T" => 1, "Delta" => 1, "E3" => 1, "T" => 1, "X" => 1, "k" => 1, "k-1" => 1, "u" => 1]
+third: points 24; rows vanish true; Jacobian unit true; n_j unit [0, 0, 1, 1, 1, 1]; n_j zero [1, 1, 0, 0, 0, 0]; guards units Pair{String, Bool}["D" => 1, "D-T" => 1, "Delta" => 1, "E3" => 1, "T" => 1, "X" => 1, "k" => 1, "k-1" => 1, "u" => 1]
+[X] o = [0, 1, 2, 3, 4, 5] (122 (n1 unit)): raw v(h) >= 9, m = 0, local bound 9
+[X] o = [2, 1, 2, 3, 4, 5] (80 (n1 = 0)): raw v(h) >= 11, m = 1, local bound 5
+[X] o = [3, 4, 2, 3, 4, 5] (24 (n1 = n2 = 0)): raw v(h) >= 15, m = 2, local bound 3

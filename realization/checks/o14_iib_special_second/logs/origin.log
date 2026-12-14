@@ -1,0 +1,45 @@
+row 1: z-order of the cleared row 20 (with (r z^2)^7 cleared)
+row 2: z-order of the cleared row 21 (with (r z^2)^6 cleared)
+row 3: z-order of the cleared row 12 (with (r z^2)^0 cleared)
+row 4: z-order of the cleared row 15 (with (r z^2)^0 cleared)
+row 5: z-order of the cleared row 15 (with (r z^2)^0 cleared)
+row 6: z-order of the cleared row 15 (with (r z^2)^0 cleared)
+initial rows 5, 6 factored:
+  50 * (Y - 2) * r^5 * Y^2 * (6*s + b - 42)
+  50 * (Y - 2) * r^5 * Y^2 * (7*s + b - 56)
+rows 5,6 degrees in s, b: [(1, 1), (1, 1)]
+row 1 after s = 14, b = -42: degrees (r, Y, d, t) = [9, 3, 1, 1], terms 7
+   factors: 4^1 1^7   unit -100
+      r^2*Y^2 - r^2*Y - r^2 - 9009*Y^3*d + 3003*Y^3*t + 18018*Y^2*d - 6006*Y^2*t
+row 2 after s = 14, b = -42: degrees (r, Y, d, t) = [9, 3, 1, 1], terms 10
+   factors: 1^7 5^1   unit -10
+      11*r^2*Y^2*d - 3*r^2*Y^2*t + 6*r^2*Y^2 - 11*r^2*Y*d + 3*r^2*Y*t - 6*r^2*Y - 11*r^2*d + 3*r^2*t - 30030*Y^3*d*t + 60060*Y^2*d*t
+row 3 after s = 14, b = -42: degrees (r, Y, d, t) = [4, 2, 1, 1], terms 8
+   factors: 4^1 1^4   unit -30
+      Y^2*d*t + 5*Y^2*d - 2*Y^2*t + Y^2 - Y*d*t - 5*Y*d + 2*Y*t - d*t
+row 4 after s = 14, b = -42: degrees (r, Y, d, t) = [5, 3, 1, 1], terms 6
+   factors: 3^1 1^5 1^1   unit -20
+      5*Y^2 + 3*Y*d*t + 9*Y*d - 5*Y*t - 9*Y - 3*d*t
+E2 (r eliminated): degrees (Y,d,t) = [2, 2, 2]
+R1, R2 degrees (Y, d): [4, 2] [6, 4]
+eliminant in Y: degree 28
+   factor degree 1 multiplicity 8  Y
+   factor degree 2 multiplicity 2  11*Y^2 - 21*Y + 9
+   factor degree 16 multiplicity 1
+factor of degree 2: gcd in d of degree 1
+   d, t found; checks F3, F4, F2 vanish: false; R = r^2 nonzero: true; Y - 2, Y^2 - Y - 1 nonzero: true true
+   6x6 Jacobian at (Y, d, t, +-r, 14, -42): norm of det modulo r^2 - R nonzero: true  -> 4 simple points
+factor of degree 16: gcd in d of degree 1
+   d, t found; checks F3, F4, F2 vanish: true; R = r^2 nonzero: true; Y - 2, Y^2 - Y - 1 nonzero: true true
+   6x6 Jacobian at (Y, d, t, +-r, 14, -42): norm of det modulo r^2 - R nonzero: true  -> 32 simple points
+formal z-orders of the scaled entries (columns U, M, lU, lM, HU, HM; rows j = 1..6):
+   [16, 17, 18, 19, 17, 15]
+   [16, 17, 18, 19, 17, 15]
+   [15, 16, 17, 18, 19, 17]
+   [15, 16, 17, 18, 19, 17]
+   [15, 15, 16, 17, 18, 19]
+   [15, 15, 16, 17, 18, 19]
+permutation lower bound for the scaled determinant: 96; v(h) >= 96 - 30*2 = 36
+raw orders v(U_j) >= [6, 7, 8, 9, 7, 5]   (U_j = scaled / W^5, v(W) = 2)
+formal orders: v(E3) >= 9, v(n6) >= 15, v(u) >= 12, v(Delta) >= 3 with leading coefficient -5 * (Y - 2) * r
+ORIGIN places 32 b 36 orders 3 9 15 3 12 3 -2 3
