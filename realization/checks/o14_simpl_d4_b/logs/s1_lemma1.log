@@ -1,0 +1,44 @@
+stage 7: residuals of r_7(C-x) = theta r_6 (must be 0): [0, 0, 0, 0]
+stage 8, a = 0: 2x2 minors of [w; N7] on t^2..t^4: [-3/(theta - 4), 24*x/((theta - 5)*(theta - 4)), -36*x**2/((theta - 5)*(theta - 4)**2)] (the (t^3,t^4) one is nonzero for x != 0)
+stage 8: consistency condition at degrees 2..4: 24*(-c8 + x)
+stage 8 with c8 = x: beta, gamma = {beta: 0, gamma: theta + 1}
+gamma = 0 gives theta in [-1]
+degree-1 equation gives m = [-(theta - 3)*(theta - 2)*(theta - 1)/(2*x**3)]
+theta = -1: w, N7, N8 proportional (common factor 12/x**4) to int_0^x (x-t)., int_0^x, ev_x: True
+also r_8(C - x) acts as [0, 0, 0, 0] on V_4 (0 means r_8 C = x r_8)
+stage 9 order 6: generic nullity (x=7, c=3/11): 1
+  c = 0 : nullity 2
+    N = [1, 0, 0, 0, 0, 0]  coefficients (J: r7,r8; T: r7,r8) = [0, 0, 0, 0]
+    N = [0, 1, x, x**2, x**3, x**4]  coefficients (J: r7,r8; T: r7,r8) = [x**(-2), 0, 0, 1/x]
+  c = x : nullity 2
+    N = [1, x, x**2, x**3, x**4, x**5]  coefficients (J: r7,r8; T: r7,r8) = [1/x, 0, 0, 0]
+    N = [1, 2*x, 3*x**2, 4*x**3, 5*x**4, 6*x**5]  coefficients (J: r7,r8; T: r7,r8) = [0, 1, 0, 1]
+  c = x/2 : nullity 1
+    N = [1, x, x**2, x**3, x**4, x**5]  coefficients (J: r7,r8; T: r7,r8) = [1/x, 0, 0, 1/2]
+stage 9 order 6: det of the 10x10 system = 0 (nullity >= 1 always, since ev_x solves it)
+stage 9 order 6: gcd of 10x10 minors (zero set = nodes c where a second solution exists): c*x**10*(-c + x)
+stage 9 order 5: nullity for symbolic c: 3
+  rank of solutions + <N7, N8>: 3
+  N9 = f'(x) + g f'(0) kills (t-c)q for g = [-(-c + x)/c]
+  N9 lies in the solution space (rank stays 3): True
+  c = 0 : nullity 3
+    N = [1, 0, 0, 0, 0]  coeffs = [0, 0, 0, 0, 0, 0]
+    N = [0, x**2/3, x**3/4, x**4/5, x**5/6]  coeffs = [1/x, 0, 0, -1/x, 1, 0]
+    N = [0, x, x**2, x**3, x**4]  coeffs = [0, 1/x, 0, 0, 0, 1]
+  c = x : nullity 3
+    N = [x, x**2, x**3, x**4, x**5]  coeffs = [0, 1, 0, 0, 0, 0]
+    N = [-x**2/2, -x**3/3, -x**4/4, -x**5/5, -x**6/6]  coeffs = [-1, 0, 0, 1, 0, 0]
+    N = [1, 2*x, 3*x**2, 4*x**3, 5*x**4]  coeffs = [0, 0, 1, 0, 0, 1]
+q = t(t-x)(5t^2-5xt+x^2) is killed by w, N7, N8 on V_4: [0, 0, 0]
+Jq and (t-c)q are killed by N7, N8, N9 on V_5: [0, 0, 0, 0, 0, 0]
+Jq / (t^2 (t-x)^2 (2t-x)) = 1/2
+stage 10 order 7, c = c : nullity 0
+stage 10 order 7, c = 0 : nullity 1
+    N = [1, 0, 0, 0, 0, 0, 0]  coeffs (J, T) = [0, 0]
+stage 10 order 7, c = x : nullity 1
+    N = [1, 2*x, 3*x**2, 4*x**3, 5*x**4, 6*x**5, 7*x**6]  coeffs (J, T) = [1, 1]
+ALL ASSERTED CHECKS PASSED
+stage 9 order 5: gcd of the 8x8 minors: x**9 (nullity > 3 only at its zeros)
+stage 10 order 7: gcd of the 9x9 minors: c*x**4*(-c + x) (a solution exists only at its zeros)
+special nodes only c in {0, x} at stage 10: True ; stage 9 order 5 never jumps: True
+FINAL: ALL ASSERTED CHECKS PASSED

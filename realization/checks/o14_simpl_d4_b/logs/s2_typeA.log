@@ -1,0 +1,24 @@
+q = t*(t - 1)*(5*t**2 - 5*t + 1) ; a = Jq = t**2*(t - 1)**2*(2*t - 1)/2
+rank[q, Jq, tq] = 3
+Jb - (ta - Ja - ya) = 0
+gcd of the 5x5 minors of [a, b, Ja, ta, tb] (in y): y*(y - 1)
+A2: gcd of the 4x4 minors (in w): 1 -> rank 4 for every w
+A2 control (v0 = t^2): gcd of 4x4 minors = 0 (expected 0: rank drop for all w)
+synthetic control: gcd = w (expected w up to a constant)
+A1: rank[Jv0, tJv0, J^2v0] = 3
+A1: rank <= 3 iff (S, P) in [{P: 0, S: 1}]   [(t-c12)(t-c13) = t^2 - S t + P]
+ev_1, d_1, d_0 on v0, tv0, Jv0: [[0, 0, 0], [0, 0, 0], [0, 0, 0]]
+rank U_6(11) generators = 3 ; rank of the three functionals = 3
+node c = c : solution space of N has dim 2 ; equals the expected span: True
+node c = 1 : solution space of N has dim 3 ; equals the expected span: True
+node c = 0 : solution space of N has dim 3 ; equals the expected span: True
+dim(U_6 + tU_6 + JU_6) = 4
+d_0, d_1, d_1^2 kill it: True
+K'(0) = 1 (so M_7(12), which kills K, is not inside <f'(0), f'(1)>)
+sigma = r(C-1) acts as 2ga f'(1) + bt ev_1 - de f'(0): True
+rho(C-1) acts as ev_1 on V_5: True ; kappa C acts as 0 on V_5: True
+rank of the functionals of R_5(11) = <r7, r8, r9, rho, kappa> on V_5: 4 (kernel spanned by z = r9 - rho - g kappa)
+N9 = f'(1) + (1-1/u) f'(0) kills Jq, (t-u)q: [0, 0]
+r9(C-u) = p r6 + q r7 + t r8 with {pp: -120*(u - 1), qq: 60*(u - 1), tt: 13 - 12*u}
+-> q = 0 only for u = 1, which is excluded (Lemma 1: c_9 != c_8 = 1)
+ALL ASSERTED CHECKS PASSED
