@@ -1,0 +1,33 @@
+BASE 81648*k^10-800064*k^9+3484864*k^8-8828140*k^7+14281361*k^6-15227473*k^5+10633872*k^4-4651690*k^3+1150308*k^2-129875*k+5225  degree 10  MODE target1  P 40
+deg_x C(alpha, X) = 29  multiplicity at x = oo: 0
+target: gcd with v1 v5 done, degree 2
+CENTRE field degree 10 multiplicity 4
+  PLACE weight 10 e 2 w [0, 0, 0, 0, 0] nu(m) [2, 2, 2, 2, 2, 2, 2] hull-bound 20//1 ord D_* 20 class rankloss  centre deg 10 mult 4 slope 1/1 slope 1/2
+  PLACE weight 20 e 1 w [0, 0, 0, 0, 0] nu(m) [0, 0, 0, 0, 0, 0, 0] hull-bound 0//1 ord D_* 0 class other  centre deg 10 mult 4 slope 1/1
+sum of weight*e over expanded centres = 40   (29 * deg L = 290)
+CLASS rankloss: places 10 (with positive order 10)  sum hull-bound 200//1  sum ord D_* 200
+CLASS other: places 20 (with positive order 0)  sum hull-bound 0//1  sum ord D_* 0
+bound == ord D_* at every place: true
+	Command being timed: "taskset -c 20 ~/.juliaup/bin/julia --project=env places.jl remaining.json 81648*k^10-800064*k^9+3484864*k^8-8828140*k^7+14281361*k^6-15227473*k^5+10633872*k^4-4651690*k^3+1150308*k^2-129875*k+5225 target1 40"
+	User time (seconds): 1405.54
+	System time (seconds): 1.01
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 23:26.60
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1155880
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 7
+	Minor (reclaiming a frame) page faults: 338319
+	Voluntary context switches: 462
+	Involuntary context switches: 3733
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

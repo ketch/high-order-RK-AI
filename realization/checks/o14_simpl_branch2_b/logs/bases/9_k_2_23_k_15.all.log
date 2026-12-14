@@ -1,0 +1,32 @@
+BASE 9*k^2-23*k+15  degree 2  MODE all  P 40
+deg_x C(alpha, X) = 29  multiplicity at x = oo: 0
+CENTRE field degree 2 multiplicity 14
+  PLACE weight 28 e 1 w [0, 0, 0, 0, 0] nu(m) [0, 0, 0, 0, 0, 0, 0] hull-bound 0//1 ord D_* 0 class other  centre deg 2 mult 14 slope 1/1
+CENTRE field degree 30 simple, v1 v5 D_* units: order 0 (skipped)
+sum of weight*e over expanded centres = 58   (29 * deg L = 58)
+CLASS other: places 28 (with positive order 0)  sum hull-bound 0//1  sum ord D_* 0
+CLASS skipped-simple: places 30 (with positive order 0)  sum hull-bound 0//1  sum ord D_* 0
+bound == ord D_* at every place: true
+	Command being timed: "taskset -c 18 ~/.juliaup/bin/julia --project=env places.jl remaining.json 9*k^2-23*k+15 all 40"
+	User time (seconds): 1473.11
+	System time (seconds): 0.95
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 24:34.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1062308
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 309693
+	Voluntary context switches: 8
+	Involuntary context switches: 15065
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

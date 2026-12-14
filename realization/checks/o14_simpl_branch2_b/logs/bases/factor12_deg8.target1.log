@@ -1,0 +1,31 @@
+BASE 108*k^8-1053*k^6+567*k^5+4761*k^4-9180*k^3+6243*k^2-1515*k+125  degree 8  MODE target1  P 40
+deg_x C(alpha, X) = 29  multiplicity at x = oo: 0
+target: gcd with v1 v5 done, degree 1
+CENTRE field degree 8 multiplicity 1
+  PLACE weight 8 e 1 w [0, 0, 0, 0, 1] nu(m) [1, 1, 1, 1, 1, 1, 1] hull-bound 5//1 ord D_* 5 class outer  centre deg 8 mult 1
+sum of weight*e over expanded centres = 8   (29 * deg L = 232)
+CLASS outer: places 8 (with positive order 8)  sum hull-bound 40//1  sum ord D_* 40
+bound == ord D_* at every place: true
+	Command being timed: "taskset -c 21 ~/.juliaup/bin/julia --project=env places.jl remaining.json 108*k^8-1053*k^6+567*k^5+4761*k^4-9180*k^3+6243*k^2-1515*k+125 target1 40"
+	User time (seconds): 80.55
+	System time (seconds): 0.97
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:21.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1118908
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 11
+	Minor (reclaiming a frame) page faults: 328169
+	Voluntary context switches: 420
+	Involuntary context switches: 1960
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

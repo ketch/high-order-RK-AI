@@ -1,0 +1,38 @@
+BASE 18*k^3-39*k^2+25*k-3  degree 3  MODE all  P 40
+deg_x C(alpha, X) = 29  multiplicity at x = oo: 0
+CENTRE field degree 3 simple, v1 v5 D_* units: order 0 (skipped)
+CENTRE field degree 3 multiplicity 8
+  PLACE weight 6 e 2 w [0, 0, 0, 0, 0] nu(m) [2, 2, 2, 2, 2, 2, 2] hull-bound 20//1 ord D_* 20 class rankloss  centre deg 3 mult 8 slope 1/2 slope 1/1
+  PLACE weight 6 e 2 w [0, 0, 0, 0, 0] nu(m) [0, 0, 0, 0, 0, 0, 0] hull-bound 0//1 ord D_* 0 class other  centre deg 3 mult 8 slope 1/2
+CENTRE field degree 3 multiplicity 7
+  PLACE weight 6 e 2 w [0, 0, 0, 0, 0] nu(m) [0, 0, 0, 0, 0, 0, 0] hull-bound 0//1 ord D_* 0 class other  centre deg 3 mult 7 slope 1/1 slope 1/2
+  PLACE weight 9 e 1 w [0, 0, 0, 0, 0] nu(m) [0, 0, 0, 0, 0, 0, 0] hull-bound 0//1 ord D_* 0 class other  centre deg 3 mult 7 slope 1/1
+CENTRE field degree 39 simple, v1 v5 D_* units: order 0 (skipped)
+sum of weight*e over expanded centres = 87   (29 * deg L = 87)
+CLASS rankloss: places 6 (with positive order 6)  sum hull-bound 120//1  sum ord D_* 120
+CLASS other: places 21 (with positive order 0)  sum hull-bound 0//1  sum ord D_* 0
+CLASS skipped-simple: places 42 (with positive order 0)  sum hull-bound 0//1  sum ord D_* 0
+bound == ord D_* at every place: true
+	Command being timed: "taskset -c 20 ~/.juliaup/bin/julia --project=env places.jl remaining.json 18*k^3-39*k^2+25*k-3 all 40"
+	User time (seconds): 246.05
+	System time (seconds): 1.26
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:07.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1560864
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 26
+	Minor (reclaiming a frame) page faults: 445896
+	Voluntary context switches: 478
+	Involuntary context switches: 247
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

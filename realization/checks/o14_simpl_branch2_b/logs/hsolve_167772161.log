@@ -1,0 +1,51 @@
+p = 167772161: values at all 65536 powers of omega = 48967582 and at k = 0; points with a degree drop (formal resultant used): 2
+coefficients of degree > 47400 all zero: true
+value at k = 0 agrees with the interpolant: true
+deg H_raw = 42490
+ord_k H_raw at k = 0: 8048
+squarefree layers (multiplicity: degree): [(1, 1728), (10, 80), (240, 2), (260, 10), (288, 3), (370, 1), (424, 1), (1360, 3), (1680, 1), (2655, 2), (3360, 2), (3700, 1), (5686, 1), (8048, 1)]
+sum multiplicity*degree = 42490
+simple layer degree 1728; irreducible factor degrees [3, 3, 4, 9, 12, 12, 16, 72, 86, 144, 210, 1157]
+  factor deg 3: ALL CHECKS PASS  Dict{Symbol, Any}(:prefixgcd => 0, :extreme => true, :prefixdeg => (7, 12), :jac => true, :c0nz => true, :gcdPhi => 1, :guards => true, :Cx => true, :v1v5 => true, :deg => 3, :rankloss => false, :gcddeg => 1, :Phi0 => true, :jacformula => true, :C => true)  (2.7 s)
+  factor deg 3: ALL CHECKS PASS  Dict{Symbol, Any}(:prefixgcd => 0, :extreme => true, :prefixdeg => (7, 12), :jac => true, :c0nz => true, :gcdPhi => 1, :guards => true, :Cx => true, :v1v5 => true, :deg => 3, :rankloss => false, :gcddeg => 1, :Phi0 => true, :jacformula => true, :C => true)  (0.2 s)
+  factor deg 4: ALL CHECKS PASS  Dict{Symbol, Any}(:prefixgcd => 0, :extreme => true, :prefixdeg => (7, 12), :jac => true, :c0nz => true, :gcdPhi => 1, :guards => true, :Cx => true, :v1v5 => true, :deg => 4, :rankloss => false, :gcddeg => 1, :Phi0 => true, :jacformula => true, :C => true)  (0.3 s)
+  factor deg 9: ALL CHECKS PASS  Dict{Symbol, Any}(:prefixgcd => 0, :extreme => true, :prefixdeg => (7, 12), :jac => true, :c0nz => true, :gcdPhi => 1, :guards => true, :Cx => true, :v1v5 => true, :deg => 9, :rankloss => false, :gcddeg => 1, :Phi0 => true, :jacformula => true, :C => true)  (0.5 s)
+  factor deg 12: ALL CHECKS PASS  Dict{Symbol, Any}(:prefixgcd => 0, :extreme => true, :prefixdeg => (7, 12), :jac => true, :c0nz => true, :gcdPhi => 1, :guards => true, :Cx => true, :v1v5 => true, :deg => 12, :rankloss => false, :gcddeg => 1, :Phi0 => true, :jacformula => true, :C => true)  (0.6 s)
+  factor deg 12: ALL CHECKS PASS  Dict{Symbol, Any}(:prefixgcd => 0, :extreme => true, :prefixdeg => (7, 12), :jac => true, :c0nz => true, :gcdPhi => 1, :guards => true, :Cx => true, :v1v5 => true, :deg => 12, :rankloss => false, :gcddeg => 1, :Phi0 => true, :jacformula => true, :C => true)  (0.6 s)
+  factor deg 16: ALL CHECKS PASS  Dict{Symbol, Any}(:prefixgcd => 0, :extreme => true, :prefixdeg => (7, 12), :jac => true, :c0nz => true, :gcdPhi => 1, :guards => true, :Cx => true, :v1v5 => true, :deg => 16, :rankloss => false, :gcddeg => 1, :Phi0 => true, :jacformula => true, :C => true)  (0.8 s)
+  factor deg 72: ALL CHECKS PASS  Dict{Symbol, Any}(:prefixgcd => 0, :extreme => true, :prefixdeg => (7, 12), :jac => true, :c0nz => true, :gcdPhi => 1, :guards => true, :Cx => true, :v1v5 => true, :deg => 72, :rankloss => false, :gcddeg => 1, :Phi0 => true, :jacformula => true, :C => true)  (4.6 s)
+  factor deg 86: ALL CHECKS PASS  Dict{Symbol, Any}(:prefixgcd => 0, :extreme => true, :prefixdeg => (7, 12), :jac => true, :c0nz => true, :gcdPhi => 1, :guards => true, :Cx => true, :v1v5 => true, :deg => 86, :rankloss => false, :gcddeg => 1, :Phi0 => true, :jacformula => true, :C => true)  (5.5 s)
+  factor deg 144: ALL CHECKS PASS  Dict{Symbol, Any}(:prefixgcd => 0, :extreme => true, :prefixdeg => (7, 12), :jac => true, :c0nz => true, :gcdPhi => 1, :guards => true, :Cx => true, :v1v5 => true, :deg => 144, :rankloss => false, :gcddeg => 1, :Phi0 => true, :jacformula => true, :C => true)  (11.4 s)
+  factor deg 210: ALL CHECKS PASS  Dict{Symbol, Any}(:prefixgcd => 0, :extreme => true, :prefixdeg => (7, 12), :jac => true, :c0nz => true, :gcdPhi => 1, :guards => true, :Cx => true, :v1v5 => true, :deg => 210, :rankloss => false, :gcddeg => 1, :Phi0 => true, :jacformula => true, :C => true)  (18.3 s)
+  factor deg 1157: ALL CHECKS PASS  Dict{Symbol, Any}(:prefixgcd => 0, :extreme => true, :prefixdeg => (7, 12), :jac => true, :c0nz => true, :gcdPhi => 1, :guards => true, :Cx => true, :v1v5 => true, :deg => 1157, :rankloss => false, :gcddeg => 1, :Phi0 => true, :jacformula => true, :C => true)  (150.4 s)
+simple-layer points passing every check: 1728 of 1728
+  multiplicity-10 factor deg 2: Dict{Symbol, Any}(:rankloss => true, :gcddeg => 1, :Cx => true, :v1v5 => false, :deg => 2, :C => true)
+  multiplicity-10 factor deg 3: Dict{Symbol, Any}(:rankloss => true, :gcddeg => 1, :Cx => true, :v1v5 => false, :deg => 3, :C => true)
+  multiplicity-10 factor deg 3: Dict{Symbol, Any}(:rankloss => true, :gcddeg => 1, :Cx => true, :v1v5 => false, :deg => 3, :C => true)
+  multiplicity-10 factor deg 7: Dict{Symbol, Any}(:rankloss => false, :gcddeg => 1, :Cx => true, :v1v5 => false, :deg => 7, :C => true)
+  multiplicity-10 factor deg 8: Dict{Symbol, Any}(:rankloss => false, :gcddeg => 1, :Cx => true, :v1v5 => false, :deg => 8, :C => true)
+  multiplicity-10 factor deg 9: Dict{Symbol, Any}(:rankloss => false, :gcddeg => 1, :Cx => true, :v1v5 => false, :deg => 9, :C => true)
+  multiplicity-10 factor deg 48: Dict{Symbol, Any}(:rankloss => true, :gcddeg => 1, :Cx => true, :v1v5 => true, :deg => 48, :C => true)
+	Command being timed: "taskset -c 17 ~/.juliaup/bin/julia --project=env hsolve.jl remaining.json 167772161 hv/167772161_-1.txt hv/167772161_21845.txt hv/167772161_43690.txt"
+	User time (seconds): 228.81
+	System time (seconds): 0.81
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:49.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1053488
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 298249
+	Voluntary context switches: 8
+	Involuntary context switches: 374
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

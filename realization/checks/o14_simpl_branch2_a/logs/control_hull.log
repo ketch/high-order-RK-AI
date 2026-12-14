@@ -1,0 +1,9 @@
+known answers (p = 7; last case p = 5):
+  roots of valuations [0, 1, 2, 3, 4, 5]: nu(disc) = 40, expected 40, hull bound 40
+  roots of valuations [0, 0, 1, 1, 3, 3]: nu(disc) = 16, expected 16, hull bound 16
+  roots of valuations [2, 2, 2, 2, 2, 2]: nu(disc) = 60, expected 60, hull bound 60
+  roots of valuations [0, 1, 1, 1, 2, 7]: nu(disc) = 22, expected 22, hull bound 22
+  roots 1, 1+5^3, 2, 3, 4, 6: nu(disc) = 10, hull bound 0 (strict, as expected)
+p = 2: 240 random sextics (kinds: generic, a0=0, a0=a1=0, a6=0, a0=a6=0, generic), bound <= nu(disc) in all; equality 68, strict 124 (finite cases)
+p = 3: 240 random sextics (kinds: generic, a0=0, a0=a1=0, a6=0, a0=a6=0, generic), bound <= nu(disc) in all; equality 125, strict 75 (finite cases)
+p = 7: 240 random sextics (kinds: generic, a0=0, a0=a1=0, a6=0, a0=a6=0, generic), bound <= nu(disc) in all; equality 194, strict 6 (finite cases)

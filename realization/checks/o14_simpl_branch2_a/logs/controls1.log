@@ -1,0 +1,19 @@
+[X] symbolic minors: total degrees [6, 6, 6, 6, 6, 6, 6], terms [10, 6, 3, 3, 3, 3, 4]
+  m_0: min v1-exponent 0 (need >= 0), min v5-exponent 1 (need >= 1)
+  m_1: min v1-exponent 1 (need >= 1), min v5-exponent 1 (need >= 1)
+  m_2: min v1-exponent 2 (need >= 2), min v5-exponent 1 (need >= 1)
+  m_3: min v1-exponent 2 (need >= 2), min v5-exponent 1 (need >= 1)
+  m_4: min v1-exponent 2 (need >= 2), min v5-exponent 1 (need >= 1)
+  m_5: min v1-exponent 2 (need >= 2), min v5-exponent 1 (need >= 1)
+  m_6: min v1-exponent 2 (need >= 2), min v5-exponent 0 (need >= 0)
+[X] Dbin: total degree 10, terms 246
+  every monomial has sum e_i = 10 and sum i e_i = 30 (isobaric)
+  a_6 Dbin / Res(Phi, Phi') at 5 random points: Set(QQFieldElem[1296])
+  control double root: Dbin = 0
+  control distinct: Dbin = -1547934105600
+  control deg 5 simple: Dbin = -107495424
+  control deg 5 double: Dbin = 0
+[M] Int kernel minors and Dbin agree with the symbolic polynomials at 200 random points mod 65537
+chart polynomials: ["C", "guard0", "guard1", "guard2", "guard3", "guard4", "guard5", "v1", "v2", "v3", "v4", "v5"]
+guard3 == v5: true, guard4 == v1: true, guard5 == v5: true
+guard0..2: Tuple{Int64, Int64, Rational{BigInt}}[(1, 0, 1)] Tuple{Int64, Int64, Rational{BigInt}}[(0, 0, -1), (1, 0, 1)] Tuple{Int64, Int64, Rational{BigInt}}[(7, 2, -1), (8, 2, 3), (9, 2, -3), (10, 2, 1)]

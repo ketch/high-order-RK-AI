@@ -1,0 +1,43 @@
+BASE 2*k-3  degree 1  MODE all  P 40
+deg_x C(alpha, X) = 29  multiplicity at x = oo: 0
+CENTRE field degree 1 multiplicity 14
+  precision up (for ord D_*) -> 80
+  PLACE weight 1 e 1 w [2, 1, 0, 2, 2] nu(m) [6, 7, 8, 9, 10, 8, 8] hull-bound 40//1 ord D_* 40 class outer  centre deg 1 mult 14 slope 1/1 slope 1/1 slope 1/1
+  precision up (for ord D_*) -> 80
+  precision up (for ord D_*) -> 160
+  PLACE weight 1 e 1 w [2, 1, 0, 3, 3] nu(m) [9, 9, 10, 11, 12, 9, 9] hull-bound 55//1 ord D_* 55 class outer  centre deg 1 mult 14 slope 1/1 slope 1/1 slope 1/1
+  PLACE weight 12 e 1 w [0, 0, 0, 0, 0] nu(m) [0, 0, 0, 0, 0, 0, 0] hull-bound 0//1 ord D_* 0 class other  centre deg 1 mult 14 slope 1/1
+CENTRE field degree 1 multiplicity 3
+  precision up (for ord D_*) -> 80
+  PLACE weight 1 e 1 w [2, 1, 0, 2, 2] nu(m) [6, 7, 8, 9, 10, 8, 8] hull-bound 40//1 ord D_* 40 class outer  centre deg 1 mult 3 slope 1/1
+  precision up (for ord D_*) -> 80
+  PLACE weight 2 e 1 w [2, 1, 0, 1, 1] nu(m) [4, 5, 6, 7, 8, 7, 7] hull-bound 30//1 ord D_* 30 class outer  centre deg 1 mult 3 slope 1/1
+CENTRE field degree 12 simple, v1 v5 D_* units: order 0 (skipped)
+sum of weight*e over expanded centres = 29   (29 * deg L = 29)
+CLASS outer: places 5 (with positive order 5)  sum hull-bound 195//1  sum ord D_* 195
+CLASS other: places 12 (with positive order 0)  sum hull-bound 0//1  sum ord D_* 0
+CLASS skipped-simple: places 12 (with positive order 0)  sum hull-bound 0//1  sum ord D_* 0
+bound == ord D_* at every place: true
+	Command being timed: "taskset -c 16 ~/.juliaup/bin/julia --project=env places.jl remaining.json 2*k-3 all 40"
+	User time (seconds): 181.22
+	System time (seconds): 3.08
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:04.31
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3337868
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1107825
+	Voluntary context switches: 8
+	Involuntary context switches: 229
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
