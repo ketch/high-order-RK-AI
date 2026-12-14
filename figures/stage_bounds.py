@@ -69,7 +69,7 @@ def read_table():
     """Return lower bounds, best methods, and the orders whose best method is numerical."""
     cells = read_rows("| explicit, order |", (0, 2, 3))
     orders = [int(c) for c in cells[0]]
-    lower = {p: int(c) for p, c in zip(orders, cells[1])}
+    lower = {p: int(re.match(r"\d+", c).group()) for p, c in zip(orders, cells[1])}
     best = {p: int(re.match(r"\d+", c).group()) for p, c in zip(orders, cells[2])}
     numerical = {p for p, c in zip(orders, cells[2]) if c.endswith("*")}
     return lower, best, numerical

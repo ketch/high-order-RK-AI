@@ -13,11 +13,11 @@ Lower bounds from this project, and the methods with the fewest stages known to 
 
 ![Lower and upper bounds on the number of stages of explicit Runge–Kutta methods of orders 1 to 41; the top axis gives the number of order conditions (rooted trees with at most p vertices)](figures/stage_bounds.svg)
 
-Explicit methods. The minimum is known up to order 13. Exact methods have exact coefficients or a proof of existence.
+Explicit methods. The minimum is known up to order 14. Exact methods have exact coefficients or a proof of existence.
 
 | explicit, order | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| stages needed, at least | 13 | 15 | 17 | 19 | 22 | 24 | 27 | 30 | 33 | 36 | 39 | 42 | 46 | 48 | 51 | 54 | 58 | 60 | 63 | 66 | 70 | 72 | 75 | 78 | 82 | 85 | 89 | 92 | 96 | 99 | 103 | 106 | 110 |
+| stages needed, at least | 13 | 15 | 17 | 19 | 22 | 25ᵈ | 27 | 30 | 33 | 36 | 39 | 42 | 46 | 48 | 51 | 54 | 58 | 60 | 63 | 66 | 70 | 72 | 75 | 78 | 82 | 85 | 89 | 92 | 96 | 99 | 103 | 106 | 110 |
 | method with | 13ᵃ | 15ᵇ | 17ᶻ | 19 | 22 | 25 | 28 | 31 | 35 | 39 | 43 | 47 | 52 | 56 | 60 | 65 | 71 | 76 | 83 | 88 | 94 | 100 | 107 | 115 | 122ᶜ | 131ᶜ | 140ᶜ | 147ᶜ | 157ᶜ | 166ᶜ | 172ᶜ | 180ᶜ | 187ᶜ |
 
 | DIRK, order | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
@@ -29,6 +29,8 @@ Explicit methods. The minimum is known up to order 13. Exact methods have exact 
 
 \* Numerical: the order conditions hold to many digits, but the existence of an exact method is not proved. For the other methods of this project, existence is proved by hand together with interval arithmetic.
 
+ᵈ No method with 24 stages has order 14, even for linear problems: a computer-assisted proof built on ChatGPT's case split (`cgpt/order14-24/`), checked twice except for two numbers (FINDINGS 265; write-up in `writeup/order14/`, a draft).
+
 ᶻ Methods by D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)).  ᵃ S. Khashin (2009, numerical) and M. Moenius (2026, exact coefficients).  ᵇ M. Stepanov (2025).
 
 The existence proofs at orders 16 to 27 and the method of order 31 were constructed by ChatGPT for this project; the method of order 31 is in `cgpt/order31/`, and ChatGPT's earlier exact methods of orders 29 and 30 (100 and 106 stages) are in `cgpt/exact-stage-gaps/`. The existence of the 89-stage method of order 28 was proved in `realization/certify28/` with ChatGPT's certificate of its first part (FINDINGS 174), and those of the 94-stage method of order 29 and the 100-stage method of order 30 in `realization/certify29/` and `realization/certify30/` with the same first part (FINDINGS 191, 190).
@@ -37,7 +39,7 @@ The next figure shows the first differences of the curves above: the increase in
 
 ![Increase in the number of stages from order p−1 to order p, for the lower bound and the best known explicit methods of orders 2 to 41; the top axis gives the number of new order conditions (rooted trees with exactly p vertices)](figures/stage_differences.svg)
 
-So the minimum is 19 stages at order 12 and 22 at order 13 for explicit methods, and 20 at order 14 and 23 at order 15 for DIRK methods with real coefficients. The lower bounds use only the order conditions for linear problems y′ = M(t)y, and hold over every field of characteristic 0.
+So the minimum is 19 stages at order 12, 22 at order 13 and 25 at order 14 for explicit methods, and 20 at order 14 and 23 at order 15 for DIRK methods with real coefficients. The lower bounds use only the order conditions for linear problems y′ = M(t)y, and hold over every field of characteristic 0.
 
 For large p the smallest number of stages of explicit methods grows like p^(3/2). This theorem is due to M. Moenius ([doi:10.5281/zenodo.24887326](https://doi.org/10.5281/zenodo.24887326)); a separate proof of the lower bound and a construction with about (2/3)p^(3/2) stages, which uses ideas of Moenius, are in this repository.
 

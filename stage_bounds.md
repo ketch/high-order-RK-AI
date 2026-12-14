@@ -3,7 +3,7 @@
 Notation: $s_{\min}(p)$ is the smallest number of stages $s$ for which an explicit
 Runge–Kutta method of order $p$ exists. (This is OEIS A187102.)
 
-Compiled 2026-12-02, last updated 2026-12-12 (the latest item cited is FINDINGS 228). Item (†) is supported only by a secondary source; the primary
+Compiled 2026-12-02, last updated 2026-12-14 (the latest item cited is FINDINGS 265). Item (†) is supported only by a secondary source; the primary
 source could not be accessed.
 
 | order $p$ | lower bound | best known upper bound | status | source of upper bound |
@@ -18,7 +18,7 @@ source could not be accessed.
 | 11 | 17¶ | 17 | exact¶ | Zhang, `RKResearch`, Dec 2026 (AI-generated, not peer reviewed; a real 17-stage tableau with a Lean proof, built and checked with Palomar's comparator here, FINDINGS 31). Before that: 18, 2026-12-04, this project: an EXACT order-11 method with 18 stages (coefficients in the degree-8 field of the Lobatto-7 nodes), all 3047 order conditions verified exactly by two independent scripts (`analysis/certify18/`, `search/solutions/s18_p11_exact_lob18_k156A.txt` (removed 2026-12-12; see realization/cleanup/METHODS.md)); not peer reviewed. Previously 25 (Feagin's order-12 method). Numerical 19- and 18-stage methods: FINDINGS 20, 25 |
 | 12 | 19¶ | **19** | exact¶ | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, independently checked (FINDINGS 67), not peer reviewed; stored to 100 digits. Before that: 20 stated by Zhang (§), 22 with rational coefficients (FINDINGS 56). Published: 25, Feagin 2012 (NPSC 20), with embedded order 10 |
 | 13 | 22¶ | **22** | exact¶ | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, checked (FINDINGS 71), not peer reviewed; stored to 110 digits. Before that: 23 stated by Zhang (§), 26 with rational coefficients (FINDINGS 56). Published: 35, Feagin's order-14 method (monotonicity, see notes); no method built for order 13 found |
-| 14 | 24¶ | **25** | open | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, checked (FINDINGS 74), not peer reviewed; stored to 110 digits. Before that: 26 stated by Zhang (§), 29 with rational coefficients (FINDINGS 56). Published: 35, Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
+| 14 | 25 | **25** | exact | lower: this project, 2026-12-14, from ChatGPT's case split: no 24-stage method of order 14 over any field of characteristic 0, even for linear problems $y'=M(t)y$; computer-assisted, checked twice except for two numbers (FINDINGS 265, `writeup/order14/`), not peer reviewed. Before that: 24 (¶). Upper: this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with ball arithmetic, checked (FINDINGS 74), not peer reviewed; stored to 110 digits. Before that: 26 stated by Zhang (§), 29 with rational coefficients (FINDINGS 56). Published: 35, Feagin (NPSC 20, 2012; SciML also cites Numer. Algorithms 2009), with embedded order 12 |
 | 15 | 27¶ | **28** | open | this project, 2026-12-08: real algebraic coefficients, existence proved by hand and with interval arithmetic, checked (FINDINGS 82), not peer reviewed; stored to 129 digits. Before that: 30 (FINDINGS 68), 31 stated by Zhang (§) |
 | 16 | 30¶ | **31** | open | lower: FINDINGS 151. Upper: this project, 2026-12-08: found numerically (FINDINGS 95); existence of a method with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 137), not peer reviewed. Before that: 34, stated by Zhang (§) |
 | 17 | 33¶ | **35** | open | this project, 2026-12-08: found numerically (FINDINGS 132); existence of methods with real algebraic coefficients proved by ChatGPT with interval arithmetic, checked (FINDINGS 145), not peer reviewed. Stated by Zhang (§): 38 |
@@ -71,7 +71,7 @@ source could not be accessed.
   `realization/superlinear/step_two/NOTES.md`); together with FINDINGS 153, 160, 161 and 173 it gives 106 at order 40 and 349 at order 100 (all orders up to 100: `figures/lower_bounds.txt`). Theorem 11 of `realization/h1_lemmaIprime/` (FINDINGS 205) raises 37 orders from 46 on, to 351 at order 100.
   *The rate is optimal for linear problems:* explicit methods with about $\frac23p^{3/2}$ stages satisfy all caterpillar conditions of order $p$
   (FINDINGS 52, 53, `realization/quadratic/`), for example 24, 61 and 184 stages at orders 12, 20 and 40. They do not have this order for nonlinear problems, so the upper bounds in the table above are not affected.
-  *For linear problems, order 12 needs exactly 19 stages and order 13 exactly 22*, and order 14 needs 24 or 25 (FINDINGS 60, 63; existence proved with interval arithmetic).
+  *For linear problems, order 12 needs exactly 19 stages and order 13 exactly 22*, and order 14 exactly 25 (FINDINGS 60, 63, 265; existence proved with interval arithmetic).
   *Nonlinear problems have the same rate:* M. Moenius (doi:10.5281/zenodo.24887326, 2026-12-06; checked here, not peer reviewed) proves the lower bound with the same leading
   constant, one day before ours, and constructs methods of order $p$ with $\frac43p^{3/2}+O(p^{5/4})$ stages (FINDINGS 54).
   With our methods for linear problems this improves to at most $\frac23p^{3/2}+4p$ stages for every $p\ge3$ (FINDINGS 55, `realization/nonlinear/PROOF.md`).
@@ -80,7 +80,7 @@ source could not be accessed.
   *Order 15:* a method with 28 stages and algebraic coefficients exists (proved and checked here, FINDINGS 82). *Numerical methods of this project* (80 digits, all order conditions tested, existence of exact methods not proved) have 37, 41, 45, 49 stages at orders 17, 18, 19, 20 (FINDINGS 66).
 
   The values for $p\le 13$ are attained, so up to order 13 explicit methods with $c=A\mathbf 1$ need the same number of
-  stages for $y'=M(t)y$ as for nonlinear problems. (Order 12: FINDINGS 63, 67; order 13: FINDINGS 60, 71.) Whether this continues at order 14 is open: both linear and nonlinear problems need 24 or 25 stages (FINDINGS 60, 74). The results up to
+  stages for $y'=M(t)y$ as for nonlinear problems. (Order 12: FINDINGS 63, 67; order 13: FINDINGS 60, 71.) This continues at order 14: both linear and nonlinear problems need exactly 25 stages (FINDINGS 74, 265; the lower bound 25 is not a caterpillar bound). The results up to
   order 11, and $\lceil 3p/2\rceil$ for $p\ge 12$, are in `writeup/proof/short_proofs.tex` (order 10 there over $\mathbb R$ only); earlier,
   weaker improvements from order 12 on are in `realization/order12/README.md` and `realization/order13/PROOF.md` (FINDINGS 46-48). The separate proofs, each checked independently,
   are in `realization/order8/`, `order9/`, `order10_short/` and `order11/`; the checks are in `realization/checks/`
