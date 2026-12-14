@@ -1,0 +1,85 @@
+\section{Where the computations and checks are recorded}\label{app:cases}
+
+\Cref{tab:app-cases} lists, for each step of the proof, the section where it is
+treated, the folders of its checks in the repository \cite{HighOrderRKAI}
+(all under \repo{realization/checks/}), and the items of \texttt{FINDINGS.md}
+that record the results. ChatGPT's notes and programs for each step are cited
+in the corresponding section \cite{ChatGPTo14}. The quoted inputs of the proof
+and the checks that cover them are listed in
+\repo{realization/checks/o14_quoted_inputs/INVENTORY.md}.
+
+{\small
+\begin{longtable}{p{0.27\textwidth}p{0.08\textwidth}p{0.42\textwidth}p{0.13\textwidth}}
+\caption{Steps of the proof, their checks and the FINDINGS items.}\label{tab:app-cases}\\
+\toprule
+Step & Section & Check folders & FINDINGS\\
+\midrule
+\endfirsthead
+\toprule
+Step & Section & Check folders & FINDINGS\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Tight cuts, types A and B, opening states
+  & \ref{sec:cuts}, \ref{sec:set-first}
+  & \repo{order14_24_a}, \repo{o14_casesplit_a}, \repo{o14_casesplit_b}
+  & 231\\
+$\gamma$ reduction, right-end tests, $d_4=4$
+  & \ref{sec:set-first}
+  & \repo{o14_qi_A_a}, \repo{o14_qi_A_b}, \repo{o14_simpl_misc_b}, \repo{o14_simpl_d4_b}
+  & 241, 253, 255\\
+A--B
+  & \ref{sec:ab}
+  & \repo{order14_24_a}, \repo{o14_casesplit_b}
+  & 231\\
+A2, dependent central columns
+  & \ref{sec:aa-ranks}
+  & \repo{o14_casesplit_a}, \repo{o14_casesplit_b}
+  & 231\\
+A1 with central nodes $\{0,1\}$; branch~1 up to its remaining component
+  & \ref{sec:aa-ranks}
+  & \repo{o14_casesplit_a}, \repo{o14_casesplit_b}, \repo{o14_section8_b}, \repo{o14_section8_v2f4_exact}, \repo{o14_sec8_second}
+  & 243, 259\\
+Branch~1 (A1, one endpoint node): the remaining component
+  & \ref{sec:aa-ranks}
+  & \repo{o14_branch1_a}, \repo{o14_branch1_b}, \repo{o14_qi_E}, \repo{o14_qi_Q23_b}
+  & 208, 245, 249, 253\\
+Branch~2 (A1, no endpoint node)
+  & \ref{sec:aa-curves}
+  & \repo{o14_branch2_a}, \repo{o14_branch2_b}, \repo{o14_qi_D_a}, \repo{o14_qi_D_b}, \repo{o14_qi_Q18_c}, \repo{o14_qi_Q19_b}, \repo{o14_qi_Q19_c}, \repo{o14_simpl_branch2_a}, \repo{o14_simpl_branch2_b}
+  & 231, 244, 248, 251, 252, 256\\
+A2, independent central columns
+  & \ref{sec:aa-curves}
+  & \repo{o14_round4_a}, \repo{o14_round4_b}, \repo{o14_a2_quartic_b2}, \repo{o14_a2_endcharts_a}, \repo{o14_a2_endcharts_b}, \repo{o14_a2_endcharts_b2}, \repo{o14_cuts_IQ_a}, \repo{o14_cuts_IQ_b}, \repo{o14_a2_endorders_b}, \repo{o14_aac_charges_second}, \repo{o14_simpl_misc_a}, \repo{o14_simpl_misc_b}
+  & 215, 233, 234, 238, 244, 253, 257, 258\\
+B--B: plane, pairing, trace
+  & \ref{sec:bb}
+  & \repo{o14_casesplit_a}, \repo{o14_casesplit_b}, \repo{o14_bb_inputs_a}, \repo{o14_bb_inputs_b}, \repo{o14_simpl_misc_a}, \repo{o14_simpl_misc_b}
+  & 231, 236, 253\\
+B--B: source curves, $\Ia$, $\Ib$, $\IIa$
+  & \ref{sec:bb}
+  & \repo{o14_qi_C_a}, \repo{o14_qi_C_b}
+  & 242\\
+B--B: the $\IIb$ source curve
+  & \ref{sec:bb}
+  & \repo{o14_qi_B1_a}, \repo{o14_qi_B1_b}
+  & 247\\
+Nine pairs with an $\Ia$, $\Ib$ or $\IIa$ source
+  & \ref{sec:bb}
+  & \repo{o14_round5_a}, \repo{o14_round5_b}, \repo{cgpt_o14_round6_a}, \repo{cgpt_o14_round6_b}, \repo{o14_ialpha_pairs_a}, \repo{o14_ialpha_pairs_b}, \repo{o14_simpl_bb_a}, \repo{o14_simpl_bb_b}
+  & 213, 229, 230, 254\\
+Gamma family P4
+  & \ref{sec:gamma}
+  & \repo{o14_gamma_p4_a}, \repo{o14_gamma_p4_b}
+  & 235\\
+Gamma family Gb
+  & \ref{sec:gamma}
+  & \repo{o14_gamma_gb_a}, \repo{o14_gamma_gb_b}
+  & 239\\
+$\IIb$--$\IIb$
+  & \ref{sec:iib}
+  & \repo{cgpt_o14_round7_a}, \repo{cgpt_o14_round7_b}, \repo{cgpt_o14_round8_a}, \repo{cgpt_o14_round8_b}, \repo{cgpt_o14_round10_a}, \repo{cgpt_o14_round10_b}, \repo{o14_qi_B2}, \repo{o14_iib_special_second}, \repo{o14_simpl_misc_a}, \repo{o14_simpl_misc_b}
+  & 232, 237, 240, 246, 253, 260\\
+\end{longtable}
+}

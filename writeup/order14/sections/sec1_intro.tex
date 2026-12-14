@@ -1,0 +1,63 @@
+\section{Introduction}\label{sec:intro}
+
+How many stages does an explicit Runge--Kutta method of order 14 need?
+The counting argument of the companion note \cite{shortproofs}, which adapts
+Zhang's dimension argument \cite{Zhang} to the order conditions for linear
+problems, shows that at least 24 stages are needed. On the other side, there is
+an explicit method of classical order 14 with 25 stages and real algebraic
+coefficients \cite[\texttt{FINDINGS.md}, item 74]{HighOrderRKAI}. In this note
+we close the gap.
+
+\begin{theorem}\label{thm:main}
+Let $\K$ be a field of characteristic zero. No explicit Runge--Kutta method with
+24 stages and coefficients in $\K$ has order 14 for all linear problems
+$y'=M(t)y$. Consequently an explicit Runge--Kutta method of order 14, real or
+complex, has at least 25 stages, and 25 stages suffice.
+\end{theorem}
+
+The lower bound 24 comes from cutting each order condition into a prefix and a
+suffix and counting the dimensions of two spaces that must be orthogonal.
+At 24 stages these counts are tight: every inequality used in the count holds
+with equality (\cref{sec:cuts}). Tightness fixes the dimensions of all the
+relevant column and row spaces at both ends of the tableau. It forces each end
+into one of two types, which we call A and B, and the first stages at each end
+into one of four opening states. A method with 24 stages
+then falls into one of finitely many cases, according to the types of its two
+ends (\cref{sec:cases}). We exclude each case.
+
+Some cases are excluded by hand. In the others the conditions reduce to a
+system of polynomial equations in a few parameters that describe the shape of
+the method near each end, and we show that the system has no admissible
+solution. Three kinds of computation do this: exact computations over $\Q$
+(Gr\"obner bases, resultants and explicit polynomial identities that serve as
+certificates); computations modulo a prime whose results are lifted to
+characteristic zero by Hensel's lemma or by bounds on degrees; and counts of
+zeros and poles of rational functions on algebraic curves, where we show that a
+function would have more zeros than its degree allows. No numerical
+computation is used.
+
+\paragraph{How the proof was produced and checked.}
+The case split and the arguments for the cases were proposed by ChatGPT
+(OpenAI) in a series of notes written in December 2026, together with programs
+that carry out the computations. Several of the arguments were later shortened,
+also by ChatGPT. Every case, every computation and every result quoted from
+earlier notes was checked twice by independent AI agents (Claude, Anthropic),
+which wrote their own programs; \cref{sec:verification} describes these checks
+and the errors they found and corrected. The proof has not been checked by a
+human expert and has not been peer reviewed. All notes, programs and check
+records are in the public repository \cite{HighOrderRKAI}; we refer to its items
+of \texttt{FINDINGS.md} as \findings{$n$}.
+
+This work is part of a joint study of stage counts with D.~K.~Zhang and
+M.~Moenius. The dimension argument that gives the lower bound 24 builds on
+Zhang's \cite{Zhang}.
+
+\paragraph{Outline.}
+\Cref{sec:setting} recalls the setting and the results of \cite{shortproofs}
+that we use, derives the consequences of tightness at 24 stages and lists the
+cases. \Cref{sec:ab} excludes a pair of ends of different types.
+\Cref{sec:aa-ranks,sec:aa-curves} treat two ends of type A, and
+\cref{sec:bb,sec:iib} two ends of type B, including the two exceptional opening
+families. \Cref{sec:verification} describes the computations and their checks,
+and \cref{app:cases} lists, for each case, where its computations and checks
+are recorded.

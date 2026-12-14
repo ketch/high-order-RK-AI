@@ -1,0 +1,24 @@
+B(t^i,t^j) = i!j!/(i+j+1)! for i,j<=7: True
+B(Jf,g)=B(f,Jg), B(tf,g)=B(f,(1-t)g), symmetry (example): True True True
+J^2 f - tJf + J(tf) = 0 (example): True
+B(K,t^j)=0, j=1..6: [0, 0, 0, 0, 0, 0]
+K(1), K'(0), <K>: 1 1 1/56
+rank of the six conditions on V_7: 6
+K/t symmetric under t->1-t: True
+shifted Legendre: <L7 t^a>=0 (a<=6), L7(1): True 1
+opening I kernel on V_4: f4*t**2*(t - 1)**2
+opening II kernel on V_4: f4*t*(-k + t)*(t - 1)*(2*t - 1)/2
+opening II: coefficient of f(1) in N_7: k**3*(6*k**2 - 15*k + 10)
+rank Q_2(q_I): 5
+det Q_2(q_II): -k**2*(18*k**3 - 39*k**2 + 25*k - 3)/691200
+t(t-1)q_I - ((6t-3)Jq_I - 6J^2q_I): 0
+opening I: five polynomials have rank <= 4 iff w*(w - 1) = 0
+opening II: Groebner basis of the rank<=4 condition: [(-18036*k**4*w - 1530*k**4 + 35388*k**3*w + 3315*k**3 - 17955*k**2*w - 2125*k**2 - 544*k*w + 255*k + 425*w**2 - 510*w)/425, k**2*(18*k**3 - 39*k**2 + 25*k - 3)/18]
+II: Jq,(t-chi)q,J^2q,tJq,t(t-chi)q dependent iff: [-(-425*chi**2 + 18036*chi*k**4 - 35388*chi*k**3 + 17955*chi*k**2 + 544*chi*k + 510*chi + 1530*k**4 - 3315*k**3 + 2125*k**2 - 255*k)/425, k**2*(18*k**3 - 39*k**2 + 25*k - 3)/18]
+P4: the two forms of k agree modulo the quartic: True  quartic factorization over Q: (1, [(8*y**4 - 48*y**3 + 109*y**2 - 105*y + 35, 1)])
+f0 = J q_D = t**2*(t - 1)**2*(2*t - 1)/2
+d4: dim(V+JV+tV) < 5 iff [chi*(chi - 1)]
+d4, A2: gcd of 4x4 minors (1 = rank four for every w): 1
+d4, A1: rank <= 3 iff [a + b - 1, b**2 - b]
+P4 equations (u eliminates chi*k*(k-1)=0): [(8*chi**3 - 36*chi**2 + 49*chi + 7*k - 21)/7, (8*chi**4 - 48*chi**3 + 109*chi**2 - 105*chi + 35)/8]
+P4: 7k = 21-49y+36y^2-8y^3 agrees with 35k = -24y^4+... modulo the quartic: True

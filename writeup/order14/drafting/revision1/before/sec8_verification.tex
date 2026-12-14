@@ -1,0 +1,111 @@
+\section{The computations and their verification}\label{sec:verification}
+
+The proof combines hand arguments with computations, and its correctness rests
+on both. In this section we say which kinds of computation the proof uses and
+why each kind proves what we claim over every field of characteristic zero. We
+then describe how every step was checked, and list the errors that the checks
+found. \Cref{app:cases} gives, for each case, where its computations and checks
+are recorded in the repository \cite{HighOrderRKAI}.
+
+\subsection{Kinds of computation}
+
+The proof uses no floating-point arithmetic. Each computation is of one of the
+following kinds.
+\begin{enumerate}[label=(\roman*)]
+\item \emph{Exact computation over $\Q$ or a number field}: Gr\"obner bases,
+  resultants, gcds, Puiseux expansions and the evaluation of explicit
+  polynomial identities. A certificate is an identity such as
+  $1=\sum_i m_if_i$, or a membership $g^k\in I$. Once it is computed, checking
+  it means only multiplying and adding polynomials.
+\item \emph{Computation modulo a prime, used as a bound}. If a polynomial with
+  coefficients in $\Z_{(p)}$ keeps its degree under reduction modulo $p$, then
+  the degree of a gcd over $\Q$ is at most the degree of the gcd of the
+  reductions. In the same way, a rank or a dimension computed modulo $p$
+  bounds the rank over $\Q$ from below, or the dimension of a quotient ring
+  from above. We use a computation modulo $p$ in a proof only in such a
+  direction, and only after checking that the reduction is defined and keeps
+  the relevant degrees.
+\item \emph{Computation modulo a prime, lifted by Hensel's lemma}. A solution
+  modulo $p$ of a square polynomial system with $p$-integral coefficients at
+  which the Jacobian determinant is a unit lifts to a unique solution over an
+  unramified extension of $\Z_p$. That solution is an isolated point of the
+  system, hence algebraic over $\Q$. Distinct residues give distinct lifts,
+  and a polynomial that is a unit at the residue does not vanish at the lift.
+  The 1,728 simple points of \cref{sec:aa-curves} are treated in this way.
+\item \emph{Counts of zeros and poles}. A rational function on a projective
+  curve has as many zeros as poles, counted with multiplicity. If we exhibit
+  more zeros, at places where the function provably vanishes, than an upper
+  bound on its number of poles allows, then the function vanishes
+  identically. Branch~2 (\cref{sec:aa-curves}), the nine B--B pairs
+  (\cref{sec:bb}) and the pair $\IIb$--$\IIb$ (\cref{sec:iib}) are excluded
+  in this way. The local orders come from exact Newton polygons or Puiseux
+  expansions.
+\end{enumerate}
+Computations modulo a prime were also used throughout as controls and to find
+candidates, which were then verified exactly. A statement that holds only
+modulo a prime is never used as a proof.
+
+\subsection{How the proof was checked}
+
+The arguments were proposed by ChatGPT, together with programs and logs
+\cite{ChatGPTo14}. We call a step \emph{checked twice} when two AI agents
+(Claude), each working without seeing the other's work, re-derived it by
+hand, or recomputed it with their own programs, and both agreed with the
+statement. Rerunning ChatGPT's programs, and confirming a statement modulo a
+prime, do not count as checks of an exact statement. Where possible the two
+checks used different software and different routes to the same quantity.
+The software includes FLINT and python-flint, Nemo (Julia), Singular, msolve
+and SymPy. Each check wrote a record (\texttt{CHECK.md}) with a verdict for every
+statement, the programs it used, its logs and positive controls: runs on inputs
+where the expected answer is known, to show that a negative answer is not an
+artifact of the program. The 60 check folders are listed in \cref{app:cases}.
+
+Every case of \cref{sec:cases} was checked twice, and so were the shortened
+arguments used in this note (\findings{253}--\findings{256}).
+% TODO(supervisor): add the second exact check of the A2 endpoint orders 240
+% and 833 when it reports.
+The proof also quotes results from earlier notes: the lemmas of
+\cite{shortproofs}, the opening classification, and computations made for
+earlier versions of the case split. An inventory of these quoted inputs
+(\repo{realization/checks/o14_quoted_inputs/INVENTORY.md}) lists 24 of them that
+had not been checked twice. All 24 have since been checked twice
+(\findings{241}, \findings{242}, \findings{244}--\findings{249},
+\findings{251}, \findings{252}).
+
+\subsection{Errors found by the checks}
+
+The checks found no error that invalidates a case. They did find the following
+errors and gaps in the arguments as first proposed. All are corrected in this
+note.
+\begin{itemize}
+\item The reduction of a $\gamma$ end to the families P4 and Gb used, in its
+  first step, a dimension at the other end that is proved only after that
+  step. The order of the argument is now repaired: each end first uses only
+  its own data (\cref{sec:set-first}; \findings{241}).
+\item In the rank argument for the second-level columns (\cref{prop:rank6}), five coefficient
+  rows were said to be always invertible. Their determinant is a nonzero
+  multiple of $s+1$, where $s$ is the parameter of that argument, so the claim
+  fails at $s=-1$. That value is excluded by an earlier step, so only the
+  statement changes (\repo{realization/checks/o14_casesplit_a}).
+\item In a recurrence that describes the $\IIb$--$\IIb$ data, one coefficient
+  in the first row was wrong in the text. None of the counts changes
+  (\findings{246}).
+\item A paragraph on fixed fibers in branch~2 overstated which shapes its test
+  covers: points where the whole shape vector vanishes are removed before the
+  test. They are excluded by separate one-end results, and the shortened
+  argument of \cref{sec:aa-curves} says so
+  (\findings{252}, \repo{realization/checks/o14_simpl_branch2_a}).
+\item A proposed shortcut for branch~1 would have dropped the degree-5418
+  resultant that the twice-checked bound on the dimension of a quotient ring
+  needs. The resultant is kept (\cref{sec:aa-ranks}; \findings{253}).
+\end{itemize}
+Smaller corrections to wording and to the statement of controls are recorded
+in the check folders.
+
+\subsection{Limits}
+
+No human expert has checked the proof, and it has not been formalized in a
+proof assistant. Its computations rely on the correctness of the computer
+algebra systems named above. The two checks of a step usually used different
+systems, which guards against an error in one of them, but not against a
+shared error in the mathematical reasoning of the checks.

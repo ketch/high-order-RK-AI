@@ -1,0 +1,231 @@
+\begingroup\sloppy
+\section{The pair \texorpdfstring{$\IIb$--$\IIb$}{II-beta--II-beta}}\label{sec:iib}
+
+In this section both ends are of type B in opening state $\IIb$; it is the last B--B pair left by
+\cref{thm:bb-nine}. The method of \cref{sec:bb-identity} needs a polynomial identity on the source curve, and for
+$\IIb$ such an identity was never reconstructed. We instead count zeros and poles of the reflected trace $\Psi$ on
+the normalization $\mathcal S$ of the source curve of \cref{lem:src-IIb}. We show that $\deg\Psi\le14757$ by
+computing the divisor of the determinant $\Xi$ of \cref{lem:bb-det}, a principal divisor whose degree is zero, and
+charging its special places before counting poles (\cref{sec:iib-upper}). We then list zeros of $\Psi$ of total
+multiplicity $14757$, each at a point that cannot belong to a method: either the scale $\xi$ is zero or infinite
+there, or both assignments of the simple node fail the opening test of the left end (\cref{sec:iib-zeros}). A
+nonzero rational function has as many zeros as poles, so no zero of $\Psi$ is left for a method. The argument is
+ChatGPT's rounds seven, eight and ten (\cite[\repo{bb/round7/README.md}]{ChatGPTo14},
+\cite[\repo{bb/round8/README.md}]{ChatGPTo14}, \cite[\repo{bb/round10/README.md}]{ChatGPTo14}), combined as proposed in
+\cite[\repo{simplifications/README.md}]{ChatGPTo14}.
+
+We keep the notation of \cref{sec:bb}. In this section, $\varkappa$ and $\chi$ are the normalized opening
+coordinates of the source end (the node at stage $6$ and the beta node, in units of $\xi$, as in
+\cref{sec:set-first}), and $\nu_1,\dots,\nu_6$ are the primitive normalized moments, polynomials in
+$(\varkappa,\chi)$: with $\psi_j=(\varkappa^{j-1}-\varkappa^2(6\varkappa^2-15\varkappa+10))/(\varkappa-1)$, $\alpha_1=1$, $\beta_1=0$,
+$\alpha_{j+1}=\chi\alpha_j$, $\beta_{j+1}=\chi\beta_j+\psi_j$ and $\Lambda(v)=4v_6-(9+6\varkappa)v_5+(5+15\varkappa)v_4-10\varkappa v_3$, we have
+$\nu_j=\alpha_j\Lambda(\beta)-\beta_j\Lambda(\alpha)$. The cubic $\mathcal E(\Omega_2)=\sum_{i=0}^3\mathcal E_i\Omega_2^i$ and the
+denominator $\upsilon$ are those of \cref{lem:src-IIb}, and $\Delta=\varkappa(6\chi^2-15\chi+10)-4\chi^3+9\chi^2-5\chi$
+is the pure-direction factor: modulo $\Delta$ the moments are geometric, $\nu_j\equiv\chi^{j-1}\nu_1$. All divisors
+are on $\mathcal S$ and count conjugate places separately; $\ord_P$ is the order at a place $P$ and
+$\operatorname{pol}_P(\Psi)=\max(0,-\ord_P\Psi)$. The sequences $\psi_j,\alpha_j,\beta_j$, the form $\Lambda$, the
+integers $\ell_P,k_P$ of \cref{lem:iib-local}, and the symbols $m$, $\mathcal A$, $\widehat L$, $g_*$, $r_0$, $s$
+of the proofs in \cref{sec:iib-zeros} are local to this section.
+
+By \cref{lem:src-IIb} every admissible source point is a point of $\mathcal S$ at which $\Psi$ is regular and, by
+\cref{prop:bb-trace}, zero; at such a point $\xi$ is finite and nonzero. The function $\Psi$ is not identically
+zero, by the unit trace at the place in the proof of \cref{lem:src-IIb}.
+
+\subsection{An upper bound from a principal divisor}\label{sec:iib-upper}
+
+\begin{lemma}[Local rules]\label{lem:iib-local}
+To each place $P$ of $\mathcal S$ we can attach integers $\ell_P,k_P$ with
+\begin{equation}\label{eq:iib-local}
+ 3\ord_P\Xi-\operatorname{pol}_P(\Psi)\ \ge\ 3\ell_P-k_P ,
+\end{equation}
+as follows. (i) In general, $\ell_P=6o_P-\max(0,-\ord_P(1-\omega_1))$ and $k_P=0$, with $o_P$ as in
+\cref{lem:bb-det}. (ii) If $1-\omega_1$ and $\sigma$ are regular and $\xi\Omega_2$ has a pole, $2(-\ord_P(\xi\Omega_2))$
+may be added to $\ell_P$. (iii) If $o_P\ge0$, $1-\omega_1$ is regular and $\mathbf z$ is congruent to a multiple of
+$\mathbf y$ modulo $\pi^l$, one may take $\ell_P=3l$, $k_P=0$. (iv) If $\ord_P\Xi$ and $\ord_P\Psi$ are known,
+one may take $\ell_P=\ord_P\Xi$ and $k_P=\operatorname{pol}_P(\Psi)$. Then
+\begin{equation}\label{eq:iib-sum}
+ \deg\Psi\le\sum_Pk_P-3\sum_P\ell_P .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Rule (i) is \eqref{eq:bb-local}. For (ii), replace the constraint $\Sigma\mathbf z$ by $\mathcal J\mathbf z$ (by the
+scalar rows \eqref{eq:bb-rows}, $\xi\Omega_2\Sigma\mathbf v-(\mathcal J+1)\mathbf v-\varphi\mathbf y=0$ for
+$\mathbf v=\mathbf z+(\sigma-2)\mathbf y$), which costs a factor $\xi\Omega_2$ in the constraint determinant, and
+multiply the pairing column of $\mathbf v$ by $\xi\Omega_2$; modulo the constraints,
+$\xi\Omega_2\Sigma_2\mathbf v\equiv\Sigma'\mathbf v+(\theta\cdot\mathcal J\mathbf v)e_1$ and
+$\xi\Omega_2\Sigma'\mathbf v\equiv\mathcal J^2\mathbf v$, so all entries become regular; the adjugate estimate gives
+the saving. For (iii), subtract the multiple of $\mathbf y$ from $\mathbf z$ and divide the new second vector by
+$\pi^l$; this removes $\pi^{3l}$ from $\Xi$ (three rows depend on $\mathbf z$) and leaves $\widetilde L$ unchanged.
+Rule (iv) is trivial. For \eqref{eq:iib-sum}, sum \eqref{eq:iib-local} over all places and use
+$\sum_P\ord_P\Xi=0$. These rules are from \cite[\repo{bb/round9/README.md}]{ChatGPTo14} and
+\cite[\repo{bb/round10/README.md}]{ChatGPTo14}; a further two-order saving at poles of $\sigma$ is proved in
+\cite[\repo{bb/round10/recurrence.md}]{ChatGPTo14}. Savings are never added on one branch unless a single change of
+basis realizes them together.
+\end{proof}
+
+At a place where nothing special happens, rule (i) gives $\ell_P=k_P=0$. The work is to list every place where
+something special can happen and to find $\ell_P,k_P$ there.
+
+\begin{lemma}[Special places]\label{lem:iib-special}
+There is a finite list of places of $\mathcal S$, given in \cref{tab:iib-special} by groups, with values
+$\ell_P,k_P$ satisfying \eqref{eq:iib-local}, such that at every other place $\ell_P=k_P=0$ is valid. The
+totals are $\sum\ell_P=-4883$ and $\sum k_P=108$.
+\end{lemma}
+
+\begin{table}[htbp]
+\centering
+\caption[Special places of the IIb source curve]{Special places of the $\IIb$ source curve and their contributions to \eqref{eq:iib-sum}, by group
+(\cite[\repo{bb/round10/checks.log}]{ChatGPTo14}).}\label{tab:iib-special}
+\begin{tabular}{p{0.66\textwidth}rr}
+\toprule
+Group & $\sum\ell_P$ & $\sum k_P$\\
+\midrule
+Newton-polygon groups ($34$ branch computations on $\mathcal C_{\IIb}$) & $168$ & $54$\\
+Origin group ($32$ branches over a degree-$16$ factor, $\ord\Xi\ge36$) & $1152$ & $0$\\
+Normalized moment charts (exceptional pencils, $\varkappa=1$, $\chi$ or $\varkappa$ infinite) & $-9582$ & $0$\\
+Transverse centers ($\mathcal E_3=0$, $\upsilon=0$, $\nu_6=0$, $\Omega_2$ or $\Omega_1$ zero or infinite) & $-196$ & $0$\\
+Three recurrence families (round ten, \texttt{recurrence.md}) & $1006$ & $0$\\
+Poles of $\xi$ off the Newton groups ($36$ branches) and one zero-scale arc family & $-621$ & $54$\\
+Zero-scale branches of round seven ($122+80+24+6$) & $2398$ & $0$\\
+Remaining zeros of $\Delta$ ($264$ orders, $\Xi\equiv0$ to order $3$) & $792$ & $0$\\
+\midrule
+Total & $-4883$ & $108$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}[Computation and exhaustion]
+The branches are computed in \cite[\repo{bb/round10/}]{ChatGPTo14}: Newton--Puiseux expansions on the exact curve
+$\mathcal C_{\IIb}$ (\cref{lem:src-IIb}), whose truncation orders are checked against the precision before an edge is
+read; simple systems at transverse centers and on normalized moment charts, solved modulo $p=1\,000\,003$ with a
+unit Jacobian and lifted to characteristic zero by Hensel's lemma; and exact Taylor calculations at zero and
+infinite scale. The order of $\Xi$ is computed as the sum of the elimination pivot orders and the order of the
+restricted pairing determinant, minus $6\ord\xi$, and the order of $\Psi$ from the cleared numerator
+$(\det\widetilde{\mathcal H})^4\Psi$. No fitted norm, point count or assumed completeness of a modular factorization
+is used.
+
+To see that the list is complete, consider the coordinate functions $\varkappa,\chi,\mathcal E_3,\nu_6,\Omega_2,
+\upsilon,\Omega_1,\xi,\Delta$ in turn. (1) The listed poles of $\varkappa$ have total order $324$ and those of $\chi$
+total order $420$, their degrees on $\mathcal S$; so all places over $\varkappa=\infty$ or $\chi=\infty$ are listed.
+(2) $\mathcal E_3,\nu_6,\Delta$ are polynomials in $\varkappa,\chi$, hence regular elsewhere; the listed orders of
+$\mathcal E_3$ and of $\nu_6$ each sum to zero, so all their zeros are listed. (3) Away from these places
+$\mathcal E(\Omega_2)=0$ with a unit leading coefficient makes $\Omega_2$ integral; its listed orders sum to zero.
+Then $\upsilon$, a polynomial in $\varkappa,\chi,\Omega_2$, has listed orders summing to zero, so $\Omega_1,\sigma,\varphi$
+are regular off the list, and the listed orders of $\Omega_1$ sum to zero. (4) Off the list the leading coefficient
+$2\Omega_2\Omega_1\theta_6\nu_6$ of the row-$2$ scale polynomial is a unit, so $\xi$ is integral; its listed orders sum
+to zero. (5) The listed orders of $\Delta$ sum to $-264$. At its other zeros $\upsilon$ and
+$\Omega_2\Omega_1\xi\chi\nu_6$ are units, and modulo $\Delta$ one has $\nu_j\equiv\chi^{j-1}\nu_1$,
+$\Omega_1\equiv\chi$, $\sigma\equiv2$, $\varphi\equiv0$ and $\nu_0\equiv\nu_1/\chi$, which make $\mathbf z\equiv0$;
+rule (iii) gives three units of $\ell_P$ per order of $\Delta$, $792$ in all. At every remaining place all these
+functions and $1-\omega_1$ are units or regular and $o_P=0$, so rule (i) gives $\ell_P=k_P=0$.
+
+Checked twice in \findings{240}: \repo{realization/checks/cgpt_o14_round10_a} reran every target and, since column
+sums cannot detect an overstated multiplicity, computed the intersection multiplicities with $\mathcal E_3$ and
+$\Delta$ modulo primes; \repo{realization/checks/cgpt_o14_round10_b} recomputed $64$ of the $78$ Newton groups exactly
+with its own determinant and trace, $11$ more modulo primes, and recomputed $\sum\ell_P=-4883$, $\sum k_P=108$. The
+groups not recomputed exactly there, and the multiplicities of the recurrence families, were recomputed exactly in
+\findings{246} (\repo{realization/checks/o14_qi_B2}), which also corrected a coefficient in
+\cite[\repo{bb/round10/recurrence.md}]{ChatGPTo14} without changing a count.
+\end{proof}
+
+\begin{proposition}\label{prop:iib-upper}
+$\deg\Psi\le108+3\cdot4883=14757$.
+\end{proposition}
+
+\begin{proof}
+Insert \cref{lem:iib-special} into \eqref{eq:iib-sum}.
+\end{proof}
+
+The bound is attained. At the $4883$ zeros of the adjusted divisor of $\Xi$ the restricted derivative pairing has a
+simple zero; these points were computed modulo $p=1\,000\,003$ in a squarefree algebra of degree $4883$, lifted by
+an invertible seven-equation Jacobian, and the cleared numerator of $\Psi$ has a simple zero there, so each is a pole
+of order exactly three. With the $108$ directly computed pole orders this gives $\deg\Psi=14757$. This control is
+not needed for the proof.
+
+\subsection{Excluded zeros}\label{sec:iib-zeros}
+
+The zeros below are counted with multiplicity on $\mathcal S$; different groups lie at different places, as shown by
+their supports, by the order of $\xi$, and by the leading coordinates of the branches
+(\cite[\repo{bb/round10/separation.py}]{ChatGPTo14}, \cite[\repo{bb/round8/README.md}]{ChatGPTo14}).
+
+\begin{lemma}[Simple zeros]\label{lem:iib-simple}
+$\Psi$ has $13829$ simple zeros at places where $\xi$ is finite and nonzero, and at none of them does either
+assignment of the simple node satisfy the opening conditions of a $\IIb$ left end.
+\end{lemma}
+
+\begin{proof}[Computation]
+Let $m$ be the supplied squarefree polynomial of degree $13829$ in $\varkappa$ and $\mathcal A=\mathbb F_p[\varkappa]/m$ with
+$p=1\,000\,003$. In $\mathcal A$, with proposed values of $\chi,\Omega_2,\xi$, the verifier recovers
+$\Omega_1,\sigma,\varphi$ from the pivot of rows $4$--$6$, checks the cubic, both scale polynomials and $\Psi=0$, and
+checks that the opening guard, the affine pivot, $\xi$, $\Omega_2$, $\Omega_1$, $\Omega_2-\Omega_1$,
+$\Omega_2-\chi$, $\Omega_1-\chi$, $f_1$, $\phi_1$, the four-row pivot minor and $\det\mathcal H$ are units. Working
+modulo $m^2$, the Jacobian of the three source equations in $(\chi,\Omega_2,\xi)$ is invertible and $\Psi/m$ is a
+unit, so the four equations have an invertible Jacobian, and Hensel's lemma gives one simple characteristic-zero
+point for each geometric root of $m$, distinct points for distinct residues. By the forced orders of
+\cref{lem:src-IIb}, these points lie on $\mathcal S$, and $\Psi$ has a simple zero at each. For each assignment the
+recurrence cubic of the $\IIb$ opening test has a unit leading coefficient and residue gcd one with the
+compatibility minor, so no opening node exists over any extension
+(\cite[\repo{bb/round7/README.md}]{ChatGPTo14}). Checked twice in \findings{232}
+(\repo{realization/checks/cgpt_o14_round7_a}, \repo{realization/checks/cgpt_o14_round7_b}, the latter on the whole
+algebra at two primes).
+\end{proof}
+
+\begin{lemma}[Zero scale]\label{lem:iib-zero-scale}
+At places where $\xi=0$, $\Psi$ has zeros of total multiplicity at least $691=467+224$.
+\end{lemma}
+
+\begin{proof}[Computation]
+At $\xi=0$ the row-$1$ equation and the reconstruction of $\nu_0$ degenerate, and the remaining rows are solved for
+the limits. On each resulting center the six scalar equations have an invertible Jacobian in the six unknowns with
+$\xi$ as parameter, so a unique smooth branch passes through it; its opening and pivot guards, $\Omega_2$,
+$\Omega_1$ and $\nu_6$ are units, so the punctured branch lies on $\mathcal S$. The order of $\Psi$ is computed in
+scaled coordinates $g(t)=g_*(t/\xi)$ for the opposite polynomials, where the scaled pairing matrices have limits:
+$\Psi=\xi^2\det(\operatorname{tr}(\widehat L\widetilde S)I-\operatorname{tr}(\widetilde S)\widehat L)$ with
+$\widetilde L=\xi\widehat L$. Round seven gives five groups with $\nu_1\ne0$ or $\nu_1=0\ne\nu_2$, of $208$
+branches and multiplicities $2$ or $3$, contributing $419$ (two cubic groups exactly over $\Q$, the others in residue
+algebras with Hensel lifting), and $24$ branches with $\nu_1=\nu_2=0\ne\nu_3$ of multiplicity two, contributing $48$
+(\cite[\repo{bb/round7/README.md}]{ChatGPTo14}). The Newton groups of \cref{tab:iib-special} with $\ord\xi>0$
+contribute $224$ more ($104$ over $\varkappa=1$, $36$ over $\varkappa=\infty$ and $42$ over each root of
+$6\varkappa^2-15\varkappa+10$). Checked: the $419$ and $48$ in \findings{232}
+(\repo{realization/checks/cgpt_o14_round7_b} recomputed $467$ with its own code, exactly for the rational cubics);
+the Newton groups in \findings{237} (\repo{realization/checks/cgpt_o14_round8_b}: exact Puiseux trees and Laurent
+series over number fields) and in \findings{240} and \findings{246}.
+\end{proof}
+
+\begin{lemma}[Infinite scale]\label{lem:iib-infinite-scale}
+At places where $\xi=\infty$, $\Psi$ has zeros of total multiplicity at least $237=88+85+64$.
+\end{lemma}
+
+\begin{proof}[Computation]
+Round seven gives $88$: four groups at $\Omega_2=\Omega_1=0$ in the limit with two nonzero high moments ($32$), twelve
+branches over each of $\varkappa=5/3$ and $\varkappa=3/2$ at $\chi=0$ ($48$), and two branches at the indeterminate
+opening $(\varkappa,\chi)=(3/2,2)$ ($8$); the branches are formal arcs through simple centers, and the orders of $\Psi$
+follow from the first nonzero coefficients of the cleared numerator in exact rational or quadratic-field arithmetic
+(\cite[\repo{bb/round7/README.md}]{ChatGPTo14}). The Newton groups of \cref{tab:iib-special} with $\ord\xi<0$, outside
+the origin group, contribute $85$ ($9$ over $\varkappa=2$ and $76$ over $\varkappa=0$). The origin group consists of $32$
+branches over a degree-$16$ factor at $\varkappa=\chi=0$, with $\ord\xi=-2$: after the substitution
+$\xi\varkappa=s$, $\varkappa=r_0s^3$, the high rows force $\sigma=14$, $\varphi=-42$, the four low rows have a unit Jacobian,
+and the limiting trace factor is a unit, so $\Psi$ has order two on each branch, $64$ in all
+(\cite[\repo{bb/round8/README.md}]{ChatGPTo14}). Checked: the $88$ exactly in \findings{246}
+(\repo{realization/checks/o14_qi_B2}) after \findings{232}; the $85$ in \findings{237} and \findings{240}; the origin
+group in \findings{237} (\repo{realization/checks/cgpt_o14_round8_a}) and exactly in \findings{246}.
+\end{proof}
+
+The proposal \cite[\repo{simplifications/README.md}]{ChatGPTo14} groups the same total as
+$13829+(419+48)+64+397$: the $397$ are the positive contributions of the Newton groups ($88$ from round seven and $309$
+from round eight), of which $224$ have $\xi\to0$ and $173=88+85$ have $\xi\to\infty$. Thus $13829+691+237=14757$.
+
+\begin{theorem}\label{thm:iib}
+No B--B pair with both ends in state $\IIb$ exists.
+\end{theorem}
+
+\begin{proof}
+By \cref{lem:iib-simple,lem:iib-zero-scale,lem:iib-infinite-scale}, $\Psi$ has zeros of total multiplicity at least
+$13829+691+237=14757$ at places that are not admissible source points: at the first $13829$ the left opening fails,
+and at the others the scale is zero or infinite. A nonzero rational function on $\mathcal S$ has as many zeros as
+poles, counted with multiplicity, and by \cref{prop:iib-upper} it has at most $14757$ poles. An admissible source
+point would be one more zero of $\Psi$ (\cref{prop:bb-trace}), at a place with finite nonzero scale and passing the
+opening test, hence distinct from all listed ones. So there is none.
+\end{proof}
+\endgroup

@@ -1,0 +1,128 @@
+\section{The computations and their verification}\label{sec:verification}
+
+The proof combines hand arguments with computations, and its correctness rests
+on both. In this section we say which kinds of computation the proof uses and
+why each kind proves what we claim over every field of characteristic zero. We
+then describe how every step was checked, and list the errors that the checks
+found. \Cref{app:cases} gives, for each case, where its computations and checks
+are recorded in the repository \cite{HighOrderRKAI}.
+
+\subsection{Kinds of computation}
+
+The proof uses no floating-point arithmetic. Each computation is of one of the
+following kinds.
+\begin{enumerate}[label=(\roman*)]
+\item \emph{Exact computation over $\Q$ or a number field}: Gr\"obner bases,
+  resultants, gcds, Puiseux expansions and the evaluation of explicit
+  polynomial identities. A certificate is an identity such as
+  $1=\sum_i m_if_i$, or a membership $g^k\in I$. Once it is computed, checking
+  it means only multiplying and adding polynomials.
+\item \emph{Computation modulo a prime, used as a bound}. Reduction modulo $p$
+  can only lower the rank of a matrix with entries in $\Z_{(p)}$, so a rank
+  computed modulo $p$ bounds the rank over $\Q$ from below; this is how the
+  Macaulay matrices of \cref{sec:ab} are used. If two polynomials with
+  coefficients in $\Z_{(p)}$ have nonzero reductions and the leading
+  coefficient of one of them is a unit, then the degree of their gcd over $\Q$
+  is at most the degree of the gcd of the reductions. A dimension of a quotient
+  ring computed modulo $p$ does not in general bound the dimension over $\Q$:
+  $\Q[x]/(px-1)$ has dimension one, while $\mathbb F_p[x]/(px-1)=0$. Such bounds
+  hold for the Hilbert function of a homogeneous ideal, in each degree
+  (\findings{178}), and for an ideal whose scheme is shown to be finite over
+  $\Z_{(p)}$, which needs an argument that excludes points at infinity.
+  The proof uses a dimension computed modulo $p$ only once, in
+  \cref{thm:branch1cert}, where properness over $\Z_{(p)}$ is proved and the
+  multiplicity at $\zeta=\infty$ is accounted for. We use a computation modulo
+  $p$ in a proof only in these directions, and only after checking that the
+  reduction is defined and keeps the relevant degrees.
+\item \emph{Computation modulo a prime, lifted by Hensel's lemma}. A solution
+  modulo $p$ of a square polynomial system with $p$-integral coefficients at
+  which the Jacobian determinant is a unit lifts to a unique solution over an
+  unramified extension of $\Z_p$. That solution is an isolated point of the
+  system, hence algebraic over $\Q$. Distinct residues give distinct lifts,
+  and a polynomial that is a unit at the residue does not vanish at the lift.
+  The 1,728 simple points of \cref{sec:aa-curves} are treated in this way.
+\item \emph{Counts of zeros and poles}. A rational function on a projective
+  curve has as many zeros as poles, counted with multiplicity. If we exhibit
+  more zeros, at places where the function provably vanishes, than an upper
+  bound on its number of poles allows, then the function vanishes
+  identically. Branch~2 (\cref{sec:aa-curves}), the nine B--B pairs
+  (\cref{sec:bb}) and the pair $\IIb$--$\IIb$ (\cref{sec:iib}) are excluded
+  in this way. The local orders come from exact Newton polygons or Puiseux
+  expansions.
+\end{enumerate}
+Computations modulo a prime were also used throughout as controls and to find
+candidates, which were then verified exactly. A statement that holds only
+modulo a prime is never used as a proof.
+
+\subsection{How the proof was checked}
+
+The arguments were proposed by ChatGPT, together with programs and logs
+\cite{ChatGPTo14}. We call a step \emph{checked twice} when two AI agents
+(Claude), each working without seeing the other's work, re-derived it by
+hand, or recomputed it with their own programs, and both agreed with the
+statement. Rerunning ChatGPT's programs, and confirming a statement modulo a
+prime, do not count as checks of an exact statement. Where possible the two
+checks used different software and different routes to the same quantity.
+The software includes FLINT and python-flint, Nemo (Julia), Singular, msolve
+and SymPy. Each check wrote a record (\texttt{CHECK.md}) with a verdict for every
+statement, the programs it used, its logs and positive controls: runs on inputs
+where the expected answer is known, to show that a negative answer is not an
+artifact of the program. \Cref{app:cases} lists the 58 check folders of the
+steps of the proof; a few further folders, which check quoted inputs, are cited
+where those inputs are used.
+
+Every case of \cref{sec:cases} was checked twice, with one exception stated at
+the end of this subsection, and so were the shortened
+arguments used in this note (\findings{253}--\findings{256}), and the A2
+endpoint orders 240 and 833 (\findings{257}).
+The proof also quotes results from earlier notes: the lemmas of
+\cite{shortproofs}, the opening classification, and computations made for
+earlier versions of the case split. An inventory of these quoted inputs
+(\repo{realization/checks/o14_quoted_inputs/INVENTORY.md}) lists 24 of them that
+had not been checked twice. All 24 have since been checked twice
+(\findings{241}, \findings{242}, \findings{244}--\findings{249},
+\findings{251}, \findings{252}).
+Two further steps that had one exact computation each were computed a second
+time (\findings{258}, \findings{259}). One step is not yet checked twice in
+full: some of the special places of the $\IIb$ curve (\cref{lem:iib-special})
+have one exact computation with our own programs, as stated at the end of its
+proof (\findings{260}).
+% TODO(supervisor): lem:iib-special, third check o14_iib_special_third running
+
+\subsection{Errors found by the checks}
+
+The checks found no error that invalidates a case. They did find the following
+errors and gaps in the arguments as first proposed. All are corrected in this
+note.
+\begin{itemize}
+\item The reduction of a $\gamma$ end to the families P4 and Gb used, in its
+  first step, a dimension at the other end that is proved only after that
+  step. The order of the argument is now repaired: each end first uses only
+  its own data (\cref{sec:set-first}; \findings{241}).
+\item In the rank argument for the second-level columns (\cref{prop:rank6}), five coefficient
+  rows were said to be always invertible. Their determinant is a nonzero
+  multiple of $z+1$, where $z$ is the parameter of that argument, so the claim
+  fails at $z=-1$. That value is excluded by an earlier step, so only the
+  statement changes (\repo{realization/checks/o14_casesplit_a}).
+\item In a recurrence that describes the $\IIb$--$\IIb$ data, one coefficient
+  in the first row was wrong in the text. None of the counts changes
+  (\findings{246}).
+\item A paragraph on fixed fibers in branch~2 overstated which shapes its test
+  covers: points where the whole shape vector vanishes are removed before the
+  test. They are excluded by separate one-end results, and the shortened
+  argument of \cref{sec:aa-curves} says so
+  (\findings{252}, \repo{realization/checks/o14_simpl_branch2_a}).
+\item A proposed shortcut for branch~1 would have dropped the degree-5418
+  resultant that the twice-checked bound on the dimension of a quotient ring
+  needs. The resultant is kept (\cref{sec:aa-ranks}; \findings{253}).
+\end{itemize}
+Smaller corrections to wording and to the statement of controls are recorded
+in the check folders.
+
+\subsection{Limits}
+
+No human expert has checked the proof, and it has not been formalized in a
+proof assistant. Its computations rely on the correctness of the computer
+algebra systems named above. The two checks of a step usually used different
+systems, which guards against an error in one of them, but not against a
+shared error in the mathematical reasoning of the checks.

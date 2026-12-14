@@ -1,0 +1,1050 @@
+% Section 5 of the order-14 note. Drafted by part 3 (notes in drafting/part3/).
+\begingroup\sloppy
+\section{A--A pairs: the remaining curves}\label{sec:aa-curves}
+
+This section finishes the pairs of two ends of type~A. Two cases remain after
+\cref{sec:aa-ranks}. In the first, A1, the central edge vanishes and the two
+central nodes are distinct; here we treat the branch in which neither central
+node is $0$ or $1$. In the second, A2, both central stages have the same node
+$\lambda_0$ and the central edge is nonzero; here we treat the case in which the four
+central columns of \cref{sec:aa-ranks} are independent at both ends. We prove
+that neither case occurs (\cref{prop:aac-a1,prop:aac-a2}).
+
+Both proofs start from the same analysis of a single end. At such an end the
+quintic $f$ spans, together with five related polynomials, the six-dimensional
+space $U_7(11)$, and this space contains the end polynomial $K$. That forces
+the physical opening scale $c_4$ to be a root of a sextic whose coefficients
+are maximal minors built from the normalized quintic. In A1 the opposite end
+forces this root to be a double root. A computation with the opening equations,
+quoted from earlier notes and checked twice, then leaves one algebraic curve of
+possible ends, of bidegree $(48,29)$ in two opening parameters, and in A2 one
+further component. In A1 we count the zeros of the discriminant of the sextic
+on this curve. The count has a known total, and places that are excluded for
+other reasons already use all of it, except for 1,728 points at which the
+opposite end fails. In A2 we work on the curve of central pairs, of degree 40
+over the central node $\lambda_0$. We form norms of the conditions at the two ends from
+this curve to the $\lambda_0$-line, and show that their common roots lie at $\lambda_0=0$, at
+$\lambda_0=1$, or at nodes where only inadmissible pairs occur.
+
+In this section both ends have type~A; $f$ and $g$ are the quintics of the left
+and right ends, $\lambda_0$ is the central node in case A2, and $G$ is the double
+node of genuine F2 (\cref{sec:aa-ranks}). A prime refers to the right end, read
+in its own local time and stage numbering (\cref{sec:cuts}). In
+$\pair{p_1}{p_2}$ the second argument is always a polynomial in the local time of
+the right end. We write $K=\sum_{j=1}^7K_jt^j$ for the end polynomial of
+\cref{lem:set-K}, with
+\[
+ (K_1,\dots,K_7)=(1,-27,225,-825,1485,-1287,429),
+\]
+and $Q_2(f)=\spn\{f,tf,t^2f,Jf,tJf,J^2f\}$ as in \cref{sec:aa-ranks}. The opening
+node is $c_4=\xi$; we also use $\xi$ as the variable of the polynomials whose
+roots are candidates for the scale, and we write $\varkappa=c_6/c_4$ and
+$\chi=c_9/c_4$ as in \cref{sec:set-first}. All other symbols of this section are
+local to it and are defined where they first occur.
+
+\subsection{One end: the scale sextic, the opening curve and the opposite prefix}
+\label{ssec:aac-oneend}
+
+We recall what \cref{sec:aa-ranks} gives at an end of either kind. Let the end
+be an end of an A1 pair whose central nodes are not $0$ or $1$, or an end of an
+A2 pair whose four central columns are independent at both ends. Then $f$ has
+degree five, $f_1f_5\ne0$, and $\dim Q_2(f)=6$. The six polynomials of $Q_2(f)$
+are the polynomials of $x,Cx,C^2x,Ax,CAx,A^2x$ for a column
+$x\in T_5(11)$, so they lie in $U_7(11)$, which has dimension six. Hence
+\begin{equation}\label{eq:aac-q2}
+ Q_2(f)=U_7(11)\ni K .
+\end{equation}
+The opening node $c_4$ is nonzero. We write $f$ in units of $c_4$:
+\begin{equation}\label{eq:aac-zeta}
+ f(t)=c_4^5\,\hat f(t/c_4),\qquad \hat f(t)=\sum_{i=1}^5\hat f_it^i ,
+\end{equation}
+and call $\hat f$ the \emph{normalized quintic}; it is defined up to a nonzero
+scalar, as $f$ is.
+
+\begin{lemma}[Scale sextic]\label{lem:aac-scale}
+Let $\Delta_0,\dots,\Delta_6$ be the signed maximal minors of the $7\times6$
+matrix whose columns are the coefficient vectors (of $t^1,\dots,t^7$) of
+$\hat f,t\hat f,t^2\hat f,J\hat f,tJ\hat f,J^2\hat f$; here $\Delta_i$ omits the row of
+$t^{i+1}$ and carries the sign $(-1)^i$. Put
+\begin{equation}\label{eq:aac-phi}
+ \Phi_{\hat f}(\xi)=\sum_{i=0}^6K_{i+1}\Delta_i\xi^i .
+\end{equation}
+Then $\Phi_{\hat f}$ is a nonzero polynomial of degree at most six, and
+$\Phi_{\hat f}(c_4)=0$.
+\end{lemma}
+
+\begin{proof}
+Each of the six polynomials in $Q_2(f)$ is a nonzero multiple of the
+corresponding polynomial in $Q_2(\hat f)$ evaluated at $t/c_4$, because
+multiplication by $t$ and integration from $0$ commute with the change of
+variable up to powers of $c_4$. Hence $p\in Q_2(f)$ if and only if
+$p(c_4t)\in Q_2(\hat f)$, and the coefficient matrix of $Q_2(\hat f)$ has rank six.
+A vector $y\in\K^7$ lies in the column space of a $7\times6$ matrix of rank six
+if and only if $\sum_i\Delta_iy_{i+1}=0$; this is the expansion of the
+determinant of the matrix augmented by $y$ along its last column. By
+\eqref{eq:aac-q2}, $K(c_4t)$, with coefficients $K_jc_4^j$, lies in
+$Q_2(\hat f)$. Thus $c_4\Phi_{\hat f}(c_4)=0$, and $c_4\ne0$. The minors are not all
+zero, all $K_j$ are nonzero, and different $i$ give different powers of
+$\xi$, so $\Phi_{\hat f}\ne0$.
+\end{proof}
+
+In A1 the opposite end gives a second equation. The first row of the inverse of
+the Gram matrix $(\pair{t^i}{t^j})_{1\le i,j\le6}$, with
+$\pair{t^i}{t^j}=i!\,j!/(i+j+1)!$, is
+\begin{equation}\label{eq:aac-ginv}
+ (-336,\ 7560,\ -50400,\ 138600,\ -166320,\ 72072)
+ =\bigl(-56(7-j)K_j\bigr)_{j=1}^6 ,
+\end{equation}
+an identity we checked with exact rational arithmetic.
+
+\begin{lemma}[A1: the scale is a double root]\label{lem:aac-double}
+Let both ends be A1 ends whose central nodes are not $0$ or $1$. Then
+\begin{enumerate}[label=(\alph*)]
+\item $\Phi_{\hat f}'(c_4)=0$, so $c_4$ is a repeated root of $\Phi_{\hat f}$;
+\item the linear functional $p\mapsto\pair{Jf}{p}$ on $V_7$ (in the right local
+time) is nonzero and vanishes on $U'_7(11)$, and symmetrically
+$p\mapsto\pair{p}{Jg}$ is nonzero and vanishes on $U_7(11)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We prove (b) first. Since the central edge vanishes in A1, the column $A'x'$,
+where $x'\in T'_5(11)$ is the right tail with polynomial $g$, vanishes through
+the reflected stage $13$: it vanishes through $12'$ by strict triangularity, and
+its entry at $13'$ is the central edge times $x'_{12'}$. Its polynomial is $Jg$,
+which is nonzero. As a row on the left, this column is supported on stages
+$1,\dots,11$, while $T_7(11)$ is supported on stages $12,\dots,24$. Since
+$7+6=13$, the row--column products equal the pairings of the polynomials
+(\eqref{eq:set-B}), so $\pair{p}{Jg}=0$ for $p\in U_7(11)$. Since
+$Jg\in V_6$ is nonzero and the Gram matrix $(\pair{t^i}{t^j})_{1\le i,j\le6}$ is
+nonsingular, the functional $\pair{\cdot}{Jg}$ on $V_7$ is nonzero. Exchanging the ends gives
+the other half of (b).
+
+For (a), put $\psi_j=\Delta_{j-1}c_4^{j-1}$ for $1\le j\le7$ and
+$\psi(p)=\sum_j\psi_jp_j$ for $p=\sum_jp_jt^j\in V_7$. By the proof of
+\cref{lem:aac-scale}, $\psi$ vanishes on $Q_2(f)=U_7(11)$, and $\psi\ne0$. By
+\eqref{eq:aac-ginv} there is a unique $u\in V_6$ with $\pair{t^j}{u}=\psi_j$ for
+$1\le j\le6$. Both $\psi$ and $\pair{\cdot}{u}$ vanish at $K$: the first by
+\eqref{eq:aac-q2}, the second because $K$ pairs to zero with $V_6$
+(\cref{lem:set-K}). Since $K_7\ne0$, $V_7$ is spanned by $t,\dots,t^6$ and $K$, so
+$\psi=\pair{\cdot}{u}$ on $V_7$. The functionals on $V_7$ that vanish on the
+six-dimensional $U_7(11)$ form a line, so by (b) the functional
+$\pair{\cdot}{Jg}$ is a nonzero multiple of $\pair{\cdot}{u}$. The Gram matrix is
+nonsingular, hence $Jg$ is a nonzero multiple of $u$. The polynomial $Jg$ has
+zero coefficient of $t$, so $u_1=0$. By \eqref{eq:aac-ginv},
+\[
+ u_1=-56\sum_{j=1}^6(7-j)K_j\Delta_{j-1}c_4^{j-1}
+    =-56\bigl(6\,\Phi_{\hat f}(c_4)-c_4\Phi'_{\hat f}(c_4)\bigr).
+\]
+With $\Phi_{\hat f}(c_4)=0$ and $c_4\ne0$ this gives $\Phi_{\hat f}'(c_4)=0$.
+\end{proof}
+
+The proof also shows that $g$ is a multiple of $u'$, so in A1 the left end
+determines its partner. We do not use this below; we use only the functional in
+(b), which is the moment vector of the stage-eleven row of the right end.
+
+In A2 the corresponding statements are as follows. Both central stages carry the
+node $\lambda_0$ at the left end and $1-\lambda_0$ at the right end. The column $(C'-(1-\lambda_0))x'$
+vanishes through $13'$, and its polynomial is $(t-(1-\lambda_0))g$. The argument of
+(b) then shows that, up to nonzero scalars, the stage-eleven moments of the left
+and right ends are
+\begin{equation}\label{eq:aac-SLR}
+ S^{\mathrm L}_j=\pair{t^j}{(t-(1-\lambda_0))\,g},\qquad
+ S^{\mathrm R}_j=\pair{(t-\lambda_0)f}{t^j},\qquad 1\le j\le7 .
+\end{equation}
+
+\begin{lemma}[A2: the central node is not an endpoint]\label{lem:aac-w}
+In an A2 pair whose central columns are independent at both ends, $\lambda_0\ne0$ and
+$\lambda_0\ne1$.
+\end{lemma}
+
+\begin{proof}
+At the left end the four columns with polynomials $(t-\lambda_0)f$, $t(t-\lambda_0)f$,
+$(t-\lambda_0)Jf$, $J^2f$ vanish through stage 13 (\cref{lem:fourcols}(b)). They are
+independent and $\dim U_7(13)=4$, so they span $U_7(13)$, which contains $K$. If
+$\lambda_0=0$, all four polynomials are divisible by $t^2$, since $f(0)=0$. But $K$ has
+$K_1=1$. Hence $\lambda_0\ne0$. The same argument at the right end, with node $1-\lambda_0$,
+gives $\lambda_0\ne1$.
+\end{proof}
+
+\Cref{lem:aac-w} is all that the A2 argument below needs at the endpoints
+$\lambda_0\in\{0,1\}$.
+
+The next lemma collects the result of the one-end computations. We use the
+opening notation of \cref{sec:set-first}: an ordinary $\IIb$ opening has the
+nonzero physical nodes $c_4$, $c_6$ and $c_9$ at stages 4, 6 and 9, and the opening
+plane $U_5(9)$ contains the opening quintic of \cref{sec:aa-one-end},
+\begin{equation}\label{eq:aac-h}
+ h=t\,(t-c_4)(t-\tfrac12c_4)(t-c_6)(t-c_9),
+\end{equation}
+and the two normalized opening parameters are $\varkappa=c_6/c_4$ and
+$\chi=c_9/c_4$. The flags F4 and genuine F2 are those
+of \cref{lem:flags}; in genuine F2 the nodes at stages 10 and 11 coincide,
+and $G=c_{10}=c_{11}$ is this double node.
+
+\begin{lemma}[One-end reduction]\label{lem:aac-oneend}
+Consider one end of an A1 pair whose central nodes are not $0$ or $1$, or one
+end of an A2 pair whose central columns are independent at both ends. Then the
+opening of this end is ordinary $\IIb$, the end is in genuine F2,
+$\varkappa(\varkappa-1)\chi\ne0$, and one of the following holds.
+\begin{enumerate}[label=(\alph*)]
+\item (Regular component.) $\Gamma(\varkappa,\chi)=0$, the vector
+$\hat f(\varkappa,\chi)=(\hat f_1(\varkappa,\chi),\dots,\hat f_5(\varkappa,\chi))$ is nonzero,
+and the normalized quintic \eqref{eq:aac-zeta} is a multiple of it.
+\item (Common-quartic component; A2 only.) $f=(t-G)\,q_9$ for a quartic
+$q_9\in U_5(9)$.
+\end{enumerate}
+Here $\Gamma\in\Z[\varkappa,\chi]$ is a fixed polynomial of bidegree
+$(48,29)$, irreducible over $\Q$, and the five fixed polynomials
+$\hat f_i\in\Q[\varkappa,\chi]$ have bidegree $(14,8)$.
+\end{lemma}
+
+The lemma is the outcome of exact computations. At one end, $f$ is a point of
+the pencil spanned by $h$ and a cofactor quartic of the opening plane. The flag
+inclusion, the condition $J^2q_9\in U_7(11)$ for the quartic $q_9$ of the opening
+plane, rank six, $\Phi_{\hat f}(c_4)=0$, and in A1 the second scale equation of
+\cref{lem:aac-double}, in A2 two equations for $\lambda_0$, form a polynomial system on
+each of ten opening charts and for each of the two flags. On 19 of the 20
+chart--flag pairs, and on every component of the last one (ordinary $\IIb$, F2)
+other than $\Gamma=0$ and, in A2, the common-quartic curve, the system is
+excluded by exact elimination and factorization over $\Q$ followed by
+evaluation at one simple place of each irreducible factor. The computations are
+in \cite[\repo{interior/README.md}, \repo{interior/end_checks/README.md}]{ChatGPTo14};
+$\Gamma$ and $\hat f_i$ are in \cite[\repo{interior/end_checks/remaining.json}]{ChatGPTo14}. They were checked twice for A2
+(\findings{234}; \repo{realization/checks/o14_a2_endcharts_a}, \repo{realization/checks/o14_a2_endcharts_b},
+\repo{realization/checks/o14_a2_endcharts_b2}) and for A1 (\findings{244}, \findings{248};
+\repo{realization/checks/o14_qi_D_a}, \repo{realization/checks/o14_qi_D_b}, \repo{realization/checks/o14_qi_Q18_c}).
+Points of $\Gamma$ at which all five $\hat f_i$ vanish carry no end: there the
+coefficient $\hat f_5$ of the pencil parameter in the flag equations vanishes,
+and ends at isolated pencil positions or with zero cofactor quartic are excluded
+in the same computations (\findings{244}, \findings{248}, \findings{234};
+see \findings{252}).
+
+The last tool of this subsection is a pair of necessary equations for the double
+node $G$ that use only the moments of the stage-eleven row. Let $S$ be a nonzero
+linear functional on $V_7$ that vanishes on $U_7(11)$; it is unique up to a
+scalar, and it is the moment functional of the nonzero order-seven row supported
+on stages $1,\dots,11$, which spans $R_7(11)$ (\cref{sec:cuts,lem:set-pivots}). Write $S_j=S(t^j)$. Let $G$ be an
+indeterminate, put
+\[
+ S^G_j=S_{j+1}-GS_j\quad(1\le j\le6),\qquad S^G(p)=S((t-G)p)\quad(p\in V_6),
+\]
+and let $\theta_0,\theta_1,\theta_2,\theta_3$ be the signed maximal minors of the
+$3\times4$ Hankel matrix $(S^G_{1+i+l})_{0\le i\le2,\ 0\le l\le3}$, where
+$\theta_l$ omits column $l$ and carries the sign $(-1)^l$. Put
+$\Theta_G(t)=\sum_{l=0}^3\theta_lt^l$ and
+\begin{equation}\label{eq:aac-DEUV}
+ \mathsf D=2S\bigl(J^2(t^2\Theta_G)\bigr),\quad
+ \mathsf E=S\bigl(J^2(t\Theta_G)\bigr),\quad
+ \mathsf U=2S^G\bigl(J(t^2\Theta_G)\bigr),\quad
+ \mathsf V=S^G\bigl(J(t\Theta_G)\bigr),
+\end{equation}
+\begin{equation}\label{eq:aac-FB}
+ \mathsf F_S(G)=\mathsf D\mathsf V-\mathsf E\mathsf U,\qquad
+ \mathsf B_S(G)=\sum_{l=0}^3\theta_l\,\mathsf D^l\mathsf E^{3-l}.
+\end{equation}
+The entries $S^G_j$ are linear in $G$, so $\theta_l$, $\mathsf D$ and $\mathsf E$
+have degree at most three in $G$, and $\mathsf U$ and $\mathsf V$ at most four.
+Hence $\mathsf F_S$ and $\mathsf B_S$ are polynomials in $G$ of degree at most
+$7$ and $12$, with coefficients that are homogeneous polynomials in
+$S_1,\dots,S_7$.
+
+\begin{lemma}[Opposite-prefix equations]\label{lem:aac-prefix}
+At an end with ordinary $\IIb$ opening in genuine F2, with double node $G$ and
+stage-eleven moments $S_1,\dots,S_7$,
+\[
+ \Theta_G(c_4)=0,\qquad \mathsf D=c_4\mathsf E,\qquad \mathsf U=c_4\mathsf V,
+ \qquad\text{hence}\qquad \mathsf F_S(G)=\mathsf B_S(G)=0 .
+\]
+\end{lemma}
+
+\begin{proof}
+We use three facts about the opening and the flag (\cref{sec:set-first,sec:ab,sec:aa-ranks}).
+(i) The rows of order six supported on stages $1,\dots,9$ form a line, spanned
+by the stage-nine row; let $N_9$ be its moment functional on $V_6$. (ii) In
+$\IIb$, multiplying the stage-nine row by $C-c_9$ gives a stage-seven row
+whose moments are proportional to $c_6^j-\Upsilon(\varkappa)c_4^j$, $1\le j\le5$,
+with $\Upsilon$ as in \cref{sec:ab}. (iii) $h\in U_5(9)$, with $h$ as in
+\eqref{eq:aac-h}.
+
+Multiplying the stage-eleven row by $C-G$ kills its entries at stages 10 and 11,
+since both nodes equal $G$. The product is a row of order six supported on
+stages $1,\dots,9$, and its moment functional is $S^G$. By (i), $S^G$ is a
+multiple of $N_9$, possibly zero. By (ii), the numbers $N_9(t^{j+1})-c_9N_9(t^j)$,
+$1\le j\le5$, are proportional to $c_6^j-\Upsilon(\varkappa)c_4^j$, which satisfy the
+recurrence of $(t-c_4)(t-c_6)$. Hence the sequence $S^G_1,\dots,S^G_6$ satisfies
+the recurrence of $(t-c_4)(t-c_6)(t-c_9)$ for its three possible starting
+indices: the coefficient vector of this cubic lies in the kernel of the Hankel
+matrix above. If the Hankel matrix has rank three, its kernel is a line spanned
+by $(\theta_0,\dots,\theta_3)$, so $\Theta_G$ is a nonzero multiple of
+$(t-c_4)(t-c_6)(t-c_9)$. Otherwise $\Theta_G=0$. In both cases $\Theta_G(c_4)=0$
+and, by (iii), $h_G=t(t-\tfrac12c_4)\Theta_G$ is a multiple of $h$, so
+$h_G\in U_5(9)$.
+
+The column of $J^2h_G$ is $A^2$ applied to a column vanishing through stage 9, so
+it vanishes through stage 11 and $S(J^2h_G)=0$. The column of $Jh_G$ vanishes
+through stage 10, and $S^G$ is supported on stages $1,\dots,9$, so
+$S^G(Jh_G)=0$. Since $h_G=t^2\Theta_G-\tfrac12c_4t\Theta_G$, these equations
+read $\mathsf D-c_4\mathsf E=0$ and $\mathsf U-c_4\mathsf V=0$. Then
+$\mathsf F_S=c_4\mathsf E\mathsf V-c_4\mathsf E\mathsf V=0$ and
+$\mathsf B_S=\mathsf E^3\Theta_G(c_4)=0$.
+\end{proof}
+
+No division occurs in the proof, so the equations hold also when $\mathsf E$,
+$\mathsf V$ or $\Theta_G$ vanishes. The derivation is from
+\cite[\repo{interior/end_checks/README.md}]{ChatGPTo14}; it was re-derived by hand
+in two checks (\findings{231}, \findings{244};
+\repo{realization/checks/o14_qi_D_a/q20_hand.md}). We use the lemma as follows:
+if $\mathsf F_S$ and $\mathsf B_S$ have degrees $7$ and $12$ and their resultant
+at these degrees is nonzero, then the end does not exist.
+
+\subsection{A1 with neither central node at an endpoint}\label{ssec:aac-a1}
+
+\begin{proposition}\label{prop:aac-a1}
+No generalized tableau with 24 stages and linear order 14 has two ends of
+type~A1 whose central nodes both differ from $0$ and $1$.
+\end{proposition}
+
+By \cref{lem:aac-oneend}, each end of such a pair gives a point $(\varkappa,\chi)$ of
+the curve $\Gamma=0$, with $\varkappa(\varkappa-1)\chi\ne0$, at which the shape vector
+$\hat f(\varkappa,\chi)$ is nonzero and has $\hat f_1\hat f_5\ne0$. By
+\cref{lem:aac-scale,lem:aac-double}, $Q_2(\hat f)$ has rank six (some
+$\Delta_i\ne0$) and $\Phi_{\hat f}$ has the nonzero repeated root $c_4$. We call a point of $\Gamma$ with
+these properties an \emph{admissible end}. We show that every admissible end
+lies in a set of 1,728 points at which the opposite end fails
+\cref{lem:aac-prefix}.
+
+Let $\widetilde\Gamma$ be the normalization of the closure of $\Gamma=0$ in
+$\proj^1\times\proj^1$, over an algebraic closure of $\Q$, and let $\mathfrak p$
+denote its points (places). The five coordinates $\hat f_i$ define a morphism
+$\hat f\colon\widetilde\Gamma\to\proj^4$, the \emph{shape map}. At a place
+$\mathfrak p$ with uniformizer $\pi$ we use a primitive local representative
+$s=\pi^{-m}\hat f$, where $m=\min_i\ord_{\mathfrak p}\hat f_i$; thus
+$\min_i\ord_{\mathfrak p}s_i=0$. At a point of $\Gamma$ where
+$\hat f(\varkappa,\chi)\ne0$ we may take $s=\hat f$.
+
+\begin{lemma}[Degree of the shape map]\label{lem:aac-123}
+The shape map has degree $123$: the pullback $\hat f^*\mathcal O(1)$ has degree
+$123$ on $\widetilde\Gamma$.
+\end{lemma}
+
+This is an exact computation over $\Q$. The norm
+$\Res_\chi\bigl(\Gamma,\sum_{i=1}^5\sigma^{i-1}\hat f_i\bigr)$, taken at the fixed
+degrees 29 and 8 in $\chi$, is a binary form of degree $48\cdot8+29\cdot14=790$ in
+$\varkappa$ with coefficients in $\Q[\sigma]$. Its zeros are the images of the zeros
+of the section $\sum \sigma^{i-1}\hat f_i$; for a transcendental $\sigma$ the order of this
+section at each place is $\min_i\ord_{\mathfrak p}\hat f_i$, because distinct
+powers of $\sigma$ cannot cancel. Removing the part common to all values of $\sigma$
+(degree 588 at finite $\varkappa$ and 79 at $\varkappa=\infty$) leaves the moving part
+of degree $790-588-79=123$. The computation
+(\cite[\repo{interior/last_pair/shape_degree.py}]{ChatGPTo14}) evaluates the norm
+at 117 integers $\sigma$ and interpolates; it was checked exactly over $\Q$ with
+independent code and modulo two primes with other code
+(\findings{231}; \repo{realization/checks/o14_branch2_b},
+\repo{realization/checks/o14_branch2_a}).
+
+Let $\mathcal D(\hat f)$ be the discriminant of the binary sextic
+\eqref{eq:aac-phi}, that is, the universal discriminant of degree 10 evaluated at
+the coefficients $K_{i+1}\Delta_i(\hat f)$. Each $\Delta_i$ is a form of degree six
+in $\hat f$, so $\mathcal D$ is a form of degree 60.
+
+\begin{lemma}[Universal divisibility]\label{lem:aac-div}
+The polynomial $\mathcal D$ is divisible by $\hat f_1^{10}\hat f_5^5$ in
+$\Q[\hat f_1,\dots,\hat f_5]$. Hence
+\[
+ \mathcal D_*=\mathcal D/(\hat f_1^{10}\hat f_5^5)
+\]
+is a form of degree 45.
+\end{lemma}
+
+\begin{proof}
+In the coefficient matrix of $Q_2(\hat f)$ the row of $t^1$ has a single nonzero
+entry, $\hat f_1$, in the column of $\hat f$, and the row of $t^2$ is
+$(\hat f_2,\hat f_1,0,\tfrac12\hat f_1,0,0)$. Expanding along these rows shows that
+the orders of $\Delta_0,\dots,\Delta_6$ in $\hat f_1$ are at least
+$0,1,2,2,2,2,2$. The row of $t^7$ is $(0,0,\hat f_5,0,\tfrac16\hat f_5,
+\tfrac1{42}\hat f_5)$, so every $\Delta_i$ except $\Delta_6$ is divisible by
+$\hat f_5$. In both cases the order of $\Delta_i$ is at least $i/3$,
+respectively $(6-i)/6$. Every monomial $\prod_ia_i^{e_i}$ of the discriminant of
+a binary sextic $\sum a_i\xi^i$ has $\sum_ie_i=10$ and $\sum_iie_i=30$, by
+homogeneity in the coefficients and in the variable. Hence every monomial of
+$\mathcal D$ has order at least $\sum_iie_i/3=10$ in $\hat f_1$ and at least
+$\sum_i(6-i)e_i/6=5$ in $\hat f_5$.
+\end{proof}
+
+The form $\mathcal D_*$ defines a section of $\hat f^*\mathcal O(45)$ on
+$\widetilde\Gamma$. Its order at a place is
+$\ord_{\mathfrak p}\mathcal D_*=\ord_{\mathfrak p}\mathcal D_*(s)$, computed with
+a primitive local representative. The section is not identically zero. Two
+witnesses: the computation of \cref{lem:aac-bases} meets, over several bases,
+simple points of $\Gamma$ at which $\hat f_1\hat f_5\mathcal D(\hat f)$ is nonzero in
+the exact residue field, so $\ord_{\mathfrak p}\mathcal D_*=0$ there
+(\repo{realization/checks/o14_qi_Q19_b}); and the projection
+$\Res_\chi(\Gamma,\disc_\xi\Phi)$ of \cref{lem:aac-simple} is a nonzero
+polynomial modulo $65537$, hence nonzero over $\Q$, which is impossible if
+$\mathcal D$ vanishes on the irreducible curve $\Gamma$. By \cref{lem:aac-123}
+the divisor of $\mathcal D_*$ has degree
+\begin{equation}\label{eq:aac-5535}
+ \sum_{\mathfrak p}\ord_{\mathfrak p}\mathcal D_*=45\cdot123=5535 .
+\end{equation}
+
+\begin{lemma}[Admissible ends are zeros]\label{lem:aac-zero}
+If $(\varkappa,\chi)$ is an admissible end and $\mathfrak p$ a place above it, then
+$\ord_{\mathfrak p}\mathcal D_*\ge1$, the representative $s=\hat f(\varkappa,\chi)$
+has $s_1s_5\ne0$, and the minors $\Delta_i(s)$ are not all zero.
+\end{lemma}
+
+\begin{proof}
+Take $s=\hat f(\varkappa,\chi)$. The sextic $\Phi_s$ is nonzero and has a repeated
+root, so its discriminant as a binary sextic vanishes: $\mathcal D(s)=0$. Since
+$s_1s_5\ne0$, $\mathcal D_*(s)=0$.
+\end{proof}
+
+The next lemma bounds the order of $\mathcal D_*$ at a place from the orders of
+the seven minors alone. For a place $\mathfrak p$ and representative $s$ put
+$v_i=\ord_{\mathfrak p}\Delta_i(s)\in\Z_{\ge0}\cup\{\infty\}$, where
+$v_i=\infty$ means that $\Delta_i(s)$ is zero as an element of the function
+field. Assume that not all $v_i$ are infinite, and let $i_0\le i_1$ be the
+least and the largest index with $v_i<\infty$. Let $\check v$ be the lower
+convex hull of the points $(i,v_i)$ with $v_i<\infty$, a function on
+$[i_0,i_1]$, and put $\check v_i=\check v(i)$ for $i_0\le i\le i_1$ and
+$\check v_i=+\infty$ for the other $i$.
+
+\begin{lemma}[Local bound]\label{lem:aac-local}
+At every place,
+\begin{equation}\label{eq:aac-local}
+ \ord_{\mathfrak p}\mathcal D_*\ \ge\
+ 2\sum_{i=1}^5\check v_i-10\ord_{\mathfrak p}s_1-5\ord_{\mathfrak p}s_5 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $\widehat{\mathcal O}$ be the completed local ring at $\mathfrak p$, a
+discrete valuation ring with valuation $v=\ord_{\mathfrak p}$, and extend $v$
+to an algebraic closure of its field of fractions. The coefficients
+$a_i=K_{i+1}\Delta_i(s)$ of $\Phi_s$ have $v(a_i)=v_i$, since the $K_j$ are
+nonzero rational numbers. Dividing by $s_1^{10}s_5^5$ subtracts
+$10v(s_1)+5v(s_5)$, so it suffices to prove
+$v(\mathcal D(s))\ge2\sum_{i=1}^5\check v_i$.
+
+We first prove a general form. Let $P=\sum_{i=0}^ka_i\xi^i$ with
+$a_0a_k\ne0$, and let $\check v$ be the hull of its points $(i,v(a_i))$, so
+that $\check v_0=v(a_0)$ and $\check v_k=v(a_k)$. Factor
+$P=a_k\prod_{j=1}^k(\xi-\alpha_j)$. By the theorem of the Newton polygon, the
+number of roots of valuation $r$ is the horizontal length of the segment of slope
+$-r$ of the hull. Ordering the roots so that $v(\alpha_1)\le\dots\le v(\alpha_k)$
+gives $v(\alpha_j)=r_j=\check v_{k-j}-\check v_{k+1-j}$. The discriminant is
+$a_k^{2k-2}\prod_{j<l}(\alpha_j-\alpha_l)^2$, and
+$v(\alpha_j-\alpha_l)\ge\min(r_j,r_l)=r_j$ for $j<l$. Hence
+\[
+ v(\disc P)\ \ge\ (2k-2)\,\check v_k+2\sum_{j=1}^{k-1}(k-j)\,r_j
+ =(2k-2)\,\check v_k+2\sum_{i=1}^{k-1}i\,(\check v_i-\check v_{i+1})
+ =2\sum_{i=1}^{k-1}\check v_i ,
+\]
+where we substituted $i=k-j$ and summed by parts.
+
+For $k=6$ and $a_0a_6\ne0$ this is the claim. We reduce the other cases to it,
+using that the discriminant of the binary sextic $\sum a_i\xi^i\upsilon^{6-i}$ is
+unchanged up to sign when $\xi$ and $\upsilon$ are exchanged, that is, when $a_i$
+is replaced by $a_{6-i}$; the right side of the claim is unchanged too. If
+$a_0=a_1=0$, or $a_5=a_6=0$, the binary sextic has a double root, so both sides
+are infinite. If $a_0=0\ne a_1$ and $a_6\ne0$, then $\Phi_s=\xi P$ with
+$P=\sum_{i=1}^6a_i\xi^{i-1}$ of degree five, and
+$\disc\Phi_s=\pm a_1^2\disc P$; the general form for $P$ gives
+$v(\disc\Phi_s)\ge2\check v_1+2\sum_{i=2}^5\check v_i$, as claimed. The case
+$a_6=0\ne a_5$ with $a_0\ne0$ follows by the exchange. If $a_0=a_6=0$ and
+$a_1a_5\ne0$, then $\disc\Phi_s=\pm a_1^2a_5^2\disc P$ with
+$P=\sum_{i=1}^5a_i\xi^{i-1}$ of degree four, and the general form gives
+$v(\disc\Phi_s)\ge2\check v_1+2\check v_5+2(\check v_2+\check v_3+\check v_4)$.
+\end{proof}
+
+In our application only the first case occurs: none of the seven minors
+$\Delta_i$ vanishes identically on $\Gamma$ (exact computation,
+\findings{256}), so $a_0a_6\ne0$ in the local ring at every place, although
+$a_0$ or $a_6$ may vanish at the place itself. Here $\disc$ is the
+discriminant of the binary sextic, and the hull omits the points with
+$v(a_i)=\infty$.
+
+The bound is useful because the orders $v_i$ and $\ord_{\mathfrak p}s_i$ are
+easier to compute than the order of the degree-45 form itself. Three kinds of
+place have positive order of $\mathcal D_*$ and cannot be admissible ends: a place
+where $s_1$ or $s_5$ vanishes; a place where $s_1s_5\ne0$ but all seven minors
+vanish, so the rank is below six; and a place over $\varkappa=1$, which is a
+forbidden opening. We assign each place to the first of these classes that
+applies.
+
+\begin{lemma}[Places over the opening bases]\label{lem:aac-bases}
+Over the opening values listed in \cref{tab:aac-bases} there are 134 distinct
+places of $\widetilde\Gamma$ at which the right side of \eqref{eq:aac-local} is
+positive. Of these, 100 have $s_1s_5=0$, with total bound
+$2711$; 26 have $s_1s_5\ne0$ and all $\Delta_i(s)=0$, with total bound $600$; and
+8 lie over $\varkappa=1$, with $s_1s_5\ne0$ and rank six, with total bound $16$.
+\end{lemma}
+
+\begin{table}[htbp]
+\centering
+\caption{Places of $\widetilde\Gamma$ over the opening bases with a positive
+lower bound \eqref{eq:aac-local}, grouped by the first reason for which they are
+not admissible ends: an outer coordinate $s_1$ or $s_5$ vanishes (outer), all
+seven minors vanish with $s_1s_5\ne0$ (rank), or the opening $\varkappa=1$
+(forbidden). Each entry gives the number of geometric places and the sum of the
+bounds over them.}
+\label{tab:aac-bases}
+\begin{tabular}{lrrr}
+\toprule
+Base & outer & rank & forbidden\\
+\midrule
+$\varkappa=0$ & $24$; $728$ & & \\
+$\varkappa=1$ & $1$; $10$ & $4$; $120$ & $8$; $16$\\
+$\varkappa=1/2$ & $9$; $243$ & & \\
+$\varkappa=3/2$ & $5$; $195$ & & \\
+$\varkappa=5/3$ & $5$; $210$ & & \\
+$\varkappa=2$ & $5$; $304$ & & \\
+$\varkappa=\infty$ & $7$; $65$ & & \\
+$3\varkappa^2-3\varkappa-1=0$ & $18$; $486$ & & \\
+$6\varkappa^2-15\varkappa+10=0$ & $10$; $110$ & $6$; $160$ & \\
+$6\varkappa^2-9\varkappa+1=0$ & $8$; $320$ & & \\
+$18\varkappa^3-39\varkappa^2+25\varkappa-3=0$ & & $6$; $120$ & \\
+base of degree 8 & $8$; $40$ & & \\
+base of degree 10 & & $10$; $200$ & \\
+\midrule
+Total & $100$; $2711$ & $26$; $600$ & $8$; $16$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The lemma rests on exact computations over $\Q$ and number fields. The places were found
+by Newton--Puiseux expansion of $\Gamma$ at each center over each base, with
+exact arithmetic and tracked precision, and the five coordinates and the seven
+minors were expanded along each branch until their orders were determined
+(\findings{251}; \repo{realization/checks/o14_qi_Q19_b}). The orders at all
+counted places were computed a second time, by independent exact expansions,
+in \repo{realization/checks/o14_simpl_branch2_b} (\findings{256}). Each
+branch stands for as many geometric places as the degree of its field, and orders
+are measured in a uniformizer of the place, so ramification needs no separate
+factor. The opening bases are the sixteen irreducible factors of the
+projections of $\hat f_1=0$ and $\hat f_5=0$ to the $\varkappa$-line, listed in
+\cite[\repo{interior/last_pair/boundary-bases.json}]{ChatGPTo14}; the base of
+degree 8 in \cref{tab:aac-bases} is
+$108\varkappa^8-1053\varkappa^6+567\varkappa^5+4761\varkappa^4-9180\varkappa^3+6243\varkappa^2-1515\varkappa+125$,
+and the base of degree 10 is the only one of that degree. At these two bases only
+the centers with $\hat f_1\hat f_5=0$ were expanded, and at the base of degree 10
+not every tangent direction there; a lower bound needs no more. The bases
+$\varkappa=5/6$, $9\varkappa^2-23\varkappa+15$ and the remaining bases of degrees 8 and 16
+contribute nothing that we count. At every one of the 66 expanded branches, the
+bound \eqref{eq:aac-local} equals the order of $\mathcal D_*$ computed directly
+from the series. The per-base sums agree with ChatGPT's earlier local
+computations (rerun in \repo{realization/checks/o14_branch2_a}) and with a
+per-fibre computation modulo two primes (\repo{realization/checks/o14_branch2_b}).
+We recounted the classes of \cref{tab:aac-bases} from the logs of
+\repo{realization/checks/o14_qi_Q19_b} with our own script.
+
+\begin{lemma}[Rank-loss orbit]\label{lem:aac-rank}
+There is an irreducible polynomial $L_{48}\in\Q[\varkappa]$ of degree 48 and, over
+$\Q[\varkappa]/(L_{48})$, a point $(\varkappa,\chi)$ of $\Gamma$ at which all seven
+minors $\Delta_i(\hat f)$ vanish, all five $\hat f_i$ are nonzero, and $\Gamma$ is
+smooth. Hence $\widetilde\Gamma$ has 48 places, over the roots of $L_{48}$, with
+$\ord_{\mathfrak p}\mathcal D_*\ge10$ at each.
+\end{lemma}
+
+The certificate is an exact computation in the number field
+$\Q[\varkappa]/(L_{48})$ (\findings{251}; \repo{realization/checks/o14_qi_Q19_b},
+log \repo{realization/checks/o14_qi_Q19_b/logs/rank48.log}). The candidates were located with the description of
+rank five in \cref{prop:rank6} (the ratios
+$i(i+1)\hat f_{i+1}/((5-i)\hat f_i)$ affine in $i$) and a modular gcd; only the
+final exact verification is used. An independent rerun of ChatGPT's argument,
+which identifies the same orbit at a simple place modulo 1031, is in
+\repo{realization/checks/o14_branch2_a}. The order bound follows from
+homogeneity: $\mathcal D$ has degree 10 in the minors, each minor vanishes at the
+place, and $s=\hat f$ has unit outer coordinates there. The 48 places lie over
+roots of a polynomial of degree 48, so they are disjoint from the places of
+\cref{lem:aac-bases}.
+
+\begin{lemma}[Simple points]\label{lem:aac-simple}
+There are 1,728 distinct points $(\varkappa,\chi,\xi)$ over $\overline\Q$ with
+$\Gamma=\Phi_{\hat f}(\xi)=\Phi'_{\hat f}(\xi)=0$, where $\hat f=\hat f(\varkappa,\chi)$,
+such that at each of them:
+\begin{enumerate}[label=(\alph*)]
+\item $\partial_\chi\Gamma\ne0$, so $(\varkappa,\chi)$ is a smooth point of $\Gamma$;
+\item $\varkappa(\varkappa-1)\chi\,\hat f_1\hat f_5\,\Delta_0\Delta_6\ne0$, so $\xi\ne0$
+and the rank is six;
+\item $\gcd(\Phi_{\hat f},\Phi'_{\hat f})$ has degree one, so $\xi$ is the only
+repeated root;
+\item with $f_i=\hat f_i\xi^{5-i}$ and $S'_j=\pair{Jf}{t^j}$, the polynomials
+$\mathsf F_{S'}$ and $\mathsf B_{S'}$ of \eqref{eq:aac-FB} have degrees exactly
+$7$ and $12$ and no common root.
+\end{enumerate}
+The corresponding 1,728 places of $\widetilde\Gamma$ have
+$\ord_{\mathfrak p}\mathcal D_*\ge1$.
+\end{lemma}
+
+\begin{proof}
+The points come from a computation modulo $p=65537$, lifted by Hensel's lemma.
+We first describe how the residues were found; this part is not used in the
+proof. The resultant $\Res_\chi(\Gamma,\disc_\xi\Phi)$, where $\Phi$ is the
+scale sextic with its coefficients divided by their common factor (a constant
+times $\varkappa^2$), has degree $41{,}910$ in $\varkappa$ modulo $p$, and its factors
+of multiplicity one have total degree $1{,}728$ (irreducible factors of degrees
+1, 1, 1, 2, 3, 19, 26, 29, 380 and 1,266; with the undivided coefficients the
+resultant has $580$ more factors $\varkappa$). Let $\mathcal A$ be the reduced
+algebra $\mathbb F_p[\varkappa]$ modulo the product of these factors, a product of
+finite fields of total degree 1,728 over $\mathbb F_p$. The computation gives
+$\bar\chi,\bar\xi\in\mathcal A$ and checks in $\mathcal A$ that
+$\Gamma=\Phi=\Phi_\xi=0$, that the Jacobian
+\[
+ \det\frac{\partial(\Gamma,\Phi,\Phi_\xi)}{\partial(\varkappa,\chi,\xi)}
+ =(\Gamma_\varkappa\Phi_\chi-\Gamma_\chi\Phi_\varkappa)\,\Phi_{\xi\xi}
+\]
+is a unit (the equality uses $\Phi_\xi=0$), and that the quantities in (a)
+and (b), the leading coefficients of $\mathsf F_{S'}$ and $\mathsf B_{S'}$, and
+their resultant at degrees 7 and 12 are units, while the gcd in (c) has degree
+one in every residue field.
+
+Each of the 1,728 geometric residue points is a simple zero of the three
+equations, with coefficients in $\Z_{(p)}$. By the multivariate Hensel
+lemma it lifts to a unique zero with coordinates in the ring of integers of the
+unramified extension of $\Q_p$ with the same residue field. The lifts are
+distinct, since their residues $\bar\varkappa$ are distinct roots of a squarefree
+polynomial. Each lift is an isolated zero of a system with rational
+coefficients, so its coordinates are algebraic over $\Q$. Units reduce to units,
+so (a) and (b) hold at the lift, and dividing the coefficients of $\Phi$ by a
+power of the unit $\varkappa$ does not change its roots. In (c) the leading
+coefficient $K_7\Delta_6$ is a unit, so the degree of the gcd over the local field
+is at most its degree in the residue field; it is at least one because
+$\xi$ is a repeated root. In (d), the leading coefficients are units and the
+resultant reduces to a unit, so it is nonzero and the two polynomials have no
+common root.
+
+At each lift, $\mathcal D(\hat f)=0$ because $\Phi_{\hat f}$ has the repeated root
+$\xi$, and $\hat f_1\hat f_5\ne0$, so $\ord_{\mathfrak p}\mathcal D_*\ge1$ at the
+unique place above the smooth point.
+\end{proof}
+
+The Hensel argument needs no information about the large resultant beyond the
+list of residues; in particular it needs no bound on its degree in
+characteristic zero. The direct checks in $\mathcal A$, including the Jacobian,
+were proposed in \cite[\repo{simplifications/check.py}]{ChatGPTo14} and were
+repeated with independent code by both checks of the shortened argument, at
+$p=65537$ and, in one of them, also at $p=167772161$
+(\repo{realization/checks/o14_simpl_branch2_a},
+\repo{realization/checks/o14_simpl_branch2_b}; \findings{256}).
+The residue data (a)--(d) of all 1,728 points were verified earlier with
+independent code in every residue field, at $p=65537$ and at $p=786433$, and
+modulo two further primes with other code (\findings{231};
+\repo{realization/checks/o14_branch2_a}, \repo{realization/checks/o14_branch2_b}).
+
+\begin{proof}[Proof of \cref{prop:aac-a1}]
+\Cref{tab:aac-count} lists five sets of places of $\widetilde\Gamma$. The first
+three are disjoint by the assignment of each place to its first reason. The 48
+places of \cref{lem:aac-rank} lie over no base. The 1,728 places of
+\cref{lem:aac-simple} have $s_1s_5\ne0$, $\Delta_0\Delta_6\ne0$ and $\varkappa\ne1$,
+so they belong to none of the other four sets. The orders on these sets add up to
+at least $5535$, which by \eqref{eq:aac-5535} is the total. Hence every other
+place has order zero.
+
+Let a pair as in the proposition be given, and consider its left end. By
+\cref{lem:aac-oneend} it is an admissible end $(\varkappa,\chi)$, and by
+\cref{lem:aac-zero} every place above it has positive order of $\mathcal D_*$;
+there the primitive representative is $s=\hat f(\varkappa,\chi)$, with $s_1s_5\ne0$
+and some $\Delta_i(s)\ne0$, and $\varkappa\ne1$. So the place is in none of the first
+four sets, and it is one of the 1,728 places of \cref{lem:aac-simple}. There $c_4$ is a nonzero repeated root of
+$\Phi_{\hat f}$, so $c_4=\xi$ by part (c), and the physical quintic has
+coefficients $f_i=\hat f_i\xi^{5-i}$ up to a scalar. By
+\cref{lem:aac-double}(b) the right end has stage-eleven moments proportional to
+$S'_j=\pair{Jf}{t^j}$, and by \cref{lem:aac-oneend} the right end is ordinary
+$\IIb$ in genuine F2. \Cref{lem:aac-prefix} at the right end requires a
+common root of $\mathsf F_{S'}$ and $\mathsf B_{S'}$, which part (d) of
+\cref{lem:aac-simple} rules out.
+\end{proof}
+
+\begin{table}[htbp]
+\centering
+\caption{The divisor of $\mathcal D_*$ on $\widetilde\Gamma$. Each set of places is
+excluded as an admissible end for the reason given in the first column; the
+simple points are excluded by the opposite end.}
+\label{tab:aac-count}
+\begin{tabular}{lrrl}
+\toprule
+Reason & places & order & source\\
+\midrule
+outer coordinate vanishes & 100 & $\ge2711$ & \cref{lem:aac-bases}\\
+all minors vanish, outer coordinates units & 26 & $\ge600$ & \cref{lem:aac-bases}\\
+forbidden opening $\varkappa=1$ & 8 & $\ge16$ & \cref{lem:aac-bases}\\
+rank-loss orbit of degree 48 & 48 & $\ge480$ & \cref{lem:aac-rank}\\
+simple points, opposite prefix fails & 1728 & $\ge1728$ & \cref{lem:aac-simple}\\
+\midrule
+Total & & $\ge5535$ & $=45\cdot123$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The reasons in \cref{tab:aac-count} are stated for the primitive representative
+$s$ at the place. For 74 of the counted places (all 26 of the second row, all 8
+of the third and 40 of the first) the underlying point of $\Gamma$ has
+$\hat f(\varkappa,\chi)=0$, so $s$ is a limiting shape and not the shape of an end
+(\repo{realization/checks/o14_simpl_branch2_a}). No end sits at such a point, by
+the last paragraph after \cref{lem:aac-oneend}; the proof above uses only that
+at an actual end the representative is $\hat f(\varkappa,\chi)$ itself.
+
+\begin{remark}
+The earlier form of this argument (\cite[\repo{interior/last_pair/README.md}]{ChatGPTo14};
+\findings{231}, \findings{251}, \findings{252}) split the same total as
+$480+1728+2066+1261$, with a charge of $2066$ for vanishing coordinates computed
+from the degrees of 26 projections, and needed in addition that no admissible end
+lies on any of the sixteen base fibres. The first three rows of
+\cref{tab:aac-count} add up to $3327=2066+1261$.
+\end{remark}
+
+\subsection{A2 with independent central columns}\label{ssec:aac-a2}
+
+\begin{proposition}\label{prop:aac-a2}
+No generalized tableau with 24 stages and linear order 14 has two ends of
+type~A2 whose four central columns are independent at both ends.
+\end{proposition}
+
+Here the two ends are coupled through the common central node. By
+\cref{lem:aac-oneend}, each end lies on the regular component or on the
+common-quartic component, so there are three combinations up to reflection:
+regular with regular, common quartic with regular, and common quartic with
+common quartic. All three use one curve, the curve of central pairs, and one
+construction, the norm of a polynomial condition from this curve to the line of
+the central node.
+
+\paragraph{The central curve.}
+The central block of an A2 pair gives eight bilinear equations
+(\cref{lem:central}(b)): $\pair{p}{g}=0$ for
+\begin{equation}\label{eq:aac-eight}
+ p\in\bigl\{(t-\lambda_0)f,\ (t-\lambda_0)tf,\ (t-\lambda_0)Jf,\ (t-\lambda_0)t^2f,\ (t-\lambda_0)tJf,\ J^2f,\ tJ^2f,\
+ J^3f\bigr\},
+\end{equation}
+together with $\pair{Jf}{g}\ne0$. Each equation is bilinear in the coefficient
+vectors of $f$ and $g$, with coefficients polynomial in $\lambda_0$. Let $\mathcal Z$ be
+the set of $(\lambda_0,[f],[g])$ with $\lambda_0\notin\{0,1\}$ and $[f],[g]\in\proj^4$ (the
+projective spaces of quintics in $V_5$) that satisfy \eqref{eq:aac-eight}. We call
+a point of $\mathcal Z$ \emph{admissible} if $f_1f_5g_1g_5\ne0$.
+
+\begin{lemma}[Central curve]\label{lem:aac-central}
+\begin{enumerate}[label=(\alph*)]
+\item Every fibre of $\mathcal Z$ over $\lambda_0\notin\{0,1\}$ is finite.
+\item Every irreducible component of $\mathcal Z$ on which $f_1f_5g_1g_5$ does not
+vanish identically is one and the same component $\mathcal X$, irreducible over $\Q$, of
+degree 40 over the $\lambda_0$-line.
+\item On the normalization $\widetilde{\mathcal X}$ of the closure of $\mathcal X$ in
+$\proj^1\times\proj^4\times\proj^4$, the pullbacks of $\mathcal O(1)$ from the
+two factors $\proj^4$ have degrees $\delta_f\le125$ and $\delta_g\le125$.
+\end{enumerate}
+In particular every admissible point of $\mathcal Z$ lies on $\mathcal X$.
+\end{lemma}
+
+These are exact computations. (a) For each of two auxiliary bilinear forms in
+$(f,g)$, a $126\times126$ determinant in $\lambda_0$ vanishes at every $\lambda_0$ over which some
+point of $\mathcal Z$ also satisfies that form. The two determinants have degree
+350 and gcd supported at $\{0,1\}$. So over every $\lambda_0\notin\{0,1\}$ one of the two
+forms is nonzero on the whole fibre, which is then a closed subset of an affine
+chart of the Segre embedding of $\proj^4\times\proj^4$, hence finite. Since
+$\mathcal Z$ is cut out by eight equations in dimension nine, every component has
+dimension at least one and therefore dominates the $\lambda_0$-line. (b) Adjoin as a ninth
+form a member of the pencil spanned by the two auxiliary forms; the
+$126\times126$ determinant of the nine forms has degree 70 in the pencil
+parameter. Over $\Q(\lambda_0)$ it has ten
+constant roots, with multiplicities at least $1,1,2,2,\dots,5,5$, which
+correspond to the pairs $(f_d,t^{d-6})$ and $(t^{d-6},f_d)$, $7\le d\le11$, with
+the quintics $f_d$ of \cref{prop:rank6}; on every component over one of these
+roots one side keeps a zero outer coefficient. The remaining factor has degree 40
+and is irreducible over $\Q(\lambda_0)$. (c) For a hyperplane in the space of $g$, a
+$70\times70$ determinant in $\lambda_0$ vanishes at the $\lambda_0$-coordinate of every point of
+$\mathcal X$ on that hyperplane. It has degree at most 175 and is divisible by
+$\lambda_0^{30}(\lambda_0-1)^{20}$ for every hyperplane; a general hyperplane meets $\mathcal X$ in
+points with distinct $\lambda_0$, away from $\lambda_0\in\{0,1,\infty\}$, which leaves at most
+125; reflection gives the bound for $f$. By (a) and (b), an admissible point
+lies on a component of $\mathcal Z$ on which $f_1f_5g_1g_5$ does not vanish
+identically, hence on $\mathcal X$. Sources:
+\cite[\repo{interior/end_checks/README.md}]{ChatGPTo14} (``An order-40 curve'', ``All
+admissible middle nodes are covered'') and
+\cite[\repo{interior/last_pair/README.md}]{ChatGPTo14} (``The two hyperplane
+degrees''). Checks: (a) and (b) were recomputed exactly in \findings{233}
+(\repo{realization/checks/o14_a2_quartic_b2}: two determinants with gcd
+$\lambda_0^{50}(\lambda_0-1)^{50}$) and confirmed again in \findings{244}
+(\repo{realization/checks/o14_qi_D_a}); (c) was checked twice in \findings{244}
+(\repo{realization/checks/o14_qi_D_a}, \repo{realization/checks/o14_qi_D_b}: exact kernel chains at
+$\lambda_0=0$ and $\lambda_0=1$).
+
+\paragraph{Norms.}
+Fix the linear forms
+\[
+ \mathsf w_1(p)=p_1+3p_2-4p_3+7p_4+13p_5,\qquad
+ \mathsf w_2(p)=5p_1-2p_2+9p_3+4p_4-7p_5
+\]
+on quintics $p=\sum p_it^i$. Let $\mathsf H_g\in\Z[\lambda_0]$ be the primitive part of
+the $70\times70$ determinant of \cref{lem:aac-central}(c) for the hyperplane
+$\mathsf w_1(g)=0$, divided by $\lambda_0^{30}(\lambda_0-1)^{20}$, and put $\mathsf H_f(\lambda_0)=\mathsf H_g(1-\lambda_0)$.
+The polynomial $\mathsf H_g$ has degree 125 and $\mathsf H_g(0)\mathsf H_g(1)\ne0$; it is the
+norm of the section $\mathsf w_1(g)$ from $\widetilde{\mathcal X}$ to the affine $\lambda_0$-line, that
+is, its roots with multiplicity are the $\lambda_0$-coordinates of the zeros of
+$\mathsf w_1(g)$ on $\widetilde{\mathcal X}$ over finite $\lambda_0$ (\cite[\repo{round4.md}]{ChatGPTo14};
+a direct proof from the exact cover below is in
+\repo{realization/checks/o14_round4_a/CHECK.md}, Section~1, item~3).
+
+For a polynomial $H(\lambda_0,f,g)$ with rational coefficients, homogeneous of degrees
+$k_f$ and $k_g$ in the coefficients of $f$ and $g$ and of degree at most $k_0$ in
+$\lambda_0$, and not identically zero on $\mathcal X$, we define
+\begin{equation}\label{eq:aac-norm}
+ \Norm_H(\lambda_0)=\mathsf H_f(\lambda_0)^{k_f}\mathsf H_g(\lambda_0)^{k_g}\,
+ \Norm_{\Q(\mathcal X)/\Q(\lambda_0)}H\bigl(\lambda_0,f/\mathsf w_1(f),g/\mathsf w_1(g)\bigr).
+\end{equation}
+For a rational function $\phi$ on $\widetilde{\mathcal X}$, the divisor of its norm on the
+affine $\lambda_0$-line is the image of the divisor of $\phi$. Applied to
+$\phi=H/(\mathsf w_1(f)^{k_f}\mathsf w_1(g)^{k_g})$, this shows that $\Norm_H$ is a
+polynomial and that for every finite $\lambda_0^*$
+\begin{equation}\label{eq:aac-normord}
+ \ord_{\lambda_0^*}\Norm_H=\sum_{\mathfrak p\mapsto \lambda_0^*}\ord_{\mathfrak p}H ,
+\end{equation}
+where $\ord_{\mathfrak p}H$ is the order of $H$ as a section, computed with
+primitive local representatives of $f$ and $g$. The divisor of this section has
+degree $40k_0+\delta_fk_f+\delta_gk_g$, so
+\begin{equation}\label{eq:aac-normdeg}
+ \deg\Norm_H\le40k_0+125(k_f+k_g).
+\end{equation}
+In particular, if $H$ vanishes at a point of $\mathcal X$ over $\lambda_0^*$, then
+$\Norm_H(\lambda_0^*)=0$, also when $\mathsf w_1(f)$ or $\mathsf w_1(g)$ vanishes there.
+
+\paragraph{The cuts at the two components.}
+Let $S$ be the stage-eleven moment functional of an end, as in
+\cref{lem:aac-prefix}. For the common-quartic component write
+$f(t)/t=\sum_{i=0}^4\beta_it^i$, so $\beta_4=f_5$, and put
+$m_i=S(J^2t^{i+1})=S_{i+3}/((i+2)(i+3))$ for $0\le i\le4$,
+\[
+ \mathsf b=-\sum_{i=0}^3\beta_im_{i+1},\qquad
+ \mathsf d=-\beta_4\sum_{i=0}^2\beta_im_{i+2}-\beta_3\mathsf b,\qquad
+ \mathcal Q(f;S)=\det\begin{pmatrix}
+ m_0&m_1&m_2&\beta_4m_3\\
+ m_1&m_2&m_3&\beta_4m_4\\
+ m_2&m_3&m_4&\mathsf b\\
+ \beta_4m_3&\beta_4m_4&\mathsf b&\mathsf d
+ \end{pmatrix}.
+\]
+For the regular component let $\mathcal K_4=\det(S_{1+i+j})_{0\le i,j\le3}$,
+and let $\mathcal R(S)$ be the multihomogeneous resultant, in $(G,\xi)$, of
+the three forms $\Theta_G(\xi)$, $\mathsf D-\xi\mathsf E$ and
+$\mathsf U-\xi\mathsf V$ of \cref{lem:aac-prefix} (bidegrees $(3,3)$, $(3,1)$
+and $(4,1)$); it has degree 129 in $S$.
+
+\begin{lemma}[Cuts]\label{lem:aac-cuts}
+\begin{enumerate}[label=(\alph*)]
+\item At an end on the common-quartic component, $\mathcal Q(f;S)=0$.
+\item $\mathcal R(S)=\mathcal I(S)\,\mathcal K_4(S)^{15}$ up to a nonzero rational
+constant, where $\mathcal I$ is a homogeneous polynomial of degree 69 in
+$S_1,\dots,S_7$, irreducible over $\Q$. At every end of
+\cref{lem:aac-oneend}, $\mathcal K_4(S)\ne0$. Hence $\mathcal I(S)=0$ at an end on
+the regular component.
+\end{enumerate}
+\end{lemma}
+
+In (a), $\mathcal Q$ is the Gram determinant of the moment functional on
+$\K[t]/(f/t)$ in the basis $1,t,t^2,\beta_4t^3$ when $\beta_4\ne0$. Let $q_G$ be the
+quotient of $f$ by $t-G$, with the remainder discarded; its coefficients are
+polynomials in $G$. An explicit identity in $\Q[\beta_0,\dots,\beta_4,m_0,\dots,m_4,G]$,
+with no division, writes $\mathcal Q$ as a combination of $f(G)/G$, of
+$S(J^2q_G)$ and of $S(J^2f)$. All three vanish at a common-quartic end: the
+first because $f=(t-G)q_9$, the second because then $q_G=q_9\in U_5(9)$ and so
+$J^2q_9\in U_7(11)$, and the third by \eqref{eq:aac-q2}. In (b), the proof of
+\cref{lem:aac-prefix} shows that the three forms have the common zero
+$(G,c_4)$, so $\mathcal R(S)=0$. The factorization of $\mathcal R$ and the
+polynomial $\mathcal I$ come from the identity
+$\Res_{7,12}(\mathsf F_S,\mathsf B_S)=\mathcal R(S)\Res_{3,3}(\mathsf D,\mathsf E)^3$
+and an order count along the hypersurface $\mathcal K_4=0$; the nonvanishing of
+$\mathcal K_4$ is proved in \cite[\repo{interior/end_checks/README.md}]{ChatGPTo14}
+(``Removing the rank-three Hankel factor''). Both parts were checked twice
+(\findings{238}; \repo{realization/checks/o14_cuts_IQ_a}, \repo{realization/checks/o14_cuts_IQ_b}).
+The cofactor identity in (a) is from \repo{realization/checks/o14_cuts_IQ_b}; the second check found
+in addition that $\mathcal I(S)=0$ follows without $\mathcal K_4\ne0$ outside a
+finite set of node ratios.
+
+With \eqref{eq:aac-SLR}, define on $\mathcal Z$ the polynomials
+\[
+ \mathcal Q_{\mathrm L}=\mathcal Q(f;S^{\mathrm L}),\qquad
+ \mathcal I_{\mathrm L}=\mathcal I(S^{\mathrm L}),\qquad
+ \mathcal I_{\mathrm R}=\mathcal I(S^{\mathrm R}).
+\]
+Their degrees $(k_0;k_f,k_g)$ are $(4;2,4)$, $(69;0,69)$ and $(69;69,0)$, since
+$S^{\mathrm L}$ is bilinear in $\lambda_0$ and $g$ and $S^{\mathrm R}$ in $\lambda_0$ and $f$.
+Reflection of the tableau maps $\mathcal Z$ to itself by
+$(\lambda_0,f,g)\mapsto(1-\lambda_0,g,f)$ and exchanges the two ends; we write
+$\mathcal Q_{\mathrm R}$ for the image of $\mathcal Q_{\mathrm L}$. For a
+parameter $z$ we form the norms
+\begin{equation}\label{eq:aac-psi}
+\begin{aligned}
+ \mathcal N^{\mathrm{mix}}_z
+   &=\Norm_{H}\quad\text{with}\quad
+   H=\mathcal Q_{\mathrm L}\,\mathsf w_1(f)^{67}+z\,\mathcal I_{\mathrm R}\,\mathsf w_1(g)^4,\\
+ \mathcal N^{\mathrm{reg}}_z
+   &=\Norm_{H}\quad\text{with}\quad
+   H=\mathcal I_{\mathrm L}\,\mathsf w_1(f)^{69}+z\,\mathcal I_{\mathrm R}\,\mathsf w_1(g)^{69},\\
+ \mathcal N_{\mathrm L}&=\Norm_{\mathcal Q_{\mathrm L}} .
+\end{aligned}
+\end{equation}
+By \eqref{eq:aac-normdeg} their degrees in $\lambda_0$ are at most
+$40\cdot69+125\cdot73=11{,}885$, $40\cdot69+125\cdot138=20{,}010$ and
+$40\cdot4+125\cdot6=910$. In each of the first two, both summands have the same
+degrees in $f$ and $g$, so the sum is a section, and it vanishes at a point where
+both cuts vanish, for every $z$. By reflection,
+$\Norm_{\mathcal Q_{\mathrm R}}(\lambda_0)$ is a constant multiple of
+$\mathcal N_{\mathrm L}(1-\lambda_0)$, and
+\begin{equation}\label{eq:aac-reflect}
+ \mathcal N^{\mathrm{reg}}_z(1-\lambda_0)=z^{40}\,\mathcal N^{\mathrm{reg}}_{1/z}(\lambda_0)
+\end{equation}
+after a common choice of scalars, since reflection exchanges the two summands in
+each of the 40 factors of the norm and $\mathsf H_f\mathsf H_g$ is symmetric.
+
+\paragraph{Lower bounds at the endpoints and at two inadmissible nodes.}
+For the first two norms, the lower bounds on the gcd come from the endpoints.
+
+\begin{lemma}[Endpoint orders]\label{lem:aac-endpoint}
+In $\Q[\lambda_0,z]$, $\lambda_0^{240}$ divides $\mathcal N^{\mathrm{mix}}_z$, and
+$\lambda_0^{833}(\lambda_0-1)^{833}$ divides $\mathcal N^{\mathrm{reg}}_z$.
+\end{lemma}
+
+The proof is an exact computation of Puiseux expansions of $\mathcal X$ at $\lambda_0=0$
+(\cite[\repo{round4.md}]{ChatGPTo14}). First, $\mathcal X$ is given explicitly over
+$\Q(\lambda_0)$: with $Y=\mathsf w_2(f)/\mathsf w_1(f)$, there are integer polynomials
+$\Lambda(\lambda_0,Y)$, of degree 40 in $Y$, and $\Lambda^f_i(\lambda_0,Y)$, $\Lambda^g_i(\lambda_0,Y)$,
+$1\le i\le5$, such that on $\mathcal X$ the normalized shapes are
+$f/\mathsf w_1(f)=\Lambda^f/\partial_Y\Lambda$ and
+$g/\mathsf w_1(g)=\Lambda^g/(\mathsf H_g\,\partial_Y\Lambda)$ at the roots $Y$ of
+$\Lambda$. These polynomials were reconstructed from 45 primes, but their
+correctness rests only on identities checked exactly in
+$\Q(\lambda_0)[Y]/(\Lambda)$: $\mathsf w_1(\Lambda^f)=\partial_Y\Lambda$,
+$\mathsf w_2(\Lambda^f)=Y\partial_Y\Lambda$, $\mathsf w_1(\Lambda^g)=\mathsf H_g\partial_Y\Lambda$,
+and the eight equations \eqref{eq:aac-eight}. Since $\Lambda$ is squarefree of
+degree 40 and avoids the ten constant values of $Y$ at one specialization of
+$\lambda_0$, its roots give 40 distinct points of $\mathcal X$ over a generic $\lambda_0$, which is all
+of $\mathcal X$. Second, Newton polygons of $\Lambda$ at $\lambda_0=0$ give 19 terminal factors
+that account for all 40 sheets, three of them ramified. On each sheet the orders
+of $\mathcal Q_{\mathrm L}$, $\mathcal I_{\mathrm L}$ and $\mathcal I_{\mathrm R}$
+are bounded below by exact pivoting on truncated series; a block that is zero to
+the working precision contributes only that precision. For $\mathcal I$ the
+computation uses
+$\mathcal I\,\Res_{3,3}(\mathsf D,\mathsf E)^3\mathcal K_4^{15}=
+\Res_{7,12}(\mathsf F_S,\mathsf B_S)$ (up to a constant) and subtracts the orders
+of the two factors on the left only where they are determined exactly. Since
+$\mathsf H_f$ and $\mathsf H_g$ are nonzero at $0$, each sheet contributes to the order of
+a norm at $\lambda_0=0$ the minimum of the bounds for its two summands, multiplied by the
+number of conjugate sheets and divided by the ramification
+index. Summed over the 19 factors, these contributions are 240 for
+$\mathcal N^{\mathrm{mix}}_z$ and 833 for $\mathcal N^{\mathrm{reg}}_z$ (table of the 19
+rows in \cite[\repo{round4.md}]{ChatGPTo14}). Reflection,
+\eqref{eq:aac-reflect}, turns $\lambda_0^{833}$ into $(\lambda_0-1)^{833}$. The
+computation was redone with independent exact code, which found the same 19
+factors and the same bounds (\findings{215};
+\repo{realization/checks/o14_round4_a}), and the 19 rows were confirmed
+numerically by following the 40 sheets to $|\lambda_0|=10^{-10}$
+(\repo{realization/checks/o14_round4_b}).
+
+For the third norm, $\mathcal N_{\mathrm L}$, the lower bound comes from
+inadmissible points of $\mathcal X$ over two nodes. Put
+\[
+ \vartheta_4(\lambda_0)=66\lambda_0^4-132\lambda_0^3+84\lambda_0^2-18\lambda_0+1 ,
+\]
+which is irreducible over $\Q$ and satisfies $\vartheta_4(1-\lambda_0)=\vartheta_4(\lambda_0)$.
+
+\begin{lemma}[Inadmissible zeros of $\mathcal Q_{\mathrm L}$]\label{lem:aac-charges}
+Over each root of $\vartheta_4$ and over $\lambda_0=1/2$, $\mathcal X$ has a point at which $f$
+is a quintic with zero coefficient $f_5$ (the dependent shape of valuation one
+and degree three of \cref{lem:depshapes}), and $\mathcal Q_{\mathrm L}$ has order
+at least two there. Over $\lambda_0=1/2$, $\mathcal X$ also has a point with $f=t^5$, at which
+$\mathcal Q_{\mathrm L}$ has order at least eight. Consequently
+$(2\lambda_0-1)^{10}\vartheta_4(\lambda_0)^2$ divides $\mathcal N_{\mathrm L}$ and
+$\Norm_{\mathcal Q_{\mathrm R}}$.
+\end{lemma}
+
+These orders are exact computations over $\Q$ and the quartic field
+(\cite[\repo{quartic-certificate.md}]{ChatGPTo14}; recomputed exactly with
+independent code in \findings{233}, \repo{realization/checks/o14_a2_quartic_b2},
+and rerun in \findings{215}, \repo{realization/checks/o14_round4_a}). At the
+points with $f_5=0$ neither $f$ nor $g$ is a monomial, so these points lie on no
+component over the ten constant roots of \cref{lem:aac-central}(b), hence on
+$\mathcal X$. The point with $f=t^5$ lies on one of those components as well, and the
+order eight is that of $\mathcal Q_{\mathrm L}$ on the branch of $\mathcal X$ through it,
+computed by following $\mathcal X$ to order seven away from the constant component.
+The divisibility follows from
+\eqref{eq:aac-normord}, and for $\mathcal Q_{\mathrm R}$ from reflection, since
+$2(1-\lambda_0)-1=-(2\lambda_0-1)$.
+
+\paragraph{Upper bounds by reduction modulo a prime.}
+
+\begin{lemma}[Modular gcds]\label{lem:aac-modular}
+\begin{enumerate}[label=(\alph*)]
+\item Modulo $p=1000003$, $\mathcal N^{\mathrm{mix}}_1$ and $\mathcal N^{\mathrm{mix}}_2$
+reduce to polynomials of degree $11{,}885$ with monic gcd $\lambda_0^{240}$, and
+$\mathcal N^{\mathrm{reg}}_1$, $\mathcal N^{\mathrm{reg}}_2$ to polynomials of degree
+$20{,}010$ with monic gcd $\lambda_0^{833}(\lambda_0-1)^{833}$.
+\item Modulo $p=65537$, $\mathcal N_{\mathrm L}$ reduces to a polynomial of degree
+$910$, the gcd of its reductions at $\lambda_0$ and at $1-\lambda_0$ is
+$(2\lambda_0-1)^{10}\vartheta_4^2$ up to a unit, and the quotient
+$\mathcal N_{\mathrm L}/((2\lambda_0-1)^{10}\vartheta_4^2)$ is nonzero at the roots of
+$(2\lambda_0-1)\vartheta_4$ modulo $p$.
+\end{enumerate}
+\end{lemma}
+
+The norms were evaluated at many integer nodes $\lambda_0^*$ modulo $p$ and then
+interpolated. At each node the fibre of $\mathcal Z$ is computed as a
+70-dimensional algebra; the factors belonging to the ten monomial components,
+with their known multiplicities, are removed, which leaves a cyclic algebra of
+dimension 40 with a monic relation for $Y$; the norm of a cut is its resultant
+with this relation. A node is used only if all denominators are units and the
+two parts of the fibre are separated. Under these conditions the value is the
+reduction of the rational norm at $\lambda_0^*$, and interpolation through more nodes
+than the degree bound gives the reduction of the polynomial. For (a), 20,043
+consecutive nodes were used at $p=1000003$
+(\cite[\repo{round4.md}]{ChatGPTo14}); a second implementation found the same
+degrees and gcds at two other primes (\findings{215};
+\repo{realization/checks/o14_round4_b}). For (b), 911 nodes and four further
+check nodes were used (\cite[\repo{quartic-certificate.md}]{ChatGPTo14}); a second
+implementation, with Gr\"obner bases for the fibres, found the same at two other
+primes (\findings{233}; \repo{realization/checks/o14_a2_quartic_b2}).
+
+\begin{proof}[Proof of \cref{prop:aac-a2}]
+Let a pair as in the proposition be given, with central node $\lambda_0^*$ and quintics
+$f,g$. By \cref{lem:aac-w}, $\lambda_0^*\notin\{0,1\}$, and since $f_1f_5g_1g_5\ne0$,
+\cref{lem:aac-central} puts $(\lambda_0^*,f,g)$ on $\mathcal X$. By \cref{lem:aac-oneend} each end
+lies on the regular or the common-quartic component.
+
+\emph{Regular with regular.} By \cref{lem:aac-cuts}(b) at both ends,
+$\mathcal I_{\mathrm L}=\mathcal I_{\mathrm R}=0$ at the point, so
+$\mathcal N^{\mathrm{reg}}_z(\lambda_0^*)=0$ for every $z$, and $\lambda_0^*$ is a root of
+$\gcd(\mathcal N^{\mathrm{reg}}_1,\mathcal N^{\mathrm{reg}}_2)$ in $\Q[\lambda_0]$. By
+\cref{lem:aac-endpoint} this gcd is divisible by $\lambda_0^{833}(\lambda_0-1)^{833}$. By
+\cref{lem:aac-modular}(a) the two polynomials keep their degrees modulo $p$, so
+the reduction of their rational gcd divides the gcd of the reductions and the
+rational gcd has degree at most $1666$. Hence the gcd is
+$\lambda_0^{833}(\lambda_0-1)^{833}$, and $\lambda_0^*\in\{0,1\}$, a contradiction.
+
+\emph{Common quartic with regular.} By reflection we may assume that the left
+end is on the common-quartic component and the right end on the regular one.
+Then $\mathcal Q_{\mathrm L}=\mathcal I_{\mathrm R}=0$ at the point, and the same
+argument with $\mathcal N^{\mathrm{mix}}_z$ gives $\lambda_0^*=0$, a contradiction.
+
+\emph{Common quartic with common quartic.} Now
+$\mathcal Q_{\mathrm L}=\mathcal Q_{\mathrm R}=0$ at the point, so $\lambda_0^*$ is a common
+root of $\mathcal N_{\mathrm L}(\lambda_0)$ and $\mathcal N_{\mathrm L}(1-\lambda_0)$. As before,
+\cref{lem:aac-charges,lem:aac-modular}(b) show that their gcd in $\Q[\lambda_0]$ is
+$(2\lambda_0-1)^{10}\vartheta_4^2$. So $\lambda_0^*=1/2$ or $\vartheta_4(\lambda_0^*)=0$. Write
+$\mathcal N_{\mathrm L}=(2\lambda_0-1)^{10}\vartheta_4^2\,\mathcal M$. If $\mathcal M$ vanished at a
+root of $2\lambda_0-1$ or of the irreducible $\vartheta_4$, that factor would divide
+$\mathcal M$, and its reduction would vanish at the corresponding roots modulo $p$,
+contrary to \cref{lem:aac-modular}(b). Hence $\ord_{\lambda_0^*}\mathcal N_{\mathrm L}$ is
+$10$ if $\lambda_0^*=1/2$ and $2$ if $\vartheta_4(\lambda_0^*)=0$. By \eqref{eq:aac-normord} and
+\cref{lem:aac-charges}, the inadmissible points over $\lambda_0^*$ already have orders
+adding up to these values. The point $(\lambda_0^*,f,g)$ is different from them, because
+$f_1f_5\ne0$, and $\mathcal Q_{\mathrm L}$ vanishes there, so it adds at least
+one more. This contradicts \eqref{eq:aac-normord}.
+\end{proof}
+
+In the last combination the earlier argument
+(\cite[\repo{quartic-certificate.md}]{ChatGPTo14}) also excluded the fibres over
+$\lambda_0=0$ and $\lambda_0=1$ of a system that did not assume $\lambda_0(1-\lambda_0)\ne0$; by
+\cref{lem:aac-w} this is not needed.
+
+Together with \cref{sec:aa-ranks}, \cref{prop:aac-a1,prop:aac-a2} exclude every
+pair of two ends of type~A.
+\endgroup

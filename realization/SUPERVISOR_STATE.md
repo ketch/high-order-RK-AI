@@ -17,7 +17,7 @@ Updated 2026-12-13 evening.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 260
+## Next FINDINGS number: 261
 
 ## Records (explicit, classical order; all exact from order 28 to 41)
 88, 94, 100, 107, 115, 122, 131, 140, 147, 157, 166, 172, 180, 187 at orders 28-41 (FINDINGS 190, 191, 219, 221, 224,
@@ -25,12 +25,13 @@ Updated 2026-12-13 evening.
 
 ## Running agents and what to do when they report
 - **Order-14 write-up (2026-12-14, user: "write it with the simplifications").** LaTeX note `writeup/order14/`
-  (63 pages, compiles clean; not yet committed). All ChatGPT shortenings checked twice (FINDINGS 253-256), A2
-  endpoint orders checked twice exactly (257). Referee review done (`drafting/review/REVIEW.md`, 30 findings, none
-  breaks the proof). Revision 1 applied. Second exact checks of finding 5: sec8 (259) and aac charges (258) done;
-  running: `realization/checks/o14_iib_special_second`. When it reports: FINDINGS 260, resolve the sec8 TODO for finding 5, compile,
-  commit the note (sections, macros, bib, drafting notes; not PDFs/build dirs). `cgpt/order14-24/` (cited as
-  \cite{ChatGPTo14}) is in the public repository at the user's request (2026-12-14).
+  (about 64 pages, compiles clean; draft committed with its drafting records, no PDFs or build folders). ChatGPT's
+  folder `cgpt/order14-24/` (cited as \cite{ChatGPTo14}) is public at the user's request. All shortenings checked
+  twice (FINDINGS 253-256); finding 5 of the review: 257-259 done; 260 (IIβ special places) left transverse
+  centres, moment charts, the four arcs, the count 264, 19 Newton records and five recurrence counts with one exact
+  team computation. Running: `realization/checks/o14_iib_special_third` (workstation was unreachable at launch).
+  When it reports: FINDINGS 261, update the end of the proof of lem:iib-special (sec7), the sec8 status paragraph
+  and its TODO, appA's IIβ row; compile; commit.
 - **Order 14 / 24 stages:** every case excluded and checked twice (FINDINGS 208-240, 243); all quoted inputs Q1-Q24 of
   `realization/checks/o14_quoted_inputs/INVENTORY.md` checked twice (FINDINGS 241, 242, 244-249, 251, 252).
   Corrections for ChatGPT collected in FINDINGS 239-252 (not yet sent; ask the user).

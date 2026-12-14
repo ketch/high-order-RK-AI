@@ -1,0 +1,87 @@
+% Notation table of the order-14 note (consistency editor). Global symbols only;
+% symbols local to one section are declared at the start of that section.
+\section{Notation}\label{app:notation}
+
+The table lists the symbols that keep one meaning in the whole note, and the
+place where each is defined. Symbols that are local to one section are declared
+at the start of that section; symbols that occur only inside one proof are
+local to that proof. A prime denotes a derivative when it is applied to a
+polynomial or a function, and an object of the reflected tableau when it is
+applied to a space, a stage, a node or a functional; the last column of the
+table says which.
+
+\begingroup\small
+\begin{longtable}{@{}p{0.2\textwidth}p{0.6\textwidth}p{0.14\textwidth}@{}}
+\toprule
+Symbol & Meaning & Defined in\\
+\midrule
+\endfirsthead
+\toprule
+Symbol & Meaning & Defined in\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{3}{@{}l}{\emph{Fields, polynomials, pairings}}\\
+$\K$ & field of characteristic zero (blackboard bold; not the end polynomial $K$) & \cref{sec:setting}\\
+$\Q$, $\Z$, $\mathbb F_p$ & rationals, integers, field with $p$ elements; $p$ is a prime outside \cref{sec:setting} & \\
+$\PP_k$, $V_k$ & polynomials of degree at most $k$; $V_k=t\,\PP_{k-1}$ & \cref{sec:set-tableaux}\\
+$\proj^k$ & projective space & \\
+$J$, $J^*$, $\ang f$ & $(Jf)(t)=\int_0^tf$, $(J^*f)(t)=\int_t^1f$, $\ang f=\int_0^1f$ & \cref{sec:set-tableaux}\\
+$\pair fg$ & reflected pairing $\int_0^1f(t)\,g(1-t)\,dt$ & \eqref{eq:set-B}\\
+$\dpair ag$ & derivative pairing $\pair{a'}{g}-a_1g_1/56$ & \cref{sec:bb-pairing}\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{The tableau and its spaces}}\\
+$p$, $n$ & order $p=14$ and number of stages $n=24$ & \cref{sec:setting}\\
+$(A,C,\eta,b)$ & the minimal generalized tableau; $c_i$ its nodes, $a_{ij}$ the entries of $A$ & \cref{sec:set-tableaux}\\
+$e_i$, $\one$ & $i$th coordinate vector; column of ones & \cref{sec:set-tableaux}\\
+$\mathcal W$, $w$, $\tau_w$, $\tau!$ & words in $A,C$; a word; its caterpillar tree; density of a tree $\tau$ & \cref{sec:set-tableaux}\\
+$\mu_j$, $\widehat\mu_j$ & residual columns and rows; $D(1)$ is $b\widehat\mu_1=0$ & \cref{sec:set-tableaux}\\
+$E_\ell$, $F_\ell$, $\hE_k$, $\hF_k$ & word columns, residual columns, word rows, residual rows & \cref{sec:set-tableaux}\\
+$d_\ell$ & $\dim F_\ell$ & \cref{sec:set-tableaux}\\
+$\Piv X$, $\Ann X$ & pivots of a space of columns; annihilator & \cref{sec:set-tableaux}\\
+$\Pi$ & order-reversing permutation matrix & \cref{lem:set-quoted}\\
+prime on $E'_k$, $T'_k(s)$, $c'_i$, $i'$, \dots & object of the reflected tableau; its stage $i$ is stage $25-i$ & \cref{sec:cuts}\\
+$T_k(s)$, $U_k(s)$ & columns of $E_k$ vanishing on stages $1,\dots,s$; their polynomials & \cref{sec:cuts}\\
+$R_k(m)$, $N_r$ & rows on stages $2,\dots,m$ annihilating $F_k$; functional $f\mapsto rf(C)\eta$ of a row $r$ & \cref{sec:cuts}\\
+$K$, $K_j$ & end polynomial $t-27t^2+\dots+429t^7$ and its coefficients & \cref{lem:set-K}\\
+$Z$ & $A^2-CA+AC$ & \cref{sec:set-first}\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Openings and ends}}\\
+$\xi$ & opening node $c_4=c_5$ (in \cref{lem:set-d4}, $c_7$); the scale of an end & \cref{lem:set-quoted}\\
+$r_m$, $N_m$ & row of highest order ending at stage $m\le10$ and its functional; $N_7$, $N_9$ are the stage-seven and stage-nine functionals & \cref{sec:set-first}\\
+$\varkappa$ & opening II: $c_6=c_7$ in units of $\xi$ & \cref{lem:set-opening}\\
+$\chi$ & $c_9$ in units of $\xi$ & \cref{lem:set-gamma}\\
+$\zeta$, $X$ & unscaled nodes $c_6=c_7=\xi\varkappa$ and $c_8=c_9=\xi\chi$ & \cref{sec:ab}\\
+$q$, $x_q$ & opening quartic spanning $U_4(7)$, and its column & \cref{lem:set-opening}\\
+$\Ia,\Ib,\IIa,\IIb$ & opening states (opening I or II, state $\alpha$ or $\beta$); $\gamma$ the exceptional state & \cref{lem:set-opening}\\
+$\varpi$, $\varpi'$ & last pivot of $F_7$ at the left and the right end & \cref{sec:set-first}\\
+P4, Gb, $\varsigma_1,\varsigma_2$ & the two families of $\gamma$ ends; the two nodes of stages $9,\dots,12$ of a Gb end & \cref{lem:set-gamma}\\
+type $\typeA$, type $\typeB$ & $T_5(11)$ a line, or zero & \cref{lem:set-types}\\
+$\varepsilon$ & opening I: $N_7(p)=p'(\xi)+\varepsilon p'(0)$ & \cref{sec:ab}\\
+$\varrho$ & factor in the stage-nine relations \eqref{eq:stage9} & \cref{sec:ab}\\
+$\Upsilon(z)$ & $z^3(6z^2-15z+10)$ & \cref{sec:ab}\\
+A1, A2 & the two subcases of two type-A ends & \cref{sec:cases}\\
+branch~1, branch~2 & A1 with exactly one, respectively no, central node in $\{0,1\}$ & \cref{sec:cases}\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Shared by \cref{sec:ab,sec:aa-ranks,sec:aa-curves}} (elsewhere $x$, $f$, $y$, $g$ are generic)}\\
+$x$, $f$ & tail of a type-A end, and its quintic & \cref{sec:ab}\\
+$y$, $g$ & row whose reflected column is the right tail, and the right quintic & \cref{sec:aa-ranks}\\
+$\lambda_1,\lambda_2$; $\lambda_0$ & central nodes $c_{12},c_{13}$ in A1; common central node in A2 & \cref{lem:A1A2}\\
+$h$ & opening quintic in $U_5(9)$: $Jq$ in state $\alpha$, $(t-X)q$ in state $\beta$ & \cref{sec:aa-one-end}\\
+$Q_2(f)$ & $\spn\{f,tf,t^2f,Jf,tJf,J^2f\}$ & \cref{sec:aa-one-end}\\
+F4, F2, $G$ & the two flags of a type-A end; the double node $c_{10}=c_{11}$ of genuine F2 & \cref{lem:flags}\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Shared by \cref{sec:bb,sec:iib}}}\\
+$\omega_2,\omega_1$ & double and simple node of the block on stages $13$--$15$ & \cref{sec:bb}\\
+tilde & object of this kind at the left end, in the reflected tableau & \cref{sec:bb}\\
+$\mathcal U$, $L$, $\Psi$ & plane of polynomials of $T_6(12)$; its node operator; the reflected trace & \cref{sec:bb-plane,sec:bb-pairing}\\
+$\Omega_2,\Omega_1$, $\nu_j$ & source nodes and moments in units of $\xi$ & \cref{sec:bb-normalized}\\
+$u_1,u_2$, $\mathcal C$, $\mathcal S$ & coordinates of a source curve, its equation, its normalization & \cref{sec:bb-sources}\\
+$\Xi$, $\mathbf y$, $\mathbf z$ & the determinant that controls the poles of $\Psi$, and its moment vectors & \cref{sec:bb-identity}\\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Pointers}}\\
+\findings{$n$} & item $n$ of \texttt{FINDINGS.md} in \cite{HighOrderRKAI} & \cref{sec:intro}\\
+\repo{realization/checks/...} & folder of a check in \cite{HighOrderRKAI}; \cite[file]{ChatGPTo14} is a file of \texttt{cgpt/order14-24/} & \\
+\end{longtable}
+\endgroup

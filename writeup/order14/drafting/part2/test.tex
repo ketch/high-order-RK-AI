@@ -1,0 +1,46 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable}
+\usepackage{tikz}
+\usetikzlibrary{trees,positioning}
+\usepackage{enumitem}
+\usepackage{url}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage[nameinlink,capitalise]{cleveref}
+\setlist{topsep=2pt,itemsep=2pt}
+
+\input{../../macros}
+
+\title{No explicit Runge--Kutta method with 24 stages has order 14}
+\author{Working notes}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We show that no explicit Runge--Kutta method with 24 stages, real or complex,
+has order 14, even when order is required only for linear non-autonomous
+problems $y'=M(t)y$. Together with a known 25-stage method of classical order 14,
+this shows that order 14 requires exactly 25 stages. The proof is a case analysis.
+The cases that are not settled by hand are settled by exact computations over
+$\mathbb Q$, by finite-field computations lifted by Hensel's lemma, and by
+degree counts on algebraic curves.
+\end{abstract}
+
+%\input{sections/sec1_intro}
+%\input{sections/sec2_setting}
+\input{../../sections/sec3_ab}
+\input{../../sections/sec4_aa_ranks}
+%\input{sections/sec5_aa_curves}
+%\input{sections/sec6_bb}
+%\input{sections/sec7_iib}
+%\input{sections/sec8_verification}
+
+\bibliographystyle{plain}
+\bibliography{refs,test_stub}
+
+\appendix
+%\input{sections/appA_cases}
+
+\end{document}

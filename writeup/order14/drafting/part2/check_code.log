@@ -1,0 +1,56 @@
+== chk1.py
+K pairings [0, 0, 0, 0, 0, 0] 1 1 kappa 1/56
+mom 1/25200 1/25200
+sym 1/105 1/105
+J2q*60 2*t**6 - 6*t**5 + 5*t**4
+120J2q -10*Y*c**2*t**3 + 15*Y*c*t**4 - 6*Y*t**5 + 5*c**2*t**4 - 9*c*t**5 + 4*t**6
+a check k**3*(6*k**2 - 15*k + 10)
+== chk2.py
+gcd L(P),L(D): Poly(1, x, domain='ZZ')
+Ib ids 0 0
+IIa ids 0 0
+A2dep m 1 resid 0 f [1, -14, 56, -84, 42]
+A2dep m 2 resid 0 f [1, -7, 14, -42/5]
+A2dep m 3 resid 0 f [1, -7/2, 14/5]
+A2dep m 4 resid 0 f [1, -7/5]
+== chk3.py
+F {1: 1, 2: 1, 3: (z + 1)/4, 4: (z + 1)*(2*z + 1)/48, 5: (z + 1)*(2*z + 1)*(3*z + 1)/1920}
+det first five rows -(z + 1)/5760
+7 f coeffs [1, -14, 56, -84, 42]
+   rank Q2(f)+K: 5 5
+8 f coeffs [1, -16, 72, -120, 66]
+   rank Q2(f)+K: 5 5
+9 f coeffs [1, -18, 90, -165, 99]
+   rank Q2(f)+K: 5 5
+10 f coeffs [1, -20, 110, -220, 143]
+   rank Q2(f)+K: 5 5
+11 f coeffs [1, -22, 132, -286, 1001/5]
+   rank Q2(f)+K: 5 5
+== chk4.py
+m 1 resid 0 F5 (beta - 12)*(beta - 11)*(beta - 10)*(beta - 9)/120
+  det factor: 1/78838240738420228720951296000000000 [(1, 0, 1), (1, 0, 2), (1, 1, 6), (10, 10, 1)]
+  lc in lam 37102665600
+m 2 resid 0 F5 (beta - 12)*(beta - 11)*(beta - 10)/60
+  det factor: 1/6569853394868352393412608000000000 [(1, 0, 1), (1, 0, 2), (1, 1, 6), (5, 5, 1)]
+  lc in lam 240240
+== chk5.py
+t^1 coeff -a0*f1*w
+2 True
+3 True
+4 True
+5 True
+6 True
+7 True
+ident 0
+Ia 0
+Jq/t^3 (10*c**2 - 15*c*t + 6*t**2)/30
+IIa val2 gcd y**7*(y - 1)**5*(6*y**2 - 15*y + 10)
+== chk6.py
+{2: (2*x - 1)*(2*x**2 - 2*x - 1), 3: x*(6*x**2 - 10*x + 1), 4: 2*x**2*(4*x - 7), 5: 10*x**2*(x - 2), 6: 5*x**2*(2*x - 5)}
+gcd x**2*(x - 1)**2
+at x=0 [1, 0, 0, 0, 0] x=1 [-1, -3, -6, -10, -15]
+== chk7.py
+1 gcd of 4x4 minors (beta - 10)*(beta - 9)**2
+  rank (t^2-t)F' with S_F 3
+2 gcd of 4x4 minors (beta - 11)*(beta - 10)**2
+  rank (t^2-t)F' with S_F 3

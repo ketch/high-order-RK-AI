@@ -1,0 +1,804 @@
+\begingroup\sloppy
+\section{B--B pairs}\label{sec:bb}
+
+In this section both ends of the tableau have type B. We exclude nine of the ten unordered pairs of opening states;
+the tenth, $\IIb$--$\IIb$, is excluded in \cref{sec:iib} with the tools prepared here. At the end of the section we
+also exclude the two gamma families P4 and Gb set aside in \cref{sec:cases}.
+
+The argument has three steps. First (\cref{sec:bb-plane,sec:bb-pairing}) we show that the polynomials of the
+columns supported on the last twelve stages form a plane $\mathcal U\subset V_6$ that is fixed by the stage-nine
+functional of the right end and three scalars, and that this plane determines the corresponding plane
+$\widetilde{\mathcal U}$ at the left end. The left end must then satisfy a scalar identity of its own, and we write
+it as the vanishing of one function $\Psi$, the \emph{reflected trace}, of the data of the right end alone. Second
+(\cref{sec:bb-normalized,sec:bb-sources}) we write the data of one end in normalized coordinates. For each opening
+state the admissible data lie on one irreducible curve, apart from finitely many points that are excluded
+separately. Third (\cref{sec:bb-identity,sec:bb-nine}) we prove, for the states $\Ia,\Ib,\IIa$, a polynomial
+identity $\Psi Q=\mathcal G(u_1)\,\partial_{u_2}\mathcal C$ on the curve $\mathcal C$ by exhibiting more zeros of
+$\Psi Q-\mathcal G\,\partial_{u_2}\mathcal C$ than its pole divisor allows. At a physical point $\Psi=0$ and
+$\partial_{u_2}\mathcal C\ne0$, so $\mathcal G(u_1)=0$, and above the finitely many roots of $\mathcal G$ every candidate fails
+the opening conditions of the other end.
+
+We order the opening states as $\Ia,\Ib,\IIa,\IIb$. By the reflection lemma of \cite{shortproofs} we
+may put on the right the end whose state comes first in this order. We call the right end the \emph{source}. Sources
+$\Ia$, $\Ib$ and $\IIa$ then cover four, three and two pairs, respectively; source $\IIb$ covers only
+$\IIb$--$\IIb$.
+
+\paragraph{Notation.} We use $V_k=t\PP_{k-1}$, the end polynomial $K$ and the pairing $\pair\cdot\cdot$ of
+\cref{sec:setting}: $K\in V_7$, $\pair{K}{g}=0$ for $g\in V_6$, $K'(0)=K(1)=1$ and $\pair{K}{1}=\ang K=1/56$
+(\cref{lem:set-K}). For a polynomial $a$ we write $a_1=a'(0)$ for its linear coefficient. For the objects
+introduced in this section a tilde, not a prime, marks the corresponding object of the reflected tableau, since
+primes denote derivatives here; reflected polynomials use the reflected time. The nodes of the block on stages
+$13$--$15$ are $\omega_2$ (double) and $\omega_1$ (simple), and those of the block on stages $10$--$12$, read in
+the reflected time, are $\widetilde\omega_2,\widetilde\omega_1$. For a scalar $\omega$ put
+\[
+ \mathcal D_\omega a=(t-\omega)a'+\omega a_1K' .
+\]
+The symbols $x_{\rm d}$, $x_{\rm s}$, $\Gamma$, $r_{\rm d}$, $r_{\rm s}$, $f$, $\phi$, $\sigma$, $\varphi$, $\mathcal U$, $L$, $\mathcal T$, $\widetilde S$, $\Psi$, $\nu_j$, $m_j$, $\Omega_1$, $\Omega_2$, $\theta_j$, $P_6$, $P_7$, $\upsilon_i$, $u_1$, $u_2$, $\mathcal C$, $\mathcal S$, $\mathcal E$, $\upsilon$, $\Delta$, $\mathcal C_{\IIb}$, $Q$, $\mathcal G$, $\Xi$, $\mathbf y$, $\mathbf z$, $\Sigma$, $\Sigma_2$, $\Sigma'$, $\mathcal J$, $o_P$ are local
+to this section and to \cref{sec:iib}, where they keep their meaning. The other symbols of this section are local to the
+lemma or proof in which they appear.
+
+We use the following facts from \cref{sec:setting}, valid at each end in an opening state. By
+\cref{lem:set-pivots}, the pivots of $F_7$ are $2,\dots,10$, the polynomial map is injective on $T_7(s)$ for
+$s\ge10$ and on $T_6(s)$ for $s\ge8$, $\dim T_6(12)=2$, $T_6(14)=0$, $\dim T_7(12)=5$, $\dim T_7(15)=2$, and
+$T_7(16)$ is spanned by the last coordinate vector; let $x_K$ be its multiple with polynomial $K$
+(\cref{lem:set-K}). By \cref{lem:set-tight}, $E_7=\Ann(\hF_6)$, so after reflection a column of $T_7(15)$ is a row
+of the reflected tableau that annihilates $F'_6$ and is supported on its first nine stages. Discarding the first
+entry gives an element of the one-dimensional space $R'_6(9)$ of such rows supported on stages $2,\dots,9$, whose
+functional on $V_6$ is the \emph{stage-nine functional} $N_9$ of that end (\cref{sec:set-first}). Finally
+$\dim E'_5=11$ (\cref{lem:set-tight}), $\dim T'_5(9)=2$ (\cref{lem:set-types}), $\dim E'_4=8$ and $T'_4(8)=0$.
+
+\subsection{The plane of a B end}\label{sec:bb-plane}
+
+By \cref{prop:bbblocks}, in a B--B pair the restriction of $A$ to each of the blocks $10$--$12$ and $13$--$15$ has square
+zero and rank one, each block has a double node carrying the chain of $A$ and a different simple node, and the
+spectra of the two blocks are disjoint: $\widetilde\omega+\omega\ne1$ for every node $\omega$ of the right block and
+$\widetilde\omega$ of the left one. A change of basis inside the block (\cref{lem:invline}) lets us order stages
+$13,14,15$ as chain input at $\omega_2$, simple node $\omega_1$, chain output at $\omega_2$. Then the only nonzero
+entry of $A$ inside the block is $a_{15,13}$.
+
+Since $T_6(14)=0$, evaluation at stages $13,14$ is injective on the plane $T_6(12)$, and there is a basis
+$x_{\rm d},x_{\rm s}$ of $T_6(12)$ with $(x_{\rm d})_{13}=(x_{\rm s})_{14}=1$ and
+$(x_{\rm d})_{14}=(x_{\rm s})_{13}=0$. Let $Z=A^2-CA+AC$ be the operator of \cref{sec:set-first}; by \cref{lem:set-rows}(b),
+$ZE_\ell\subseteq F_{\ell+2}$.
+
+\begin{lemma}\label{lem:bb-identities}
+There are a $2\times2$ matrix $\Gamma=(\Gamma_{ij})_{i,j\in\{{\rm d},{\rm s}\}}$ and scalars $r_{\rm d},r_{\rm s}$
+with
+\begin{align}
+ (C-\omega_2)x_{\rm d}&=\Gamma_{\rm dd}Ax_{\rm d}+\Gamma_{\rm ds}Ax_{\rm s}+r_{\rm d}x_K, &
+ (C-\omega_1)x_{\rm s}&=\Gamma_{\rm sd}Ax_{\rm d}+\Gamma_{\rm ss}Ax_{\rm s}+r_{\rm s}x_K, \label{eq:bb-first}\\
+ (C-\omega_2)Ax_{\rm d}&=(1+\Gamma_{\rm dd})A^2x_{\rm d}+\Gamma_{\rm ds}A^2x_{\rm s}, &
+ (C-\omega_1)Ax_{\rm s}&=\Gamma_{\rm sd}A^2x_{\rm d}+(1+\Gamma_{\rm ss})A^2x_{\rm s}. \label{eq:bb-second}
+\end{align}
+Moreover $Ax_{\rm d}$ and $Ax_{\rm s}$ vanish through stage $14$, $(Ax_{\rm d})_{15}=a_{15,13}\ne0$,
+$(Ax_{\rm s})_{15}=0$, and $\Gamma_{\rm dd}=0$.
+\end{lemma}
+
+\begin{proof}
+The seven columns $x_K,x_{\rm d},x_{\rm s},Cx_{\rm d},Cx_{\rm s},Ax_{\rm d},Ax_{\rm s}$ lie in $T_7(12)$, which has
+dimension five, so they satisfy at least two independent linear relations. Since $x_{\rm d},x_{\rm s}$ vanish
+through stage $12$ and $a_{14,13}=0$, the columns $Ax_{\rm d},Ax_{\rm s}$ vanish at stages $13,14$, and so does
+$x_K$. A relation whose coefficients on $Cx_{\rm d},Cx_{\rm s}$ vanish therefore has zero coefficients on
+$x_{\rm d},x_{\rm s}$, by stages $13,14$. What remains is a relation $\alpha x_K+A(\beta_{\rm d}x_{\rm d}+\beta_{\rm
+s}x_{\rm s})=0$; its polynomial has linear coefficient $\alpha$, so $\alpha=0$, and then $\beta=0$ because the
+polynomial map is injective on $T_7(12)$ and on $T_6(12)$. Hence a relation is determined by its two coefficients
+on $Cx_{\rm d},Cx_{\rm s}$, and for each choice of these coefficients there is one. Reading the coefficients of
+$x_{\rm d},x_{\rm s}$ at stages $13,14$ gives \eqref{eq:bb-first}.
+
+The column $Zx_{\rm d}$ lies in $F_8$. On stages $13$--$15$ the restriction of $Z$ is
+zero (\cref{prop:bbblocks}(a)), so $Zx_{\rm d}$ vanishes through stage $15$. Since $5+8\le13$, the rows
+of $\hE_5$ annihilate $Zx_{\rm d}$. By reflection these rows have rank $\dim E'_5-\dim
+T'_5(9)=9$ on the last nine stages, so $Zx_{\rm d}=0$; likewise $Zx_{\rm s}=0$. Multiply \eqref{eq:bb-first} by
+$A$ and use $Ax_K=0$ to get $ACx_{\rm d}=\omega_2Ax_{\rm d}+\Gamma_{\rm dd}A^2x_{\rm d}+\Gamma_{\rm ds}A^2x_{\rm s}$,
+and similarly for $x_{\rm s}$. Since $CAx=A^2x+ACx$ for $x\in\{x_{\rm d},x_{\rm s}\}$ by $Zx=0$, this is \eqref{eq:bb-second}.
+
+The stated entries of $Ax_{\rm d},Ax_{\rm s}$ follow from the support of $x_{\rm d},x_{\rm s}$ and the single
+internal edge. At stage $15$, where $c_{15}=\omega_2$, the first identity in \eqref{eq:bb-first} reads
+$0=\Gamma_{\rm dd}a_{15,13}$.
+\end{proof}
+
+\begin{lemma}[Boundary]\label{lem:bb-boundary}
+$a_{16,15}\ne0$, $c_{16}\notin\{\omega_1,\omega_2\}$, $\Gamma_{\rm sd}\ne0$, and $(\omega_2-\omega_1)(x_{\rm
+s})_{15}\ne0$. The same holds at the other end after reflection.
+\end{lemma}
+
+\begin{proof}
+We first show that the second-order columns are not zero. If $x\in T_6(12)$ is nonzero with polynomial $\psi$, then
+$\psi\in V_6$ and $J^2\psi=t^3\psi_0$ with $0\ne\psi_0\in\PP_5$. The rows of $\hE_5$ pair with $A^2x\in E_8$ through
+the pairing identity of \cite{shortproofs}, and their row polynomials span $\PP_5$. The Gram matrix of the weight $t^3$ on $\PP_5$ is
+nonsingular, so some row of $\hE_5$ does not annihilate $A^2x$, and $A^2x\ne0$.
+
+\emph{Step 1: $(\omega_2-c_{16})a_{16,15}\ne0$.} Suppose not. The columns $Ax_{\rm d},Ax_{\rm s}$ start at stage
+$15$, and $Z_{16,15}=(\omega_2-c_{16})a_{16,15}=0$, so $ZAx_{\rm d},ZAx_{\rm s}\in F_9$ vanish through stage
+$16$. They are annihilated by $\hE_4$ (since $4+9\le13$), whose rows have rank
+$\dim E'_4-\dim T'_4(8)=8$ on the last eight stages. Hence $ZAx_{\rm d}=ZAx_{\rm s}=0$. Let $j$ be
+the first stage at which the pair $(A^2\mathbf x)_j=((A^2x_{\rm d})_j,(A^2x_{\rm s})_j)$ is nonzero, where
+$\mathbf x=(x_{\rm d},x_{\rm s})$. For $i<j$,
+\eqref{eq:bb-second} at stage $i$ shows that $((Ax_{\rm d})_i,(Ax_{\rm s})_i)$ is an eigenvector of
+$\operatorname{diag}(\omega_2,\omega_1)$ with eigenvalue $c_i$; since $\omega_1\ne\omega_2$, only the component
+$x_{\rm d}$ can be nonzero if $c_i=\omega_2$, only $x_{\rm s}$ if $c_i=\omega_1$, and none otherwise. If
+$(Ax_{\rm e})_i\ne0$ for some $i<j$ and ${\rm e}\in\{{\rm d},{\rm s}\}$, then \eqref{eq:bb-first} at stage $i$
+(where $x_K$ vanishes) gives $\Gamma_{\rm ee}=0$. At stage $j$, $(A^3\mathbf x)_j=0$, so the stage-$j$ entry of $ZA\mathbf x=0$
+reads $c_j(A^2\mathbf x)_j=\sum_{i<j}a_{ji}c_i(A\mathbf x)_i=\operatorname{diag}(\omega_2,\omega_1)(A^2\mathbf x)_j$. Thus $(A^2\mathbf x)_j$ is
+supported on one component ${\rm e}$ with node $c_j$, and $\Gamma_{\rm ee}=0$ because
+$(A^2x_{\rm e})_j=\sum_{i<j}a_{ji}(Ax_{\rm e})_i\ne0$. Now component ${\rm e}$ of \eqref{eq:bb-second} at stage
+$j$ reads $0=(A^2x_{\rm e})_j$, a contradiction.
+
+\emph{Step 2: $\Gamma_{\rm sd}\ne0$.} The column $Ax_{\rm s}$ vanishes through stage $15$, so $ZAx_{\rm s}$ vanishes
+through stage $16$ and the argument of Step 1 gives $ZAx_{\rm s}=0$ without any assumption. Suppose
+$\Gamma_{\rm sd}=0$, and let $j$ be the first stage with $(A^2x_{\rm s})_j\ne0$. By the second identity in
+\eqref{eq:bb-second}, every nonzero entry $(Ax_{\rm s})_i$ with $i<j$ has $c_i=\omega_1$; there is at least one,
+and there the second identity in \eqref{eq:bb-first} gives $\Gamma_{\rm ss}=0$. At stage $j$,
+$ZAx_{\rm s}=0$ gives $(\omega_1-c_j)(A^2x_{\rm s})_j=0$, so $c_j=\omega_1$, and \eqref{eq:bb-second} gives
+$0=(A^2x_{\rm s})_j$, a contradiction.
+
+\emph{Step 3.} At stage $16$, $(A^2x_{\rm d})_{16}=a_{16,15}a_{15,13}=:\rho_0\ne0$ and $(A^2x_{\rm s})_{16}=0$. By
+\eqref{eq:bb-second} and $\Gamma_{\rm dd}=0$,
+\[
+ (c_{16}-\omega_2)(Ax_{\rm d})_{16}=\rho_0,\qquad (c_{16}-\omega_1)(Ax_{\rm s})_{16}=\Gamma_{\rm sd}\rho_0 ,
+\]
+and both right sides are nonzero. At stage $15$ the second identity in \eqref{eq:bb-first} gives
+$(\omega_2-\omega_1)(x_{\rm s})_{15}=\Gamma_{\rm sd}a_{15,13}\ne0$.
+\end{proof}
+
+\begin{proposition}[The plane]\label{prop:bb-plane}
+Let $f$ be the polynomial of $x_{\rm s}$ and $\mathcal U\subset V_6$ the polynomial image of $T_6(12)$. Put
+$\sigma=1-\Gamma_{\rm ss}$ and $\phi=\mathcal D_{\omega_1}f+\sigma f$. Then:
+\begin{enumerate}[label=(\alph*)]
+\item $\mathcal U=\spn\{f,\phi\}$, and $f,\phi$ are independent;
+\item there is $\varphi\in\K$ with $(\mathcal D_{\omega_2}+1)\phi=\varphi f$ (the \emph{scalar identity});
+\item the stage-nine functional of the right end is a nonzero multiple of $g\mapsto\pair{Jf}{g}$ on $V_6$, and the
+map $f\mapsto\pair{Jf}{\cdot}|_{V_6}$ is injective on $V_6$, with matrix $\bigl(i!\,j!/(i+j+2)!\bigr)_{1\le
+i,j\le6}$ in the monomial bases.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) Let $f_{\rm d}$ be the polynomial of $x_{\rm d}$. The polynomial form of the second identity in
+\eqref{eq:bb-first} is $(t-\omega_1)f=\Gamma_{\rm sd}Jf_{\rm d}+\Gamma_{\rm ss}Jf+r_{\rm s}K$. Comparing linear
+coefficients gives $r_{\rm s}=-\omega_1f_1$, and differentiating gives $\Gamma_{\rm sd}f_{\rm d}=\phi$. Since
+$\Gamma_{\rm sd}\ne0$ by \cref{lem:bb-boundary} and the polynomial map is injective on $T_6(12)$, the claims follow.
+
+(b) The first identity in \eqref{eq:bb-first}, with $\Gamma_{\rm dd}=0$, times $\Gamma_{\rm sd}$, gives
+$(t-\omega_2)\phi=\Gamma_{\rm sd}\Gamma_{\rm ds}Jf+\Gamma_{\rm sd}r_{\rm d}K$, and the linear coefficient gives
+$\Gamma_{\rm sd}r_{\rm d}=-\omega_2\phi_1$. Differentiating $(t-\omega_2)\phi+\omega_2\phi_1K=\varphi Jf$, with
+$\varphi=\Gamma_{\rm sd}\Gamma_{\rm ds}$, gives (b).
+
+(c) The column $Ax_{\rm s}$ lies in $T_7(15)$ and is nonzero at stage $16$ (Step 3 above). By the facts recalled
+at the start of the section, after reflection and removal of its last entry it is a nonzero row in the
+one-dimensional space that defines the stage-nine functional. Its value on a reflected column with polynomial
+$g\in V_6$ is $\pair{Jf}{g}$ by the pairing identity and the reflection lemma of \cite{shortproofs} (total length
+$7+6=13$); the removed entry contributes nothing since its node is zero and $g(0)=0$. The matrix has entries
+$\pair{Jt^i}{t^j}=i!\,j!/(i+j+2)!$. If $\pair{Jf}{V_6}=0$, then $Jf\in V_7$ is a multiple of $K$, the only element of
+$V_7$ that annihilates $V_6$ (\cref{lem:set-K}); since $Jf$ has zero linear coefficient and $K_1=1$, $f=0$.
+\end{proof}
+
+The scalars $\omega_1,\omega_2,\sigma,\varphi$ and the polynomial $f$ (up to a factor) are thus determined by the
+right end. The basis $(f,\phi)$ diagonalizes the node action: $\mathcal D_{\omega_1}f\in\mathcal U$ and
+$\mathcal D_{\omega_2}\phi=\varphi f-\phi\in\mathcal U$. Write $L$ for the linear map of $\mathcal U$ with
+$Lf=\omega_1f$ and $L\phi=\omega_2\phi$; it has the distinct eigenvalues $\omega_1,\omega_2$, and every
+$a\in\mathcal U$ satisfies
+\begin{equation}\label{eq:bb-node-op}
+ ta'-(La)'+(La)_1K'\in\mathcal U,
+\end{equation}
+because this map is linear in $a$ and equals $\mathcal D_\omega a$ on an eigenvector with eigenvalue $\omega$. The
+same construction at the left end, in the reflected tableau, gives $\widetilde{\mathcal U}$,
+$\widetilde f,\widetilde\phi$, $\widetilde\sigma,\widetilde\varphi$ and $\widetilde L$ with eigenvalues
+$\widetilde\omega_1,\widetilde\omega_2$.
+
+\subsection{The two planes and the derivative pairing}\label{sec:bb-pairing}
+
+Integration by parts gives, for $a,g\in V_7$,
+\begin{equation}\label{eq:bb-ibp}
+ \begin{gathered}
+ \pair{Ja}{g}=\pair{a}{Jg},\qquad \pair{a'}{g}=\pair{a}{g'},\qquad \pair{K'}{g}=g_1/56,\\
+ \pair{ta'}{g}=\pair{a'}{g}-\pair{a}{tg'}-\pair{a}{g},
+ \end{gathered}
+\end{equation}
+and $\pair ag=\pair ga$. For the third identity write $\pair{K'}{g}=\pair{K}{g'}$ and note
+$g'-g_1\in V_6$, which $K$ annihilates.
+
+\begin{lemma}[Mutual moments]\label{lem:bb-mutual}
+For $a\in\mathcal U$ and $g\in\widetilde{\mathcal U}$, $\pair ag=\pair{ta}{g}=\pair{Ja}{g}=0$. Moreover
+$\widetilde{\mathcal U}=\Ann_{V_6}(\mathcal U+J\mathcal U)$ and $\mathcal U=\Ann_{V_6}(\widetilde{\mathcal
+U}+J\widetilde{\mathcal U})$, where $\Ann_{V_6}$ denotes the annihilator in $V_6$ under $\pair\cdot\cdot$.
+\end{lemma}
+
+\begin{proof}
+The columns of $T_6(12)$, and their images under $C$ and $A$, are supported on stages $13$--$24$; the rows
+corresponding to $T'_6(12)$ are supported on stages $1$--$12$. Their products vanish, and by
+the pairing identity of \cite{shortproofs}, with total length at most $13$ these products are the three pairings. For the second claim, the
+four polynomials of $\widetilde{\mathcal U}+J\widetilde{\mathcal U}$ are independent modulo $K$: as in the proof of
+\cref{lem:bb-identities}, the entries at the input and simple stages of the left block kill the coefficients on
+$T'_6(12)$, the linear coefficient kills that of $K$, and the polynomial map is injective. Since $K$ spans the
+kernel of $g\mapsto\pair{\cdot}{g}|_{V_6}$ on $V_7$, the four functionals they define on $V_6$ are independent.
+Their common kernel has dimension two and contains $\mathcal U$ by the first claim and \eqref{eq:bb-ibp}. The other
+equality follows by reflection.
+\end{proof}
+
+Define on $\mathcal U\times\widetilde{\mathcal U}$ the \emph{derivative pairing}
+$\dpair ag=\pair{a'}{g}-a_1g_1/56$ and the companion $\mathcal T(a,g)=\pair{ta'}{g}$; note
+$\dpair ag=\dpair ga$ by \eqref{eq:bb-ibp}.
+
+\begin{lemma}[Four entries]\label{lem:bb-four}
+For all $a\in\mathcal U$ and $g\in\widetilde{\mathcal U}$,
+\begin{equation}\label{eq:bb-four}
+ \dpair ag-\dpair{La}{g}-\dpair{a}{\widetilde Lg}=-a_1g_1/56 .
+\end{equation}
+In particular, for eigenvectors with eigenvalues $\omega,\widetilde\omega$,
+$(1-\omega-\widetilde\omega)\dpair ag=-a_1g_1/56$, and $\mathcal T(a,g)=\omega\,\dpair ag$.
+\end{lemma}
+
+\begin{proof}
+Both sides are bilinear, so it suffices to take eigenvectors. Expanding with \eqref{eq:bb-ibp} gives the polynomial
+identity
+\[
+ (1-\omega-\widetilde\omega)\dpair ag+\tfrac1{56}a_1g_1=\pair ag+\pair{\mathcal D_\omega a}{g}+\pair{a}{\mathcal
+ D_{\widetilde\omega}g},
+\]
+valid for all $a,g\in V_7$ and scalars $\omega,\widetilde\omega$. The right side vanishes by \cref{lem:bb-mutual},
+since $\mathcal D_\omega a\in\mathcal U$ and $\mathcal D_{\widetilde\omega}g\in\widetilde{\mathcal U}$. Likewise
+$0=\pair{\mathcal D_\omega a}{g}=\mathcal T(a,g)-\omega\dpair ag$.
+\end{proof}
+
+\begin{lemma}[No consecutive monomials]\label{lem:bb-monomials}
+For $2\le m\le6$, $\mathcal U$ does not contain both $t^{m-1}$ and $t^m$.
+\end{lemma}
+
+\begin{proof}
+Let $x,v\in T_6(12)$ have polynomials $t^{m-1},t^m$. The columns $Cx-v$ and $Cv-(m+1)Av$ lie in $E_7$, have
+polynomial zero, and vanish through stage $12$. They lie in $F_7$, whose pivots are $2,\dots,10$, so they are
+zero. At the first nonzero entry $v_i$, $c_ix_i=v_i$ gives $c_i\ne0$, while $c_iv_i=(m+1)(Av)_i=0$ gives
+$c_i=0$.
+\end{proof}
+
+The next proposition replaces the Cauchy-determinant step of \cite[Section~9]{ChatGPTo14}, as
+proposed in \cite[\repo{simplifications/README.md}]{ChatGPTo14}; the rest of that section is used as above. Its
+second claim, nonzero endpoint derivatives, is still needed, for instance for the guards $f_1\phi_1\ne0$ below.
+
+\begin{proposition}\label{prop:bb-invertible}
+The derivative pairing $\mathcal H$ on $\mathcal U\times\widetilde{\mathcal U}$ is nonsingular. Consequently
+$f_1\phi_1\widetilde f_1\widetilde\phi_1\ne0$, and $\widetilde L=\widetilde{\mathcal T}\widetilde{\mathcal
+H}^{-1}$, where $\widetilde{\mathcal H}(g,a)=\dpair ag$ and $\widetilde{\mathcal T}(g,a)=\pair{tg'}{a}$ for
+$g\in\widetilde{\mathcal U}$, $a\in\mathcal U$; that is, $\widetilde{\mathcal T}(g,a)=\widetilde{\mathcal
+H}(\widetilde Lg,a)$.
+\end{proposition}
+
+\begin{proof}
+Suppose $\mathcal H$ is singular, with nonzero left and right null vectors $a\in\mathcal U$ and
+$g_0\in\widetilde{\mathcal U}$. Then each term on the left of \eqref{eq:bb-four} vanishes, so $a_1(g_0)_1=0$. By symmetry
+($\pair\cdot\cdot$ and $\mathcal H$ are symmetric under exchange of the ends) we may assume $a_1=0$; then
+$a'\in V_6$. For $g\in\widetilde{\mathcal U}$, $\pair{a'}{g}=\dpair ag=0$, and $\pair{a'}{Jg}=\pair{a}{g}=0$ by
+the second identity in \eqref{eq:bb-ibp}, which uses $a(0)=(Jg)(0)=0$. So $a'\in\mathcal U$ by
+\cref{lem:bb-mutual}. The
+reflected form of \eqref{eq:bb-node-op} gives $tg'-(\widetilde Lg)'+(\widetilde Lg)_1K'\in\widetilde{\mathcal
+U}$, hence, pairing with $a$ and using $a_1=0$,
+\[
+ \pair{a}{tg'}=\pair{a}{(\widetilde Lg)'}=\dpair{a}{\widetilde Lg}=0 .
+\]
+By \eqref{eq:bb-ibp}, $\pair{ta'}{g}=\pair{a'}g-\pair{a}{tg'}-\pair ag=0$ and
+$\pair{ta'}{Jg}=\pair{a}{(1-t)g-Jg}$. Here $\pair{a}{(1-t)g}=\pair{ta}{g}=0$ and
+$\pair{a}{Jg}=\pair{Ja}{g}=0$ by the mutual moments of \cref{lem:bb-mutual}, so this pairing vanishes as well.
+Hence $ta'\in\mathcal U$. Since
+$a,a'\in\mathcal U$ are independent (by degree), $ta'=\alpha a+\beta a'$. Comparing lowest terms gives $\beta=0$,
+and then $ta'=\alpha a$ forces $a$ to be a monomial $t^m$ with $m\ge2$, since the field has characteristic zero. Then
+$t^{m-1},t^m\in\mathcal U$, contrary to \cref{lem:bb-monomials}.
+
+If an eigenvector, say $f$, had $f_1=0$, then by \cref{lem:bb-four} and spectral disjointness
+$\dpair fg=0$ for both eigenvectors $g$ of $\widetilde L$, so $f$ would be a null vector. The last claim is
+\cref{lem:bb-four} with the roles of the ends exchanged.
+\end{proof}
+
+\paragraph{The reflected trace.}
+\Cref{prop:bb-invertible} lets the right end recover the left one. Given the data of the right end, form
+$\mathcal U=\spn\{f,\phi\}$ and $\widetilde{\mathcal U}=\Ann_{V_6}(f,\phi,Jf,J\phi)$; compute
+$\widetilde L=\widetilde{\mathcal T}\widetilde{\mathcal H}^{-1}$ in any basis, and define on $\widetilde{\mathcal
+U}$
+\[
+ \widetilde Sg=tg'+g-(\widetilde Lg)'+(\widetilde Lg)_1K',\qquad
+ \Psi=\det\bigl(\operatorname{tr}(\widetilde L\widetilde S)\,I-\operatorname{tr}(\widetilde S)\,\widetilde L\bigr).
+\]
+The determinant is that of a linear map of the plane $\widetilde{\mathcal U}$, so $\Psi$ does not depend on the
+basis. We call $\Psi$ the \emph{reflected trace}.
+
+\begin{proposition}\label{prop:bb-trace}
+In a B--B pair, $\widetilde S$ maps $\widetilde{\mathcal U}$ into itself and $\Psi=0$. The simple eigenvalue
+$\widetilde\omega_1$ of $\widetilde L$ satisfies
+$\operatorname{tr}(\widetilde L\widetilde S)=\widetilde\omega_1\operatorname{tr}(\widetilde S)$, and its eigenline
+contains $\widetilde f$, which determines the stage-nine functional of the left end by \cref{prop:bb-plane}(c).
+\end{proposition}
+
+\begin{proof}
+On the eigenvectors $\widetilde f,\widetilde\phi$, $\widetilde S$ acts as $\mathcal D_{\widetilde\omega}+1$, so
+$\widetilde S\widetilde f=\widetilde\phi+(1-\widetilde\sigma)\widetilde f$ and $\widetilde
+S\widetilde\phi=\widetilde\varphi\widetilde f$ by the scalar identity of the left end. In this basis
+$\widetilde S$ has diagonal entries $1-\widetilde\sigma$ and $0$, so
+$\operatorname{tr}(\widetilde L\widetilde S)=\widetilde\omega_1(1-\widetilde\sigma)
+=\widetilde\omega_1\operatorname{tr}(\widetilde S)$, and the map in the determinant kills $\widetilde f$.
+\end{proof}
+
+The condition $\Psi=0$ uses neither an ordering nor the reality of the two eigenvalues. When
+$\operatorname{tr}\widetilde S=0$ both eigenvalues remain possible for $\widetilde\omega_1$; in every test below
+we try both \emph{assignments} of the simple node to the two eigenlines of $\widetilde L$. Each assignment gives
+$\widetilde f$ up to a factor, hence the stage-nine functional $\widetilde N_9=\pair{J\widetilde f}{\cdot}$ of the left
+end, which must satisfy the necessary conditions of the left opening state (\cref{lem:states}): the Hankel minors for
+$\Ia$, the identities of degrees $3$ and $4$ for $\Ib$ and $\IIa$, and for $\IIb$ the recurrence cubic in the
+opening node together with its compatibility minor.
+
+\subsection{Normalized equations of the bridge}\label{sec:bb-normalized}
+
+Let $\xi\ne0$ be the opening node of the source end at its stages $4,5$ (the opening lemma of \cite{shortproofs}
+applied to the reflected tableau). Write the moments of $f$ as
+\[
+ m_j(f)=\pair{Jf}{t^j}=\xi^j\nu_j\quad(1\le j\le6),\qquad m_0(f)=\pair{Jf}{1}=\sum_{i=1}^6\frac{f_i}{(i+1)(i+2)},
+\]
+where $f=\sum f_it^i$. The \emph{normalized moments} $\nu_j$ are the values of the stage-nine functional on
+$t^j$ in units of $\xi$; for each opening state they satisfy the identities of \cref{lem:states}. Inverting the matrix of
+\cref{prop:bb-plane}(c) gives
+\begin{equation}\label{eq:bb-theta}
+ m_0(f)=\sum_{j=1}^6\theta_j\xi^j\nu_j,\qquad (\theta_1,\dots,\theta_6)=(54,-675,3300,-7425,7722,-3003).
+\end{equation}
+We normalize the nodes of the source block in the same units,
+\[
+ \Omega_2=(1-\omega_2)/\xi,\qquad \Omega_1=(1-\omega_1)/\xi ,
+\]
+and put $\nu_0=m_0(f)$. By \eqref{eq:bb-ibp} and $J\mathcal D_{\omega}f=(t-\omega)f-Jf+\omega f_1K$, we have
+$m_j(\mathcal D_\omega f)=j(1-\omega)m_{j-1}(f)-(j+2)m_j(f)$ for $1\le j\le6$. Applying $m_j$ to the scalar
+identity therefore gives, for $2\le j\le6$,
+\begin{equation}\label{eq:bb-rows}
+ j(j-1)\Omega_2\Omega_1\nu_{j-2}+j\bigl[\Omega_2\sigma-(j+1)(\Omega_2+\Omega_1)\bigr]\nu_{j-1}
+ +\bigl[(j+1)(j+2-\sigma)-\varphi\bigr]\nu_j=0,
+\end{equation}
+and for $j=1$, where the endpoint term of $K$ enters,
+\begin{equation}\label{eq:bb-row1}
+ \Omega_2\bigl[\xi\Omega_1Jf(1)+(\sigma-2)\nu_0+(1-\xi\Omega_1)f_1/56\bigr]-2\Omega_1\nu_0
+ -\bigl[2(\sigma-3)+\varphi\bigr]\nu_1=0 .
+\end{equation}
+Conversely these six equations are equivalent to the scalar identity, since the six moments determine an element of
+$V_6$. Here $f_1$ and $Jf(1)=\sum f_i/(i+1)$ are linear in $\xi^j\nu_j$ through the inverse matrix. We checked
+\eqref{eq:bb-theta}--\eqref{eq:bb-row1} symbolically (\repo{writeup/order14/drafting/part4/checks.md}).
+
+In each chart below, rows $j\ge2$ of \eqref{eq:bb-rows} determine $\nu_0$ as a function of the opening parameters
+and the nodes. Then \eqref{eq:bb-theta} and \eqref{eq:bb-row1}, cleared of denominators, are two polynomials
+$P_6(\xi)$ and $P_7(\xi)$ of degrees at most $6$ and $7$ in the scale; we call them the \emph{scale polynomials}.
+The leading coefficient of $P_6$ is $\theta_6\nu_6$ times the factor cleared in solving for $\nu_0$. The
+spectral disjointness of \cref{prop:bbblocks}(d) and \cref{prop:bb-invertible} supply the guards
+$\xi\,\Omega_1\Omega_2(\Omega_1-\Omega_2)\ne0$ in these coordinates whenever $\omega_1,\omega_2\ne1$, and
+$f_1\phi_1\ne0$. In a beta opening both nodes also differ from the normalized opening node $\chi$
+(\cite[\repo{bb/README.md}]{ChatGPTo14}).
+
+\subsection{The source curves}\label{sec:bb-sources}
+
+For each opening state of the source end, the necessary conditions of this section are polynomial equations in the
+opening parameters, $\Omega_1,\Omega_2,\sigma,\varphi$ and $\xi$, together with the guards above and those of the
+opening state. We call their solutions the \emph{admissible source points}. The following lemmas describe them.
+Each lemma rests on exact computations over $\Q$ or over number fields, and on simple places of irreducible
+polynomials at which a Hensel lift transports a unit or a gcd to characteristic zero, in the manner of
+\cref{lem:place}. We give the claim, the computation and the key numbers; the computations and their two checks are
+indexed in \cref{app:cases}.
+
+\begin{lemma}[Source $\Ia$]\label{lem:src-Ia}
+In opening I with parameter $\varepsilon\ne0$ (\cref{sec:ab}), the normalized moments are, up to a common factor,
+$\nu_j=j(j-1)$ for $3\le j\le6$ and $\nu_2=2(1+\varepsilon)$. Every admissible source point satisfies
+$\Omega_2\Omega_1(\Omega_2-1)(\Omega_1-1)(\Omega_2-\Omega_1)\ne0$ and lies on the curve $\mathcal C(\Omega_2,\Omega_1)=0$,
+where $\mathcal C$ is irreducible over $\Q$ of degree $36$ in $\Omega_2$ and $18$ in $\Omega_1$. On $\mathcal C$ the
+scale $\xi$ is a rational function, $\partial_{\Omega_1}\mathcal C\ne0$ at every admissible point, and there
+$\xi$ is given by the same rational formula.
+\end{lemma}
+
+\begin{proof}
+The moments are those of the $\Ia$ identities (\cref{lem:states}(a); \findings{230}, check B, rederived them).
+For $j=5,6$, \eqref{eq:bb-rows} divided by $j(j-1)$ is $\mathcal P(j)=0$, where
+\[
+ \mathcal P(j)=\Omega_2\Omega_1(j-2)(j-3)-(\Omega_2+\Omega_1)(j+1)(j-2)+\Omega_2\sigma(j-2)-(j+1)\sigma-\varphi+(j+1)(j+2),
+\]
+and row $4$ is $\mathcal P(4)+2\varepsilon\Omega_2\Omega_1=0$. The coefficient of $j^2$ in $\mathcal P$ is
+$(1-\Omega_2)(1-\Omega_1)$. If $\Omega_2\Omega_1=0$, then $\mathcal P$ vanishes at $4,5,6$, hence identically, so
+$(1-\Omega_2)(1-\Omega_1)=0$. For $(\Omega_2,\Omega_1)=(0,1)$, $\mathcal P(j)=(j+1)(4-\sigma)-\varphi$ gives $\sigma=4$,
+$\varphi=0$, and row $3$ becomes $24-12\nu_2=0$, so $\varepsilon=0$. For $(1,0)$, $\mathcal P(j)=4(j+1)-3\sigma-\varphi$ is
+not identically zero. If $\Omega_2\Omega_1\ne0$ and $\Omega_2=1$ or $\Omega_1=1$, then $\mathcal P$ is affine with zeros $5,6$,
+so $\mathcal P(4)=0$ and row $4$ gives $\varepsilon=0$. The double and simple nodes differ, so $\Omega_2\ne\Omega_1$.
+
+With these guards, rows $5,6$ give $\sigma,\varphi$, rows $4,3,2$ give $\nu_2,\nu_1,\nu_0$, and the exact
+fixed-degree resultant in $\xi$ of the two scale polynomials has a single irreducible factor off the guard divisors,
+$\mathcal C$ \cite[\repo{bb/README.md}]{ChatGPTo14}. Off a finite set the gcd of $P_6,P_7$ is linear and its root is a
+quotient of two Sylvester minors of bidegree $(24,12)$; an exact computation over $\Q$ and over the number fields of
+the critical fibers, completed at simple places of the larger fibers, shows that the minor in the denominator and
+$\partial_{\Omega_1}\mathcal C$ are nonzero at every admissible point (\cite[\repo{round3.md}]{ChatGPTo14}). Checked
+twice in \findings{242} (\repo{realization/checks/o14_qi_C_a}, \repo{realization/checks/o14_qi_C_b}), which also
+confirm that these exclusions use only the source end and the reflected trace, so they hold for every opposite
+state.
+\end{proof}
+
+For $\Ib$ and $\IIa$ we use the opening parameter $u_1=\chi$ (the normalized beta node) or $u_1=\varkappa$ (the
+normalized node of opening II), and $u_2=\Omega_2$. The five high normalized moments depend projectively on
+$u_1$: in $\IIa$, $\nu_j=j(\varkappa^{j-1}-\varkappa^3(6\varkappa^2-15\varkappa+10))$; in $\Ib$ they follow from the
+recurrence $\nu_{j+1}=\chi\nu_j+j\varrho$ with the linear relation $2\nu_6-6\nu_5+5\nu_4=0$ (\eqref{eq:stage9} and the proof of \cref{lem:states}(b)).
+Rows $j=4,5,6$ of \eqref{eq:bb-rows} are linear in $(\Omega_1,\sigma,\varphi,1)$; let $(\upsilon_1,\upsilon_2,
+\upsilon_3,\upsilon)$ be their signed cofactor vector, so that $\Omega_1=\upsilon_1/\upsilon$ when $\upsilon\ne0$.
+
+\begin{lemma}[Sources $\Ib$ and $\IIa$]\label{lem:src-Ib}
+For $\Ib$ and for $\IIa$, every admissible source point lies on a curve $\mathcal C(u_1,u_2)=0$ with
+$\mathcal C$ irreducible over $\Q$ of degree $90$ in $u_1$ and $54$ in $u_2$. On it $\xi$ is a rational
+function; the coordinate functions $u_1,u_2$ have degrees $54$ and $90$ on its normalization; and
+$\partial_{u_2}\mathcal C\ne0$ at every admissible point, where $\xi$ is given by the generic formula.
+\end{lemma}
+
+\begin{proof}[Computation]
+At rank three of the rows $4,5,6$, an affine solution needs $\upsilon\ne0$; rows $3,2$ then give $\nu_1,\nu_0$,
+and the resultant in $\xi$ of the scale polynomials has one irreducible nonvertical factor $\mathcal C$ of
+bidegree $(90,54)$ off the guards, computed exactly over $\Q$. The remaining sets are excluded or shown finite and
+excluded by the reflected trace: rank at most two (one quartic base in each state, on which the resultant cuts a line
+properly), a zero normalized node (bases of degrees $2$ and $5$), the vertical fibers $\chi=5/2$ and $\varkappa=2$
+(degree-81 node resultants), and the singular backward lines over two quartic fields; each large orbit is tested at a
+simple place with unit leading coefficients, a linear residue gcd and a nonzero trace determinant
+(\cite[\repo{bb/README.md}]{ChatGPTo14}; guards and generic ranks checked twice in \findings{236}). For
+$\partial_{u_2}\mathcal C\ne0$: the exact discriminant resultant $\operatorname{Res}_{u_2}(\mathcal
+C,\partial_{u_2}\mathcal C)$ has degree $9305$ in each state; it was reconstructed by the Chinese remainder
+theorem with a proved coefficient bound and factored over $\Q$; every factor is a guard, carries a forced zero scale,
+or has, at a simple place, a single repeated node at which every common scale gives a unit trace
+(\cite[\repo{bb/round6/README.md}]{ChatGPTo14}; \findings{229}, \findings{242}). At a remaining physical point the
+Sylvester matrix of the scale polynomials has corank one, so the generic scale formula applies. The degrees
+$\deg u_1=54$ and $\deg u_2=90$ were checked exactly in \findings{236}.
+\end{proof}
+
+\begin{lemma}[Source $\IIb$]\label{lem:src-IIb}
+For source $\IIb$ with normalized opening coordinates $(\varkappa,\chi)$, every admissible source point lies on the
+normalization $\mathcal S$ of one curve, birational to an irreducible plane curve $\mathcal C_{\IIb}(\varkappa,\chi)=0$
+on which $\Omega_2$ and $\xi$ are rational functions. The functions $\varkappa$ and $\chi$ have degrees $324$ and $420$
+on $\mathcal S$.
+\end{lemma}
+
+\begin{proof}[Computation]
+Rows $3,4,5,6$ of \eqref{eq:bb-rows} have a determinant $\mathcal E(\Omega_2)$ of degree three in $\Omega_2$
+(after removing its content, which is supported on guards), and rows $4,5,6$ give $\Omega_1,\sigma,\varphi$ by
+cofactors with common denominator $\upsilon$ of degree two in $\Omega_2$. The cubic $\mathcal E$ is nonzero at every
+admissible shape; rank at most two, zero nodes (base degrees $21$ and $52$), the six exceptional pencils and the
+charts with a vanishing first affine pivot contribute nothing or finitely many points, which are excluded at simple
+places by the trace or the scale (\cite[\repo{bb/README.md}]{ChatGPTo14}). On the first-pivot chart put
+$R(\Omega_2)=\operatorname{Res}_\xi(P_6,P_7)$ and $H_{\IIb}(\varkappa,\chi)=\operatorname{Res}_{\Omega_2}(\mathcal
+E,R)$, of total degree at most $1641$. By hand lower bounds on local orders, $H_{\IIb}$ is divisible by
+\[
+ \varkappa^{82}\chi^{82}\Delta^{50}L_{11}^7L_{22}^7L_{25}^{19}L_3^3,\qquad
+ \Delta=\varkappa(6\chi^2-15\chi+10)-4\chi^3+9\chi^2-5\chi,
+\]
+where $L_d$ is an irreducible factor of degree $d$ supported on a forbidden node or on the loss of the leading
+moment; on the rational line $\varkappa=2\chi+3$ an exact interpolation of the specialized resultant leaves a single
+irreducible cofactor of degree $612$ and multiplicity one. Hence the residual factor of $H_{\IIb}$ is irreducible of
+degree $612$, and no admissible curve lies over the seven forced divisors
+(\cite[\repo{bb/first-pivot-proof.md}]{ChatGPTo14}). At the simple place $(p,\chi,\Omega_2)=(1009,7,463)$ of the
+degree-$612$ factor on that line, the node and scale are unique and the reflected trace determinant is a unit, so the
+trace does not vanish identically on the curve. Uniqueness of the generic node and scale makes $\Omega_2,\xi$
+rational on it. An exact equation $\mathcal C_{\IIb}$ of bidegree $(324,420)$ was computed by the Chinese remainder
+theorem with a proved height bound (\cite[\repo{bb/round8/README.md}]{ChatGPTo14}). The factorization on two further
+lines, the forced orders and the cover argument were checked twice in \findings{247}
+(\repo{realization/checks/o14_qi_B1_a}, \repo{realization/checks/o14_qi_B1_b}); the curve equation in
+\findings{237}.
+\end{proof}
+
+\subsection{The trace identity for the sources \texorpdfstring{$\Ia$, $\Ib$, $\IIa$}{I-alpha, I-beta, II-alpha}}
+\label{sec:bb-identity}
+
+Fix one of the sources $\Ia,\Ib,\IIa$, with coordinates $(u_1,u_2)=(\Omega_2,\Omega_1)$, $(\chi,\Omega_2)$
+or $(\varkappa,\Omega_2)$, and let $\mathcal S$ be the normalization of the curve $\mathcal C$ of
+\cref{lem:src-Ia,lem:src-Ib}. Write $\delta_1,\delta_2$ for the degrees of $u_1,u_2$ on $\mathcal S$:
+$(\delta_1,\delta_2)=(18,36)$ for $\Ia$ and $(54,90)$ for $\Ib,\IIa$. All the data of the source are rational functions on
+$\mathcal S$. The generic rank of the four functionals defining $\widetilde{\mathcal U}$ is four and $\mathcal H$
+is generically nonsingular (checked on exact rational fibers of every source, \findings{236}), so $\Psi$ is a rational
+function on $\mathcal S$. The degree of a rational function is the degree of its pole divisor, and for a vector
+$\mathbf v$ of rational functions $\deg[\mathbf v]=\sum_P-\min_j\ord_P(v_j)$ is the degree of the map $P\mapsto[\mathbf
+v(P)]$ to projective space; it does not change if $\mathbf v$ is multiplied by a rational function.
+
+\paragraph{Degree of the scale.}
+Here $P_6$ is the scale polynomial obtained from \eqref{eq:bb-theta}, and $P_7$ the one obtained from
+\eqref{eq:bb-row1} after substituting the value of $\nu_0$ forced by the rows $j\ge2$. For fixed $\xi$ let them
+have bidegrees at most $(k_1,k_2)$ and $(k_3,k_4)$ in $(u_1,u_2)$.
+
+\begin{lemma}\label{lem:bb-scale-degree}
+$\deg\xi\le k_1k_4+k_2k_3$. For $\Ia$, $(k_1,k_2,k_3,k_4)=(4,3,6,4)$ and $\deg\xi\le34$; for $\Ib$ and $\IIa$,
+$(13,6,18,9)$ and $\deg\xi\le225$.
+\end{lemma}
+
+\begin{proof}
+If $\xi$ is constant its degree is zero. Otherwise take a general value $\xi_0$. We use two facts about the exact
+polynomials: the resultant $\operatorname{Res}_\xi(P_6,P_7)$ is a nonzero polynomial in $(u_1,u_2)$, and
+the irreducible curve $\mathcal C$ does not divide every coefficient of $P_6$ as a polynomial in $\xi$. If, for
+infinitely many $\xi_0$, the curves $P_6(\cdot,\cdot,\xi_0)=0$ and $P_7(\cdot,\cdot,\xi_0)=0$ shared a component,
+that component would lie in the zero set of the resultant, which has finitely many components; one of them, $\mathcal C_*$,
+would then carry common zeros for infinitely many $\xi_0$, so every coefficient of $P_6$ would vanish on $\mathcal C_*$, and
+$\mathcal C_*\ne\mathcal C$. Hence only finitely many points of $\mathcal C$ lie on a common component for some value of the scale, and a
+general fiber $\xi=\xi_0$ of $\mathcal S$ consists of isolated common zeros of $P_6(\cdot,\cdot,\xi_0)$ and
+$P_7(\cdot,\cdot,\xi_0)$; it also avoids the finitely many points where $\mathcal S\to(u_1,u_2)$ fails to be
+injective. Thus $\deg\xi$ is at most the number of isolated common zeros of two curves $\mathcal C_1,\mathcal C_2$ of bidegrees
+$(k_1,k_2),(k_3,k_4)$ on $\proj^1\times\proj^1$, counted with multiplicity. Write $\mathcal C_i=\mathcal C_0+\mathcal C_i'$ with $\mathcal C_0$ the
+common part. Effective divisors on $\proj^1\times\proj^1$ have nonnegative intersection numbers, so
+$\mathcal C_1\cdot \mathcal C_2=\mathcal C_0\cdot \mathcal C_2+\mathcal C_1'\cdot \mathcal C_0+\mathcal C_1'\cdot \mathcal C_2'\ge \mathcal C_1'\cdot \mathcal C_2'$, and $\mathcal C_1',\mathcal C_2'$ meet properly at every
+isolated point of $\mathcal C_1\cap \mathcal C_2$. Hence the count is at most $\mathcal C_1\cdot \mathcal C_2=k_1k_4+k_2k_3$. The bidegrees were computed
+from the exact scale polynomials (\cite[\repo{simplifications/check.log}]{ChatGPTo14}); for $P_6$ alone they are
+$(4,3)$ and $(13,6)$.
+\end{proof}
+
+\paragraph{A determinant that controls the poles of $\Psi$.}
+Put $y_j=m_j(f)/\xi=\xi^{j-1}\nu_j$ for $0\le j\le6$, so $y_0=\sum_j\theta_jy_j$, and $z_j=j(1-\omega_1)y_{j-1}-jy_j$
+for $1\le j\le6$, $z_0=\sum_j\theta_jz_j$. By the moment formula of \cref{sec:bb-normalized}, $\mathbf
+z=(z_j)$ is $1/\xi$ times the moment vector of $\phi+(2-\sigma)f\in\mathcal U$. Let $\Xi$ be the determinant of the
+$6\times6$ matrix whose rows are the six functionals
+\[
+ g\mapsto\pair{Jf}{g},\ \pair{J\phi_*}{g},\ \pair{f}{g},\ \pair{\phi_*}{g},\ \dpair{g}{f},\ \dpair{g}{\phi_*}
+ \qquad(\phi_*=\phi+(2-\sigma)f),
+\]
+divided by $\xi^6$, evaluated on $g=t,t^2,\dots,t^6$. In moment coordinates its rows are $\mathbf y,\mathbf
+z,\Sigma\mathbf y,\Sigma\mathbf z,\Sigma_2\mathbf y,\Sigma_2\mathbf z$, where $(\Sigma\mathbf v)_j=jv_{j-1}$,
+$(\Sigma_2\mathbf v)_j=j(j-1)v_{j-2}$ for $j\ge2$ and $(\Sigma_2\mathbf v)_1=\sum_j(54\theta_j+(j+1)\theta_{j+1})v_j$
+with $\theta_7=0$; this is the determinant of \cite[\repo{bb/round9/README.md}]{ChatGPTo14}. Its entries use only the scalar rows \eqref{eq:bb-rows} and \eqref{eq:bb-row1}, which do not depend on the opening state,
+so the lemma below applies to every source. The first four rows cut
+out $\widetilde{\mathcal U}$, and the last two, restricted to it, give $\mathcal H$. By generic rank and
+invertibility, $\Xi\not\equiv0$.
+
+\begin{lemma}[Determinant bound]\label{lem:bb-det}
+At a place $P$ of $\mathcal S$ let $o_P=\min_{1\le j\le6}\ord_P(y_j)$ and write $\operatorname{pol}_P(\Psi)=
+\max(0,-\ord_P\Psi)$. Then
+\begin{equation}\label{eq:bb-local}
+ \operatorname{pol}_P(\Psi)\le3\bigl(\ord_P\Xi-6o_P+\max(0,-\ord_P(1-\omega_1))\bigr).
+\end{equation}
+Consequently $\deg\Psi\le3\bigl(6\deg[\mathbf y]+\deg\omega_1\bigr)$.
+\end{lemma}
+
+\begin{proof}
+\emph{The adjugate estimate} (\cite[\repo{bb/round6/README.md}]{ChatGPTo14}): suppose that in bases of $\widetilde{\mathcal U}$ and
+$\mathcal U$ that are regular at $P$, the matrices of $\widetilde{\mathcal H}$ and $\widetilde{\mathcal T}$ are
+regular and $\det\widetilde{\mathcal H}$ has order $r$. Then $\widetilde L$, its adjugate and its determinant
+$\det\widetilde{\mathcal T}/\det\widetilde{\mathcal H}$ have poles of order at most $r$. A regular projection
+onto $\widetilde{\mathcal U}$ writes $\widetilde S=M_1-M_2\widetilde L$ with $M_1,M_2$ regular, so
+$\beta_1=\operatorname{tr}\widetilde S$ has a pole of order at most $r$ and $\beta_0=\operatorname{tr}(\widetilde
+L\widetilde S)$ at most $2r$. For $2\times2$ matrices $\operatorname{adj}\widetilde L=(\operatorname{tr}\widetilde
+L)I-\widetilde L$, so
+\[
+ \beta_0-\operatorname{tr}(\widetilde L)\beta_1=-\operatorname{tr}(\operatorname{adj}(\widetilde L)\widetilde S)
+ =-\operatorname{tr}(\operatorname{adj}(\widetilde L)M_1)+\det(\widetilde L)\operatorname{tr}M_2
+\]
+has a pole of order at most $r$, and $\Psi=\beta_0(\beta_0-\operatorname{tr}(\widetilde L)\beta_1)+\det(\widetilde L)\beta_1^2$
+has a pole of order at most $3r$. The estimate is unchanged if both pairings undergo the same change of basis on
+the $\mathcal U$ side, since $\widetilde L$ does not change.
+
+\emph{Regular representatives.} Multiply $\mathbf y$ and $\mathbf z$ by $\pi^{-o_P}$, $\pi$ a uniformizer, so that
+$\mathbf y$ is integral with a unit entry; the determinant becomes $\Xi_P=\pi^{-6o_P}\Xi$. If $1-\omega_1$ is
+regular then $\mathbf z$ is integral. Choose a primitive basis of the kernel of the four constraint rows and extend
+it to a unimodular basis. The determinant is the product of the constraint minor on the complement, of order $\ge0$,
+and the restricted derivative pairing, whose order $r$ is therefore at most $\ord_P\Xi_P$. The rows
+$\Sigma'\mathbf v=(j^2v_{j-1})_j$ that give $\widetilde{\mathcal T}$ are integral too, so $\operatorname{pol}_P\Psi\le
+3\ord_P\Xi_P$. If $1-\omega_1$ has a pole, note $\mathbf z=(1-\omega_1)\Sigma\mathbf y-\mathcal J\mathbf y$ with
+$(\mathcal J\mathbf v)_j=jv_j$. Replace the constraints $\mathbf z,\Sigma\mathbf z$ by
+$-\mathcal J\mathbf y$ and $\Sigma\mathbf z/(1-\omega_1)$ (same row space, determinant divided by $1-\omega_1$),
+multiply the pairing columns of $\mathbf y$ by $1-\omega_1$ and divide those of $\mathbf z$ by it. Modulo the
+constraint rows,
+\[
+ (1-\omega_1)\Sigma_2\mathbf y\equiv\Sigma'\mathbf y+\Bigl(\sum_jj\theta_jy_j\Bigr)e_1,\qquad
+ (1-\omega_1)\Sigma'\mathbf y\equiv\mathcal J^2\mathbf y,
+\]
+the second because $\mathcal J\mathbf z=(1-\omega_1)\Sigma'\mathbf y-\mathcal J^2\mathbf y$ lies in the constraint
+row space by the scalar rows \eqref{eq:bb-rows}. All entries are now regular and the determinant is
+$\Xi_P/(1-\omega_1)$. This proves \eqref{eq:bb-local}. Summing over $P$, $\sum_P\ord_P\Xi=0$,
+$\sum_P(-o_P)=\deg[\mathbf y]$ and $\sum_P\max(0,-\ord_P(1-\omega_1))=\deg\omega_1$.
+\end{proof}
+
+The first congruence was confirmed in exact arithmetic on random rational data, and both were confirmed
+symbolically in \repo{realization/checks/cgpt_o14_round10_a}; the adjugate estimate was rederived in
+\findings{229} and \findings{240}.
+
+\begin{proposition}[Trace identity]\label{prop:bb-identity}
+For each source $\Ia,\Ib,\IIa$ there are a nonzero polynomial $\mathcal G(u_1)$ and a polynomial $Q(u_1,u_2)$ of
+degree at most $\delta_1-1$ in $u_2$ ($17$ for $\Ia$, $53$ for $\Ib,\IIa$) such that
+\begin{equation}\label{eq:bb-identity}
+ \Psi\,Q=\mathcal G(u_1)\,\partial_{u_2}\mathcal C\qquad\text{on }\mathcal S.
+\end{equation}
+The degrees and the bounds of the proof are listed in \cref{tab:bb-identity}.
+\end{proposition}
+
+\begin{table}[htbp]
+\centering
+\caption{Data for the trace identity \eqref{eq:bb-identity}. $\delta_{\mathbf y}$ and $\delta_\omega$ are the bounds for
+$\deg[\mathbf y]$ and $\deg\omega_1$; the residual bound is \eqref{eq:bb-residual}; the last column counts the
+distinct zeros of $\Psi Q-\mathcal G\,\partial_{u_2}\mathcal C$ on the accepted fibers.}\label{tab:bb-identity}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccccc}
+\toprule
+Source & $(\delta_1,\delta_2)$ & $\deg\xi\le$ & $\delta_{\mathbf y}$ & $\delta_\omega$ & $\deg\Psi\le$ & $\deg \mathcal G$ & $\deg_{u_1}Q$ &
+residual & zeros\\
+\midrule
+$\Ia$ & $(18,36)$ & $34$ & $278$ & $70$ & $5214$ & $439$ & $477$ & $14412$ & $1196\cdot18=21528$\\
+$\Ib$ & $(54,90)$ & $225$ & $1827$ & $675$ & $34911$ & $2409$ & $2501$ & $174735$ & $3876\cdot54=209304$\\
+$\IIa$ & $(54,90)$ & $225$ & $1827$ & $675$ & $34911$ & $2341$ & $2433$ & $171063$ & $3806\cdot54=205524$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+\emph{Degree of $\Psi$.} Clearing denominators, the moments $\nu_1,\dots,\nu_6$ are proportional to polynomials of
+bidegree at most $(2,2)$ in $(\Omega_2,\Omega_1)$ for $\Ia$ (after multiplying by $\Omega_2^2\Omega_1^2$) and
+$(8,3)$ in $(u_1,u_2)$ for $\Ib,\IIa$; the powers $\xi^{j-1}$ run from $0$ to $5$. Hence
+$\deg[\mathbf y]\le \delta_{\mathbf y}$ with $\delta_{\mathbf y}=2\delta_1+2\delta_2+5\cdot34=278$ for $\Ia$ and
+$8\delta_1+3\delta_2+5\cdot225=1827$ for $\Ib,\IIa$. Next $1-\omega_1=\xi\Omega_1$. For $\Ia$, $\Omega_1=u_2$ and
+$\deg\omega_1\le36+34=70$; for $\Ib,\IIa$, $\Omega_1=\upsilon_1/\upsilon$ with $(\upsilon_1,\upsilon)$ of
+bidegree at most $(5,2)$, so $\deg\omega_1\le5\cdot54+2\cdot90+225=675$. \Cref{lem:bb-det} gives
+$\deg\Psi\le3(6\delta_{\mathbf y}+\delta_\omega)$, which is $5214$ and $34911$.
+
+\emph{Residual bound.} Let $Q,\mathcal G$ be the polynomials obtained from the exact reconstructions cited below, of degree at
+most $\delta_1-1$ in $u_2$ and with the degrees in \cref{tab:bb-identity}. The polynomial $\mathcal C$ has degree
+$\delta_2$ in $u_1$ and $\delta_1$ in $u_2$, so $\mathcal G\,\partial_{u_2}\mathcal C$ has degree at most $\deg \mathcal G+\delta_2$ in
+$u_1$ and $\delta_1-1$ in $u_2$. At a place where $u_1,u_2$ have poles of orders $p_1,p_2$, a polynomial of
+bidegree at most $(e,\delta_1-1)$ has a pole of order at most $ep_1+(\delta_1-1)p_2$; summing over places,
+\begin{equation}\label{eq:bb-residual}
+ \deg\bigl(\Psi Q-\mathcal G\,\partial_{u_2}\mathcal C\bigr)\le\deg\Psi+\delta_1\max(\deg_{u_1}Q,\ \deg \mathcal G+\delta_2)+\delta_2(\delta_1-1),
+\end{equation}
+which gives the residual bounds $14412$, $174735$ and $171063$.
+
+\emph{Zeros.} A rational value $u_1=a_0$ is \emph{accepted} if $\mathcal C(a_0,u_2)$ keeps degree $\delta_1$ in
+$u_2$ and is squarefree, and if the denominators of the scale, of the rank pivots and of the reflected pairing are
+units in $\Q[u_2]/\mathcal C(a_0,u_2)$. The verifier then checks \eqref{eq:bb-identity} exactly in that
+algebra, so the residual vanishes at all $\delta_1$ points of the fiber, and distinct values give distinct points. The
+numbers of accepted fibers are $1196$ for $\Ia$ \cite[\repo{round5.md}]{ChatGPTo14} and $3876$, $3806$ for $\Ib,\IIa$
+(\repo{realization/one_more/order14_24_round5_runs/NOTES.md}). Each total in the last column of
+\cref{tab:bb-identity} exceeds the residual bound, so the residual is identically zero. If $\mathcal C$ splits into
+geometric components, they are conjugate, and a rational function defined over $\Q$ cannot vanish on only some of
+them.
+
+The identity for $\Ia$ was checked twice (\findings{213}; \repo{realization/checks/o14_round5_a} verified it on
+$1336$ fibers with its own construction of $\mathcal C$, $\xi$ and $\Psi$); those for $\Ib,\IIa$ in \findings{229}
+(\repo{realization/checks/cgpt_o14_round6_a}, \repo{realization/checks/cgpt_o14_round6_b}), with the verifier
+itself checked in \findings{236}. The sources used larger pole bounds ($20898$ for $\Ia$ and $9p_0$ for
+$\Ib,\IIa$); the accepted fibers exceed those bounds too.
+\end{proof}
+
+\begin{lemma}[Specialization]\label{lem:bb-specialize}
+At every admissible source point $P$ of $\Ia$, $\Ib$ or $\IIa$, $\mathcal G(u_1(P))=0$.
+\end{lemma}
+
+\begin{proof}
+At $P$ the scale is given by the generic formula (\cref{lem:src-Ia,lem:src-Ib}), the four functionals have rank four
+and $\mathcal H$ is nonsingular (\cref{lem:bb-mutual,prop:bb-invertible}). Hence $\Psi$ is regular at $P$ and equals
+the reflected trace of the physical data, which vanishes by \cref{prop:bb-trace}. The polynomial $Q$ is regular at
+the affine point $P$, and $\partial_{u_2}\mathcal C(P)\ne0$. Evaluating \eqref{eq:bb-identity} at $P$ gives the
+claim.
+\end{proof}
+
+\subsection{The nine pairs}\label{sec:bb-nine}
+
+\begin{theorem}\label{thm:bb-nine}
+No B--B pair whose source state is $\Ia$, $\Ib$ or $\IIa$ exists; that is, the pairs $\Ia$--$\Ia$, $\Ia$--$\Ib$,
+$\Ia$--$\IIa$, $\Ia$--$\IIb$, $\Ib$--$\Ib$, $\Ib$--$\IIa$, $\Ib$--$\IIb$, $\IIa$--$\IIa$ and $\IIa$--$\IIb$ are
+excluded.
+\end{theorem}
+
+\begin{proof}
+By \cref{lem:bb-specialize}, every admissible source point lies above a root of $\mathcal G$. Up to constant factors,
+\[
+\begin{aligned}
+ \mathcal G_{\Ia}&=(\Omega_2-1)^3(2\Omega_2^2+3\Omega_2+2)(36\Omega_2^6-60\Omega_2^5-39\Omega_2^4+20\Omega_2^3+321\Omega_2^2
+ -470\Omega_2+200)^2\Phi_{422},\\
+ \mathcal G_{\Ib}&=(\chi-1)^2R_{30}^2R_{12}\Phi_{2335},\qquad
+ \mathcal G_{\IIa}=(\varkappa-1)^4(6\varkappa^2-15\varkappa+10)^3R_9^2R_{12}\Phi_{2301},
+\end{aligned}
+\]
+where $\Phi_d$ is irreducible over $\Q$ of degree $d$ and $R_d$ is the irreducible factor of degree $d$ of
+$\operatorname{Res}_{\Omega_2}(P_6|_{\xi=0},P_7|_{\xi=0})$. Irreducibility of each $\Phi_d$ was proved by
+intersecting the sets of factor degrees of its full-degree squarefree reductions modulo several primes, and again
+by a factorization over $\Q$ (\findings{213}, \findings{229}). We exclude every factor.
+
+\emph{Guard factors.} The factors $\Omega_2-1$, $\chi-1$, $\varkappa-1$ and $6\varkappa^2-15\varkappa+10$ violate the
+guards of the source (\cref{lem:src-Ia}; the excluded base factors of \cref{lem:src-Ib}).
+
+\emph{Small $\Ia$ factors.} At an admissible point, $\partial_{\Omega_1}\mathcal C\ne0$, so $\Omega_2-\Omega_2(P)$
+is a uniformizer. If the base factor has order $e$ in $\mathcal G$ and $\Psi(P)=0$, then $\ord_PQ=e-\ord_P\Psi<e$. For the
+quadratic ($e=1$) this requires $Q(P)\ne0$; for the sextic ($e=2$) it requires $Q(P)\ne0$ or
+$Q^\sharp(P)\ne0$, where $Q^\sharp=\partial_{\Omega_1}\mathcal C\,\partial_{\Omega_2}Q-\partial_{\Omega_2}\mathcal
+C\,\partial_{\Omega_1}Q$ is $\partial_{\Omega_1}\mathcal C$ times the derivative of $Q$ along the curve. With
+$g_0=\Omega_1(\Omega_1-1)(\Omega_1-\Omega_2)\,\mathfrak a\,(\partial_{\Omega_1}\mathcal C)^2$, where $\mathfrak a$ is
+the numerator of the scale formula, nonzero at every admissible point, an exact computation in each number field
+modulo $\mathcal C$ gives $g_0Q\equiv0$ (quadratic) and $g_0Q\equiv g_0Q^\sharp\equiv0$ (sextic). So no admissible
+point lies above these factors (\cite[\repo{round5.md}]{ChatGPTo14}; \findings{213}).
+
+\emph{Zero-scale factors.} Above each $R_d$ the linear gcd of $P_6|_{\xi=0}$ and $P_7|_{\xi=0}$ divides $\mathcal C$
+(to the second power for $d=12$, where it also divides the two linear scale coefficients), so the node above $R_d$
+carries a forced zero scale. At a simple place the first scale polynomial keeps degree six and the full scale gcd is
+$\xi^e$ ($e=2$ for $d=12$, else $1$), so no nonzero scale exists; the other nodes of the fiber have a linear scale
+gcd and a unit $\Psi$ (\cite[\repo{bb/round6/README.md}]{ChatGPTo14}; \findings{229}).
+
+\emph{The large factors.} For $\Phi_{422}$, an exact support identity over $\Q[\Omega_2]/\Phi_{422}$ shows that above each
+root there is exactly one point of $\mathcal C$ with $Q\ne0$, with coordinates in that field; an admissible point
+above $\Phi_{422}$ has $Q\ne0$ since $\Phi_{422}$ is simple in $\mathcal G$. For $\Phi_{2335}$ and $\Phi_{2301}$, at a simple place all
+$54$ nodes of the fiber are treated together in the squarefree residue algebra, and the gcd with the trace numerator
+is linear, giving a single possible node and scale. In each case we test the candidate at one place of degree one:
+\cref{tab:bb-places}. At the place the scale polynomial $P_6$ keeps full degree with a unit leading coefficient, so
+every characteristic-zero scale is integral and reduces to the unique root of the linear residue gcd; all pivots,
+$\det\mathcal H$ and the eigenvector normalizations are units; the two eigenvalues of $\widetilde L$ stay distinct.
+For each of the two assignments of the simple node the opening tests of every possible left state fail: each test
+value is a polynomial in the moments of $\widetilde f$ with $p$-integral coefficients and a nonzero residue, and for
+$\IIb$ the recurrence cubic in the opening node has a unit leading coefficient and residue gcd one with the
+compatibility minor, so no opening node exists in any extension. The place is a simple root of $\Phi_d$ modulo $p$,
+which Hensel's lemma lifts to an embedding of $\Q[u_1]/\Phi_d$ into the $p$-adic numbers; a value that is nonzero
+there is nonzero in the number field and hence at every conjugate. So every root of $\Phi_d$ is excluded, for both
+assignments and every left state.
+\end{proof}
+
+\begin{table}[htbp]
+\centering
+\caption{The places at which the large header factors are excluded, and the left states tested there. In each case
+both assignments of the simple node fail every listed opening test.}\label{tab:bb-places}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllll}
+\toprule
+Factor & Place & Unique candidate & Left states tested & Checks\\
+\midrule
+$\Phi_{422}$ & $p=1\,000\,003$, $\Omega_2=522782$ & $\Omega_1=50292$, $\xi=667878$ & $\IIb$ & \findings{213}\\
+ & & & $\Ia,\Ib,\IIa$ & \findings{230}\\
+$\Phi_{2335}$ ($\Ib$) & $p=1\,000\,033$, $\chi=717269$ & $\Omega_2=923649$, $\xi=499181$ & $\Ib,\IIa,\IIb$ & \findings{229}\\
+$\Phi_{2301}$ ($\IIa$) & $p=1\,000\,033$, $\varkappa=180004$ & $\Omega_2=48245$, $\xi=388280$ & $\IIa,\IIb$ (and $\Ib$) &
+\findings{229}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the source $\Ia$ the opposite states $\Ia$, $\Ib$, $\IIa$ are not covered by the computation in
+\cite[\repo{round5.md}]{ChatGPTo14}, which tests only $\IIb$. The uniform argument covers them once the same
+candidates are tested against those states, which is the computation of
+\repo{realization/one_more/order14_24_ialpha_pairs/NOTES.md} (\findings{230}): every relation of degree $2$ to $4$
+among the normalized moments that vanishes on the $\Ia$, $\Ib$ or $\IIa$ family ($51$, $7$ and $7$ relations) is
+nonzero at the place on both assignments. That computation also confirms that the identity, the factorization of
+$\mathcal G_{\Ia}$ and the support identity use only the source end, so the same $422$ candidates serve for every left state.
+Checked twice: \repo{realization/checks/o14_ialpha_pairs_a}, \repo{realization/checks/o14_ialpha_pairs_b}.
+
+\subsection{The gamma families}\label{sec:gamma}
+
+The classification of \cref{sec:cases} sets aside gamma ends, at which the order-eight functional vanishes on the
+quartic of the opening, and reduces them to two families, P4 and Gb (\repo{realization/one_more/order14_proof5/NOTES.md},
+Section 5, with the order of steps repaired in \repo{realization/checks/order14_lower_closed/CHECK.md}, item 14).
+Put the gamma end on the left. The right end then has type A or B with the last pivot of $F_7$ at stage $10$, or it
+belongs to P4. For each possibility there is a necessary condition on the data of the left end
+(\repo{realization/one_more/order14_gamma_p4/NOTES.md}, Section 1): test A (rank at most three of the plane
+$\widetilde{\mathcal U}$, the derivative of a generator of its kernel line, and $t$ times it), test B (the
+type-B lemmas of \repo{realization/one_more/order14_proof3/NOTES.md}, Section 2), and test P (membership of
+$K/(t-t_0)$ in $\mathcal U$ for a root $t_0$ of $K/t$). These reductions and the necessity of the tests are quoted.
+
+\begin{proposition}\label{prop:gamma-p4}
+No P4 end fits any right end.
+\end{proposition}
+
+\begin{proof}[Computation]
+In the unit variable of the opening, the stage-nine node $\chi$ is a root of $8\chi^4-48\chi^3+109\chi^2-105\chi+35$, the opening
+node is $\varkappa=-(8\chi^3-36\chi^2+49\chi-21)/7$, and $X=\xi\chi$ is a root of $K/t$. The pairs $(\chi,X)$ form one Galois orbit:
+$\mathbb L=\Q(\chi,X)$ has degree $24$. The candidate planes of the three cases of
+\repo{realization/one_more/order14_proof5/NOTES.md}, Section 6, are parametrized by the roots of polynomials over $\mathbb L$
+of degrees $2$, $3$ and $8$ (squarefree parts), giving $48+72+144=264$ points. All linear algebra is done exactly in
+the finite algebras $\mathbb L[x]/(g_0)$ with $g_0$ squarefree, using only unit pivots and splitting the algebra at a zero
+divisor; then every rank, kernel and gcd is the same at all points of the algebra, and each failed test is witnessed
+by a unit. Tests A, B and P fail at all $264$ points (\repo{realization/one_more/order14_gamma_p4/NOTES.md};
+\findings{235}). Checked twice: \repo{realization/checks/o14_gamma_p4_a} (dynamic evaluation tested on algebras
+with known zero divisors, independent $100$-digit evaluation) and \repo{realization/checks/o14_gamma_p4_b} (own
+construction; each parameter polynomial factored over $\mathbb L$, five Galois orbits, all tests failing in each number
+field).
+\end{proof}
+
+\begin{proposition}\label{prop:gamma-gb}
+No Gb end fits any right end.
+\end{proposition}
+
+\begin{proof}[Computation]
+In the unit variable put $q=t(t-1)(t-\frac12)(t-\varkappa)$ and $\mathcal U=\spn\{J^2q,(t^2-\sigma_1t+\sigma_2)q\}$,
+with $\varkappa(\varkappa-1)(18\varkappa^3-39\varkappa^2+25\varkappa-3)\ne0$. The five-by-five minors of the rows of $J^2q$, $tJ^2q$,
+$J^3q$, $(t^2-\sigma_1t+\sigma_2)Jq$ and $t(t^2-\sigma_1t+\sigma_2)q$ must vanish, since the polynomial image of
+$T_7(12)$ has dimension five and contains $K$. For $\sigma_2=0$ the resulting ideal contains $1$; otherwise
+$\sigma_2=p_2(\varkappa)/p_0(\varkappa)$ and $\sigma_1=p_1(\varkappa)/p_0(\varkappa)$ with explicit polynomials and $\gcd(p_0,p_2)=1$. Adding
+the physical $K(\xi t)/\xi$ and taking six-row minors and resultants in $\xi$ leaves, apart from factors of $p_2$, one
+irreducible factor $R(\varkappa)$ of degree $66$. At $p=1\,000\,039$, $R$ has the simple root $794614$; every
+characteristic-zero candidate embeds over its Hensel lift, where one minor keeps full degree in $\xi$, so the scale
+is integral with forced residue $228351$. There the ranks of $\mathcal U$ and of the image of $T_7(12)$ are maximal
+(unit minors), and tests A, B and P fail: test A by a rank-four minor, test B because the quadratic in the bridge
+node is coprime to the relevant minors, test P because $K/t$ is coprime to the three-row minors. A vanishing in
+characteristic zero would reduce to a vanishing at the place, so the failures hold in characteristic zero
+(\cite[\repo{bb/gb/README.md}]{ChatGPTo14}; \findings{239}). Checked twice: \repo{realization/checks/o14_gamma_gb_a}
+($R$ recomputed from a different minor, irreducible by factorization and Rabin's test) and
+\repo{realization/checks/o14_gamma_gb_b} (own derivation with Gr\"obner bases over $\Q$; the $\sigma_2=0$ ideal is
+$(1)$, the same $R$ and no other factor; the same failures at two further places).
+\end{proof}
+\endgroup

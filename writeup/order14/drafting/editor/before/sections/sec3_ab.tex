@@ -1,0 +1,499 @@
+\section{A--B pairs}\label{sec:ab}
+
+In this section we prove that the two ends of a minimal generalized tableau of
+order 14 with 24 stages have the same type (\cref{thm:ab}). We put the type-A end
+on the left by reflection and work the case out in full, because the later
+sections exclude their cases in the same way. First, the operator
+$Z=A^2-CA+AC$, whose polynomial is zero, annihilates the tail of each end; on the
+four stages $12,\dots,15$ between the two tails this forces $A^2=0$ and
+$[C,A]=0$, and the type-A quintic $f$ satisfies one polynomial identity with the
+end polynomial $K$ (\cref{prop:mixed}). The same block shows that $J^2f$
+represents the stage-nine functional of the type-B end, whose six moments must
+satisfy the relations imposed by its opening state (\cref{lem:states}). Second,
+for each of the four opening states the resulting homogeneous system in the
+coefficients of $f$ has a Macaulay matrix of full column rank modulo a prime in
+one degree; one nonzero integer determinant certifies that the system has no
+nonzero solution over any field of characteristic zero (\cref{lem:macaulay}).
+The section ends with a consequence for the two same-type cases: a change of basis
+along an invariant line of a three-stage block can change the type of an end, so
+\cref{thm:ab} restricts the invariant lines (\cref{cor:samelines}).
+
+Throughout, $\K$ is a field of characteristic zero, taken algebraically closed,
+and $(A,C,\eta,b)$ is a minimal generalized tableau of order 14 over $\K$ with 24
+stages. We write $V_k=t\PP_{k-1}$, and a prime on a space or a stage refers to
+the reflected tableau (stage $i'$ is stage $25-i$). We use the following facts
+from \cref{sec:setting,sec:cuts}, at both ends.
+\begin{enumerate}[label=(S\arabic*)]
+\item\label{S:piv} $\dim E_5,\dim E_6,\dim E_7=11,14,17$, and the pivots of
+  $F_5,F_6,F_7$ are $\{2,\dots,6\}$, $\{2,\dots,8\}$, $\{2,\dots,10\}$; so a column
+  of $F_7$ that vanishes on stages $1,\dots,10$ is zero.
+\item\label{S:cuts} $\dim T_7(s)=17-s$ for $s\le16$, $\dim T_6(s)=14-s$ for
+  $s\le14$, and the polynomial map is injective on $T_7(s)$ for $s\ge10$ and on
+  $T_6(s)$ for $s\ge8$. The end column spans $T_7(16)$ and has polynomial a
+  nonzero multiple of $K$, where $K'(0)=K(1)=1$ and $\pair{K}{t^j}=0$ for
+  $1\le j\le6$; so $K\in U_7(s)$ for $s\le16$, and $\spn\{K\}$ is the annihilator
+  of $V_6$ in $V_7$.
+\item\label{S:rows} Discarding the first reflected coordinate maps $T_7(s)$ onto
+  the space $R'_6(24-s)$ of rows on the reflected stages $2',\dots,(24-s)'$ that
+  annihilate $F'_6$, with kernel the end column. $R'_6(9)$ is a line; a nonzero
+  row of it acts on $V_6$ (reflected columns) as the \emph{stage-nine functional}
+  of the right end, unique up to a factor.
+\item\label{S:types} $\dim T_5(9)=2$, $T_5(12)=0$; an end has type~A if
+  $T_5(11)$ is a line and type~B if $T_5(11)=0$. At a type-A end a nonzero
+  $x\in T_5(11)$ (the \emph{tail}) has $x_{12}\ne0$, and its polynomial $f\in V_5$
+  (the \emph{type-A quintic}) is not a monomial.
+\item\label{S:pair} If $\hat y\in\hE_k$ and $\hat x\in E_\ell$ with $k+\ell\le13$, then
+  $\hat y\hat x=\pair{p}{g}$, where $p$ is the polynomial of $\hat x$ and $g$ that of the
+  reflected column of $\hat y$. The pairing is symmetric, $\pair{Jp}{g}=\pair{p}{Jg}$,
+  and $\pair{t^i}{t^j}=i!\,j!/(i+j+1)!$.
+\end{enumerate}
+By \ref{S:piv}, a polynomial identity between columns of $E_7$ is an identity of
+columns once the difference vanishes through stage 10; we use this without
+comment. Folders of checks are named relative to \repo{realization/checks/}. In
+this section, $A_I,C_I$ are the principal submatrices of $A,C$ on a
+set $I$ of consecutive stages, $x$ is the tail of the left end and
+$f=\sum_{i=1}^5f_it^i$ its quintic. The new symbols are $Z$, the nodes $\rho_1,\rho_2$, $\Gamma$,
+$\delta$, $\nu_j$, $\mathcal C(f)$, the opening parameters $\xi,\zeta,X,\varpi,\varrho$, the function
+$\Upsilon$, the forms $\chi_j,\Delta_i,\Theta_i,\mathcal G_i$, and in
+\cref{sec:ab-lines} the blocks $\Lambda,\Lambda'$, the planes $W,W'$, the bases
+$z_i,z'_i$, $\psi,\psi'$ and $\varepsilon$; $\gamma,\gamma'$ are scalars local to a proof.
+
+\subsection{\texorpdfstring{The operator $Z$}{The operator Z}}
+
+\begin{lemma}\label{lem:Z}
+Let $Z=A^2-CA+AC$. Then $Zx_0=0$ for every $x_0\in T_5(9)$. The operator of the
+reflected tableau is $\Pi Z^T\Pi$, so $yZ=0$ for every row $y$ whose reflected
+column lies in $T'_5(9)$.
+\end{lemma}
+
+\begin{proof}
+On polynomials $Z$ acts as $p\mapsto J^2p-tJp+J(tp)$, which is zero by
+integration by parts. So $Zx_0$, an expression of length at most 7, lies in
+$F_7$ \cite[Section~3]{shortproofs}. It vanishes on stages $1,\dots,10$, because
+$x_0$ vanishes on stages $1,\dots,9$ and $A$ is strictly lower triangular, so
+$Zx_0=0$ by \ref{S:piv}. With $\widetilde A=\Pi A^T\Pi$ and
+$\widetilde C=\Pi(I-C)\Pi$ one has
+$\widetilde A^2-\widetilde C\widetilde A+\widetilde A\widetilde C
+=\Pi(A^TA^T-(I-C)A^T+A^T(I-C))\Pi=\Pi Z^T\Pi$.
+\end{proof}
+
+\begin{lemma}\label{lem:squarezero}
+If $I$ is a set of consecutive stages with $Z_I=0$, then $A_I^2=0$ and
+$C_IA_I=A_IC_I$; that is, $a_{ij}=0$ whenever $i,j\in I$ and $c_i\ne c_j$.
+\end{lemma}
+
+\begin{proof}
+A term $a_{il}a_{lj}$ of $(A^2)_{ij}$ with $i,j\in I$ has $l\in I$, so
+$(A^2)_I=A_I^2$ and $Z_I=0$ reads $[C_I,A_I]=A_I^2$. By induction
+$[C_I,A_I^j]=jA_I^{j+1}$. If $r\ge2$ is largest with $A_I^r\ne0$, then
+$A_I^r=[C_I,A_I^{r-1}]/(r-1)$ lies in the image of $\operatorname{ad}C_I$, and
+$[C_I,A_I^r]=0$ puts it in the kernel. But $\operatorname{ad}C_I$ is
+diagonalizable (it multiplies the $(i,j)$ entry by $c_i-c_j$), so its kernel and
+image meet only in $0$. Hence $A_I^2=0=[C_I,A_I]$.
+\end{proof}
+
+\subsection{The four middle stages of a mixed pair}
+
+Suppose the left end has type~A and the right end type~B. By \ref{S:types} at the
+right end, the rows whose reflected columns lie in $T'_5(9)$ form a plane of rows
+supported on stages $1,\dots,15$, on which evaluation at stages 14, 15 is
+injective (the kernel corresponds to $T'_5(11)=0$). Choose two of them,
+$y^{(14)}$ with $y^{(14)}_{15}=0\ne y^{(14)}_{14}$ and $y^{(15)}$ with
+$y^{(15)}_{15}\ne0$. Let $m$ be the valuation of $f$ at $0$.
+
+\begin{proposition}\label{prop:mixed}
+In a mixed pair with the type-A end on the left:
+\begin{enumerate}[label=(\alph*)]
+\item $Z_I=0$ for $I=\{12,\dots,15\}$; hence $A_I^2=0=[C_I,A_I]$.
+\item The nodes $c_{12},\dots,c_{15}$ take exactly two values.
+\item There are a quadratic polynomial $\Gamma$ with two distinct roots and a
+  scalar $\delta$ such that
+  \begin{equation}\label{eq:mixed}
+    K=\Gamma f+\delta J^2f ;
+  \end{equation}
+  moreover $\Gamma(0)f_1=1$ and $f_5\ne0$.
+\item The stage-nine functional of the right end is a nonzero multiple of
+  $p\mapsto\pair{J^2f}{p}$ on $V_6$, with moments
+  \begin{equation}\label{eq:nu}
+    \nu_j=\pair{J^2f}{t^j}=\sum_{i=1}^5\frac{i!\,j!}{(i+j+3)!}\,f_i ,
+    \qquad 1\le j\le 6 .
+  \end{equation}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) $Z$ is strictly lower triangular. Since $x$ vanishes on stages $1,\dots,11$
+and $x_{12}\ne0$, $(Zx)_{13}=Z_{13,12}x_{12}=0$ gives $Z_{13,12}=0$. The entries
+$j=13,12$ of $y^{(14)}Z=0$ give $Z_{14,13}=0$ and then $Z_{14,12}=0$, and the
+entries $j=14,13,12$ of $y^{(15)}Z=0$ give $Z_{15,14}=Z_{15,13}=Z_{15,12}=0$.
+\Cref{lem:squarezero} gives the rest.
+
+(b) If $c_{12}=c_{13}=c_{14}=\rho$, then $(C-\rho)x\in T_6(14)=0$, but its polynomial
+is $(t-\rho)f\ne0$. If the three nodes are distinct, (a) makes all couplings
+among stages 12, 13, 14 vanish, and $Ax\in T_6(14)=0$, but $Jf\ne0$. So a value
+$\rho_1$ occurs twice and a value $\rho_2\ne\rho_1$ once among them, and on stages
+$12,13,14$ the column $Ax$ is supported where the node is $\rho_1$. Suppose that
+$c_{15}\ne\rho_2$ or $(Ax)_{15}=0$. If $c_{15}\notin\{\rho_1,\rho_2\}$, then
+$(Ax)_{15}=0$ by (a). In every case $(C-\rho_1)Ax\in T_7(15)=\spn\{K,J^2f\}$ (the
+two are independent since only $K$ has a linear term). The polynomial
+$(t-\rho_1)Jf$ has no linear term, so it is a multiple $\gamma J^2f$. For
+$\rho_1\ne0$ the lowest degrees differ; for $\rho_1=0$, the coefficients of
+$t^{i+2}$ give $\gamma=i+2$ at each exponent $i$ of $f$, so $f$ is a monomial.
+Hence $c_{15}=\rho_2$.
+
+(c) By (b), $(C-\rho_1)(C-\rho_2)x\in T_7(15)$, so
+$(t-\rho_1)(t-\rho_2)f=\gamma K+\gamma'J^2f$. If $\gamma=0$, the left side has a
+term of degree $m$ or $m+1$ and the right side starts in degree $m+2$. So
+$\gamma\ne0$ and \eqref{eq:mixed} holds. The linear coefficient gives
+$\Gamma(0)f_1=1$; the coefficient of $t^7$ gives $429=f_5(\Gamma_2+\delta/42)$,
+where $\Gamma_2\ne0$ is the leading coefficient of $\Gamma$.
+
+(d) By (a), $A^2x\in T_7(15)$, with polynomial $J^2f\notin\spn\{K\}$. By
+\ref{S:rows} its row is a nonzero element of the line $R'_6(9)$, and by
+\ref{S:pair} (length $7+6$) it acts on $p\in V_6$ as $\pair{J^2f}{p}$; the
+discarded coordinate meets the entry $p(0)\eta'_1=0$. The functional is nonzero
+because $J^2f$ is not in the annihilator $\spn\{K\}$ of $V_6$. Formula
+\eqref{eq:nu} follows from $J^2t^i=t^{i+2}/((i+1)(i+2))$.
+\end{proof}
+
+We use \eqref{eq:mixed} only through a necessary condition that eliminates all
+parameters of the type-A end except $f$. Let $\mathcal C(f)$ be the $7\times5$
+matrix of coefficients, in degrees $1,\dots,7$, of $f,\ tf,\ t^2f,\ J^2f,\ K$.
+By \eqref{eq:mixed} it has rank at most four, so its 21 maximal minors vanish;
+they are quartic forms in $f_1,\dots,f_5$ and vanish also when the first four
+columns are dependent.
+
+\subsection{The opening state of the type-B end}
+
+We recall from \cref{sec:setting} what the opening state of the right end says
+about its stage-nine functional $N_9$, in the reflected time. Let
+$\xi=c'_4=c'_5\ne0$ be the opening node; in opening~II let $\zeta=c'_6=c'_7$,
+with $\zeta\notin\{0,\xi\}$; in state $\beta$ let $X=c'_8=c'_9$; and put
+$\Upsilon(z)=z^3(6z^2-15z+10)$. Up to a nonzero factor the stage-seven functional
+on $V_5$ is
+\[
+ N_7(h)=h'(\xi)+\varpi\,h'(0)\ \ (\text{I, with }\varpi\ne0),\qquad
+ N_7(h)=h(\zeta)-\Upsilon(\zeta/\xi)\,h(\xi)\ \ (\text{II}).
+\]
+Let $q=t^2(t-\xi)^2$ in opening~I and $q=t(t-\xi)(t-\xi/2)(t-\zeta)$ in
+opening~II. Then for a scalar $\varrho$, possibly zero, and all $h\in V_5$,
+\begin{equation}\label{eq:stage9}
+  \text{state }\alpha:\ N_9(Jh)=\varrho\,N_7(h);\qquad
+  \text{state }\beta:\ N_9\bigl((t-X)h\bigr)=\varrho\,N_7(h),\ \ N_9(J^2q)=0 .
+\end{equation}
+By \cref{prop:mixed}(d) the moments $N_9(t^j)$ are the $\nu_j$ of \eqref{eq:nu}
+up to a common factor; all equations below are homogeneous in the $\nu_j$.
+
+\begin{lemma}\label{lem:states}
+In a mixed pair the moments $\nu_j$ satisfy, according to the state of the
+right end:
+\begin{enumerate}[label=(\alph*)]
+\item $\Ia$: the matrix
+  $\left(\begin{smallmatrix}\nu_3/6&\nu_4/12&\nu_5/20\\
+  \nu_4/12&\nu_5/20&\nu_6/30\end{smallmatrix}\right)$ has rank at most one;
+\item $\Ib$, $\IIa$: the cubic and quartic forms of \cref{tab:stateids} in
+  $(a,b,c,d,e)=(\nu_2,\dots,\nu_6)$ vanish;
+\item $\IIb$: with $(X_0:X_1)=(X:1)$, $\chi_j=X_1\nu_{j+1}-X_0\nu_j$ $(1\le j\le5)$,
+  \[
+  \begin{gathered}
+   \Delta_1=\chi_1\chi_3-\chi_2^2,\quad
+   \Delta_2=\chi_1\chi_4-\chi_2\chi_3,\quad
+   \Delta_3=\chi_2\chi_4-\chi_3^2,\\
+   \Theta_1=6\Delta_1\chi_5-10\Delta_3\chi_3,\quad
+   \Theta_2=-15\Delta_1\chi_4+10\Delta_2\chi_3,\\
+   \Theta_3=4\Delta_1\nu_6-6\Delta_2\nu_5+10\Delta_3\nu_4,\quad
+   \Theta_4=-3\Delta_1\nu_5+5\Delta_2\nu_4-10\Delta_3\nu_3,
+  \end{gathered}
+  \]
+  the forms
+  $\mathcal G_1=\Delta_1\chi_5-\Delta_2\chi_4+\Delta_3\chi_3$,
+  $\mathcal G_3=\Theta_1\Theta_4-\Theta_2\Theta_3$,
+  $\mathcal G_4=\Delta_1\Theta_3^2+\Delta_2\Theta_3\Theta_4+\Delta_3\Theta_4^2$,
+  and $\mathcal G_2$, the $\IIa$ quartic of \cref{tab:stateids} evaluated at
+  $(2\chi_1,3\chi_2,4\chi_3,5\chi_4,6\chi_5)$, vanish. Their bidegrees in
+  $(f;X_0,X_1)$ are $(3,3)$, $(4,4)$, $(6,5)$, $(8,6)$ for
+  $\mathcal G_1,\mathcal G_2,\mathcal G_3,\mathcal G_4$.
+\end{enumerate}
+\end{lemma}
+
+\begin{table}[htbp]
+\centering
+\caption{Coefficients of the two identities of \cref{lem:states}(b) in the listed
+monomials of $(a,b,c,d,e)=(\nu_2,\dots,\nu_6)$. Within a row all monomials have
+the same degree and the same sum of moment indices.}
+\label{tab:stateids}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lll}
+\toprule
+monomials & $\Ib$ & $\IIa$\\
+\midrule
+$c^3,\ bcd,\ b^2e,\ ad^2,\ ace$ & $-20,\,44,\,-26,\,-27,\,29$ & $-675,\,1440,\,-800,\,-864,\,900$\\
+$c^2d^2,\ c^3e,\ bd^3,\ bcde,\ b^2e^2,\ ad^2e$ & $-87,\,125,\,116,\,-188,\,32,\,2$ & $-4725,\,7200,\,6480,\,-11160,\,2000,\,216$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+For $j\ge3$, $h=t^{j-1}$ has $h'(0)=0$. (a) In state $\Ia$, \eqref{eq:stage9}
+gives $\nu_j/(j(j-1))=\varrho\,\xi^{j-2}$ for $j=3,\dots,6$, a geometric sequence.
+
+(b) The identities are invariant under $\nu_j\mapsto s\xi^j\nu_j$, so we may take
+$\xi=1$. In state $\Ib$, \eqref{eq:stage9} gives $\nu_{j+1}=X\nu_j+j\varrho$
+($j=2,\dots,5$), and $60J^2q=2t^6-6t^5+5t^4$ gives $2\nu_6-6\nu_5+5\nu_4=0$. The
+recurrence writes $(\nu_2,\dots,\nu_6)=\nu_2\boldsymbol a(X)+\varrho\,\boldsymbol d(X)$
+with integer polynomial vectors, and the last equation becomes
+$\ell_a(X)\nu_2+\ell_d(X)\varrho=0$. Exactly, $\gcd(\ell_a,\ell_d)=1$ in $\Q[X]$, so
+$(\nu_2,\dots,\nu_6)$ is a multiple, possibly zero, of
+$\ell_d\boldsymbol a-\ell_a\boldsymbol d$ at every $X$. In state $\IIa$,
+$\nu_j=j\varrho(\zeta^{j-1}-\Upsilon(\zeta))$ for $j=2,\dots,6$. Substituting these
+parametrizations into the forms of \cref{tab:stateids} gives zero identically.
+
+(c) Here $\chi_j=\varrho(\zeta^j-\Upsilon(\zeta/\xi)\xi^j)$. Since $\zeta^j$ and
+$\xi^j$ satisfy $u_{j+2}=(\xi+\zeta)u_{j+1}-\xi\zeta u_j$, and
+$6\zeta^5-15\xi\zeta^4+10\xi^2\zeta^3=\xi^5\Upsilon(\zeta/\xi)$,
+\[
+ \chi_{j+2}=(\xi+\zeta)\chi_{j+1}-\xi\zeta\chi_j\ (j=1,2,3),\qquad
+ 6\chi_5-15\xi\chi_4+10\xi^2\chi_3=0 .
+\]
+The recurrence gives $\Delta_2=(\xi+\zeta)\Delta_1$, $\Delta_3=\xi\zeta\Delta_1$
+(also if $\Delta_1=0$). Hence
+$\mathcal G_1=\Delta_1(\chi_5-(\xi+\zeta)\chi_4+\xi\zeta\chi_3)=0$,
+$\Theta_1+\xi\Theta_2=\Delta_1(6\chi_5-15\xi\chi_4+10\xi^2\chi_3)=0$, and
+\[
+ \Theta_3+\xi\Theta_4=\Delta_1\bigl(4\nu_6-(9\xi+6\zeta)\nu_5+(5\xi^2+15\xi\zeta)\nu_4
+ -10\xi^2\zeta\,\nu_3\bigr)=120\,\Delta_1N_9(J^2q)=0 .
+\]
+Eliminating $\xi$ gives $\mathcal G_3=0$, and
+$\mathcal G_4=\Delta_1(\Theta_3+\xi\Theta_4)(\Theta_3+\zeta\Theta_4)=0$. Finally
+$(j+1)\chi_j=\varrho\,\xi^j\cdot(j+1)(\hat\zeta^j-\Upsilon(\hat\zeta))$ with $\hat\zeta=\zeta/\xi$ is, up to
+the factor $\varrho$ and the weight $\xi^j$, the $\IIa$ value of $\nu_{j+1}$, so
+the weighted homogeneous $\IIa$ quartic gives $\mathcal G_2=0$.
+\end{proof}
+
+These equations are necessary conditions without division; they include
+$\varrho=0$, $X=0$, $\Delta_1=0$ and coincidences of opening nodes. We do not
+claim that they generate all relations among the moments. The derivations and
+identities were checked with independent code in
+\repo{order14_24_a} (items 20--24) and
+\repo{o14_casesplit_b} (item 5); the latter and
+\repo{o14_casesplit_a} are the two checks of
+\cite[Sections 1--9]{ChatGPTo14} recorded in \findings{231}.
+
+\subsection{Rational certificates}
+
+For each state $\sigma$ let $\mathfrak A_\sigma$ be the ideal generated by the 21
+minors and the equations of \cref{lem:states} for $\sigma$, with denominators
+cleared: a homogeneous ideal of $\mathbb Z[f_1,\dots,f_5]$, or for $\IIb$ a
+bihomogeneous ideal of $\mathbb Z[f_1,\dots,f_5,X_0,X_1]$. A mixed pair gives a
+zero of $\mathfrak A_\sigma$ with $f\ne0$ (and $(X_0,X_1)\ne0$). The
+\emph{Macaulay matrix} of homogeneous generators in degree $d$ (or bidegree
+$(d,e)$) has a column for each monomial of that degree and a row for each product
+of a generator with a monomial of complementary degree; its row space is the
+degree-$d$ part of the ideal.
+
+\begin{lemma}\label{lem:macaulay}
+If the Macaulay matrix of homogeneous integer generators in some degree has full
+column rank modulo a prime, the generators have no common zero other than $0$
+over any field of characteristic zero. The same holds for bihomogeneous
+generators, with zeros nonzero in both groups of variables.
+\end{lemma}
+
+\begin{proof}
+A maximal minor nonzero modulo $p$ is a nonzero integer, so over $\K$ the ideal
+contains every monomial of that degree, in particular every $y_i^d$ (or every
+$y_i^dz_k^e$), which do not all vanish at a nonzero point.
+\end{proof}
+
+\begin{proposition}\label{prop:certificates}
+For each state the Macaulay matrix of $\mathfrak A_\sigma$ in the degree of
+\cref{tab:certificates} has full column rank modulo $1009$. Hence no mixed pair
+exists over any field of characteristic zero.
+\end{proposition}
+
+\begin{table}[htbp]
+\centering
+\caption{The four certificates: (bi)degree, size of the matrix reduced modulo
+$1009$, and its rank. For $\IIb$ the full matrix has $11\binom{16}{4}=20{,}020$
+columns and was first reduced by the minors.}
+\label{tab:certificates}
+\begin{tabular}{lccc}
+\toprule
+state & degree & matrix reduced & rank\\
+\midrule
+$\Ia$ & 5 & $210\times126$ & 126\\
+$\Ib$, $\IIa$ & 9 & $2982\times715$ & 715\\
+$\IIb$ & $(12,10)$ & $3030\times2365$ & 2365\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+For $\Ia$, $\Ib$, $\IIa$ the matrices of \cref{tab:certificates} are the Macaulay
+matrices themselves ($210=21\cdot5+3\cdot35$ and $2982=21\cdot126+210+126$ rows).
+For $\IIb$ the minors do not involve $X_0,X_1$. The quotient $B_\bullet$ of
+$\mathbb F_{1009}[f_1,\dots,f_5]$ by the minors has dimensions
+$1,5,15,35,55,75,\dots,215$ in degrees $0,\dots,12$ (from degree 3 on they increase by 20). Multiplying $\mathcal G_1,\dots,\mathcal G_4$ by a basis of the
+complementary degree of $B_\bullet$ and by all binary monomials of complementary
+degree gives a $3030\times2365$ matrix of rank $2365=215\cdot11$, which exhausts
+$B_{12}\otimes\K[X_0,X_1]_{10}$. With the multiples of the minors this is full
+column rank modulo $1009$ for the uncompressed integer matrix.
+\Cref{lem:macaulay} applies.
+\end{proof}
+
+No count of points over a finite field and no lifting of solutions is involved:
+one integer determinant that is nonzero modulo $1009$ is the certificate. The
+computations are ChatGPT's \cite[Section 4]{ChatGPTo14}. They were repeated
+twice with independent code. \repo{order14_24_a} built the
+generators from the formulas above and found the same sizes and ranks; for
+$\IIb$ it reduced the degree-12 part of the minors ideal directly (rank $1605$,
+quotient $215$) and a $10795\times2365$ matrix of generator multiples (rank
+$2365$). \repo{o14_casesplit_b} used reduced Gr\"obner bases
+modulo $1{,}000{,}003$: no standard monomial in degree 5 ($\Ia$) or 9 ($\Ib$,
+$\IIa$), which is again full column rank, and for $\IIb$ the unit ideal on all
+ten affine charts of $\proj^4\times\proj^1$.
+
+\paragraph{Positive controls.} If the coefficient of $t^7$ in \eqref{eq:mixed} is
+deleted before forming minors, the relaxed systems have zeros modulo small
+primes, with $f_1=1$, two distinct roots of the quadratic, and the state
+equations (\cref{tab:controls}); these are controls on the equations, not
+tableaux. In \repo{o14_casesplit_b} the relaxed systems have
+standard monomials in the certificate degrees (30, 120, 120) and nonempty $\IIb$
+charts. A planted change of the $t^7$ coefficient of $K$ makes the matrices lose
+rank at the witness primes; for $\Ib$ at 29 this is uninformative, since the true
+matrix also has rank 655 of 715 there (\repo{order14_24_a},
+item 29).
+
+\begin{table}[htbp]
+\centering
+\caption{Zeros of the relaxed systems: $K\equiv(1+ut+vt^2)f+wJ^2f$ through
+degree six; last column: residual of the deleted degree-7 coefficient.}
+\label{tab:controls}
+\begin{tabular}{lcccc}
+\toprule
+state & prime & $(f_1,\dots,f_5)$ & $(u,v,w)$ & residual\\
+\midrule
+$\Ia$ & 41 & $(1,35,13,20,24)$ & $(20,9,11)$ & 10\\
+$\Ib$ & 29 & $(1,4,11,16,5)$ & $(27,21,17)$ & 6\\
+$\IIa$ & 31 & $(1,10,5,0,13)$ & $(25,26,5)$ & 22\\
+$\IIb$ & 19 & $(1,2,4,17,15)$ & $(9,2,9)$ & 10\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{theorem}\label{thm:ab}
+In a minimal generalized tableau of order 14 with 24 stages over a field of
+characteristic zero, both ends have type~A or both have type~B.
+\end{theorem}
+
+\begin{proof}
+A mixed pair, reflected if necessary, gives a zero of $\mathfrak A_\sigma$ by
+\cref{prop:mixed,lem:states}, which \cref{prop:certificates} excludes.
+\end{proof}
+
+\subsection{Same-type pairs and invariant lines}\label{sec:ab-lines}
+
+Let $\Lambda=\{10,11,12\}$ and let $W\subset\K^\Lambda$ be the restriction of
+$T_5(9)$ to $\Lambda$, a plane since $T_5(12)=0$. A line $L\subset\K^\Lambda$ is
+\emph{admissible} if it is invariant under $A_\Lambda$ and $C_\Lambda$; it is
+spanned by an eigenvector of $C_\Lambda$ killed by the nilpotent $A_\Lambda$. At
+the right end the same definitions apply in the reflected tableau to
+$\Lambda'=\{13,14,15\}$: admissible lines are spanned by eigen-covectors of
+$C_{\Lambda'}$ annihilated by right multiplication with $A_{\Lambda'}$, and $W'$ is the plane of restrictions to
+$\Lambda'$ of the rows whose reflected columns lie in $T'_5(9)$.
+
+\begin{lemma}\label{lem:invline}
+For every admissible line $L$ on $\Lambda$, a change of basis on $\Lambda$ gives a
+minimal generalized tableau of order 14 with 24 stages with the same right end,
+whose left end has type~A if $L\subset W$ and type~B otherwise.
+\end{lemma}
+
+\begin{proof}
+The coordinate flag $\K^\Lambda\supset\spn\{e_{11},e_{12}\}\supset\spn\{e_{12}\}$
+is invariant under $C_\Lambda$ and moved one step down by $A_\Lambda$; so is its
+image in $\K^\Lambda/L$ with repetitions deleted. Let $M\supset L$ be the preimage
+of the line of that flag: $C_\Lambda M\subset M$, $A_\Lambda\K^\Lambda\subset M$,
+$A_\Lambda M\subset L$. As $C_\Lambda$ is diagonalizable on invariant subspaces,
+there are invariant complements $M=L\oplus L_2$, $\K^\Lambda=M\oplus L_1$; pick
+$\mathbf u_1\in L_1$, $\mathbf u_2\in L_2$, $\mathbf u_3\in L$. Let $T$ be the identity outside $\Lambda$ with columns
+$\mathbf u_1,\mathbf u_2,\mathbf u_3$ on $\Lambda$. Then $T^{-1}AT$ is strictly lower triangular,
+$T^{-1}CT$ is diagonal, and $(T^{-1}AT,T^{-1}CT,T^{-1}\eta,bT)$ satisfies
+$A\eta=C\eta$ and all word conditions, with 24 stages. Its $T_5(9)$ is
+$T^{-1}T_5(9)$, and a column vanishes at stages 10, 11 exactly when its old
+restriction to $\Lambda$ lies in $L$; so the new $T_5(11)$ corresponds to $W\cap L$.
+The rows restricted to stages $13,\dots,24$ do not change, nor does the type of
+the right end.
+\end{proof}
+
+\begin{corollary}\label{cor:samelines}
+If both ends have type~A, every admissible line on $\Lambda$ lies in $W$; if
+both have type~B, none does. The same holds at the right end.
+\end{corollary}
+
+\begin{proof}
+Otherwise \cref{lem:invline} gives a mixed pair, contrary to \cref{thm:ab}.
+\end{proof}
+
+For two ends of type~B the corollary fixes the six middle stages up to a few
+scalars; \cref{sec:bb} starts from the following description.
+
+\begin{proposition}\label{prop:bbblocks}
+Suppose both ends have type~B.
+\begin{enumerate}[label=(\alph*)]
+\item $Z_\Lambda=0=Z_{\Lambda'}$, so $A^2$ and $[C,A]$ vanish on $\Lambda$ and on
+  $\Lambda'$.
+\item $A_\Lambda$ has rank one; there is a basis $z_1,z_2,z_3$ of eigenvectors of
+  $C_\Lambda$ with $A_\Lambda z_1=z_2$, $A_\Lambda z_2=A_\Lambda z_3=0$, where
+  $z_1,z_2$ share a double node and $z_3$ has a different simple node. The same
+  holds on $\Lambda'$, with a basis $z'_1,z'_2,z'_3$ and dual covectors $z'^*_i$.
+\item If $\psi\ne0$ is a covector on $\Lambda$ with $\psi(W)=0$ and $\psi'\ne0$ a
+  column on $\Lambda'$ annihilated by $W'$, then
+  $Z_{\Lambda'\Lambda}=\varepsilon\,\psi'\psi$ with $\varepsilon\ne0$, and
+  $\psi(z_2),\psi(z_3),z'^*_1(\psi'),z'^*_3(\psi')\ne0$.
+\item The two nodes on $\Lambda$ and the two nodes on $\Lambda'$ are four distinct
+  numbers.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) Type~B gives $x^{(10)},x^{(11)}\in T_5(9)$ with $x^{(10)}_{10}\ne0$ and
+$x^{(11)}_{10}=0\ne x^{(11)}_{11}$; the entries 11, 12 of $Zx^{(10)}=0$ and 12 of
+$Zx^{(11)}=0$ give $Z_\Lambda=0$. Reflection gives $Z_{\Lambda'}=0$; then use
+\cref{lem:squarezero}.
+
+(b) If $A_{\Lambda'}=0$, then $AT_6(12)\subset T_7(15)$, so $JU_6(12)=U_7(15)$
+(both have dimension two), which is impossible since $K\in U_7(15)$ has a linear
+term. So $A_{\Lambda'}\ne0$, and $A_\Lambda\ne0$ by reflection; a nonzero
+$3\times3$ matrix with square zero has rank one. If the three nodes on $\Lambda$
+were equal, every line in the plane $\ker A_\Lambda$ would be admissible and one
+would lie in $W$, contrary to \cref{cor:samelines}. By (a) the coupling joins equal
+nodes.
+
+(c) The admissible lines are $\spn\{z_2\}$, $\spn\{z_3\}$ on $\Lambda$ and
+$\spn\{z'^*_1\}$, $\spn\{z'^*_3\}$ on $\Lambda'$, and a covector lies in $W'$ exactly
+when it vanishes at $\psi'$; \cref{cor:samelines} gives the four nonvanishings.
+On $\Lambda\cup\Lambda'$ only the block $Z_{\Lambda'\Lambda}$ of $Z$ can be nonzero.
+For $x_0\in T_5(9)$, $0=(Zx_0)_{\Lambda'}=Z_{\Lambda'\Lambda}(x_0)_\Lambda$, so
+$W\subset\ker Z_{\Lambda'\Lambda}$; for a row $y$ as in (a) at the right end,
+$0=(yZ)_\Lambda=y_{\Lambda'}Z_{\Lambda'\Lambda}$, so the image lies in
+$\spn\{\psi'\}$. If $\varepsilon=0$, \cref{lem:squarezero} on stages
+$10,\dots,15$ gives $J^2U_5(9)=U_7(15)\ni K$, impossible as in (b).
+
+(d) Since $Z_{\Lambda'\Lambda}=A_{\Lambda'}A_{\Lambda'\Lambda}+A_{\Lambda'\Lambda}A_\Lambda
+-C_{\Lambda'}A_{\Lambda'\Lambda}+A_{\Lambda'\Lambda}C_\Lambda$, for $i\in\{2,3\}$, $k\in\{1,3\}$, with
+$c(z_i)$ and $c(z'_k)$ the nodes of $z_i$ and $z'_k$,
+\[
+ \bigl(c(z_i)-c(z'_k)\bigr)\,z'^*_kA_{\Lambda'\Lambda}z_i
+ =\varepsilon\,z'^*_k(\psi')\,\psi(z_i)\ne0 .\qedhere
+\]
+\end{proof}
+
+The same identity determines the coupling block. On the eigenspaces with node
+$\mathrm c_1$ on $\Lambda$ and $\mathrm c_2$ on $\Lambda'$, let $Y$ be the corresponding
+block of $A_{\Lambda'\Lambda}$ and $\mathcal N(Y)=A_{\Lambda'}Y+YA_\Lambda$; then
+$\mathcal N^3=0$ and $(\mathrm c_1-\mathrm c_2+\mathcal N)Y=\varepsilon\,\psi'_2\psi_1$
+(components in the eigenspaces), so
+$Y=\sum_{k=0}^2(-1)^k(\mathrm c_1-\mathrm c_2)^{-k-1}\mathcal N^k(\varepsilon\,\psi'_2\psi_1)$,
+also when a node is zero. These statements
+were checked in \repo{order14_24_a} (items 30--36, with a
+symbolic check of the formula) and by reading in
+\repo{o14_casesplit_b} (item 7).

@@ -1,0 +1,48 @@
+% Shared notation for the order-14 note. Add a macro here only through the supervisor.
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{certificate}{Certificate}
+
+% Fields, spaces, polynomials (as in the companion note short_proofs.tex)
+\newcommand{\K}{\mathbb{K}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\PP}{\mathbb{P}}            % \PP_k: polynomials of degree <= k
+\newcommand{\proj}{\mathbf{P}}          % projective space
+\newcommand{\one}{\mathbf 1}
+\newcommand{\ang}[1]{\langle #1\rangle} % \ang{f} = \int_0^1 f
+\newcommand{\hE}{\widehat E}
+\newcommand{\hF}{\widehat F}
+\DeclareMathOperator{\spn}{span}
+\DeclareMathOperator{\Piv}{Piv}
+\DeclareMathOperator{\Ann}{Ann}
+\DeclareMathOperator{\disc}{disc}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\Norm}{Norm}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\pol}{pol}
+\DeclareMathOperator{\adj}{adj}
+\DeclareMathOperator{\diag}{diag}
+
+% The reflected polynomial pairing  \pair{f}{g} = \int_0^1 f(t) g(1-t) dt
+\newcommand{\pair}[2]{\mathcal B(#1,#2)}
+% The derivative pairing of Section 6 (B-B boundary restriction)
+\newcommand{\dpair}[2]{\mathcal H(#1,#2)}
+
+% Opening states and end types
+\newcommand{\Ia}{\mathrm{I}\alpha}
+\newcommand{\Ib}{\mathrm{I}\beta}
+\newcommand{\IIa}{\mathrm{II}\alpha}
+\newcommand{\IIb}{\mathrm{II}\beta}
+\newcommand{\typeA}{\mathrm{A}}
+\newcommand{\typeB}{\mathrm{B}}
+
+% Pointers into the public repository github.com/ketch/high-order-RK-AI
+\DeclareUrlCommand\repo{\urlstyle{tt}}  % breakable path, verbatim-like
+\newcommand{\findings}[1]{F\,#1}        % FINDINGS item number, e.g. \findings{231}

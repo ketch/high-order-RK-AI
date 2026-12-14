@@ -1,0 +1,830 @@
+\section{Setting and the tight cuts}\label{sec:setting}
+
+This section collects what the later sections know about a hypothetical method
+with 24 stages. \Cref{sec:set-tableaux} recalls from the companion note
+\cite{shortproofs} the reduction to generalized tableaux, the spaces of columns
+and rows obtained by cutting the order conditions, and the polynomials that
+represent them. We quote its lemmas without proof. In \cref{sec:cuts} we show
+that at 24 stages every inequality in the count of \cite{shortproofs} is an
+equality. The weights then satisfy Butcher's condition $D(1)$, so the method can
+be read backwards, and the dimension of every space of columns at every cut is
+determined by the pivots of a space of residual columns at the opposite end. The
+last stage contributes one column, and its polynomial is a fixed multiple of a
+polynomial $K$ of degree seven. \Cref{sec:set-first} describes the first ten
+stages of an end. An end with $\dim F_4=4$ is impossible, the state $\gamma$
+reduces to two families, P4 and Gb, and every other end is in one of four opening
+states and is of type~$\typeA$ or type~$\typeB$. \Cref{sec:cases} lists the cases
+that remain and the sections in which they are excluded.
+
+Throughout, $\K$ is a field of characteristic zero, $p=14$ and $n=24$. Every
+statement holds over every such field, in particular over $\mathbb R$ and
+$\mathbb C$.
+
+\subsection{Generalized tableaux, cuts and polynomials}\label{sec:set-tableaux}
+
+Let $\mathcal W$ be the set of words in the letters $A$ and $C$, including the
+empty word, and write $|w|$ for the length of $w$. Each word $w$ determines a
+rooted caterpillar $\tau_w$ with $|w|+1$ vertices
+\cite[Section~1]{shortproofs}. A method of order $p$ for all linear problems
+$y'=M(t)y$ satisfies the caterpillar conditions $bw\one=1/\gamma(\tau_w)$ for
+$|w|\le p-1$, where $c=A\one$, $C=\operatorname{diag}(c)$ and $\gamma$ is the
+density. These are the only order conditions we use. Following
+\cite[Section~2.1]{shortproofs}, we replace $\one$ by a starting column.
+
+\begin{definition}[{\cite[Definition~1]{shortproofs}}]
+A \emph{generalized tableau} of order $p$ with $n$ stages is a quadruple
+$(A,C,\eta,b)$, where $A$ is a strictly lower triangular $n\times n$ matrix,
+$C=\operatorname{diag}(c_1,\dots,c_n)$, $\eta$ is a column with $A\eta=C\eta$,
+$b$ is a row, and $bw\eta=1/\gamma(\tau_w)$ for every word with $|w|\le p-1$.
+\end{definition}
+
+An explicit method is the case $\eta=\one$. Fix a generalized tableau
+$(A,C,\eta,b)$ of order 14 over $\K$ with the fewest stages $n$ among all such
+tableaux. By \cite[Theorem~24]{shortproofs}, $n\ge24$. Suppose that an explicit
+method with 24 stages and coefficients in $\K$ has order 14 for all linear
+problems. It is a generalized tableau with 24 stages, so $n=24$, and we take it
+as the minimal tableau. Since the bound $n\ge24$ holds over every field of
+characteristic zero, we may replace $\K$ by an extension field, for instance its
+algebraic closure, and the tableau stays minimal. Later sections do this when
+they need the roots of a polynomial. From now on $(A,C,\eta,b)$ is this minimal
+tableau with $24$ stages, and we derive a contradiction.
+
+\paragraph{Columns, rows and residuals.}
+The columns of the stage order residuals and the rows of the residuals of
+Butcher's simplifying conditions $D(j)$ are
+\[
+  \mu_j\eta=\Big(AC^{j-1}-\frac1jC^j\Big)\eta,\qquad
+  b\widehat\mu_j=b\Big(C^{j-1}A-\frac1j(I-C^j)\Big),\qquad j\ge1 .
+\]
+In particular $b\widehat\mu_1=bA-b(I-C)$, and $b\widehat\mu_1=0$ is the
+condition $D(1)$. For $\ell,k\ge0$ the spaces of word columns, residual columns,
+word rows and residual rows are
+\[
+\begin{aligned}
+ E_\ell&=\spn\{w\eta:|w|\le\ell\}, &
+ F_\ell&=\spn\{w\mu_j\eta:j\ge2,\ |w|+j\le\ell\},\\
+ \hE_k&=\spn\{bw:|w|\le k\}, &
+ \hF_k&=\spn\{b\widehat\mu_jw:j\ge1,\ j+|w|\le k\}.
+\end{aligned}
+\]
+We write $d_\ell=\dim F_\ell$. A \emph{pivot} of a space of columns is a stage at
+which some column of the space has its first nonzero entry, and $\Piv X$ is the
+set of pivots of $X$. By Gaussian elimination, $|\Piv X|=\dim X$, and the
+restriction of $X$ to the stages $1,\dots,s$ has dimension
+$|\Piv X\cap[1,s]|$.
+
+\paragraph{Polynomials.}
+Write $\PP_k$ for the polynomials of degree at most $k$ over $\K$,
+$(Jf)(t)=\int_0^tf$, $(J^*f)(t)=\int_t^1f$, and $\ang f=\int_0^1f$; all
+integrals are taken term by term. The \emph{column polynomial} of $w\eta$ is
+$w(J,t)1$: read $w$ from right to left, starting with the constant $1$, and apply
+$J$ for each letter $A$ and multiplication by $t$ for each letter $C$. The
+\emph{row polynomial} of $bu$ is obtained by reading $u$ from left to right,
+starting with $1$, and applying $J^*$ for $A$ and multiplication by $t$ for $C$.
+Both are extended by linearity to expressions. If $k+\ell\le p-1=13$, the order
+conditions give \cite[eq.~(5)]{shortproofs}
+\begin{equation}\label{eq:set-pair}
+  vx=\ang{PQ}\qquad
+  (v\in\hE_k\text{ with row polynomial }P,\ x\in E_\ell\text{ with column polynomial }Q).
+\end{equation}
+The residual columns and rows have polynomial zero, and $F_\ell$ and $\hF_k$
+consist precisely of the columns and rows that have an expression of length at
+most $\ell$, respectively $k$, with polynomial zero. In particular
+$x-Q(C)\eta\in F_\ell$ for $x\in E_\ell$ with polynomial $Q$.
+If $k+\ell\le13$, then \eqref{eq:set-pair} gives $\hE_kF_\ell=0$ and
+$\hF_kE_\ell=0$, and hence the \emph{cut inequalities}
+\cite[eq.~(3)]{shortproofs}
+\begin{equation}\label{eq:set-cut}
+  n\ge\dim E_\ell+\dim\hF_k,\qquad n\ge\dim F_\ell+\dim\hE_k
+  \qquad(k+\ell\le13).
+\end{equation}
+We write $V_k=t\,\PP_{k-1}$ for the polynomials of degree at most $k$ that
+vanish at $0$, and $\Ann X$ for the space of rows annihilating a space $X$ of
+columns (and conversely).
+
+The following lemma lists the results of \cite{shortproofs} that we use. Its
+items refer to the minimal tableau of order $p=14$; we state them in the form in
+which they are used.
+
+\begin{lemma}[quoted from \cite{shortproofs}]\label{lem:set-quoted}
+\begin{enumerate}[label=(\alph*)]
+\item \emph{Minimality} \cite[Lemma~2, Corollary~3]{shortproofs}.
+ $\eta_1\ne0$, $b_n\ne0$ and $c_1=0$. The columns $w\eta$ span $\K^n$, and the
+ rows $bw$ span the space of all rows. If $Ax=0$, $Cx=\lambda x$ and $bx=0$,
+ then $x=0$; if $uA=0$, $uC=\lambda u$ and $u\eta=0$, then $u=0$.
+\item \emph{Rows killing $F_2$} \cite[proof of Lemma~9, first paragraph]{shortproofs}.
+ Regard rows as functionals on the columns with first entry zero. If such a row
+ $u$ annihilates $F_2$ and satisfies $uA=0$ and $uC=\lambda u$, then $u=0$.
+\item \emph{Separation} \cite[Lemma~4]{shortproofs}. If $2\ell\le p$, every
+ column of $E_\ell$ has a unique polynomial, and $\dim E_\ell=\ell+1+d_\ell$.
+ If $2k\le p-1$, every row of $\hE_k$ has a unique row polynomial, and
+ $\dim\hE_k=k+1+\dim\hF_k$.
+\item \emph{Growth} \cite[Lemma~5, Corollary~18, Lemma~26]{shortproofs}.
+ $d_5\ge5$, and $d_{k+1}\ge d_k+2$ and $\dim\hF_{k+1}\ge\dim\hF_k+2$ for
+ $5\le k\le p-5$.
+\item \emph{End} \cite[Lemma~6]{shortproofs}. If $b\widehat\mu_1=0$, then
+ $c_n=1$, $Ae_n=0$ and $Ce_n=e_n$, where $e_n$ is the last coordinate vector.
+ For every row expression $v$ with row polynomial $\omega$,
+ $ve_n=\omega(1)\,b_n$. If $2\ell\le p-1$, then $e_n\notin E_\ell$ and
+ $\hF_\ell e_n=0$.
+\item \emph{Reflection} \cite[Lemma~8]{shortproofs}. Let $\Pi$ be the
+ order-reversing permutation matrix. If $b\widehat\mu_1=0$, then
+ $(\Pi A^T\Pi,\ \Pi(I-C)\Pi,\ \Pi b^T,\ \eta^T\Pi)$ is a minimal generalized
+ tableau of order $p$ with $n$ stages that satisfies $D(1)$. The map
+ $v\mapsto\Pi v^T$ takes $\hE_k$ and $\hF_k$ onto its spaces of word columns and
+ residual columns of length $k$, and a row expression with row polynomial
+ $P(t)$ to a column expression with polynomial $P(1-t)$.
+\item \emph{Prefix} \cite[Lemma~9]{shortproofs}. A row supported on stages
+ $2,\dots,r$ that annihilates $F_r$ is zero.
+\item \emph{Opening} \cite[Lemmas~10 and~15]{shortproofs}. If $d_4=3$, then
+ $c_4=c_5=:\xi\ne0$, and $F_5$ restricts isomorphically onto the stages
+ $2,\dots,6$, so $\Piv F_5=\{2,\dots,6\}$. The row $u_4\ne0$ on stages
+ $2,\dots,5$ that annihilates $F_4$ satisfies, after scaling,
+ $u_4f(C)\eta=f(\xi)$ for $f\in V_4$, and the row $u_3\ne0$ on stages $2,3,4$
+ that annihilates $F_3$ satisfies $u_3f(C)\eta=\int_0^\xi f$ for $f\in V_3$.
+\end{enumerate}
+\end{lemma}
+
+In (b) and below, a row acting on columns whose first entry vanishes is
+determined by its entries at stages $2,\dots,n$, and identities such as $uA=0$
+are meant for these entries. By (a), $c_1=0$, so every column of $F_\ell$ and
+every column $f(C)\eta$ with $f\in V_\ell$ vanishes at stage~1.
+
+\paragraph{The reflected pairing.}
+For polynomials $f,g$ put
+\[
+  \pair fg=\int_0^1f(t)\,g(1-t)\,dt,\qquad
+  \pair{t^i}{t^j}=\frac{i!\,j!}{(i+j+1)!}.
+\]
+The pairing is symmetric, and integration by parts and the substitution
+$t\mapsto1-t$ give
+\begin{equation}\label{eq:set-pair-rules}
+  \pair{Jf}g=\pair f{Jg},\qquad \pair{tf}g=\pair f{(1-t)g}.
+\end{equation}
+It is the pairing \eqref{eq:set-pair} written in the polynomials of the two
+ends. Suppose $b\widehat\mu_1=0$, so that the reflected tableau of
+\cref{lem:set-quoted}(f) exists, and let $v\in\hE_k$ be a row whose reflected
+column $\Pi v^T$ has polynomial $g$. By \cref{lem:set-quoted}(f) the row
+polynomial of $v$ is $g(1-t)$, so \eqref{eq:set-pair} reads
+\begin{equation}\label{eq:set-B}
+  vx=\pair fg\qquad(x\in E_\ell\text{ with polynomial }f,\ k+\ell\le13).
+\end{equation}
+Appending $A$ to $v$ applies $J$ to $g$, and appending $C$ multiplies $g$ by
+$1-t$; the rules \eqref{eq:set-pair-rules} are the same statements in the
+pairing. In this way $\mathcal B$ pairs a column of the tableau with a column of
+its reflection, each described by its polynomial in the time measured from its
+own end.
+
+\subsection{The tight cuts}\label{sec:cuts}
+
+At 24 stages the count of \cite[Theorem~24]{shortproofs} leaves no room. We
+write a prime for the objects of the reflected tableau ($F'_k$, $E'_k$, $d'_k$,
+and so on) and number its stages from the right end of the original tableau:
+stage $i$ of the reflection is stage $25-i$ of the original, with node
+$1-c_{25-i}$. The two \emph{ends} of the tableau are the tableau itself and its
+reflection. Every statement proved below for the left end therefore also holds
+for the right end.
+
+\begin{proposition}[Tight cuts]\label{lem:set-tight}
+The minimal tableau satisfies $b\widehat\mu_1=0$ and $c_{24}=1$. At both ends
+$(d_5,d_6,d_7)=(5,7,9)$, and
+\[
+  \dim E_5=11,\qquad \dim E_6=14,\qquad \dim E_7=17,
+\]
+and the same for $E'_5,E'_6,E'_7$. Moreover
+$E_7=\Ann\hF_6$ and $\hE_7=\Ann F_6$.
+\end{proposition}
+
+\begin{proof}
+The cut \eqref{eq:set-cut} with $\ell=7$, $k=6$ and \cref{lem:set-quoted}(c)
+give
+\begin{equation}\label{eq:set-count}
+  24\ \ge\ \dim E_7+\dim\hF_6=8+d_7+\dim\hF_6 .
+\end{equation}
+By \cref{lem:set-quoted}(d), $d_5\ge5$, $d_6\ge7$ and $d_7\ge9$. Suppose
+$b\widehat\mu_1\ne0$. Then $\dim\hF_5\ge6$ by Section~2 of
+\repo{realization/order12/NOTES.md}. This result was checked twice: in
+the folder \repo{realization/checks/order12/} and in item~2.1 of
+\repo{realization/checks/order16_lower_a/}. So $\dim\hF_6\ge8$ by
+\cref{lem:set-quoted}(d), and
+\eqref{eq:set-count} gives $24\ge8+9+8$, which is false. Hence
+$b\widehat\mu_1=0$, and $c_{24}=1$ by \cref{lem:set-quoted}(e).
+
+The reflected tableau is minimal with 24 stages, so $d'_5\ge5$, $d'_6\ge7$ and
+$d'_7\ge9$ as well, and $\dim\hF_6=d'_6$ by \cref{lem:set-quoted}(f). Now
+\eqref{eq:set-count} reads $24\ge8+d_7+d'_6\ge8+9+7$, so $d_7=9$ and $d'_6=7$.
+Since $d_5\ge5$ and $F$ grows by at least two from $5$ to $6$ and from $6$ to $7$,
+$d_7=9$ forces $d_5=5$ and $d_6=7$; likewise $d'_6=7$ forces $d'_5=5$. The same
+count for the reflected tableau, whose reflection is the original one, gives
+$24\ge8+d'_7+d_6$, so $d'_7=9$. The dimensions of $E_\ell$ and $E'_\ell$ for
+$\ell\le7$ follow from \cref{lem:set-quoted}(c), since $2\ell\le14$.
+
+Finally $E_7$ and $\hF_6$ annihilate each other, since $7+6\le13$, and their
+dimensions $17$ and $7$ add up to $24$; so $E_7=\Ann\hF_6$. Likewise $\hE_7$
+annihilates $F_6$, $\dim\hE_7=\dim E'_7=17$ by \cref{lem:set-quoted}(f), and
+$17+7=24$.
+\end{proof}
+
+We now describe the columns of short words that vanish on the first stages. For
+$0\le k\le7$ and $0\le s\le n$ let
+\[
+  T_k(s)=\{x\in E_k:\ x_1=\dots=x_s=0\},
+\]
+and let $U_k(s)\subseteq V_k$ be the space of polynomials of the columns in
+$T_k(s)$, for $s\ge1$. For $s\ge1$ the polynomial map is injective on $T_k(s)$
+modulo $T_k(s)\cap F_k$, so $\dim U_k(s)=\dim T_k(s)-|\Piv F_k\cap(s,n]|$.
+
+The rows on the first stages act on these polynomials. For $2\le m\le n$ let
+$R_k(m)$ be the space of rows supported on the stages $2,\dots,m$ (as in the
+remark after \cref{lem:set-quoted}) that annihilate $F_k$. Its dimension is
+\begin{equation}\label{eq:set-Rdim}
+  \dim R_k(m)=m-1-|\Piv F_k\cap[2,m]|.
+\end{equation}
+A row $r\in R_k(m)$ defines the functional $N_r(f)=r\,f(C)\eta$ on $V_k$. If
+$x\in E_k$ has polynomial $f\in V_k$, then $rx=N_r(f)$, since $x-f(C)\eta\in F_k$
+and both columns vanish at stage~1. Conversely, $f\in V_k$ belongs to $U_k(m)$
+if and only if $N_r(f)=0$ for every $r\in R_k(m)$: this is the condition that
+the entries of $f(C)\eta$ at the stages $2,\dots,m$ are those of a column of
+$F_k$. We call $R_k(m)$ \emph{faithful} if $N_r=0$ only for $r=0$. Since $U_k(m)$ is the
+common kernel of the functionals, $R_k(m)$ is faithful if and only if
+$\dim U_k(m)=k-\dim R_k(m)$.
+
+\begin{lemma}[Cuts]\label{lem:set-cuts}
+Let $1\le s\le23$.
+\begin{enumerate}[label=(\alph*)]
+\item For $x\in T_7(s)$ with polynomial $f$, the row $x^T\Pi$ of the reflected
+ tableau is supported on its stages $1,\dots,24-s$ and annihilates $F'_6$.
+ Deleting its entry at stage~$1$ maps $T_7(s)$ onto $R'_6(24-s)$, with kernel
+ spanned by $e_{24}$, and the image of $x$ has the functional
+ $g\mapsto\pair fg$ on $V_6$.
+\item For $x\in T_6(s)$ with polynomial $f$, the same construction maps
+ $T_6(s)$ isomorphically onto $R'_7(24-s)$, and the image of $x$ has the
+ functional $g\mapsto\pair fg$ on $V_7$.
+\item Consequently
+\begin{align}
+ \dim T_7(s)&=17-s+\big|\{i\in\Piv F'_6:\ i>24-s\}\big|,\label{eq:set-T7}\\
+ \dim T_6(s)&=14-s+\big|\{i\in\Piv F'_7:\ i>24-s\}\big|.\label{eq:set-T6}
+\end{align}
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) The entry of $x^T\Pi$ at reflected stage $i$ is $x_{25-i}$, so the row is
+supported on the reflected stages $1,\dots,24-s$. A column of $F'_6$ has the form
+$\Pi v^T$ with $v\in\hF_6$ by \cref{lem:set-quoted}(f), and
+$x^T\Pi\,\Pi v^T=vx=0$ because $x\in E_7=\Ann\hF_6$
+(\cref{lem:set-tight}). Since every column of $F'_6$ vanishes at reflected
+stage~1, deleting the entry there gives a row of $R'_6(24-s)$. Conversely, a row
+of $R'_6(24-s)$, extended by any entry at reflected stage~1 and reflected back,
+gives a column that is annihilated by $\hF_6$ and vanishes on the stages
+$1,\dots,s$, that is, a column of $T_7(s)$. The kernel consists of the columns
+supported on stage~24. These are the multiples of $e_{24}$, which lies in
+$E_7=\Ann\hF_6$ by \cref{lem:set-quoted}(e) with $\ell=6$. For $g\in V_6$, the
+reflected column $g(C')\eta'$ vanishes at reflected stage~1 and is the image
+$\Pi v^T$ of a row $v\in\hE_6$ with row polynomial $g(1-t)$. Hence the image of
+$x$ applied to it is $vx=\pair fg$ by \eqref{eq:set-B}, since $6+7\le13$.
+
+(b) By \cref{lem:set-tight}, $\Ann E_6\subseteq\Ann F_6=\hE_7$, and
+$\dim\Ann E_6=24-14=10$. Let $v\in\Ann E_6$, and let $P\in\PP_7$ be the
+polynomial of any expression of $v$ of length at most seven. By
+\eqref{eq:set-pair}, $\ang{Pt^a}=vC^a\eta=0$ for $0\le a\le6$, so $P$ is a
+multiple of the shifted Legendre polynomial $L_7$ of degree seven on $[0,1]$. By
+\cref{lem:set-quoted}(e), $v_{24}=ve_{24}=P(1)\,b_{24}$, where $b_{24}\ne0$ and
+$L_7(1)=1$. Hence $P=0$ if and only if $v_{24}=0$, and the rows of $\Ann E_6$
+with $v_{24}=0$ are exactly those of $\hF_7$, which lies in $\Ann E_6$ because
+$7+6\le13$ and has dimension $d'_7=9$. So $\Ann E_6=\hF_7\oplus\spn\{v_0\}$ for
+a row $v_0$ with $(v_0)_{24}\ne0$, and
+\[
+  E_6=\{x:\ \hF_7x=0,\ v_0x=0\}.
+\]
+For $x$ supported on the stages $s+1,\dots,24$, the first condition says that the
+reflected row $x^T\Pi$, with its entry at reflected stage~1 deleted, lies in
+$R'_7(24-s)$; the deleted entry is $x_{24}$, and it does not enter this condition
+because $F'_7$ vanishes at reflected stage~1. The second condition then
+determines $x_{24}$, since $(v_0)_{24}\ne0$. This gives the isomorphism. The
+functional is computed as in (a), now with $7+6\le13$.
+
+(c) By (a), (b) and \eqref{eq:set-Rdim} for the reflected tableau,
+$\dim T_7(s)=1+(23-s)-(7-|\{i\in\Piv F'_6:i>24-s\}|)$ and
+$\dim T_6(s)=(23-s)-(9-|\{i\in\Piv F'_7:i>24-s\}|)$.
+\end{proof}
+
+Thus a column of $E_7$ or $E_6$ that vanishes on the first $s$ stages is a row
+of order six or seven, respectively, that ends at the reflected stage $24-s$,
+and the reflected pairing turns its polynomial into the functional of that row.
+The correction terms in \eqref{eq:set-T7} and \eqref{eq:set-T6} vanish as long
+as $24-s$ is at least the last pivot of $F'_6$, respectively $F'_7$.
+
+The last stage gives one column that vanishes at all other stages. Its
+polynomial does not depend on the method.
+
+\begin{lemma}[The end column]\label{lem:set-K}
+Let
+\[
+  K(t)=t-27t^2+225t^3-825t^4+1485t^5-1287t^6+429t^7 .
+\]
+Up to a factor, $K$ is the only polynomial in $V_7$ with $\pair Kg=0$ for all
+$g\in V_6$. The column $e_{24}$ belongs to $T_7(s)$ for every $s\le23$, and its
+polynomial is $56\,b_{24}K$. In particular $K\in U_7(s)$ for $1\le s\le23$;
+equivalently, $N_r(K)=0$ for every row $r\in R_7(m)$ with $m\le23$.
+\end{lemma}
+
+\begin{proof}
+Write $f=tQ\in V_7$ with $Q\in\PP_6$. Since
+$\pair f{t^{j+1}}=\int_0^1 t(1-t)^{j+1}Q(t)\,dt$, the conditions
+$\pair fg=0$ for $g\in V_6$ say that $Q$ is orthogonal to $\PP_5$ for the
+weight $t(1-t)$ on $[0,1]$. The Gram matrix of this weight on $\PP_5$ has
+rational entries and is nonsingular, so these six conditions are independent on
+$\PP_6$ and leave a line. An exact computation shows that $K$ satisfies them,
+and also that $K(1)=K'(0)=1$ and $\ang K=1/56$.
+
+The column $e_{24}$ lies in $E_7$ (proof of \cref{lem:set-cuts}(a)) and vanishes
+on the stages $1,\dots,23$. Let $P$ be its polynomial. Then $P(0)\eta_1=0$, so
+$P\in V_7$, and \eqref{eq:set-pair} with the rows $bC^a$ gives
+$\ang{t^aP}=bC^ae_{24}=b_{24}$ for $0\le a\le6$, because $c_{24}=1$.
+Subtracting consecutive equations gives $\ang{t^a(1-t)P}=0$ for
+$0\le a\le5$, that is, $\pair Pg=0$ for $g\in V_6$. Hence $P$ is a multiple of
+$K$, and $\ang P=b_{24}$ with $\ang K=1/56$ gives $P=56\,b_{24}K$. Since $e_{24}\in T_7(s)$ for $s\le23$, $K\in U_7(s)$,
+and the last statement is the description of $U_7(s)$ as the common kernel of
+the functionals of $R_7(s)$.
+\end{proof}
+
+Since $K'(0)\ne0$, $K$ is not divisible by $t^2$, so
+$\dim(U_7(s)\cap t^2\PP_5)\le\dim U_7(s)-1$; many exclusions below use this.
+The same polynomial $K$ serves at the right end. The coefficients of $K$, the
+rank of the six conditions and $\ang K=1/56$ were checked by exact
+computation in \repo{realization/checks/o14_casesplit_b/} (items~1 and~21).
+
+\subsection{The first stages of an end}\label{sec:set-first}
+
+The dimensions of $T_k(s)$ at the left end depend on the pivots of $F'_6$ and
+$F'_7$ at the right end. We now determine these pivots. The analysis takes
+place on the first ten stages of one end and uses the rows $R_k(m)$ and their
+functionals.
+
+\paragraph{Sources.}
+The results of this subsection were proved in the notes and the check listed
+below, and checked again in LC and QA. O16E was checked again in
+\repo{realization/checks/order16_lower_a/}, item~3.1.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+N1 & \repo{realization/one_more/order14_proof/NOTES.md}\\
+N2 & \repo{realization/one_more/order14_proof2/NOTES.md}\\
+N5 & \repo{realization/one_more/order14_proof5/NOTES.md}\\
+E & \repo{realization/one_more/order14_enum/NOTES.md}\\
+O16E & \repo{realization/checks/order16_end/CHECK.md}, Section~3\\
+LC & \repo{realization/checks/order14_lower_closed/CHECK.md}\\
+QA & \repo{realization/checks/o14_qi_A_a/} (\findings{241})
+\end{tabular}
+\end{center}
+QA re-derives each statement by hand or by its own exact computations over
+$\Q$ (sympy). When we write ``exact computation'' in this subsection, the
+computation over $\Q$ was done in the source note and redone with independent
+code in QA and, according to its record, in LC.
+
+We need three facts about the rows on the first stages (O16E, Section~1). Put
+\[
+  Z=A^2-CA+AC .
+\]
+
+\begin{lemma}\label{lem:set-rows}
+Let $r\in R_k(m)$.
+\begin{enumerate}[label=(\alph*)]
+\item $rA$ and $r(C-c_mI)$ lie in $R_{k-1}(m-1)$, and $rC$ lies in
+ $R_{k-1}(m)$. For $f\in V_{k-1}$, $N_{rA}(f)=N_r(Jf)$ and $N_{rC}(f)=N_r(tf)$.
+\item $rZ$ lies in $R_{k-2}(m-1)$ and has the functional zero. For every
+ $x\in E_\ell$, $Zx\in F_{\ell+2}$.
+\item (Faithfulness.) If $k\ge2$ and $R_{k-1}(m-1)$ is faithful, then $R_k(m)$
+ is faithful.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Since $AF_{k-1}+CF_{k-1}\subseteq F_k$, the three rows annihilate
+$F_{k-1}$; their supports follow from the strict lower triangularity of $A$ and
+from $C$ being diagonal. The column $Af(C)\eta-(Jf)(C)\eta$ has polynomial zero
+and an expression of length at most $k$, so it lies in $F_k$; and
+$Cf(C)\eta=(tf)(C)\eta$.
+(b) The polynomial of $Zx$ is $J^2f-tJf+J(tf)=0$, where $f$ is the polynomial
+of $x$. The rest follows from (a).
+(c) Let $N_r=0$. By (a), $rA\in R_{k-1}(m-1)$ has the functional zero, so
+$rA=0$. The rows $r$ and $rC$ lie in $R_{k-1}(m)$, which contains
+$R_{k-1}(m-1)$ with codimension at most one, so the rows of $R_{k-1}(m)$ with
+functional zero form a space of dimension at most one. The functionals of $r$
+and $rC$ on $V_{k-1}$ are zero. So $r=0$, or $rC=\lambda r$ for some $\lambda$,
+and then $r=0$ by \cref{lem:set-quoted}(b).
+\end{proof}
+
+\paragraph{Scaling.}
+Let $\xi$ be a nonzero node of the first stages: $\xi=c_4=c_5$ if $d_4=3$
+(\cref{lem:set-quoted}(h)), and $\xi=c_7$ if $d_4=4$ (\cref{lem:set-d4}).
+Replacing $A$ and $C$ by $A/\xi$ and $C/\xi$ multiplies each column $w\eta$ by
+$\xi^{-|w|}$ and each residual column $w\mu_j\eta$ by $\xi^{-|w|-j}$. It
+leaves the spaces $E_k$, $F_k$, $T_k(s)$ and $R_k(m)$ unchanged and replaces
+each polynomial $f(t)$ of a column by $f(\xi t)$. In the rest of this
+subsection we use the scaled matrices, so that $c_4=c_5=1$ if $d_4=3$; a node $c_i$ below
+is $c_i/\xi$ in the original units. The scale $\xi$ reappears when an end is
+joined to the other end through $b$. For example, the polynomial of the end
+column is a multiple of $K(\xi t)$ in the scaled variable; in this subsection we
+write $K$ for it.
+
+\paragraph{The openings.}
+For $m\le10$ let $r_m$ be a row of $R_k(m)$ with a nonzero entry at stage $m$,
+for the largest $k\le7$ for which such a row exists, and write $N_m$ for its
+functional. With the pivots given in the next lemma, $r_5,r_6,r_7$ span
+$R_4(7)$, $r_7,r_8$ span $R_5(8)$, and $r_9$ spans $R_6(9)$.
+
+\begin{lemma}[Openings and states]\label{lem:set-opening}
+Suppose $d_4=3$ at the left end, and scale so that $c_4=c_5=1$.
+\begin{enumerate}[label=(\alph*)]
+\item $c_6\notin\{0,1\}$, $N_5(f)=f(1)$ and $N_6(f)=f'(1)+(1/c_6-1)f'(0)$ on
+ $V_4$, and exactly one of the following holds.
+ \begin{itemize}
+ \item[(I)] $c_7\notin\{0,1,c_6\}$, $N_7(f)=f'(1)-(1/c_6-1)(1/c_7-1)f'(0)$, and
+ $U_4(7)$ is spanned by $q=t^2(t-1)^2$.
+ \item[(II)] $c_6=c_7=:\varkappa$,
+ $N_7(f)=f(\varkappa)-\varkappa^3(6\varkappa^2-15\varkappa+10)f(1)$, and
+ $U_4(7)$ is spanned by $q=t(t-1)(t-\tfrac12)(t-\varkappa)$.
+ \end{itemize}
+ In both openings $R_4(7)$ is faithful.
+\item $\Piv F_6=\{2,\dots,8\}$, and $9\in\Piv F_7$.
+\item Let $x_q$ be the column of $T_4(7)$ with polynomial $q$. If
+ $(x_q)_8\ne0$, then $R_5(9)$ is faithful, $\dim U_5(9)=2$,
+ $\Piv F_7=\{2,\dots,10\}$, and $r_9A=\epsilon_7r_7+\epsilon_8r_8$ with
+ $\epsilon_8(c_8-c_9)=0$. The end is in state $\alpha$ if $\epsilon_8=0$, and
+ in state $\beta$ if $\epsilon_8\ne0$; then $c_8=c_9$ and
+ $r_9(C-c_9)\in\spn\{r_7\}$. The end is in state $\gamma$ if $(x_q)_8=0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+This is proved by hand in O16E, Section~3, which re-derives N1, Section~4, and
+N5, Section~3, without computer algebra. We list the steps. Since $r_6A$ and
+$r_6(C-c_6)$ lie in $R_3(5)$, which is spanned by the rows $u_3,u_4$ of
+\cref{lem:set-quoted}(h), comparing the moments $N_6(t^i)$ gives $N_6$. At
+stage~7,
+$r_7A=\delta_5r_5+\delta_6r_6$, and the second difference of the moment
+equations for $i=2,3,4$ is $\delta_6(1-c_7/c_6)=0$; $\delta_6=0$ gives opening~I,
+and $\delta_6\ne0$ gives $c_7=c_6$ and, since $C$ is diagonal, opening~II. The
+coefficient of $f(1)$ in opening~II is that of N1, Section~4, Lemma~2; it is
+the value for which $N_7(Jf)$ is a combination of $N_5(f)$ and $N_6(f)$ on
+$V_4$. A
+row of $R_6(8)$ ending at stage~8 would give $c_8=c_7$ and
+$r_7(C-c_8)=-r_7A$, which contradicts the moments in opening~I and the entry at
+stage~6 in opening~II; a row $r\in R_7(9)$ has $rA,r(C-c_9)\in R_6(8)=0$, so
+$r=0$ by \cref{lem:set-quoted}(b). If $(x_q)_8\ne0$, then $R_4(8)$ is
+faithful, and so is $R_5(9)$ by \cref{lem:set-rows}(c). Applying $r_9$ to the
+column of $(t-c_9)Jq=J^2q+J(tq)-c_9Jq$ gives $\epsilon_8(c_8-c_9)N_8(q)=0$. In
+state $\beta$, $r_9(C-c_9)\in R_5(8)$ vanishes at stage~8, so it has no
+component along $r_8$. Finally, a row of $R_7(10)$ ending at stage~10 would give
+$c_{10}=c_9$ and $r_9(C-c_9)=-r_9A$ (O16E, Lemma~3), and the moments of this
+identity are incompatible with both openings.
+\end{proof}
+
+An end with $d_4=3$ outside state $\gamma$ is in one of the four
+\emph{opening states} $\Ia,\Ib,\IIa,\IIb$, named by the opening and the state.
+Since $r_8x_q=(r_8)_8(x_q)_8$ and $r_8x_q=N_8(q)$, state $\gamma$ is the
+condition $N_8(q)=0$ of the sources.
+
+\paragraph{Two exclusions, in two steps.}
+We write $\varpi$ for the last pivot of $F_7$ at the left end and $\varpi'$ for
+that at the right end; outside state $\gamma$, $\varpi=10$. Two kinds of ends
+remain: those with $d_4=4$ and those in state $\gamma$. We treat both in two
+steps. The first step uses only the end itself, the polynomial $K$, and the
+pivots of $F'_6$ at the other end, which the first step there provides. It
+shows that $\varpi\le11$ at every end. The second step uses this bound at the
+other end. The order matters: N5, Section~5, used a statement of the second
+step before the first step was complete at both ends. LC (item~14) and QA
+(\texttt{CHECK.md}, Section~2) repaired this by ordering the steps as here.
+Both steps use the following consequence of \cref{lem:set-cuts}.
+
+\begin{lemma}\label{lem:set-Udims}
+Suppose that at each end $\Piv F_6\subseteq\{2,\dots,9\}$ and
+$\Piv F_7=\{2,\dots,9\}\cup\{\varpi\}$. Then for $9\le s\le15$
+\[
+  \dim U_7(s)=17-s-[\varpi>s],\qquad \dim U_6(s)=14-s+[\varpi'\ge25-s],
+\]
+where $[\cdot]$ is $1$ if the condition holds and $0$ otherwise. The first
+hypothesis at the right end alone gives $\dim T_7(s)=17-s$ for $s\le15$.
+\end{lemma}
+
+\begin{proof}
+For $s\le15$ we have $24-s\ge9$, so the correction term in \eqref{eq:set-T7}
+vanishes and that in \eqref{eq:set-T6} is $[\varpi'>24-s]$. The columns of
+$F_7$ that vanish on the first $s\ge9$ stages form a space of dimension
+$[\varpi>s]$, and those of $F_6$ form the zero space.
+\end{proof}
+
+The hypothesis holds at every end with $d_4=3$ by \cref{lem:set-opening}(b),
+and at every end with $d_4=4$ by \cref{lem:set-d4}(a) below, which uses only
+that end.
+
+\begin{lemma}[State $\gamma$]\label{lem:set-gamma}
+Suppose $d_4=3$ at the left end and the end is in state $\gamma$.
+\begin{enumerate}[label=(\alph*)]
+\item The opening is II, $\varkappa$ is not a root of
+ $18\varkappa^3-39\varkappa^2+25\varkappa-3$, $(x_q)_9\ne0$, and
+ $U_5(9)=\spn\{Jq,(t-\chi)q\}$ with $\chi=c_9$. Moreover $\varpi\le11$. If
+ $\varpi=11$, then $c_{10}=c_9=\chi$,
+ \[
+  8\chi^4-48\chi^3+109\chi^2-105\chi+35=0,\qquad
+  7\varkappa=21-49\chi+36\chi^2-8\chi^3 .
+ \]
+ We call these ends the family P4.
+\item If $\varpi=10$ and $\varpi'\le11$, the end is of type~$\typeB$ (defined
+ in \cref{lem:set-types} below), the nodes of the stages $9,\dots,12$ take two
+ distinct values $\zeta_1,\zeta_2$, each twice, and
+ $U_6(12)=\spn\{J^2q,\,(t-\zeta_1)(t-\zeta_2)q\}$. We call these ends the
+ family Gb.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}[Outline of the proof]
+This is N5, Sections~4 and~5, checked in LC (items~11--14) and QA (Sections~2.1
+to~2.3 of its \texttt{NOTES.md}).
+
+\emph{First step.} Since $R_4(7)$ is faithful, \cref{lem:set-rows}(c) shows
+that $R_5(8)$, $R_6(9)$ and $R_7(10)$ are faithful, so $\dim U_6(9)=5$. The
+column $x_q$ vanishes on the stages
+$1,\dots,8$, so $Zx_q\in F_6$ vanishes on $1,\dots,9$ and is zero. If
+$(x_q)_9=0$, the six polynomials $q,tq,t^2q,Jq,tJq,J^2q$ lie in $U_6(9)$. An
+exact computation gives the determinant of their coefficients: $0$ in opening~I
+and $-\varkappa^2(18\varkappa^3-39\varkappa^2+25\varkappa-3)/691200$ in
+opening~II. We call $q$ \emph{special} in opening~I and in opening~II with
+$\varkappa$ on the cubic. For special $q$ there is a relation
+$t(t-\psi)q=(\theta_1t+\theta_0)Jq+\theta_2J^2q$ with
+$\psi\theta_0(\theta_1\psi+\theta_0)\ne0$ (in opening~I,
+$t(t-1)q=(6t-3)Jq-6J^2q$), and it holds for the columns, since their difference
+lies in $F_6$ and vanishes on the stages $1,\dots,8$. Let $i_1$ be the first
+stage at which $Ax_q\ne0$. This relation and $Zx_q=0$ at stage~$i_1$ show that
+$c_{i_1}\notin\{0,\psi\}$ and that earlier stages with node $0$ and with node
+$\psi$ both contribute to $(Ax_q)_{i_1}$. This excludes $i_1=10$, and an
+argument on the stages $9,\dots,12$ excludes $i_1=11$ (QA, Section~2.2; it uses
+$r_{10}A=\epsilon_9r_9$ with $\epsilon_9\ne0$ if $\varpi\ge11$, and
+$Z=0$ on the stages $9,\dots,12$ if $\varpi=10$). If $i_1\ge12$, the five polynomials $J^2q$, $tJ^2q$, $J^3q$,
+$(t-c_{i_1})Jq$, $t(t-c_{i_1})Jq$ lie in $U_7(i_1)\cap t^2\PP_5$. Since
+$K\in U_7(i_1)$, this space has dimension at most
+$\dim U_7(i_1)-1\le\dim T_7(12)-1=4$ by \cref{lem:set-Udims}. An exact
+computation shows that the five polynomials have rank five unless $q$ is
+special and $c_{i_1}\in\{0,\psi\}$. So $q$ is not special: the opening is II
+with $\varkappa$ off the cubic, and $(x_q)_9\ne0$. Then $R_5(9)$, $R_6(10)$ and $R_7(11)$ are faithful, and
+$U_5(9)$ is spanned by $Jq$ and $(t-\chi)q$, the polynomials of $Ax_q$ and
+$(C-\chi)x_q$. If $\varpi\ge11$, then $(Ax_q)_{10}\ne0$ as in the case
+$i_1=11$, and $Zx_q=0$ at stage~10 gives $c_{10}=\chi$. Then
+$r_{10}C=\chi r_{10}$, $N_{10}(f)=f(\chi)$ and $N_9(f)=\int_0^\chi f$ on $V_6$
+after scaling, and the condition that $N_9$ vanishes on
+$U_6(9)=U_5(9)+JU_5(9)+tU_5(9)$ gives the displayed equations (exact
+computation). A row of order seven ending at stage~11 would give a Jordan block
+for $C$ or vanish by \cref{lem:set-quoted}(b); so $\varpi=11$.
+
+\emph{Second step.} Since $\varpi'\le11$, \cref{lem:set-Udims} gives
+$\dim U_6(s)=14-s$ for $s\le13$. Off the cubic, $Jq$, $(t-\chi)q$, $J^2q$,
+$tJq$, $t(t-\chi)q$ are linearly independent (exact computation). They span
+$U_5(9)+JU_5(9)+tU_5(9)$, which therefore has dimension $5>\dim U_6(10)$, so
+$U_5(9)\not\subseteq U_5(10)$. The entry of $Zx_q=0$ at stage~10 is a multiple
+of $(c_{10}-c_9)a_{10,9}$, so the line $U_5(10)$ is spanned by $Jq$ or by
+$(t-\chi)q$. In type~$\typeA$, $U_5(11)=U_5(10)$. If it is spanned by $Jq$, then
+$Ax_q$ vanishes through stage~11, which the case $i_1\ge12$ of the first step
+excludes off the cubic. If it is
+spanned by $(t-\chi)q$, the entries at stage~11 of $Zx_q=0$ and $ZAx_q=0$ give
+$a_{11,10}=0$; then $A^2x_q$ vanishes through stage~11, and
+$J^2q\in U_6(11)=\spn\{(t-\chi)q,t(t-\chi)q,J(t-\chi)q\}$, against the
+independence. In type~$\typeB$, $Z=0$ and $A^2=0=[C,A]$ on the stages
+$9,\dots,12$. If $Ax_q$ lies in one eigenspace of $C$ there, the five
+polynomials of the first step lie in $U_7(12)$, a contradiction. Otherwise the
+nodes are as stated, and $J^2q$ and $(t-\zeta_1)(t-\zeta_2)q$ lie in the plane
+$U_6(12)$.
+\end{proof}
+
+The quartic in (a) is irreducible over $\Q$. Modulo the quartic, the second
+equation is equivalent to $35\varkappa=-24\chi^4+104\chi^3-147\chi^2+70\chi$,
+the form used in QA. Both families are excluded in
+\cref{sec:gamma}, against every possible other end.
+
+\begin{lemma}[$\dim F_4=4$ is impossible]\label{lem:set-d4}
+\begin{enumerate}[label=(\alph*)]
+\item If $d_4=4$ at the left end, then $c_8=c_7\ne0$. After scaling as above
+ with $\xi=c_7$, $\Piv F_6=\{2,\dots,7,9\}$, $\Piv F_7=\{2,\dots,10\}$, $U_4(8)$ is
+ spanned by $q_D=t(t-1)(5t^2-5t+1)$, $R_5(9)$ is faithful, and
+ $U_5(9)=\spn\{Jq_D,(t-\chi)q_D\}$ with $\chi=c_9\notin\{0,1\}$.
+\item $d_4=3$ at both ends.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}[Outline of the proof]
+Part (a) is N1, Section~4, Lemma~1; it uses only the left end. Part~(b) is N2,
+Section~6a, with E, Section~6. Both were checked in LC (item~19). QA gives a
+shorter proof of (b), which needs neither N1, Lemma~4, nor N2, Proposition~2,
+and fills a gap in the identification of a row after two stages are exchanged
+(QA, \texttt{NOTES.md}, Sections~2.4 and~2.5). We follow it.
+
+For (a), Step~1 of the proof of \cite[Lemma~26]{shortproofs} and the diagonal
+form of $C$ show that $r_6,r_7,r_8$ act as $f\mapsto\int_0^1(1-t)f$,
+$\int_0^1f$ and $f(1)$; the rows at the stages 9 and 10 then follow by
+comparing moments, with one exact computation at stage~9.
+
+For (b), suppose $d_4=4$ at the left end. By (a), \cref{lem:set-opening}(c) and
+\cref{lem:set-gamma}(a), $\varpi\le11$ at both ends. An exact computation shows
+that $U_5(9)+JU_5(9)+tU_5(9)$ has dimension five for $\chi\notin\{0,1\}$. As in
+the second step of the proof of \cref{lem:set-gamma}, an end of type~$\typeA$
+has $U_5(11)$ spanned by $f_0=Jq_D=t^2(t-1)^2(2t-1)/2$. Let $x_0\in T_5(11)$
+have polynomial $f_0$. The entry of $Zx_0=0$ at stage~13 gives
+$(c_{13}-c_{12})a_{13,12}=0$.
+If $c_{12}=c_{13}$, the polynomials $(t-c_{12})f_0$, $t(t-c_{12})f_0$,
+$(t-c_{12})Jf_0$ and $J^2f_0$ lie in $U_7(13)\cap t^2\PP_5$, which has
+dimension at most $\dim U_7(13)-1=3$; an exact computation shows that they have
+rank four for every value of $c_{12}$.
+If $a_{13,12}=0$, the polynomials $Jf_0$, $tJf_0$, $J^2f_0$ and
+$(t-c_{12})(t-c_{13})f_0$ lie in the same space of dimension at most three, and
+an exact computation shows that this forces $\{c_{12},c_{13}\}=\{0,1\}$.
+After exchanging the stages 12 and 13 if necessary, stage~12 has node~$1$, and
+some row of $R_7(12)$ has a functional in which $f''(1)$ appears with a nonzero
+coefficient. The argument of E, Section~6, extended in QA to every such
+functional, gives two different values for the coefficient of $r_7$ in
+$r_9(C-\chi)$.
+In type~$\typeB$ we argue on the stages $9,\dots,12$ as in the second step of
+the proof of \cref{lem:set-gamma}. If they carry two distinct nodes, an exact
+computation of the rank condition leaves only the nodes $0$ and $1$, which the
+further conditions of that case exclude. If they carry one node, a change of
+basis within the block, as in \cref{sec:ab}, makes the end of type~$\typeA$,
+which was excluded.
+\end{proof}
+
+By \cref{lem:set-d4} every end has $d_4=3$, and by \cref{lem:set-gamma} an end
+in state $\gamma$ belongs to P4 or Gb. These two families are excluded in
+\cref{sec:gamma}. Outside \cref{sec:gamma} we may therefore assume that both
+ends are in opening states.
+
+\begin{corollary}[Pivots]\label{lem:set-pivots}
+If both ends are in opening states, then at both ends
+\[
+  \Piv F_5=\{2,\dots,6\},\qquad \Piv F_6=\{2,\dots,8\},\qquad
+  \Piv F_7=\{2,\dots,10\}.
+\]
+Consequently $\Piv E_7=\{1,\dots,16,24\}$ and $\Piv E_6=\{1,\dots,14\}$;
+$\dim T_7(s)=17-s$ for $s\le16$, and $T_7(16)$ is spanned by $e_{24}$;
+$\dim T_6(s)=14-s$ for $s\le14$; the polynomial map is injective on $T_7(s)$
+for $s\ge10$ and on $T_6(s)$ for $s\ge8$; and $R_6(m)$ and $R_7(m)$ are faithful
+for $m\le12$.
+\end{corollary}
+
+\begin{proof}
+The pivots are \cref{lem:set-quoted}(h) and \cref{lem:set-opening}. The
+dimensions follow from \eqref{eq:set-T7}, \eqref{eq:set-T6} and
+\cref{lem:set-K}, and injectivity from the pivots of $F_6$ and $F_7$. By
+\eqref{eq:set-Rdim} and \cref{lem:set-Udims}, $\dim R_6(12)=4=6-\dim U_6(12)$
+and $\dim R_7(12)=2=7-\dim U_7(12)$.
+\end{proof}
+
+\paragraph{Types.}
+The last step of the classification concerns the stages $9$ to $12$.
+
+\begin{lemma}[Types A and B]\label{lem:set-types}
+Suppose that the hypothesis of \cref{lem:set-Udims} holds, that
+$\varpi,\varpi'\le11$, and that $\dim U_5(9)=2$ at the left end.
+\begin{enumerate}[label=(\alph*)]
+\item A nonzero column of $E_5$ that vanishes on the stages $1,\dots,\varpi$
+ does not have a monomial as its polynomial.
+\item $\dim T_5(9)=2$ and $T_5(12)=0$. Hence $T_5(11)$ is either a line or zero.
+\end{enumerate}
+The end is of \emph{type~$\typeA$} if $T_5(11)$ is a line, and of
+\emph{type~$\typeB$} if $T_5(11)=0$. In type~$\typeA$, a nonzero
+$x\in T_5(11)$ has $x_{12}\ne0$, and its polynomial is not a monomial.
+\end{lemma}
+
+\begin{proof}
+(a) Let $x$ be such a column, and suppose its polynomial is a nonzero multiple
+of $t^i$, $i\ge1$. The column $Cx-(i+1)Ax$ has polynomial zero, so it lies in
+$F_6$; it vanishes on the stages $1,\dots,\varpi$, and $\varpi\ge10$, so it is
+zero. Put $\tilde x=Cx$. Its polynomial is a nonzero multiple of $t^{i+1}$, so
+$\tilde x\ne0$ by \cref{lem:set-quoted}(c). Likewise
+$C\tilde x-(i+2)A\tilde x\in F_7$ vanishes on the stages $1,\dots,\varpi$, so it
+is zero. Let $j$ be the first stage with $\tilde x_j\ne0$. Since
+$\tilde x_j=c_jx_j$, $c_j\ne0$, so $(C\tilde x)_j=c_j\tilde x_j\ne0$, whereas
+$(A\tilde x)_j=0$ by strict lower triangularity. This is a contradiction.
+
+(b) Since $\Piv F_5\subseteq\Piv F_6\subseteq\{2,\dots,9\}$, the polynomial
+map is injective on $T_5(9)$, so $\dim T_5(9)=\dim U_5(9)=2$. Let
+$x\in T_5(12)$ have polynomial $f$. The columns $x$, $Ax$ and $Cx$ lie in
+$T_6(12)$, so $f,Jf,tf\in U_6(12)$, which has dimension $14-12=2$ by
+\cref{lem:set-Udims}. If $f$ is not a monomial, then $Jf$ and $tf$ are
+independent, and $f$ is not in their span because its lowest power is lower than
+theirs. So $f$ is zero or a monomial, and by (a) $f=0$. Then $x\in F_5$
+vanishes on the stages $1,\dots,12$, so $x=0$. Each stage adds one linear
+condition, so $\dim T_5(s+1)\ge\dim T_5(s)-1$; as $\dim T_5(9)=2$ and
+$T_5(12)=0$, $\dim T_5(11)\le1$. In type~$\typeA$, $x_{12}=0$ would put $x$
+into $T_5(12)=0$.
+\end{proof}
+
+\Cref{lem:set-types} applies to every end in an opening state, and also to the
+ends treated in the second steps of the proofs of
+\cref{lem:set-gamma,lem:set-d4}, where $\dim U_5(9)=2$ as well. Its
+statements are N1, Theorem~1, and N2, Sections~1 and~2. They were checked in
+LC (item~17) and in item~11 of the check
+\repo{realization/checks/order14_24_a/}, and the type split was checked again
+in item~3 of the check \repo{realization/checks/o14_casesplit_b/}.
+
+\subsection{The cases}\label{sec:cases}
+
+An end with $d_4=4$ does not exist (\cref{lem:set-d4}). An end in state
+$\gamma$ belongs to P4 or Gb (\cref{lem:set-gamma}), and \cref{sec:gamma} shows
+that no end of either family can be joined to any other end. So both ends are
+in one of the states $\Ia,\Ib,\IIa,\IIb$, with the pivots of
+\cref{lem:set-pivots}, and each is of type~$\typeA$ or type~$\typeB$. Up to
+reflection, the following cases remain (\cref{fig:set-cases}).
+\begin{enumerate}[label=(\arabic*)]
+\item \emph{$\typeA$--$\typeB$}, in any of the four states of the $\typeB$ end.
+ \Cref{sec:ab} excludes this case for all four states.
+\item \emph{$\typeA$--$\typeA$.} Let $0\ne x\in T_5(11)$ at the left end,
+ with polynomial $f$. The column $Zx\in F_7$ vanishes on the stages
+ $1,\dots,12$, so $Zx=0$, and its entry at stage~13 is
+ $(c_{12}-c_{13})a_{13,12}x_{12}$. Since $x_{12}\ne0$,
+ $(c_{13}-c_{12})a_{13,12}=0$. If both factors vanish, $Ax$ and
+ $(C-c_{12})x$ lie in $T_6(13)$, which has dimension one by
+ \cref{lem:set-pivots}. So $Jf$ and $(t-c_{12})f$ are dependent; comparing
+ their lowest terms gives $c_{12}=0$ and then shows that $f$ is a monomial,
+ which \cref{lem:set-types} excludes. This leaves two subcases.
+ \begin{itemize}
+ \item \emph{A1}: $a_{13,12}=0$ and $c_{12}\ne c_{13}$. The central nodes
+  $\{c_{12},c_{13}\}$ are $\{0,1\}$, contain exactly one of $0$ and $1$ (by
+  reflection, $0$), or contain neither. The first two are excluded in
+  \cref{sec:aa-ranks}, the third in \cref{sec:aa-curves}.
+ \item \emph{A2}: $a_{13,12}\ne0$ and $c_{12}=c_{13}$. If certain central columns
+  (defined in \cref{sec:aa-ranks}) are dependent at one end, the case is
+  excluded in \cref{sec:aa-ranks}. If they
+  are independent at both ends, \cref{sec:aa-curves} shows that each end lies
+  on one of two components (regular and common quartic) of a family of
+  $\IIb$ ends and excludes the three combinations.
+ \end{itemize}
+\item \emph{$\typeB$--$\typeB$}, with one of the ten unordered pairs of opening
+ states. Order the states as $\Ia,\Ib,\IIa,\IIb$ and use reflection to put the
+ earlier state on the left. The left state $\Ia$ covers four pairs, $\Ib$ three
+ and $\IIa$ two; these nine pairs are excluded in \cref{sec:bb}. The pair
+ $\IIb$--$\IIb$ is excluded in \cref{sec:iib}.
+\end{enumerate}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+  x=1cm,y=-0.52cm,
+  every node/.style={font=\small,anchor=west,inner sep=2pt},
+  edge/.style={draw,thin}]
+% level 0
+\node (root) at (0,8.5) {$n=24$};
+% level 1
+\node (d4) at (1.6,0) {$d_4=4$};
+\node (gam) at (1.6,1.5) {state $\gamma$};
+\node (st) at (1.6,9.75) {$\Ia,\Ib,\IIa,\IIb$};
+% level 2
+\node (ab) at (4.3,3) {$\typeA$--$\typeB$};
+\node (aa) at (4.3,7) {$\typeA$--$\typeA$};
+\node (bb) at (4.3,14) {$\typeB$--$\typeB$};
+% level 3 under A-A
+\node (mono) at (6.2,4) {$a_{13,12}=0$, $c_{12}=c_{13}$};
+\node (a1) at (6.2,6) {A1};
+\node (a2) at (6.2,9.5) {A2};
+% level 4 leaves under A1, A2
+\node (a1a) at (7.6,5) {nodes $\{0,1\}$};
+\node (a1b) at (7.6,6) {one endpoint node};
+\node (a1c) at (7.6,7) {no endpoint node};
+\node (a2a) at (7.6,9) {dependent columns};
+\node (a2b) at (7.6,10) {independent columns};
+% B-B leaves
+\node (b1) at (6.2,12.5) {$\Ia$ with $\Ia,\Ib,\IIa,\IIb$};
+\node (b2) at (6.2,13.5) {$\Ib$ with $\Ib,\IIa,\IIb$};
+\node (b3) at (6.2,14.5) {$\IIa$ with $\IIa,\IIb$};
+\node (b4) at (6.2,15.5) {$\IIb$ with $\IIb$};
+% leaf descriptions, aligned in one column
+\foreach \leaf/\txt in {
+  d4/{hand proof, exact ranks; \cref{lem:set-d4}},
+  gam/{no right end fits; \cref{sec:gamma}},
+  ab/{four systems without zeros; \cref{sec:ab}},
+  mono/{monomial; \cref{sec:cases}},
+  a1a/{ideal membership over $\Q$; \cref{sec:aa-ranks}},
+  a1b/{exact elimination, finite orbits; \cref{sec:aa-ranks}},
+  a1c/{zero count on a curve; \cref{sec:aa-curves}},
+  a2a/{finite orbits fail openings; \cref{sec:aa-ranks}},
+  a2b/{norm and unit certificates; \cref{sec:aa-curves}},
+  b1/{inverse trace, zero count; \cref{sec:bb}},
+  b2/{inverse trace, zero count; \cref{sec:bb}},
+  b3/{inverse trace, zero count; \cref{sec:bb}},
+  b4/{divisor count; \cref{sec:iib}}}
+  {\node (t\leaf) at (10.5,0 |- \leaf) {\txt};
+   \draw[densely dotted] (\leaf.east) -- (t\leaf.west);}
+% edges: horizontal-then-vertical forks
+\foreach \c in {d4,gam,st} \draw[edge] (root.east) -- ++(0.25,0) |- (\c.west);
+\foreach \c in {ab,aa,bb} \draw[edge] (st.east) -- ++(0.25,0) |- (\c.west);
+\foreach \c in {mono,a1,a2} \draw[edge] (aa.east) -- ++(0.25,0) |- (\c.west);
+\foreach \c in {a1a,a1b,a1c} \draw[edge] (a1.east) -- ++(0.25,0) |- (\c.west);
+\foreach \c in {a2a,a2b} \draw[edge] (a2.east) -- ++(0.25,0) |- (\c.west);
+\foreach \c in {b1,b2,b3,b4} \draw[edge] (bb.east) -- ++(0.25,0) |- (\c.west);
+\end{tikzpicture}
+\caption{The cases for a minimal tableau with 24 stages, up to reflection.
+Each leaf gives the case, the method by which it is excluded, and where. The
+first level classifies the ends (\cref{sec:set-first}), the second the types of
+the two ends (\cref{lem:set-types}). In $\typeA$--$\typeA$ the central stages
+are $12$ and $13$; A1 and A2 are split by the central nodes and by the rank of
+the central columns. In $\typeB$--$\typeB$ the earlier state of the order
+$\Ia,\Ib,\IIa,\IIb$ is put on the left.}
+\label{fig:set-cases}
+\end{figure}

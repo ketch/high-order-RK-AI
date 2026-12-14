@@ -1,0 +1,713 @@
+\begingroup\sloppy
+\section{A--A pairs: ranks and endpoint cases}\label{sec:aa-ranks}
+
+This section and the next treat two ends of type~A. Their tails meet in the
+central stages 12 and 13, and \cref{lem:A1A2} gives two cases: in case A1 the
+central nodes are distinct and uncoupled; in case A2 they coincide and are
+coupled. We first collect what one type-A end must satisfy
+(\cref{sec:aa-one-end}): its quintic has degree five, its opening quintic is
+related to it in one of two ways (flags F4 and F2), and, when the four columns
+that vanish on the central block are independent, the six polynomials
+$f,tf,t^2f,Jf,tJf,J^2f$ are independent. We then exclude two cases. In case A2
+with dependent central columns the quintic is one of five algebraic shapes, each
+failing the opening equations at one end (\cref{sec:aa-dep}). In case A1 with a
+central node at $0$ or $1$, a three-term relation fixes the quintic up to one
+parameter $\omega$; a case analysis over the opening state leaves finitely many
+$\omega$, which fail the opening equations at the other end, and one curve, which
+an exact ideal-membership certificate reduces to seven more such orbits
+(\cref{sec:aa-endpoint}). The remaining cases, A1 with no central node at an
+endpoint and A2 with independent central columns, are treated in
+\cref{sec:aa-curves}.
+
+We keep the setting and the notation of \cref{sec:ab}. In this section $x$ and
+$f=\sum_{i=1}^5f_it^i$ are the tail and quintic of the left end, $y$ is the row
+whose reflected column is the tail of the right end, and $g$ is the right
+quintic, in the reflected time. The central nodes $\lambda_0,\lambda_1,\lambda_2$,
+the space $Q_2(f)$, the opening quintic $h$, the flags F4 and F2 and the node $G$
+are introduced here and keep their meaning in \cref{sec:aa-curves}. The other
+symbols of this section are local to it and are introduced where they are first
+used: $\Gamma_{12}$, $u_i$, $k_i$, $S_f$, $\hat g_i$, $I_f$; in the
+opening tests $v$, $\psi$, $[\varphi]$, $\mathbb L$, $\mathfrak a$, $\wp$; in \cref{sec:aa-dep} the
+coefficients $\pi_i$, $\rho$ and the factors $\Phi_{12},\Phi_{10},\Phi_5$; and the symbols of
+\cref{sec:aa-endpoint}. We write $\varphi$ for a polynomial on which a functional
+or a test is evaluated. The scalars $\theta_i$, $z$, $\nu$ and the
+function $\Theta$ are local to a proof.
+
+\subsection{The central block}
+
+\begin{lemma}\label{lem:A1A2}
+In an A--A pair $(c_{12}-c_{13})a_{13,12}=0$, and $a_{13,12}=0$ forces
+$c_{12}\ne c_{13}$. So either (A1) $a_{13,12}=0$ and the central nodes
+$\lambda_1=c_{12}$, $\lambda_2=c_{13}$ are distinct, or (A2) $a_{13,12}\ne0$ and
+$c_{12}=c_{13}=:\lambda_0$.
+\end{lemma}
+
+\begin{proof}
+$(Zx)_{13}=(c_{12}-c_{13})a_{13,12}x_{12}=0$ by \cref{lem:Z}, and $x_{12}\ne0$
+(\cref{lem:set-types}). If $a_{13,12}=0$ and $c_{12}=c_{13}=\lambda_0$, then
+$Ax$ and $(C-\lambda_0)x$ vanish through stage 13, so $Jf$ and $(t-\lambda_0)f$
+lie in $U_6(13)$, which is a line by \cref{lem:set-pivots}. For $\lambda_0\ne0$
+their lowest degrees differ, and for $\lambda_0=0$, $tf\propto Jf$ makes $f$ a
+monomial, which \cref{lem:set-types} excludes.
+\end{proof}
+
+Since $x$ is supported on stages $12,\dots,24$ and $y$ on stages $1,\dots,13$, a
+product $ywx$ with a word $w$ of length at most three involves only the block of
+$w$ on stages 12, 13, and equals $\pair{\varphi}{g}$ for the polynomial $\varphi$ of $wx$ by
+\eqref{eq:set-B} (length $5+3+5$).
+
+\begin{lemma}\label{lem:central}
+\begin{enumerate}[label=(\alph*)]
+\item In case A1, $x_{12},x_{13},y_{12},y_{13}\ne0$,
+  \begin{equation}\label{eq:A1moments}
+    \pair{t^\ell J^df}{g}=0\qquad(d\ge1,\ \ell+d\le3),
+  \end{equation}
+  and $\pair{t^jf}{g}=y_{12}x_{12}\lambda_1^j+y_{13}x_{13}\lambda_2^j$ for
+  $0\le j\le3$, so that
+  \begin{equation}\label{eq:massdet}
+   \pair{f}{g}\pair{t^2f}{g}-\pair{tf}{g}^2
+   =y_{12}x_{12}\,y_{13}x_{13}\,(\lambda_1-\lambda_2)^2\ne0 .
+  \end{equation}
+\item In case A2, $\pair{p}{g}=0$ for the eight polynomials
+  \begin{equation}\label{eq:A2moments}
+   (t-\lambda_0)f,\ (t-\lambda_0)tf,\ (t-\lambda_0)Jf,\ (t-\lambda_0)t^2f,\
+   (t-\lambda_0)tJf,\ J^2f,\ tJ^2f,\ J^3f,
+  \end{equation}
+  while $\pair{Jf}{g}=y_{13}a_{13,12}x_{12}\ne0$ and
+  $\pair{tJf}{g}=\lambda_0\pair{Jf}{g}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) As $a_{13,12}=0$, exchanging stages 12 and 13 gives another minimal tableau
+with the same tails, so $T_5(12)=0$ there gives $x_{13}\ne0$, and likewise
+$y_{12}\ne0$. A word containing $A$ has zero block on stages 12, 13, and these
+words applied to $x$ have the polynomials $t^\ell J^df$ ($d\ge1$) since
+$Jt=tJ-J^2$. The words $C^j$ give the rest. (b) The words $(C-\lambda_0)C^j$,
+$(C-\lambda_0)C^jA$, $A^2$, $CA^2$, $A^3$ have zero block, and $yAx=y_{13}a_{13,12}x_{12}$,
+$yCAx=c_{13}\,yAx$.
+\end{proof}
+
+\begin{lemma}\label{lem:fourcols}
+\begin{enumerate}[label=(\alph*)]
+\item In case A1 the polynomials $Jf,tJf,J^2f,\Gamma_{12}f$, with
+  $\Gamma_{12}=(t-\lambda_1)(t-\lambda_2)$, lie in $U_7(13)$, which has dimension
+  four and contains $K$. They are dependent exactly when
+  $0\in\{\lambda_1,\lambda_2\}$; at the right end, exactly when
+  $1\in\{\lambda_1,\lambda_2\}$. If they are independent, then $f_1f_5\ne0$ and,
+  with $f_1=1$,
+  \begin{equation}\label{eq:A1K}
+   K=\frac{\Gamma_{12}f}{\lambda_1\lambda_2}+(u_0+u_1t)Jf+u_2J^2f
+  \end{equation}
+  for scalars $u_0,u_1,u_2$.
+\item In case A2 the polynomials
+  \begin{equation}\label{eq:A2cols}
+   (t-\lambda_0)f,\quad t(t-\lambda_0)f,\quad(t-\lambda_0)Jf,\quad J^2f
+  \end{equation}
+  lie in $U_7(13)$. If they are independent, then $\lambda_0\notin\{0,1\}$,
+  $f_1f_5\ne0$, and with $f_1=1$
+  \begin{equation}\label{eq:A2K}
+   K=(k_0+k_1t)(t-\lambda_0)f+k_2(t-\lambda_0)Jf+k_3J^2f,\qquad k_0=-1/\lambda_0 ;
+  \end{equation}
+  for $2\le j\le7$ the coefficient of $t^j$ on the right is
+  $f_j+(k_0-k_1\lambda_0-k_2\lambda_0/j)f_{j-1}+(k_1+k_2/(j-1)+k_3/(j(j-1)))f_{j-2}$,
+  with $f_0=f_6=f_7=0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) $Ax$, hence $CAx$ and $A^2x$, vanish through stage 13, and $\Gamma_{12}(C)x$
+vanishes on stages 12, 13. Let $m$ be the valuation of $f$. $Jf$ alone has a term
+of degree $m+1$, and $\theta_1tJf+\theta_2J^2f=0$ would give $\theta_1+\theta_2/(i+2)=0$
+at every exponent $i$, so $Jf,tJf,J^2f$ are independent. If
+$\lambda_1\lambda_2\ne0$, $\Gamma_{12}f$ has a term of degree $m$ and the four are
+independent; they then span $U_7(13)\ni K$, and the coefficients of $t$ and $t^7$
+give $f_1\ne0\ne f_5$. If $\lambda_1\lambda_2=0$, all four are divisible by $t^2$
+and cannot span $U_7(13)$, since $K'(0)=1$. Reflection gives the right end.
+(b) The four columns vanish on stages 12, 13 since both nodes are $\lambda_0$, $Ax$
+is supported on stage 13 within the block, and the block of $A^2$ is zero. At
+$\lambda_0=0$ they are divisible by $t^2$, so they cannot span $U_7(13)\ni K$; at
+$\lambda_0=1$ the same holds at the right end. The coefficient formula is a direct
+expansion (checked symbolically).
+\end{proof}
+
+\subsection{One type-A end}\label{sec:aa-one-end}
+
+Fix the left end, of type~A. By \cref{lem:set-opening}(c), written in the
+unscaled units of \cref{sec:ab}, its opening
+gives the \emph{opening quintic} $h\in U_5(9)$, namely $h=Jq$ in state $\alpha$ and
+$h=(t-X)q$ in state $\beta$, with $q$ as in \cref{sec:ab}; so $\deg h=5$. The
+functional $N_7$ annihilates $U_5(9)$, and $N_9$ annihilates $U_6(9)$, which
+contains $\varphi,t\varphi,J\varphi$ for $\varphi\in U_5(9)$. Put
+\[
+ S_f=\spn\{f,tf,Jf\},\qquad Q_2(f)=\spn\{f,tf,t^2f,Jf,tJf,J^2f\}.
+\]
+The columns $x,Cx,Ax$ vanish through stage 11 and $f$ is not a monomial, so
+$S_f=U_6(11)$ by dimension.
+
+\begin{lemma}\label{lem:flags}
+Either (F4) $a_{11,10}=0$ or every column of $T_5(9)$ vanishes at stage 10, and
+then $J\varphi\in S_f$ for all $\varphi\in U_5(9)$; or (genuine F2) $a_{11,10}\ne0$, some
+column of $T_5(9)$ is nonzero at stage 10, $c_{10}=c_{11}=:G$, and $(t-G)\varphi\in S_f$
+for all $\varphi\in U_5(9)$. In both cases $\deg f=5$.
+\end{lemma}
+
+\begin{proof}
+For $x_0\in T_5(9)$, $(Ax_0)_{11}=a_{11,10}(x_0)_{10}$ and
+$0=(Zx_0)_{11}=(c_{10}-c_{11})a_{11,10}(x_0)_{10}$. So in F4, $Ax_0$ vanishes
+through stage 11; in F2, $c_{10}=c_{11}$ and $(C-G)x_0$ does. For $\varphi=h$ the
+polynomials $Jh$, $(t-G)h$ have degree six, and $S_f$ has degree at most
+$\deg f+1$.
+\end{proof}
+
+\begin{lemma}[Width]\label{lem:width}
+In case A1 the exponents of $f$ do not lie in any set $\{m,m+1,m+2\}$. Hence
+the valuation of $f$ is $1$ or $2$; the same holds for $g$.
+\end{lemma}
+
+\begin{proof}
+Let $I_f$ be the set of exponents of $f$, contained in $\{m,m+1,m+2\}$, and put
+$\hat g_i=\pair{t^i}{g}$. The equations \eqref{eq:A1moments} with
+$(\ell,d)=(2,1),(1,2),(0,3)$ read $\sum_{i\in I_f}f_i\hat g_{i+3}\,i!/(i+d)!=0$;
+in the unknowns $f_i\hat g_{i+3}\,i!/(i+3)!$ the rows are the values
+of $(i+2)(i+3)$, $i+3$, $1$, independent on at most three points, so
+$\hat g_{i+3}=0$ for $i\in I_f$. The rows $(1,1),(0,2)$ then involve only
+$\hat g_{i+2}$ with $i-1\notin I_f$, at most two unknowns with rows $(i+2)$, $1$,
+so $\hat g_{i+2}=0$ for $i\in I_f$; and the row $(0,1)$ leaves only
+$\hat g_{\min I_f+1}$, so $\hat g_{i+1}=0$ for $i\in I_f$. Hence
+$\pair{tf}{g}=\pair{t^2f}{g}=0$, contrary to \eqref{eq:massdet}. With $\deg f=5$
+the valuation is at most 2. The equations \eqref{eq:A1moments} are symmetric in
+the two ends since $\pair{Jp}{r}=\pair{p}{Jr}$.
+\end{proof}
+
+\begin{proposition}[Rank six]\label{prop:rank6}
+If the four columns of \cref{lem:fourcols} are independent at an end, then
+$\dim Q_2(f)=6$ at that end.
+\end{proposition}
+
+\begin{proof}
+Here $K\in Q_2(f)$ and $f_1f_5\ne0$; let $f_1=1$. In a relation
+$\theta_0f+\theta_1tf+\theta_2t^2f+\theta_3Jf+\theta_4tJf+\theta_5J^2f=0$ the
+coefficients of $t$ and $t^2$ give $\theta_0=0$ and $\theta_3=-2\theta_1$.
+
+If $\theta_1=0$, the coefficient of $t^{i+2}$ gives
+$f_i(\theta_2(i+1)(i+2)+\theta_4(i+2)+\theta_5)=0$, so $f$ has at most two exponents,
+$f=t+\nu t^5$ with $\nu\ne0$. Then $Q_2(f)=\spn\{f,tf,Jf,t^2f,tJf\}$, and an exact
+computation shows that the six-row minors of the coefficient matrix of
+$f,Jf,t^2f,tJf,tf,K$ have gcd a constant times $\nu^2$, so $K\notin Q_2(f)$.
+
+If $\theta_1\ne0$, the coefficient of $t^{i+2}$ gives
+$\theta_1i(i+1)f_{i+1}=-f_i\Theta(i)$ with
+$\Theta(i)=\theta_2(i+1)(i+2)+\theta_4(i+2)+\theta_5$; $f_6=0\ne f_5$ gives
+$\Theta(5)=0$, and the recurrence makes all $f_i\ne0$. With
+$\tilde f(t)=f_2 f(t/f_2)$ we get $\tilde f_1=\tilde f_2=1$ and, for
+a scalar $z\ne-1$ (since $z=-1$ gives $\tilde f_3=0$),
+\[
+ \tilde f_{i+1}=\frac{(5-i)(1+(i-1)z)}{2i(i+1)}\,\tilde f_i\qquad(1\le i<5);
+\]
+the condition becomes $f_2 K(t/f_2)\in Q_2(\tilde f)$. The polynomials
+$\tilde f,J\tilde f,t^2\tilde f,tJ\tilde f,J^2\tilde f$ span $Q_2(\tilde f)$, and
+their coefficient rows in degrees $1,\dots,5$ have determinant
+$-(z+1)/5760\ne0$. Adjoining the row of degree 6, respectively 7, gives two
+determinants in $(z,1/f_2)$ that must vanish. Their exact elimination over
+$\Q$ leaves, besides $1/f_2=0$ and $\tilde f_5=0$, only $z=1/j$,
+$f_2=-2j$, $7\le j\le11$, that is
+\begin{gather*}
+ (f_1,\dots,f_5)=(1,-14,56,-84,42),\ (1,-16,72,-120,66),\ (1,-18,90,-165,99),\\
+ (1,-20,110,-220,143),\ (1,-22,132,-286,\tfrac{1001}5).
+\end{gather*}
+For these the kernel of \eqref{eq:A1moments} in $g\in V_5$ is spanned by
+$t$; $t,t^2$; $t^2,t^3$; $t^3,t^4$; $t^4,t^5$ (contrary to \cref{lem:width} for
+$g$), and the kernel of \eqref{eq:A2moments} is spanned by $t^{j-6}$ for
+$\lambda_0\ne1$ (the other four-row minors have a power of $\lambda_0-1$ as gcd), so
+$g$ would be a monomial.
+\end{proof}
+
+These computations are ChatGPT's \cite[Section 7]{ChatGPTo14}, where the
+determinant was said to be always nonzero; it is $-(z+1)/5760$. They were redone
+independently in \repo{realization/checks/o14_casesplit_a} (Gr\"obner basis of the
+two determinants, with last element $(z-1)(z+1)^2(2z-1)(2z+1)(7z-1)\cdots(11z-1)$)
+and \repo{realization/checks/o14_casesplit_b} (resultant; same shapes and kernels).
+
+\begin{lemma}\label{lem:rank6F2}
+If $\dim Q_2(f)=6$, some column of $T_5(9)$ is nonzero at stage 10; so F4 means
+$a_{11,10}=0$.
+\end{lemma}
+
+\begin{proof}
+Otherwise $J\varphi,(t-c_{11})\varphi\in S_f$ for all $\varphi\in U_5(9)$. Take $\varphi$ independent of
+$f\in U_5(9)$ and write $J\varphi=\theta_1f+\theta_2tf+\theta_3Jf$. The identity
+$(t-c_{11})J\varphi-J^2\varphi=J((t-c_{11})\varphi)$ is a relation in $Q_2(f)$ with coefficients
+$\theta_2$, $\theta_1-c_{11}\theta_2$, $-c_{11}\theta_1$ on $t^2f,tf,f$. By rank six they
+vanish, so $J\varphi=\theta_3Jf$, a contradiction.
+\end{proof}
+
+\subsection{Opening tests at a degree-one place}\label{sec:aa-tests}
+
+The exclusions below end with finitely many algebraic shapes, each failing the
+opening equations at one end. Fix a type-A end with quintic $v$ and a polynomial
+$\psi$, in the opposite time, of a column at the other end that vanishes through the
+opposite stage 13. Let $[\varphi]$ be the image of $\varphi\in V_6$ in $V_6/S_v$, of
+dimension three. The functional $N_9$ induces a nonzero functional on $V_6/S_v$
+that annihilates $[h],[th],[Jh]$, and in state $\beta$ also
+$[J^2q]$. The eight \emph{opening tests}, for opening I or II, state
+$\alpha$ or $\beta$, and flag F4 or F2, are the following equations in the opening
+nodes.
+\begin{enumerate}[label=(T\arabic*)]
+\item The $3\times3$ minors of $([h],[th],[Jh])$, with
+  $[J^2q]$ added in state $\beta$, vanish.
+\item F4: $[Jh]=0$.
+\item F2: $[h],[th]$ are dependent, and $\pair{J^2h}{\psi}=0$ (the columns
+  of $J^2h$ and $\psi$ vanish through stage 11 and the opposite stage 13; length
+  $7+6$).
+\item Opening II: $N_7(v)=0$, as the polynomial
+  $\bigl(\xi^5v(\zeta)-\zeta^3(6\zeta^2-15\zeta\xi+10\xi^2)v(\xi)\bigr)/(\xi\zeta(\zeta-\xi))$.
+\end{enumerate}
+Each node $\xi,\zeta,X$ is a point of $\proj^1$; the coefficients of $h$ and $q$ are
+homogenized to multidegrees $(2,1,1)$ and $(2,1,0)$ in $(\xi,\zeta,X)$, minors get
+the sums, and (T4) gets $(5,3,0)$. These multidegrees are fixed in advance.
+
+\begin{lemma}[Degree-one places]\label{lem:place}
+Let $\mathfrak a$ be an irreducible polynomial in one variable with integer
+coefficients, $\mathbb L$ the field generated by a root of $\mathfrak a$, and let the data $v,\psi$ of an
+opening test have coefficients in $\mathbb L$. If at a simple root of $\mathfrak a$ modulo a prime
+$p$ the data are $p$-integral and the reduced test has a Macaulay matrix of full
+column rank in its prescribed multidegrees, then the test has no solution (with
+every node nonzero in $\proj^1$) over any extension of $\mathbb L$ or of a conjugate of
+$\mathbb L$.
+\end{lemma}
+
+\begin{proof}
+By Hensel's lemma the root lifts to $\Z_p$, giving a place $\wp$ of $\mathbb L$ of
+degree one. With prescribed multidegrees, the test reduces modulo $\wp$ to the
+computed one. A maximal minor that is a unit at $\wp$ is nonzero in $\mathbb L$, and
+\cref{lem:macaulay} applies over $\mathbb L$; conjugate fields are isomorphic to $\mathbb L$.
+\end{proof}
+
+When the partner $g$ is the kernel of a moment matrix of rank four over $\mathbb L$ and
+modulo $\wp$, the cofactors of a unit $4\times4$ minor give it over the local ring,
+so the modular partner is its reduction; likewise $V_6/S_v$ is formed with a unit
+pivot minor of $(v,tv,Jv)$. The pairing constants and $\frac12$ are units for the
+primes used.
+
+\subsection{A2 with dependent central columns}\label{sec:aa-dep}
+
+\begin{lemma}\label{lem:depshapes}
+If in case A2 the columns \eqref{eq:A2cols} are dependent at the left end and $m$
+is the valuation of $f$, then either $\lambda_0\ne0$ and
+$(t-\lambda_0)(tf-(m+1)Jf)=7(5-m)J^2f$, so that
+$f\propto\sum_{i=m}^5\pi_i(t/\lambda_0)^i$ with $\pi_m=1$,
+$\pi_{i+1}=\frac{(i-m)(i+2)-7(5-m)}{(i+1)(i+1-m)}\pi_i$; or $\lambda_0=0$ and
+$f\propto t^m+\rho t^5$ with $\rho\ne0$.
+\end{lemma}
+
+\begin{proof}
+For $\lambda_0\ne0$, only $(t-\lambda_0)f$ has a term of degree $m$, so it does not
+occur in a relation; the coefficients of $t^{m+1}$ fix the ratio of the next two
+as $1:-(m+1)$, and the first is nonzero because $(t-\lambda_0)Jf$ and $J^2f$ start
+in different degrees. The top coefficients with $\deg f=5$ give the factor
+$7(5-m)$, and the coefficients of $t^{i+1}$ give the recurrence. For
+$\lambda_0=0$ the columns are $tf,t^2f,tJf,J^2f$; $tf$ cannot occur, and the
+coefficient of $t^{i+2}$ gives a nonzero quadratic in $i$ that vanishes at each
+exponent of $f$.
+\end{proof}
+
+For each shape, \eqref{eq:A2moments} is an $8\times5$ linear system for $g$ over
+$\Q[\lambda_0]$ or $\Q[\rho]$, and the gcd of its maximal minors (without factors of
+the nonzero parameter) must vanish. An exact computation gives: for $\lambda_0\ne0$
+and $m=1,2,3,4$, gcds $(\lambda_0-1)^3\Phi_{12}$, $\Phi_{10}$, $\Phi_5$ and $1$, where
+each $\Phi$ is irreducible of the degree given by its index; for $\lambda_0=0$, $\rho=-165$ ($m=1$), $\rho=-110$
+($m=2$), no solution ($m=3$), and rank at most four identically ($m=4$). Over each of
+these three factors and at $\rho=-165,-110$ the eight rows have rank four, so $g$ is unique up to
+a factor. Adjoining the row of $\pair{Jf}{t^j}$ raises the rank to five except at
+$\lambda_0=1$, where the partner has $\pair{Jf}{g}=0$, contrary to
+\cref{lem:central}(b). For $m=4$, $\lambda_0=0$, the equations for $tf,t^2f,tJf$
+give $\hat g_5=\hat g_6=\hat g_7=0$, hence again $\pair{Jf}{g}=0$.
+
+\begin{proposition}\label{prop:dep}
+No A2 pair has dependent central columns at either end.
+\end{proposition}
+
+\begin{proof}
+By reflection the dependence is at the left end, and the pair lies in one of the
+five orbits above. At the place and end of \cref{tab:deporbits} all eight opening
+tests have full column rank modulo $p$ (with $\psi=(t-(1-\lambda_0))g$, or
+$(t-\lambda_0)f$ at the right end), and \cref{lem:place} applies.
+\end{proof}
+
+\begin{table}[htbp]
+\centering
+\caption{The five dependent A2 orbits, the place used and the end at which all
+eight opening tests fail.}
+\label{tab:deporbits}
+\begin{tabular}{lllll}
+\toprule
+shape & degree & $p$ & parameter mod $p$ & end\\
+\midrule
+$\lambda_0\ne0$, $m=1$ & 12 & 1009 & $\lambda_0=500$ & left\\
+$\lambda_0\ne0$, $m=2$ & 10 & 1009 & $\lambda_0=287$ & right\\
+$\lambda_0\ne0$, $m=3$ & 5 & 1009 & $\lambda_0=577$ & right\\
+$\lambda_0=0$, $m=1$ & 1 & 1009 & $\rho=-165$ & right\\
+$\lambda_0=0$, $m=2$ & 1 & 1009 & $\rho=-110$ & right\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+ChatGPT \cite[Section 6]{ChatGPTo14} treats all degrees $\deg f\le5$, which gives
+five more orbits; \cref{lem:flags} makes them unnecessary. The gcds and ranks were
+recomputed exactly in \repo{realization/checks/o14_casesplit_a} and
+\repo{realization/checks/o14_casesplit_b}; the latter reimplemented the opening
+tests and excluded every orbit at the primes $3001$--$3023$. As controls, each
+failed test has a zero modulo the prime after one generator is deleted, and
+$f=t+t^2$, $\lambda_0=0$, $g=(t-16t^2+72t^3-120t^4+66t^5)/66$ satisfy all of
+\eqref{eq:A2moments} over $\Q$ with $\pair{Jf}{g}=0$, so the coupling condition is
+independent of the eight moments.
+
+By \cref{prop:dep,lem:fourcols,prop:rank6}, in every remaining A2 pair the columns
+\eqref{eq:A2cols} are independent at both ends, $\lambda_0\notin\{0,1\}$, both
+quintics satisfy \eqref{eq:A2K} or its reflection, and $\dim Q_2=6$ at both ends.
+
+\subsection{A1 with a central node at an endpoint}\label{sec:aa-endpoint}
+
+By \cref{lem:fourcols} and reflection we may assume $\lambda_1=0$; write
+$\lambda=\lambda_2\ne0$ and call the left end the \emph{endpoint end}. Since
+$Jf,tJf,J^2f$ are independent and the four columns are dependent,
+\begin{equation}\label{eq:endpointrel}
+  t(t-\lambda)f=\bigl(\omega t-(m+1)\lambda\bigr)Jf+7(6-\omega)J^2f
+\end{equation}
+as columns, for a scalar $\omega$, where $m\in\{1,2\}$ is the valuation; the
+coefficients $-(m+1)\lambda$ and $7(6-\omega)$ come from the lowest and the top
+coefficients. With $f_i=\lambda^{5-i}\bar f_i$,
+the shape $\bar f$ depends only on $\omega$:
+\[
+ \bar f_m=1,\qquad \bar f_{i+1}=\frac{(i-5)(i+8-\omega)}{(i+1)(i+1-m)}\bar f_i\quad(m\le i<5),
+\]
+with $\bar f_5=(\omega-9)\cdots(\omega-12)/120$ for $m=1$ and
+$\bar f_5=(\omega-10)(\omega-11)(\omega-12)/60$ for $m=2$; all $\bar f_m,\dots,\bar f_5$ are nonzero.
+The nonzero partner $g$ is in the kernel of \eqref{eq:A1moments}, so the
+determinant of the rows $(\ell,d)=(0,1),(1,1),(0,2),(1,2),(0,3)$, with entries
+$\sum_if_i\,i!\,(i+d+\ell)!\,j!/((i+d)!\,(i+d+\ell+j+1)!)$, $1\le j\le5$, vanishes. It
+factors as a constant times $\lambda^6$, factors of $\bar f_5$, and an irreducible
+$P_m(\omega,\lambda)$ of total degree and $\lambda$-degree $10$ ($m=1$) or $5$
+($m=2$), with integer leading coefficient in $\lambda$. So $P_m(\omega,\lambda)=0$.
+
+\begin{lemma}\label{lem:01}
+The central nodes are not $\{0,1\}$.
+\end{lemma}
+
+\begin{proof}
+If $\lambda=1$, the right end is also an endpoint end, and $g$ has the same form
+with a parameter $\omega'$ and valuation $m'$. By \cref{lem:central}(a),
+$\pair{tf}{g}(\pair{f}{g}-\pair{tf}{g})=y_{12}x_{12}\,y_{13}x_{13}\ne0$. For
+$(m,m')=(1,1),(1,2),(2,2)$ there are six cofactors in $\Q[\omega,\omega']$ whose
+combination of the six moments \eqref{eq:A1moments} equals a nonzero integer times
+this product, checked by exact expansion \cite[Section 8]{ChatGPTo14}.
+\end{proof}
+
+Gr\"obner bases over $\Q$ confirmed this in \repo{realization/checks/o14_casesplit_a}
+and \repo{realization/checks/o14_casesplit_b}; without this product the six moments have the
+rational zeros $(\omega,\omega')=(1,9),(0,10),(1,10)$. Henceforth
+$\lambda\notin\{0,1\}$, so the right end has nodes $1,1-\lambda\ne0$, and $g_1g_5\ne0$,
+$\dim Q_2(g)=6$.
+
+\paragraph{The endpoint end.}
+We work in units of $\lambda$, so $f=\bar f$ up to scale, and write $\xi,\zeta,X,G$ for
+the opening nodes and the F2 node in these units. The \emph{shape tests} on a
+polynomial $\varphi$ with $\varphi(0)=0$ ask, by a univariate resultant after removing the
+known power of $t$, whether $\varphi$ or $\varphi'$ has a nonzero double root, or two nonzero
+roots of the form $\xi,\xi/2$; we also test whether $\bar f$ and $J\bar f$ have a common
+nonzero root. In opening II, $N_7(\bar f)=0$ reads $\mathcal E(\zeta)=0$, with
+\[
+ \mathcal E(\zeta)=\frac{\xi^5\bar f(\zeta)-\zeta^3(6\zeta^2-15\zeta\xi+10\xi^2)\bar f(\xi)}
+ {\zeta\xi(\zeta-\xi)}\in\Q[\zeta,\xi,\omega].
+\]
+
+\begin{proposition}\label{prop:endpointcases}
+Either $\omega$ is a root of a polynomial of \cref{tab:shapes}, or $m=1$, the
+endpoint end is in state $\IIb$ with genuine F2, $\bar f(\xi)\ne0$, and
+$P_{21}(\omega,\xi)=0$ for the polynomial $P_{21}$ defined in the proof.
+\end{proposition}
+
+\begin{table}[htbp]
+\centering
+\caption{Irreducible factors in $\omega$ from the proof of
+\cref{prop:endpointcases}, after removing factors that force $\bar f_5=0$ or vanish
+only where an opening node or a root difference vanishes. The first row for $m=1$
+collects the shape tests on $\bar f$, $\bar f'$, $t\bar f'-\bar f$, the common-root test and the
+two-root elimination; the other rows for $m=1$ list only new factors. For $m=2$ the factors $2\omega^2-17\omega+41$ and $17\omega^3-400\omega^2+3097\omega-7862$ come from a two-root elimination that the proof below does not need; their orbits are excluded as well.}
+\label{tab:shapes}
+\begin{tabular}{lll}
+\toprule
+$m$ & source & factors (linear, or degrees)\\
+\midrule
+1 & shape tests, two-root elimination & $\omega-4,\dots,\omega-8$; degrees $2,3,3,3,5,6,10$\\
+1 & F2, $\Ia$ & $181\omega^3-3797\omega^2+26652\omega-62496$\\
+1 & F2, $\Ib$; F2, $\IIa$; F2, $\IIb$ with $\bar f(\xi)=0$ & degrees 15; 12; 42\\
+2 & all cases & $\omega-6,\dots,\omega-9$; degrees $2,2,3,3,3,3,10$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+In genuine F2, $G$ differs from both central nodes: by the A1 exchange either
+central stage can be stage 12, and if its node were $G$, then
+$(Zx_0)_{12}=a_{12,11}a_{11,10}(x_0)_{10}=0$ for some $x_0$ with $(x_0)_{10}\ne0$, so
+$e_{11}$ spans an admissible line of $\Lambda$; it is not in $W$, whose elements
+with zero entry at stage 10 are the multiples of $x_{12}e_{12}$, contrary to
+\cref{cor:samelines}. In particular $G\ne0$.
+
+\emph{$m=1$, F4.} Differentiating $J\varphi\in S_{\bar f}$ and using $\varphi(0)=0$, $\bar f'(0)=1$ gives
+$U_5(9)=\spn\{\bar f,t\bar f'\}$. Its members without linear term are the multiples of
+$t\bar f'-\bar f$, which has a $t^2$ term; so $\Ia$ (where $h$ starts in degree 3) is
+impossible, and in $\Ib$, $\IIa$ (degree 2) $h\propto t\bar f'-\bar f$, so $(t\bar f'-\bar f)/t^2$ has
+the double root $\xi$, or $(t\bar f'-\bar f)'=t\bar f''$ has the roots $\xi,\xi/2$. In $\IIb$ a
+member of $\spn\{\bar f,t\bar f'\}$ vanishes at $\xi,\xi/2$, so
+$\bar f(\xi/2)\,\xi \bar f'(\xi)-\bar f(\xi)\,\tfrac{\xi}{2}\bar f'(\xi/2)=0$, and $N_7(\bar f)=N_7(t\bar f')=0$; eliminating $\zeta/\xi$
+from the last two (after removing the nonzero factors $\xi$, $\zeta$, $\zeta-\xi$),
+then $\xi$, gives a nonzero polynomial in $\omega$ (\emph{two-root elimination}).
+
+\emph{$m=1$, F2, $\Ia$.} As $h=J[t^2(t-\xi)^2]$ starts in degree 3, $(t-G)h\in S_{\bar f}$
+is a multiple of $t\bar f-2J\bar f$, so the cubic $(t\bar f-2J\bar f)/t^3$ is a multiple of
+$(t-G)(6t^2-15\xi t+10\xi^2)$ and two of its roots $t_1,t_2$ satisfy
+$4(t_1+t_2)^2=15t_1t_2$; the resultant with the cubic is a cubic in $\omega$.
+
+\emph{$\Ib$.} Here $(t-G)h\in\spn\{t\bar f,J\bar f\}$, $h=(t-X)t^2(t-\xi)^2$. Unless $\bar f,J\bar f$
+have a common nonzero root, $(t-G)h$ is a multiple of
+$L_\xi=J\bar f(\xi)\,t\bar f-\xi \bar f(\xi)\,J\bar f$, so $L_\xi'(\xi)=0$ and $X$ is a root of the
+quadratic $L_\xi/(t^2(t-\xi)^2)$. Since $N_7(\bar f)=0$ and $\bar f_1=1$,
+$N_7(\varphi)=\varphi'(\xi)-\bar f'(\xi)\varphi'(0)$, and by \eqref{eq:stage9} the moments $N_9(t^i)$ are a
+nontrivial combination of $\sigma^{(1)}_i=X^{i-1}$ and $\sigma^{(2)}_i$, where
+$\sigma^{(2)}_1=0$, $\sigma^{(2)}_{i+1}=X\sigma^{(2)}_i+i\xi^{i-1}-[i=1]\bar f'(\xi)$. As
+$N_9$ annihilates $\bar f$ and $J^2q$, the $2\times2$ determinant of the two sequences
+on $\bar f$ and $J^2q$ vanishes; eliminating $X$ and $\xi$ gives a polynomial in $\omega$.
+
+\emph{$\IIa$.} $N_7(\bar f)=0$ and $N_7(t\bar f')=0$, where the functional $\varphi\mapsto N_7(t\varphi')$ also
+annihilates $U_5(9)$ in state $\alpha$ (\cref{sec:set-first}), give $\mathcal E(\zeta)=0$
+and $\zeta \bar f'(\zeta)-\Upsilon(\zeta/\xi)\xi \bar f'(\xi)=0$. As $h$ starts in degree 2,
+$(t-G)h\in\spn\{t\bar f,J\bar f\}$, and the coefficient matrix of $h,th,t\bar f,J\bar f$ has rank at
+most three. Its minors on degrees $\{2,3,4,5\}$ and $\{2,3,4,6\}$, after eliminating
+$\zeta$ and $\xi$, have a gcd in $\omega$.
+
+\emph{$\IIb$.} Outside the shape tests, evaluation of $\bar f,t\bar f,J\bar f$ at $\xi,\xi/2$ has
+rank two, so the coefficient vector of $(t-G)h=(t-G)(t-X)t(t-\xi)(t-\xi/2)(t-\zeta)$
+in $S_{\bar f}$ is a nonzero multiple of the cross product of the two
+evaluation rows. Dividing by $t(t-\xi)(t-\xi/2)$ and by the content
+$\xi^3(\omega-9)$ gives a cubic $\mathcal D(t)$ over $\Z[\omega,\xi]$ with roots
+$\zeta,X,G$, whose leading coefficient is nonzero since the $t^6$ coefficient of
+$(t-G)h$ is $1$. Exactly, $\operatorname{Res}_\zeta(\mathcal D,\mathcal E)$ is the
+product of a rational constant, the cube of a polynomial proportional to
+$\bar f(\xi)/\xi$, and a polynomial $P_{21}$, irreducible of bidegree
+$(21,21)$ in $(\omega,\xi)$. If $\bar f(\xi)=0$, then $(t-G)h\propto(t-\xi/2)\bar f$ and
+$\xi,\zeta,X,G$ are distinct nonzero roots of $\bar f/t$; the allowed $N_9$ are spanned
+by $\varphi\mapsto \varphi(X)$ and $\varphi\mapsto(\xi-X)\varphi(\zeta)-\Upsilon(\zeta/\xi)(\zeta-X)\varphi(\xi)$,
+whose determinant on $J\bar f,J^2q$ vanishes; successive resultants over ordered roots
+of $\bar f/t$ give a polynomial in $\omega$.
+
+\emph{$m=2$.} In genuine F2, $G\ne0$ and $(t-G)U_5(9)\subset S_{\bar f}\subset t^2\PP$ give
+$U_5(9)\subset t^2\PP$. The functionals $N_7$, $\varphi\mapsto N_7(t\varphi')$ and $\varphi\mapsto N_7(\varphi')+\vartheta \varphi'(0)$
+($\alpha$, some $\vartheta$), and $N_7,N_9,\varphi\mapsto N_9(J\varphi)$ ($\beta$) annihilate
+$U_5(9)$ (\cref{sec:set-first}; \repo{realization/one_more/order14_proof/NOTES.md},
+Section~4, checked twice, \findings{241}). In $\Ia$ they give $\bar f'(\xi)=0$,
+$\bar f''(\xi)=0$ and $\varepsilon \bar f''(0)=0$, impossible. In
+$\Ia$, $\Ib$ and $\IIa$, $h\in t^2\PP$; so if $U_5(9)\not\subset t^2\PP$, then
+$h$ spans $U_5(9)\cap t^2\PP\ni \bar f$. In $\Ia$ this is impossible as well, since $h=Jq$ has valuation three and $\bar f$ has
+valuation two; in $\Ib$ and $\IIa$ the shape tests apply to $\bar f$. If $U_5(9)\subset t^2\PP$, the three functionals on $t^2,\dots,t^5$
+have rank at most two. In $\Ib$ the gcd of their $3\times3$ minors is
+$\chi^2(\chi-1)^2$, $\chi=X/\xi$: at $\chi=0$ only $N_9(t^2)\ne0$, contrary to $N_9(\bar f)=0$, and
+at $\chi=1$ the moments are proportional to $j(j-1)$, so $\bar f'$ has the double root
+$\xi$ (the moments cannot all vanish, by minimality). In $\IIa$ the rows
+$\varkappa^j-\Upsilon(\varkappa)$, $j(\varkappa^j-\Upsilon(\varkappa))$, $j(\varkappa^{j-1}-\Upsilon(\varkappa))$, $\varkappa=\zeta/\xi$, have
+minors with gcd $\varkappa^7(\varkappa-1)^5(6\varkappa^2-15\varkappa+10)$; so $\Upsilon(\varkappa)=0$, and $\bar f(\zeta)=0$,
+$\zeta \bar f'(\zeta)=0$. In $\IIb$, $U_5(9)\subset t^2\PP$ would give $X=0$, and
+$\varphi\mapsto \varphi'(0)$ would come from a row on stages $2,\dots,9$ whose products with
+$A$ and $C$ vanish by faithfulness, contrary to minimality
+(\repo{realization/one_more/order14_proof5/NOTES.md}, Section~3); so the flag is
+F4. If moreover $a_{11,10}\ne0$, then every column of $T_5(9)$ vanishes at
+stage 10, $J\varphi,(t-c_{11})\varphi\in S_{\bar f}$, $c_{11}=0$, and since $(t^2-t)\bar f'\in S_{\bar f}$ (derivative
+of \eqref{eq:endpointrel}) while $t\bar f'\notin S_{\bar f}$ (the $4\times4$ minors of
+$t\bar f',\bar f,t\bar f,J\bar f$ have gcd $(\omega-10)^2(\omega-11)$), $U_5(9)=\spn\{\bar f,(t-1)\bar f'\}$, which
+the two-root elimination with $(t-1)\bar f'$ in place of $t\bar f'$ covers. The case $a_{11,10}=0$ is
+\cref{lem:v2f4}.
+\end{proof}
+
+This case analysis and the factors are ChatGPT's \cite[Section 8]{ChatGPTo14}. The
+check \repo{realization/checks/o14_section8_b} rederived the analysis and
+recomputed every factor over $\Q$, with two corrections to the text (in $\Ib$ the
+minor on $\bar f,J^2q$ is needed, since the one on $\bar f,J\bar f$ gives no condition; and the
+$\IIa$ rows are those written above); \repo{realization/checks/o14_casesplit_a}
+checked it by reading and reruns. ChatGPT's analysis also considers the
+stage-nine row of the other end; the endpoint end alone suffices
+(\repo{realization/checks/o14_section8_b}, Section 1).
+
+\begin{lemma}\label{lem:v2f4}
+If $m=2$ and the endpoint end is in state $\IIb$ with F4 and $a_{11,10}=0$, then
+$\omega\in\{6,7,8,10,11,12\}$ or $17\omega^3-199\omega^2+96\omega+3312=0$.
+\end{lemma}
+
+\begin{proof}
+Since $a_{11,10}=0$ (and $a_{13,12}=0$), the column of $J^2g$ at the right end
+vanishes through the opposite stage 15, so its row lies on stages $1,\dots,9$ and
+is the left stage-nine row: $N_9(t^j)=\pair{J^2g}{t^j}$. In physical units, with
+unknowns $\omega,\lambda,g$ ($g_1=1$), $\xi,\zeta,X,\varrho$, the equations are
+\eqref{eq:A1moments}, $N_9((t-X)t^j)=\varrho N_7(t^j)$ ($1\le j\le5$) and
+$N_9(J^2q)=0$. As $N_7(t^j)$ satisfies the relations of \cref{lem:states}(c), the
+corresponding combinations of the stage-nine equations are free of $\varrho$; two of
+them are linear in $X$ and $\zeta$ with one common coefficient, and eliminating
+$X,\zeta$ gives three cubic forms in the moments, which vanish at every solution
+(also where that coefficient vanishes). The partner is a multiple of the signed
+$4\times4$ minors of the rows $(1,1),(0,2),(1,2),(0,3)$, whose content is a constant
+times $\lambda^4(\omega-11)(\omega-10)^2$. Substituted, two of the cubic forms become
+$\lambda^4(\omega-12)(\omega-6)$ times binary forms in $(\xi,\lambda)$, and the
+resultant of these in $\xi/\lambda$ is a constant times
+$(\omega-12)^6(\omega-11)^8(\omega-10)(\omega-8)^8(\omega-7)^4(17\omega^3-199\omega^2+96\omega+3312)$.
+\end{proof}
+
+This lemma is an exact computation over $\Q$ of a few seconds, independent of
+ChatGPT's code (\repo{realization/checks/o14_section8_v2f4_exact}, \findings{243}),
+and was recomputed by a third route, using only the $\IIb$ relations for
+$j=2,\dots,5$ and $N_9(J^2q)=0$, in \repo{realization/checks/o14_sec8_second}
+(\findings{259});
+it replaces ChatGPT's route, which produces a degree-14 factor. The values
+$10,11,12$ give $\bar f_5=0$; the others are in \cref{tab:shapes}. As controls, the full
+left-end system has solutions at $\omega=6,7$ and on the cubic, and a modular
+eliminant divides the polynomial above.
+
+\paragraph{The finite shapes.}
+For each irreducible factor $\mathfrak a(\omega)$ of \cref{tab:shapes}, every
+irreducible factor $H(\lambda)\ne\lambda,\lambda-1$ of
+$\operatorname{Res}_\omega(\mathfrak a,P_m)$ has multiplicity one, or $\mathfrak a$
+is linear (exact factorization over $\Z$ in
+\repo{realization/checks/o14_section8_b}, Section~5). In both cases each root $\lambda$
+of $H$ determines exactly one $\omega$ with $\mathfrak a(\omega)=0=P_m(\omega,\lambda)$, so
+the pairs with $\mathfrak a(\omega)=H(\lambda)=0=P_m$ form one Galois orbit.
+
+\begin{proposition}\label{prop:finiteshapes}
+For each such orbit the six rows \eqref{eq:A1moments} have rank four and the right
+end fails all eight opening tests, with $\psi=Jf$. So $\omega$ is not a root of a
+polynomial of \cref{tab:shapes}.
+\end{proposition}
+
+\begin{proof}
+At a degree-one place (a simple root of $H$ modulo $p$ at which
+$\gcd(\mathfrak a,P_m)$ is linear in $\omega$ with a simple root) the moment rows have rank
+four and all eight tests have full column rank; apply \cref{lem:place}. The column
+of $Jf$ vanishes through stage 13 since $a_{13,12}=0$.
+\end{proof}
+
+ChatGPT's computation \cite[Section 8]{ChatGPTo14} treats 43 orbits (23 with $m=1$,
+total degree 1129; 20 with $m=2$, total degree 242; the largest of degree 420); its
+list contains all factors of \cref{tab:shapes} and also $-5\le\omega\le2$ and a
+degree-14 factor, which are not needed here. \repo{realization/checks/o14_section8_b}
+recomputed every factor and excluded all 43 orbits with its own tests at two sets of
+places (primes from 1009 and from 3001), with planted-zero controls. A second
+independent computation, \repo{realization/checks/o14_sec8_second}
+(\findings{259}), recomputed the F2 factors for $m=1$, $P_{21}$ and the 43 orbits,
+found every factor to have multiplicity one, and excluded all 43 orbits at two
+other sets of places (primes from 2003 and from 5003).
+
+\paragraph{The remaining component.}
+Let $m=1$, state $\IIb$, genuine F2, $\bar f(\xi)\ne0$, $P_{21}(\omega,\xi)=0$, and $\omega$
+outside \cref{tab:shapes}. Put
+$\mathcal D_\zeta(X)=(\mathcal D(X)-\mathcal D(\zeta))/(X-\zeta)$,
+$q=t(t-\xi)(t-\xi/2)(t-\zeta)$, and for $\varphi(0)=0$
+\[
+ N_9^{(1)}(\varphi)=\frac{\varphi(X)}{X},\qquad
+ N_9^{(2)}(\varphi)=\xi^5\frac{\varphi(\zeta)-\varphi(X)}{\zeta-X}
+          -\zeta^3(6\zeta^2-15\zeta\xi+10\xi^2)\frac{\varphi(\xi)-\varphi(X)}{\xi-X},
+\]
+as polynomial divided differences. Since $N_9^{(1)}((t-X)\varphi)=0$ and
+$N_9^{(2)}((t-X)\varphi)=\xi^5N_7(\varphi)$, the allowed $N_9$ are the combinations of
+$N_9^{(1)},N_9^{(2)}$, and as $N_9$ annihilates $\bar f,J^2q$,
+\[
+ \mathcal D(\zeta)=\mathcal E(\zeta)=\mathcal D_\zeta(X)=0,\qquad
+ \mathcal Y=N_9^{(1)}(\bar f)N_9^{(2)}(J^2q)-N_9^{(1)}(J^2q)N_9^{(2)}(\bar f)=0 .
+\]
+Let $\mathcal R=\operatorname{Res}_X(\mathcal D_\zeta(X),\mathcal Y)\in
+(\mathcal D_\zeta(X),\mathcal Y)$ and
+\[
+ \mathfrak I=(P_{21},\mathcal D(\zeta),\mathcal E(\zeta),\mathcal R)
+ \subset\Q[\zeta,\xi,\omega],\qquad
+ \mathfrak u=\xi\zeta(\zeta-\xi)\operatorname{lc}(\mathcal D).
+\]
+Every admissible point is a zero of $\mathfrak I$ with $\mathfrak u\ne0$ (opening II,
+and the proof of \cref{prop:endpointcases}). Let $\mathfrak e\in\Z[\omega]$ be
+the polynomial of degree 97, with irreducible factors of degrees
+$1,1,3,10,12,22,48$ (two of them $\omega-5$, $\omega-6$), reconstructed from its
+images modulo 43 primes.
+
+\begin{theorem}\label{thm:branch1cert}
+$\mathfrak e^2\mathfrak u^6\in\mathfrak I$; hence every admissible point of the
+remaining component has $\mathfrak e(\omega)=0$.
+\end{theorem}
+
+\begin{proof}
+Let $\mathrm{Gr}$ be the computed reduced Gr\"obner basis of $\mathfrak I$ (96
+elements, degree reverse lexicographic order). (i) Its multiplication matrices on
+its 510 standard monomials commute, so $\mathrm{Gr}$ is a Gr\"obner basis and
+$\dim\Q[\zeta,\xi,\omega]/(\mathrm{Gr})=510$. (ii) The four generators of
+$\mathfrak I$ reduce to zero, so $\mathfrak I\subset(\mathrm{Gr})$.
+(iii) $\dim\Q[\zeta,\xi,\omega]/\mathfrak I\le510$, so $\mathfrak I=(\mathrm{Gr})$.
+(iv) $\mathfrak e^2\mathfrak u^6$ reduces to zero. Parts (i), (ii), (iv) are exact
+computations with coefficients of a few thousand digits.
+
+For (iii), let $\mathcal R_\zeta$ be the Sylvester resultant in $\zeta$ of
+$\mathcal D,\mathcal R$ (formal degrees 3, 18), and
+$\mathcal R_{\zeta\xi}=\operatorname{Res}_\xi(P_{21},\mathcal R_\zeta)$,
+$\mathcal R_{\zeta\omega}=\operatorname{Res}_\omega(P_{21},\mathcal R_\zeta)$ (formal degrees $(21,228)$,
+$(21,258)$). Both lie in the ideal of $P_{21}$ and the $\zeta$-homogenizations of
+$\mathcal D,\mathcal E,\mathcal R$ on both charts of $\proj^1_\zeta$. Weighted degree
+bounds give $\deg \mathcal R_{\zeta\xi}\le5418$, and modulo $p=1073741789$ the coefficient of
+$\omega^{5418}$ is $254935937$; a Chinese-remainder computation with a proved
+coefficient bound gives $\deg \mathcal R_{\zeta\omega}=7396$ with leading coefficient nonzero modulo
+$p$. So the scheme defined by these equations in
+$\proj^1_\zeta\times\mathbb A^2_{\xi,\omega}$ over $\Z_{(p)}$ is proper; its special
+fiber is finite, so it is finite over $\Z_{(p)}$, and
+$\dim_\Q\Q[\zeta,\xi,\omega]/\mathfrak I+\operatorname{mult}_\Q\le\dim_{\mathbb F_p}+\operatorname{mult}_p$, where
+$\operatorname{mult}$ is the multiplicity at $\zeta=\infty$. Verified cofactor certificates give
+$\dim_{\mathbb F_p}\le510$ and $\operatorname{mult}_p\le120$, and exact power series over a number
+field of degree 12 give $\operatorname{mult}_\Q\ge120$.
+\end{proof}
+
+The membership (iv) was computed in
+\repo{realization/one_more/order14_24_branches} (python-flint) and, with (i) and
+(ii), independently in \repo{realization/checks/o14_branch1_a} (Julia and GMP),
+which also found $\mathfrak e\mathfrak u^6$, $\mathfrak e^2\mathfrak u^5$,
+$(\mathfrak e+1)^2\mathfrak u^6\notin(\mathrm{Gr})$, a control that the
+test can fail. \repo{realization/checks/o14_branch1_b} rederived the system, proved
+$\mathfrak u\ne0$ and gave explicit cofactors for $\mathcal R$ (\findings{208}).
+Part (iii) was first obtained from a Gr\"obner basis over $\Q$ computed once by
+Singular; the argument above avoids it and is checked twice
+(\repo{realization/checks/o14_qi_E}, \findings{245};
+\repo{realization/checks/o14_qi_Q23_b}, \findings{249}). The resultant $\mathcal R_{\zeta\xi}$ is
+ChatGPT's degree-5418 projection \cite[Section 8]{ChatGPTo14}; we use only its
+degree and leading coefficient, not the multiplicity estimates derived from it.
+
+\begin{proposition}\label{prop:eorbits}
+For each irreducible factor $\mathfrak a$ of $\mathfrak e$, $\operatorname{Res}_\omega(\mathfrak a,P_1)$ is
+irreducible of degree $10\deg\mathfrak a$ with multiplicity one, so the pairs
+$(\omega,\lambda)$ form seven Galois orbits, and at each the right end fails all
+eight opening tests. Hence the remaining component is empty.
+\end{proposition}
+
+\begin{proof}
+As for \cref{prop:finiteshapes}, at the places $(p,\omega,\lambda)=(1009,6,723)$,
+$(1019,5,368)$, $(1019,582,105)$, $(1009,932,620)$, $(1009,424,755)$,
+$(1009,712,369)$, $(1031,749,401)$.
+\end{proof}
+
+These exclusions were repeated with independent code at the primes 5003, 5011
+(\repo{realization/checks/o14_branch1_b}) and at 14 further places
+(\repo{realization/checks/o14_qi_E}, \findings{245}). The values $\omega=5,6$ are also
+finite shapes, so they are excluded twice.
+
+\begin{theorem}\label{thm:aa-ranks}
+In an A--A pair, case A2 has independent central columns at both ends, and case A1
+has no central node at $0$ or $1$. In every remaining pair the four central columns
+are independent and $\dim Q_2=6$ at both ends.
+\end{theorem}
+
+\begin{proof}
+\Cref{prop:dep} for A2; \cref{lem:01,prop:endpointcases,prop:finiteshapes,lem:v2f4,%
+thm:branch1cert,prop:eorbits} for A1; then \cref{lem:fourcols,prop:rank6}.
+\end{proof}
+\endgroup

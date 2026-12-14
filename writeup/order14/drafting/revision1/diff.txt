@@ -1,0 +1,1830 @@
+--- before/appA_cases.tex	2026-12-14 06:03:30
++++ ../../sections/appA_cases.tex	2026-12-14 06:28:37
+@@ -37,22 +37,22 @@
+   & \ref{sec:aa-ranks}
+   & \repo{o14_casesplit_a}, \repo{o14_casesplit_b}
+   & 231\\
+-A1 with a central endpoint
++A1 with central nodes $\{0,1\}$; branch~1 up to its remaining component
+   & \ref{sec:aa-ranks}
+   & \repo{o14_casesplit_a}, \repo{o14_casesplit_b}, \repo{o14_section8_b}, \repo{o14_section8_v2f4_exact}
+   & 243\\
+-Branch 1 (A1, one endpoint)
++Branch~1 (A1, one endpoint node): the remaining component
+   & \ref{sec:aa-ranks}
+   & \repo{o14_branch1_a}, \repo{o14_branch1_b}, \repo{o14_qi_E}, \repo{o14_qi_Q23_b}
+   & 208, 245, 249, 253\\
+-Branch 2 (A1, no endpoint)
++Branch~2 (A1, no endpoint node)
+   & \ref{sec:aa-curves}
+   & \repo{o14_branch2_a}, \repo{o14_branch2_b}, \repo{o14_qi_D_a}, \repo{o14_qi_D_b}, \repo{o14_qi_Q18_c}, \repo{o14_qi_Q19_b}, \repo{o14_qi_Q19_c}, \repo{o14_simpl_branch2_a}, \repo{o14_simpl_branch2_b}
+   & 231, 244, 248, 251, 252, 256\\
+ A2, independent central columns
+   & \ref{sec:aa-curves}
+-  & \repo{o14_round4_a}, \repo{o14_round4_b}, \repo{o14_a2_quartic_b2}, \repo{o14_a2_endcharts_a}, \repo{o14_a2_endcharts_b}, \repo{o14_a2_endcharts_b2}, \repo{o14_cuts_IQ_a}, \repo{o14_cuts_IQ_b}, \repo{o14_a2_endorders_b}, \repo{o14_simpl_misc_a}, \repo{o14_simpl_misc_b}
+-  & 215, 233, 234, 238, 244, 253\\
++  & \repo{o14_round4_a}, \repo{o14_round4_b}, \repo{o14_a2_quartic_b2}, \repo{o14_a2_endcharts_a}, \repo{o14_a2_endcharts_b}, \repo{o14_a2_endcharts_b2}, \repo{o14_cuts_IQ_a}, \repo{o14_cuts_IQ_b}, \repo{o14_a2_endorders_b}, \repo{o14_aac_charges_second}, \repo{o14_simpl_misc_a}, \repo{o14_simpl_misc_b}
++  & 215, 233, 234, 238, 244, 253, 257\\
+ B--B: plane, pairing, trace
+   & \ref{sec:bb}
+   & \repo{o14_casesplit_a}, \repo{o14_casesplit_b}, \repo{o14_bb_inputs_a}, \repo{o14_bb_inputs_b}, \repo{o14_simpl_misc_a}, \repo{o14_simpl_misc_b}
+@@ -83,5 +83,3 @@
+   & 232, 237, 240, 246, 253\\
+ \end{longtable}
+ }
+-% TODO(supervisor): add the FINDINGS items of o14_simpl_branch2_* and
+-% o14_a2_endorders_b when they are recorded.
+--- before/notation.tex	2026-12-14 05:31:12
++++ ../../sections/notation.tex	2026-12-14 06:29:08
+@@ -35,7 +35,7 @@
+ $p$, $n$ & order $p=14$ and number of stages $n=24$ & \cref{sec:setting}\\
+ $(A,C,\eta,b)$ & the minimal generalized tableau; $c_i$ its nodes, $a_{ij}$ the entries of $A$ & \cref{sec:set-tableaux}\\
+ $e_i$, $\one$ & $i$th coordinate vector; column of ones & \cref{sec:set-tableaux}\\
+-$\mathcal W$, $w$, $\tau_w$, $\gamma(\tau)$ & words in $A,C$; a word; its caterpillar tree; density of a tree & \cref{sec:set-tableaux}\\
++$\mathcal W$, $w$, $\tau_w$, $\tau!$ & words in $A,C$; a word; its caterpillar tree; density of a tree $\tau$ & \cref{sec:set-tableaux}\\
+ $\mu_j$, $\widehat\mu_j$ & residual columns and rows; $D(1)$ is $b\widehat\mu_1=0$ & \cref{sec:set-tableaux}\\
+ $E_\ell$, $F_\ell$, $\hE_k$, $\hF_k$ & word columns, residual columns, word rows, residual rows & \cref{sec:set-tableaux}\\
+ $d_\ell$ & $\dim F_\ell$ & \cref{sec:set-tableaux}\\
+@@ -61,9 +61,12 @@
+ $\varepsilon$ & opening I: $N_7(p)=p'(\xi)+\varepsilon p'(0)$ & \cref{sec:ab}\\
+ $\varrho$ & factor in the stage-nine relations \eqref{eq:stage9} & \cref{sec:ab}\\
+ $\Upsilon(z)$ & $z^3(6z^2-15z+10)$ & \cref{sec:ab}\\
++A1, A2 & the two subcases of two type-A ends & \cref{sec:cases}\\
++branch~1, branch~2 & A1 with exactly one, respectively no, central node in $\{0,1\}$ & \cref{sec:cases}\\
++\midrule
++\multicolumn{3}{@{}l}{\emph{Shared by \cref{sec:ab,sec:aa-ranks,sec:aa-curves}} (elsewhere $x$, $f$, $y$, $g$ are generic)}\\
+ $x$, $f$ & tail of a type-A end, and its quintic & \cref{sec:ab}\\
+ $y$, $g$ & row whose reflected column is the right tail, and the right quintic & \cref{sec:aa-ranks}\\
+-A1, A2 & the two subcases of two type-A ends & \cref{sec:cases}\\
+ $\lambda_1,\lambda_2$; $\lambda_0$ & central nodes $c_{12},c_{13}$ in A1; common central node in A2 & \cref{lem:A1A2}\\
+ $h$ & opening quintic in $U_5(9)$: $Jq$ in state $\alpha$, $(t-X)q$ in state $\beta$ & \cref{sec:aa-one-end}\\
+ $Q_2(f)$ & $\spn\{f,tf,t^2f,Jf,tJf,J^2f\}$ & \cref{sec:aa-one-end}\\
+--- before/sec2_setting.tex	2026-12-14 05:34:31
++++ ../../sections/sec2_setting.tex	2026-12-14 06:22:36
+@@ -22,8 +22,9 @@
+ $\mathbb C$. The symbols introduced in this section keep their meaning in the
+ whole note; \cref{app:notation} lists them together with the symbols that later
+ sections share. Symbols that occur only inside one proof of this section
+-($L_7$, $v_0$, $\delta_j$, $\psi$, $\theta_j$, $i_1$, $f_0$, $x_0$, $\tilde x$)
+-are local to that proof.
++($L_7$, $v_0$, $\psi$, $\theta_j$, $i_1$, $f_0$, $x_0$, $\tilde x$)
++are local to that proof, and the coefficients $\delta_j$ of
++\cref{lem:set-opening} are local to that lemma and its proof.
+ 
+ \subsection{Generalized tableaux, cuts and polynomials}\label{sec:set-tableaux}
+ 
+@@ -31,16 +32,16 @@
+ empty word, and write $|w|$ for the length of $w$. Each word $w$ determines a
+ rooted caterpillar $\tau_w$ with $|w|+1$ vertices
+ \cite[Section~1]{shortproofs}. A method of order $p$ for all linear problems
+-$y'=M(t)y$ satisfies the caterpillar conditions $bw\one=1/\gamma(\tau_w)$ for
+-$|w|\le p-1$, where $c=A\one$, $C=\operatorname{diag}(c)$ and $\gamma$ is the
+-density. These are the only order conditions we use. Following
++$y'=M(t)y$ satisfies the caterpillar conditions $bw\one=1/\tau_w!$ for
++$|w|\le p-1$, where $c=A\one$, $C=\operatorname{diag}(c)$ and $\tau!$ is the
++density of a tree $\tau$. These are the only order conditions we use. Following
+ \cite[Section~2.1]{shortproofs}, we replace $\one$ by a starting column.
+ 
+ \begin{definition}[{\cite[Definition~1]{shortproofs}}]
+ A \emph{generalized tableau} of order $p$ with $n$ stages is a quadruple
+ $(A,C,\eta,b)$, where $A$ is a strictly lower triangular $n\times n$ matrix,
+ $C=\operatorname{diag}(c_1,\dots,c_n)$, $\eta$ is a column with $A\eta=C\eta$,
+-$b$ is a row, and $bw\eta=1/\gamma(\tau_w)$ for every word with $|w|\le p-1$.
++$b$ is a row, and $bw\eta=1/\tau_w!$ for every word with $|w|\le p-1$.
+ \end{definition}
+ 
+ An explicit method is the case $\eta=\one$. Fix a generalized tableau
+@@ -458,7 +459,9 @@
+  $\Piv F_7=\{2,\dots,10\}$, and $r_9A=\delta_7r_7+\delta_8r_8$ with
+  $\delta_8(c_8-c_9)=0$. The end is in state $\alpha$ if $\delta_8=0$, and
+  in state $\beta$ if $\delta_8\ne0$; then $c_8=c_9$ and
+- $r_9(C-c_9)\in\spn\{r_7\}$. The end is in state $\gamma$ if $(x_q)_8=0$.
++ $r_9(C-c_9)\in\spn\{r_7\}$. In state $\alpha$, $a_{9,8}=0$ and $Ax_q\in T_5(9)$,
++ so $Jq\in U_5(9)$; in state $\beta$, $(C-c_9)x_q\in T_5(9)$, so
++ $(t-c_9)q\in U_5(9)$. The end is in state $\gamma$ if $(x_q)_8=0$.
+ \end{enumerate}
+ \end{lemma}
+ 
+@@ -481,7 +484,11 @@
+ faithful, and so is $R_5(9)$ by \cref{lem:set-rows}(c). Applying $r_9$ to the
+ column of $(t-c_9)Jq=J^2q+J(tq)-c_9Jq$ gives $\delta_8(c_8-c_9)N_8(q)=0$. In
+ state $\beta$, $r_9(C-c_9)\in R_5(8)$ vanishes at stage~8, so it has no
+-component along $r_8$. Finally, a row of $R_7(10)$ ending at stage~10 would give
++component along $r_8$. The column $x_q$ vanishes through stage~7. In state
++$\alpha$, the entry of $r_9A=\delta_7r_7$ at stage~8 is $(r_9)_9a_{9,8}=0$, so
++$a_{9,8}=0$, and $Ax_q\in E_5$ vanishes through stage~9, since
++$(Ax_q)_9=a_{9,8}(x_q)_8$. In state $\beta$, $c_8=c_9$, so $(C-c_9)x_q$ vanishes
++through stage~9. Finally, a row of $R_7(10)$ ending at stage~10 would give
+ $c_{10}=c_9$ and $r_9(C-c_9)=-r_9A$ (O16E, Lemma~3), and the moments of this
+ identity are incompatible with both openings.
+ \end{proof}
+@@ -740,21 +747,17 @@
+ \begin{enumerate}[label=(\arabic*)]
+ \item \emph{$\typeA$--$\typeB$}, in any of the four states of the $\typeB$ end.
+  \Cref{sec:ab} excludes this case for all four states.
+-\item \emph{$\typeA$--$\typeA$.} Let $0\ne x\in T_5(11)$ at the left end,
+- with polynomial $f$. The column $Zx\in F_7$ vanishes on the stages
+- $1,\dots,12$, so $Zx=0$, and its entry at stage~13 is
+- $(c_{12}-c_{13})a_{13,12}x_{12}$. Since $x_{12}\ne0$,
+- $(c_{13}-c_{12})a_{13,12}=0$. If both factors vanish, $Ax$ and
+- $(C-c_{12})x$ lie in $T_6(13)$, which has dimension one by
+- \cref{lem:set-pivots}. So $Jf$ and $(t-c_{12})f$ are dependent; comparing
+- their lowest terms gives $c_{12}=0$ and then shows that $f$ is a monomial,
+- which \cref{lem:set-types} excludes. This leaves two subcases.
++\item \emph{$\typeA$--$\typeA$.} The central stages are $12$ and $13$, and
++ $(c_{12}-c_{13})a_{13,12}=0$; the two factors do not both vanish
++ (\cref{lem:A1A2}). This leaves two subcases.
+  \begin{itemize}
+  \item \emph{A1}: $a_{13,12}=0$ and $c_{12}\ne c_{13}$. The central nodes
+   $\{c_{12},c_{13}\}$ are $\{0,1\}$, contain exactly one of $0$ and $1$ (by
+-  reflection, $0$), or contain neither. The first two are excluded in
+-  \cref{sec:aa-ranks} (\cref{lem:01} and \cref{sec:aa-endpoint}), the third in
+-  \cref{ssec:aac-a1}.
++  reflection, $0$), or contain neither. Following \cite{ChatGPTo14}, we call
++  the subcase with exactly one endpoint node \emph{branch~1} and the subcase
++  with neither \emph{branch~2}. The nodes $\{0,1\}$ and branch~1 are excluded
++  in \cref{sec:aa-ranks} (\cref{lem:01} and \cref{sec:aa-endpoint}), branch~2
++  in \cref{ssec:aac-a1}.
+  \item \emph{A2}: $a_{13,12}\ne0$ and $c_{12}=c_{13}$. If certain central columns
+   (defined in \cref{sec:aa-ranks}) are dependent at one end, the case is
+   excluded in \cref{sec:aa-dep}. If they
+@@ -805,7 +808,7 @@
+   d4/{hand proof, exact ranks; \cref{lem:set-d4}},
+   gam/{no right end fits; \cref{sec:gamma}},
+   ab/{four systems without zeros; \cref{sec:ab}},
+-  mono/{monomial; \cref{sec:cases}},
++  mono/{monomial; \cref{lem:A1A2}},
+   a1a/{ideal membership over $\Q$; \cref{lem:01}},
+   a1b/{exact elimination; \cref{sec:aa-endpoint}},
+   a1c/{zero count on a curve; \cref{ssec:aac-a1}},
+--- before/sec3_ab.tex	2026-12-14 05:33:24
++++ ../../sections/sec3_ab.tex	2026-12-14 06:29:51
+@@ -47,7 +47,8 @@
+ $\mathfrak A_\sigma$, and in \cref{sec:ab-lines} the blocks $\Lambda,\Lambda'$,
+ the planes $W,W'$, the bases $z_i,z'_i$, the covectors $\psi,\psi'$, the scalar
+ $\vartheta$, the nodes $c_\Lambda,c_{\Lambda'}$, the block $Y$ and the operator
+-$\mathcal N$; $\phi_1,\phi_2$ are scalars local to a proof. The opening
++$\mathcal N$; $\theta_1,\theta_2$ are scalars local to a proof, and we write
++$\varphi$ for a polynomial on which a functional is evaluated. The opening
+ parameters $\zeta,X,\varepsilon,\varrho$ and the function $\Upsilon$, defined in
+ the next subsection, keep their meaning in the later sections.
+ 
+@@ -104,7 +105,7 @@
+   \end{equation}
+   moreover $\Gamma(0)f_1=1$ and $f_5\ne0$.
+ \item The stage-nine functional of the right end is a nonzero multiple of
+-  $p\mapsto\pair{J^2f}{p}$ on $V_6$, with moments
++  $\varphi\mapsto\pair{J^2f}{\varphi}$ on $V_6$, with moments
+   \begin{equation}\label{eq:nu}
+     \nu_j=\pair{J^2f}{t^j}=\sum_{i=1}^5\frac{i!\,j!}{(i+j+3)!}\,f_i ,
+     \qquad 1\le j\le 6 .
+@@ -125,24 +126,25 @@
+ $\rho_1$ occurs twice and a value $\rho_2\ne\rho_1$ once among them, and on stages
+ $12,13,14$ the column $Ax$ is supported where the node is $\rho_1$. Suppose that
+ $c_{15}\ne\rho_2$ or $(Ax)_{15}=0$. If $c_{15}\notin\{\rho_1,\rho_2\}$, then
+-$(Ax)_{15}=0$ by (a). In every case $(C-\rho_1)Ax\in T_7(15)=\spn\{K,J^2f\}$ (the
++$(Ax)_{15}=0$ by (a). In every case $(C-\rho_1)Ax\in T_7(15)$, whose polynomials
++form $U_7(15)=\spn\{K,J^2f\}$ (the
+ two are independent since only $K$ has a linear term). The polynomial
+-$(t-\rho_1)Jf$ has no linear term, so it is a multiple $\phi_1J^2f$. For
++$(t-\rho_1)Jf$ has no linear term, so it is a multiple $\theta_1J^2f$. For
+ $\rho_1\ne0$ the lowest degrees differ; for $\rho_1=0$, the coefficients of
+-$t^{i+2}$ give $\phi_1=i+2$ at each exponent $i$ of $f$, so $f$ is a monomial.
++$t^{i+2}$ give $\theta_1=i+2$ at each exponent $i$ of $f$, so $f$ is a monomial.
+ Hence $c_{15}=\rho_2$.
+ 
+ (c) By (b), $(C-\rho_1)(C-\rho_2)x\in T_7(15)$, so
+-$(t-\rho_1)(t-\rho_2)f=\phi_1K+\phi_2J^2f$. If $\phi_1=0$, the left side has a
++$(t-\rho_1)(t-\rho_2)f=\theta_1K+\theta_2J^2f$. If $\theta_1=0$, the left side has a
+ term of degree $m$ or $m+1$ and the right side starts in degree $m+2$. So
+-$\phi_1\ne0$ and \eqref{eq:mixed} holds. The linear coefficient gives
++$\theta_1\ne0$ and \eqref{eq:mixed} holds. The linear coefficient gives
+ $\Gamma(0)f_1=1$; the coefficient of $t^7$ gives $429=f_5(\Gamma_2+\delta/42)$,
+ where $\Gamma_2\ne0$ is the leading coefficient of $\Gamma$.
+ 
+ (d) By (a), $A^2x\in T_7(15)$, with polynomial $J^2f\notin\spn\{K\}$. By
+ \cref{lem:set-cuts}(a) its row is a nonzero element of the line $R'_6(9)$, and by
+-\eqref{eq:set-B} (length $7+6$) it acts on $p\in V_6$ as $\pair{J^2f}{p}$; the
+-discarded coordinate meets the entry $p(0)\eta'_1=0$. The functional is nonzero
++\eqref{eq:set-B} (length $7+6$) it acts on $\varphi\in V_6$ as $\pair{J^2f}{\varphi}$; the
++discarded coordinate meets the entry $\varphi(0)\eta'_1=0$. The functional is nonzero
+ because $J^2f$ is not in the annihilator $\spn\{K\}$ of $V_6$. Formula
+ \eqref{eq:nu} follows from $J^2t^i=t^{i+2}/((i+1)(i+2))$.
+ \end{proof}
+@@ -164,14 +166,24 @@
+ \cref{sec:set-first}, $\zeta=\xi\varkappa$ and $X=\xi\chi$. Up to a nonzero factor the stage-seven functional
+ on $V_5$ is
+ \[
+- N_7(p)=p'(\xi)+\varepsilon\,p'(0)\ \ (\text{I, with }\varepsilon\ne0),\qquad
+- N_7(p)=p(\zeta)-\Upsilon(\zeta/\xi)\,p(\xi)\ \ (\text{II}).
++ N_7(\varphi)=\varphi'(\xi)+\varepsilon\,\varphi'(0)\ \ (\text{I, with }\varepsilon\ne0),\qquad
++ N_7(\varphi)=\varphi(\zeta)-\Upsilon(\zeta/\xi)\,\varphi(\xi)\ \ (\text{II}).
+ \]
+-Let $q=t^2(t-\xi)^2$ in opening~I and $q=t(t-\xi)(t-\xi/2)(t-\zeta)$ in
+-opening~II (the quartic $q$ of \cref{lem:set-opening} in unscaled units). Then for a scalar $\varrho$, possibly zero, and all $p\in V_5$,
++\Cref{lem:set-opening}(a) gives these formulas on $V_4$; they hold on $V_5$ as
++well. In the reflected tableau, $r_7$ lies in $R'_5(7)$ and, by
++\cref{lem:set-rows}(a), $r_7(C'-c'_7I)$ lies in $R'_4(6)$, which is spanned by
++$r_5$ and $r_6$. So $N_7((t-c'_7)\varphi)$ is a combination of $N_5(\varphi)$ and
++$N_6(\varphi)$ for $\varphi\in V_4$; the moments with $\varphi=t,t^2,t^3$
++determine the combination, and $\varphi=t^4$ then gives $N_7(t^5)$. An exact
++computation in the scaled units of \cref{lem:set-opening} gives $N_7(t^5)=5$ in
++opening~I and $N_7(t^5)=\varkappa^5-\Upsilon(\varkappa)$ in opening~II, which are
++the values of the two formulas at $t^5$.
++
++Let $q=t^2(t-\xi)^2$ in opening~I and $q=t(t-\xi)(t-\xi/2)(t-\zeta)$ in
++opening~II (the quartic $q$ of \cref{lem:set-opening} in unscaled units). Then for a scalar $\varrho$, possibly zero, and all $\varphi\in V_5$,
+ \begin{equation}\label{eq:stage9}
+-  \text{state }\alpha:\ N_9(Jp)=\varrho\,N_7(p);\qquad
+-  \text{state }\beta:\ N_9\bigl((t-X)p\bigr)=\varrho\,N_7(p),\ \ N_9(J^2q)=0 .
++  \text{state }\alpha:\ N_9(J\varphi)=\varrho\,N_7(\varphi);\qquad
++  \text{state }\beta:\ N_9\bigl((t-X)\varphi\bigr)=\varrho\,N_7(\varphi),\ \ N_9(J^2q)=0 .
+ \end{equation}
+ By \cref{prop:mixed}(d) the moments $N_9(t^j)$ are the $\nu_j$ of \eqref{eq:nu}
+ up to a common factor; all equations below are homogeneous in the $\nu_j$.
+@@ -226,7 +238,7 @@
+ \end{table}
+ 
+ \begin{proof}
+-For $j\ge3$, $p=t^{j-1}$ has $p'(0)=0$. (a) In state $\Ia$, \eqref{eq:stage9}
++For $j\ge3$, $\varphi=t^{j-1}$ has $\varphi'(0)=0$. (a) In state $\Ia$, \eqref{eq:stage9}
+ gives $\nu_j/(j(j-1))=\varrho\,\xi^{j-2}$ for $j=3,\dots,6$, a geometric sequence.
+ 
+ (b) The identities are invariant under $\nu_j\mapsto s\xi^j\nu_j$, so we may take
+@@ -342,7 +354,13 @@
+ $2365$). \repo{realization/checks/o14_casesplit_b} used reduced Gr\"obner bases
+ modulo $1{,}000{,}003$: no standard monomial in degree 5 ($\Ia$) or 9 ($\Ib$,
+ $\IIa$), which is again full column rank, and for $\IIb$ the unit ideal on all
+-ten affine charts of $\proj^4\times\proj^1$.
++ten affine charts of $\proj^4\times\proj^1$. The last result proves the claim
++because the system is bihomogeneous: a common zero over an algebraic closure of
++$\Q$ can be scaled so that its coordinates are integral at a prime above
++$1{,}000{,}003$ and each group of variables has a unit coordinate, and it then
++reduces to a common zero modulo that prime on one of the ten charts. For an
++affine system a unit ideal modulo $p$ would say nothing over $\Q$ (for
++instance, $1+px$ generates the unit ideal modulo $p$ but not over $\Q$).
+ 
+ \paragraph{Positive controls.} If the coefficient of $t^7$ in \eqref{eq:mixed} is
+ deleted before forming minors, the relaxed systems have zeros modulo small
+@@ -358,7 +376,8 @@
+ \begin{table}[htbp]
+ \centering
+ \caption{Zeros of the relaxed systems: $K\equiv(1+ut+vt^2)f+wJ^2f$ through
+-degree six; last column: residual of the deleted degree-7 coefficient.}
++degree six; last column: the residual, the coefficient of $t^7$ in
++$(1+ut+vt^2)f+wJ^2f-K$ modulo the prime.}
+ \label{tab:controls}
+ \begin{tabular}{lcccc}
+ \toprule
+--- before/sec4_aa_ranks.tex	2026-12-14 06:03:16
++++ ../../sections/sec4_aa_ranks.tex	2026-12-14 06:24:57
+@@ -12,8 +12,8 @@
+ with dependent central columns the quintic is one of five algebraic shapes, each
+ failing the opening equations at one end (\cref{sec:aa-dep}). In case A1 with a
+ central node at $0$ or $1$, a three-term relation fixes the quintic up to one
+-parameter $\beta$; a case analysis over the opening state leaves finitely many
+-$\beta$, which fail the opening equations at the other end, and one curve, which
++parameter $\omega$; a case analysis over the opening state leaves finitely many
++$\omega$, which fail the opening equations at the other end, and one curve, which
+ an exact ideal-membership certificate reduces to seven more such orbits
+ (\cref{sec:aa-endpoint}). The remaining cases, A1 with no central node at an
+ endpoint and A2 with independent central columns, are treated in
+@@ -26,10 +26,11 @@
+ the space $Q_2(f)$, the opening quintic $h$, the flags F4 and F2 and the node $G$
+ are introduced here and keep their meaning in \cref{sec:aa-curves}. The other
+ symbols of this section are local to it and are introduced where they are first
+-used: $\Gamma_{12}$, $u_i$, $v_i$, $S_f$, $\hat g_i$, $I_f$; in the
+-opening tests $v$, $\psi$, $[p]$, $\mathbb L$, $\wp$; in \cref{sec:aa-dep} the
+-coefficients $\pi_i$, $\rho$ and the factors $\Phi_k$; and the symbols of
+-\cref{sec:aa-endpoint}. The scalars $\phi_i$, $\varsigma$, $s$, $\nu$ and the
++used: $\Gamma_{12}$, $u_i$, $k_i$, $S_f$, $\hat g_i$, $I_f$; in the
++opening tests $v$, $\psi$, $[\varphi]$, $\mathbb L$, $\mathfrak a$, $\wp$; in \cref{sec:aa-dep} the
++coefficients $\pi_i$, $\rho$ and the factors $\Phi_{12},\Phi_{10},\Phi_5$; and the symbols of
++\cref{sec:aa-endpoint}. We write $\varphi$ for a polynomial on which a functional
++or a test is evaluated. The scalars $\theta_i$, $z$, $\nu$ and the
+ function $\Theta$ are local to a proof.
+ 
+ \subsection{The central block}
+@@ -42,22 +43,24 @@
+ \end{lemma}
+ 
+ \begin{proof}
+-$(Zx)_{13}=(c_{12}-c_{13})a_{13,12}x_{12}=0$ by \cref{lem:Z}, and $x_{12}\ne0$. If
+-$a_{13,12}=0$ and $c_{12}=c_{13}=\lambda_0$, then $Jf$ and $(t-\lambda_0)f$ lie in
+-the line $U_6(13)$; for $\lambda_0\ne0$ their lowest degrees differ, and for
+-$\lambda_0=0$, $tf\propto Jf$ makes $f$ a monomial.
++$(Zx)_{13}=(c_{12}-c_{13})a_{13,12}x_{12}=0$ by \cref{lem:Z}, and $x_{12}\ne0$
++(\cref{lem:set-types}). If $a_{13,12}=0$ and $c_{12}=c_{13}=\lambda_0$, then
++$Ax$ and $(C-\lambda_0)x$ vanish through stage 13, so $Jf$ and $(t-\lambda_0)f$
++lie in $U_6(13)$, which is a line by \cref{lem:set-pivots}. For $\lambda_0\ne0$
++their lowest degrees differ, and for $\lambda_0=0$, $tf\propto Jf$ makes $f$ a
++monomial, which \cref{lem:set-types} excludes.
+ \end{proof}
+ 
+ Since $x$ is supported on stages $12,\dots,24$ and $y$ on stages $1,\dots,13$, a
+ product $ywx$ with a word $w$ of length at most three involves only the block of
+-$w$ on stages 12, 13, and equals $\pair{p}{g}$ for the polynomial $p$ of $wx$ by
++$w$ on stages 12, 13, and equals $\pair{\varphi}{g}$ for the polynomial $\varphi$ of $wx$ by
+ \eqref{eq:set-B} (length $5+3+5$).
+ 
+ \begin{lemma}\label{lem:central}
+ \begin{enumerate}[label=(\alph*)]
+ \item In case A1, $x_{12},x_{13},y_{12},y_{13}\ne0$,
+   \begin{equation}\label{eq:A1moments}
+-    \pair{t^aJ^df}{g}=0\qquad(d\ge1,\ a+d\le3),
++    \pair{t^\ell J^df}{g}=0\qquad(d\ge1,\ \ell+d\le3),
+   \end{equation}
+   and $\pair{t^jf}{g}=y_{12}x_{12}\lambda_1^j+y_{13}x_{13}\lambda_2^j$ for
+   $0\le j\le3$, so that
+@@ -79,7 +82,7 @@
+ (a) As $a_{13,12}=0$, exchanging stages 12 and 13 gives another minimal tableau
+ with the same tails, so $T_5(12)=0$ there gives $x_{13}\ne0$, and likewise
+ $y_{12}\ne0$. A word containing $A$ has zero block on stages 12, 13, and these
+-words applied to $x$ have the polynomials $t^aJ^df$ ($d\ge1$) since
++words applied to $x$ have the polynomials $t^\ell J^df$ ($d\ge1$) since
+ $Jt=tJ-J^2$. The words $C^j$ give the rest. (b) The words $(C-\lambda_0)C^j$,
+ $(C-\lambda_0)C^jA$, $A^2$, $CA^2$, $A^3$ have zero block, and $yAx=y_{13}a_{13,12}x_{12}$,
+ $yCAx=c_{13}\,yAx$.
+@@ -104,10 +107,10 @@
+   lie in $U_7(13)$. If they are independent, then $\lambda_0\notin\{0,1\}$,
+   $f_1f_5\ne0$, and with $f_1=1$
+   \begin{equation}\label{eq:A2K}
+-   K=(v_0+v_1t)(t-\lambda_0)f+v_2(t-\lambda_0)Jf+v_3J^2f,\qquad v_0=-1/\lambda_0 ;
++   K=(k_0+k_1t)(t-\lambda_0)f+k_2(t-\lambda_0)Jf+k_3J^2f,\qquad k_0=-1/\lambda_0 ;
+   \end{equation}
+   for $2\le j\le7$ the coefficient of $t^j$ on the right is
+-  $f_j+(v_0-v_1\lambda_0-v_2\lambda_0/j)f_{j-1}+(v_1+v_2/(j-1)+v_3/(j(j-1)))f_{j-2}$,
++  $f_j+(k_0-k_1\lambda_0-k_2\lambda_0/j)f_{j-1}+(k_1+k_2/(j-1)+k_3/(j(j-1)))f_{j-2}$,
+   with $f_0=f_6=f_7=0$.
+ \end{enumerate}
+ \end{lemma}
+@@ -115,7 +118,7 @@
+ \begin{proof}
+ (a) $Ax$, hence $CAx$ and $A^2x$, vanish through stage 13, and $\Gamma_{12}(C)x$
+ vanishes on stages 12, 13. Let $m$ be the valuation of $f$. $Jf$ alone has a term
+-of degree $m+1$, and $\phi_1tJf+\phi_2J^2f=0$ would give $\phi_1+\phi_2/(i+2)=0$
++of degree $m+1$, and $\theta_1tJf+\theta_2J^2f=0$ would give $\theta_1+\theta_2/(i+2)=0$
+ at every exponent $i$, so $Jf,tJf,J^2f$ are independent. If
+ $\lambda_1\lambda_2\ne0$, $\Gamma_{12}f$ has a term of degree $m$ and the four are
+ independent; they then span $U_7(13)\ni K$, and the coefficients of $t$ and $t^7$
+@@ -130,11 +133,12 @@
+ 
+ \subsection{One type-A end}\label{sec:aa-one-end}
+ 
+-Fix the left end, of type~A. Recall from \cref{sec:set-first,sec:ab} that its opening
++Fix the left end, of type~A. By \cref{lem:set-opening}(c), written in the
++unscaled units of \cref{sec:ab}, its opening
+ gives the \emph{opening quintic} $h\in U_5(9)$, namely $h=Jq$ in state $\alpha$ and
+ $h=(t-X)q$ in state $\beta$, with $q$ as in \cref{sec:ab}; so $\deg h=5$. The
+ functional $N_7$ annihilates $U_5(9)$, and $N_9$ annihilates $U_6(9)$, which
+-contains $p,tp,Jp$ for $p\in U_5(9)$. Put
++contains $\varphi,t\varphi,J\varphi$ for $\varphi\in U_5(9)$. Put
+ \[
+  S_f=\spn\{f,tf,Jf\},\qquad Q_2(f)=\spn\{f,tf,t^2f,Jf,tJf,J^2f\}.
+ \]
+@@ -143,15 +147,15 @@
+ 
+ \begin{lemma}\label{lem:flags}
+ Either (F4) $a_{11,10}=0$ or every column of $T_5(9)$ vanishes at stage 10, and
+-then $Jp\in S_f$ for all $p\in U_5(9)$; or (genuine F2) $a_{11,10}\ne0$, some
+-column of $T_5(9)$ is nonzero at stage 10, $c_{10}=c_{11}=:G$, and $(t-G)p\in S_f$
+-for all $p\in U_5(9)$. In both cases $\deg f=5$.
++then $J\varphi\in S_f$ for all $\varphi\in U_5(9)$; or (genuine F2) $a_{11,10}\ne0$, some
++column of $T_5(9)$ is nonzero at stage 10, $c_{10}=c_{11}=:G$, and $(t-G)\varphi\in S_f$
++for all $\varphi\in U_5(9)$. In both cases $\deg f=5$.
+ \end{lemma}
+ 
+ \begin{proof}
+ For $x_0\in T_5(9)$, $(Ax_0)_{11}=a_{11,10}(x_0)_{10}$ and
+ $0=(Zx_0)_{11}=(c_{10}-c_{11})a_{11,10}(x_0)_{10}$. So in F4, $Ax_0$ vanishes
+-through stage 11; in F2, $c_{10}=c_{11}$ and $(C-G)x_0$ does. For $p=h$ the
++through stage 11; in F2, $c_{10}=c_{11}$ and $(C-G)x_0$ does. For $\varphi=h$ the
+ polynomials $Jh$, $(t-G)h$ have degree six, and $S_f$ has degree at most
+ $\deg f+1$.
+ \end{proof}
+@@ -164,7 +168,7 @@
+ \begin{proof}
+ Let $I_f$ be the set of exponents of $f$, contained in $\{m,m+1,m+2\}$, and put
+ $\hat g_i=\pair{t^i}{g}$. The equations \eqref{eq:A1moments} with
+-$(a,d)=(2,1),(1,2),(0,3)$ read $\sum_{i\in I_f}f_i\hat g_{i+3}\,i!/(i+d)!=0$;
++$(\ell,d)=(2,1),(1,2),(0,3)$ read $\sum_{i\in I_f}f_i\hat g_{i+3}\,i!/(i+d)!=0$;
+ in the unknowns $f_i\hat g_{i+3}\,i!/(i+3)!$ the rows are the values
+ of $(i+2)(i+3)$, $i+3$, $1$, independent on at most three points, so
+ $\hat g_{i+3}=0$ for $i\in I_f$. The rows $(1,1),(0,2)$ then involve only
+@@ -183,31 +187,31 @@
+ 
+ \begin{proof}
+ Here $K\in Q_2(f)$ and $f_1f_5\ne0$; let $f_1=1$. In a relation
+-$\phi_0f+\phi_1tf+\phi_2t^2f+\phi_3Jf+\phi_4tJf+\phi_5J^2f=0$ the
+-coefficients of $t$ and $t^2$ give $\phi_0=0$ and $\phi_3=-2\phi_1$.
++$\theta_0f+\theta_1tf+\theta_2t^2f+\theta_3Jf+\theta_4tJf+\theta_5J^2f=0$ the
++coefficients of $t$ and $t^2$ give $\theta_0=0$ and $\theta_3=-2\theta_1$.
+ 
+-If $\phi_1=0$, the coefficient of $t^{i+2}$ gives
+-$f_i(\phi_2(i+1)(i+2)+\phi_4(i+2)+\phi_5)=0$, so $f$ has at most two exponents,
++If $\theta_1=0$, the coefficient of $t^{i+2}$ gives
++$f_i(\theta_2(i+1)(i+2)+\theta_4(i+2)+\theta_5)=0$, so $f$ has at most two exponents,
+ $f=t+\nu t^5$ with $\nu\ne0$. Then $Q_2(f)=\spn\{f,tf,Jf,t^2f,tJf\}$, and an exact
+ computation shows that the six-row minors of the coefficient matrix of
+ $f,Jf,t^2f,tJf,tf,K$ have gcd a constant times $\nu^2$, so $K\notin Q_2(f)$.
+ 
+-If $\phi_1\ne0$, the coefficient of $t^{i+2}$ gives
+-$\phi_1i(i+1)f_{i+1}=-f_i\Theta(i)$ with
+-$\Theta(i)=\phi_2(i+1)(i+2)+\phi_4(i+2)+\phi_5$; $f_6=0\ne f_5$ gives
+-$\Theta(5)=0$, and the recurrence makes all $f_i\ne0$. With $\varsigma=f_2$ and
+-$\tilde f(t)=\varsigma f(t/\varsigma)$ we get $\tilde f_1=\tilde f_2=1$ and, for
+-a scalar $s\ne-1$ (since $s=-1$ gives $\tilde f_3=0$),
++If $\theta_1\ne0$, the coefficient of $t^{i+2}$ gives
++$\theta_1i(i+1)f_{i+1}=-f_i\Theta(i)$ with
++$\Theta(i)=\theta_2(i+1)(i+2)+\theta_4(i+2)+\theta_5$; $f_6=0\ne f_5$ gives
++$\Theta(5)=0$, and the recurrence makes all $f_i\ne0$. With
++$\tilde f(t)=f_2 f(t/f_2)$ we get $\tilde f_1=\tilde f_2=1$ and, for
++a scalar $z\ne-1$ (since $z=-1$ gives $\tilde f_3=0$),
+ \[
+- \tilde f_{i+1}=\frac{(5-i)(1+(i-1)s)}{2i(i+1)}\,\tilde f_i\qquad(1\le i<5);
++ \tilde f_{i+1}=\frac{(5-i)(1+(i-1)z)}{2i(i+1)}\,\tilde f_i\qquad(1\le i<5);
+ \]
+-the condition becomes $\varsigma K(t/\varsigma)\in Q_2(\tilde f)$. The polynomials
++the condition becomes $f_2 K(t/f_2)\in Q_2(\tilde f)$. The polynomials
+ $\tilde f,J\tilde f,t^2\tilde f,tJ\tilde f,J^2\tilde f$ span $Q_2(\tilde f)$, and
+ their coefficient rows in degrees $1,\dots,5$ have determinant
+-$-(s+1)/5760\ne0$. Adjoining the row of degree 6, respectively 7, gives two
+-determinants in $(s,1/\varsigma)$ that must vanish. Their exact elimination over
+-$\Q$ leaves, besides $1/\varsigma=0$ and $\tilde f_5=0$, only $s=1/j$,
+-$\varsigma=-2j$, $7\le j\le11$, that is
++$-(z+1)/5760\ne0$. Adjoining the row of degree 6, respectively 7, gives two
++determinants in $(z,1/f_2)$ that must vanish. Their exact elimination over
++$\Q$ leaves, besides $1/f_2=0$ and $\tilde f_5=0$, only $z=1/j$,
++$f_2=-2j$, $7\le j\le11$, that is
+ \begin{gather*}
+  (f_1,\dots,f_5)=(1,-14,56,-84,42),\ (1,-16,72,-120,66),\ (1,-18,90,-165,99),\\
+  (1,-20,110,-220,143),\ (1,-22,132,-286,\tfrac{1001}5).
+@@ -220,9 +224,9 @@
+ \end{proof}
+ 
+ These computations are ChatGPT's \cite[Section 7]{ChatGPTo14}, where the
+-determinant was said to be always nonzero; it is $-(s+1)/5760$. They were redone
++determinant was said to be always nonzero; it is $-(z+1)/5760$. They were redone
+ independently in \repo{realization/checks/o14_casesplit_a} (Gr\"obner basis of the
+-two determinants, with last element $(s-1)(s+1)^2(2s-1)(2s+1)(7s-1)\cdots(11s-1)$)
++two determinants, with last element $(z-1)(z+1)^2(2z-1)(2z+1)(7z-1)\cdots(11z-1)$)
+ and \repo{realization/checks/o14_casesplit_b} (resultant; same shapes and kernels).
+ 
+ \begin{lemma}\label{lem:rank6F2}
+@@ -231,11 +235,11 @@
+ \end{lemma}
+ 
+ \begin{proof}
+-Otherwise $Jp,(t-c_{11})p\in S_f$ for all $p\in U_5(9)$. Take $p$ independent of
+-$f\in U_5(9)$ and write $Jp=\phi_1f+\phi_2tf+\phi_3Jf$. The identity
+-$(t-c_{11})Jp-J^2p=J((t-c_{11})p)$ is a relation in $Q_2(f)$ with coefficients
+-$\phi_2$, $\phi_1-c_{11}\phi_2$, $-c_{11}\phi_1$ on $t^2f,tf,f$. By rank six they
+-vanish, so $Jp=\phi_3Jf$, a contradiction.
++Otherwise $J\varphi,(t-c_{11})\varphi\in S_f$ for all $\varphi\in U_5(9)$. Take $\varphi$ independent of
++$f\in U_5(9)$ and write $J\varphi=\theta_1f+\theta_2tf+\theta_3Jf$. The identity
++$(t-c_{11})J\varphi-J^2\varphi=J((t-c_{11})\varphi)$ is a relation in $Q_2(f)$ with coefficients
++$\theta_2$, $\theta_1-c_{11}\theta_2$, $-c_{11}\theta_1$ on $t^2f,tf,f$. By rank six they
++vanish, so $J\varphi=\theta_3Jf$, a contradiction.
+ \end{proof}
+ 
+ \subsection{Opening tests at a degree-one place}\label{sec:aa-tests}
+@@ -243,7 +247,7 @@
+ The exclusions below end with finitely many algebraic shapes, each failing the
+ opening equations at one end. Fix a type-A end with quintic $v$ and a polynomial
+ $\psi$, in the opposite time, of a column at the other end that vanishes through the
+-opposite stage 13. Let $[p]$ be the image of $p\in V_6$ in $V_6/S_v$, of
++opposite stage 13. Let $[\varphi]$ be the image of $\varphi\in V_6$ in $V_6/S_v$, of
+ dimension three. The functional $N_9$ induces a nonzero functional on $V_6/S_v$
+ that annihilates $[h],[th],[Jh]$, and in state $\beta$ also
+ $[J^2q]$. The eight \emph{opening tests}, for opening I or II, state
+@@ -264,8 +268,9 @@
+ the sums, and (T4) gets $(5,3,0)$. These multidegrees are fixed in advance.
+ 
+ \begin{lemma}[Degree-one places]\label{lem:place}
+-Let $a\in\Z[s]$ be irreducible, $\mathbb L=\Q[s]/(a)$, and let the data $v,\psi$ of an
+-opening test have coefficients in $\mathbb L$. If at a simple root of $a$ modulo a prime
++Let $\mathfrak a$ be an irreducible polynomial in one variable with integer
++coefficients, $\mathbb L$ the field generated by a root of $\mathfrak a$, and let the data $v,\psi$ of an
++opening test have coefficients in $\mathbb L$. If at a simple root of $\mathfrak a$ modulo a prime
+ $p$ the data are $p$-integral and the reduced test has a Macaulay matrix of full
+ column rank in its prescribed multidegrees, then the test has no solution (with
+ every node nonzero in $\proj^1$) over any extension of $\mathbb L$ or of a conjugate of
+@@ -310,10 +315,10 @@
+ For each shape, \eqref{eq:A2moments} is an $8\times5$ linear system for $g$ over
+ $\Q[\lambda_0]$ or $\Q[\rho]$, and the gcd of its maximal minors (without factors of
+ the nonzero parameter) must vanish. An exact computation gives: for $\lambda_0\ne0$
+-and $m=1,2,3,4$, gcds $(\lambda_0-1)^3\Phi_{12}$, $\Phi_{10}$, $\Phi_5$ and $1$, with
+-irreducible $\Phi_k$ of degree $k$; for $\lambda_0=0$, $\rho=-165$ ($m=1$), $\rho=-110$
+-($m=2$), no solution ($m=3$), and rank at most four identically ($m=4$). Over each
+-$\Phi_k$ and at $\rho=-165,-110$ the eight rows have rank four, so $g$ is unique up to
++and $m=1,2,3,4$, gcds $(\lambda_0-1)^3\Phi_{12}$, $\Phi_{10}$, $\Phi_5$ and $1$, where
++each $\Phi$ is irreducible of the degree given by its index; for $\lambda_0=0$, $\rho=-165$ ($m=1$), $\rho=-110$
++($m=2$), no solution ($m=3$), and rank at most four identically ($m=4$). Over each of
++these three factors and at $\rho=-165,-110$ the eight rows have rank four, so $g$ is unique up to
+ a factor. Adjoining the row of $\pair{Jf}{t^j}$ raises the rank to five except at
+ $\lambda_0=1$, where the partner has $\pair{Jf}{g}=0$, contrary to
+ \cref{lem:central}(b). For $m=4$, $\lambda_0=0$, the equations for $tf,t^2f,tJf$
+@@ -368,22 +373,23 @@
+ $\lambda=\lambda_2\ne0$ and call the left end the \emph{endpoint end}. Since
+ $Jf,tJf,J^2f$ are independent and the four columns are dependent,
+ \begin{equation}\label{eq:endpointrel}
+-  t(t-\lambda)f=(\alpha_0+\beta t)Jf+\delta_0J^2f ,
++  t(t-\lambda)f=\bigl(\omega t-(m+1)\lambda\bigr)Jf+7(6-\omega)J^2f
+ \end{equation}
+-as columns. The lowest and top coefficients give $\alpha_0=-\lambda(m+1)$, with
+-$m\in\{1,2\}$ the valuation, and $\delta_0=7(6-\beta)$. With $f_i=\lambda^{5-i}\bar f_i$,
+-the shape $\bar f$ depends only on $\beta$:
++as columns, for a scalar $\omega$, where $m\in\{1,2\}$ is the valuation; the
++coefficients $-(m+1)\lambda$ and $7(6-\omega)$ come from the lowest and the top
++coefficients. With $f_i=\lambda^{5-i}\bar f_i$,
++the shape $\bar f$ depends only on $\omega$:
+ \[
+- \bar f_m=1,\qquad \bar f_{i+1}=\frac{(i-5)(i+8-\beta)}{(i+1)(i+1-m)}\bar f_i\quad(m\le i<5),
++ \bar f_m=1,\qquad \bar f_{i+1}=\frac{(i-5)(i+8-\omega)}{(i+1)(i+1-m)}\bar f_i\quad(m\le i<5),
+ \]
+-with $\bar f_5=(\beta-9)\cdots(\beta-12)/120$ for $m=1$ and
+-$\bar f_5=(\beta-10)(\beta-11)(\beta-12)/60$ for $m=2$; all $\bar f_m,\dots,\bar f_5$ are nonzero.
++with $\bar f_5=(\omega-9)\cdots(\omega-12)/120$ for $m=1$ and
++$\bar f_5=(\omega-10)(\omega-11)(\omega-12)/60$ for $m=2$; all $\bar f_m,\dots,\bar f_5$ are nonzero.
+ The nonzero partner $g$ is in the kernel of \eqref{eq:A1moments}, so the
+-determinant of the rows $(a,d)=(0,1),(1,1),(0,2),(1,2),(0,3)$, with entries
+-$\sum_if_i\,i!\,(i+d+a)!\,j!/((i+d)!\,(i+d+a+j+1)!)$, $1\le j\le5$, vanishes. It
++determinant of the rows $(\ell,d)=(0,1),(1,1),(0,2),(1,2),(0,3)$, with entries
++$\sum_if_i\,i!\,(i+d+\ell)!\,j!/((i+d)!\,(i+d+\ell+j+1)!)$, $1\le j\le5$, vanishes. It
+ factors as a constant times $\lambda^6$, factors of $\bar f_5$, and an irreducible
+-$P_m(\beta,\lambda)$ of total degree and $\lambda$-degree $10$ ($m=1$) or $5$
+-($m=2$), with integer leading coefficient in $\lambda$. So $P_m(\beta,\lambda)=0$.
++$P_m(\omega,\lambda)$ of total degree and $\lambda$-degree $10$ ($m=1$) or $5$
++($m=2$), with integer leading coefficient in $\lambda$. So $P_m(\omega,\lambda)=0$.
+ 
+ \begin{lemma}\label{lem:01}
+ The central nodes are not $\{0,1\}$.
+@@ -391,40 +397,40 @@
+ 
+ \begin{proof}
+ If $\lambda=1$, the right end is also an endpoint end, and $g$ has the same form
+-with a parameter $\beta'$ and valuation $m'$. By \cref{lem:central}(a),
+-$T=\pair{tf}{g}(\pair{f}{g}-\pair{tf}{g})=y_{12}x_{12}\,y_{13}x_{13}\ne0$. For
+-$(m,m')=(1,1),(1,2),(2,2)$ there are six cofactors in $\Q[\beta,\beta']$ whose
++with a parameter $\omega'$ and valuation $m'$. By \cref{lem:central}(a),
++$\pair{tf}{g}(\pair{f}{g}-\pair{tf}{g})=y_{12}x_{12}\,y_{13}x_{13}\ne0$. For
++$(m,m')=(1,1),(1,2),(2,2)$ there are six cofactors in $\Q[\omega,\omega']$ whose
+ combination of the six moments \eqref{eq:A1moments} equals a nonzero integer times
+-$T$, checked by exact expansion \cite[Section 8]{ChatGPTo14}.
++this product, checked by exact expansion \cite[Section 8]{ChatGPTo14}.
+ \end{proof}
+ 
+ Gr\"obner bases over $\Q$ confirmed this in \repo{realization/checks/o14_casesplit_a}
+-and \repo{realization/checks/o14_casesplit_b}; without $T$ the six moments have the
+-rational zeros $(\beta,\beta')=(1,9),(0,10),(1,10)$. Henceforth
++and \repo{realization/checks/o14_casesplit_b}; without this product the six moments have the
++rational zeros $(\omega,\omega')=(1,9),(0,10),(1,10)$. Henceforth
+ $\lambda\notin\{0,1\}$, so the right end has nodes $1,1-\lambda\ne0$, and $g_1g_5\ne0$,
+ $\dim Q_2(g)=6$.
+ 
+ \paragraph{The endpoint end.}
+ We work in units of $\lambda$, so $f=\bar f$ up to scale, and write $\xi,\zeta,X,G$ for
+ the opening nodes and the F2 node in these units. The \emph{shape tests} on a
+-polynomial $H$ with $H(0)=0$ ask, by a univariate resultant after removing the
+-known power of $t$, whether $H$ or $H'$ has a nonzero double root, or two nonzero
++polynomial $\varphi$ with $\varphi(0)=0$ ask, by a univariate resultant after removing the
++known power of $t$, whether $\varphi$ or $\varphi'$ has a nonzero double root, or two nonzero
+ roots of the form $\xi,\xi/2$; we also test whether $\bar f$ and $J\bar f$ have a common
+ nonzero root. In opening II, $N_7(\bar f)=0$ reads $\mathcal E(\zeta)=0$, with
+ \[
+  \mathcal E(\zeta)=\frac{\xi^5\bar f(\zeta)-\zeta^3(6\zeta^2-15\zeta\xi+10\xi^2)\bar f(\xi)}
+- {\zeta\xi(\zeta-\xi)}\in\Q[\zeta,\xi,\beta].
++ {\zeta\xi(\zeta-\xi)}\in\Q[\zeta,\xi,\omega].
+ \]
+ 
+ \begin{proposition}\label{prop:endpointcases}
+-Either $\beta$ is a root of a polynomial of \cref{tab:shapes}, or $m=1$, the
++Either $\omega$ is a root of a polynomial of \cref{tab:shapes}, or $m=1$, the
+ endpoint end is in state $\IIb$ with genuine F2, $\bar f(\xi)\ne0$, and
+-$P_{21}(\beta,\xi)=0$ for the polynomial $P_{21}$ defined in the proof.
++$P_{21}(\omega,\xi)=0$ for the polynomial $P_{21}$ defined in the proof.
+ \end{proposition}
+ 
+ \begin{table}[htbp]
+ \centering
+-\caption{Irreducible factors in $\beta$ from the proof of
++\caption{Irreducible factors in $\omega$ from the proof of
+ \cref{prop:endpointcases}, after removing factors that force $\bar f_5=0$ or vanish
+ only where an opening node or a root difference vanishes. The first row for $m=1$
+ collects the shape tests on $\bar f$, $\bar f'$, $t\bar f'-\bar f$, the common-root test and the
+@@ -434,10 +440,10 @@
+ \toprule
+ $m$ & source & factors (linear, or degrees)\\
+ \midrule
+-1 & shape tests, two-root elimination & $\beta-4,\dots,\beta-8$; degrees $2,3,3,3,5,6,10$\\
+-1 & F2, $\Ia$ & $181\beta^3-3797\beta^2+26652\beta-62496$\\
++1 & shape tests, two-root elimination & $\omega-4,\dots,\omega-8$; degrees $2,3,3,3,5,6,10$\\
++1 & F2, $\Ia$ & $181\omega^3-3797\omega^2+26652\omega-62496$\\
+ 1 & F2, $\Ib$; F2, $\IIa$; F2, $\IIb$ with $\bar f(\xi)=0$ & degrees 15; 12; 42\\
+-2 & all cases & $\beta-6,\dots,\beta-9$; degrees $2,2,3,3,3,3,10$\\
++2 & all cases & $\omega-6,\dots,\omega-9$; degrees $2,2,3,3,3,3,10$\\
+ \bottomrule
+ \end{tabular}
+ \end{table}
+@@ -450,7 +456,7 @@
+ with zero entry at stage 10 are the multiples of $x_{12}e_{12}$, contrary to
+ \cref{cor:samelines}. In particular $G\ne0$.
+ 
+-\emph{$m=1$, F4.} Differentiating $Jp\in S_{\bar f}$ and using $p(0)=0$, $\bar f'(0)=1$ gives
++\emph{$m=1$, F4.} Differentiating $J\varphi\in S_{\bar f}$ and using $\varphi(0)=0$, $\bar f'(0)=1$ gives
+ $U_5(9)=\spn\{\bar f,t\bar f'\}$. Its members without linear term are the multiples of
+ $t\bar f'-\bar f$, which has a $t^2$ term; so $\Ia$ (where $h$ starts in degree 3) is
+ impossible, and in $\Ib$, $\IIa$ (degree 2) $h\propto t\bar f'-\bar f$, so $(t\bar f'-\bar f)/t^2$ has
+@@ -458,52 +464,54 @@
+ member of $\spn\{\bar f,t\bar f'\}$ vanishes at $\xi,\xi/2$, so
+ $\bar f(\xi/2)\,\xi \bar f'(\xi)-\bar f(\xi)\,\tfrac{\xi}{2}\bar f'(\xi/2)=0$, and $N_7(\bar f)=N_7(t\bar f')=0$; eliminating $\zeta/\xi$
+ from the last two (after removing the nonzero factors $\xi$, $\zeta$, $\zeta-\xi$),
+-then $\xi$, gives a nonzero polynomial in $\beta$ (\emph{two-root elimination}).
++then $\xi$, gives a nonzero polynomial in $\omega$ (\emph{two-root elimination}).
+ 
+ \emph{$m=1$, F2, $\Ia$.} As $h=J[t^2(t-\xi)^2]$ starts in degree 3, $(t-G)h\in S_{\bar f}$
+ is a multiple of $t\bar f-2J\bar f$, so the cubic $(t\bar f-2J\bar f)/t^3$ is a multiple of
+ $(t-G)(6t^2-15\xi t+10\xi^2)$ and two of its roots $t_1,t_2$ satisfy
+-$4(t_1+t_2)^2=15t_1t_2$; the resultant with the cubic is a cubic in $\beta$.
++$4(t_1+t_2)^2=15t_1t_2$; the resultant with the cubic is a cubic in $\omega$.
+ 
+ \emph{$\Ib$.} Here $(t-G)h\in\spn\{t\bar f,J\bar f\}$, $h=(t-X)t^2(t-\xi)^2$. Unless $\bar f,J\bar f$
+ have a common nonzero root, $(t-G)h$ is a multiple of
+ $L_\xi=J\bar f(\xi)\,t\bar f-\xi \bar f(\xi)\,J\bar f$, so $L_\xi'(\xi)=0$ and $X$ is a root of the
+ quadratic $L_\xi/(t^2(t-\xi)^2)$. Since $N_7(\bar f)=0$ and $\bar f_1=1$,
+-$N_7(p)=p'(\xi)-\bar f'(\xi)p'(0)$, and by \eqref{eq:stage9} the moments $N_9(t^i)$ are a
++$N_7(\varphi)=\varphi'(\xi)-\bar f'(\xi)\varphi'(0)$, and by \eqref{eq:stage9} the moments $N_9(t^i)$ are a
+ nontrivial combination of $\sigma^{(1)}_i=X^{i-1}$ and $\sigma^{(2)}_i$, where
+ $\sigma^{(2)}_1=0$, $\sigma^{(2)}_{i+1}=X\sigma^{(2)}_i+i\xi^{i-1}-[i=1]\bar f'(\xi)$. As
+ $N_9$ annihilates $\bar f$ and $J^2q$, the $2\times2$ determinant of the two sequences
+-on $\bar f$ and $J^2q$ vanishes; eliminating $X$ and $\xi$ gives a polynomial in $\beta$.
++on $\bar f$ and $J^2q$ vanishes; eliminating $X$ and $\xi$ gives a polynomial in $\omega$.
+ 
+-\emph{$\IIa$.} $N_7(\bar f)=0$ and $\theta N_7(\bar f)=0$, where $\theta N_7(p)=N_7(tp')$ also
++\emph{$\IIa$.} $N_7(\bar f)=0$ and $N_7(t\bar f')=0$, where the functional $\varphi\mapsto N_7(t\varphi')$ also
+ annihilates $U_5(9)$ in state $\alpha$ (\cref{sec:set-first}), give $\mathcal E(\zeta)=0$
+ and $\zeta \bar f'(\zeta)-\Upsilon(\zeta/\xi)\xi \bar f'(\xi)=0$. As $h$ starts in degree 2,
+ $(t-G)h\in\spn\{t\bar f,J\bar f\}$, and the coefficient matrix of $h,th,t\bar f,J\bar f$ has rank at
+ most three. Its minors on degrees $\{2,3,4,5\}$ and $\{2,3,4,6\}$, after eliminating
+-$\zeta$ and $\xi$, have a gcd in $\beta$.
++$\zeta$ and $\xi$, have a gcd in $\omega$.
+ 
+ \emph{$\IIb$.} Outside the shape tests, evaluation of $\bar f,t\bar f,J\bar f$ at $\xi,\xi/2$ has
+ rank two, so the coefficient vector of $(t-G)h=(t-G)(t-X)t(t-\xi)(t-\xi/2)(t-\zeta)$
+ in $S_{\bar f}$ is a nonzero multiple of the cross product of the two
+ evaluation rows. Dividing by $t(t-\xi)(t-\xi/2)$ and by the content
+-$\xi^3(\beta-9)$ gives a cubic $\mathcal D(t)$ over $\Z[\beta,\xi]$ with roots
++$\xi^3(\omega-9)$ gives a cubic $\mathcal D(t)$ over $\Z[\omega,\xi]$ with roots
+ $\zeta,X,G$, whose leading coefficient is nonzero since the $t^6$ coefficient of
+-$(t-G)h$ is $1$. Exactly, $\operatorname{Res}_\zeta(\mathcal D,\mathcal E)=c\,Q_4^3P_{21}$
+-with $c\in\Q$, $Q_4\propto \bar f(\xi)/\xi$ and $P_{21}$ irreducible of bidegree
+-$(21,21)$ in $(\beta,\xi)$. If $\bar f(\xi)=0$, then $(t-G)h\propto(t-\xi/2)\bar f$ and
++$(t-G)h$ is $1$. Exactly, $\operatorname{Res}_\zeta(\mathcal D,\mathcal E)$ is the
++product of a rational constant, the cube of a polynomial proportional to
++$\bar f(\xi)/\xi$, and a polynomial $P_{21}$, irreducible of bidegree
++$(21,21)$ in $(\omega,\xi)$. If $\bar f(\xi)=0$, then $(t-G)h\propto(t-\xi/2)\bar f$ and
+ $\xi,\zeta,X,G$ are distinct nonzero roots of $\bar f/t$; the allowed $N_9$ are spanned
+-by $p\mapsto p(X)$ and $p\mapsto(\xi-X)p(\zeta)-\Upsilon(\zeta/\xi)(\zeta-X)p(\xi)$,
++by $\varphi\mapsto \varphi(X)$ and $\varphi\mapsto(\xi-X)\varphi(\zeta)-\Upsilon(\zeta/\xi)(\zeta-X)\varphi(\xi)$,
+ whose determinant on $J\bar f,J^2q$ vanishes; successive resultants over ordered roots
+-of $\bar f/t$ give a polynomial in $\beta$.
++of $\bar f/t$ give a polynomial in $\omega$.
+ 
+ \emph{$m=2$.} In genuine F2, $G\ne0$ and $(t-G)U_5(9)\subset S_{\bar f}\subset t^2\PP$ give
+-$U_5(9)\subset t^2\PP$. The functionals $N_7,\theta N_7$ and $p\mapsto N_7(p')+\vartheta p'(0)$
+-($\alpha$, some $\vartheta$), and $N_7,N_9,p\mapsto N_9(Jp)$ ($\beta$) annihilate
++$U_5(9)\subset t^2\PP$. The functionals $N_7$, $\varphi\mapsto N_7(t\varphi')$ and $\varphi\mapsto N_7(\varphi')+\vartheta \varphi'(0)$
++($\alpha$, some $\vartheta$), and $N_7,N_9,\varphi\mapsto N_9(J\varphi)$ ($\beta$) annihilate
+ $U_5(9)$ (\cref{sec:set-first}; \repo{realization/one_more/order14_proof/NOTES.md},
+ Section~4, checked twice, \findings{241}). In $\Ia$ they give $\bar f'(\xi)=0$,
+-$\bar f''(\xi)=0$ and $\varepsilon \bar f''(0)=0$, impossible. In $\Ib$, $\IIa$ with
+-$U_5(9)\not\subset t^2\PP$, $h$ spans $U_5(9)\cap t^2\PP\ni \bar f$, so the shape tests
+-apply to $\bar f$. If $U_5(9)\subset t^2\PP$, the three functionals on $t^2,\dots,t^5$
++$\bar f''(\xi)=0$ and $\varepsilon \bar f''(0)=0$, impossible. In
++$\Ia$, $\Ib$ and $\IIa$, $h\in t^2\PP$; so if $U_5(9)\not\subset t^2\PP$, then
++$h$ spans $U_5(9)\cap t^2\PP\ni \bar f$. In $\Ia$ this is impossible as well, since $h=Jq$ has valuation three and $\bar f$ has
++valuation two; in $\Ib$ and $\IIa$ the shape tests apply to $\bar f$. If $U_5(9)\subset t^2\PP$, the three functionals on $t^2,\dots,t^5$
+ have rank at most two. In $\Ib$ the gcd of their $3\times3$ minors is
+ $\chi^2(\chi-1)^2$, $\chi=X/\xi$: at $\chi=0$ only $N_9(t^2)\ne0$, contrary to $N_9(\bar f)=0$, and
+ at $\chi=1$ the moments are proportional to $j(j-1)$, so $\bar f'$ has the double root
+@@ -511,13 +519,13 @@
+ $\varkappa^j-\Upsilon(\varkappa)$, $j(\varkappa^j-\Upsilon(\varkappa))$, $j(\varkappa^{j-1}-\Upsilon(\varkappa))$, $\varkappa=\zeta/\xi$, have
+ minors with gcd $\varkappa^7(\varkappa-1)^5(6\varkappa^2-15\varkappa+10)$; so $\Upsilon(\varkappa)=0$, and $\bar f(\zeta)=0$,
+ $\zeta \bar f'(\zeta)=0$. In $\IIb$, $U_5(9)\subset t^2\PP$ would give $X=0$, and
+-$p\mapsto p'(0)$ would come from a row on stages $2,\dots,9$ whose products with
++$\varphi\mapsto \varphi'(0)$ would come from a row on stages $2,\dots,9$ whose products with
+ $A$ and $C$ vanish by faithfulness, contrary to minimality
+ (\repo{realization/one_more/order14_proof5/NOTES.md}, Section~3); so the flag is
+ F4. If moreover $a_{11,10}\ne0$, then every column of $T_5(9)$ vanishes at
+-stage 10, $Jp,(t-c_{11})p\in S_{\bar f}$, $c_{11}=0$, and since $(t^2-t)\bar f'\in S_{\bar f}$ (derivative
++stage 10, $J\varphi,(t-c_{11})\varphi\in S_{\bar f}$, $c_{11}=0$, and since $(t^2-t)\bar f'\in S_{\bar f}$ (derivative
+ of \eqref{eq:endpointrel}) while $t\bar f'\notin S_{\bar f}$ (the $4\times4$ minors of
+-$t\bar f',\bar f,t\bar f,J\bar f$ have gcd $(\beta-10)^2(\beta-11)$), $U_5(9)=\spn\{\bar f,(t-1)\bar f'\}$, which
++$t\bar f',\bar f,t\bar f,J\bar f$ have gcd $(\omega-10)^2(\omega-11)$), $U_5(9)=\spn\{\bar f,(t-1)\bar f'\}$, which
+ the two-root elimination with $(t-1)\bar f'$ in place of $t\bar f'$ covers. The case $a_{11,10}=0$ is
+ \cref{lem:v2f4}.
+ \end{proof}
+@@ -533,14 +541,14 @@
+ 
+ \begin{lemma}\label{lem:v2f4}
+ If $m=2$ and the endpoint end is in state $\IIb$ with F4 and $a_{11,10}=0$, then
+-$\beta\in\{6,7,8,10,11,12\}$ or $17\beta^3-199\beta^2+96\beta+3312=0$.
++$\omega\in\{6,7,8,10,11,12\}$ or $17\omega^3-199\omega^2+96\omega+3312=0$.
+ \end{lemma}
+ 
+ \begin{proof}
+ Since $a_{11,10}=0$ (and $a_{13,12}=0$), the column of $J^2g$ at the right end
+ vanishes through the opposite stage 15, so its row lies on stages $1,\dots,9$ and
+ is the left stage-nine row: $N_9(t^j)=\pair{J^2g}{t^j}$. In physical units, with
+-unknowns $\beta,\lambda,g$ ($g_1=1$), $\xi,\zeta,X,\varrho$, the equations are
++unknowns $\omega,\lambda,g$ ($g_1=1$), $\xi,\zeta,X,\varrho$, the equations are
+ \eqref{eq:A1moments}, $N_9((t-X)t^j)=\varrho N_7(t^j)$ ($1\le j\le5$) and
+ $N_9(J^2q)=0$. As $N_7(t^j)$ satisfies the relations of \cref{lem:states}(c), the
+ corresponding combinations of the stage-nine equations are free of $\varrho$; two of
+@@ -548,57 +556,60 @@
+ $X,\zeta$ gives three cubic forms in the moments, which vanish at every solution
+ (also where that coefficient vanishes). The partner is a multiple of the signed
+ $4\times4$ minors of the rows $(1,1),(0,2),(1,2),(0,3)$, whose content is a constant
+-times $\lambda^4(\beta-11)(\beta-10)^2$. Substituted, two of the cubic forms become
+-$\lambda^4(\beta-12)(\beta-6)$ times binary forms in $(\xi,\lambda)$, and the
++times $\lambda^4(\omega-11)(\omega-10)^2$. Substituted, two of the cubic forms become
++$\lambda^4(\omega-12)(\omega-6)$ times binary forms in $(\xi,\lambda)$, and the
+ resultant of these in $\xi/\lambda$ is a constant times
+-$(\beta-12)^6(\beta-11)^8(\beta-10)(\beta-8)^8(\beta-7)^4(17\beta^3-199\beta^2+96\beta+3312)$.
++$(\omega-12)^6(\omega-11)^8(\omega-10)(\omega-8)^8(\omega-7)^4(17\omega^3-199\omega^2+96\omega+3312)$.
+ \end{proof}
+ 
+ This lemma is an exact computation over $\Q$ of a few seconds, independent of
+ ChatGPT's code (\repo{realization/checks/o14_section8_v2f4_exact}, \findings{243});
+ it replaces ChatGPT's route, which produces a degree-14 factor. The values
+ $10,11,12$ give $\bar f_5=0$; the others are in \cref{tab:shapes}. As controls, the full
+-left-end system has solutions at $\beta=6,7$ and on the cubic, and a modular
++left-end system has solutions at $\omega=6,7$ and on the cubic, and a modular
+ eliminant divides the polynomial above.
+ 
+ \paragraph{The finite shapes.}
+-For each irreducible factor $a(\beta)$ of \cref{tab:shapes} and each irreducible
+-factor $H(\lambda)\ne\lambda,\lambda-1$ of $\operatorname{Res}_\beta(a,P_m)$ that has
+-multiplicity one (or with $a$ linear), the pairs with $a(\beta)=H(\lambda)=0=P_m$ form
+-one Galois orbit.
++For each irreducible factor $\mathfrak a(\omega)$ of \cref{tab:shapes}, every
++irreducible factor $H(\lambda)\ne\lambda,\lambda-1$ of
++$\operatorname{Res}_\omega(\mathfrak a,P_m)$ has multiplicity one, or $\mathfrak a$
++is linear (exact factorization over $\Z$ in
++\repo{realization/checks/o14_section8_b}, Section~5). In both cases each root $\lambda$
++of $H$ determines exactly one $\omega$ with $\mathfrak a(\omega)=0=P_m(\omega,\lambda)$, so
++the pairs with $\mathfrak a(\omega)=H(\lambda)=0=P_m$ form one Galois orbit.
+ 
+ \begin{proposition}\label{prop:finiteshapes}
+ For each such orbit the six rows \eqref{eq:A1moments} have rank four and the right
+-end fails all eight opening tests, with $\psi=Jf$. So $\beta$ is not a root of a
++end fails all eight opening tests, with $\psi=Jf$. So $\omega$ is not a root of a
+ polynomial of \cref{tab:shapes}.
+ \end{proposition}
+ 
+ \begin{proof}
+ At a degree-one place (a simple root of $H$ modulo $p$ at which
+-$\gcd(a,P_m)$ is linear in $\beta$ with a simple root) the moment rows have rank
++$\gcd(\mathfrak a,P_m)$ is linear in $\omega$ with a simple root) the moment rows have rank
+ four and all eight tests have full column rank; apply \cref{lem:place}. The column
+ of $Jf$ vanishes through stage 13 since $a_{13,12}=0$.
+ \end{proof}
+ 
+ ChatGPT's computation \cite[Section 8]{ChatGPTo14} treats 43 orbits (23 with $m=1$,
+ total degree 1129; 20 with $m=2$, total degree 242; the largest of degree 420); its
+-list contains all factors of \cref{tab:shapes} and also $-5\le\beta\le2$ and a
++list contains all factors of \cref{tab:shapes} and also $-5\le\omega\le2$ and a
+ degree-14 factor, which are not needed here. \repo{realization/checks/o14_section8_b}
+ recomputed every factor and excluded all 43 orbits with its own tests at two sets of
+ places (primes from 1009 and from 3001), with planted-zero controls.
+ 
+ \paragraph{The remaining component.}
+-Let $m=1$, state $\IIb$, genuine F2, $\bar f(\xi)\ne0$, $P_{21}(\beta,\xi)=0$, and $\beta$
++Let $m=1$, state $\IIb$, genuine F2, $\bar f(\xi)\ne0$, $P_{21}(\omega,\xi)=0$, and $\omega$
+ outside \cref{tab:shapes}. Put
+ $\mathcal D_\zeta(X)=(\mathcal D(X)-\mathcal D(\zeta))/(X-\zeta)$,
+-$q=t(t-\xi)(t-\xi/2)(t-\zeta)$, and for $p(0)=0$
++$q=t(t-\xi)(t-\xi/2)(t-\zeta)$, and for $\varphi(0)=0$
+ \[
+- N_9^{(1)}(p)=\frac{p(X)}{X},\qquad
+- N_9^{(2)}(p)=\xi^5\frac{p(\zeta)-p(X)}{\zeta-X}
+-          -\zeta^3(6\zeta^2-15\zeta\xi+10\xi^2)\frac{p(\xi)-p(X)}{\xi-X},
++ N_9^{(1)}(\varphi)=\frac{\varphi(X)}{X},\qquad
++ N_9^{(2)}(\varphi)=\xi^5\frac{\varphi(\zeta)-\varphi(X)}{\zeta-X}
++          -\zeta^3(6\zeta^2-15\zeta\xi+10\xi^2)\frac{\varphi(\xi)-\varphi(X)}{\xi-X},
+ \]
+-as polynomial divided differences. Since $N_9^{(1)}((t-X)p)=0$ and
+-$N_9^{(2)}((t-X)p)=\xi^5N_7(p)$, the allowed $N_9$ are the combinations of
++as polynomial divided differences. Since $N_9^{(1)}((t-X)\varphi)=0$ and
++$N_9^{(2)}((t-X)\varphi)=\xi^5N_7(\varphi)$, the allowed $N_9$ are the combinations of
+ $N_9^{(1)},N_9^{(2)}$, and as $N_9$ annihilates $\bar f,J^2q$,
+ \[
+  \mathcal D(\zeta)=\mathcal E(\zeta)=\mathcal D_\zeta(X)=0,\qquad
+@@ -608,43 +619,43 @@
+ (\mathcal D_\zeta(X),\mathcal Y)$ and
+ \[
+  \mathfrak I=(P_{21},\mathcal D(\zeta),\mathcal E(\zeta),\mathcal R)
+- \subset\Q[\zeta,\xi,\beta],\qquad
++ \subset\Q[\zeta,\xi,\omega],\qquad
+  \mathfrak u=\xi\zeta(\zeta-\xi)\operatorname{lc}(\mathcal D).
+ \]
+ Every admissible point is a zero of $\mathfrak I$ with $\mathfrak u\ne0$ (opening II,
+-and the proof of \cref{prop:endpointcases}). Let $\mathfrak e\in\Z[\beta]$ be
++and the proof of \cref{prop:endpointcases}). Let $\mathfrak e\in\Z[\omega]$ be
+ the polynomial of degree 97, with irreducible factors of degrees
+-$1,1,3,10,12,22,48$ (two of them $\beta-5$, $\beta-6$), reconstructed from its
++$1,1,3,10,12,22,48$ (two of them $\omega-5$, $\omega-6$), reconstructed from its
+ images modulo 43 primes.
+ 
+ \begin{theorem}\label{thm:branch1cert}
+ $\mathfrak e^2\mathfrak u^6\in\mathfrak I$; hence every admissible point of the
+-remaining component has $\mathfrak e(\beta)=0$.
++remaining component has $\mathfrak e(\omega)=0$.
+ \end{theorem}
+ 
+ \begin{proof}
+ Let $\mathrm{Gr}$ be the computed reduced Gr\"obner basis of $\mathfrak I$ (96
+ elements, degree reverse lexicographic order). (i) Its multiplication matrices on
+ its 510 standard monomials commute, so $\mathrm{Gr}$ is a Gr\"obner basis and
+-$\dim\Q[\zeta,\xi,\beta]/(\mathrm{Gr})=510$. (ii) The four generators of
++$\dim\Q[\zeta,\xi,\omega]/(\mathrm{Gr})=510$. (ii) The four generators of
+ $\mathfrak I$ reduce to zero, so $\mathfrak I\subset(\mathrm{Gr})$.
+-(iii) $\dim\Q[\zeta,\xi,\beta]/\mathfrak I\le510$, so $\mathfrak I=(\mathrm{Gr})$.
++(iii) $\dim\Q[\zeta,\xi,\omega]/\mathfrak I\le510$, so $\mathfrak I=(\mathrm{Gr})$.
+ (iv) $\mathfrak e^2\mathfrak u^6$ reduces to zero. Parts (i), (ii), (iv) are exact
+ computations with coefficients of a few thousand digits.
+ 
+ For (iii), let $\mathcal R_\zeta$ be the Sylvester resultant in $\zeta$ of
+ $\mathcal D,\mathcal R$ (formal degrees 3, 18), and
+-$u_\beta=\operatorname{Res}_\xi(P_{21},\mathcal R_\zeta)$,
+-$u_\xi=\operatorname{Res}_\beta(P_{21},\mathcal R_\zeta)$ (formal degrees $(21,228)$,
++$\mathcal R_{\zeta\xi}=\operatorname{Res}_\xi(P_{21},\mathcal R_\zeta)$,
++$\mathcal R_{\zeta\omega}=\operatorname{Res}_\omega(P_{21},\mathcal R_\zeta)$ (formal degrees $(21,228)$,
+ $(21,258)$). Both lie in the ideal of $P_{21}$ and the $\zeta$-homogenizations of
+ $\mathcal D,\mathcal E,\mathcal R$ on both charts of $\proj^1_\zeta$. Weighted degree
+-bounds give $\deg u_\beta\le5418$, and modulo $p=1073741789$ the coefficient of
+-$\beta^{5418}$ is $254935937$; a Chinese-remainder computation with a proved
+-coefficient bound gives $\deg u_\xi=7396$ with leading coefficient nonzero modulo
++bounds give $\deg \mathcal R_{\zeta\xi}\le5418$, and modulo $p=1073741789$ the coefficient of
++$\omega^{5418}$ is $254935937$; a Chinese-remainder computation with a proved
++coefficient bound gives $\deg \mathcal R_{\zeta\omega}=7396$ with leading coefficient nonzero modulo
+ $p$. So the scheme defined by these equations in
+-$\proj^1_\zeta\times\mathbb A^2_{\xi,\beta}$ over $\Z_{(p)}$ is proper; its special
++$\proj^1_\zeta\times\mathbb A^2_{\xi,\omega}$ over $\Z_{(p)}$ is proper; its special
+ fiber is finite, so it is finite over $\Z_{(p)}$, and
+-$\dim_\Q\Q[\zeta,\xi,\beta]/\mathfrak I+\operatorname{mult}_\Q\le\dim_{\mathbb F_p}+\operatorname{mult}_p$, where
++$\dim_\Q\Q[\zeta,\xi,\omega]/\mathfrak I+\operatorname{mult}_\Q\le\dim_{\mathbb F_p}+\operatorname{mult}_p$, where
+ $\operatorname{mult}$ is the multiplicity at $\zeta=\infty$. Verified cofactor certificates give
+ $\dim_{\mathbb F_p}\le510$ and $\operatorname{mult}_p\le120$, and exact power series over a number
+ field of degree 12 give $\operatorname{mult}_\Q\ge120$.
+@@ -660,26 +671,26 @@
+ Part (iii) was first obtained from a Gr\"obner basis over $\Q$ computed once by
+ Singular; the argument above avoids it and is checked twice
+ (\repo{realization/checks/o14_qi_E}, \findings{245};
+-\repo{realization/checks/o14_qi_Q23_b}, \findings{249}). The resultant $u_\beta$ is
++\repo{realization/checks/o14_qi_Q23_b}, \findings{249}). The resultant $\mathcal R_{\zeta\xi}$ is
+ ChatGPT's degree-5418 projection \cite[Section 8]{ChatGPTo14}; we use only its
+ degree and leading coefficient, not the multiplicity estimates derived from it.
+ 
+ \begin{proposition}\label{prop:eorbits}
+-For each irreducible factor $a$ of $\mathfrak e$, $\operatorname{Res}_\beta(a,P_1)$ is
+-irreducible of degree $10\deg a$ with multiplicity one, so the pairs
+-$(\beta,\lambda)$ form seven Galois orbits, and at each the right end fails all
++For each irreducible factor $\mathfrak a$ of $\mathfrak e$, $\operatorname{Res}_\omega(\mathfrak a,P_1)$ is
++irreducible of degree $10\deg\mathfrak a$ with multiplicity one, so the pairs
++$(\omega,\lambda)$ form seven Galois orbits, and at each the right end fails all
+ eight opening tests. Hence the remaining component is empty.
+ \end{proposition}
+ 
+ \begin{proof}
+-As for \cref{prop:finiteshapes}, at the places $(p,\beta,\lambda)=(1009,6,723)$,
++As for \cref{prop:finiteshapes}, at the places $(p,\omega,\lambda)=(1009,6,723)$,
+ $(1019,5,368)$, $(1019,582,105)$, $(1009,932,620)$, $(1009,424,755)$,
+ $(1009,712,369)$, $(1031,749,401)$.
+ \end{proof}
+ 
+ These exclusions were repeated with independent code at the primes 5003, 5011
+ (\repo{realization/checks/o14_branch1_b}) and at 14 further places
+-(\repo{realization/checks/o14_qi_E}, \findings{245}). The values $\beta=5,6$ are also
++(\repo{realization/checks/o14_qi_E}, \findings{245}). The values $\omega=5,6$ are also
+ finite shapes, so they are excluded twice.
+ 
+ \begin{theorem}\label{thm:aa-ranks}
+--- before/sec5_aa_curves.tex	2026-12-14 06:03:16
++++ ../../sections/sec5_aa_curves.tex	2026-12-14 06:29:39
+@@ -29,17 +29,19 @@
+ In this section both ends have type~A; $f$ and $g$ are the quintics of the left
+ and right ends, $\lambda_0$ is the central node in case A2, and $G$ is the double
+ node of genuine F2 (\cref{sec:aa-ranks}). A prime refers to the right end, read
+-in its own local time and stage numbering (\cref{sec:cuts}). In
+-$\pair{p_1}{p_2}$ the second argument is always a polynomial in the local time of
++in its own local time and stage numbering (\cref{sec:cuts}). In a pairing
++$\pair{\cdot}{\cdot}$ the second argument is always a polynomial in the local time of
+ the right end. We write $K=\sum_{j=1}^7K_jt^j$ for the end polynomial of
+ \cref{lem:set-K}, with
+ \[
+  (K_1,\dots,K_7)=(1,-27,225,-825,1485,-1287,429),
+ \]
+ and $Q_2(f)=\spn\{f,tf,t^2f,Jf,tJf,J^2f\}$ as in \cref{sec:aa-ranks}. The opening
+-node is $c_4=\xi$; we also use $\xi$ as the variable of the polynomials whose
+-roots are candidates for the scale, and we write $\varkappa=c_6/c_4$ and
+-$\chi=c_9/c_4$ as in \cref{sec:set-first}. All other symbols of this section are
++node $c_4$ is the scale $\xi$ of \cref{sec:set-first}; we write it as $c_4$, and
++we write $\rho$ for the variable of the polynomials whose
++roots are candidates for the scale. We write $\varkappa=c_6/c_4$ and
++$\chi=c_9/c_4$ as in \cref{sec:set-first}, and $\varphi$ for a polynomial on
++which a functional is evaluated. All other symbols of this section are
+ local to it and are defined where they first occur.
+ 
+ \subsection{One end: the scale sextic, the opening curve and the opposite prefix}
+@@ -67,7 +69,7 @@
+ $\hat f,t\hat f,t^2\hat f,J\hat f,tJ\hat f,J^2\hat f$; here $\Delta_i$ omits the row of
+ $t^{i+1}$ and carries the sign $(-1)^i$. Put
+ \begin{equation}\label{eq:aac-phi}
+- \Phi_{\hat f}(\xi)=\sum_{i=0}^6K_{i+1}\Delta_i\xi^i .
++ \Phi_{\hat f}(\rho)=\sum_{i=0}^6K_{i+1}\Delta_i\rho^i .
+ \end{equation}
+ Then $\Phi_{\hat f}$ is a nonzero polynomial of degree at most six, and
+ $\Phi_{\hat f}(c_4)=0$.
+@@ -77,15 +79,15 @@
+ Each of the six polynomials in $Q_2(f)$ is a nonzero multiple of the
+ corresponding polynomial in $Q_2(\hat f)$ evaluated at $t/c_4$, because
+ multiplication by $t$ and integration from $0$ commute with the change of
+-variable up to powers of $c_4$. Hence $p\in Q_2(f)$ if and only if
+-$p(c_4t)\in Q_2(\hat f)$, and the coefficient matrix of $Q_2(\hat f)$ has rank six.
++variable up to powers of $c_4$. Hence $\varphi\in Q_2(f)$ if and only if
++$\varphi(c_4t)\in Q_2(\hat f)$, and the coefficient matrix of $Q_2(\hat f)$ has rank six.
+ A vector $y\in\K^7$ lies in the column space of a $7\times6$ matrix of rank six
+ if and only if $\sum_i\Delta_iy_{i+1}=0$; this is the expansion of the
+ determinant of the matrix augmented by $y$ along its last column. By
+ \eqref{eq:aac-q2}, $K(c_4t)$, with coefficients $K_jc_4^j$, lies in
+ $Q_2(\hat f)$. Thus $c_4\Phi_{\hat f}(c_4)=0$, and $c_4\ne0$. The minors are not all
+ zero, all $K_j$ are nonzero, and different $i$ give different powers of
+-$\xi$, so $\Phi_{\hat f}\ne0$.
++$\rho$, so $\Phi_{\hat f}\ne0$.
+ \end{proof}
+ 
+ In A1 the opposite end gives a second equation. The first row of the inverse of
+@@ -101,9 +103,9 @@
+ Let both ends be A1 ends whose central nodes are not $0$ or $1$. Then
+ \begin{enumerate}[label=(\alph*)]
+ \item $\Phi_{\hat f}'(c_4)=0$, so $c_4$ is a repeated root of $\Phi_{\hat f}$;
+-\item the linear functional $p\mapsto\pair{Jf}{p}$ on $V_7$ (in the right local
++\item the linear functional $\varphi\mapsto\pair{Jf}{\varphi}$ on $V_7$ (in the right local
+ time) is nonzero and vanishes on $U'_7(11)$, and symmetrically
+-$p\mapsto\pair{p}{Jg}$ is nonzero and vanishes on $U_7(11)$.
++$\varphi\mapsto\pair{\varphi}{Jg}$ is nonzero and vanishes on $U_7(11)$.
+ \end{enumerate}
+ \end{lemma}
+ 
+@@ -115,13 +117,13 @@
+ which is nonzero. As a row on the left, this column is supported on stages
+ $1,\dots,11$, while $T_7(11)$ is supported on stages $12,\dots,24$. Since
+ $7+6=13$, the row--column products equal the pairings of the polynomials
+-(\eqref{eq:set-B}), so $\pair{p}{Jg}=0$ for $p\in U_7(11)$. Since
++(\eqref{eq:set-B}), so $\pair{\varphi}{Jg}=0$ for $\varphi\in U_7(11)$. Since
+ $Jg\in V_6$ is nonzero and the Gram matrix $(\pair{t^i}{t^j})_{1\le i,j\le6}$ is
+ nonsingular, the functional $\pair{\cdot}{Jg}$ on $V_7$ is nonzero. Exchanging the ends gives
+ the other half of (b).
+ 
+ For (a), put $\psi_j=\Delta_{j-1}c_4^{j-1}$ for $1\le j\le7$ and
+-$\psi(p)=\sum_j\psi_jp_j$ for $p=\sum_jp_jt^j\in V_7$. By the proof of
++$\psi(\varphi)=\sum_j\psi_j\varphi_j$ for $\varphi=\sum_j\varphi_jt^j\in V_7$. By the proof of
+ \cref{lem:aac-scale}, $\psi$ vanishes on $Q_2(f)=U_7(11)$, and $\psi\ne0$. By
+ \eqref{eq:aac-ginv} there is a unique $u\in V_6$ with $\pair{t^j}{u}=\psi_j$ for
+ $1\le j\le6$. Both $\psi$ and $\pair{\cdot}{u}$ vanish at $K$: the first by
+@@ -153,22 +155,9 @@
+  S^{\mathrm R}_j=\pair{(t-\lambda_0)f}{t^j},\qquad 1\le j\le7 .
+ \end{equation}
+ 
+-\begin{lemma}[A2: the central node is not an endpoint]\label{lem:aac-w}
+-In an A2 pair whose central columns are independent at both ends, $\lambda_0\ne0$ and
+-$\lambda_0\ne1$.
+-\end{lemma}
+-
+-\begin{proof}
+-At the left end the four columns with polynomials $(t-\lambda_0)f$, $t(t-\lambda_0)f$,
+-$(t-\lambda_0)Jf$, $J^2f$ vanish through stage 13 (\cref{lem:fourcols}(b)). They are
+-independent and $\dim U_7(13)=4$, so they span $U_7(13)$, which contains $K$. If
+-$\lambda_0=0$, all four polynomials are divisible by $t^2$, since $f(0)=0$. But $K$ has
+-$K_1=1$. Hence $\lambda_0\ne0$. The same argument at the right end, with node $1-\lambda_0$,
+-gives $\lambda_0\ne1$.
+-\end{proof}
+-
+-\Cref{lem:aac-w} is all that the A2 argument below needs at the endpoints
+-$\lambda_0\in\{0,1\}$.
++In an A2 pair whose central columns are independent at both ends,
++\cref{lem:fourcols}(b), applied at both ends, gives $\lambda_0\notin\{0,1\}$. This
++is all that the A2 argument below needs at the endpoints $\lambda_0\in\{0,1\}$.
+ 
+ The next lemma collects the result of the one-end computations. We use the
+ opening notation of \cref{sec:set-first}: an ordinary $\IIb$ opening has the
+@@ -227,7 +216,7 @@
+ on stages $1,\dots,11$, which spans $R_7(11)$ (\cref{sec:cuts,lem:set-pivots}). Write $S_j=S(t^j)$. Let $G$ be an
+ indeterminate, put
+ \[
+- S^G_j=S_{j+1}-GS_j\quad(1\le j\le6),\qquad S^G(p)=S((t-G)p)\quad(p\in V_6),
++ S^G_j=S_{j+1}-GS_j\quad(1\le j\le6),\qquad S^G(\varphi)=S((t-G)\varphi)\quad(\varphi\in V_6),
+ \]
+ and let $\theta_0,\theta_1,\theta_2,\theta_3$ be the signed maximal minors of the
+ $3\times4$ Hankel matrix $(S^G_{1+i+l})_{0\le i\le2,\ 0\le l\le3}$, where
+@@ -366,7 +355,7 @@
+ \tfrac1{42}\hat f_5)$, so every $\Delta_i$ except $\Delta_6$ is divisible by
+ $\hat f_5$. In both cases the order of $\Delta_i$ is at least $i/3$,
+ respectively $(6-i)/6$. Every monomial $\prod_ia_i^{e_i}$ of the discriminant of
+-a binary sextic $\sum a_i\xi^i$ has $\sum_ie_i=10$ and $\sum_iie_i=30$, by
++a binary sextic $\sum a_i\rho^i$ has $\sum_ie_i=10$ and $\sum_iie_i=30$, by
+ homogeneity in the coefficients and in the variable. Hence every monomial of
+ $\mathcal D$ has order at least $\sum_iie_i/3=10$ in $\hat f_1$ and at least
+ $\sum_i(6-i)e_i/6=5$ in $\hat f_5$.
+@@ -380,7 +369,7 @@
+ simple points of $\Gamma$ at which $\hat f_1\hat f_5\mathcal D(\hat f)$ is nonzero in
+ the exact residue field, so $\ord_{\mathfrak p}\mathcal D_*=0$ there
+ (\repo{realization/checks/o14_qi_Q19_b}); and the projection
+-$\Res_\chi(\Gamma,\disc_\xi\Phi)$ of \cref{lem:aac-simple} is a nonzero
++$\Res_\chi(\Gamma,\disc_\rho\Phi)$ of \cref{lem:aac-simple} is a nonzero
+ polynomial modulo $65537$, hence nonzero over $\Q$, which is impossible if
+ $\mathcal D$ vanishes on the irreducible curve $\Gamma$. By \cref{lem:aac-123}
+ the divisor of $\mathcal D_*$ has degree
+@@ -427,15 +416,15 @@
+ $10v(s_1)+5v(s_5)$, so it suffices to prove
+ $v(\mathcal D(s))\ge2\sum_{i=1}^5\check v_i$.
+ 
+-We first prove a general form. Let $P=\sum_{i=0}^ka_i\xi^i$ with
++We first prove a general form. Let $P=\sum_{i=0}^ka_i\rho^i$ with
+ $a_0a_k\ne0$, and let $\check v$ be the hull of its points $(i,v(a_i))$, so
+ that $\check v_0=v(a_0)$ and $\check v_k=v(a_k)$. Factor
+-$P=a_k\prod_{j=1}^k(\xi-\alpha_j)$. By the theorem of the Newton polygon, the
++$P=a_k\prod_{j=1}^k(\rho-\rho_j)$. By the theorem of the Newton polygon, the
+ number of roots of valuation $r$ is the horizontal length of the segment of slope
+-$-r$ of the hull. Ordering the roots so that $v(\alpha_1)\le\dots\le v(\alpha_k)$
+-gives $v(\alpha_j)=r_j=\check v_{k-j}-\check v_{k+1-j}$. The discriminant is
+-$a_k^{2k-2}\prod_{j<l}(\alpha_j-\alpha_l)^2$, and
+-$v(\alpha_j-\alpha_l)\ge\min(r_j,r_l)=r_j$ for $j<l$. Hence
++$-r$ of the hull. Ordering the roots so that $v(\rho_1)\le\dots\le v(\rho_k)$
++gives $v(\rho_j)=r_j=\check v_{k-j}-\check v_{k+1-j}$. The discriminant is
++$a_k^{2k-2}\prod_{j<l}(\rho_j-\rho_l)^2$, and
++$v(\rho_j-\rho_l)\ge\min(r_j,r_l)=r_j$ for $j<l$. Hence
+ \[
+  v(\disc P)\ \ge\ (2k-2)\,\check v_k+2\sum_{j=1}^{k-1}(k-j)\,r_j
+  =(2k-2)\,\check v_k+2\sum_{i=1}^{k-1}i\,(\check v_i-\check v_{i+1})
+@@ -444,17 +433,17 @@
+ where we substituted $i=k-j$ and summed by parts.
+ 
+ For $k=6$ and $a_0a_6\ne0$ this is the claim. We reduce the other cases to it,
+-using that the discriminant of the binary sextic $\sum a_i\xi^i\upsilon^{6-i}$ is
+-unchanged up to sign when $\xi$ and $\upsilon$ are exchanged, that is, when $a_i$
++using that the discriminant of the binary sextic $\sum a_i\rho^i\upsilon^{6-i}$ is
++unchanged up to sign when $\rho$ and $\upsilon$ are exchanged, that is, when $a_i$
+ is replaced by $a_{6-i}$; the right side of the claim is unchanged too. If
+ $a_0=a_1=0$, or $a_5=a_6=0$, the binary sextic has a double root, so both sides
+-are infinite. If $a_0=0\ne a_1$ and $a_6\ne0$, then $\Phi_s=\xi P$ with
+-$P=\sum_{i=1}^6a_i\xi^{i-1}$ of degree five, and
++are infinite. If $a_0=0\ne a_1$ and $a_6\ne0$, then $\Phi_s=\rho P$ with
++$P=\sum_{i=1}^6a_i\rho^{i-1}$ of degree five, and
+ $\disc\Phi_s=\pm a_1^2\disc P$; the general form for $P$ gives
+ $v(\disc\Phi_s)\ge2\check v_1+2\sum_{i=2}^5\check v_i$, as claimed. The case
+ $a_6=0\ne a_5$ with $a_0\ne0$ follows by the exchange. If $a_0=a_6=0$ and
+ $a_1a_5\ne0$, then $\disc\Phi_s=\pm a_1^2a_5^2\disc P$ with
+-$P=\sum_{i=1}^5a_i\xi^{i-1}$ of degree four, and the general form gives
++$P=\sum_{i=1}^5a_i\rho^{i-1}$ of degree four, and the general form gives
+ $v(\disc\Phi_s)\ge2\check v_1+2\check v_5+2(\check v_2+\check v_3+\check v_4)$.
+ \end{proof}
+ 
+@@ -561,16 +550,16 @@
+ \cref{lem:aac-bases}.
+ 
+ \begin{lemma}[Simple points]\label{lem:aac-simple}
+-There are 1,728 distinct points $(\varkappa,\chi,\xi)$ over $\overline\Q$ with
+-$\Gamma=\Phi_{\hat f}(\xi)=\Phi'_{\hat f}(\xi)=0$, where $\hat f=\hat f(\varkappa,\chi)$,
++There are 1,728 distinct points $(\varkappa,\chi,\rho)$ over $\overline\Q$ with
++$\Gamma=\Phi_{\hat f}(\rho)=\Phi'_{\hat f}(\rho)=0$, where $\hat f=\hat f(\varkappa,\chi)$,
+ such that at each of them:
+ \begin{enumerate}[label=(\alph*)]
+ \item $\partial_\chi\Gamma\ne0$, so $(\varkappa,\chi)$ is a smooth point of $\Gamma$;
+-\item $\varkappa(\varkappa-1)\chi\,\hat f_1\hat f_5\,\Delta_0\Delta_6\ne0$, so $\xi\ne0$
++\item $\varkappa(\varkappa-1)\chi\,\hat f_1\hat f_5\,\Delta_0\Delta_6\ne0$, so $\rho\ne0$
+ and the rank is six;
+-\item $\gcd(\Phi_{\hat f},\Phi'_{\hat f})$ has degree one, so $\xi$ is the only
++\item $\gcd(\Phi_{\hat f},\Phi'_{\hat f})$ has degree one, so $\rho$ is the only
+ repeated root;
+-\item with $f_i=\hat f_i\xi^{5-i}$ and $S'_j=\pair{Jf}{t^j}$, the polynomials
++\item with $f_i=\hat f_i\rho^{5-i}$ and $S'_j=\pair{Jf}{t^j}$, the polynomials
+ $\mathsf F_{S'}$ and $\mathsf B_{S'}$ of \eqref{eq:aac-FB} have degrees exactly
+ $7$ and $12$ and no common root.
+ \end{enumerate}
+@@ -581,7 +570,7 @@
+ \begin{proof}
+ The points come from a computation modulo $p=65537$, lifted by Hensel's lemma.
+ We first describe how the residues were found; this part is not used in the
+-proof. The resultant $\Res_\chi(\Gamma,\disc_\xi\Phi)$, where $\Phi$ is the
++proof. The resultant $\Res_\chi(\Gamma,\disc_\rho\Phi)$, where $\Phi$ is the
+ scale sextic with its coefficients divided by their common factor (a constant
+ times $\varkappa^2$), has degree $41{,}910$ in $\varkappa$ modulo $p$, and its factors
+ of multiplicity one have total degree $1{,}728$ (irreducible factors of degrees
+@@ -589,13 +578,13 @@
+ resultant has $580$ more factors $\varkappa$). Let $\mathcal A$ be the reduced
+ algebra $\mathbb F_p[\varkappa]$ modulo the product of these factors, a product of
+ finite fields of total degree 1,728 over $\mathbb F_p$. The computation gives
+-$\bar\chi,\bar\xi\in\mathcal A$ and checks in $\mathcal A$ that
+-$\Gamma=\Phi=\Phi_\xi=0$, that the Jacobian
++$\bar\chi,\bar\rho\in\mathcal A$ and checks in $\mathcal A$ that
++$\Gamma=\Phi=\Phi_\rho=0$, that the Jacobian
+ \[
+- \det\frac{\partial(\Gamma,\Phi,\Phi_\xi)}{\partial(\varkappa,\chi,\xi)}
+- =(\Gamma_\varkappa\Phi_\chi-\Gamma_\chi\Phi_\varkappa)\,\Phi_{\xi\xi}
++ \det\frac{\partial(\Gamma,\Phi,\Phi_\rho)}{\partial(\varkappa,\chi,\rho)}
++ =(\Gamma_\varkappa\Phi_\chi-\Gamma_\chi\Phi_\varkappa)\,\Phi_{\rho\rho}
+ \]
+-is a unit (the equality uses $\Phi_\xi=0$), and that the quantities in (a)
++is a unit (the equality uses $\Phi_\rho=0$), and that the quantities in (a)
+ and (b), the leading coefficients of $\mathsf F_{S'}$ and $\mathsf B_{S'}$, and
+ their resultant at degrees 7 and 12 are units, while the gcd in (c) has degree
+ one in every residue field.
+@@ -611,12 +600,12 @@
+ power of the unit $\varkappa$ does not change its roots. In (c) the leading
+ coefficient $K_7\Delta_6$ is a unit, so the degree of the gcd over the local field
+ is at most its degree in the residue field; it is at least one because
+-$\xi$ is a repeated root. In (d), the leading coefficients are units and the
++$\rho$ is a repeated root. In (d), the leading coefficients are units and the
+ resultant reduces to a unit, so it is nonzero and the two polynomials have no
+ common root.
+ 
+ At each lift, $\mathcal D(\hat f)=0$ because $\Phi_{\hat f}$ has the repeated root
+-$\xi$, and $\hat f_1\hat f_5\ne0$, so $\ord_{\mathfrak p}\mathcal D_*\ge1$ at the
++$\rho$, and $\hat f_1\hat f_5\ne0$, so $\ord_{\mathfrak p}\mathcal D_*\ge1$ at the
+ unique place above the smooth point.
+ \end{proof}
+ 
+@@ -648,8 +637,8 @@
+ there the primitive representative is $s=\hat f(\varkappa,\chi)$, with $s_1s_5\ne0$
+ and some $\Delta_i(s)\ne0$, and $\varkappa\ne1$. So the place is in none of the first
+ four sets, and it is one of the 1,728 places of \cref{lem:aac-simple}. There $c_4$ is a nonzero repeated root of
+-$\Phi_{\hat f}$, so $c_4=\xi$ by part (c), and the physical quintic has
+-coefficients $f_i=\hat f_i\xi^{5-i}$ up to a scalar. By
++$\Phi_{\hat f}$, so $c_4=\rho$ by part (c), and the physical quintic has
++coefficients $f_i=\hat f_i\rho^{5-i}$ up to a scalar. By
+ \cref{lem:aac-double}(b) the right end has stage-eleven moments proportional to
+ $S'_j=\pair{Jf}{t^j}$, and by \cref{lem:aac-oneend} the right end is ordinary
+ $\IIb$ in genuine F2. \Cref{lem:aac-prefix} at the right end requires a
+@@ -712,9 +701,9 @@
+ 
+ \paragraph{The central curve.}
+ The central block of an A2 pair gives eight bilinear equations
+-(\cref{lem:central}(b)): $\pair{p}{g}=0$ for
++(\cref{lem:central}(b)): $\pair{\varphi}{g}=0$ for
+ \begin{equation}\label{eq:aac-eight}
+- p\in\bigl\{(t-\lambda_0)f,\ (t-\lambda_0)tf,\ (t-\lambda_0)Jf,\ (t-\lambda_0)t^2f,\ (t-\lambda_0)tJf,\ J^2f,\ tJ^2f,\
++ \varphi\in\bigl\{(t-\lambda_0)f,\ (t-\lambda_0)tf,\ (t-\lambda_0)Jf,\ (t-\lambda_0)t^2f,\ (t-\lambda_0)tJf,\ J^2f,\ tJ^2f,\
+  J^3f\bigr\},
+ \end{equation}
+ together with $\pair{Jf}{g}\ne0$. Each equation is bilinear in the coefficient
+@@ -772,10 +761,10 @@
+ \paragraph{Norms.}
+ Fix the linear forms
+ \[
+- \mathsf w_1(p)=p_1+3p_2-4p_3+7p_4+13p_5,\qquad
+- \mathsf w_2(p)=5p_1-2p_2+9p_3+4p_4-7p_5
++ \mathsf w_1(\varphi)=\varphi_1+3\varphi_2-4\varphi_3+7\varphi_4+13\varphi_5,\qquad
++ \mathsf w_2(\varphi)=5\varphi_1-2\varphi_2+9\varphi_3+4\varphi_4-7\varphi_5
+ \]
+-on quintics $p=\sum p_it^i$. Let $\mathsf H_g\in\Z[\lambda_0]$ be the primitive part of
++on quintics $\varphi=\sum \varphi_it^i$. Let $\mathsf H_g\in\Z[\lambda_0]$ be the primitive part of
+ the $70\times70$ determinant of \cref{lem:aac-central}(c) for the hyperplane
+ $\mathsf w_1(g)=0$, divided by $\lambda_0^{30}(\lambda_0-1)^{20}$, and put $\mathsf H_f(\lambda_0)=\mathsf H_g(1-\lambda_0)$.
+ The polynomial $\mathsf H_g$ has degree 125 and $\mathsf H_g(0)\mathsf H_g(1)\ne0$; it is the
+@@ -792,9 +781,9 @@
+  \Norm_H(\lambda_0)=\mathsf H_f(\lambda_0)^{k_f}\mathsf H_g(\lambda_0)^{k_g}\,
+  \Norm_{\Q(\mathcal X)/\Q(\lambda_0)}H\bigl(\lambda_0,f/\mathsf w_1(f),g/\mathsf w_1(g)\bigr).
+ \end{equation}
+-For a rational function $\phi$ on $\widetilde{\mathcal X}$, the divisor of its norm on the
+-affine $\lambda_0$-line is the image of the divisor of $\phi$. Applied to
+-$\phi=H/(\mathsf w_1(f)^{k_f}\mathsf w_1(g)^{k_g})$, this shows that $\Norm_H$ is a
++For a rational function on $\widetilde{\mathcal X}$, the divisor of its norm on the
++affine $\lambda_0$-line is the image of its divisor. Applied to the rational function
++$H/(\mathsf w_1(f)^{k_f}\mathsf w_1(g)^{k_g})$, this shows that $\Norm_H$ is a
+ polynomial and that for every finite $\lambda_0^*$
+ \begin{equation}\label{eq:aac-normord}
+  \ord_{\lambda_0^*}\Norm_H=\sum_{\mathfrak p\mapsto \lambda_0^*}\ord_{\mathfrak p}H ,
+@@ -810,23 +799,22 @@
+ 
+ \paragraph{The cuts at the two components.}
+ Let $S$ be the stage-eleven moment functional of an end, as in
+-\cref{lem:aac-prefix}. For the common-quartic component write
+-$f(t)/t=\sum_{i=0}^4\beta_it^i$, so $\beta_4=f_5$, and put
++\cref{lem:aac-prefix}. For the common-quartic component put
+ $m_i=S(J^2t^{i+1})=S_{i+3}/((i+2)(i+3))$ for $0\le i\le4$,
+-\[
+- \mathsf b=-\sum_{i=0}^3\beta_im_{i+1},\qquad
+- \mathsf d=-\beta_4\sum_{i=0}^2\beta_im_{i+2}-\beta_3\mathsf b,\qquad
++\begin{gather*}
++ \mathsf b=-\sum_{i=0}^3f_{i+1}m_{i+1},\qquad
++ \mathsf d=-f_5\sum_{i=0}^2f_{i+1}m_{i+2}-f_4\mathsf b,\\
+  \mathcal Q(f;S)=\det\begin{pmatrix}
+- m_0&m_1&m_2&\beta_4m_3\\
+- m_1&m_2&m_3&\beta_4m_4\\
++ m_0&m_1&m_2&f_5m_3\\
++ m_1&m_2&m_3&f_5m_4\\
+  m_2&m_3&m_4&\mathsf b\\
+- \beta_4m_3&\beta_4m_4&\mathsf b&\mathsf d
++ f_5m_3&f_5m_4&\mathsf b&\mathsf d
+  \end{pmatrix}.
+-\]
++\end{gather*}
+ For the regular component let $\mathcal K_4=\det(S_{1+i+j})_{0\le i,j\le3}$,
+-and let $\mathcal R(S)$ be the multihomogeneous resultant, in $(G,\xi)$, of
+-the three forms $\Theta_G(\xi)$, $\mathsf D-\xi\mathsf E$ and
+-$\mathsf U-\xi\mathsf V$ of \cref{lem:aac-prefix} (bidegrees $(3,3)$, $(3,1)$
++and let $\mathcal R(S)$ be the multihomogeneous resultant, in $(G,\rho)$, of
++the three forms $\Theta_G(\rho)$, $\mathsf D-\rho\mathsf E$ and
++$\mathsf U-\rho\mathsf V$ of \cref{lem:aac-prefix} (bidegrees $(3,3)$, $(3,1)$
+ and $(4,1)$); it has degree 129 in $S$.
+ 
+ \begin{lemma}[Cuts]\label{lem:aac-cuts}
+@@ -841,9 +829,9 @@
+ \end{lemma}
+ 
+ In (a), $\mathcal Q$ is the Gram determinant of the moment functional on
+-$\K[t]/(f/t)$ in the basis $1,t,t^2,\beta_4t^3$ when $\beta_4\ne0$. Let $q_G$ be the
++$\K[t]/(f/t)$ in the basis $1,t,t^2,f_5t^3$ when $f_5\ne0$. Let $q_G$ be the
+ quotient of $f$ by $t-G$, with the remainder discarded; its coefficients are
+-polynomials in $G$. An explicit identity in $\Q[\beta_0,\dots,\beta_4,m_0,\dots,m_4,G]$,
++polynomials in $G$. An explicit identity in $\Q[f_1,\dots,f_5,m_0,\dots,m_4,G]$,
+ with no division, writes $\mathcal Q$ as a combination of $f(G)/G$, of
+ $S(J^2q_G)$ and of $S(J^2f)$. All three vanish at a common-quartic end: the
+ first because $f=(t-G)q_9$, the second because then $q_G=q_9\in U_5(9)$ and so
+@@ -905,7 +893,8 @@
+ \end{lemma}
+ 
+ The proof is an exact computation of Puiseux expansions of $\mathcal X$ at $\lambda_0=0$
+-(\cite[\repo{round4.md}]{ChatGPTo14}). First, $\mathcal X$ is given explicitly over
++(\cite[\repo{round4.md}]{ChatGPTo14}) and, in the second check below, also at
++$\lambda_0=1$. First, $\mathcal X$ is given explicitly over
+ $\Q(\lambda_0)$: with $Y=\mathsf w_2(f)/\mathsf w_1(f)$, there are integer polynomials
+ $\Lambda(\lambda_0,Y)$, of degree 40 in $Y$, and $\Lambda^f_i(\lambda_0,Y)$, $\Lambda^g_i(\lambda_0,Y)$,
+ $1\le i\le5$, such that on $\mathcal X$ the normalized shapes are
+@@ -938,7 +927,18 @@
+ factors and the same bounds (\findings{215};
+ \repo{realization/checks/o14_round4_a}), and the 19 rows were confirmed
+ numerically by following the 40 sheets to $|\lambda_0|=10^{-10}$
+-(\repo{realization/checks/o14_round4_b}).
++(\repo{realization/checks/o14_round4_b}). A second independent exact computation
++(\findings{257}; \repo{realization/checks/o14_a2_endorders_b}) used its own plane
++model of $\mathcal X$, its own Newton--Puiseux expansion and its own orders of the
++cuts. At $\lambda_0=0$ the 40 sheets form 19 branches, all 57 orders are exact,
++and the contributions are again 240 and 833; at $\lambda_0=1$, computed directly
++rather than by reflection, they are 833 for $\mathcal N^{\mathrm{reg}}_z$ and $0$
++for $\mathcal N^{\mathrm{mix}}_z$. That check identifies its plane model with
++$\mathcal X$ through one fiber computed modulo $999983$ and lifted by Hensel's
++lemma, together with the facts on the residual curve checked in \findings{244}.
++It also found that in four of the 19 rows the lower bounds for
++$\mathcal I_{\mathrm L}$ are below the exact orders; these rows do not change the
++totals.
+ 
+ For the third norm, $\mathcal N_{\mathrm L}$, the lower bound comes from
+ inadmissible points of $\mathcal X$ over two nodes. Put
+@@ -949,23 +949,36 @@
+ 
+ \begin{lemma}[Inadmissible zeros of $\mathcal Q_{\mathrm L}$]\label{lem:aac-charges}
+ Over each root of $\vartheta_4$ and over $\lambda_0=1/2$, $\mathcal X$ has a point at which $f$
+-is a quintic with zero coefficient $f_5$ (the dependent shape of valuation one
+-and degree three of \cref{lem:depshapes}), and $\mathcal Q_{\mathrm L}$ has order
+-at least two there. Over $\lambda_0=1/2$, $\mathcal X$ also has a point with $f=t^5$, at which
+-$\mathcal Q_{\mathrm L}$ has order at least eight. Consequently
+-$(2\lambda_0-1)^{10}\vartheta_4(\lambda_0)^2$ divides $\mathcal N_{\mathrm L}$ and
+-$\Norm_{\mathcal Q_{\mathrm R}}$.
++is proportional to the cubic $\lambda_0^2t-5\lambda_0t^2+5t^3$, so that $f_5=0$, and
++$\mathcal Q_{\mathrm L}$ has order exactly two there. Over $\lambda_0=1/2$, $\mathcal X$
++also has a point with $f=t^5$, at which $\mathcal Q_{\mathrm L}$ has order exactly
++eight. Consequently $(2\lambda_0-1)^{10}\vartheta_4(\lambda_0)^2$ divides
++$\mathcal N_{\mathrm L}$ and $\Norm_{\mathcal Q_{\mathrm R}}$.
+ \end{lemma}
+ 
+ These orders are exact computations over $\Q$ and the quartic field
+ (\cite[\repo{quartic-certificate.md}]{ChatGPTo14}; recomputed exactly with
+ independent code in \findings{233}, \repo{realization/checks/o14_a2_quartic_b2},
+-and rerun in \findings{215}, \repo{realization/checks/o14_round4_a}). At the
+-points with $f_5=0$ neither $f$ nor $g$ is a monomial, so these points lie on no
+-component over the ten constant roots of \cref{lem:aac-central}(b), hence on
+-$\mathcal X$. The point with $f=t^5$ lies on one of those components as well, and the
+-order eight is that of $\mathcal Q_{\mathrm L}$ on the branch of $\mathcal X$ through it,
+-computed by following $\mathcal X$ to order seven away from the constant component.
++and again in \repo{realization/checks/o14_aac_charges_second}, which derived the
++cubic shape and the nodes itself; rerun in \findings{215},
++\repo{realization/checks/o14_round4_a}). Both exact computations find the orders
++to be exactly two and eight; the argument uses only the lower bounds. The cubic
++$f=\lambda_0^2t-5\lambda_0t^2+5t^3$ satisfies $(t-\lambda_0)(tf-2Jf)=10J^2f$, so
++the four columns \eqref{eq:A2cols} are dependent at it; it is the dependent shape
++of degree three and valuation one of \cite[Section~6]{ChatGPTo14}, which
++\cref{lem:flags} makes unnecessary for ends (\cref{sec:aa-dep}) but which occurs
++on $\mathcal X$ (\cref{lem:depshapes} treats degree five only). Each of the
++points with this cubic is a smooth point of $\mathcal Z$ (the Jacobian of the
++eight equations has full rank there), so only one component of $\mathcal Z$
++passes through it; $f_1f_5g_1g_5$ does not vanish identically on that component
++(it has order one along it), so by \cref{lem:aac-central}(b) the component is
++$\mathcal X$. At the point with $f=t^5$, the constant section $(t^5,f_{11})$ of
++\cref{lem:aac-central}(b) is a component of $\mathcal Z$ of multiplicity five, and
++$\mathcal Q_{\mathrm L}$ vanishes identically on it. The branch of $\mathcal X$
++through the point is smooth, transversal to the section and unramified over the
++$\lambda_0$-line, with $\lambda_0-1/2=\tfrac54s+O(s^2)$ in the coordinate
++$s=f_4$ of the chart $f_5=g_1=1$; so the order eight of $\mathcal Q_{\mathrm L}$
++on this branch enters \eqref{eq:aac-normord} as it stands.
+ The divisibility follows from
+ \eqref{eq:aac-normord}, and for $\mathcal Q_{\mathrm R}$ from reflection, since
+ $2(1-\lambda_0)-1=-(2\lambda_0-1)$.
+@@ -1005,7 +1018,7 @@
+ 
+ \begin{proof}[Proof of \cref{prop:aac-a2}]
+ Let a pair as in the proposition be given, with central node $\lambda_0^*$ and quintics
+-$f,g$. By \cref{lem:aac-w}, $\lambda_0^*\notin\{0,1\}$, and since $f_1f_5g_1g_5\ne0$,
++$f,g$. By \cref{lem:fourcols}(b), $\lambda_0^*\notin\{0,1\}$, and since $f_1f_5g_1g_5\ne0$,
+ \cref{lem:aac-central} puts $(\lambda_0^*,f,g)$ on $\mathcal X$. By \cref{lem:aac-oneend} each end
+ lies on the regular or the common-quartic component.
+ 
+@@ -1043,7 +1056,7 @@
+ In the last combination the earlier argument
+ (\cite[\repo{quartic-certificate.md}]{ChatGPTo14}) also excluded the fibers over
+ $\lambda_0=0$ and $\lambda_0=1$ of a system that did not assume $\lambda_0(1-\lambda_0)\ne0$; by
+-\cref{lem:aac-w} this is not needed.
++\cref{lem:fourcols}(b) this is not needed.
+ 
+ Together with \cref{sec:aa-ranks}, \cref{prop:aac-a1,prop:aac-a2} exclude every
+ pair of two ends of type~A.
+--- before/sec6_bb.tex	2026-12-14 06:03:30
++++ ../../sections/sec6_bb.tex	2026-12-14 06:27:55
+@@ -18,22 +18,26 @@
+ $\partial_{u_2}\mathcal C\ne0$, so $\mathcal G(u_1)=0$, and above the finitely many roots of $\mathcal G$ every candidate fails
+ the opening conditions of the other end.
+ 
+-We order the opening states as $\Ia,\Ib,\IIa,\IIb$. By the reflection lemma of \cite{shortproofs} we
+-may put on the right the end whose state comes first in this order. We call the right end the \emph{source}. Sources
++We order the opening states as $\Ia,\Ib,\IIa,\IIb$. \Cref{sec:cases} lists each pair with the earlier
++state on the left. The data of this section are read from the stages $13,\dots,24$, so in this section we apply the
++reflection lemma of \cite{shortproofs} once more and put the end with the earlier state on the right; we call it the
++\emph{source}. Sources
+ $\Ia$, $\Ib$ and $\IIa$ then cover four, three and two pairs, respectively; source $\IIb$ covers only
+ $\IIb$--$\IIb$.
+ 
+ \paragraph{Notation.} We use $V_k=t\PP_{k-1}$, the end polynomial $K$ and the pairing $\pair\cdot\cdot$ of
+ \cref{sec:setting}: $K\in V_7$, $\pair{K}{g}=0$ for $g\in V_6$, $K'(0)=K(1)=1$ and $\pair{K}{1}=\ang K=1/56$
+-(\cref{lem:set-K}). For a polynomial $a$ we write $a_1=a'(0)$ for its linear coefficient. For the objects
+-introduced in this section a tilde, not a prime, marks the corresponding object of the reflected tableau, since
+-primes denote derivatives here; reflected polynomials use the reflected time. The nodes of the block on stages
++(\cref{lem:set-K}). For a polynomial $a$ we write $a_1=a'(0)$ for its linear coefficient. A prime on a polynomial denotes its
++derivative. For the polynomial objects introduced in this section (planes, polynomials, node operators and the
++scalars that go with them) a tilde, not a prime, marks the corresponding object of the reflected tableau; reflected
++polynomials use the reflected time. The spaces, rows and stages of the reflected tableau keep the prime of
++\cref{sec:cuts} ($F'_6$, $R'_6(9)$, $E'_5$, $T'_5(9)$, \dots), as in \cref{app:notation}. The nodes of the block on stages
+ $13$--$15$ are $\omega_2$ (double) and $\omega_1$ (simple), and those of the block on stages $10$--$12$, read in
+ the reflected time, are $\widetilde\omega_2,\widetilde\omega_1$. For a scalar $\omega$ put
+ \[
+  \mathcal D_\omega a=(t-\omega)a'+\omega a_1K' .
+ \]
+-The symbols $x_{\rm d}$, $x_{\rm s}$, $\Gamma$, $r_{\rm d}$, $r_{\rm s}$, $f$, $\phi$, $\sigma$, $\varphi$, $\mathcal U$, $L$, $\mathcal T$, $\widetilde S$, $\Psi$, $\nu_j$, $m_j$, $\Omega_1$, $\Omega_2$, $\theta_j$, $P_6$, $P_7$, $\upsilon_i$, $u_1$, $u_2$, $\mathcal C$, $\mathcal S$, $\mathcal E$, $\upsilon$, $\Delta$, $\mathcal C_{\IIb}$, $Q$, $\mathcal G$, $\Xi$, $\mathbf y$, $\mathbf z$, $\Sigma$, $\Sigma_2$, $\Sigma'$, $\mathcal J$, $o_P$ are local
++The symbols $x_{\rm d}$, $x_{\rm s}$, $\Gamma$, $r_{\rm d}$, $r_{\rm s}$, $f$, $\phi$, $\sigma$, $\varphi$, $\mathcal U$, $L$, $\mathcal T$, $\widetilde S$, $\Psi$, $\nu_j$, $m_j$, $\Omega_1$, $\Omega_2$, $\theta_j$, $P_6$, $P_7$, $\upsilon_i$, $u_1$, $u_2$, $\mathcal C$, $\mathcal S$, $\mathcal E$, $\upsilon$, $\Delta$, $\mathcal C_{\IIb}$, $Q$, $\mathcal G$, $\Xi$, $\mathbf y$, $\mathbf z$, $\Sigma$, $\Sigma_2$, $\Sigma'$, $\mathcal J$, $o_{\mathfrak p}$ are local
+ to this section and to \cref{sec:iib}, where they keep their meaning. The other symbols of this section are local to the
+ lemma or proof in which they appear.
+ 
+@@ -52,9 +56,12 @@
+ By \cref{prop:bbblocks}, in a B--B pair the restriction of $A$ to each of the blocks $10$--$12$ and $13$--$15$ has square
+ zero and rank one, each block has a double node carrying the chain of $A$ and a different simple node, and the
+ spectra of the two blocks are disjoint: $\widetilde\omega+\omega\ne1$ for every node $\omega$ of the right block and
+-$\widetilde\omega$ of the left one. A change of basis inside the block (\cref{lem:invline}) lets us order stages
++$\widetilde\omega$ of the left one. A change of basis inside the block, as in the proof of \cref{lem:invline} applied
++in the reflected tableau with the admissible line $\spn\{z'^*_1\}$ of \cref{prop:bbblocks}(b), lets us order stages
+ $13,14,15$ as chain input at $\omega_2$, simple node $\omega_1$, chain output at $\omega_2$. Then the only nonzero
+-entry of $A$ inside the block is $a_{15,13}$.
++entry of $A$ inside the block is $a_{15,13}$. The change of basis does not alter the stages $1,\dots,12$, so the left
++end is unchanged, and the new $T'_5(11)$ corresponds to $W'\cap\spn\{z'^*_1\}$, which is zero because
++$z'^*_1(\psi')\ne0$ (\cref{prop:bbblocks}(c)); so the right end stays of type~B.
+ 
+ Since $T_6(14)=0$, evaluation at stages $13,14$ is injective on the plane $T_6(12)$, and there is a basis
+ $x_{\rm d},x_{\rm s}$ of $T_6(12)$ with $(x_{\rm d})_{13}=(x_{\rm s})_{14}=1$ and
+@@ -79,8 +86,9 @@
+ dimension five, so they satisfy at least two independent linear relations. Since $x_{\rm d},x_{\rm s}$ vanish
+ through stage $12$ and $a_{14,13}=0$, the columns $Ax_{\rm d},Ax_{\rm s}$ vanish at stages $13,14$, and so does
+ $x_K$. A relation whose coefficients on $Cx_{\rm d},Cx_{\rm s}$ vanish therefore has zero coefficients on
+-$x_{\rm d},x_{\rm s}$, by stages $13,14$. What remains is a relation $\alpha x_K+A(\beta_{\rm d}x_{\rm d}+\beta_{\rm
+-s}x_{\rm s})=0$; its polynomial has linear coefficient $\alpha$, so $\alpha=0$, and then $\beta=0$ because the
++$x_{\rm d},x_{\rm s}$, by stages $13,14$. What remains is a relation among $x_K$, $Ax_{\rm d}$ and $Ax_{\rm s}$.
++Its polynomial has as linear coefficient the coefficient of $x_K$, since $K_1=1$ and the polynomials of
++$Ax_{\rm d}$ and $Ax_{\rm s}$, being integrals of polynomials in $V_6$, have no linear term; so that coefficient vanishes, and then the other two vanish because the
+ polynomial map is injective on $T_7(12)$ and on $T_6(12)$. Hence a relation is determined by its two coefficients
+ on $Cx_{\rm d},Cx_{\rm s}$, and for each choice of these coefficients there is one. Reading the coefficients of
+ $x_{\rm d},x_{\rm s}$ at stages $13,14$ gives \eqref{eq:bb-first}.
+@@ -280,8 +288,9 @@
+ $\pair{ta'}{Jg}=\pair{a}{(1-t)g-Jg}$. Here $\pair{a}{(1-t)g}=\pair{ta}{g}=0$ and
+ $\pair{a}{Jg}=\pair{Ja}{g}=0$ by the mutual moments of \cref{lem:bb-mutual}, so this pairing vanishes as well.
+ Hence $ta'\in\mathcal U$. Since
+-$a,a'\in\mathcal U$ are independent (by degree), $ta'=\alpha a+\beta a'$. Comparing lowest terms gives $\beta=0$,
+-and then $ta'=\alpha a$ forces $a$ to be a monomial $t^m$ with $m\ge2$, since the field has characteristic zero. Then
++$a,a'\in\mathcal U$ are independent (by degree), $ta'$ is a combination of $a$ and $a'$. Comparing lowest terms shows
++that the coefficient of $a'$ vanishes, and then $ta'$, a multiple of $a$, forces $a$ to be a monomial $t^m$ with
++$m\ge2$, since the field has characteristic zero. Then
+ $t^{m-1},t^m\in\mathcal U$, contrary to \cref{lem:bb-monomials}.
+ 
+ If an eigenvector, say $f$, had $f_1=0$, then by \cref{lem:bb-four} and spectral disjointness
+@@ -387,7 +396,8 @@
+ \end{lemma}
+ 
+ \begin{proof}
+-The moments are those of the $\Ia$ identities (\cref{lem:states}(a); \findings{230}, check B, rederived them).
++The moments are those of the $\Ia$ identities (\cref{lem:states}(a)); both checks of \findings{242} (item Q13)
++rederived them by hand.
+ For $j=5,6$, \eqref{eq:bb-rows} divided by $j(j-1)$ is $\mathcal P(j)=0$, where
+ \[
+  \mathcal P(j)=\Omega_2\Omega_1(j-2)(j-3)-(\Omega_2+\Omega_1)(j+1)(j-2)+\Omega_2\sigma(j-2)-(j+1)\sigma-\varphi+(j+1)(j+2),
+@@ -456,20 +466,20 @@
+ admissible shape; rank at most two, zero nodes (base degrees $21$ and $52$), the six exceptional pencils and the
+ charts with a vanishing first affine pivot contribute nothing or finitely many points, which are excluded at simple
+ places by the trace or the scale (\cite[\repo{bb/README.md}]{ChatGPTo14}). On the first-pivot chart put
+-$R(\Omega_2)=\operatorname{Res}_\xi(P_6,P_7)$ and $H_{\IIb}(\varkappa,\chi)=\operatorname{Res}_{\Omega_2}(\mathcal
+-E,R)$, of total degree at most $1641$. By hand lower bounds on local orders, $H_{\IIb}$ is divisible by
++$H_{\IIb}(\varkappa,\chi)=\operatorname{Res}_{\Omega_2}(\mathcal
++E,\operatorname{Res}_\xi(P_6,P_7))$, of total degree at most $1641$. By hand lower bounds on local orders, $H_{\IIb}$ is divisible by
+ \[
+- \varkappa^{82}\chi^{82}\Delta^{50}L_{11}^7L_{22}^7L_{25}^{19}L_3^3,\qquad
++ \varkappa^{82}\chi^{82}\Delta^{50}\Lambda_{11}^7\Lambda_{22}^7\Lambda_{25}^{19}\Lambda_3^3,\qquad
+  \Delta=\varkappa(6\chi^2-15\chi+10)-4\chi^3+9\chi^2-5\chi,
+ \]
+-where $L_d$ is an irreducible factor of degree $d$ supported on a forbidden node or on the loss of the leading
++where $\Lambda_d$ is an irreducible factor of degree $d$ supported on a forbidden node or on the loss of the leading
+ moment; on the rational line $\varkappa=2\chi+3$ an exact interpolation of the specialized resultant leaves a single
+ irreducible cofactor of degree $612$ and multiplicity one. Hence the residual factor of $H_{\IIb}$ is irreducible of
+ degree $612$, and no admissible curve lies over the seven forced divisors
+ (\cite[\repo{bb/first-pivot-proof.md}]{ChatGPTo14}). At the simple place $(p,\chi,\Omega_2)=(1009,7,463)$ of the
+ degree-$612$ factor on that line, the node and scale are unique and the reflected trace determinant is a unit, so the
+ trace does not vanish identically on the curve. Uniqueness of the generic node and scale makes $\Omega_2,\xi$
+-rational on it. An exact equation $\mathcal C_{\IIb}$ of bidegree $(324,420)$ was computed by the Chinese remainder
++rational on it. An exact equation $\mathcal C_{\IIb}$, of degree $420$ in $\varkappa$ and $324$ in $\chi$, was computed by the Chinese remainder
+ theorem with a proved height bound (\cite[\repo{bb/round8/README.md}]{ChatGPTo14}). The factorization on two further
+ lines, the forced orders and the cover argument were checked twice in \findings{247}
+ (\repo{realization/checks/o14_qi_B1_a}, \repo{realization/checks/o14_qi_B1_b}); the curve equation in
+@@ -486,8 +496,8 @@
+ $\mathcal S$. The generic rank of the four functionals defining $\widetilde{\mathcal U}$ is four and $\mathcal H$
+ is generically nonsingular (checked on exact rational fibers of every source, \findings{236}), so $\Psi$ is a rational
+ function on $\mathcal S$. The degree of a rational function is the degree of its pole divisor, and for a vector
+-$\mathbf v$ of rational functions $\deg[\mathbf v]=\sum_P-\min_j\ord_P(v_j)$ is the degree of the map $P\mapsto[\mathbf
+-v(P)]$ to projective space; it does not change if $\mathbf v$ is multiplied by a rational function.
++$\mathbf v$ of rational functions $\deg[\mathbf v]=\sum_{\mathfrak p}-\min_j\ord_{\mathfrak p}(v_j)$ is the degree of the map $\mathfrak p\mapsto[\mathbf
++v(\mathfrak p)]$ to projective space; it does not change if $\mathbf v$ is multiplied by a rational function.
+ 
+ \paragraph{Degree of the scale.}
+ Here $P_6$ is the scale polynomial obtained from \eqref{eq:bb-theta}, and $P_7$ the one obtained from
+@@ -536,38 +546,38 @@
+ invertibility, $\Xi\not\equiv0$.
+ 
+ \begin{lemma}[Determinant bound]\label{lem:bb-det}
+-At a place $P$ of $\mathcal S$ let $o_P=\min_{1\le j\le6}\ord_P(y_j)$ and write $\operatorname{pol}_P(\Psi)=
+-\max(0,-\ord_P\Psi)$. Then
++At a place $\mathfrak p$ of $\mathcal S$ let $o_{\mathfrak p}=\min_{1\le j\le6}\ord_{\mathfrak p}(y_j)$ and write $\operatorname{pol}_{\mathfrak p}(\Psi)=
++\max(0,-\ord_{\mathfrak p}\Psi)$. Then
+ \begin{equation}\label{eq:bb-local}
+- \operatorname{pol}_P(\Psi)\le3\bigl(\ord_P\Xi-6o_P+\max(0,-\ord_P(1-\omega_1))\bigr).
++ \operatorname{pol}_{\mathfrak p}(\Psi)\le3\bigl(\ord_{\mathfrak p}\Xi-6o_{\mathfrak p}+\max(0,-\ord_{\mathfrak p}(1-\omega_1))\bigr).
+ \end{equation}
+ Consequently $\deg\Psi\le3\bigl(6\deg[\mathbf y]+\deg\omega_1\bigr)$.
+ \end{lemma}
+ 
+ \begin{proof}
+ \emph{The adjugate estimate} (\cite[\repo{bb/round6/README.md}]{ChatGPTo14}): suppose that in bases of $\widetilde{\mathcal U}$ and
+-$\mathcal U$ that are regular at $P$, the matrices of $\widetilde{\mathcal H}$ and $\widetilde{\mathcal T}$ are
++$\mathcal U$ that are regular at $\mathfrak p$, the matrices of $\widetilde{\mathcal H}$ and $\widetilde{\mathcal T}$ are
+ regular and $\det\widetilde{\mathcal H}$ has order $r$. Then $\widetilde L$, its adjugate and its determinant
+ $\det\widetilde{\mathcal T}/\det\widetilde{\mathcal H}$ have poles of order at most $r$. A regular projection
+ onto $\widetilde{\mathcal U}$ writes $\widetilde S=M_1-M_2\widetilde L$ with $M_1,M_2$ regular, so
+-$\beta_1=\operatorname{tr}\widetilde S$ has a pole of order at most $r$ and $\beta_0=\operatorname{tr}(\widetilde
++$\mathsf t_1=\operatorname{tr}\widetilde S$ has a pole of order at most $r$ and $\mathsf t_0=\operatorname{tr}(\widetilde
+ L\widetilde S)$ at most $2r$. For $2\times2$ matrices $\operatorname{adj}\widetilde L=(\operatorname{tr}\widetilde
+ L)I-\widetilde L$, so
+ \[
+- \beta_0-\operatorname{tr}(\widetilde L)\beta_1=-\operatorname{tr}(\operatorname{adj}(\widetilde L)\widetilde S)
++ \mathsf t_0-\operatorname{tr}(\widetilde L)\mathsf t_1=-\operatorname{tr}(\operatorname{adj}(\widetilde L)\widetilde S)
+  =-\operatorname{tr}(\operatorname{adj}(\widetilde L)M_1)+\det(\widetilde L)\operatorname{tr}M_2
+ \]
+-has a pole of order at most $r$, and $\Psi=\beta_0(\beta_0-\operatorname{tr}(\widetilde L)\beta_1)+\det(\widetilde L)\beta_1^2$
++has a pole of order at most $r$, and $\Psi=\mathsf t_0(\mathsf t_0-\operatorname{tr}(\widetilde L)\mathsf t_1)+\det(\widetilde L)\mathsf t_1^2$
+ has a pole of order at most $3r$. The estimate is unchanged if both pairings undergo the same change of basis on
+ the $\mathcal U$ side, since $\widetilde L$ does not change.
+ 
+-\emph{Regular representatives.} Multiply $\mathbf y$ and $\mathbf z$ by $\pi^{-o_P}$, $\pi$ a uniformizer, so that
+-$\mathbf y$ is integral with a unit entry; the determinant becomes $\Xi_P=\pi^{-6o_P}\Xi$. If $1-\omega_1$ is
++\emph{Regular representatives.} Multiply $\mathbf y$ and $\mathbf z$ by $\pi^{-o_{\mathfrak p}}$, $\pi$ a uniformizer, so that
++$\mathbf y$ is integral with a unit entry; the determinant becomes $\Xi_{\mathfrak p}=\pi^{-6o_{\mathfrak p}}\Xi$. If $1-\omega_1$ is
+ regular then $\mathbf z$ is integral. Choose a primitive basis of the kernel of the four constraint rows and extend
+ it to a unimodular basis. The determinant is the product of the constraint minor on the complement, of order $\ge0$,
+-and the restricted derivative pairing, whose order $r$ is therefore at most $\ord_P\Xi_P$. The rows
+-$\Sigma'\mathbf v=(j^2v_{j-1})_j$ that give $\widetilde{\mathcal T}$ are integral too, so $\operatorname{pol}_P\Psi\le
+-3\ord_P\Xi_P$. If $1-\omega_1$ has a pole, note $\mathbf z=(1-\omega_1)\Sigma\mathbf y-\mathcal J\mathbf y$ with
++and the restricted derivative pairing, whose order $r$ is therefore at most $\ord_{\mathfrak p}\Xi_{\mathfrak p}$. The rows
++$\Sigma'\mathbf v=(j^2v_{j-1})_j$ that give $\widetilde{\mathcal T}$ are integral too, so $\operatorname{pol}_{\mathfrak p}\Psi\le
++3\ord_{\mathfrak p}\Xi_{\mathfrak p}$. If $1-\omega_1$ has a pole, note $\mathbf z=(1-\omega_1)\Sigma\mathbf y-\mathcal J\mathbf y$ with
+ $(\mathcal J\mathbf v)_j=jv_j$. Replace the constraints $\mathbf z,\Sigma\mathbf z$ by
+ $-\mathcal J\mathbf y$ and $\Sigma\mathbf z/(1-\omega_1)$ (same row space, determinant divided by $1-\omega_1$),
+ multiply the pairing columns of $\mathbf y$ by $1-\omega_1$ and divide those of $\mathbf z$ by it. Modulo the
+@@ -578,8 +588,8 @@
+ \]
+ the second because $\mathcal J\mathbf z=(1-\omega_1)\Sigma'\mathbf y-\mathcal J^2\mathbf y$ lies in the constraint
+ row space by the scalar rows \eqref{eq:bb-rows}. All entries are now regular and the determinant is
+-$\Xi_P/(1-\omega_1)$. This proves \eqref{eq:bb-local}. Summing over $P$, $\sum_P\ord_P\Xi=0$,
+-$\sum_P(-o_P)=\deg[\mathbf y]$ and $\sum_P\max(0,-\ord_P(1-\omega_1))=\deg\omega_1$.
++$\Xi_{\mathfrak p}/(1-\omega_1)$. This proves \eqref{eq:bb-local}. Summing over $\mathfrak p$, $\sum_{\mathfrak p}\ord_{\mathfrak p}\Xi=0$,
++$\sum_{\mathfrak p}(-o_{\mathfrak p})=\deg[\mathbf y]$ and $\sum_{\mathfrak p}\max(0,-\ord_{\mathfrak p}(1-\omega_1))=\deg\omega_1$.
+ \end{proof}
+ 
+ The first congruence was confirmed in exact arithmetic on random rational data, and both were confirmed
+@@ -626,8 +636,8 @@
+ \emph{Residual bound.} Let $Q,\mathcal G$ be the polynomials obtained from the exact reconstructions cited below, of degree at
+ most $\delta_1-1$ in $u_2$ and with the degrees in \cref{tab:bb-identity}. The polynomial $\mathcal C$ has degree
+ $\delta_2$ in $u_1$ and $\delta_1$ in $u_2$, so $\mathcal G\,\partial_{u_2}\mathcal C$ has degree at most $\deg \mathcal G+\delta_2$ in
+-$u_1$ and $\delta_1-1$ in $u_2$. At a place where $u_1,u_2$ have poles of orders $p_1,p_2$, a polynomial of
+-bidegree at most $(e,\delta_1-1)$ has a pole of order at most $ep_1+(\delta_1-1)p_2$; summing over places,
++$u_1$ and $\delta_1-1$ in $u_2$. At a place where $u_1,u_2$ have poles of orders $\ell_1,\ell_2$, a polynomial of
++bidegree at most $(e,\delta_1-1)$ has a pole of order at most $e\ell_1+(\delta_1-1)\ell_2$; summing over places,
+ \begin{equation}\label{eq:bb-residual}
+  \deg\bigl(\Psi Q-\mathcal G\,\partial_{u_2}\mathcal C\bigr)\le\deg\Psi+\delta_1\max(\deg_{u_1}Q,\ \deg \mathcal G+\delta_2)+\delta_2(\delta_1-1),
+ \end{equation}
+@@ -646,19 +656,19 @@
+ The identity for $\Ia$ was checked twice (\findings{213}; \repo{realization/checks/o14_round5_a} verified it on
+ $1336$ fibers with its own construction of $\mathcal C$, $\xi$ and $\Psi$); those for $\Ib,\IIa$ in \findings{229}
+ (\repo{realization/checks/cgpt_o14_round6_a}, \repo{realization/checks/cgpt_o14_round6_b}), with the verifier
+-itself checked in \findings{236}. The sources used larger pole bounds ($20898$ for $\Ia$ and $9p_0$ for
++itself checked in \findings{236}. The sources used larger pole bounds ($20{,}898$ for $\Ia$ and $23{,}814$ for
+ $\Ib,\IIa$); the accepted fibers exceed those bounds too.
+ \end{proof}
+ 
+ \begin{lemma}[Specialization]\label{lem:bb-specialize}
+-At every admissible source point $P$ of $\Ia$, $\Ib$ or $\IIa$, $\mathcal G(u_1(P))=0$.
++At every admissible source point $\mathfrak p$ of $\Ia$, $\Ib$ or $\IIa$, $\mathcal G(u_1(\mathfrak p))=0$.
+ \end{lemma}
+ 
+ \begin{proof}
+-At $P$ the scale is given by the generic formula (\cref{lem:src-Ia,lem:src-Ib}), the four functionals have rank four
+-and $\mathcal H$ is nonsingular (\cref{lem:bb-mutual,prop:bb-invertible}). Hence $\Psi$ is regular at $P$ and equals
++At $\mathfrak p$ the scale is given by the generic formula (\cref{lem:src-Ia,lem:src-Ib}), the four functionals have rank four
++and $\mathcal H$ is nonsingular (\cref{lem:bb-mutual,prop:bb-invertible}). Hence $\Psi$ is regular at $\mathfrak p$ and equals
+ the reflected trace of the physical data, which vanishes by \cref{prop:bb-trace}. The polynomial $Q$ is regular at
+-the affine point $P$, and $\partial_{u_2}\mathcal C(P)\ne0$. Evaluating \eqref{eq:bb-identity} at $P$ gives the
++the affine point $\mathfrak p$, and $\partial_{u_2}\mathcal C(\mathfrak p)\ne0$. Evaluating \eqref{eq:bb-identity} at $\mathfrak p$ gives the
+ claim.
+ \end{proof}
+ 
+@@ -676,11 +686,11 @@
+ \begin{aligned}
+  \mathcal G_{\Ia}&=(\Omega_2-1)^3(2\Omega_2^2+3\Omega_2+2)(36\Omega_2^6-60\Omega_2^5-39\Omega_2^4+20\Omega_2^3+321\Omega_2^2
+  -470\Omega_2+200)^2\Phi_{422},\\
+- \mathcal G_{\Ib}&=(\chi-1)^2R_{30}^2R_{12}\Phi_{2335},\qquad
+- \mathcal G_{\IIa}=(\varkappa-1)^4(6\varkappa^2-15\varkappa+10)^3R_9^2R_{12}\Phi_{2301},
++ \mathcal G_{\Ib}&=(\chi-1)^2(\Phi^0_{30})^2\Phi^0_{12}\Phi_{2335},\qquad
++ \mathcal G_{\IIa}=(\varkappa-1)^4(6\varkappa^2-15\varkappa+10)^3(\Phi^0_9)^2\Phi^0_{12}\Phi_{2301},
+ \end{aligned}
+ \]
+-where $\Phi_d$ is irreducible over $\Q$ of degree $d$ and $R_d$ is the irreducible factor of degree $d$ of
++where $\Phi_d$ is irreducible over $\Q$ of degree $d$ and $\Phi^0_d$ is the irreducible factor of degree $d$ of
+ $\operatorname{Res}_{\Omega_2}(P_6|_{\xi=0},P_7|_{\xi=0})$. Irreducibility of each $\Phi_d$ was proved by
+ intersecting the sets of factor degrees of its full-degree squarefree reductions modulo several primes, and again
+ by a factorization over $\Q$ (\findings{213}, \findings{229}). We exclude every factor.
+@@ -688,18 +698,18 @@
+ \emph{Guard factors.} The factors $\Omega_2-1$, $\chi-1$, $\varkappa-1$ and $6\varkappa^2-15\varkappa+10$ violate the
+ guards of the source (\cref{lem:src-Ia}; the excluded base factors of \cref{lem:src-Ib}).
+ 
+-\emph{Small $\Ia$ factors.} At an admissible point, $\partial_{\Omega_1}\mathcal C\ne0$, so $\Omega_2-\Omega_2(P)$
+-is a uniformizer. If the base factor has order $e$ in $\mathcal G$ and $\Psi(P)=0$, then $\ord_PQ=e-\ord_P\Psi<e$. For the
+-quadratic ($e=1$) this requires $Q(P)\ne0$; for the sextic ($e=2$) it requires $Q(P)\ne0$ or
+-$Q^\sharp(P)\ne0$, where $Q^\sharp=\partial_{\Omega_1}\mathcal C\,\partial_{\Omega_2}Q-\partial_{\Omega_2}\mathcal
++\emph{Small $\Ia$ factors.} At an admissible point, $\partial_{\Omega_1}\mathcal C\ne0$, so $\Omega_2-\Omega_2(\mathfrak p)$
++is a uniformizer. If the base factor has order $e$ in $\mathcal G$ and $\Psi(\mathfrak p)=0$, then $\ord_{\mathfrak p}Q=e-\ord_{\mathfrak p}\Psi<e$. For the
++quadratic ($e=1$) this requires $Q(\mathfrak p)\ne0$; for the sextic ($e=2$) it requires $Q(\mathfrak p)\ne0$ or
++$Q^\sharp(\mathfrak p)\ne0$, where $Q^\sharp=\partial_{\Omega_1}\mathcal C\,\partial_{\Omega_2}Q-\partial_{\Omega_2}\mathcal
+ C\,\partial_{\Omega_1}Q$ is $\partial_{\Omega_1}\mathcal C$ times the derivative of $Q$ along the curve. With
+ $g_0=\Omega_1(\Omega_1-1)(\Omega_1-\Omega_2)\,\mathfrak a\,(\partial_{\Omega_1}\mathcal C)^2$, where $\mathfrak a$ is
+ the numerator of the scale formula, nonzero at every admissible point, an exact computation in each number field
+ modulo $\mathcal C$ gives $g_0Q\equiv0$ (quadratic) and $g_0Q\equiv g_0Q^\sharp\equiv0$ (sextic). So no admissible
+ point lies above these factors (\cite[\repo{round5.md}]{ChatGPTo14}; \findings{213}).
+ 
+-\emph{Zero-scale factors.} Above each $R_d$ the linear gcd of $P_6|_{\xi=0}$ and $P_7|_{\xi=0}$ divides $\mathcal C$
+-(to the second power for $d=12$, where it also divides the two linear scale coefficients), so the node above $R_d$
++\emph{Zero-scale factors.} Above each $\Phi^0_d$ the linear gcd of $P_6|_{\xi=0}$ and $P_7|_{\xi=0}$ divides $\mathcal C$
++(to the second power for $d=12$, where it also divides the two linear scale coefficients), so the node above $\Phi^0_d$
+ carries a forced zero scale. At a simple place the first scale polynomial keeps degree six and the full scale gcd is
+ $\xi^e$ ($e=2$ for $d=12$, else $1$), so no nonzero scale exists; the other nodes of the fiber have a linear scale
+ gcd and a unit $\Psi$ (\cite[\repo{bb/round6/README.md}]{ChatGPTo14}; \findings{229}).
+@@ -769,7 +779,8 @@
+ node is $\varkappa=-(8\chi^3-36\chi^2+49\chi-21)/7$, and $X=\xi\chi$ is a root of $K/t$. The pairs $(\chi,X)$ form one Galois orbit:
+ $\mathbb L=\Q(\chi,X)$ has degree $24$. The candidate planes of the three cases of
+ \repo{realization/one_more/order14_proof5/NOTES.md}, Section 6, are parametrized by the roots of polynomials over $\mathbb L$
+-of degrees $2$, $3$ and $8$ (squarefree parts), giving $48+72+144=264$ points. All linear algebra is done exactly in
++of degrees $2$, $3$ and $6$ (squarefree parts; the third is the squarefree part of a polynomial of degree $8$),
++giving $48+72+144=264$ points. All linear algebra is done exactly in
+ the finite algebras $\mathbb L[x]/(g_0)$ with $g_0$ squarefree, using only unit pivots and splitting the algebra at a zero
+ divisor; then every rank, kernel and gcd is the same at all points of the algebra, and each failed test is witnessed
+ by a unit. Tests A, B and P fail at all $264$ points (\repo{realization/one_more/order14_gamma_p4/NOTES.md};
+@@ -784,21 +795,21 @@
+ \end{proposition}
+ 
+ \begin{proof}[Computation]
+-In the unit variable put $q=t(t-1)(t-\frac12)(t-\varkappa)$ and $\mathcal U=\spn\{J^2q,(t^2-\sigma_1t+\sigma_2)q\}$,
++In the unit variable put $q=t(t-1)(t-\frac12)(t-\varkappa)$ and $\mathcal U=\spn\{J^2q,(t-\varsigma_1)(t-\varsigma_2)q\}$,
+ with $\varkappa(\varkappa-1)(18\varkappa^3-39\varkappa^2+25\varkappa-3)\ne0$. The five-by-five minors of the rows of $J^2q$, $tJ^2q$,
+-$J^3q$, $(t^2-\sigma_1t+\sigma_2)Jq$ and $t(t^2-\sigma_1t+\sigma_2)q$ must vanish, since the polynomial image of
+-$T_7(12)$ has dimension five and contains $K$. For $\sigma_2=0$ the resulting ideal contains $1$; otherwise
+-$\sigma_2=p_2(\varkappa)/p_0(\varkappa)$ and $\sigma_1=p_1(\varkappa)/p_0(\varkappa)$ with explicit polynomials and $\gcd(p_0,p_2)=1$. Adding
+-the physical $K(\xi t)/\xi$ and taking six-row minors and resultants in $\xi$ leaves, apart from factors of $p_2$, one
+-irreducible factor $R(\varkappa)$ of degree $66$. At $p=1\,000\,039$, $R$ has the simple root $794614$; every
++$J^3q$, $(t-\varsigma_1)(t-\varsigma_2)Jq$ and $t(t-\varsigma_1)(t-\varsigma_2)q$ must vanish, since the polynomial image of
++$T_7(12)$ has dimension five and contains $K$. For $\varsigma_1\varsigma_2=0$ the resulting ideal contains $1$; otherwise
++$\varsigma_1\varsigma_2=w_2(\varkappa)/w_0(\varkappa)$ and $\varsigma_1+\varsigma_2=w_1(\varkappa)/w_0(\varkappa)$ with explicit polynomials $w_i$ and $\gcd(w_0,w_2)=1$. Adding
++the physical $K(\xi t)/\xi$ and taking six-row minors and resultants in $\xi$ leaves, apart from factors of $w_2$, one
++irreducible factor $\mathcal R(\varkappa)$ of degree $66$. At $p=1\,000\,039$, $\mathcal R$ has the simple root $794614$; every
+ characteristic-zero candidate embeds over its Hensel lift, where one minor keeps full degree in $\xi$, so the scale
+ is integral with forced residue $228351$. There the ranks of $\mathcal U$ and of the image of $T_7(12)$ are maximal
+ (unit minors), and tests A, B and P fail: test A by a rank-four minor, test B because the quadratic in the bridge
+ node is coprime to the relevant minors, test P because $K/t$ is coprime to the three-row minors. A vanishing in
+ characteristic zero would reduce to a vanishing at the place, so the failures hold in characteristic zero
+ (\cite[\repo{bb/gb/README.md}]{ChatGPTo14}; \findings{239}). Checked twice: \repo{realization/checks/o14_gamma_gb_a}
+-($R$ recomputed from a different minor, irreducible by factorization and Rabin's test) and
+-\repo{realization/checks/o14_gamma_gb_b} (own derivation with Gr\"obner bases over $\Q$; the $\sigma_2=0$ ideal is
+-$(1)$, the same $R$ and no other factor; the same failures at two further places).
++($\mathcal R$ recomputed from a different minor, irreducible by factorization and Rabin's test) and
++\repo{realization/checks/o14_gamma_gb_b} (own derivation with Gr\"obner bases over $\Q$; the ideal for $\varsigma_1\varsigma_2=0$ is
++$(1)$, the same $\mathcal R$ and no other factor; the same failures at two further places).
+ \end{proof}
+ \endgroup
+--- before/sec7_iib.tex	2026-12-14 06:03:16
++++ ../../sections/sec7_iib.tex	2026-12-14 06:28:26
+@@ -17,14 +17,14 @@
+ We keep the notation of \cref{sec:bb}. In this section, $\varkappa$ and $\chi$ are the normalized opening
+ coordinates of the source end (the node at stage $6$ and the beta node, in units of $\xi$, as in
+ \cref{sec:set-first}), and $\nu_1,\dots,\nu_6$ are the primitive normalized moments, polynomials in
+-$(\varkappa,\chi)$: with $\psi_j=(\varkappa^{j-1}-\varkappa^2(6\varkappa^2-15\varkappa+10))/(\varkappa-1)$, $\alpha_1=1$, $\beta_1=0$,
+-$\alpha_{j+1}=\chi\alpha_j$, $\beta_{j+1}=\chi\beta_j+\psi_j$ and $\Lambda(v)=4v_6-(9+6\varkappa)v_5+(5+15\varkappa)v_4-10\varkappa v_3$, we have
+-$\nu_j=\alpha_j\Lambda(\beta)-\beta_j\Lambda(\alpha)$. The cubic $\mathcal E(\Omega_2)=\sum_{i=0}^3\mathcal E_i\Omega_2^i$ and the
++$(\varkappa,\chi)$: with $\psi_j=(\varkappa^{j-1}-\varkappa^2(6\varkappa^2-15\varkappa+10))/(\varkappa-1)$, $\mathsf a_1=1$, $\mathsf b_1=0$,
++$\mathsf a_{j+1}=\chi\mathsf a_j$, $\mathsf b_{j+1}=\chi\mathsf b_j+\psi_j$ and $\Lambda(v)=4v_6-(9+6\varkappa)v_5+(5+15\varkappa)v_4-10\varkappa v_3$, we have
++$\nu_j=\mathsf a_j\Lambda(\mathsf b)-\mathsf b_j\Lambda(\mathsf a)$. The cubic $\mathcal E(\Omega_2)=\sum_{i=0}^3\mathcal E_i\Omega_2^i$ and the
+ denominator $\upsilon$ are those of \cref{lem:src-IIb}, and $\Delta=\varkappa(6\chi^2-15\chi+10)-4\chi^3+9\chi^2-5\chi$
+ is the pure-direction factor: modulo $\Delta$ the moments are geometric, $\nu_j\equiv\chi^{j-1}\nu_1$. All divisors
+-are on $\mathcal S$ and count conjugate places separately; $\ord_P$ is the order at a place $P$ and
+-$\operatorname{pol}_P(\Psi)=\max(0,-\ord_P\Psi)$. The sequences $\psi_j,\alpha_j,\beta_j$, the form $\Lambda$, the
+-integers $\ell_P,k_P$ of \cref{lem:iib-local}, and the symbols $m$, $\mathcal A$, $\widehat L$, $g_*$, $r_0$, $s$
++are on $\mathcal S$ and count conjugate places separately; $\ord_{\mathfrak p}$ is the order at a place $\mathfrak p$ and
++$\operatorname{pol}_{\mathfrak p}(\Psi)=\max(0,-\ord_{\mathfrak p}\Psi)$. The sequences $\psi_j,\mathsf a_j,\mathsf b_j$, the form $\Lambda$, the
++integers $\ell_{\mathfrak p},k_{\mathfrak p}$ of \cref{lem:iib-local}, and the symbols $m$, $\mathcal A$, $\widehat L$, $g_*$, $r_0$, $s$
+ of the proofs in \cref{sec:iib-zeros} are local to this section.
+ 
+ By \cref{lem:src-IIb} every admissible source point is a point of $\mathcal S$ at which $\Psi$ is regular and, by
+@@ -34,17 +34,17 @@
+ \subsection{An upper bound from a principal divisor}\label{sec:iib-upper}
+ 
+ \begin{lemma}[Local rules]\label{lem:iib-local}
+-To each place $P$ of $\mathcal S$ we can attach integers $\ell_P,k_P$ with
++To each place $\mathfrak p$ of $\mathcal S$ we can attach integers $\ell_{\mathfrak p},k_{\mathfrak p}$ with
+ \begin{equation}\label{eq:iib-local}
+- 3\ord_P\Xi-\operatorname{pol}_P(\Psi)\ \ge\ 3\ell_P-k_P ,
++ 3\ord_{\mathfrak p}\Xi-\operatorname{pol}_{\mathfrak p}(\Psi)\ \ge\ 3\ell_{\mathfrak p}-k_{\mathfrak p} ,
+ \end{equation}
+-as follows. (i) In general, $\ell_P=6o_P-\max(0,-\ord_P(1-\omega_1))$ and $k_P=0$, with $o_P$ as in
+-\cref{lem:bb-det}. (ii) If $1-\omega_1$ and $\sigma$ are regular and $\xi\Omega_2$ has a pole, $2(-\ord_P(\xi\Omega_2))$
+-may be added to $\ell_P$. (iii) If $o_P\ge0$, $1-\omega_1$ is regular and $\mathbf z$ is congruent to a multiple of
+-$\mathbf y$ modulo $\pi^l$, one may take $\ell_P=3l$, $k_P=0$. (iv) If $\ord_P\Xi$ and $\ord_P\Psi$ are known,
+-one may take $\ell_P=\ord_P\Xi$ and $k_P=\operatorname{pol}_P(\Psi)$. Then
++as follows. (i) In general, $\ell_{\mathfrak p}=6o_{\mathfrak p}-\max(0,-\ord_{\mathfrak p}(1-\omega_1))$ and $k_{\mathfrak p}=0$, with $o_{\mathfrak p}$ as in
++\cref{lem:bb-det}. (ii) If $1-\omega_1$ and $\sigma$ are regular and $\xi\Omega_2$ has a pole, $2(-\ord_{\mathfrak p}(\xi\Omega_2))$
++may be added to $\ell_{\mathfrak p}$. (iii) If $o_{\mathfrak p}\ge0$, $1-\omega_1$ is regular and $\mathbf z$ is congruent to a multiple of
++$\mathbf y$ modulo $\pi^l$, one may take $\ell_{\mathfrak p}=3l$, $k_{\mathfrak p}=0$. (iv) If $\ord_{\mathfrak p}\Xi$ and $\ord_{\mathfrak p}\Psi$ are known,
++one may take $\ell_{\mathfrak p}=\ord_{\mathfrak p}\Xi$ and $k_{\mathfrak p}=\operatorname{pol}_{\mathfrak p}(\Psi)$. Then
+ \begin{equation}\label{eq:iib-sum}
+- \deg\Psi\le\sum_Pk_P-3\sum_P\ell_P .
++ \deg\Psi\le\sum_{\mathfrak p}k_{\mathfrak p}-3\sum_{\mathfrak p}\ell_{\mathfrak p} .
+ \end{equation}
+ \end{lemma}
+ 
+@@ -58,19 +58,19 @@
+ the saving. For (iii), subtract the multiple of $\mathbf y$ from $\mathbf z$ and divide the new second vector by
+ $\pi^l$; this removes $\pi^{3l}$ from $\Xi$ (three rows depend on $\mathbf z$) and leaves $\widetilde L$ unchanged.
+ Rule (iv) is trivial. For \eqref{eq:iib-sum}, sum \eqref{eq:iib-local} over all places and use
+-$\sum_P\ord_P\Xi=0$. These rules are from \cite[\repo{bb/round9/README.md}]{ChatGPTo14} and
++$\sum_{\mathfrak p}\ord_{\mathfrak p}\Xi=0$. These rules are from \cite[\repo{bb/round9/README.md}]{ChatGPTo14} and
+ \cite[\repo{bb/round10/README.md}]{ChatGPTo14}; a further two-order saving at poles of $\sigma$ is proved in
+ \cite[\repo{bb/round10/recurrence.md}]{ChatGPTo14}. Savings are never added on one branch unless a single change of
+ basis realizes them together.
+ \end{proof}
+ 
+-At a place where nothing special happens, rule (i) gives $\ell_P=k_P=0$. The work is to list every place where
+-something special can happen and to find $\ell_P,k_P$ there.
++At a place where nothing special happens, rule (i) gives $\ell_{\mathfrak p}=k_{\mathfrak p}=0$. The work is to list every place where
++something special can happen and to find $\ell_{\mathfrak p},k_{\mathfrak p}$ there.
+ 
+ \begin{lemma}[Special places]\label{lem:iib-special}
+ There is a finite list of places of $\mathcal S$, given in \cref{tab:iib-special} by groups, with values
+-$\ell_P,k_P$ satisfying \eqref{eq:iib-local}, such that at every other place $\ell_P=k_P=0$ is valid. The
+-totals are $\sum\ell_P=-4883$ and $\sum k_P=108$.
++$\ell_{\mathfrak p},k_{\mathfrak p}$ satisfying \eqref{eq:iib-local}, such that at every other place $\ell_{\mathfrak p}=k_{\mathfrak p}=0$ is valid. The
++totals are $\sum\ell_{\mathfrak p}=-4883$ and $\sum k_{\mathfrak p}=108$.
+ \end{lemma}
+ 
+ \begin{table}[htbp]
+@@ -79,7 +79,7 @@
+ (\cite[\repo{bb/round10/checks.log}]{ChatGPTo14}).}\label{tab:iib-special}
+ \begin{tabular}{p{0.66\textwidth}rr}
+ \toprule
+-Group & $\sum\ell_P$ & $\sum k_P$\\
++Group & $\sum\ell_{\mathfrak p}$ & $\sum k_{\mathfrak p}$\\
+ \midrule
+ Newton-polygon groups ($34$ branch computations on $\mathcal C_{\IIb}$) & $168$ & $54$\\
+ Origin group ($32$ branches over a degree-$16$ factor, $\ord\Xi\ge36$) & $1152$ & $0$\\
+@@ -113,17 +113,18 @@
+ $\mathcal E(\Omega_2)=0$ with a unit leading coefficient makes $\Omega_2$ integral; its listed orders sum to zero.
+ Then $\upsilon$, a polynomial in $\varkappa,\chi,\Omega_2$, has listed orders summing to zero, so $\Omega_1,\sigma,\varphi$
+ are regular off the list, and the listed orders of $\Omega_1$ sum to zero. (4) Off the list the leading coefficient
+-$2\Omega_2\Omega_1\theta_6\nu_6$ of the row-$2$ scale polynomial is a unit, so $\xi$ is integral; its listed orders sum
++$2\Omega_2\Omega_1\theta_6\nu_6$ of the scale polynomial $P_6$ is a unit (with $\nu_0$ taken from row~$2$ of
++\eqref{eq:bb-rows}, whose coefficient $2\Omega_2\Omega_1$ of $\nu_0$ is cleared), so $\xi$ is integral; its listed orders sum
+ to zero. (5) The listed orders of $\Delta$ sum to $-264$. At its other zeros $\upsilon$ and
+ $\Omega_2\Omega_1\xi\chi\nu_6$ are units, and modulo $\Delta$ one has $\nu_j\equiv\chi^{j-1}\nu_1$,
+ $\Omega_1\equiv\chi$, $\sigma\equiv2$, $\varphi\equiv0$ and $\nu_0\equiv\nu_1/\chi$, which make $\mathbf z\equiv0$;
+-rule (iii) gives three units of $\ell_P$ per order of $\Delta$, $792$ in all. At every remaining place all these
+-functions and $1-\omega_1$ are units or regular and $o_P=0$, so rule (i) gives $\ell_P=k_P=0$.
++rule (iii) gives three units of $\ell_{\mathfrak p}$ per order of $\Delta$, $792$ in all. At every remaining place all these
++functions and $1-\omega_1$ are units or regular and $o_{\mathfrak p}=0$, so rule (i) gives $\ell_{\mathfrak p}=k_{\mathfrak p}=0$.
+ 
+ Checked twice in \findings{240}: \repo{realization/checks/cgpt_o14_round10_a} reran every target and, since column
+ sums cannot detect an overstated multiplicity, computed the intersection multiplicities with $\mathcal E_3$ and
+-$\Delta$ modulo primes; \repo{realization/checks/cgpt_o14_round10_b} recomputed $64$ of the $78$ Newton groups exactly
+-with its own determinant and trace, $11$ more modulo primes, and recomputed $\sum\ell_P=-4883$, $\sum k_P=108$. The
++$\Delta$ modulo primes; \repo{realization/checks/cgpt_o14_round10_b} recomputed $64$ of the $78$ Newton branch records exactly
++with its own determinant and trace, $11$ more modulo primes, and recomputed $\sum\ell_{\mathfrak p}=-4883$, $\sum k_{\mathfrak p}=108$. The
+ groups not recomputed exactly there, and the multiplicities of the recurrence families, were recomputed exactly in
+ \findings{246} (\repo{realization/checks/o14_qi_B2}), which also corrected a coefficient in
+ \cite[\repo{bb/round10/recurrence.md}]{ChatGPTo14} without changing a count.
+--- before/sec8_verification.tex	2026-12-14 06:03:30
++++ ../../sections/sec8_verification.tex	2026-12-14 06:28:57
+@@ -17,14 +17,23 @@
+   polynomial identities. A certificate is an identity such as
+   $1=\sum_i m_if_i$, or a membership $g^k\in I$. Once it is computed, checking
+   it means only multiplying and adding polynomials.
+-\item \emph{Computation modulo a prime, used as a bound}. If a polynomial with
+-  coefficients in $\Z_{(p)}$ keeps its degree under reduction modulo $p$, then
+-  the degree of a gcd over $\Q$ is at most the degree of the gcd of the
+-  reductions. In the same way, a rank or a dimension computed modulo $p$
+-  bounds the rank over $\Q$ from below, or the dimension of a quotient ring
+-  from above. We use a computation modulo $p$ in a proof only in such a
+-  direction, and only after checking that the reduction is defined and keeps
+-  the relevant degrees.
++\item \emph{Computation modulo a prime, used as a bound}. Reduction modulo $p$
++  can only lower the rank of a matrix with entries in $\Z_{(p)}$, so a rank
++  computed modulo $p$ bounds the rank over $\Q$ from below; this is how the
++  Macaulay matrices of \cref{sec:ab} are used. If two polynomials with
++  coefficients in $\Z_{(p)}$ have nonzero reductions and the leading
++  coefficient of one of them is a unit, then the degree of their gcd over $\Q$
++  is at most the degree of the gcd of the reductions. A dimension of a quotient
++  ring computed modulo $p$ does not in general bound the dimension over $\Q$:
++  $\Q[x]/(px-1)$ has dimension one, while $\mathbb F_p[x]/(px-1)=0$. Such bounds
++  hold for the Hilbert function of a homogeneous ideal, in each degree
++  (\findings{178}), and for an ideal whose scheme is shown to be finite over
++  $\Z_{(p)}$, which needs an argument that excludes points at infinity.
++  The proof uses a dimension computed modulo $p$ only once, in
++  \cref{thm:branch1cert}, where properness over $\Z_{(p)}$ is proved and the
++  multiplicity at $\zeta=\infty$ is accounted for. We use a computation modulo
++  $p$ in a proof only in these directions, and only after checking that the
++  reduction is defined and keeps the relevant degrees.
+ \item \emph{Computation modulo a prime, lifted by Hensel's lemma}. A solution
+   modulo $p$ of a square polynomial system with $p$-integral coefficients at
+   which the Jacobian determinant is a unit lifts to a unique solution over an
+@@ -58,12 +67,13 @@
+ and SymPy. Each check wrote a record (\texttt{CHECK.md}) with a verdict for every
+ statement, the programs it used, its logs and positive controls: runs on inputs
+ where the expected answer is known, to show that a negative answer is not an
+-artifact of the program. The 60 check folders are listed in \cref{app:cases}.
++artifact of the program. \Cref{app:cases} lists the 58 check folders of the
++steps of the proof; a few further folders, which check quoted inputs, are cited
++where those inputs are used.
+ 
+ Every case of \cref{sec:cases} was checked twice, and so were the shortened
+-arguments used in this note (\findings{253}--\findings{256}).
+-% TODO(supervisor): add the second exact check of the A2 endpoint orders 240
+-% and 833 when it reports.
++arguments used in this note (\findings{253}--\findings{256}), and the A2
++endpoint orders 240 and 833 (\findings{257}).
+ The proof also quotes results from earlier notes: the lemmas of
+ \cite{shortproofs}, the opening classification, and computations made for
+ earlier versions of the case split. An inventory of these quoted inputs
+@@ -71,6 +81,7 @@
+ had not been checked twice. All 24 have since been checked twice
+ (\findings{241}, \findings{242}, \findings{244}--\findings{249},
+ \findings{251}, \findings{252}).
++% TODO(supervisor): finding 5, four steps pending second exact checks
+ 
+ \subsection{Errors found by the checks}
+ 
+@@ -84,8 +95,8 @@
+   its own data (\cref{sec:set-first}; \findings{241}).
+ \item In the rank argument for the second-level columns (\cref{prop:rank6}), five coefficient
+   rows were said to be always invertible. Their determinant is a nonzero
+-  multiple of $s+1$, where $s$ is the parameter of that argument, so the claim
+-  fails at $s=-1$. That value is excluded by an earlier step, so only the
++  multiple of $z+1$, where $z$ is the parameter of that argument, so the claim
++  fails at $z=-1$. That value is excluded by an earlier step, so only the
+   statement changes (\repo{realization/checks/o14_casesplit_a}).
+ \item In a recurrence that describes the $\IIb$--$\IIb$ data, one coefficient
+   in the first row was wrong in the text. None of the counts changes
