@@ -1,0 +1,22 @@
+(a) d=7: (f_d, t^1) satisfies all eight identically: True; (t^1, f_d): forms = [0, 0, 0, 0, 0, 0, 0, 0]; coupling(f_d,t^1) = 0
+(a) d=8: (f_d, t^2) satisfies all eight identically: True; (t^2, f_d): forms = [0, 0, 0, 0, 0, 0, 0, 0]; coupling(f_d,t^2) = 0
+(a) d=9: (f_d, t^3) satisfies all eight identically: True; (t^3, f_d): forms = [0, 0, 0, 0, 0, 0, 0, 0]; coupling(f_d,t^3) = 0
+(a) d=10: (f_d, t^4) satisfies all eight identically: True; (t^4, f_d): forms = [0, 0, 0, 0, 0, 0, 0, 0]; coupling(f_d,t^4) = 0
+(a) d=11: (f_d, t^5) satisfies all eight identically: True; (t^5, f_d): forms = [0, 0, 0, 0, 0, 0, 0, 0]; coupling(f_d,t^5) = 0
+(a) PASS: True
+(b) m=1: pi = [1, -14, 56, -84, 42]; gcd of 5x5 minors (l-powers removed) = (l - 1)**3*(674817*l**12 - 4723719*l**11 + 14996982*l**10 - 28549950*l**9 + 36296975*l**8 - 32473012*l**7 + 20973744*l**6 - 9863392*l**5 + 3357200*l**4 - 808500*l**3 + 131208*l**2 - 12936*l + 588)  [degree 15, expected 15]
+(b) m=2: pi = [0, 1, -7, 14, -42/5]; gcd of 5x5 minors (l-powers removed) = 429429*l**10 - 2642640*l**9 + 7172880*l**8 - 11291280*l**7 + 11397540*l**6 - 7696304*l**5 + 3515820*l**4 - 1071840*l**3 + 208740*l**2 - 23520*l + 1176  [degree 10, expected 10]
+(b) m=3: pi = [0, 0, 1, -7/2, 14/5]; gcd of 5x5 minors (l-powers removed) = 1001*l**5 - 2860*l**4 + 3080*l**3 - 1540*l**2 + 350*l - 28  [degree 5, expected 5]
+(b) m=4: pi = [0, 0, 0, 1, -7/5]; gcd of 5x5 minors (l-powers removed) = 1  [degree 0, expected 0]
+(c) 4x4 minors of the 5x4 coefficient matrix of the central columns for f = t + a t^2 + b t^3:
+      l**2*(a**2*l + 2*a - 3*b*l)/72
+      b*l**2*(a*l + 5)/120
+      b*l**2*(a + b*l)/80
+      b*l*(5*a**2*l + 3*a*b*l**2 + a - 9*b*l)/720
+      b*(5*a**3*l**2 + 3*a**2*b*l**3 + 5*a**2*l - 18*a*b*l**2 - a - 9*b**2*l**3 - 21*b*l)/720
+(c) solutions (a, b): [{a: 0, b: 0}, {a: -5/l, b: 5/l**2}, {a: -2/l, b: 0}]
+(c) degree-3 analogue of the lem:depshapes recurrence (c = (3-1)(3+2) = 10): pi = {1: 1, 2: -5, 3: 5}, next factor at i=3: 0
+(c) check (t-l)(tf - 2Jf) - 10 J^2 f = 0 for f = t - 5t^2/l + 5t^3/l^2: True
+(d) cubic shape f = l^2 t - 5 l t^2 + 5 t^3: gcd of the 5x5 minors of the eight equations in g = l**6*(2*l - 1)*(66*l**4 - 132*l**3 + 84*l**2 - 18*l + 1)
+(d) gcd of the 4x4 minors = l**2
+(d) theta_4 factorization over Q: (1, [(66*l**4 - 132*l**3 + 84*l**2 - 18*l + 1, 1)]); theta_4(1-l) - theta_4(l) = 0

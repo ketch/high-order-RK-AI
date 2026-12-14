@@ -1,0 +1,24 @@
+s-adic precision: s^0 .. s^11
+section satisfies the eight equations identically in lambda_0: True
+s = f4 (minus its section value); seven rows solved: all but form 4; 7x7 block determinant = l**4/1448652673568471702747480064000000000 (value at 1/2: 1/23178442777095547243959681024000000000)
+seven solved rows vanish through s^11: True
+all coordinate coefficients regular at lambda_0 = 1/2: True
+phi_j = coefficient of s^j of the remaining form: zero identically for j < 5
+  phi_5: ord at 1/2 = 1; numerator factors (deg, mult): [(1, 1)]; linear/quadratic factors: [(2*l - 1, 1)]
+  phi_6: ord at 1/2 = 0; numerator factors (deg, mult): [(1, 1)]; linear/quadratic factors: [(104*l - 77, 1)]
+  phi_7: ord at 1/2 = 0; numerator factors (deg, mult): [(2, 1)]; linear/quadratic factors: [(184*l**2 - 127*l - 20, 1)]
+  phi_8: ord at 1/2 = 0; numerator factors (deg, mult): [(3, 1)]; linear/quadratic factors: []
+  phi_9: ord at 1/2 = 0; numerator factors (deg, mult): [(4, 1)]; linear/quadratic factors: []
+  phi_10: ord at 1/2 = 0; numerator factors (deg, mult): [(5, 1)]; linear/quadratic factors: []
+  phi_11: ord at 1/2 = 0; numerator factors (deg, mult): [(6, 1)]; linear/quadratic factors: []
+Newton polygon points (ord_tau, ord_s) of psi: [(1, 0), (0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (0, 6)]
+psi(tau, 0) = phi_5(1/2 + tau) has order 1 in tau
+precision on the branch: s^0 .. s^6
+branch: tau(s) = lambda_0 - 1/2 = ['0', '5/4', '-27/8', '693/80', '-15867/800', '288773/8000', '2550213/80000'] ... ; ord_s tau = 1
+eight forms along the branch vanish through s^6: True
+orders in s: f_1 4, f_2 3, f_3 2, f_4 1; g_5 - 1001/5: 1
+ord_s f_1 f_5 g_1 g_5 = 4 (finite => branch not in f_1f_5g_1g_5 = 0, so it lies on X)
+ord_s Q_L on the branch = None; leading coefficient None
+ord_s Q_R on the branch = 0
+ord_s pair(Jf, g) = 5
+Q_L on the section (t^5, g_11) as a function of lambda_0: 0

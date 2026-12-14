@@ -17,7 +17,7 @@ Updated 2026-12-13 evening.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 258
+## Next FINDINGS number: 259
 
 ## Records (explicit, classical order; all exact from order 28 to 41)
 88, 94, 100, 107, 115, 122, 131, 140, 147, 157, 166, 172, 180, 187 at orders 28-41 (FINDINGS 190, 191, 219, 221, 224,
@@ -25,17 +25,13 @@ Updated 2026-12-13 evening.
 
 ## Running agents and what to do when they report
 - **Order-14 write-up (2026-12-14, user: "write it with the simplifications").** LaTeX note `writeup/order14/`
-  (main `order14.tex`, `macros.tex`, rules for drafters `drafting/DRAFTING.md`). Supervisor writes sec1 (done, draft),
-  sec8 verification and appendix A. Running, as background agents:
-  - checks of ChatGPT's simplifications (`cgpt/order14-24/simplifications/README.md`), two each:
-    `realization/checks/o14_simpl_branch2_{a,b}` (branch 2: Newton-polygon bound + Hensel lift of 1728 points),
-    `o14_simpl_bb_{a,b}` (nine B-B pairs, uniform scale/trace bounds), `o14_simpl_misc_{a,b}` (IIb count 14757,
-    ...: DONE, FINDINGS 253), and `o14_simpl_d4_b` (second check of the type-B part of the shorter d_4 = 4 route);
-  - drafters: part1 sec2_setting, part2 sec3_ab + sec4_aa_ranks, part3 sec5_aa_curves, part4 sec6_bb + sec7_iib
-    (notes in `writeup/order14/drafting/partN/`).
-  When they report: record the simplification checks in FINDINGS 253+ (only if both checks of a group pass);
-  merge symbols into a notation table; compile; review every number against checks; commit the note only with the
-  simplifications it uses checked twice.
+  (63 pages, compiles clean; not yet committed). All ChatGPT shortenings checked twice (FINDINGS 253-256), A2
+  endpoint orders checked twice exactly (257). Referee review done (`drafting/review/REVIEW.md`, 30 findings, none
+  breaks the proof). Running: revision agent applying the findings (`drafting/revision1/`), and second exact checks
+  for the four steps of finding 5 (`realization/checks/o14_sec8_second`, `o14_aac_charges_second`,
+  `o14_iib_special_second`). When they report: FINDINGS 258+, resolve the sec8 TODO for finding 5, compile,
+  commit the note (sections, macros, bib, drafting notes; not PDFs/build dirs). Open question to the user: add
+  `cgpt/order14-24/` to the public repository? (the note cites it as \cite{ChatGPTo14}).
 - **Order 14 / 24 stages:** every case excluded and checked twice (FINDINGS 208-240, 243); all quoted inputs Q1-Q24 of
   `realization/checks/o14_quoted_inputs/INVENTORY.md` checked twice (FINDINGS 241, 242, 244-249, 251, 252).
   Corrections for ChatGPT collected in FINDINGS 239-252 (not yet sent; ask the user).

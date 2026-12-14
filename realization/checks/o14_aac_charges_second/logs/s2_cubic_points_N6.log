@@ -1,0 +1,31 @@
+working precision: tau^0 .. tau^5
+=== node lambda_0 = 1/2 (field degree 1) ===
+rank of the 8x5 system in g at f*: 4; kernel dimension 1
+f* = [1, -10, 20, 0, 0]
+g* (normalized g_1 = 1) = [1, -18, 84, -132, 66]
+nonzero coefficients of g*: [1, 2, 3, 4, 5]; f*_4 = f*_5 = 0: True
+eight forms at the point all zero: True
+coupling pair(Jf*, g*) = 1/630
+Q_L at the point = 0; Q_R = 1/1011841569659289600
+rank of the 8x8 Jacobian in (f_2..f_5, g_j (j != 1)): 8
+branch residual: every form zero through tau^5: True
+ord_tau Q_L = 2 (leading coefficient -1711/39768472452417162854400)
+ord_tau Q_R = 0
+ord_tau f_5 = 1 (leading -40040/61); ord_tau f_4 = 1
+ord_tau f_1 f_5 g_1 g_5 = 1  (finite => the branch is not contained in f_1f_5g_1g_5 = 0)
+ord_tau pair(Jf, g) = 0
+=== node theta_4(lambda_0) = 0, lambda_0 = a (field degree 4) ===
+rank of the 8x5 system in g at f*: 4; kernel dimension 1
+f* = [(1*a^0), (-90*a^0 + 420*a^1 + -660*a^2 + 330*a^3), (1200*a^0 + -6900*a^1 + 11550*a^2 + -5940*a^3), 0, 0]
+g* (normalized g_1 = 1) = [(1*a^0), (-20*a^0 + 18*a^1 + -66*a^2 + 66*a^3), (102*a^0 + -36*a^1 + 66*a^2 + -132*a^3), (-198*a^0 + 66*a^1 + 132*a^2), (132*a^0 + -132*a^1)]
+nonzero coefficients of g*: [1, 2, 3, 4, 5]; f*_4 = f*_5 = 0: True
+eight forms at the point all zero: True
+coupling pair(Jf*, g*) = (1/720*a^0 + -11/840*a^1 + 11/840*a^2)
+Q_L at the point = 0; Q_R = (4321463/585556463923200*a^0 + -190403/4147979673600*a^1 + 3613069/45627776409600*a^2 + -5717/138265989120*a^3)
+rank of the 8x8 Jacobian in (f_2..f_5, g_j (j != 1)): 8
+branch residual: every form zero through tau^5: True
+ord_tau Q_L = 2 (leading coefficient (1255575228469346513465591/11241680797150085360436546482953070546534400*a^0 + -2638726934732852307972559/1605954399592869337205220926136152935219200*a^1 + 157759398503311889889037/44921801387213128313432753178633648537600*a^2 + -137797899321689175783611/68131398770606577942039675654261033615360*a^3))
+ord_tau Q_R = 0
+ord_tau f_5 = 1 (leading (400317883362540/439540825681*a^0 + -6201512678481120/439540825681*a^1 + 20132177426000640/439540825681*a^2 + -17583018603733440/439540825681*a^3)); ord_tau f_4 = 1
+ord_tau f_1 f_5 g_1 g_5 = 1  (finite => the branch is not contained in f_1f_5g_1g_5 = 0)
+ord_tau pair(Jf, g) = 0
