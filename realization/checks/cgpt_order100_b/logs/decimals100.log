@@ -1,0 +1,31 @@
+[  1.3s] read; max |a| = [3.28778e+1057 +/- 1.21e+1051], max |b| = [8.98909e+355 +/- 1.15e+348]
+quadrature: max_{k<100} |(k+1) b.c^k - 1| <= [1.6784e-364 +/- 2.14e-369] ; 101 b.c^100 - 1 = [2.755451121e+42 +/- 3.87e+32]
+6 b.Ac - 1 = [1.52300e+1204 +/- 3.03e+1198]
+8 b.(c Ac) - 1 = [1.62392e+1204 +/- 5.84e+1197]
+12 b.Ac^2 - 1 = [8.29965e+1203 +/- 4.98e+1197]
+24 b.AAc - 1 = [2.05022e+1204 +/- 6.68e+1197]
+max_i |b_i (Ac)_i| = [2.6235e+1203 +/- 4.33e+1198]
+[  6.0s] done
+	Command being timed: "~/rk_cgpt_order100_b/venv/bin/python3 decimals100.py ~/rk_cgpt_order100_b/data/s769_p100_rational_1.txt 8192"
+	User time (seconds): 5.91
+	System time (seconds): 0.14
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 227664
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 53216
+	Voluntary context switches: 1
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

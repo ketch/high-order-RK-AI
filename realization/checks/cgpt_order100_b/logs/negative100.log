@@ -1,0 +1,53 @@
+[   15.9s] adjoint: warm opening 28 rows, dense front 9 ; prefix 339 fill [66, 72, 108, 115, 164, 172, 236, 245, 326, 336] failed fills [(66, 18), (72, 19), (108, 24), (115, 25), (164, 31), (172, 32), (236, 40), (236, 39), (245, 41), (245, 40), (326, 49), (326, 48), (336, 49)] structural polynomial checks 909
+[   16.9s] forward: seed 124 stages; 7 evaluations; preparations at degree 25: 12 ; stages 143
+[   17.2s] forward prefix 360 fill stages [196, 204, 268, 277, 358] failed fills [(196, 31), (204, 32), (268, 40), (268, 39), (277, 41), (277, 40), (358, 48)] structural polynomial checks 711
+[   17.3s] forward: stages 380 evaluations [370, 371, 372, 373, 374, 375, 376, 377, 378, 379]
+0 unmodified (positive control): no exception; result first nonzero bush defect at d = 100; tableau hash b912490f064bce48
+[   35.4s] adjoint: warm opening 28 rows, dense front 9 ; prefix 339 fill [66, 72, 108, 115, 164, 172, 236, 245, 326, 336] failed fills [(66, 18), (72, 19), (108, 24), (115, 25), (164, 31), (172, 32), (236, 40), (236, 39), (245, 41), (245, 40), (326, 49), (326, 48), (336, 49)] structural polynomial checks 909
+1 seed stage 50: one g weight + 1: REJECTED by AssertionError "('forward', 50, 'seed', 'identity')" at add:150
+   (valuation bound of seed stage 3 raised to 4 )
+[   51.4s] adjoint: warm opening 28 rows, dense front 9 ; prefix 339 fill [66, 72, 108, 115, 164, 172, 236, 245, 326, 336] failed fills [(66, 18), (72, 19), (108, 24), (115, 25), (164, 31), (172, 32), (236, 40), (236, 39), (245, 41), (245, 40), (326, 49), (326, 48), (336, 49)] structural polynomial checks 909
+2 seed: one valuation bound raised by 1: REJECTED by AssertionError "('forward', 3, 2)" at add:141
+3 pipeline layer 40: one integration-by-parts coefficient doubled: REJECTED by AssertionError '' at pipeline:409
+[   82.7s] adjoint: warm opening 28 rows, dense front 9 ; prefix 339 fill [66, 72, 108, 115, 164, 172, 236, 245, 326, 336] failed fills [(66, 18), (72, 19), (108, 24), (115, 25), (164, 31), (172, 32), (236, 40), (236, 39), (245, 41), (245, 40), (326, 49), (326, 48), (336, 49)] structural polynomial checks 909
+4 first chain stage moved off its node: REJECTED by AssertionError "('adjoint', 350, 'chain', 'identity')" at add:150
+[   98.7s] adjoint: warm opening 28 rows, dense front 9 ; prefix 339 fill [66, 72, 108, 115, 164, 172, 236, 245, 326, 336] failed fills [(66, 18), (72, 19), (108, 24), (115, 25), (164, 31), (172, 32), (236, 40), (236, 39), (245, 41), (245, 40), (326, 49), (326, 48), (336, 49)] structural polynomial checks 909
+[   99.7s] forward: seed 124 stages; 7 evaluations; preparations at degree 25: 12 ; stages 143
+[  100.0s] forward prefix 360 fill stages [196, 204, 268, 277, 358] failed fills [(196, 31), (204, 32), (268, 40), (268, 39), (277, 41), (277, 40), (358, 48)] structural polynomial checks 711
+[  100.1s] forward: stages 380 evaluations [370, 371, 372, 373, 374, 375, 376, 377, 378, 379]
+5 pool: mark 681/1009 replaced by 682/1009 (H3): REJECTED by AssertionError 'H3: pi(X_s) = 0 but rho_s not structurally zero' at join:665
+[  117.1s] adjoint: warm opening 28 rows, dense front 9 ; prefix 339 fill [66, 72, 108, 115, 164, 172, 236, 245, 326, 336] failed fills [(66, 18), (72, 19), (108, 24), (115, 25), (164, 31), (172, 32), (236, 40), (236, 39), (245, 41), (245, 40), (326, 49), (326, 48), (336, 49)] structural polynomial checks 909
+[  118.1s] forward: seed 124 stages; 7 evaluations; preparations at degree 25: 12 ; stages 143
+[  118.5s] forward prefix 360 fill stages [196, 204, 268, 277, 358] failed fills [(196, 31), (204, 32), (268, 40), (268, 39), (277, 41), (277, 40), (358, 48)] structural polynomial checks 711
+[  118.7s] forward: stages 380 evaluations [370, 371, 372, 373, 374, 375, 376, 377, 378, 379]
+6 psi_10(t^3) + 1 (new choices selected; expect the order conditions to fail): no exception; result first nonzero bush defect at d = 49; tableau hash 45b5e5ce4ae030dc
+   (dropped the last trial column of ["prep", "forward", 131, 25, "1/1009"] )
+[  136.8s] adjoint: warm opening 28 rows, dense front 9 ; prefix 339 fill [66, 72, 108, 115, 164, 172, 236, 245, 326, 336] failed fills [(66, 18), (72, 19), (108, 24), (115, 25), (164, 31), (172, 32), (236, 40), (236, 39), (245, 41), (245, 40), (326, 49), (326, 48), (336, 49)] structural polynomial checks 909
+7 a recorded trial-column choice shortened: REJECTED by NoPreparation '(25, 13, 27, 23)' at prep:250
+   (replaced the last pivot column of ["basis", "forward", 47, 25, 143] by a free column 1 )
+[  153.6s] adjoint: warm opening 28 rows, dense front 9 ; prefix 339 fill [66, 72, 108, 115, 164, 172, 236, 245, 326, 336] failed fills [(66, 18), (72, 19), (108, 24), (115, 25), (164, 31), (172, 32), (236, 40), (236, 39), (245, 41), (245, 40), (326, 49), (326, 48), (336, 49)] structural polynomial checks 909
+[  154.6s] forward: seed 124 stages; 7 evaluations; preparations at degree 25: 12 ; stages 143
+8 a recorded pivot column replaced (expected: rejected, or the same tableau as case 0): REJECTED by ZeroDivisionError 'matrix is singular' at flint.types.nmod_mat.nmod_mat.inv:391
+	Command being timed: "~/rk_cgpt_order100_b/venv/bin/python3 negative100.py ~/rk_cgpt_order100_b/run ~/rk_cgpt_order100_b/data/seed.json ~/rk_cgpt_order100_b/data"
+	User time (seconds): 154.45
+	System time (seconds): 0.27
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:34.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 276300
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 123242
+	Voluntary context switches: 13
+	Involuntary context switches: 208
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 192
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

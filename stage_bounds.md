@@ -48,6 +48,8 @@ source could not be accessed.
 | 50 | 143¶ | **266** | open | ChatGPT for this project, 2026-12-14: rational coefficients, built with the lemmas of `realization/nonlinear/build/NOTES.md`, checked twice (FINDINGS 263), not peer reviewed. Before that: 348, the construction of FINDINGS 55 |
 | 51–59 | 147–175¶ | **348** | open | ChatGPT for this project, 2026-12-14 (as order 60; FINDINGS 264). Before that: 362 to 433, the construction of FINDINGS 55 |
 | 60 | 178¶ | **348** | open | ChatGPT for this project, 2026-12-14: rational coefficients, built with the lemmas of `realization/nonlinear/build/NOTES.md`, checked twice (FINDINGS 264), not peer reviewed. Before that: 449, the construction of FINDINGS 55 |
+| 88–99 | 295–347¶ | **769** | open | ChatGPT for this project, 2026-12-15 (as order 100; FINDINGS 267). Before that: 771 to 921, the construction of FINDINGS 55 |
+| 100 | 351¶ | **769** | open | ChatGPT for this project, 2026-12-15: rational coefficients, built with the lemmas of `realization/nonlinear/build/NOTES.md`, checked twice (FINDINGS 267), not peer reviewed; stored as a recipe and in factored form, `search/solutions/s769_p100_README.md`. Before that: 932, the construction of FINDINGS 55 |
 | general $p$ | $6q-18$ for $p=2q\ge18$, $6q-14$ ($q$ even) or $6q-15$ ($q$ odd) for $p=2q+1\ge19$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes

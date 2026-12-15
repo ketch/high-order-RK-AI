@@ -1,0 +1,14 @@
+tableau ../runs/archmid40000_tableau.pkl prec 16384 perturb [] (4s to load)
+  b.1 - 1            [-1.90658e-3338 +/- 3.63e-3344]
+  2 b.c - 1          [4.57371e-1686 +/- 3.13e-1692]
+  3 b.c^2 - 1        [4.97473e-1245 +/- 1.08e-1251]
+  6 b.Ac - 1         [1.79669e-1686 +/- 1.20e-1693]
+  4 b.c^3 - 1        [1.34306e-1244 +/- 4.58e-1250]
+  8 b.(c o Ac) - 1   [7.26615e-1245 +/- 1.22e-1251]
+  12 b.Ac^2 - 1      [6.46828e-1245 +/- 1.42e-1251]
+  24 b.AAc - 1       [3.52920e-1687 +/- 2.95e-1695]
+S1: max scaled error over h^1..h^100: [1.83e+903 +/- 2.22e+900]; first degree with error >= 1e-60: 51; errors at h^100..h^101: ['[1.8322e+903 +/- 1.66e+898]', '[2.5183e+2205 +/- 6.46e+2199]']  (1193s)
+	User time (seconds): 1191.44
+	System time (seconds): 1.83
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 19:53.62
+	Maximum resident set size (kbytes): 2608084

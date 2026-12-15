@@ -1,0 +1,26 @@
+[  25.3s] factored action: max |A1 - designed nodes| = [3.16e-762 +/- 2.47e-765]; b.1 - 1 = [-8.61e-1558 +/- 1.64e-1561]
+  scaled error by m: 1:8.6e-1558 2:2.8e-1538 3:2.6e-655 4:1.1e-655 5:5.8e-383 6:8.8e-383 7:2.2e+479 8:4.5e+479 9:1.7e+480 10:2.7e+480 11:1.9e+622 12:5.0e+622 13:7.9e+623 14:8.7e+623 15:1.4e+958 16:6.8e+958 17:2.1e+959 18:6.2e+959 19:8.0e+1100 20:4.5e+1101 21:2.6e+1102 22:5.1e+1102 23:9.0e+1370 24:3.8e+1371 25:1.9e+1372 26:6.2e+1372 27:8.3e+1513 28:4.2e+1514 29:2.2e+1515 30:4.3e+1514 31:1.1e+1783 32:3.2e+1783 33:2.8e+1784 34:7.3e+1784 35:1.4e+1926 36:5.3e+1926 37:3.1e+1927 38:8.7e+1927 39:1.0e+2195 40:5.9e+2195 41:4.3e+2196 42:1.8e+2197
+[ 136.4s] Riccati: max scaled error for m <= 41: [4.2598e+2196 +/- 8.15e+2190]; first m with error > 1e-30: 7
+	Command being timed: "~/rk_cgpt_order100_b/venv/bin/python3 riccati100.py ~/rk_cgpt_order100_b/data/s769_p100_factors.zip 42 12288"
+	User time (seconds): 136.12
+	System time (seconds): 0.49
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:16.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 746488
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 213406
+	Voluntary context switches: 1
+	Involuntary context switches: 184
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 96
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

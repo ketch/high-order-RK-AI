@@ -1,0 +1,16 @@
+tableau ../inputs/s769_p100_rational_1.txt prec 8192 perturb [] (1s to load)
+  b.1 - 1            [-7.97336e-365 +/- 1.68e-371]
+  2 b.c - 1          [-1.28447e-364 +/- 3.66e-370]
+  3 b.c^2 - 1        [-1.55195e-364 +/- 6.38e-371]
+  6 b.Ac - 1         [1.52300e+1204 +/- 3.03e+1198]
+  4 b.c^3 - 1        [-1.66683e-364 +/- 2.66e-370]
+  8 b.(c o Ac) - 1   [1.62392e+1204 +/- 5.84e+1197]
+  12 b.Ac^2 - 1      [8.29965e+1203 +/- 4.98e+1197]
+  24 b.AAc - 1       [2.05022e+1204 +/- 6.68e+1197]
+S1: max scaled error over h^1..h^6: [2.49e+2135 +/- 3.33e+2132]; first degree with error >= 1e-60: 3; errors at h^5..h^6: ['[3.2446e+2050 +/- 1.19e+2045]', '[2.4933e+2135 +/- 2.83e+2130]']  (19s)
+S2: max scaled error over h^1..h^6: [8.82e+2134 +/- 2.08e+2131]; first degree with error >= 1e-60: 3; errors at h^5..h^6: ['[3.1418e+2050 +/- 8.43e+2043]', '[8.8179e+2134 +/- 2.49e+2129]']  (32s)
+S3: max scaled error over h^1..h^6: [1.37e+2133 +/- 3.62e+2130]; first degree with error >= 1e-60: 3; errors at h^5..h^6: ['[2.0575e+2049 +/- 1.37e+2044]', '[1.3736e+2133 +/- 1.08e+2128]']  (46s)
+	User time (seconds): 45.42
+	System time (seconds): 0.21
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.64
+	Maximum resident set size (kbytes): 298516

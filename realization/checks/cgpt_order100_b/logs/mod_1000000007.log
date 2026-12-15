@@ -1,0 +1,38 @@
+[    0.0s] ring mod 1000000007
+[   15.9s] adjoint: warm opening 28 rows, dense front 9 ; prefix 339 fill [66, 72, 108, 115, 164, 172, 236, 245, 326, 336] failed fills [(66, 18), (72, 19), (108, 24), (115, 25), (164, 31), (172, 32), (236, 40), (236, 39), (245, 41), (245, 40), (326, 49), (326, 48), (336, 49)] structural polynomial checks 909
+[   16.0s] correction trial 0 : stages 360 structural terminal zeros (one-based, node) [(2, '3/55'), (349, '328/1009')]
+[   31.8s] adjoint: warm opening 28 rows, dense front 9 ; prefix 339 fill [66, 72, 108, 115, 164, 172, 236, 245, 326, 336] failed fills [(66, 18), (72, 19), (108, 24), (115, 25), (164, 31), (172, 32), (236, 40), (236, 39), (245, 41), (245, 40), (326, 49), (326, 48), (336, 49)] structural polynomial checks 909
+[   32.0s] correction trial 1 : stages 360 structural terminal zeros (one-based, node) [(2, '3/55'), (349, '328/1009')]
+[   32.0s] pool (40 marks): ['0', '1/1033', '2/1033', '3/1033', '4/1033', '5/1033', '6/1033', '7/1033', '8/1033', '9/1033', '10/1033', '52/55', '681/1009', '1/1049', '2/1049', '3/1049', '4/1049', '5/1049', '6/1049', '7/1049', '8/1049', '9/1049', '10/1049', '11/1049', '12/1049', '13/1049', '14/1049', '15/1049', '16/1049', '17/1049', '18/1049', '19/1049', '20/1049', '21/1049', '22/1049', '23/1049', '24/1049', '25/1049', '26/1049', '27/1049']
+[   32.8s] forward: seed 124 stages; 7 evaluations; preparations at degree 25: 12 ; stages 143
+[   33.2s] forward prefix 360 fill stages [196, 204, 268, 277, 358] failed fills [(196, 31), (204, 32), (268, 40), (268, 39), (277, 41), (277, 40), (358, 48)] structural polynomial checks 711
+[   33.3s] forward: stages 380 evaluations [370, 371, 372, 373, 374, 375, 376, 377, 378, 379]
+[   35.4s] stages: predictor 380 + evaluations 29 + correction 360 = 769
+[   35.4s] strictly lower triangular: True ; c = A1 equals the designed nodes: True
+[   35.4s] bush conditions (d+1) b.c^d - 1: first nonzero residue at d = 100 ; value 39583143
+[   35.7s] wrote ~/rk_cgpt_order100_b/run/tableau_mod_1000000007.txt sha256 c9ab39d40362e8881f736a4ebaef0240e62394ca7c255c1fcc4de94985dad7cc
+[   35.7s] choices used: 661 of 661
+[   35.7s] ring checks of predecessor identities: 1476 DONE
+	Command being timed: "~/rk_cgpt_order100_b/venv/bin/python3 build100.py mod 1000000007 ~/rk_cgpt_order100_b/run ~/rk_cgpt_order100_b/data/seed.json ~/rk_cgpt_order100_b/data"
+	User time (seconds): 35.68
+	System time (seconds): 0.15
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:35.84
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 251928
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 9
+	Minor (reclaiming a frame) page faults: 68882
+	Voluntary context switches: 59
+	Involuntary context switches: 52
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 9600
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

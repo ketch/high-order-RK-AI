@@ -1,0 +1,28 @@
+factor values truncated to 2000 significant digits
+[  44.3s] factored action: max |A1 - designed nodes| = [1.84e-1872 +/- 5.27e-1876]; b.1 - 1 = [-2.64e-3954 +/- 1.12e-3957]
+[  44.3s] loaded fac, 769 stages, precision 16384 bits
+  scaled error by m: 1:2.6e-3954 2:2.2e-3875 3:6.5e-3466 4:4.5e-3411 5:7.0e-3357 6:4.7e-3353 7:8.0e-3350 8:8.7e-3347 9:3.0e-3311 10:1.4e-3278 11:2.4e-3241 12:2.8e-3206 13:4.0e-3172 14:2.4e-3134 15:2.4e-3099 16:1.1e-3064 17:3.3e-3029 18:3.1e-2994 19:5.0e-2958 20:1.6e-2925 21:4.2e-2889 22:1.9e-2851 23:4.4e-2818 24:3.4e-2782 25:2.9e-2748 26:7.1e-2715 27:2.5e-2687 28:3.2e-2633 29:1.0e-2405 30:2.0e-2351 31:2.5e-2348 32:5.7e-2346 33:5.8e-2343 34:2.0e-2307 35:5.3e-2275 36:3.6e-2238 37:7.2e-2203 38:4.8e-2169 39:4.4e-2131 40:2.6e-2096 41:1.5e-2061 42:3.3e-2026 43:3.6e-1991 44:4.4e-1955 45:1.5e-1922 46:3.4e-1886 47:1.6e-1848 48:3.2e-1815 49:2.5e-1779 50:4.5e-1108 51:1.8e-827 52:1.8e-619 53:6.4e-338 54:7.5e-284 55:1.4e-280 56:4.0e-278 57:4.7e-276 58:3.1e-240 59:5.0e-208 60:3.8e-171 61:7.2e-136 62:4.3e-102 63:3.9e-64 64:2.2e-29 65:1.3e+6 66:2.6e+41 67:2.8e+76 68:3.4e+112 69:1.1e+145 70:2.5e+181 71:1.1e+219 72:2.3e+252 73:1.8e+288 74:1.4e+322 75:3.3e+355 76:1.1e+373 77:1.3e+437 78:2.8e+439 79:2.7e+719 80:1.0e+722 81:1.6e+724 82:1.2e+726 83:5.3e+727 84:1.1e+729 85:4.3e+729 86:6.7e+730 87:1.0e+732 88:1.2e+733 89:8.5e+733 90:7.0e+733 91:9.4e+734 92:1.1e+780 93:4.5e+782 94:8.1e+784 95:8.0e+786 96:4.6e+788 97:4.4e+789 98:4.8e+792 99:9.1e+794 100:8.5e+796 101:1.1e+2223
+[1627.3s] seed 1: max scaled error for m <= 100: [8.5343e+796 +/- 1.03e+791]; first m with error > 1e-30: 64
+	Command being timed: "~/rk_cgpt_order100_b/venv/bin/python3 taylor100.py fac ~/rk_cgpt_order100_b/run32k 1 101 16384"
+	User time (seconds): 1624.51
+	System time (seconds): 3.12
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 27:07.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3620076
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1239963
+	Voluntary context switches: 29
+	Involuntary context switches: 2906
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

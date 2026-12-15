@@ -1,0 +1,29 @@
+forward kinds: {'origin': 1, 'seed': 123, 'eval24': 7, 'prep25': 12, 'pipe:fit:fit': 30, 'pipe:struct:prev': 182, 'fill': 5, 'prep48': 10, 'eval49': 10}
+OK   forward: 380 stages = 1 origin + 123 seed + 7 evaluations (degree 24) + 12 preparations (degree 25) + 212 pipeline + 5 fill + 10 preparations (degree 48) + 10 evaluations (degree 49)
+OK   forward: the seed (order-50 predictor, 124 rows) has dense order 24 marks 0 and 119..123 with v >= 25
+OK   forward: evaluations at (i+1)/1031, i < 7, degree 24, v = 25
+OK   forward: prefix (before the ten degree-48 preparations) 360 stages
+OK   forward: last ten stages are evaluations at j/1033 (j = 1..10), degree 49, v = 50, no m-combination
+OK   forward: stage 0 is the origin with v = 66
+OK   forward: every z is a nonzero residue
+OK   forward: no coincident node in any m-support
+OK   forward: every row of degree >= 48 has v >= 25 (so 2v >= k+1 for k <= 49)
+OK   forward: all predictor rows satisfy 2v >= k+1
+adjoint kinds: {'origin': 1, 'warm': 27, 'pipe:fit:fit': 44, 'pipe:warmfit:prev': 14, 'pipe:struct:prev': 243, 'fill': 10, 'cprep': 10, 'cbase': 1, 'chain': 10}
+OK   adjoint: 360 stages = 1 origin + 27 warm + 301 pipeline + 10 fill + 10 preparations + 1 base + 10 chain
+OK   adjoint: prefix 339 stages
+OK   adjoint: ten descending preparations 339..348, base 349, chain 350..359
+OK   adjoint: chain nodes j/1039, degree 50 = e+1, m = (previous row, 1); base degree 49 = e
+OK   adjoint: every z is a nonzero residue (generalized form)
+OK   adjoint: no coincident node in any m-support
+OK   terminal row: structural zeros exactly at one-based stages 2 and 349, nodes 3/55 and 328/1009
+OK   terminal row: every other entry is a nonzero residue
+OK   H3: 1 - c_s is a mark exactly at the stages where the terminal row vanishes
+OK   no correction stage at node 1 (1 - c_s = 0 would be the mark 0)
+OK   40 distinct marks: 0, j/1033 (j<=10), 52/55, 681/1009, j/1049 (j<=27)
+OK   existing marks: stages 0 and 370..379
+OK   g = 40, n = 49, I = n + 1 - g = 10
+OK   final nodes: 380 + 29 + 360 = 769
+     distinct nodes in the final tableau: 764
+OK   psi_10 moments (t^0..t^59) agree with an independent Beta-function computation
+ALL OK

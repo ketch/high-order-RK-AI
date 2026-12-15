@@ -1,0 +1,14 @@
+tableau ../runs/ball20000_rebuild_tableau.pkl prec 8192 perturb [] (2s to load)
+  b.1 - 1            [1.35154e-553 +/- 1.02e-559]
+  2 b.c - 1          [4.42417e-489 +/- 4.74e-495]
+  3 b.c^2 - 1        [1.14615e-488 +/- 3.44e-494]
+  6 b.Ac - 1         [3.68058e-489 +/- 2.14e-495]
+  4 b.c^3 - 1        [1.97946e-488 +/- 2.53e-494]
+  8 b.(c o Ac) - 1   [1.10013e-488 +/- 6.31e-495]
+  12 b.Ac^2 - 1      [6.78345e-489 +/- 3.67e-495]
+  24 b.AAc - 1       [2.03975e-489 +/- 4.32e-495]
+S1: max scaled error over h^1..h^100: [3.61e+897 +/- 3.36e+894]; first degree with error >= 1e-60: 52; errors at h^100..h^101: ['[3.6134e+897 +/- 4.43e+892]', '[2.5183e+2205 +/- 6.46e+2199]']  (331s)
+	User time (seconds): 330.54
+	System time (seconds): 0.90
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:31.46
+	Maximum resident set size (kbytes): 1354560

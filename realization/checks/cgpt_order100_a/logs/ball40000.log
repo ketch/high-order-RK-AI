@@ -1,0 +1,22 @@
+[    12.9s] seeds rebuilt exactly over Q: predictor 124 rows, correction opening 28 rows
+[   665.6s] adjoint prefix 339 ; opening front 9 ; fill preparations (index, grade): [(66, 17), (72, 18), (108, 23), (115, 24), (164, 30), (172, 31), (236, 38), (245, 39), (326, 47), (336, 48)]
+[   870.5s] correction: 360 stages; structural zeros of the terminal row (one-based, node): [(2, '3/55'), (349, '328/1009')]
+[   904.1s] forward: 143 stages after the 7 evaluations and 12 degree-25 preparations
+[  1331.4s] forward prefix 360 ; fill preparations (index, grade): [(196, 30), (204, 31), (268, 38), (277, 39), (358, 47)]
+[  1438.6s] forward: 380 stages; evaluation stages [0, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379]
+[  2602.0s] ball replay done at 40000 bits; H3 stages [2, 349] ; ring statistics {'inverses': 387, 'max_inverse': 50, 'divisions': 99242}
+[  2602.0s] terminal row: 360 entries, exact zeros at one-based stages [2, 349]; others certified nonzero: True
+[  2602.0s] forward z: all certified nonzero: True; min |z| >= [0.29825 +/- 4.39e-6]
+[  2609.6s] [rebuild] max |row sum - node| <= [1.5345e-6551 +/- 1.60e-6557]; bush k <= 99 enclose 0: True; 101 b.c^100 - 1 = [2.755451120613939854337567e+42 +/- 3.03e+17]; 102 b.c^101 - 1 = [3.654265024e+43 +/- 4.79e+32]
+[  2609.6s] [rebuild] max |a| <= [3.287781208e+1057 +/- 2.88e+1047], max |b| <= [8.989089887e+355 +/- 1.63e+345]
+[  2624.6s] decimals: 296065 compared, 0 with |exact - v| / max(1,|v|) not certified < 1e-180; largest bound among the others [4.5104e-185 +/- 3.18e-190]; largest enclosure radius [2.8278e-6551 +/- 2.60e-6556]
+[  3019.9s] archive forward: 8201 stage numbers compared, 0 disjoint from my enclosures, largest relative difference bound [6.5607e-964 +/- 2.67e-969]; dense-output selection equal: True; inverse: 0 disjoint, largest bound [5.1800e-816 +/- 2.0e-824]
+[  3020.0s] archive adjoint: 7778 stage numbers compared, 0 disjoint from my enclosures, largest relative difference bound [8.7317e-1018 +/- 4.80e-1023]; dense-output selection equal: True; inverse: 0 disjoint, largest bound [1.8700e-838 +/- 1.4e-846]
+[  3069.4s] [archive] max |row sum - node| <= [2.0497e+558 +/- 4.80e+552]; bush k <= 99 enclose 0: True; 101 b.c^100 - 1 = [+/- 4.49e+478]; 102 b.c^101 - 1 = [+/- 9.28e+477]
+[  3069.4s] [archive] max |a| <= [3.287781208e+1057 +/- 2.88e+1047], max |b| <= [3.777171093e+558 +/- 7.56e+547]
+[  3070.2s] ordinary tableau from the archive vs rebuild: 0 entries disjoint; largest relative difference bound [3.7772e+558 +/- 2.89e+553]
+[  3074.1s] done
+	User time (seconds): 3068.65
+	System time (seconds): 6.03
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 51:14.77
+	Maximum resident set size (kbytes): 6380296

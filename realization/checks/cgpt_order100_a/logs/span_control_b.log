@@ -1,0 +1,11 @@
+../runs/r_mod1000003.txt: s = 769, explicit, layout a/b, entries in Q
+perturbed: a_600,300 += 1
+perturbed: a_600,301 += -1
+[M] first failure at order 3 over F_1000003: tree [[*]] (order 3, gamma 6), b.u(t) - 1/gamma(t) = 838285 (3 candidates evaluated)
+time 0.39 s, peak memory 236 MB
+Command exited with non-zero status 1
+	User time (seconds): 2.44
+	System time (seconds): 0.14
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.59
+	Maximum resident set size (kbytes): 241256
+	Exit status: 1

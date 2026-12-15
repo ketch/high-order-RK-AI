@@ -1,0 +1,24 @@
+== spancheck order8_s11.txt 8
+[X] all rooted-tree conditions through order 8 hold over Q (58 candidates evaluated, 17 retained)
+time 0.00 s, peak memory 22 MB
+exit 0
+== spancheck order8_s11.txt 9
+[X] first failure at order 9 over Q: tree [[*],[*],[*],[*]] (order 9, gamma 144), b.u(t) - 1/gamma(t) = 59/19595520 (59 candidates evaluated)
+time 0.00 s, peak memory 23 MB
+exit 1
+== spancheck order8_s11.txt 8 1000003
+[M] all rooted-tree conditions through order 8 hold over F_1000003 (58 candidates evaluated, 17 retained)
+time 0.00 s, peak memory 23 MB
+exit 0
+== spancheck order8_s11.txt 9 1000003
+[M] first failure at order 9 over F_1000003: tree [[*],[*],[*],[*]] (order 9, gamma 144), b.u(t) - 1/gamma(t) = 757339 (59 candidates evaluated)
+time 0.00 s, peak memory 22 MB
+exit 1
+== spancheck order8_s11.txt 8 1000003 --perturb 5 2 1/1000 --perturb 5 3 -1/1000
+[M] first failure at order 3 over F_1000003: tree [[*]] (order 3, gamma 6), b.u(t) - 1/gamma(t) = 975470 (3 candidates evaluated)
+time 0.00 s, peak memory 22 MB
+exit 1
+== spancheck order8_s11.txt 8 --perturb 5 2 1/1000
+[X] first failure at order 2 over Q: tree [*] (order 2, gamma 2), b.u(t) - 1/gamma(t) = -303053/352800000 (2 candidates evaluated)
+time 0.00 s, peak memory 22 MB
+exit 1

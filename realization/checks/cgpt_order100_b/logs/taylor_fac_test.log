@@ -1,0 +1,33 @@
+[  25.1s] factored action: max |A1 - designed nodes| = [3.16e-762 +/- 2.47e-765]; b.1 - 1 = [-8.61e-1558 +/- 1.64e-1561]
+[  25.1s] loaded fac, 769 stages, precision 12288 bits
+[  25.1s] exact series
+  m = 1: scaled error [8.6116e-1558 +/- 3.16e-1563]
+  m = 2: scaled error [5.5725e-1538 +/- 1.67e-1543]
+  m = 3: scaled error [1.5357e-655 +/- 3.32e-660]
+  m = 4: scaled error [2.3278e-655 +/- 3.42e-660]
+  m = 5: scaled error [1.7882e-383 +/- 1.11e-388]
+  m = 6: scaled error [1.1836e-382 +/- 8.29e-388]
+[  65.6s] seed 1: max scaled error for m <= 5: [1.7882e-383 +/- 1.11e-388]; first m with error > 1e-30: None
+	Command being timed: "~/rk_cgpt_order100_b/venv/bin/python3 taylor100.py fac ~/rk_cgpt_order100_b/data/s769_p100_factors.zip 1 6 12288"
+	User time (seconds): 65.24
+	System time (seconds): 0.56
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:05.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 799876
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 227199
+	Voluntary context switches: 2
+	Involuntary context switches: 88
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

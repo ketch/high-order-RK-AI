@@ -1,0 +1,16 @@
+[    12.9s] seeds rebuilt exactly over Q: predictor 124 rows, correction opening 28 rows
+[    31.9s] adjoint prefix 339 ; opening front 9 ; fill preparations (index, grade): [(66, 17), (72, 18), (108, 23), (115, 24), (164, 30), (172, 31), (236, 38), (245, 39), (326, 47), (336, 48)]
+[    32.2s] correction: 360 stages; structural zeros of the terminal row (one-based, node): [(2, '3/55'), (349, '328/1009')]
+[    32.4s] forward: 143 stages after the 7 evaluations and 12 degree-25 preparations
+[    33.6s] forward prefix 360 ; fill preparations (index, grade): [(196, 30), (204, 31), (268, 38), (277, 39), (358, 47)]
+[    33.8s] forward: 380 stages; evaluation stages [0, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379]
+[    35.2s] stages: forward 380 + evaluations 29 + correction 360 = 769
+[    35.2s] H3: one-based correction stages with pi(1 - c) = 0 (all structurally zero in rho): [2, 349]
+[    35.2s] bush (k+1) b.c^k - 1 = 0 mod p for k <= 99: True ; k = 100: 404718810 ; k = 101: 377586303 (mod 1000000009)
+[    35.2s] correction stage values z reducing to 0 mod p: []
+[    35.2s] ring statistics: {'inverses': 387, 'max_inverse': 50, 'divisions': 99242} ; forward identity checks 23308 ; correction identity checks 23240 ; coincident (stage, earlier stage) pairs with zero numerator: forward [] correction []
+[    35.5s] done
+	User time (seconds): 35.35
+	System time (seconds): 0.20
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:35.56
+	Maximum resident set size (kbytes): 225252
