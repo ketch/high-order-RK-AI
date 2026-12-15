@@ -28,9 +28,7 @@ Updated 2026-12-13 evening.
   (about 64 pages, compiles clean; draft committed with its drafting records, no PDFs or build folders). ChatGPT's
   folder `cgpt/order14-24/` (cited as \cite{ChatGPTo14}) is public at the user's request. All shortenings checked
   twice (FINDINGS 253-256); finding 5 of the review: 257-262 done; the orders of υ at zeroX12 and inf4 computed a
-  second time (FINDINGS 266), so every step is checked twice. The inf4 repeat at precision 160 may still be running in
-  the workstation folder `~/rk_o14_uorders/` (its PID in `pids.txt`); when it ends, append its lines to
-  `realization/checks/o14_iib_uorders/logs/inf.log` (home path as `~/`).
+  second time (FINDINGS 266), so every step is checked twice (the inf4 repeat at precision 160 agrees).
 - **ChatGPT's order 50 / 266 stages:** checked twice, FINDINGS 263 (upper bound 266 for p = 42..50). The exact
   tableau of check A (checkpoint 1.47 GB, expansion 3.1 GB) is in check A's workstation folder `out_v2/`; it may be
   deleted (regenerable in about 1.5 h).

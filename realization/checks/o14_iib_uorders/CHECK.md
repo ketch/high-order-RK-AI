@@ -1,5 +1,7 @@
 # Check: order of u (υ) at the IIβ Newton records zeroX12 and inf4, second exact computation
 
+*Added 2026-12-15 by the supervisor: the inf4 run at precision 160 has finished (`logs/inf.log`, now complete): u = -54, Hensel condition true, D* = D + O(v^130), u(D*) to absprec 64, the same leading coefficient as at precision 80; wall time 6 h 16 min for the whole inf job, peak resident memory 9.8 GB.*
+
 2026-12-14, for `writeup/order14/sections/sec7_iib.tex`, lemma `lem:iib-special`, table `tab:iib-special`. Method,
 notation and reproduction: `NOTES.md`. Labels: [X] exact computation, [P] our argument, [Q] quoted.
 Code: round10_b's team code (`realization/checks/cgpt_o14_round10_b/code/`) with a small patch (`code/branch10u.jl`,
