@@ -29,7 +29,7 @@ Updated 2026-12-13 evening.
   folder `cgpt/order14-24/` (cited as \cite{ChatGPTo14}) is public at the user's request. All shortenings checked
   twice (FINDINGS 253-256); finding 5 of the review: 257-262 done; the orders of υ at zeroX12 and inf4 computed a
   second time (FINDINGS 266), so every step is checked twice (the inf4 repeat at precision 160 agrees).
-- **ChatGPT's order 100 / 769 stages:** checked twice, FINDINGS 267 (upper bound 769 for p = 88..100). Stored: recipe + 4000-digit factored form (`search/solutions/s769_p100_README.md`). ChatGPT's 51 MB decimal file `search/solutions/s769_p100_rational_1.txt` stays untracked (order 2 when rounded); ask the user before deleting it. Large check data on the workstation: `~/rk_cgpt_order100_a/runs/` (about 8 GB of .pkl, may be deleted) and `~/rk_cgpt_order100_b/`.
+- **ChatGPT's order 100 / 769 stages:** checked twice, FINDINGS 267 (upper bound 769 for p = 88..100). Stored: recipe + 4000-digit factored form (`search/solutions/s769_p100_README.md`). ChatGPT's decimal file and check A's .pkl files were deleted at the user's request (2026-12-15).
 - **ChatGPT's order 50 / 266 stages:** checked twice, FINDINGS 263 (upper bound 266 for p = 42..50). The exact
   tableau of check A (checkpoint 1.47 GB, expansion 3.1 GB) is in check A's workstation folder `out_v2/`; it may be
   deleted (regenerable in about 1.5 h).
