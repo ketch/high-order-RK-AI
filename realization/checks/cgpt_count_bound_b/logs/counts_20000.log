@@ -1,0 +1,15 @@
+F identities (max over all j >= 0 for m <= 20000, over r_m-2..r_m+2 above) and F(m) <= (2sqrt2/3)(m+1/6)^{3/2}: hold for m = 0..1000000 [X]
+E_w(n) <= 4n and E_r(n) <= 3n for n = 1..9999 [X]; max of E-4n, E-3n: {'written': (-4, 1), 'refined': (-3, 1)}
+step counts == closed forms == construction(p) for p = 3..2000; closed forms == CLAIM.md formula for p = 3..20000 [X]
+bound failures: [] number: 0
+least slack/p (written): 0.0464 at p = 19465 (count 1877691) [N]
+least slack/p (refined): 0.0387 at p = 19465 (count 1868108) [N]
+table (p: written / refined):
+     20:     90 /     85   CLAIM:     90 /     85   agree
+     50:    348 /    333   CLAIM:    348 /    333   agree
+     60:    449 /    429   CLAIM:    449 /    429   agree
+    100:    932 /    896   CLAIM:    932 /    896   agree
+   1000:  24347 /  23886   CLAIM:  24347 /  23886   agree
+small p (written, refined, dense-only 'none' variant with endpoint free stages):
+   [(3, 3, 3, 3), (4, 5, 5, 5), (5, 7, 7, 7), (6, 11, 11, 11), (7, 17, 16, 16), (8, 20, 19, 19), (9, 24, 22, 22), (10, 30, 28, 28), (11, 36, 35, 34), (12, 40, 39, 38), (13, 45, 43, 42), (14, 49, 47, 46), (15, 57, 53, 53), (16, 65, 61, 61), (17, 74, 70, 69), (18, 79, 75, 74), (19, 85, 80, 79), (20, 90, 85, 84), (21, 96, 90, 89), (22, 101, 95, 94), (23, 109, 104, 102), (24, 119, 114, 112), (25, 130, 125, 122), (26, 136, 131, 128), (27, 144, 137, 135), (28, 150, 143, 141), (29, 157, 149, 147), (30, 163, 155, 153)]
+refined dense + endpoint without its e free stages, p = 100, 1000 (the cgpt note's 847, 23387): [847, 23387]

@@ -1,0 +1,6 @@
+Running as unit: run-ra714912a7ab94d71b9851cd11004d257.scope; invocation ID: 51dc810e00d448c49a891450ac79f67b
+Traceback (most recent call last):
+  File "~/rk_cgpt_count_bound_a/repo/realization/checks/cgpt_count_bound_a/code/run_series.py", line 19, in <module>
+    assert N == F.acount(p, mode) == C.sim_a(p, 'written' if mode == 'proof' else 'tri'), (N, F.acount(p, mode))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (34, 34)

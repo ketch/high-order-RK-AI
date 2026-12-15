@@ -1,0 +1,18 @@
+Logs of check B (run on the workstation in code/, one core each, single-threaded, memory cap 16 GB).
+
+counts_20000.log          python3 counts.py 20000 1000000
+construction_cmp.log      python3 construction_cmp.py A B, for the 12 ranges A..B covering 2001..20000
+trees_VARIANT[_s7].log    python3 run.py VARIANT FREEKIND 3 13 14 13 SEED     (SEED 0, or 7 for _s7)
+series_VARIANT_a.log      python3 run.py VARIANT FREEKIND 14 45 0 45 0
+series_VARIANT_b.log      python3 run.py VARIANT FREEKIND 46 60 0 60 0
+series_VARIANT_c.log      python3 run.py VARIANT FREEKIND 61 70 0 70 0
+series_VARIANT_80/100.log python3 run.py VARIANT FREEKIND 80 80 0 80 0 (resp. 100)
+q_VARIANT.log             python3 qrun.py VARIANT FREEKIND 3 9 OUTDIR           (H = 20)
+q_VARIANT_hi.log          python3 qrun.py VARIANT FREEKIND 10 16 OUTDIR         (H = 20; stopped with "no success"
+                          after 10 non-generic random choices at p = 15 or 16, see CHECK.md 4.3)
+q_VARIANT_hi2.log         python3 qrun.py VARIANT FREEKIND 15|16 18 OUTDIR 1000 (as written: stopped during p = 18)
+q_VARIANT_hi3.log         python3 qrun.py VARIANT FREEKIND 19 20 OUTDIR 1000
+VARIANT: written (FREEKIND generic), refined_generic, refined_eval.
+v1/: first runs of trees and series, same construction, older format of the printed front statistics.
+The q_*_hi*.log runs used build.py with non-new nodes allowed for the stages of step 5 (allowed by PROOF.md);
+the earlier q runs required all nodes distinct and retried otherwise.

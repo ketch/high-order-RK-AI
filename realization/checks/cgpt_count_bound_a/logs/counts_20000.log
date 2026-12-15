@@ -1,0 +1,22 @@
+Running as unit: run-rb38280f1dba044fd86687d3a94e73a20.scope; invocation ID: 9ecd722c5c714466b2a2c4442a1c9163
+F identities, max form and F(m) <= (2 sqrt2/3)(m+1/6)^{3/2}: m = 0..20000 hold [X]
+E(n) <= 4n (as written; also <= 4n-4-r_n for n>=3) and E(n) <= 3n (refined; also <= 3n-3 for n>=3): n = 1..20000 hold [X]; max E(n)/n: {'written': (77146, 19505), 'tri': (57849, 19505)}
+sim == CLAIM formula, as written <= floor((2/3)p^{3/2} + (7/2)p), refined <= floor((2/3)p^{3/2} + 3p): p = 3..20000 hold [X]
+largest (count - (2/3)p^{3/2})/p [N, float]: as written 3.453639 at p = 19465; refined 2.961320 at p = 19465
+p     3  as written      3  refined      3
+p     4  as written      5  refined      5
+p     5  as written      7  refined      7
+p     6  as written     11  refined     11
+p     7  as written     17  refined     16
+p     8  as written     20  refined     19
+p     9  as written     24  refined     22
+p    10  as written     30  refined     28
+p    11  as written     36  refined     35
+p    12  as written     40  refined     39
+p    13  as written     45  refined     43
+p    20  as written     90  refined     85
+p    50  as written    348  refined    333
+p    60  as written    449  refined    429
+p   100  as written    932  refined    896
+p  1000  as written  24347  refined  23886
+249.9s

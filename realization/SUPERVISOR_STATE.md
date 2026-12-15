@@ -17,7 +17,7 @@ Updated 2026-12-13 evening.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 268
+## Next FINDINGS number: 269
 
 ## Records (explicit, classical order; all exact from order 28 to 41)
 88, 94, 100, 107, 115, 122, 131, 140, 147, 157, 166, 172, 180, 187 at orders 28-41 (FINDINGS 190, 191, 219, 221, 224,
@@ -29,6 +29,7 @@ Updated 2026-12-13 evening.
   folder `cgpt/order14-24/` (cited as \cite{ChatGPTo14}) is public at the user's request. All shortenings checked
   twice (FINDINGS 253-256); finding 5 of the review: 257-262 done; the orders of υ at zeroX12 and inf4 computed a
   second time (FINDINGS 266), so every step is checked twice (the inf4 repeat at precision 160 agrees).
+- **Count of the general construction (FINDINGS 268, 2026-12-15):** ChatGPT's floor((2/3)p^{3/2} + 3p) and exact count, with the triangular-front refinement (now step 3' of `realization/nonlinear/PROOF.md`), checked twice; `construction(p)` in `figures/stage_bounds.py` uses the refined count. It beats ChatGPT's methods at orders 42-43, 51 and 88-91.
 - **ChatGPT's order 100 / 769 stages:** checked twice, FINDINGS 267 (upper bound 769 for p = 88..100). Stored: recipe + 4000-digit factored form (`search/solutions/s769_p100_README.md`). ChatGPT's decimal file and check A's .pkl files were deleted at the user's request (2026-12-15).
 - **ChatGPT's order 50 / 266 stages:** checked twice, FINDINGS 263 (upper bound 266 for p = 42..50). The exact
   tableau of check A (checkpoint 1.47 GB, expansion 3.1 GB) is in check A's workstation folder `out_v2/`; it may be

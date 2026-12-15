@@ -26,9 +26,10 @@ ZHANG = {}
 
 
 def construction(p):
-    """Stages of the rational methods that exist for every order p >= 3 (FINDINGS 55).
+    """Stages of the rational methods that exist for every order p >= 3 (FINDINGS 55, 268).
 
-    Count of the proof in realization/nonlinear/PROOF.md, as in realization/checks/nonlinear/bounds.py.
+    Count of the proof in realization/nonlinear/PROOF.md (steps 3', 4, 5, 7): a free stage only at the
+    triangular fronts. Checked in realization/checks/cgpt_count_bound_a and _b.
     """
     def rho(i):  # least m with m(m+1)/2 >= i
         m = 0
@@ -39,18 +40,21 @@ def construction(p):
     def layers(q, k):
         return sum(rho(i) for i in range(q + 1, k + 1)) + rho(k) * (rho(k) - 1) // 2
 
+    def triangular(q, k):  # number of triangular numbers f with q < f < k
+        return sum(1 for m in range(1, k) if q < m * (m + 1) // 2 < k)
+
     def dense(n):
         if n <= 2:
             return n
         k, q = n - 1, (n + 1) // 2 - 1
-        return dense(q) + layers(q, k) + k + 1
+        return dense(q) + q + 1 + layers(q, k) + triangular(q, k)
 
     n = (p - 1) // 2
     e = p - n - 2
     return dense(n) + n + 1 + (layers(0, e) + e if e else 0)
 
 
-assert [construction(p) for p in (12, 20, 30, 40, 60, 100)] == [40, 90, 163, 253, 449, 932]
+assert [construction(p) for p in (12, 20, 30, 40, 60, 100)] == [39, 85, 155, 241, 429, 896]
 
 
 def read_rows(head, rows, optional=False):

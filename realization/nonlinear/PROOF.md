@@ -1,10 +1,10 @@
-# Nonlinear problems: explicit methods of order p with at most (2/3) p^{3/2} + 4p stages
+# Nonlinear problems: explicit methods of order p with at most (2/3) p^{3/2} + 3p stages
 
-Date: 2026-12-08. Proof by hand. Not peer reviewed, not formalized.
+Date: 2026-12-08; linear term 3p, step 3' and the exact count (step 7) added 2026-12-15 (FINDINGS 268). Proof by hand. Not peer reviewed, not formalized.
 
 **Theorem.** *Let a(p) be the least number of stages of an explicit Runge-Kutta method of classical order p (all rooted trees), with rational coefficients. Then*
- **a(p) <= (2/3) p^{3/2} + 4p for p >= 3.**
-*Methods with polynomial dense output of uniform order n need at most (2 sqrt2/3) n^{3/2} + (9/2) n + 2 stages.*
+ **a(p) <= floor((2/3) p^{3/2} + 3p) for p >= 3.**
+*Methods with polynomial dense output of uniform order n need at most F(n) + 3n - 3 <= (2 sqrt2/3)(n+1/6)^{3/2} + 3n - 3 stages* (F as in step 4).
 
 With the lower bound, 0.236 p^{3/2} - O(p) <= a(p) <= 0.667 p^{3/2} + O(p). The constant 2/3 is the one we have for linear problems (`../quadratic/construct/`).
 
@@ -12,14 +12,15 @@ With the lower bound, 0.236 p^{3/2} - O(p) <= a(p) <= 0.667 p^{3/2} + O(p). The 
 |---|---|---|
 | Theorem, longer proof | agent, `build/NOTES.md`, Sections 1 to 3 | independent checker, `../checks/nonlinear/CHECK.md` |
 | the short proof below, with explicit constants | the independent checker | supervisor, every step by hand |
+| linear term 3p (exact block sums in step 4, free stages only at triangular fronts in step 3'), exact count (step 7) | ChatGPT (`../checks/cgpt_count_bound/CLAIM.md`); step 3' from the note `cgpt/lower-bound-slack-constructions.md` | two independent checks, `../checks/cgpt_count_bound_a/`, `../checks/cgpt_count_bound_b/` (FINDINGS 268) |
 
 **Sources.** Linearization about a dense predictor, the lift and the adjoint endpoint correction: M. Moenius, doi:10.5281/zenodo.24887326, who proves a(p) <= (4/3) p^{3/2} + O(p^{5/4}). Applying a linear method directly to the nonlinear correction: note in `cgpt/` (`nonlinear-asymptotic-exponent.md`), and independently the agent. The pipeline and the joining: `../quadratic/`.
 
 **Where the constant comes from.** In a step from dense order q to dense order K'+1 <= 2q+2, q+1 evaluations at points of the predictor already represent all functionals on polynomials of degree <= q, with stage errors O(h^{q+1}). Only squares of these errors are neglected. So the orders up to q need not be built again, and the costs of the steps add up without overlap.
 
-**Fewer auxiliary stages** (note in `cgpt/`, `lower-bound-slack-constructions.md`; argument read by the supervisor): in step 4 a free stage is needed only when the front f is a triangular number, q < f < K', because otherwise the T(r_f) + 1 > f+1 rows of order f already contain a null row, and property (b) is not needed for dense output. This gives a(p) <= (2/3)p^{3/2} + 3p + O(sqrt p).
+**Fewer auxiliary stages** (step 3'; from the note in `cgpt/`, `lower-bound-slack-constructions.md`): inside a generation a free stage is needed only at fronts that are triangular numbers, because at every other front the rows already built contain a null row. With a free stage at every front (step 3 as written, the first version of this file) the computation of step 6 gives a(p) <= floor((2/3)p^{3/2} + (7/2)p).
 
-**Tests** (in the check, own implementation): all rooted trees for p = 3..13 modulo a prime and p = 3..11 over Q; power series for a nonlinear system at orders up to 100; the limits K' <= 2q+1 and e <= n are sharp in the tests.
+**Tests** (in the check, own implementation): all rooted trees for p = 3..13 modulo a prime and p = 3..11 over Q; power series for a nonlinear system at orders up to 100; the limits K' <= 2q+1 and e <= n are sharp in the tests. With step 3' (two further implementations, FINDINGS 268): all rooted trees for p = 3..13 modulo a prime, over Q for p = 3..12 and p = 3..20 (spancheck), power series up to p = 100 and at p = 120, 150, 200; every method built has exactly the number of stages counted in step 7.
 
 LOWER, CONSTRUCT and ORDINARY are the files `../quadratic/lower/NOTES.md`, `../quadratic/construct/NOTES.md` and `../quadratic/construct/ORDINARY.md`. P_j: polynomials in t of degree <= j. J: integral from 0. T(m) = m(m+1)/2. r_i: the least integer with T(r_i) >= i. D(n): least number of stages for dense order n (step 4).
 
@@ -57,10 +58,13 @@ Choose the nodes with phi(x_u) != 0, then rho, then theta. All but finitely many
 
 *Count.* Stage i < K' occurs in the r_i layers i, ..., i+r_i-1; the stages with i >= K' number T(r_{K'}). QED
 
+**3'. Refined pipeline.** *Under the hypotheses of 3, Delta(q,K') + tau(q,K') stages can be added to S such that (a) holds with K' instead of q. Here tau(q,K') is the number of triangular numbers f with q < f < K'.*
+Proof. Run 3, but add the free stage at a front f only if f is triangular. In 3, (a) is proved from the layers alone, and (b) is used only to prove (b) again; so (b) is not needed. (c) is used only in "z != 0 in layer n", at the front f = f_{n-1}, and q <= f_{n-1} < K', because f_n = K' only for the last layer n = h'. At f = q, (c) is a hypothesis; at a triangular f the free stage gives it, as in 3. Let q < f < K' be a front that is not triangular, and let n = f + r_f - 1 be the layer after which the front first equals f. Each layer m = f, ..., n contains the stages i = f, ..., m, of order >= f: T(r_f) stages in all. The row r_i of stage i is z_i delta_i minus a row on earlier stages, with z_i != 0, so these T(r_f) rows and delta_1 are linearly independent. Restricted to order f, their functionals lie in P_f^*, of dimension f + 1 < T(r_f) + 1. So a nonzero combination eps has functional 0. It is a row in the nonlinear sense: (R1) and (R2) are linear in the row, and every stage involved has v_s >= q+1, with 2(q+1) >= f+1. It exists after layer n, before any layer that starts at the front f. The argument for z != 0 uses only that eps != 0 and that the nodes are distinct. QED
+
 **4. Dense order.** A method has dense order n if there is Y = y0 + sum b_i(t) k_i, b_i polynomials of degree <= n that vanish at 0, with Y = y mod h^{n+1}. Then [h^m] Y has degree <= min(m,n).
-*Let q >= 1 and q < K' <= 2q+1. Dense order q with s0 stages gives dense order K'+1 with s0 + (q+1) + Delta(q,K') + (K'-q) stages.*
-Proof. Add stages U_s = Y(x_s) at q+1 distinct nodes x_s != 0. They have v_s >= q+1, so delta_s has order q, with the functional f(x_s). Let S consist of them and stage 1. (a), (b) are clear, and eps is the divided difference on the q+2 nodes. Apply 3 in the nonlinear sense. If B_d is the row of order K' for the coefficient of t^d, then Y = y0 + J sum_{d<=K'} t^d B_d k has dense order K'+1, by (1). QED
-*Hence D(n) <= (2 sqrt2/3) n^{3/2} + (9/2)n + 2.* D(1) = 1, D(2) = 2. For n >= 3 take K' = n-1, q = ceil(n/2)-1. Since T(r_{K'}-1) < K', D(n) <= D(q) + sum_{i=q+1}^{n-1} r_i + 2n-1. The ranges of i in the recursion are disjoint, q <= n/2, and r_i <= sqrt(2i) + 1/2.
+*Let q >= 1 and q < K' <= 2q+1. Dense order q with s0 stages gives dense order K'+1 with s0 + (q+1) + Delta(q,K') + tau(q,K') stages.*
+Proof. Add stages U_s = Y(x_s) at q+1 distinct nodes x_s != 0. They have v_s >= q+1, so delta_s has order q, with the functional f(x_s). Let S consist of them and stage 1. (a), (b) are clear, and eps is the divided difference on the q+2 nodes. Apply 3' in the nonlinear sense. If B_d is the row of order K' for the coefficient of t^d, then Y = y0 + J sum_{d<=K'} t^d B_d k has dense order K'+1, by (1). QED
+*Hence D(n) <= F(n) + 3n - 3 <= (2 sqrt2/3)(n+1/6)^{3/2} + 3n - 3 for n >= 1*, where F(m) = r_1 + ... + r_m and U(m) = T(r_m - 1) <= m - 1 (U(0) = 0). First, F(m) = m r_m - (r_m^3 - r_m)/6 = max over integers j >= 0 of g(j) = jm - (j^3 - j)/6: g(j+1) - g(j) = m - T(j), which is > 0 exactly for j < r_m. The maximum of g over real j >= 0 is at j^2 = 2(m + 1/6), so F(m) <= (2 sqrt2/3)(m+1/6)^{3/2}. Now let E(n) = D(n) - F(n); E(1) = 0, E(2) = -1. For n >= 3 take K' = n-1, q = ceil(n/2)-1 <= (n-1)/2. Then D(n) <= D(q) + q + 1 + F(n-1) - F(q) + U(n-1) + tau(q,n-1). The triangular numbers below n are T(1), ..., T(r_n - 1), so tau <= r_n - 1, and F(n-1) = F(n) - r_n. Hence E(n) <= E(q) + q + n - 2 <= 4q + n - 5 <= 3n - 7 by induction. (With K' - q free stages, as in step 3, the same computation gives E(n) <= 4n - 4 - r_n.)
 
 **5. Endpoint.** *Let 0 <= e <= n, n >= 1. Then a(n+e+2) <= D(n) + n + 1 + Delta(0,e) + e* (Delta(0,0) = 0).
 *Second system.* Apply 3 in the linear sense with q = 0, S = {stage 1}, K' = e (nothing to do for e = 0). Call the result (At,Ct), with nodes different from 1, and n2 = 1 + Delta(0,e) + e stages. Let x_1 = 0, x_2, ..., x_{n+1} be distinct, pi(t) = product of (t-x_i), psi(f) = <pi(t) f(1-t)>.
@@ -76,6 +80,10 @@ The last bracket is 0 by (2), since deg Q_m <= p-n-2 = e.
 Insert w repeatedly in b2 P. A term with the factors h^{i_1}t^{l_1}, ..., h^{i_k}t^{l_k} of M, l <= i-1, and [h^m] of F or xi contains b2 u y(J F_m) or b2 u xi_m with u = X2^{l_1} A2 X2^{l_2} ... A2 X2^{l_k}, |u| <= sum i - 1 <= p-m-1 <= e. By (2), b2 u y(J F_m) = <u(J,t) J F_m>, the same term in <MZ>. And b2 u xi_m = 0, because the words u A2 X2^i, i <= m-n-2, have length <= (p-m-1) + 1 + (m-n-2) = e.
 So y1 = Y(1) + <F + MZ> = y(1) mod h^{p+1} for all f, which is classical order p. QED
 
-**6. Result.** *a(p) <= (2/3)p^{3/2} + 4p for p >= 3.* Take n = floor((p-1)/2), e = p-n-2. For e >= 1, 1 + Delta(0,e) + e <= (2 sqrt2/3)(e+1)^{3/2} + (5/2)e, and D(n) + n <= (2 sqrt2/3) n^{3/2} + (11/2)n + 2. Both n and e+1 are <= p/2, and 2(2 sqrt2/3)(p/2)^{3/2} = (2/3)p^{3/2}. The linear terms are at most 4p - 3. For p = 3 the count is 3. QED
+**6. Result.** *a(p) <= floor((2/3)p^{3/2} + 3p) for p >= 3.* For p = 3 the count is 3. For p >= 4 take n = floor((p-1)/2) >= 1 and e = p-n-2, so 1 <= e <= n. By 5 and 4 (Delta(0,e) = F(e) + U(e)), a(p) <= F(n) + 3n - 3 + n + 1 + F(e) + U(e) + e <= F(n) + F(e) + 4n + 2e - 3. Since n + 1/6 <= p/2 and e + 1/6 <= p/2, F(n) + F(e) <= 2(2 sqrt2/3)(p/2)^{3/2} = (2/3)p^{3/2}; and 4n + 2e - 3 = 2n + 2p - 7 <= 3p - 8. QED (With a free stage at every front: a(p) <= floor((2/3)p^{3/2} + (7/2)p).)
+
+**7. Exact count.** Let n = floor((p-1)/2), e = p-n-2, n_j = floor((n+1)/2^j) - 1 for j = 0, 1, ..., and J the first j with n_j <= 2 (J = 0 if n <= 2). The construction of steps 3', 4 and 5 has
+ N(p) = n_J + sum_{j<J} [n_{j+1} + 1 + F(n_j - 1) - F(n_{j+1}) + U(n_j - 1) + tau(n_{j+1}, n_j - 1)] + n + 1 + F(e) + U(e) + e
+stages (for e = 0, that is p = 3, drop F(e) + U(e) + e). This is `construction(p)` in `figures/stage_bounds.py`: 39, 85, 155, 241, 429, 896 stages at p = 12, 20, 30, 40, 60, 100. With tau replaced by n_j - 1 - n_{j+1} (a free stage at every front) it gives 40, 90, 163, 253, 449, 932.
 
 *Earlier lemmas used:* LOWER Lemma 1 (adding a stage, linear) and LOWER Lemma 3 (the functionals span). Theorem 1 of CONSTRUCT, (1) in the proof of Theorem 2 of CONSTRUCT, and ORDINARY are included in steps 3 and 5. The notion of a k-row is not needed: every g in step 3 is a row in the sense of step 1. The linearization about a dense predictor and the adjoint endpoint correction are due to Moenius.

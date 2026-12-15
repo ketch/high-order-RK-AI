@@ -26,8 +26,8 @@ assert min(BEYOND) > max(proved) and all(s < construction(p) for p, s in BEYOND.
 count = {p: BEYOND.get(p, proved.get(p, construction(p) if p >= 3 else p)) for p in range(1, PMAX + 1)}
 up = {p: min(s for q, s in count.items() if q >= p) for p in count}
 
-# Theorems for every p (writeup/proof/short_proofs.tex, Sections 11 and 12).
-upper_formula = {p: 2 / 3 * p**1.5 + 4 * p for p in range(3, PMAX + 1)}
+# Theorems for every p: lower bound realization/superlinear/PROOF.md (FINDINGS 50); upper bound realization/nonlinear/PROOF.md (FINDINGS 55, 268).
+upper_formula = {p: 2 / 3 * p**1.5 + 3 * p for p in range(3, PMAX + 1)}
 lower_formula = {p: 2 / 3 * (p // 2 - 3)**1.5 - (p // 2) / 2 for p in range(6, PMAX + 1)}
 lower_formula = {p: s for p, s in lower_formula.items() if s >= 0}
 assert all(lower_formula[p] <= low[p] for p in lower_formula)
@@ -41,7 +41,7 @@ P = sorted(up)
 dashed = dict(linewidth=1.5, linestyle=(0, (4, 3)))
 ax.fill_between(P, [low[p] for p in P], [up[p] for p in P], color=BLUE, alpha=0.14, linewidth=0)
 ax.plot(list(upper_formula), list(upper_formula.values()), color=ORANGE,
-        label=r"upper bound for every $p \geq 3$:  $\frac{2}{3}p^{3/2}+4p$", **dashed)
+        label=r"upper bound for every $p \geq 3$:  $\frac{2}{3}p^{3/2}+3p$", **dashed)
 ax.plot(P, [up[p] for p in P], color=ORANGE, label="best upper bound, exact methods", **line)
 if known:
     ax.plot(known, [best[p] for p in known], color=AQUA, label=f"best numerical methods, orders {min(numerical)} to {known[-1]}", **line)
@@ -62,4 +62,4 @@ ax.spines[["top", "right"]].set_visible(False)
 ax.tick_params(length=0)
 fig.tight_layout()
 fig.savefig(here / "stage_bounds_large.svg", metadata={"Date": None, "Creator": None})
-print({p: (low[p], round(lower_formula[p], 1), up[p], round(upper_formula[p], 1)) for p in (30, 42, 50, 51, 60, 61, 87, 88, 100)})
+print({p: (low[p], round(lower_formula[p], 1), up[p], round(upper_formula[p], 1)) for p in (30, 42, 43, 44, 50, 51, 52, 60, 61, 91, 92, 100)})

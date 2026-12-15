@@ -44,13 +44,16 @@ source could not be accessed.
 | 39 | 103¶ | **172** | open | ChatGPT for this project, 2026-12-12: real algebraic coefficients, existence proved with interval arithmetic, checked twice (FINDINGS 225), not peer reviewed. The first method of this order known to us |
 | 40 | 106¶ | **180** | open | ChatGPT for this project, 2026-12-12 (as order 39; FINDINGS 225). The first method of this order known to us |
 | 41 | 110¶ | **187** | open | ChatGPT for this project, 2026-12-12: real algebraic coefficients, existence proved with interval arithmetic, checked twice (FINDINGS 228), not peer reviewed. The first method of this order known to us |
-| 42–49 | 113–140¶ | **266** | open | ChatGPT for this project, 2026-12-14 (as order 50; FINDINGS 263). Before that: 268 to 340, the construction of FINDINGS 55 |
+| 42–43 | 113–117¶ | **255, 262** | open | the construction of FINDINGS 55 with the refinement checked in FINDINGS 268 (`realization/nonlinear/PROOF.md`; the count of a proof: rational methods exist, none is stored). Before that: 266 (FINDINGS 263) |
+| 44–49 | 120–140¶ | **266** | open | ChatGPT for this project, 2026-12-14 (as order 50; FINDINGS 263). Before that: 284 to 340, the construction of FINDINGS 55 |
 | 50 | 143¶ | **266** | open | ChatGPT for this project, 2026-12-14: rational coefficients, built with the lemmas of `realization/nonlinear/build/NOTES.md`, checked twice (FINDINGS 263), not peer reviewed. Before that: 348, the construction of FINDINGS 55 |
-| 51–59 | 147–175¶ | **348** | open | ChatGPT for this project, 2026-12-14 (as order 60; FINDINGS 264). Before that: 362 to 433, the construction of FINDINGS 55 |
+| 51 | 147¶ | **347** | open | the construction of FINDINGS 55 with the refinement checked in FINDINGS 268 (`realization/nonlinear/PROOF.md`; the count of a proof: rational methods exist, none is stored). Before that: 348 (FINDINGS 264) |
+| 52–59 | 150–175¶ | **348** | open | ChatGPT for this project, 2026-12-14 (as order 60; FINDINGS 264). Before that: 370 to 433, the construction of FINDINGS 55 |
 | 60 | 178¶ | **348** | open | ChatGPT for this project, 2026-12-14: rational coefficients, built with the lemmas of `realization/nonlinear/build/NOTES.md`, checked twice (FINDINGS 264), not peer reviewed. Before that: 449, the construction of FINDINGS 55 |
-| 88–99 | 295–347¶ | **769** | open | ChatGPT for this project, 2026-12-15 (as order 100; FINDINGS 267). Before that: 771 to 921, the construction of FINDINGS 55 |
+| 61–91 | 182–311¶ | **446 to 767** | open | the construction of FINDINGS 55 with the refinement checked in FINDINGS 268 (`realization/nonlinear/PROOF.md`; the count of a proof: rational methods exist, none is stored). Before that: 466 to 761 at orders 61 to 87 (the construction as first written), 769 at orders 88 to 91 (FINDINGS 267) |
+| 92–99 | 315–347¶ | **769** | open | ChatGPT for this project, 2026-12-15 (as order 100; FINDINGS 267). Before that: 813 to 921, the construction of FINDINGS 55 |
 | 100 | 351¶ | **769** | open | ChatGPT for this project, 2026-12-15: rational coefficients, built with the lemmas of `realization/nonlinear/build/NOTES.md`, checked twice (FINDINGS 267), not peer reviewed; stored as a recipe and in factored form, `search/solutions/s769_p100_README.md`. Before that: 932, the construction of FINDINGS 55 |
-| general $p$ | $6q-18$ for $p=2q\ge18$, $6q-14$ ($q$ even) or $6q-15$ ($q$ odd) for $p=2q+1\ge19$; about $0.236\,p^{3/2}$ for large $p$¶ | $\frac23p^{3/2}+4p$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
+| general $p$ | $6q-18$ for $p=2q\ge18$, $6q-14$ ($q$ even) or $6q-15$ ($q$ odd) for $p=2q+1\ge19$; about $0.236\,p^{3/2}$ for large $p$¶ | $\lfloor\frac23p^{3/2}+3p\rfloor$ ($p\ge3$) | | upper: this project, with ideas of Moenius (FINDINGS 55); linear term 3p from ChatGPT, checked twice (FINDINGS 268). Earlier: $p(p-1)/2+1$, extrapolation of explicit Euler. He and Huang state $(p^2-2p+8)/4$ for even $p$ (arXiv:2605.16995v2, not in v3; not checked here) |
 
 ## Notes
 
@@ -76,7 +79,7 @@ source could not be accessed.
   *For linear problems, order 12 needs exactly 19 stages and order 13 exactly 22*, and order 14 exactly 25 (FINDINGS 60, 63, 265; existence proved with interval arithmetic).
   *Nonlinear problems have the same rate:* M. Moenius (doi:10.5281/zenodo.24887326, 2026-12-06; checked here, not peer reviewed) proves the lower bound with the same leading
   constant, one day before ours, and constructs methods of order $p$ with $\frac43p^{3/2}+O(p^{5/4})$ stages (FINDINGS 54).
-  With our methods for linear problems this improves to at most $\frac23p^{3/2}+4p$ stages for every $p\ge3$ (FINDINGS 55, `realization/nonlinear/PROOF.md`).
+  With our methods for linear problems this improves to at most $\lfloor\frac23p^{3/2}+3p\rfloor$ stages for every $p\ge3$ (FINDINGS 55, 268, `realization/nonlinear/PROOF.md`).
   Exact rational methods of orders 12, 13, 14 with 22, 26, 29 stages were in `realization/nonlinear/build/methods/` (removed 2026-12-12 as non-record methods; the build commands are in `realization/nonlinear/build/NOTES.md`; see realization/cleanup/METHODS.md) (FINDINGS 56; all order conditions checked here). Zhang states
   20, 23, 26 at these orders and 31, 34, 38, 42, 46, 51 at orders 15 to 20 (note §, read again 2026-12-08, not checked here).
   *Order 15:* a method with 28 stages and algebraic coefficients exists (proved and checked here, FINDINGS 82). *Numerical methods of this project* (80 digits, all order conditions tested, existence of exact methods not proved) have 37, 41, 45, 49 stages at orders 17, 18, 19, 20 (FINDINGS 66).
