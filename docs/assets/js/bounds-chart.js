@@ -70,7 +70,7 @@
   const tooltip = h("div", { class: "viz-tooltip", hidden: "" });
   const detail = h("div", { class: "viz-detail", "aria-live": "polite" });
   const note = h("p", { class: "viz-note" },
-    "Hover or tap an order for details; click to keep them below. With the chart focused, the arrow keys move between orders.");
+    "Point at or tap an order to see its sources below the chart. With the chart focused, the arrow keys move between orders.");
   root.append(controls, title, sub, legend, svgWrap, tooltip, detail, note);
 
   // ---------- data per view ----------
@@ -119,8 +119,8 @@
     svgWrap.textContent = "";
     const R = rows();
     const W = Math.max(300, svgWrap.clientWidth || root.clientWidth - 20);
-    const H = Math.round(Math.min(470, Math.max(280, W * 0.58)));
-    const m = { l: 46, r: 12, t: 10, b: 42 };
+    const H = Math.round(Math.min(500, Math.max(320, W * 0.6)));
+    const m = { l: 60, r: 14, t: 12, b: 56 };
     const x0 = state.set === "dirk" ? 11.5 : 0.5, x1 = state.set === "dirk" ? 22.5 : state.range + 0.5;
     const big = state.set === "explicit" && state.range > 41;
     const showF = big && state.formulas && state.view === "stages";
@@ -140,20 +140,20 @@
     const grid = s("g", { class: "grid" }, svg);
     ticks(ymax, H > 360 ? 6 : 4).forEach(v => {
       s("line", { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v) }, grid);
-      const t = s("text", { x: m.l - 7, y: Y(v) + 3.5, "text-anchor": "end" }, svg);
+      const t = s("text", { x: m.l - 8, y: Y(v) + 5, "text-anchor": "end" }, svg);
       t.textContent = fmt(v);
     });
     const step = state.set === "dirk" ? 1 : state.range > 41 ? 10 : 5;
     for (let p = Math.ceil(x0 / step) * step; p <= x1; p += step) {
       if (p < 1) continue;
-      const t = s("text", { x: X(p), y: H - m.b + 16, "text-anchor": "middle" }, svg);
+      const t = s("text", { x: X(p), y: H - m.b + 21, "text-anchor": "middle" }, svg);
       t.textContent = p;
     }
     s("line", { x1: m.l, x2: W - m.r, y1: Y(0), y2: Y(0), stroke: css("--axis"), "stroke-width": 1 }, svg);
-    const xl = s("text", { class: "axis-label", x: (m.l + W - m.r) / 2, y: H - 6, "text-anchor": "middle" }, svg);
+    const xl = s("text", { class: "axis-label", x: (m.l + W - m.r) / 2, y: H - 8, "text-anchor": "middle" }, svg);
     xl.textContent = "order p";
-    const yl = s("text", { class: "axis-label", x: 12, y: m.t + (H - m.t - m.b) / 2, "text-anchor": "middle",
-      transform: `rotate(-90 12 ${m.t + (H - m.t - m.b) / 2})` }, svg);
+    const yl = s("text", { class: "axis-label", x: 15, y: m.t + (H - m.t - m.b) / 2, "text-anchor": "middle",
+      transform: `rotate(-90 15 ${m.t + (H - m.t - m.b) / 2})` }, svg);
     yl.textContent = state.view === "gap" ? "stages above the lower bound" : "number of stages";
 
     const upperC = css("--series-upper"), lowerC = css("--series-lower"), numC = css("--series-num"), surf = css("--surface-1");
@@ -208,9 +208,15 @@
       const r = rows();
       return Math.min(r[r.length - 1].p, Math.max(r[0].p, p));
     }
-    hit.addEventListener("pointermove", e => { state.hover = pAt(e); mark(state.hover); showTip(state.hover, e); });
-    hit.addEventListener("pointerleave", () => { state.hover = null; tooltip.hidden = true; mark(state.pinned); });
-    hit.addEventListener("click", e => { state.pinned = pAt(e); showDetail(); mark(state.pinned); });
+    // The details below the chart follow the pointer; they stay at the last order when the pointer leaves.
+    function select(e) {
+      const p = pAt(e);
+      if (p !== state.pinned) { state.pinned = p; showDetail(); mark(p); }
+      showTip(p, e);
+    }
+    hit.addEventListener("pointermove", select);
+    hit.addEventListener("click", select);
+    hit.addEventListener("pointerleave", () => { tooltip.hidden = true; });
     svg.addEventListener("keydown", e => {
       const r = rows(), i = r.findIndex(q => q.p === state.pinned);
       if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
@@ -255,7 +261,7 @@
     row(r.kind === "numerical" ? css("--series-num") : css("--series-upper"), fmt(r.upper), kindText(r));
     row(css("--series-lower"), fmt(r.lower), "lower bound");
     tooltip.appendChild(h("div", { class: "tt-foot" },
-      r.upper === r.lower ? "Minimum known: exactly " + r.upper + " stages. Click for sources." : "Click for sources."));
+      (r.upper === r.lower ? "Minimum known: exactly " + r.upper + " stages. " : "") + "Sources below the chart."));
     tooltip.hidden = false;
     const box = root.getBoundingClientRect();
     let left = evt.clientX - box.left + 14, top = evt.clientY - box.top + 14;

@@ -28,6 +28,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
@@ -125,43 +126,43 @@ mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
     --band: rgba(51, 140, 237, 0.16);
   }
 }
-.viz-controls { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; align-items: center; margin-bottom: 0.5rem; font-size: 0.9rem; }
+.viz-controls { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; align-items: center; margin-bottom: 0.6rem; font-size: 0.95rem; }
 .seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 5px; overflow: hidden; }
 .seg button {
-  font: inherit; font-size: 0.88rem; background: transparent; color: var(--text-secondary);
+  font: inherit; font-size: 0.95rem; background: transparent; color: var(--text-secondary);
   border: 0; padding: 0.25rem 0.7rem; cursor: pointer; white-space: nowrap;
 }
-@media (max-width: 480px) { .seg button { padding: 0.25rem 0.5rem; font-size: 0.82rem; } }
+@media (max-width: 480px) { .seg button { padding: 0.25rem 0.5rem; font-size: 0.88rem; } .viz-svg text { font-size: 12px; } .viz-svg .axis-label { font-size: 13px; } }
 .seg button + button { border-left: 1px solid var(--rule); }
 .seg button[aria-pressed="true"] { background: var(--surface); color: var(--text-primary); font-weight: 600; }
 .seg button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-.viz-title { font-weight: 600; font-size: 1rem; margin: 0 0 0.1rem; }
-.viz-sub { font-size: 0.85rem; color: var(--text-secondary); margin: 0 0 0.4rem; }
-.viz-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; font-size: 0.85rem; color: var(--text-primary); margin: 0.2rem 0 0.3rem; }
+.viz-title { font-weight: 600; font-size: 1.05rem; margin: 0 0 0.15rem; }
+.viz-sub { font-size: 0.95rem; color: var(--text-secondary); margin: 0 0 0.5rem; }
+.viz-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; font-size: 0.95rem; color: var(--text-primary); margin: 0.2rem 0 0.3rem; }
 .viz-legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
 .viz-legend svg { flex: none; }
 .viz-svg { width: 100%; height: auto; display: block; touch-action: pan-y; }
 .viz-svg:focus { outline: none; }
 .viz-svg:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
-.viz-svg text { fill: var(--text-secondary); font-size: 11px; font-family: inherit; }
-.viz-svg .axis-label { fill: var(--text-primary); font-size: 12px; }
+.viz-svg text { fill: var(--text-secondary); font-size: 14px; font-family: inherit; }
+.viz-svg .axis-label { fill: var(--text-primary); font-size: 15px; }
 .viz-svg .grid line { stroke: var(--grid); stroke-width: 1; }
 .viz-svg .crosshair { stroke: var(--text-secondary); stroke-width: 1; stroke-dasharray: 3 3; }
 .viz-tooltip {
   position: absolute; pointer-events: none; z-index: 5;
   background: var(--surface-1); color: var(--text-primary);
   border: 1px solid var(--rule); border-radius: 6px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
-  padding: 0.5rem 0.65rem; font-size: 0.83rem; line-height: 1.4; max-width: 19rem;
+  padding: 0.55rem 0.7rem; font-size: 0.92rem; line-height: 1.4; max-width: 21rem;
 }
 .viz-tooltip .tt-head { font-weight: 600; margin-bottom: 0.25rem; }
 .viz-tooltip .tt-row { display: flex; align-items: baseline; gap: 0.45rem; }
 .viz-tooltip .tt-key { width: 12px; height: 0; border-top: 2px solid; flex: none; position: relative; top: -3px; }
 .viz-tooltip .tt-val { font-weight: 650; }
 .viz-tooltip .tt-lab { color: var(--text-secondary); }
-.viz-tooltip .tt-foot { color: var(--text-secondary); margin-top: 0.3rem; font-size: 0.78rem; }
-.viz-detail { border-top: 1px solid var(--rule); margin-top: 0.5rem; padding-top: 0.6rem; font-size: 0.9rem; min-height: 4.5rem; }
-.viz-detail h4 { margin: 0 0 0.3rem; font-size: 0.98rem; }
+.viz-tooltip .tt-foot { color: var(--text-secondary); margin-top: 0.3rem; font-size: 0.85rem; }
+.viz-detail { border-top: 1px solid var(--rule); margin-top: 0.5rem; padding-top: 0.6rem; font-size: 0.97rem; min-height: 4.5rem; }
+.viz-detail h4 { margin: 0 0 0.3rem; font-size: 1.05rem; }
 .viz-detail dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.15rem 0.8rem; margin: 0; }
 .viz-detail dt { color: var(--text-secondary); }
 .viz-detail dd { margin: 0; }
-.viz-note { font-size: 0.82rem; color: var(--text-secondary); margin: 0.3rem 0 0; }
+.viz-note { font-size: 0.92rem; color: var(--text-secondary); margin: 0.4rem 0 0; }
