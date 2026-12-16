@@ -26,6 +26,8 @@ spaces must grow quickly with \\(k\\), at both ends of the tableau, and a large 
 
 | order \\(p\\) | lower bound | proof | FINDINGS |
 |---|---|---|---|
+| 5, 6 | 6, 7 | Butcher (1964/65); here also from the bound \\(\lceil 3p/2 \rceil - 2\\) for linear problems | 37 |
+| 7 | 9 | Butcher (1965); here also from the bound \\(\lceil 3p/2 \rceil - 2\\) for linear problems | 37 |
 | 8 | 11 | Butcher (1985); a short proof here | 39 |
 | 9 | 13 | by hand; also a complete Lean proof (below) | 40 |
 | 10, 11 | 15, 17 | by hand; \\(\lceil 3p/2 \rceil\\) for every \\(p \ge 11\\) | 37–43 |
