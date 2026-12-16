@@ -1,5 +1,11 @@
 # Independent check, round 4: statement fidelity and non-vacuity
 
+> Supervisor, 2026-12-16 (correction): the statement in section 3 that the repository has no exact
+> 11-stage order-8 or 13-stage order-9 method is wrong. It has the Cooper–Verner 11-stage order-8
+> method with entries in Q(√21) (`figures/structure/rkstruct.py`, near lines 121–125) and Moenius's
+> exact 13-stage order-9 method (`data/moenius13_order9_tower.json`, a tower of algebraic numbers).
+> Attainment of the bounds is still not shown in Lean.
+
 Date 2026-12-16. Checker: a fresh agent that wrote none of the code. TeX: working-tree
 `writeup/proof/short_proofs.tex`, lines 756–946 (thm:eight, lem:six, thm:nine with its Steps and
 cases, cor:surplus, eq:fourteen), with 580–754 (reflection, opening) and 318–345, 475–552

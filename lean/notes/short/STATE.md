@@ -129,5 +129,55 @@ Read this first after a context reset, then `PLAN.md` and `COMMON.md` in this fo
   `NineSetup` on the 12-stage order-9 tableau over F_{139²} [X] (Lean statements assume
   characteristic 0) and the `end_*` conclusions on Khashin's 13-stage order-9 method [N]. Checker copy
   deleted.
-* Next (proposed round 5): thm:ten (items 21–22: Steps 1–6 of TeX 950–1066, the order-10 closing over
-  ℝ), or lem:typezero/thm:general (item 19) and thm:higher (item 20).
+* Round 4 committed as a572c385. Correction pointer added to `CHECK-round4.md` (exact 11-stage
+  order-8 and 13-stage order-9 methods are in the repository).
+
+## Round 5 (items 19–20 first, then 21–22; started 2026-12-16)
+
+* Shared definitions `RKShort/Situation.lean` (supervisor, frozen): `structure Sit K n` (the data
+  `A d z F p s0` of the three situations of TeX 1151–1168 and the facts (a)–(d), growth, eq:resid as
+  fields), `restrFrom`, `relAnn`. Builds.
+* Parts: sit (situations (i), (iii) as existence theorems; `brief_sit.md`), sit2 (situation (ii),
+  with the change of coordinates; `brief_sit2.md`), two (lem:onestep, lem:two over any `Sit`;
+  `brief_two.md`), tz (lem:typezero, thm:general, thm:higher; `brief_tz.md`, builds on the others'
+  statements). Skeleton phase running.
+* 2026-12-16: all statements reviewed and accepted. Changes: sit2 owns `SitTr.lean` (facts common to
+  situations (ii), (iii) for the transposed and reversed data `trA`, `trD`, `trZ`, `trF`, `trRow`;
+  avoids duplicate proofs); `exists_sit_noEig` exposes `S.A = T.trA` etc. (part tz needs δ₀ ≠ 0 for
+  lem:typezero, part (a) with r = 1); two: `RestrictsIso`, `onestep` without `F_k ≠ 0` and with
+  `k ≤ p − 1`. Unused hypotheses kept as transcriptions of the TeX (`hb` in `exists_sit_noEig`,
+  `exists_sit_eig`; `hj` in `resid_mem_trF`). Root imports the round-5 modules. Part sit done
+  (SitMin, SitNoEig); SitTr proved. Independent checker (`brief_check5.md`) running.
+* 2026-12-16: items 21–22 (thm:ten) started in parallel. Shared, frozen `RKShort/TenDefs.lean`
+  (supervisor): `tenSigma`, `tenTheta`, `tenN`, `tenE`, `tenM`, `TenGenericStatement` (Step 5),
+  `TenExceptionalStatement` (Step 6). Supervisor check (sympy) before freezing: `pi4` is `⊥ ℙ₃`; over
+  the 24 orderings of the Lobatto nodes `|(β − α) N − 2E| ≥ 1.6·10⁻⁵` [N]; in the exceptional case the
+  orthogonality equations reduce to `m³ (126 m⁶ − 138 m⁴ + 51 m² − 5)` [X], and at the real solutions
+  `(β − α)²` (0.647 at m = ±0.389; 1/3 at m = 0) differs from `(2E/N)²` (0.332; 0.49) [N]. Parts: tenA
+  (Steps 1–4 over any char-0 field with `E ≠ 0`, thm:ten over ℝ; `brief_tenA.md`), tenG (Step 5;
+  `brief_tenG.md`), tenX (Step 6, `N, E > 0`; `brief_tenX.md`).
+* 2026-12-16: parts sit, sit2, two, tz, tenX, tenG finished. tenG replaced the Galois argument of
+  Step 5 (TeX 1040–1050) by a polynomial certificate (`tenG_cert`, `linear_combination`; generator and
+  check `notes/short/tenG_certificate.py`), so Step 5 holds over every field of characteristic 0;
+  tenX proved `N, E > 0` by sums of squares instead of the integrand argument (TeX 964–967).
+  Supervisor check in `~/rk_short_main` with every round-5 module except `TenSetup`/`Ten` (tenA, in
+  progress): md5 sync, `lake build RKShort` EXIT=0 with no warnings, no forbidden constructs,
+  `collectAxioms` over every theorem of the `RKShort` modules (1385) standard only. So thm:general and
+  thm:higher are proved. `_hb` renamed in `exists_sit_noEig` (unused TeX hypothesis, docstring says so).
+* 2026-12-16: part tenA finished (Steps 1–4 over any char-0 field with E ≠ 0; thm:ten over ℝ).
+  Supervisor check with all round-5 modules in the root: md5 equal to the local tree, `lake build
+  RKShort` EXIT=0 with no warnings, no forbidden constructs, `collectAxioms` over every theorem (1486)
+  standard only. All agent workstation copies of round 5 deleted. Independent checker extended to the
+  thm:ten files.
+* 2026-12-16: **round 5 complete; all 22 items of PLAN.md are formalized.** Independent check
+  `CHECK-round5.md` (extended to the thm:ten files): no statement problems, no TeX gaps (remarks: the
+  `restrFrom` in `Sit.row_eig` is redundant; `hb` unused in `SitNoEig`, `SitEig`, `TypeZero`, implied by
+  `hker` for minimal tableaux via lem:end(a); `A e_n = 0` automatic in `SitEig`; `onestep`, the count in
+  `Higher` (`5 ≤ k ≤ p − 4`) and `TenGeneric` (any char-0 field) are stronger than the TeX). Its example
+  `RKShort_Examples/Round5.lean` (Euler, Fehlberg's 6-stage order-5 method, Heun; `Sit`s for situations
+  (i), (iii)) rebuilt by the supervisor with `Round1–4.lean`, standard axioms. About 5,000 Lean lines
+  in round 5. Workstation: only `~/rk_short_base`, `~/rk_short_main` remain.
+* Next (proposed): a cleanup round (unused hypotheses and declarations, as in the skill's step 8,
+  with a table of which TeX hypotheses could be dropped), a final fresh check of the whole library,
+  and, optionally, examples attaining the bounds (Cooper–Verner 11-stage order 8 over Q(√21), Moenius's
+  13-stage order 9).

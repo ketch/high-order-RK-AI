@@ -97,5 +97,17 @@ general bounds `3p ≤ 2s + 4` (p even), `3(p−1) ≤ 2s` (p odd) for p ≥ 4).
 stages over any field of characteristic 0 (caterpillar conditions), and order 10 needs 14 (eq:fourteen).
 Independent check: `CHECK-round4.md`. See `STATE.md`.
 
+## Round 5 (2026-12-16)
+
+* Shared: `RKShort/Situation.lean` (`structure Sit`, the three situations), `RKShort/TenDefs.lean`
+  (supervisor).
+* Parts **sit**, **sit2** (situations (i)–(iii)): `RKShort/{SitTr,SitMin,SitNoEig,SitEig}.lean`;
+  **two** (lem:onestep, lem:two): `RKShort/{OneStep,TwoAlg,Two}.lean`; **tz** (lem:typezero,
+  thm:general, thm:higher): `RKShort/{TypeZero,General,Higher}.lean`; **tenA**, **tenG**, **tenX**
+  (thm:ten): `RKShort/{TenSetup,Ten}.lean`, `RKShort/Algebra/{TenGeneric,TenExceptional}.lean`.
+
+**Status 2026-12-16: items 19–22 proved; all 22 items of this plan are formalized** (no `sorry`,
+standard axioms). Independent check: `CHECK-round5.md`. See `STATE.md`.
+
 Each part: blueprint + compiling skeleton (sorry only in proof bodies) → statement check → proofs →
 axiom audit by the supervisor → independent statement check by a fresh agent.
