@@ -84,10 +84,6 @@ figure { margin: 1.5rem 0; }
 figure img, figure video { width: 100%; height: auto; display: block; background: #fff; border-radius: 4px; }
 figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 0.5rem; }
 
-.headline { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 0.9rem; margin: 1.4rem 0 1.8rem; }
-.headline div { background: var(--surface); border-radius: 6px; padding: 0.8rem 1rem; }
-.headline .big { font-size: 1.6rem; font-weight: 650; line-height: 1.2; display: block; }
-.headline .what { font-size: 0.92rem; color: var(--muted); }
 
 .results-list > li { margin-bottom: 1rem; }
 .tag { display: inline-block; font-size: 0.78rem; border: 1px solid var(--rule); border-radius: 3px; padding: 0 0.35rem; color: var(--muted); margin-right: 0.3rem; }
