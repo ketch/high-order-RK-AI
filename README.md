@@ -75,6 +75,33 @@ Coefficients of the new methods:
 
 Files such as `CLAUDE.md` and `realization/SUPERVISOR_STATE.md` are instructions and current status notes of the AI agents. Paths and machine names in the files were replaced by placeholders, so some scripts need their paths adjusted.
 
+## How to cite
+
+To cite this repository, use the metadata in [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button turns it into BibTeX or APA):
+
+```bibtex
+@software{ketcheson2026stages,
+  author  = {Ketcheson, David I.},
+  title   = {How many stages does a {Runge--Kutta} method of order $p$ need?
+             {Lower} bounds, methods and proofs},
+  year    = {2026},
+  url     = {https://github.com/ketch/high-order-RK-AI},
+  note    = {Commit <hash>, accessed <date>}
+}
+```
+
+The repository changes as the work goes on, so give the commit you used. To cite a particular result, give its number in [`FINDINGS.md`](FINDINGS.md) (for example "FINDINGS 268") together with the commit.
+
+Results by other authors that are reproduced or checked here should be cited from their original sources:
+
+- M. Moenius, *Explicit Runge-Kutta methods of order p need Theta(p^{3/2}) stages*, <https://doi.org/10.5281/zenodo.24887326>, for the growth of the number of stages like p^(3/2);
+- M. Moenius, *An explicit 13-stage Runge-Kutta method of order 9 with exact algebraic coefficients*, <https://doi.org/10.5281/zenodo.23874041>;
+- D. K. Zhang, [RKResearch](https://github.com/dzhang314/RKResearch), for the methods marked ᶻ above, and [RungeKuttaToolKit.jl](https://github.com/dzhang314/RungeKuttaToolKit.jl), whose evaluation of the order conditions the programs here follow;
+- S. I. Khashin, A symbolic-numeric approach to the solution of the Butcher equations, *Canad. Appl. Math. Quart.* 17(3) (2009), for the 13-stage method of order 9;
+- M. Stepanov, the 15-stage method of order 10, <https://doi.org/10.5281/zenodo.15429897>.
+
+[`stage_bounds.md`](stage_bounds.md) gives the source of each bound, and [`THIRD_PARTY.md`](THIRD_PARTY.md) lists the files taken from other authors.
+
 ## License
 
 The work of this project is under the BSD 2-clause license (`LICENSE`), except for the manuscripts in `writeup/`, for which no license is given yet. Material by others keeps its own license: see [`THIRD_PARTY.md`](THIRD_PARTY.md).
