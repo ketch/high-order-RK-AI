@@ -1,0 +1,42 @@
+title: "Minimal stage counts of Runge–Kutta methods"
+description: >-
+  How many stages does a Runge–Kutta method of order p need? Lower bounds, methods with the fewest stages known,
+  and how they were found and checked. Not peer reviewed.
+url: "https://ketch.github.io"
+baseurl: "/high-order-RK-AI"
+repo: "https://github.com/ketch/high-order-RK-AI"
+blob: "https://github.com/ketch/high-order-RK-AI/blob/main/"
+tree: "https://github.com/ketch/high-order-RK-AI/tree/main/"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  hard_wrap: false
+  auto_ids: true
+
+permalink: pretty
+
+exclude:
+  - tools/
+  - README.md
+
+nav:
+  - title: Home
+    url: /
+  - title: Bounds
+    url: /bounds/
+  - title: Lower bounds
+    url: /lower-bounds/
+  - title: Methods
+    url: /methods/
+  - title: Structure
+    url: /structure/
+  - title: Other classes
+    url: /other-classes/
+  - title: History
+    url: /history/
+  - title: Key results
+    url: /results/
+  - title: About
+    url: /about/

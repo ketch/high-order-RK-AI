@@ -1,0 +1,36 @@
+# The project's website (GitHub Pages)
+
+This folder is the source of https://ketch.github.io/high-order-RK-AI/, published by GitHub Pages from the `main`
+branch, folder `/docs`, with GitHub's own Jekyll build (no workflow). This file is excluded from the site.
+
+## Files
+
+| file | content |
+|---|---|
+| `_config.yml` | site settings and the navigation bar |
+| `_layouts/default.html` | the one page layout (header, footer, MathJax) |
+| `*.md` | the pages; math as `$$...$$` (kramdown) or `\(...\)` inside raw HTML |
+| `_data/bounds.json` | bounds, sources, file paths and FINDINGS line numbers; **generated**, do not edit |
+| `assets/js/bounds-chart.js` | the interactive chart on the page Bounds (no libraries) |
+| `assets/js/findings-links.js` | turns "FINDINGS 49, 50" in the page text into links to the lines of `FINDINGS.md` |
+| `assets/figures/`, `assets/structure/`, `assets/history/` | **copies** of figures from `figures/`, made by the script below |
+| `tools/build_data.py` | writes `_data/bounds.json` and the copies |
+
+## After a change to README.md, FINDINGS.md or the figures
+
+    python3 docs/tools/build_data.py            # regenerate the data and copies
+    python3 docs/tools/build_data.py --check    # exit 1 if anything is out of date
+
+The numbers come from the tables of `README.md` (parsed by `figures/stage_bounds.py`), `figures/lower_bounds.txt`
+and the construction count in `figures/stage_bounds.py`. The only hand-written data are the short source texts, the
+FINDINGS items and the file paths in `SOURCES_UP`, `SOURCES_LOW` and `DIRK_UP` at the top of the script. The script
+stops if they disagree with the README tables, if a linked file is not tracked by git, if a cited FINDINGS item does
+not exist, or if `FINDINGS.md` has more items than `LAST_FINDINGS` (then update `AS_OF` and `LAST_FINDINGS`, and
+check whether a page needs new text). A new record method needs a new entry in `SOURCES_UP` (or `DIRK_UP`).
+
+The text of the pages is written by hand: when a result changes, check the pages that mention it
+(`grep -l` for the order or the FINDINGS number).
+
+## Local preview
+
+    jekyll serve -s docs -d /tmp/site --baseurl /high-order-RK-AI    # then open http://localhost:4000/high-order-RK-AI/

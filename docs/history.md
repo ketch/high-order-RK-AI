@@ -1,0 +1,33 @@
+---
+layout: default
+title: History
+description: How the bounds on the number of stages of explicit Runge–Kutta methods developed from 1901 to 2026, as an animation.
+---
+
+<figure>
+  <video controls preload="metadata" poster="{{ '/assets/history/still_final.png' | relative_url }}">
+    <source src="{{ '/assets/history/stage_bounds_history.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  <figcaption>The bounds on the number of stages of explicit Runge–Kutta methods of orders 1 to 41, from 1901 to
+  2026-12-15. Each frame shows only what was known at its date: lower bounds (blue), methods whose existence is
+  proved (orange) and numerical methods (green). Dashed lines are bounds given by formulas for every order. The
+  results of this project are labeled by the AI model that produced them: “Opus 5.5” for Claude Opus 5.5 and
+  “Astra-6.2” for ChatGPT.</figcaption>
+</figure>
+
+## Milestones
+
+| year | result |
+|---|---|
+| 1901 | Kutta: methods of order 4 with 4 stages. No method of order \\(p\\) has fewer than \\(p\\) stages. |
+| 1964–1965 | Butcher: order 5 needs 6 stages, order 7 needs 9; at least \\(p+1\\) stages for \\(p \ge 5\\) and \\(p+2\\) for \\(p \ge 7\\). |
+| 1970 | Curtis: a method of order 8 with 11 stages. |
+| 1975–2012 | Methods of order 10 with 18 stages (Curtis, 1975) and 17 stages (Hairer, 1978; later Ono, Feagin); Feagin's methods of orders 12 and 14 with 25 and 35 stages. |
+| 1985 | Butcher: order 8 needs 11 stages. |
+| 2009 | Khashin: a 13-stage method of order 9 (numerical). |
+| 2024–2025 | Zhang: a 16-stage method of order 10 by numerical search; Stepanov: 15 stages at order 10, derived analytically. |
+| 2026 | Moenius: exact 13-stage method of order 9; the number of stages grows like \\(p^{3/2}\\). Zhang: 17 stages at order 11, with a Lean proof. |
+| December 2026 | This project: exact minimum at orders 12, 13 and 14 (19, 22, 25 stages); methods with existence proved at every order up to 41, and rational methods of orders 50, 60 and 100; lower bounds at every order. |
+
+Sources for each entry are in [`stage_bounds.md`]({{ site.blob }}stage_bounds.md) and, for the animation, in
+[`figures/history/SOURCES.md`]({{ site.blob }}figures/history/SOURCES.md).

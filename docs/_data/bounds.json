@@ -1,0 +1,3696 @@
+{
+ "as_of": "2026-12-16",
+ "last_findings": 268,
+ "explicit": [
+  {
+   "p": 1,
+   "conditions": "1",
+   "lower": 1,
+   "upper": 1,
+   "via": null,
+   "kind": "classical",
+   "upper_text": "Classical methods.",
+   "upper_findings": [],
+   "files": [],
+   "lower_text": "Elementary: s ≥ p.",
+   "lower_findings": []
+  },
+  {
+   "p": 2,
+   "conditions": "2",
+   "lower": 2,
+   "upper": 2,
+   "via": null,
+   "kind": "classical",
+   "upper_text": "Classical methods.",
+   "upper_findings": [],
+   "files": [],
+   "lower_text": "Elementary: s ≥ p.",
+   "lower_findings": []
+  },
+  {
+   "p": 3,
+   "conditions": "4",
+   "lower": 3,
+   "upper": 3,
+   "via": null,
+   "kind": "classical",
+   "upper_text": "Classical methods.",
+   "upper_findings": [],
+   "files": [],
+   "lower_text": "Elementary: s ≥ p.",
+   "lower_findings": []
+  },
+  {
+   "p": 4,
+   "conditions": "8",
+   "lower": 4,
+   "upper": 4,
+   "via": null,
+   "kind": "classical",
+   "upper_text": "Classical methods.",
+   "upper_findings": [],
+   "files": [],
+   "lower_text": "Elementary: s ≥ p.",
+   "lower_findings": []
+  },
+  {
+   "p": 5,
+   "conditions": "17",
+   "lower": 6,
+   "upper": 6,
+   "via": null,
+   "kind": "classical",
+   "upper_text": "Classical methods.",
+   "upper_findings": [],
+   "files": [],
+   "lower_text": "J. C. Butcher (1964/65).",
+   "lower_findings": []
+  },
+  {
+   "p": 6,
+   "conditions": "37",
+   "lower": 7,
+   "upper": 7,
+   "via": null,
+   "kind": "classical",
+   "upper_text": "Classical methods.",
+   "upper_findings": [],
+   "files": [],
+   "lower_text": "J. C. Butcher (1964/65).",
+   "lower_findings": []
+  },
+  {
+   "p": 7,
+   "conditions": "85",
+   "lower": 9,
+   "upper": 9,
+   "via": null,
+   "kind": "classical",
+   "upper_text": "Classical methods.",
+   "upper_findings": [],
+   "files": [],
+   "lower_text": "J. C. Butcher (1965).",
+   "lower_findings": []
+  },
+  {
+   "p": 8,
+   "conditions": "200",
+   "lower": 11,
+   "upper": 11,
+   "via": null,
+   "kind": "classical",
+   "upper_text": "A. R. Curtis (1970).",
+   "upper_findings": [],
+   "files": [],
+   "lower_text": "J. C. Butcher (1985); a short proof here.",
+   "lower_findings": [
+    39
+   ]
+  },
+  {
+   "p": 9,
+   "conditions": "486",
+   "lower": 13,
+   "upper": 13,
+   "via": null,
+   "kind": "method",
+   "upper_text": "S. Khashin (2009, numerical); M. Moenius (2026, exact algebraic coefficients, checked here).",
+   "upper_findings": [],
+   "files": [
+    "data/moenius13_order9_tower.json",
+    "verify_moenius13.py"
+   ],
+   "lower_text": "This project, from the conditions for linear problems; also proved in Lean.",
+   "lower_findings": [
+    40
+   ]
+  },
+  {
+   "p": 10,
+   "conditions": "1,205",
+   "lower": 15,
+   "upper": 15,
+   "via": null,
+   "kind": "method",
+   "upper_text": "M. Stepanov (ETNA 63, 2025), exact coefficients, checked here.",
+   "upper_findings": [],
+   "files": [
+    "data/stepanov15_order10.txt",
+    "verify_stepanov15.py"
+   ],
+   "lower_text": "This project, from the conditions for linear problems.",
+   "lower_findings": [
+    37,
+    43
+   ]
+  },
+  {
+   "p": 11,
+   "conditions": "3,047",
+   "lower": 17,
+   "upper": 17,
+   "via": null,
+   "kind": "method",
+   "upper_text": "D. K. Zhang (RKResearch, 2026), with a Lean proof, built and checked here.",
+   "upper_findings": [
+    31
+   ],
+   "files": [
+    "search/solutions/s17_p11_zhang_rkresearch.txt"
+   ],
+   "lower_text": "This project, from the conditions for linear problems.",
+   "lower_findings": [
+    42
+   ]
+  },
+  {
+   "p": 12,
+   "conditions": "7,813",
+   "lower": 19,
+   "upper": 19,
+   "via": null,
+   "kind": "method",
+   "upper_text": "This project: real algebraic coefficients, existence proved by hand and with ball arithmetic.",
+   "upper_findings": [
+    67,
+    72
+   ],
+   "files": [
+    "search/solutions/s19_p12_realization_smallcoef.txt",
+    "search/solutions/s19_p12_realization_balanced.txt",
+    "search/solutions/s19_p12_realization_minerr.txt"
+   ],
+   "lower_text": "This project, from the conditions for linear problems.",
+   "lower_findings": [
+    46,
+    63
+   ]
+  },
+  {
+   "p": 13,
+   "conditions": "20,299",
+   "lower": 22,
+   "upper": 22,
+   "via": null,
+   "kind": "method",
+   "upper_text": "This project: real algebraic coefficients, existence proved by hand and with ball arithmetic.",
+   "upper_findings": [
+    71
+   ],
+   "files": [
+    "search/solutions/s22_p13_realization_first.txt"
+   ],
+   "lower_text": "This project, from the conditions for linear problems.",
+   "lower_findings": [
+    48,
+    60
+   ]
+  },
+  {
+   "p": 14,
+   "conditions": "53,272",
+   "lower": 25,
+   "upper": 25,
+   "via": null,
+   "kind": "method",
+   "upper_text": "This project: real algebraic coefficients, existence proved by hand and with ball arithmetic.",
+   "upper_findings": [
+    74,
+    80
+   ],
+   "files": [
+    "search/solutions/s25_p14_realization_first.txt",
+    "search/solutions/s25_p14_realization_small.txt"
+   ],
+   "lower_text": "This project: no 24-stage method, even for linear problems; computer-assisted, from ChatGPT's case split.",
+   "lower_findings": [
+    265,
+    266
+   ]
+  },
+  {
+   "p": 15,
+   "conditions": "141,083",
+   "lower": 27,
+   "upper": 28,
+   "via": null,
+   "kind": "method",
+   "upper_text": "This project: real algebraic coefficients, existence proved by hand and with interval arithmetic.",
+   "upper_findings": [
+    78,
+    82
+   ],
+   "files": [
+    "search/solutions/s28_p15_realization_first.txt"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 16,
+   "conditions": "376,464",
+   "lower": 30,
+   "upper": 31,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    95,
+    137
+   ],
+   "files": [
+    "search/solutions/s31_p16_realization_first.txt",
+    "realization/checks/orders16_21_exact/"
+   ],
+   "lower_text": "This project: a separate proof excludes 29 stages.",
+   "lower_findings": [
+    151
+   ]
+  },
+  {
+   "p": 17,
+   "conditions": "1,011,311",
+   "lower": 33,
+   "upper": 35,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    132,
+    145
+   ],
+   "files": [
+    "search/solutions/s35_p17_realization_first.txt",
+    "realization/checks/order17_exact/"
+   ],
+   "lower_text": "This project: a separate proof excludes 32 stages.",
+   "lower_findings": [
+    166
+   ]
+  },
+  {
+   "p": 18,
+   "conditions": "2,732,470",
+   "lower": 36,
+   "upper": 39,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    142,
+    148
+   ],
+   "files": [
+    "search/solutions/s39_p18_realization_first.txt",
+    "realization/checks/orders18_19_exact/"
+   ],
+   "lower_text": "This project: a separate proof excludes 35 stages.",
+   "lower_findings": [
+    164
+   ]
+  },
+  {
+   "p": 19,
+   "conditions": "7,421,146",
+   "lower": 39,
+   "upper": 43,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    144,
+    149
+   ],
+   "files": [
+    "search/solutions/s43_p19_realization_first.txt",
+    "realization/checks/orders18_19_exact/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 20,
+   "conditions": "20,247,374",
+   "lower": 42,
+   "upper": 47,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    127,
+    146
+   ],
+   "files": [
+    "search/solutions/s47_p20_cgpt.txt",
+    "realization/checks/orders20_23_exact/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 21,
+   "conditions": "55,469,206",
+   "lower": 46,
+   "upper": 52,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    115,
+    138
+   ],
+   "files": [
+    "search/solutions/s52_p21_cgpt.txt",
+    "realization/checks/orders16_21_exact/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 22,
+   "conditions": "152,524,387",
+   "lower": 48,
+   "upper": 56,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    116,
+    141
+   ],
+   "files": [
+    "search/solutions/s56_p22_cgpt.txt",
+    "realization/checks/order22_exact/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 23,
+   "conditions": "420,807,242",
+   "lower": 51,
+   "upper": 60,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    136,
+    147
+   ],
+   "files": [
+    "search/solutions/s60_p23_cgpt.txt",
+    "realization/checks/orders20_23_exact/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 24,
+   "conditions": "1.16 × 10⁹",
+   "lower": 54,
+   "upper": 65,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    131,
+    154
+   ],
+   "files": [
+    "search/solutions/s65_p24_cgpt.txt",
+    "realization/checks/orders24_25_exact/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 25,
+   "conditions": "3.23 × 10⁹",
+   "lower": 58,
+   "upper": 71,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    133,
+    155
+   ],
+   "files": [
+    "search/solutions/s71_p25_cgpt.txt",
+    "realization/checks/orders24_25_exact/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 26,
+   "conditions": "8.99 × 10⁹",
+   "lower": 60,
+   "upper": 76,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    134,
+    158
+   ],
+   "files": [
+    "search/solutions/s76_p26_cgpt.txt",
+    "realization/checks/orders26_27_exact/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 27,
+   "conditions": "2.51 × 10¹⁰",
+   "lower": 63,
+   "upper": 83,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    134,
+    159
+   ],
+   "files": [
+    "search/solutions/s83_p27_cgpt.txt",
+    "realization/checks/orders26_27_exact/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 28,
+   "conditions": "7.01 × 10¹⁰",
+   "lower": 66,
+   "upper": 88,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    156,
+    224
+   ],
+   "files": [
+    "search/solutions/s88_p28_exactb28w_1.txt"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 29,
+   "conditions": "1.96 × 10¹¹",
+   "lower": 70,
+   "upper": 94,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved here with interval arithmetic.",
+   "upper_findings": [
+    140,
+    191
+   ],
+   "files": [
+    "search/solutions/s94_p29_certify29_c29.txt",
+    "realization/certify29/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 30,
+   "conditions": "5.51 × 10¹¹",
+   "lower": 72,
+   "upper": 100,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved here with interval arithmetic.",
+   "upper_findings": [
+    152,
+    190
+   ],
+   "files": [
+    "search/solutions/s100_p30_certify30.txt",
+    "realization/certify30/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 31,
+   "conditions": "1.55 × 10¹²",
+   "lower": 75,
+   "upper": 107,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    162,
+    224
+   ],
+   "files": [
+    "search/solutions/s107_p31_exactj31P_94.txt"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 32,
+   "conditions": "4.36 × 10¹²",
+   "lower": 78,
+   "upper": 115,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    193,
+    224
+   ],
+   "files": [
+    "search/solutions/s115_p32_exactZ32s_120.txt"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 33,
+   "conditions": "1.23 × 10¹³",
+   "lower": 82,
+   "upper": 122,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    203,
+    219
+   ],
+   "files": [
+    "search/solutions/s122_p33_exactA33t_1.txt",
+    "cgpt/exact33-34/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 34,
+   "conditions": "3.47 × 10¹³",
+   "lower": 85,
+   "upper": 131,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_findings": [
+    219
+   ],
+   "files": [
+    "search/solutions/s131_p34_exactB34a_1.txt",
+    "cgpt/exact33-34/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 35,
+   "conditions": "9.81 × 10¹³",
+   "lower": 89,
+   "upper": 140,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_findings": [
+    221
+   ],
+   "files": [
+    "search/solutions/s140_p35_reduced_1.txt",
+    "cgpt/reduced33-38/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 36,
+   "conditions": "2.78 × 10¹⁴",
+   "lower": 92,
+   "upper": 147,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_findings": [
+    227
+   ],
+   "files": [
+    "search/solutions/s147_p36_reduced_1.txt",
+    "cgpt/order36-gap/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 37,
+   "conditions": "7.87 × 10¹⁴",
+   "lower": 96,
+   "upper": 157,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_findings": [
+    221
+   ],
+   "files": [
+    "search/solutions/s157_p37_reduced_1.txt",
+    "cgpt/reduced33-38/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 38,
+   "conditions": "2.23 × 10¹⁵",
+   "lower": 99,
+   "upper": 166,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_findings": [
+    221
+   ],
+   "files": [
+    "search/solutions/s166_p38_reduced_1.txt",
+    "cgpt/reduced33-38/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 39,
+   "conditions": "6.35 × 10¹⁵",
+   "lower": 103,
+   "upper": 172,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_findings": [
+    225
+   ],
+   "files": [
+    "search/solutions/s172_p39_exact_1.txt",
+    "cgpt/order39-40/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 40,
+   "conditions": "1.81 × 10¹⁶",
+   "lower": 106,
+   "upper": 180,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_findings": [
+    225
+   ],
+   "files": [
+    "search/solutions/s180_p40_exact_1.txt",
+    "cgpt/order39-40/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 41,
+   "conditions": "5.14 × 10¹⁶",
+   "lower": 110,
+   "upper": 187,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_findings": [
+    228
+   ],
+   "files": [
+    "search/solutions/s187_p41_exact_1.txt",
+    "cgpt/order41/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 42,
+   "conditions": "1.46 × 10¹⁷",
+   "lower": 113,
+   "upper": 255,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 43,
+   "conditions": "4.18 × 10¹⁷",
+   "lower": 117,
+   "upper": 262,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 44,
+   "conditions": "1.19 × 10¹⁸",
+   "lower": 120,
+   "upper": 266,
+   "via": 50,
+   "kind": "method",
+   "upper_text": "The method of order 50 (a method of order 50 also has order 44). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    263
+   ],
+   "files": [
+    "search/solutions/s266_p50_rational_1.txt",
+    "cgpt/order50/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 45,
+   "conditions": "3.40 × 10¹⁸",
+   "lower": 124,
+   "upper": 266,
+   "via": 50,
+   "kind": "method",
+   "upper_text": "The method of order 50 (a method of order 50 also has order 45). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    263
+   ],
+   "files": [
+    "search/solutions/s266_p50_rational_1.txt",
+    "cgpt/order50/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 46,
+   "conditions": "9.73 × 10¹⁸",
+   "lower": 128,
+   "upper": 266,
+   "via": 50,
+   "kind": "method",
+   "upper_text": "The method of order 50 (a method of order 50 also has order 46). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    263
+   ],
+   "files": [
+    "search/solutions/s266_p50_rational_1.txt",
+    "cgpt/order50/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 47,
+   "conditions": "2.78 × 10¹⁹",
+   "lower": 133,
+   "upper": 266,
+   "via": 50,
+   "kind": "method",
+   "upper_text": "The method of order 50 (a method of order 50 also has order 47). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    263
+   ],
+   "files": [
+    "search/solutions/s266_p50_rational_1.txt",
+    "cgpt/order50/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 48,
+   "conditions": "7.97 × 10¹⁹",
+   "lower": 136,
+   "upper": 266,
+   "via": 50,
+   "kind": "method",
+   "upper_text": "The method of order 50 (a method of order 50 also has order 48). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    263
+   ],
+   "files": [
+    "search/solutions/s266_p50_rational_1.txt",
+    "cgpt/order50/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 49,
+   "conditions": "2.28 × 10²⁰",
+   "lower": 140,
+   "upper": 266,
+   "via": 50,
+   "kind": "method",
+   "upper_text": "The method of order 50 (a method of order 50 also has order 49). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    263
+   ],
+   "files": [
+    "search/solutions/s266_p50_rational_1.txt",
+    "cgpt/order50/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 50,
+   "conditions": "6.54 × 10²⁰",
+   "lower": 143,
+   "upper": 266,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    263
+   ],
+   "files": [
+    "search/solutions/s266_p50_rational_1.txt",
+    "cgpt/order50/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 51,
+   "conditions": "1.88 × 10²¹",
+   "lower": 147,
+   "upper": 347,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 52,
+   "conditions": "5.38 × 10²¹",
+   "lower": 150,
+   "upper": 348,
+   "via": 60,
+   "kind": "method",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 52). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    264
+   ],
+   "files": [
+    "search/solutions/s348_p60_rational_1.txt",
+    "cgpt/order60/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 53,
+   "conditions": "1.55 × 10²²",
+   "lower": 154,
+   "upper": 348,
+   "via": 60,
+   "kind": "method",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 53). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    264
+   ],
+   "files": [
+    "search/solutions/s348_p60_rational_1.txt",
+    "cgpt/order60/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 54,
+   "conditions": "4.44 × 10²²",
+   "lower": 157,
+   "upper": 348,
+   "via": 60,
+   "kind": "method",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 54). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    264
+   ],
+   "files": [
+    "search/solutions/s348_p60_rational_1.txt",
+    "cgpt/order60/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 55,
+   "conditions": "1.28 × 10²³",
+   "lower": 161,
+   "upper": 348,
+   "via": 60,
+   "kind": "method",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 55). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    264
+   ],
+   "files": [
+    "search/solutions/s348_p60_rational_1.txt",
+    "cgpt/order60/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 56,
+   "conditions": "3.67 × 10²³",
+   "lower": 164,
+   "upper": 348,
+   "via": 60,
+   "kind": "method",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 56). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    264
+   ],
+   "files": [
+    "search/solutions/s348_p60_rational_1.txt",
+    "cgpt/order60/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 57,
+   "conditions": "1.06 × 10²⁴",
+   "lower": 168,
+   "upper": 348,
+   "via": 60,
+   "kind": "method",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 57). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    264
+   ],
+   "files": [
+    "search/solutions/s348_p60_rational_1.txt",
+    "cgpt/order60/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 58,
+   "conditions": "3.04 × 10²⁴",
+   "lower": 171,
+   "upper": 348,
+   "via": 60,
+   "kind": "method",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 58). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    264
+   ],
+   "files": [
+    "search/solutions/s348_p60_rational_1.txt",
+    "cgpt/order60/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 59,
+   "conditions": "8.76 × 10²⁴",
+   "lower": 175,
+   "upper": 348,
+   "via": 60,
+   "kind": "method",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 59). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    264
+   ],
+   "files": [
+    "search/solutions/s348_p60_rational_1.txt",
+    "cgpt/order60/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 60,
+   "conditions": "2.52 × 10²⁵",
+   "lower": 178,
+   "upper": 348,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_findings": [
+    264
+   ],
+   "files": [
+    "search/solutions/s348_p60_rational_1.txt",
+    "cgpt/order60/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 61,
+   "conditions": "7.28 × 10²⁵",
+   "lower": 182,
+   "upper": 446,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 62,
+   "conditions": "2.10 × 10²⁶",
+   "lower": 185,
+   "upper": 455,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 63,
+   "conditions": "6.06 × 10²⁶",
+   "lower": 189,
+   "upper": 466,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 64,
+   "conditions": "1.75 × 10²⁷",
+   "lower": 193,
+   "upper": 475,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 65,
+   "conditions": "5.05 × 10²⁷",
+   "lower": 198,
+   "upper": 484,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 66,
+   "conditions": "1.46 × 10²⁸",
+   "lower": 201,
+   "upper": 493,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 67,
+   "conditions": "4.21 × 10²⁸",
+   "lower": 205,
+   "upper": 502,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 68,
+   "conditions": "1.22 × 10²⁹",
+   "lower": 209,
+   "upper": 511,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 69,
+   "conditions": "3.52 × 10²⁹",
+   "lower": 214,
+   "upper": 520,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 70,
+   "conditions": "1.02 × 10³⁰",
+   "lower": 217,
+   "upper": 529,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 71,
+   "conditions": "2.94 × 10³⁰",
+   "lower": 221,
+   "upper": 550,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 72,
+   "conditions": "8.52 × 10³⁰",
+   "lower": 225,
+   "upper": 559,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 73,
+   "conditions": "2.47 × 10³¹",
+   "lower": 230,
+   "upper": 568,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 74,
+   "conditions": "7.14 × 10³¹",
+   "lower": 234,
+   "upper": 577,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 75,
+   "conditions": "2.07 × 10³²",
+   "lower": 239,
+   "upper": 587,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 76,
+   "conditions": "5.99 × 10³²",
+   "lower": 243,
+   "upper": 605,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 77,
+   "conditions": "1.74 × 10³³",
+   "lower": 248,
+   "upper": 624,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 78,
+   "conditions": "5.03 × 10³³",
+   "lower": 251,
+   "upper": 634,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 79,
+   "conditions": "1.46 × 10³⁴",
+   "lower": 255,
+   "upper": 646,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 80,
+   "conditions": "4.23 × 10³⁴",
+   "lower": 259,
+   "upper": 656,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 81,
+   "conditions": "1.23 × 10³⁵",
+   "lower": 264,
+   "upper": 666,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 82,
+   "conditions": "3.56 × 10³⁵",
+   "lower": 268,
+   "upper": 676,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 83,
+   "conditions": "1.03 × 10³⁶",
+   "lower": 273,
+   "upper": 687,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 84,
+   "conditions": "3.00 × 10³⁶",
+   "lower": 277,
+   "upper": 697,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 85,
+   "conditions": "8.71 × 10³⁶",
+   "lower": 282,
+   "upper": 707,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 86,
+   "conditions": "2.53 × 10³⁷",
+   "lower": 286,
+   "upper": 717,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 87,
+   "conditions": "7.35 × 10³⁷",
+   "lower": 291,
+   "upper": 727,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 88,
+   "conditions": "2.13 × 10³⁸",
+   "lower": 295,
+   "upper": 737,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 89,
+   "conditions": "6.20 × 10³⁸",
+   "lower": 300,
+   "upper": 747,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 90,
+   "conditions": "1.80 × 10³⁹",
+   "lower": 305,
+   "upper": 757,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 91,
+   "conditions": "5.24 × 10³⁹",
+   "lower": 311,
+   "upper": 767,
+   "via": null,
+   "kind": "construction",
+   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_findings": [
+    55,
+    268
+   ],
+   "files": [
+    "realization/nonlinear/PROOF.md"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 92,
+   "conditions": "1.52 × 10⁴⁰",
+   "lower": 315,
+   "upper": 769,
+   "via": 100,
+   "kind": "method",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 92). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_findings": [
+    267
+   ],
+   "files": [
+    "search/solutions/s769_p100_README.md",
+    "cgpt/order100/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 93,
+   "conditions": "4.43 × 10⁴⁰",
+   "lower": 320,
+   "upper": 769,
+   "via": 100,
+   "kind": "method",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 93). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_findings": [
+    267
+   ],
+   "files": [
+    "search/solutions/s769_p100_README.md",
+    "cgpt/order100/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 94,
+   "conditions": "1.29 × 10⁴¹",
+   "lower": 324,
+   "upper": 769,
+   "via": 100,
+   "kind": "method",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 94). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_findings": [
+    267
+   ],
+   "files": [
+    "search/solutions/s769_p100_README.md",
+    "cgpt/order100/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 95,
+   "conditions": "3.75 × 10⁴¹",
+   "lower": 329,
+   "upper": 769,
+   "via": 100,
+   "kind": "method",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 95). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_findings": [
+    267
+   ],
+   "files": [
+    "search/solutions/s769_p100_README.md",
+    "cgpt/order100/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 96,
+   "conditions": "1.09 × 10⁴²",
+   "lower": 333,
+   "upper": 769,
+   "via": 100,
+   "kind": "method",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 96). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_findings": [
+    267
+   ],
+   "files": [
+    "search/solutions/s769_p100_README.md",
+    "cgpt/order100/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 97,
+   "conditions": "3.17 × 10⁴²",
+   "lower": 338,
+   "upper": 769,
+   "via": 100,
+   "kind": "method",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 97). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_findings": [
+    267
+   ],
+   "files": [
+    "search/solutions/s769_p100_README.md",
+    "cgpt/order100/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 98,
+   "conditions": "9.24 × 10⁴²",
+   "lower": 342,
+   "upper": 769,
+   "via": 100,
+   "kind": "method",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 98). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_findings": [
+    267
+   ],
+   "files": [
+    "search/solutions/s769_p100_README.md",
+    "cgpt/order100/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 99,
+   "conditions": "2.69 × 10⁴³",
+   "lower": 347,
+   "upper": 769,
+   "via": 100,
+   "kind": "method",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 99). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_findings": [
+    267
+   ],
+   "files": [
+    "search/solutions/s769_p100_README.md",
+    "cgpt/order100/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  },
+  {
+   "p": 100,
+   "conditions": "7.83 × 10⁴³",
+   "lower": 351,
+   "upper": 769,
+   "via": null,
+   "kind": "method",
+   "upper_text": "Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_findings": [
+    267
+   ],
+   "files": [
+    "search/solutions/s769_p100_README.md",
+    "cgpt/order100/"
+   ],
+   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_findings": [
+    49,
+    50,
+    51,
+    153,
+    160,
+    161,
+    163,
+    173,
+    205
+   ]
+  }
+ ],
+ "dirk": [
+  {
+   "p": 12,
+   "conditions": "7,813",
+   "lower": 15,
+   "upper": 15,
+   "kind": "method",
+   "upper_text": "D. K. Zhang (RKResearch); tested here, not checked in full.",
+   "upper_findings": [
+    58
+   ],
+   "files": [],
+   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_findings": [
+    58
+   ]
+  },
+  {
+   "p": 13,
+   "conditions": "20,299",
+   "lower": 18,
+   "upper": 18,
+   "kind": "method",
+   "upper_text": "D. K. Zhang (RKResearch); tested here, not checked in full.",
+   "upper_findings": [
+    58
+   ],
+   "files": [],
+   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_findings": [
+    58
+   ]
+  },
+  {
+   "p": 14,
+   "conditions": "53,272",
+   "lower": 20,
+   "upper": 20,
+   "kind": "method",
+   "upper_text": "This project: real algebraic coefficients, existence proved.",
+   "upper_findings": [
+    70
+   ],
+   "files": [
+    "realization/dirk/order14_nonlinear/methods/"
+   ],
+   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_findings": [
+    58
+   ]
+  },
+  {
+   "p": 15,
+   "conditions": "141,083",
+   "lower": 23,
+   "upper": 23,
+   "kind": "method",
+   "upper_text": "This project: real algebraic coefficients, existence proved.",
+   "upper_findings": [
+    75
+   ],
+   "files": [
+    "realization/dirk/order15/methods/"
+   ],
+   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_findings": [
+    58
+   ]
+  },
+  {
+   "p": 16,
+   "conditions": "376,464",
+   "lower": 25,
+   "upper": 26,
+   "kind": "method",
+   "upper_text": "This project: existence proved.",
+   "upper_findings": [
+    79,
+    81
+   ],
+   "files": [
+    "realization/dirk/order16b/methods/"
+   ],
+   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_findings": [
+    58
+   ]
+  },
+  {
+   "p": 17,
+   "conditions": "1,011,311",
+   "lower": 28,
+   "upper": 29,
+   "kind": "method",
+   "upper_text": "This project: real algebraic coefficients, existence proved.",
+   "upper_findings": [
+    88,
+    93
+   ],
+   "files": [
+    "realization/dirk/order17/methods/"
+   ],
+   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_findings": [
+    58
+   ]
+  },
+  {
+   "p": 18,
+   "conditions": "2,732,470",
+   "lower": 30,
+   "upper": 32,
+   "kind": "numerical",
+   "upper_text": "This project, numerical.",
+   "upper_findings": [
+    94
+   ],
+   "files": [
+    "realization/dirk/order18b/methods/"
+   ],
+   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_findings": [
+    58
+   ]
+  },
+  {
+   "p": 19,
+   "conditions": "7,421,146",
+   "lower": 33,
+   "upper": 36,
+   "kind": "numerical",
+   "upper_text": "This project, numerical.",
+   "upper_findings": [
+    104
+   ],
+   "files": [
+    "realization/dirk/order20/methods/"
+   ],
+   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_findings": [
+    58
+   ]
+  },
+  {
+   "p": 20,
+   "conditions": "20,247,374",
+   "lower": 35,
+   "upper": 39,
+   "kind": "numerical",
+   "upper_text": "This project, numerical.",
+   "upper_findings": [
+    125
+   ],
+   "files": [
+    "realization/dirk/order20c/methods/"
+   ],
+   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_findings": [
+    58
+   ]
+  },
+  {
+   "p": 21,
+   "conditions": "55,469,206",
+   "lower": 38,
+   "upper": 43,
+   "kind": "numerical",
+   "upper_text": "This project, numerical.",
+   "upper_findings": [
+    135
+   ],
+   "files": [
+    "realization/dirk/order21b/methods/"
+   ],
+   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_findings": [
+    58
+   ]
+  },
+  {
+   "p": 22,
+   "conditions": "152,524,387",
+   "lower": 40,
+   "upper": 47,
+   "kind": "numerical",
+   "upper_text": "This project, numerical.",
+   "upper_findings": [
+    139
+   ],
+   "files": [
+    "realization/dirk/order22b/methods/"
+   ],
+   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_findings": [
+    58
+   ]
+  }
+ ],
+ "formulas": {
+  "upper": [
+   [
+    3,
+    12.464
+   ],
+   [
+    4,
+    17.333
+   ],
+   [
+    5,
+    22.454
+   ],
+   [
+    6,
+    27.798
+   ],
+   [
+    7,
+    33.347
+   ],
+   [
+    8,
+    39.085
+   ],
+   [
+    9,
+    45.0
+   ],
+   [
+    10,
+    51.082
+   ],
+   [
+    11,
+    57.322
+   ],
+   [
+    12,
+    63.713
+   ],
+   [
+    13,
+    70.248
+   ],
+   [
+    14,
+    76.922
+   ],
+   [
+    15,
+    83.73
+   ],
+   [
+    16,
+    90.667
+   ],
+   [
+    17,
+    97.729
+   ],
+   [
+    18,
+    104.912
+   ],
+   [
+    19,
+    112.213
+   ],
+   [
+    20,
+    119.628
+   ],
+   [
+    21,
+    127.156
+   ],
+   [
+    22,
+    134.793
+   ],
+   [
+    23,
+    142.536
+   ],
+   [
+    24,
+    150.384
+   ],
+   [
+    25,
+    158.333
+   ],
+   [
+    26,
+    166.383
+   ],
+   [
+    27,
+    174.531
+   ],
+   [
+    28,
+    182.775
+   ],
+   [
+    29,
+    191.113
+   ],
+   [
+    30,
+    199.545
+   ],
+   [
+    31,
+    208.067
+   ],
+   [
+    32,
+    216.68
+   ],
+   [
+    33,
+    225.38
+   ],
+   [
+    34,
+    234.168
+   ],
+   [
+    35,
+    243.042
+   ],
+   [
+    36,
+    252.0
+   ],
+   [
+    37,
+    261.041
+   ],
+   [
+    38,
+    270.165
+   ],
+   [
+    39,
+    279.37
+   ],
+   [
+    40,
+    288.655
+   ],
+   [
+    41,
+    298.019
+   ],
+   [
+    42,
+    307.461
+   ],
+   [
+    43,
+    316.98
+   ],
+   [
+    44,
+    326.575
+   ],
+   [
+    45,
+    336.246
+   ],
+   [
+    46,
+    345.991
+   ],
+   [
+    47,
+    355.811
+   ],
+   [
+    48,
+    365.703
+   ],
+   [
+    49,
+    375.667
+   ],
+   [
+    50,
+    385.702
+   ],
+   [
+    51,
+    395.809
+   ],
+   [
+    52,
+    405.985
+   ],
+   [
+    53,
+    416.231
+   ],
+   [
+    54,
+    426.545
+   ],
+   [
+    55,
+    436.927
+   ],
+   [
+    56,
+    447.377
+   ],
+   [
+    57,
+    457.894
+   ],
+   [
+    58,
+    468.477
+   ],
+   [
+    59,
+    479.125
+   ],
+   [
+    60,
+    489.839
+   ],
+   [
+    61,
+    500.617
+   ],
+   [
+    62,
+    511.459
+   ],
+   [
+    63,
+    522.365
+   ],
+   [
+    64,
+    533.333
+   ],
+   [
+    65,
+    544.365
+   ],
+   [
+    66,
+    555.458
+   ],
+   [
+    67,
+    566.612
+   ],
+   [
+    68,
+    577.828
+   ],
+   [
+    69,
+    589.105
+   ],
+   [
+    70,
+    600.441
+   ],
+   [
+    71,
+    611.838
+   ],
+   [
+    72,
+    623.294
+   ],
+   [
+    73,
+    634.808
+   ],
+   [
+    74,
+    646.381
+   ],
+   [
+    75,
+    658.013
+   ],
+   [
+    76,
+    669.702
+   ],
+   [
+    77,
+    681.448
+   ],
+   [
+    78,
+    693.252
+   ],
+   [
+    79,
+    705.112
+   ],
+   [
+    80,
+    717.028
+   ],
+   [
+    81,
+    729.0
+   ],
+   [
+    82,
+    741.028
+   ],
+   [
+    83,
+    753.111
+   ],
+   [
+    84,
+    765.248
+   ],
+   [
+    85,
+    777.441
+   ],
+   [
+    86,
+    789.687
+   ],
+   [
+    87,
+    801.988
+   ],
+   [
+    88,
+    814.342
+   ],
+   [
+    89,
+    826.75
+   ],
+   [
+    90,
+    839.21
+   ],
+   [
+    91,
+    851.723
+   ],
+   [
+    92,
+    864.289
+   ],
+   [
+    93,
+    876.906
+   ],
+   [
+    94,
+    889.576
+   ],
+   [
+    95,
+    902.297
+   ],
+   [
+    96,
+    915.069
+   ],
+   [
+    97,
+    927.893
+   ],
+   [
+    98,
+    940.767
+   ],
+   [
+    99,
+    953.692
+   ],
+   [
+    100,
+    966.667
+   ]
+  ],
+  "lower": [
+   [
+    12,
+    0.464
+   ],
+   [
+    13,
+    0.464
+   ],
+   [
+    14,
+    1.833
+   ],
+   [
+    15,
+    1.833
+   ],
+   [
+    16,
+    3.454
+   ],
+   [
+    17,
+    3.454
+   ],
+   [
+    18,
+    5.298
+   ],
+   [
+    19,
+    5.298
+   ],
+   [
+    20,
+    7.347
+   ],
+   [
+    21,
+    7.347
+   ],
+   [
+    22,
+    9.585
+   ],
+   [
+    23,
+    9.585
+   ],
+   [
+    24,
+    12.0
+   ],
+   [
+    25,
+    12.0
+   ],
+   [
+    26,
+    14.582
+   ],
+   [
+    27,
+    14.582
+   ],
+   [
+    28,
+    17.322
+   ],
+   [
+    29,
+    17.322
+   ],
+   [
+    30,
+    20.213
+   ],
+   [
+    31,
+    20.213
+   ],
+   [
+    32,
+    23.248
+   ],
+   [
+    33,
+    23.248
+   ],
+   [
+    34,
+    26.422
+   ],
+   [
+    35,
+    26.422
+   ],
+   [
+    36,
+    29.73
+   ],
+   [
+    37,
+    29.73
+   ],
+   [
+    38,
+    33.167
+   ],
+   [
+    39,
+    33.167
+   ],
+   [
+    40,
+    36.729
+   ],
+   [
+    41,
+    36.729
+   ],
+   [
+    42,
+    40.412
+   ],
+   [
+    43,
+    40.412
+   ],
+   [
+    44,
+    44.213
+   ],
+   [
+    45,
+    44.213
+   ],
+   [
+    46,
+    48.128
+   ],
+   [
+    47,
+    48.128
+   ],
+   [
+    48,
+    52.156
+   ],
+   [
+    49,
+    52.156
+   ],
+   [
+    50,
+    56.293
+   ],
+   [
+    51,
+    56.293
+   ],
+   [
+    52,
+    60.536
+   ],
+   [
+    53,
+    60.536
+   ],
+   [
+    54,
+    64.884
+   ],
+   [
+    55,
+    64.884
+   ],
+   [
+    56,
+    69.333
+   ],
+   [
+    57,
+    69.333
+   ],
+   [
+    58,
+    73.883
+   ],
+   [
+    59,
+    73.883
+   ],
+   [
+    60,
+    78.531
+   ],
+   [
+    61,
+    78.531
+   ],
+   [
+    62,
+    83.275
+   ],
+   [
+    63,
+    83.275
+   ],
+   [
+    64,
+    88.113
+   ],
+   [
+    65,
+    88.113
+   ],
+   [
+    66,
+    93.045
+   ],
+   [
+    67,
+    93.045
+   ],
+   [
+    68,
+    98.067
+   ],
+   [
+    69,
+    98.067
+   ],
+   [
+    70,
+    103.18
+   ],
+   [
+    71,
+    103.18
+   ],
+   [
+    72,
+    108.38
+   ],
+   [
+    73,
+    108.38
+   ],
+   [
+    74,
+    113.668
+   ],
+   [
+    75,
+    113.668
+   ],
+   [
+    76,
+    119.042
+   ],
+   [
+    77,
+    119.042
+   ],
+   [
+    78,
+    124.5
+   ],
+   [
+    79,
+    124.5
+   ],
+   [
+    80,
+    130.041
+   ],
+   [
+    81,
+    130.041
+   ],
+   [
+    82,
+    135.665
+   ],
+   [
+    83,
+    135.665
+   ],
+   [
+    84,
+    141.37
+   ],
+   [
+    85,
+    141.37
+   ],
+   [
+    86,
+    147.155
+   ],
+   [
+    87,
+    147.155
+   ],
+   [
+    88,
+    153.019
+   ],
+   [
+    89,
+    153.019
+   ],
+   [
+    90,
+    158.961
+   ],
+   [
+    91,
+    158.961
+   ],
+   [
+    92,
+    164.98
+   ],
+   [
+    93,
+    164.98
+   ],
+   [
+    94,
+    171.075
+   ],
+   [
+    95,
+    171.075
+   ],
+   [
+    96,
+    177.246
+   ],
+   [
+    97,
+    177.246
+   ],
+   [
+    98,
+    183.491
+   ],
+   [
+    99,
+    183.491
+   ],
+   [
+    100,
+    189.811
+   ]
+  ]
+ },
+ "findings_lines": {
+  "31": 417,
+  "37": 529,
+  "39": 537,
+  "40": 540,
+  "42": 548,
+  "43": 553,
+  "46": 573,
+  "48": 583,
+  "49": 589,
+  "50": 596,
+  "51": 602,
+  "52": 605,
+  "53": 610,
+  "54": 614,
+  "55": 617,
+  "57": 625,
+  "58": 629,
+  "60": 637,
+  "61": 640,
+  "62": 645,
+  "63": 648,
+  "67": 665,
+  "70": 676,
+  "71": 680,
+  "72": 684,
+  "73": 688,
+  "74": 691,
+  "75": 695,
+  "78": 703,
+  "79": 705,
+  "80": 707,
+  "81": 710,
+  "82": 713,
+  "88": 731,
+  "93": 746,
+  "94": 749,
+  "95": 752,
+  "104": 779,
+  "115": 812,
+  "116": 815,
+  "125": 842,
+  "127": 848,
+  "131": 860,
+  "132": 863,
+  "133": 866,
+  "134": 869,
+  "135": 872,
+  "136": 875,
+  "137": 878,
+  "138": 881,
+  "139": 884,
+  "140": 887,
+  "141": 890,
+  "142": 893,
+  "144": 899,
+  "145": 902,
+  "146": 905,
+  "147": 908,
+  "148": 911,
+  "149": 914,
+  "151": 920,
+  "152": 923,
+  "153": 926,
+  "154": 929,
+  "155": 932,
+  "156": 935,
+  "157": 938,
+  "158": 942,
+  "159": 945,
+  "160": 948,
+  "161": 951,
+  "162": 954,
+  "163": 957,
+  "164": 960,
+  "165": 963,
+  "166": 966,
+  "168": 971,
+  "169": 974,
+  "171": 979,
+  "173": 983,
+  "175": 988,
+  "180": 998,
+  "190": 1020,
+  "191": 1022,
+  "193": 1026,
+  "194": 1028,
+  "196": 1032,
+  "197": 1034,
+  "199": 1038,
+  "201": 1042,
+  "203": 1046,
+  "204": 1048,
+  "205": 1050,
+  "206": 1052,
+  "207": 1054,
+  "214": 1068,
+  "219": 1078,
+  "220": 1080,
+  "221": 1082,
+  "222": 1084,
+  "224": 1088,
+  "225": 1090,
+  "227": 1094,
+  "228": 1096,
+  "263": 1162,
+  "264": 1163,
+  "265": 1164,
+  "266": 1165,
+  "267": 1166,
+  "268": 1169
+ }
+}

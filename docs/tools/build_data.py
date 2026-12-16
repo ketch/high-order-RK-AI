@@ -1,0 +1,351 @@
+"""Write docs/_data/bounds.json, the data of the site's bounds chart and tables, and copy the figures into docs/assets.
+
+Run from any directory:  python3 docs/tools/build_data.py          (writes the files)
+                         python3 docs/tools/build_data.py --check  (writes nothing; exit 1 if a file would change)
+
+Sources (nothing is typed twice):
+- README.md, tables "| explicit, order |" and "| DIRK, order |": lower bounds and best methods, parsed by
+  figures/stage_bounds.py (imported with saving of figures switched off);
+- figures/lower_bounds.txt: lower bounds for orders 12 to 100;
+- figures/stage_bounds.py construction(p): stage count of the general construction (FINDINGS 55, 268);
+- figures/order_conditions.py: number of order conditions.
+The short descriptions of sources and the file paths below (SOURCES_*) are the only hand-written data. The script stops
+if a number in them disagrees with the tables, or if a path is not tracked by git.
+"""
+import json
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.figure  # noqa: E402
+
+DOCS = Path(__file__).resolve().parent.parent
+ROOT = DOCS.parent
+sys.path.insert(0, str(ROOT / "figures"))
+matplotlib.figure.Figure.savefig = lambda *a, **k: None  # importing stage_bounds must not write figures/stage_bounds.svg
+import stage_bounds as sb  # noqa: E402
+from order_conditions import count  # noqa: E402
+
+AS_OF = "2026-12-16"
+LAST_FINDINGS = 268
+
+# ---------------------------------------------------------------------------------------------------------------
+# Hand-written: who found each bound, which FINDINGS items record it, and where the files are.
+# Explicit methods, upper bounds: order -> (stages, text, FINDINGS items, files).
+SOL = "search/solutions/"
+SOURCES_UP = {
+    5: (6, "Classical methods.", [], []),
+    6: (7, "Classical methods.", [], []),
+    7: (9, "Classical methods.", [], []),
+    8: (11, "A. R. Curtis (1970).", [], []),
+    9: (13, "S. Khashin (2009, numerical); M. Moenius (2026, exact algebraic coefficients, checked here).", [],
+        ["data/moenius13_order9_tower.json", "verify_moenius13.py"]),
+    10: (15, "M. Stepanov (ETNA 63, 2025), exact coefficients, checked here.", [],
+         ["data/stepanov15_order10.txt", "verify_stepanov15.py"]),
+    11: (17, "D. K. Zhang (RKResearch, 2026), with a Lean proof, built and checked here.", [31],
+         [SOL + "s17_p11_zhang_rkresearch.txt"]),
+    12: (19, "This project: real algebraic coefficients, existence proved by hand and with ball arithmetic.", [67, 72],
+         [SOL + "s19_p12_realization_smallcoef.txt", SOL + "s19_p12_realization_balanced.txt",
+          SOL + "s19_p12_realization_minerr.txt"]),
+    13: (22, "This project: real algebraic coefficients, existence proved by hand and with ball arithmetic.", [71],
+         [SOL + "s22_p13_realization_first.txt"]),
+    14: (25, "This project: real algebraic coefficients, existence proved by hand and with ball arithmetic.", [74, 80],
+         [SOL + "s25_p14_realization_first.txt", SOL + "s25_p14_realization_small.txt"]),
+    15: (28, "This project: real algebraic coefficients, existence proved by hand and with interval arithmetic.",
+         [78, 82], [SOL + "s28_p15_realization_first.txt"]),
+    16: (31, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [95, 137],
+         [SOL + "s31_p16_realization_first.txt", "realization/checks/orders16_21_exact/"]),
+    17: (35, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [132, 145],
+         [SOL + "s35_p17_realization_first.txt", "realization/checks/order17_exact/"]),
+    18: (39, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [142, 148],
+         [SOL + "s39_p18_realization_first.txt", "realization/checks/orders18_19_exact/"]),
+    19: (43, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [144, 149],
+         [SOL + "s43_p19_realization_first.txt", "realization/checks/orders18_19_exact/"]),
+    20: (47, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [127, 146],
+         [SOL + "s47_p20_cgpt.txt", "realization/checks/orders20_23_exact/"]),
+    21: (52, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [115, 138],
+         [SOL + "s52_p21_cgpt.txt", "realization/checks/orders16_21_exact/"]),
+    22: (56, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [116, 141],
+         [SOL + "s56_p22_cgpt.txt", "realization/checks/order22_exact/"]),
+    23: (60, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [136, 147],
+         [SOL + "s60_p23_cgpt.txt", "realization/checks/orders20_23_exact/"]),
+    24: (65, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [131, 154],
+         [SOL + "s65_p24_cgpt.txt", "realization/checks/orders24_25_exact/"]),
+    25: (71, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [133, 155],
+         [SOL + "s71_p25_cgpt.txt", "realization/checks/orders24_25_exact/"]),
+    26: (76, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [134, 158],
+         [SOL + "s76_p26_cgpt.txt", "realization/checks/orders26_27_exact/"]),
+    27: (83, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [134, 159],
+         [SOL + "s83_p27_cgpt.txt", "realization/checks/orders26_27_exact/"]),
+    28: (88, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [156, 224],
+         [SOL + "s88_p28_exactb28w_1.txt"]),
+    29: (94, "Found numerically by this project; existence proved here with interval arithmetic.", [140, 191],
+         [SOL + "s94_p29_certify29_c29.txt", "realization/certify29/"]),
+    30: (100, "Found numerically by this project; existence proved here with interval arithmetic.", [152, 190],
+         [SOL + "s100_p30_certify30.txt", "realization/certify30/"]),
+    31: (107, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [162, 224],
+         [SOL + "s107_p31_exactj31P_94.txt"]),
+    32: (115, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [193, 224],
+         [SOL + "s115_p32_exactZ32s_120.txt"]),
+    33: (122, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [203, 219],
+         [SOL + "s122_p33_exactA33t_1.txt", "cgpt/exact33-34/"]),
+    34: (131, "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.", [219],
+         [SOL + "s131_p34_exactB34a_1.txt", "cgpt/exact33-34/"]),
+    35: (140, "Constructed by ChatGPT for this project; existence proved with interval arithmetic.", [221],
+         [SOL + "s140_p35_reduced_1.txt", "cgpt/reduced33-38/"]),
+    36: (147, "Constructed by ChatGPT for this project; existence proved with interval arithmetic.", [227],
+         [SOL + "s147_p36_reduced_1.txt", "cgpt/order36-gap/"]),
+    37: (157, "Constructed by ChatGPT for this project; existence proved with interval arithmetic.", [221],
+         [SOL + "s157_p37_reduced_1.txt", "cgpt/reduced33-38/"]),
+    38: (166, "Constructed by ChatGPT for this project; existence proved with interval arithmetic.", [221],
+         [SOL + "s166_p38_reduced_1.txt", "cgpt/reduced33-38/"]),
+    39: (172, "Constructed by ChatGPT for this project; existence proved with interval arithmetic.", [225],
+         [SOL + "s172_p39_exact_1.txt", "cgpt/order39-40/"]),
+    40: (180, "Constructed by ChatGPT for this project; existence proved with interval arithmetic.", [225],
+         [SOL + "s180_p40_exact_1.txt", "cgpt/order39-40/"]),
+    41: (187, "Constructed by ChatGPT for this project; existence proved with interval arithmetic.", [228],
+         [SOL + "s187_p41_exact_1.txt", "cgpt/order41/"]),
+    50: (266, "Constructed by ChatGPT for this project: rational coefficients.", [263],
+         [SOL + "s266_p50_rational_1.txt", "cgpt/order50/"]),
+    60: (348, "Constructed by ChatGPT for this project: rational coefficients.", [264],
+         [SOL + "s348_p60_rational_1.txt", "cgpt/order60/"]),
+    100: (769, "Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.", [267],
+          [SOL + "s769_p100_README.md", "cgpt/order100/"]),
+}
+CONSTRUCTION = ("General construction of this project, with ideas of M. Moenius: rational methods with this many stages "
+                "exist (a count from a proof; no method is stored).", [55, 268], ["realization/nonlinear/PROOF.md"])
+
+# Explicit methods, lower bounds: order -> (text, FINDINGS items). Orders not listed get LOWER_GENERAL.
+SOURCES_LOW = {
+    5: ("J. C. Butcher (1964/65).", []), 6: ("J. C. Butcher (1964/65).", []), 7: ("J. C. Butcher (1965).", []),
+    8: ("J. C. Butcher (1985); a short proof here.", [39]),
+    9: ("This project, from the conditions for linear problems; also proved in Lean.", [40]),
+    10: ("This project, from the conditions for linear problems.", [37, 43]),
+    11: ("This project, from the conditions for linear problems.", [42]),
+    12: ("This project, from the conditions for linear problems.", [46, 63]),
+    13: ("This project, from the conditions for linear problems.", [48, 60]),
+    14: ("This project: no 24-stage method, even for linear problems; computer-assisted, from ChatGPT's case split.",
+         [265, 266]),
+    16: ("This project: a separate proof excludes 29 stages.", [151]),
+    17: ("This project: a separate proof excludes 32 stages.", [166]),
+    18: ("This project: a separate proof excludes 35 stages.", [164]),
+}
+LOWER_GENERAL = ("This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+                 [49, 50, 51, 153, 160, 161, 163, 173, 205])
+
+# DIRK methods: order -> (stages, numerical?, text, FINDINGS items, files).
+DIRK_UP = {
+    12: (15, False, "D. K. Zhang (RKResearch); tested here, not checked in full.", [58], []),
+    13: (18, False, "D. K. Zhang (RKResearch); tested here, not checked in full.", [58], []),
+    14: (20, False, "This project: real algebraic coefficients, existence proved.", [70],
+         ["realization/dirk/order14_nonlinear/methods/"]),
+    15: (23, False, "This project: real algebraic coefficients, existence proved.", [75],
+         ["realization/dirk/order15/methods/"]),
+    16: (26, False, "This project: existence proved.", [79, 81], ["realization/dirk/order16b/methods/"]),
+    17: (29, False, "This project: real algebraic coefficients, existence proved.", [88, 93],
+         ["realization/dirk/order17/methods/"]),
+    18: (32, True, "This project, numerical.", [94], ["realization/dirk/order18b/methods/"]),
+    19: (36, True, "This project, numerical.", [104], ["realization/dirk/order20/methods/"]),
+    20: (39, True, "This project, numerical.", [125], ["realization/dirk/order20c/methods/"]),
+    21: (43, True, "This project, numerical.", [135], ["realization/dirk/order21b/methods/"]),
+    22: (47, True, "This project, numerical.", [139], ["realization/dirk/order22b/methods/"]),
+}
+DIRK_LOW = ("This project: from the conditions for linear problems y' = M(t)y.", [58])
+
+# ---------------------------------------------------------------------------------------------------------------
+
+
+def conditions(p):
+    """Number of order conditions as text: exact below 10^9, else m.mm × 10^k (exact integers above 2^53 would be
+    rounded by JavaScript)."""
+    n = count(p)
+    if n < 10**9:
+        return f"{n:,}"
+    m, k = f"{n:.2e}".split("e")
+    return f"{m} × 10" + str(int(k)).translate(str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹"))
+
+
+def fail(msg):
+    raise SystemExit("build_data.py: " + msg)
+
+
+def tracked(path):
+    """True if git tracks the file, or some file below the folder."""
+    out = subprocess.run(["git", "-C", str(ROOT), "ls-files", "--", path], capture_output=True, text=True, check=True)
+    return bool(out.stdout.strip())
+
+
+def lower_bounds():
+    low = {p: sb.lower[p] for p in sb.lower if p < 12}
+    for row in (ROOT / "figures" / "lower_bounds.txt").read_text().splitlines():
+        if row.strip() and not row.startswith("#"):
+            p, s = map(int, row.split())
+            low[p] = s
+    if sorted(low) != list(range(1, 101)):
+        fail("lower bounds do not cover orders 1 to 100")
+    for p in sb.lower:
+        if low[p] != sb.lower[p]:
+            fail(f"order {p}: README lower bound {sb.lower[p]}, lower_bounds.txt {low[p]}")
+    return low
+
+
+def dirk_table():
+    cells = sb.read_rows("| DIRK, order |", (0, 2, 3))
+    orders = [int(c) for c in cells[0]]
+    low = {p: int(re.match(r"\d+", c).group()) for p, c in zip(orders, cells[1])}
+    up = {p: int(re.match(r"\d+", c).group()) for p, c in zip(orders, cells[2])}
+    num = {p for p, c in zip(orders, cells[2]) if c.endswith("*")}
+    return orders, low, up, num
+
+
+def build():
+    low = lower_bounds()
+    if sb.numerical:
+        fail(f"README marks explicit orders {sorted(sb.numerical)} as numerical; this script assumes none")
+    # Best method of each order: stored or proved methods, otherwise the construction; a method of order q also has
+    # every lower order.
+    own = {}
+    for p in range(1, 101):
+        if p in SOURCES_UP or p in sb.CLASSICAL:
+            own[p] = sb.best[p] if p in sb.best else SOURCES_UP[p][0]
+        elif p >= 3:
+            own[p] = sb.construction(p)
+        else:
+            own[p] = p
+    for p, (s, *_r) in SOURCES_UP.items():
+        if p in sb.best and sb.best[p] != s:
+            fail(f"order {p}: README has {sb.best[p]} stages, SOURCES_UP {s}")
+    for p in sb.best:
+        if p >= 5 and p not in SOURCES_UP:
+            fail(f"order {p} is in the README table but not in SOURCES_UP")
+    rows = []
+    for p in range(1, 101):
+        q = min((q for q in own if q >= p), key=lambda q: (own[q], q))
+        up = own[q]
+        if p <= 4:
+            kind, text, items, files = "classical", "Classical methods.", [], []
+        elif q in SOURCES_UP:
+            kind = "classical" if p <= 8 else "method"
+            _s, text, items, files = SOURCES_UP[q]
+        else:
+            kind = "construction"
+            text, items, files = CONSTRUCTION
+        if q != p:
+            text = f"The method of order {q} (a method of order {q} also has order {p}). " + text
+        ltext, litems = SOURCES_LOW.get(p, LOWER_GENERAL if p >= 15 else ("Elementary: s ≥ p.", []))
+        if p <= 4:
+            ltext, litems = "Elementary: s ≥ p.", []
+        for f in files:
+            if not tracked(f):
+                fail(f"order {p}: {f} is not tracked by git")
+        rows.append(dict(p=p, conditions=conditions(p), lower=low[p], upper=up, via=q if q != p else None, kind=kind,
+                         upper_text=text, upper_findings=items, files=files, lower_text=ltext,
+                         lower_findings=litems))
+    for r in rows:
+        if not r["lower"] <= r["upper"]:
+            fail(f"order {r['p']}: lower {r['lower']} > upper {r['upper']}")
+        if r["upper"] > sb.construction(r["p"]) and r["p"] >= 3:
+            fail(f"order {r['p']}: upper bound above the construction")
+
+    orders, dlow, dup, dnum = dirk_table()
+    if sorted(DIRK_UP) != orders:
+        fail("DIRK orders differ from README")
+    dirk = []
+    for p in orders:
+        s, numerical, text, items, files = DIRK_UP[p]
+        if s != dup[p] or numerical != (p in dnum):
+            fail(f"DIRK order {p}: README {dup[p]}{'*' if p in dnum else ''}, DIRK_UP {s}{'*' if numerical else ''}")
+        for f in files:
+            if not tracked(f):
+                fail(f"DIRK order {p}: {f} is not tracked by git")
+        dirk.append(dict(p=p, conditions=conditions(p), lower=dlow[p], upper=s, kind="numerical" if numerical else "method",
+                         upper_text=text, upper_findings=items, files=files, lower_text=DIRK_LOW[0],
+                         lower_findings=DIRK_LOW[1]))
+    formulas = dict(
+        upper=[[p, round(2 / 3 * p**1.5 + 3 * p, 3)] for p in range(3, 101)],
+        lower=[[p, round(2 / 3 * (p // 2 - 3)**1.5 - (p // 2) / 2, 3)] for p in range(6, 101)
+               if 2 / 3 * (p // 2 - 3)**1.5 - (p // 2) / 2 >= 0],
+    )
+    # Line of each cited FINDINGS item, for links of the form FINDINGS.md?plain=1#L<line>.
+    at = {}
+    for i, t in enumerate((ROOT / "FINDINGS.md").read_text().splitlines(), 1):
+        m = re.match(r"(\d+)\. \*\*", t)
+        if m:
+            at.setdefault(int(m.group(1)), i)
+    if max(at) != LAST_FINDINGS:
+        fail(f"FINDINGS.md ends with item {max(at)}, LAST_FINDINGS is {LAST_FINDINGS}: update AS_OF and LAST_FINDINGS")
+    cited = sorted({n for r in rows + dirk for n in r["upper_findings"] + r["lower_findings"]} | set(EXTRA_FINDINGS))
+    missing = [n for n in cited if n not in at]
+    if missing:
+        fail(f"FINDINGS items {missing} not found")
+    return dict(as_of=AS_OF, last_findings=LAST_FINDINGS, explicit=rows, dirk=dirk, formulas=formulas,
+                findings_lines={str(n): at[n] for n in cited})
+
+
+def cited_on_pages():
+    """Item numbers written as "FINDINGS n, m–k" on the pages of the site (assets/js/findings-links.js links them)."""
+    found = set()
+    for f in list(DOCS.glob("*.md")) + list(DOCS.glob("_layouts/*.html")):
+        text = f.read_text()
+        cells = [m.group(1) for m in re.finditer(r"FINDINGS((?:,?\s+(?:items?\s+)?\d+(?:[–-]\d+)?)+)", text)]
+        # Markdown tables with a column headed "FINDINGS" (the last column): its cells hold bare numbers.
+        rows = text.splitlines()
+        for i, row in enumerate(rows):
+            if row.startswith("|") and row.rstrip().endswith("| FINDINGS |"):
+                j = i + 2
+                while j < len(rows) and rows[j].startswith("|"):
+                    cells.append(rows[j].rstrip().rstrip("|").split("|")[-1])
+                    j += 1
+        for cell in cells:
+            for a, b in re.findall(r"(\d+)(?:[–-](\d+))?", cell):
+                found.add(int(a))
+                if b:
+                    found.add(int(b))
+    return found
+
+
+EXTRA_FINDINGS = cited_on_pages()
+
+
+# Figures copied into the site: source (relative to ROOT) -> destination (relative to docs/assets).
+COPIES = {
+    "figures/stage_bounds.svg": "figures/stage_bounds.svg",
+    "figures/stage_differences.svg": "figures/stage_differences.svg",
+    "figures/stage_bounds_large.svg": "figures/stage_bounds_large.svg",
+}
+for name in ("f04_orders", "f06_excess", "f08_equal_nodes", "f09_narrow", "f10_trees"):
+    COPIES[f"figures/structure/final/{name}.svg"] = f"structure/{name}.svg"
+COPIES["figures/history/stage_bounds_history.mp4"] = "history/stage_bounds_history.mp4"
+COPIES["figures/history/stills/still_final.png"] = "history/still_final.png"
+
+
+def main():
+    check = "--check" in sys.argv[1:]
+    data = json.dumps(build(), indent=1, ensure_ascii=False) + "\n"
+    changed = []
+    target = DOCS / "_data" / "bounds.json"
+    if not target.exists() or target.read_text() != data:
+        changed.append(str(target.relative_to(ROOT)))
+        if not check:
+            target.parent.mkdir(exist_ok=True)
+            target.write_text(data)
+    for src, dst in COPIES.items():
+        s, d = ROOT / src, DOCS / "assets" / dst
+        if not s.exists():
+            fail(f"{src} is missing")
+        if not d.exists() or d.read_bytes() != s.read_bytes():
+            changed.append(str(d.relative_to(ROOT)))
+            if not check:
+                d.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(s, d)
+    print(("would change: " if check else "changed: ") + (", ".join(changed) if changed else "nothing"))
+    if check and changed:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
