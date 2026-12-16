@@ -51,10 +51,10 @@ where $$\varepsilon$$ is 1 for odd $$p$$ and 0 for even $$p$$, and $$r\ge0$$ is 
 - Orange: $$\dim\hat F_{p-1-k}$$ above the same minimum.
 - Gray: $$r$$.
 
-For explicit methods of order 14 and from order 16 on, better lower bounds were proved later by other arguments, which do not give a minimum for each of the two dimensions. The black line marks the best lower bound known. The stages below the line are needed; the stages above it are the ones that might be saved by better methods.
+For explicit methods of orders 8 to 10, 14 and from order 16 on, better lower bounds were proved by other arguments, which do not give a minimum for each of the two dimensions. The black line marks the best lower bound known. The stages below the line are needed; the stages above it are the ones that might be saved by better methods.
 
 **What to see.**
-- Up to order 13 the explicit methods have exactly as many stages as the bound of the middle cut, so they have the fewest stages possible. At order 14 the method has one stage more, and a separate proof shows that this stage is needed.
+- At orders 8, 9 and 10 the methods have one stage more than the bound of the middle cut, in the columns, and the theorems for these orders (see the page [Lower bounds]({{ '/lower-bounds/' | relative_url }})) show that this stage is needed. At orders 11 to 13 the explicit methods have exactly as many stages as the bound of the middle cut, so they have the fewest stages possible. At order 14 the method again has one stage more, and a separate, computer-assisted proof shows that this stage is needed.
 - At orders 14 to 16 the stages above the bound of the cut are only in the columns. From order 17 on they are in both columns and rows, but in general not in equal parts: the split is 7 to 1 at order 20, 20 to 19 at order 31 and 24 to 26 at order 33.
 - The lower panel shows DIRK methods of order $$p+2$$ below explicit methods of order $$p$$. For DIRK methods the bound of the middle cut is the best lower bound known. The number of stages above it is the same as for the explicit methods for $$p=12$$ to 17. For $$p=18$$, 19 and 20 the DIRK methods have one stage fewer above it.
 
@@ -106,5 +106,5 @@ This may be related to the fact that at orders 12 and 13, methods for all proble
 
 The dimensions, orders, nodes and ranks were computed in high precision and compared with a second, independent
 program, with no disagreement. For the largest methods the stored digits do not decide some dimensions at large
-\\(k\\); everything drawn in Sections 1 and 2 was compared. The programs, the sources of the methods and open questions are in
-[`figures/structure/final/NOTES.md`]({{ site.blob }}figures/structure/final/NOTES.md).
+$$k$$; everything drawn in Sections 1 and 2 was compared. The programs, the sources of the methods and open questions
+are in [`figures/structure/final/NOTES.md`]({{ site.blob }}figures/structure/final/NOTES.md).

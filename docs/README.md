@@ -15,10 +15,12 @@ branch, folder `/docs`, with GitHub's own Jekyll build (no workflow). This file 
 | `assets/js/findings-links.js` | shows "FINDINGS 49, 50" in the page source (and bare numbers in table columns headed "Details") as "details" links to the lines of `FINDINGS.md` |
 | `assets/figures/`, `assets/structure/`, `assets/history/` | **copies** of figures from `figures/`, made by the script below |
 | `tools/build_data.py` | writes `_data/bounds.json` and the copies |
+| `tools/build_structure.py` | writes `structure.md` from `figures/structure/README.md` (neutral wording, site links); **generated**, do not edit `structure.md` |
 
 ## After a change to README.md, FINDINGS.md or the figures
 
     python3 docs/tools/build_data.py            # regenerate the data and copies
+    python3 docs/tools/build_structure.py       # regenerate structure.md after a change to figures/structure/README.md
     python3 docs/tools/build_data.py --check    # exit 1 if anything is out of date
 
 The numbers come from the tables of `README.md` (parsed by `figures/stage_bounds.py`), `figures/lower_bounds.txt`
