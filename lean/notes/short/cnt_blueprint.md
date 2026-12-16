@@ -29,6 +29,7 @@ Conventions as in `Defs.lean`: stages `Fin n`, 0-based (TeX stage 1 = `⟨0,_⟩
 
 The dimension bounds are written `j ≤ dim F_j + 1` and `j + [·] ≤ dim F̂_j + 1` instead of `dim F_j ≥ j - 1`,
 `dim F̂_j ≥ j - 1 + [·]`; for `j ≥ 1` they are equivalent and avoid natural subtraction.
+(Round 3 cleanup: these two helpers were removed; Growth uses `pair_F_mono`, `pair_Fhat_mono`.)
 Helpers: `cnt_F_mono`, `cnt_Fhat_mono` (`k ≤ ℓ → F_k ≤ F_ℓ`, `F̂_k ≤ F̂_ℓ`; `Submodule.span_mono` on the
 generating sets); `cnt_muHat_identity` (`(1-C)(1-C) - 2(1-C)A = 2μ̂₂ - 2μ̂₁`, TeX 494).
 

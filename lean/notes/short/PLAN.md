@@ -76,5 +76,15 @@ stages for generalized tableaux and for classical methods with the caterpillar c
 general bounds `3p ≤ 2s + 4` (p even), `3(p−1) ≤ 2s` (p odd) for p ≥ 4). Independent check:
 `CHECK-round2.md`. See `STATE.md`.
 
+## Round 3 (2026-12-16)
+
+* Part **refl** (items 12–13): `RKShort/{Triangular,Reflect}.lean`, blueprint `refl_blueprint.md`.
+* Part **pre** (item 14): `RKShort/Prefix.lean` (with the shared `RKShort/Support.lean`), blueprint
+  `pre_blueprint.md`.
+* Part **open** (item 15): `RKShort/{Opening,OpeningCor}.lean`, blueprint `open_blueprint.md`.
+
+**Status 2026-12-16: items 12–15 proved** (no `sorry`, standard axioms). Independent check:
+`CHECK-round3.md`. See `STATE.md`.
+
 Each part: blueprint + compiling skeleton (sorry only in proof bodies) → statement check → proofs →
 axiom audit by the supervisor → independent statement check by a fresh agent.

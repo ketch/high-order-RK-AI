@@ -71,6 +71,34 @@ Read this first after a context reset, then `PLAN.md` and `COMMON.md` in this fo
   Non-vacuity example `RKShort_Examples/Round2.lean` (Butcher's 6-stage order-5 method over ℚ: order 5,
   not 6, minimal, D(1), bounds attained) rebuilt by the supervisor, standard axioms. Checker copy
   deleted; `~/rk_short_base` and `~/rk_short_main` (built through round 2) kept.
-* Next (proposed round 3): items 12–15 of PLAN.md (triangular-C remark, lem:reflection, lem:prefix,
-  lem:opening with its corollaries), the groundwork for thm:eight (item 16); plus the cleanup remarks
-  above.
+* Round 2 committed as 9d8d7492.
+
+## Round 3 (items 12–15, started 2026-12-16)
+
+* Cleanups from `CHECK-round2.md`: R4 done (Growth uses `pair_F_mono`/`pair_Fhat_mono`; the
+  duplicates are removed); R3 done (docstring of `IsMinimal.order5` names its proof route); R2 kept
+  (the `q` in `count_*` names `p/2` as the TeX's `q` does; removing it would change frozen statements
+  for no gain).
+* Shared definitions `RKShort/Support.lean` (supervisor, frozen): `SupportedOn v a b` (TeX stages
+  from 1), `restrH` (a row acting on `H`), `Annihilates`. Library builds with it and the cleanups.
+* Parts: refl (items 12–13; `brief_refl.md`), pre (item 14; `brief_pre.md`), open (item 15;
+  `brief_open.md`, builds on pre's statements). Skeleton phase running.
+* 2026-12-16: all skeleton statements reviewed against the TeX and accepted (pre: bounds on `r`
+  dropped where not needed, `prefix_next` split; open: the corollaries take `ξ = c₄`, which is the ξ
+  of lem:opening; `five_stage_orth` drops `v ∈ Ê_k`, implied by its other hypotheses).
+* 2026-12-16: all three parts proved. Supervisor: `cor_g`'s unused TeX hypothesis `x ∈ E₃` renamed
+  `_hx` (kept as a literal transcription; docstring says why). Check in `~/rk_short_main` with the
+  five round-3 modules in the root: md5 equal to the local tree, `lake build RKShort` EXIT=0 with no
+  warnings, no forbidden constructs, `collectAxioms` over every theorem of the `RKShort` modules (739)
+  standard only; `Round1.lean`, `Round2.lean` build with standard axioms. Round 3 adds about 2,350
+  Lean lines. Workstation copies of refl, pre, open deleted. Independent checker
+  (`brief_check3.md`) running.
+* 2026-12-16: **round 3 complete.** Independent check `CHECK-round3.md`: no statement problems, no
+  TeX gaps (remarks: under minimality `dim F_4 = 3` alone implies `hdim` of lem:opening;
+  `open_step1` needs only `6 ≤ p`). Its non-vacuity example `RKShort_Examples/Round3.lean` (reflection
+  of RK4; prefix; triangular remark; ξ of `opening` passed to `five_stage_orth`) rebuilt by the
+  supervisor against the final library, standard axioms. The checker also checked numerically that
+  the conclusions of lem:opening hold at the reflected ends of the Khashin (9,13) and Stepanov
+  (10,15) methods, where its hypotheses hold [N]. Checker copy deleted.
+* Next (proposed round 4): items 16–17 of PLAN.md (thm:eight; lem:six and cor:surplus), then 18
+  (thm:nine).

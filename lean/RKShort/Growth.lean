@@ -30,20 +30,6 @@ namespace GTab
 
 variable {n : ℕ}
 
-/-! ## Monotonicity (helpers) -/
-
-theorem cnt_F_mono (T : GTab K n) {k ℓ : ℕ} (h : k ≤ ℓ) : T.F k ≤ T.F ℓ := by
-  unfold F
-  apply Submodule.span_mono
-  rintro x ⟨w, j, hj, hl, rfl⟩
-  exact ⟨w, j, hj, by omega, rfl⟩
-
-theorem cnt_Fhat_mono (T : GTab K n) {k ℓ : ℕ} (h : k ≤ ℓ) : T.Fhat k ≤ T.Fhat ℓ := by
-  unfold Fhat
-  apply Submodule.span_mono
-  rintro v ⟨j, w, hj, hl, rfl⟩
-  exact ⟨j, w, hj, by omega, rfl⟩
-
 /-! ## `F_1` and `F̂_1` (TeX 476, 483) -/
 
 /-- `F_1 = 0` (TeX 476, 483): no `j ≥ 2` has `|w| + j ≤ 1`. -/
@@ -95,7 +81,7 @@ theorem IsMinimal.F_ne_F_succ [CharZero K] {T : GTab K n} (hT : T.IsMinimal p) {
     exact hb _ (hinv w x hx)
   have hn2 : 2 ≤ n := hT.two_le (by omega)
   have hmem : T.mu 2 *ᵥ T.η ∈ T.F (j + 1) :=
-    cnt_F_mono T (show 2 ≤ j + 1 by omega)
+    T.pair_F_mono (show 2 ≤ j + 1 by omega)
       (Submodule.subset_span ⟨[], 2, le_rfl, by simp, by simp⟩)
   rw [← hEq] at hmem
   have h0 := hzero _ hmem
@@ -140,11 +126,11 @@ theorem IsMinimal.Fhat_ne_Fhat_succ [CharZero K] {T : GTab K n} (hT : T.IsMinima
     exact heta _ (hinv w u hu)
   -- the row `2 b μ̂₂ - 2 b μ̂₁` lies in `F̂_2 ≤ F̂_j`
   have hmem : T.b ᵥ* ((2 : K) • T.muHat 2 - (2 : K) • T.muHat 1) ∈ T.Fhat (j + 1) := by
-    apply cnt_Fhat_mono T (show 2 ≤ j + 1 by omega)
+    apply T.pair_Fhat_mono (show 2 ≤ j + 1 by omega)
     rw [vecMul_sub, vecMul_smul, vecMul_smul]
     refine Submodule.sub_mem _ (Submodule.smul_mem _ _ ?_) (Submodule.smul_mem _ _ ?_)
     · exact Submodule.subset_span ⟨2, [], by norm_num, by simp, by simp⟩
-    · exact cnt_Fhat_mono T (by norm_num : 1 ≤ 2)
+    · exact T.pair_Fhat_mono (by norm_num : 1 ≤ 2)
         (Submodule.subset_span ⟨1, [], le_rfl, by simp, by simp⟩)
   rw [← hEq] at hmem
   have hrow := hzero _ hmem
@@ -210,7 +196,7 @@ theorem IsMinimal.finrank_F_ge [CharZero K] {T : GTab K n} (hT : T.IsMinimal p) 
   | base => simp
   | succ j hj ih =>
     have hlt : T.F j < T.F (j + 1) :=
-      lt_of_le_of_ne (cnt_F_mono T (by omega)) (hT.F_ne_F_succ hj (by omega))
+      lt_of_le_of_ne (T.pair_F_mono (by omega)) (hT.F_ne_F_succ hj (by omega))
     have h1 := Submodule.finrank_lt_finrank_of_lt hlt
     have h2 := ih (by omega)
     omega
@@ -230,7 +216,7 @@ theorem IsMinimal.finrank_Fhat_ge [CharZero K] {T : GTab K n} (hT : T.IsMinimal 
       simp [hv]
   | succ j hj ih =>
     have hlt : T.Fhat j < T.Fhat (j + 1) :=
-      lt_of_le_of_ne (cnt_Fhat_mono T (by omega)) (hT.Fhat_ne_Fhat_succ hj (by omega))
+      lt_of_le_of_ne (T.pair_Fhat_mono (by omega)) (hT.Fhat_ne_Fhat_succ hj (by omega))
     have h1 := Submodule.finrank_lt_finrank_of_lt hlt
     have h2 := ih (by omega)
     omega

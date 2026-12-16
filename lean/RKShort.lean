@@ -16,3 +16,9 @@ import RKShort.Minimal
 import RKShort.Growth
 import RKShort.End
 import RKShort.Count
+import RKShort.Support
+import RKShort.Triangular
+import RKShort.Reflect
+import RKShort.Prefix
+import RKShort.Opening
+import RKShort.OpeningCor

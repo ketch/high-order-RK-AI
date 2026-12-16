@@ -110,7 +110,8 @@ theorem IsMinimal.count_odd [CharZero K] {T : GTab K n} (hT : T.IsMinimal p) {q 
   constructor <;> omega
 
 /-- **The order-five bound** (TeX 521–540): a minimal generalized tableau of order 5 has at least
-6 stages. -/
+6 stages. Proved as the case `p = 5` of `count_odd`, not by the TeX's separate argument; the
+dimension facts of that argument are `order5_dims`. -/
 theorem IsMinimal.order5 [CharZero K] {T : GTab K n} (hT : T.IsMinimal 5) : 6 ≤ n := by
   have := (hT.count_odd (q := 2) rfl (by norm_num)).2; omega
 
