@@ -156,7 +156,7 @@ theorem g3_orth : OrthTo wt01 2 g3 := by
 /-- The library's `pi3_orth` and the direct `g3_orth` describe the same polynomial up to `14`. -/
 example : OrthTo wt01 2 (pi3 : ℚ[X]) := pi3_orth
 
--- Independent of every `sorry` in the library (only the definitions are used):
+-- These lemmas use only the library's definitions, not its theorems:
 #print axioms rk4_hasOrder
 #print axioms rk4_not_hasOrder5
 #print axioms rk4_col_residual_direct

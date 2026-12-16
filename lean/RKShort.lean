@@ -9,3 +9,10 @@ import RKShort.Algebra.Orth
 import RKShort.Algebra.Order8
 import RKShort.Algebra.Order9
 import RKShort.Algebra.AngReal
+import RKShort.Pair
+import RKShort.Sep
+import RKShort.Delete
+import RKShort.Minimal
+import RKShort.Growth
+import RKShort.End
+import RKShort.Count

@@ -46,3 +46,31 @@ Read this first after a context reset, then `PLAN.md` and `COMMON.md` in this fo
   ending in the first stage bounds of the new framework, stated for `RK.MCaterpillarOrder` via
   `hasOrder_classicalTab_iff`. Item 12 (triangular-C remark) and 13 (lem:reflection) can run in
   parallel.
+
+## Round 2 (items 8–11)
+
+* Briefs `brief_pair.md`, `brief_min.md`, `brief_cnt.md`; blueprints `{pair,min,cnt}_blueprint.md`.
+  Skeleton statements of all three parts reviewed against the TeX and accepted by the supervisor.
+* 2026-12-16: the workstation was unreachable for several hours; agents drafted offline.
+* 2026-12-16: parts pair (Pair, Sep) and min (Delete, Minimal) finished. Supervisor check in
+  `~/rk_short_main` with these modules added to the root: md5 equal to the local tree,
+  `lake build RKShort` EXIT=0, no forbidden constructs, `#print axioms` (via `collectAxioms` over every
+  theorem of the `RKShort` modules, 380 including helpers) standard only; `Round1.lean` builds.
+  Part cnt (Growth, End, Count) in its proof phase; independent checker (`brief_check2.md`) running.
+* 2026-12-16: part cnt finished. Supervisor check in `~/rk_short_main` with all seven round-2 modules
+  in the root: md5 equal to the local tree, `lake build RKShort` EXIT=0, no forbidden constructs,
+  `collectAxioms` over every theorem of the `RKShort` modules (467) standard only. Public statements of
+  cnt equal to the accepted skeleton. Round 2 adds about 2,400 Lean lines. Workstation copies of
+  pair, min, cnt deleted; `~/rk_short_base`, `~/rk_short_main`, `~/rk_short_chk2` kept.
+  TeX remarks from the agents (no errors): TeX 454–456 needs neither characteristic 0 nor the order
+  conditions; 407–411 also uses c₂η₂ = 0 and c₁ = 0; n ≥ 2 is not shown in the TeX (`two_le`);
+  483 follows from the definition directly; 497 needs z_i = b_i(1 − c_i) to get 1 − c_i ≠ 0.
+* 2026-12-16: **round 2 complete.** Independent check `CHECK-round2.md`: no statement problems
+  (remarks: the `q` argument of `count_*` is redundant; `order5` is proved through `count_odd`, not
+  the TeX's route; `cnt_F_mono`/`cnt_Fhat_mono` duplicate `pair_F_mono`/`pair_Fhat_mono`).
+  Non-vacuity example `RKShort_Examples/Round2.lean` (Butcher's 6-stage order-5 method over ℚ: order 5,
+  not 6, minimal, D(1), bounds attained) rebuilt by the supervisor, standard axioms. Checker copy
+  deleted; `~/rk_short_base` and `~/rk_short_main` (built through round 2) kept.
+* Next (proposed round 3): items 12–15 of PLAN.md (triangular-C remark, lem:reflection, lem:prefix,
+  lem:opening with its corollaries), the groundwork for thm:eight (item 16); plus the cleanup remarks
+  above.

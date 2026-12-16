@@ -65,5 +65,16 @@ Already in Lean by other proofs (`RKBound`): the bounds at orders 5–8 (Butcher
 **Status 2026-12-16: round 1 done** (items 1–7 and the bridge to `RK.MCaterpillarOrder`; no `sorry`,
 standard axioms, independent check `CHECK-round1.md`). See `STATE.md`.
 
+## Round 2 (2026-12-16)
+
+* Part **pair** (item 8): `RKShort/{Pair,Sep}.lean`, blueprint `pair_blueprint.md`.
+* Part **min** (item 9): `RKShort/{Delete,Minimal}.lean`, blueprint `min_blueprint.md`.
+* Part **cnt** (items 10–11): `RKShort/{Growth,End,Count}.lean`, blueprint `cnt_blueprint.md`.
+
+**Status 2026-12-16: items 8–11 proved** (no `sorry`, standard axioms; orders 5, 6, 7 need 6, 7, 9
+stages for generalized tableaux and for classical methods with the caterpillar conditions, and the
+general bounds `3p ≤ 2s + 4` (p even), `3(p−1) ≤ 2s` (p odd) for p ≥ 4). Independent check:
+`CHECK-round2.md`. See `STATE.md`.
+
 Each part: blueprint + compiling skeleton (sorry only in proof bodies) → statement check → proofs →
 axiom audit by the supervisor → independent statement check by a fresh agent.
