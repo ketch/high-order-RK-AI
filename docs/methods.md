@@ -4,22 +4,23 @@ title: Methods
 description: How the explicit and DIRK methods with the fewest stages known were found and proved to exist, and where to download their coefficients.
 ---
 
-## How the methods were found
+## How methods with few stages are constructed
 
 **Numerical search.** The order conditions of a method with \\(s\\) stages and order \\(p\\) form a large polynomial
 system: 3,047 equations at order 11, 53,272 at order 14, in roughly \\(s^2/2\\) unknowns. Near the smallest possible
 \\(s\\) the solutions form thin families surrounded by large regions where the residual is small but not zero, so
-random starts of a least-squares solver rarely converge. The searches of this project solve the conditions with the
-Levenberg–Marquardt method, with residuals and Jacobians evaluated by fast compiled code that follows
-D. K. Zhang's evaluation scheme ([RungeKuttaToolKit.jl](https://github.com/dzhang314/RungeKuttaToolKit.jl)), and in
-parametrizations that build in structure observed in the best methods (equal nodes, simplifying assumptions, the
-two-part form below). Solutions are then refined in high precision, to 80 digits or more.
+random starts of a least-squares solver rarely converge. Methods with few stages have been found by solving the
+conditions with Levenberg–Marquardt-type solvers, with fast evaluation of the residuals and Jacobians (D. K. Zhang,
+[RungeKuttaToolKit.jl](https://github.com/dzhang314/RungeKuttaToolKit.jl)), in parametrizations that build in
+structure observed in the best methods: equal nodes, simplifying assumptions, or the two-part form below. Solutions
+are then refined in high precision.
 
-**Two-part methods from order 18 on.** The explicit methods of order 18 and higher consist of two parts. The first
-part computes an approximation of the solution on the whole step, as a polynomial in time (dense output), of an order
-much lower than \\(p\\). The second part corrects the result at the end of the step; the error of the first part
-enters the correction only linearly, so the correction has to satisfy only the much simpler conditions for linear
-problems up to order about twice that of the first part. This idea is due to M. Moenius. The page
+**Two-part methods.** Most of the explicit methods with the fewest stages known from order 20 on consist of two
+parts. The first part computes an approximation of the solution on the whole step, as a polynomial in time (dense
+output), of an order much lower than \\(p\\). The second part corrects the result at the end of the step; the error
+of the first part enters the correction only linearly, so the correction has to satisfy only the much simpler
+conditions for linear problems up to order about twice that of the first part. This idea is due to M. Moenius
+([doi:10.5281/zenodo.24887326](https://doi.org/10.5281/zenodo.24887326)). The page
 [Structure]({{ '/structure/' | relative_url }}) shows what this looks like inside the methods.
 
 **Existence of exact methods.** A numerical solution alone does not prove that a method exists. For each method in the
@@ -29,20 +30,18 @@ table on the page [Bounds]({{ '/bounds/' | relative_url }}) one of the following
   50, 60 and 100); or
 - the existence of a method with real algebraic coefficients near the stored numbers is proved, by reducing the order
   conditions to a square system of polynomial equations and showing with interval or ball arithmetic that this system
-  has a solution in a small box (a Krawczyk or Newton–Kantorovich type test). At orders 12 to 15 this was done by hand
-  together with ball arithmetic; at orders 16 to 41 the reductions are ChatGPT's or the project's, and each was
-  checked by separate agents.
+  has a solution in a small box (a Krawczyk or Newton–Kantorovich type test).
 
 Many of the stored numerical files agree with the exact method to 100 digits or more; their header gives the
 precision.
 
 **A construction for every order.** The two-part idea, combined with constructions for the linear conditions, gives
 explicit methods with rational coefficients and at most \\(\lfloor \tfrac23 p^{3/2} + 3p \rfloor\\) stages for every
-\\(p \ge 3\\) (FINDINGS 55, 268; [`realization/nonlinear/PROOF.md`]({{ site.blob }}realization/nonlinear/PROOF.md)).
-With the lemmas of that construction, ChatGPT built rational methods of orders 50, 60 and 100 with 266, 348 and 769
-stages (FINDINGS 263, 264, 267). The entries of the order-100 method reach \\(3\cdot 10^{1057}\\), and its order
-conditions hold only through cancellations among them, so it is stored as an exact recipe and in factored form, not
-in decimals ([`s769_p100_README.md`]({{ site.blob }}search/solutions/s769_p100_README.md)).
+\\(p \ge 3\\) (high-order-RK-AI, 2026; FINDINGS 55, 268). With the same lemmas, rational methods of orders 50, 60
+and 100 with 266, 348 and 769 stages were built (FINDINGS 263, 264, 267). The entries of the order-100 method reach
+\\(3\cdot 10^{1057}\\), and its order conditions hold only through cancellations among them, so it is stored as an
+exact recipe and in factored form, not in decimals
+([`s769_p100_README.md`]({{ site.blob }}search/solutions/s769_p100_README.md)).
 
 ## Download
 

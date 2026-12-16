@@ -11,7 +11,7 @@ description: How the bounds on the number of stages of explicit Runge–Kutta me
   <figcaption>The bounds on the number of stages of explicit Runge–Kutta methods of orders 1 to 41, from 1901 to
   2026-12-15. Each frame shows only what was known at its date: lower bounds (blue), methods whose existence is
   proved (orange) and numerical methods (green). Dashed lines are bounds given by formulas for every order. The
-  results of this project are labeled by the AI model that produced them: “Opus 5.5” for Claude Opus 5.5 and
+  results of high-order-RK-AI (2026) are labeled by the AI model used: “Opus 5.5” for Claude Opus 5.5 and
   “Astra-6.2” for ChatGPT.</figcaption>
 </figure>
 
@@ -27,7 +27,7 @@ description: How the bounds on the number of stages of explicit Runge–Kutta me
 | 2009 | Khashin: a 13-stage method of order 9 (numerical). |
 | 2024–2025 | Zhang: a 16-stage method of order 10 by numerical search; Stepanov: 15 stages at order 10, derived analytically. |
 | 2026 | Moenius: exact 13-stage method of order 9; the number of stages grows like \\(p^{3/2}\\). Zhang: 17 stages at order 11, with a Lean proof. |
-| December 2026 | This project: exact minimum at orders 12, 13 and 14 (19, 22, 25 stages); methods with existence proved at every order up to 41, and rational methods of orders 50, 60 and 100; lower bounds at every order. |
+| December 2026 | high-order-RK-AI: exact minimum at orders 12, 13 and 14 (19, 22, 25 stages); methods with existence proved at every order up to 41, and rational methods of orders 50, 60 and 100; lower bounds at every order. |
 
 Sources for each entry are in [`stage_bounds.md`]({{ site.blob }}stage_bounds.md) and, for the animation, in
 [`figures/history/SOURCES.md`]({{ site.blob }}figures/history/SOURCES.md).

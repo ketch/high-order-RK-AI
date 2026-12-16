@@ -55,12 +55,13 @@ order 50, 60 or 100. A method of order \(q\) also has every order below \(q\).</
 </div>
 </details>
 
-For every $$p \ge 3$$ an explicit method with rational coefficients and at most
-$$\lfloor \tfrac23 p^{3/2} + 3p \rfloor$$ stages exists (FINDINGS 55, 268). In the other direction, at least
-$$\tfrac23 (q-3)^{3/2} - q/2$$ stages are needed, with $$q = \lfloor p/2 \rfloor$$ (FINDINGS 50); the
-counting arguments behind the table give more at every order shown. That the number of stages grows like
-$$p^{3/2}$$ is a theorem of M. Moenius ([doi:10.5281/zenodo.24887326](https://doi.org/10.5281/zenodo.24887326));
-this project has a separate proof of the lower bound, and the construction above uses ideas of Moenius.
+The number of stages grows like $$p^{3/2}$$. This is a theorem of M. Moenius
+([doi:10.5281/zenodo.24887326](https://doi.org/10.5281/zenodo.24887326)). The best bounds for every order known now
+are the following. For every $$p \ge 3$$ an explicit method with rational coefficients and at most
+$$\lfloor \tfrac23 p^{3/2} + 3p \rfloor$$ stages exists (high-order-RK-AI, 2026, with ideas of Moenius;
+FINDINGS 55). In the other direction, at least $$\tfrac23 (q-3)^{3/2} - q/2$$ stages are needed, with
+$$q = \lfloor p/2 \rfloor$$ (high-order-RK-AI, 2026; FINDINGS 50); the bounds in the table are at least as large at
+every order.
 
 ## Diagonally implicit (DIRK) methods
 
@@ -78,13 +79,12 @@ Here $$A$$ is lower triangular with any diagonal.
 </div>
 
 \* Numerical: the existence of an exact method is not proved. The lower bounds are at least $$5q-15$$ stages for
-$$p=2q \ge 12$$ and $$5q-12$$ for $$p=2q+1 \ge 13$$ (FINDINGS 58), with better values from order 26 on
-(FINDINGS 157, 165). At orders 14 and 15 the minimum over the real numbers is known: 20 and 23 stages. If no
+$$p=2q \ge 12$$ and $$5q-12$$ for $$p=2q+1 \ge 13$$, with better values from order 26 on (high-order-RK-AI, 2026;
+FINDINGS 58, 157, 165). At orders 14 and 15 the minimum over the real numbers is known: 20 and 23 stages. If no
 diagonal entry is zero, as for SDIRK methods, at least $$p(p+2)/8$$ stages are needed (D. K. Zhang), and SDIRK
-methods with at most $$p^2/8 + 15p/8$$ stages exist for $$p \ge 3$$ (FINDINGS 57).
+methods with at most $$p^2/8 + 15p/8$$ stages exist for $$p \ge 3$$ (high-order-RK-AI, 2026; FINDINGS 57).
 
 ## Sources
 
-Each bound is recorded, with how it was checked, in the numbered list
-[`FINDINGS.md`]({{ site.blob }}FINDINGS.md) of the repository; the numbers above refer to it. The bound at each
-order, with the earlier history, is in [`stage_bounds.md`]({{ site.blob }}stage_bounds.md).
+Each "details" link leads to the record of the result in the repository, which names the files with the proof and
+the coefficients. The history of the bounds at each order is in [`stage_bounds.md`]({{ site.blob }}stage_bounds.md).

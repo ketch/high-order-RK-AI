@@ -113,13 +113,13 @@
    "upper": 13,
    "via": null,
    "kind": "method",
-   "upper_text": "S. Khashin (2009, numerical); M. Moenius (2026, exact algebraic coefficients, checked here).",
+   "upper_text": "S. Khashin (2009, numerical); M. Moenius (2026, exact algebraic coefficients).",
    "upper_findings": [],
    "files": [
     "data/moenius13_order9_tower.json",
     "verify_moenius13.py"
    ],
-   "lower_text": "This project, from the conditions for linear problems; also proved in Lean.",
+   "lower_text": "From the conditions for linear problems; also proved in Lean (high-order-RK-AI, 2026).",
    "lower_findings": [
     40
    ]
@@ -131,13 +131,13 @@
    "upper": 15,
    "via": null,
    "kind": "method",
-   "upper_text": "M. Stepanov (ETNA 63, 2025), exact coefficients, checked here.",
+   "upper_text": "M. Stepanov (ETNA 63, 2025), exact coefficients.",
    "upper_findings": [],
    "files": [
     "data/stepanov15_order10.txt",
     "verify_stepanov15.py"
    ],
-   "lower_text": "This project, from the conditions for linear problems.",
+   "lower_text": "From the conditions for linear problems (high-order-RK-AI, 2026).",
    "lower_findings": [
     37,
     43
@@ -150,14 +150,14 @@
    "upper": 17,
    "via": null,
    "kind": "method",
-   "upper_text": "D. K. Zhang (RKResearch, 2026), with a Lean proof, built and checked here.",
+   "upper_text": "D. K. Zhang (RKResearch, 2026), with a Lean proof.",
    "upper_findings": [
     31
    ],
    "files": [
     "search/solutions/s17_p11_zhang_rkresearch.txt"
    ],
-   "lower_text": "This project, from the conditions for linear problems.",
+   "lower_text": "From the conditions for linear problems (high-order-RK-AI, 2026).",
    "lower_findings": [
     42
    ]
@@ -169,7 +169,7 @@
    "upper": 19,
    "via": null,
    "kind": "method",
-   "upper_text": "This project: real algebraic coefficients, existence proved by hand and with ball arithmetic.",
+   "upper_text": "Real algebraic coefficients; existence proved with ball arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     67,
     72
@@ -179,7 +179,7 @@
     "search/solutions/s19_p12_realization_balanced.txt",
     "search/solutions/s19_p12_realization_minerr.txt"
    ],
-   "lower_text": "This project, from the conditions for linear problems.",
+   "lower_text": "From the conditions for linear problems (high-order-RK-AI, 2026).",
    "lower_findings": [
     46,
     63
@@ -192,14 +192,14 @@
    "upper": 22,
    "via": null,
    "kind": "method",
-   "upper_text": "This project: real algebraic coefficients, existence proved by hand and with ball arithmetic.",
+   "upper_text": "Real algebraic coefficients; existence proved with ball arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     71
    ],
    "files": [
     "search/solutions/s22_p13_realization_first.txt"
    ],
-   "lower_text": "This project, from the conditions for linear problems.",
+   "lower_text": "From the conditions for linear problems (high-order-RK-AI, 2026).",
    "lower_findings": [
     48,
     60
@@ -212,7 +212,7 @@
    "upper": 25,
    "via": null,
    "kind": "method",
-   "upper_text": "This project: real algebraic coefficients, existence proved by hand and with ball arithmetic.",
+   "upper_text": "Real algebraic coefficients; existence proved with ball arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     74,
     80
@@ -221,7 +221,7 @@
     "search/solutions/s25_p14_realization_first.txt",
     "search/solutions/s25_p14_realization_small.txt"
    ],
-   "lower_text": "This project: no 24-stage method, even for linear problems; computer-assisted, from ChatGPT's case split.",
+   "lower_text": "No 24-stage method, even for linear problems; computer-assisted proof (high-order-RK-AI, 2026).",
    "lower_findings": [
     265,
     266
@@ -234,7 +234,7 @@
    "upper": 28,
    "via": null,
    "kind": "method",
-   "upper_text": "This project: real algebraic coefficients, existence proved by hand and with interval arithmetic.",
+   "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     78,
     82
@@ -242,7 +242,7 @@
    "files": [
     "search/solutions/s28_p15_realization_first.txt"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -262,7 +262,7 @@
    "upper": 31,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     95,
     137
@@ -271,7 +271,7 @@
     "search/solutions/s31_p16_realization_first.txt",
     "realization/checks/orders16_21_exact/"
    ],
-   "lower_text": "This project: a separate proof excludes 29 stages.",
+   "lower_text": "A separate proof excludes 29 stages (high-order-RK-AI, 2026).",
    "lower_findings": [
     151
    ]
@@ -283,7 +283,7 @@
    "upper": 35,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     132,
     145
@@ -292,7 +292,7 @@
     "search/solutions/s35_p17_realization_first.txt",
     "realization/checks/order17_exact/"
    ],
-   "lower_text": "This project: a separate proof excludes 32 stages.",
+   "lower_text": "A separate proof excludes 32 stages (high-order-RK-AI, 2026).",
    "lower_findings": [
     166
    ]
@@ -304,7 +304,7 @@
    "upper": 39,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     142,
     148
@@ -313,7 +313,7 @@
     "search/solutions/s39_p18_realization_first.txt",
     "realization/checks/orders18_19_exact/"
    ],
-   "lower_text": "This project: a separate proof excludes 35 stages.",
+   "lower_text": "A separate proof excludes 35 stages (high-order-RK-AI, 2026).",
    "lower_findings": [
     164
    ]
@@ -325,7 +325,7 @@
    "upper": 43,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     144,
     149
@@ -334,7 +334,7 @@
     "search/solutions/s43_p19_realization_first.txt",
     "realization/checks/orders18_19_exact/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -354,7 +354,7 @@
    "upper": 47,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     127,
     146
@@ -363,7 +363,7 @@
     "search/solutions/s47_p20_cgpt.txt",
     "realization/checks/orders20_23_exact/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -383,7 +383,7 @@
    "upper": 52,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     115,
     138
@@ -392,7 +392,7 @@
     "search/solutions/s52_p21_cgpt.txt",
     "realization/checks/orders16_21_exact/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -412,7 +412,7 @@
    "upper": 56,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     116,
     141
@@ -421,7 +421,7 @@
     "search/solutions/s56_p22_cgpt.txt",
     "realization/checks/order22_exact/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -441,7 +441,7 @@
    "upper": 60,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     136,
     147
@@ -450,7 +450,7 @@
     "search/solutions/s60_p23_cgpt.txt",
     "realization/checks/orders20_23_exact/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -470,7 +470,7 @@
    "upper": 65,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     131,
     154
@@ -479,7 +479,7 @@
     "search/solutions/s65_p24_cgpt.txt",
     "realization/checks/orders24_25_exact/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -499,7 +499,7 @@
    "upper": 71,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     133,
     155
@@ -508,7 +508,7 @@
     "search/solutions/s71_p25_cgpt.txt",
     "realization/checks/orders24_25_exact/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -528,7 +528,7 @@
    "upper": 76,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     134,
     158
@@ -537,7 +537,7 @@
     "search/solutions/s76_p26_cgpt.txt",
     "realization/checks/orders26_27_exact/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -557,7 +557,7 @@
    "upper": 83,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     134,
     159
@@ -566,7 +566,7 @@
     "search/solutions/s83_p27_cgpt.txt",
     "realization/checks/orders26_27_exact/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -586,7 +586,7 @@
    "upper": 88,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     156,
     224
@@ -594,7 +594,7 @@
    "files": [
     "search/solutions/s88_p28_exactb28w_1.txt"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -614,7 +614,7 @@
    "upper": 94,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved here with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     140,
     191
@@ -623,7 +623,7 @@
     "search/solutions/s94_p29_certify29_c29.txt",
     "realization/certify29/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -643,7 +643,7 @@
    "upper": 100,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved here with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     152,
     190
@@ -652,7 +652,7 @@
     "search/solutions/s100_p30_certify30.txt",
     "realization/certify30/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -672,7 +672,7 @@
    "upper": 107,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     162,
     224
@@ -680,7 +680,7 @@
    "files": [
     "search/solutions/s107_p31_exactj31P_94.txt"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -700,7 +700,7 @@
    "upper": 115,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     193,
     224
@@ -708,7 +708,7 @@
    "files": [
     "search/solutions/s115_p32_exactZ32s_120.txt"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -728,7 +728,7 @@
    "upper": 122,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     203,
     219
@@ -737,7 +737,7 @@
     "search/solutions/s122_p33_exactA33t_1.txt",
     "cgpt/exact33-34/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -757,7 +757,7 @@
    "upper": 131,
    "via": null,
    "kind": "method",
-   "upper_text": "Found numerically by this project; existence proved by ChatGPT with interval arithmetic.",
+   "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     219
    ],
@@ -765,7 +765,7 @@
     "search/solutions/s131_p34_exactB34a_1.txt",
     "cgpt/exact33-34/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -785,7 +785,7 @@
    "upper": 140,
    "via": null,
    "kind": "method",
-   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     221
    ],
@@ -793,7 +793,7 @@
     "search/solutions/s140_p35_reduced_1.txt",
     "cgpt/reduced33-38/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -813,7 +813,7 @@
    "upper": 147,
    "via": null,
    "kind": "method",
-   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     227
    ],
@@ -821,7 +821,7 @@
     "search/solutions/s147_p36_reduced_1.txt",
     "cgpt/order36-gap/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -841,7 +841,7 @@
    "upper": 157,
    "via": null,
    "kind": "method",
-   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     221
    ],
@@ -849,7 +849,7 @@
     "search/solutions/s157_p37_reduced_1.txt",
     "cgpt/reduced33-38/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -869,7 +869,7 @@
    "upper": 166,
    "via": null,
    "kind": "method",
-   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     221
    ],
@@ -877,7 +877,7 @@
     "search/solutions/s166_p38_reduced_1.txt",
     "cgpt/reduced33-38/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -897,7 +897,7 @@
    "upper": 172,
    "via": null,
    "kind": "method",
-   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     225
    ],
@@ -905,7 +905,7 @@
     "search/solutions/s172_p39_exact_1.txt",
     "cgpt/order39-40/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -925,7 +925,7 @@
    "upper": 180,
    "via": null,
    "kind": "method",
-   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     225
    ],
@@ -933,7 +933,7 @@
     "search/solutions/s180_p40_exact_1.txt",
     "cgpt/order39-40/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -953,7 +953,7 @@
    "upper": 187,
    "via": null,
    "kind": "method",
-   "upper_text": "Constructed by ChatGPT for this project; existence proved with interval arithmetic.",
+   "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
    "upper_findings": [
     228
    ],
@@ -961,7 +961,7 @@
     "search/solutions/s187_p41_exact_1.txt",
     "cgpt/order41/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -981,7 +981,7 @@
    "upper": 255,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -989,7 +989,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1009,7 +1009,7 @@
    "upper": 262,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1017,7 +1017,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1037,7 +1037,7 @@
    "upper": 266,
    "via": 50,
    "kind": "method",
-   "upper_text": "The method of order 50 (a method of order 50 also has order 44). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 50 (a method of order 50 also has order 44). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     263
    ],
@@ -1045,7 +1045,7 @@
     "search/solutions/s266_p50_rational_1.txt",
     "cgpt/order50/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1065,7 +1065,7 @@
    "upper": 266,
    "via": 50,
    "kind": "method",
-   "upper_text": "The method of order 50 (a method of order 50 also has order 45). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 50 (a method of order 50 also has order 45). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     263
    ],
@@ -1073,7 +1073,7 @@
     "search/solutions/s266_p50_rational_1.txt",
     "cgpt/order50/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1093,7 +1093,7 @@
    "upper": 266,
    "via": 50,
    "kind": "method",
-   "upper_text": "The method of order 50 (a method of order 50 also has order 46). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 50 (a method of order 50 also has order 46). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     263
    ],
@@ -1101,7 +1101,7 @@
     "search/solutions/s266_p50_rational_1.txt",
     "cgpt/order50/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1121,7 +1121,7 @@
    "upper": 266,
    "via": 50,
    "kind": "method",
-   "upper_text": "The method of order 50 (a method of order 50 also has order 47). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 50 (a method of order 50 also has order 47). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     263
    ],
@@ -1129,7 +1129,7 @@
     "search/solutions/s266_p50_rational_1.txt",
     "cgpt/order50/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1149,7 +1149,7 @@
    "upper": 266,
    "via": 50,
    "kind": "method",
-   "upper_text": "The method of order 50 (a method of order 50 also has order 48). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 50 (a method of order 50 also has order 48). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     263
    ],
@@ -1157,7 +1157,7 @@
     "search/solutions/s266_p50_rational_1.txt",
     "cgpt/order50/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1177,7 +1177,7 @@
    "upper": 266,
    "via": 50,
    "kind": "method",
-   "upper_text": "The method of order 50 (a method of order 50 also has order 49). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 50 (a method of order 50 also has order 49). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     263
    ],
@@ -1185,7 +1185,7 @@
     "search/solutions/s266_p50_rational_1.txt",
     "cgpt/order50/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1205,7 +1205,7 @@
    "upper": 266,
    "via": null,
    "kind": "method",
-   "upper_text": "Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     263
    ],
@@ -1213,7 +1213,7 @@
     "search/solutions/s266_p50_rational_1.txt",
     "cgpt/order50/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1233,7 +1233,7 @@
    "upper": 347,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1241,7 +1241,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1261,7 +1261,7 @@
    "upper": 348,
    "via": 60,
    "kind": "method",
-   "upper_text": "The method of order 60 (a method of order 60 also has order 52). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 52). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     264
    ],
@@ -1269,7 +1269,7 @@
     "search/solutions/s348_p60_rational_1.txt",
     "cgpt/order60/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1289,7 +1289,7 @@
    "upper": 348,
    "via": 60,
    "kind": "method",
-   "upper_text": "The method of order 60 (a method of order 60 also has order 53). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 53). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     264
    ],
@@ -1297,7 +1297,7 @@
     "search/solutions/s348_p60_rational_1.txt",
     "cgpt/order60/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1317,7 +1317,7 @@
    "upper": 348,
    "via": 60,
    "kind": "method",
-   "upper_text": "The method of order 60 (a method of order 60 also has order 54). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 54). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     264
    ],
@@ -1325,7 +1325,7 @@
     "search/solutions/s348_p60_rational_1.txt",
     "cgpt/order60/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1345,7 +1345,7 @@
    "upper": 348,
    "via": 60,
    "kind": "method",
-   "upper_text": "The method of order 60 (a method of order 60 also has order 55). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 55). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     264
    ],
@@ -1353,7 +1353,7 @@
     "search/solutions/s348_p60_rational_1.txt",
     "cgpt/order60/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1373,7 +1373,7 @@
    "upper": 348,
    "via": 60,
    "kind": "method",
-   "upper_text": "The method of order 60 (a method of order 60 also has order 56). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 56). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     264
    ],
@@ -1381,7 +1381,7 @@
     "search/solutions/s348_p60_rational_1.txt",
     "cgpt/order60/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1401,7 +1401,7 @@
    "upper": 348,
    "via": 60,
    "kind": "method",
-   "upper_text": "The method of order 60 (a method of order 60 also has order 57). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 57). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     264
    ],
@@ -1409,7 +1409,7 @@
     "search/solutions/s348_p60_rational_1.txt",
     "cgpt/order60/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1429,7 +1429,7 @@
    "upper": 348,
    "via": 60,
    "kind": "method",
-   "upper_text": "The method of order 60 (a method of order 60 also has order 58). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 58). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     264
    ],
@@ -1437,7 +1437,7 @@
     "search/solutions/s348_p60_rational_1.txt",
     "cgpt/order60/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1457,7 +1457,7 @@
    "upper": 348,
    "via": 60,
    "kind": "method",
-   "upper_text": "The method of order 60 (a method of order 60 also has order 59). Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "The method of order 60 (a method of order 60 also has order 59). Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     264
    ],
@@ -1465,7 +1465,7 @@
     "search/solutions/s348_p60_rational_1.txt",
     "cgpt/order60/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1485,7 +1485,7 @@
    "upper": 348,
    "via": null,
    "kind": "method",
-   "upper_text": "Constructed by ChatGPT for this project: rational coefficients.",
+   "upper_text": "Rational coefficients (high-order-RK-AI, 2026).",
    "upper_findings": [
     264
    ],
@@ -1493,7 +1493,7 @@
     "search/solutions/s348_p60_rational_1.txt",
     "cgpt/order60/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1513,7 +1513,7 @@
    "upper": 446,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1521,7 +1521,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1541,7 +1541,7 @@
    "upper": 455,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1549,7 +1549,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1569,7 +1569,7 @@
    "upper": 466,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1577,7 +1577,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1597,7 +1597,7 @@
    "upper": 475,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1605,7 +1605,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1625,7 +1625,7 @@
    "upper": 484,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1633,7 +1633,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1653,7 +1653,7 @@
    "upper": 493,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1661,7 +1661,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1681,7 +1681,7 @@
    "upper": 502,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1689,7 +1689,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1709,7 +1709,7 @@
    "upper": 511,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1717,7 +1717,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1737,7 +1737,7 @@
    "upper": 520,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1745,7 +1745,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1765,7 +1765,7 @@
    "upper": 529,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1773,7 +1773,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1793,7 +1793,7 @@
    "upper": 550,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1801,7 +1801,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1821,7 +1821,7 @@
    "upper": 559,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1829,7 +1829,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1849,7 +1849,7 @@
    "upper": 568,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1857,7 +1857,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1877,7 +1877,7 @@
    "upper": 577,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1885,7 +1885,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1905,7 +1905,7 @@
    "upper": 587,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1913,7 +1913,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1933,7 +1933,7 @@
    "upper": 605,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1941,7 +1941,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1961,7 +1961,7 @@
    "upper": 624,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1969,7 +1969,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -1989,7 +1989,7 @@
    "upper": 634,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -1997,7 +1997,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2017,7 +2017,7 @@
    "upper": 646,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -2025,7 +2025,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2045,7 +2045,7 @@
    "upper": 656,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -2053,7 +2053,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2073,7 +2073,7 @@
    "upper": 666,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -2081,7 +2081,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2101,7 +2101,7 @@
    "upper": 676,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -2109,7 +2109,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2129,7 +2129,7 @@
    "upper": 687,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -2137,7 +2137,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2157,7 +2157,7 @@
    "upper": 697,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -2165,7 +2165,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2185,7 +2185,7 @@
    "upper": 707,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -2193,7 +2193,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2213,7 +2213,7 @@
    "upper": 717,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -2221,7 +2221,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2241,7 +2241,7 @@
    "upper": 727,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -2249,7 +2249,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2269,7 +2269,7 @@
    "upper": 737,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -2277,7 +2277,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2297,7 +2297,7 @@
    "upper": 747,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -2305,7 +2305,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2325,7 +2325,7 @@
    "upper": 757,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -2333,7 +2333,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2353,7 +2353,7 @@
    "upper": 767,
    "via": null,
    "kind": "construction",
-   "upper_text": "General construction of this project, with ideas of M. Moenius: rational methods with this many stages exist (a count from a proof; no method is stored).",
+   "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
    "upper_findings": [
     55,
     268
@@ -2361,7 +2361,7 @@
    "files": [
     "realization/nonlinear/PROOF.md"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2381,7 +2381,7 @@
    "upper": 769,
    "via": 100,
    "kind": "method",
-   "upper_text": "The method of order 100 (a method of order 100 also has order 92). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 92). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
    "upper_findings": [
     267
    ],
@@ -2389,7 +2389,7 @@
     "search/solutions/s769_p100_README.md",
     "cgpt/order100/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2409,7 +2409,7 @@
    "upper": 769,
    "via": 100,
    "kind": "method",
-   "upper_text": "The method of order 100 (a method of order 100 also has order 93). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 93). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
    "upper_findings": [
     267
    ],
@@ -2417,7 +2417,7 @@
     "search/solutions/s769_p100_README.md",
     "cgpt/order100/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2437,7 +2437,7 @@
    "upper": 769,
    "via": 100,
    "kind": "method",
-   "upper_text": "The method of order 100 (a method of order 100 also has order 94). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 94). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
    "upper_findings": [
     267
    ],
@@ -2445,7 +2445,7 @@
     "search/solutions/s769_p100_README.md",
     "cgpt/order100/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2465,7 +2465,7 @@
    "upper": 769,
    "via": 100,
    "kind": "method",
-   "upper_text": "The method of order 100 (a method of order 100 also has order 95). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 95). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
    "upper_findings": [
     267
    ],
@@ -2473,7 +2473,7 @@
     "search/solutions/s769_p100_README.md",
     "cgpt/order100/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2493,7 +2493,7 @@
    "upper": 769,
    "via": 100,
    "kind": "method",
-   "upper_text": "The method of order 100 (a method of order 100 also has order 96). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 96). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
    "upper_findings": [
     267
    ],
@@ -2501,7 +2501,7 @@
     "search/solutions/s769_p100_README.md",
     "cgpt/order100/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2521,7 +2521,7 @@
    "upper": 769,
    "via": 100,
    "kind": "method",
-   "upper_text": "The method of order 100 (a method of order 100 also has order 97). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 97). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
    "upper_findings": [
     267
    ],
@@ -2529,7 +2529,7 @@
     "search/solutions/s769_p100_README.md",
     "cgpt/order100/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2549,7 +2549,7 @@
    "upper": 769,
    "via": 100,
    "kind": "method",
-   "upper_text": "The method of order 100 (a method of order 100 also has order 98). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 98). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
    "upper_findings": [
     267
    ],
@@ -2557,7 +2557,7 @@
     "search/solutions/s769_p100_README.md",
     "cgpt/order100/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2577,7 +2577,7 @@
    "upper": 769,
    "via": 100,
    "kind": "method",
-   "upper_text": "The method of order 100 (a method of order 100 also has order 99). Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_text": "The method of order 100 (a method of order 100 also has order 99). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
    "upper_findings": [
     267
    ],
@@ -2585,7 +2585,7 @@
     "search/solutions/s769_p100_README.md",
     "cgpt/order100/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2605,7 +2605,7 @@
    "upper": 769,
    "via": null,
    "kind": "method",
-   "upper_text": "Constructed by ChatGPT for this project: rational coefficients, stored as an exact recipe.",
+   "upper_text": "Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
    "upper_findings": [
     267
    ],
@@ -2613,7 +2613,7 @@
     "search/solutions/s769_p100_README.md",
     "cgpt/order100/"
    ],
-   "lower_text": "This project: counting arguments for the conditions of linear problems y' = M(t)y.",
+   "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     49,
     50,
@@ -2637,7 +2637,7 @@
    "upper_text": "D. K. Zhang (RKResearch).",
    "upper_findings": [],
    "files": [],
-   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     58
    ]
@@ -2651,7 +2651,7 @@
    "upper_text": "D. K. Zhang (RKResearch).",
    "upper_findings": [],
    "files": [],
-   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     58
    ]
@@ -2662,14 +2662,14 @@
    "lower": 20,
    "upper": 20,
    "kind": "method",
-   "upper_text": "This project: real algebraic coefficients, existence proved.",
+   "upper_text": "Real algebraic coefficients; existence proved (high-order-RK-AI, 2026).",
    "upper_findings": [
     70
    ],
    "files": [
     "realization/dirk/order14_nonlinear/methods/"
    ],
-   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     58
    ]
@@ -2680,14 +2680,14 @@
    "lower": 23,
    "upper": 23,
    "kind": "method",
-   "upper_text": "This project: real algebraic coefficients, existence proved.",
+   "upper_text": "Real algebraic coefficients; existence proved (high-order-RK-AI, 2026).",
    "upper_findings": [
     75
    ],
    "files": [
     "realization/dirk/order15/methods/"
    ],
-   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     58
    ]
@@ -2698,7 +2698,7 @@
    "lower": 25,
    "upper": 26,
    "kind": "method",
-   "upper_text": "This project: existence proved.",
+   "upper_text": "Existence proved (high-order-RK-AI, 2026).",
    "upper_findings": [
     79,
     81
@@ -2706,7 +2706,7 @@
    "files": [
     "realization/dirk/order16b/methods/"
    ],
-   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     58
    ]
@@ -2717,7 +2717,7 @@
    "lower": 28,
    "upper": 29,
    "kind": "method",
-   "upper_text": "This project: real algebraic coefficients, existence proved.",
+   "upper_text": "Real algebraic coefficients; existence proved (high-order-RK-AI, 2026).",
    "upper_findings": [
     88,
     93
@@ -2725,7 +2725,7 @@
    "files": [
     "realization/dirk/order17/methods/"
    ],
-   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     58
    ]
@@ -2736,14 +2736,14 @@
    "lower": 30,
    "upper": 32,
    "kind": "numerical",
-   "upper_text": "This project, numerical.",
+   "upper_text": "Numerical only (high-order-RK-AI, 2026).",
    "upper_findings": [
     94
    ],
    "files": [
     "realization/dirk/order18b/methods/"
    ],
-   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     58
    ]
@@ -2754,14 +2754,14 @@
    "lower": 33,
    "upper": 36,
    "kind": "numerical",
-   "upper_text": "This project, numerical.",
+   "upper_text": "Numerical only (high-order-RK-AI, 2026).",
    "upper_findings": [
     104
    ],
    "files": [
     "realization/dirk/order20/methods/"
    ],
-   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     58
    ]
@@ -2772,14 +2772,14 @@
    "lower": 35,
    "upper": 39,
    "kind": "numerical",
-   "upper_text": "This project, numerical.",
+   "upper_text": "Numerical only (high-order-RK-AI, 2026).",
    "upper_findings": [
     125
    ],
    "files": [
     "realization/dirk/order20c/methods/"
    ],
-   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     58
    ]
@@ -2790,14 +2790,14 @@
    "lower": 38,
    "upper": 43,
    "kind": "numerical",
-   "upper_text": "This project, numerical.",
+   "upper_text": "Numerical only (high-order-RK-AI, 2026).",
    "upper_findings": [
     135
    ],
    "files": [
     "realization/dirk/order21b/methods/"
    ],
-   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     58
    ]
@@ -2808,14 +2808,14 @@
    "lower": 40,
    "upper": 47,
    "kind": "numerical",
-   "upper_text": "This project, numerical.",
+   "upper_text": "Numerical only (high-order-RK-AI, 2026).",
    "upper_findings": [
     139
    ],
    "files": [
     "realization/dirk/order22b/methods/"
    ],
-   "lower_text": "This project: from the conditions for linear problems y' = M(t)y.",
+   "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
    "lower_findings": [
     58
    ]
@@ -3588,7 +3588,6 @@
   "51": 602,
   "52": 605,
   "53": 610,
-  "54": 614,
   "55": 617,
   "57": 625,
   "58": 629,

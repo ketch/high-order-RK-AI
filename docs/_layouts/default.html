@@ -31,13 +31,8 @@
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p><strong>Not peer reviewed.</strong> Most of the programs, proofs and notes were written by AI agents (mainly
-      Claude, with some by ChatGPT), directed by David I. Ketcheson, and most results were checked by separate agents.
-      Not every result has been read by a person.</p>
-      <p>Source, data and all methods: <a href="{{ site.repo }}">github.com/ketch/high-order-RK-AI</a>.
-      Code under the BSD 2-clause license; material by others keeps its own license
-      (<a href="{{ site.blob }}THIRD_PARTY.md">THIRD_PARTY.md</a>).
-      Data on this site as of {{ site.data.bounds.as_of }} (FINDINGS item {{ site.data.bounds.last_findings }}).</p>
+      <p>Data as of {{ site.data.bounds.as_of }}. Results from 2026 are not yet peer reviewed. Source, data and the
+      coefficients of all methods: <a href="{{ site.repo }}">github.com/ketch/high-order-RK-AI</a>.</p>
     </div>
   </footer>
   <script>window.FINDINGS_LINES = {{ site.data.bounds.findings_lines | jsonify }}; window.REPO_BLOB = "{{ site.blob }}";</script>

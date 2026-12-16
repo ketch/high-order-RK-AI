@@ -273,14 +273,8 @@
   }
 
   function findingsLinks(items) {
-    const frag = document.createDocumentFragment();
-    items.forEach((n, i) => {
-      if (i) frag.append(", ");
-      const line = DATA.findings_lines[String(n)];
-      const a = h("a", { href: `${BLOB}FINDINGS.md?plain=1#L${line}` }, String(n));
-      frag.append(a);
-    });
-    return frag;
+    // "details" links to the record of results (window.renderDetails from findings-links.js).
+    return window.renderDetails ? window.renderDetails(items.map(String)) : document.createDocumentFragment();
   }
   function fileLinks(files) {
     const frag = document.createDocumentFragment();
@@ -306,11 +300,10 @@
       const dd = h("dd"); nodes.forEach(n => dd.append(n)); dl.appendChild(dd);
     }
     item("Order conditions", `${r.conditions} (rooted trees with at most ${r.p} vertices)`);
-    item(r.kind === "construction" ? "Upper bound" : "Best method", `${fmt(r.upper)} stages. ${r.upper_text}`);
-    if (r.upper_findings.length) item("FINDINGS items", findingsLinks(r.upper_findings));
+    item(r.kind === "construction" ? "Upper bound" : "Best method", `${fmt(r.upper)} stages. ${r.upper_text} `,
+      findingsLinks(r.upper_findings));
     if (r.files.length) item("Files", fileLinks(r.files));
-    item("Lower bound", `${fmt(r.lower)} stages. ${r.lower_text}`);
-    if (r.lower_findings.length) item("FINDINGS items", findingsLinks(r.lower_findings));
+    item("Lower bound", `${fmt(r.lower)} stages. ${r.lower_text} `, findingsLinks(r.lower_findings));
     detail.appendChild(dl);
   }
 
@@ -325,8 +318,8 @@
       ? `Gap between the best method and the lower bound, ${what} Runge–Kutta methods`
       : `Number of stages of ${what} Runge–Kutta methods of order p: best method known and lower bound`;
     sub.textContent = state.set === "dirk"
-      ? `Orders 12 to 22. Data as of ${DATA.as_of}. Not peer reviewed.`
-      : `Orders 1 to ${state.range}. The lower bounds from order 9 on are from this project. Data as of ${DATA.as_of}. Not peer reviewed.`;
+      ? `Orders 12 to 22. Data as of ${DATA.as_of}. Results from 2026 are not peer reviewed.`
+      : `Orders 1 to ${state.range}. Data as of ${DATA.as_of}. Results from 2026 are not peer reviewed.`;
     tooltip.hidden = true;
     drawLegend();
     draw();

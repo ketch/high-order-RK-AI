@@ -12,7 +12,7 @@ branch, folder `/docs`, with GitHub's own Jekyll build (no workflow). This file 
 | `*.md` | the pages; math as `$$...$$` (kramdown) or `\(...\)` inside raw HTML |
 | `_data/bounds.json` | bounds, sources, file paths and FINDINGS line numbers; **generated**, do not edit |
 | `assets/js/bounds-chart.js` | the interactive chart on the page Bounds (no libraries) |
-| `assets/js/findings-links.js` | turns "FINDINGS 49, 50" in the page text into links to the lines of `FINDINGS.md` |
+| `assets/js/findings-links.js` | shows "FINDINGS 49, 50" in the page source (and bare numbers in table columns headed "Details") as "details" links to the lines of `FINDINGS.md` |
 | `assets/figures/`, `assets/structure/`, `assets/history/` | **copies** of figures from `figures/`, made by the script below |
 | `tools/build_data.py` | writes `_data/bounds.json` and the copies |
 
@@ -29,7 +29,9 @@ not exist, or if `FINDINGS.md` has more items than `LAST_FINDINGS` (then update 
 check whether a page needs new text). A new record method needs a new entry in `SOURCES_UP` (or `DIRK_UP`).
 
 The text of the pages is written by hand: when a result changes, check the pages that mention it
-(`grep -l` for the order or the FINDINGS number).
+(`grep -l` for the order or the FINDINGS number). The pages present the best known results, whoever found them;
+results of this repository are credited as "high-order-RK-AI (2026)", and how they were obtained and checked is left
+to the linked record.
 
 ## Local preview
 

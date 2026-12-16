@@ -4,10 +4,10 @@ title: Other classes of methods
 description: Results on parallel explicit methods, effective order, Runge–Kutta–Nyström methods and methods with nonnegative coefficients.
 ---
 
-The same tools, lower bounds from the conditions for linear problems and numerical searches followed by proofs of
-existence, were applied to some related classes of methods. These results are less complete than those for
-explicit and DIRK methods. In this section *numerical* means that the order conditions hold to many digits but the
-existence of an exact method is not proved.
+Results on the least number of stages for some related classes of methods. They are less complete than those for
+explicit and DIRK methods. Results from 2026 without another name are from high-order-RK-AI (2026). In this section
+*numerical* means that the order conditions hold to many digits but the existence of an exact method is not
+proved.
 
 ## Parallel explicit methods
 
@@ -50,13 +50,13 @@ Folder:
 ## Runge–Kutta–Nyström methods
 
 For second-order equations \\(y'' = f(t, y)\\), let \\(S_{\mathrm{RKN}}(p)\\) be the least number of stages of an
-explicit Runge–Kutta–Nyström method of order \\(p\\). No earlier proof of a lower bound beyond order 5 was found in
-the literature read. Proved here, already for linear problems \\(y'' = M(t)y\\):
+explicit Runge–Kutta–Nyström method of order \\(p\\). Earlier published lower bounds cover orders up to 5
+(Hairer, 1977), apart from an outline for order 7 under extra assumptions (Battin, 1976). The following bounds hold already for linear problems \\(y'' = M(t)y\\):
 \\(S_{\mathrm{RKN}}(p) \ge p-1\\) for \\(p \ge 3\\), \\(S_{\mathrm{RKN}}(p) \ge \lfloor (3p-11)/2 \rfloor\\) for
 \\(11 \le p \le 100\\), and a bound that grows like \\(0.118\,p^{3/2}\\), so the minimum grows like \\(p^{3/2}\\) here
 too (FINDINGS 180, 196). With the classical 5-stage method of order 6 (Albrecht, 1955) this gives
-\\(S_{\mathrm{RKN}}(6) = 5\\). Numerical methods with 9 stages of order 9 and 10 stages of order 10 were found, against
-11 stages for the best methods of these orders in the papers read (FINDINGS 199). Folder:
+\\(S_{\mathrm{RKN}}(6) = 5\\). Numerical methods with 9 stages of order 9 and 10 stages of order 10 are known (FINDINGS 199);
+the best methods of these orders found in the published literature have 11 stages. Folder:
 [`realization/rkn/`]({{ site.tree }}realization/rkn/).
 
 ## Explicit methods with nonnegative coefficients
