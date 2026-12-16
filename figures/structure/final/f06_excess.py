@@ -61,7 +61,7 @@ if __name__ == "__main__":
     R = plt.Rectangle
     fig.legend(handles=[R((0, 0), 1, 1, color=BLUE, label="columns: dim $F_k$ above $\\max(k-1, 2k-5)$"), R((0, 0), 1, 1, color=ORANGE, label="rows: dim $\\hat{F}_{p-1-k}$ above its minimum"),
                         R((0, 0), 1, 1, color="#8f8f8f", label="neither"),
-                        plt.Line2D([], [], color=INK, linewidth=2.2, label="best lower bound known (main README)")],
+                        plt.Line2D([], [], color=INK, linewidth=2.2, label="best lower bound known")],
                loc="upper left", bbox_to_anchor=(0.0, 0.885), ncol=2, fontsize=11, columnspacing=1.3, handlelength=1.4)
     head(fig, "Excess over the middle-cut bound: none at orders 11–13; columns and rows from 17 on",
          "Best known methods, split at k = ⌊p/2⌋. Title: explicit methods (DIRK: 14–15, from 19). Black line: the best\nlower bound known; the stages below it are needed by later proofs, those above it are not known to be needed.")
