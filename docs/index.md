@@ -32,3 +32,21 @@ Want to
 - [Learn how the lower bounds are proved?]({{ '/lower-bounds/' | relative_url }})
 - [See a detailed list of constructed methods?]({{ '/methods/' | relative_url }})
 - [Know more about this site?]({{ '/about/' | relative_url }})
+
+## How to cite
+
+Cite results from their original sources. For a result of high-order-RK-AI, cite the repository with the commit you
+used, and the number of the result in its record [`FINDINGS.md`]({{ site.blob }}FINDINGS.md), for example:
+
+```bibtex
+@software{ketcheson2026stages,
+  author  = {Ketcheson, David I.},
+  title   = {How many stages does a {Runge--Kutta} method of order $p$ need?
+             {Lower} bounds, methods and proofs},
+  year    = {2026},
+  url     = {https://github.com/ketch/high-order-RK-AI},
+  note    = {Commit <hash>, accessed <date>}
+}
+```
+
+The metadata are in [`CITATION.cff`]({{ site.blob }}CITATION.cff).
