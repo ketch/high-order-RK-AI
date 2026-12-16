@@ -122,7 +122,7 @@ CONSTRUCTION = ("General construction of this project, with ideas of M. Moenius:
 # Explicit methods, lower bounds: order -> (text, FINDINGS items). Orders not listed get LOWER_GENERAL.
 SOURCES_LOW = {
     5: ("J. C. Butcher (1964/65).", []), 6: ("J. C. Butcher (1964/65).", []), 7: ("J. C. Butcher (1965).", []),
-    8: ("J. C. Butcher (1985); a short proof here.", [39]),
+    8: ("J. C. Butcher (1985).", []),
     9: ("This project, from the conditions for linear problems; also proved in Lean.", [40]),
     10: ("This project, from the conditions for linear problems.", [37, 43]),
     11: ("This project, from the conditions for linear problems.", [42]),
@@ -139,8 +139,8 @@ LOWER_GENERAL = ("This project: counting arguments for the conditions of linear 
 
 # DIRK methods: order -> (stages, numerical?, text, FINDINGS items, files).
 DIRK_UP = {
-    12: (15, False, "D. K. Zhang (RKResearch); tested here, not checked in full.", [58], []),
-    13: (18, False, "D. K. Zhang (RKResearch); tested here, not checked in full.", [58], []),
+    12: (15, False, "D. K. Zhang (RKResearch).", [], []),
+    13: (18, False, "D. K. Zhang (RKResearch).", [], []),
     14: (20, False, "This project: real algebraic coefficients, existence proved.", [70],
          ["realization/dirk/order14_nonlinear/methods/"]),
     15: (23, False, "This project: real algebraic coefficients, existence proved.", [75],
