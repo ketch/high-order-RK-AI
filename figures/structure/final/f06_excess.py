@@ -29,15 +29,15 @@ def excess(name):
 
 
 if __name__ == "__main__":
-    pe = sorted(p for k, p, _, _ in METHODS.values() if k == "explicit" and p >= 11)
+    pe = sorted(p for k, p, _, _ in METHODS.values() if k == "explicit" and p >= 8)
     pd = sorted(p for k, p, _, _ in METHODS.values() if k == "DIRK")
     lo, hi = pe[0] - 0.6, pe[-1] + 0.6
-    for kind, first, both in (("explicit", 13, 17), ("DIRK", 15, 19)):  # the title
-        E = {p: excess(n)[:3] for n, (k, p, _, _) in METHODS.items() if k == kind and p >= 11}
-        assert all((sum(e) == 0) == (p <= first) and (min(e[:2]) > 0) == (p >= both) for p, e in E.items()), kind
+    for kind, zero, both in (("explicit", (11, 13), 17), ("DIRK", (14, 15), 19)):  # the title: no excess exactly at orders zero[0]..zero[1]
+        E = {p: excess(n)[:3] for n, (k, p, _, _) in METHODS.items() if k == kind and p >= 8}
+        assert all((sum(e) == 0) == (zero[0] <= p <= zero[1]) and (min(e[:2]) > 0) == (p >= both) for p, e in E.items()), kind
     fig, axes = plt.subplots(2, 1, figsize=(10, 8.8), gridspec_kw=dict(height_ratios=[55, 12], left=0.075, right=0.985, top=0.765, bottom=0.075, hspace=0.42))
     for ax, kind, shift, top, ps in zip(axes, ("explicit", "DIRK"), (0, 2), (55, 12), (pe, pd)):
-        for n in [n for n in METHODS if METHODS[n][0] == kind and METHODS[n][1] >= 11]:
+        for n in [n for n in METHODS if METHODS[n][0] == kind and METHODS[n][1] >= 8]:
             p, s = METHODS[n][1:3]
             *parts, lift = excess(n)
             print(n, s, "cut bound", cut_bound(p, kind == "DIRK"), "README", LOWER[kind][p], parts, "lift", lift)
@@ -63,6 +63,6 @@ if __name__ == "__main__":
                         R((0, 0), 1, 1, color="#8f8f8f", label="neither"),
                         plt.Line2D([], [], color=INK, linewidth=2.2, label="best lower bound known (main README)")],
                loc="upper left", bbox_to_anchor=(0.0, 0.885), ncol=2, fontsize=11, columnspacing=1.3, handlelength=1.4)
-    head(fig, "Excess over the middle-cut bound: none up to order 13; columns and rows from order 17 on",
-         "Best known methods, split at the middle cut k = ⌊p/2⌋. Title: explicit methods (DIRK: 15 and 19). Black line: the best\nlower bound known; the stages below it are needed by later proofs, those above it are not known to be needed.")
+    head(fig, "Excess over the middle-cut bound: none at orders 11–13; columns and rows from 17 on",
+         "Best known methods, split at k = ⌊p/2⌋. Title: explicit methods (DIRK: 14–15, from 19). Black line: the best\nlower bound known; the stages below it are needed by later proofs, those above it are not known to be needed.")
     save(fig, "f06_excess")
