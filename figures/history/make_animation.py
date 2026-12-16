@@ -381,8 +381,9 @@ def build_shots(events, formulas, labels, schedule):
     zoom = [r for r in schedule if r["kind"] == "zoom"][0]
     hl = [r for r in schedule if r["kind"] == "highlight"][0]
     hl_on, hl_fade = float(hl["seconds"]), float(hl["step"])
-    closing_only = {r["label"] for r in schedule if r["kind"] == "closing_only"}
-    closing_hide = {r["label"] for r in schedule if r["kind"] == "closing_hide"}
+    hidden = {r["label"] for r in schedule if r["kind"] == "hidden"}  # never drawn
+    closing_only = {r["label"] for r in schedule if r["kind"] == "closing_only"} | hidden
+    closing_hide = {r["label"] for r in schedule if r["kind"] == "closing_hide"} | hidden
     if (closing_only | closing_hide) - {x.id for x in formulas}:
         raise ValueError(f"unknown formulas in schedule.csv: {(closing_only | closing_hide) - {x.id for x in formulas}}")
     pause = [r for r in schedule if r["kind"] == "pause"][0]
@@ -818,18 +819,20 @@ def check_final(st):
     """The last frame must agree with README.md (tables of stage_bounds.py) and figures/lower_bounds.txt."""
     lines = (HERE.parents[1] / "README.md").read_text().splitlines()
 
-    def rows(head, ks):
+    def rows(head, ks, optional=False):
         i = [k for k, s in enumerate(lines) if s.startswith(head)]
+        if optional and not i:
+            return None
         assert len(i) == 1, head
         return [[c.strip() for c in lines[i[0] + k].strip().strip("|").split("|")[1:]] for k in ks]
 
     o, lo, me = rows("| explicit, order |", (0, 2, 3))
     orders = [int(c) for c in o]
     best = {p: int(re.match(r"\d+", c).group()) for p, c in zip(orders, me)}
-    lower = {p: int(c) for p, c in zip(orders, lo)}
+    lower = {p: int(re.match(r"\d+", c).group()) for p, c in zip(orders, lo)}  # cells may carry a footnote mark
     numerical = {p for p, c in zip(orders, me) if c.endswith("*")}
-    eo, es = rows("| exact, order |", (0, 2))
-    exact_num = {int(p): int(s) for p, s in zip(eo, es)}
+    ex = rows("| exact, order |", (0, 2), optional=True)  # absent when no best method is numerical only
+    exact_num = {int(p): int(s) for p, s in zip(*ex)} if ex else {}
     txt = (HERE.parent / "lower_bounds.txt").read_text().split("\n")
     lb = {int(a): int(b) for a, b in (l.split() for l in txt if l and not l.startswith("#"))}
     errors = []
