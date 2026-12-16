@@ -3,8 +3,6 @@ layout: default
 title: Construction of Runge–Kutta methods with the fewest possible stages
 ---
 
-# Construction of Runge–Kutta methods with the fewest possible stages
-
 <p class="lead">The construction of high-order explicit Runge–Kutta methods with as few stages as possible is a
 notoriously difficult problem. An explicit Runge–Kutta method of order \(p\) has to satisfy one polynomial equation
 for every rooted tree with at most \(p\) vertices: 486 equations at order 9, 53,272 at order 14, about
