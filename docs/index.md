@@ -24,13 +24,11 @@ These pages show and describe the best known results at each order, along with s
 where they come from and how to cite them.</p>
 </div>
 
-## On this site
+Want to
 
-- [Bounds]({{ '/bounds/' | relative_url }}): interactive chart and tables of all bounds, with sources.
-- [Lower bounds]({{ '/lower-bounds/' | relative_url }}): what the proofs use, and the main steps.
-- [Methods]({{ '/methods/' | relative_url }}): how methods with few stages are constructed, and where to download them.
-- [Structure]({{ '/structure/' | relative_url }}): patterns in the methods with the fewest stages, in five figures.
-- [Other classes]({{ '/other-classes/' | relative_url }}): parallel methods, effective order, Runge–Kutta–Nyström
-  methods, methods with nonnegative coefficients.
-- [History]({{ '/history/' | relative_url }}): the bounds from Kutta (1901) to now, as an animation.
-- [About]({{ '/about/' | relative_url }}): sources, status and how to cite.
+- [Nerd out with an interactive chart and table of all the bounds?]({{ '/bounds/' | relative_url }})
+- [Understand the structure of very high order methods?]({{ '/structure/' | relative_url }})
+- [See an animation of the history of what was known on this topic?]({{ '/history/' | relative_url }})
+- [Learn how the lower bounds are proved?]({{ '/lower-bounds/' | relative_url }})
+- [See a detailed list of constructed methods?]({{ '/methods/' | relative_url }})
+- [Know more about this site?]({{ '/about/' | relative_url }})
