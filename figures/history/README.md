@@ -1,8 +1,14 @@
 # History of the bounds on the number of stages, as an animation
 
-`stage_bounds_history.mp4` (H.264, 1280 x 720, 30 frames per second, 128 s) shows how the bounds on the
+`stage_bounds_history.mp4` (H.264, 1280 x 720, 30 frames per second, 132 s) shows how the bounds on the
 number of stages of explicit Runge–Kutta methods developed, from Kutta (1901) to the repository high-order-RK-AI (2026-12-15),
-at orders 1 to 41 (the orders of `../stage_bounds.svg`; the range of orders shown ends at the largest order with a known method).
+first at the orders of `../stage_bounds.svg` (the range of orders shown ends at the largest order with a known method; up to
+41 from 2026-12-12), then, from the first method of order 50 (FINDINGS 263, 2026-12-14 19:09), at orders 1 to 100 as in
+`../stage_bounds_large.svg` (row `orders` of `schedule.csv`): the axes zoom out to order 100 in that frame, and the
+methods of orders 50, 60 and 100 appear as they were recorded. In that range the upper bound at orders without a
+method is the stage count of the general construction (FINDINGS 55 as first committed; from 2026-12-15 16:42 the count
+of FINDINGS 268, `construction(p)` of `../stage_bounds.py`), and a method of order q also counts at every lower order.
+Orders that only come into view by this zoom are not highlighted as changes.
 Each frame shows only what was known at its date, in the categories of `../stage_bounds.svg`: lower bound
 (blue), best numerical methods whose existence is not proved (green), exact methods (orange; hollow squares:
 methods stated by D. K. Zhang and not checked in high-order-RK-AI). Dashed lines, in the style of
@@ -23,11 +29,14 @@ appears (the frame before the next change is held longer; not applied in 2026). 
 time: that of the newest result. The axes zoom out (or in) smoothly when the range of orders or stages changes (the top of the y-axis never moves
 down);
 time stops during these transitions. Results of high-order-RK-AI count from the time they were recorded in
-`FINDINGS.md`, before they were public. The last frame agrees with `README.md` and `../lower_bounds.txt`
-(the script checks this and stops otherwise), and so with `../stage_bounds.svg`, which is drawn from the same table. After the last frame the axes zoom out to order 150 and 800 stages (same
+`FINDINGS.md`, before they were public. The last frame agrees with `README.md` and `../lower_bounds.txt`, and at every order up to 100 with the bounds that
+`../stage_bounds_large.py` draws (its methods `BEYOND`, `construction(p)` of `../stage_bounds.py`, read from the two scripts
+without running them); the script checks this and stops otherwise. So it also agrees with `../stage_bounds.svg` and
+`../stage_bounds_large.svg`, which are drawn from the same data. After the last frame the axes zoom out to order 150 and in to 800 stages (same
 data), so that the dashed bounds for every order (growing like p^(3/2)) can be compared over a larger range; in this
 closing picture (held for 6 s) each dashed curve is labeled with its author and formula (column `closing` of
-`labels.csv`), written along the curve (the name in black, the formula in the curve's color). Moenius's explicit upper bound 201 p^{3/2} is never drawn (at orders up to 41 it would show only as a stub at p = 1);
+`labels.csv`), written along the curve (the name in black, the formula in the curve's color), on the side of the curve where it
+covers no solid curve of the data. Moenius's explicit upper bound 201 p^{3/2} is never drawn (it would show only as a stub at p = 1 or 2);
 in the closing picture his asymptotic upper bound (4/3)p^{3/2} + O(p^{5/4}) is drawn (the remainder is not quantified, so the
 curve is not a bound at each finite p; see `SOURCES.md`). The authors' names have no leader lines; the highlight
 rings mark the points.
@@ -44,7 +53,7 @@ Files:
   duration, hold) and the still frames.
 - `SOURCES.md`: how the dates were found, which rows are uncertain, and papers that were not available.
 - `make_animation.py`: reads the CSV files and writes the MP4 and the stills.
-- `stills/`: nineteen frames as PNG, for a quick look (including the closing picture, `still_final_zoom.png`).
+- `stills/`: twenty-one frames as PNG, for a quick look (including the closing picture, `still_final_zoom.png`).
 
 ## Regenerating
 
@@ -64,8 +73,10 @@ temporary folder of PNG files and then encoded.
 | 2026-11-01 to 2026-12-02 | day | 0.2 | 14 s | 41 s |
 | 2026-12-03 01:00 to 2026-12-07 12:00 | hour | 0.067 | 11 s | 55 s |
 | 2026-12-07 12:20 to 2026-12-09 06:00 | 20 minutes | 0.067 | 32 s | 66 s |
-| 2026-12-09 07:00 to 2026-12-15 17:00 | hour | 0.067 | 22 s (with the 2-s hold of the last frame) | 97.5 s |
-| closing zoom to order 150 and hold | | | 8.5 s | 119.3 s |
+| 2026-12-09 07:00 to 2026-12-14 19:00 | hour | 0.067 | 17 s (with the 0.8-s zoom to order 100 at the end) | 97.5 s |
+| 2026-12-14 19:10 to 2026-12-14 21:00 | 10 minutes | 0.067 | 4 s | 114.6 s |
+| 2026-12-14 22:00 to 2026-12-15 17:00 | hour | 0.067 | 5 s (with the 2-s hold of the last frame) | 118.4 s |
+| closing zoom to order 150 and hold | | | 8.5 s | 123.6 s |
 
 The frame of a year shows everything published in that year or earlier. When a result with a caption appears,
 the frame is held for `hold_s` seconds (0.4 to 1.7 s, at most 3 s per frame in all);

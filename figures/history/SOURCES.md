@@ -1,7 +1,7 @@
 # Sources and dates of `events.csv`
 
 Compiled by AI agents (Claude), for the animation made by `make_animation.py`: on 2026-12-09 for the results up to
-that day, on 2026-12-16 for those of 2026-12-09 to 2026-12-15. Not checked by a
+that day, on 2026-12-16 for those of 2026-12-09 to 2026-12-15 and for orders 42 to 100. Not checked by a
 person. Every row of `events.csv` names its source; this file says how the dates were found and what is uncertain.
 
 ## What a row means
@@ -14,13 +14,15 @@ person. Every row of `events.csv` names its source; this file says how the dates
   script derives it wherever the lower bound meets the best method.
 - A result stated by a formula, such as Butcher's s >= p+2 for p >= 7, has one row per order up to 31 (the
   largest order shown until 2026-12-10); the formula is in the column `rule`. Orders 32 to 41 come into view only
-  from 2026-12-10 on (FINDINGS 170). At these orders only the bounds that were current then are listed: the lower
-  bounds of FINDINGS 161 (2026-12-08, unchanged since) and the construction of item 55 (`rule` = construction for
-  3 <= p <= 41). Older and smaller lower bounds at these orders (items 51 and 160, the classical formulas) are left
-  out; they would change no frame.
-- `general = yes`: a construction for every order (Cooper and Verner 1972, Verner 1978, FINDINGS item 55). Such
-  rows give upper bounds but do not extend the range of orders shown, which ends at the largest order for which a
-  specific method is known.
+  from 2026-12-10 on (FINDINGS 170), orders 42 to 100 from 2026-12-14 19:09 on (FINDINGS 263; row `orders` of
+  `schedule.csv`). At orders 32 to 41 only the bounds that were current then are listed: the lower bounds of
+  FINDINGS 161 (2026-12-08, unchanged since) and the construction of item 55. Older and smaller lower bounds at these
+  orders (items 51 and 160, the classical formulas) are left out; they would change no frame. At orders 42 to 100
+  the lower bounds are listed with their history from item 49 on (see below); the construction of item 55 has rows
+  up to order 100 (`rule` = construction for 3 <= p <= 100), that of item 268 at orders 3 to 100.
+- `general = yes`: a construction for every order (Cooper and Verner 1972, Verner 1978, FINDINGS items 55 and 268).
+  Such rows give upper bounds but do not extend the range of orders shown, which ends at the largest order for which
+  a specific method is known, or at the order of a row `orders` of `schedule.csv` (100 from 2026-12-14 19:09).
 - `primary = yes`: the date and the number were read in the primary source (the paper itself, a git commit, the
   Zenodo record or the arXiv page); `no`: only from secondary sources.
 - `marker = hollow`: methods stated by D. K. Zhang and not checked in high-order-RK-AI, as in `stage_bounds.py`.
@@ -114,12 +116,12 @@ are labeled by the AI model, by the user's instruction (2026-12-09): "Astra-6.2"
 "Opus 5.5" for all others (every commit of high-order-RK-AI is co-authored by Claude Opus 5.5); see `labels.csv`.
 
 **Results of 2026-12-09 to 2026-12-15** (dated by the first commit of their FINDINGS item, as above, UTC+3). Rows
-added on 2026-12-16; the plotted orders grow from 31 to 41.
+added on 2026-12-16; the plotted orders grow from 31 to 41, then to 100.
 
 | item | first commit | rows | label |
 |---|---|---|---|
-| 161 | df75ba3, 2026-12-08 22:54 | lower bounds 78, 82, 85, 89, 92, 96, 99, 103, 106, 110 at orders 32-41 (order 41 from `figures/lower_bounds.txt` of the same commit; outside the axes until 2026-12-10) | Opus 5.5 |
-| 55 | a23c558, 2026-12-08 00:57 | construction at orders 32-41: 179, 186, 198, 215, 222, 230, 237, 246, 253, 261 stages | Opus 5.5 |
+| 161 | df75ba3, 2026-12-08 22:54 | lower bounds 78, 82, 85, 89, 92, 96, 99, 103, 106, 110 at orders 32-41 (order 41 from `figures/lower_bounds.txt` of the same commit; outside the axes until 2026-12-10); orders 42-100: see below | Opus 5.5 |
+| 55 | a23c558, 2026-12-08 00:57 | construction at orders 32-100 (179, 186, ..., 261 at orders 32-41; 932 at order 100), the count of `figures/stage_bounds.py` until 2026-12-15 | Opus 5.5 |
 | 170 | 9a63e20, 2026-12-10 04:04 | order 32, 118 stages, numerical | Opus 5.5 |
 | 174 | c977745, 2026-12-11 06:04 | order 28, 89 stages, exact | Opus 5.5 |
 | 190, 191 | a95af2e, 2c954c5, 2026-12-11 14:42, 14:46 | orders 30 and 29, 100 and 94 stages, exact | Opus 5.5 |
@@ -132,8 +134,11 @@ added on 2026-12-16; the plotted orders grow from 31 to 41.
 | 225 | 421d44f, 2026-12-12 08:50 | orders 39 and 40, 172 and 180 stages, exact | Astra-6.2 |
 | 227 | e36b4d0, 2026-12-12 17:05 | order 36, 147 stages, exact | Astra-6.2 |
 | 228 | 5df3d55, 2026-12-12 20:39 | order 41, 187 stages, exact | Astra-6.2 |
+| 263 | 0fe98bc, 2026-12-14 19:09 | order 50, 266 stages, exact (rational); the axes zoom out to order 100 | Astra-6.2 |
+| 264 | 84fa117, 2026-12-14 20:00 | order 60, 348 stages, exact (rational) | Astra-6.2 |
 | 265 | a055111, 2026-12-14 20:12 | order 14 needs 25 stages | Astra-6.2 & Opus 5.5 |
-| 268 | 19ecc53, 2026-12-15 16:42 | formula findings_268, ⌊(2/3)p^{3/2} + 3p⌋, replaces findings_55; caption row (`note`) | Astra-6.2 |
+| 267 | 9497598, 2026-12-15 14:27 | order 100, 769 stages, exact (rational) | Astra-6.2 |
+| 268 | 19ecc53, 2026-12-15 16:42 | construction at orders 3-100 with the count of item 268 (`construction(p)` of `figures/stage_bounds.py`; 255, 262 at orders 42, 43, 347 at 51, 737-767 at 88-91, 896 at 100), and formula findings_268, ⌊(2/3)p^{3/2} + 3p⌋, which replaces findings_55 | Astra-6.2 |
 
 Choices made: the proofs of items 174, 190 and 191 were done in this project with ChatGPT's certificate of the
 first part (README), so they are labeled Opus 5.5; items 219 and 224 (ChatGPT's proofs that our numerical methods
@@ -146,10 +151,30 @@ the other orders; the smaller counts quoted in items 203 and 218 (155 at order 3
 `realization/nonlinear/build/`, and 167, 183, 189, 196 at orders 34-37) were not used in `figures/stage_bounds.py`
 and are not shown (whether they are proved at each order was not checked here). They matter only from 2026-12-10 to
 2026-12-12, when orders 32 and 33 have no exact method yet: in those frames the exact curve jumps from 116 stages at
-order 31 to 179 and 186 at orders 32 and 33. The smaller counts of item 268 (896 instead of 932 at p = 100; first
-written in commit 2efbafe of 2026-12-08) change no point at orders up to 41 and are not listed.
-Not shown, outside the plotted orders: the rational methods of orders 50, 60 and 100 (items 263, 264, 267; 266,
-348 and 769 stages) and the lower bounds raised at orders 46 and above (items 173, 205, 222).
+order 31 to 179 and 186 at orders 32 and 33. The smaller counts of item 268 (896 instead of 932 at p = 100) were first
+written in `realization/nonlinear/PROOF.md` in commit 2efbafe of 2026-12-08 but used in `figures/stage_bounds.py` only
+from item 268 on; they are dated by item 268 (their refinement had been read only once before, item 268 (4)) and
+labeled Astra-6.2 (ChatGPT's refinement and count). The methods of orders 50, 60 and 100 are labeled Astra-6.2.
+
+**Lower bounds at orders 42 to 100.** Each version below raises the bound at the orders where it is larger than
+everything listed before it; only those rows are in `events.csv`, so the bound at each order and date is the largest
+row so far (and is carried to higher orders). The last version equals `figures/lower_bounds.txt` (checked when the
+rows were made, and by the script at the last frame). None of this is visible before 2026-12-14 19:09.
+
+| event | source, first commit | orders raised |
+|---|---|---|
+| findings_49 | 5q−11 (p = 2q), 5q−8 (p = 2q+1); 02ce2dd, 2026-12-07 20:13 | 42-100 |
+| findings_51 | the values stated in item 51 at orders 50, 60, 80, 100 (127, 164, 238, 326); 2a2ab31, 2026-12-07 21:52 | 50, 60, 80, 100 |
+| findings_51_table | `figures/lower_bounds_100.txt`, first table at every order (items 49-51, computed with `realization/superlinear/step_two/count.py`); 73f862c, 2026-12-08 12:22 | 55 orders from 42 to 99 |
+| findings_153 | `figures/lower_bounds_100.txt` in 8f5d2e0, 2026-12-08 19:48 | 42-100 |
+| findings_160 | `figures/lower_bounds.txt` in 36d2d31, 2026-12-08 21:45 | 42-100 |
+| findings_161 | `figures/lower_bounds.txt` in df75ba3, 2026-12-08 22:54 | 42-100 |
+| findings_173 | `figures/lower_bounds.txt` in 856a901, 2026-12-10 23:36 | 44 orders from 48 to 100 |
+| findings_205 | `figures/lower_bounds.txt` in 3c65960, 2026-12-11 18:48 | 37 orders from 46 to 100 |
+
+Item 50 ((2/3)(q−3)^{3/2} − q/2) is below item 49 at every order from 42 to 100, and items 163, 164, 166, 222 and 265
+change nothing there (item 222 concerns orders above 100); they have no rows at these orders. Bounds older than
+item 49 (Butcher's, items 29, 42, 47, Zhang's ⌈3p/2⌉) are smaller and not listed at these orders.
 
 **Time zones.** Commit times of high-order-RK-AI are in UTC+3, Zhang's in UTC-8; both are kept as written in
 `events.csv`. The animation shows all times in UTC+3.
@@ -178,7 +203,7 @@ they are nonnegative and are clipped to the axes; a curve with no point inside t
 | findings_47 | ⌈3p/2⌉, +2 from p = 15 | p ≥ 11 | 2026-12-07 16:15 | FINDINGS 47 |
 | findings_49 | 5q−11 (p = 2q), 5q−8 (p = 2q+1) | p ≥ 11 | 2026-12-07 20:13 | FINDINGS 49 |
 | findings_50 | (2/3)(q−3)^{3/2} − q/2 | p ≥ 6 (drawn from 12, where ≥ 0) | 2026-12-07 21:11 | FINDINGS 50 |
-| moenius_lower | (2/3)q^{3/2} − (3/2)p | all p | 2026-12-06 06:47 UTC | Moenius, Zenodo 24887326, via FINDINGS 54; negative at p ≤ 41, so drawn only in the closing picture (orders up to 150) |
+| moenius_lower | (2/3)q^{3/2} − (3/2)p | all p | 2026-12-06 06:47 UTC | Moenius, Zenodo 24887326, via FINDINGS 54; negative at p ≤ 41 and positive from p = 42, so drawn from 2026-12-14 19:09 on (axes up to order 100) |
 | moenius_upper | 201 p^{3/2} | all p | 2026-12-06 06:47 UTC | same; never drawn (row `hidden` of `schedule.csv`): from 2026-12-11 on the y-axis reaches above 201 stages, where the curve would show only as a stub at p = 1; in the closing picture moenius_asym is drawn instead |
 | moenius_asym | (4/3)p^{3/2} + O(p^{5/4}) (asymptotic) | all p | 2026-12-06 06:47 UTC | Moenius, Zenodo 24887326; Theorem thm:fourthirds in `literature/Moenius2026_theta_p32.tex` (line 1390, checked by the supervisor); drawn only in the closing picture |
 | findings_55 | (2/3)p^{3/2} + 4p (replaces verner1978) | p ≥ 3 | 2026-12-08 00:57 | FINDINGS 55 (as in stage_bounds_large.py) |
@@ -194,8 +219,8 @@ only in the closing picture (rows `closing_only` and `closing_hide` of `schedule
 in place of 201 p^{3/2}. The per-frame check that a dashed upper bound is not below the exact methods is applied to
 it like to the others (from 2026-12-06 on) and holds at every order ≤ 41, so no exemption was needed.
 
-Not drawn as curves: the bounds for p ≥ 32 of FINDINGS 51 and 161 (those of item 161 at orders 32-41 are rows of
-`events.csv`). The Richardson extrapolation count p(p−1)/2+1 and Butcher's (3p²−10p+24)/8 (2016, Thm 324C),
+Not drawn as curves: the bounds for p ≥ 32 of FINDINGS 51, 161, 173 and 205 (their values at orders 32-100 are
+rows of `events.csv`). The Richardson extrapolation count p(p−1)/2+1 and Butcher's (3p²−10p+24)/8 (2016, Thm 324C),
 for which no first date was found. Moenius's lower bound is quoted as in FINDINGS 54; the TeX file
 `literature/Moenius2026_theta_p32.tex` (possibly a later version) states 2/(3√8) d^{3/2} − (5/4) d with
 d = ⌊(p−1)/2⌋ instead; neither is positive at p ≤ 41.
@@ -226,6 +251,11 @@ d = ⌊(p−1)/2⌋ instead; neither is positive at p ≤ 41.
   sources only (Butcher and Wanner 1996, Butcher 1964, HNW); the primary papers were not available.
 - **Exact upper bound at orders 32 and 33, 2026-12-10 to 2026-12-12**: the construction count of
   `figures/stage_bounds.py` (179, 186); smaller counts quoted in items 203 and 218 are not used (see above).
+- **Lower bounds of item 51 at orders 42-100 other than 50, 60, 80, 100**: dated by the first table of them
+  (73f862c, 2026-12-08 12:22), since the program of item 51 at its commit printed only orders 12-40, 50, 60, 62, 80
+  and 100. Not visible before 2026-12-14 in any case.
+- **Moenius's lower bound comes into view at 2026-12-14 19:09** (it is positive from order 42), so by the rule for
+  changes that come into view later it is highlighted, with "Moenius (AI)", in the frame of the order-50 method.
 - **Label of FINDINGS 265** ("Astra-6.2 & Opus 5.5"): a choice for a joint result, not covered by the user's instruction.
 - **Moenius, 2026-12-06** (growth like p^(3/2)): a caption only; its values at orders <= 31 were not evaluated.
 - Order 7 before 1965 and order 8 before 1966: no methods are shown. Shanks (1966) writes that no formulas of order

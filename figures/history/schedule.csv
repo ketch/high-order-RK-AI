@@ -8,13 +8,16 @@ kind,start,end,step,seconds,label
 # highlight: the points and curves that a result changes are marked (with the authors' names) at full strength for seconds and then fade out over step seconds.,,,,,
 # final_zoom: after the last frame, a zoom out to the orders up to end and the stages up to step (same data; shows the dashed bounds for every order over a larger range) lasting seconds; start = caption of the closing picture; label = its still. final_hold: seconds = hold of the closing picture.,,,,,
 # closing_only: the formula (label = id in formulas.csv) is drawn only in the closing zoom and picture; closing_hide: the formula is not drawn there; hidden: the formula is never drawn.,,,,,
+# orders: from start on, the orders up to step are shown (the order-50 method of FINDINGS 263, first commit 2026-12-14 19:09:46, opens the range up to order 100); before, the range ends at the largest order with a method.,,,,,
 # pause: before start (the classical part) each visible change stays on screen for at least seconds before the next one appears (the frame before the next change is held longer).,,,,,
 segment,1901-12-31 23:59,2025-12-31 23:59,1 year,0.1,%Y
 segment,2026-01-31 23:59,2026-10-31 23:59,1 month,0.2,%B %Y
 segment,2026-11-01 23:59,2026-12-02 23:59,1 day,0.2,%Y-%m-%d
 segment,2026-12-03 01:00,2026-12-07 12:00,1 hour,0.07,%Y-%m-%d %H:%M (UTC+3)
 segment,2026-12-07 12:20,2026-12-09 06:00,20 minutes,0.06,%Y-%m-%d %H:%M (UTC+3)
-segment,2026-12-09 07:00,2026-12-15 17:00,1 hour,0.07,%Y-%m-%d %H:%M (UTC+3)
+segment,2026-12-09 07:00,2026-12-14 19:00,1 hour,0.07,%Y-%m-%d %H:%M (UTC+3)
+segment,2026-12-14 19:10,2026-12-14 21:00,10 minutes,0.07,%Y-%m-%d %H:%M (UTC+3)
+segment,2026-12-14 22:00,2026-12-15 17:00,1 hour,0.07,%Y-%m-%d %H:%M (UTC+3)
 zoom,,0.8,1.5,0.4,
 caption,,,,3.0,
 final,,,,2.0,
@@ -24,6 +27,7 @@ final_zoom,Dashed: the bounds for every order (q = ⌊p/2⌋) up to order 150,15
 final_hold,,,,6.0,
 closing_only,,,,,moenius_asym
 hidden,,,,,moenius_upper
+orders,2026-12-14 19:09,,100,,
 still,1901-12-31 23:59,,,,still_1901
 still,1965-12-31 23:59,,,,still_1965
 still,1970-12-31 23:59,,,,still_1970
@@ -40,5 +44,7 @@ still,2026-12-08 12:40,,,,still_2026-12-08_1240
 still,2026-12-08 16:20,,,,still_2026-12-08_1620
 still,2026-12-09 06:00,,,,still_2026-12-09_0600
 still,2026-12-12 09:00,,,,still_2026-12-12_0900
+still,2026-12-14 19:10,,,,still_2026-12-14_1910
 still,2026-12-14 21:00,,,,still_2026-12-14_2100
+still,2026-12-15 15:00,,,,still_2026-12-15_1500
 still,2026-12-15 17:00,,,,still_final

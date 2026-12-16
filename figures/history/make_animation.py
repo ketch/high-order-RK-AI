@@ -14,7 +14,9 @@ changes are highlighted (a ring and a wide pale line, fading out), with the auth
 (labels.csv). Before 2026 each change stays on screen for a minimum time (pause in schedule.csv). One caption
 line (the newest) is shown. After the last frame the axes zoom out to a larger range of orders (final_zoom in
 schedule.csv) and the closing picture, with author and formula next to each dashed curve, is held. At the last frame
-the data are compared with the tables in README.md and figures/lower_bounds.txt, and the script stops with an error if they differ.
+the data are compared with the tables in README.md, figures/lower_bounds.txt and the bounds drawn by
+figures/stage_bounds_large.py, and the script stops with an error if they differ. A row orders of schedule.csv widens the
+range of orders shown from a given time on (to order 100 with the first method of order 50).
 
 Writes figures/history/stage_bounds_history.mp4 and figures/history/stills/*.png.
 """
@@ -223,8 +225,9 @@ class State:
     formulas: list = field(default_factory=list)
 
 
-def known_state(events, formulas, t):
-    """What was known at time t, in the categories of stage_bounds.py."""
+def known_state(events, formulas, t, extend=()):
+    """What was known at time t, in the categories of stage_bounds.py. extend: [(time, order)]: from that time on
+    the orders up to that order are shown (rows orders of schedule.csv), even beyond the last order with a method."""
     lower, proved, numer, markers, checked, specific = {}, {}, {}, {}, set(), set()
     seen = [e for e in events if e.time <= t and e.order is not None]
     for e in seen:
@@ -244,7 +247,7 @@ def known_state(events, formulas, t):
             markers.setdefault(e.order, set()).add(e.marker)
     if not specific:
         return None
-    last = max(specific)
+    last = max(specific | {o for t0, o in extend if t0 <= t})
     orders = range(1, last + 1)
     low, run = {}, 0
     for p in orders:  # a method of order p also has every lower order
@@ -324,13 +327,15 @@ def still_valid(item, st):
     return p in st.numerical and st.best[p] == v
 
 
-def change_groups(events, formulas, labels, prev_t, new, prev_state, st, t):
+def change_groups(events, formulas, labels, prev_t, new, prev_state, st, t, extend=()):
     """[(label, items)]: the changes of this frame, one group per author name ('' for high-order-RK-AI).
     The new events are applied in time order, one run of events of the same author at a time."""
     groups = {}
     applied = [e for e in events if prev_t is not None and e.time <= prev_t]
     old_f = [x for x in formulas if prev_t is not None and x.time <= prev_t]
-    cur = prev_state
+    # Start from what was known before, shown in the range of orders of this frame, so that orders that only come
+    # into view (rows orders of schedule.csv) are not counted as changes.
+    cur = known_state(applied, old_f, t, extend) if prev_state is not None else None
     runs = []
     for e in sorted(new, key=lambda e: e.time):
         lab = name_of(labels, "who", e.who, e.time)
@@ -340,7 +345,7 @@ def change_groups(events, formulas, labels, prev_t, new, prev_state, st, t):
             runs.append((lab, [e]))
     for lab, run in runs:
         applied += run
-        nxt = known_state(applied, old_f, t)
+        nxt = known_state(applied, old_f, t, extend)
         if nxt is None:
             continue
         pts = [i for i in changes(cur, nxt) if i[0] != "formula"]
@@ -386,6 +391,7 @@ def build_shots(events, formulas, labels, schedule):
     closing_hide = {r["label"] for r in schedule if r["kind"] == "closing_hide"} | hidden
     if (closing_only | closing_hide) - {x.id for x in formulas}:
         raise ValueError(f"unknown formulas in schedule.csv: {(closing_only | closing_hide) - {x.id for x in formulas}}")
+    extend = [(local(r["start"]), int(r["step"])) for r in schedule if r["kind"] == "orders"]
     pause = [r for r in schedule if r["kind"] == "pause"][0]
     pause_until, pause_s = local(pause["start"]), float(pause["seconds"])
     keep = float([r for r in schedule if r["kind"] == "caption"][0]["seconds"])
@@ -408,12 +414,12 @@ def build_shots(events, formulas, labels, schedule):
     pending = []  # [(label, items)]: changes not yet inside the axes
     for t, label, sec in frames:
         new = [e for e in events if (prev_t is None or e.time > prev_t) and e.time <= t]
-        st = known_state(events, formulas, t)
+        st = known_state(events, formulas, t, extend)
         st.formulas = [x for x in st.formulas if x.id not in closing_only]  # those are drawn only at the end
         lims = limits(st)
         if prev_lims is not None:  # the top of the plot never moves down
             lims = (lims[0], max(lims[1], prev_lims[1]))
-        groups = change_groups(events, formulas, labels, prev_t, new, prev_st, st, t) if new or prev_st is None else []
+        groups = change_groups(events, formulas, labels, prev_t, new, prev_st, st, t, extend) if new or prev_st is None else []
         # A highlight starts when its items are first inside the axes (at once, or after a later zoom); items that
         # are never inside the axes get none. A delayed appearance counts as a change for the pause rule.
         start, waiting = [], []
@@ -460,7 +466,7 @@ def build_shots(events, formulas, labels, schedule):
     if fz:  # zoom out to a larger range of orders (same data), then hold the closing picture
         fz = fz[0]
         last, lims = shots[-1], (float(fz["end"]), float(fz["step"]))
-        full = known_state(events, formulas, last.time)  # formulas as known at the end, with the closing choices
+        full = known_state(events, formulas, last.time, extend)  # formulas as known at the end, with the closing choices
         end_state = replace(last.state, formulas=[x for x in full.formulas if x.id not in closing_hide])
         n = round(FPS * float(fz["seconds"]))
         for k in range(1, n + 1):
@@ -664,9 +670,35 @@ def two_colors(ax, renderer, text, at, ang, above, style, left=False):
              multialignment="left", **kw)
 
 
-def label_on_curve(ax, x, text, above, xmax, ytop, taken, renderer, samples):
+def covers(t, p, r, d, avoid, margin=2.0):
+    """Whether the rotated text t (an annotation along a curve at angle r, offset d points across it, as made in
+    label_on_curve) covers one of the display points avoid."""
+    if len(avoid) == 0:
+        return False
+    ax = t.axes
+    fig = ax.figure
+    renderer = fig.canvas.get_renderer()
+    rot = t.get_rotation()
+    t.set_rotation(0)
+    w, h = t.get_window_extent(renderer).width, t.get_window_extent(renderer).height
+    t.set_rotation(rot)
+    k = fig.dpi / 72
+    x0, y0 = ax.transData.transform(t.xy)
+    ax0, ay0 = x0 - math.sin(r) * d * k, y0 + math.cos(r) * d * k  # anchor: middle of the edge next to the curve
+    u, n = (math.cos(r), math.sin(r)), (-math.sin(r), math.cos(r))
+    lo, hi = (0, h) if d > 0 else (-h, 0)
+    for sx, sy in avoid:
+        a = (sx - ax0) * u[0] + (sy - ay0) * u[1]
+        b = (sx - ax0) * n[0] + (sy - ay0) * n[1]
+        if -w / 2 - margin <= a <= w / 2 + margin and lo - margin <= b <= hi + margin:
+            return True
+    return False
+
+
+def label_on_curve(ax, x, text, above, xmax, ytop, taken, renderer, samples, avoid=()):
     """Text right next to a dashed curve, without a leader line. Where the curve is not steep, the text runs along
-    it (rotated to its slope, just above it); where it is steep, the text is horizontal, beside it."""
+    it (rotated to its slope, just above it); where it is steep, the text is horizontal, beside it. The text along the
+    curve must not cover the points avoid (display coordinates; the solid curves of the data)."""
     color = ORANGE if x.kind == "upper" else BLUE
     P = [p for p in formula_points(x, xmax, ytop) if x(p) <= ytop]
     box = ax.get_window_extent(renderer)
@@ -674,7 +706,10 @@ def label_on_curve(ax, x, text, above, xmax, ytop, taken, renderer, samples):
                        and not any(bb.overlaps(t) for t in taken))
     style = dict(fontsize=12.5, color=color, zorder=8, textcoords="offset points")
     lo, hi = P[0], P[-1]
-    for p in sorted(P, key=lambda p: abs(p - (lo + 0.72 * (hi - lo)))):  # prefer a point at about 3/4 of the curve
+    tries = [(above, p) for p in sorted(P, key=lambda p: abs(p - (lo + 0.72 * (hi - lo))))]  # about 3/4 of the curve
+    if len(avoid):  # if the side asked for is taken by the data, the other side
+        tries += [(not side, p) for side, p in tries]
+    for above, p in tries:
         a, b = max(lo, p - 6), min(hi, p + 6)
         (x0, y0), (x1, y1) = ax.transData.transform([(a, x(a)), (b, x(b))])
         ang = math.degrees(math.atan2(y1 - y0, x1 - x0))
@@ -686,7 +721,7 @@ def label_on_curve(ax, x, text, above, xmax, ytop, taken, renderer, samples):
                         va="bottom" if above else "top",
                         rotation=ang, rotation_mode="anchor", **style)
         bb = t.get_window_extent(renderer)
-        if fits(bb):  # the box of a rotated text is much larger than the text: not added to taken
+        if fits(bb) and not covers(t, p, r, d, avoid):  # the box of a rotated text is much larger than the text: not added to taken
             t.remove()
             ax0, ay0 = ax.transData.transform((p, x(p)))
             k = d * ax.figure.dpi / 72
@@ -745,7 +780,9 @@ def draw(shot, path):
     taken = []
     tight = st.tight if xmax <= st.last + 1 else 0  # no note during the closing zoom
     if tight:  # as in stage_bounds.py, but below the curves when the point is high in the plot
-        if st.best[st.tight] <= 0.4 * ytop:
+        if st.best[st.tight] <= 0.4 * ytop and st.tight < 0.2 * xmax:  # near the y-axis: to the right of the point
+            where = dict(xytext=(14, 34), ha="left", va="bottom")
+        elif st.best[st.tight] <= 0.4 * ytop:
             where = dict(xytext=(-14, 34), ha="right", va="bottom")
         elif st.tight < st.last - 1:
             where = dict(xytext=(16, -40), ha="left", va="top")
@@ -782,6 +819,7 @@ def draw(shot, path):
     for x in st.formulas:
         P = formula_points(x, xmax, ytop)
         curves.append((P, [min(x(p), 2 * ytop) for p in P]))
+    data_samples = curve_samples(ax, curves[:2 + len(numerical_segments(st.numerical, st.last))])  # solid curves only
     samples = curve_samples(ax, curves)
     if tight:
         taken.append(a.get_window_extent(renderer))
@@ -798,7 +836,7 @@ def draw(shot, path):
     for fid, text in shot.closing.items():  # closing picture: author and formula next to each dashed curve
         x = fs[fid]
         above = x is top[x.kind]  # the highest curve of each kind: text above it; the others: below
-        label_on_curve(ax, x, text, above, xmax, ytop, taken, renderer, samples)
+        label_on_curve(ax, x, text, above, xmax, ytop, taken, renderer, samples, data_samples)
     fig.savefig(path, dpi=120, facecolor="white")
     plt.close(fig)
 
@@ -815,8 +853,23 @@ def draw_job(args):
 
 
 # ------------------------------------------------------------------------------------- final check
+def figure_values(path, names):
+    """The top-level functions and constants with these names in a figure script, read without running the script
+    (running stage_bounds.py would rewrite its SVG)."""
+    tree = ast.parse(path.read_text())
+    keep = [n for n in tree.body if (isinstance(n, ast.FunctionDef) and n.name in names)
+            or (isinstance(n, ast.Assign) and any(getattr(x, "id", None) in names for x in n.targets))]
+    ns = {}
+    exec(compile(ast.Module(body=keep, type_ignores=[]), str(path), "exec"), ns)
+    missing = set(names) - set(ns)
+    if missing:
+        raise ValueError(f"not found in {path}: {missing}")
+    return [ns[n] for n in names]
+
+
 def check_final(st):
-    """The last frame must agree with README.md (tables of stage_bounds.py) and figures/lower_bounds.txt."""
+    """The last frame must agree with README.md (tables of stage_bounds.py), figures/lower_bounds.txt and, at every
+    order up to its PMAX, with the bounds drawn by figures/stage_bounds_large.py."""
     lines = (HERE.parents[1] / "README.md").read_text().splitlines()
 
     def rows(head, ks, optional=False):
@@ -836,8 +889,6 @@ def check_final(st):
     txt = (HERE.parent / "lower_bounds.txt").read_text().split("\n")
     lb = {int(a): int(b) for a, b in (l.split() for l in txt if l and not l.startswith("#"))}
     errors = []
-    if st.last != max(orders):
-        errors.append(f"last order {st.last} != {max(orders)}")
     for p in orders:
         if st.best[p] != best[p]:
             errors.append(f"best at order {p}: {st.best[p]} != README {best[p]}")
@@ -855,8 +906,25 @@ def check_final(st):
             errors.append(f"exact at order {p}: {st.exact[p]} != best {best[p]}")
     if st.hollow:
         errors.append(f"hollow markers left at orders {st.hollow}")
+    # figures/stage_bounds_large.py: lower bounds from lower_bounds.txt (README below order 12), upper bound from the
+    # methods of README, its BEYOND methods and the general construction, with monotonicity in the order.
+    construction, classical = figure_values(HERE.parent / "stage_bounds.py", ["construction", "CLASSICAL"])
+    beyond, pmax = figure_values(HERE.parent / "stage_bounds_large.py", ["BEYOND", "PMAX"])
+    proved = {p: s for p, s in (best | classical).items() if p not in numerical} | exact_num
+    for p in range(max(proved) + 1, max(orders) + 1):
+        proved[p] = construction(p)
+    count = {p: beyond.get(p, proved.get(p, construction(p) if p >= 3 else p)) for p in range(1, pmax + 1)}
+    up = {p: min(s for q, s in count.items() if q >= p) for p in count}
+    low = {p: s for p, s in (lower | classical).items() if p < 12} | lb
+    if st.last != pmax:
+        errors.append(f"last order {st.last} != PMAX {pmax} of stage_bounds_large.py")
+    for p in range(1, min(pmax, st.last) + 1):
+        if st.lower[p] != low.get(p):
+            errors.append(f"lower at order {p}: {st.lower[p]} != stage_bounds_large {low.get(p)}")
+        if st.exact.get(p) != up[p] or (p > max(orders) and st.best[p] != up[p]):
+            errors.append(f"upper at order {p}: {st.exact.get(p)}, best {st.best[p]} != stage_bounds_large {up[p]}")
     if errors:
-        raise SystemExit("final frame differs from README.md / lower_bounds.txt:\n" + "\n".join(errors))
+        raise SystemExit("final frame differs from README.md / lower_bounds.txt / stage_bounds_large.py:\n" + "\n".join(errors))
 
 
 # ---------------------------------------------------------------------------------------------- main
