@@ -27,7 +27,7 @@ if __name__ == "__main__":
     own, com, s, p = panel(ax, "erk23", 6)
     P = PARTS[p]
     n1 = P["X1"] + P["w"]
-    seed = 19  # the first part starts with the method of order 12 with 19 stages (header of the file)
+    seed = 19  # the first part starts with the method of order 12 with 19 stages (realization/moderate/explicit9/NOTES.md, Section 1)
     assert own[seed - 1] == 12 and set(own[P["X1"] - 1:]) == {P["n"]}
     ax.set_ylim(0, 27.5)
     for a, b, t in ((1, seed, "method of order 12\n(19 stages, scaled)"), (seed + 1, n1, "stages 20 to 30:\ndense output"), (n1 + 1, s, "second part: 30 stages for the linearized correction")):

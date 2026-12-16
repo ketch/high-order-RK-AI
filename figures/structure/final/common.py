@@ -18,35 +18,46 @@ R = "realization/"
 CLASSICAL = {1: 1, 2: 2, 3: 3, 4: 4, 5: 6, 6: 7, 7: 9, 8: 11}  # minimum numbers of stages, stage_bounds.md
 
 # order: file. The coefficients of the classical methods of orders 4, 5, 6, 8 are in rkstruct.py.
+# Methods with the fewest stages in README.md as of 2026-12-16. Orders 21 and 22: the 52- and 56-stage methods of this project
+# (search/solutions/s52_p21_realization_a.txt, s56_p22_realization_a.txt), whose two parts are recorded; the README cites ChatGPT's
+# exact 52- and 56-stage methods, which have as many stages.
+S = "search/solutions/"
 FILES = {"explicit": {
     4: None, 5: None, 6: None, 8: None,
-    9: "data/khashin13_order9_refined_S1.txt", 10: "data/stepanov15_order10.txt", 11: "search/solutions/s17_p11_zhang_rkresearch.txt",
-    12: R + "one_more/order12_opt/methods/s19_p12_smallcoef.txt", 13: R + "one_more/order13_nonlinear/methods/s22_p13_first.txt",
-    14: R + "one_more/order14_nonlinear2/methods/s25_p14_small.txt", 15: R + "checks/order15_28/cert_s28_p15.txt",
-    16: R + "one_more/order16_31/methods/s31_p16_first.txt", 17: R + "one_more/order17c/methods/s35_p17_first.txt",
-    18: R + "moderate/explicit17to21/methods/s18_40_a.txt", 19: R + "moderate/explicit17to21/methods/s19_44_a.txt",
-    20: R + "moderate/explicit20b/methods/s20_47_a.txt", 21: R + "moderate/explicit20to22/methods/s21_52_a.txt",
-    22: R + "moderate/explicit20to22/methods/s22_56_a.txt", 23: R + "moderate/explicit9/methods/erk23_60_a.txt",
-    24: R + "moderate/explicit7/methods/erk24_65_a.txt", 25: R + "moderate/explicit8/methods/erk25_71_a.txt",
-    26: R + "moderate/explicit8/methods/erk26_76_a.txt", 27: R + "moderate/explicit8/methods/erk27_83_a.txt",
-    28: R + "moderate/explicit8/methods/erk28_89_a.txt", 29: R + "moderate/explicit6/methods/erk29_96_a.txt",
-    30: R + "moderate/explicit6/methods/erk30_102_a.txt", 31: R + "moderate/explicit7/methods/erk31_109_a.txt"},
+    9: "data/khashin13_order9_refined_S1.txt", 10: "data/stepanov15_order10.txt", 11: S + "s17_p11_zhang_rkresearch.txt",
+    12: S + "s19_p12_realization_smallcoef.txt", 13: S + "s22_p13_realization_first.txt", 14: S + "s25_p14_realization_small.txt",
+    15: S + "s28_p15_realization_first.txt", 16: S + "s31_p16_realization_first.txt", 17: S + "s35_p17_realization_first.txt",
+    18: S + "s39_p18_realization_first.txt", 19: S + "s43_p19_realization_first.txt", 20: S + "s47_p20_cgpt.txt",
+    21: S + "s52_p21_realization_a.txt", 22: S + "s56_p22_realization_a.txt", 23: S + "s60_p23_cgpt.txt",
+    24: S + "s65_p24_cgpt.txt", 25: S + "s71_p25_cgpt.txt", 26: S + "s76_p26_cgpt.txt", 27: S + "s83_p27_cgpt.txt",
+    28: S + "s88_p28_exactb28w_1.txt", 29: S + "s94_p29_certify29_c29s.txt", 30: S + "s100_p30_certify30.txt",
+    31: S + "s107_p31_exactj31P_94.txt", 32: S + "s115_p32_exactZ32s_120.txt", 33: S + "s122_p33_exactA33t_1.txt"},
     "DIRK": {
     14: R + "dirk/order14_nonlinear/methods/s20_p14_first.txt", 15: R + "dirk/order15/methods/s23_p15_first.txt",
     16: R + "dirk/order16b/methods/s26_p16_first.txt", 17: R + "dirk/order17/methods/s29_p17_first.txt",
     18: R + "dirk/order18b/methods/s32_p18_first.txt", 19: R + "dirk/order20/methods/s36_p19_first.txt",
-    20: R + "dirk/order20c/methods/s39_p20_first.txt", 21: R + "dirk/order21b/methods/s43_p21_first.txt"}}
+    20: R + "dirk/order20c/methods/s39_p20_first.txt", 21: R + "dirk/order21b/methods/s43_p21_first.txt",
+    22: R + "dirk/order22b/methods/s47_p22_first.txt"}}
+# Digits used by rkstruct.py for its thresholds (not more than the file has; for the methods drawn before 2026-12-16 the values used then).
+DIGITS = {12: 109, 13: 105, 14: 105, 15: 129, 16: 115, 17: 110, 18: 110, 19: 110, 28: 120, 29: 120, 30: 120, 33: 120}  # all others: 80
 
-# Explicit methods of order 18 and higher (Theorem E of realization/nonlinear/build/NOTES.md), order p = K + e + 3:
+# Explicit methods of orders 20 to 33 (Theorem E of realization/nonlinear/build/NOTES.md), order p = K + e + 3:
 # K, e: "fronts" of the two parts (the first part has dense order K + 1), X1: stages of the first part before its marks,
 # I: length of the chain at the end of the first part's interval, R0: the other stages of the second part.
 # Marks w = K - I (stages of order K + 1 at the end of the first part). s = X1 + w + I + R0 = X1 + K + R0.
-# Sources: the tables "Results" in the NOTES.md of the folders in FILES (and explicit3 for K = 9, 10, moderate/explicit for I).
-PARTS = {18: dict(K=7, e=8, X1=16, I=5, R0=17), 19: dict(K=8, e=8, X1=19, I=5, R0=17), 20: dict(K=8, e=9, X1=19, I=5, R0=20),
-         21: dict(K=9, e=9, X1=23, I=6, R0=20), 22: dict(K=10, e=9, X1=26, I=6, R0=20), 23: dict(K=10, e=10, X1=26, I=6, R0=24),
-         24: dict(K=10, e=11, X1=26, I=6, R0=29), 25: dict(K=11, e=11, X1=31, I=7, R0=29), 26: dict(K=11, e=12, X1=31, I=7, R0=34),
-         27: dict(K=12, e=12, X1=37, I=7, R0=34), 28: dict(K=13, e=12, X1=42, I=8, R0=34), 29: dict(K=13, e=13, X1=42, I=8, R0=41),
-         30: dict(K=13, e=14, X1=42, I=8, R0=47), 31: dict(K=14, e=14, X1=48, I=8, R0=47)}
+# Sources: the tables "Results" in realization/moderate/explicit6, 7, 8, 9, 12 and 13/NOTES.md (explicit3 for K = 9, 10,
+# moderate/explicit for I); orders 28 to 31: explicit12/NOTES.md Sections 1 and 5, explicit13/NOTES.md Section 0,
+# explicit32/NOTES.md item 1 (first parts k12_W4a4: X1 = 37, four marks; k13_A1: X1 = 42, five marks; k14_E1: X1 = 48, six marks);
+# orders 32, 33: realization/diag32/NOTES.md (k15_s39_1: X1 = 55, six marks, I = 9), realization/explicit33/NOTES.md Section 1
+# (k16T1: X1 = 61, seven marks, I = 9); second part TEPt, e = 14, R0 = 45 in both. The exact files of orders 28 and 31 to 33
+# (ChatGPT, FINDINGS 219, 224) are within 1e-58 or less of these numerical methods, entry by entry, so the stages are in the same order.
+# Orders 18 and 19 are not two-part methods: they are built from both ends (realization/moderate/explicit18two, explicit19two).
+# Orders 34 to 41 are not drawn (see NOTES.md, "Files").
+PARTS = {20: dict(K=8, e=9, X1=19, I=5, R0=20), 21: dict(K=9, e=9, X1=23, I=6, R0=20), 22: dict(K=10, e=9, X1=26, I=6, R0=20),
+         23: dict(K=10, e=10, X1=26, I=6, R0=24), 24: dict(K=10, e=11, X1=26, I=6, R0=29), 25: dict(K=11, e=11, X1=31, I=7, R0=29),
+         26: dict(K=11, e=12, X1=31, I=7, R0=34), 27: dict(K=12, e=12, X1=37, I=7, R0=34), 28: dict(K=12, e=13, X1=37, I=8, R0=39),
+         29: dict(K=13, e=13, X1=42, I=8, R0=39), 30: dict(K=13, e=14, X1=42, I=8, R0=45), 31: dict(K=14, e=14, X1=48, I=8, R0=45),
+         32: dict(K=15, e=14, X1=55, I=9, R0=45), 33: dict(K=16, e=14, X1=61, I=9, R0=45)}
 
 
 def _table(head):
@@ -83,9 +94,9 @@ for _p, _q in PARTS.items():
     assert _q["K"] + _q["e"] + 3 == _p and _q["X1"] + _q["K"] + _q["R0"] == BEST["explicit"][_p], _p
 
 for _n, (_kind, _p, _s, _f) in METHODS.items():  # use the methods above in rkstruct
-    old = rkstruct.METHODS[_n]
+    old = rkstruct.METHODS.get(_n, (None, 0, 0, _kind, 100, "this project"))
     if old[0] != _f:
-        rkstruct.METHODS[_n] = (_f, _s, _p, _kind, 80, "this project")
+        rkstruct.METHODS[_n] = (_f, _s, _p, _kind, DIGITS.get(_p, 80) if _kind == "explicit" else old[4], old[5])
 
 
 def structure(name):

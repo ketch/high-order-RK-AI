@@ -426,7 +426,7 @@ def structure(name):
     D = dict(name=name, stages=s, order=p, kind=M.kind, file=M.file, source=M.source,
              F=F, E=E, Fh=Fh, Eh=Eh, gaps_F=g, gaps_Fh=gh, own_linear=lin, gap_linear=gl,
              own_trees=tree, gap_trees=gt,
-             c=[flt(x) for x in M.c], b=[flt(x) for x in M.b], zero_weights=[i for i in range(s) if abs(flt(M.b[i])) < 1e-30])
+             c=[flt(x) for x in M.c], b=[flt(x) for x in M.b], zero_weights=[i for i in range(s) if abs(flt(M.b[i])) < 1e-60])  # 1e-60: order 30 has a weight 1.8e-33 that is not 0
     CACHE.mkdir(exist_ok=True)
     f.write_text(json.dumps(D))
     return D

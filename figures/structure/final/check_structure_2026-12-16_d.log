@@ -1,0 +1,19 @@
+erk26: order 26, 76 stages
+   order 26 (conditions of order 26 hold, 27 fails); own orders of the stages: agrees; gap own orders 1e-5/1e-109
+   columns: dimensions and pivots for k <= 25 = p-1: agrees; with polynomials: agrees; gaps rank 1e-21/1e-98, pivots 1e-19/1e-88
+   rows: dimensions and pivots for k <= 25 = p-1: agrees; with polynomials: agrees; gaps rank 1e-20/1e-76, pivots 1e-13/1e-71
+   all rooted trees, k <= 25: [0, 0, 1, 2, 3, 5, 7, 10, 12, 15, 19, 23, 29, 35, 41, 46, 51, 55, 58, 61, 64, 67, 69, 71, 73, 74]; gap rank 1e-25/1e-100
+   the same as for words (k <= 25)
+   ranks of blocks, m = 1..76: agrees; gap ranks of blocks 1e-24/1e-125
+   nodes: largest difference from the cache 0e+00; pairs of equal nodes: 9 (<= 4e-112), next distance 1.4e-04; signs of weights: agrees (zero <= 1e-200, nonzero >= 4.7e-10)
+   ALL AGREE; 20 s
+erk27: order 27, 83 stages
+   order 27 (conditions of order 27 hold, 28 fails); own orders of the stages: agrees; gap own orders 1e-12/1e-109
+   columns: dimensions and pivots for k <= 26 = p-1: agrees; with polynomials: agrees; gaps rank 1e-21/1e-95, pivots 1e-18/1e-82
+   rows: dimensions and pivots for k <= 26 = p-1: agrees; with polynomials: agrees; gaps rank 1e-20/1e-87, pivots 1e-16/1e-80
+   all rooted trees, k <= 26: [0, 0, 1, 2, 3, 5, 8, 10, 13, 16, 19, 23, 29, 34, 41, 48, 53, 58, 62, 65, 68, 71, 74, 76, 78, 80, 81]; gap rank 1e-25/1e-93
+   the same as for words (k <= 26)
+   ranks of blocks, m = 1..83: agrees; gap ranks of blocks 1e-21/1e-124
+   nodes: largest difference from the cache 0e+00; pairs of equal nodes: 9 (<= 1e-113), next distance 1.4e-04; signs of weights: agrees (zero <= 1e-200, nonzero >= 1.5e-14)
+   ALL AGREE; 25 s
+result: no disagreement

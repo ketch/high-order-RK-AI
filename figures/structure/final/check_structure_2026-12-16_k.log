@@ -1,0 +1,10 @@
+dirk22: order 22, 47 stages
+   order 22 (conditions of order 22 hold, 23 fails); own orders of the stages: agrees; gap own orders 1e-12/1e-102
+   columns: dimensions and pivots for k <= 21 = p-1: agrees; with polynomials: agrees; gaps rank 1e-16/1e-92, pivots 1e-13/1e-85
+   rows: dimensions and pivots for k <= 21 = p-1: agrees; with polynomials: agrees; gaps rank 1e-16/1e-90, pivots 1e-13/1e-84
+   all rooted trees, k <= 21: [0, 0, 0, 1, 2, 3, 5, 7, 9, 12, 16, 20, 24, 28, 31, 34, 37, 39, 41, 43, 44, 45]; gap rank 1e-16/1e-92
+   the same as for words (k <= 21)
+   ranks of blocks, m = 1..47: agrees; gap ranks of blocks 1e-12/1e-109
+   nodes: largest difference from the cache 0e+00; pairs of equal nodes: 0 (<= 0e+00), next distance 3.9e-04; signs of weights: agrees (zero <= 1e-200, nonzero >= 2.1e-14)
+   ALL AGREE; 6 s
+result: no disagreement

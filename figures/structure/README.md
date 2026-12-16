@@ -1,10 +1,8 @@
 # The structure of high-order Runge–Kutta methods in five figures
 
-These figures show patterns in the methods with the fewest stages known to us. They use the methods in the main [README](../../README.md) as of **2026-12-08**.
+These figures show patterns in the methods with the fewest stages known to us. They use the methods in the main [README](../../README.md) as of **2026-12-16**: explicit methods of orders 4 to 33 and DIRK methods of orders 14 to 22. The explicit methods of orders 34 to 41 are not drawn: the check of order 34 needs more computing time than was available for this update, and the methods of orders 35 to 41 are built in a different way (see [`final/NOTES.md`](final/NOTES.md)).
 
-> **This page is not kept up to date.** New methods found after 2026-12-08 are not included, so numbers here can be older than those in the main README. The figures and the text should be updated once, when the project is finished.
-
-Nothing here is peer reviewed. Each section says what is proved and what is only observed in these methods. Many of the methods are numerical: their order conditions hold to many digits, but the existence of an exact method is not proved.
+Nothing here is peer reviewed. Each section says what is proved and what is only observed in these methods. Some of the methods are numerical: their order conditions hold to many digits, but the existence of an exact method near them is not proved. These are the DIRK methods of orders 18 to 22 and the explicit methods of orders 21 and 22 drawn here; at orders 21 and 22 exact methods with as many stages are known, but they are other tableaux, not used here.
 
 ## Notation
 
@@ -18,7 +16,7 @@ A method of order $p$ with $s$ stages has coefficients $A$ ($s\times s$), $b$ an
 
 The lower bounds on the number of stages come from lower bounds on the dimensions of these two families of spaces; see [`short_proofs.tex`](../../writeup/proof/short_proofs.tex).
 
-**Two-part methods.** Our explicit methods of order 18 and higher consist of two parts. The first part computes an approximation of the solution on the whole step, as a polynomial in time (*dense output*), but of an order much lower than $p$. The second part improves the result at the end of the step by a linearized correction. The correction is an idea of M. Moenius ([doi:10.5281/zenodo.24887326](https://doi.org/10.5281/zenodo.24887326)); the version used here is Theorem E in [these notes](../../realization/nonlinear/build/NOTES.md).
+**Two-part methods.** Our explicit methods of orders 20 to 33 consist of two parts. The first part computes an approximation of the solution on the whole step, as a polynomial in time (*dense output*), but of an order much lower than $p$. The second part improves the result at the end of the step by a linearized correction. The correction is an idea of M. Moenius ([doi:10.5281/zenodo.24887326](https://doi.org/10.5281/zenodo.24887326)); the version used here is Theorem E in [these notes](../../realization/nonlinear/build/NOTES.md). The methods of orders 18 and 19 are built differently, from both ends, as our DIRK methods: a block of stages at the start, a few middle stages, and a block at the end that is built like the start of the reflected method.
 
 ## 1. Single stages have low order, combinations have high order
 
@@ -34,27 +32,29 @@ So these methods do not reach their order with accurate stages. They arrange the
 
 **Why the circles jump down.** At stage 21 of the order-23 method, the combinations fall back from order 12 to order 8. The first 19 stages are a complete method of order 12, and stage 20 is its result. After that, new stages are added to obtain the dense output.
 
-**Status.** The last circle at $p-1$ is the order condition. The level of the squares in the later stages follows from the construction for orders 18 and higher, and is observed at lower orders.
+**Status.** The last circle at $p-1$ is the order condition. The level of the squares in the later stages follows from the construction for the two-part methods (orders 20 to 33), and is observed at lower orders. In the methods of orders 18 and 19, which are built from both ends, all stages from stage 15 or 17 on have order 8.
 
 ## 2. Where the stages above the lower bound are
 
-![Number of stages above the lower bound, split into columns, rows and the rest](final/f06_excess.svg)
+![Number of stages above the bound of the middle cut, split into columns, rows and the rest, with the best lower bound known](final/f06_excess.svg)
 
-**What is shown.** The height of a bar is the number of stages of the best known method minus the proven lower bound. To split it, put $k=\lfloor p/2\rfloor$. The stages can be counted as
+**What is shown.** Put $k=\lfloor p/2\rfloor$. The stages can be counted as
 
 $$s=(k+1)+\dim F_k+\dim\hat F_{p-1-k}+\varepsilon+r ,$$
 
-where $\varepsilon$ is 1 for odd $p$ and 0 for even $p$, and $r\ge0$ is the number of stages that this count does not explain. The lower bound is this sum with $r=0$ and both dimensions at their proven minimum. Therefore the excess has three parts:
-- Blue: $\dim F_k$ above its minimum.
-- Orange: $\dim\hat F_{p-1-k}$ above its minimum.
+where $\varepsilon$ is 1 for odd $p$ and 0 for even $p$, and $r\ge0$ is the number of stages that this count does not explain. With $r=0$ and both dimensions at their simplest proven minimum ($\dim F_k\ge\max(k-1,2k-5)$), the sum is a lower bound on $s$, which we call the bound of the middle cut. The height of a bar is the number of stages of the best known method minus this bound. It has three parts:
+- Blue: $\dim F_k$ above $\max(k-1,2k-5)$.
+- Orange: $\dim\hat F_{p-1-k}$ above the same minimum.
 - Gray: $r$.
 
-**What to see.**
-- For explicit methods there is no excess up to order 13, so these methods have the fewest stages possible.
-- At orders 14 to 16 the excess is only in the columns. From order 17 on it is in both columns and rows, but in general not in equal parts: the split is 7 to 1 at order 20, and 20 to 19 at order 31.
-- The lower panel shows DIRK methods of order $p+2$ below explicit methods of order $p$. The excess is the same for $p=12$ to 17. For $p=18$ and 19 the DIRK methods have two fewer excess stages.
+For explicit methods of order 14 and from order 16 on, better lower bounds were proved later by other arguments, which do not give a minimum for each of the two dimensions. The black line marks the best lower bound known. The stages below the line are needed; the stages above it are the ones that might be saved by better methods.
 
-**Status.** The lower bounds and the formula are proved. The split belongs to these particular methods; other methods with the same number of stages could have another one. The agreement between explicit and DIRK methods is an observation about the best methods known now.
+**What to see.**
+- Up to order 13 the explicit methods have exactly as many stages as the bound of the middle cut, so they have the fewest stages possible. At order 14 the method has one stage more, and a separate proof shows that this stage is needed.
+- At orders 14 to 16 the stages above the bound of the cut are only in the columns. From order 17 on they are in both columns and rows, but in general not in equal parts: the split is 7 to 1 at order 20, 20 to 19 at order 31 and 24 to 26 at order 33.
+- The lower panel shows DIRK methods of order $p+2$ below explicit methods of order $p$. For DIRK methods the bound of the middle cut is the best lower bound known. The number of stages above it is the same as for the explicit methods for $p=12$ to 17. For $p=18$, 19 and 20 the DIRK methods have one stage fewer above it.
+
+**Status.** The bound of the middle cut, the better lower bounds and the formula are proved in this project (not peer reviewed; at order 14 with a computer-assisted case analysis). The split belongs to these particular methods; other methods with the same number of stages could have another one. The agreement between explicit and DIRK methods is an observation about the best methods known now.
 
 ## 3. Equal nodes near both ends
 
@@ -64,12 +64,13 @@ where $\varepsilon$ is 1 for odd $p$ and 0 for even $p$, and $r\ge0$ is the numb
 
 **What to see.**
 - Stages 4 and 5 counted from the end have equal nodes in every method shown.
-- Stages 4 and 5 counted from the start have equal nodes in all methods except those of orders 9, 10, 19, 20 and 21.
-- Many other pairs repeat from one method to the next. Some of them are there because the long methods contain shorter ones: the last pair of the 19-stage method of order 12, stages 15 and 16, appears again in the method of order 23.
+- Stages 4 and 5 counted from the start have equal nodes in all methods except those of orders 9, 10, 20 and 21.
+- Many other pairs repeat from one method to the next. Some of them are there because the long methods contain shorter ones: the last pair of the 19-stage method of order 12, stages 15 and 16, appears again in the method of order 23, and the pairs of the 39-stage method of order 18 appear again at orders 32 and 33.
+- In the methods with more than 96 stages, the middle stages are left out of the figure; none of them has the same node as another stage.
 
-**Why.** $\dim F_4$ is at least 3. The lemma "Opening" in [`short_proofs.tex`](../../writeup/proof/short_proofs.tex) shows for $p\ge8$ that if $\dim F_j$ has its smallest value $j-1$ for $j\le4$, then $c_4=c_5$. The first stages then begin like the classical four-stage methods of order 4. The five exceptions have $\dim F_4=4$.
+**Why.** $\dim F_4$ is at least 3. The lemma "Opening" in [`short_proofs.tex`](../../writeup/proof/short_proofs.tex) shows for $p\ge8$ that if $\dim F_j$ has its smallest value $j-1$ for $j\le4$, then $c_4=c_5$. The first stages then begin like the classical four-stage methods of order 4. The four exceptions have $\dim F_4=4$; all other methods shown have $\dim F_4=3$.
 
-**Status.** At the start, equality is proved under the condition of the lemma. (At order 18 the condition fails, with $\dim F_4=4$, but the two nodes are equal anyway.) At the end it is observed. The same lemma would apply to the reflected method if $bA=b(I-C)$, but we did not test this condition for all methods shown.
+**Status.** At the start, equality is proved under the condition of the lemma. At the end it is observed. The same lemma would apply to the reflected method if $bA=b(I-C)$, but we did not test this condition for all methods shown.
 
 ## 4. The second part uses few combinations of the first
 
@@ -79,9 +80,9 @@ where $\varepsilon$ is 1 for odd $p$ and 0 for even $p$, and $r\ge0$ is the numb
 
 **What to see.** The rank has a minimum between the two parts of the method. After 26 stages, only 7 combinations of these 26 stages are used by the remaining 34 stages and the result. Four more stages complete the first part, and the rank is then 11. This is the degree of the dense output: the second part uses the first part only through the dense output, a polynomial of degree 11 with a known value at the start of the step.
 
-The lower panel shows the same for the explicit methods of orders 18 to 31. The dark bars are the rank at the narrow place (6 to 9), and the total height is the degree of the dense output (8 to 15). Both grow slowly with the order.
+The lower panel shows the same for the two-part methods, of orders 20 to 33. The dark bars are the rank at the narrow place (6 to 10), and the total height is the degree of the dense output (9 to 17). Both grow slowly with the order. In every one of these methods the narrow place comes just before the last stages of the first part.
 
-**Status.** The construction suggests these numbers. They were computed for all 14 methods, not proved. Methods of lower order and DIRK methods also have narrow places, which we have not explained.
+**Status.** The construction suggests these numbers. They were computed for all 14 methods, not proved. Methods of lower order, the methods of orders 18 and 19 (built from both ends) and DIRK methods also have narrow places, which we have not explained. For example, after 14 of the 39 stages of the method of order 18, only 5 combinations are used later.
 
 ## 5. Nonlinear problems add no new errors in these methods
 
@@ -95,10 +96,10 @@ The lower panel shows the same for the explicit methods of orders 18 to 31. The 
 
 This may be related to the fact that at orders 12 and 13, methods for all problems need no more stages than methods for linear problems, although they satisfy many more conditions.
 
-**Status.** This is an observation, not a theorem. It holds for all methods shown on this page, as far as their stored digits allow a test, and for all 116 files of methods of full order that we could test. (87 other files were skipped, nearly all because they have too few digits, and 25 large files were not tested.) Of ten files of methods made for linear problems only, nine have larger spaces for trees; the tenth was tested only for part of the values of $k$. For large $k$ the equality is sometimes forced, because the order conditions limit the dimension. We have no proof and no counterexample.
+**Status.** This is an observation, not a theorem. It holds for all methods shown on this page, as far as their stored digits allow a test, and for all 116 files of methods of full order that we could test in a survey of the repository on 2026-12-08. (87 other files were skipped, nearly all because they have too few digits, and 25 large files were not tested.) Of ten files of methods made for linear problems only, nine have larger spaces for trees; the tenth was tested only for part of the values of $k$. For large $k$ the equality is sometimes forced, because the order conditions limit the dimension. We have no proof and no counterexample.
 
 ## How the data were checked
 
-The dimensions, orders, nodes and ranks were computed by one program and compared with a second one, written by another AI agent with different algorithms. There was no disagreement for the 35 methods used. For the largest methods, the stored digits are not enough to decide the dimensions at large $k$; everything drawn in Sections 1 and 2 was checked.
+The dimensions, orders, nodes and ranks were computed by one program and compared with a second one, written by another AI agent with different algorithms. There was no disagreement for the 38 methods used. Both programs decide whether a number is zero by a threshold and stop unless the numbers counted as zero are at least $10^{12}$ times smaller than those counted as nonzero; for some of the largest methods the threshold had to be set lower for this gap to appear. For the largest methods, the stored digits are not enough to decide some dimensions at large $k$; everything drawn in Sections 1 and 2 was checked.
 
 Details, sources of the methods, open questions and commands for redrawing the figures are in [`final/NOTES.md`](final/NOTES.md). The programs stop with an error if the main README lists a method with fewer stages than the one drawn, so an update begins with the list of files in `final/common.py`.

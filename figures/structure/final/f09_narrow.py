@@ -25,7 +25,7 @@ if __name__ == "__main__":
     clean(ax)
     for p, P in PARTS.items():
         r, X1, n1 = R[f"erk{p}"]["ranks"], P["X1"], P["X1"] + P["w"]
-        at = X1 if p != 18 else X1 - 1  # order 18: one of the last stages of the first part comes earlier
+        at = X1
         low = r[at - 1]
         assert low == P["I"] + 1 == P["n"] - P["w"] and r[n1 - 1] == P["n"] and low < r[at - 2] and low < r[at], p
         bx.bar(p, low, 0.72, color=ORANGE, edgecolor="white", linewidth=1.2)
@@ -33,10 +33,10 @@ if __name__ == "__main__":
         bx.text(p, low / 2, str(low), ha="center", va="center", fontsize=12)
         bx.text(p, P["n"] + 0.3, str(P["n"]), ha="center", va="bottom", fontsize=12)
         print(p, "after", at, "stages", low, "after", n1, P["n"])
-    bx.set_xticks(list(PARTS), [f"{p}\n{PARTS[p]['X1'] - (p == 18)}" for p in PARTS])
+    bx.set_xticks(list(PARTS), [f"{p}\n{PARTS[p]['X1']}" for p in PARTS])
     bx.text(-0.005, -0.033, "order\nafter stage", transform=bx.transAxes, ha="right", va="top", fontsize=10.5, color=MUTED, linespacing=1.35)
-    bx.set(ylim=(0, 20.5), xlim=(17.4, 31.6), yticks=(0, 5, 10, 15), ylabel="combinations")
-    bx.set_title("the narrow place in the explicit methods of orders 18 to 31, and the stage after which it occurs")
+    bx.set(ylim=(0, 22.5), xlim=(min(PARTS) - 0.6, max(PARTS) + 0.6), yticks=(0, 5, 10, 15), ylabel="combinations")
+    bx.set_title(f"the narrow place in the explicit methods of orders {min(PARTS)} to {max(PARTS)}, and the stage after which it occurs")
     clean(bx)
     bx.grid(False, axis="x")
     R_ = plt.Rectangle

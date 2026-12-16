@@ -316,7 +316,9 @@ def check(name, tol):
     T, D = tableau(name)
     t0, p, s, bad = time.time(), T.p, T.s, []
     print(f"{name}: order {p}, {s} stages", flush=True)
-    order, g = T.own()
+    # order 32: the order-33 defect of the result is about 1e-23 relative to its terms (coefficients up to 5e26), below the usual -22;
+    # with -30 the gap is 1e-24/1e-117 (2026-12-16)
+    order, g = T.own(tol=-30.0 if name == "erk32" else -22.0)
     assert order[-1] == p, order[-1]
     print(f"   order {order[-1]} (conditions of order {p} hold, {p + 1} fails); own orders of the stages: {compare('own orders', order[:-1], D['own_trees'][:-1], bad)}; gap {g}")
     for rows, key in ((False, "F"), (True, "Fh")):
@@ -342,8 +344,8 @@ def check(name, tol):
     print(f"   ranks of blocks, m = 1..{s}: {compare('ranks', rk, json.loads((common.HERE / 'cache' / 'ranks.json').read_text())[name]['ranks'], bad)}; gap {g}")
     c, b = [float(x / ONE) for x in T.c], [x / ONE for x in T.b]
     small = [abs(x) for x in b]
-    zero = [i for i in range(s) if small[i] < 1e-25]
-    nz, z = min(x for x in small if x >= 1e-25), max([x for x in small if x < 1e-25] + [1e-200])
+    zero = [i for i in range(s) if small[i] < 1e-60]  # genuine weights of 1.8e-33 (order 30) and 1.0e-25 (order 31) occur
+    nz, z = min(x for x in small if x >= 1e-60), max([x for x in small if x < 1e-60] + [1e-200])
     assert nz / z > MINGAP
     sign = [0 if i in zero else (1 if b[i] > 0 else -1) for i in range(s)]
     sign0 = [0 if i in D["zero_weights"] else (1 if D["b"][i] > 0 else -1) for i in range(s)]
@@ -360,6 +362,9 @@ def check(name, tol):
 
 
 if __name__ == "__main__":
-    tol = -28.0
-    bad = {n: b for n in sys.argv[1:] if (b := check(n, -14.0 if n == "erk11" else tol))}
+    # Threshold (log10 of a relative size) for the spaces. Order 11: 35 digits only. Orders 30, 31, 33 (coefficients up to 1e28 to 1e38):
+    # genuine elements of size about 1e-28 to 1e-30 occur (order 30: F_15; orders 31 and 33: rows), so -28 falls between genuine values
+    # and there is no gap; with -40 every gap is at least 1e-32/1e-73 (2026-12-16). Order 32 has a clear gap with -28.
+    TOL = {"erk11": -14.0, "erk30": -40.0, "erk31": -40.0, "erk33": -40.0}
+    bad = {n: b for n in sys.argv[1:] if (b := check(n, TOL.get(n, -28.0)))}
     print("result:", bad or "no disagreement")

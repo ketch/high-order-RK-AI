@@ -1,0 +1,10 @@
+erk30: order 30, 100 stages
+   order 30 (conditions of order 30 hold, 31 fails); own orders of the stages: agrees; gap own orders 1e-11/1e-112
+   columns: dimensions and pivots for k <= 29 = p-1: agrees; with polynomials: agrees; gaps rank 1e-38/1e-87, pivots 1e-26/1e-59
+   rows: dimensions and pivots for k <= 29 = p-1: agrees; with polynomials: agrees; gaps rank 1e-36/1e-81, pivots 1e-26/1e-70
+   all rooted trees, k <= 16: [0, 0, 1, 2, 3, 5, 7, 10, 13, 16, 19, 23, 27, 32, 38, 45, 53]; gap rank 1e-39/1e-97
+   the same as for words (k <= 16)
+   ranks of blocks, m = 1..100: agrees; gap ranks of blocks 1e-30/1e-130
+   nodes: largest difference from the cache 0e+00; pairs of equal nodes: 11 (<= 2e-132), next distance 3.5e-05; signs of weights: agrees (zero <= 4e-133, nonzero >= 1.8e-33)
+   ALL AGREE; 38 s
+result: no disagreement
