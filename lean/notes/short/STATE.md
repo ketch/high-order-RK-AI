@@ -100,5 +100,34 @@ Read this first after a context reset, then `PLAN.md` and `COMMON.md` in this fo
   supervisor against the final library, standard axioms. The checker also checked numerically that
   the conclusions of lem:opening hold at the reflected ends of the Khashin (9,13) and Stepanov
   (10,15) methods, where its hypotheses hold [N]. Checker copy deleted.
-* Next (proposed round 4): items 16–17 of PLAN.md (thm:eight; lem:six and cor:surplus), then 18
-  (thm:nine).
+* Round 3 committed as 5b9c5859.
+
+## Round 4 (items 16–18, started 2026-12-16)
+
+* Parts: eight (thm:eight and `EndOpening.lean`, lem:opening/cor:g at the last stages via reflection;
+  `brief_eight.md`), six (lem:six, cor:surplus, eq:fourteen; `brief_six.md`), ninea (thm:nine Steps
+  1–3 to the case split; `brief_ninea.md`), nineb (the two cases, thm:nine and corollaries;
+  `brief_nineb.md`). ninea and nineb build on the statements of eight and six (stand-ins until those
+  skeletons are accepted). Skeleton phase running.
+* 2026-12-16: all skeleton statements reviewed against the TeX and accepted (six: added
+  `fourteen_count`, eq:fourteen in the TeX's form; eight: `end_row_poly` drops `v ∈ Ê₃`, implied;
+  ninea: `structure NineSetup` with the data of Steps 2–3; nineb: half lemmas take `v` directly,
+  `nine_orth_*` take the case explicitly since the reflection must be in the same case). Root imports
+  the six round-4 modules. Part six proved. Independent checker (`brief_check4.md`) running.
+* 2026-12-16: all four parts proved (thm:eight; lem:six, cor:surplus, eq:fourteen; thm:nine over any
+  field of characteristic 0, with eq:square). Supervisor check in `~/rk_short_main`: md5 equal to the
+  local tree, `lake build RKShort` EXIT=0 with no warnings, no forbidden constructs (grep hits only the
+  word "admit(s)" in prose), `collectAxioms` over every theorem of the `RKShort` modules (904)
+  standard only; `Round1–3.lean` build with standard axioms. Workstation copies of the four parts
+  deleted.
+* 2026-12-16: **round 4 complete.** About 1,430 Lean lines. Independent check `CHECK-round4.md`: no
+  statement problems, no TeX gaps (remarks: `finrank_refl_F` needs `CharZero`, `finrank_refl_E` does
+  not; `NineSetup` writes the support ranges for `n = 12`; `nine_square` is not used by `nine`). Its
+  example `RKShort_Examples/Round4.lean` (derives `False` for minimal 10-stage order-8 and 12-stage
+  order-9 tableaux from the half lemmas; applies `classical_eight` over ℚ and `classical_nine` over ℂ)
+  rebuilt by the supervisor, standard axioms. The checker also checked the indices and formulas of
+  `NineSetup` on the 12-stage order-9 tableau over F_{139²} [X] (Lean statements assume
+  characteristic 0) and the `end_*` conclusions on Khashin's 13-stage order-9 method [N]. Checker copy
+  deleted.
+* Next (proposed round 5): thm:ten (items 21–22: Steps 1–6 of TeX 950–1066, the order-10 closing over
+  ℝ), or lem:typezero/thm:general (item 19) and thm:higher (item 20).

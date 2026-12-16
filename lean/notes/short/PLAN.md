@@ -86,5 +86,16 @@ general bounds `3p ≤ 2s + 4` (p even), `3(p−1) ≤ 2s` (p odd) for p ≥ 4).
 **Status 2026-12-16: items 12–15 proved** (no `sorry`, standard axioms). Independent check:
 `CHECK-round3.md`. See `STATE.md`.
 
+## Round 4 (2026-12-16)
+
+* Part **eight** (item 16): `RKShort/{EndOpening,Eight}.lean`, blueprint `eight_blueprint.md`.
+* Part **six** (item 17): `RKShort/Six.lean`, blueprint `six_blueprint.md`.
+* Parts **ninea**, **nineb** (item 18): `RKShort/{NineSetup,NineCases,Nine}.lean`, blueprints
+  `ninea_blueprint.md`, `nineb_blueprint.md`.
+
+**Status 2026-12-16: items 16–18 proved** (no `sorry`, standard axioms): orders 8 and 9 need 11 and 13
+stages over any field of characteristic 0 (caterpillar conditions), and order 10 needs 14 (eq:fourteen).
+Independent check: `CHECK-round4.md`. See `STATE.md`.
+
 Each part: blueprint + compiling skeleton (sorry only in proof bodies) → statement check → proofs →
 axiom audit by the supervisor → independent statement check by a fresh agent.

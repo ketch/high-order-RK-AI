@@ -22,3 +22,9 @@ import RKShort.Reflect
 import RKShort.Prefix
 import RKShort.Opening
 import RKShort.OpeningCor
+import RKShort.Six
+import RKShort.EndOpening
+import RKShort.Eight
+import RKShort.NineSetup
+import RKShort.NineCases
+import RKShort.Nine
