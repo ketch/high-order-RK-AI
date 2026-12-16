@@ -27,8 +27,6 @@ three sources:
   person. Each "details" link on this site leads to the record of the result in that repository, which names the
   files with the proof and the coefficients and says how the result was checked.
 
-Ketcheson, Zhang and Moenius plan to publish their results together.
-
 ## How to cite
 
 Cite results from their original sources. For a result of high-order-RK-AI, cite the repository with the commit you
