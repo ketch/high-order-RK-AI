@@ -10,7 +10,7 @@ notoriously difficult problem. An explicit Runge–Kutta method of order \(p\) h
 for every rooted tree with at most \(p\) vertices: 486 equations at order 9, 53,272 at order 14, about
 \(7.8\times10^{43}\) at order 100. John Butcher proved the best lower bounds for orders up to 8, and he with several
 others (among them Verner, Hairer, Cooper, Curtis, Ono, Khashin, Feagin, Zhang, and Stepanov) provided methods of
-orders up to 14, constructed by hand. Recently (in late 2026), dramatic advances have been made using AI agents.
+orders up to 14, constructed by hand or by numerical search. Recently (in late 2026), dramatic advances have been made using AI agents.
 These pages show and describe the best known results at each order, along with some universal bounds.</p>
 
 <figure>
