@@ -61,7 +61,7 @@ the checked value and report the difference.
 ## Credit
 
 The argument is ChatGPT's (OpenAI), proposed in rounds of December 2026 and checked by Claude agents. D. K. Zhang's
-dimension argument and span-closure verifier and earlier work, and the joint work with Zhang and Moenius, are credited
+dimension argument and span-closure verifier and earlier work are credited
 in the introduction (the supervisor writes it). Do not write acknowledgments in your section.
 
 ## Compile
