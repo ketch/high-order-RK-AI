@@ -25,9 +25,7 @@ hold already for linear problems, and they hold over every field of characterist
   elementary differential for \(y' = f(y)\): a leaf gives \(f\), and a vertex with children \(t_1, \dots, t_m\)
   gives \(f^{(m)}(F(t_1), \dots, F(t_m))\), where \(F(t_i)\) is the elementary differential of the subtree
   \(t_i\). For a caterpillar it has the form \(f^{(m_1)}(f, \dots, f, f^{(m_2)}(f, \dots))\): each derivative has at
-  most one argument other than \(f\). The first tree that is not a
-  caterpillar is a path, a caterpillar in the sense of graph theory, but its root is not at an end of the path; its
-  condition is \(\sum_i b_i \big(\sum_j a_{ij} c_j\big)^2 = 1/20\).</figcaption>
+  most one argument other than \(f\).</figcaption>
 </figure>
 
 Each vector \\(w(A,C)\mathbf 1\\) approximates a polynomial in the nodes \\(c\\); for example \\(AC\mathbf 1\\)

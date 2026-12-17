@@ -101,23 +101,23 @@ def tree_svg(t, cx, base_y, dx=24, dy=34):
 def main():
     examples = ["CCC", "AAA", "CAC", "CCACACC"]
     non = [
-        ([[[]], [[]]], "at the root"),
-        ([[[[]], [[]]]], "above the root"),
-        ([[], [[], [[], []], [[]]]], "above the root"),
-        ([[[], []], [[]], []], "at the root"),
+        [[[]], [[]]],
+        [[[[]], [[]]]],
+        [[], [[], [[], []], [[]]]],
+        [[[], []], [[]], []],
     ]
     for w in examples:
         if not is_caterpillar(from_word(w)):
             raise SystemExit(f"{w} does not give a caterpillar")
-    for t, _ in non:
+    for t in non:
         if is_caterpillar(t):
             raise SystemExit(f"{t} is a caterpillar")
     W, panel = 760, 190
     row1, row2 = 160, 384  # base lines (roots) of the two rows
-    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} 450" width="{W}" height="450" '
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} 430" width="{W}" height="430" '
              f'font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" '
              f'role="img" aria-label="Examples of rooted caterpillars and of rooted trees that are not caterpillars">',
-             f'<rect width="{W}" height="450" fill="#fff"/>',
+             f'<rect width="{W}" height="430" fill="#fff"/>',
              f'<text x="12" y="26" font-size="16" fill="{INK}"><tspan font-weight="600">Rooted caterpillars.</tspan> '
              f'The vertices with children (filled) form a path that starts at the root.</text>',
              f'<text x="12" y="250" font-size="16" fill="{INK}"><tspan font-weight="600">Not caterpillars.</tspan> '
@@ -130,11 +130,10 @@ def main():
                      f'w = {compact(w)}</text>')
         parts.append(f'<text x="{cx}" y="{row1 + 52}" font-size="17" text-anchor="middle" fill="{INK}" {MATH}>'
                      f'{F(t)}</text>')
-    for i, (t, why) in enumerate(non):
+    for i, t in enumerate(non):
         cx = panel / 2 + i * panel
         parts.append(tree_svg(t, cx, row2))
-        parts.append(f'<text x="{cx}" y="{row2 + 30}" font-size="15" text-anchor="middle" fill="{INK}">{why}</text>')
-        parts.append(f'<text x="{cx}" y="{row2 + 52}" font-size="17" text-anchor="middle" fill="{INK}" {MATH}>'
+        parts.append(f'<text x="{cx}" y="{row2 + 32}" font-size="17" text-anchor="middle" fill="{INK}" {MATH}>'
                      f'{F(t)}</text>')
     parts.append("</svg>\n")
     OUT.parent.mkdir(parents=True, exist_ok=True)
