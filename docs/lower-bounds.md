@@ -12,9 +12,19 @@ triangular. \\(S(p)\\) is the least number of stages of an explicit method of or
 
 The best lower bounds known from order 9 on use only the *caterpillar* conditions
 $$b^T w(A, C)\,\mathbf 1 = \text{exact value}$$ for all products \\(w\\) of at most \\(p-1\\) factors \\(A\\) and
-\\(C\\). These are the order conditions for linear systems \\(y' = M(t)y\\), a small subset of all the conditions (the
-rooted trees that are paths with leaves attached, hence the name). So the bounds hold already for linear problems,
-and they hold over every field of characteristic 0, not only over the real numbers.
+\\(C\\). These are the order conditions for linear systems \\(y' = M(t)y\\), a small subset of all the conditions:
+those of the rooted trees in which every vertex has at most one child that is not a leaf. In such a tree the vertices
+with children form a path that starts at the root, with leaves attached, hence the name (figure below). So the bounds
+hold already for linear problems, and they hold over every field of characteristic 0, not only over the real numbers.
+
+<figure>
+  <img src="{{ '/assets/figures/caterpillars.svg' | relative_url }}" alt="Four rooted caterpillars with their words C cubed, A cubed, CAC and C squared A C A C squared, and four rooted trees that are not caterpillars, in each of which one vertex has two children that are not leaves.">
+  <figcaption>Rooted caterpillars and their conditions \(b^T w(A,C)\mathbf 1\). Read the word \(w\) from the left,
+  starting at the root (drawn at the bottom): \(C\) attaches a leaf to the current vertex, and \(A\) attaches a
+  child and moves to it. A tree with \(n\) vertices has a word of \(n-1\) letters. The first tree that is not a
+  caterpillar is a path, a caterpillar in the sense of graph theory, but its root is not at an end of the path; its
+  condition is \(\sum_i b_i \big(\sum_j a_{ij} c_j\big)^2 = 1/20\).</figcaption>
+</figure>
 
 Each vector \\(w(A,C)\mathbf 1\\) approximates a polynomial in the nodes \\(c\\); for example \\(AC\mathbf 1\\)
 approximates \\(c^2/2\\). The difference is the *defect* of \\(w\\). Let \\(F_k\\) be the space spanned by the
@@ -26,10 +36,10 @@ spaces must grow quickly with \\(k\\), at both ends of the tableau, and a large 
 
 | order \\(p\\) | lower bound | proof | source | Details |
 |---|---|---|---|---|
-| 5, 6 | 6, 7 | | Butcher (1964/65) | |
-| 7 | 9 | | Butcher (1965) | |
-| 8 | 11 | | Butcher (1985) | |
-| 9 | 13 | by hand; also a complete Lean proof (below) | high-order-RK-AI (2026) | 40 |
+| 5, 6 | 6, 7 | | Butcher ([1964](https://doi.org/10.1017/S1446788700023387), [1965](https://doi.org/10.1090/S0025-5718-1965-0179943-X)) | |
+| 7 | 9 | | [Butcher (1965)](https://doi.org/10.1090/S0025-5718-1965-0179943-X) | |
+| 8 | 11 | | [Butcher (1985)](https://doi.org/10.1007/BF01935372) | |
+| 9 | 13 | by hand | high-order-RK-AI (2026) | 40 |
 | 10, 11 | 15, 17 | by hand; \\(\lceil 3p/2 \rceil\\) for every \\(p \ge 11\\) | high-order-RK-AI (2026) | 37–43 |
 | 12 | 19 | by hand: the last step is that an integral involving the Lobatto nodes has 5-adic valuation \\(-1\\), so it is not 0 | high-order-RK-AI (2026) | 46 |
 | 13 | 22 | by hand, from the growth of \\(F_k\\) | high-order-RK-AI (2026) | 49, 60 |
@@ -74,11 +84,17 @@ rational numbers and number fields (FINDINGS 265).
 
 ## Lean formalization
 
-The bound \\(S(p) \ge p+4\\) for every \\(p \ge 9\\), over every field of characteristic 0, and
-\\(S(9) = 13\\) over the real numbers (with Moenius's 13-stage method as the witness) are proved in Lean 4 with
-Mathlib, using only the standard axioms and no `sorry` (folder [`lean/`]({{ site.tree }}lean/); theorems
-`stage_bound_unconditional` in `RKBound/Final.lean` and `smin_nine_unconditional` in `RKBound/Witness/Final.lean`).
-Butcher's bounds of 1975 and 1985 are formalized there as well. The stronger bounds above are not formalized.
+All the bounds in the table for orders 5 to 13 are proved in Lean 4 with Mathlib, using only the standard axioms
+and no `sorry` (folder [`lean/`]({{ site.tree }}lean/), library `RKShort`; FINDINGS 269). The library formalizes
+every theorem of the hand proofs: 6, 7, 9, 11, 13 and 15 stages at orders 5 to 10 (order 10 over the real numbers),
+at least \\(\lceil 3p/2 \rceil\\) for \\(p \ge 11\\), and at least \\(5q-11\\) stages for \\(p = 2q \ge 12\\)
+and \\(5q-8\\) for \\(p = 2q+1 \ge 11\\) (theorems `classical_general`, `classical_higher_even` and
+`classical_higher_odd`), over every field of characteristic 0 except where stated. A second library, `RKBound`,
+proves \\(S(p) \ge p+4\\) for every \\(p \ge 9\\), \\(S(9) = 13\\) over the real numbers with Moenius's 13-stage method
+as the witness (`stage_bound_unconditional` in `RKBound/Final.lean`, `smin_nine_unconditional` in
+`RKBound/Witness/Final.lean`), and Butcher's bounds of [1975](https://doi.org/10.1137/0712025) and
+[1985](https://doi.org/10.1007/BF01935372). Not formalized: the proof for order 14, the separate proofs for orders
+16 to 18, and the counting bounds for large \\(p\\).
 
 ## Diagonally implicit (DIRK) methods
 

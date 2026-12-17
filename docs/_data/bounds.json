@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-16",
- "last_findings": 268,
+ "as_of": "2026-12-17",
+ "last_findings": 269,
  "explicit": [
   {
    "p": 1,
@@ -10,9 +10,11 @@
    "via": null,
    "kind": "classical",
    "upper_text": "Classical methods.",
+   "upper_links": [],
    "upper_findings": [],
    "files": [],
    "lower_text": "Elementary: s ≥ p.",
+   "lower_links": [],
    "lower_findings": []
   },
   {
@@ -23,9 +25,11 @@
    "via": null,
    "kind": "classical",
    "upper_text": "Classical methods.",
+   "upper_links": [],
    "upper_findings": [],
    "files": [],
    "lower_text": "Elementary: s ≥ p.",
+   "lower_links": [],
    "lower_findings": []
   },
   {
@@ -36,9 +40,11 @@
    "via": null,
    "kind": "classical",
    "upper_text": "Classical methods.",
+   "upper_links": [],
    "upper_findings": [],
    "files": [],
    "lower_text": "Elementary: s ≥ p.",
+   "lower_links": [],
    "lower_findings": []
   },
   {
@@ -49,9 +55,11 @@
    "via": null,
    "kind": "classical",
    "upper_text": "Classical methods.",
+   "upper_links": [],
    "upper_findings": [],
    "files": [],
    "lower_text": "Elementary: s ≥ p.",
+   "lower_links": [],
    "lower_findings": []
   },
   {
@@ -62,9 +70,20 @@
    "via": null,
    "kind": "classical",
    "upper_text": "Classical methods.",
+   "upper_links": [],
    "upper_findings": [],
    "files": [],
-   "lower_text": "J. C. Butcher (1964/65).",
+   "lower_text": "J. C. Butcher (1964, 1965).",
+   "lower_links": [
+    [
+     "1964",
+     "https://doi.org/10.1017/S1446788700023387"
+    ],
+    [
+     "1965",
+     "https://doi.org/10.1090/S0025-5718-1965-0179943-X"
+    ]
+   ],
    "lower_findings": []
   },
   {
@@ -75,9 +94,20 @@
    "via": null,
    "kind": "classical",
    "upper_text": "Classical methods.",
+   "upper_links": [],
    "upper_findings": [],
    "files": [],
-   "lower_text": "J. C. Butcher (1964/65).",
+   "lower_text": "J. C. Butcher (1964, 1965).",
+   "lower_links": [
+    [
+     "1964",
+     "https://doi.org/10.1017/S1446788700023387"
+    ],
+    [
+     "1965",
+     "https://doi.org/10.1090/S0025-5718-1965-0179943-X"
+    ]
+   ],
    "lower_findings": []
   },
   {
@@ -88,9 +118,16 @@
    "via": null,
    "kind": "classical",
    "upper_text": "Classical methods.",
+   "upper_links": [],
    "upper_findings": [],
    "files": [],
    "lower_text": "J. C. Butcher (1965).",
+   "lower_links": [
+    [
+     "J. C. Butcher (1965)",
+     "https://doi.org/10.1090/S0025-5718-1965-0179943-X"
+    ]
+   ],
    "lower_findings": []
   },
   {
@@ -101,9 +138,21 @@
    "via": null,
    "kind": "classical",
    "upper_text": "A. R. Curtis (1970).",
+   "upper_links": [
+    [
+     "A. R. Curtis (1970)",
+     "https://doi.org/10.1007/BF02219778"
+    ]
+   ],
    "upper_findings": [],
    "files": [],
    "lower_text": "J. C. Butcher (1985).",
+   "lower_links": [
+    [
+     "J. C. Butcher (1985)",
+     "https://doi.org/10.1007/BF01935372"
+    ]
+   ],
    "lower_findings": []
   },
   {
@@ -114,12 +163,19 @@
    "via": null,
    "kind": "method",
    "upper_text": "S. Khashin (2009, numerical); M. Moenius (2026, exact algebraic coefficients).",
+   "upper_links": [
+    [
+     "M. Moenius (2026, exact algebraic coefficients)",
+     "https://doi.org/10.5281/zenodo.23874041"
+    ]
+   ],
    "upper_findings": [],
    "files": [
     "data/moenius13_order9_tower.json",
     "verify_moenius13.py"
    ],
    "lower_text": "From the conditions for linear problems; also proved in Lean (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     40
    ]
@@ -132,12 +188,19 @@
    "via": null,
    "kind": "method",
    "upper_text": "M. Stepanov (ETNA 63, 2025), exact coefficients.",
+   "upper_links": [
+    [
+     "M. Stepanov (ETNA 63, 2025)",
+     "https://doi.org/10.1553/etna_vol63s609"
+    ]
+   ],
    "upper_findings": [],
    "files": [
     "data/stepanov15_order10.txt",
     "verify_stepanov15.py"
    ],
    "lower_text": "From the conditions for linear problems (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     37,
     43
@@ -151,6 +214,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "D. K. Zhang (RKResearch, 2026), with a Lean proof.",
+   "upper_links": [],
    "upper_findings": [
     31
    ],
@@ -158,6 +222,7 @@
     "search/solutions/s17_p11_zhang_rkresearch.txt"
    ],
    "lower_text": "From the conditions for linear problems (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     42
    ]
@@ -170,6 +235,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved with ball arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     67,
     72
@@ -180,6 +246,7 @@
     "search/solutions/s19_p12_realization_minerr.txt"
    ],
    "lower_text": "From the conditions for linear problems (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     46,
     63
@@ -193,6 +260,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved with ball arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     71
    ],
@@ -200,6 +268,7 @@
     "search/solutions/s22_p13_realization_first.txt"
    ],
    "lower_text": "From the conditions for linear problems (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     48,
     60
@@ -213,6 +282,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved with ball arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     74,
     80
@@ -222,6 +292,7 @@
     "search/solutions/s25_p14_realization_small.txt"
    ],
    "lower_text": "No 24-stage method, even for linear problems; computer-assisted proof (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     265,
     266
@@ -235,6 +306,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     78,
     82
@@ -243,6 +315,7 @@
     "search/solutions/s28_p15_realization_first.txt"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -263,6 +336,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     95,
     137
@@ -272,6 +346,7 @@
     "realization/checks/orders16_21_exact/"
    ],
    "lower_text": "A separate proof excludes 29 stages (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     151
    ]
@@ -284,6 +359,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     132,
     145
@@ -293,6 +369,7 @@
     "realization/checks/order17_exact/"
    ],
    "lower_text": "A separate proof excludes 32 stages (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     166
    ]
@@ -305,6 +382,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     142,
     148
@@ -314,6 +392,7 @@
     "realization/checks/orders18_19_exact/"
    ],
    "lower_text": "A separate proof excludes 35 stages (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     164
    ]
@@ -326,6 +405,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     144,
     149
@@ -335,6 +415,7 @@
     "realization/checks/orders18_19_exact/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -355,6 +436,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     127,
     146
@@ -364,6 +446,7 @@
     "realization/checks/orders20_23_exact/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -384,6 +467,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     115,
     138
@@ -393,6 +477,7 @@
     "realization/checks/orders16_21_exact/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -413,6 +498,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     116,
     141
@@ -422,6 +508,7 @@
     "realization/checks/order22_exact/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -442,6 +529,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     136,
     147
@@ -451,6 +539,7 @@
     "realization/checks/orders20_23_exact/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -471,6 +560,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     131,
     154
@@ -480,6 +570,7 @@
     "realization/checks/orders24_25_exact/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -500,6 +591,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     133,
     155
@@ -509,6 +601,7 @@
     "realization/checks/orders24_25_exact/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -529,6 +622,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     134,
     158
@@ -538,6 +632,7 @@
     "realization/checks/orders26_27_exact/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -558,6 +653,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     134,
     159
@@ -567,6 +663,7 @@
     "realization/checks/orders26_27_exact/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -587,6 +684,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     156,
     224
@@ -595,6 +693,7 @@
     "search/solutions/s88_p28_exactb28w_1.txt"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -615,6 +714,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     140,
     191
@@ -624,6 +724,7 @@
     "realization/certify29/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -644,6 +745,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     152,
     190
@@ -653,6 +755,7 @@
     "realization/certify30/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -673,6 +776,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     162,
     224
@@ -681,6 +785,7 @@
     "search/solutions/s107_p31_exactj31P_94.txt"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -701,6 +806,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     193,
     224
@@ -709,6 +815,7 @@
     "search/solutions/s115_p32_exactZ32s_120.txt"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -729,6 +836,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     203,
     219
@@ -738,6 +846,7 @@
     "cgpt/exact33-34/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -758,6 +867,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Existence of a method with real algebraic coefficients near the stored one, proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     219
    ],
@@ -766,6 +876,7 @@
     "cgpt/exact33-34/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -786,6 +897,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     221
    ],
@@ -794,6 +906,7 @@
     "cgpt/reduced33-38/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -814,6 +927,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     227
    ],
@@ -822,6 +936,7 @@
     "cgpt/order36-gap/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -842,6 +957,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     221
    ],
@@ -850,6 +966,7 @@
     "cgpt/reduced33-38/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -870,6 +987,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     221
    ],
@@ -878,6 +996,7 @@
     "cgpt/reduced33-38/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -898,6 +1017,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     225
    ],
@@ -906,6 +1026,7 @@
     "cgpt/order39-40/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -926,6 +1047,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     225
    ],
@@ -934,6 +1056,7 @@
     "cgpt/order39-40/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -954,6 +1077,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved with interval arithmetic (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     228
    ],
@@ -962,6 +1086,7 @@
     "cgpt/order41/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -982,6 +1107,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -990,6 +1121,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1010,6 +1142,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1018,6 +1156,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1038,6 +1177,7 @@
    "via": 50,
    "kind": "method",
    "upper_text": "The method of order 50 (a method of order 50 also has order 44). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     263
    ],
@@ -1046,6 +1186,7 @@
     "cgpt/order50/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1066,6 +1207,7 @@
    "via": 50,
    "kind": "method",
    "upper_text": "The method of order 50 (a method of order 50 also has order 45). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     263
    ],
@@ -1074,6 +1216,7 @@
     "cgpt/order50/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1094,6 +1237,7 @@
    "via": 50,
    "kind": "method",
    "upper_text": "The method of order 50 (a method of order 50 also has order 46). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     263
    ],
@@ -1102,6 +1246,7 @@
     "cgpt/order50/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1122,6 +1267,7 @@
    "via": 50,
    "kind": "method",
    "upper_text": "The method of order 50 (a method of order 50 also has order 47). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     263
    ],
@@ -1130,6 +1276,7 @@
     "cgpt/order50/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1150,6 +1297,7 @@
    "via": 50,
    "kind": "method",
    "upper_text": "The method of order 50 (a method of order 50 also has order 48). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     263
    ],
@@ -1158,6 +1306,7 @@
     "cgpt/order50/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1178,6 +1327,7 @@
    "via": 50,
    "kind": "method",
    "upper_text": "The method of order 50 (a method of order 50 also has order 49). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     263
    ],
@@ -1186,6 +1336,7 @@
     "cgpt/order50/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1206,6 +1357,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     263
    ],
@@ -1214,6 +1366,7 @@
     "cgpt/order50/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1234,6 +1387,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1242,6 +1401,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1262,6 +1422,7 @@
    "via": 60,
    "kind": "method",
    "upper_text": "The method of order 60 (a method of order 60 also has order 52). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     264
    ],
@@ -1270,6 +1431,7 @@
     "cgpt/order60/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1290,6 +1452,7 @@
    "via": 60,
    "kind": "method",
    "upper_text": "The method of order 60 (a method of order 60 also has order 53). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     264
    ],
@@ -1298,6 +1461,7 @@
     "cgpt/order60/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1318,6 +1482,7 @@
    "via": 60,
    "kind": "method",
    "upper_text": "The method of order 60 (a method of order 60 also has order 54). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     264
    ],
@@ -1326,6 +1491,7 @@
     "cgpt/order60/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1346,6 +1512,7 @@
    "via": 60,
    "kind": "method",
    "upper_text": "The method of order 60 (a method of order 60 also has order 55). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     264
    ],
@@ -1354,6 +1521,7 @@
     "cgpt/order60/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1374,6 +1542,7 @@
    "via": 60,
    "kind": "method",
    "upper_text": "The method of order 60 (a method of order 60 also has order 56). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     264
    ],
@@ -1382,6 +1551,7 @@
     "cgpt/order60/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1402,6 +1572,7 @@
    "via": 60,
    "kind": "method",
    "upper_text": "The method of order 60 (a method of order 60 also has order 57). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     264
    ],
@@ -1410,6 +1581,7 @@
     "cgpt/order60/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1430,6 +1602,7 @@
    "via": 60,
    "kind": "method",
    "upper_text": "The method of order 60 (a method of order 60 also has order 58). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     264
    ],
@@ -1438,6 +1611,7 @@
     "cgpt/order60/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1458,6 +1632,7 @@
    "via": 60,
    "kind": "method",
    "upper_text": "The method of order 60 (a method of order 60 also has order 59). Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     264
    ],
@@ -1466,6 +1641,7 @@
     "cgpt/order60/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1486,6 +1662,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Rational coefficients (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     264
    ],
@@ -1494,6 +1671,7 @@
     "cgpt/order60/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1514,6 +1692,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1522,6 +1706,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1542,6 +1727,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1550,6 +1741,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1570,6 +1762,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1578,6 +1776,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1598,6 +1797,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1606,6 +1811,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1626,6 +1832,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1634,6 +1846,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1654,6 +1867,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1662,6 +1881,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1682,6 +1902,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1690,6 +1916,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1710,6 +1937,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1718,6 +1951,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1738,6 +1972,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1746,6 +1986,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1766,6 +2007,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1774,6 +2021,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1794,6 +2042,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1802,6 +2056,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1822,6 +2077,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1830,6 +2091,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1850,6 +2112,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1858,6 +2126,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1878,6 +2147,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1886,6 +2161,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1906,6 +2182,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1914,6 +2196,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1934,6 +2217,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1942,6 +2231,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1962,6 +2252,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1970,6 +2266,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -1990,6 +2287,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -1998,6 +2301,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2018,6 +2322,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -2026,6 +2336,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2046,6 +2357,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -2054,6 +2371,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2074,6 +2392,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -2082,6 +2406,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2102,6 +2427,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -2110,6 +2441,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2130,6 +2462,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -2138,6 +2476,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2158,6 +2497,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -2166,6 +2511,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2186,6 +2532,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -2194,6 +2546,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2214,6 +2567,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -2222,6 +2581,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2242,6 +2602,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -2250,6 +2616,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2270,6 +2637,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -2278,6 +2651,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2298,6 +2672,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -2306,6 +2686,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2326,6 +2707,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -2334,6 +2721,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2354,6 +2742,12 @@
    "via": null,
    "kind": "construction",
    "upper_text": "General construction: rational methods with this many stages exist (a count from a proof; no method is stored) (high-order-RK-AI, 2026, with ideas of M. Moenius).",
+   "upper_links": [
+    [
+     "M. Moenius",
+     "https://doi.org/10.5281/zenodo.24887326"
+    ]
+   ],
    "upper_findings": [
     55,
     268
@@ -2362,6 +2756,7 @@
     "realization/nonlinear/PROOF.md"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2382,6 +2777,7 @@
    "via": 100,
    "kind": "method",
    "upper_text": "The method of order 100 (a method of order 100 also has order 92). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     267
    ],
@@ -2390,6 +2786,7 @@
     "cgpt/order100/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2410,6 +2807,7 @@
    "via": 100,
    "kind": "method",
    "upper_text": "The method of order 100 (a method of order 100 also has order 93). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     267
    ],
@@ -2418,6 +2816,7 @@
     "cgpt/order100/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2438,6 +2837,7 @@
    "via": 100,
    "kind": "method",
    "upper_text": "The method of order 100 (a method of order 100 also has order 94). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     267
    ],
@@ -2446,6 +2846,7 @@
     "cgpt/order100/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2466,6 +2867,7 @@
    "via": 100,
    "kind": "method",
    "upper_text": "The method of order 100 (a method of order 100 also has order 95). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     267
    ],
@@ -2474,6 +2876,7 @@
     "cgpt/order100/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2494,6 +2897,7 @@
    "via": 100,
    "kind": "method",
    "upper_text": "The method of order 100 (a method of order 100 also has order 96). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     267
    ],
@@ -2502,6 +2906,7 @@
     "cgpt/order100/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2522,6 +2927,7 @@
    "via": 100,
    "kind": "method",
    "upper_text": "The method of order 100 (a method of order 100 also has order 97). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     267
    ],
@@ -2530,6 +2936,7 @@
     "cgpt/order100/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2550,6 +2957,7 @@
    "via": 100,
    "kind": "method",
    "upper_text": "The method of order 100 (a method of order 100 also has order 98). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     267
    ],
@@ -2558,6 +2966,7 @@
     "cgpt/order100/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2578,6 +2987,7 @@
    "via": 100,
    "kind": "method",
    "upper_text": "The method of order 100 (a method of order 100 also has order 99). Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     267
    ],
@@ -2586,6 +2996,7 @@
     "cgpt/order100/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2606,6 +3017,7 @@
    "via": null,
    "kind": "method",
    "upper_text": "Rational coefficients, stored as an exact recipe (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     267
    ],
@@ -2614,6 +3026,7 @@
     "cgpt/order100/"
    ],
    "lower_text": "Counting arguments for the conditions of linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     49,
     50,
@@ -2635,9 +3048,11 @@
    "upper": 15,
    "kind": "method",
    "upper_text": "D. K. Zhang (RKResearch).",
+   "upper_links": [],
    "upper_findings": [],
    "files": [],
    "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     58
    ]
@@ -2649,9 +3064,11 @@
    "upper": 18,
    "kind": "method",
    "upper_text": "D. K. Zhang (RKResearch).",
+   "upper_links": [],
    "upper_findings": [],
    "files": [],
    "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     58
    ]
@@ -2663,6 +3080,7 @@
    "upper": 20,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     70
    ],
@@ -2670,6 +3088,7 @@
     "realization/dirk/order14_nonlinear/methods/"
    ],
    "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     58
    ]
@@ -2681,6 +3100,7 @@
    "upper": 23,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     75
    ],
@@ -2688,6 +3108,7 @@
     "realization/dirk/order15/methods/"
    ],
    "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     58
    ]
@@ -2699,6 +3120,7 @@
    "upper": 26,
    "kind": "method",
    "upper_text": "Existence proved (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     79,
     81
@@ -2707,6 +3129,7 @@
     "realization/dirk/order16b/methods/"
    ],
    "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     58
    ]
@@ -2718,6 +3141,7 @@
    "upper": 29,
    "kind": "method",
    "upper_text": "Real algebraic coefficients; existence proved (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     88,
     93
@@ -2726,6 +3150,7 @@
     "realization/dirk/order17/methods/"
    ],
    "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     58
    ]
@@ -2737,6 +3162,7 @@
    "upper": 32,
    "kind": "numerical",
    "upper_text": "Numerical only (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     94
    ],
@@ -2744,6 +3170,7 @@
     "realization/dirk/order18b/methods/"
    ],
    "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     58
    ]
@@ -2755,6 +3182,7 @@
    "upper": 36,
    "kind": "numerical",
    "upper_text": "Numerical only (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     104
    ],
@@ -2762,6 +3190,7 @@
     "realization/dirk/order20/methods/"
    ],
    "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     58
    ]
@@ -2773,6 +3202,7 @@
    "upper": 39,
    "kind": "numerical",
    "upper_text": "Numerical only (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     125
    ],
@@ -2780,6 +3210,7 @@
     "realization/dirk/order20c/methods/"
    ],
    "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     58
    ]
@@ -2791,6 +3222,7 @@
    "upper": 43,
    "kind": "numerical",
    "upper_text": "Numerical only (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     135
    ],
@@ -2798,6 +3230,7 @@
     "realization/dirk/order21b/methods/"
    ],
    "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     58
    ]
@@ -2809,6 +3242,7 @@
    "upper": 47,
    "kind": "numerical",
    "upper_text": "Numerical only (high-order-RK-AI, 2026).",
+   "upper_links": [],
    "upper_findings": [
     139
    ],
@@ -2816,6 +3250,7 @@
     "realization/dirk/order22b/methods/"
    ],
    "lower_text": "From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).",
+   "lower_links": [],
    "lower_findings": [
     58
    ]
@@ -3666,6 +4101,7 @@
   "265": 1164,
   "266": 1165,
   "267": 1166,
-  "268": 1169
+  "268": 1169,
+  "269": 1171
  }
 }

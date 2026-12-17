@@ -1,0 +1,7 @@
+{%- comment -%} A source text with its DOI links: include.text and include.links = [[part, url], ...] (from tools/build_data.py). {%- endcomment -%}
+{%- assign t = include.text -%}
+{%- for l in include.links -%}
+{%- capture a -%}<a href="{{ l[1] }}">{{ l[0] }}</a>{%- endcapture -%}
+{%- assign t = t | replace_first: l[0], a -%}
+{%- endfor -%}
+{{- t -}}

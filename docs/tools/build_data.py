@@ -30,8 +30,8 @@ matplotlib.figure.Figure.savefig = lambda *a, **k: None  # importing stage_bound
 import stage_bounds as sb  # noqa: E402
 from order_conditions import count  # noqa: E402
 
-AS_OF = "2026-12-16"
-LAST_FINDINGS = 268
+AS_OF = "2026-12-17"
+LAST_FINDINGS = 269
 
 # ---------------------------------------------------------------------------------------------------------------
 # Hand-written: who found each bound, which FINDINGS items record it, and where the files are.
@@ -121,7 +121,7 @@ CONSTRUCTION = ("General construction: rational methods with this many stages ex
 
 # Explicit methods, lower bounds: order -> (text, FINDINGS items). Orders not listed get LOWER_GENERAL.
 SOURCES_LOW = {
-    5: ("J. C. Butcher (1964/65).", []), 6: ("J. C. Butcher (1964/65).", []), 7: ("J. C. Butcher (1965).", []),
+    5: ("J. C. Butcher (1964, 1965).", []), 6: ("J. C. Butcher (1964, 1965).", []), 7: ("J. C. Butcher (1965).", []),
     8: ("J. C. Butcher (1985).", []),
     9: ("From the conditions for linear problems; also proved in Lean (high-order-RK-AI, 2026).", [40]),
     10: ("From the conditions for linear problems (high-order-RK-AI, 2026).", [37, 43]),
@@ -155,6 +155,40 @@ DIRK_UP = {
     22: (47, True, "Numerical only (high-order-RK-AI, 2026).", [139], ["realization/dirk/order22b/methods/"]),
 }
 DIRK_LOW = ("From the conditions for linear problems y' = M(t)y (high-order-RK-AI, 2026).", [58])
+
+# DOI links in the source texts above: the part of the text to link -> DOI. Each DOI was checked (2026-12-17)
+# against the paper's metadata (Crossref; J-STAGE for Ono; doi.org for Zenodo). The text of each part must occur
+# exactly once in every source text that contains it.
+DOI = {
+    "Butcher1964": "10.1017/S1446788700023387",   # J. Austral. Math. Soc. 4 (1964) 179-194
+    "Butcher1965": "10.1090/S0025-5718-1965-0179943-X",  # Math. Comp. 19 (1965) 408-417
+    "Butcher1985": "10.1007/BF01935372",  # BIT 25 (1985) 521-540
+    "Curtis1970": "10.1007/BF02219778",  # Numer. Math. 16 (1970) 268-277
+    "Stepanov2025": "10.1553/etna_vol63s609",  # ETNA 63 (2025) 609-626
+    "Moenius13": "10.5281/zenodo.23874041",  # exact 13-stage method of order 9
+    "Moenius32": "10.5281/zenodo.24887326",  # Theta(p^{3/2}) stages
+}
+TEXT_LINKS = {
+    "J. C. Butcher (1964, 1965).": [("1964", "Butcher1964"), ("1965", "Butcher1965")],
+    "J. C. Butcher (1965).": [("J. C. Butcher (1965)", "Butcher1965")],
+    "J. C. Butcher (1985).": [("J. C. Butcher (1985)", "Butcher1985")],
+    "A. R. Curtis (1970).": [("A. R. Curtis (1970)", "Curtis1970")],
+    SOURCES_UP[9][1]: [("M. Moenius (2026, exact algebraic coefficients)", "Moenius13")],
+    SOURCES_UP[10][1]: [("M. Stepanov (ETNA 63, 2025)", "Stepanov2025")],
+    CONSTRUCTION[0]: [("M. Moenius", "Moenius32")],
+}
+
+
+def links(text):
+    """[[part, url], ...] for the parts of a source text that link to a DOI (the text may carry a prefix)."""
+    out = []
+    for base, parts in TEXT_LINKS.items():
+        if text.endswith(base):
+            for part, key in parts:
+                if text.count(part) != 1:
+                    fail(f"link text {part!r} occurs {text.count(part)} times in {text!r}")
+                out.append([part, "https://doi.org/" + DOI[key]])
+    return out
 
 # ---------------------------------------------------------------------------------------------------------------
 
@@ -243,8 +277,8 @@ def build():
             if not tracked(f):
                 fail(f"order {p}: {f} is not tracked by git")
         rows.append(dict(p=p, conditions=conditions(p), lower=low[p], upper=up, via=q if q != p else None, kind=kind,
-                         upper_text=text, upper_findings=items, files=files, lower_text=ltext,
-                         lower_findings=litems))
+                         upper_text=text, upper_links=links(text), upper_findings=items, files=files,
+                         lower_text=ltext, lower_links=links(ltext), lower_findings=litems))
     for r in rows:
         if not r["lower"] <= r["upper"]:
             fail(f"order {r['p']}: lower {r['lower']} > upper {r['upper']}")
@@ -263,8 +297,11 @@ def build():
             if not tracked(f):
                 fail(f"DIRK order {p}: {f} is not tracked by git")
         dirk.append(dict(p=p, conditions=conditions(p), lower=dlow[p], upper=s, kind="numerical" if numerical else "method",
-                         upper_text=text, upper_findings=items, files=files, lower_text=DIRK_LOW[0],
-                         lower_findings=DIRK_LOW[1]))
+                         upper_text=text, upper_links=links(text), upper_findings=items, files=files,
+                         lower_text=DIRK_LOW[0], lower_links=links(DIRK_LOW[0]), lower_findings=DIRK_LOW[1]))
+    used = {b for b in TEXT_LINKS for r in rows + dirk if r["upper_text"].endswith(b) or r["lower_text"].endswith(b)}
+    if used != set(TEXT_LINKS):
+        fail(f"TEXT_LINKS entries not used: {sorted(set(TEXT_LINKS) - used)}")
     formulas = dict(
         upper=[[p, round(2 / 3 * p**1.5 + 3 * p, 3)] for p in range(3, 101)],
         lower=[[p, round(2 / 3 * (p // 2 - 3)**1.5 - (p // 2) / 2, 3)] for p in range(6, 101)

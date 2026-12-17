@@ -288,6 +288,20 @@
     return frag;
   }
 
+  // A source text with its DOI links (links = [[part, url], ...], each part occurring once in the text).
+  function linked(text, links) {
+    const frag = document.createDocumentFragment();
+    let rest = text;
+    for (const [part, url] of links) {
+      const i = rest.indexOf(part);
+      if (i < 0) { console.error("bounds-chart.js: link text not found", part, text); continue; }
+      frag.append(rest.slice(0, i), h("a", { href: url }, part));
+      rest = rest.slice(i + part.length);
+    }
+    frag.append(rest);
+    return frag;
+  }
+
   function showDetail() {
     const r = byP(state.pinned) || rows()[0];
     detail.textContent = "";
@@ -300,10 +314,11 @@
       const dd = h("dd"); nodes.forEach(n => dd.append(n)); dl.appendChild(dd);
     }
     item("Order conditions", `${r.conditions} (rooted trees with at most ${r.p} vertices)`);
-    item(r.kind === "construction" ? "Upper bound" : "Best method", `${fmt(r.upper)} stages. ${r.upper_text} `,
-      findingsLinks(r.upper_findings));
+    item(r.kind === "construction" ? "Upper bound" : "Best method", `${fmt(r.upper)} stages. `,
+      linked(r.upper_text, r.upper_links), " ", findingsLinks(r.upper_findings));
     if (r.files.length) item("Files", fileLinks(r.files));
-    item("Lower bound", `${fmt(r.lower)} stages. ${r.lower_text} `, findingsLinks(r.lower_findings));
+    item("Lower bound", `${fmt(r.lower)} stages. `, linked(r.lower_text, r.lower_links), " ",
+      findingsLinks(r.lower_findings));
     detail.appendChild(dl);
   }
 

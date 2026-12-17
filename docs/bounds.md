@@ -32,7 +32,7 @@ Rows in bold: the minimum is known.
 <thead><tr><th class="num">order p</th><th class="num">order conditions</th><th class="num">lower bound</th><th class="num">best method</th><th>best method: source</th></tr></thead>
 <tbody>
 {%- for r in ex %}{% if r.p <= 41 %}
-<tr{% if r.lower == r.upper %} class="minimum"{% endif %}><td class="num">{{ r.p }}</td><td class="num">{{ r.conditions }}</td><td class="num">{{ r.lower }}</td><td class="num">{{ r.upper }}</td><td>{{ r.upper_text }}{% if r.upper_findings.size > 0 %} <span class="muted">FINDINGS {{ r.upper_findings | join: ", " }}</span>{% endif %}</td></tr>
+<tr{% if r.lower == r.upper %} class="minimum"{% endif %}><td class="num">{{ r.p }}</td><td class="num">{{ r.conditions }}</td><td class="num">{{ r.lower }}</td><td class="num">{{ r.upper }}</td><td>{% include linked.html text=r.upper_text links=r.upper_links %}{% if r.upper_findings.size > 0 %} <span class="muted">FINDINGS {{ r.upper_findings | join: ", " }}</span>{% endif %}</td></tr>
 {%- endif %}{% endfor %}
 </tbody>
 </table>
@@ -48,7 +48,7 @@ order 50, 60 or 100. A method of order \(q\) also has every order below \(q\).</
 <thead><tr><th class="num">order p</th><th class="num">order conditions</th><th class="num">lower bound</th><th class="num">upper bound</th><th>upper bound: source</th></tr></thead>
 <tbody>
 {%- for r in ex %}{% if r.p > 41 %}
-<tr><td class="num">{{ r.p }}</td><td class="num">{{ r.conditions }}</td><td class="num">{{ r.lower }}</td><td class="num">{{ r.upper }}</td><td>{% if r.kind == "construction" %}General construction{% elsif r.via %}Method of order {{ r.via }}{% else %}{{ r.upper_text }}{% endif %}</td></tr>
+<tr><td class="num">{{ r.p }}</td><td class="num">{{ r.conditions }}</td><td class="num">{{ r.lower }}</td><td class="num">{{ r.upper }}</td><td>{% if r.kind == "construction" %}General construction{% elsif r.via %}Method of order {{ r.via }}{% else %}{% include linked.html text=r.upper_text links=r.upper_links %}{% endif %}</td></tr>
 {%- endif %}{% endfor %}
 </tbody>
 </table>
@@ -72,7 +72,7 @@ Here $$A$$ is lower triangular with any diagonal.
 <thead><tr><th class="num">order p</th><th class="num">lower bound</th><th class="num">best method</th><th>best method: source</th></tr></thead>
 <tbody>
 {%- for r in site.data.bounds.dirk %}
-<tr{% if r.lower == r.upper %} class="minimum"{% endif %}><td class="num">{{ r.p }}</td><td class="num">{{ r.lower }}</td><td class="num">{{ r.upper }}{% if r.kind == "numerical" %}*{% endif %}</td><td>{{ r.upper_text }}{% if r.upper_findings.size > 0 %} <span class="muted">FINDINGS {{ r.upper_findings | join: ", " }}</span>{% endif %}</td></tr>
+<tr{% if r.lower == r.upper %} class="minimum"{% endif %}><td class="num">{{ r.p }}</td><td class="num">{{ r.lower }}</td><td class="num">{{ r.upper }}{% if r.kind == "numerical" %}*{% endif %}</td><td>{% include linked.html text=r.upper_text links=r.upper_links %}{% if r.upper_findings.size > 0 %} <span class="muted">FINDINGS {{ r.upper_findings | join: ", " }}</span>{% endif %}</td></tr>
 {%- endfor %}
 </tbody>
 </table>
