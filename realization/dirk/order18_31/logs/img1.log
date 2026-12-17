@@ -1,0 +1,102 @@
+== zS_f0ff
+zero 1: |res| 5.2e-12, rank 13, family dim 2, image dim in v 2, live nodes 5.151 4.413 3.921 3.873, all-node sep 1.8e-02, sv gap 2.9e-14 / 3.8e-18
+zero 8: |res| 9.8e-12, rank 10, family dim 5, image dim in v 5, live nodes 13.061 9.931 1.543 1.535, all-node sep 8.1e-03, sv gap 6.7e-13 / 4.7e-14
+zero 10: |res| 2.0e-11, rank 11, family dim 4, image dim in v 4, live nodes 23.638 17.067 0.140 -1.526, all-node sep 1.4e-01, sv gap 2.1e-14 / 2.7e-15
+zero 20: |res| 1.0e-11, rank 12, family dim 3, image dim in v 3, live nodes 10.130 0.498 0.856 1.322, all-node sep 3.6e-03, sv gap 6.5e-14 / 1.8e-14
+zero 45: |res| 1.0e-11, rank 13, family dim 2, image dim in v 2, live nodes 12.969 0.511 2.479 12.751, all-node sep 2.6e-02, sv gap 1.0e-13 / 1.0e-18
+zero 53: |res| 1.0e-11, rank 9, family dim 6, image dim in v 6, live nodes 19.326 13.914 0.156 11.386, all-node sep 4.3e-03, sv gap 1.2e-13 / 7.4e-14
+== zS_ffff
+zero 13: |res| 9.9e-12, rank 8, family dim 8, image dim in v 6, live nodes 13.983 6.734 0.489 11.830, all-node sep 1.7e-02, sv gap 2.6e-12 / 9.7e-13
+zero 30: |res| 8.2e-11, rank 11, family dim 5, image dim in v 5, live nodes 12.329 12.252 7.527 6.996, all-node sep 7.7e-02, sv gap 9.3e-15 / 7.0e-16
+zero 35: |res| 5.2e-11, rank 11, family dim 5, image dim in v 5, live nodes 7.067 0.536 0.834 0.738, all-node sep 4.7e-02, sv gap 5.1e-11 / 5.8e-12
+zero 50: |res| 6.1e-11, rank 9, family dim 7, image dim in v 6, live nodes 10.217 1.368 0.684 8.223, all-node sep 1.2e-01, sv gap 9.0e-13 / 3.7e-13
+== zS_stored
+ERROR: LoadError: BoundsError: attempt to access 4-element Vector{ForwardDiff.Dual{ForwardDiff.Tag{var"#170#179"{var"#ins#178"{Vector{Bool}}}, Float64}, Float64, 8}} at index [6-element Vector{Bool}]
+Stacktrace:
+  [1] throw_boundserror(A::Vector{ForwardDiff.Dual{ForwardDiff.Tag{var"#170#179"{var"#ins#178"{Vector{Bool}}}, Float64}, Float64, 8}}, I::Tuple{Base.LogicalIndex{Int64, Vector{Bool}}})
+    @ Base ./abstractarray.jl:737
+  [2] checkbounds
+    @ ./abstractarray.jl:702 [inlined]
+  [3] _setindex!
+    @ ./multidimensional.jl:943 [inlined]
+  [4] setindex!
+    @ ./abstractarray.jl:1395 [inlined]
+  [5] (::var"#ins#178"{Vector{Bool}})(u::Vector{ForwardDiff.Dual{ForwardDiff.Tag{var"#170#179"{var"#ins#178"{Vector{Bool}}}, Float64}, Float64, 8}})
+    @ Main ~/rk_dirk18_31/src/image.jl:9
+  [6] (::var"#170#179"{var"#ins#178"{Vector{Bool}}})(u::Vector{ForwardDiff.Dual{ForwardDiff.Tag{var"#170#179"{var"#ins#178"{Vector{Bool}}}, Float64}, Float64, 8}})
+    @ Main ~/rk_dirk18_31/src/image.jl:10
+  [7] chunk_mode_jacobian(f::var"#170#179"{var"#ins#178"{Vector{Bool}}}, x::Vector{Float64}, cfg::ForwardDiff.JacobianConfig{ForwardDiff.Tag{var"#170#179"{var"#ins#178"{Vector{Bool}}}, Float64}, Float64, 8, Vector{ForwardDiff.Dual{ForwardDiff.Tag{var"#170#179"{var"#ins#178"{Vector{Bool}}}, Float64}, Float64, 8}}})
+    @ ForwardDiff ~/.julia/packages/ForwardDiff/RcQAr/src/jacobian.jl:191
+  [8] jacobian
+    @ ~/.julia/packages/ForwardDiff/RcQAr/src/jacobian.jl:24 [inlined]
+  [9] jacobian(f::var"#170#179"{var"#ins#178"{Vector{Bool}}}, x::Vector{Float64}, cfg::ForwardDiff.JacobianConfig{ForwardDiff.Tag{var"#170#179"{var"#ins#178"{Vector{Bool}}}, Float64}, Float64, 8, Vector{ForwardDiff.Dual{ForwardDiff.Tag{var"#170#179"{var"#ins#178"{Vector{Bool}}}, Float64}, Float64, 8}}})
+    @ ForwardDiff ~/.julia/packages/ForwardDiff/RcQAr/src/jacobian.jl:19
+ [10] jacobian(f::var"#170#179"{var"#ins#178"{Vector{Bool}}}, x::Vector{Float64})
+    @ ForwardDiff ~/.julia/packages/ForwardDiff/RcQAr/src/jacobian.jl:19
+ [11] main()
+    @ Main ~/rk_dirk18_31/src/image.jl:19
+ [12] top-level scope
+    @ ~/rk_dirk18_31/src/image.jl:25
+in expression starting at ~/rk_dirk18_31/src/image.jl:25
+== zM_000f
+zero 2: |res| 9.9e-12, rank 11, family dim 0, image dim in v 0, live nodes 52.150 1.291 -1.347 39.735, all-node sep 1.5e-01, sv gap 1.3e-15 / 0.0e+00
+zero 32: |res| 7.2e-11, rank 10, family dim 1, image dim in v 1, live nodes 23.696 3.262 0.573 18.067, all-node sep 6.4e-02, sv gap 3.6e-12 / 2.4e-14
+zero 35: |res| 7.3e-11, rank 11, family dim 0, image dim in v 0, live nodes 32.418 13.960 -0.910 11.419, all-node sep 7.9e-03, sv gap 7.4e-14 / 0.0e+00
+zero 46: |res| 5.5e-11, rank 11, family dim 0, image dim in v 0, live nodes 34.468 28.878 1.272 -9.696, all-node sep 1.5e-01, sv gap 1.5e-13 / 0.0e+00
+zero 54: |res| 8.6e-12, rank 11, family dim 0, image dim in v 0, live nodes 102.125 0.909 0.186 1.352, all-node sep 1.5e-01, sv gap 6.3e-16 / 0.0e+00
+zero 62: |res| 1.0e-11, rank 11, family dim 0, image dim in v 0, live nodes 86.621 0.666 0.579 0.838, all-node sep 8.6e-02, sv gap 4.0e-14 / 0.0e+00
+zero 65: |res| 9.7e-12, rank 11, family dim 0, image dim in v 0, live nodes 39.193 4.022 0.968 36.241, all-node sep 3.6e-02, sv gap 2.0e-13 / 0.0e+00
+zero 76: |res| 1.6e-11, rank 11, family dim 0, image dim in v 0, live nodes 49.557 44.896 1.161 0.015, all-node sep 1.5e-02, sv gap 5.7e-14 / 0.0e+00
+== zM_00f0
+zero 7: |res| 9.9e-12, rank 11, family dim 0, image dim in v 0, live nodes 68.986 56.399 0.622 67.943, all-node sep 2.6e-02, sv gap 7.4e-14 / 0.0e+00
+zero 19: |res| 3.4e-11, rank 11, family dim 0, image dim in v 0, live nodes 37.963 26.549 1.902 0.673, all-node sep 9.6e-02, sv gap 7.1e-13 / 0.0e+00
+zero 28: |res| 5.6e-11, rank 10, family dim 1, image dim in v 1, live nodes 50.363 0.800 49.886 0.769, all-node sep 2.4e-02, sv gap 1.4e-13 / 7.1e-17
+zero 58: |res| 9.3e-12, rank 11, family dim 0, image dim in v 0, live nodes 87.068 0.888 0.205 65.387, all-node sep 1.5e-01, sv gap 1.7e-14 / 0.0e+00
+zero 86: |res| 2.1e-11, rank 11, family dim 0, image dim in v 0, live nodes 86.604 0.665 -0.022 64.977, all-node sep 2.2e-02, sv gap 1.5e-14 / 0.0e+00
+zero 88: |res| 4.1e-12, rank 10, family dim 1, image dim in v 1, live nodes 32.510 0.791 0.152 1.107, all-node sep 1.5e-01, sv gap 2.5e-13 / 2.4e-14
+== zM_00ff
+zero 5: |res| 9.3e-12, rank 12, family dim 0, image dim in v 0, live nodes 59.954 48.765 1.155 2.602, all-node sep 6.1e-02, sv gap 1.2e-13 / 0.0e+00
+zero 12: |res| 9.4e-12, rank 10, family dim 2, image dim in v 2, live nodes 14.282 12.603 7.828 8.330, all-node sep 1.3e-01, sv gap 1.5e-13 / 2.7e-14
+== zM_0f00
+zero 23: |res| 1.6e-11, rank 10, family dim 1, image dim in v 1, live nodes 99.802 1.759 1.435 1.391, all-node sep 4.4e-02, sv gap 4.0e-15 / 3.8e-16
+zero 32: |res| 7.7e-11, rank 10, family dim 1, image dim in v 1, live nodes 27.141 18.185 0.468 13.624, all-node sep 1.5e-01, sv gap 3.7e-12 / 1.3e-14
+zero 54: |res| 9.8e-12, rank 10, family dim 1, image dim in v 1, live nodes 55.473 -0.916 0.377 41.359, all-node sep 1.5e-01, sv gap 2.6e-14 / 2.8e-15
+zero 60: |res| 7.0e-11, rank 10, family dim 1, image dim in v 1, live nodes 42.400 0.302 0.448 31.816, all-node sep 1.5e-01, sv gap 2.0e-12 / 7.3e-15
+zero 66: |res| 2.8e-11, rank 11, family dim 0, image dim in v 0, live nodes 114.467 0.665 1.065 85.900, all-node sep 1.5e-01, sv gap 1.5e-15 / 0.0e+00
+== zM_0f0f
+zero 31: |res| 9.8e-12, rank 8, family dim 4, image dim in v 4, live nodes 27.500 16.764 17.281 14.322, all-node sep 1.5e-01, sv gap 9.6e-14 / 1.0e-14
+zero 49: |res| 1.0e-11, rank 10, family dim 2, image dim in v 2, live nodes 35.220 10.473 1.077 27.280, all-node sep 1.5e-01, sv gap 8.6e-14 / 2.6e-14
+zero 65: |res| 9.1e-11, rank 11, family dim 1, image dim in v 1, live nodes 40.513 1.809 2.195 36.676, all-node sep 2.6e-02, sv gap 4.9e-13 / 7.2e-14
+== zM_0ff0
+zero 7: |res| 9.2e-12, rank 11, family dim 1, image dim in v 1, live nodes 12.133 7.482 10.369 6.136, all-node sep 1.5e-01, sv gap 1.1e-13 / 4.4e-15
+zero 17: |res| 2.4e-11, rank 11, family dim 1, image dim in v 1, live nodes 9.703 6.347 7.823 7.340, all-node sep 8.1e-02, sv gap 1.5e-13 / 1.7e-16
+zero 20: |res| 9.4e-12, rank 9, family dim 3, image dim in v 3, live nodes 9.278 9.270 8.645 8.403, all-node sep 2.7e-03, sv gap 1.0e-11 / 2.6e-12
+zero 22: |res| 9.9e-12, rank 12, family dim 0, image dim in v 0, live nodes 89.146 0.609 0.098 1.077, all-node sep 9.8e-02, sv gap 3.3e-15 / 0.0e+00
+zero 34: |res| 2.4e-11, rank 12, family dim 0, image dim in v 0, live nodes 94.887 0.682 0.687 0.939, all-node sep 4.5e-03, sv gap 1.3e-14 / 0.0e+00
+zero 37: |res| 7.7e-12, rank 12, family dim 0, image dim in v 0, live nodes 39.449 -1.136 0.321 29.524, all-node sep 1.5e-01, sv gap 1.9e-13 / 0.0e+00
+zero 72: |res| 1.0e-11, rank 12, family dim 0, image dim in v 0, live nodes 26.702 6.811 9.777 0.725, all-node sep 5.2e-02, sv gap 3.7e-14 / 0.0e+00
+zero 74: |res| 9.9e-12, rank 12, family dim 0, image dim in v 0, live nodes 84.286 0.634 0.366 0.474, all-node sep 7.4e-02, sv gap 2.1e-14 / 0.0e+00
+== zM_0fff
+zero 12: |res| 1.1e-11, rank 12, family dim 1, image dim in v 1, live nodes 18.792 17.043 7.667 9.723, all-node sep 5.4e-02, sv gap 5.7e-13 / 2.7e-15
+zero 28: |res| 9.9e-12, rank 12, family dim 1, image dim in v 1, live nodes 34.200 9.958 0.561 1.470, all-node sep 1.5e-01, sv gap 9.6e-14 / 3.3e-14
+zero 76: |res| 3.1e-11, rank 12, family dim 1, image dim in v 1, live nodes 16.601 9.900 14.949 0.545, all-node sep 1.5e-01, sv gap 1.5e-13 / 1.0e-14
+== zM_f00f
+zero 15: |res| 4.0e-11, rank 11, family dim 1, image dim in v 1, live nodes 25.828 -15.099 0.615 0.934, all-node sep 1.5e-01, sv gap 1.6e-13 / 2.7e-14
+zero 17: |res| 1.0e-11, rank 11, family dim 1, image dim in v 1, live nodes 11.564 9.953 10.050 3.004, all-node sep 1.9e-03, sv gap 1.5e-13 / 2.0e-14
+zero 20: |res| 6.1e-11, rank 12, family dim 0, image dim in v 0, live nodes 45.697 1.080 0.191 31.063, all-node sep 3.5e-02, sv gap 1.8e-13 / 0.0e+00
+zero 23: |res| 6.9e-12, rank 11, family dim 1, image dim in v 1, live nodes 7.957 7.061 7.034 5.472, all-node sep 9.1e-03, sv gap 1.3e-13 / 1.8e-14
+== zM_f0f0
+== zM_f0ff
+zero 30: |res| 9.8e-12, rank 13, family dim 0, image dim in v 0, live nodes 28.567 0.906 0.340 28.328, all-node sep 3.3e-02, sv gap 1.2e-13 / 0.0e+00
+== zM_ff00
+zero 20: |res| 9.5e-12, rank 11, family dim 1, image dim in v 1, live nodes 12.573 10.536 9.209 11.838, all-node sep 6.9e-02, sv gap 8.8e-13 / 9.5e-15
+zero 26: |res| 9.7e-12, rank 12, family dim 0, image dim in v 0, live nodes 31.663 1.025 0.398 23.842, all-node sep 3.5e-02, sv gap 1.2e-13 / 0.0e+00
+== zM_ff0f
+zero 30: |res| 3.1e-11, rank 12, family dim 1, image dim in v 1, live nodes 18.070 16.742 11.178 0.988, all-node sep 5.3e-02, sv gap 3.5e-12 / 3.9e-14
+== zM_fff0
+zero 9: |res| 8.3e-12, rank 10, family dim 3, image dim in v 3, live nodes 4.411 4.405 4.189 4.161, all-node sep 6.1e-03, sv gap 8.4e-11 / 1.3e-12
+zero 10: |res| 9.9e-12, rank 13, family dim 0, image dim in v 0, live nodes 41.073 0.560 0.532 1.819, all-node sep 2.8e-02, sv gap 8.3e-15 / 0.0e+00
+zero 31: |res| 9.9e-12, rank 12, family dim 1, image dim in v 1, live nodes 34.258 19.576 0.625 23.575, all-node sep 2.0e-02, sv gap 2.4e-14 / 1.2e-14
+== zM_ffff
+zero 8: |res| 3.1e-12, rank 12, family dim 2, image dim in v 2, live nodes 16.365 13.809 16.330 7.837, all-node sep 3.5e-02, sv gap 3.6e-14 / 9.4e-15
+zero 18: |res| 9.0e-12, rank 12, family dim 2, image dim in v 2, live nodes 6.987 6.146 5.152 5.936, all-node sep 3.4e-03, sv gap 1.7e-13 / 1.6e-13

@@ -1,0 +1,12 @@
+outer 152 level 2: res 3.8e-13, sep 3.8e-02, 7 unknowns, family dim 2, sv 1.8e+01 8.7e+00 3.8e-02 2.9e-02 2.6e-02 1.6e-06 8.7e-13
+outer 152 level 3: res 8.3e-12, sep 1.2e-03, 10 unknowns, family dim 5, sv 1.4e+02 1.6e+00 8.1e-03 2.2e-03 9.7e-04 3.3e-06 3.5e-07 1.8e-07 5.7e-10 2.8e-13
+outer 174 level 2: res 2.7e-13, sep 2.8e-02, 7 unknowns, family dim 1, sv 2.9e+01 8.0e-01 1.4e-01 2.7e-02 1.6e-03 1.3e-05 4.1e-13
+outer 530 level 2: res 3.8e-13, sep 1.6e-02, 7 unknowns, family dim 1, sv 2.3e+02 2.9e+00 7.8e-01 1.2e-01 3.5e-02 2.2e-04 3.8e-13
+outer 530 level 3: res 5.2e-12, sep 3.3e-03, 10 unknowns, family dim 5, sv 3.8e+01 2.5e+00 9.4e-04 4.4e-04 3.6e-05 1.1e-06 7.8e-07 4.0e-08 2.9e-11 3.6e-13
+M mask 0ff seed 6239: regular zeros reached at levels 1..5 (5 = with F): [111, 3, 2, 0, 0]
+  level 1: family dim => count Dict(2 => 111)
+  level 2: family dim => count Dict(2 => 1, 1 => 2)
+  level 3: family dim => count Dict(5 => 2)
+  level 4: family dim => count Dict{Int64, Int64}()
+  level 5: family dim => count Dict{Int64, Int64}()
+  rejected: Dict("level 2: equal nodes [(10, 11)]" => 38, "level 4: equal nodes [(1, 13)]" => 1, "level 2: equal nodes [(1, 11)]" => 83, "level 3: equal nodes [(11, 12)]" => 6, "level 2: equal nodes [(7, 9), (10, 11)]" => 2, "level 2: equal nodes [(1, 11), (8, 9)]" => 1, "level 3: equal nodes [(1, 12)]" => 2, "level 4: live node outside" => 1, "level 2: equal nodes [(1, 9), (1, 11), (9, 11)]" => 84, "level 3: live node outside" => 1, "level 3: equal nodes [(10, 12)]" => 4, "level 2: equal nodes [(1, 11), (6, 10)]" => 1)

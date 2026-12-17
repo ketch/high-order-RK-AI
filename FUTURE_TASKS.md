@@ -18,8 +18,11 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
   Next: send ChatGPT the corrections collected in FINDINGS 239-252 (e.g. the row-1 coefficient in round 10's
   `recurrence.md`, the scope of the fixed-fibre paragraph); then one write-up.
 - **Order 15 with 27 stages** (lower bound 27, best method 28). A 27-stage tableau of linear order 15 exists modulo 31 but
-  none of 32 lifts modulo 31^2 (`realization/one_more/order15_27c/`, unchecked); no real tableau found numerically. Next:
-  decide between an exclusion proof (as at order 14) and a search for real 27-stage linear tableaux.
+  none of 32 lifts modulo 31^2 (`realization/one_more/order15_27c/`, unchecked); no real tableau found numerically.
+  2026-12-18 (`realization/one_more/order15_27d/`, unchecked): the mod-31 pair explained exactly (a 16-point orbit of
+  self pairs), and pairs of type-A ends in one family excluded over Q-bar given a fitted plane cubic [H]; open: prove that
+  family (NOTES Section 7), a != 0, the cases without hypothesis (H), type B. Next: decide between an exclusion proof (as
+  at order 14) and a search for real 27-stage linear tableaux.
 - **Gaps at orders 16-19** (lower bounds 30, 33, 36, 39; best methods 31, 35, 39, 43). One more stage in the lower bound
   at each order (proofs in the style of `realization/one_more/`), or one fewer in the methods. Order 19 with 39 stages was
   reduced to two cases and stopped as too long (`realization/one_more/order19_39/`).

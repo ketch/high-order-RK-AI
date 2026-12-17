@@ -1,0 +1,74 @@
+
+[2223322] signal 15: Terminated
+in expression starting at ~/rk_dirk18_31/src/step2.jl:36
+setindex! at ./array.jl:1021 [inlined]
+fill! at ./array.jl:395 [inlined]
+zeros at ./array.jl:637 [inlined]
+Array at (julia build path)
+Array at (julia build path) [inlined]
+compl at ~/rk_dirk18_31/src/base.jl:30
+ker at ~/rk_dirk18_31/src/base.jl:58
+unknown function (ip: 0x7758fa9df5ec)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+first8 at ~/rk_dirk18_31/src/half16.jl:16
+zresM at ~/rk_dirk18_31/src/smlib.jl:11
+unknown function (ip: 0x7758fa9dc3b9)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+#172 at ~/rk_dirk18_31/src/step2.jl:16
+vector_mode_dual_eval! at ~/.julia/packages/ForwardDiff/RcQAr/src/apiutils.jl:24 [inlined]
+vector_mode_jacobian at ~/.julia/packages/ForwardDiff/RcQAr/src/jacobian.jl:129
+jacobian at ~/.julia/packages/ForwardDiff/RcQAr/src/jacobian.jl:22 [inlined]
+jacobian at ~/.julia/packages/ForwardDiff/RcQAr/src/jacobian.jl:19
+unknown function (ip: 0x7758fa9c6a70)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+jacobian at ~/.julia/packages/ForwardDiff/RcQAr/src/jacobian.jl:19
+unknown function (ip: 0x7758fa9bff19)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+#lm#29 at ~/rk_dirk18_31/src/base.jl:77
+unknown function (ip: 0x7758fa9b4533)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+lm at ~/rk_dirk18_31/src/base.jl:73
+unknown function (ip: 0x7758fa9b05b0)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+main at ~/rk_dirk18_31/src/step2.jl:24
+unknown function (ip: 0x7758fa922f82)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+jl_apply at (julia build path) [inlined]
+do_call at (julia build path)
+eval_value at (julia build path)
+eval_stmt_value at (julia build path) [inlined]
+eval_body at (julia build path)
+jl_interpret_toplevel_thunk at (julia build path)
+jl_toplevel_eval_flex at (julia build path)
+jl_toplevel_eval_flex at (julia build path)
+ijl_toplevel_eval_in at (julia build path)
+eval at ./boot.jl:385 [inlined]
+include_string at ./loading.jl:2162
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+_include at ./loading.jl:2222
+include at ./Base.jl:495
+jfptr_include_46667.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+exec_options at ./client.jl:316
+_start at ./client.jl:550
+jfptr__start_83280.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+jl_apply at (julia build path) [inlined]
+true_main at (julia build path)
+jl_repl_entrypoint at (julia build path)
+main at (julia build path)
+unknown function (ip: 0x775901e2a1c9)
+__libc_start_main at /lib/x86_64-linux-gnu/libc.so.6 (unknown line)
+unknown function (ip: 0x4010b8)
+unknown function (ip: (nil))
+Allocations: 537077326 (Pool: 521230506; Big: 15846820); GC: 3960

@@ -1,0 +1,10 @@
+outer 704 level 1: res 1.0e-12, 10 unknowns, family dim 5, sv 6.6e+00 3.3e+00 2.6e+00 9.4e-01 4.6e-01 3.9e-14
+outer 1021 level 1: res 9.7e-12, 10 unknowns, family dim 5, sv 1.4e+00 1.6e-01 1.3e-02 3.9e-04 6.1e-05 6.6e-13
+outer 1021 level 2: res 2.7e-14, 12 unknowns, family dim 4, sv 9.0e-01 1.2e-01 3.4e-03 6.8e-04 2.1e-04 7.9e-05 3.0e-05 1.9e-05 5.1e-13 2.4e-17
+outer 1233 level 1: res 2.6e-15, 10 unknowns, family dim 5, sv 2.2e+00 5.2e-01 1.6e-01 1.8e-03 1.1e-03 2.0e-14
+P mask 0ff seed 26: regular zeros reached at levels 1..4: [9, 1, 0, 0]
+  level 1: family dim => count Dict(5 => 9)
+  level 2: family dim => count Dict(4 => 1)
+  level 3: family dim => count Dict{Int64, Int64}()
+  level 4: family dim => count Dict{Int64, Int64}()
+  rejected: Dict("level 1: live node outside" => 1, "level 1: equal nodes" => 34, "level 1: complex nodes 11, 12" => 2, "level 1: flat" => 1, "level 2: equal nodes" => 6)

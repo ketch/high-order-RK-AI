@@ -1,0 +1,13 @@
+outer 382 level 1: res 1.1e-12, 8 unknowns, family dim 3, sv 2.1e+01 1.1e+00 6.1e-02 4.6e-03 1.7e-03 3.3e-13
+outer 389 level 1: res 5.4e-16, 8 unknowns, family dim 3, sv 2.5e-02 3.3e-03 5.3e-05 2.5e-05 1.1e-06 7.2e-16
+outer 417 level 1: res 9.3e-12, 8 unknowns, family dim 3, sv 3.1e-01 1.9e-03 1.1e-04 2.6e-05 1.7e-05 7.3e-15
+outer 1285 level 2: res 2.8e-14, 10 unknowns, family dim 2, sv 4.4e+00 3.3e-03 1.0e-03 3.8e-04 7.9e-05 5.5e-05 2.7e-05 1.6e-06 3.1e-15 8.6e-17
+outer 2148 level 2: res 4.7e-13, 10 unknowns, family dim 2, sv 5.7e+00 2.0e-02 1.3e-02 4.8e-03 1.3e-03 9.4e-05 7.4e-05 4.7e-05 6.5e-14 2.5e-15
+outer 2148 level 3: res 9.3e-12, 13 unknowns, family dim 3, sv 5.3e+00 1.6e-02 1.1e-02 4.2e-03 9.8e-04 1.2e-04 7.8e-05 7.6e-05 3.6e-05 1.1e-05 9.1e-09 1.3e-11 1.0e-13
+outer 2263 level 2: res 9.8e-12, 10 unknowns, family dim 4, sv 5.9e+00 1.3e-02 2.3e-03 3.6e-04 5.6e-05 5.4e-06 4.0e-07 6.5e-09 1.4e-11 4.8e-12
+Q mask 0ff seed 21: regular zeros reached at levels 1..4: [12, 3, 1, 0]
+  level 1: family dim => count Dict(3 => 12)
+  level 2: family dim => count Dict(4 => 1, 2 => 2)
+  level 3: family dim => count Dict(3 => 1)
+  level 4: family dim => count Dict{Int64, Int64}()
+  rejected: Dict("level 1: live node outside" => 2, "level 4: live node outside" => 1, "level 1: equal nodes" => 191, "level 1: complex nodes 11, 12" => 20, "level 4: equal nodes" => 5, "level 2: equal nodes" => 31)

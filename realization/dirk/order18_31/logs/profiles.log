@@ -1,0 +1,19 @@
+== order18b/methods/s32_p18_small.txt n=32 (python3 ../order20c/structure.py FILE 11 n)
+zero weights: stages [2, 3, 4, 5, 6, 7, 8, 9, 10]
+columns d_1..d_11 = [0, 0, 1, 2, 3, 5, 7, 10, 13, 16, 19]
+m^2 in F_6: True  m^2 in F_5: False
+largest |sum b t x| (relative), x in F_9: 7.8e-99
+max |bA - b(1-c)| = 2.7e-106
+rows d_1..d_11 = [0, 0, 1, 2, 3, 5, 7, 9, 12, 16, 19]
+== order20/methods/s36_p19_second.txt n=36 (python3 ../order20c/structure.py FILE 11 n)
+zero weights: stages [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+columns d_1..d_11 = [0, 0, 1, 2, 3, 5, 7, 9, 13, 17, 20]
+m^2 in F_6: True  m^2 in F_5: False
+max |bA - b(1-c)| = 1.5e-106
+rows d_1..d_11 = [0, 0, 1, 2, 3, 5, 7, 9, 12, 17, 20]
+== order20c/methods/s39_p20_first.txt n=39 (python3 ../order20c/structure.py FILE 11 n)
+zero weights: stages [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+columns d_1..d_11 = [0, 0, 1, 2, 3, 5, 7, 9, 13, 16, 20]
+m^2 in F_6: True  m^2 in F_5: False
+max |bA - b(1-c)| = 1.6e-104
+rows d_1..d_11 = [0, 0, 1, 2, 3, 5, 7, 9, 12, 15, 20]

@@ -1,0 +1,9 @@
+outer 189 level 2: res 7.4e-15, sep 5.5e-03, 9 unknowns, family dim 3, sv 6.0e-01 3.3e-01 1.2e-01 3.6e-02 3.7e-03 4.5e-04 3.7e-14 1.5e-15
+outer 189 level 3: res 9.8e-12, sep 1.2e-03, 12 unknowns, family dim 4, sv 6.8e-01 3.6e-01 1.2e-01 4.2e-02 5.4e-03 1.3e-03 3.6e-04 1.2e-04 2.3e-08 3.6e-12 2.7e-15
+S mask 0ff seed 42: regular zeros reached at levels 1..5 (5 = with F): [28, 1, 1, 0, 0]
+  level 1: family dim => count Dict(4 => 28)
+  level 2: family dim => count Dict(3 => 1)
+  level 3: family dim => count Dict(4 => 1)
+  level 4: family dim => count Dict{Int64, Int64}()
+  level 5: family dim => count Dict{Int64, Int64}()
+  rejected: Dict("level 2: equal nodes [(1, 9)]" => 1, "level 2: equal nodes [(1, 9), (1, 12), (9, 12)]" => 7, "level 2: equal nodes [(1, 12)]" => 6, "level 2: equal nodes [(11, 12)]" => 4, "level 2: equal nodes [(1, 12), (7, 9)]" => 1)
