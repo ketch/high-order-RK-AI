@@ -1,12 +1,13 @@
 """Draws assets/figures/caterpillars.svg, the figure of rooted caterpillars on the page Lower bounds.
 
-A rooted tree is a caterpillar if every vertex has at most one child that is not a leaf. The examples are built from
+A rooted tree is a caterpillar if every vertex has at most one child that is not a leaf. Below each tree: its elementary differential. The examples are built from
 their words w (the condition b^T w(A, C) 1): reading w from the left, starting at the root, C attaches a leaf to the
 current vertex and A attaches a child and moves to it. Run from the repository root: python3 docs/tools/draw_caterpillars.py
 """
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[1] / "assets" / "figures" / "caterpillars.svg"
+MATH = 'font-family="Times New Roman, STIX Two Text, serif" letter-spacing="0.5"'
 BLUE, ORANGE, INK, MUTED = "#257de0", "#e8641e", "#191919", "#5f5f5f"
 
 
@@ -21,10 +22,6 @@ def from_word(word):
         elif ch != "C":
             raise ValueError(word)
     return root
-
-
-def size(t):
-    return 1 + sum(size(c) for c in t)
 
 
 def bad(t):
@@ -52,6 +49,15 @@ def layout(t, x0=0.0, depth=0, out=None):
     x = sum(xs) / len(xs)
     out[idx] = (t, x, depth, xs)
     return out, w, x
+
+
+def F(t):
+    """Elementary differential for y' = f(y): F(leaf) = f, F([t1, ..., tm]) = f^(m)(F(t1), ..., F(tm))."""
+    if not t:
+        return "f"
+    args = sorted((F(c) for c in t), key=lambda a: (len(a), a))
+    d = "f" + {1: "′", 2: "″", 3: "‴"}.get(len(t), f"⁽{sup(len(t))}⁾")
+    return d + args[0] if len(args) == 1 else d + "(" + ",\u2009".join(args) + ")"
 
 
 def sup(n):
@@ -122,14 +128,14 @@ def main():
         parts.append(tree_svg(t, cx, row1))
         parts.append(f'<text x="{cx}" y="{row1 + 30}" font-size="15" text-anchor="middle" fill="{INK}">'
                      f'w = {compact(w)}</text>')
-        parts.append(f'<text x="{cx}" y="{row1 + 49}" font-size="13" text-anchor="middle" fill="{MUTED}">'
-                     f'{size(t)} vertices</text>')
+        parts.append(f'<text x="{cx}" y="{row1 + 52}" font-size="17" text-anchor="middle" fill="{INK}" {MATH}>'
+                     f'{F(t)}</text>')
     for i, (t, why) in enumerate(non):
         cx = panel / 2 + i * panel
         parts.append(tree_svg(t, cx, row2))
         parts.append(f'<text x="{cx}" y="{row2 + 30}" font-size="15" text-anchor="middle" fill="{INK}">{why}</text>')
-        parts.append(f'<text x="{cx}" y="{row2 + 49}" font-size="13" text-anchor="middle" fill="{MUTED}">'
-                     f'{size(t)} vertices</text>')
+        parts.append(f'<text x="{cx}" y="{row2 + 52}" font-size="17" text-anchor="middle" fill="{INK}" {MATH}>'
+                     f'{F(t)}</text>')
     parts.append("</svg>\n")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("\n".join(parts))

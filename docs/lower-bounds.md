@@ -18,10 +18,14 @@ with children form a path that starts at the root, with leaves attached, hence t
 hold already for linear problems, and they hold over every field of characteristic 0, not only over the real numbers.
 
 <figure>
-  <img src="{{ '/assets/figures/caterpillars.svg' | relative_url }}" alt="Four rooted caterpillars with their words C cubed, A cubed, CAC and C squared A C A C squared, and four rooted trees that are not caterpillars, in each of which one vertex has two children that are not leaves.">
+  <img src="{{ '/assets/figures/caterpillars.svg' | relative_url }}" alt="Four rooted caterpillars with their words C cubed, A cubed, CAC and C squared A C A C squared, and four rooted trees that are not caterpillars, in each of which one vertex has two children that are not leaves. Each tree is labeled with its elementary differential.">
   <figcaption>Rooted caterpillars and their conditions \(b^T w(A,C)\mathbf 1\). Read the word \(w\) from the left,
   starting at the root (drawn at the bottom): \(C\) attaches a leaf to the current vertex, and \(A\) attaches a
-  child and moves to it. A tree with \(n\) vertices has a word of \(n-1\) letters. The first tree that is not a
+  child and moves to it. A tree with \(n\) vertices has a word of \(n-1\) letters. Below each tree is its
+  elementary differential for \(y' = f(y)\): a leaf gives \(f\), and a vertex with children \(t_1, \dots, t_m\)
+  gives \(f^{(m)}(F(t_1), \dots, F(t_m))\), where \(F(t_i)\) is the elementary differential of the subtree
+  \(t_i\). For a caterpillar it has the form \(f^{(m_1)}(f, \dots, f, f^{(m_2)}(f, \dots))\): each derivative has at
+  most one argument other than \(f\). The first tree that is not a
   caterpillar is a path, a caterpillar in the sense of graph theory, but its root is not at an end of the path; its
   condition is \(\sum_i b_i \big(\sum_j a_{ij} c_j\big)^2 = 1/20\).</figcaption>
 </figure>
