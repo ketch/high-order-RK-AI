@@ -50,18 +50,19 @@ spaces must grow quickly with \\(k\\), at both ends of the tableau, and a large 
 In the column "proof", *human* means proved by people, and *AI-assisted* means found and written with AI agents
 (not peer reviewed). "Lean" means that the bound is proved in Lean 4 (section [Lean formalization](#lean-formalization)).
 
-| order \\(p\\) | lower bound | proof | Lean | source | Details |
-|---|---|---|---|---|---|
-| 5, 6 | 6, 7 | human | yes | Butcher ([1964](https://doi.org/10.1017/S1446788700023387), [1965](https://doi.org/10.1090/S0025-5718-1965-0179943-X)) | |
-| 7 | 9 | human | yes | [Butcher (1965)](https://doi.org/10.1090/S0025-5718-1965-0179943-X) | |
-| 8 | 11 | human | yes | [Butcher (1985)](https://doi.org/10.1007/BF01935372) | |
-| 9 | 13 | AI‑assisted | yes | high-order-RK-AI (2026) | 40 |
-| 10, 11 | 15, 17 | AI‑assisted | yes (order 10 over the real numbers) | high-order-RK-AI (2026) | 37–43 |
-| 12 | 19 | AI‑assisted | yes | high-order-RK-AI (2026) | 46 |
-| 13 | 22 | AI‑assisted | yes | high-order-RK-AI (2026) | 49, 60 |
-| 14 | **25** | AI‑assisted<sup>*</sup> | no | high-order-RK-AI (2026) | 265, 266 |
-| 16, 17, 18 | 30, 33, 36 | AI‑assisted<sup>*</sup> | no | high-order-RK-AI (2026) | 151, 166, 164 |
-| general | see below | AI‑assisted<sup>*</sup> | partly: \\(\lceil 3p/2 \rceil\\), \\(5q-11\\), \\(5q-8\\) | high-order-RK-AI (2026) | 49–51, 153, 160, 161, 163, 173, 205 |
+{% assign L = site.data.bounds.lean %}
+| order \\(p\\) | lower bound | proof | Lean | source |
+| --- | --- | --- | --- | --- |
+| 5, 6 | 6, 7 | human | [yes]({{ site.blob }}{{ L.o567 }}) | Butcher ([1964](https://doi.org/10.1017/S1446788700023387), [1965](https://doi.org/10.1090/S0025-5718-1965-0179943-X)) |
+| 7 | 9 | human | [yes]({{ site.blob }}{{ L.o567 }}) | [Butcher (1965)](https://doi.org/10.1090/S0025-5718-1965-0179943-X) |
+| 8 | 11 | human | [yes]({{ site.blob }}{{ L.o8 }}) | [Butcher (1985)](https://doi.org/10.1007/BF01935372) |
+| 9 | 13 | AI‑assisted | [yes]({{ site.blob }}{{ L.o9 }}) | high-order-RK-AI (2026), FINDINGS 40 |
+| 10, 11 | 15, 17 | AI‑assisted | yes: [order 10]({{ site.blob }}{{ L.o10 }}) (over the real numbers), [order 11]({{ site.blob }}{{ L.general }}) | high-order-RK-AI (2026), FINDINGS 37–43 |
+| 12 | 19 | AI‑assisted | [yes]({{ site.blob }}{{ L.higher_even }}) | high-order-RK-AI (2026), FINDINGS 46 |
+| 13 | 22 | AI‑assisted | [yes]({{ site.blob }}{{ L.higher_odd }}) | high-order-RK-AI (2026), FINDINGS 49, 60 |
+| 14 | **25** | AI‑assisted<sup>*</sup> | no | high-order-RK-AI (2026), FINDINGS 265, 266 |
+| 16, 17, 18 | 30, 33, 36 | AI‑assisted<sup>*</sup> | no | high-order-RK-AI (2026), FINDINGS 151, 166, 164 |
+| general | see below | AI‑assisted<sup>*</sup> | partly: [\\(\lceil 3p/2 \rceil\\)]({{ site.blob }}{{ L.general }}), [\\(5q-11\\)]({{ site.blob }}{{ L.higher_even }}), [\\(5q-8\\)]({{ site.blob }}{{ L.higher_odd }}) | high-order-RK-AI (2026), FINDINGS 49–51, 153, 160, 161, 163, 173, 205 |
 
 <p class="small"><sup>*</sup> Part of the proof is an exact computation by a program: computer algebra at order 14
 (every step checked twice), a few exact computations over the rational numbers at orders 16 to 18, and some steps of

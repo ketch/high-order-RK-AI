@@ -178,6 +178,37 @@ TEXT_LINKS = {
     CONSTRUCTION[0]: [("M. Moenius", "Moenius32")],
 }
 
+# Lean theorems linked from the page Lower bounds (key -> (file, theorem)). The link goes to the theorem's doc
+# comment; build() finds the line, so the links stay right when the files change.
+LEAN = {
+    "o567": ("lean/RKShort/Count.lean", "classical_stages_567"),
+    "o8": ("lean/RKShort/Eight.lean", "classical_eight"),
+    "o9": ("lean/RKShort/Nine.lean", "classical_nine"),
+    "o10": ("lean/RKShort/Ten.lean", "classical_ten"),
+    "general": ("lean/RKShort/General.lean", "classical_general"),
+    "higher_even": ("lean/RKShort/Higher.lean", "classical_higher_even"),
+    "higher_odd": ("lean/RKShort/Higher.lean", "classical_higher_odd"),
+}
+
+
+def lean_links():
+    """key -> "file#L<line>" of the doc comment of each theorem in LEAN."""
+    out = {}
+    for key, (path, name) in LEAN.items():
+        if not tracked(path):
+            fail(f"{path} is not tracked by git")
+        rows = (ROOT / path).read_text().splitlines()
+        hits = [i for i, t in enumerate(rows) if re.match(rf"theorem {re.escape(name)}\b", t)]
+        if len(hits) != 1:
+            fail(f"theorem {name} found {len(hits)} times in {path}")
+        i = hits[0]
+        while i > 0 and not rows[i].startswith("/--"):
+            i -= 1
+            if rows[i].strip() == "" or rows[i].startswith("theorem") or rows[i].startswith("lemma"):
+                fail(f"theorem {name} in {path} has no doc comment just above it")
+        out[key] = f"{path}#L{i + 1}"
+    return out
+
 
 def links(text):
     """[[part, url], ...] for the parts of a source text that link to a DOI (the text may carry a prefix)."""
@@ -320,7 +351,7 @@ def build():
     if missing:
         fail(f"FINDINGS items {missing} not found")
     return dict(as_of=AS_OF, last_findings=LAST_FINDINGS, explicit=rows, dirk=dirk, formulas=formulas,
-                findings_lines={str(n): at[n] for n in cited})
+                findings_lines={str(n): at[n] for n in cited}, lean=lean_links())
 
 
 def cited_on_pages():
