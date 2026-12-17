@@ -1,7 +1,38 @@
-# Lean formalization of the stage bound s >= p+4 (p >= 9)
+# Lean 4 proofs of stage bounds for explicit Runge–Kutta methods
 
-Status: 2026-12-04, paused by the manager (see `PLANNING_NOTES.md` for the reuse search and the
-discovery of D. K. Zhang's Lean proofs). Nothing here is committed by this agent.
+Two libraries in one Lake project (`lakefile.toml`):
+
+- **`RKShort`** (2026-12-16/17; FINDINGS 269–271): the lower bounds of `writeup/proof/short_proofs.tex`, and the
+  exact minima at orders 5 to 10 (see the section on RKShort below).
+- **`RKBound`** (2026-12-04/05): order p >= 9 needs at least p+4 stages, Butcher's 1975 and 1985 bounds, and the real
+  13-stage order-9 method of Moenius (described in the rest of this file).
+
+Every theorem uses only the axioms `propext`, `Classical.choice` and `Quot.sound`; there are no `sorry`s.
+
+## RKShort
+
+Plans, blueprints, briefs and independent checks: `notes/short/` (`PLAN.md`, `ATTAIN_PLAN.md`, `STATE.md`,
+`CHECK-round1.md` to `CHECK-round5.md`, `CHECK-attain-*.md`). Examples showing that the definitions are not vacuous:
+`RKShort_Examples/`.
+
+- **Lower bounds** (for generalized tableaux and for explicit methods that satisfy the caterpillar conditions, hence
+  for every explicit method of order p; over any field of characteristic 0 unless stated):
+  - `classical_stages_567`: orders 5, 6, 7 need 6, 7, 9 stages; `classical_count_even`, `classical_count_odd`:
+    3p <= 2s + 4 (p even), 3(p-1) <= 2s (p odd), p >= 4;
+  - `classical_eight`, `classical_nine`: orders 8 and 9 need 11 and 13 stages; `classical_ten`: order 10 needs 15 over
+    the reals (14 over any field of characteristic 0);
+  - `classical_general`: at least ceil(3p/2) stages for p >= 11; `classical_higher_even`, `classical_higher_odd`:
+    at least 5q-11 for p = 2q >= 12 and 5q-8 for p = 2q+1 >= 11.
+- **Exact minima at orders 5 to 10** (`RKShort/Attain/`): `least5` ... `least10` prove
+  `IsLeast (RealStages p) n` for (p, n) = (5,6), (6,7), (7,9), (8,11), (9,13), (10,15), where `RealStages p` is the set
+  of stage numbers of real explicit methods satisfying every rooted-tree order condition through order p. The methods
+  are a member of Lawson's 1966 family (order 5), Butcher 1964 (order 6), F4 of rk79-structure (order 7),
+  Cooper–Verner (order 8), Moenius (order 9) and Stepanov (order 10); their order is checked by a span-closure
+  certificate in the kernel (`decide +kernel`) with one soundness theorem, `check_sound`.
+- **Build:** `lake build RKShort` (includes orders 5 to 8 and 10). The order-9 part depends on `RKBound.Witness`, which
+  takes about 55 CPU-minutes to build, and is built separately: `lake build RKShort.Attain.Main9`.
+
+The rest of this file describes `RKBound`.
 
 ## Build
 
