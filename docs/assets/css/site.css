@@ -158,6 +158,9 @@ mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
   }
 }
 .viz-controls { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; align-items: center; margin-bottom: 0.6rem; font-size: 0.95rem; }
+.seg-box { display: inline-flex; align-items: center; gap: 0.45rem; }
+.seg-box[hidden] { display: none !important; }
+.seg-label { font-size: 0.9rem; color: var(--text-secondary); }
 .seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 5px; overflow: hidden; }
 .seg button {
   font: inherit; font-size: 0.95rem; background: transparent; color: var(--text-secondary);
@@ -179,6 +182,8 @@ mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
 .viz-svg .axis-label { fill: var(--text-primary); font-size: 15px; }
 .viz-svg .grid line { stroke: var(--grid); stroke-width: 1; }
 .viz-svg .crosshair { stroke: var(--text-secondary); stroke-width: 1; stroke-dasharray: 3 3; }
+.viz-svg .crosshair.pinned { stroke: var(--text-primary); stroke-width: 1.5; stroke-dasharray: none; }
+.viz-svg .const-label { fill: var(--text-secondary); font-size: 13px; }
 .viz-tooltip {
   position: absolute; pointer-events: none; z-index: 5;
   background: var(--surface-1); color: var(--text-primary);
@@ -195,5 +200,12 @@ mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
 .viz-detail h4 { margin: 0 0 0.3rem; font-size: 1.05rem; }
 .viz-detail dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.15rem 0.8rem; margin: 0; }
 .viz-detail dt { color: var(--text-secondary); }
-.viz-detail dd { margin: 0; }
+.viz-detail dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.viz-detail h4 .detail-pin { font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); border: 1px solid var(--rule); border-radius: 3px; padding: 0 0.3rem; }
+.viz-detail h4 .detail-link, .viz-detail h4 .detail-release { font-size: 0.85rem; font-weight: 400; }
+.viz-detail h4 .detail-release { font-family: inherit; background: none; border: 0; padding: 0; color: var(--link); text-decoration: underline; cursor: pointer; }
+@media (max-width: 520px) {
+  .viz-detail dl { display: block; }
+  .viz-detail dt { margin-top: 0.45rem; font-size: 0.88rem; }
+}
 .viz-note { font-size: 0.92rem; color: var(--text-secondary); margin: 0.4rem 0 0; }

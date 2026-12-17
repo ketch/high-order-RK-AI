@@ -12,6 +12,8 @@ Sources (nothing is typed twice):
 The short descriptions of sources and the file paths below (SOURCES_*) are the only hand-written data. The script stops
 if a number in them disagrees with the tables, or if a path is not tracked by git.
 """
+import csv
+import io
 import json
 import re
 import shutil
@@ -391,16 +393,33 @@ COPIES["figures/history/stage_bounds_history.mp4"] = "history/stage_bounds_histo
 COPIES["figures/history/stills/still_final.png"] = "history/still_final.png"
 
 
+def csv_text(d):
+    """The table of bounds as CSV (assets/data/bounds.csv, linked from the page Bounds). The number of order
+    conditions is the exact integer; sources are the short texts of the page."""
+    out = io.StringIO()
+    w = csv.writer(out, lineterminator="\n")
+    w.writerow(["class", "order", "order_conditions", "lower_bound", "best_method", "best_method_kind",
+                "best_method_source", "lower_bound_source", "findings_best_method", "findings_lower_bound",
+                "as_of"])
+    for cls, rows in (("explicit", d["explicit"]), ("dirk", d["dirk"])):
+        for r in rows:
+            w.writerow([cls, r["p"], count(r["p"]), r["lower"], r["upper"], r["kind"], r["upper_text"],
+                        r["lower_text"], " ".join(map(str, r["upper_findings"])),
+                        " ".join(map(str, r["lower_findings"])), d["as_of"]])
+    return out.getvalue()
+
+
 def main():
     check = "--check" in sys.argv[1:]
-    data = json.dumps(build(), indent=1, ensure_ascii=False) + "\n"
+    built = build()
+    data = json.dumps(built, indent=1, ensure_ascii=False) + "\n"
     changed = []
-    target = DOCS / "_data" / "bounds.json"
-    if not target.exists() or target.read_text() != data:
-        changed.append(str(target.relative_to(ROOT)))
-        if not check:
-            target.parent.mkdir(exist_ok=True)
-            target.write_text(data)
+    for target, text in ((DOCS / "_data" / "bounds.json", data), (DOCS / "assets" / "data" / "bounds.csv", csv_text(built))):
+        if not target.exists() or target.read_text() != text:
+            changed.append(str(target.relative_to(ROOT)))
+            if not check:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(text)
     for src, dst in COPIES.items():
         s, d = ROOT / src, DOCS / "assets" / dst
         if not s.exists():

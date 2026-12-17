@@ -11,7 +11,7 @@ for which these equations have a solution. Below, *lower bound* means a proof th
 proof that an exact method exists near a numerically computed one. For DIRK methods some of the best methods are
 only numerical: their order conditions hold to many digits, but the existence of an exact method is not proved.
 
-<div id="bounds-chart" class="viz-root" data-blob="{{ site.blob }}"></div>
+<div id="bounds-chart" class="viz-root" data-blob="{{ site.blob }}" data-csv="{{ '/assets/data/bounds.csv' | relative_url }}"></div>
 <script type="application/json" id="bounds-data">{{ site.data.bounds | jsonify }}</script>
 <script src="{{ '/assets/js/bounds-chart.js' | relative_url }}" defer></script>
 <noscript><p class="note">The interactive chart needs JavaScript. The tables below list the same values, and the

@@ -12,11 +12,12 @@ branch, folder `/docs`, with GitHub's own Jekyll build (no workflow). This file 
 | `_includes/linked.html` | a source text with its DOI links (used on the page Bounds) |
 | `*.md` | the pages; math as `$$...$$` (kramdown) or `\(...\)` inside raw HTML |
 | `_data/bounds.json` | bounds, sources, file paths and FINDINGS line numbers; **generated**, do not edit |
-| `assets/js/bounds-chart.js` | the interactive chart on the page Bounds (no libraries) |
+| `assets/data/bounds.csv` | the same bounds as CSV (linked from the chart); **generated** |
+| `assets/js/bounds-chart.js` | the interactive chart on the page Bounds (no libraries); `?p=14` (and `&class=dirk`) in the address selects and keeps an order |
 | `assets/js/toc.js` | marks the section being read in the sidebar |
 | `assets/js/findings-links.js` | shows "FINDINGS 49, 50" in the page source (and bare numbers in table columns headed "Details") as "details" links to the lines of `FINDINGS.md` |
 | `assets/figures/`, `assets/structure/`, `assets/history/` | **copies** of figures from `figures/`, made by the script below |
-| `tools/build_data.py` | writes `_data/bounds.json` and the copies |
+| `tools/build_data.py` | writes `_data/bounds.json`, `assets/data/bounds.csv` and the copies |
 | `tools/draw_caterpillars.py` | draws `assets/figures/caterpillars.svg` (page Lower bounds) |
 | `tools/draw_before_after.py` | draws `assets/figures/before_after.svg` (home page) from the dated record in `figures/history/`; stops if its current state differs from `_data/bounds.json` |
 | `tools/build_structure.py` | writes `structure.md` from `figures/structure/README.md` (neutral wording, site links); **generated**, do not edit `structure.md` |
