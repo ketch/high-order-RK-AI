@@ -8,7 +8,7 @@ Written by `lean/notes/short/attain/gen_spec.py` (the tableau entries come from 
 
 * `RealStages p`: the numbers of stages of explicit real Runge–Kutta methods (strictly lower triangular `M`)
   satisfying every rooted-tree order condition through order `p` (`RK.MHasOrder`).
-* Explicit tableaux: `erk5` of `figures/structure/rkstruct.py` (6, 5; attribution not checked), Butcher's (7, 6), F4 of rk79-structure (9, 7), Cooper–Verner (11, 8) with
+* Explicit tableaux: Lawson's (6, 5) (member gamma = 1/4, sigma = 1/32 of his family, as given by Ruuth and Spiteri; `erk5` of `figures/structure/rkstruct.py`), Butcher's (7, 6), F4 of rk79-structure (9, 7), Cooper–Verner (11, 8) with
   `Real.sqrt 21`.
 * Targets: `OrderStatement p M b` (`StrictLower` and `MHasOrder`) for each tableau, and
   `IsLeast (RealStages p) n` for `(p, n) = (5, 6), (6, 7), (7, 9), (8, 11)`.
@@ -28,7 +28,7 @@ def OrderStatement {s : ℕ} (p : ℕ) (M : Matrix (Fin s) (Fin s) ℝ) (b : Fin
 
 
 /-- Coefficient matrix `A` of the 6-stage method of order 5 `erk5`.
-Source: the 6-stage order-5 tableau `erk5` in figures/structure/rkstruct.py (labeled 'Butcher' there; attribution not checked against a primary source): `_classical("erk5")` (lines 113–116), via `lean/notes/short/attain/erk5.txt` (written by `mk_rkstruct_inputs.py`) (data lines 1–17 of the input file, md5 6e2286d67e87e9876717d85b6c5e50c2).
+Source: the member gamma = 1/4, sigma = 1/32 of the 6-stage order-5 family of J. D. Lawson (SIAM J. Numer. Anal. 3 (1966) 593–597), as given by Ruuth and Spiteri (SIAM J. Numer. Anal. 42 (2004), eq. (2.4)); `erk5` in figures/structure/rkstruct.py: `_classical("erk5")` (lines 113–116), via `lean/notes/short/attain/erk5.txt` (written by `mk_rkstruct_inputs.py`) (data lines 1–17 of the input file, md5 6e2286d67e87e9876717d85b6c5e50c2).
 Entries written by `lean/notes/short/attain/gen_spec.py` from the input file. -/
 def erk5A : Matrix (Fin 6) (Fin 6) ℝ := !![
   0, 0, 0, 0, 0, 0;

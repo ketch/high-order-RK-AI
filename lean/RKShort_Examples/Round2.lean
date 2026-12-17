@@ -3,8 +3,7 @@ import RKShort.Count
 /-!
 # Round 2 non-vacuity examples (independent checker; not imported by the library root)
 
-* The 6-stage method of order 5 `rk5` (the tableau `erk5` in `figures/structure/rkstruct.py`, labeled 'Butcher'
-  there; attribution not checked against a primary source; rational coefficients, `c = (0, 1/4, 1/4, 1/2, 3/4, 1)`) is a generalized tableau with `HasOrder 5`, proved here by direct computation
+* The 6-stage method of order 5 `rk5` (the member gamma = 1/4, sigma = 1/32 of the 6-stage order-5 family of J. D. Lawson (SIAM J. Numer. Anal. 3 (1966) 593–597), as given by Ruuth and Spiteri (SIAM J. Numer. Anal. 42 (2004), eq. (2.4)); `erk5` in `figures/structure/rkstruct.py`; rational coefficients, `c = (0, 1/4, 1/4, 1/2, 3/4, 1)`) is a generalized tableau with `HasOrder 5`, proved here by direct computation
   of all 31 word columns of length `≤ 4`. It satisfies `D(1)` (`b μ̂₁ = 0`), so it also meets the
   hypotheses of `lem:end`.
 * `eq:pair`, `lem:sep` (`finrank_E`, `finrank_Ehat`), the classical bounds of `thm:count` (attained

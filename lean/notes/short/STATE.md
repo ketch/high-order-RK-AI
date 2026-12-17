@@ -68,7 +68,7 @@ Read this first after a context reset, then `PLAN.md` and `COMMON.md` in this fo
 * 2026-12-16: **round 2 complete.** Independent check `CHECK-round2.md`: no statement problems
   (remarks: the `q` argument of `count_*` is redundant; `order5` is proved through `count_odd`, not
   the TeX's route; `cnt_F_mono`/`cnt_Fhat_mono` duplicate `pair_F_mono`/`pair_Fhat_mono`).
-  Non-vacuity example `RKShort_Examples/Round2.lean` (the 6-stage order-5 tableau `erk5` of `rkstruct.py`, labeled 'Butcher' there, attribution not checked, over ℚ: order 5,
+  Non-vacuity example `RKShort_Examples/Round2.lean` (`erk5` of `rkstruct.py`: Lawson's 6-stage order-5 family, member gamma = 1/4, sigma = 1/32, as given by Ruuth and Spiteri 2004, over ℚ: order 5,
   not 6, minimal, D(1), bounds attained) rebuilt by the supervisor, standard axioms. Checker copy
   deleted; `~/rk_short_base` and `~/rk_short_main` (built through round 2) kept.
 * Round 2 committed as 9d8d7492.
@@ -289,3 +289,9 @@ Read this first after a context reset, then `PLAN.md` and `COMMON.md` in this fo
 * Round 2 committed by the realization supervisor as e92b26b4 (FINDINGS 271, README lean/ row). Attainment task
   finished. On hold: start nothing new until the realization supervisor passes on the user's next decision. Keep
   `~/rk_short_base`, `~/rk_short_main`.
+* 2026-12-17: order-5 attribution (realization supervisor; user approved): `erk5` is the member gamma = 1/4,
+  sigma = 1/32 of J. D. Lawson's 6-stage order-5 family (SIAM J. Numer. Anal. 3 (1966) 593–597), as given by Ruuth and
+  Spiteri (SIAM J. Numer. Anal. 42 (2004), eq. (2.4)). Docstrings updated through `gen_spec.py` (Spec.lean regenerated;
+  code unchanged apart from comments), `Round2.lean` (comments only), dated lines in `CHECK-round2.md`,
+  `CHECK-attain-round1.md`; `ATTAIN_PLAN.md`, `att_blueprint.md`. `lake build RKShort` and `Round2.lean` EXIT=0;
+  md5 of all files equal to the local tree.

@@ -28,7 +28,7 @@ the autonomous form (c = M𝟙 is never read). An independent review against But
 
 | p | s | source | field | spancheck (order p / order p+1) |
 |---|---|---|---|---|
-| 5 | 6 | the 6-stage order-5 tableau `erk5` in `figures/structure/rkstruct.py` (labeled "Butcher" there; attribution not checked against a primary source) | ℚ | all hold / fails at 6 [X] |
+| 5 | 6 | the member gamma = 1/4, sigma = 1/32 of the 6-stage order-5 family of J. D. Lawson (SIAM J. Numer. Anal. 3 (1966) 593–597), as given by Ruuth and Spiteri (SIAM J. Numer. Anal. 42 (2004), eq. (2.4)); `erk5` in `figures/structure/rkstruct.py` | ℚ | all hold / fails at 6 [X] |
 | 6 | 7 | Butcher, `rkstruct.py` `_classical("erk6")` | ℚ | all hold / fails at 7 [X] |
 | 7 | 9 | F4 of Shonanu/rk79-structure (commit ef605e6a, Apache-2.0), `data/rk79_F4_order7.txt` (user approved the copy, 2026-12-17) | ℚ | all hold (40 candidates, 14 retained) / fails at 8 [X] |
 | 8 | 11 | Cooper–Verner, `rkstruct.py` `_classical` (default branch, lines 121–125) | ℚ(√21) | all hold / fails at 9 [X] |

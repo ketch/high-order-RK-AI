@@ -100,7 +100,7 @@ check (Python mirror, zero shortcuts counted as in Lean).
 
 | method | p | s | basis (incl. leaf) | E / M checks | ops | kernel time [N] | peak RSS [N] |
 |---|---|---|---|---|---|---|---|
-| `erk5` of `rkstruct.py` (labeled Butcher there; attribution not checked) | 5 | 6 | 9 | 6 / 8 | 0.5 k | 0.5 s | 6.9 GB (Mathlib baseline 6.8 GB) |
+| `erk5` of `rkstruct.py` (Lawson's family, gamma = 1/4, sigma = 1/32, as given by Ruuth and Spiteri 2004) | 5 | 6 | 9 | 6 / 8 | 0.5 k | 0.5 s | 6.9 GB (Mathlib baseline 6.8 GB) |
 | Butcher | 6 | 7 | 11 | 9 / 15 | 0.9 k | 0.7 s | 7.0 GB |
 | rk79 F4 | 7 | 9 | 14 | 12 / 27 | 2.3 k | 1.5 s | 7.1 GB |
 | Cooper–Verner, ℚ(√21) | 8 | 11 | 17 | 15 / 42 | 8.3 k | 3.6 s | 7.5 GB |

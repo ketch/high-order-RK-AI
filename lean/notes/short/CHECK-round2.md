@@ -1,3 +1,5 @@
+> **Attribution (2026-12-17):** the order-5 tableau (`erk5`, `rk5`) is the member gamma = 1/4, sigma = 1/32 of the 6-stage order-5 family of J. D. Lawson (SIAM J. Numer. Anal. 3 (1966) 593–597), as given by Ruuth and Spiteri (SIAM J. Numer. Anal. 42 (2004), eq. (2.4)); `erk5` in `figures/structure/rkstruct.py`. Found and checked entry by entry in exact arithmetic by the realization supervisor; relabeling approved by the user. Lawson's paper itself is not in `literature/`.
+
 > **Correction (2026-12-17):** the attribution of `rk5` to Butcher (1964) below was not checked against a primary source; it is the tableau `erk5` of `figures/structure/rkstruct.py`, labeled 'Butcher' there. Its order is proved, so the results stand.
 
 # Independent check, round 2: statement fidelity and non-vacuity

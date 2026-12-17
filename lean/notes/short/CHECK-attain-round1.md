@@ -1,3 +1,5 @@
+> **Attribution (2026-12-17):** the order-5 tableau (`erk5`, `rk5`) is the member gamma = 1/4, sigma = 1/32 of the 6-stage order-5 family of J. D. Lawson (SIAM J. Numer. Anal. 3 (1966) 593–597), as given by Ruuth and Spiteri (SIAM J. Numer. Anal. 42 (2004), eq. (2.4)); `erk5` in `figures/structure/rkstruct.py`. Found and checked entry by entry in exact arithmetic by the realization supervisor; relabeling approved by the user. Lawson's paper itself is not in `literature/`.
+
 > **Note (2026-12-17, supervisor):** after this check the order-5 names were changed: `butcher5A/b`, `butcher5*` and `CertButcher5.lean` below are now `erk5A/b`, `erk5*` and `CertErk5.lean` (same entries; the tableau is `erk5` of `figures/structure/rkstruct.py`, attribution not checked against a primary source). `attain/check_spec_entries.py` was updated to the new names and reruns with "compared 320 Spec entries; ALL OK".
 
 # Check: attainment round 1 (statements, tableau entries, checker interface, bridges)
