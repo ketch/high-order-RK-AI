@@ -1215,3 +1215,11 @@ Numerical forms. The entries reach 3.3e1057 and the weights 9.0e355, and the ord
         - Round 2 (prompt `realization/prompts/chatgpt_2026-12-17_order12_no_intervals.md`) gives monic relations of degrees 12, 2, 8, so a field of degree 192. Supervisor check: degree 192 by irreducibility at simple places p = 101 and 1009, and the relations vanish at the real point and at the F_p points [X].
         - Round 2 also gives a proof of order 12 that replaces the Krawczyk tests: the 131 nonvanishing conditions of the proof in `realization/checks/one_more_order12_nonlinear/CHECK.md` are shown by nonzero residues modulo 100019. This proof, and ChatGPT's lower bound (field degree divisible by 24 on the component with c8 = c3 and free c11), are **not checked**.
     - **For Lean:** both fields are large, with coefficient heights of about 1,300 to 4,400 digits, so a kernel check of these tableaux is unlikely to be practical. A smaller field would need another branch: the type A-II reflected end and the component with c11 determined have not been studied.
+
+276. **ChatGPT describes the 22-stage order-13 method of item 71 exactly, by 7 equations instead of 17 (2026-12-17)** [N] by the supervisor; [I] by ChatGPT. Check: `realization/checks/order13_exact/CHECK.md`.
+    - `cgpt/order13-exact/rk13_22_exact.txt` is a rational straight-line circuit. Its seven inputs (c4, c6, c8, c10, c11, 1 - c17, 1 - c14) are the unique common zero of seven outputs in a box of width 2^-277, and the free parameters are fixed at c2/c5 = 1/3, r2 = 185957/500000. The other ten parameters of the original certificate are rational functions of these seven; in particular the scale C is rational, which removes a choice of quadratic root.
+    - Supervisor checks [N], own code:
+        - Newton at 160 digits gives a simple zero inside the box.
+        - The tableau agrees with `search/solutions/s22_p13_realization_first.txt` to 3.6e-105, the archive's accuracy.
+        - All 20299 trees through order 13 hold to 7.2e-139; the order-14 star residual is -4.763e-7.
+    - **Interval arithmetic is still needed.** The zero is identified by ChatGPT's Krawczyk test, and order 13 rests on the ball-arithmetic certificate of item 71. The field degree is unknown and no defining polynomials are given. Not checked: the derivation of the reduction, and ChatGPT's interval computations.
