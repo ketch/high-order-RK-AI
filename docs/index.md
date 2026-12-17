@@ -32,10 +32,11 @@ the minimum number of stages grows as \(\Theta(p^{3/2})\), and that methods of o
 Marlon Moenius found an exact 13-stage method of order 9. David K. Zhang proved that 12 stages were
 impossible. David I. Ketcheson learned of Zhang’s proof only after his own AI agents had found another one.
 
-Then Ketcheson shared his handwritten notes from coffee breaks with Jim Verner at ANODE 2023 in Auckland.
-In about thirty hours, the highest order his agents had reached with an exact method went from 11 to 31.
+The agents had already adapted Misha Stepanov’s order-10 construction when Ketcheson shared his
+notes from coffee breaks with Jim Verner at ANODE 2023 in Auckland. In the next thirty hours,
+the highest order they had reached with an exact method went from 11 to 31.
 
-[How Verner’s “jigsaw puzzle” helped the agents reach order 100]({{ '/ai/' | relative_url }}).
+[How human ingenuity and AI came together to understand high-order Runge–Kutta methods]({{ '/ai/' | relative_url }}).
 
 <p>The construction of high-order explicit Runge–Kutta methods with as few stages as possible is a notoriously
 difficult problem. An explicit Runge–Kutta method of order \(p\) has to satisfy one polynomial equation for every

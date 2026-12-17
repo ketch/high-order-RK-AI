@@ -29,8 +29,8 @@ three sources:
   files and checks for each result.
 
 [AI & discovery]({{ '/ai/' | relative_url }}) tells how Moenius, Zhang and Ketcheson built on one another’s
-work with AI agents, and how Jim Verner’s approach to constructing methods also led to shorter proofs of
-lower bounds.
+work with AI agents. It traces Jim Verner’s “jigsaw puzzle” from Misha Stepanov’s order-10
+construction to the new methods and shorter proofs of lower bounds.
 
 ## How to cite
 

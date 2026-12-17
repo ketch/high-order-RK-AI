@@ -1,180 +1,343 @@
 ---
 layout: default
-title: Jim Verner’s jigsaw puzzle
-description: How a technique Jim Verner described over coffee in Auckland helped AI agents construct an order-100 Runge–Kutta method and find shorter proofs of lower bounds.
+title: How human ingenuity and AI came together to understand high-order Runge–Kutta methods
+description: For forty years the list of known minimum stage counts stopped at order 8. How three researchers and their AI agents extended it to order 14 in six weeks.
 ---
 
-<p class="lead">During coffee breaks at <a href="https://www2.mathematik.uni-halle.de/anode2023/">ANODE 2023</a>
-in Auckland, Jim Verner told David Ketcheson how he constructed Runge–Kutta methods. Verner called it
-a “jigsaw puzzle.” He would put pieces in place at both ends and then work out how to make them fit
-together in the middle. Ketcheson took notes by hand.</p>
+<p class="lead">In 1978, numerical analysts could already give a recipe for an explicit
+Runge–Kutta method of order 100. Yet as recently as October 2026, no one knew whether
+twelve stages would suffice for order 9.</p>
 
-On the morning of December 7, 2026, Ketcheson shared those notes with the AI agents working on this
-project. In their first five days, the highest order they had reached with an exact method was 11.
-**About thirty hours after seeing the notes, the agents had reached
-[order 31]({{ site.blob }}cgpt/order31/README.md).** On December 15 they reached
-[order 100](#verners-puzzle-at-order-100).
+The hard part was pinning down the cost of accuracy. Higher order means the error falls
+faster as the time step shrinks. Each stage costs one evaluation of the differential
+equation, so saving a single stage saves work at every step. Once someone has found a
+method of a given order, how can they tell whether one fewer stage would do?
 
-A technique Verner had developed half a century earlier helped the agents build methods of
-very high order. It also gave them much shorter proofs of lower bounds at moderate orders.
-The trick was to turn Verner’s puzzle around. With too few stages, the pieces [cannot fit in the middle](#when-the-pieces-cannot-fit).
+At order 8, [Jim Verner]({{ site.blob }}figures/history/SOURCES.md) and
+[A. R. Curtis](https://doi.org/10.1007/BF02219778) had independently found methods with
+eleven stages by 1970. It took until 1985 for [John Butcher to prove that ten could never
+suffice](https://doi.org/10.1007/BF01935372). For the next forty years, researchers
+[kept finding better methods]({{ '/history/' | relative_url }}), but the list of orders
+for which anyone knew the minimum stopped at eight.
 
-## Page 7 of the Auckland notes
-
-Each stage of an explicit Runge–Kutta method evaluates the differential equation once. To take a time
-step, the method builds each stage from earlier ones, then combines the results using a set of weights.
-Verner could start designing the last stages even before he knew the first ones.
-
-On page 7 of Ketcheson’s notes, Verner starts with the points in the step at which to sample
-the solution. He chooses the final weights so that they integrate polynomials exactly, then does the
-same for repeated integrals. This gives several rows of weights before the individual stages are
-known. By leaving whole columns of zeros in these rows, he makes room to design accurate early
-stages while working backwards from the weights to recover the late ones.
-
-Verner [submitted a paper in 1976](https://doi.org/10.1137/0715051) that shows this at work.
-In §3 of the paper, published in 1978, he constructs four rows of weights and recovers the last
-three stages backwards. The puzzle itself turns up in
-[Colin Macdonald’s 2003 thesis, §4.2](https://personal.math.ubc.ca/~cbm/mscthesis/cbm-mscthesis.pdf#page=55).
-Halfway through a [worked example](https://personal.math.ubc.ca/~cbm/mscthesis/cbm-mscthesis.pdf#page=58),
-Macdonald starts in the bottom right corner of the coefficient table and works back to the left.
-
-Macdonald’s [reference Ver82](https://personal.math.ubc.ca/~cbm/mscthesis/cbm-mscthesis.pdf#page=97)
-gives the title of Verner’s unpublished July 1982 seminar manuscript as *Deriving explicit methods
-or how to solve hard jigsaw puzzles*. Verner’s [own bibliography](https://ftp.math.utah.edu/pub/bibnet/authors/v/verner-jim-hamilton.html#:~:text=Deriving%20Explicit%20Methods)
-lists a 44-page text for the same seminar under the shorter title *Deriving explicit methods*.
-He [cited it in 1990](https://doi.org/10.1137/0727076) as a report from Queen’s University in Kingston, Ontario.
+At very high orders, even the scale of the cost was a mystery. The classical lower bounds
+grew linearly with the order, while the general constructions grew quadratically. At order
+100, for example, [Butcher’s 1975 bound](https://doi.org/10.1137/0712025) required
+at least 105 stages and [Verner’s 1978 construction](https://doi.org/10.1137/0715051)
+guaranteed that 4,655 would suffice.
 
 ## Six orders in six weeks
 
-In 1985 John Butcher proved that an explicit method of order 8 needs at least 11 stages.
-For more than forty years, that was the last order for which anyone knew the minimum.
-Between November 2 and December 14, 2026, **Marlon Moenius, David K. Zhang and David I. Ketcheson**
-used AI agents to extend the list through order 14. By the time Verner’s notes entered Ketcheson’s
-project, Moenius and Zhang had already settled the first three of those six orders.
+Between November 2 and December 14, 2026, **Marlon Moenius, David K. Zhang and
+David I. Ketcheson** settled [every order from 9 through 14]({{ '/bounds/#explicit-methods' | relative_url }}).
+Moenius also [proved](https://doi.org/10.5281/zenodo.24887326) that the minimum stage count
+grows as $$\Theta(p^{3/2})$$ with the order $$p$$. The exponent lay exactly halfway
+between linear and quadratic growth.
 
-### Moenius and Zhang settle order 9
+The three researchers worked on separate projects, sometimes unaware of what the others
+had already achieved. All three used AI agents on both sides of the problem. While one
+agent searched for a method, another could try to prove that no such method existed.
+Other agents checked the arguments independently.
 
-In 2009 Sergey Khashin [found a 13-stage method numerically](https://math.ivanovo.ac.ru/dalgebra/Khashin/articles/2010_08_Khashin_RK_prelim.pdf).
-On November 2, 2026, Marlon Moenius posted
-[a different 13-stage method with exact algebraic coefficients](https://doi.org/10.5281/zenodo.23874041).
-All 486 equations for order 9 could now be [checked exactly]({{ site.blob }}verify_moenius13.py).
+Where the agents went next depended in part on what the researchers asked them to read.
+In Ketcheson’s project, a proof by Zhang suggested a way to rule out whole families
+of methods. A preprint by Moenius showed how to turn a result for linear equations
+into a construction for nonlinear ones. And a few pages of handwritten notes from a
+conversation with Verner may have helped the agents see the connection between the two.
 
-The [first snapshot](https://github.com/dzhang314/RKResearch/tree/b7967d90d/ai-generated/lower-bounds)
-of David K. Zhang’s [RKResearch archive](https://github.com/dzhang314/RKResearch), dated November 23,
-already gave the other half of the answer. **No 12-stage method with real coefficients can have order 9.**
-Zhang’s archive includes a [proof checked by Lean](https://github.com/dzhang314/RKResearch/blob/d325941d905e530e22816382d7b6d726466a42ed/ai-generated/lean/RKCert/ERKOrderNineOrderedComplete.lean),
-a program that verifies each logical step.
+## The proof that already existed
+{: #an-unexpected-rediscovery }
 
-By the end of November, Zhang and AI agents had settled two more orders. At order 10, Zhang proved
-that the 15 stages in [Misha Stepanov’s 2025 method](https://doi.org/10.1553/etna_vol63s609) were necessary.
-At order 11, Zhang supplied [both halves of the proof in Lean](https://github.com/dzhang314/RKResearch/tree/d325941d905e530e22816382d7b6d726466a42ed/ai-generated/palomar/erk11).
-A method with 17 stages exists, and 16 are impossible. Zhang’s archive also gave
-[constructions through order 20](https://github.com/dzhang314/RKResearch/tree/main/ai-generated/upper-bounds).
+Ketcheson’s project began with the question about twelve stages. Back in 2009,
+Sergey Khashin had [found a 13-stage method of order 9 numerically](https://math.ivanovo.ac.ru/dalgebra/Khashin/articles/2010_08_Khashin_RK_prelim.pdf).
+On November 2, 2026, Moenius published [a different 13-stage method](https://doi.org/10.5281/zenodo.23874041)
+whose algebraic coefficients made it possible to [verify all 486 equations exactly]({{ site.blob }}verify_moenius13.py).
+When Moenius told Ketcheson about the method, Ketcheson knew that thirteen stages would
+work. He didn’t know about Zhang’s repository, where the proof that twelve were impossible
+was already public.
+{: #moenius-and-zhang-settle-order-9 }
 
-## An unexpected rediscovery
+On December 2 Ketcheson asked Claude (Opus 5.5) and
+ChatGPT (GPT-6.2 Astra) to try to construct a twelve-stage method while also looking for a
+proof of impossibility. [One search]({{ site.blob }}search/quadstruct_ns/README.md) removed a stage from
+Moenius’s method in nine different ways and tried to recover order 9 from 10,000 starting
+points each time. All 90,000 attempts failed. On December 4 an
+[argument from ChatGPT]({{ site.blob }}cgpt/right-cut-proof-A.md), [checked by Claude]({{ site.blob }}analysis/proof/CHECK_A.md),
+helped rule out every twelve-stage method.
 
-Moenius contacted David Ketcheson about the new results. When Ketcheson started this project on December 2,
-he was unaware of Zhang’s repository. He asked Claude (Opus 5.5) and ChatGPT (GPT-6.2 Astra) to tackle
-order 9 from both directions.
+Two consecutive entries in the [research log]({{ site.blob }}FINDINGS.md) capture the surprise
+that followed. Entry 30 announces an 18-stage method of order 11. In entry 31 the agent
+formalizing the order-9 proof reports finding [Zhang’s repository](https://github.com/dzhang314/RKResearch).
 
-On December 3, [one search]({{ site.blob }}search/quadstruct_ns/README.md) took Moenius’s method, removed
-one stage in nine different ways and tried to recover order 9 from 10,000 starting points for each design.
-All 90,000 attempts failed. On December 4, [an argument proposed by ChatGPT]({{ site.blob }}cgpt/right-cut-proof-A.md)
-and [checked by Claude]({{ site.blob }}analysis/proof/CHECK_A.md) helped rule out every 12-stage method.
+The [first snapshot of Zhang’s archive](https://github.com/dzhang314/RKResearch/tree/b7967d90d/ai-generated/lower-bounds),
+dated November 23, already ruled out twelve stages at order 9 over the reals. By the end of
+November, Zhang and his agents had proved that [Misha Stepanov’s 15 stages at order 10](https://doi.org/10.1553/etna_vol63s609)
+were necessary. At order 11 they had both a **17-stage method and a proof that 17 was the
+minimum**. Ketcheson’s team [checked Zhang’s proofs]({{ site.blob }}lean/ZHANG_CHECK.md)
+for [order 9](https://github.com/dzhang314/RKResearch/blob/d325941d905e530e22816382d7b6d726466a42ed/ai-generated/lean/RKCert/ERKOrderNineOrderedComplete.lean)
+and [order 11](https://github.com/dzhang314/RKResearch/tree/d325941d905e530e22816382d7b6d726466a42ed/ai-generated/palomar/erk11)
+in Lean, a program that verifies each logical step.
 
-Two consecutive entries in the [research log]({{ site.blob }}FINDINGS.md) capture what happened next.
-In entry 30, the agents certified an 18-stage method of order 11. In entry 31, the agent working on
-the Lean proof reported finding RKResearch. Zhang had already solved the order-9 problem and beaten the
-new order-11 method by a stage. Ketcheson’s team [checked Zhang’s proofs in Lean]({{ site.blob }}lean/ZHANG_CHECK.md).
+Zhang’s archive also contained [constructions through order 20](https://github.com/dzhang314/RKResearch/tree/main/ai-generated/upper-bounds).
+Ketcheson’s agents had just learned how much work it could take to move up even one order.
 
-The independent proof at order 9 did leave a new question. It used only the 256 equations needed for
-linear systems with time-dependent coefficients, $$y'=M(t)y$$. Even that much smaller set forced all
-13 stages. **How far would the agreement between linear and nonlinear problems go?**
+## What the agents had learned from Stepanov
+{: #stepanovs-construction }
 
-## The turning point on December 7
+Their starting point for order 11 was Stepanov’s fifteen-stage method of order 10.
+To *run* the method, each stage has to wait for the earlier stages it uses. To *design*
+it, Stepanov could start with the final weights and work backwards.
 
-Early on December 7, Ketcheson asked ChatGPT to look through his papers and research notes for
-promising directions. ChatGPT singled out the notes from Auckland. Its
-[brief for another agent]({{ site.blob }}cgpt/rk-realization.md) explicitly mentions the rows
-$$b^T A^j$$ in those notes. If the outputs of a method are prescribed, how few internal stages
-could produce them?
+Both directions are visible in [Figure 4.1 of Stepanov’s paper](https://etna.ricam.oeaw.ac.at/vol.63.2025/pp609-626.dir/pp609-626.pdf#page=7).
+In the upper left corner of the coefficient table, Stepanov builds up the accuracy of the early
+stages. In the lower right, he works backwards from a six-point Lobatto quadrature rule, pairing
+stages at the same time so their errors can cancel. By [page 621](https://etna.ricam.oeaw.ac.at/vol.63.2025/pp609-626.dir/pp609-626.pdf#page=13)
+a single equation remains. A row from one end and a column from the other must have zero dot
+product, $$d_4 q_3=0$$. Stepanov makes them fit by choosing the time of stage 6.
 
-Ketcheson passed the brief to Claude. At 6:48 a.m. he shared the handwritten notes with Claude
-as well and asked which questions Zhang had already answered. Within minutes Claude had recognized
-[Verner’s orthogonality relations](https://doi.org/10.1016/S0168-9274%2896%2900041-4) in the notes.
-These gave the two ends of the puzzle a precise meaning. A column describes what the early stages
-compute. A row describes how those values contribute to the answer. The order conditions require
-certain rows and columns to have zero dot product.
+On December 3 the agents
+[adapted the design to search for order 11]({{ site.repo }}/blob/311babb5f52009f353304af57c6bc7aca55fb8a1/search/hi/README.md?plain=1#L28-L43).
+The next day, in one of several attempts, an agent [used Stepanov’s equations (5.6)–(5.8)]({{ site.repo }}/blob/4c6e1ba7b73eb931af78b3e63e0ad68c2b6386e0/FINDINGS.md?plain=1#L178-L185)
+to work backwards through five columns of a proposed 19-stage method. That still
+left two equations in two unknowns and a reduction to check. Even armed with a complete
+example, the agents were working out how to fit the pieces together afresh for each design.
 
-The day before, Ketcheson’s agents had begun
-[adapting Zhang’s dimension count]({{ site.blob }}cgpt/caterpillar-three-halves-bound.md) to linear
-problems. Now they could count from both ends. If seven independent rows must each be orthogonal
-to six independent columns, the method needs at least thirteen stages.
+## Jim Verner’s jigsaw puzzle
+{: #jim-verners-jigsaw-puzzle }
 
-At 7 a.m. Ketcheson approved a [plan]({{ site.blob }}realization/PLAN.md) to find out how much
-could be proved using only the linear conditions. Here is what the
-[project record]({{ site.blob }}figures/history/SOURCES.md) shows for the rest of that day,
-in local time at KAUST.
+During coffee breaks at [ANODE 2023](https://www2.mathematik.uni-halle.de/anode2023/) in
+Auckland, Verner told Ketcheson how he designed his methods. He called it a “jigsaw puzzle.”
+He would start at both ends, put some pieces in place and then work out how to make them fit
+together in the middle. Ketcheson took notes by hand.
+
+Early on December 7, 2026, Ketcheson asked ChatGPT to look through his papers and research
+notes for promising directions. ChatGPT singled out the notes from Auckland and wrote
+a [brief for another agent]({{ site.blob }}cgpt/rk-realization.md). At 6:48 that morning,
+Ketcheson sent Claude the notes and asked which questions Zhang had already answered.
+{: #the-turning-point-on-december-7 }
+
+In the first five days of Ketcheson’s project, the highest order the agents had certified
+was 11. **About thirty hours after seeing the notes, they had reached
+[order 31]({{ site.blob }}cgpt/order31/README.md).** By December 15 they had
+[an order-100 method with 769 stages](#verners-puzzle-at-order-100).
+
+<figure id="progress">
+  <a href="{{ '/assets/figures/progress.svg' | relative_url }}">
+    <img src="{{ '/assets/figures/progress.svg' | relative_url }}" width="880" height="616" alt="In the 72 hours before December 7 at 06:48, Ketcheson’s team reached order 11 for certified methods and order 9 for sharp lower bounds. The lower bounds reached order 13 on December 7 and the methods reached order 31 on December 8.">
+  </a>
+  <figcaption>In the 72 hours before Ketcheson sent the notes to Claude, his team certified
+  a method at one order above 10. In the next 72 hours it added <strong>20 more orders</strong>,
+  all on December 8. The lower bounds advanced first, with four new sharp bounds on December 7.</figcaption>
+</figure>
+
+<details class="math-note" markdown="1">
+<summary>What counts as progress?</summary>
+
+Each step marks a new highest order for **Ketcheson’s team**. Moenius and Zhang had already
+obtained several of these results independently. The top plot counts a method for general nonlinear
+problems once the team has exact coefficients or a proof of existence. It excludes numerical
+candidates and formulas that give a stage count for arbitrary order. By the afternoon of December 8
+the team had filled in every order from 12 through 31.
+
+The lower plot counts proofs using only the conditions for linear systems. A bound counts as
+sharp if it matches the [minimum now known]({{ '/bounds/' | relative_url }}). At orders 12 and 13
+the matching methods came the next morning.
+
+Each date marks 06:48 at KAUST. The dashed line marks the moment Ketcheson sent the notes to
+Claude. ChatGPT had already singled them out earlier that morning. The [plotting script]({{ site.blob }}docs/tools/draw_progress.py)
+uses the [project log]({{ site.blob }}figures/history/events.csv) and the earlier proof commits
+for [order 10]({{ site.repo }}/commit/e1bb6b9d2ee2b3c2efa104c1210f96782f1a3c56) and
+[order 11]({{ site.repo }}/commit/5b7a98301002c2d46c5b63c1619eddbecadb2416).
+These times show when results were recorded. The ideas may have come earlier.
+
+</details>
+
+### Page 7 of the Auckland notes
+
+The agents had already worked from both ends in [Stepanov’s construction](#stepanovs-construction).
+**What could a few handwritten pages have added?** A clue lies in ChatGPT’s brief.
+It suggested starting with the outputs a method had to produce and asking how few
+stages could produce them. It pointed in particular to the rows of weights on page 7.
+
+The first row gives the weights $$b^T$$ that combine the stage derivatives to advance the
+solution by one step. The next row gives the weights for integrating twice,
+the third for integrating three times, and so on. If $$A$$ is the matrix of stage coefficients,
+the rows are
+
+$$L^1=b^T,\qquad L^2=b^T A,\qquad L^3=b^T A^2,\qquad \ldots$$
+
+Given a method, it takes just a few matrix multiplications to find those rows.
+**Verner chose the rows first.** He picked the sampling points and worked out weights that
+integrate polynomials exactly. By leaving whole columns of zeros in these rows, he gave himself
+room to design the early stages while he worked backwards to recover the last ones.
+In a [paper submitted in 1976](https://doi.org/10.1137/0715051), he used four such rows to
+recover the last three stages. The idea was already fifty years old when ChatGPT came across it.
+
+<details class="math-note" markdown="1">
+<summary>Where the name “jigsaw puzzle” appears in print</summary>
+
+[Colin Macdonald’s 2003 thesis, §4.2](https://personal.math.ubc.ca/~cbm/mscthesis/cbm-mscthesis.pdf#page=55)
+preserves the name. Halfway through a [worked example](https://personal.math.ubc.ca/~cbm/mscthesis/cbm-mscthesis.pdf#page=58),
+Macdonald moves to the bottom right corner of the coefficient table and works back to the left.
+
+His [reference Ver82](https://personal.math.ubc.ca/~cbm/mscthesis/cbm-mscthesis.pdf#page=97)
+gives the title of Verner’s unpublished July 1982 seminar manuscript as *Deriving explicit methods
+or how to solve hard jigsaw puzzles*. Verner’s [bibliography](https://ftp.math.utah.edu/pub/bibnet/authors/v/verner-jim-hamilton.html#:~:text=Deriving%20Explicit%20Methods)
+lists a 44-page text for the same seminar under the shorter title *Deriving explicit methods*.
+He [cited it in 1990](https://doi.org/10.1137/0727076) as a report from Queen’s University in
+Kingston, Ontario. The construction itself can be read in §3 of his 1978 paper.
+
+</details>
+
+The connection with [Stepanov’s fifteen stages](https://doi.org/10.5281/zenodo.15429897)
+becomes visible as soon as one computes Verner’s rows. Stages 2 through 6 help build the
+later stages, yet **all five have zero weight in each of the first five rows**. Grouping
+the other stages by sampling point gives exactly the weights Verner would prescribe for
+repeated integration.
+
+<figure>
+  <img src="{{ '/assets/figures/stepanov.svg' | relative_url }}" alt="Nonzero weights in Stepanov’s 15-stage method. Stages 2 through 6 have zero weight in rows 1 through 5. Stages 4, 5 and 6 acquire nonzero weights in row 6.">
+  <figcaption>Stepanov’s order-10 method, equation (5.10). Blue cells are nonzero in exact
+  arithmetic. The same pattern of empty columns reappears on a much larger scale at
+  <a href="#verners-puzzle-at-order-100">order 100</a>.</figcaption>
+</figure>
+
+<details class="math-note" markdown="1">
+<summary>How Stepanov’s node pairs recover Verner’s weights</summary>
+
+Let $$\theta$$ be one of the six Lobatto nodes and $$w_\theta$$ its quadrature weight.
+For each $$k=0,\ldots,4$$ the [exact calculation]({{ site.blob }}docs/tools/draw_stepanov.py) gives
+
+$$\sum_{i:\,c_i=\theta}(b^T A^k)_i = w_\theta\frac{(1-\theta)^k}{k!}.$$
+
+Grouping matters. In Stepanov’s example, stages 7 and 8 both have zero final weight,
+yet both have nonzero weights in $$b^T A^2$$. Their partners are stages 13 and 14, respectively.
+
+There is a short explanation. Once columns 2–6 vanish, only the six Lobatto nodes can contribute
+to each row. The order-10 conditions determine its moments through degree $$9-k$$, since
+
+$$b^T A^k c^m=\int_0^1 \frac{(1-t)^k}{k!}t^m\,dt,\qquad k+m\le9.$$
+
+For $$k\le4$$ this includes degrees 0 through 5, enough to determine all six grouped weights
+uniquely. The Lobatto rule integrates polynomials through degree 9, so the weights on the
+right of the first formula give precisely those moments.
+
+</details>
+
+## When the pieces cannot fit
+
+Within minutes of receiving the notes, Claude had recognized
+[Verner’s orthogonality relations](https://doi.org/10.1016/S0168-9274%2896%2900041-4).
+Stepanov’s last equation is one such relation. The column records an
+error in the stages and the row determines how it affects the result. A zero dot product
+means the error cancels.
+
+Stepanov had asked how to make that product vanish. To rule out a method, the agents
+could ask how many such products could vanish at once. They had already begun
+[adapting a counting argument from Zhang]({{ site.blob }}cgpt/caterpillar-three-halves-bound.md)
+the previous day. The principle is simple. Each stage gives the vectors one coordinate,
+so six independent columns and seven independent rows orthogonal to all six would
+require at least thirteen stages.
+
+At order 9 the count alone gave twelve. But **with exactly twelve stages, neither end
+had any room to spare**. That observation led to a much shorter proof. On December 4,
+the agents had used [computer algebra on twelve polynomial systems]({{ site.blob }}analysis/proof/CHECK_A.md).
+Now, over the reals, the decisive step came down to one row, one column and the sign
+of an integral.
+
+For a hypothetical twelve-stage method, the [short proof]({{ site.blob }}writeup/proof/short_proofs.tex)
+uses the count at one end to force a column $$x$$ with zeros in the first five positions.
+Working from the other end forces a row $$v$$ with zeros after position seven.
+
+Since each stage can use only earlier stages, multiplying by $$A$$ twice pushes the first
+possible nonzero entry of $$x$$ from position six to position eight. Now $$v$$ and $$A^2x$$
+have no overlap, so their dot product must be zero. Yet the order conditions give
+
+$$v A^2 x = -\int_0^1 \big[t(1-t)(t-\xi)(t-\xi')\big]^2\,dt < 0,$$
+
+where $$\xi$$ and $$\xi'$$ are two of the method’s nodes. The contradiction rules out
+twelve stages. With thirteen there is room for the two sides to overlap, and Moenius’s
+method shows that thirteen suffice.
+
+The same count [simplified proofs at lower orders too]({{ '/lower-bounds/' | relative_url }}).
+At order 9, though, one feature of the original proof survived the simplification. Of the
+486 equations, the agents used only the 256 needed for linear systems $$y'=M(t)y$$.
+Even a method designed solely for those simpler problems would need all thirteen stages.
+How far would the agreement last?
+
+The first test in [Ketcheson’s plan for December 7]({{ site.blob }}realization/PLAN.md)
+was order 10. By midmorning the linear conditions alone had recovered Zhang’s bounds
+at orders 10 and 11.
+By evening they required at least 19 stages at order 12 and 22 at order 13. To settle those
+two orders, the agents still needed methods that achieved those counts on nonlinear problems.
+
+## Moenius’s idea for doubling the order
+
+By 11:13 that night the agents had proved a
+[joining theorem]({{ site.repo }}/blob/a73889f08f197a26f18c9d82c2200488b912e517/realization/quadratic/construct/NOTES.md?plain=1#L67-L84).
+Three days earlier they had been solving for five columns of a particular order-11 method.
+Now they could design two blocks of stages independently and join them at any order,
+provided each block could reproduce the required polynomials. There was one catch.
+The theorem applied only to linear systems.
+
+<details class="math-note" markdown="1">
+<summary>How the proofs and constructions unfolded on December 7</summary>
+
+Times in the [project record]({{ site.blob }}figures/history/SOURCES.md) are local to KAUST.
 
 | December 7 | Results recorded by Ketcheson’s team |
 |---|---|
 | 08:39 | The linear conditions alone [require 15 stages at order 10]({{ site.blob }}realization/cat10_theory/NOTES.md). |
-| 16:15 | They require [at least 19 at order 12]({{ site.blob }}realization/order12/README.md), matching Zhang’s bound for general problems. |
+| 09:56 | A [bound for orders 11 and above]({{ site.blob }}realization/order11/PROOF.md) gives 17 stages at order 11. |
+| 16:15 | The linear conditions require [at least 19 stages at order 12]({{ site.blob }}realization/order12/README.md), matching Zhang’s bound for general problems. |
 | 20:13 | The [new count]({{ site.blob }}realization/growth/PROOF.md) gives at least 22 stages at order 13 and 24 at order 14. |
 | 21:11 | A [lower bound]({{ site.blob }}realization/superlinear/PROOF.md) grows like $$p^{3/2}$$ with the order $$p$$. |
 | 22:40 | A [construction for linear systems]({{ site.blob }}realization/quadratic/lower/NOTES.md) achieves the same growth rate. |
+| 23:13 | A [general joining theorem]({{ site.repo }}/blob/a73889f08f197a26f18c9d82c2200488b912e517/realization/quadratic/construct/NOTES.md?plain=1#L67-L84) shows how to build two blocks of stages separately and fit them together for linear problems. |
 
-## When the pieces cannot fit
+</details>
 
-One measure of the change is what happened to the order-9 proof. Ketcheson’s team had used
-[computer algebra on twelve polynomial systems]({{ site.blob }}analysis/proof/CHECK_A.md).
-With Verner’s approach and Zhang’s count, the decisive step over the real numbers came down to
-**one row, one column and the sign of an integral**.
+In that setting, the agents had proved that the minimum stage count grows like
+$$p^{3/2}$$ with the order $$p$$. Could the extra conditions for nonlinear problems force
+it to grow faster? At 11:29 p.m. Ketcheson put that question to the agents and sent Claude a
+[preprint by Moenius](https://doi.org/10.5281/zenodo.24887326)
+to compare the lower bounds.
 
-Suppose twelve stages suffice. The [short proof]({{ site.blob }}writeup/proof/short_proofs.tex)
-shows that the count is so tight that it forces a column $$x$$ with zeros in the first five positions.
-Working from the other end forces a row $$v$$ with zeros after position seven.
+Five minutes later Claude reported that, for the second time in a week, the answer was
+already public. **Moenius had proved the same growth rate for general nonlinear problems
+the day before.** He had directed Codex and Claude agents to develop the arguments
+and other agents to review them independently. Working with different inputs and outputs, Moenius had even proved
+[essentially the same joining rule]({{ site.blob }}realization/nonlinear/COMPARISON.md)
+as Ketcheson’s agents.
 
-Each stage can use only earlier stages. So multiplying by the stage matrix $$A$$ twice pushes the
-first possible nonzero entry of $$x$$ from position six to position eight. Now $$v$$ and $$A^2x$$
-have no overlap. Their product must be zero. Yet the very same order conditions give
+Moenius saw how to put a linear method to work on a nonlinear equation. Suppose the first
+stages have traced an approximate solution through the step. At any point on that curve,
+compare its slope with the slope the differential equation prescribes. The discrepancy
+drives an equation for the error. The error is already small, so its square is smaller still.
+Up to roughly twice the original order, the terms involving that square can be dropped.
+**What remains is a linear equation for the correction.**
 
-$$v A^2 x = -\int_0^1 \big[t(1-t)(t-\xi)(t-\xi')\big]^2\,dt < 0,$$
+That was precisely the problem Ketcheson’s team had spent the day learning to solve.
+By 12:57 a.m. on December 8 the agents had [combined their construction with Moenius’s]({{ site.blob }}realization/nonlinear/PROOF.md),
+cutting the leading term in his upper bound from $$\tfrac43 p^{3/2}$$ to $$\tfrac23 p^{3/2}$$.
+Early that morning they certified methods for general nonlinear problems with [19 stages at order 12]({{ '/bounds/?p=12' | relative_url }})
+and [22 at order 13]({{ '/bounds/?p=13' | relative_url }}). Both matched the previous evening’s
+lower bounds. By lunchtime ChatGPT had [reached order 31]({{ '/history/' | relative_url }}).
 
-where $$\xi$$ and $$\xi'$$ are two of the method’s nodes. With thirteen stages the two sides can
-overlap in one more position, and the contradiction disappears. Moenius’s method shows that
-thirteen really do suffice.
+## Why order 14 took longer
+{: #the-last-stage-at-order-14 }
 
-The [same dimension count]({{ '/lower-bounds/' | relative_url }}) also gives Butcher’s bounds for orders 5,
-6 and 7, and a way to recover the key restrictions in his proof for order 8.
+How could the agents certify a method of order 31 while the minimum at order 14 was
+still unknown? Checking one construction, even one with millions of equations, can be
+much easier than ruling out every possible alternative.
 
-## Moenius’s idea for doubling the order
+<details class="math-note" id="checking-152-million-equations" markdown="1">
+<summary>How Zhang’s algorithm checked a method with 152 million equations</summary>
 
-At 11:29 p.m. on December 7, Ketcheson sent Claude a [preprint by Moenius](https://doi.org/10.5281/zenodo.24887326)
-and asked for a comparison of the lower bounds. He also asked the agents to find the growth rate for
-nonlinear problems. Five minutes later Claude reported that **Moenius had already answered that question too**.
-
-On December 6, a day before the results above, Moenius had proved that the minimum number of stages grows
-like $$p^{3/2}$$ for general nonlinear problems. Moenius directed the research, with Codex and Claude
-agents writing proofs and separate agents reviewing them independently.
-
-The key to [Moenius’s construction]({{ site.blob }}realization/nonlinear/COMPARISON.md) was to start
-with an approximate solution throughout a time step and write an equation for its error. The error is
-already small. Terms quadratic in the error are so much smaller that a *linear* correction can roughly
-double the order, even when the original equation is nonlinear.
-
-That gave Ketcheson’s agents a use for the linear methods they had just found. By 12:57 a.m. on December 8,
-they had [combined the two constructions]({{ site.blob }}realization/nonlinear/PROOF.md), halving the
-leading coefficient in the upper bound from $$4/3$$ to $$2/3$$. By 6:09 a.m., they had proved that
-methods exist with [19 stages at order 12]({{ '/bounds/?p=12' | relative_url }}) and
-[22 at order 13]({{ '/bounds/?p=13' | relative_url }}). Both matched the lower bounds. By lunchtime, ChatGPT had reached order 31 in 116 stages.
-
-## Checking 152 million equations
-
-One [order-22 method]({{ site.blob }}cgpt/order22/README.md) shows how the three efforts came together.
-ChatGPT built it for Ketcheson using Moenius’s correction idea and two variants of a
-[26-stage construction by Zhang]({{ site.blob }}realization/moderate/explicit2/build20.py) based on
-Stepanov’s method.
+One [order-22 method]({{ site.blob }}cgpt/order22/README.md) brings all three projects together.
+ChatGPT built it for Ketcheson using Moenius’s correction and two variants of
+[Zhang’s 26-stage construction]({{ site.blob }}realization/moderate/explicit2/build20.py)
+based on Stepanov’s method. Zhang also supplied the way to check it.
 
 Order 22 has 152,524,387 equations, one for each rooted tree with at most 22 vertices.
 [Zhang’s verification algorithm](https://github.com/dzhang314/RKResearch/tree/a91c79dd9fd9d6f119698d019e304902308a5c7c/ai-generated/research/rk-filtered-exact-order-verification)
@@ -183,44 +346,55 @@ kept. The same relations then account for larger trees built from it. For this m
 [exact check]({{ site.blob }}realization/checks/tools/spancheck/logs/after_corrections/cgpt_s62_p22_exact_P22.log)
 evaluated just **1,373 candidates and kept 82**.
 
-## The last stage at order 14
+</details>
 
-By the morning of December 8, Ketcheson’s agents had also [proved the existence of a 25-stage method
-of order 14]({{ site.blob }}realization/checks/order14_nonlinear/CHECK.md). Ruling out 24 stages took
-another six days and ten rounds of exchanges between ChatGPT and Claude.
+On December 8 the agents already had [a method with 25 stages]({{ site.blob }}realization/checks/order14_nonlinear/CHECK.md)
+and a lower bound of 24. At 24 stages the rows and columns would have to fit so tightly that
+only a few patterns were possible. Ruling them all out took six days and ten rounds of
+exchanges between ChatGPT and Claude.
 
-Two Claude agents checked each step separately. Each had to rederive the argument or write its own
-program. On December 12, both flagged the same gap in ChatGPT’s argument
-([first report]({{ site.blob }}realization/checks/o14_casesplit_a/CHECK.md),
-[second report]({{ site.blob }}realization/checks/o14_casesplit_b/CHECK.md)).
-Three cases had been dismissed using a computation modulo a single prime.
-The danger is easy to see. The equation $$5x=1$$ has no solution modulo 5, yet it has the rational
-solution $$x=1/5$$. A [new argument]({{ site.blob }}realization/one_more/order14_24_ialpha_pairs/NOTES.md)
+Two Claude agents checked each step separately, each under instructions to rederive
+the argument or write its own program. On December 12 their reports
+([first check]({{ site.blob }}realization/checks/o14_casesplit_a/CHECK.md),
+[second check]({{ site.blob }}realization/checks/o14_casesplit_b/CHECK.md)) identified the same gap.
+ChatGPT had dismissed three cases on the strength of a computation modulo a single prime.
+Even the equation $$5x=1$$ shows the danger. It has no solution modulo 5, yet
+$$x=1/5$$ solves it over the rationals.
+A [new argument]({{ site.blob }}realization/one_more/order14_24_ialpha_pairs/NOTES.md)
 reduced the three cases to 422 candidates and ruled them all out.
 
-On December 14 the team recorded the conclusion. [Order 14 needs exactly 25 stages]({{ '/bounds/?p=14' | relative_url }}),
-even for linear time-dependent problems. The [lower bounds through order 13]({{ '/lower-bounds/#lean-formalization' | relative_url }})
+On December 14 the team recorded the answer. [Order 14 needs 25 stages]({{ '/bounds/?p=14' | relative_url }}),
+even for linear systems with time-dependent coefficients. **From order 9 through order 14,
+the extra conditions for nonlinear problems had never cost a single additional stage.** The [lower bounds through order 13]({{ '/lower-bounds/#lean-formalization' | relative_url }})
 have formal proofs in Lean. The [order-14 proof]({{ site.blob }}writeup/order14/sections/sec8_verification.tex)
 still awaits formalization and full review by a human expert.
 
 ## Verner’s puzzle at order 100
 {: #verners-puzzle-at-order-100 }
 
-On December 15, ChatGPT constructed a [769-stage method of order 100]({{ site.blob }}cgpt/order100/README.md)
-with rational coefficients. The two ends are easy to see. Working forwards, 380 stages give an
-approximation of order 49 throughout the step. Working backwards, a linear method supplies a
-360-stage correction based on Moenius’s idea. The two parts need values at 40 points to fit together.
-The first part already supplies 11 of them, so the join costs just 29 more evaluations.
+The next minimum is still out of reach. At [order 15]({{ '/bounds/?p=15' | relative_url }})
+a method with 28 stages exists, and 27 might suffice. Yet by December 15, just one day
+after settling order 14, ChatGPT had built [a method of order 100]({{ site.blob }}cgpt/order100/README.md)
+with rational coefficients.
 
-The connection with page 7 can be checked directly. With $$b^T$$ denoting the final weights,
-Verner’s rows are
+The two ends of Verner’s puzzle are easy to see. The first 380 stages trace an approximate
+solution of order 49 throughout the step. Working backwards from the desired answer gives
+a 360-stage linear method for Moenius’s correction. To join the two blocks, the correction
+needs evaluations at 40 points on the approximate solution. The first block already
+supplies 11 of them. That leaves 29 more evaluations, for a total of **380 + 29 + 360 = 769
+stages**.
 
-$$L^1=b^T,\qquad L^2=b^T A,\qquad L^3=b^T A^2,\qquad \ldots$$
+That brings the [bounds at order 100]({{ '/bounds/?p=100' | relative_url }}) much closer
+together. At least 351 stages are necessary, and 769 suffice. The exact minimum remains
+open. The new method’s cancellations are too delicate for everyday numerical work.
+Some coefficients exceed $$10^{1057}$$ in magnitude, and
+[rounding them to 185 significant digits]({{ site.blob }}search/solutions/s769_p100_README.md)
+left a method of order 2.
 
-The [code that joins the two parts]({{ site.blob }}cgpt/order100/construct.py#L404-L409) uses the
-same repeated integrals as Verner. Computing the rows from the finished method reveals that
-**the same 369 columns are zero in every one of the first 51 rows**. Those stages help build the initial
-approximation even though their weights cancel out of all 51 rows.
+To see the connection with Auckland, look at [the code that joins the two blocks]({{ site.blob }}cgpt/order100/construct.py#L404-L409).
+It uses the repeated integrals from page 7. Compute Verner’s rows from the finished method,
+just as for [Stepanov’s order-10 example](#stepanovs-construction), and the same blank
+rectangle appears. This time it spans **369 columns and 51 rows**.
 
 <figure>
   <img src="{{ '/assets/figures/verner.svg' | relative_url }}" alt="Rows of weights in the order-100 method. Stages 2 through 370 have zero weight in rows 1 through 51. In row 52, 251 of those stages acquire nonzero weights.">
@@ -288,14 +462,11 @@ For any vector supported on stages 2 through 370, take $$P=0$$ and both terms in
 
 </details>
 
-The [history animation]({{ '/history/' | relative_url }}) shows how suddenly the pace changed
-after December 7. The agents used Verner’s technique in two different ways. Paired with Zhang’s
-count, it shortened proofs of impossibility. Paired with Moenius’s correction, it helped them
-construct methods all the way to order 100.
+Would the agents have got here from Stepanov’s paper alone? The record can’t settle
+that. But there is a clue in the question they asked on December 7. Verner’s notes seem
+to have helped them see that they could **prescribe what the two ends had to do and
+ask how much freedom that left in the middle**.
 
-Order 100 is an existence result. Some coefficients exceed $$10^{1057}$$ in magnitude.
-[Rounding them to 185 significant digits]({{ site.blob }}search/solutions/s769_p100_README.md)
-left a method of order 2.
-
-Meanwhile, [at order 15]({{ '/bounds/?p=15' | relative_url }}), a single stage still separates the bounds.
-A method with 28 stages exists. Can 27 suffice?
+At order 9, with twelve stages, the two ends left no room for a solution. At order 100,
+nearly half the stages help build the approximation without appearing in any of the
+first 51 rows. That is the space Verner knew how to leave blank.

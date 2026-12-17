@@ -20,6 +20,8 @@ branch, folder `/docs`, with GitHub's own Jekyll build (no workflow). This file 
 | `assets/figures/`, `assets/structure/`, `assets/history/` | copies from `figures/` and site-specific SVGs drawn by the scripts below |
 | `tools/build_data.py` | writes `_data/bounds.json`, `assets/data/bounds.csv` and the copies |
 | `tools/draw_caterpillars.py` | draws `assets/figures/caterpillars.svg` (page Lower bounds) |
+| `tools/draw_progress.py` | draws `assets/figures/progress.svg` (AI & discovery) from the project log and proof commits for the 72 hours on either side of December 7 at 06:48 |
+| `tools/draw_stepanov.py` | verifies the five zero columns and grouped Lobatto weights in exact arithmetic and draws `assets/figures/stepanov.svg` (AI & discovery) |
 | `tools/draw_verner.py` | draws `assets/figures/verner.svg` (AI & discovery) from the verified order-100 tableau modulo 1,000,003. See the script for the replay commands. |
 | `tools/method_metrics.py` | computes coefficient sizes, node ranges and principal error norms for the six methods compared at orders 12–14 |
 | `tools/draw_before_after.py` | draws `assets/figures/before_after.svg` (home page) from the dated record in `figures/history/`; stops if its current state differs from `_data/bounds.json` |
