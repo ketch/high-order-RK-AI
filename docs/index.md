@@ -1,7 +1,9 @@
 ---
 layout: default
-title: "How many stages does a Runge–Kutta method need?"
+title: "Construction of Runge–Kutta methods with the fewest possible stages"
 ---
+
+<h1>How many stages does a Runge–Kutta method need?</h1>
 
 <p class="lead">For more than forty years, the minimum number of stages required by an explicit Runge–Kutta method
 was known only through order eight. In November and December 2026, a series of AI-assisted discoveries extended this
@@ -17,6 +19,13 @@ the minimum number of stages grows as \(\Theta(p^{3/2})\), and that methods of o
 
 <p class="cta"><a class="button" href="{{ '/bounds/' | relative_url }}">Explore the bounds</a>
 <span class="muted small">the source of every point, orders up to 100, and diagonally implicit methods</span></p>
+
+<figure>
+  <img src="{{ '/assets/figures/before_after.svg' | relative_url }}" alt="Two charts of the number of stages of explicit Runge–Kutta methods of orders 1 to 20. Before November 2026 the minimum was known up to order 8, and at order 20 the bounds were 24 and 135 stages. Now the minimum is known up to order 14, and at order 20 the bounds are 42 and 47 stages.">
+  <figcaption>What changed: the lower bounds and the best methods known at orders 1 to 20 just before November 2026
+  (left) and now (right), on the same scale. The values at order 20 are written at the right end of each chart.
+  The dates of all results are in the <a href="{{ '/history/' | relative_url }}">history animation</a>.</figcaption>
+</figure>
 
 <p>The construction of high-order explicit Runge–Kutta methods with as few stages as possible is a notoriously
 difficult problem. An explicit Runge–Kutta method of order \(p\) has to satisfy one polynomial equation for every
