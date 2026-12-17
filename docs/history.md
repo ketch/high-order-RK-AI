@@ -22,10 +22,14 @@ description: How the bounds on the number of stages of explicit Runge–Kutta me
 | 1901 | Kutta: methods of order 4 with 4 stages. No method of order \\(p\\) has fewer than \\(p\\) stages. |
 | 1964–1965 | Butcher: order 5 needs 6 stages, order 7 needs 9; at least \\(p+1\\) stages for \\(p \ge 5\\) and \\(p+2\\) for \\(p \ge 7\\). |
 | 1970 | Curtis: a method of order 8 with 11 stages. |
-| 1975–2012 | Methods of order 10 with 18 stages (Curtis, 1975) and 17 stages (Hairer, 1978; later Ono, Feagin); Feagin's methods of orders 12 and 14 with 25 and 35 stages. |
+| 1975 | Curtis: a method of order 10 with 18 stages. |
+| 1978 | Hairer: a method of order 10 with 17 stages (later also Ono, 2003, and Feagin, 2007). |
 | 1985 | Butcher: order 8 needs 11 stages. |
+| 2006 | Ono: a method of order 12 with 25 stages (Feagin, 2012, gave another). |
 | 2009 | Khashin: a 13-stage method of order 9 (numerical). |
-| 2024–2025 | Zhang: a 16-stage method of order 10 by numerical search; Stepanov: 15 stages at order 10, derived analytically. |
+| 2009 or 2012 | Feagin: a method of order 14 with 35 stages (cited both as Numer. Algorithms, 2009, and as Neural Parallel Sci. Comput. 20, 2012). |
+| 2019 | Zhang: a 16-stage method of order 10, found by numerical search (arXiv 2019; Numer. Algorithms, 2024). |
+| 2025 | Stepanov: a 15-stage method of order 10, derived analytically. |
 | 2026 | Moenius: exact 13-stage method of order 9; the number of stages grows like \\(p^{3/2}\\). Zhang: 17 stages at order 11, with a Lean proof. |
 | December 2026 | high-order-RK-AI: exact minimum at orders 12, 13 and 14 (19, 22, 25 stages); methods with existence proved at every order up to 41, and rational methods of orders 50, 60 and 100; lower bounds at every order. |
 
