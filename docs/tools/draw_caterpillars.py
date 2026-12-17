@@ -1,6 +1,6 @@
 """Draws assets/figures/caterpillars.svg, the figure of rooted caterpillars on the page Lower bounds.
 
-A rooted tree is a caterpillar if every vertex has at most one child that is not a leaf. Below each tree: its elementary differential. The examples are built from
+A rooted tree is a caterpillar if every vertex has at most one child that is not a leaf. Below each tree: its order condition and its elementary differential. The examples are built from
 their words w (the condition b^T w(A, C) 1): reading w from the left, starting at the root, C attaches a leaf to the
 current vertex and A attaches a child and moves to it. Run from the repository root: python3 docs/tools/draw_caterpillars.py
 """
@@ -58,6 +58,18 @@ def F(t):
     args = sorted((F(c) for c in t), key=lambda a: (len(a), a))
     d = "f" + {1: "′", 2: "″", 3: "‴"}.get(len(t), f"⁽{sup(len(t))}⁾")
     return d + args[0] if len(args) == 1 else d + "(" + ",\u2009".join(args) + ")"
+
+
+def gamma(t):
+    """Density of the tree: gamma(leaf) = 1, gamma(t) = (number of vertices of t) * product of gamma(children)."""
+    g = 1
+    for c in t:
+        g *= gamma(c)
+    return nverts(t) * g
+
+
+def nverts(t):
+    return 1 + sum(nverts(c) for c in t)
 
 
 def sup(n):
@@ -126,8 +138,10 @@ def main():
         cx = panel / 2 + i * panel
         t = from_word(w)
         parts.append(tree_svg(t, cx, row1))
-        parts.append(f'<text x="{cx}" y="{row1 + 30}" font-size="15" text-anchor="middle" fill="{INK}">'
-                     f'w = {compact(w)}</text>')
+        # Order condition b^T w(A, C) 1 = 1/gamma(t).
+        parts.append(f'<text x="{cx}" y="{row1 + 30}" font-size="17" text-anchor="middle" fill="{INK}" {MATH}>'
+                     f'b<tspan font-size="12" dy="-7">T</tspan><tspan dy="7">{compact(w)}</tspan>'
+                     f'<tspan font-weight="700">1</tspan> = 1/{gamma(t)}</text>')
         parts.append(f'<text x="{cx}" y="{row1 + 52}" font-size="17" text-anchor="middle" fill="{INK}" {MATH}>'
                      f'{F(t)}</text>')
     for i, t in enumerate(non):
