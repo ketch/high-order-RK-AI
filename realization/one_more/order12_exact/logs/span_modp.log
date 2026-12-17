@@ -1,0 +1,39 @@
+auto: using the prime 1000000271
+s19_p12_exact_c8half.txt: s = 19, explicit, layout algebra, tower t, w, s, r, entries in the tower algebra over Q in t, w, s, r (degrees 12, 2, 2, 2)
+[M] all rooted-tree conditions through order 12 hold over F_1000000271 (variables -> (72081140, 257698687, 302576864, 367747715)) (168 candidates evaluated, 29 retained)
+[M] all rooted-tree conditions through order 12 hold over F_1000000271 (variables -> (72081140, 257698687, 302576864, 632252556)) (168 candidates evaluated, 29 retained)
+[M] all rooted-tree conditions through order 12 hold over F_1000000271 (variables -> (72081140, 742301584, 302576864, 367747715)) (168 candidates evaluated, 29 retained)
+[M] all rooted-tree conditions through order 12 hold over F_1000000271 (variables -> (72081140, 742301584, 302576864, 632252556)) (168 candidates evaluated, 29 retained)
+time 0.25 s, peak memory 162 MB
+EXIT12 0
+auto: using the prime 1000000271
+s19_p12_exact_c8half.txt: s = 19, explicit, layout algebra, tower t, w, s, r, entries in the tower algebra over Q in t, w, s, r (degrees 12, 2, 2, 2)
+[M] first failure at order 13 over F_1000000271 (variables -> (72081140, 257698687, 302576864, 367747715)): tree [[[*]],[[*]],[[*]],[[*]]] (order 13, gamma 16848), b.u(t) - 1/gamma(t) = 81525464 (169 candidates evaluated)
+[M] first failure at order 13 over F_1000000271 (variables -> (72081140, 257698687, 302576864, 632252556)): tree [[[*]],[[*]],[[*]],[[*]]] (order 13, gamma 16848), b.u(t) - 1/gamma(t) = 81525464 (169 candidates evaluated)
+[M] first failure at order 13 over F_1000000271 (variables -> (72081140, 742301584, 302576864, 367747715)): tree [[[*]],[[*]],[[*]],[[*]]] (order 13, gamma 16848), b.u(t) - 1/gamma(t) = 81525464 (169 candidates evaluated)
+[M] first failure at order 13 over F_1000000271 (variables -> (72081140, 742301584, 302576864, 632252556)): tree [[[*]],[[*]],[[*]],[[*]]] (order 13, gamma 16848), b.u(t) - 1/gamma(t) = 81525464 (169 candidates evaluated)
+time 0.25 s, peak memory 162 MB
+EXIT13 1
+	Command being timed: "bash -c python3 spancheck/spancheck.py s19_p12_exact_c8half.txt 12 auto; echo EXIT12 $?; python3 spancheck/spancheck.py s19_p12_exact_c8half.txt 13 auto; echo EXIT13 $?"
+	User time (seconds): 18.54
+	System time (seconds): 0.33
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 166116
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 137529
+	Voluntary context switches: 5
+	Involuntary context switches: 29
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

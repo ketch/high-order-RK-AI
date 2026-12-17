@@ -88,3 +88,4 @@ Read this first after a context reset, then `GENERAL_PLAN.md` and `COMMON.md` in
   η_s ≠ 0 and caterpillar order exactly e+e'+2 [X]. Remark: the Lean lemmas assume both parts are normalized tableaux
   (CONSTRUCT does not need this). GENERAL_PLAN §7–9 updated. Prose outside `notes/gen` that still calls the joining
   lemmas unproved: `lean/README.md` (lines 11, 16), FINDINGS 273 — reported to the realization supervisor.
+* Round 3 committed and pushed by the realization supervisor as 3e1d0950 (FINDINGS 274, pointer in 273, lean/README.md and stage_bounds.md updated). RKGen work finished. On hold: start nothing new until a new user decision is passed on. Keep `~/rk_short_base`, `~/rk_short_main`.
