@@ -18,14 +18,19 @@ three sources:
 - M. Moenius: a 13-stage method of order 9 with exact coefficients
   ([doi:10.5281/zenodo.23874041](https://doi.org/10.5281/zenodo.23874041)), and the theorem that the number of
   stages grows like \\(p^{3/2}\\) ([doi:10.5281/zenodo.24887326](https://doi.org/10.5281/zenodo.24887326)).
-- D. K. Zhang: [RKResearch](https://github.com/dzhang314/RKResearch), including a 17-stage method of order 11 with a
-  Lean proof, and [RungeKuttaToolKit.jl](https://github.com/dzhang314/RungeKuttaToolKit.jl) for evaluating order
+- D. K. Zhang: [RKResearch](https://github.com/dzhang314/RKResearch), including the lower bounds that settled
+  orders 9 and 10 and Lean proofs that 17 stages are necessary and sufficient at order 11, and
+  [RungeKuttaToolKit.jl](https://github.com/dzhang314/RungeKuttaToolKit.jl) for evaluating order
   conditions.
 - high-order-RK-AI ([github.com/ketch/high-order-RK-AI]({{ site.repo }})): most of the other results from 2026 on
   this site. They were obtained with AI agents (mainly Claude, with some proofs and constructions by ChatGPT),
-  directed by David I. Ketcheson. Most were checked by separate agents, and not all of them have been read by a
-  person. Each "details" link on this site leads to the record of the result in that repository, which names the
-  files with the proof and the coefficients and says how the result was checked.
+  directed by David I. Ketcheson. Most results were checked by separate agents, and not all of them have been read by a
+  person. Numbered links lead to the corresponding research log entries, which give the proof, coefficient
+  files and checks for each result.
+
+[AI & discovery]({{ '/ai/' | relative_url }}) tells how Moenius, Zhang and Ketcheson built on one another’s
+work with AI agents, and how Jim Verner’s approach to constructing methods also led to shorter proofs of
+lower bounds.
 
 ## How to cite
 

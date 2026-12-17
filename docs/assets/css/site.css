@@ -79,6 +79,12 @@ figure a img { cursor: pointer; }
 }
 .note p:last-child { margin-bottom: 0; }
 
+.math-note { background: var(--surface); margin-bottom: 0.75rem; padding: 0.7rem 1rem; }
+.math-note summary { cursor: pointer; color: var(--link); font-weight: 600; }
+.math-note[open] summary { margin-bottom: 0.75rem; }
+.math-note p:last-child { margin-bottom: 0; }
+.math-note + p { margin-top: 1.25rem; }
+
 /* Tables scroll sideways on narrow screens. */
 .table-wrap { overflow-x: auto; margin: 0 0 1.2rem; }
 main > table { display: block; overflow-x: auto; max-width: 100%; margin-bottom: 1.2rem; }
@@ -209,3 +215,6 @@ mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
   .viz-detail dt { margin-top: 0.45rem; font-size: 0.88rem; }
 }
 .viz-note { font-size: 0.92rem; color: var(--text-secondary); margin: 0.4rem 0 0; }
+
+/* Longer lists of lower-bound proofs in the chart and tables. */
+.finding-list { display: flex; flex-wrap: wrap; gap: 0.1rem 1rem; margin-top: 0.2rem; }

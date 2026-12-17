@@ -33,7 +33,7 @@ import stage_bounds as sb  # noqa: E402
 from order_conditions import count  # noqa: E402
 
 AS_OF = "2026-12-17"
-LAST_FINDINGS = 269
+LAST_FINDINGS = 271
 
 # ---------------------------------------------------------------------------------------------------------------
 # Hand-written: who found each bound, which FINDINGS items record it, and where the files are.
@@ -126,10 +126,10 @@ SOURCES_LOW = {
     5: ("J. C. Butcher (1964, 1965).", []), 6: ("J. C. Butcher (1964, 1965).", []), 7: ("J. C. Butcher (1965).", []),
     8: ("J. C. Butcher (1985).", []),
     9: ("From the conditions for linear problems; also proved in Lean (high-order-RK-AI, 2026).", [40]),
-    10: ("From the conditions for linear problems (high-order-RK-AI, 2026).", [37, 43]),
+    10: ("From the conditions for linear problems (high-order-RK-AI, 2026).", [41, 43]),
     11: ("From the conditions for linear problems (high-order-RK-AI, 2026).", [42]),
-    12: ("From the conditions for linear problems (high-order-RK-AI, 2026).", [46, 63]),
-    13: ("From the conditions for linear problems (high-order-RK-AI, 2026).", [48, 60]),
+    12: ("From the conditions for linear problems (high-order-RK-AI, 2026).", [46]),
+    13: ("From the conditions for linear problems (high-order-RK-AI, 2026).", [49]),
     14: ("No 24-stage method, even for linear problems; computer-assisted proof (high-order-RK-AI, 2026).",
          [265, 266]),
     16: ("A separate proof excludes 29 stages (high-order-RK-AI, 2026).", [151]),

@@ -59,7 +59,7 @@ The number of stages grows like $$p^{3/2}$$. This is a theorem of M. Moenius
 ([doi:10.5281/zenodo.24887326](https://doi.org/10.5281/zenodo.24887326)). The best bounds for every order known now
 are the following. For every $$p \ge 3$$ an explicit method with rational coefficients and at most
 $$\lfloor \tfrac23 p^{3/2} + 3p \rfloor$$ stages exists (high-order-RK-AI, 2026, with ideas of Moenius;
-FINDINGS 55). In the other direction, at least $$\tfrac23 (q-3)^{3/2} - q/2$$ stages are needed, with
+FINDINGS 55, 268). In the other direction, at least $$\tfrac23 (q-3)^{3/2} - q/2$$ stages are needed, with
 $$q = \lfloor p/2 \rfloor$$ (high-order-RK-AI, 2026; FINDINGS 50); the bounds in the table are at least as large at
 every order.
 
@@ -86,5 +86,5 @@ methods with at most $$p^2/8 + 15p/8$$ stages exist for $$p \ge 3$$ (high-order-
 
 ## Sources
 
-Each "details" link leads to the record of the result in the repository, which names the files with the proof and
-the coefficients. The history of the bounds at each order is in [`stage_bounds.md`]({{ site.blob }}stage_bounds.md).
+Numbered links point to the project’s research log, where each entry lists the relevant proofs, coefficient
+files and checks. The history of the bounds at each order is in [`stage_bounds.md`]({{ site.blob }}stage_bounds.md).

@@ -42,23 +42,30 @@ So these methods do not reach their order with accurate stages. They arrange the
 
 ![Number of stages above the bound of the middle cut, split into columns, rows and the rest, with the best lower bound known]({{ '/assets/structure/f06_excess.svg' | relative_url }})
 
-**What is shown.** Put $$k=\lfloor p/2\rfloor$$. The stages can be counted as
+**What is shown.** Put $$k=\lfloor p/2\rfloor$$. For the methods shown, the stage count splits as
 
 $$s=(k+1)+\dim F_k+\dim\hat F_{p-1-k}+\varepsilon+r ,$$
 
-where $$\varepsilon$$ is 1 for odd $$p$$ and 0 for even $$p$$, and $$r\ge0$$ is the number of stages that this count does not explain. With $$r=0$$ and both dimensions at their simplest proven minimum ($$\dim F_k\ge\max(k-1,2k-5)$$), the sum is a lower bound on $$s$$, which we call the bound of the middle cut. The height of a bar is the number of stages of the best known method minus this bound. It has three parts:
-- Blue: $$\dim F_k$$ above $$\max(k-1,2k-5)$$.
-- Orange: $$\dim\hat F_{p-1-k}$$ above the same minimum.
-- Gray: $$r$$.
+where $$\varepsilon$$ is 1 for odd $$p$$ and 0 for even $$p$$, and $$r\ge0$$ is the number of stages that this count does not explain. The *middle-cut bound* sets $$r=0$$ and replaces each dimension by its lower bound $$d(j)$$,
+with $$j=k$$ for the columns and $$j=p-1-k$$ for the rows.
+
+- For explicit methods, $$d(j)=\max(0,j-1,2j-5)$$.
+- For DIRK methods, $$d(j)=\max(0,j-2,2j-7)$$. This is the explicit bound evaluated at $$j-1$$.
+  A nonzero diagonal entry in $$A$$ can delay the first nonzero defect from degree 2 to degree 3
+  (see [Lemmas 4 and E in the DIRK proof]({{ site.blob }}realization/dirk/lower/NOTES.md)).
+
+Each bar shows the stages above this bound. Blue gives $$\dim F_k-d(k)$$,
+orange gives $$\dim\hat F_{p-1-k}-d(p-1-k)$$, and gray gives $$r$$.
 
 For explicit methods of orders 8 to 10, 14 and from order 16 on, better lower bounds were proved by other arguments, which do not give a minimum for each of the two dimensions. The black line marks the best lower bound known. The stages below the line are needed; the stages above it are the ones that might be saved by better methods.
 
 **What to see.**
 - At orders 8, 9 and 10 the methods have one stage more than the bound of the middle cut, in the columns, and the theorems for these orders (see the page [Lower bounds]({{ '/lower-bounds/' | relative_url }})) show that this stage is needed. At orders 11 to 13 the explicit methods have exactly as many stages as the bound of the middle cut, so they have the fewest stages possible. At order 14 the method again has one stage more, and a separate, computer-assisted proof shows that this stage is needed.
 - At orders 14 to 16 the stages above the bound of the cut are only in the columns. From order 17 on they are in both columns and rows, but in general not in equal parts: the split is 7 to 1 at order 20, 20 to 19 at order 31 and 24 to 26 at order 33.
-- The lower panel shows DIRK methods of order $$p+2$$ below explicit methods of order $$p$$. For DIRK methods the bound of the middle cut is the best lower bound known. The number of stages above it is the same as for the explicit methods for $$p=12$$ to 17. For $$p=18$$, 19 and 20 the DIRK methods have one stage fewer above it.
+- The lower panel places DIRK order $$p+2$$ below explicit order $$p$$. Increasing the order by two raises both dimension indices by one, exactly offsetting the shift in $$d$$. For example, at explicit order 12 and DIRK order 14 the dimension bounds are 7 for the columns and 5 for the rows. The $$k+1$$ term increases from 7 to 8, so the stage bound increases from 19 to 20.
+- For the DIRK orders shown, the middle-cut bound is the best lower bound known. The number of stages above it is the same as for the explicit methods for $$p=12$$ to 17. For $$p=18$$, 19 and 20 the DIRK methods have one stage fewer above it.
 
-**Status.** The bound of the middle cut, the better lower bounds and the formula are proved (high-order-RK-AI, 2026; not peer reviewed; at order 14 with a computer-assisted case analysis). The split belongs to these particular methods; other methods with the same number of stages could have another one. The agreement between explicit and DIRK methods is an observation about the best methods known now.
+**Status.** The lower bounds are proved (high-order-RK-AI, 2026, not peer reviewed). The proof for explicit order 14 uses a computer-assisted case analysis. The split belongs to these particular methods; other methods with the same number of stages could have another one. The agreement between explicit and DIRK methods is an observation about the best methods known now.
 
 ## 3. Equal nodes near both ends
 
@@ -72,9 +79,19 @@ For explicit methods of orders 8 to 10, 14 and from order 16 on, better lower bo
 - Many other pairs repeat from one method to the next. Some of them are there because the long methods contain shorter ones: the last pair of the 19-stage method of order 12, stages 15 and 16, appears again in the method of order 23, and the pairs of the 39-stage method of order 18 appear again at orders 32 and 33.
 - In the methods with more than 96 stages, the middle stages are left out of the figure; none of them has the same node as another stage.
 
-**Why.** $$\dim F_4$$ is at least 3. A lemma ("Opening", high-order-RK-AI, 2026) shows for $$p\ge8$$ that if $$\dim F_j$$ has its smallest value $$j-1$$ for $$j\le4$$, then $$c_4=c_5$$. The first stages then begin like the classical four-stage methods of order 4. The four exceptions have $$\dim F_4=4$$; all other methods shown have $$\dim F_4=3$$.
+**What is proved.** The opening lemma (high-order-RK-AI, 2026) assumes a *minimal generalized tableau*
+of order $$p\ge8$$ over a field of characteristic zero. A generalized tableau keeps $$A$$ strictly lower
+triangular and allows the word conditions for linear problems to start with any column $$\eta$$ satisfying
+$$A\eta=C\eta$$ in place of $$\mathbf 1$$.
+Minimality means having the fewest stages among all such tableaux of order $$p$$ over the same field.
+If also $$\dim F_j=j-1$$ for $$1\le j\le4$$, the lemma gives $$c_4=c_5\ne0$$. The first four stages then
+supply a quadrature formula exact through degree 3 from 0 to $$c_4$$.
 
-**Status.** At the start, equality is proved under the condition of the lemma. At the end it is observed. The same lemma would apply to the reflected method if $$bA=b(I-C)$$, but this condition has not been tested for all methods shown.
+**What is observed.** The four exceptions have $$\dim F_4=4$$. All other methods shown have $$\dim F_4=3$$.
+These measurements alone cannot establish minimality. At the other end, the lemma applies by reflection
+under the same minimality assumption if $$bA=b(I-C)$$ and $$\dim\hat F_j=j-1$$ for $$1\le j\le4$$.
+The figure reports equality at this end as an observation because these hypotheses have not been checked
+for all the methods shown.
 
 ## 4. The second part uses few combinations of the first
 

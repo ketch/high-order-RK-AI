@@ -20,7 +20,7 @@ the minimum number of stages grows as \(\Theta(p^{3/2})\), and that methods of o
 <p class="cta"><a class="button" href="{{ '/bounds/' | relative_url }}">Explore the bounds</a>
 <span class="muted small">the source of every point, orders up to 100, and diagonally implicit methods</span></p>
 
-## AI-assisted research has led to previously unimaginable advances
+## Six orders in six weeks
 
 <figure>
   <img src="{{ '/assets/figures/before_after.svg' | relative_url }}" alt="Two charts of the number of stages of explicit Runge–Kutta methods of orders 1 to 40. Before November 2026 the minimum was known up to order 8, and at order 40 the bounds were 45 and 665 stages. Now the minimum is known up to order 14, and at order 40 the bounds are 106 and 180 stages.">
@@ -29,14 +29,21 @@ the minimum number of stages grows as \(\Theta(p^{3/2})\), and that methods of o
   The dates of all results are in the <a href="{{ '/history/' | relative_url }}">history animation</a>.</figcaption>
 </figure>
 
+Marlon Moenius found an exact 13-stage method of order 9. David K. Zhang proved that 12 stages were
+impossible. David I. Ketcheson learned of Zhang’s proof only after his own AI agents had found another one.
+
+Then Ketcheson shared his handwritten notes from coffee breaks with Jim Verner at ANODE 2023 in Auckland.
+In about thirty hours, the highest order his agents had reached with an exact method went from 11 to 31.
+
+[How Verner’s “jigsaw puzzle” helped the agents reach order 100]({{ '/ai/' | relative_url }}).
+
 <p>The construction of high-order explicit Runge–Kutta methods with as few stages as possible is a notoriously
 difficult problem. An explicit Runge–Kutta method of order \(p\) has to satisfy one polynomial equation for every
 rooted tree with at most \(p\) vertices: 486 equations at order 9, 53,272 at order 14, about
 \(7.8\times10^{43}\) at order 100. John Butcher proved the best lower bounds for orders up to 8, and he with
 several others (among them Verner, Hairer, Cooper, Curtis, Ono, Khashin, Feagin, Zhang, and Stepanov) provided
-methods of orders up to 14, constructed by hand or by numerical search. The advances of late 2026 were made by David
-Zhang, Marlon Moenius, and myself using AI agents. These pages show and describe the best known results at each
-order, along with some universal bounds.</p>
+methods of orders up to 14, constructed by hand or by numerical search. These pages show and describe the best
+known results at each order, along with some universal bounds.</p>
 
 <div class="note">
 <p>Results from 2026 are not yet peer reviewed. The page <a href="{{ '/about/' | relative_url }}">About</a> says

@@ -359,8 +359,8 @@
   }
 
   function findingsLinks(items) {
-    // "details" links to the record of results (window.renderDetails from findings-links.js).
-    return window.renderDetails ? window.renderDetails(items.map(String)) : document.createDocumentFragment();
+    if (window.renderFindings) return window.renderFindings(items);
+    return items.length ? "FINDINGS " + items.join(", ") : "";
   }
   function fileLinks(files) {
     const frag = document.createDocumentFragment();

@@ -286,3 +286,6 @@ Read this first after a context reset, then `PLAN.md` and `COMMON.md` in this fo
   order 9 at all [N]; the stated point is embedding 4, the only root in the interval [X]; targets not vacuous; Witness
   data equal the JSON; negative controls detected; axioms standard. **Attainment complete for orders 5–10.**
   Checker copy deleted; `~/rk_short_base`, `~/rk_short_main` kept.
+* Round 2 committed by the realization supervisor as e92b26b4 (FINDINGS 271, README lean/ row). Attainment task
+  finished. On hold: start nothing new until the realization supervisor passes on the user's next decision. Keep
+  `~/rk_short_base`, `~/rk_short_main`.

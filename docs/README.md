@@ -7,7 +7,8 @@ branch, folder `/docs`, with GitHub's own Jekyll build (no workflow). This file 
 
 | file | content |
 |---|---|
-| `_config.yml` | site settings and the navigation bar |
+| `_config.yml` | site settings (restart Jekyll after editing) |
+| `_data/nav.yml` | navigation links, reloaded by `jekyll serve` when edited |
 | `_layouts/default.html` | the one page layout (header, footer, MathJax, the sidebar of section links) |
 | `_includes/linked.html` | a source text with its DOI links (used on the page Bounds) |
 | `*.md` | the pages; math as `$$...$$` (kramdown) or `\(...\)` inside raw HTML |
@@ -15,10 +16,12 @@ branch, folder `/docs`, with GitHub's own Jekyll build (no workflow). This file 
 | `assets/data/bounds.csv` | the same bounds as CSV (linked from the chart); **generated** |
 | `assets/js/bounds-chart.js` | the interactive chart on the page Bounds (no libraries); `?p=14` (and `&class=dirk`) in the address selects and keeps an order |
 | `assets/js/toc.js` | marks the section being read in the sidebar |
-| `assets/js/findings-links.js` | shows "FINDINGS 49, 50" in the page source (and bare numbers in table columns headed "Details") as "details" links to the lines of `FINDINGS.md` |
-| `assets/figures/`, `assets/structure/`, `assets/history/` | **copies** of figures from `figures/`, made by the script below |
+| `assets/js/findings-links.js` | turns FINDINGS references in prose, tables and the chart into named, numbered links to `FINDINGS.md`. Add new descriptions in `labels` or in the number groups below it. |
+| `assets/figures/`, `assets/structure/`, `assets/history/` | copies from `figures/` and site-specific SVGs drawn by the scripts below |
 | `tools/build_data.py` | writes `_data/bounds.json`, `assets/data/bounds.csv` and the copies |
 | `tools/draw_caterpillars.py` | draws `assets/figures/caterpillars.svg` (page Lower bounds) |
+| `tools/draw_verner.py` | draws `assets/figures/verner.svg` (AI & discovery) from the verified order-100 tableau modulo 1,000,003. See the script for the replay commands. |
+| `tools/method_metrics.py` | computes coefficient sizes, node ranges and principal error norms for the six methods compared at orders 12–14 |
 | `tools/draw_before_after.py` | draws `assets/figures/before_after.svg` (home page) from the dated record in `figures/history/`; stops if its current state differs from `_data/bounds.json` |
 | `tools/build_structure.py` | writes `structure.md` from `figures/structure/README.md` (neutral wording, site links); **generated**, do not edit `structure.md` |
 
