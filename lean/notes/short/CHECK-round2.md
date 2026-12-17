@@ -1,3 +1,5 @@
+> **Correction (2026-12-17):** the attribution of `rk5` to Butcher (1964) below was not checked against a primary source; it is the tableau `erk5` of `figures/structure/rkstruct.py`, labeled 'Butcher' there. Its order is proved, so the results stand.
+
 # Independent check, round 2: statement fidelity and non-vacuity
 
 Date 2026-12-16. Checker: a fresh agent that wrote none of the code. TeX: working-tree

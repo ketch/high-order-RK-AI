@@ -3,8 +3,8 @@ import RKShort.Count
 /-!
 # Round 2 non-vacuity examples (independent checker; not imported by the library root)
 
-* Butcher's 6-stage method of order 5 (`rk5`, Butcher 1964; rational coefficients, `c = (0, 1/4,
-  1/4, 1/2, 3/4, 1)`) is a generalized tableau with `HasOrder 5`, proved here by direct computation
+* The 6-stage method of order 5 `rk5` (the tableau `erk5` in `figures/structure/rkstruct.py`, labeled 'Butcher'
+  there; attribution not checked against a primary source; rational coefficients, `c = (0, 1/4, 1/4, 1/2, 3/4, 1)`) is a generalized tableau with `HasOrder 5`, proved here by direct computation
   of all 31 word columns of length `≤ 4`. It satisfies `D(1)` (`b μ̂₁ = 0`), so it also meets the
   hypotheses of `lem:end`.
 * `eq:pair`, `lem:sep` (`finrank_E`, `finrank_Ehat`), the classical bounds of `thm:count` (attained
@@ -17,7 +17,7 @@ noncomputable section
 
 namespace RKShort.Round2Ex
 
-/-- The stage matrix of Butcher's 6-stage method of order 5. -/
+/-- The stage matrix of the 6-stage method of order 5 (`erk5` of `figures/structure/rkstruct.py`). -/
 def M5 : Matrix (Fin 6) (Fin 6) ℚ :=
   !![0, 0, 0, 0, 0, 0;
      1/4, 0, 0, 0, 0, 0;
@@ -33,7 +33,7 @@ theorem M5_strictLower : RK.StrictLower M5 := by
 /-- The weights. -/
 def b5 : Fin 6 → ℚ := ![7/90, 0, 16/45, 2/15, 16/45, 7/90]
 
-/-- Butcher's method as a generalized tableau. -/
+/-- The method as a generalized tableau. -/
 def rk5 : GTab ℚ 6 := classicalTab M5 M5_strictLower b5
 
 theorem hc5 : rk5.c = ![0, 1/4, 1/4, 1/2, 3/4, 1] := by
