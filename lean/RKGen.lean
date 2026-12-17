@@ -8,6 +8,8 @@ import RKGen.Lemma3
 import RKGen.PipeIndex
 import RKGen.Layer
 import RKGen.Pipeline
+import RKGen.JoinCore
+import RKGen.JoinOrdinary
 import RKGen.Join
 import RKGen.Series
 import RKGen.NonlinRows

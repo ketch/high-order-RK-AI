@@ -144,10 +144,10 @@ read for this plan). J. D. Lawson (1966) is not needed here.
 ## 7. Decisions after round 1 (2026-12-17)
 
 - M1 is `gL_linear_single` (caterpillar order k+1 from one pipeline system, 1 + Δ(0,k) + τ(0,k) stages, about
-  (2√2/3) k^{3/2}). **Optional, deferred until after M2 (not started):** `gL_linear_joined` (CONSTRUCT Theorem 2 plus
-  ORDINARY, about (2/3) p^{3/2} for the caterpillar conditions), estimated 1,200–1,800 more Lean lines; its ORDINARY step
-  (all z_s ≠ 0 after joining) rests on a limit sketch with no algebraic proof yet, and the main theorem does not need it.
-  The realization supervisor asks the user about it when M2 is done.
+  (2√2/3) k^{3/2}). The joined version `gL_linear_joined` (CONSTRUCT Theorem 2 plus ORDINARY, about (2/3) p^{3/2} for the
+  caterpillar conditions) was first deferred; the user approved it after M2, and it was **proved in round 3**
+  (`RKGen/JoinCore.lean`, `RKGen/JoinOrdinary.lean`; ORDINARY's limit sketch replaced by a polynomial argument, checked in
+  `CHECK-join-ordinary.md` before the proof; final check `CHECK-round3.md`).
 - Lemma 3 by the shorter route (one fixed ν(t^x) = x!·2^{x²}, root count) only if the independent check confirms that it
   proves what PROOF.md uses LOWER Lemma 3 for.
 
@@ -155,8 +155,15 @@ read for this plan). J. D. Lawson (1966) is not needed here.
 
 Proved, standard axioms only: `general_exact` (for every p ≥ 3 an explicit rational method of order p on all rooted
 trees with exactly `Ngen p` stages), `Ngen_le`, `general_bound`, `general_bound_floor`, `general_bound_field`
-(`RKGen/Main.lean`), M1 `gL_linear_single`, and `Ngen p ∈ RatStages p` for p = 3..12 by certificates. Open by decision
-(§7): the joining lemmas of `Join.lean`. About 6,600 Lean lines in `lean/RKGen/` (without the generated certificate
+(`RKGen/Main.lean`), M1 `gL_linear_single`, and `Ngen p ∈ RatStages p` for p = 3..12 by certificates. The joining lemmas of `Join.lean`,
+open at the end of round 2, were proved in round 3 (§9). About 6,600 Lean lines in `lean/RKGen/` (without the generated certificate
 data). Checks: `CHECK-round1.md`, `CHECK-round2.md`. Statement changes during the proofs (approved): R3 on
 `gL_front_first`; `(hD : D.Valid)` on `EndData.secRow_supp`, `EndData.weights_supp` (false for n = 0, which PROOF.md
 excludes).
+
+## 9. Status (2026-12-17, end of round 3)
+
+`lean/RKGen/` has no `sorry`. Proved in round 3, standard axioms only: `gL_rescale`, `gL_join` (CONSTRUCT Theorem 2),
+`gL_join_ordinary` (ORDINARY: generic scales give all η_s ≠ 0), `gL_linear_joined` (caterpillar order e+e'+2 with
+(1 + Δ(0,e) + τ(0,e)) + (1 + Δ(0,e') + e') stages). New files `JoinCore.lean` (610 lines), `JoinOrdinary.lean` (457).
+No frozen statement changed in round 3; no gap. Checks: `CHECK-join-ordinary.md` (before the proof), `CHECK-round3.md`.

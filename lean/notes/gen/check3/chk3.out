@@ -1,0 +1,39 @@
+'RKGen.gL_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKGen.gL_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKGen.gL_join_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKGen.gL_linear_joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKGen.gJ_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKGen.gK_join_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKGen.gK_beta_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKGen.general_bound_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKGen constants checked: 1651 (1348 theorems); with nonstandard axioms: 0: []
+Chk3.lean:102:8: warning: declaration uses `sorry`
+control: axioms of chk3_ctrl_sorry: [sorryAx]
+RKGen.gL_linear_joined: closure 2487; named lemmas used: [RKGen.gL_rescale,
+ RKGen.gL_join_ordinary,
+ RKGen.gK_join_ordinary,
+ RKGen.gJ_core,
+ RKGen.gL_pipeline_tri,
+ RKGen.gL_linear_system,
+ RKGen.gK_beta_ne_zero,
+ RKGen.gK_cf,
+ RKGen.gK_eta_generic]; constants of Join/JoinCore/JoinOrdinary used: 170
+RKGen.gL_join_ordinary: closure 1342; named lemmas used: [RKGen.gK_join_ordinary,
+ RKGen.gJ_core,
+ RKGen.gK_beta_ne_zero,
+ RKGen.gK_cf,
+ RKGen.gK_eta_generic]; constants of Join/JoinCore/JoinOrdinary used: 160
+RKGen.gL_join: closure 1192; named lemmas used: [RKGen.gJ_core]; constants of Join/JoinCore/JoinOrdinary used: 115
+RKGen.general_bound_floor: closure 2909; named lemmas used: [RKGen.gL_pipeline_tri,
+ RKGen.gL_linear_system]; constants of Join/JoinCore/JoinOrdinary used: 0
+RKGen.general_exact: closure 2728; named lemmas used: [RKGen.gL_pipeline_tri,
+ RKGen.gL_linear_system]; constants of Join/JoinCore/JoinOrdinary used: 0
+public theorems scanned: 106; with unused hypotheses (2):
+RKGen.Join RKGen.gL_join: [hN1, hN2]
+RKGen.Join RKGen.gL_join_ordinary: [hN1, hN2]
+[(0, 1, 1), (1, 2, 3), (2, 6, 7), (3, 8, 10), (4, 14, 16), (5, 17, 20), (6, 20, 24), (7, 28, 32)]
+[(1, 1, 5), (1, 2, 9), (1, 3, 12), (1, 4, 18), (1, 5, 22), (1, 6, 26), (2, 1, 9), (2, 2, 13), (2, 3, 16), (2, 4, 22),
+  (2, 5, 26), (2, 6, 30), (3, 1, 11), (3, 2, 15), (3, 3, 18), (3, 4, 24), (3, 5, 28), (3, 6, 32), (4, 1, 17),
+  (4, 2, 21), (4, 3, 24), (4, 4, 30), (4, 5, 34), (4, 6, 38), (5, 1, 20), (5, 2, 24), (5, 3, 27), (5, 4, 33),
+  (5, 5, 37), (5, 6, 41), (6, 1, 23), (6, 2, 27), (6, 3, 30), (6, 4, 36), (6, 5, 40), (6, 6, 44)]
+EXIT=0

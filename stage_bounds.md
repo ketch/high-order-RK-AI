@@ -78,7 +78,7 @@ source could not be accessed.
   (FINDINGS 50, `realization/superlinear/PROOF.md`). This formula is larger than the linear bounds at $p=148$ and from $p=150$ on; the count behind it, combined with that of FINDINGS 49, improves them from $p=62$ on. A longer argument improves them from $p=32$ on (FINDINGS 51,
   `realization/superlinear/step_two/NOTES.md`); together with FINDINGS 153, 160, 161 and 173 it gives 106 at order 40 and 349 at order 100 (all orders up to 100: `figures/lower_bounds.txt`). Theorem 11 of `realization/h1_lemmaIprime/` (FINDINGS 205) raises 37 orders from 46 on, to 351 at order 100.
   *The rate is optimal for linear problems:* explicit methods with about $\frac23p^{3/2}$ stages satisfy all caterpillar conditions of order $p$
-  (FINDINGS 52, 53, `realization/quadratic/`), for example 24, 61 and 184 stages at orders 12, 20 and 40. They do not have this order for nonlinear problems, so the upper bounds in the table above are not affected.
+  (FINDINGS 52, 53, `realization/quadratic/`; the joining construction with the refinement of FINDINGS 268 is proved in Lean 4, FINDINGS 274), for example 24, 61 and 184 stages at orders 12, 20 and 40. They do not have this order for nonlinear problems, so the upper bounds in the table above are not affected.
   *For linear problems, order 12 needs exactly 19 stages and order 13 exactly 22*, and order 14 exactly 25 (FINDINGS 60, 63, 265; existence proved with interval arithmetic).
   *Nonlinear problems have the same rate:* M. Moenius (doi:10.5281/zenodo.24887326, 2026-12-06; checked here, not peer reviewed) proves the lower bound with the same leading
   constant, one day before ours, and constructs methods of order $p$ with $\frac43p^{3/2}+O(p^{5/4})$ stages (FINDINGS 54).

@@ -1,0 +1,21 @@
+Positive cases: first system = pipeline with free stages at triangular fronts (gL_pipeline_tri),
+second = pipeline with a free stage at every front (gL_linear_system), blueprint choice of null rows.
+pipe e=1, e'=1: N1=2 (e=1), N2=3 (e'=1), order 4 holds exactly (16 of the 16 words of length 4 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 3 stages; eta_s == 0 at original stages []; unit columns in F_e' (or forced zeros): []
+pipe e=1, e'=2: N1=2 (e=1), N2=7 (e'=2), order 5 holds exactly (32 of the 32 words of length 5 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 7 stages; eta_s == 0 at original stages []; unit columns in F_e' (or forced zeros): []
+pipe e=2, e'=1: N1=6 (e=2), N2=3 (e'=1), order 5 holds exactly (32 of the 32 words of length 5 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 3 stages; eta_s == 0 at original stages []; unit columns in F_e' (or forced zeros): []
+pipe e=2, e'=2: N1=6 (e=2), N2=7 (e'=2), order 6 holds exactly (64 of the 64 words of length 6 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 7 stages; eta_s == 0 at original stages []; unit columns in F_e' (or forced zeros): []
+pipe e=2, e'=3: N1=6 (e=2), N2=10 (e'=3), order 7 holds exactly (128 of the 128 words of length 7 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 10 stages; eta_s == 0 at original stages []; unit columns in F_e' (or forced zeros): []
+pipe e=3, e'=2: N1=8 (e=3), N2=7 (e'=2), order 7 holds exactly (128 of the 128 words of length 7 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 7 stages; eta_s == 0 at original stages []; unit columns in F_e' (or forced zeros): []
+pipe e=3, e'=3: N1=8 (e=3), N2=10 (e'=3), order 8 holds exactly (256 of the 256 words of length 8 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 10 stages; eta_s == 0 at original stages []; unit columns in F_e' (or forced zeros): []
+pipe e=4, e'=2: N1=14 (e=4), N2=7 (e'=2), order 8 holds exactly (256 of the 256 words of length 8 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 7 stages; eta_s == 0 at original stages []; unit columns in F_e' (or forced zeros): []
+Euler e=2, e'=2: N1=4 (e=2), N2=4 (e'=2), order 6 holds exactly (64 of the 64 words of length 6 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 4 stages; eta_s == 0 at original stages []; unit columns in F_e' (or forced zeros): []
+Euler e=3, e'=3: N1=7 (e=3), N2=7 (e'=3), order 8 holds exactly (256 of the 256 words of length 8 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 7 stages; eta_s == 0 at original stages []; unit columns in F_e' (or forced zeros): []
+Negative control (i): second system with one random stage appended. The new unit column lies in F_e'
+when the old columns w(A,C)1, |w| <= e', are dependent (more distinct words, 2^e', than stages).
+Euler+1 e=1, e'=3: N1=2 (e=1), N2=8 (e'=3), order 6 holds exactly (64 of the 64 words of length 6 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 8 stages; eta_s == 0 at original stages [7]; unit columns in F_e' (or forced zeros): [7]
+Euler+1 e=2, e'=3: N1=6 (e=2), N2=8 (e'=3), order 7 holds exactly (128 of the 128 words of length 7 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 8 stages; eta_s == 0 at original stages [7]; unit columns in F_e' (or forced zeros): [7]
+pipe-none+1 e=1, e'=4: N1=2 (e=1), N2=13 (e'=4), order 7 holds exactly (128 of the 128 words of length 7 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 13 stages; eta_s == 0 at original stages [12]; unit columns in F_e' (or forced zeros): [12]
+Negative control (ii): admissible B_d all zero at a stage s not in F, without the null-row term.
+adversarial e=2, e'=2: N1=6 (e=2), N2=7 (e'=2), order 6 holds exactly (64 of the 64 words of length 6 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 7 stages; eta_s == 0 at original stages [0]; unit columns in F_e' (or forced zeros): [0]
+adversarial e=2, e'=3: N1=6 (e=2), N2=10 (e'=3), order 7 holds exactly (128 of the 128 words of length 7 fail); closed form and P_s(0) = X^N1 y_s(t^(e+1)) hold at all 10 stages; eta_s == 0 at original stages [0]; unit columns in F_e' (or forced zeros): [0]
+ALL ASSERTIONS PASSED

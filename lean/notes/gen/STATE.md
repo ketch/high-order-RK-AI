@@ -67,3 +67,24 @@ Read this first after a context reset, then `GENERAL_PLAN.md` and `COMMON.md` in
   docstring of `Series.lean` had moved to a helper) done by the supervisor; rebuilt, EXIT=0; md5 of all 29 files equal.
   All agent copies deleted; `~/rk_short_base`, `~/rk_short_main` kept.
 * 2026-12-17 (realization supervisor's request): `Join.lean` docstrings of `gL_rescale`, `gL_join`, `gL_join_ordinary`, `gL_linear_joined` and the module docstring now say these are not proved (deferred, §7; proofs `sorry`; unused by `Main.lean`). Docstrings only (diff checked); `lake build RKGen` EXIT=0; md5 of `Join.lean` 232576b256dce58ec6005b8c869a5685 (laptop = workstation).
+* Round 2 committed and pushed by the realization supervisor as 2317ef43 (FINDINGS 273; README, lean/README.md, stage_bounds.md, PROOF.md updated). On hold: start nothing new until the user's decision on the joined linear theorem is passed on. Keep `~/rk_short_base`, `~/rk_short_main`.
+
+## Round 3: the joined linear theorem (started 2026-12-17)
+
+* User approved (relayed): prove `gL_rescale`, `gL_join`, `gL_join_ordinary`, `gL_linear_joined` (statements frozen as
+  written; changes reported first). Blueprint first, with an algebraic version of ORDINARY's limit argument (CHECK.md
+  56–58), checked independently before the proofs; gaps G1, … if ORDINARY does not hold as stated. Workstation CPUs
+  0–15 only (another agent uses 32–47). Remove the "Not proved" docstring lines when proved; update GENERAL_PLAN §7.
+* 2026-12-17: joinbp phase 1 done: `join_blueprint.md`, tests `join/` [X: joins of pipelines (e,e') up to (4,2) and Euler extrapolation have order exactly e+e'+2; closed form for η_s and the polynomial P_s(h) = X^(e+1) ∏(X − h c_v) η_s with P_s(0) = X^N1 y_s(t^(e+1)) hold symbolically; negative controls vanish where expected]. No gap; `gL_join_ordinary` holds as frozen; one unstated lemma needed: ⟨t^m(1−t)^d⟩ ≠ 0 (char 0). Estimate 1,350–1,950 lines. Independent check of the algebraic ORDINARY argument (`brief_check3a.md`) running before any proof.
+* 2026-12-17: phase 2 started (`brief_join_proof.md`): joinA proves `gL_rescale`, `gL_join` (+ `gJ_core`, file `JoinCore.lean`; copy `~/rk_gen_joinA`); joinB (`gL_join_ordinary`, `gL_linear_joined`; copy `~/rk_gen_joinB`) starts only after the ORDINARY check (`CHECK-join-ordinary.md`, running, copy `~/rk_gen_chk3`).
+* 2026-12-17: joinA announced the statements of `gJ_core` (η of the joined GTab in closed form) and the scaling lemmas: `join_core_signatures.md`.
+* 2026-12-17: ORDINARY check done (`CHECK-join-ordinary.md`, `check3a/`): the algebraic version holds exactly as `gL_join_ordinary` states, using only its hypotheses; closed form rederived independently; own exact test (11 positive cases, controls) passes. No gap. joinB started.
+* 2026-12-17: joinA done: `JoinCore.lean` (610 lines, new) with `gJ_core`; `gL_rescale`, `gL_join` proved in `Join.lean` (one scale h for both parts in `gL_join`); standard axioms (agent's report); unused `hN1`, `hN2` in the frozen `gL_join`. joinB told to rebase on the current `Join.lean`.
+* 2026-12-17: joinB done: `JoinOrdinary.lean` (457 lines, new: ⟨t^m(1−t)^d⟩ = m!d!/(m+d+1)! ≠ 0, closed form, P_σ, generic μ then h, `gK_join_ordinary`); `gL_join_ordinary`, `gL_linear_joined` proved. Supervisor: module docstring of `Join.lean` updated (no "not proved"), root imports `JoinCore`, `JoinOrdinary`; `lake build RKGen` EXIT=0 with **no `sorry` anywhere in RKGen**; `collectAxioms` over all 1348 RKGen theorems: none nonstandard; `#print axioms` of the four joining lemmas and `general_bound_floor`: standard. Independent check of round 3 (`brief_check3.md`, copy `~/rk_gen_chk4`) running.
+* 2026-12-17: **round 3 complete.** Independent check `CHECK-round3.md` (`check3/`): all five items pass — no frozen
+  declaration changed since 2317ef43 (script with five injected controls); `gJ_core` follows CONSTRUCT Thm 2 and
+  `gK_join_ordinary` the checked ORDINARY argument; stage counts from `gL_pipeline_tri` and `gL_linear_system`; axioms
+  standard over all 1348 RKGen theorems; joined methods built over ℚ from the Lean definitions for 8 cases have all
+  η_s ≠ 0 and caterpillar order exactly e+e'+2 [X]. Remark: the Lean lemmas assume both parts are normalized tableaux
+  (CONSTRUCT does not need this). GENERAL_PLAN §7–9 updated. Prose outside `notes/gen` that still calls the joining
+  lemmas unproved: `lean/README.md` (lines 11, 16), FINDINGS 273 — reported to the realization supervisor.

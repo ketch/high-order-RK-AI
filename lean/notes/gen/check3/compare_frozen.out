@@ -1,0 +1,138 @@
+=== lean/RKGen.lean: modified
+=== lean/RKGen/Count.lean: unchanged
+=== lean/RKGen/Dense.lean: unchanged
+=== lean/RKGen/Endpoint.lean: unchanged
+=== lean/RKGen/EndpointAux.lean: unchanged
+=== lean/RKGen/Field.lean: unchanged
+=== lean/RKGen/Join.lean: modified
+  docstring changed: RKGen.gL_rescale
+    old: / A generalized tableau with all `η_s ≠ 0` gives a classical method with `c = M𝟙` and the same order: `M = D A D⁻¹`, `b' = b D⁻¹`, `D = diag(1/η)`. -/
+    new: / `M = D A D⁻¹`, `b' = b D⁻¹`, `D = diag(1/η)`. -/
+  docstring changed: RKGen.gL_join
+    old: / **CONSTRUCT Theorem 2.** Two systems admissible at `e` and `e'` (in the form (a) of the linear sense on all their stages) give a generalized tableau of order `e + e' + 2` with `N1 + N2` stages: the first system scaled by `h1`, the reflection of the second scaled by `h2`, joined by `L'(x,s) = (L1 x, y(L^ φ(x) - φ(L1 x)) + L2 s)` and made diagonal by the Sylvester change of coordinates. -/
+    new: / stages) give a generalized tableau of order `e + e' + 2` with `N1 + N2` stages: the first system scaled by `h1`, the reflection of the second scaled by `h2`, joined by `L'(x,s) = (L1 x, y(L^ φ(x) - φ(L1 x)) + L2 s)` and made diagonal by the Sylvester change of coordinates. -/
+  docstring changed: RKGen.gL_join_ordinary
+    old: / **Joining with all `η_s ≠ 0`** (ORDINARY line 23; the limit `h1 → 0` of CHECK.md lines 56–58): if the second system also has (b) at `e'`, generic scales give `η_s ≠ 0` at every stage. -/
+    new: / system also has (b) at `e'`, generic scales give `η_s ≠ 0` at every stage. -/
+  docstring changed: RKGen.gL_linear_joined
+    old: / **Linear milestone, joined.** Caterpillar order `e + e' + 2` with `(1 + Δ(0,e) + τ(0,e)) + (1 + Δ(0,e') + e')` stages. -/
+    new: / stages. -/
+=== lean/RKGen/JoinCore.lean: new file
+  new file: 74 public, 0 private declarations
+    + def RKGen.gJ_smulTab
+    + theorem RKGen.gJ_nodes_smulTab
+    + theorem RKGen.gJ_act_smulTab
+    + def RKGen.gJ_dil
+    + theorem RKGen.gJ_dil_apply
+    + theorem RKGen.gJ_dil_wpoly
+    + theorem RKGen.gJ_linRow_smulTab
+    + theorem RKGen.gJ_coeffRow_smulTab
+    + def RKGen.gJ_phi
+    + def RKGen.gJ_y
+    + theorem RKGen.gJ_phi_add
+    + theorem RKGen.gJ_phi_smul
+    + def RKGen.gJ_phiL
+    + theorem RKGen.gJ_phiL_apply
+    + theorem RKGen.gJ_phi_single
+    + theorem RKGen.gJ_y_add
+    + theorem RKGen.gJ_y_smul
+    + def RKGen.gJ_yL
+    + theorem RKGen.gJ_yL_apply
+    + def RKGen.gJ_wd
+    + theorem RKGen.gJ_wd_append
+    + theorem RKGen.gJ_wd_single
+    + theorem RKGen.gJ_wd_conj
+    + theorem RKGen.gJ_wd_submatrix
+    + theorem RKGen.gJ_dot_comp
+    + theorem RKGen.gJ_submatrix_mulVec
+    + theorem RKGen.gJ_word_eq
+    + structure RKGen.gJ_Data
+    + structure RKGen.gJ_Data.Valid
+    + def RKGen.gJ_Data.phiL
+    + def RKGen.gJ_Data.yL
+    + def RKGen.gJ_Data.X2
+    + def RKGen.gJ_Data.reflTab
+    + def RKGen.gJ_Data.c1
+    + def RKGen.gJ_Data.x2
+    + def RKGen.gJ_Data.L1
+    + def RKGen.gJ_Data.L2
+    + def RKGen.gJ_Data.R
+    + def RKGen.gJ_Data.Lp
+    + def RKGen.gJ_Data.W
+    + def RKGen.gJ_Data.T
+    + def RKGen.gJ_Data.Ti
+    + def RKGen.gJ_Data.zp
+    + def RKGen.gJ_Data.bp
+    + theorem RKGen.gJ_Data.wd1_mulVec
+    + theorem RKGen.gJ_Data.wd2_mulVec
+    + theorem RKGen.gJ_Data.phi_wd
+    + theorem RKGen.gJ_Data.phi_one
+    + theorem RKGen.gJ_Data.sum_wd2_y
+    + theorem RKGen.gJ_Data.Lp_mulVec
+    + theorem RKGen.gJ_Data.wdp_zp
+    + theorem RKGen.gJ_Data.ang_phi
+    + theorem RKGen.gJ_Data.bp_wdp
+    + theorem RKGen.gJ_Data.order_p
+    + theorem RKGen.gJ_Data.T_mul_Ti
+    + theorem RKGen.gJ_Data.Ti_mul_T
+    + theorem RKGen.gJ_Data.conj_cancel
+    + theorem RKGen.gJ_Data.conj_mulVec
+    + theorem RKGen.gJ_Data.X2_sub_ne
+    + theorem RKGen.gJ_Data.conj_C
+    + theorem RKGen.gJ_Data.conj_A_blocks
+    + theorem RKGen.gJ_Data.L1_one
+    + theorem RKGen.gJ_Data.polyJ_one
+    + theorem RKGen.gJ_Data.Lp_zp
+    + theorem RKGen.gJ_Data.T_zp
+    + theorem RKGen.gJ_Data.gtab_strictLower
+    + theorem RKGen.gJ_Data.gtab_C
+    + theorem RKGen.gJ_Data.gtab_eta
+    + def RKGen.gJ_Data.gtab
+    + theorem RKGen.gJ_Data.gtab_letter
+    + theorem RKGen.gJ_Data.gtab_hasOrder
+    + theorem RKGen.gJ_Data.gtab_eta_first
+    + theorem RKGen.gJ_Data.gtab_eta_second
+    + theorem RKGen.gJ_core
+=== lean/RKGen/JoinOrdinary.lean: new file
+  new file: 18 public, 0 private declarations
+    + theorem RKGen.gK_ang_X_pow
+    + theorem RKGen.gK_beta
+    + theorem RKGen.gK_beta_ne_zero
+    + theorem RKGen.gK_lin_sum
+    + theorem RKGen.gK_act_C_pow
+    + theorem RKGen.gK_wpoly_C_pow
+    + theorem RKGen.gK_mom
+    + theorem RKGen.gK_geom
+    + theorem RKGen.gK_poly_id
+    + theorem RKGen.gK_Y_C_mul
+    + def RKGen.gK_eta
+    + theorem RKGen.gK_term
+    + theorem RKGen.gK_cf
+    + def RKGen.gK_P
+    + theorem RKGen.gK_P_eval
+    + theorem RKGen.gK_P_eval_zero
+    + theorem RKGen.gK_eta_generic
+    + theorem RKGen.gK_join_ordinary
+=== lean/RKGen/Layer.lean: unchanged
+=== lean/RKGen/Lemma3.lean: unchanged
+=== lean/RKGen/Main.lean: unchanged
+=== lean/RKGen/NgenTable.lean: unchanged
+=== lean/RKGen/NonlinRows.lean: unchanged
+=== lean/RKGen/PipeIndex.lean: unchanged
+=== lean/RKGen/Pipeline.lean: unchanged
+=== lean/RKGen/Rows.lean: unchanged
+=== lean/RKGen/Series.lean: unchanged
+=== lean/RKGen/Small/CertP10.lean: unchanged
+=== lean/RKGen/Small/CertP11.lean: unchanged
+=== lean/RKGen/Small/CertP12.lean: unchanged
+=== lean/RKGen/Small/CertP3.lean: unchanged
+=== lean/RKGen/Small/CertP4.lean: unchanged
+=== lean/RKGen/Small/CertP5.lean: unchanged
+=== lean/RKGen/Small/CertP6.lean: unchanged
+=== lean/RKGen/Small/CertP7.lean: unchanged
+=== lean/RKGen/Small/CertP8.lean: unchanged
+=== lean/RKGen/Small/CertP9.lean: unchanged
+=== lean/RKGen/Small/Main.lean: unchanged
+=== lean/RKGen/Spec.lean: unchanged
+
+changed/removed frozen declarations: 0

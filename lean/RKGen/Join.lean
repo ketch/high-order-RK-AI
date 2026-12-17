@@ -1,6 +1,8 @@
 import RKGen.Pipeline
 import RKShort.Bridge
 import RKShort.Poly
+import RKGen.JoinCore
+import RKGen.JoinOrdinary
 
 /-!
 # The linear milestone: weights, joining, rescaling (part bpL)
@@ -11,14 +13,16 @@ Sources: LOWER (`realization/quadratic/lower/NOTES.md`), Section 4 "Weights" (li
 (`realization/checks/quadratic_construct/CHECK.md`, lines 56–58). Blueprint: `lean/notes/gen/linear_blueprint.md`,
 Section 5.
 
-Two milestone statements are proposed (the supervisor freezes one or both):
+Two milestone results:
 * `gL_linear_single` (pipeline only, on the critical path of PROOF): caterpillar order `k + 1` with
   `1 + Δ(0,k) + τ(0,k)` stages, about `0.943 k^{3/2}`;
 * `gL_linear_joined` (CONSTRUCT Theorem 2 + ORDINARY): caterpillar order `e + e' + 2` with
   `(1 + Δ(0,e) + τ(0,e)) + (1 + Δ(0,e') + e')` stages, about `(2/3) p^{3/2}`. Not needed for PROOF's theorem.
 
-The joining part (`gL_rescale`, `gL_join`, `gL_join_ordinary`, `gL_linear_joined`) is **not proved** (deferred,
-`lean/notes/gen/GENERAL_PLAN.md` §7): its proofs are `sorry`, and nothing in `RKGen/Main.lean` uses it.
+The joining part (`gL_rescale`, `gL_join`, `gL_join_ordinary`, `gL_linear_joined`) rests on `RKGen/JoinCore.lean` (the
+joined system and its start vector η in closed form) and `RKGen/JoinOrdinary.lean` (ORDINARY's claim that generic scales
+give all η_s ≠ 0, as a polynomial argument in place of the limit h1 → 0 of the sources; checked in
+`lean/notes/gen/CHECK-join-ordinary.md`).
 -/
 
 open Polynomial Finset Matrix
@@ -150,43 +154,120 @@ theorem gL_linear_single [CharZero K] (k : ℕ) :
 
 /-! ## Rescaling (LOWER line 32; ORDINARY) -/
 
-/-- **Not proved** (deferred, `lean/notes/gen/GENERAL_PLAN.md` §7): the proof is `sorry`; nothing in `RKGen/Main.lean` uses it.
-A generalized tableau with all `η_s ≠ 0` gives a classical method with `c = M𝟙` and the same order:
+/-- A generalized tableau with all `η_s ≠ 0` gives a classical method with `c = M𝟙` and the same order:
 `M = D A D⁻¹`, `b' = b D⁻¹`, `D = diag(1/η)`. -/
 theorem gL_rescale {n : ℕ} (T : RKShort.GTab K n) (hη : ∀ s, T.η s ≠ 0) (p : ℕ) (hT : T.HasOrder p) :
     ∃ (M : Matrix (Fin n) (Fin n) K) (b : Fin n → K), RK.StrictLower M ∧ RK.MCaterpillarOrder M b p := by
-  sorry
+  classical
+  let D : Matrix (Fin n) (Fin n) K := diagonal fun i => (T.η i)⁻¹
+  let Di : Matrix (Fin n) (Fin n) K := diagonal T.η
+  have h1 : D * Di = 1 := by
+    rw [diagonal_mul_diagonal, ← diagonal_one]
+    congr 1
+    funext i
+    exact inv_mul_cancel₀ (hη i)
+  have h2 : Di * D = 1 := by
+    rw [diagonal_mul_diagonal, ← diagonal_one]
+    congr 1
+    funext i
+    exact mul_inv_cancel₀ (hη i)
+  have hM : RK.StrictLower (D * T.A * Di) := by
+    intro i j hij
+    simp only [D, Di, mul_diagonal, diagonal_mul, T.strictLower i j hij, mul_zero, zero_mul]
+  have hDi : Di *ᵥ (fun _ => (1 : K)) = T.η := by
+    funext j
+    simp [Di, mulVec_diagonal]
+  refine ⟨D * T.A * Di, fun i => T.b i * T.η i, hM, ?_⟩
+  rw [← RKShort.hasOrder_classicalTab_iff _ hM]
+  have hc : (D * T.A * Di) *ᵥ (fun _ => 1) = T.c := by
+    funext i
+    rw [← Matrix.mulVec_mulVec, ← Matrix.mulVec_mulVec, hDi, T.eta]
+    simp only [D, mulVec_diagonal]
+    field_simp [hη i]
+  have hlet : (RKShort.classicalTab (D * T.A * Di) hM (fun i => T.b i * T.η i)).letter =
+      fun Z => D * T.letter Z * Di := by
+    funext Z
+    cases Z with
+    | A => rfl
+    | C =>
+      show diagonal ((D * T.A * Di) *ᵥ fun _ => 1) = D * diagonal T.c * Di
+      rw [hc, diagonal_mul_diagonal, diagonal_mul_diagonal]
+      congr 1
+      funext i
+      field_simp [hη i]
+  have hb : (fun i => T.b i * T.η i) ᵥ* D = T.b := by
+    funext i
+    simp [D, vecMul_diagonal, mul_assoc, mul_inv_cancel₀ (hη i)]
+  intro w hw
+  show (fun i => T.b i * T.η i) ⬝ᵥ
+    ((RKShort.classicalTab (D * T.A * Di) hM (fun i => T.b i * T.η i)).word w *ᵥ fun _ => 1) = _
+  rw [gJ_word_eq, hlet, gJ_wd_conj T.letter h1 h2, ← gJ_word_eq T w, ← Matrix.mulVec_mulVec,
+    ← Matrix.mulVec_mulVec, dotProduct_mulVec, hDi, hb]
+  exact hT w hw
 
 /-! ## Joining (CONSTRUCT Theorem 2) -/
 
-/-- **Not proved** (deferred, `lean/notes/gen/GENERAL_PLAN.md` §7): the proof is `sorry`; nothing in `RKGen/Main.lean` uses it.
-**CONSTRUCT Theorem 2.** Two systems admissible at `e` and `e'` (in the form (a) of the linear sense on all their
+/-- **CONSTRUCT Theorem 2.** Two systems admissible at `e` and `e'` (in the form (a) of the linear sense on all their
 stages) give a generalized tableau of order `e + e' + 2` with `N1 + N2` stages: the first system scaled by `h1`, the
 reflection of the second scaled by `h2`, joined by `L'(x,s) = (L1 x, y(L^ φ(x) - φ(L1 x)) + L2 s)` and made diagonal
 by the Sylvester change of coordinates. -/
 theorem gL_join [CharZero K] {N1 N2 e e' : ℕ} {a1 a2 : RK.Tab K} (hN1 : 1 ≤ N1) (hN2 : 1 ≤ N2)
     (h1 : FrontA gL_linNotion a1 (range N1) e) (h2 : FrontA gL_linNotion a2 (range N2) e') :
     ∃ T : RKShort.GTab K (N1 + N2), T.HasOrder (e + e' + 2) := by
-  sorry
+  classical
+  -- coefficient rows of both systems (FrontA with the functionals `f ↦ f_d`)
+  choose B0 hB0S hB0 using fun d => h1 (Polynomial.lcoeff K d)
+  choose Bt0 hBt0S hBt0 using fun d => h2 (Polynomial.lcoeff K d)
+  -- one scale `h` for both systems with `h (c_v + ct_s) ≠ 1`
+  obtain ⟨h, hh⟩ := Infinite.exists_notMem_finset (insert (0 : K)
+    (((range N1) ×ˢ (range N2)).image fun p => (RK.nodes a1 p.1 + RK.nodes a2 (N2 - 1 - p.2))⁻¹))
+  have h0 : h ≠ 0 := fun h0 => hh (by rw [h0]; exact mem_insert_self _ _)
+  have hnode : ∀ v < N1, ∀ σ < N2,
+      RK.nodes (gJ_smulTab h a1) v ≠ 1 - RK.nodes (gJ_smulTab h a2) (N2 - 1 - σ) := by
+    intro v hv σ hσ heq
+    rw [gJ_nodes_smulTab, gJ_nodes_smulTab] at heq
+    have hs : h * (RK.nodes a1 v + RK.nodes a2 (N2 - 1 - σ)) = 1 := by linear_combination heq
+    exact hh (mem_insert_of_mem (mem_image.2 ⟨(v, σ), mem_product.2 ⟨mem_range.2 hv, mem_range.2 hσ⟩,
+      (eq_inv_of_mul_eq_one_left hs).symm⟩))
+  obtain ⟨T, hT, -⟩ := gJ_core (N1 := N1) (N2 := N2) (e := e) (e' := e')
+    (b1 := gJ_smulTab h a1) (b2 := gJ_smulTab h a2)
+    (B := fun d => (h ^ d)⁻¹ • B0 d) (Bt := fun d => (h ^ d)⁻¹ • Bt0 d)
+    (fun d _ => Finsupp.support_smul.trans (hB0S d))
+    (fun d _ => gJ_coeffRow_smulTab h0 (hB0 d))
+    (fun d _ => Finsupp.support_smul.trans (hBt0S d))
+    (fun d _ => gJ_coeffRow_smulTab h0 (hBt0 d)) hnode
+  exact ⟨T, hT⟩
 
-/-- **Not proved** (deferred, `lean/notes/gen/GENERAL_PLAN.md` §7): the proof is `sorry`; nothing in `RKGen/Main.lean` uses it.
-**Joining with all `η_s ≠ 0`** (ORDINARY line 23; the limit `h1 → 0` of CHECK.md lines 56–58): if the second
+/-- **Joining with all `η_s ≠ 0`** (ORDINARY line 23; the limit `h1 → 0` of CHECK.md lines 56–58): if the second
 system also has (b) at `e'`, generic scales give `η_s ≠ 0` at every stage. -/
 theorem gL_join_ordinary [CharZero K] {N1 N2 e e' : ℕ} {a1 a2 : RK.Tab K} (hN1 : 1 ≤ N1) (hN2 : 1 ≤ N2)
     (h1 : FrontA gL_linNotion a1 (range N1) e) (h2 : FrontA gL_linNotion a2 (range N2) e')
     (hB2 : FrontB gL_linNotion a2 (range N2) e') :
-    ∃ T : RKShort.GTab K (N1 + N2), T.HasOrder (e + e' + 2) ∧ ∀ s, T.η s ≠ 0 := by
-  sorry
+    ∃ T : RKShort.GTab K (N1 + N2), T.HasOrder (e + e' + 2) ∧ ∀ s, T.η s ≠ 0 :=
+  gK_join_ordinary h1 h2 hB2
 
-/-- **Not proved** (deferred, `lean/notes/gen/GENERAL_PLAN.md` §7): the proof is `sorry`; nothing in `RKGen/Main.lean` uses it.
-**Linear milestone, joined.** Caterpillar order `e + e' + 2` with `(1 + Δ(0,e) + τ(0,e)) + (1 + Δ(0,e') + e')`
+/-- **Linear milestone, joined.** Caterpillar order `e + e' + 2` with `(1 + Δ(0,e) + τ(0,e)) + (1 + Δ(0,e') + e')`
 stages. -/
 theorem gL_linear_joined [CharZero K] (e e' : ℕ) (he : 1 ≤ e) (he' : 1 ≤ e') :
     ∃ (M : Matrix (Fin ((1 + (Delta 0 e + tauCnt 0 e)) + (1 + (Delta 0 e' + e'))))
         (Fin ((1 + (Delta 0 e + tauCnt 0 e)) + (1 + (Delta 0 e' + e')))) K)
       (b : Fin ((1 + (Delta 0 e + tauCnt 0 e)) + (1 + (Delta 0 e' + e'))) → K),
       RK.StrictLower M ∧ RK.MCaterpillarOrder M b (e + e' + 2) := by
-  sorry
+  -- first system: the refined pipeline from one stage, (a) at `e`, enlarged to all its stages
+  obtain ⟨a1, hA1⟩ : ∃ a : RK.Tab K, FrontA gL_linNotion a (range (1 + (Delta 0 e + tauCnt 0 e))) e := by
+    obtain ⟨a', -, -, -, hA'⟩ := gL_pipeline_tri (gL_linNotion (K := K)) (a := fun _ _ => 0) (N := 1)
+      (q := 0) (K' := e) (L := 0) (S := {0}) ∅ (by omega) (mem_singleton_self 0) (by simp) (by simp)
+      (fun _ _ => trivial) le_rfl trivial (gL_start_frontA _ _) (fun h => absurd h (by omega))
+    refine ⟨a', fun ν => ?_⟩
+    obtain ⟨r, hr, hrow⟩ := hA' ν
+    refine ⟨r, hr.trans fun i hi => ?_, hrow⟩
+    simp only [mem_union, mem_singleton, mem_Ico] at hi
+    rw [mem_range]
+    omega
+  -- second system: (a) and (b) at `e'` on all its stages
+  obtain ⟨a2, -, -, hA2, hB2, -⟩ := gL_linear_system (K := K) e' he' ∅
+  obtain ⟨T, hT, hη⟩ := gL_join_ordinary (by omega) (by omega) hA1 hA2 hB2
+  exact gL_rescale T hη _ hT
 
 end RKGen
 

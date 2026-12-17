@@ -1,0 +1,7 @@
+working tree: ([], False)
+injected: (hN1 : 2 ≤ N1) (hN2 : 1 ≤ N2) -> ['RKGen.gL_join'] context changed: False
+injected: RK.StrictLower M ∧ RK.MCaterpillarOrder M b (e + e' + 1) :=  -> ['RKGen.gL_linear_joined'] context changed: False
+injected: (hT : T.HasOrder (p + 1)) : -> ['RKGen.gL_rescale'] context changed: False
+injected: T.HasOrder (e + e' + 2) ∧ ∀ s, T.η s ≠ 1 := -> ['RKGen.gL_join_ordinary'] context changed: False
+injected: variable {K : Type*} [Field K] [CharZero K] -> [] context changed: True
+ALL CONTROLS DETECTED
