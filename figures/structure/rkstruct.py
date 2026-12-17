@@ -37,7 +37,7 @@ INF = 99
 R = "realization/"
 METHODS = {
     "erk4": (None, 4, 4, "explicit", 200, "Kutta 1901"),
-    "erk5": (None, 6, 5, "explicit", 200, "Butcher"),
+    "erk5": (None, 6, 5, "explicit", 200, "Lawson 1966 family, gamma = 1/4, sigma = 1/32 (Ruuth and Spiteri 2004, eq. (2.4))"),
     "erk6": (None, 7, 6, "explicit", 200, "Butcher"),
     "erk8": (None, 11, 8, "explicit", 200, "Cooper and Verner 1972"),
     "erk9": ("data/khashin13_order9_refined_S1.txt", 13, 9, "explicit", 90, "Khashin 2009, refined by Moenius"),

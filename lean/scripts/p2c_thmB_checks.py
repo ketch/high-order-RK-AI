@@ -268,7 +268,8 @@ def randA(S):
 
 
 A1 = randA(12)
-# Butcher's 6-stage order-5 method as stages 1..6 (its b is a nonzero weight in Wt_5 of the block)
+# a 6-stage order-5 method as stages 1..6 (the member gamma = 1/4, sigma = 1/32 of Lawson's 1966 family as given by
+# Ruuth and Spiteri 2004, eq. (2.4); not Butcher's, despite the label printed below) (its b is a nonzero weight in Wt_5 of the block)
 B6 = sp.zeros(6, 6)
 B6[1, 0] = sp.Rational(1, 4)
 B6[2, 0] = sp.Rational(1, 8); B6[2, 1] = sp.Rational(1, 8)

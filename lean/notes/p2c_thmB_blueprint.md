@@ -239,7 +239,8 @@ in `Gen/Hankel.lean` already gives it for all such sizes).
 5. Bridge eq:pair: lam(A^j w) catMom(n, |w|+j+1) = lam(w) catMom(n+j, |w|+1) for |w| ≤ 5, j ≤ 5.
 6. Step 0: (A^T b)_12 = 0, (A^T b)_11 = b_12 a_{12,11}, δ_12 = −(1−c_12) b_12/(n+1), symbolic 12-stage tableau.
 7. Sanity test of the lem:rightcut instances (r = 6, 7) on two concrete irreducible 12-stage rational
-   tableaux (one random; one whose first 6 stages are Butcher's 6-stage order-5 method, so
+   tableaux (one random; one whose first 6 stages are a 6-stage order-5 method, the member gamma = 1/4, sigma = 1/32 of Lawson's 1966
+   family as given by Ruuth and Spiteri 2004, eq. (2.4), so
    P Wt_5(A_{1:r}) ≠ 0): 4 − dim E ≤ dim P Wt_5 ≤ r − 4 holds (random: dim E = 4, PWt = 0; RK5 block:
    dim E = 3, PWt = 1, for both r). This only tests the tool at the instance, not thm:B (which has no
    points to test on).
