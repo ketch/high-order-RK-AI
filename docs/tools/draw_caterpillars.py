@@ -120,8 +120,8 @@ def main():
              f'<rect width="{W}" height="430" fill="#fff"/>',
              f'<text x="12" y="26" font-size="16" fill="{INK}"><tspan font-weight="600">Rooted caterpillars.</tspan> '
              f'The vertices with children (filled) form a path that starts at the root.</text>',
-             f'<text x="12" y="250" font-size="16" fill="{INK}"><tspan font-weight="600">Not caterpillars.</tspan> '
-             f'The <tspan fill="{ORANGE}" font-weight="600">orange</tspan> vertex has two children that are not leaves.</text>']
+             f'<text x="12" y="250" font-size="16" fill="{INK}"><tspan font-weight="600">Not caterpillars:</tspan> '
+             f'the corresponding elementary differential vanishes for y′ = M(t)y.</text>']
     for i, w in enumerate(examples):
         cx = panel / 2 + i * panel
         t = from_word(w)
