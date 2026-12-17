@@ -92,6 +92,29 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 0.5rem; }
 .site-footer { border-top: 1px solid var(--rule); padding: 1.2rem 0 2rem; font-size: 0.88rem; color: var(--muted); }
 .site-footer a { color: var(--muted); }
 
+/* ---------- links to the sections of a page ---------- */
+h2[id] { scroll-margin-top: 1rem; }
+.toc ul { list-style: none; margin: 0; padding: 0; }
+.toc-label { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin: 0 0 0.4rem; }
+.toc-side { display: none; }
+.toc-inline { border: 1px solid var(--rule); border-radius: 4px; padding: 0.55rem 0.9rem 0.45rem; margin: 0 0 1.4rem; font-size: 0.93rem; }
+.toc-inline li { margin-bottom: 0.2rem; }
+@media (min-width: 1240px) {
+  /* The content column stays centered under the header; the links sit in the right margin. */
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, var(--maxw)) minmax(0, 1fr); }
+  .layout > main { grid-column: 2; grid-row: 1; width: 100%; }
+  .toc-inline { display: none; }
+  .toc-side {
+    display: block; grid-column: 3; grid-row: 1; align-self: start;
+    position: sticky; top: 1.5rem; max-height: calc(100vh - 3rem); overflow-y: auto;
+    max-width: 16rem; padding: 0.6rem 1rem 0 0.25rem; font-size: 0.88rem; line-height: 1.35;
+  }
+  .toc-side li { margin: 0 0 0.45rem; }
+  .toc-side a { display: block; color: var(--muted); text-decoration: none; border-left: 2px solid var(--rule); padding: 0.05rem 0 0.05rem 0.65rem; }
+  .toc-side a:hover { color: var(--ink); }
+  .toc-side a[aria-current="true"] { color: var(--ink); border-left-color: var(--accent); }
+}
+
 mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
 
 /* ---------- interactive chart ---------- */

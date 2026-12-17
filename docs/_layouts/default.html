@@ -25,10 +25,28 @@
       </nav>
     </div>
   </header>
-  <main class="wrap">
-    {% if page.title and page.url != "/" %}<h1>{{ page.title }}</h1>{% endif %}
-    {{ content }}
-  </main>
+  {%- comment -%} Links to the page's h2 headings (kramdown writes them as <h2 id="...">text</h2>). {%- endcomment -%}
+  {%- assign h2parts = content | split: '<h2 id="' -%}
+  {%- assign n_sections = h2parts.size | minus: 1 -%}
+  {%- capture toc_links -%}
+  {%- for part in h2parts offset: 1 -%}
+  {%- assign hid = part | split: '"' | first -%}
+  {%- assign htext = part | split: '</h2>' | first | remove_first: hid | remove_first: '">' | strip_html | strip -%}
+  <li><a href="#{{ hid }}">{{ htext }}</a></li>
+  {%- endfor -%}
+  {%- endcapture %}
+  <div class="layout">
+    <main class="wrap">
+      {% if page.title and page.url != "/" %}<h1>{{ page.title }}</h1>{% endif %}
+      {%- if n_sections >= 2 %}
+      <nav class="toc toc-inline" aria-label="On this page"><p class="toc-label">On this page</p><ul>{{ toc_links }}</ul></nav>
+      {%- endif %}
+      {{ content }}
+    </main>
+    {%- if n_sections >= 1 %}
+    <aside class="toc toc-side"><nav aria-label="On this page"><p class="toc-label">On this page</p><ul>{{ toc_links }}</ul></nav></aside>
+    {%- endif %}
+  </div>
   <footer class="site-footer">
     <div class="wrap">
       <p>Data as of {{ site.data.bounds.as_of }}. Results from 2026 are not yet peer reviewed. Source, data and the
@@ -37,5 +55,6 @@
   </footer>
   <script>window.FINDINGS_LINES = {{ site.data.bounds.findings_lines | jsonify }}; window.REPO_BLOB = "{{ site.blob }}";</script>
   <script src="{{ '/assets/js/findings-links.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/toc.js' | relative_url }}"></script>
 </body>
 </html>
