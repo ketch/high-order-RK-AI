@@ -55,3 +55,6 @@ import RKShort.Attain.CertButcher6
 import RKShort.Attain.CertRk79F4
 import RKShort.Attain.CertCooperVerner8
 import RKShort.Attain.Main
+import RKShort.Attain.Spec10
+import RKShort.Attain.CertStepanov10
+import RKShort.Attain.Main10

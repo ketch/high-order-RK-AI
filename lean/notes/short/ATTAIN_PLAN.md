@@ -73,6 +73,13 @@ extensions, ℚ[t]/(F)) evaluated at the real root meant.
 statements of the four tableaux, `check_sound`, `checkLower_sound`; standard axioms). Details in `STATE.md`,
 `att_blueprint.md`, `CHECK-attain-def.md`, `CHECK-attain-round1.md`.
 
+**Round 2 done (2026-12-17):** order 10 (`Spec10`, `CertStepanov10`, `Main10`: `stepanov10_order`, `least10`) and
+order 9 (`Spec9`, `Main9`: `order9` at every real point of Moenius's tower, `point9`, `least9`); standard axioms.
+Order 9 reuses the earlier `RKBound/Witness` proof (commit 5a74e44) of the order conditions in Moenius's tower; the new
+work links the readable tableau to it, so the estimate below for order 9 was not needed. The order-9 modules are not
+imported by the library root (they need `RKBound.Witness`, about 55 CPU-minutes to build from scratch); build them with
+`lake build RKShort.Attain.Main9`. Checks: `CHECK-attain-round2.md`.
+
 ## Feasibility estimate for orders 9 and 10 (after round 1)
 
 Kernel times [N] of the certificate checks (`decide +kernel`, one core): 0.5 s, 0.7 s, 1.5 s, 3.6 s at orders 5–8;
