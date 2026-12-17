@@ -11,8 +11,10 @@ triangular. \\(S(p)\\) is the least number of stages of an explicit method of or
 ## What the proofs use: the conditions for linear problems
 
 The best lower bounds known from order 9 on use only the *caterpillar* conditions
-$$b^T w(A, C)\,\mathbf 1 = \text{exact value}$$ for all products \\(w\\) of at most \\(p-1\\) factors \\(A\\) and
-\\(C\\). These are the order conditions for linear systems \\(y' = M(t)y\\), a small subset of all the conditions:
+
+$$b^T w(A, C)\,\mathbf 1 = \text{exact value}$$
+
+for all products \\(w\\) of at most \\(p-1\\) factors \\(A\\) and \\(C\\). These are the order conditions for linear systems \\(y' = M(t)y\\), a small subset of all the conditions:
 those of the rooted trees in which every vertex has at most one child that is not a leaf. In such a tree the vertices
 with children form a path that starts at the root, with leaves attached, hence the name (figure below). So the bounds
 hold already for linear problems, and they hold over every field of characteristic 0, not only over the real numbers.
