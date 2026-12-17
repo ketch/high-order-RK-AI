@@ -58,3 +58,4 @@ import RKShort.Attain.Main
 import RKShort.Attain.Spec10
 import RKShort.Attain.CertStepanov10
 import RKShort.Attain.Main10
+import RKShort.Superlinear.Cor

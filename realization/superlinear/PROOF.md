@@ -1,6 +1,6 @@
 # The number of stages grows faster than linearly in the order
 
-Date: 2026-12-07. Proof by hand. Not peer reviewed, not formalized in Lean. Only the caterpillar conditions (the order conditions for y' = M(t)y) are used, over any field K of characteristic 0.
+Date: 2026-12-07. Proof by hand. Not peer reviewed. Formalized in Lean 4 on 2026-12-18 (`lean/RKShort/Superlinear/`, FINDINGS 278). Only the caterpillar conditions (the order conditions for y' = M(t)y) are used, over any field K of characteristic 0.
 
 **Current status (2026-12-12):** the table below compares with 5q-11; the current lower bounds are larger (`../../figures/lower_bounds.txt`; FINDINGS 153, 160, 161, 163, 173, 205). The constant 1.886 of the construction mentioned in the remarks was lowered to 2/3 (FINDINGS 53, 55).
 

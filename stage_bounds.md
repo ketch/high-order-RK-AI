@@ -60,8 +60,9 @@ source could not be accessed.
 - **¶ Lower bounds from the caterpillar conditions (this project, 2026-12-07; proofs by hand, not peer reviewed).** The
   values at orders 5 to 15 in the next table, and $5q-11$, $5q-8$ in general, are formalized in Lean 4 (library
   `RKShort`, FINDINGS 269), and Lean also proves that 6, 7, 9, 11, 13, 15 and 17 stages are exactly the minima at orders 5
-  to 11 (FINDINGS 270, 271, 277; order 11 through D. K. Zhang's Lean proof of the 17-stage method). The larger bounds described below (25 at order 14, and the bounds from order 16 on) are not
-  formalized. The *caterpillar* (or *spine*) conditions are the conditions $b^T w\mathbf 1$ = exact value, for
+  to 11 (FINDINGS 270, 271, 277; order 11 through D. K. Zhang's Lean proof of the 17-stage method). The bound of about $0.236\,p^{3/2}$, $(2/3)(q-3)^{3/2}-q/2$ for $q=\lfloor p/2\rfloor\ge3$ (FINDINGS 50), is also proved
+  in Lean, so Lean proves that the number of stages grows faster than linearly (FINDINGS 278). The other larger bounds
+  described below (25 at order 14, and the bounds from order 16 on) are not formalized. The *caterpillar* (or *spine*) conditions are the conditions $b^T w\mathbf 1$ = exact value, for
   all products $w$ of at most $p-1$ factors $A$ and $C=\mathrm{diag}(c)$. They are the order conditions for linear systems
   $y'=M(t)y$. Over every field of characteristic 0 they already require
 
