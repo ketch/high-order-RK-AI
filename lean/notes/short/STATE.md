@@ -295,3 +295,10 @@ Read this first after a context reset, then `PLAN.md` and `COMMON.md` in this fo
   code unchanged apart from comments), `Round2.lean` (comments only), dated lines in `CHECK-round2.md`,
   `CHECK-attain-round1.md`; `ATTAIN_PLAN.md`, `att_blueprint.md`. `lake build RKShort` and `Round2.lean` EXIT=0;
   md5 of all files equal to the local tree.
+
+## General construction (realization/nonlinear/PROOF.md), started 2026-12-17
+
+* Task (realization supervisor, user's request): formalize PROOF.md (a(p) <= floor((2/3)p^{3/2} + 3p), p >= 3, rational,
+  all rooted trees; exact count N(p)). Phase 1 = plan only: `../gen/GENERAL_PLAN.md` (moved there; the work continues in `lean/notes/gen/STATE.md`) (statements, hard parts, milestones M0
+  arithmetic + certificates, M1 linear/caterpillar, M2 nonlinear; estimate 11k–18k lines). Sent to the supervisor;
+  nothing built.
