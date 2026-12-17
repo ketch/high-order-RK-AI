@@ -22,10 +22,15 @@ hold already for linear problems, and they hold over every field of characterist
   <figcaption>Rooted caterpillars and their conditions \(b^T w(A,C)\mathbf 1\). Read the word \(w\) from the left,
   starting at the root (drawn at the bottom): \(C\) attaches a leaf to the current vertex, and \(A\) attaches a
   child and moves to it. A tree with \(n\) vertices has a word of \(n-1\) letters. Below each tree is its
-  elementary differential for \(y' = f(y)\): a leaf gives \(f\), and a vertex with children \(t_1, \dots, t_m\)
-  gives \(f^{(m)}(F(t_1), \dots, F(t_m))\), where \(F(t_i)\) is the elementary differential of the subtree
-  \(t_i\). For a caterpillar it has the form \(f^{(m_1)}(f, \dots, f, f^{(m_2)}(f, \dots))\): each derivative has at
-  most one argument other than \(f\).</figcaption>
+  elementary differential for \(y' = f(y)\): a leaf gives \(f\), and a vertex with children \(\tau_1, \dots, \tau_m\)
+  gives \(f^{(m)}(F(\tau_1), \dots, F(\tau_m))\), where \(F(\tau_i)\) is the elementary differential of the subtree
+  \(\tau_i\). For a caterpillar it has the form \(f^{(m_1)}(f, \dots, f, f^{(m_2)}(f, \dots))\): each derivative has at
+  most one argument other than \(f\). For a linear problem \(y' = M(t)y\), written in autonomous form with
+  \(t' = 1\), the elementary differential of every other tree vanishes. The reason is that \(f\) is linear in
+  \(y\), so a derivative of \(f\) is zero when two of its arguments point purely in the \(y\)-direction. An
+  argument that contains a derivative of \(f\) does point purely in the \(y\)-direction, because the derivatives
+  of the constant \(t' = 1\) vanish. So only the conditions of the caterpillars are needed for linear
+  problems.</figcaption>
 </figure>
 
 Each vector \\(w(A,C)\mathbf 1\\) approximates a polynomial in the nodes \\(c\\); for example \\(AC\mathbf 1\\)
