@@ -28,7 +28,8 @@ hold already for linear problems, and they hold over every field of characterist
   gives \(f^{(m)}(F(\tau_1), \dots, F(\tau_m))\), where \(F(\tau_i)\) is the elementary differential of the subtree
   \(\tau_i\). For a caterpillar it has the form \(f^{(m_1)}(f, \dots, f, f^{(m_2)}(f, \dots))\): each derivative has at
   most one argument other than \(f\). In each tree that is not a caterpillar, the orange vertex has two children
-  that are not leaves. For a linear problem \(y' = M(t)y\), written in autonomous form with
+  that are not leaves; in its condition, products and powers of vectors are taken componentwise
+  (\(Ac^2 = A(c^2)\)). For a linear problem \(y' = M(t)y\), written in autonomous form with
   \(t' = 1\), the elementary differential of every other tree vanishes. The reason is that \(f\) is linear in
   \(y\), so a derivative of \(f\) is zero when two of its arguments point purely in the \(y\)-direction. An
   argument that contains a derivative of \(f\) does point purely in the \(y\)-direction, because the derivatives

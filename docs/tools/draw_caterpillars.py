@@ -68,6 +68,30 @@ def gamma(t):
     return nverts(t) * g
 
 
+def product(t):
+    """Componentwise product of the factors of the children of t: c for a leaf, A applied to the child's product for
+    the others. Equal factors are written as powers; powers are componentwise and bind before A (Ac² = A(c²))."""
+    fs = []
+    for ch in t:
+        if not ch:
+            fs.append("c")
+        else:
+            inner = product(ch)
+            fs.append("A" + inner if "·" not in inner else "A(" + inner + ")")
+    fs.sort(key=lambda f: (len(f), f))
+    out = []
+    for f in dict.fromkeys(fs):
+        k = fs.count(f)
+        out.append(f if k == 1 else (f if f == "c" else "(" + f + ")") + sup(k))
+    return "·".join(out)
+
+
+def vector_condition(t):
+    """(left side after bᵀ, gamma), e.g. ("(Ac)²", 20) for bᵀ(Ac)² = 1/20."""
+    p = product(t)
+    return (p if "·" not in p else "(" + p + ")"), gamma(t)
+
+
 def nverts(t):
     return 1 + sum(nverts(c) for c in t)
 
@@ -124,30 +148,37 @@ def main():
     for t in non:
         if is_caterpillar(t):
             raise SystemExit(f"{t} is a caterpillar")
-    W, panel = 760, 190
-    row1, row2 = 160, 384  # base lines (roots) of the two rows
-    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} 430" width="{W}" height="430" '
+    W, panel = 820, 205
+    row1, row2, H = 181, 426, 495  # base lines (roots) of the two rows; height
+    bT = '<tspan>b</tspan><tspan font-size="12" dy="-7">T</tspan><tspan dy="7">'
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
              f'font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" '
              f'role="img" aria-label="Examples of rooted caterpillars and of rooted trees that are not caterpillars">',
-             f'<rect width="{W}" height="430" fill="#fff"/>',
+             f'<rect width="{W}" height="{H}" fill="#fff"/>',
              f'<text x="12" y="26" font-size="16" fill="{INK}"><tspan font-weight="600">Rooted caterpillars.</tspan> '
              f'The vertices with children (filled) form a path that starts at the root.</text>',
-             f'<text x="12" y="250" font-size="16" fill="{INK}"><tspan font-weight="600">Not caterpillars:</tspan> '
-             f'the corresponding elementary differential vanishes for y′ = M(t)y.</text>']
+             f'<text x="12" y="47" font-size="16" fill="{INK}">'
+             f'Only these conditions are required for accuracy on y′(t) = M(t)y.</text>',
+             f'<text x="12" y="271" font-size="16" fill="{INK}"><tspan font-weight="600">Not caterpillars:</tspan> '
+             f'the corresponding elementary differential vanishes for y′ = M(t)y,</text>',
+             f'<text x="12" y="292" font-size="16" fill="{INK}">'
+             f'so these conditions are not needed for y′(t) = M(t)y.</text>']
     for i, w in enumerate(examples):
         cx = panel / 2 + i * panel
         t = from_word(w)
         parts.append(tree_svg(t, cx, row1))
         # Order condition b^T w(A, C) 1 = 1/gamma(t).
         parts.append(f'<text x="{cx}" y="{row1 + 30}" font-size="17" text-anchor="middle" fill="{INK}" {MATH}>'
-                     f'b<tspan font-size="12" dy="-7">T</tspan><tspan dy="7">{compact(w)}</tspan>'
-                     f'<tspan font-weight="700">1</tspan> = 1/{gamma(t)}</text>')
+                     f'{bT}{compact(w)}</tspan><tspan font-weight="700">1</tspan> = 1/{gamma(t)}</text>')
         parts.append(f'<text x="{cx}" y="{row1 + 52}" font-size="17" text-anchor="middle" fill="{INK}" {MATH}>'
                      f'{F(t)}</text>')
     for i, t in enumerate(non):
         cx = panel / 2 + i * panel
         parts.append(tree_svg(t, cx, row2))
-        parts.append(f'<text x="{cx}" y="{row2 + 32}" font-size="17" text-anchor="middle" fill="{INK}" {MATH}>'
+        left, g = vector_condition(t)
+        parts.append(f'<text x="{cx}" y="{row2 + 30}" font-size="17" text-anchor="middle" fill="{INK}" {MATH}>'
+                     f'{bT}{left} = 1/{g}</tspan></text>')
+        parts.append(f'<text x="{cx}" y="{row2 + 52}" font-size="17" text-anchor="middle" fill="{INK}" {MATH}>'
                      f'{F(t)}</text>')
     parts.append("</svg>\n")
     OUT.parent.mkdir(parents=True, exist_ok=True)
