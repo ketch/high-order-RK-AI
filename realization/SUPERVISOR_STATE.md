@@ -17,11 +17,17 @@ Updated 2026-12-13 evening.
 - Report context size at each further 100k from 500k on; stop at 800k and wait if the user is away.
 - Every final message starts with "# Answer".
 
-## Next FINDINGS number: 277
+## Next FINDINGS number: 278
 
 ## Records (explicit, classical order; all exact from order 28 to 41)
 88, 94, 100, 107, 115, 122, 131, 140, 147, 157, 166, 172, 180, 187 at orders 28-41 (FINDINGS 190, 191, 219, 221, 224,
 225, 227, 228).
+
+## Night run 2026-12-18 (user away until after 04:00; "go until the weekly allowance or the 4am reset")
+Four background agents, briefs: `lean/notes/short/brief_att11.md` (order-11 minimum in Lean via Zhang's proof),
+`lean/notes/superlinear/brief_superlinear.md` (FINDINGS 50 in Lean), `realization/prompts/2026-12-18_upper_orders20_22.md`
+(both-ends structure at orders 20-22), `realization/prompts/2026-12-18_order16_30.md` (order 16 with 30 stages).
+All report by 03:30; then check, record, and write the summary for the user.
 
 ## Running agents and what to do when they report
 - **Order-14 write-up (2026-12-14, user: "write it with the simplifications").** LaTeX note `writeup/order14/`

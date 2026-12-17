@@ -36,6 +36,11 @@ Plans, blueprints, briefs and independent checks: `notes/short/` (`PLAN.md`, `AT
   are a member of Lawson's 1966 family (order 5), Butcher 1964 (order 6), F4 of rk79-structure (order 7),
   Cooper–Verner (order 8), Moenius (order 9) and Stepanov (order 10); their order is checked by a span-closure
   certificate in the kernel (`decide +kernel`) with one soundness theorem, `check_sound`.
+- **Exact minimum at order 11** (library `RKZhang11`, FINDINGS 277): `RKShort.Attain.least11 : IsLeast (RealStages 11) 17`.
+  The 17-stage method is D. K. Zhang's (`erk_order_eleven_attained`, github.com/dzhang314/RKResearch, commit d325941d,
+  `ai-generated/palomar/erk11`, Apache-2.0), required in `lakefile.toml` pinned to that commit; `RKZhang11/Bridge.lean`
+  carries his order conditions to `RK.MHasOrder`. Build: `lake build RKZhang11` (about 8 minutes on 8 cores the first
+  time). Check: `notes/short/CHECK-att11.md`.
 - **Build:** `lake build RKShort` (includes orders 5 to 8 and 10). The order-9 part depends on `RKBound.Witness`, which
   takes about 55 CPU-minutes to build, and is built separately: `lake build RKShort.Attain.Main9`.
 

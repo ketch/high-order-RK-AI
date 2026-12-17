@@ -24,3 +24,15 @@ name = "RKShort"
 # Formalization of realization/nonlinear/PROOF.md (general construction; started 2026-12-17).
 [[lean_lib]]
 name = "RKGen"
+
+# D. K. Zhang, RKResearch (Apache-2.0): the Palomar proof that order 11 needs and attains 17 stages
+# (ai-generated/palomar/erk11, theorem erk_order_eleven_attained). Used only by the library RKZhang11.
+[[require]]
+name = "erk11_certificate"
+git = "https://github.com/dzhang314/RKResearch"
+rev = "d325941d905e530e22816382d7b6d726466a42ed"
+subDir = "ai-generated/palomar/erk11"
+
+# Order 11: attainment from Zhang's theorem and the lower bound classical_higher_odd (started 2026-12-18).
+[[lean_lib]]
+name = "RKZhang11"
