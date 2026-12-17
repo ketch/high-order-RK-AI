@@ -24,6 +24,9 @@ rows of order >= j, J = integral from 0, live stages = stages with b_i != 0. "Ty
 4. The other designs at (18,31), (19,35), (20,38) known in the project have negative counts or need an end with
    d_9 = 11 that is not known over the reals (Sections 2 and 4, quoted).
 Following the brief ("if every design has a negative count, stop and record it"), I stopped there.
+5. [N] Follow-up (Section 7): no real DIRK end with d_9 = 11 was found. A stage 13 of order 9 after a general 12-stage
+   head exists only on special heads (one regular zero, 300-bit residual 4e-83, coefficients up to 7e9); no stage 14
+   of order 9 was found on them. Double-precision "solutions" with residuals 1e-13 were false (high-precision check).
 
 ## 1. What 31, 35 and 38 stages force [P, given the quoted bounds]
 
@@ -169,3 +172,67 @@ minutes and about 0.4 GB peak resident memory (measured on a short run, `logs/me
     julia step2.jl S f0ff 21 1000 30;  julia step2.jl M ffff 234 1000 30      (MODE MASK SEED NOUTER NINNER)
     julia chain2.jl S 0ff 51 1000 40;  julia chain2.jl M fff 61 1000 40       (stage-by-stage count; about 13 minutes)
     julia chain20.jl P 0ff 1 400 40;   julia chain20.jl Q 0ff 21 2500 40      (order 20, S' and S'-)
+
+## 7. Search for a real DIRK end with d_9 = 11 (follow-up requested by the supervisor, same night)
+
+**Why.** A real end with d_8 = 9, d_9 = 11 would admit (18,31) with ends (10,12)+(9,11), (20,38) with a type-T end
+with |Z| = 11, and is what (18,30) needs (Sections 2, 4; FINDINGS 212). Modulo 17 and 19 such ends exist
+(`../order18_30/NOTES.md`, Section 4 [M, Q]); over the reals none was known.
+
+**Setting.** As in that section ("general position"): stages 2..10 general (`first8`, `gen910!`: 12 numbers with
+E_6 = E_9 = E_10 = 0; or the (M)-structure of `leftT.jl`), stages 11, 12 of order 8 from `right12U` (explicit, nodes
+the eigenvalues of M2, as in `../order20c/leftW.jl`), and then stages of order >= 9 only. Then d_8 = 9 and d_9 = 11.
+So the question is whether stage 13 (and then 14, ...) can have order 9 without being degenerate.
+*Criterion* (`d9end_lib.jl`, `stres`): a stage of order j with node x and diagonal entry k exists iff some functional
+on tP_(j-1), orthogonal to the earlier functionals N of order >= j, kills (J-k)V and (t-x)V, V = U(j-1); i.e.
+rank [N (J-k)V (t-x)V] <= j-1 (the test of `stage13` in `../order20c/right.jl`). For stage 13 of order 9 this is a
+9 x 12 matrix, 4 equations in (x, k) for a fixed head. *Degenerate* solutions: the new row of A is a copy of an earlier
+row (relative distance < 1e-6), or the word columns w(A,C)1 do not span all stages (word rank), or nodes coincide.
+
+**Results.**
+1. [N, control] Stage 13 of order 8 (the 13' of the stored ends): a curve of solutions (x, k) for every head tested
+   (68 to 79 zeros per head in double precision); in 300-bit arithmetic, k solved at fixed x reaches residuals 1e-89
+   to 1e-95 (`logs/d9hp_*.log`). Stage 13 of order 9 at x = c_11 or c_12 with k = 0: exact (1e-90), but the row of A
+   is a copy of row 11 or 12 to 1e-11 or better (`logs/d9tab_*.log`): reducible.
+2. [N] Heads with the (M)-structure (`d9end.jl`, `d9line.jl`, `d9tab.jl`; 8 heads near the stored 32-stage left end):
+   stage 13 of order 9 only at those copies and at x = 0. Near a copy the residual grows like h^2 (h = x - c_11),
+   a tangency, not a curve of solutions.
+3. [N] General heads (`d9gen.jl`, `d9gen2.jl`; about 50 heads, also with U_6(12) != 0 imposed, the structure of the
+   extendable ends modulo a prime): double precision shows apparent curves of stage-13 solutions of order 9 (residuals
+   1e-11 to 1e-15, word rank 13, rows not copies), and even stages 14. **They are not solutions**: with the head refined
+   to 1e-89 in 300 bits, k solved at fixed x stalls at residuals 1e-14 to 1e-4 for all 6 heads tested (`d9hp.jl`,
+   `logs/d9hp_*.log`), while the controls of item 1 reach 1e-90 on the same heads. The near-zeros follow the order-8
+   curve (k agrees to 3 or 4 digits): an order-8 stage that almost has order 9.
+4. [N] Joint search, head and stage 13 together (`d9joint.jl`: 14 unknowns, 7 equations, BigFloat refinement of every
+   double-precision zero): the true zeros found first were all degenerate heads: two nodes among stages 1..10 equal to
+   1e-75 or better, nodes of stages 11, 12 escaping to +-60 .. +-1800, or [(J-k)U(8) (t-x)U(8)] of rank 7; the joint
+   Jacobian had rank 3 to 5 there instead of 7 (`d9check.jl`, `logs/j1/`). With these heads excluded:
+   14 runs, 14,000 starts, 5,730 zeros in double precision, almost all degenerate (coincident nodes, complex nodes of
+   stages 11, 12, x_13 at an earlier node); 71 regular-looking ones were not zeros in 300 bits (stalled at 1e-11 to
+   1e-26, with nearly singular Jacobians); 4 were true zeros (1e-72 to 1e-89) with x_13 away from the earlier nodes
+   (`logs/d9j_2*.log`, `d9j_3*.log`, `logs/d9chk_2.log`): one became degenerate in the refinement (two nodes 1e-11
+   apart), two lie on a singular stratum (joint Jacobian rank 5; at one of them row 13 is 3.5e-2 from an earlier row),
+   and **one is a regular zero**: joint Jacobian rank 7 = number of equations, so a 7-dimensional set of
+   (head, x_13, k_13) passes through it; residual 4e-83 in 300 bits; x_13 = -0.760, k_13 = -0.125; row 13 of A is not
+   a copy (relative distance 1.0) and the word rank is 13 (double precision); but max |a_ij| = 7e9, the nodes of
+   stages 11, 12 are 0.42 and -6.31, and the smallest node distance in the head is 8e-3 (`logs/d9j_34.log`, second
+   ZERO line, with its 14 numbers).
+5. [N] Stage 14 of order 9 on top of that zero (`d9s14.jl`: unknowns head, x_13, k_13, the functional n_13, x_14, k_14;
+   19 equations; 6 runs of 120 starts, `logs/d9s14_*.log`): 38 near-zeros in double precision (1e-7 to 1e-9); in
+   300 bits they stall at the same values (two at 1e-17 and 1e-20), and the Jacobian has rank 11 to 13 there instead of
+   19. No stage 14 of order 9 was found, although the count [H] (7 + 2 unknowns against 3 new equations) leaves room.
+
+**Conclusion.** No real DIRK end with d_9 = 11 was found [N]. Over the reals a stage 13 of order 9 after a
+general-position 12-stage head is not generic: on the heads near the stored ones it exists only as a copy of stage 11
+or 12, and the double-precision "curves" of item 3 are near-misses. A special set of heads admits one (item 4: one
+regular zero in 14,000 starts, a 7-dimensional set by rank, with very large coefficients), but stage 14 of order 9
+was not reached. So (18,31) with a (9,11) end, (20,38) with a |Z| = 11 type-T end, and (18,30) stay open. Next
+steps, if pursued: continue from the regular zero of item 4 in 300 bits inside its 7-dimensional set (towards smaller
+coefficients), impose stage 14 there by Newton's method in high precision rather than by Levenberg-Marquardt in
+double precision, and check the structure modulo a prime (`../order18_30/open_k.cpp`). Lesson for such searches
+[N]: in this problem double-precision rank tests gave false stage-13 solutions at residuals 1e-13 to 1e-15;
+every claimed zero needs a high-precision check with a control that reaches the working precision.
+
+Programs: `d9end_lib.jl`, `d9end.jl`, `d9line.jl`, `d9head.jl`, `d9tab.jl`, `d9tab_rows.jl`, `d9gen.jl`, `d9gen2.jl`,
+`d9curve.jl`, `d9hp.jl`, `d9joint.jl`, `d9check.jl`, `d9s14.jl`; run in a copy of `../order20c/` with
+`../order18b/logs/solutions_p4.txt`; `dbg_d9.jl` is a one-off test of the residual.

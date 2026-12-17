@@ -1,0 +1,121 @@
+
+[2433806] signal 15: Terminated
+in expression starting at ~/rk_dirk18_31/src20/d9s14.jl:39
+jl_lookup_generic_ at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+Tmat at ~/rk_dirk18_31/src20/base.jl:65
+TT at ~/rk_dirk18_31/src20/base.jl:67
+unknown function (ip: 0x7e4e97d913f5)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+right12U at ~/rk_dirk18_31/src20/fullS.jl:7
+unknown function (ip: 0x7e4e97d96a55)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+endofp at ~/rk_dirk18_31/src20/d9s14.jl:8
+f14 at ~/rk_dirk18_31/src20/d9s14.jl:13
+chunk_mode_jacobian at ~/.julia/packages/ForwardDiff/RcQAr/src/jacobian.jl:191
+jacobian at ~/.julia/packages/ForwardDiff/RcQAr/src/jacobian.jl:24 [inlined]
+jacobian at ~/.julia/packages/ForwardDiff/RcQAr/src/jacobian.jl:19
+unknown function (ip: 0x7e4e97d64dba)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+jacobian at ~/.julia/packages/ForwardDiff/RcQAr/src/jacobian.jl:19
+unknown function (ip: 0x7e4e97d5a726)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+#lm#29 at ~/rk_dirk18_31/src20/base.jl:77
+unknown function (ip: 0x7e4e97d5a1fc)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+lm at ~/rk_dirk18_31/src20/base.jl:73
+unknown function (ip: 0x7e4e97d59690)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+main at ~/rk_dirk18_31/src20/d9s14.jl:25
+unknown function (ip: 0x7e4e97d22545)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+jl_apply at (julia build path) [inlined]
+do_call at (julia build path)
+eval_value at (julia build path)
+eval_stmt_value at (julia build path) [inlined]
+eval_body at (julia build path)
+jl_interpret_toplevel_thunk at (julia build path)
+jl_toplevel_eval_flex at (julia build path)
+jl_toplevel_eval_flex at (julia build path)
+ijl_toplevel_eval_in at (julia build path)
+eval at ./boot.jl:385 [inlined]
+include_string at ./loading.jl:2162
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+_include at ./loading.jl:2222
+include at ./Base.jl:495
+jfptr_include_46667.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+exec_options at ./client.jl:316
+_start at ./client.jl:550
+jfptr__start_83280.1 at ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/lib/julia/sys.so (unknown line)
+_jl_invoke at (julia build path) [inlined]
+ijl_apply_generic at (julia build path)
+jl_apply at (julia build path) [inlined]
+true_main at (julia build path)
+jl_repl_entrypoint at (julia build path)
+main at (julia build path)
+unknown function (ip: 0x7e4e9f22a1c9)
+__libc_start_main at /lib/x86_64-linux-gnu/libc.so.6 (unknown line)
+unknown function (ip: 0x4010b8)
+unknown function (ip: (nil))
+Allocations: 4874809224 (Pool: 4858428399; Big: 16380825); GC: 9091
+start point: |f| without stage 14: 6.5e-15
+start 1: double 9.9e-12, BigFloat 9.9e-12, x14 1.0959 k14 -1.111e-03, distance of x14 to earlier nodes 1.6e-02, head sep 7.0e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 3.8e-11, row distance 4.2e-01, max|a| 3.6e+05
+start 9: double 9.8e-12, BigFloat 9.8e-12, x14 1.1669 k14 1.743e-02, distance of x14 to earlier nodes 5.6e-02, head sep 7.4e-03, Jacobian rank 10 of 25 (19 equations), tableauR err 6.7e-10, row distance 9.0e-01, max|a| 3.8e+04
+start 18: double 9.6e-12, BigFloat 9.6e-12, x14 -0.8375 k14 5.813e-02, distance of x14 to earlier nodes 4.0e-01, head sep 1.9e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 3.3e-11, row distance 9.1e-01, max|a| 7.7e+07
+start 19: double 9.8e-12, BigFloat 9.8e-12, x14 0.0456 k14 -1.731e-01, distance of x14 to earlier nodes 4.6e-02, head sep 8.3e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 6.9e-10, row distance 9.8e-01, max|a| 2.7e+05
+start 26: double 9.4e-12, BigFloat 9.4e-12, x14 1.9716 k14 -1.407e-02, distance of x14 to earlier nodes 3.7e-01, head sep 2.7e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 3.5e-11, row distance 6.6e-01, max|a| 1.3e+07
+start 32: double 9.3e-12, BigFloat 9.3e-12, x14 0.0723 k14 1.286e-02, distance of x14 to earlier nodes 7.2e-02, head sep 1.2e-03, Jacobian rank 3 of 25 (19 equations), tableauR err 2.1e-12, row distance 9.9e-01, max|a| 1.5e+07
+start 35: double 9.5e-12, BigFloat 9.5e-12, x14 -0.0799 k14 -3.085e-02, distance of x14 to earlier nodes 8.0e-02, head sep 4.6e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 1.7e-11, row distance 1.0e+00, max|a| 5.7e+05
+start 38: double 9.7e-12, BigFloat 7.7e-12, x14 1.6866 k14 7.696e-02, distance of x14 to earlier nodes 9.0e-02, head sep 8.3e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 7.1e-12, row distance 9.7e-01, max|a| 1.6e+04
+start 41: double 7.5e-12, BigFloat 7.5e-12, x14 1.8730 k14 1.900e-02, distance of x14 to earlier nodes 2.7e-01, head sep 6.8e-03, Jacobian rank 9 of 25 (19 equations), tableauR err 1.4e-10, row distance 9.5e-01, max|a| 1.0e+06
+start 45: double 8.5e-12, BigFloat 8.5e-12, x14 0.3599 k14 -3.663e-02, distance of x14 to earlier nodes 1.9e-02, head sep 5.5e-03, Jacobian rank 11 of 25 (19 equations), tableauR err 8.9e-12, row distance 8.5e-01, max|a| 2.4e+04
+start 46: double 9.5e-12, BigFloat 9.5e-12, x14 0.9061 k14 -8.002e-02, distance of x14 to earlier nodes 2.7e-02, head sep 4.5e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 7.5e-12, row distance 9.2e-01, max|a| 2.9e+06
+start 48: double 1.0e-11, BigFloat 1.0e-11, x14 1.0621 k14 -3.291e-02, distance of x14 to earlier nodes 4.9e-02, head sep 2.1e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 2.9e-11, row distance 9.8e-01, max|a| 6.5e+06
+start 49: double 8.8e-12, BigFloat 8.8e-12, x14 -0.4687 k14 -9.605e-02, distance of x14 to earlier nodes 2.7e-02, head sep 1.8e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 5.8e-12, row distance 1.1e-01, max|a| 5.6e+05
+start 55: double 9.5e-12, BigFloat 9.5e-12, x14 0.4781 k14 4.187e-02, distance of x14 to earlier nodes 1.9e-02, head sep 6.9e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 3.6e-11, row distance 9.5e-01, max|a| 1.6e+06
+start 62: double 6.9e-12, BigFloat 6.9e-12, x14 1.7681 k14 -1.452e-01, distance of x14 to earlier nodes 1.7e-01, head sep 6.7e-03, Jacobian rank 9 of 25 (19 equations), tableauR err 4.9e-10, row distance 9.4e-01, max|a| 1.1e+06
+start 65: double 9.1e-12, BigFloat 9.1e-12, x14 0.6591 k14 -3.752e-02, distance of x14 to earlier nodes 5.2e-02, head sep 4.5e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 2.6e-10, row distance 3.8e-01, max|a| 2.2e+05
+start 70: double 9.6e-12, BigFloat 9.6e-12, x14 -0.3876 k14 -8.527e-02, distance of x14 to earlier nodes 5.1e-02, head sep 5.3e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 5.6e-11, row distance 5.6e-01, max|a| 2.1e+06
+start 73: double 9.9e-12, BigFloat 9.9e-12, x14 0.1335 k14 -6.071e-02, distance of x14 to earlier nodes 1.3e-01, head sep 1.4e-03, Jacobian rank 11 of 25 (19 equations), tableauR err 4.0e-11, row distance 8.9e-01, max|a| 3.2e+04
+start 74: double 9.9e-12, BigFloat 9.9e-12, x14 -0.6740 k14 1.253e-01, distance of x14 to earlier nodes 2.3e-01, head sep 9.0e-03, Jacobian rank 4 of 25 (19 equations), tableauR err 6.1e-11, row distance 6.5e-01, max|a| 2.2e+06
+start 78: double 1.0e-11, BigFloat 1.0e-11, x14 1.1399 k14 4.757e-02, distance of x14 to earlier nodes 2.9e-02, head sep 3.3e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 6.3e-11, row distance 7.5e-01, max|a| 3.7e+06
+start 81: double 9.7e-12, BigFloat 9.7e-12, x14 1.4079 k14 -1.047e-01, distance of x14 to earlier nodes 1.8e-01, head sep 3.1e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 7.6e-12, row distance 1.0e+00, max|a| 4.2e+06
+start 85: double 9.6e-12, BigFloat 9.6e-12, x14 1.0320 k14 1.436e-02, distance of x14 to earlier nodes 7.8e-02, head sep 1.2e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 2.0e-10, row distance 9.4e-01, max|a| 1.1e+07
+start 91: double 9.8e-12, BigFloat 9.8e-12, x14 -0.1874 k14 -1.155e-01, distance of x14 to earlier nodes 1.9e-01, head sep 7.1e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 2.4e-11, row distance 1.0e+00, max|a| 1.6e+06
+start 93: double 9.9e-12, BigFloat 9.9e-12, x14 0.0873 k14 8.624e-02, distance of x14 to earlier nodes 8.7e-02, head sep 5.6e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 5.7e-11, row distance 9.9e-01, max|a| 6.5e+05
+start 95: double 9.6e-12, BigFloat 9.6e-12, x14 0.2662 k14 -2.146e-02, distance of x14 to earlier nodes 1.3e-01, head sep 3.2e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 9.4e-11, row distance 1.0e+00, max|a| 3.4e+06
+start 97: double 9.9e-12, BigFloat 9.9e-12, x14 0.0999 k14 -1.924e-02, distance of x14 to earlier nodes 1.0e-01, head sep 3.1e-03, Jacobian rank 4 of 25 (19 equations), tableauR err 4.7e-12, row distance 1.0e+00, max|a| 3.9e+06
+start 98: double 8.7e-12, BigFloat 8.7e-12, x14 -0.0985 k14 -7.843e-02, distance of x14 to earlier nodes 9.9e-02, head sep 7.0e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 1.6e-10, row distance 1.0e+00, max|a| 4.4e+05
+start 99: double 9.7e-12, BigFloat 9.7e-12, x14 -0.5960 k14 9.572e-02, distance of x14 to earlier nodes 1.6e-01, head sep 6.2e-03, Jacobian rank 9 of 25 (19 equations), tableauR err 8.0e-11, row distance 1.0e+00, max|a| 5.7e+04
+start 101: double 9.7e-12, BigFloat 9.7e-12, x14 0.5963 k14 -4.155e-02, distance of x14 to earlier nodes 1.2e-01, head sep 7.6e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 1.4e-10, row distance 5.1e-01, max|a| 5.1e+05
+start 104: double 9.5e-12, BigFloat 9.5e-12, x14 -0.2786 k14 1.948e-02, distance of x14 to earlier nodes 1.6e-01, head sep 1.9e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 3.5e-11, row distance 1.0e+00, max|a| 8.9e+06
+start 105: double 9.7e-12, BigFloat 9.7e-12, x14 1.9968 k14 -3.241e-01, distance of x14 to earlier nodes 4.0e-01, head sep 2.0e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 3.4e-11, row distance 9.0e-01, max|a| 6.2e+07
+start 106: double 9.9e-12, BigFloat 2.0e-13, x14 1.1021 k14 2.635e-02, distance of x14 to earlier nodes 1.0e-02, head sep 2.9e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 2.0e-10, row distance 9.9e-01, max|a| 6.0e+06
+start 111: double 9.2e-12, BigFloat 9.2e-12, x14 1.2774 k14 -1.389e-01, distance of x14 to earlier nodes 5.3e-02, head sep 8.0e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 8.5e-12, row distance 1.0e+00, max|a| 3.9e+05
+start 117: double 1.0e-11, BigFloat 1.0e-11, x14 1.8986 k14 -4.673e-02, distance of x14 to earlier nodes 3.0e-01, head sep 2.2e-03, Jacobian rank 4 of 25 (19 equations), tableauR err 8.6e-11, row distance 1.0e+00, max|a| 8.2e+06
+start 122: double 9.0e-12, BigFloat 9.0e-12, x14 -0.8309 k14 2.212e-02, distance of x14 to earlier nodes 3.9e-01, head sep 2.4e-03, Jacobian rank 4 of 25 (19 equations), tableauR err 4.4e-12, row distance 1.0e+00, max|a| 4.7e+09
+start 124: double 8.5e-12, BigFloat 8.5e-12, x14 0.0914 k14 -3.465e-02, distance of x14 to earlier nodes 9.1e-02, head sep 7.4e-03, Jacobian rank 9 of 25 (19 equations), tableauR err 4.7e-10, row distance 9.9e-01, max|a| 1.3e+04
+start 127: double 1.2e-11, BigFloat 1.2e-11, x14 0.2893 k14 -2.039e-01, distance of x14 to earlier nodes 8.9e-02, head sep 5.4e-03, Jacobian rank 6 of 25 (19 equations), tableauR err 1.8e-11, row distance 9.8e-01, max|a| 1.2e+05
+start 128: double 1.0e-11, BigFloat 1.0e-11, x14 -0.0474 k14 -2.014e-01, distance of x14 to earlier nodes 4.7e-02, head sep 1.8e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 6.6e-12, row distance 1.0e+00, max|a| 3.5e+05
+start 130: double 9.9e-12, BigFloat 9.9e-12, x14 0.7484 k14 -1.374e-01, distance of x14 to earlier nodes 3.8e-02, head sep 7.4e-03, Jacobian rank 10 of 25 (19 equations), tableauR err 6.7e-12, row distance 7.8e-01, max|a| 9.1e+04
+start 137: double 1.0e-11, BigFloat 1.0e-11, x14 -0.7189 k14 6.708e-02, distance of x14 to earlier nodes 2.8e-01, head sep 1.3e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 3.3e-11, row distance 8.3e-01, max|a| 7.3e+07
+start 141: double 8.7e-12, BigFloat 8.7e-12, x14 0.0455 k14 -3.871e-01, distance of x14 to earlier nodes 4.6e-02, head sep 7.0e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 7.1e-12, row distance 1.0e+00, max|a| 1.4e+05
+start 146: double 9.6e-11, BigFloat 9.6e-11, x14 0.1478 k14 1.986e-01, distance of x14 to earlier nodes 3.3e-02, head sep 3.0e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 8.1e-11, row distance 4.4e-01, max|a| 7.6e+03
+start 148: double 9.5e-12, BigFloat 9.5e-12, x14 0.1070 k14 4.653e-02, distance of x14 to earlier nodes 1.1e-01, head sep 1.3e-02, Jacobian rank 7 of 25 (19 equations), tableauR err 7.1e-12, row distance 9.7e-01, max|a| 5.1e+04
+start 151: double 8.8e-12, BigFloat 8.8e-12, x14 1.9068 k14 7.236e-02, distance of x14 to earlier nodes 3.1e-01, head sep 7.8e-03, Jacobian rank 9 of 25 (19 equations), tableauR err 1.5e-10, row distance 8.4e-01, max|a| 8.9e+05
+start 157: double 9.6e-12, BigFloat 9.6e-12, x14 1.1009 k14 6.671e-02, distance of x14 to earlier nodes 1.1e-02, head sep 6.2e-03, Jacobian rank 8 of 25 (19 equations), tableauR err 5.6e-11, row distance 9.6e-01, max|a| 9.0e+05
+start 160: double 1.0e-11, BigFloat 1.0e-11, x14 0.6047 k14 -1.042e-01, distance of x14 to earlier nodes 1.1e-01, head sep 6.7e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 6.7e-10, row distance 2.2e-01, max|a| 3.2e+05
+start 164: double 9.6e-12, BigFloat 9.6e-12, x14 -0.2326 k14 -2.214e-03, distance of x14 to earlier nodes 2.1e-01, head sep 2.7e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 9.4e-12, row distance 1.0e+00, max|a| 6.0e+05
+start 165: double 9.1e-12, BigFloat 9.1e-12, x14 0.8791 k14 -1.013e-01, distance of x14 to earlier nodes 4.6e-02, head sep 9.3e-03, Jacobian rank 10 of 25 (19 equations), tableauR err 3.8e-11, row distance 5.8e-01, max|a| 9.0e+05
+start 166: double 9.3e-12, BigFloat 9.3e-12, x14 -0.2052 k14 -1.504e-01, distance of x14 to earlier nodes 2.1e-01, head sep 2.2e-03, Jacobian rank 7 of 25 (19 equations), tableauR err 1.7e-10, row distance 1.0e+00, max|a| 6.1e+06
+start 173: double 9.6e-12, BigFloat 9.6e-12, x14 0.3315 k14 8.914e-02, distance of x14 to earlier nodes 5.5e-02, head sep 6.8e-03, Jacobian rank 10 of 25 (19 equations), tableauR err 1.9e-10, row distance 9.3e-01, max|a| 3.3e+04

@@ -1,0 +1,39 @@
+ERROR: LoadError: ArgumentError: invalid argument #4 to LAPACK call
+Stacktrace:
+  [1] chklapackerror
+    @ ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/lapack.jl:38 [inlined]
+  [2] gesdd!(job::Char, A::Matrix{Float64})
+    @ LinearAlgebra.LAPACK ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/lapack.jl:1668
+  [3] _svd!
+    @ ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/svd.jl:125 [inlined]
+  [4] svd!(A::Matrix{Float64}; full::Bool, alg::LinearAlgebra.DivideAndConquer)
+    @ LinearAlgebra ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/svd.jl:105
+  [5] svd!
+    @ ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/svd.jl:100 [inlined]
+  [6] #svd#102
+    @ ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/svd.jl:179 [inlined]
+  [7] svd
+    @ ~/.julia/juliaup/julia-1.10.14+0.x64.linux.gnu/share/julia/stdlib/v1.10/LinearAlgebra/src/svd.jl:178 [inlined]
+  [8] wordrank(A::Matrix{Float64}; tol::Float64)
+    @ Main ~/rk_dirk18_31/src20/d9curve.jl:14
+  [9] wordrank(A::Matrix{Float64})
+    @ Main ~/rk_dirk18_31/src20/d9curve.jl:11
+ [10] main(args::Vector{String})
+    @ Main ~/rk_dirk18_31/src20/d9curve.jl:34
+ [11] top-level scope
+    @ ~/rk_dirk18_31/src20/d9curve.jl:46
+in expression starting at ~/rk_dirk18_31/src20/d9curve.jl:46
+head 2: |E| 1.7e-14, nodes 0.0000 1.0073 0.2929 0.7122 0.8636 -3.1457 0.3954 0.9649 -0.0296 0.9455 | 10.3358 -0.0078
+head p = 0.8636428299264144 0.03636581444572045 0.15715924366161677 0.15715144757000704 3.7010241051435955 -3.1456880111031627 0.395436752480588 -0.01906870008609122 0.9648721657084341 -0.029630486650407316 -0.013937607345797255 0.9454835406453133
+rows of order >= 6 on T_5: singular values 1.6e+00 1.5e+00 1.1e+00 3.6e-01 2.8e-04 2.5e-09
+rows of order >= 7 on T_6: singular values 1.4e+00 1.1e+00 9.4e-01 5.5e-05
+  x13 -1.500: best k -1.1270e-03 residual 4.3e-14 (sv_8 1.7e-01 sv_9 1.4e-14), tableauR err 1.0e-13, row distance 9.9e-01, word rank 13
+  x13 -1.250: best k -1.0270e-03 residual 5.2e-14 (sv_8 1.7e-01 sv_9 1.7e-14), tableauR err 1.0e-13, row distance 9.6e-01, word rank 13
+  x13 -1.000: best k -9.1029e-04 residual 6.1e-14 (sv_8 1.6e-01 sv_9 2.0e-14), tableauR err 1.0e-13, row distance 9.2e-01, word rank 13
+      stage 14 (order 9): x 0.000000 k 0.000e+00 sv_9 8.0e-12, err 4.0e-12, row distance 4.5e+04, word rank 14 of 14
+      stage 14 (order 9): x 2.538874 k -1.774e-03 sv_9 6.0e-11, err 1.0e-10, row distance 9.2e-01, word rank 14 of 14
+      stage 14 (order 9): x 2.437839 k -1.835e-03 sv_9 6.4e-11, err 1.0e-10, row distance 8.4e-01, word rank 14 of 14
+      stage 14 (order 9): x 2.430595 k -1.840e-03 sv_9 6.5e-11, err 9.9e-11, row distance 8.4e-01, word rank 14 of 14
+  x13 -0.750: best k -7.6900e-04 residual 7.1e-14 (sv_8 1.5e-01 sv_9 2.4e-14), tableauR err 1.0e-13, row distance 8.5e-01, word rank 13
+  x13 -0.500: best k -5.8970e-04 residual 7.5e-14 (sv_8 1.4e-01 sv_9 2.6e-14), tableauR err 1.0e-13, row distance 1.0e+00, word rank 13
+  x13 -0.250: best k -3.4686e-04 residual 5.6e-14 (sv_8 1.0e-01 sv_9 2.0e-14), tableauR err 1.0e-13, row distance 9.6e-01, word rank 13

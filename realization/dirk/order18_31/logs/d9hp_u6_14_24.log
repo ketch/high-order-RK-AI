@@ -1,0 +1,11 @@
+head: |E| in BigFloat 1.9e-88 (double start 1.1e-14)
+  control, order 8 at x13 -1.00: k -2.904058e-20, smallest residual 4.1e-91
+  control, order 8 at x13 +0.50: k +6.304264e+17, smallest residual 3.7e-89
+  control, order 9 at x13 = 2.075103 (node of stage 11 or 12): k -3.777e-88, smallest residual 7.3e-92
+  control, order 9 at x13 = -0.001584 (node of stage 11 or 12): k -5.984e-04, smallest residual 2.4e-07
+  x13 -1.50: double: k +1.272689e-03 residual 2.1e-04;  BigFloat (300 bits): k +1.272690e-03, smallest residual 2.1e-04
+  x13 -1.00: double: k +1.517936e-03 residual 2.3e-04;  BigFloat (300 bits): k +1.517936e-03, smallest residual 2.3e-04
+  x13 -0.50: double: k +2.211750e-03 residual 2.7e-04;  BigFloat (300 bits): k +2.211750e-03, smallest residual 2.7e-04
+  x13 +0.30: double: k -2.680577e-03 residual 5.4e-04;  BigFloat (300 bits): k -2.680590e-03, smallest residual 5.4e-04
+  x13 +1.50: double: k -4.115044e-03 residual 7.5e-05;  BigFloat (300 bits): k -4.115045e-03, smallest residual 7.5e-05
+  x13 +2.50: double: k +6.485429e-03 residual 2.7e-05;  BigFloat (300 bits): k +6.485430e-03, smallest residual 2.7e-05
