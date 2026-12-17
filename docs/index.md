@@ -1,23 +1,31 @@
 ---
 layout: default
-title: Construction of Runge–Kutta methods with the fewest possible stages
+title: "How many stages does a Runge–Kutta method need?"
 ---
 
-<p class="lead">The construction of high-order explicit Runge–Kutta methods with as few stages as possible is a
-notoriously difficult problem. An explicit Runge–Kutta method of order \(p\) has to satisfy one polynomial equation
-for every rooted tree with at most \(p\) vertices: 486 equations at order 9, 53,272 at order 14, about
-\(7.8\times10^{43}\) at order 100. John Butcher proved the best lower bounds for orders up to 8, and he with several
-others (among them Verner, Hairer, Cooper, Curtis, Ono, Khashin, Feagin, Zhang, and Stepanov) provided methods of
-orders up to 14, constructed by hand or by numerical search. Recently (in late 2026), dramatic advances have been made by David Zhang, Marlon Moenius, and myself using AI agents.
-These pages show and describe the best known results at each order, along with some universal bounds.</p>
+<p class="lead">For more than forty years, the minimum number of stages required by an explicit Runge–Kutta method
+was known only through order eight. In November and December 2026, a series of AI-assisted discoveries extended this
+knowledge through order fourteen. We now know that an explicit method of order 14 requires exactly 25 stages, that
+the minimum number of stages grows as \(\Theta(p^{3/2})\), and that methods of order 100 can be constructed with
+769 stages.</p>
 
 <figure>
-  <img src="{{ '/assets/figures/stage_bounds.svg' | relative_url }}" alt="Lower bounds and the best known numbers of stages of explicit Runge–Kutta methods of orders 1 to 41">
+  <a href="{{ '/bounds/' | relative_url }}" title="Explore the bounds"><img src="{{ '/assets/figures/stage_bounds.svg' | relative_url }}" alt="Lower bounds and the best known numbers of stages of explicit Runge–Kutta methods of orders 1 to 41"></a>
   <figcaption>Lower bounds (blue) and the methods with the fewest stages known (orange) for explicit Runge–Kutta
-  methods of orders 1 to 41. The top axis gives the number of order conditions. An
-  <a href="{{ '/bounds/' | relative_url }}">interactive version</a> gives the source of every point, and covers
-  orders up to 100 and diagonally implicit methods.</figcaption>
+  methods of orders 1 to 41. The top axis gives the number of order conditions.</figcaption>
 </figure>
+
+<p class="cta"><a class="button" href="{{ '/bounds/' | relative_url }}">Explore the bounds</a>
+<span class="muted small">the source of every point, orders up to 100, and diagonally implicit methods</span></p>
+
+<p>The construction of high-order explicit Runge–Kutta methods with as few stages as possible is a notoriously
+difficult problem. An explicit Runge–Kutta method of order \(p\) has to satisfy one polynomial equation for every
+rooted tree with at most \(p\) vertices: 486 equations at order 9, 53,272 at order 14, about
+\(7.8\times10^{43}\) at order 100. John Butcher proved the best lower bounds for orders up to 8, and he with
+several others (among them Verner, Hairer, Cooper, Curtis, Ono, Khashin, Feagin, Zhang, and Stepanov) provided
+methods of orders up to 14, constructed by hand or by numerical search. The advances of late 2026 were made by David
+Zhang, Marlon Moenius, and myself using AI agents. These pages show and describe the best known results at each
+order, along with some universal bounds.</p>
 
 <div class="note">
 <p>Results from 2026 are not yet peer reviewed. The page <a href="{{ '/about/' | relative_url }}">About</a> says
