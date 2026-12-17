@@ -1,0 +1,51 @@
+# Explicit 9-stage Runge-Kutta method of order 7, exact rationals: tableau F4 ("F4_example").
+# Source: https://github.com/Shonanu/rk79-structure, commit ef605e6a311ac6724dbc5ccc431e9b8c0c3e04df, file examples/tableaux.json, entry F4_example.
+# Author: Mo Qing (as signed in that repository); Zenodo DOI 10.5281/zenodo.25160936.
+# License: Apache License 2.0 (text in data/rk79_F4_LICENSE.txt).
+# Converted to this layout from examples/tableaux.json; values unchanged (lean/notes/short/attain/conv_rk79.py).
+# The source's c equals the row sums of A (checked by the converter); c is not stored here.
+a 2 1 3/4
+a 3 1 31/270
+a 3 2 7/135
+a 4 1 -1/12
+a 4 2 1/21
+a 4 3 15/28
+a 5 1 -136391/329280
+a 5 2 -336023/1152480
+a 5 3 205755/153664
+a 5 4 -22011/54880
+a 6 1 -4147489/23671443
+a 6 2 8852980/12952299
+a 6 3 5144370/7890481
+a 6 4 -5775528/7890481
+a 6 5 -67784640/228823949
+a 7 1 14051/18750
+a 7 2 -781008028/9224446875
+a 7 3 12117858/19586875
+a 7 4 7144/9375
+a 7 5 -107370368/243436875
+a 7 6 -8845229201/10996631250
+a 8 1 107/810
+a 8 2 -215635661/1195488315
+a 8 3 -2642588/5358969
+a 8 4 784/1215
+a 8 5 35177967104/135441655767
+a 8 6 861761264447/3405427968195
+a 8 7 28153750/129936231
+a 9 1 -11/18
+a 9 2 18536/34191
+a 9 3 3635/2299
+a 9 4 -16/27
+a 9 5 -638912960/4564433511
+a 9 6 6046639355/101356081002
+a 9 7 -809375/1604151
+a 9 8 14985/22523
+b 1 1/20
+b 2 -2368/132965
+b 3 8991/32186
+b 4 16/45
+b 5 68841472/4564433511
+b 6 -22164361129/1013560810020
+b 7 578125/6416604
+b 8 8991/45046
+b 9 1/20
