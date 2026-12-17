@@ -47,18 +47,25 @@ spaces must grow quickly with \\(k\\), at both ends of the tableau, and a large 
 
 ## Results
 
-| order \\(p\\) | lower bound | proof | source | Details |
-|---|---|---|---|---|
-| 5, 6 | 6, 7 | | Butcher ([1964](https://doi.org/10.1017/S1446788700023387), [1965](https://doi.org/10.1090/S0025-5718-1965-0179943-X)) | |
-| 7 | 9 | | [Butcher (1965)](https://doi.org/10.1090/S0025-5718-1965-0179943-X) | |
-| 8 | 11 | | [Butcher (1985)](https://doi.org/10.1007/BF01935372) | |
-| 9 | 13 | by hand | high-order-RK-AI (2026) | 40 |
-| 10, 11 | 15, 17 | by hand; \\(\lceil 3p/2 \rceil\\) for every \\(p \ge 11\\) | high-order-RK-AI (2026) | 37–43 |
-| 12 | 19 | by hand: the last step is that an integral involving the Lobatto nodes has 5-adic valuation \\(-1\\), so it is not 0 | high-order-RK-AI (2026) | 46 |
-| 13 | 22 | by hand, from the growth of \\(F_k\\) | high-order-RK-AI (2026) | 49, 60 |
-| 14 | **25** | computer-assisted | high-order-RK-AI (2026) | 265, 266 |
-| 16, 17, 18 | 30, 33, 36 | separate proofs that exclude 29, 32 and 35 stages | high-order-RK-AI (2026) | 151, 166, 164 |
-| general | see below | counting arguments on \\(\dim F_k\\) | high-order-RK-AI (2026) | 49–51, 153, 160, 161, 163, 173, 205 |
+In the column "proof", *human* means proved by people, and *AI-assisted* means found and written with AI agents
+(not peer reviewed). "Lean" means that the bound is proved in Lean 4 (section [Lean formalization](#lean-formalization)).
+
+| order \\(p\\) | lower bound | proof | Lean | source | Details |
+|---|---|---|---|---|---|
+| 5, 6 | 6, 7 | human | yes | Butcher ([1964](https://doi.org/10.1017/S1446788700023387), [1965](https://doi.org/10.1090/S0025-5718-1965-0179943-X)) | |
+| 7 | 9 | human | yes | [Butcher (1965)](https://doi.org/10.1090/S0025-5718-1965-0179943-X) | |
+| 8 | 11 | human | yes | [Butcher (1985)](https://doi.org/10.1007/BF01935372) | |
+| 9 | 13 | AI‑assisted | yes | high-order-RK-AI (2026) | 40 |
+| 10, 11 | 15, 17 | AI‑assisted | yes (order 10 over the real numbers) | high-order-RK-AI (2026) | 37–43 |
+| 12 | 19 | AI‑assisted | yes | high-order-RK-AI (2026) | 46 |
+| 13 | 22 | AI‑assisted | yes | high-order-RK-AI (2026) | 49, 60 |
+| 14 | **25** | AI‑assisted<sup>*</sup> | no | high-order-RK-AI (2026) | 265, 266 |
+| 16, 17, 18 | 30, 33, 36 | AI‑assisted<sup>*</sup> | no | high-order-RK-AI (2026) | 151, 166, 164 |
+| general | see below | AI‑assisted<sup>*</sup> | partly: \\(\lceil 3p/2 \rceil\\), \\(5q-11\\), \\(5q-8\\) | high-order-RK-AI (2026) | 49–51, 153, 160, 161, 163, 173, 205 |
+
+<p class="small"><sup>*</sup> Part of the proof is an exact computation by a program: computer algebra at order 14
+(every step checked twice), a few exact computations over the rational numbers at orders 16 to 18, and some steps of
+the general bounds.</p>
 
 D. K. Zhang ([RKResearch](https://github.com/dzhang314/RKResearch)) states the bounds 13 and 15 at orders 9 and 10,
 \\(\lceil 3p/2 \rceil\\) for \\(p \ge 11\\), and 19 at order 12, over the real numbers and for the conditions of all
