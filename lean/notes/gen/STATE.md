@@ -33,3 +33,37 @@ Read this first after a context reset, then `GENERAL_PLAN.md` and `COMMON.md` in
   Copies `~/rk_gen_arith`, `~/rk_gen_cert` deleted; `~/rk_gen_L`, `~/rk_gen_N` kept for the proofs. Independent check
   of round 1 (`brief_check1.md`, copy `~/rk_gen_chk`) running.
 * 2026-12-17 (realization supervisor): M1 = option (a) `gL_linear_single` now; option (b) `gL_linear_joined` deferred as optional after M2 (GENERAL_PLAN.md §7; 1,200–1,800 lines; not started). Lemma 3's shorter route must be confirmed by the independent checker to prove what PROOF.md uses LOWER Lemma 3 for.
+* 2026-12-17: **round 1 complete.** Independent check `CHECK-round1.md`: nothing blocks freezing; fixed-ν Lemma 3 route
+  confirmed to give what PROOF.md uses Lemma 3 for (ν used nowhere else; LOWER Lemma 2a not used); E1–E8 are details,
+  not gaps; required changes R1 (two `gL_LinRow` lemmas), R2 (docstring), R3 (unused hypotheses). Round 1 reported to
+  the realization supervisor with the file list.
+* Round 2 (proofs) running, brief `brief_round2.md`: all skeleton statements frozen; parts rows (`Rows`, `Lemma3`, R1),
+  pipe1 (`PipeIndex`, `Layer`, R3), pipe2 (`Pipeline`, `Join` for `gL_linear_single` only), nl (`Series`,
+  `NonlinRows`, `Dense`, R2), endpt (`Endpoint`); copies `~/rk_gen_<part>`.
+* Round 1 (with skeletons) committed and pushed by the realization supervisor as 4def3f93 (FINDINGS 272: `GeneralExactStatement` not yet proved; skeletons have `sorry` in proof bodies). Proof round continues; any statement change goes to the realization supervisor before it is made.
+* 2026-12-17: rows: R1 done (`gL_LinRow_mulA`, `gL_LinRow_mulIC`, order j+1 → j); `Rows.lean` fully proved (agent's report); public pairing API `gR_pair_*`. Signatures forwarded to endpt.
+* 2026-12-17: rows done: `Rows.lean`, `Lemma3.lean` without `sorry`; 60 theorems, standard axioms (agent's report); Lemma 3 by the fixed-ν route (divisibility root count, `mem_span_of_iInf_ker_le_ker`). Unused `hj` in the frozen `gL_nodes_stepTab` (kept).
+* 2026-12-17: nl done: `Series.lean` (340), `NonlinRows.lean` (550), `Dense.lean` (406 lines) without `sorry`; R2 done; standard axioms except `gN_dense_step`, `gN_hasDense_Dcount`, which use `gL_pipeline_tri` (pipe2, still open) (agent's report). No gaps.
+* 2026-12-17: pipe2 done: `Pipeline.lean` (795 lines) no `sorry`; `Join.lean` proved through `gL_linear_single`; the joining lemmas `gL_rescale`, `gL_join`, `gL_join_ordinary`, `gL_linear_joined` stay `sorry` (deferred, GENERAL_PLAN §7; supervisor confirms). `sorryAx` in `gL_pipeline*`, `gL_linear_*` only from the three open `sorry`s of pipe1's `Layer.lean` (agent's report). No gaps.
+* 2026-12-17: pipe1 done: `PipeIndex.lean` (285), `Layer.lean` (1112 lines) without `sorry`; R3 applied (`gL_front_first` without `K'`, `hfK`); standard axioms (agent's report). Unused hypotheses in frozen statements: `hn` (`gL_front_move`), `hε` (`gL_layer_slope`), `hinj` (`gL_free_stage`). No gaps.
+* 2026-12-17: supervisor integration in `~/rk_short_main` (all files except the endpoint in progress): `lake build RKGen` EXIT=0; `sorry` only in `Endpoint.lean` (in progress) and the four deferred joining lemmas of `Join.lean`. **M1 proved:** `gL_linear_single` (∀ k, caterpillar order k+1 with 1 + Δ(0,k) + τ(0,k) stages, any char-0 field) with standard axioms; also standard: `gL_pipeline`, `gL_pipeline_tri`, `gL_pipeline_all`, `gL_linear_system`, `gN_hasDense_Dcount`, `gN_dense_step`, `gN_nlNotion`, `gN_kdot`, `gL_lemma3`, `hasOrder_iff_yone`. Copies of rows, pipe1, pipe2, nl deleted; only `~/rk_gen_endpt` remains.
+* 2026-12-17: endpt reports two frozen internal lemmas of `Endpoint.lean` false in the degenerate case n = 0: `EndData.secRow_supp`, `EndData.weights_supp` (counterexamples s0 = n = 0); true under `D.Valid` (n ≥ 1, as in PROOF step 5). Not a gap of PROOF. Proposed: add `(hD : D.Valid)`; asked the realization supervisor; meanwhile endpt proves `gE_` versions with `hD`.
+* 2026-12-17 (realization supervisor approved): `(hD : D.Valid)` added as the first explicit hypothesis of `EndData.secRow_supp` and `EndData.weights_supp` (they replace the frozen versions; no separate copies); R3 (`gL_front_first` without `K'`, `hfK`) also approved. The round-2 checker must confirm: the n = 0 counterexamples; that `D.Valid` holds at every use; that nothing outside `Endpoint*.lean` is affected.
+* 2026-12-17: endpt done: `Endpoint.lean` (1,218 lines), `EndpointAux.lean` (210, new) without `sorry`; the two approved
+  statements carry `(hD : D.Valid)`; no other frozen declaration changed (agent's script). **`general_exact` proved.**
+* Supervisor: `RKGen/Main.lean` (new): `general_bound`, `general_bound_floor`, `general_bound_field`; root imports
+  `EndpointAux`, `Main`. In `~/rk_short_main`: `lake build RKGen` EXIT=0; `sorry` only in the four deferred joining
+  lemmas of `Join.lean`; no forbidden constructs; `set_option` only `maxRecDepth` in `Small/CertP11`, `CertP12`;
+  `collectAxioms` over all 1156 theorems of `RKGen`: nonstandard only `sorryAx` in `gL_join`, `gL_join_ordinary`,
+  `gL_rescale`, `gL_linear_joined`; `#print axioms` of `general_exact`, `general_bound`, `general_bound_floor`,
+  `general_bound_field`, `Ngen_le`, `gL_linear_single`: standard. **The theorem of PROOF.md is proved in Lean.**
+  Independent check of round 2 (`brief_check2.md`, copy `~/rk_gen_chk2`) running.
+* 2026-12-17: **round 2 complete.** Independent check `CHECK-round2.md` (scripts `check2/`): all six items pass —
+  frozen statements unchanged except the approved ones (script with a negative control); the n = 0 counterexamples
+  confirmed in Lean; `D.Valid` holds at the one use; nothing outside `Endpoint.lean` uses the two lemmas; top theorems
+  typed by their statements, standard axioms, independent of the deferred `Join` lemmas; proof routes follow steps 3',
+  4, 5 with exactly `Ngen p` stages; stage count of the Lean route = `construction(p)` for p = 3..400; the endpoint
+  method built from the Lean definitions over ℚ has order p and not p+1 (spancheck, p = 3..6). Optional fix O1 (a
+  docstring of `Series.lean` had moved to a helper) done by the supervisor; rebuilt, EXIT=0; md5 of all 29 files equal.
+  All agent copies deleted; `~/rk_short_base`, `~/rk_short_main` kept.
+* 2026-12-17 (realization supervisor's request): `Join.lean` docstrings of `gL_rescale`, `gL_join`, `gL_join_ordinary`, `gL_linear_joined` and the module docstring now say these are not proved (deferred, §7; proofs `sorry`; unused by `Main.lean`). Docstrings only (diff checked); `lake build RKGen` EXIT=0; md5 of `Join.lean` 232576b256dce58ec6005b8c869a5685 (laptop = workstation).

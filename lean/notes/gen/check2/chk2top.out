@@ -1,0 +1,108 @@
+type of RKGen.general_exact is syntactically the constant RKGen.GeneralExactStatement: true
+type of RKGen.Ngen_le is syntactically the constant RKGen.NgenLeStatement: true
+type of RKGen.general_bound is syntactically the constant RKGen.GeneralBoundStatement: true
+type of RKGen.general_bound_floor is syntactically the constant RKGen.GeneralBoundFloorStatement: true
+type of RKGen.general_bound_field is syntactically the constant RKGen.GeneralBoundFieldStatement: true
+'RKGen.general_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKGen.general_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKGen.general_bound_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKGen.general_bound_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKGen.Ngen_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RKGen.gL_linear_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+RKGen.general_exact: closure 2728 constants; RKGen.Join constants used: []; deferred lemmas used: []; RKGen modules used: [RKGen.Dense,
+ RKGen.NonlinRows,
+ RKGen.Layer,
+ RKGen.EndpointAux,
+ RKGen.Endpoint,
+ RKGen.Series,
+ RKGen.Pipeline,
+ RKGen.PipeIndex,
+ RKGen.Count,
+ RKGen.Rows,
+ RKGen.Lemma3,
+ RKGen.Spec]
+RKGen.general_bound: closure 2904 constants; RKGen.Join constants used: []; deferred lemmas used: []; RKGen modules used: [RKGen.Dense,
+ RKGen.NonlinRows,
+ RKGen.Layer,
+ RKGen.EndpointAux,
+ RKGen.Endpoint,
+ RKGen.Series,
+ RKGen.Pipeline,
+ RKGen.PipeIndex,
+ RKGen.Main,
+ RKGen.Count,
+ RKGen.Rows,
+ RKGen.Lemma3,
+ RKGen.Spec]
+RKGen.general_bound_floor: closure 2909 constants; RKGen.Join constants used: []; deferred lemmas used: []; RKGen modules used: [RKGen.Dense,
+ RKGen.NonlinRows,
+ RKGen.Layer,
+ RKGen.EndpointAux,
+ RKGen.Endpoint,
+ RKGen.Series,
+ RKGen.Pipeline,
+ RKGen.PipeIndex,
+ RKGen.Main,
+ RKGen.Count,
+ RKGen.Rows,
+ RKGen.Lemma3,
+ RKGen.Spec]
+RKGen.general_bound_field: closure 2928 constants; RKGen.Join constants used: []; deferred lemmas used: []; RKGen modules used: [RKGen.Dense,
+ RKGen.NonlinRows,
+ RKGen.Layer,
+ RKGen.EndpointAux,
+ RKGen.Endpoint,
+ RKGen.Series,
+ RKGen.Field,
+ RKGen.Pipeline,
+ RKGen.PipeIndex,
+ RKGen.Main,
+ RKGen.Count,
+ RKGen.Rows,
+ RKGen.Lemma3,
+ RKGen.Spec]
+RKGen.Ngen_le: closure 777 constants; RKGen.Join constants used: []; deferred lemmas used: []; RKGen modules used: [RKGen.Count,
+ RKGen.Spec]
+RKGen.gL_linear_single: closure 2078 constants; RKGen.Join constants used: [RKGen.gQ_wpoly_one,
+ RKGen.gL_linear_single._proof_1_6,
+ RKGen.gQ_polyJ_C_mul_X_pow,
+ RKGen.gL_ang_wpoly,
+ RKGen.gQ_mEw_tau,
+ RKGen.gL_linear_single._simp_1_4,
+ RKGen.gQ_wpoly_one._proof_1_1,
+ RKGen.gL_linear_single._proof_1_1,
+ RKGen.gL_linear_single._simp_1_3,
+ RKGen.gL_linear_single._proof_1_7,
+ RKGen.gL_mEw_ofTab,
+ RKGen.gQ_ang_C_mul_X_pow,
+ RKGen.gL_linear_single._simp_1_5,
+ RKGen.gL_linear_single._proof_1_2,
+ RKGen.gL_linear_single]; deferred lemmas used: []; RKGen modules used: [RKGen.Join,
+ RKGen.Layer,
+ RKGen.Pipeline,
+ RKGen.PipeIndex,
+ RKGen.Count,
+ RKGen.Rows,
+ RKGen.Lemma3,
+ RKGen.Spec]
+RKGen constants checked: 1403; with nonstandard axioms: 4: [(RKGen.gL_join, [sorryAx]),
+ (RKGen.gL_join_ordinary, [sorryAx]),
+ (RKGen.gL_rescale, [sorryAx]),
+ (RKGen.gL_linear_joined, [sorryAx])]
+public RKGen theorems with unused hypotheses (15):
+RKGen.Join RKGen.gL_join: [inst._@.RKGen.Join.535098156._hygCtx._hyg.6, hN1, hN2, h1, h2]
+RKGen.Layer RKGen.gL_layer_slope: [hε]
+RKGen.Lemma3 RKGen.gL_iterDeriv_roots: [inst._@.RKGen.Lemma3.1553411671._hygCtx._hyg.6]
+RKGen.Pipeline RKGen.gL_psi_one_X: [hh]
+RKGen.Join RKGen.gL_join_ordinary: [inst._@.RKGen.Join.2227361789._hygCtx._hyg.6, hN1, hN2, h1, h2, hB2]
+RKGen.Join RKGen.gL_rescale: [hη, hT]
+RKGen.Pipeline RKGen.gL_psi_X_pow: [inst._@.RKGen.Pipeline.2182912637._hygCtx._hyg.6]
+RKGen.Rows RKGen.gL_nodes_stepTab: [hj]
+RKGen.Join RKGen.gL_linear_joined: [inst._@.RKGen.Join.1397543605._hygCtx._hyg.6, he, he']
+RKGen.Dense RKGen.gN_hasDense_two: [inst._@.RKGen.Dense.3208428160._hygCtx._hyg.6]
+RKGen.Layer RKGen.gL_free_stage: [hinj]
+RKGen.Endpoint RKGen.EndData.Q_spec: [inst._@.RKGen.Endpoint.2720033290._hygCtx._hyg.8]
+RKGen.Endpoint RKGen.EndData.user_pred: [hD]
+RKGen.Rows RKGen.gL_stepTab_agree: [a._@._internal._hyg.0]
+RKGen.PipeIndex RKGen.gL_front_move: [hn]
+EXIT=0

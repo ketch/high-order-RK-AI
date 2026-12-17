@@ -1,13 +1,19 @@
 # Lean 4 proofs of stage bounds for explicit Runge–Kutta methods
 
-Two libraries in one Lake project (`lakefile.toml`):
+Three libraries in one Lake project (`lakefile.toml`):
 
 - **`RKShort`** (2026-12-16/17; FINDINGS 269–271): the lower bounds of `writeup/proof/short_proofs.tex`, and the
   exact minima at orders 5 to 10 (see the section on RKShort below).
+- **`RKGen`** (2026-12-17; FINDINGS 272, 273): the general construction of `realization/nonlinear/PROOF.md`.
+  `general_exact : ∀ p ≥ 3, Ngen p ∈ RatStages p` (an explicit rational method of order p, all rooted trees, with
+  exactly N(p) stages) and `general_bound_floor` (at most ⌊(2/3)p^{3/2} + 3p⌋ stages), also over every field of
+  characteristic 0 (`general_bound_field`); `small_p_ratStages` checks the stored methods for p = 3..12 by certificates.
+  The four joining lemmas of `RKGen/Join.lean` are not proved (deferred; `sorry`, marked in their docstrings) and are
+  not used by the main theorems. Notes and checks: `notes/gen/`.
 - **`RKBound`** (2026-12-04/05): order p >= 9 needs at least p+4 stages, Butcher's 1975 and 1985 bounds, and the real
   13-stage order-9 method of Moenius (described in the rest of this file).
 
-Every theorem uses only the axioms `propext`, `Classical.choice` and `Quot.sound`; there are no `sorry`s.
+Every theorem uses only the axioms `propext`, `Classical.choice` and `Quot.sound`; the only `sorry`s are the four deferred joining lemmas of `RKGen/Join.lean`.
 
 ## RKShort
 

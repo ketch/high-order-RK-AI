@@ -150,3 +150,13 @@ read for this plan). J. D. Lawson (1966) is not needed here.
   The realization supervisor asks the user about it when M2 is done.
 - Lemma 3 by the shorter route (one fixed ν(t^x) = x!·2^{x²}, root count) only if the independent check confirms that it
   proves what PROOF.md uses LOWER Lemma 3 for.
+
+## 8. Status (2026-12-17, end of round 2)
+
+Proved, standard axioms only: `general_exact` (for every p ≥ 3 an explicit rational method of order p on all rooted
+trees with exactly `Ngen p` stages), `Ngen_le`, `general_bound`, `general_bound_floor`, `general_bound_field`
+(`RKGen/Main.lean`), M1 `gL_linear_single`, and `Ngen p ∈ RatStages p` for p = 3..12 by certificates. Open by decision
+(§7): the joining lemmas of `Join.lean`. About 6,600 Lean lines in `lean/RKGen/` (without the generated certificate
+data). Checks: `CHECK-round1.md`, `CHECK-round2.md`. Statement changes during the proofs (approved): R3 on
+`gL_front_first`; `(hD : D.Valid)` on `EndData.secRow_supp`, `EndData.weights_supp` (false for n = 0, which PROOF.md
+excludes).

@@ -139,9 +139,49 @@ theorem user_zero (a : Tab K) : user a 0 = 0 := by
 theorem serr_leaf (a : Tab K) (s : ℕ) : serr a s RK.leaf = 0 := by
   simp [serr, user, ysol, RK.ew_leaf, RK.order_leaf, RK.gamma_leaf, RK.nodes]
 
+/-- `∏ y(tᵢ) = τ^(∑|tᵢ|) / ∏ γ(tᵢ)`. -/
+theorem gS_prod_ysol : ∀ ts : List RTree,
+    (ts.map (ysol (K := K))).prod = C ((RK.RTree.gammaL ts : K)⁻¹) * X ^ RK.RTree.orderL ts
+  | [] => by simp [RK.RTree.gammaL, RK.RTree.orderL]
+  | t :: ts => by
+    rw [List.map_cons, List.prod_cons, gS_prod_ysol ts]
+    simp only [ysol, RK.RTree.gammaL, RK.RTree.orderL, Nat.cast_mul, mul_inv, C_mul, pow_add]
+    ring
+
+theorem gS_order_node (ts : List RTree) : (RTree.node ts).order = 1 + RK.RTree.orderL ts := by
+  simp [RK.RTree.order]
+
+theorem gS_gamma_node (ts : List RTree) :
+    (RTree.node ts).gamma = (RTree.node ts).order * RK.RTree.gammaL ts := by
+  simp [RK.RTree.gamma]
+
+theorem gS_orderL_cons (t : RTree) (ts : List RTree) :
+    RK.RTree.orderL (t :: ts) = t.order + RK.RTree.orderL ts := by
+  simp [RK.RTree.orderL]
+
+/-- `γ(node ts)⁻¹ |node ts| = (∏ γ(tᵢ))⁻¹`. -/
+theorem gS_gamma_inv_mul_order [CharZero K] (ts : List RTree) :
+    (((RTree.node ts).gamma : K))⁻¹ * ((RTree.node ts).order : K) = ((RK.RTree.gammaL ts : K))⁻¹ := by
+  have h1 : (((RTree.node ts).order : ℕ) : K) ≠ 0 := by
+    have := RK.RTree.order_pos (RTree.node ts)
+    exact_mod_cast (by omega : (RTree.node ts).order ≠ 0)
+  rw [gS_gamma_node, Nat.cast_mul, mul_inv, mul_right_comm, inv_mul_cancel₀ h1, one_mul]
+
+/-- `y'(t) = (|t|/γ(t)) τ^(|t|-1)`. -/
+theorem gS_derivative_ysol (t : RTree) :
+    derivative (ysol (K := K) t) = C ((t.gamma : K)⁻¹ * t.order) * X ^ (t.order - 1) := by
+  simp only [ysol]
+  rw [derivative_C_mul_X_pow]
+
+/-- `y(c)(t) = c^|t| / γ(t)`. -/
+theorem gS_eval_ysol (c : K) (t : RTree) : (ysol t).eval c = (t.gamma : K)⁻¹ * c ^ t.order := by
+  simp [ysol]
+
 /-- The exact solution solves `y' = h f(y)` coefficientwise. -/
 theorem ysol_ode [CharZero K] (t : RTree) : derivative (ysol t) = hf (ysol (K := K)) t := by
-  sorry
+  obtain ⟨ts⟩ := t
+  rw [hf_node, gS_prod_ysol, gS_derivative_ysol, gS_gamma_inv_mul_order, gS_order_node,
+    Nat.add_sub_cancel_left]
 
 /-- **Order in the tree calculus.** `RK.HasOrder a b s p` is exactly `y₁ = y(1) mod h^(p+1)`. -/
 theorem hasOrder_iff_yone (a : Tab K) (b : Vec K) (s p : ℕ) :
@@ -159,47 +199,135 @@ theorem mHasOrder_iff_yone {s : ℕ} {M : Matrix (Fin s) (Fin s) K} (hM : RK.Str
 /-- Elementary weights of stage `i < n` depend only on the rows `< n` of the tableau. -/
 theorem ew_congr {a a' : Tab K} {n : ℕ} (h : ∀ i j, j < i → i < n → a i j = a' i j)
     (t : RTree) {i : ℕ} (hi : i < n) : RK.RTree.ew a t i = RK.RTree.ew a' t i := by
-  sorry
+  suffices H : ∀ (m : ℕ) (t : RTree), t.order ≤ m → ∀ i < n,
+      RK.RTree.ew a t i = RK.RTree.ew a' t i from H t.order t le_rfl i hi
+  intro m
+  induction m with
+  | zero => intro t ht; have := RK.RTree.order_pos t; omega
+  | succ m ih =>
+    intro t ht i hi
+    obtain ⟨ts⟩ := t
+    simp only [RK.RTree.ew, RK.RTree.ewL_eq]
+    congr 1
+    refine List.map_congr_left (fun u hu => ?_)
+    have hu' : u.order ≤ m := by have := RK.lt_order_of_mem hu; omega
+    simp only [RK.mulA]
+    refine Finset.sum_congr rfl (fun k hk => ?_)
+    have hk' := Finset.mem_range.mp hk
+    rw [h i k hk' hi, ih u hu' k (by omega)]
+
+/-- Helper for `hf_add_eq`: if `Z = O(h^v)`, then `linL Y Z ts = 0` when the trees `ts` have fewer than `v` vertices in
+all (every term has a factor `Z(tᵢ)` with `|tᵢ| < v`). -/
+theorem gS_linL_vanish {R : Type*} [CommRing R] {Y Z : RTree → R} {v : ℕ} (hZ : VanBelow v Z) :
+    ∀ ts : List RTree, RK.RTree.orderL ts < v → linL Y Z ts = 0
+  | [] => fun _ => rfl
+  | t :: ts => fun h => by
+    rw [gS_orderL_cons] at h
+    rw [linL, hZ t (by omega), gS_linL_vanish hZ ts (by omega)]
+    ring
+
+theorem gS_prod_add {R : Type*} [CommRing R] {Y Z : RTree → R} {v : ℕ} (hZ : VanBelow v Z) :
+    ∀ ts : List RTree, RK.RTree.orderL ts < 2 * v →
+      (ts.map (Y + Z)).prod = (ts.map Y).prod + linL Y Z ts
+  | [] => fun _ => by simp [linL]
+  | t :: ts => fun h => by
+    rw [gS_orderL_cons] at h
+    rw [List.map_cons, List.prod_cons, gS_prod_add hZ ts (by omega), List.map_cons, List.prod_cons,
+      linL, Pi.add_apply]
+    have h0 : Z t * linL Y Z ts = 0 := by
+      by_cases ht : t.order < v
+      · rw [hZ t ht, zero_mul]
+      · rw [gS_linL_vanish hZ ts (by omega), mul_zero]
+    linear_combination h0
 
 /-- **One-error expansion** (the computation behind PROOF.md (1), line 37, and step 5,
 line 77): if `Z = O(h^v)`, then `h f(Y + Z) = h f(Y) + h f'(Y) Z` on trees with at most `2v`
 vertices (a product with two `Z`-factors needs at least `2v + 1` vertices). -/
 theorem hf_add_eq {R : Type*} [CommRing R] {Y Z : RTree → R} {v : ℕ} (hZ : VanBelow v Z)
     (t : RTree) (ht : t.order ≤ 2 * v) : hf (Y + Z) t = hf Y t + hfLin Y Z t := by
-  sorry
+  obtain ⟨ts⟩ := t
+  rw [gS_order_node] at ht
+  rw [hf_node, hf_node, hfLin_node, gS_prod_add hZ ts (by omega)]
 
 /-- `h f'(Y) Z` vanishes on trees with at most `v` vertices if `Z = O(h^v)`. -/
 theorem hfLin_vanBelow {R : Type*} [CommRing R] {Y Z : RTree → R} {v : ℕ} (hZ : VanBelow v Z) :
     VanBelow (v + 1) (hfLin Y Z) := by
-  sorry
+  intro t ht
+  obtain ⟨ts⟩ := t
+  rw [gS_order_node] at ht
+  rw [hfLin_node]
+  exact gS_linL_vanish hZ ts (by omega)
 
 /-- `hfLin` as an explicit sum over the children (the form used in the order argument of step
 5): `∑_c Z(t_c) ∏_{k ≠ c} Y(t_k)`. -/
 theorem linL_eq_sum {R : Type*} [CommRing R] (Y Z : RTree → R) (ts : List RTree) :
     linL Y Z ts = ∑ c : Fin ts.length, Z (ts.get c) * ((ts.eraseIdx c).map Y).prod := by
-  sorry
+  induction ts with
+  | nil => simp [linL]
+  | cons t ts ih =>
+    rw [linL, ih]
+    rw [show (∑ c : Fin (t :: ts).length, Z ((t :: ts).get c) * (((t :: ts).eraseIdx c).map Y).prod)
+        = ∑ c : Fin (ts.length + 1), Z ((t :: ts).get c) * (((t :: ts).eraseIdx c).map Y).prod
+        from rfl, Fin.sum_univ_succ]
+    have hg : ∀ c : Fin ts.length, (t :: ts).get c.succ = ts.get c := fun c => rfl
+    simp only [List.get_cons_zero, Fin.val_zero, List.eraseIdx_cons_zero, Fin.val_succ,
+      List.eraseIdx_cons_succ, List.map_cons, List.prod_cons, hg, Finset.mul_sum]
+    congr 1
+    refine Finset.sum_congr rfl (fun c _ => by ring)
 
 /-! ## Dense output: degrees and the defect (PROOF.md lines 64, 77) -/
 
 /-- `[h^m] Y` has degree `≤ m` (PROOF.md line 64: `≤ min(m, n)`). -/
 theorem IsDense.natDegree_le {a : Tab K} {s n : ℕ} {bp : ℕ → K[X]} (hY : IsDense a s bp n)
     (t : RTree) : (Yser a s bp t).natDegree ≤ min t.order n := by
-  sorry
+  have h1 : (Yser a s bp t).natDegree ≤ n := by
+    unfold Yser
+    refine Polynomial.natDegree_sum_le_of_forall_le _ _ (fun i _ => ?_)
+    exact (natDegree_mul_C_le _ _).trans (hY.deg i)
+  by_cases ht : t.order ≤ n
+  · refine le_min ?_ h1
+    rw [hY.order t ht]
+    simp only [ysol]
+    exact (natDegree_C_mul_le _ _).trans (natDegree_X_pow_le _)
+  · exact le_min (h1.trans (by omega)) h1
 
 /-- `Y(0) = y₀`. -/
 theorem IsDense.eval_zero {a : Tab K} {s n : ℕ} {bp : ℕ → K[X]} (hY : IsDense a s bp n)
     (t : RTree) : (Yser a s bp t).eval 0 = 0 := by
-  sorry
+  simp [Yser, eval_finsetSum, hY.zero]
 
 /-- `F = h f(Y) - Y' = O(h^(n+1))` (PROOF.md line 77). -/
 theorem IsDense.defect_vanBelow [CharZero K] {a : Tab K} {s n : ℕ} {bp : ℕ → K[X]}
     (hY : IsDense a s bp n) : VanBelow (n + 1) (defect (Yser a s bp)) := by
-  sorry
+  intro t ht
+  have ht' : t.order ≤ n := by omega
+  obtain ⟨ts⟩ := t
+  have hc : (ts.map (Yser a s bp)).prod = (ts.map ysol).prod := by
+    congr 1
+    refine List.map_congr_left (fun u hu => hY.order u ?_)
+    have := RK.lt_order_of_mem hu
+    omega
+  simp only [defect, hf_node, hc, hY.order _ ht']
+  rw [← hf_node, ← ysol_ode, sub_self]
 
 /-- `[h^m] F` has degree `≤ m - 1` (PROOF.md line 77). -/
 theorem IsDense.defect_natDegree {a : Tab K} {s n : ℕ} {bp : ℕ → K[X]} (hY : IsDense a s bp n)
     (t : RTree) : (defect (Yser a s bp) t).natDegree ≤ t.order - 1 := by
-  sorry
+  have hdeg : ∀ u, (Yser a s bp u).natDegree ≤ u.order := fun u =>
+    (hY.natDegree_le u).trans (min_le_left _ _)
+  have hprod : ∀ ts : List RTree, ((ts.map (Yser a s bp)).prod).natDegree ≤ RK.RTree.orderL ts := by
+    intro ts
+    induction ts with
+    | nil => simp
+    | cons u us ih =>
+      rw [List.map_cons, List.prod_cons, gS_orderL_cons]
+      exact (natDegree_mul_le).trans (Nat.add_le_add (hdeg u) ih)
+  unfold defect
+  refine (natDegree_sub_le _ _).trans (max_le ?_ ?_)
+  · obtain ⟨ts⟩ := t
+    rw [hf_node, gS_order_node]
+    exact (hprod ts).trans (by omega)
+  · exact (natDegree_derivative_le _).trans (Nat.sub_le_sub_right (hdeg t) 1)
 
 /-- Evaluation commutes with `hf`: `h f(Y(x)) = (h f(Y))(x)`. -/
 theorem evalSer_hf (x : K) (Y : RTree → K[X]) : evalSer x (hf Y) = hf (evalSer x Y) := by

@@ -1,0 +1,88 @@
+=== lean/RKGen.lean: modified
+=== lean/RKGen/Count.lean: unchanged
+=== lean/RKGen/Dense.lean: modified
+  docstring changed: RKGen.gN_predictor_frontC
+    old: / divided difference) is a null row of order `q` (`LinearMap.ker_ne_bot_of_finrank_lt` for `(S → K) → K^(q+1)`, `s ↦ (c_s^d)_{d ≤ q}`). -/
+    new: / dependent on `P_q` (distinct nodes are not needed), and a nonzero dependency (with distinct nodes, the divided difference) is a null row (`LinearMap.ker_ne_bot_of_finrank_lt` for `(S → K) → K^(q+1)`, `w ↦ (∑ w_s c_s^d)_{d ≤ q}`). -/
+  new public theorem (7): RKGen.gS_order_le_one, RKGen.gS_order_le_two, RKGen.gS_polyJ_eval_zero, RKGen.gS_natDegree_polyJ_le, RKGen.gS_polyJ_mul_C, RKGen.gS_row_sum, RKGen.gS_sum_single_support
+=== lean/RKGen/Endpoint.lean: modified
+  CHANGED theorem RKGen.EndData.secRow_supp
+    old: theorem secRow_supp (σ j : ℕ) (hj : D.sStage σ ≤ j) : D.secRow σ j = 0
+    new: theorem secRow_supp (hD : D.Valid) (σ j : ℕ) (hj : D.sStage σ ≤ j) : D.secRow σ j = 0
+  CHANGED theorem RKGen.EndData.weights_supp
+    old: theorem weights_supp (j : ℕ) (hj : D.stages ≤ j) : D.weights j = 0
+    new: theorem weights_supp (hD : D.Valid) (j : ℕ) (hj : D.stages ≤ j) : D.weights j = 0
+  new public theorem (41): RKGen.gE_act2_append, RKGen.gE_act2_add, RKGen.gE_act2_smul, RKGen.gE_act2_sum, RKGen.gE_act2_zero, RKGen.gE_act2_congr, RKGen.gE_act2_Cpow, RKGen.gE_mult, RKGen.gE_adjAct_append, RKGen.gE_reflPoly_apply, RKGen.gE_natDegree_one_sub_X, RKGen.gE_adjAct_natDegree, RKGen.gE_act2_A_rev, RKGen.gE_act2_C_rev, RKGen.gE_fnl_expand, RKGen.gE_nodes, RKGen.EndData.gE_s0_le, RKGen.EndData.gE_sStage_lt, RKGen.EndData.gE_xStage_lt, RKGen.EndData.gE_ew_dense, RKGen.EndData.gE_sum_dense, RKGen.EndData.gE_Ys_eval, RKGen.EndData.gE_Yd_eval, RKGen.EndData.gE_sum_Ycoef, RKGen.EndData.gE_sum_Ydcoef, RKGen.EndData.gE_Fpi_zero, RKGen.EndData.gE_ycolJ_apply, RKGen.EndData.gE_pi_X2_ne, RKGen.EndData.gE_z2_ne, RKGen.EndData.gE_rho_eq, RKGen.EndData.gE_k_xStage, RKGen.EndData.gE_sum_fn, RKGen.EndData.gE_sum_eval, RKGen.EndData.gE_Gs_eq, RKGen.EndData.gE_wS_eq, RKGen.EndData.gE_Gform, RKGen.EndData.gE_2a, RKGen.EndData.gE_2b, RKGen.EndData.gE_Qsum, RKGen.EndData.gE_natDegree_prod, RKGen.EndData.gE_Plist
+  new public def (3): RKGen.gE_act2L, RKGen.EndData.gE_ycolJ, RKGen.EndData.gE_Gs
+=== lean/RKGen/EndpointAux.lean: new file
+  new file: 17 public, 0 private declarations
+    + theorem RKGen.gE_natDegree_iterJ
+    + theorem RKGen.gE_coeff_iterJ
+    + theorem RKGen.gE_deriv_iterJ
+    + theorem RKGen.gE_ang_iterJ
+    + theorem RKGen.gE_natDegree_iterJstar
+    + theorem RKGen.gE_orth_zero
+    + theorem RKGen.gE_exists_avoid
+    + theorem RKGen.gE_decomp
+    + def RKGen.gE_wpolyL
+    + theorem RKGen.gE_wpolyL_apply
+    + theorem RKGen.gE_wpoly_add
+    + theorem RKGen.gE_wpoly_zero
+    + theorem RKGen.gE_wpoly_Cpow
+    + theorem RKGen.gE_coeff_sum_ang
+    + theorem RKGen.gE_linL_smul
+    + theorem RKGen.gE_hfLin_smul
+    + theorem RKGen.gE_order_pos
+=== lean/RKGen/Field.lean: unchanged
+=== lean/RKGen/Join.lean: modified
+  new public theorem (4): RKGen.gQ_polyJ_C_mul_X_pow, RKGen.gQ_ang_C_mul_X_pow, RKGen.gQ_wpoly_one, RKGen.gQ_mEw_tau
+=== lean/RKGen/Layer.lean: modified
+  new public theorem (27): RKGen.gP_scale_apply, RKGen.gP_scale_support, RKGen.gP_pair_eq_sum, RKGen.gP_pair_add, RKGen.gP_pair_smul, RKGen.gP_pair_neg, RKGen.gP_scale_add, RKGen.gP_scale_smul, RKGen.gP_scale_neg, RKGen.gP_nodes_congr, RKGen.gP_nodes_zero, RKGen.gP_derivative_polyJ, RKGen.gP_polyJ_eval_zero, RKGen.gP_eq_polyJ_derivative, RKGen.gP_mul_polyJ_step, RKGen.gP_mul_polyJ_le, RKGen.gP_phi_eq_sum, RKGen.gP_phi_congr, RKGen.gP_rec_succ, RKGen.gP_rec_zero, RKGen.gP_layerRec_affine, RKGen.gP_layerRec_supp, RKGen.gP_phi_step, RKGen.gP_hom_phi, RKGen.gP_hom_z, RKGen.gP_tabSeq_agree, RKGen.gP_layer_core
+  new public def (1): RKGen.gP_tabSeq
+=== lean/RKGen/Lemma3.lean: modified
+  new public theorem (2): RKGen.gR_twist_coeff, RKGen.gR_sum_fin_succ
+=== lean/RKGen/Main.lean: new file
+  new file: 3 public, 0 private declarations
+    + theorem RKGen.general_bound
+    + theorem RKGen.general_bound_floor
+    + theorem RKGen.general_bound_field
+=== lean/RKGen/NgenTable.lean: unchanged
+=== lean/RKGen/NonlinRows.lean: modified
+  new public theorem (34): RKGen.gS_pair_eq, RKGen.gS_pair_congr, RKGen.gS_pair_add_right, RKGen.gS_pair_mul_right, RKGen.gS_pair_zero_right, RKGen.gS_pair_zero_left, RKGen.gS_pair_add_left, RKGen.gS_pair_sub_left, RKGen.gS_pair_smul_left, RKGen.gS_pair_single, RKGen.gS_pair_finset_sum, RKGen.gS_pair_range, RKGen.gS_fnl_C_mul, RKGen.gS_fnl_ysol, RKGen.gS_polyJ_derivative_ysol, RKGen.gS_prod_evalSer, RKGen.gS_nodes_eq_user_leaf, RKGen.gS_serr_zero, RKGen.gS_nodes_congr, RKGen.gS_user_congr, RKGen.gS_resolv_apply, RKGen.gS_pair_resolv, RKGen.gS_pair_stepRow, RKGen.gS_stepZ_eq, RKGen.gS_stepTab_lt, RKGen.gS_stepTab_N, RKGen.gS_pair_tabRow, RKGen.gS_pair_rowA, RKGen.gS_tabRow_apply_eq_zero, RKGen.gS_rowA_support, RKGen.gS_user_stepTab_N, RKGen.gS_sum_resolv_C, RKGen.gS_pair_stepRow_mul, RKGen.gS_linL_pair
+=== lean/RKGen/PipeIndex.lean: modified
+  CHANGED theorem RKGen.gL_front_first
+    old: theorem gL_front_first {q K' f : ℕ} (hqf : q < f) (hfK : f ≤ K') : gL_front q (f + rnum f - 1) = f ∧ gL_front q (f + rnum f - 2) = f - 1
+    new: theorem gL_front_first {q f : ℕ} (hqf : q < f) : gL_front q (f + rnum f - 1) = f ∧ gL_front q (f + rnum f - 2) = f - 1
+  new public def (1): RKGen.gP_ix_cnt
+  new public theorem (7): RKGen.gP_ix_front_eq, RKGen.gP_ix_g_mono, RKGen.gP_ix_cnt_le, RKGen.gP_ix_le_cnt, RKGen.gP_ix_cnt_mono, RKGen.gP_ix_front_lt, RKGen.gP_ix_sum_tri
+=== lean/RKGen/Pipeline.lean: modified
+  new public theorem (24): RKGen.gQ_count_succ, RKGen.gQ_count_step_le, RKGen.gQ_count_mono, RKGen.gQ_fil_succ, RKGen.gQ_stageOf_lt_next, RKGen.gQ_stageOf_ge, RKGen.gQ_stageOf_inj, RKGen.gQ_sum_succ_tri, RKGen.gQ_front_lt_K, RKGen.gQ_move_first, RKGen.gQ_lt_of_mem, RKGen.gQ_U_split, RKGen.gQ_U_insert, RKGen.gQ_nodes_eq, RKGen.gQ_row_transfer, RKGen.gQ_frontA_transfer, RKGen.gQ_frontC_transfer, RKGen.gQ_fn_C, RKGen.gQ_st_of_inv, RKGen.gQ_inv_of_st, RKGen.gQ_st_front, RKGen.gQ_post, RKGen.gQ_st_free, RKGen.gQ_surplus_front
+  new public structure (1): RKGen.gQ_St
+  context commands differ:
+    +section St
+    +variable {R : RowNotion K} {free : ℕ → Prop} [DecidablePred free] {q K' L : ℕ} {Avoid : Finset K} {a0 : RK.Tab K} {N : ℕ} {S : Finset ℕ}
+    +end St
+=== lean/RKGen/Rows.lean: modified
+  new public theorem (31): RKGen.gR_pair_eq_lc, RKGen.gR_pair_zero, RKGen.gR_pair_add, RKGen.gR_pair_sub, RKGen.gR_pair_neg, RKGen.gR_pair_smul, RKGen.gR_pair_single, RKGen.gR_pair_sum, RKGen.gR_pair_eq_sum, RKGen.gR_pair_congr, RKGen.gR_pair_add_right, RKGen.gR_pair_smul_right, RKGen.gR_scale_apply, RKGen.gR_scale_support, RKGen.gR_pair_scale, RKGen.gR_tabRow_apply, RKGen.gR_pair_tabRow, RKGen.gR_pair_rowA, RKGen.gR_supp_lt, RKGen.gR_rowA_apply, RKGen.gR_rowA_supp, RKGen.gR_resolv_apply, RKGen.gR_resolv_supp, RKGen.gR_pair_resolv_mulC, RKGen.gR_mulA_stepTab_new, RKGen.gR_polyJ_one, RKGen.gR_nodes_stepTab, RKGen.gR_natDegree_polyJ_le, RKGen.gR_polyJ_eval_zero, RKGen.gL_LinRow_mulA, RKGen.gL_LinRow_mulIC
+  context commands differ:
+    +section PairAPI
+    +end PairAPI
+=== lean/RKGen/Series.lean: modified
+  docstring changed: RKGen.hf_add_eq
+    old: / line 77): if `Z = O(h^v)`, then `h f(Y + Z) = h f(Y) + h f'(Y) Z` on trees with at most `2v` vertices (a product with two `Z`-factors needs at least `2v + 1` vertices). -/
+    new: None
+  new public theorem (9): RKGen.gS_prod_ysol, RKGen.gS_order_node, RKGen.gS_gamma_node, RKGen.gS_orderL_cons, RKGen.gS_gamma_inv_mul_order, RKGen.gS_derivative_ysol, RKGen.gS_eval_ysol, RKGen.gS_linL_vanish, RKGen.gS_prod_add
+=== lean/RKGen/Small/CertP10.lean: unchanged
+=== lean/RKGen/Small/CertP11.lean: unchanged
+=== lean/RKGen/Small/CertP12.lean: unchanged
+=== lean/RKGen/Small/CertP3.lean: unchanged
+=== lean/RKGen/Small/CertP4.lean: unchanged
+=== lean/RKGen/Small/CertP5.lean: unchanged
+=== lean/RKGen/Small/CertP6.lean: unchanged
+=== lean/RKGen/Small/CertP7.lean: unchanged
+=== lean/RKGen/Small/CertP8.lean: unchanged
+=== lean/RKGen/Small/CertP9.lean: unchanged
+=== lean/RKGen/Small/Main.lean: unchanged
+=== lean/RKGen/Spec.lean: unchanged
+
+changed/removed frozen declarations: 3

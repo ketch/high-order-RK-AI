@@ -1,6 +1,6 @@
 # Nonlinear problems: explicit methods of order p with at most (2/3) p^{3/2} + 3p stages
 
-Date: 2026-12-08; linear term 3p, step 3' and the exact count (step 7) added 2026-12-15 (FINDINGS 268). Proof by hand. Not peer reviewed, not formalized.
+Date: 2026-12-08; linear term 3p, step 3' and the exact count (step 7) added 2026-12-15 (FINDINGS 268). Proof by hand. Not peer reviewed. Formalized in Lean 4 (library `RKGen`, `lean/RKGen/`, theorem `general_bound_floor`; FINDINGS 273).
 
 **Theorem.** *Let a(p) be the least number of stages of an explicit Runge-Kutta method of classical order p (all rooted trees), with rational coefficients. Then*
  **a(p) <= floor((2/3) p^{3/2} + 3p) for p >= 3.**
