@@ -14,28 +14,30 @@ The best lower bounds known from order 9 on use only the *caterpillar* condition
 
 $$b^T w(A, C)\,\mathbf 1 = \text{exact value}$$
 
-for all products \\(w\\) of at most \\(p-1\\) factors \\(A\\) and \\(C\\). These are the order conditions for linear systems \\(y' = M(t)y\\), a small subset of all the conditions:
-those of the rooted trees in which every vertex has at most one child that is not a leaf. In such a tree the vertices
-with children form a path that starts at the root, with leaves attached, hence the name (figure below). So the bounds
-hold already for linear problems, and they hold over every field of characteristic 0, not only over the real numbers.
+for all products \\(w\\) of at most \\(p-1\\) factors \\(A\\) and \\(C\\). These are the order conditions for linear
+systems \\(y' = M(t)y\\), a small subset of all the conditions: those of the rooted trees in which every vertex has
+at most one child that is not a leaf. In such a tree the vertices with children form a path that starts at the root,
+with leaves attached, hence the name. The figure shows examples, each with its order condition and its elementary
+differential. To get the tree of a word \\(w\\), read \\(w\\) from the left, starting at the root (drawn at the
+bottom): \\(C\\) attaches a leaf to the current vertex, and \\(A\\) attaches a child and moves to it. A tree with
+\\(n\\) vertices has a word of \\(n-1\\) letters. In each tree that is not a caterpillar, the orange vertex has two
+children that are not leaves; the conditions of these trees are written with componentwise products and powers of
+vectors (\\(Ac^2 = A(c^2)\\)).
 
 <figure>
-  <img src="{{ '/assets/figures/caterpillars.svg' | relative_url }}" alt="Four rooted caterpillars with their words C cubed, A cubed, CAC and C squared A C A C squared, and four rooted trees that are not caterpillars, in each of which one vertex has two children that are not leaves. Each tree is labeled with its elementary differential.">
-  <figcaption>Rooted caterpillars and their conditions \(b^T w(A,C)\mathbf 1\). Read the word \(w\) from the left,
-  starting at the root (drawn at the bottom): \(C\) attaches a leaf to the current vertex, and \(A\) attaches a
-  child and moves to it. A tree with \(n\) vertices has a word of \(n-1\) letters. Below each tree is its
-  elementary differential for \(y' = f(y)\): a leaf gives \(f\), and a vertex with children \(\tau_1, \dots, \tau_m\)
-  gives \(f^{(m)}(F(\tau_1), \dots, F(\tau_m))\), where \(F(\tau_i)\) is the elementary differential of the subtree
-  \(\tau_i\). For a caterpillar it has the form \(f^{(m_1)}(f, \dots, f, f^{(m_2)}(f, \dots))\): each derivative has at
-  most one argument other than \(f\). In each tree that is not a caterpillar, the orange vertex has two children
-  that are not leaves; in its condition, products and powers of vectors are taken componentwise
-  (\(Ac^2 = A(c^2)\)). For a linear problem \(y' = M(t)y\), written in autonomous form with
-  \(t' = 1\), the elementary differential of every other tree vanishes. The reason is that \(f\) is linear in
-  \(y\), so a derivative of \(f\) is zero when two of its arguments point purely in the \(y\)-direction. An
-  argument that contains a derivative of \(f\) does point purely in the \(y\)-direction, because the derivatives
-  of the constant \(t' = 1\) vanish. So only the conditions of the caterpillars are needed for linear
-  problems.</figcaption>
+  <img src="{{ '/assets/figures/caterpillars.svg' | relative_url }}" alt="Four rooted caterpillars and four rooted trees that are not caterpillars, each labeled with its order condition and its elementary differential. In each tree that is not a caterpillar, one vertex has two children that are not leaves.">
 </figure>
+
+For \\(y' = f(y)\\), the elementary differential of a leaf is \\(f\\), and a vertex whose children have the
+elementary differentials \\(g_1, \dots, g_m\\) has \\(f^{(m)}(g_1, \dots, g_m)\\). In a caterpillar each derivative
+therefore has at most one argument other than \\(f\\): the elementary differential has the form
+\\(f^{(m_1)}(f, \dots, f, f^{(m_2)}(f, \dots))\\). Write a linear problem \\(y' = M(t)y\\) in autonomous form, with
+\\(t' = 1\\). Then \\(f\\) is linear in \\(y\\), so a derivative of \\(f\\) is zero when two of its arguments point
+purely in the \\(y\\)-direction. An argument that contains a derivative of \\(f\\) does point purely in the
+\\(y\\)-direction, because the derivatives of the constant \\(t' = 1\\) vanish. So the elementary differential of
+every tree that is not a caterpillar vanishes, and only the conditions of the caterpillars are needed: the bounds
+hold already for linear problems. They also hold over every field of characteristic 0, not only over the real
+numbers.
 
 Each vector \\(w(A,C)\mathbf 1\\) approximates a polynomial in the nodes \\(c\\); for example \\(AC\mathbf 1\\)
 approximates \\(c^2/2\\). The difference is the *defect* of \\(w\\). Let \\(F_k\\) be the space spanned by the
