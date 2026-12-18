@@ -40,6 +40,11 @@ Plans, blueprints, briefs and independent checks: `notes/short/` (`PLAN.md`, `AT
   (all rooted trees) has at least (2/3)(q-3)^{3/2} - q/2 stages, q = floor(p/2) >= 3, over every field of characteristic
   0; `sl_classical_superlinear`: for every C, every method of large enough order has more than C p stages. Notes and
   checks: `notes/superlinear/`.
+- **DIRK methods** (`RKShort/Dirk/`, FINDINGS 279; not imported by `RKShort.lean` yet): `dirk_low_odd`, `dirk_low_even`,
+  `dirk_low_small` (thm:low of `writeup/proof/dirk_bounds.tex`) are proved; `dirk_main_even/odd` (5q-15 / 5q-12) still
+  rest on four open lemmas (`notes/dirk/blueprint.md`, Status). Build: `lake build RKShort.Dirk.Example`.
+- **Work in progress:** `RKShort/Growth/` (6q-21 / 6q-18+(q mod 2) from growth10 Theorem 1; 8 open lemmas;
+  `notes/growth/blueprint.md`, Section 12).
 - **Exact minimum at order 11** (library `RKZhang11`, FINDINGS 277): `RKShort.Attain.least11 : IsLeast (RealStages 11) 17`.
   The 17-stage method is D. K. Zhang's (`erk_order_eleven_attained`, github.com/dzhang314/RKResearch, commit d325941d,
   `ai-generated/palomar/erk11`, Apache-2.0), required in `lakefile.toml` pinned to that commit; `RKZhang11/Bridge.lean`
