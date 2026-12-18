@@ -1,5 +1,6 @@
 import RKShort.Dirk.Two
 import RKShort.Dirk.Step
+import RKShort.Dirk.Step1z
 
 /-!
 # Small degrees (TeX 447–568) and `lem:dims` (TeX 187–189, 500–568)

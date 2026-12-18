@@ -182,7 +182,7 @@ Internal statements only; the public statements (table at the top) are unchanged
 6. `dk_indep` (internal): the second alternative is now `m ≤ k + 1 ∧ m + k ≤ p` (it contains the old
    `m = k ∧ 2k ≤ p`), so that it also gives `n ≥ d_{k+1} + 5` in `exists_rows`.
 
-## Status (2026-12-18, 03:00 +03)
+## Status (2026-12-18, 03:15 +03)
 
 Build: `lake build RKShort.Dirk.Main RKShort.Dirk.Example` succeeds in the workstation copy (Lean 4.36 /
 Mathlib v4.36). Warnings only (deprecations, unused variables, and the 4 sorrys below). Single-file
@@ -213,7 +213,14 @@ checks (`lake env lean`) do **not** apply the project's `autoImplicit := false`;
   made `ring` use 27 GB at `M = 2`; the two-stage form is cheap.
 * `ξ = 0` (TeX 421–439), algebra: `dk_xi0_theta4_alg` (`θ = ι + 4`: `μ = β = γ = 0` or `g = 0`) and
   `dk_xi0_theta3_alg` (`θ = ι + 3`, `K = 6`: `μ = B = γ = 0`, or `κ' = λ' = γ = 0`, `B = (θ+1)μ`, `g = 0`).
-* `lem:twice`, eq. `eq:T` (TeX 469–472), algebra: `dk_twice_T_alg`.
+* `lem:twice`, eq. `eq:T` (TeX 469–472), algebra: `dk_twice_T_alg`; the case `α = 0` (TeX 466):
+  `dk_twice_alpha0_a`, `dk_twice_alpha0_b`; `ξ ≠ 0`, `α₁ = 0` (TeX 474): `dk_twice_alpha1zero`
+  (`Step1z.lean`).
+* **`lem:step`, `M = 1`, with zeros** (`Step1z.lean`): `dk_step1_core` (conclusions from eq. `eq:N` at four
+  consecutive values and the Step-3 equation at three), the per-index derivations `dk_E1_nonzero`,
+  `dk_E1_zero0` (`j = σ`), `dk_E1_zero1` (`j = σ - 1`), `dk_F1_nonzero`, `dk_F1_zero`, and the two wrappers
+  `dk_step1_zero_alg` (`X_{σ-1} = X_σ = 0`, equations on `[σ-1, σ+3]`) and `dk_step1_zero_alg'`
+  (`X_σ = 0` at the start of the window, equations on `[σ, σ+4]`).
 * **The case `α = 0`** (`Two.lean`, `IsMinimal.dk_alpha_ne`, TeX 298–320): for `K ≥ 5` the coefficient `α` of
   `r₁` in `r₂ A` is not zero (row level: eigenrow rule for `r₃ - c r₂`).
 * `thm:main` (`main_even`, `main_odd`, `dirk_main_*`) and `lem:dims` (`dims`, `dims5`) are proved **from** the
@@ -233,9 +240,9 @@ checks (`lake env lean`) do **not** apply the project's `autoImplicit := false`;
   moments `ν_j = μ_j / j!` turn them into the TeX's form `ν_j(rA) = ν_{j+1}(r)`, `ν_j(rC) = (j+1) ν_{j+1}(r)`.
   The zero rule for `r 0` (scaled by `α`) and the eigenrow rule (`row_eigen`, for the combination rows
   `r - c r'`, e.g. TeX 319) supply the side conditions of `dk_rtwo_*`.
-* Still to write as pure algebra (on sequences, `[CharZero K]`; same certificate method): `lem:step` when
-  some `X_j` are zero (`σ ≥ ι` an integer, TeX 361–370 and 382; the re-indexing after the step needs `X_{ι-1}`,
-  so shift the sequences by one); the rest of `lem:twice` (cases `α = 0`, `α₁ = 0`, `ξ = 0`, TeX 466–479),
+* Still to write as pure algebra (on sequences, `[CharZero K]`; same certificate method): `lem:step` with
+  zeros for `M = 2, 3` (follow `Step1z.lean`: a core lemma with free nodes, then per-index derivations at
+  `j = σ - t`, `0 ≤ t ≤ M`, TeX 361–370); the case `ξ = 0` of `lem:twice` (TeX 476–478),
   `dk_twice_alg` (TeX 451–479), `dk_S2_alg`, `dk_S1_alg` (TeX 520–567). Follow the TeX's small steps;
   certify eliminations by `linear_combination` (cofactors from sympy/Singular), never by whole-system
   Groebner certificates.
