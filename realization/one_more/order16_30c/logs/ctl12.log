@@ -1,0 +1,44 @@
+K 1 11 27 10 20 23
+q 31 Q 6 d4 3 start states 1
+== pass 1
+stage 6: raw 29, states 29, flags 0, unfaithful calls 0, killed by K 0; 44:29
+stage 7: raw 841, states 59, flags 0, unfaithful calls 0, killed by K 0; 445:59
+stage 8: raw 55653, states 53160, flags 0, unfaithful calls 0, killed by K 0; 4455:53160
+stage 9: raw 31821, states 2761, flags 0, unfaithful calls 0, killed by K 18680; 44556:2761
+points 2761, kept 2761
+stage 8: flags that reach them 29326 of 53160
+stage 7: flags that reach them 59 of 59
+== pass 2
+stage 6: raw 29, states 29, flags 0, unfaithful calls 0, killed by K 18680; 44:29
+stage 7: raw 841, states 435, flags 0, unfaithful calls 0, killed by K 18680; 445:435
+stage 8: raw 391065, states 218922, flags 0, unfaithful calls 0, killed by K 18680; 4455:218922
+stage 9: raw 343688, states 2761, flags 0, unfaithful calls 0, killed by K 131660; 44556:2761
+points after the exact pass: 2761
+K 1 11 27 10 20 23
+q 31 Q 6 d4 3 start states 1
+== pass 1
+stage 6: raw 29, states 29, flags 0, unfaithful calls 0, killed by K 0; 44:29
+stage 7: raw 841, states 59, flags 0, unfaithful calls 0, killed by K 0; 445:59
+stage 8: raw 55653, states 53160, flags 0, unfaithful calls 0, killed by K 0; 4455:53160
+stage 9: raw 31821, states 2761, flags 0, unfaithful calls 0, killed by K 18680; 44556:2761
+stage 10: raw 4830, states 3579, flags 0, unfaithful calls 0, killed by K 111703; 445566:3579
+points 3579, kept 3579
+stage 9: flags that reach them 1912 of 2761
+stage 8: flags that reach them 19202 of 53160
+stage 7: flags that reach them 59 of 59
+== pass 2
+stage 6: raw 29, states 29, flags 0, unfaithful calls 0, killed by K 111703; 44:29
+stage 7: raw 841, states 435, flags 0, unfaithful calls 0, killed by K 111703; 445:435
+stage 8: raw 391065, states 139377, flags 0, unfaithful calls 0, killed by K 111703; 4455:139377
+stage 9: raw 157675, states 85921, flags 0, unfaithful calls 0, killed by K 124182; 44556:85921
+stage 10: raw 170127, states 3579, flags 0, unfaithful calls 0, killed by K 2277377; 445566:3579
+points after the exact pass: 3579
+q 31 A lines 2761 points: (dimU 2,dimP 1):4280
+q 31 B lines 3579 points: (dimU 1,dimP 2):3638
+q 31 A-B one-sided 208 full 15
+q 31 B-A one-sided 15 full 15
+q 31 DONE
+q 31 A lines 2761 points: (dimU 2,dimP 1):4280
+q 31 B lines 3579 points: (dimU 1,dimP 2):3638
+q 31 A-B candidates 15 full 15
+q 31 DONE

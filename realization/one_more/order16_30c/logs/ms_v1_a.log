@@ -1,0 +1,37 @@
+=== ms/IaF4_IaF4.ms
+exit 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.03
+	Maximum resident set size (kbytes): 8324
+#Reduced Groebner basis data
+#---
+#field characteristic: 1073741827
+#variable order:       p1, g1, x1, p2, g2, x2, z
+#monomial order:       graded reverse lexicographical
+#length of basis:      1 element
+#---
+[1]:
+
+=== ms/IaF4_IbF4.ms
+exit 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.76
+	Maximum resident set size (kbytes): 53412
+erse lexicographical
+#length of basis:      9 elements sorted by increasing leading monomials
+#---
+[1*x2^1,
+1*x1^1+1073741826,
+1*p1^1+42565621*g1^1+1042057660,
+1*p2^2+1073741826*p2^1+536870913,
+1*g1^1*p2^1+1073741824*g2^1*z^1+250539760*g1^1+715827878
+=== ms/IaF4_IIaF4.ms
+exit 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.52
+	Maximum resident set size (kbytes): 89204
+erse lexicographical
+#length of basis:      9 elements sorted by increasing leading monomials
+#---
+[1*x2^1,
+1*x1^1+1073741826,
+1*p1^1+42565621*g1^1+1042057660,
+1*g1^2+536870908*g1^1+894784865,
+1*p2^1*g2^1*z^1+751619279*g1^1*p2^1+214748364*g2^1*z^1+11

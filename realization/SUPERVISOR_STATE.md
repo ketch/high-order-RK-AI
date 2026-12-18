@@ -23,14 +23,13 @@ Updated 2026-12-13 evening.
 88, 94, 100, 107, 115, 122, 131, 140, 147, 157, 166, 172, 180, 187 at orders 28-41 (FINDINGS 190, 191, 219, 221, 224,
 225, 227, 228).
 
-## Night run 2026-12-18 (user away until after 04:00; "go until the weekly allowance or the 4am reset")
-Four background agents, briefs: `lean/notes/short/brief_att11.md` (order-11 minimum in Lean via Zhang's proof),
-`lean/notes/superlinear/brief_superlinear.md` (FINDINGS 50 in Lean), `realization/prompts/2026-12-18_upper_orders20_22.md`
-(both-ends structure at orders 20-22), `realization/prompts/2026-12-18_order16_30.md` (order 16 with 30 stages).
-Added later: `realization/prompts/2026-12-18_order15_27.md`, `lean/notes/growth/brief_growth_bp.md` (blueprint for
-5q-9 / 6q-19 / 6q-18), `realization/prompts/2026-12-18_dirk_upper.md` (DIRK orders 18-20). Done: order 11 in Lean
-(FINDINGS 277, pushed); superlinear blueprint checked (`lean/notes/superlinear/CHECK-blueprint.md`), statements frozen.
-All report by 03:30; then check, record, and write the summary for the user.
+## Night run 2026-12-18 (done; user away, "until the weekly allowance or the 4am reset")
+Committed: FINDINGS 277 (order 11 in Lean via Zhang), 278 (superlinear bound in Lean), 279 (DIRK thm:low in Lean);
+work in progress, not imported by `RKShort.lean`: `lean/RKShort/Dirk/` (thm:main, 4 sorrys) and `lean/RKShort/Growth/`
+(6q-21, 8 sorrys), resume plans in their blueprints' Status sections; workstation copies `~/rk_short_dk`, `~/rk_short_gr`
+(built), `~/rk_short_att11` (has Zhang's built package). Unchecked notes: `one_more/order15_27d`, `one_more/order16_30c`
+(its halves9 q = 19 job may still run: PID file in its workstation folder), `dirk/order18_31`, `moderate/explicit20both`.
+Workstation file overwritten by accident: `~/rk_chk_lift_b/k9_flint.log`, `k10_flint.log` (same command rerun).
 
 ## Running agents and what to do when they report
 - **Order-14 write-up (2026-12-14, user: "write it with the simplifications").** LaTeX note `writeup/order14/`

@@ -26,6 +26,12 @@ Notation: (p, s) = (order, stages). Reviewed with the user on 2026-12-11: the it
 - **Gaps at orders 16-19** (lower bounds 30, 33, 36, 39; best methods 31, 35, 39, 43). One more stage in the lower bound
   at each order (proofs in the style of `realization/one_more/`), or one fewer in the methods. Order 19 with 39 stages was
   reduced to two cases and stopped as too long (`realization/one_more/order19_39/`).
+  Order 16 with 30 (2026-12-18, `realization/one_more/order16_30c/`, unchecked): case list with status; bA != b(1-C)
+  reduced to the known case; the class-I modular evidence of `order16_30` used an incomplete list of ends (56% missing at
+  q = 17), with the full list no pair at q = 17; class II type A curves give no solution modulo one prime; plan in its
+  NOTES (class II exactly, then I', then I). Upper bounds at orders 18-22 (2026-12-18, unchecked): DIRK (18,31)
+  designs lose parameters, no DIRK end with d_9 = 11 found (`realization/dirk/order18_31/`); explicit (20,46) hybrid
+  both-ends design counts +3 by numerical ranks but no zero found (`realization/moderate/explicit20both/`).
 
 ## Medium
 - **Exact methods (existence proofs) where the best method is only numerical** (user, 2026-12-11: raised from low; this
@@ -92,3 +98,5 @@ removed on 2026-12-11.
 | msolve, unreduced (7,6) RKN system | `realization/rkn/`, workstation `~/rk_rkn/` | killed at 16 GB (2026-12-11) | S_RKN(7) = 7; the 20 reduced systems may make it unnecessary |
 | Julia/Nemo Newton-Puiseux at the zeroX centre (records zeroX1-13), IIβ source curve | `realization/checks/o14_iib_special_second/`, workstation `~/rk_o14_iib_special_second/` | crashed at the 24 GB `ulimit -v` cap (2026-12-14); inf1, inf4-8 stopped after 109 min | second exact computation of 19 records of lem:iib-special (FINDINGS 260) |
 | Julia/Nemo q-centre tree following the Cq leaf (h, tau on Aq, Cq) | same | crashed at 32 GB (2026-12-14) | second exact values on the recurrence families (FINDINGS 260) |
+| `halves9 19 8 15 3` ((9,12) ends at q = 19, order 16 with 30) | `realization/one_more/order16_30c/`, workstation `~/rk_order16_30c/` | OOM-killed at 16 GB and 28 GB (2026-12-18); relaunched at 96 GB, still running at 03:25 (result in `logs/h19_3.log`, `logs/after19.log`) | completes the class-I enumeration at q = 19 |
+| `halves` at q = 127 and 131 (order 15 with 27) | `realization/one_more/order15_27d/`, workstation `~/rk_order15_27d/` | killed at 11 GB (2026-12-18) | not needed for the results there; more primes for the end lists |
