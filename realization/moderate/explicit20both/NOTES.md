@@ -176,10 +176,24 @@ Laptop (this folder): `NOTES.md`; `cuts.py`, `logs/cuts.log` (Section 2); `logs/
 `leftS.jl`, L, the order-10 moves, reality checks); `right20.py`, `rank_right.py`, `rank_right2.py`, `chk18.py`,
 `chk18b.py` (right end); `rank_left.py`; `hybrid.py` (join residual, Jacobian, LM and trust-region solvers);
 `solve.py`, `solve_tr.py`, `cont.py` (searches), `analyze.py` (ranks at zeros), `pc_planted.py` (planted control);
-`launch_*.sh` (workstation launchers); `ckcheck.py` (cosines at a checkpoint), `rank_mid.py`; `ws/ckpt_*.txt`
+`launch_*.sh` (workstation launchers); `homp.py` (Section 9); `ckcheck.py` (cosines at a checkpoint), `rank_mid.py`; `ws/ckpt_*.txt`
 (checkpoints of searches, parameter vectors of `hybrid.py`, one number per line).
 Workstation: `~/rk_explicit20both/explicit20both/` (copies of the programs, `out/*.log`, `snap/` checkpoints, PID files;
 no `zeros.jsonl`, since no zero was found). No job is running.
+
+## 9. Continued search from the best checkpoints (02:42-03:17) [N]
+
+- Trust-region and LM restarts from the four best checkpoints (8 runs, about 60 iterations): the residual went from
+  0.030 to 0.024 (seed 72), 0.031 to 0.032, 0.039 and 0.050; largest principal-angle cosine at the best point
+  (`ws/ckpt_2072_0_2.txt`) 0.023 (before 0.030), left end real, nodes finite. Still slowly decreasing; no zero.
+- Homotopy r(p) = (1-tau) r(p0) from the same checkpoints (`cont.py`, initial steps 0.05 and 0.01): the Newton
+  corrector failed at every step down to 1e-4, so these points are close to stationary points of |r| with r not in
+  the range of the Jacobian (near nonzero local minima).
+- Homotopy from planted zeros to the real problem (`homp.py`: right kernel R_tau = blend of a planted R* in
+  Ann(U^L_10) and the real R, 8 runs): stalled at tau = 0 (the corrector did not converge for steps down to 1e-4).
+  This program was not checked further; the failure may be its own.
+- So: no zero, and the evidence (stagnation, stationary points) leans against zeros near these starts, but it is not
+  a proof of the contrary. All jobs are stopped.
 
 ## 8. Incident
 

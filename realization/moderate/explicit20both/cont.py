@@ -1,6 +1,6 @@
 """cont.py SEED IY [OUT]: homotopy r(p) = (1-tau) r(p0) from a random start p0 to tau = 1 (Newton corrector, least-norm steps with
 column scaling and truncated SVD), then Newton to |M| < 1e-(3 dps/4); at a zero the ranks of solve.py are printed [N]."""
-import sys, time, random, json
+import sys, os, time, random, json
 from hybrid import *
 from solve import svals, rank, visible
 def newton_step(p, r, target, IY, cut=mpf(10)**-14):
@@ -12,9 +12,11 @@ def F(p, IY):
     except (AssertionError, ValueError, IndexError, ZeroDivisionError): return None
 if __name__ == '__main__':
     sd, IY = int(sys.argv[1]), int(sys.argv[2]); out = sys.argv[3] if len(sys.argv) > 3 else None; t0 = time.time()
-    p = start(random.Random(sd), sd); r0 = F(p, IY)
+    p = start(random.Random(sd), sd)
+    if os.environ.get('START'): p = [mpf(l) for l in open(os.environ['START']) if l.strip()]
+    H0 = mpf(os.environ.get('H0', '0.05')); r0 = F(p, IY)
     if r0 is None: print("bad start"); sys.exit(0)
-    tau, h = mpf(0), mpf(1)/20; r = r0
+    tau, h = mpf(0), H0; r = r0
     while tau < 1:
         tn = min(mpf(1), tau+h); target = [(1-tn)*x for x in r0]; q, rq, ok = p, r, False
         for it in range(6):
@@ -27,9 +29,8 @@ if __name__ == '__main__':
                 lamb /= 2
             else: break
             q, rq = q2, r2; dist = nrm2([a-b for a, b in zip(rq, target)])
-            print("    corrector", it, mp.nstr(dist/(nrm2(r0)*h), 3)); sys.stdout.flush()
             if dist < mpf(10)**-3*nrm2(r0)*h: ok = True; break
-        if ok: p, r, tau = q, rq, tn; h = min(h*1.5, mpf(1)/4); print("tau %s |r| %s  %.0f s" % (mp.nstr(tau, 4), mp.nstr(nrm2(r), 3), time.time()-t0)); sys.stdout.flush()
+        if ok: p, r, tau = q, rq, tn; open("out/cont_%d_%d.txt" % (sd, IY), "w").write("\n".join(str(t) for t in p)+"\n"); h = min(h*1.5, mpf(1)/4); print("tau %s |r| %s  %.0f s" % (mp.nstr(tau, 4), mp.nstr(nrm2(r), 3), time.time()-t0)); sys.stdout.flush()
         else:
             h /= 2; print("  step halved to %s" % mp.nstr(h, 3)); sys.stdout.flush()
             if h < mpf(10)**-4: print("path stalls"); sys.exit(0)
