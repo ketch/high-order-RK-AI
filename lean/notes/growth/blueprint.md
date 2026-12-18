@@ -397,12 +397,12 @@ Change after freezing (reported by the prover, needed for the proof):
    `CharZero`.
 
 File layout (statements moved without change): `Defs`, `Basic`, `Poly`, `Rows`, `Block`, `Seven`, `Tail`
-(= `Tail4` + `Tail5`), `Assemble`, `Thm`, `Count` in `lean/RKShort/Growth/`.
+(= `Tail4` + `Tail5`), `Mono`, `L4i`, `Assemble`, `Thm`, `Count` in `lean/RKShort/Growth/`.
 
 ## 12. Status
 
-Status at 03:05 (+03), 2026-12-18. Everything builds as a module on the workstation (`lake build
-RKShort.Growth.Count`, EXIT=0). Lean files: about 7,200 lines in `lean/RKShort/Growth/`. No axiom or native_decide was
+Status at 03:10 (+03), 2026-12-18 (after commit f61b6264: `Mono.lean` and `L4i.lean` added). Everything builds as a module on the workstation (`lake build
+RKShort.Growth.Count`, EXIT=0). Lean files: about 7,550 lines in `lean/RKShort/Growth/`. No axiom or native_decide was
 added. Every `sorry` is in a proof body or in a named helper lemma; no definition contains one.
 
 **Proved (no `sorry` in the proof or its dependencies):**
@@ -410,7 +410,15 @@ added. Every `sorry` is in a proof body or in a named helper lemma; no definitio
   `gr_L1_two`, `gr_monomial_block`, `gr_L2`), `Rows` (`gr_first_X`, `gr_inj_A`, `gr_Q6`, `gr_one_beta`,
   `GSit.gr_U_end`), `Block` (`gr_exh_of_beta`, `gr_monomial`, `gr_block_decomp`, `gr_block_mult`,
   `gr_block_one_new`), `Seven` (`gr_one_alpha`, `gr_one_alpha_eval`), `Assemble` (`gr_finrank_grV`,
-  `gr_dim_identity`, `gr_dim_identity_X`: x(s) + dim R_k(s) = k + dim X(s)).
+  `gr_dim_identity`, `gr_dim_identity_X`: x(s) + dim R_k(s) = k + dim X(s)), `Mono` (new, prefix `grH_`:
+  `grH_monomial_of_JX` (JW ⊆ tW implies W is spanned by monomials), `grH_JX_of_finrank`, `grH_L1iii`
+  ([G10] Lemma 1 (iii)), `grH_phi0_coeff` (for regular W not spanned by monomials, every f in Φ_0(W) is on
+  Q_1(W) a multiple of the coefficient of the lowest order; the step of [G10] Lemma 4 (i) and Lemma 3 that
+  identifies the node-0 functionals)), `L4i` (new, prefix `grH_`: **`grH_L4i`, [G10] Lemma 4 (i)**: in a block
+  without alpha and down stages, two new stages i < j that both add a row to R_(k+1), both with node 0, at regular
+  states (b = 2, dim Q_1(U_k) = dim U_k + 2) not spanned by monomials, are impossible; with `grH_zero_stage`,
+  `grH_Q1_low`, `grH_low_of_mul`, `grH_lowest`). `#print axioms` for `grH_L4i`, `grH_L1iii`, `exists_gsit_hat`,
+  `gr_dim_identity`: only `propext`, `Classical.choice`, `Quot.sound`.
 * `Count`: the instances `IsMinimal.exists_gsit`, `IsMinimal.exists_gsit_hat` (situations (i), (ii), (iii), with
   `sep` from `colPoly_unique` / `rowPoly_unique`), and the count `growth_even` / `growth_odd` (and `HasOrder.*`,
   `classical_*`) **from `GSit.growth_five`**. So the bounds 6q-21 / 6q-18+(q mod 2) depend only on [G10]
@@ -441,10 +449,14 @@ added. Every `sorry` is in a proof body or in a named helper lemma; no definitio
    `gr_one_alpha(_eval)`, `gr_block_one_new`, `gr_L4`, `gr_L5`, `gr_L6`, `gr_L6'`, `GSit.gr_U_end`, `Sit.two`.
    Also needed: the number of alpha (beta) stages equals d_(k+1) - d_k (d_(k+2) - d_(k+1)); Seven.lean has it
    (`grE_rows_count`, `grE_rows_diff`, `grE_rows_diff_n`).
+   For the Tail4 helpers `grG_L3_gap_two` and `grG_L4i_nodown`: [G10] Lemma 4 (i) itself is now proved
+   (`grH_L4i`, file `L4i.lean`); what is missing is the [C10] 2.1 argument (after a state spanned by monomials, all
+   later nodes at states with x >= 2 are 0; `grH_L1iii` gives the monomial alternative) and the counting that turns
+   these into the two helper statements.
 
 **How to resume:** copy `~/rk_short_gr` on the workstation (it has every module built, including
 `RKShort.Superlinear.Pivot` and `.Nilp`; sync the local `lean/RKShort/Growth/` first), build with
 `~/dh_lean/bin/check.sh <copy> RKShort.Growth.Count <cores>`. Suggested order: `grE_e0_zero` (then `gr_L6_form`,
 `gr_L6'`), `gr_L5`, the three Tail4 helpers, then `growth_five`. Helper prefixes used so far: `grA_` (Poly),
-`grB_` (Basic), `grC_` (Rows), `grD_` (Block), `grE_` (Seven), `grF_` (Tail5), `grG_` (Tail4), `gr_` (Assemble).
+`grB_` (Basic), `grC_` (Rows), `grD_` (Block), `grE_` (Seven), `grF_` (Tail5), `grG_` (Tail4), `grH_` (Mono), `gr_` (Assemble).
 The statements of the open helpers are not checked by the independent checker; they are internal.

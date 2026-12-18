@@ -1,5 +1,6 @@
 import RKShort.Growth.Tail
 import RKShort.Growth.Seven
+import RKShort.Growth.L4i
 
 /-!
 # Growth bounds: bookkeeping for the proof of [G10] Theorem 1
